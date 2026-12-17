@@ -1,5 +1,5 @@
 {
- "stand": "v158, P139",
+ "stand": "v159, P139",
  "waehrung": "M ohne Inflation",
  "regeln": {
   "auslauf_rabatt": 0.3,
@@ -226,6 +226,8 @@
      "kg": 4.0,
      "wirkung": "5 Minuten je Teil. Hält in guten Rissen 70 %, in dünnen 45 %, in kaum Rissen 15 %",
      "werte": {
+      "haken_dauer": 1,
+      "haken_verlust_je_100m": 5,
       "minuten": 5,
       "haelt": [
        70,
@@ -245,6 +247,8 @@
      "kg": 3.0,
      "wirkung": "4 Minuten je Teil. Hält 78 %, 55 % und 21 %",
      "werte": {
+      "haken_dauer": 0.85,
+      "haken_verlust_je_100m": 3,
       "minuten": 4,
       "haelt": [
        78,
@@ -264,6 +268,8 @@
      "kg": 3.5,
      "wirkung": "3 Minuten je Teil. Hält 90 %, 70 % und 30 %",
      "werte": {
+      "haken_dauer": 0.65,
+      "haken_verlust_je_100m": 2,
       "minuten": 3,
       "haelt": [
        90,
@@ -283,6 +289,8 @@
      "kg": 3.0,
      "wirkung": "2 Minuten je Teil. Hält 95 %, 80 % und 40 %",
      "werte": {
+      "haken_dauer": 0.6,
+      "haken_verlust_je_100m": 2,
       "minuten": 2,
       "haelt": [
        95,
@@ -340,7 +348,7 @@
    ]
   },
   {
-   "teil": "Trittleitern und 60 Haken",
+   "teil": "Trittleitern und großer Hakenvorrat",
    "wem": "team",
    "haelt_jahre": 18,
    "klasse": "metall",
@@ -348,67 +356,18 @@
    "angeschlagen": "Dauert 10 % länger",
    "modelle": [
     {
-     "id": "haken_1963",
-     "name": "Haken mit Hammer",
+     "id": "trittleitern",
+     "name": "Trittleitern und großer Hakenvorrat",
      "kaufbar_ab": 1963,
-     "kaufbar_bis": 1974,
-     "preis": 250,
-     "auslauf_ab": 1970,
-     "auslauf_preis": 175,
-     "kg": 10,
-     "wirkung": "Normale Dauer mit Haken. Je 100 m gehen 5 Stück verloren",
-     "werte": {
-      "dauer": 1,
-      "verlust": 5,
-      "ersatz": 4
-     }
-    },
-    {
-     "id": "haken_1970",
-     "name": "Haken und Klemmkeile",
-     "kaufbar_ab": 1970,
      "kaufbar_bis": null,
-     "preis": 250,
+     "preis": 180,
      "auslauf_ab": null,
      "auslauf_preis": null,
-     "kg": 8,
-     "wirkung": "15 % kürzer, 3 Stück verloren",
+     "kg": 6,
+     "wirkung": "Macht Klettern mit Haken möglich, zusammen mit der Felssicherung. Deren Modell bestimmt, wie schnell es geht",
      "werte": {
-      "dauer": 0.85,
-      "verlust": 3,
-      "ersatz": 4
-     }
-    },
-    {
-     "id": "haken_1980",
-     "name": "Mit Klemmgeräten",
-     "kaufbar_ab": 1980,
-     "kaufbar_bis": 1994,
-     "preis": 400,
-     "auslauf_ab": 1990,
-     "auslauf_preis": 280,
-     "kg": 8,
-     "wirkung": "35 % kürzer, 2 Stück verloren",
-     "werte": {
-      "dauer": 0.65,
-      "verlust": 2,
-      "ersatz": 7
-     }
-    },
-    {
-     "id": "haken_1990",
-     "name": "Mit sehr feinen Haken",
-     "kaufbar_ab": 1990,
-     "kaufbar_bis": null,
-     "preis": 400,
-     "auslauf_ab": null,
-     "auslauf_preis": null,
-     "kg": 8,
-     "wirkung": "40 % kürzer, 2 Stück verloren",
-     "werte": {
-      "dauer": 0.6,
-      "verlust": 2,
-      "ersatz": 7
+      "braucht": "Felssicherung",
+      "ersatz_je_stueck": 4
      }
     }
    ]
