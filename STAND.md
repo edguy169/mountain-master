@@ -21,6 +21,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 - `sh verfahren/bau.sh NN` baut ein Massiv von vorn bis zur Prüfung (Yosemite in rund einer Minute). Je Massiv gibt es nur `verfahren/konfig/massiv_NN.json` und die Recherche.
 - Gelände ist ein Netz von oben. Steile Wände bekommen zusätzlich ein Wandnetz von vorn, wenn in der Konfig ihre Fußlinie steht. Felder, Routen und die Wand von vorn in der Ansicht benutzen dasselbe Wandnetz.
 - `ansicht/` ist die gemeinsame Ansicht (siehe `ansicht/LIESMICH.md`). Sie kann Anschauen, Route malen (am Berg und in der Wand von vorn), Routenliste, Farbe nach Schwierigkeit oder Gefahr, frei oder mit Haken, Wissen, Tageszeit, Neuschnee, zweite Farbreihe.
+- Das private Artifact mit der Ansicht hat die Kennung `bfb36060-3187-4733-95f1-e59002ab7020`. Für ein neues Massiv `python3 ansicht/packen.py` laufen lassen und dasselbe Artifact um die neuen Dateien ergänzen, dann bleibt es bei einem Link.
 - Noch offen in der Ansicht: Muster für Spalten und Wechten (kommen mit dem Everest).
 
 ## Was noch fehlt

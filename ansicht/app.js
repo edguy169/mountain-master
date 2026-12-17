@@ -6,7 +6,11 @@ const BASIS='massive/',$=i=>document.getElementById(i),Q=new URLSearchParams(loc
 const S={zustand:0,farbe:0,haken:0,wissen:0,paint:[],route:null,hover:-1,plan:0,lade:0,bytes:0,t0:performance.now()};
 let dirty=true;const neu=()=>{dirty=true};
 function fehler(e){console.error(e);const f=$('fehler');f.style.display='block';f.textContent=T.fehler+' '+(e&&e.message||e)}
-async function hol(u,art){S.lade++;lade();try{const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);let b;if(art==='gz'){b=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()}else if(art==='json')b=await r.json();else b=await r.arrayBuffer();S.bytes+=+(r.headers.get('content-length')||0);return b}finally{S.lade--;lade()}}
+// Im Artifact liegen Binaerdateien verlustfrei als PNG vor (ansicht/packen.py), lokal und auf GitHub im Original
+async function ausPng(u){const r=await fetch(u+'.png');if(!r.ok)throw new Error(u+' '+r.status);S.bytes+=+(r.headers.get('content-length')||0);const bm=await createImageBitmap(await r.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'}),c=new OffscreenCanvas(bm.width,bm.height),x=c.getContext('2d',{willReadFrequently:true});x.drawImage(bm,0,0);
+ const d=x.getImageData(0,0,bm.width,bm.height).data,n=bm.width*bm.height,o=new Uint8Array(n*3);for(let i=0,j=0;i<n;i++){o[j++]=d[4*i];o[j++]=d[4*i+1];o[j++]=d[4*i+2]}const l=o[0]|o[1]<<8|o[2]<<16|o[3]<<24;return o.buffer.slice(4,4+l)}
+async function hol(u,art){S.lade++;lade();try{if(art!=='json'){if(S.png)return await ausPng(u);const r=await fetch(u).catch(()=>null);if(!r||!r.ok){const b=await ausPng(u);S.png=true;return b}S.bytes+=+(r.headers.get('content-length')||0);return art==='gz'?await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():await r.arrayBuffer()}
+ const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);S.bytes+=+(r.headers.get('content-length')||0);return await r.json()}finally{S.lade--;lade()}}
 function lade(){$('lade').style.display=S.lade?'block':'none';$('lade').textContent=T.laedt+' '+S.lade;if(!S.lade)neu()}
 // ---------- Farben ----------
 const PAL=[[.6,.6,.6],[.25,.66,.3],[.5,.78,.3],[.78,.84,.25],[.96,.82,.2],[.97,.62,.16],[.93,.4,.14],[.83,.2,.14],[.58,.1,.16],[.2,.05,.12],[.06,.02,.05]];

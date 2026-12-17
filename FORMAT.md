@@ -144,3 +144,13 @@ Die Schwierigkeit eines Felds für Farbe und Zahl ist der höhere Wert aus fels 
 ## Prüfung
 
 `python3 verfahren/pruefen.py NN` liest alles über genau dieses Format ein und meldet nach Abschnitt 8 der Regeln. Fertig ist ein Massiv nur bei `FERTIG: ja`.
+
+## Ergänzungen seit dem Bau des Yosemite-Tals (17.12.2026)
+
+- **Wandnetz von vorn.** `massiv.json` nennt unter `wandnetze` die Kürzel. Je Wand gibt es `waende/KURZ.mmw` (gzip): `MMW1`, u4 Länge des Kopfs, Kopf als JSON (`name`, `kurz`, `nu`, `nv`, `ds`, `dh`, `h0`, `s0`, `felder_von`, `felder`), dann je Punkt des Wandrasters (nv Zeilen von unten nach oben, nu Säulen entlang des Wandfußes) f4 x, f4 y, u1 gültig, u4 Feldnummer, u1 Steilheit. Die Höhe eines Punkts ist `h0 + zeile mal dh`, seine Säule liegt bei `s0 + spalte mal ds` Metern ab dem Nullpunkt der Fußlinie. Felder ab `felder_von` gehören zum Wandnetz.
+- **Wandmaske.** `gelaende/maske.png` (ein Bildpunkt je Gitterpunkt) zeigt, wo ein Wandnetz das Gelände von oben ersetzt. In den Kacheln tragen diese Punkte die Feldnummer des nächsten Wandpunkts.
+- **Ansichten.** `waende` in `massiv.json` hat je Eintrag zusätzlich `wand` (Kürzel) und `s` (von, bis in Metern entlang der Fußlinie).
+- **Routen.** Zusätzlich `wand` (Kürzel) und `linie_wand` (Paare aus Säule in Metern und Höhe) für die Wand von vorn.
+- **Felder.** Zusätzliche Spalten `wand` (0 Gelände, sonst Nummer des Wandnetzes plus 1) und `h_haken`.
+- **Pyramide.** `pyramide.z0` und `pyramide.zschritt` stehen auch im Kopf.
+- **Im Artifact** liegen `.bin`, `.mmk` und `.mmw` verlustfrei als PNG vor (`ansicht/packen.py`, drei Byte je Bildpunkt, die ersten vier Byte sind die Länge, gzip ist dort schon ausgepackt). Die Ansicht liest beide Fassungen.
