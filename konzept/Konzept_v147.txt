@@ -1,4 +1,4 @@
-Mountain Master Konzept v146
+Mountain Master Konzept v147
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P131. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P132. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -1720,7 +1720,8 @@ oder wird vor Ort gekauft (§ 61.5.5c). Mit dem Schiff kostet ein Kilo 0,50 M un
 unterwegs, solange der Suezkanal zu ist doppelt so lange. Mit dem Flugzeug kostet es 1963 8 M, kommt
 mit der Gruppe an und wird billiger wie in P80. Frachtschiffe fahren auch nach 1975 noch.
 
-So viel passt hinein (Vorschlag, noch nicht bestätigt, Zahlen geschätzt).
+So viel passt hinein (P132). Die Zahlen sind Startwerte. Was das übrige Gepäck kostet, wird bei der
+Ökonomie festgelegt, bis dahin gelten die Frachtpreise oben.
 
  Womit                        Was mitkann
 
@@ -1737,8 +1738,7 @@ So viel passt hinein (Vorschlag, noch nicht bestätigt, Zahlen geschätzt).
  Schiff                       100 kg je Person frei, der Rest kostet Schiffsfracht
 
 
-
-                                                                                                     31 / 173
+                                                                                                      31 / 173
  Vorrat                                          Preis 1963      Preis 2020
 
  Essen für eine Person und einen Tag             2M              2M
@@ -1791,12 +1791,12 @@ Für die Planung gibt es sechs Arten, sie unterscheiden sich in der üblichen Gr
 
  Alpinstil              2 bis 4      Bis 2
 
- Selbstständig          1 bis 6      Keine
-
 
 
                                                                                                        32 / 173
  Art                    Kletterer         Hochträger
+
+ Selbstständig          1 bis 6           Keine
 
  Unterstützt            2 bis 8           1 bis 12
 
@@ -1843,14 +1843,15 @@ eine schwere Verletzung oder Energie unter 20.
       •   Es muss ein Haken da sein. Entweder steckt schon einer oder man hat welche dabei.
       •   Allein ohne Seil geht es nur an einem Haken, der schon steckt, mit Wert 3. Danach zählt die
           Tour als normales Allein und nicht mehr als frei.
-      •   Andere Kletterer haben denselben Schalter. In Gefahr ziehen sie sich hoch, sobald das die
-          bessere Chance ist. Klappt nur eine Stelle nicht, probieren sie es noch einmal oder drehen um,
-          weil frei ihr Ziel war.
+
 
 
 
                                                                                                    33 / 173
-    •    Am Ende zählt, was wirklich passiert ist. War der Schalter aus und niemand hat sich
+    •    Andere Kletterer haben denselben Schalter. In Gefahr ziehen sie sich hoch, sobald das die
+         bessere Chance ist. Klappt nur eine Stelle nicht, probieren sie es noch einmal oder drehen um,
+         weil frei ihr Ziel war.
+    •    Am Ende zählt, was wirklich passiert ist. War der Schalter aus und niemand hat sich
          hochgezogen, ist die Tour trotzdem frei.
 
 Team und Rollen
@@ -1899,14 +1900,12 @@ Planen geht auf zwei Arten (P67). Wer die Expedition leitet, kann jederzeit wech
                      Fixseile für die nächsten Tage ein              bringt das Zelt in Lager 4, ihr legt
                                                                      Fixseile bis 7.300 m
 
-Jede Gruppe hat einen eigenen Führer, der am Berg das Sagen hat. Er bekommt den Auftrag und
-entscheidet unterwegs selbst, zum Beispiel ob sie bei Wind weitergehen oder umkehren. Wer geht,
-
-
 
 
                                                                                                        34 / 173
-wohin und was sie trägt, kommt vom Leiter. Danach läuft die Gruppe von selbst, bis sie fertig ist oder
+Jede Gruppe hat einen eigenen Führer, der am Berg das Sagen hat. Er bekommt den Auftrag und
+entscheidet unterwegs selbst, zum Beispiel ob sie bei Wind weitergehen oder umkehren. Wer geht,
+wohin und was sie trägt, kommt vom Leiter. Danach läuft die Gruppe von selbst, bis sie fertig ist oder
 etwas passiert.
 
 Was beim Planen gilt (P68).
@@ -1957,12 +1956,11 @@ Diese Aufträge kann eine Gruppe bekommen, sie stammen aus dem alten Stand.
 
       •   Der Spieler spielt die Gruppe, in der er selbst ist. Von den anderen erfährt er, was über Funk
           kommt oder wer ins Lager zurückkehrt.
-      •   Wer gerade zurück ist, braucht Pause. Der Leiter nimmt die Ausgeruhten, wenn genug da sind.
-
 
 
                                                                                                        35 / 173
-      •   Das Wetter der Woche bestimmt, was sinnvoll ist. Bei Sturm sichert man Lager, bei Wind wird
+      •   Wer gerade zurück ist, braucht Pause. Der Leiter nimmt die Ausgeruhten, wenn genug da sind.
+      •   Das Wetter der Woche bestimmt, was sinnvoll ist. Bei Sturm sichert man Lager, bei Wind wird
           unten gearbeitet und repariert, bei gutem Wetter rücken die Lasten vor.
 
 Lager bauen und Fixseile legen (P69). Ein Zelt für zwei aufstellen dauert zu zweit je nach Platz
@@ -2014,11 +2012,12 @@ ausgewürfelt, wenn er entsteht.
 
  Sichtbar        Mantel aufgescheuert und der Kern schaut heraus,        Jeder, der daran geht, je nach
                  Seil ausgebleicht und steif, Eisschraube halb           Risikoeinschätzung
-                 herausgeschmolzen
 
 
                                                                                                       36 / 173
  Schaden        Anzeichen                                                 Wer es merkt
+
+                herausgeschmolzen
 
  Versteckt      Keine. Der Anker liegt unter Schnee oder der Kern         Nur wer gezielt prüft
                 ist innen kaputt
@@ -2073,8 +2072,6 @@ mit späteren Eisschrauben zu 95 %.
  Flaches Gelände               Nichts, nur das Seil ist weg
 
 Danach fehlt das Seil an dieser Stelle.
-
-
 
                                                                                                          37 / 173
     •    Wer weiter oben ist, muss ohne Fixseil hinunter. Mit eigenem Seil kann er sich abseilen oder
@@ -9467,9 +9464,8 @@ es.
                                                                                                     168 / 173
  Nr.       Thema                                  Stand
 
- 8         Welt und Reisen                        Besprochen (P73 bis P76, P131), die Zahlen sind
-                                                  Startwerte. Offen ist nur noch das Gepäck, der
-                                                  Vorschlag steht bei den Reisen
+ 8         Welt und Reisen                        Fertig besprochen (P73 bis P76, P131, P132), die
+                                                  Zahlen sind Startwerte. Codierbar
 
  9         Expeditionsmodus                       Besprochen (P78, P119, P120), dazu der Kalender in
                                                   Tagen (P77). Die Zahlen sind Startwerte
@@ -9492,8 +9488,8 @@ es.
 
  13        Ökonomie                               Alles Geld einmal im Ganzen durchrechnen, also
                                                   Lohn und Leben je Herkunft, Ausrüstung, Reisen,
-                                                  Expeditionen, Absicherung, Kredit, Bücher, Vorträge
-                                                  und Geldgeber (A6, A7)
+                                                  zusätzliches Gepäck, Expeditionen, Absicherung,
+                                                  Kredit, Bücher, Vorträge und Geldgeber (A6, A7)
 
  14        Entscheidungen am Berg                 Vorschlag eingetragen, noch nicht besprochen.
                                                   Kommt erst, wenn alle Mechaniken stehen
@@ -9518,6 +9514,7 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
          gemessen werden. Dabei die 9 alten Abschnitte mit Wert 9 prüfen, von denen wohl nur die
          Dawn Wall eine 9 bleibt. Warum 1963 trotzdem kaum jemand so schwer klettert, steht in
          Kapitel 3 unter „Warum nicht alles schon 1965 passiert“
+
 
                                                                                                   169 / 173
 ☐ A2 Steckbriefe. Probelauf mit allen 56 Einträgen an Eiger, Mönch und Jungfrau, um zu sehen,
