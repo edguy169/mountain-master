@@ -20,7 +20,11 @@ def schreiben(M):
     if M.bild is not None:
         b=M.bild.astype('f4');sonne=np.array([.25,.45,.86]);sch=np.clip(M.n[0]*sonne[0]+M.n[1]*sonne[1]+M.n[2]*sonne[2],0,1);b=b/(.45+.55*ndi.gaussian_filter(sch,2))[...,None]
         b=b/np.percentile(b,99.5)*.97;img=(np.clip(b,0,1)**.8*255).astype('u1')[...,::-1]
-    bis=max(nst-2,0);mb=0
+    bis=max(nst-2,0);mb=0;felsfarbe=None
+    if img is not None and M.maske.any():      # Grundfarbe fuer steilen Fels: heller Fels im Bild rund um die Waende, nicht die verzogenen Bildpunkte in der Wand selbst
+        um=(cv2.dilate(M.maske.astype('u1'),np.ones((75,75),'u1'))>0)&~(cv2.dilate(M.maske.astype('u1'),np.ones((9,9),'u1'))>0)&(M.boden==0)&(M.steil>15)&(M.steil<45)
+        if um.sum()>500:
+            c=img[um][:,::-1].astype('f4')/255;h=c.mean(1);c=c[h>=np.percentile(h,50)];felsfarbe=[round(float(v),3) for v in np.clip(c.mean(0)**.92*1.08,0,1)]
     for st in range(nst):
         f=2**(nst-1-st);zf=ndi.uniform_filter(z,f) if f>1 else z;hz=zf[::f,::f];idf=ids[::f,::f];n_y,n_x=hz.shape;stufen.append(dict(stufe=st,res=res*f,nx=n_x,ny=n_y));vorh[str(st)]=[]
         im=cv2.resize(img,(math.ceil(nx/f),math.ceil(ny/f)),interpolation=cv2.INTER_AREA) if (img is not None and st<=bis) else None
@@ -59,7 +63,7 @@ def schreiben(M):
     kopf=dict(format=1,nr=K['nr'],name=K['name'],ordner=K['ordner'],art=K.get('art','Massiv'),version=1,epsg=K['epsg'],ursprung=[a[2]+.5*a[0],a[5]+.5*a[4]],groesse=[(nx-1)*res,(ny-1)*res],zmin=float(z.min()),zmax=float(z.max()),
         halbkugel=K.get('halbkugel','N'),hauptwind_grad=K.get('hauptwind_grad'),baumgrenze=K.get('baumgrenze'),schneegrenze=K.get('schneegrenze'),raster=dict(res=res,nx=nx,ny=ny),
         pyramide=dict(kachel=KACHEL,z0=z0,zschritt=zs,stufen=stufen,vorhanden=vorh),bild=dict(res=10.0,bis_stufe=bis,quelle='Sentinel-2 L2A',datum=str(bi.get('datum',bi.get('zeit','')))[:80]) if img is not None else None,
-        maske='gelaende/maske.png',wandnetze=[w['kurz'] for w in M.W],wandnetze_datei='waende/netze.mmw',ansichten_datei='waende/ansichten.mmw' if ak else None,waende=wl,felder=int(M.nf),felder_gelaende=int(M.n0),routen=len(M.routen_out),
+        maske='gelaende/maske.png',felsfarbe=felsfarbe,wandnetze=[w['kurz'] for w in M.W],wandnetze_datei='waende/netze.mmw',ansichten_datei='waende/ansichten.mmw' if ak else None,waende=wl,felder=int(M.nf),felder_gelaende=int(M.n0),routen=len(M.routen_out),
         quellen=[dict(was='Höhen',name=K.get('hoehen_name','')),dict(was='Bild',name='Sentinel-2 L2A (Copernicus)'),dict(was='Wege und Wasser',name='OpenStreetMap')],
         hinweise=['Höhen: U.S. Geological Survey, 3D Elevation Program','Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
     json.dump(kopf,open(O+'massiv.json','w'),ensure_ascii=False,indent=1)

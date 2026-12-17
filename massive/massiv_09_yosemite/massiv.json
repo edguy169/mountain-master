@@ -345,6 +345,11 @@
   "datum": ""
  },
  "maske": "gelaende/maske.png",
+ "felsfarbe": [
+  0.718,
+  0.678,
+  0.622
+ ],
  "wandnetze": [
   "elcap",
   "a001",
@@ -2594,8 +2599,8 @@
    "bild": 102
   }
  ],
- "felder": 82421,
- "felder_gelaende": 60752,
+ "felder": 68826,
+ "felder_gelaende": 47157,
  "routen": 25,
  "quellen": [
   {

@@ -102,5 +102,7 @@ def pruefen(nr):
         ohne=sum(1 for a_ in K['waende'] if D._wk[a_['wand']].get('selbst') and a_.get('bild') is None)
         print('   Bilder von vorn für selbst gefundene Wände: %d, ohne Bild: %d | Löcher mitten im Bild: %d | Punkte mit falscher Feldnummer: %d | Anteil Nachbarnetze und Gelände im Bild im Mittel %d %%'%(len(AL),ohne,al,af,round(100*np.mean(fremd)) if fremd else 0))
         if ohne or al or af:Mliste.append('Bilder von vorn')
+    if 'weitab' in F:
+        wt=F['weitab']==1;print('8. Weitab große Felder: %d, im Mittel %d m² (alle anderen Felder im Gelände von oben: %d, im Mittel %d m²)'%(wt.sum(),F['flaeche'][wt].mean() if wt.any() else 0,((F['wand']==0)&~wt).sum(),F['flaeche'][(F['wand']==0)&~wt].mean()))
     print('6. Datenmenge %.1f MB'%D.mb);print('FERTIG: ja' if not Mliste else 'FERTIG: nein, offen: '+', '.join(Mliste));return not Mliste
 if __name__=='__main__':sys.exit(0 if pruefen(int(sys.argv[1])) else 1)

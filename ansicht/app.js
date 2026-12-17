@@ -28,7 +28,7 @@ const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000),str
 strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.497;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
 const U={uFeld:{value:null},uZust:{value:null},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
  uSonne:{value:new THREE.Vector3(.3,.8,.5)},uKamera:{value:new THREE.Vector3()},uMaus:{value:new THREE.Vector3(1e9,0,0)},uHover:{value:-1},uZustand:{value:0},uFarbe:{value:0},uSchnee:{value:0},uWissen:{value:0},uPick:{value:0},
- uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0}};
+ uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0}};
 const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;uniform sampler2D uMaske,tNormal;uniform vec2 uMaskeGr;uniform float uRes,uHatMaske;
 void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vWelt=w.xyz;vN=normal;
 #ifndef WAND
@@ -38,11 +38,17 @@ void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vWelt=w.xyz;vN=normal;
  gl_Position=projectionMatrix*viewMatrix*w;}`;
 const FS=`precision highp float;precision highp sampler2D;
 uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
-uniform float uHover,uZustand,uFarbe,uSchnee,uWissen,uFeldB,uRes,uHatMaske;uniform int uPick;in vec2 vUv;in vec3 vWelt;in vec3 vN;layout(location=0) out vec4 farbe;
+uniform float uHover,uZustand,uFarbe,uSchnee,uWissen,uFeldB,uRes,uHatMaske;uniform vec3 uFels;uniform int uPick;in vec2 vUv;in vec3 vWelt;in vec3 vN;layout(location=0) out vec4 farbe;
 float fid(ivec2 p){p=clamp(p,ivec2(0),ivec2(uIdGr)-1);vec4 c=texelFetch(tId,p,0);return floor(c.r*255.+.5)+floor(c.g*255.+.5)*256.+floor(c.b*255.+.5)*65536.;}
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
 float fbm(vec2 p){return vn(p)*.5+vn(p*2.03)*.3+vn(p*4.1)*.2;}
+// steiler Fels bekommt eine eigene Struktur statt des verzogenen Satellitenbilds: Granit mit senkrechten Wasserstreifen und Rissen, fein genug fuer die Naehe.
+// Die Grundfarbe uFels kommt aus dem hellen Fels im Bild rund um die Waende. Wandnetz und Gelaende benutzen dieselbe Formel, so passen Farbton und Helligkeit zusammen
+vec3 fels(vec3 w,float dist){float q=w.x*.83+w.z*.56;float gross=fbm(vec2(q*.006,w.y*.004)+w.zx*.002);float str=fbm(vec2(q*.11,w.y*.006));float str2=fbm(vec2(q*.45+3.,w.y*.02));
+ vec3 c=uFels*(.86+.26*gross);c=mix(c,c*vec3(.7,.69,.7),smoothstep(.56,.8,str)*.75);c*=.93+.14*str2;
+ float nah=1.-smoothstep(150.,900.,dist);float riss=1.-smoothstep(0.,.035,abs(vn(vec2(q*.3,w.y*.012))-.5));c=mix(c,c*.62,riss*.55*nah);c*=1.+nah*(fbm(vec2(q*1.7,w.y*1.3))-.5)*.22;return c;}
+float anWand(vec2 xz){float s=0.;for(int k=0;k<12;k++){float a=float(k)*2.618,r=(k<4?8.:(k<8?16.:26.));s+=step(.5,texture(uMaske,((xz+r*vec2(cos(a),sin(a)))/uRes+.5)/uMaskeGr).r);}return smoothstep(0.,.55,s/12.);}
 void main(){
  if(vWelt.x<0.||vWelt.z<0.||vWelt.x>uGr.x||vWelt.z>uGr.y)discard;
 #ifndef WAND
@@ -58,17 +64,20 @@ void main(){
  if(uPick==2){float q=min(dist,131071.)*128.;farbe=vec4(mod(q,256.)/255.,mod(floor(q/256.),256.)/255.,floor(q/65536.)/255.,1.);return;}
  float rand=1.-smoothstep(0.,length(fwidth(p))*1.3+.02,best-zw);
  ivec2 fp=ivec2(int(mod(id,uFeldB)),int(floor(id/uFeldB)));vec4 fd=texelFetch(uFeld,fp,0);vec4 zs=texelFetch(uZust,fp,0)*255.;
+ rand*=mix(1.,1.-smoothstep(500.,1000.,dist),step(7.5,floor(fd.g*255.+.5)));      // weitab grosse Felder zeigen ihre Linien nur aus der Naehe
 #ifdef WAND
  vec3 n=normalize(vN);if(dot(n,uKamera-vWelt)<0.)n=-n;
- float st=fbm(vec2(dot(vWelt.xz,vec2(.71,.71))*.07,vWelt.y*.006));vec3 alb=vec3(.75,.72,.66)*(.78+.3*fbm(vWelt.xz*.03+vWelt.y*.011))*(.82+.25*st);alb=mix(alb,alb*vec3(.62,.6,.6),smoothstep(.62,.8,st)*.7);
+ vec3 alb=fels(vWelt,dist);
 #else
  vec3 n=normalize(texture(tNormal,vUv).xyz*2.-1.);
  vec3 alb=texture(tBild,(vUv*513.-.5)/512.*uBildT.zw+uBildT.xy).rgb;alb=pow(alb,vec3(.92))*1.08;
  float nah=1.-smoothstep(300.,2500.,dist);alb*=1.+nah*(fbm(vWelt.xz*.22)-.5)*.35*(1.+step(n.y,.7));
+ // steiles Gelaende und der Rand zu einem Wandnetz gehen ueber rund 25 m in die Felsstruktur ueber
+ float fs=smoothstep(.74,.56,n.y);if(uHatMaske>.5)fs=max(fs,anWand(vWelt.xz));alb=mix(alb,fels(vWelt,dist),fs);
  alb=mix(alb,vec3(.95,.96,.99),uSchnee*smoothstep(.55,.8,n.y)*(.6+.4*fbm(vWelt.xz*.01)));
 #endif
  float sch=texture(uSchatten,vWelt.xz/uGr).r;float dif=max(dot(n,uSonne),0.);
- vec3 col=alb*(vec3(.36,.42,.52)*(.55+.45*n.y)+vec3(1.08,1.,.88)*dif*mix(.12,1.,sch));
+ vec3 col=alb*(vec3(.36,.42,.52)*(.72+.28*n.y)+vec3(1.08,1.,.88)*dif*mix(.12,1.,sch));
  // Felder
  float wertf=floor(fd.r*255.+.5);float fl=floor(fd.g*255.+.5);float art=mod(fl,4.);float gb=floor(fd.b*255.+.5);float ab=floor(fd.a*255.+.5);
  float law=mod(gb,4.),stn=mod(floor(gb/4.),4.),ser=mod(floor(gb/16.),4.),lag=mod(ab,4.),wec=mod(floor(ab/4.),4.);
@@ -105,7 +114,7 @@ async function ladeMassiv(e){
  for(let i=0;i<S.n;i++)grad[i+1]+=grad[i];const ziel=new Uint32Array(2*m),lang=new Uint16Array(2*m),dz=new Int16Array(2*m),pos=grad.slice(0,S.n);
  for(let i=0;i<m;i++){const a=dv.getUint32(i*12,true),b=dv.getUint32(i*12+4,true),l=dv.getUint16(i*12+8,true),z=dv.getInt16(i*12+10,true);ziel[pos[a]]=b;lang[pos[a]]=l;dz[pos[a]++]=z;ziel[pos[b]]=a;lang[pos[b]]=l;dz[pos[b]++]=-z}
  S.nb={start:grad,ziel,lang,dz};
- U.uGr.value.set(K.groesse[0],K.groesse[1]);U.uRes.value=K.raster.res;U.uMaskeGr.value.set(K.raster.nx,K.raster.ny);
+ U.uGr.value.set(K.groesse[0],K.groesse[1]);if(K.felsfarbe)U.uFels.value.set(...K.felsfarbe);U.uRes.value=K.raster.res;U.uMaskeGr.value.set(K.raster.nx,K.raster.ny);
  const hh=Math.ceil(S.n/1024);S.feldDat=new Uint8Array(1024*hh*4);S.zustDat=new Uint8Array(1024*hh*4);
  U.uFeld.value=new THREE.DataTexture(S.feldDat,1024,hh,THREE.RGBAFormat);U.uZust.value=new THREE.DataTexture(S.zustDat,1024,hh,THREE.RGBAFormat);feldTex();zustTex();
  if(K.maske){const t=await new THREE.TextureLoader().loadAsync(O+K.maske);t.flipY=false;t.minFilter=t.magFilter=THREE.LinearFilter;t.generateMipmaps=false;t.needsUpdate=true;U.uMaske.value=t;U.uHatMaske.value=1}else U.uHatMaske.value=0;
@@ -181,7 +190,7 @@ async function ladeWaende(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.g
  const cu=new Map();for(let v=0;v<nv;v++)for(let u2=0;u2<nu;u2++){const i=v*nu+u2;if(!k.g[i])continue;let e=cu.get(k.feld[i]);if(!e){e=[0,0,0,u2,u2,v,v];cu.set(k.feld[i],e)}e[0]+=u2;e[1]+=v;e[2]++;e[3]=Math.min(e[3],u2);e[4]=Math.max(e[4],u2);e[5]=Math.min(e[5],v);e[6]=Math.max(e[6],v)}
  k.mitte=cu;k.mesh.material.polygonOffset=true;k.mesh.material.polygonOffsetFactor=-2;k.mesh.material.polygonOffsetUnits=-2;aus.push(k)}return aus}
 // ---------- Feld- und Zustandstextur ----------
-function feldTex(){const F=S.F,d=S.feldDat;for(let i=0;i<S.n;i++){d[4*i]=wert(i);d[4*i+1]=F.art[i]|(F.grat[i]<<2);d[4*i+2]=F.gefahr_law[i]|(F.gefahr_stein[i]<<2)|(F.gefahr_serac[i]<<4)|(Math.min(F.spalten[i],3)<<6);d[4*i+3]=F.lager[i]|(F.wechte[i]<<2)}U.uFeld.value.needsUpdate=true;S.wandAlt=true;neu()}
+function feldTex(){const F=S.F,d=S.feldDat;for(let i=0;i<S.n;i++){d[4*i]=wert(i);d[4*i+1]=F.art[i]|(F.grat[i]<<2)|((F.weitab?F.weitab[i]:0)<<3);d[4*i+2]=F.gefahr_law[i]|(F.gefahr_stein[i]<<2)|(F.gefahr_serac[i]<<4)|(Math.min(F.spalten[i],3)<<6);d[4*i+3]=F.lager[i]|(F.wechte[i]<<2)}U.uFeld.value.needsUpdate=true;S.wandAlt=true;neu()}
 function zustTex(){const d=S.zustDat;d.fill(0);if(S.route)for(const f of S.route.felder)d[4*f]=2;for(const f of S.paint)d[4*f]=1;U.uZust.value.needsUpdate=true;S.wandAlt=true;linien();neu()}
 function linie(p,farbe){const g=new THREE.BufferGeometry().setFromPoints(p);const l=new THREE.Line(g,new THREE.LineBasicMaterial({color:farbe,depthTest:false,transparent:true,opacity:.95}));l.renderOrder=9;l.frustumCulled=false;return l}
 function linien(){for(const l of [linieRoute,liniePaint])if(l){szene.remove(l);l.geometry.dispose()}linieRoute=liniePaint=null;const F=S.F;

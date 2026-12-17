@@ -84,6 +84,17 @@ Gilt für jedes Massiv, abschalten nur mit `"waende_auto": false` in der Einstel
 
 Im Yosemite-Tal sind das rund 480 Netze mit 1,2 Millionen Punkten, die Suche dauert unter 30 Sekunden.
 
+## Weitab große Felder (`bau.py`, vor dem Bilden der Felder und in `weitab_zusammen`)
+
+Regel aus REGELN Abschnitt 2. Läuft für jedes Massiv von selbst.
+
+1. Weitab ist Gehgelände (über 36 m geglättet unter 30 Grad, kein Gletscher, Firn, Wasser oder Weg), das mehr als 300 m von jedem Wandnetz, jedem Weg, jedem Gipfel und jedem Ort oder Wegpunkt der Recherche entfernt ist.
+2. Dort wird der Untergrund über rund 140 m gemittelt, damit nur echte Wechsel eine Feldgrenze geben, und es gibt keine Gratfelder. Die Felder wachsen mit 300 m Abstand.
+3. Danach werden benachbarte Felder weitab mit gleichem Untergrund paarweise zusammengelegt, solange das neue Feld höchstens 90.000 m² groß, höchstens rund 100 m hoch und nicht zu lang ist.
+4. Jedes Feld trägt `weitab` (0 oder 1). Die Ansicht zeigt dort Feldlinien nur aus der Nähe. `pruefen.py` zählt die Felder weitab und ihre mittlere Größe (Punkt 8).
+
+Im Yosemite-Tal sind es rund 2.000 Felder weitab mit im Mittel 29.000 m².
+
 ## Keine Wand zu leicht (`bau.py`, `waende_sperren`, letzter Schritt)
 
 Regel aus REGELN Abschnitt 8, Punkt 10. Läuft für jedes Massiv von selbst, nachdem Felder, Werte und Nachbarn fertig sind.

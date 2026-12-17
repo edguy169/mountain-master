@@ -251,13 +251,22 @@ class Massiv:
         s.maske=mk>0;s.maske_bild=np.where(cv2.erode(mk,np.ones((5,5),'u1'))>0,255,np.where(mk>0,160,0)).astype('u1')      # 255: die Ansicht blendet das Gelaende darunter aus, 160: gehoert nur zum Wandnetz
         # Kanten ueber Waenden sind Gratfelder (P114): flaches Gelaende direkt oberhalb der Wandmaske
         rand=cv2.dilate(mk,np.ones((7,7),'u1'))>0;s.grat|=ndi.binary_opening(rand&~s.maske&(s.steil<45)&(s.z>ndi.maximum_filter(np.where(s.maske,s.z,-1e9),7)-6)&(s.boden<7),np.ones((2,2)))
+        # Weitab grosse Felder (REGELN Abschnitt 2): Gehgelaende, das mehr als rund 300 m von jeder Wand, jeder Route, jedem Weg, Lagerplatz und Gipfel entfernt ist
+        nah=(mk>0)|(s.boden==8);pk=[s.lokal(q['lat'],q['lon']) for q in K.get('gipfel',[])]
+        for D in s.recherche_alle():pk+=[s.lokal(o['lat'],o['lon']) for o in D.get('orte',[])]+[s.lokal(p_['lat'],p_['lon']) for r in D.get('routen',[]) for p_ in r.get('wegpunkte',[])]
+        for x,y in pk:
+            i,j=int(round(y/res)),int(round(x/res))
+            if 0<=i<s.ny and 0<=j<s.nx:nah[i,j]=True
+        s.weitab=(ndi.distance_transform_edt(~nah)*res>300)&(ndi.uniform_filter(s.steil,9)<30)&~np.isin(s.boden,(4,5,7,8))
+        if s.weitab.any():      # dort zaehlt nur, was sich wirklich aendert: Untergrund ueber rund 140 m gemittelt, keine Gratfelder
+            anteil=np.stack([ndi.uniform_filter((s.boden==c).astype('f4'),35) for c in (0,1,2,3,6)]);s.boden[s.weitab]=np.array([0,1,2,3,6],'u1')[anteil.argmax(0)][s.weitab];s.grat&=~s.weitab
         kl=(1+s.boden.astype(np.int32))+16*s.grat;kl[(s.boden>=7)]=1+s.boden[s.boden>=7];kl[s.maske]=0
-        S=np.clip(300-(s.steil-10)*10,100,300);S[s.boden==0]=100;S[s.grat]=100;S[s.boden==8]=150;S[s.boden==7]=300
+        S=np.clip(300-(s.steil-10)*10,100,300);S[s.boden==0]=100;S[s.grat]=100;S[s.boden==8]=150;S[s.boden==7]=300;S[s.weitab]=300
         xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);pix=res/np.maximum(s.n[2],.08);lab=np.zeros(s.z.shape,np.int32)
         n0=L.felder(s.ny,s.nx,f32(xx),f32(yy),f32(s.z),s.n[0],s.n[1],s.n[2],np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,4,.8,5,6);s.lab=lab;s.n0=n0;print('Gelaendefelder',n0,flush=True)
         off=n0
         for w in s.W:w['off']=off;off+=w['n'];print('Wand',w['name'],'Felder',w['n'],'Punkte',int(w['g'].sum()),flush=True)
-        s.nf=off;s.steinlast();s.routen();s.formen(True)
+        s.nf=off;s.steinlast();s.routen();s.formen(True);s.weitab_zusammen()
         for runde in range(12):
             s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
             if not s.umschlossen_weg():break
@@ -405,6 +414,25 @@ class Massiv:
             s.sperren['waende']+=1;s.sperren['felder']+=len(set(band.tolist())|({int(tor)} if tor is not None else set()))
             if e!=soll:s.sperren['offen'].append((name,soll,'leichtester Weg jetzt %d'%e))
         print('Wände gesperrt',s.sperren['waende'],'Felder glatter',s.sperren['felder'],'Durchschlupf gesetzt',s.sperren['tore'],'offen',len(s.sperren['offen']),s.sperren['offen'][:12],flush=True)
+    def weitab_zusammen(s):
+        """Weitab grosse Felder: benachbarte Felder weitab mit gleichem Untergrund paarweise zusammenlegen, solange das neue Feld hoechstens rund 300 mal 300 m gross,
+        hoechstens 100 m hoch und nicht zu lang ist. Mehrere Runden, jede Runde hoechstens ein Partner je Feld."""
+        if not s.weitab.any():return
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4');s.lab[s.maske]=-1
+        for runde in range(9):
+            n=form.cc(s.lab);g=s.lab>=0;l=s.lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);N=np.maximum(S[:,0],1)
+            wt=np.bincount(l,s.weitab[g],n)/N>.5;bo=np.array([np.bincount(l,(s.boden[g]==c),n) for c in range(9)]).argmax(0);P=[]
+            for a,b in ((s.lab[:,:-1],s.lab[:,1:]),(s.lab[:-1],s.lab[1:])):
+                m=(a!=b)&(a>=0)&(b>=0);m[m]=wt[a[m]]&wt[b[m]]&(bo[a[m]]==bo[b[m]]);P.append(np.stack([np.minimum(a[m],b[m]),np.maximum(a[m],b[m])],1))
+            P=np.concatenate(P).astype(np.int64)
+            if not len(P):break
+            u,c=np.unique(P[:,0]*n+P[:,1],return_counts=True);a=u//n;b=u%n;Mz=form.masse(S[a]+S[b],np.minimum(lo[a],lo[b]),np.maximum(hi[a],hi[b]))
+            ok=(Mz['A']<=90000)&(Mz['H']<=104)&(Mz['L']/Mz['W']<=2.85)&(Mz['W']>=form.BREIT+2);a,b,c=a[ok],b[ok],c[ok];o=np.argsort(-c);frei=np.ones(n,bool);ziel=np.arange(n);k=0
+            for i in o:      # laengste gemeinsame Grenze zuerst
+                if frei[a[i]] and frei[b[i]]:frei[a[i]]=frei[b[i]]=False;ziel[b[i]]=a[i];k+=1
+            if not k:break
+            s.lab[g]=ziel[l].astype(np.int32)
+        print('weitab zusammengelegt, Felder weitab jetzt',int(wt.sum()),flush=True)
     def rand_an_netz(s):
         res=s.res;n=s.n0;g=~s.maske;l=s.lab[g];xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
         S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
@@ -508,7 +536,7 @@ class Massiv:
     def statistik(s):
         s.orte=[];n=s.nf;res=s.res;F={};neu=lambda t:np.zeros(n,t)
         for k,t in [('x','f4'),('y','f4'),('z','f4'),('flaeche','f4'),('zmin','f4'),('zmax','f4'),('serac','f4'),('stein','f4'),('law_hang','u4'),('law_1','u2'),('law_2','u2'),('law_3','u2'),('law_4','u2'),('routen','u2'),('wand','u2')]:F[k]=neu(t)
-        for k in 'steil steil_leicht steil_schwer richtung art baustein boden gletscher gestein griffe haken fest fels eis anteil_eis lager law_richtung law_wand spalten spalten_richtung randkluft h_spalten grat wechte wechte_richtung wechte_mittel wechte_gross gefahr_law gefahr_stein gefahr_serac h_griffe h_haken h_fels h_eis h_fest h_gestein h_lager h_wechte'.split():F[k]=neu('u1')
+        for k in 'steil steil_leicht steil_schwer richtung art baustein boden gletscher gestein griffe haken fest fels eis anteil_eis lager law_richtung law_wand spalten spalten_richtung randkluft h_spalten grat wechte wechte_richtung wechte_mittel wechte_gross gefahr_law gefahr_stein gefahr_serac h_griffe h_haken h_fels h_eis h_fest h_gestein h_lager h_wechte weitab'.split():F[k]=neu('u1')
         F['spalten_richtung'][:]=255;F['wechte_richtung'][:]=255;F['h_spalten'][:]=3;F['h_wechte'][:]=3;F['h_griffe'][:]=3;F['h_haken'][:]=3;F['h_fels'][:]=2;F['h_fest'][:]=3;F['h_gestein'][:]=1;F['h_lager'][:]=2
         saat=s.K['nr']
         def teil(lab,gm,off,nn,X,Y,Z,steil,area,richt,zlo,zhi):
@@ -525,7 +553,7 @@ class Massiv:
         gm=~s.maske;area=(res*res/np.maximum(s.n[2],.05)).astype('f4');xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res)
         l,c,mit=teil(s.lab,gm,0,s.n0,xx,yy,s.z,s.steil,area,s.richt,s.zlo,s.zhi);n0=s.n0;sl=slice(0,n0)
         mehr=lambda a,k:np.array([np.bincount(l,(a[gm]==i).astype('f8'),n0) for i in range(k)]).argmax(0)
-        bo=mehr(s.boden,9).astype('u1');F['boden'][sl]=bo;F['grat'][sl]=(mit(s.grat)>.5)&(F['steil'][sl]<=65);F['gestein'][sl]=0;F['fest'][sl]=s.K['gestein'].get('fest',1)
+        bo=mehr(s.boden,9).astype('u1');F['boden'][sl]=bo;F['weitab'][sl]=mit(s.weitab)>.5;F['grat'][sl]=(mit(s.grat)>.5)&(F['steil'][sl]<=65);F['gestein'][sl]=0;F['fest'][sl]=s.K['gestein'].get('fest',1)
         gf=np.select([(v:=rausch(F['x'][sl]/60,F['y'][sl]/60,saat))<.15,v<.55,v<.88],[2,3,4],5).astype('u1')
         stl,stm=F['steil_leicht'][sl].astype('f4'),F['steil'][sl].astype('f4');bo[np.isin(bo,(1,2,3,6))&(stm>65)]=0;bo[(bo==8)&(stm>50)]=0;F['boden'][sl]=bo      # so steil haelt kein Wald, kein Geroell und kein Weg
         fels_b=bo==0;geh=np.where(fels_b|(bo==1),stl<35,stl<32)&(stm<=50)
@@ -583,6 +611,11 @@ class Massiv:
             if r>15:her='geschätzt'
             ii,jj=max(i-r,0)+di,max(j-r,0)+dj;sub=s.z[ii:ii+1,jj:jj+1]
             if not any(o['name']==gp['name'] for o in s.orte):s.orte.append(dict(art='gipfel',name=gp['name'],x=jj*res,y=ii*res,z=gp['z'],feld=int(s.feld_bei(ii,jj)),hoehe_echt=gp['z'],hoehe_modell=round(float(sub.max())),baujahr=None,lager=None,quelle='Massivliste',herkunft=her))
+    def recherche_alle(s):      # alle Recherchedateien des Massivs
+        if not hasattr(s,'_rech'):
+            import glob
+            s._rech=[json.load(open(f,encoding='utf8')) for f in sorted(glob.glob(os.path.join(H,'..','recherche','massiv_%02d'%s.K['nr'],'*.json')))]
+        return s._rech
     def feld_bei(s,i,j):
         if not s.maske[i,j]:return s.lab[i,j]
         return s.masken_feld[i,j]
