@@ -103,7 +103,10 @@ In gröberen Stufen ist die Feldnummer die des Punkts an derselben Stelle im fei
 | spalten_richtung | u1 | Richtung, in der die Risse laufen, in Schritten von 1 Grad als Kompassrichtung 0 bis 179 (0 Nord-Süd, 90 Ost-West), 255 keine |
 | randkluft | u1 | 0 oder 1 |
 | h_spalten | u1 | 0 gemessen, 3 geschätzt, 1 von Hand nach Satellitenbild ergänzt |
-| wechte | u1 | 0 bis 3 |
+| grat | u1 | 1, wenn das Feld oben auf einem Grat oder einer Kante liegt, sonst 0. Nur nach der Form des Geländes, nie nach der Wechte |
+| wechte | u1 | 0 keine, 1 klein, 2 mittel, 3 groß. Nur an Feldern mit grat=1, sonst 0 |
+| wechte_richtung | u1 | Richtung, in die sie überhängt, in Schritten von 2 Grad als Kompassrichtung 0 bis 179 (0 Nord, 45 Ost, 90 Süd, 135 West), 255 keine |
+| wechte_mittel, wechte_gross | u1 | wie viele Gratfelder mit mittlerer und großer Wechte von oben auf dieses Feld fallen können |
 | gefahr_law, gefahr_stein, gefahr_serac | u1 | Stufe 0 bis 3 für die Anzeige (Dichte der Muster) |
 | routen | u2 | Zahl der echten Routen über das Feld |
 | h_griffe, h_fels, h_eis, h_fest, h_gestein, h_lager, h_wechte | u1 | Herkunft je Angabe (0 gemessen, 1 belegt, 2 berechnet, 3 geschätzt) |

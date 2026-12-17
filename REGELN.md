@@ -2,7 +2,7 @@
 
 Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
 
-Maßgeblich ist `konzept/Konzept_v130.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P113. Bei Widerspruch gilt das Konzept.
+Maßgeblich ist `konzept/Konzept_v131.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P114. Bei Widerspruch gilt das Konzept.
 
 ## 1. Ein Massiv
 - Gebaut wird massivweise, nicht bergweise. "Bauen als" in der Liste sagt, was zusammengehört.
@@ -20,6 +20,7 @@ Maßgeblich ist `konzept/Konzept_v130.txt`. Wichtige Stellen per Suche: "Berge a
 - Zwischen den Routen wird nach Gestein und Steilheit aufgefüllt, und Queren zum Nachbarfeld ist möglich.
 - Fein wird es nur, wo man die Änderung kennt, also auf beschriebenen Routen und in genauen Höhendaten. Sonst bleibt es bei rund 100 m.
 - Felder folgen natürlichen Formen (Grat, Rinne, Pfeiler, Band), kein Schachbrett.
+- **Gratfelder (P114).** Jeder Grat bekommt oben eigene schmale Felder, rund 10 bis 20 m breit und höchstens 100 m lang, ob Fels oder Schnee, mit oder ohne Wechte. Das gilt auch für Kanten, an denen flaches Gelände in eine steile Flanke abbricht. Wo ein Gratfeld liegt und wie breit es ist, entscheidet nur die Form des Geländes, nie Wind, Schnee oder Wechte, sonst verrät schon das Feld die Gefahr. Die Flanken links und rechts sind eigene Felder. Routen, die über den Grat führen, laufen durch die Gratfelder.
 - **Keine Lücken (P109).** Alles Feste im 3D-Modell gehört zu genau einem Feld, nur Luft hat keins. Jedes Dreieck der sichtbaren Oberfläche trägt eine Feldnummer, auch Dächer, Überhänge, Höhlen, Blöcke, Wandränder, flache Absätze in der Wand und die Rückseite von Türmen. Praktisch unmögliche Stellen bekommen eine 9 oder 10 und kein Loch. In der alten El-Capitan-Probe fehlen Felder, das darf nicht mehr vorkommen.
 - **Vier Arten von Feldern**, jede mit eigener Darstellung
   - Wanderweg (Wege, Pfade, Straßen, aus OpenStreetMap). Schwierigkeit 0, eigene Farbe.
@@ -52,7 +53,7 @@ Maßgeblich ist `konzept/Konzept_v130.txt`. Wichtige Stellen per Suche: "Berge a
 - **Seracs (P102).** Gletscherkante ab 48 Grad mit mindestens 3 ha Nachschub von oben. Das Feld merkt sich die Treffer je Tag.
 - **Steinschlag (P103).** Steiler Fels ab 45 Grad, der durch das Feld entwässert, mal Festigkeit. Das Feld merkt sich die Treffer je Stunde.
 - **Spalten (P111).** `werkzeug/spalten.py` benutzen. Es rechnet aus der gemessenen Fließgeschwindigkeit (NASA ITS_LIVE, frei, ohne Schlüssel), wo das Eis auseinandergezogen wird. Getestet am Everest, am Mont Blanc und am Fitz Roy, je Massiv wenige Sekunden. Ergebnis ist die Stufe 0 bis 3, die Richtung der Risse, die Randkluft und ob gemessen oder geschätzt. Das Feld merkt sich die Stufe (überwiegender Wert), die Richtung und Randkluft ja oder nein. Danach am Satellitenbild prüfen. Sichtbare Spaltenfelder, die fehlen, von Hand ergänzen, am Everest etwa das obere Ende des Zentralen Rongbuk-Gletschers.
-- **Wechten.** `werkzeug/wind.py` benutzen. Es rechnet aus gemessenem Wind (NOAA, Mittel 1991 bis 2020, je Höhe und Ort), an welchem Grat Schnee überhängt, in welche Richtung und wie stark (Stufe 0 bis 3). Geprüft am Everest, am Lyskamm und an der Chogolisa. Auch `hauptwind_grad` je Massiv kommt daher (`hauptwind(la,lo,hoehe)`) und wird nicht mehr geschätzt. Eigene Markierung auf den Feldern, eine Linie am Grat mit kleinen Bögen zur überhängenden Seite. Im fertigen Spiel sieht man sie nur, wenn der Kletterer sie erkannt hat.
+- **Wechten.** `werkzeug/wind.py` benutzen. Es rechnet aus gemessenem Wind (NOAA, Mittel 1991 bis 2020, je Höhe und Ort), an welchem Grat Schnee überhängt, in welche Richtung und wie stark (Stufe 0 bis 3). Geprüft am Everest, am Lyskamm und an der Chogolisa. Auch `hauptwind_grad` je Massiv kommt daher (`hauptwind(la,lo,hoehe)`) und wird nicht mehr geschätzt. Eigene Markierung auf den Feldern, eine Linie am Grat mit kleinen Bögen zur überhängenden Seite. Im fertigen Spiel sieht man sie nur, wenn der Kletterer sie erkannt hat. Die Wechte steht am Gratfeld, mit Größe und Richtung (P114). Ergibt `wind.py` eine Wechte, muss sie an einem Gratfeld liegen, sonst fehlt dort eines. Flankenfelder bekommen keine Wechte. Die Felder unter dem Überhang merken sich, welche Gratfelder sie treffen können, mit demselben Fallweg wie bei den Seracs. Wichtig ab Schritt 3 am Everest, am El Capitan gibt es keine.
 - **Markante Stellen von Hand**, etwa der Flaschenhals am K2, die Weiße Spinne am Eiger oder das Couloir du Goûter. In `daten/routen.json` sind sie bei den Abschnitten mit markant=true markiert. Eintragen, wo Serac oder Rinne liegt, wie steil und wie oft etwas kommt. Den Fallweg rechnet das Programm.
 
 ## 5. Aussehen
