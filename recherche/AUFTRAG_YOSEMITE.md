@@ -26,6 +26,7 @@ Nur was im Spiel gebraucht wird, also Straßen, Wanderwege, Zeltplätze (Camp 4)
 - Auf den Feldern der Routen zählt der echte Grad. Der Vergleichswert jeder Wand kommt danach aus ihrer leichtesten echten Route. Der von Hand eingetragene Wert für Half Dome in `verfahren/konfig/massiv_09.json` fällt weg.
 - Wände mit recherchierten Routen brauchen ein gutes Netz. Verläuft eine Route am Rand oder über zwei Netze, muss sie trotzdem durchgehend sein.
 - Wände ohne Route behalten die Schätzung aus der Steilheit.
+- **Plattenrouten am Half Dome (Nachtrag 17.12.2026).** Auf Snake Dike, Southwest Face, Autobahn und Blond Ike stehen fast alle Felder auf Gehgelände mit Fels 0, obwohl die Abschnitte Fels 4 bis 8 haben. Am Dike selbst sind es 6 von 6 Feldern. Der Wert des Abschnitts muss im Feld stehen. Dazu eine neue Prüfung in `widerspruch.py`: In einem Abschnitt ab Fels 3 dürfen keine Gehfelder liegen, außer ein Band oder Lagerplatz ist ausdrücklich eingetragen.
 
 ## Fertig
 Alle 62 Einträge sind im Modell, `pruefen.py 9` meldet `FERTIG: ja` und `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Jede neue Route einmal auf einem Bild angesehen. Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen, hochladen, kurz berichten, anhalten. Schritt 4 (Eiger, Mönch und Jungfrau) ist nicht freigegeben.
