@@ -110,6 +110,8 @@ Maßgeblich ist `konzept/Konzept_v151.txt`. Wichtige Stellen per Suche: "Berge a
 - Quellenangaben gehören in die Ansicht. Copernicus (ESA, DLR, Airbus), Sentinel-2 (Copernicus), Randolph Glacier Inventory (CC BY 4.0), NASA NSIDC HMA, OpenStreetMap (ODbL), dazu die Landesämter.
 
 ## 7. Klettergärten
+Nur Felsen unter rund 150 m Wandhöhe. Größere Wände ohne Berg drumherum, zum Beispiel Stawamus Chief, Shiprock oder Devils Tower, sind kleine Massive und werden ganz normal aus Höhendaten gebaut. Stellt sich beim Bauen heraus, dass ein Fels höher ist, wird er ebenfalls ein kleines Massiv.
+
 Eigene kleine Art, einzelne Felsen mit Griffen, ohne Gletscher und Lawinen. Höhendaten helfen bei 20 bis 60 m hohen Felsen nicht. Der Fels wird nach Höhe, Breite, Form und Gestein nachgebaut und steht in einem kleinen Stück echter Umgebung. Meist sind es 2 bis 5 Felder übereinander, und daneben beginnt ein neues, sobald der Fels wechselt. Das schwerste Feld einer Route hat den Wert ihres Grades. Routen teilen sich auch hier Felder. Grade aus der sächsischen oder einer anderen Skala erst in UIAA umrechnen und beide speichern.
 
 ## 8. Geprüft wird jedes Massiv

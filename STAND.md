@@ -5,9 +5,10 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | Schritt | Inhalt | Stand |
 |---|---|---|
 | 1 | Recherche nur für El Capitan, alle Routen in `daten/routen.json` (25) nach `recherche/FORMAT_RECHERCHE.md` | fertig am 17.12.2026, geprüft und Höhen berichtigt. Beim Start von Schritt 2 noch `haken` je Abschnitt nachtragen (siehe `recherche/FORMAT_RECHERCHE.md`) |
-| 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | fertig am 17.12.2026 mit allen drei Nacharbeiten. `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja` |
-| 3 | Recherche für den Mount Everest (17 Routen) und Bau der Khumbu-Gegend (Nr. 1) | wartet auf Freigabe |
-| 4 | Danach immer ein Massiv auf einmal, erst Recherche, dann Bau | wartet auf Freigabe |
+| 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | Verfahren und Ansicht fertig am 17.12.2026 mit allen drei Nacharbeiten. Das Massiv selbst ist erst mit Schritt 3 fertig. `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja` |
+| 3 | Yosemite-Tal fertig machen. Die übrigen 37 Einträge in `daten/routen.json` recherchieren (Half Dome 15, Middle Cathedral Rock 6, Washington Column 4, Lost Arrow Spire 3, Mount Watkins 3, Sentinel Rock 3, Leaning Tower 3), dazu was 1963 im Tal stand, dann neu bauen | wartet auf Freigabe |
+| 4 | Khumbu-Gegend (Nr. 1). Erst alle 79 Routen der 17 Berge recherchieren, nicht nur den Everest, dann bauen | wartet auf Freigabe |
+| 5 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 
 ## Was schon da ist
 
@@ -67,13 +68,14 @@ Nr. ist die Nummer aus `daten/massivliste.json`.
 |---|---|---|---|---|---|
 | 1 | Khumbu mit Everest | offen | | | |
 | 2 | Cho Oyu und Gyachung Kang | offen | | | |
-| 3 | Baltoro mit K2 | offen | | | |
-| 4 | Trango | offen | | | |
+| 3 | Yosemite-Tal fertig machen. Die übrigen 37 Einträge in `daten/routen.json` recherchieren (Half Dome 15, Middle Cathedral Rock 6, Washington Column 4, Lost Arrow Spire 3, Mount Watkins 3, Sentinel Rock 3, Leaning Tower 3), dazu was 1963 im Tal stand, dann neu bauen | wartet auf Freigabe |
+| 4 | Khumbu-Gegend (Nr. 1). Erst alle 79 Routen der 17 Berge recherchieren, nicht nur den Everest, dann bauen | wartet auf Freigabe |
+| 5 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 | 5 | Mont Blanc | offen | | | |
 | 6 | Berner Alpen | offen | | | |
 | 7 | Walliser Alpen | offen | | | |
 | 8 | Dolomiten | offen | | | |
-| 9 | Yosemite-Tal | fertig, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 82.421 | 7, 17, 1 (nur El Capitan) | Vergleichswerte der Wände außer El Capitan und Half Dome sind aus der Steilheit geschätzt, siehe `offen.md` |
+| 9 | Yosemite-Tal | Gelände gebaut, Routen erst am El Capitan, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 82.421 | 7, 17, 1 (nur El Capitan) | Vergleichswerte der Wände außer El Capitan und Half Dome sind aus der Steilheit geschätzt, siehe `offen.md` |
 | 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
 | 11 | Annapurna | offen | | | |
 | 12 | Dhaulagiri | offen | | | |
