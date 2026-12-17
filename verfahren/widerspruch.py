@@ -4,7 +4,7 @@
    python3 verfahren/widerspruch.py NN --selbst   Selbsttest: baut in jede Regel absichtlich einen Fehler ein und schaut, ob er gefunden wird
 Jede Regel ist eine Zeile in regeln(). Findet jemand einen Fehler, den das Programm nicht kennt, kommt zuerst hier eine neue Zeile dazu, danach wird der Fehler behoben.
 FEHLER muss 0 sein, sonst ist das Massiv nicht fertig. HINWEIS heisst ansehen, kann aber stimmen."""
-import sys,os,collections,numpy as np
+import sys,os,json,collections,numpy as np
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from pruefen import Daten
 BEISPIELE=5
@@ -33,7 +33,7 @@ def regeln(D,f):
     F_('Mittlere Steilheit liegt nicht zwischen leichtester und steilster Stelle',(f.steil_leicht.astype(int)>f.steil.astype(int)+1)|(f.steil_schwer.astype(int)<f.steil.astype(int)-1),dict(steil_leicht=89,steil=20))
     # Schwierigkeit
     F_('Spiegelglatt ab 70 Grad, aber frei unter 9 (ohne echte Route)',fels&~route&(g==5)&(f.steil>=70)&(f.fels<9),dict(art=2,griffe=5,steil=85,fels=6,routen=0))
-    F_('Schwierigkeit passt nicht zu Steilheit und Griffen (ohne echte Route)',fels&~route&(g>0)&((f.fels<lo-np.select([g<=2,g==3],[2,1],0))|(f.fels>hi+np.select([g<=2,g==3,g==4],[0,1,2],3))),dict(art=2,griffe=3,steil=85,fels=2,routen=0))
+    F_('Schwierigkeit passt nicht zu Steilheit und Griffen (ohne echte Route)',fels&~route&(g>0)&((f.fels<lo-np.select([g<=2,g==3],[2,1],0))|((f.fels>hi+np.select([g<=2,g==3,g==4],[0,1,2],3))&~((g==5)&(f.steil>=70)&(f.fels>=9)))),dict(art=2,griffe=3,steil=85,fels=2,routen=0))
     F_('Klettern ohne Schwierigkeit',kl&(f.fels==0)&(f.eis==0),dict(art=2,fels=0,eis=0))
     F_('Schwierigkeit, obwohl man dort geht oder Wasser ist',~kl&((f.fels>0)|(f.eis>0)),dict(art=1,fels=4))
     F_('Gehgelände steiler als 50 Grad',((f.art==0)|(f.art==1))&(f.steil>50),dict(art=1,steil=70,fels=0,eis=0))
@@ -75,6 +75,43 @@ def regeln(D,f):
     for x in k:s=s*23+np.asarray(x).astype(np.int64)
     u,inv,c=np.unique(s,return_inverse=True,return_counts=True);H_('Kombination, die es im ganzen Massiv höchstens zweimal gibt',c[inv.ravel()]<=2)
     return R
+def wandname(D,k):      # wand im Feld zaehlt die Wandnetze, nicht die Ansichten (El Capitan hat ein Netz und zwei Ansichten)
+    kurz=D.kopf['wandnetze'][k];return next((x['name'] for x in D.kopf['waende'] if x['wand']==kurz),kurz)
+def mindestwert(D,f,k,m):
+    """So schwer muss der leichteste freie Weg durch Wand k mindestens sein (Konzept, Damit die Berge nicht zu leicht werden).
+    Erst die Konfig (leichteste_frei, genauer Name der Wand), dann die leichteste recherchierte Route in der Wand, sonst geschaetzt aus der mittleren Steilheit."""
+    name=wandname(D,k);kf=os.path.join(os.path.dirname(os.path.abspath(__file__)),'konfig','massiv_%02d.json'%D.kopf['nr'])
+    if os.path.exists(kf):
+        for n,v in json.load(open(kf,encoding='utf8')).get('leichteste_frei',{}).items():
+            if name==n:return int(v),'Konfig'
+    W=np.maximum(f.fels,f.eis);r=[int(W[q].max()) for q in (np.array(x['felder']) for x in D.routen) if len(q) and (f.wand[q]==k+1).mean()>.5]
+    if r:return min(r),'leichteste echte Route'
+    st=np.average(f.steil[m],weights=np.maximum(f.flaeche[m],1));return (8 if st>=80 else 7 if st>=75 else 6 if st>=70 else 5),'geschätzt aus %d Grad'%st
+def durchstiege(D,f,nur=None):
+    """Sucht in jeder Wand ab 150 m den freien Weg von unten nach oben, dessen schwerste Stelle am leichtesten ist. Gibt die Waende zurueck, in denen er zu leicht ist."""
+    import heapq
+    W=np.maximum(f.fels,f.eis).astype(int);nb=[[] for _ in range(D.n)];T=[]
+    for i,j in zip(D.N['a'].tolist(),D.N['b'].tolist()):
+        if f.wand[i] and f.wand[i]==f.wand[j]:nb[i].append(j);nb[j].append(i)
+    for k in range(len(D.kopf['wandnetze'])):
+        if nur is not None and k!=nur:continue
+        m=np.flatnonzero(f.wand==k+1)
+        if not len(m):continue
+        z0,z1=float(f.zmin[m].min()),float(f.zmax[m].max());H=z1-z0
+        if H<150:continue
+        soll,woher=mindestwert(D,f,k,m);dist={int(i):(W[i],int(W[i]>=soll)) for i in m if f.zmin[i]<z0+.15*H};q=[(d,i) for i,d in dist.items()];heapq.heapify(q);par={};ziel=None
+        while q:
+            d,i=heapq.heappop(q)
+            if d!=dist[i]:continue
+            if f.zmax[i]>z1-.12*H:ziel=i;break
+            for j in nb[i]:
+                e=(max(d[0],W[j]),d[1]+1)
+                if j not in dist or e<dist[j]:dist[j]=e;par[j]=i;heapq.heappush(q,(e,j))
+        if ziel is None or dist[ziel][0]>=soll:continue
+        w=[ziel]
+        while w[-1] in par:w.append(par[w[-1]])
+        T.append(dict(wand=k,name=wandname(D,k),hoehe=H,ist=int(dist[ziel][0]),soll=soll,woher=woher,weg=w[::-1]))
+    return T
 def beschreibe(D,f,i):
     V=D.fj['verzeichnis'];return 'Feld %d (x %d, y %d) %.0f bis %.0f m, %d Grad, %s, Boden %s, Fels %d, Eis %d, Griffe %d, Haken %d, Lager %d'%(i,f.x[i],f.y[i],f.zmin[i],f.zmax[i],f.steil[i],V['baustein'][int(f.baustein[i])],V['boden'][int(f.boden[i])],f.fels[i],f.eis[i],f.griffe[i],f.haken[i],f.lager[i])
 def pruefen(nr,aus=True):
@@ -84,6 +121,8 @@ def pruefen(nr,aus=True):
         if art=='FEHLER':fe+=len(i);alle|=m
         if len(i):
             T.append('%s %6d  %s'%(art,len(i),name));z=i[np.linspace(0,len(i)-1,min(BEISPIELE,len(i))).astype(int)];T+=['             '+beschreibe(D,f,j) for j in z]
+    zu=durchstiege(D,f);fe+=len(zu)      # ganze Waende, nicht einzelne Felder
+    if zu:T.append('FEHLER %6d  Wand, durch die frei ein leichterer Weg führt als die leichteste echte Route'%len(zu));T+=['             %s, %d m hoch, leichtester Weg %d statt mindestens %d (%s), Felder %s'%(x['name'],x['hoehe'],x['ist'],x['soll'],x['woher'],' '.join(map(str,x['weg'][:12]))+(' ...' if len(x['weg'])>12 else '')) for x in sorted(zu,key=lambda x:(x['ist']-x['soll'],-x['hoehe']))]
     # Routen
     for r in D.routen:
         k=np.array(r['felder']);z=f.z[k];ab=float(np.max(np.maximum.accumulate(z)-z)) if len(k) else 0
@@ -101,7 +140,13 @@ def selbsttest(nr):
             if k in F:F[k][feld]=V[k].index(v) if isinstance(v,str) else v
         if regeln(D,Z(F,D.n))[q][2][feld]:ok+=1
         else:sch.append(name)
-    n=sum(1 for r in R if r[3]);print('Selbsttest: %d von %d eingebauten Fehlern gefunden'%(ok,n));[print('  NICHT GEFUNDEN',s) for s in sch];return not sch
+    n=sum(1 for r in R if r[3])
+    wa=D.F['wand'].copy();wa[np.isin(wa,np.unique(wa[D.F['routen']>0]))]=0      # Waende ohne echte Route, die groesste davon auf Schwierigkeit 1 setzen
+    if (wa>0).any():
+        k=int(np.bincount(wa)[1:].argmax());F={q:np.array(v) for q,v in D.F.items()};m=wa==k+1;F['fels'][m]=1;F['eis'][m]=0;n+=1
+        if durchstiege(D,Z(F,D.n),k):ok+=1
+        else:sch.append('Leichter Weg durch die Wand')
+    print('Selbsttest: %d von %d eingebauten Fehlern gefunden'%(ok,n));[print('  NICHT GEFUNDEN',s) for s in sch];return not sch
 def stichprobe(nr):
     D=Daten(nr);f=Z(D.F,D.n);r=np.random.default_rng(D.n);sel=np.zeros(D.n,bool)
     for art,_,m,_ in regeln(D,f):

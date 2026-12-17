@@ -1,28 +1,22 @@
-# Nacharbeit zu Schritt 2 (Yosemite), zweiter Teil
+# Nacharbeit zu Schritt 2 (Yosemite), dritter und letzter Teil
 
-Kommt zur ersten Nachmeldung vom 17.12.2026 dazu. Deren vier Punkte stehen hier noch einmal mit drin (3, 6, 7 und 8), damit alles Offene an einer Stelle steht. Grundlage ist der Stand 8f4c1c4.
+Grundlage ist der Stand 6eb51ea. Die neun Punkte aus dem zweiten Teil sind nachgeprüft und erledigt. Offen sind nur noch diese vier.
 
-## Ziel
-`python3 verfahren/pruefen.py 9` meldet `FERTIG: ja` und `python3 verfahren/widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Im Stand 8f4c1c4 haben 6.364 von 75.854 Feldern mindestens einen Widerspruch, die Liste steht in `massive/massiv_09_yosemite/widerspruch.txt`.
+## 1. Wände sind zu leicht
+Im Konzept steht unter „Damit die Berge nicht zu leicht werden“, dass kein Weg durch eine Wand leichter sein darf als die leichteste echte Route dort. Diese Regel fehlte bisher in `REGELN.md` und in der Prüfung. Beides ist nachgetragen (Abschnitt 8, Punkt 10). `widerspruch.py` meldet jetzt 63 von 107 Wänden ab 150 m. Beispiele sind Half Dome Nordwestwand (leichtester Weg 7 statt 8) und Lost Arrow Spire Südwand (4 statt mindestens 7, geschätzt).
+- So beheben: je Wand den leichtesten Weg suchen, auf ihm die passendsten Felder glatter machen (Griffe eine Stufe schlechter, Schwierigkeit und Haken neu rechnen), wieder suchen, bis es stimmt. Am besten Felder nehmen, die ein durchgehendes Band quer über die Wand bilden, sonst wird zu viel geändert. Im Konzept reichten am El Capitan 18 von 191 Feldern.
+- Felder auf echten Routen bleiben, wie sie sind.
+- Das gehört fest in `bau.py`, damit es für jedes Massiv von selbst läuft.
+- `leichteste_frei` in `verfahren/konfig/massiv_NN.json` nimmt den genauen Namen der Wand. Half Dome ist eingetragen.
 
-## Ursachen beheben, nicht einzelne Felder
-1. **Wandnetze für alle hohen Wände.** Das Gelände ist außerhalb des El Capitan nur von oben gebaut. Eine senkrechte Wand besteht dort aus einzelnen Zellen von 4 mal 4 m, und zwischen den Nachbarn fehlen bis zu mehrere hundert Meter Höhe (Beispiel Feld 44722). Jede Wand ab rund 70 Grad und 80 m Höhe bekommt ein Wandnetz von vorn. Das Verfahren findet Wand und Fußlinie selbst aus dem Gelände, Handarbeit ist die Ausnahme. Das Netz reicht bis an den Rand der Wand. Kleinere Stufen mit den Nachbarzellen zusammenlegen.
-2. **Höhen.** zmin und zmax gehen von der tiefsten bis zur höchsten Kante des Felds, nicht von Zellmitte zu Zellmitte.
-3. **Grat.** Ein Grat fällt nach beiden Seiten ab, und man geht oder klettert oben entlang. Eine senkrechte Pfeilerkante ist kein Grat. Im Wandnetz keine Gratfelder, höchstens an der Oberkante. Auch Gratfelder sind höchstens rund 100 m hoch, ausgenommen sind sie nur von Breite und Länge.
-4. **Spiegelglatt.** Abseits echter Routen ist spiegelglatter Fels ab 70 Grad frei 9 oder 10 und hat `haken` 4 (nur mit Bohrhaken). Auf echten Routen zählt der Klettergrad.
-5. **Bausteine.** Baustein, Steilheit, Griffe, Haken und Wert müssen zusammenpassen, siehe die Regeln im Programm.
-6. **Wasser.** Wasserfelder unter rund 400 m², die in einem anderen Feld liegen, diesem zuschlagen, außer sie gehören zu einem Bach oder Fluss.
-7. **Schlitz** in der Wand von vorn links oben am El Capitan (rund -620 m entlang des Wandfußes) schließen.
-8. **Recherche El Capitan.** `rang_bis_1962` und `frei_bis_1962` je Route nachtragen, nur aus dem, was schon recherchiert ist. Unklares bleibt null.
+## 2. Spiegelglatt schon ab 70 Grad
+Der gemeldete Widerspruch lag an der Prüfung und ist behoben. Spiegelglatter Fels ab 70 Grad ist frei 9 oder 10 und hat `haken` 4. Die Sonderregel für 70 bis 75 Grad im Verfahren wieder entfernen (im Gelände von oben und in den Wandnetzen, dort gilt sie bis 76 Grad).
 
-9. **Feldkarte in der Ansicht.** Die Zeile „Griffe“ fällt weg. „Schwierigkeit“ und „Mit Haken“ werden zusammengefasst und zeigen nur, was man zum Entscheiden braucht, zum Beispiel „Frei 8, mit Haken 6, dünne Risse, Haken halten oft nicht“. Wert mit Haken ist 4 bei guten Rissen, 6 bei dünnen, 8 bei kaum Rissen, 4 bei Bohrhaken. Dazu in Worten, wie gut Haken 1963 halten, bei guten Rissen „halten meistens“, bei dünnen „halten oft nicht“, bei kaum Rissen „halten fast nie“, bei Bohrhaken „halten gut“. Bei frei 9 oder 10 steht „frei praktisch unkletterbar“. Die Angabe `griffe` bleibt in den Daten.
+## 3. Zwei zu lange Felder am Leaning Tower
+Arme eines selbst gefundenen Wandnetzes, die unter 5 Säulen breit sind, gehören nicht ins Netz. Abschneiden und dem Gelände oder dem Nachbarnetz geben.
 
-## Einbauen
-- `widerspruch.py` (erst `--selbst`, dann die Prüfung) in `verfahren/bau.sh` nach `pruefen.py` aufrufen.
-- Regeln gelten für alle Massive, siehe `REGELN.md` Abschnitt 8, Punkte 7 bis 9. `BAUPLAN.md` ergänzen.
-
-## Reihenfolge
-Erst an Half Dome und am Rand des El Capitan ausprobieren, dann das ganze Tal. Bauzeit und Datenmenge in `STAND.md` festhalten, das Verfahren muss später für große Gebiete reichen.
+## 4. Wand von vorn zeigt nur Stücke
+Bei selbst gefundenen Wänden fehlen in der Ansicht von vorn ganze Teile, weil sie zu einem Nachbarnetz gehören. Bei Half Dome ist die große Wand rechts senkrecht abgeschnitten, und daneben klafft ein schwarzes Loch. Die Ansicht soll die Nachbarnetze und das Gelände dahinter mitzeigen, aus derselben Richtung gesehen. Felder und Netze bleiben dabei, wie sie sind.
 
 ## Ende
-Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen, hochladen, kurz berichten, anhalten. Schritt 3 ist nicht freigegeben. Bleiben nach zwei ernsthaften Versuchen einzelne Felder übrig, mit Lage und Grund in `offen.md` eintragen und melden.
+`pruefen.py 9` meldet `FERTIG: ja` und `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen, hochladen, kurz berichten, anhalten. Schritt 3 ist nicht freigegeben.
