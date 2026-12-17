@@ -824,37 +824,37 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "lat": 37.743785,
-     "lon": -119.540529,
-     "z": 1859,
+     "lat": 37.741014,
+     "lon": -119.539912,
+     "z": 2293,
      "genau": "geschätzt",
      "name": "Einstieg"
     },
     {
-     "lat": 37.744363,
-     "lon": -119.538682,
-     "z": 2060,
+     "lat": 37.74214,
+     "lon": -119.53806,
+     "z": 2474,
      "genau": "geschätzt",
      "name": "unteres Drittel"
     },
     {
-     "lat": 37.744941,
-     "lon": -119.536835,
-     "z": 1956,
+     "lat": 37.743267,
+     "lon": -119.536208,
+     "z": 2609,
      "genau": "geschätzt",
      "name": "Wandmitte"
     },
     {
-     "lat": 37.74552,
-     "lon": -119.534988,
-     "z": 2084,
+     "lat": 37.74455,
+     "lon": -119.534534,
+     "z": 2672,
      "genau": "geschätzt",
      "name": "oberes Drittel"
     },
     {
-     "lat": 37.746098,
-     "lon": -119.533141,
-     "z": 2694,
+     "lat": 37.745895,
+     "lon": -119.53293,
+     "z": 2688,
      "genau": "geschätzt",
      "name": "Ausstieg"
     }
@@ -862,8 +862,8 @@
    "abschnitte": [
     {
      "name": "Platten und Risse",
-     "von_z": 1859,
-     "bis_z": 2276,
+     "von_z": 2293,
+     "bis_z": 2490,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -876,8 +876,8 @@
     },
     {
      "name": "Steile Platten",
-     "von_z": 2276,
-     "bis_z": 2694,
+     "von_z": 2490,
+     "bis_z": 2688,
      "baustein": "Platte",
      "fels": 7,
      "eis": 0,
@@ -893,7 +893,8 @@
    "quellen": [
     "https://www.mountainproject.com/route/106186913/the-southwest-face"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Rang bis 1962 aus allgemein bekanntem Wissen."
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Rang bis 1962 aus allgemein bekanntem Wissen.",
+   "verlauf": "gelaende"
   },
   {
    "id": "ROUTE_HALF_DOME_SNAKE_DIKE",
@@ -912,37 +913,37 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "lat": 37.740863,
-     "lon": -119.539385,
-     "z": 2362,
+     "lat": 37.740758,
+     "lon": -119.539223,
+     "z": 2374,
      "genau": "geschätzt",
      "name": "Einstieg"
     },
     {
-     "lat": 37.742172,
-     "lon": -119.537824,
-     "z": 2487,
+     "lat": 37.741941,
+     "lon": -119.537516,
+     "z": 2502,
      "genau": "geschätzt",
      "name": "unteres Drittel"
     },
     {
-     "lat": 37.74348,
-     "lon": -119.536263,
-     "z": 2613,
+     "lat": 37.743125,
+     "lon": -119.535809,
+     "z": 2624,
      "genau": "geschätzt",
      "name": "Wandmitte"
     },
     {
-     "lat": 37.744789,
-     "lon": -119.534702,
-     "z": 2660,
+     "lat": 37.744482,
+     "lon": -119.534333,
+     "z": 2677,
      "genau": "geschätzt",
      "name": "oberes Drittel"
     },
     {
-     "lat": 37.746098,
-     "lon": -119.533141,
-     "z": 2694,
+     "lat": 37.745895,
+     "lon": -119.53293,
+     "z": 2688,
      "genau": "geschätzt",
      "name": "Ausstieg"
     }
@@ -950,8 +951,8 @@
    "abschnitte": [
     {
      "name": "Platten zum Dike",
-     "von_z": 2362,
-     "bis_z": 2445,
+     "von_z": 2374,
+     "bis_z": 2452,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
@@ -964,8 +965,8 @@
     },
     {
      "name": "Der Dike",
-     "von_z": 2445,
-     "bis_z": 2561,
+     "von_z": 2452,
+     "bis_z": 2562,
      "baustein": "Platte",
      "fels": 4,
      "eis": 0,
@@ -978,8 +979,8 @@
     },
     {
      "name": "Gipfelplatten",
-     "von_z": 2561,
-     "bis_z": 2694,
+     "von_z": 2562,
+     "bis_z": 2688,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -995,7 +996,8 @@
    "quellen": [
     "https://www.mountainproject.com/route/105836362/snake-dike"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. "
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. ",
+   "verlauf": "gelaende"
   },
   {
    "id": "ROUTE_HALF_DOME_AUTOBAHN",
@@ -1021,30 +1023,30 @@
      "name": "Einstieg"
     },
     {
-     "lat": 37.741762,
-     "lon": -119.535512,
-     "z": 2543,
+     "lat": 37.741678,
+     "lon": -119.535373,
+     "z": 2522,
      "genau": "geschätzt",
      "name": "unteres Drittel"
     },
     {
-     "lat": 37.743207,
-     "lon": -119.534722,
-     "z": 2654,
+     "lat": 37.74304,
+     "lon": -119.534442,
+     "z": 2650,
      "genau": "geschätzt",
      "name": "Wandmitte"
     },
     {
-     "lat": 37.744652,
-     "lon": -119.533931,
-     "z": 2678,
+     "lat": 37.744467,
+     "lon": -119.533684,
+     "z": 2683,
      "genau": "geschätzt",
      "name": "oberes Drittel"
     },
     {
-     "lat": 37.746098,
-     "lon": -119.533141,
-     "z": 2694,
+     "lat": 37.745895,
+     "lon": -119.53293,
+     "z": 2688,
      "genau": "geschätzt",
      "name": "Ausstieg"
     }
@@ -1053,7 +1055,7 @@
     {
      "name": "Platten",
      "von_z": 2321,
-     "bis_z": 2470,
+     "bis_z": 2468,
      "baustein": "Platte",
      "fels": 6,
      "eis": 0,
@@ -1066,8 +1068,8 @@
     },
     {
      "name": "Schwere Platten",
-     "von_z": 2470,
-     "bis_z": 2619,
+     "von_z": 2468,
+     "bis_z": 2615,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
@@ -1080,8 +1082,8 @@
     },
     {
      "name": "Ausstieg",
-     "von_z": 2619,
-     "bis_z": 2694,
+     "von_z": 2615,
+     "bis_z": 2688,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -1098,7 +1100,8 @@
     "https://www.mountainproject.com/route/105939157/autobahn",
     "https://www.summitpost.org/mountain/150378"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. "
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. ",
+   "verlauf": "gelaende"
   },
   {
    "id": "ROUTE_HALF_DOME_BLONDIKE",
@@ -1124,30 +1127,30 @@
      "name": "Einstieg"
     },
     {
-     "lat": 37.741872,
-     "lon": -119.536656,
-     "z": 2543,
+     "lat": 37.741773,
+     "lon": -119.536517,
+     "z": 2547,
      "genau": "geschätzt",
      "name": "unteres Drittel"
     },
     {
-     "lat": 37.743281,
-     "lon": -119.535485,
+     "lat": 37.743082,
+     "lon": -119.535206,
      "z": 2642,
      "genau": "geschätzt",
      "name": "Wandmitte"
     },
     {
-     "lat": 37.744689,
-     "lon": -119.534313,
-     "z": 2672,
+     "lat": 37.744482,
+     "lon": -119.534057,
+     "z": 2680,
      "genau": "geschätzt",
      "name": "oberes Drittel"
     },
     {
-     "lat": 37.746098,
-     "lon": -119.533141,
-     "z": 2694,
+     "lat": 37.745895,
+     "lon": -119.53293,
+     "z": 2688,
      "genau": "geschätzt",
      "name": "Ausstieg"
     }
@@ -1156,7 +1159,7 @@
     {
      "name": "Platten",
      "von_z": 2434,
-     "bis_z": 2538,
+     "bis_z": 2536,
      "baustein": "Platte",
      "fels": 6,
      "eis": 0,
@@ -1169,8 +1172,8 @@
     },
     {
      "name": "Dike und Platten",
-     "von_z": 2538,
-     "bis_z": 2642,
+     "von_z": 2536,
+     "bis_z": 2637,
      "baustein": "Platte",
      "fels": 7,
      "eis": 0,
@@ -1183,8 +1186,8 @@
     },
     {
      "name": "Gipfelplatten",
-     "von_z": 2642,
-     "bis_z": 2694,
+     "von_z": 2637,
+     "bis_z": 2688,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -1200,7 +1203,8 @@
    "quellen": [
     "https://www.mountainproject.com/area/105833395/half-dome"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher und Grad standen in keiner gelesenen Quelle, beides ist geschätzt."
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher und Grad standen in keiner gelesenen Quelle, beides ist geschätzt.",
+   "verlauf": "gelaende"
   },
   {
    "id": "ROUTE_HALF_DOME_SOUTHERN_BELLE",
@@ -1512,46 +1516,109 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "lat": 37.74833,
-     "lon": -119.526544,
-     "z": 2400,
+     "lat": 37.748331,
+     "lon": -119.526499,
+     "z": 2399,
      "genau": "geschätzt",
-     "name": "Unter dem Subdome"
+     "name": "Beginn"
     },
     {
-     "lat": 37.747883,
-     "lon": -119.52825,
-     "z": 2489,
+     "lat": 37.748461,
+     "lon": -119.527147,
+     "z": 2415,
      "genau": "geschätzt",
-     "name": "Subdome"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.747323,
-     "lon": -119.529898,
-     "z": 2532,
+     "lat": 37.748092,
+     "lon": -119.527667,
+     "z": 2452,
      "genau": "geschätzt",
-     "name": "Sattel"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.74671,
-     "lon": -119.531519,
-     "z": 2525,
+     "lat": 37.747861,
+     "lon": -119.528264,
+     "z": 2491,
      "genau": "geschätzt",
-     "name": "Seile"
+     "name": "Punkt 3"
     },
     {
-     "lat": 37.746098,
-     "lon": -119.533141,
-     "z": 2694,
+     "lat": 37.747566,
+     "lon": -119.528826,
+     "z": 2524,
      "genau": "geschätzt",
-     "name": "Gipfel"
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.747232,
+     "lon": -119.529312,
+     "z": 2548,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.746798,
+     "lon": -119.529742,
+     "z": 2568,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.746485,
+     "lon": -119.530293,
+     "z": 2563,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.746722,
+     "lon": -119.530798,
+     "z": 2530,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.746632,
+     "lon": -119.530679,
+     "z": 2543,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.746282,
+     "lon": -119.530977,
+     "z": 2561,
+     "genau": "geschätzt",
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.745988,
+     "lon": -119.531539,
+     "z": 2606,
+     "genau": "geschätzt",
+     "name": "Punkt 11"
+    },
+    {
+     "lat": 37.745901,
+     "lon": -119.532218,
+     "z": 2656,
+     "genau": "geschätzt",
+     "name": "Punkt 12"
+    },
+    {
+     "lat": 37.746032,
+     "lon": -119.532866,
+     "z": 2687,
+     "genau": "geschätzt",
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Stufen am Subdome",
-     "von_z": 2400,
-     "bis_z": 2562,
+     "von_z": 2399,
+     "bis_z": 2557,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
@@ -1564,8 +1631,8 @@
     },
     {
      "name": "Platte mit den Stahlseilen",
-     "von_z": 2562,
-     "bis_z": 2694,
+     "von_z": 2557,
+     "bis_z": 2687,
      "baustein": "Platte",
      "fels": 2,
      "eis": 0,

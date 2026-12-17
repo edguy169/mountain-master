@@ -10,7 +10,10 @@ M=bau.Massiv(9);res=M.res
 MP='https://www.mountainproject.com/area/105833395/half-dome';SP='https://www.summitpost.org/mountain/150378';TC='https://www.thecrag.com/en/climbing/united-states/yosemite-national-park'
 import pruefen
 DAT=pruefen.Daten(9);DAT.wand(DAT.kopf['wandnetze'][0])
-def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5):
+from skimage.graph import route_through_array
+_gy,_gx=np.gradient(M.z,res);_st=np.degrees(np.arctan(np.hypot(_gx,_gy)));_mk=np.load(os.path.expanduser('~/mm_arbeit/09/stand.npz'))['maske']
+KOST=(1+(_st/22.)**3+np.where(_mk,400.,0.))[::2,::2]      # Kosten je 8 m: steil ist teuer, ein Wandnetz fast verboten
+def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5,pfad=False):
     """Wegpunkte von unten nach oben. Mit netz: die Säule des Wandnetzes, die dem Punkt bei (x,y) am nächsten liegt, von ihrem Fuß (oder z0) bis zu ihrem Kopf (oder z1, oder hoch Meter über dem Fuß).
     Mit pts: eine Linie über das Gelände durch diese Punkte (x,y), die Höhen aus dem Höhenmodell."""
     out=[]
@@ -21,7 +24,13 @@ def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5):
         for q in np.linspace(a,e,n):
             k=v[np.argmin(np.abs(zz-q))];lat,lon=M.welt(float(w['X'][k,u]),float(w['Y'][k,u]));out.append(dict(lat=round(lat,6),lon=round(lon,6),z=int(round(w['h0']+k*w['dh'])),genau='geschätzt'))
     else:
-        P=np.array(pts,float);d=np.r_[0,np.cumsum(np.hypot(*np.diff(P,axis=0).T))]
+        P=np.array(pts,float)
+        if pfad:      # Abstieg oder Wanderweg: der bequemste Weg zwischen den Punkten, an den Wandnetzen vorbei und so flach wie möglich
+            Q=[]
+            for (xa,ya),(xb,yb) in zip(pts,pts[1:]):
+                w_,_=route_through_array(KOST,(int(ya/8),int(xa/8)),(int(yb/8),int(xb/8)),fully_connected=True,geometric=True);Q+=[(j*8.+4,i*8.+4) for i,j in w_]
+            P=np.array(Q,float)
+        d=np.r_[0,np.cumsum(np.hypot(*np.diff(P,axis=0).T))]
         for q in np.linspace(0,d[-1],n):
             x=float(np.interp(q,d,P[:,0]));y=float(np.interp(q,d,P[:,1]));lat,lon=M.welt(x,y);out.append(dict(lat=round(lat,6),lon=round(lon,6),z=int(round(float(M.zbei(np.array([x]),np.array([y]))[0]))),genau='geschätzt'))
     return out,out[0]['z'],out[-1]['z']
@@ -30,25 +39,28 @@ def k(a):return (12412-.707*a,4132+.707*a)      # Half Dome: a Meter vom Gipfel 
 GEO={'ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE':dict(netz='a002',bei=k(30)),'ATTEMPT_HALF_DOME_1954_062':dict(netz='a002',bei=k(20),hoch=56,n=3),'ROUTE_HALF_DOME_DIRECT_NORTHWEST_FACE':dict(netz='a002',bei=k(110)),
  'ROUTE_HALF_DOME_TIS_SA_ACK':dict(netz='a002',bei=k(180)),'ROUTE_HALF_DOME_ZENITH':dict(netz='a002',bei=k(250)),'ROUTE_HALF_DOME_BIG_CHILL':dict(netz='a002',bei=k(320)),'ROUTE_HALF_DOME_BUSHIDO':dict(netz='a002',bei=k(390)),'ROUTE_HALF_DOME_JET_STREAM':dict(netz='a002',bei=k(450)),
  'ROUTE_HALF_DOME_GROWING_UP':dict(netz='a006',bei=(12221,4656)),'ROUTE_HALF_DOME_SOUTHERN_BELLE':dict(netz='a006',bei=(12374,4527)),'ROUTE_HALF_DOME_KARMA':dict(netz='a006',bei=(12527,4398)),
- 'ROUTE_HALF_DOME_SOUTHWEST_FACE':dict(pts=[(11754,4371),(12412,4132)]),'ROUTE_HALF_DOME_SNAKE_DIKE':dict(pts=[(11846,4698),(12412,4132)]),'ROUTE_HALF_DOME_BLONDIKE':dict(pts=[(11982,4746),(12412,4132)]),'ROUTE_HALF_DOME_AUTOBAHN':dict(pts=[(12116,4766),(12412,4132)]),
- 'MM_NEU_HALF_DOME_CABLE_ROUTE':dict(pts=[(13000,3900),(12800,3960),(12620,4040),(12412,4132)]),
+ 'ROUTE_HALF_DOME_SOUTHWEST_FACE':dict(pts=[(11800,4680),(12180,4405),(12430,4155)]),'ROUTE_HALF_DOME_SNAKE_DIKE':dict(pts=[(11860,4710),(12205,4425),(12430,4155)]),'ROUTE_HALF_DOME_BLONDIKE':dict(pts=[(11982,4746),(12235,4445),(12430,4155)]),'ROUTE_HALF_DOME_AUTOBAHN':dict(pts=[(12116,4766),(12290,4465),(12430,4155)]),
+ 'MM_NEU_HALF_DOME_CABLE_ROUTE':dict(pts=[(13000,3900),(12620,4040),(12435,4140)],pfad=True),
  'ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS':dict(netz='a005',bei=(3456,7054),hoch=340),'ROUTE_MIDDLE_CATHEDRAL_ROCK_CENTRAL_PILLAR_OF_FRENZY':dict(netz='a005',bei=(3395,7031),hoch=150,n=4),'ROUTE_MIDDLE_CATHEDRAL_ROCK_STONERS_HIGHWAY':dict(netz='a005',bei=(3335,7038),hoch=300),
  'ROUTE_MIDDLE_CATHEDRAL_ROCK_PARADISE_LOST':dict(netz='a005',bei=(3216,7055),hoch=210),'ROUTE_MIDDLE_CATHEDRAL_ROCK_DIRECT_NORTH_BUTTRESS':dict(netz='a005',bei=(3130,7100)),'ROUTE_MIDDLE_CATHEDRAL_ROCK_NORTH_FACE':dict(netz='a005',bei=(2977,7162)),
- 'MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK':dict(pts=[(3720,7000),(3620,7200),(3480,7330),(3320,7340),(3200,7366)]),
+ 'MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK':dict(pts=[(3760,6980),(3200,7366)],pfad=True),
  'ROUTE_WASHINGTON_COLUMN_SOUTH_FACE':dict(netz='a014',bei=(9960,3877)),'ROUTE_WASHINGTON_COLUMN_TEN_DAYS_AFTER':dict(netz='a014',bei=(10035,3850)),'ROUTE_WASHINGTON_COLUMN_PROW':dict(netz='a014',bei=(10085,3790)),'ROUTE_WASHINGTON_COLUMN_ASTROMAN':dict(netz='a014',bei=(10150,3735)),
- 'MM_NEU_WASHINGTON_COLUMN_NORTH_DOME_GULLY':dict(pts=[(10650,3950),(10600,3600),(10350,3550),(10048,3806)]),
- 'ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY':dict(netz='a009',bei=(7100,2835),z1=2070),'ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_SPIRE_TIP_DIRECT_TYROLEAN_ROUTE':dict(netz='a009',bei=(7100,2835),z0=2070,n=3),'ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_DIRECT':dict(netz='a009',bei=(7125,2840)),
+ 'MM_NEU_WASHINGTON_COLUMN_NORTH_DOME_GULLY':dict(pts=[(10650,3950),(10048,3806)],pfad=True),
+ 'ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY':dict(netz='a009',bei=(7100,2835),z1=2036),'ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_SPIRE_TIP_DIRECT_TYROLEAN_ROUTE':dict(netz='a009',bei=(7100,2835),z0=2070,n=3),'ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_DIRECT':dict(netz='a009',bei=(7125,2840)),
  'MM_NEU_LOST_ARROW_SEILQUERGANG':dict(pts=[(7100,2830),(7100,2795),(7100,2760)],n=3),
  'ROUTE_MOUNT_WATKINS_SOUTH_FACE':dict(netz='a004',bei=(13625,1444)),'ROUTE_MOUNT_WATKINS_BOB_LOCKE_MEMORIAL_BUTTRESS':dict(netz='a004',bei=(13825,1294)),'ROUTE_MOUNT_WATKINS_NORTHWEST_FACE':dict(netz='a004',bei=(13425,1594)),
- 'MM_NEU_MOUNT_WATKINS_NORDRUECKEN':dict(pts=[(13000,300),(13400,150),(13936,36)]),
+ 'MM_NEU_MOUNT_WATKINS_NORDRUECKEN':dict(pts=[(13000,300),(13936,36)],pfad=True),
  'ROUTE_SENTINEL_ROCK_STECKSALATH':dict(netz='a019',bei=(6960,5850),z0=1640),'ROUTE_SENTINEL_ROCK_CHOUINARDHERBERT':dict(netz='a019',bei=(7050,5830),z0=1640),'ROUTE_SENTINEL_ROCK_WEST_FACE':dict(netz='a040',bei=(6882,5945)),
- 'MM_NEU_SENTINEL_ROCK_ABSTIEGSRINNE':dict(pts=[(7300,5650),(7200,5900),(7060,5990),(6972,5908)]),
+ 'MM_NEU_SENTINEL_ROCK_ABSTIEGSRINNE':dict(pts=[(7350,5600),(6972,5912)],pfad=True),
  'ROUTE_LEANING_TOWER_WEST_FACE':dict(netz='a167',bei=(2228,7666)),'ROUTE_LEANING_TOWER_ROULETTE':dict(netz='a167',bei=(2228,7705)),'ROUTE_LEANING_TOWER_JESUS_BUILT_MY_HOT_ROD':dict(netz='a167',bei=(2228,7625)),
- 'MM_NEU_LEANING_TOWER_ABSTIEG':dict(pts=[(2400,7900),(2330,7800),(2260,7720)]),
- 'MM_NEU_EL_CAPITAN_EAST_LEDGES':dict(pts=[(4350,5800),(4300,5650),(4220,5500),(4000,5380)]),'MM_NEU_EL_CAPITAN_WANDERWEG':dict(pts=[(3168,4300),(3168,4800),(3168,5184)])}
+ 'MM_NEU_LEANING_TOWER_ABSTIEG':dict(pts=[(2420,7500),(2245,7690)],pfad=True),
+ 'MM_NEU_EL_CAPITAN_EAST_LEDGES':dict(pts=[(4400,5850),(4000,5380)],pfad=True),'MM_NEU_EL_CAPITAN_WANDERWEG':dict(pts=[(3168,4300),(3168,5184)],pfad=True)}
 def route(id,name,jahr,wer,grad,uiaa,wert,art_l,wichtig,stufe,rang,frei,geo,abschn,quellen,offen,art='ROUTE',gel=False,punkte=('Einstieg','unteres Drittel','Wandmitte','oberes Drittel','Ausstieg')):
-    wp,zu,zo=linie(**GEO[id])
-    for p,nm in zip(wp,punkte):p['name']=nm
+    g_=dict(GEO[id]);gel=gel or 'pts' in g_
+    if g_.get('pfad'):g_['n']=14
+    wp,zu,zo=linie(**g_)
+    for i,p in enumerate(wp):p['name']=punkte[i] if len(punkte)==len(wp) else ('Beginn' if i==0 else 'Ende' if i==len(wp)-1 else 'Punkt %d'%i)
+    if zo<zu+20:zu,zo=min(p['z'] for p in wp),max(p['z'] for p in wp)
     ab=[];z0=zu
     for nm,f,bs,fe,hk in abschn:
         z1=int(round(zu+f*(zo-zu)));ab.append(dict(name=nm,von_z=z0,bis_z=z1,baustein=bs,fels=fe,eis=0,griffe=0,haken=hk if fe>=6 else 0,fest='fest',markant=fe==wert and fe>=6,gefahr=None,quelle=quellen[0] if quellen else None));z0=z1
@@ -105,8 +117,8 @@ ziel(P+'WASHINGTON_COLUMN','Washington Column',1800,S,[
 # ---------------- Lost Arrow Spire ----------------
 S=(7100.,2835.)
 ziel(P+'LOST_ARROW_SPIRE','Lost Arrow Spire',2114,S,[
- route('ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY','Lost Arrow Chimney',1947,'John Salathé, Anton Nelson','V 5.10a frei (Pratt, Sacherer 1964), Erstbegehung 5.5 A3 in fünfeinhalb Tagen','VI+',6,'rinne','A','A',4,False,dict(top=(S[0]-15,S[1]),b=180),[('Kamine im unteren Teil',.5,'Kamin',6,1),('Enger Kamin und Risse',.88,'Kamin',6,2),('Spitze ab der Scharte',1.,'Steile Wand',6,2)],['https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow','https://www.mountainproject.com/route/107871190/lost-arrow-chimney'],'Die alte Liste nennt 1954, das war die zweite Begehung. Die Spitze frei ist 5.12b, eingetragen ist der Kamin.'),
- route('ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_SPIRE_TIP_DIRECT_TYROLEAN_ROUTE','Lost Arrow Spire Tip',1946,'Fritz Lippmann, Jack Arnold, Anton Nelson, Robin Hansen','5.7 C2 oder frei 5.12b (2 Seillängen ab der Scharte), Rückweg als Seilquergang zum Rand','frei IX, sonst V+ und A2',8,'pfeiler','A','A',4,False,dict(top=S,b=180,f0=.88,n=3),[('Spitze ab der Scharte',1.,'Steile Wand',8,2)],['https://www.mountainproject.com/route/105912192/lost-arrow-tip','https://en.wikipedia.org/wiki/Lost_Arrow_Spire'],'1946 über ein geworfenes Seil vom Rand aus erreicht. Leichteste Route auf die Spitze. Rang bis 1962 aus allgemein bekanntem Wissen.',punkte=('Scharte','Salathé Ledge','Spitze')),
+ route('ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY','Lost Arrow Chimney',1947,'John Salathé, Anton Nelson','V 5.10a frei (Pratt, Sacherer 1964), Erstbegehung 5.5 A3 in fünfeinhalb Tagen','VI+',6,'rinne','A','A',4,False,dict(top=(S[0]-15,S[1]),b=180),[('Kamine im unteren Teil',.55,'Kamin',6,1),('Enger Kamin und Risse zur Scharte',1.,'Kamin',6,2)],['https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow','https://www.mountainproject.com/route/107871190/lost-arrow-chimney'],'Die alte Liste nennt 1954, das war die zweite Begehung. Eingetragen ist der Kamin bis unter die Scharte, die Spitze steht als eigene Route.'),
+ route('ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_SPIRE_TIP_DIRECT_TYROLEAN_ROUTE','Lost Arrow Spire Tip',1946,'Fritz Lippmann, Jack Arnold, Anton Nelson, Robin Hansen','5.7 C2 oder frei 5.12b (2 Seillängen ab der Scharte), Rückweg als Seilquergang zum Rand','frei IX, sonst V+ und A2',7,'pfeiler','A','A',4,False,dict(top=S,b=180,f0=.88,n=3),[('Spitze ab der Scharte',1.,'Steile Wand',7,2)],['https://www.mountainproject.com/route/105912192/lost-arrow-tip','https://en.wikipedia.org/wiki/Lost_Arrow_Spire'],'1946 über ein geworfenes Seil vom Rand aus erreicht. Leichteste Route auf die Spitze. Technische Route, als Wert zählt A2 gleich 7. Rang bis 1962 aus allgemein bekanntem Wissen.',punkte=('Scharte','Salathé Ledge','Spitze')),
  route('ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_DIRECT','Lost Arrow Direct',1968,'Pat Callis, Warren Harding','V 5.8 A3, frei bis 5.11 (16 Seillängen, rund 425 m)','VI- und A3',8,'wand','B','B',None,None,dict(top=(S[0]+15,S[1]),b=180),W3(8,2),['https://www.mountainproject.com/route/107313025/lost-arrow-spire-direct'],'Die alte Liste nennt 1947, die Quelle den 21. Juni 1968. Technische Route, als Wert zählt A3 gleich 8.'),
  route('MM_NEU_LOST_ARROW_SEILQUERGANG','Seilquergang von der Spitze zum Rand',1946,None,'Abstieg am gespannten Seil zum Talrand','I',1,'flanke','A','C',None,None,dict(top=(S[0],S[1]-60),b=180,lauf=60,n=3),[('Seilquergang',1.,'Quergang',1,0)],['https://en.wikipedia.org/wiki/Lost_Arrow_Spire'],'Üblicher Abstieg. Steht nicht in daten/routen.json.',gel=True,punkte=('Spitze','Mitte','Talrand'))])
 # ---------------- Mount Watkins ----------------
@@ -114,7 +126,7 @@ S=(13936.,36.)
 ziel(P+'MOUNT_WATKINS','Mount Watkins',2590,S,[
  route('ROUTE_MOUNT_WATKINS_SOUTH_FACE','South Face',1964,'Warren Harding, Chuck Pratt, Yvon Chouinard','VI 5.9 mit Haken (Erstbegehung im Juli 1964), heute frei 5.13','frei X-, sonst VI und A2',8,'wand','A','B',None,None,dict(top=S,b=170),W3(8,2,'Riss','Steile Wand','Verschneidung'),['https://publications.americanalpineclub.org/articles/12196533900/The-South-Face-of-Mount-Watkins'],'Der freie Grad aus allgemein bekanntem Wissen.'),
  route('ROUTE_MOUNT_WATKINS_BOB_LOCKE_MEMORIAL_BUTTRESS','Bob Locke Memorial Buttress',1978,'Jim Bridwell und Gefährten','VI 5.11 A4 (geschätzt)','VIII und A4',8,'pfeiler','B','C',None,None,dict(top=(S[0]-250,S[1]),b=200),W3(8,3),['https://www.bergfieber.de/berge/bergsteiger/bios/bridwell.htm'],'Grad und Gefährten standen in keiner gelesenen Quelle, der Grad ist geschätzt.'),
- route('ROUTE_MOUNT_WATKINS_NORTHWEST_FACE','Northwest Face',1975,None,'Grad nicht belegt, geschätzt 5.10','VII (geschätzt)',7,'wand','C','C',None,None,dict(top=(S[0]-150,S[1]-100),b=300),W3(7,2),[],'Erstbegeher, Jahr und Grad stammen nur aus der alten Liste und sind nicht belegt.'),
+ route('ROUTE_MOUNT_WATKINS_NORTHWEST_FACE','Northwest Face',1975,None,'Grad nicht belegt, geschätzt VI 5.9 A3','VI und A3 (geschätzt)',8,'wand','C','C',None,None,dict(top=(S[0]-150,S[1]-100),b=300),W3(8,2),[],'Erstbegeher, Jahr und Grad stammen nur aus der alten Liste und sind nicht belegt. Die Nordwestseite des Bergs liegt außerhalb des Modells, die Linie steht deshalb am linken Rand der großen Wand über dem Tenaya Canyon.'),
  route('MM_NEU_MOUNT_WATKINS_NORDRUECKEN','Rücken von Norden',None,None,'Wandern ohne Weg über den flachen Rücken','I',1,'grat','A','C',None,None,dict(top=S,b=20,lauf=900),[('Rücken',1.,'Leichter Fels',1,0)],[],'Leichteste Route und üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json.',gel=True)])
 # ---------------- Sentinel Rock ----------------
 S=(6972.,5908.)
@@ -139,3 +151,30 @@ f=os.path.join(H,P+'EL_CAPITAN.json');D=json.load(open(f,encoding='utf8'));D['ro
 D['routen']+=[route('MM_NEU_EL_CAPITAN_EAST_LEDGES','East Ledges',None,None,'Abstieg über Bänder mit Abseilstellen, 3. Grad der amerikanischen Skala','III',3,'flanke','A','C',None,None,dict(top=(S[0]+1150,S[1]+230),b=155,lauf=450),[('Bänder und Abseilstellen',.6,'Leichter Fels',3,0),('Platten zum Rand',1.,'Leichter Fels',2,0)],[],'Üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json.',gel=True),
  route('MM_NEU_EL_CAPITAN_WANDERWEG','Wanderweg von Norden',None,None,'Wanderweg über die Hochfläche','I',1,'flanke','A','C',None,None,dict(top=S,b=10,lauf=900),[('Hochfläche',1.,'Leichter Fels',1,0)],[],'Leichtester Weg auf den Gipfel, Verlauf geschätzt. Steht nicht in daten/routen.json.',gel=True)]
 json.dump(D,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1);print('El Capitan',len(D['routen']))
+# ---------------- Was 1963 im Tal stand ----------------
+NPS='https://home.nps.gov/yose/learn/historyculture/mission-66.htm'
+TAL=[('lager','zeltplatz','Camp 4 (Zeltplatz der Kletterer)',37.74167,-119.6025,1941,3,'https://en.wikipedia.org/wiki/Camp_4_(Yosemite)','belegt'),
+ ('lager','zeltplatz','Camp 7 (Lower River)',37.7420,-119.5760,1941,3,'https://marydonahue.org/?p=5590','geschätzt'),('lager','zeltplatz','Camp 15 (Upper River)',37.7410,-119.5720,1941,3,'https://marydonahue.org/?p=5590','geschätzt'),
+ ('lager','zeltplatz','Camp 14 (Lower Pines)',37.7397,-119.5665,1941,3,'https://marydonahue.org/?p=5590','geschätzt'),('lager','zeltplatz','Camp 11 (Upper Pines)',37.7363,-119.5630,1941,3,'https://marydonahue.org/?p=5590','geschätzt'),
+ ('lager','zeltplatz','Camp 12 (North Pines)',37.7420,-119.5650,1941,3,'https://marydonahue.org/?p=5590','geschätzt'),
+ ('huette','unterkunft','Housekeeping Camp (Camp 16)',37.7405,-119.5795,1941,3,'https://marydonahue.org/?p=5590','geschätzt'),
+ ('huette','unterkunft','Yosemite Lodge',37.7430,-119.5985,1959,3,'https://nps.gov/yose/learn/historyculture/valley-lodge-m66.htm','geschätzt'),
+ ('huette','unterkunft','Ahwahnee Hotel',37.7461,-119.5741,1927,3,None,'geschätzt'),('huette','unterkunft','Camp Curry',37.7377,-119.5720,1899,3,None,'geschätzt'),
+ ('huette','unterkunft','Glacier Point Hotel',37.7285,-119.5740,1917,3,None,'geschätzt'),
+ ('ort','einkauf','Village Store (Laden und Restaurant)',37.7478,-119.5858,1959,None,'https://www.nps.gov/yose/learn/historyculture/village-store-m66.htm','geschätzt'),
+ ('ort','einkauf','Degnan\'s (Laden und Bäckerei)',37.7482,-119.5850,1958,None,'https://home.nps.gov/yose/historyculture/degnans.htm','geschätzt'),
+ ('ort','rettung','Verwaltung des Parks und Ranger (Rettung)',37.7486,-119.5872,1924,None,None,'geschätzt'),('ort','rettung','Lewis Memorial Hospital',37.7493,-119.5805,1929,None,None,'geschätzt'),
+ ('ort','strasse','Straße von El Portal (Highway 140) an der Pohono Bridge',37.7170,-119.6655,1926,None,None,'geschätzt'),('ort','strasse','Big Oak Flat Road, Einmündung im Tal',37.7185,-119.6680,1940,None,None,'geschätzt'),
+ ('ort','strasse','Wawona Road am Bridalveil Fall (Tunnel von 1933)',37.7166,-119.6510,1933,None,None,'geschätzt'),('ort','strasse','Northside Drive an der El Capitan Meadow',37.7240,-119.6350,None,None,None,'geschätzt'),
+ ('ort','strasse','Southside Drive am Cathedral Beach',37.7195,-119.6330,None,None,None,'geschätzt'),('ort','strasse','Straße zum Mirror Lake',37.7460,-119.5560,None,None,None,'geschätzt'),
+ ('ort','strasse','Glacier Point Road, Ende am Glacier Point',37.7290,-119.5745,1936,None,None,'geschätzt'),
+ ('ort','weg','Yosemite Falls Trail, Beginn bei Camp 4',37.7423,-119.6020,1877,None,None,'geschätzt'),('ort','weg','Four Mile Trail, Beginn im Tal',37.7340,-119.6020,1872,None,None,'geschätzt'),
+ ('ort','weg','Happy Isles, Beginn des John Muir Trail',37.7325,-119.5580,1938,None,None,'geschätzt'),('ort','weg','Snow Creek Trail, Beginn hinter dem Mirror Lake',37.7560,-119.5380,None,None,None,'geschätzt')]
+orte=[]
+for art,dienst,name,lat,lon,bj,lg,qu,gen in TAL:
+    x,y=M.lokal(lat,lon);orte.append(dict(art=art,dienst=dienst,name=name,lat=lat,lon=lon,z=int(round(float(M.zbei(np.array([x]),np.array([y]))[0]))),genau=gen,baujahr=bj,lager=lg,quelle=qu))
+json.dump(dict(ziel='MM_TAL_YOSEMITE_1963',name='Yosemite-Tal, was 1963 dort stand',orte=orte,routen=[],
+  offen='Lage der meisten Orte auf rund 200 m geschätzt, Höhen aus dem Höhenmodell. Die Zeltplätze stehen auf der Karte des Parks von 1941, ihr Baujahr ist das späteste mögliche. Yosemite Lodge gibt es seit 1914, eingetragen ist der Neubau von 1959. '
+        'Baujahre ohne Quelle (Ahwahnee 1927, Camp Curry 1899, Glacier Point Hotel 1917, Verwaltung 1924, Krankenhaus 1929, Straßen 1926, 1933, 1936, 1940, Wege 1872, 1877, 1938) aus allgemein bekanntem Wissen, noch nicht einzeln nachgelesen. '
+        'Für die Talstraßen, die Straße zum Mirror Lake und den Snow Creek Trail fehlt das Baujahr, alle drei sind älter als 1963. Eine eigene Rettungsgruppe gab es 1963 nicht, gerettet haben die Ranger und andere Kletterer. Kletterausrüstung gab es im Tal nicht zu kaufen, eine Bergsteigerschule mit Laden erst ab 1969.'),
+  open(os.path.join(H,'MM_TAL_YOSEMITE_1963.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1);print('Tal',len(orte),[(o['name'][:14],o['z']) for o in orte])

@@ -568,46 +568,109 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "lat": 37.718114,
-     "lon": -119.630786,
-     "z": 1290,
+     "lat": 37.718305,
+     "lon": -119.630294,
+     "z": 1271,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.71669,
-     "lon": -119.631621,
+     "lat": 37.717452,
+     "lon": -119.630899,
+     "z": 1325,
+     "genau": "geschätzt",
+     "name": "Punkt 1"
+    },
+    {
+     "lat": 37.716605,
+     "lon": -119.631523,
      "z": 1386,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.715497,
-     "lon": -119.632869,
-     "z": 1485,
+     "lat": 37.715854,
+     "lon": -119.632329,
+     "z": 1451,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 3"
     },
     {
      "lat": 37.714994,
-     "lon": -119.634628,
-     "z": 1687,
+     "lon": -119.632911,
+     "z": 1514,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 4"
     },
     {
-     "lat": 37.714687,
-     "lon": -119.636563,
+     "lat": 37.714192,
+     "lon": -119.633688,
+     "z": 1581,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.713353,
+     "lon": -119.634202,
+     "z": 1644,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.712463,
+     "lon": -119.634686,
+     "z": 1713,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.711903,
+     "lon": -119.635706,
+     "z": 1781,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.711272,
+     "lon": -119.636633,
+     "z": 1842,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.711872,
+     "lon": -119.637235,
+     "z": 1883,
+     "genau": "geschätzt",
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.712749,
+     "lon": -119.636903,
+     "z": 1924,
+     "genau": "geschätzt",
+     "name": "Punkt 11"
+    },
+    {
+     "lat": 37.713714,
+     "lon": -119.636665,
+     "z": 1983,
+     "genau": "geschätzt",
+     "name": "Punkt 12"
+    },
+    {
+     "lat": 37.714706,
+     "lon": -119.636519,
      "z": 2026,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Rinne",
-     "von_z": 1290,
-     "bis_z": 1732,
+     "von_z": 1271,
+     "bis_z": 1724,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
@@ -620,7 +683,7 @@
     },
     {
      "name": "Bänder des Kat Walk",
-     "von_z": 1732,
+     "von_z": 1724,
      "bis_z": 2026,
      "baustein": "Leichter Fels",
      "fels": 3,

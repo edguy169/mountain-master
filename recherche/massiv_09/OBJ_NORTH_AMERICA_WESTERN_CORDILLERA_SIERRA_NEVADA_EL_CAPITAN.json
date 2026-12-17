@@ -4534,46 +4534,109 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "lat": 37.729078,
-     "lon": -119.624027,
-     "z": 1271,
+     "lat": 37.728623,
+     "lon": -119.623398,
+     "z": 1227,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.730302,
-     "lon": -119.624589,
-     "z": 1454,
+     "lat": 37.729162,
+     "lon": -119.622315,
+     "z": 1240,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.731443,
-     "lon": -119.625378,
-     "z": 1765,
+     "lat": 37.730187,
+     "lon": -119.621537,
+     "z": 1287,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.732179,
-     "lon": -119.626666,
-     "z": 1859,
+     "lat": 37.73129,
+     "lon": -119.621018,
+     "z": 1344,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 3"
     },
     {
-     "lat": 37.732771,
-     "lon": -119.628128,
+     "lat": 37.732433,
+     "lon": -119.620629,
+     "z": 1430,
+     "genau": "geschätzt",
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.733651,
+     "lon": -119.62049,
+     "z": 1515,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.734659,
+     "lon": -119.620603,
+     "z": 1593,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.735647,
+     "lon": -119.621452,
+     "z": 1644,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.736062,
+     "lon": -119.622765,
+     "z": 1735,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.735705,
+     "lon": -119.623467,
+     "z": 1883,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.734804,
+     "lon": -119.624516,
+     "z": 1872,
+     "genau": "geschätzt",
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.734336,
+     "lon": -119.625823,
+     "z": 1942,
+     "genau": "geschätzt",
+     "name": "Punkt 11"
+    },
+    {
+     "lat": 37.733517,
+     "lon": -119.626932,
+     "z": 1950,
+     "genau": "geschätzt",
+     "name": "Punkt 12"
+    },
+    {
+     "lat": 37.732772,
+     "lon": -119.628083,
      "z": 1945,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Bänder und Abseilstellen",
-     "von_z": 1271,
-     "bis_z": 1675,
+     "von_z": 1227,
+     "bis_z": 1658,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -4586,7 +4649,7 @@
     },
     {
      "name": "Platten zum Rand",
-     "von_z": 1675,
+     "von_z": 1658,
      "bis_z": 1945,
      "baustein": "Leichter Fels",
      "fels": 2,
@@ -4621,46 +4684,109 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "lat": 37.742284,
-     "lon": -119.637906,
-     "z": 2317,
+     "lat": 37.742285,
+     "lon": -119.63786,
+     "z": 2318,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.740294,
-     "lon": -119.637835,
-     "z": 2262,
+     "lat": 37.741795,
+     "lon": -119.6372,
+     "z": 2336,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.738305,
-     "lon": -119.637764,
-     "z": 2286,
+     "lat": 37.741348,
+     "lon": -119.636519,
+     "z": 2358,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.736315,
-     "lon": -119.637694,
-     "z": 2305,
+     "lat": 37.740854,
+     "lon": -119.63586,
+     "z": 2364,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 3"
     },
     {
-     "lat": 37.734325,
-     "lon": -119.637623,
-     "z": 2308,
+     "lat": 37.740152,
+     "lon": -119.635788,
+     "z": 2359,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.739432,
+     "lon": -119.635762,
+     "z": 2351,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.738757,
+     "lon": -119.63588,
+     "z": 2337,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.738161,
+     "lon": -119.636262,
+     "z": 2324,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.737525,
+     "lon": -119.636511,
+     "z": 2316,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.736893,
+     "lon": -119.636774,
+     "z": 2312,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.736311,
+     "lon": -119.637202,
+     "z": 2307,
+     "genau": "geschätzt",
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.735645,
+     "lon": -119.637352,
+     "z": 2306,
+     "genau": "geschätzt",
+     "name": "Punkt 11"
+    },
+    {
+     "lat": 37.734926,
+     "lon": -119.637327,
+     "z": 2304,
+     "genau": "geschätzt",
+     "name": "Punkt 12"
+    },
+    {
+     "lat": 37.73429,
+     "lon": -119.637576,
+     "z": 2307,
+     "genau": "geschätzt",
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Hochfläche",
-     "von_z": 2317,
-     "bis_z": 2308,
+     "von_z": 2304,
+     "bis_z": 2364,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,

@@ -338,46 +338,109 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "lat": 37.709676,
-     "lon": -119.645459,
-     "z": 1767,
+     "lat": 37.713282,
+     "lon": -119.645361,
+     "z": 1613,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.710088,
-     "lon": -119.645845,
-     "z": 1773,
+     "lat": 37.713131,
+     "lon": -119.64554,
+     "z": 1631,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.710501,
-     "lon": -119.646231,
-     "z": 1788,
+     "lat": 37.712951,
+     "lon": -119.645621,
+     "z": 1647,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.710883,
-     "lon": -119.646664,
-     "z": 1807,
+     "lat": 37.712771,
+     "lon": -119.645705,
+     "z": 1665,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 3"
     },
     {
-     "lat": 37.711261,
-     "lon": -119.647104,
-     "z": 1820,
+     "lat": 37.7126,
+     "lon": -119.645819,
+     "z": 1684,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.712411,
+     "lon": -119.645874,
+     "z": 1700,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.71222,
+     "lon": -119.645919,
+     "z": 1710,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.712069,
+     "lon": -119.646098,
+     "z": 1728,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.711918,
+     "lon": -119.646278,
+     "z": 1746,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.711767,
+     "lon": -119.646457,
+     "z": 1762,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.711616,
+     "lon": -119.646637,
+     "z": 1780,
+     "genau": "geschätzt",
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.711465,
+     "lon": -119.646816,
+     "z": 1805,
+     "genau": "geschätzt",
+     "name": "Punkt 11"
+    },
+    {
+     "lat": 37.711515,
+     "lon": -119.647033,
+     "z": 1812,
+     "genau": "geschätzt",
+     "name": "Punkt 12"
+    },
+    {
+     "lat": 37.711509,
+     "lon": -119.647294,
+     "z": 1810,
+     "genau": "geschätzt",
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Rinne",
-     "von_z": 1767,
-     "bis_z": 1804,
+     "von_z": 1613,
+     "bis_z": 1751,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
@@ -390,8 +453,8 @@
     },
     {
      "name": "Fels zum Gipfel",
-     "von_z": 1804,
-     "bis_z": 1820,
+     "von_z": 1751,
+     "bis_z": 1810,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,

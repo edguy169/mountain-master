@@ -38,30 +38,30 @@
      "name": "Einstieg"
     },
     {
-     "lat": 37.755968,
-     "lon": -119.593643,
-     "z": 1820,
+     "lat": 37.755952,
+     "lon": -119.593638,
+     "z": 1812,
      "genau": "geschätzt",
      "name": "unteres Drittel"
     },
     {
-     "lat": 37.756123,
-     "lon": -119.5937,
-     "z": 1904,
+     "lat": 37.756105,
+     "lon": -119.593693,
+     "z": 1884,
      "genau": "geschätzt",
      "name": "Wandmitte"
     },
     {
-     "lat": 37.756179,
-     "lon": -119.59372,
-     "z": 1988,
+     "lat": 37.756158,
+     "lon": -119.593712,
+     "z": 1960,
      "genau": "geschätzt",
      "name": "oberes Drittel"
     },
     {
-     "lat": 37.756329,
-     "lon": -119.593775,
-     "z": 2068,
+     "lat": 37.756203,
+     "lon": -119.593729,
+     "z": 2036,
      "genau": "geschätzt",
      "name": "Ausstieg"
     }
@@ -70,7 +70,7 @@
     {
      "name": "Kamine im unteren Teil",
      "von_z": 1736,
-     "bis_z": 1902,
+     "bis_z": 1901,
      "baustein": "Kamin",
      "fels": 6,
      "eis": 0,
@@ -82,24 +82,10 @@
      "quelle": "https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow"
     },
     {
-     "name": "Enger Kamin und Risse",
-     "von_z": 1902,
-     "bis_z": 2028,
+     "name": "Enger Kamin und Risse zur Scharte",
+     "von_z": 1901,
+     "bis_z": 2036,
      "baustein": "Kamin",
-     "fels": 6,
-     "eis": 0,
-     "griffe": 0,
-     "haken": 2,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow"
-    },
-    {
-     "name": "Spitze ab der Scharte",
-     "von_z": 2028,
-     "bis_z": 2068,
-     "baustein": "Steile Wand",
      "fels": 6,
      "eis": 0,
      "griffe": 0,
@@ -115,7 +101,7 @@
     "https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow",
     "https://www.mountainproject.com/route/107871190/lost-arrow-chimney"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Die alte Liste nennt 1954, das war die zweite Begehung. Die Spitze frei ist 5.12b, eingetragen ist der Kamin."
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Die alte Liste nennt 1954, das war die zweite Begehung. Eingetragen ist der Kamin bis unter die Scharte, die Spitze steht als eigene Route."
   },
   {
    "id": "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_SPIRE_TIP_DIRECT_TYROLEAN_ROUTE",
@@ -128,7 +114,7 @@
    "frei_bis_1962": false,
    "grad_original": "5.7 C2 oder frei 5.12b (2 Seillängen ab der Scharte), Rückweg als Seilquergang zum Rand",
    "grad_uiaa": "frei IX, sonst V+ und A2",
-   "wert_fels": 8,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "pfeiler",
@@ -161,7 +147,7 @@
      "von_z": 2068,
      "bis_z": 2092,
      "baustein": "Steile Wand",
-     "fels": 8,
+     "fels": 7,
      "eis": 0,
      "griffe": 0,
      "haken": 2,
@@ -176,7 +162,7 @@
     "https://www.mountainproject.com/route/105912192/lost-arrow-tip",
     "https://en.wikipedia.org/wiki/Lost_Arrow_Spire"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. 1946 über ein geworfenes Seil vom Rand aus erreicht. Leichteste Route auf die Spitze. Rang bis 1962 aus allgemein bekanntem Wissen."
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. 1946 über ein geworfenes Seil vom Rand aus erreicht. Leichteste Route auf die Spitze. Technische Route, als Wert zählt A2 gleich 7. Rang bis 1962 aus allgemein bekanntem Wissen."
   },
   {
    "id": "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_DIRECT",
