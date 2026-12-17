@@ -1,26 +1,44 @@
 # Stand der Massive
 
-**Pause seit 17.12.2026, 01:35 Uhr.** Der Bau ruht auf Wunsch des Auftraggebers. Nicht von selbst weiterbauen, erst wenn er es sagt.
+Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den nächsten gibt der Auftraggeber frei.
 
-Für den Neustart fertig sind Regeln, Datenformat (`FORMAT.md`), Bauplan (`verfahren/BAUPLAN.md`), Massivliste und die Werkzeuge für Höhen, Bilder, Spalten, Wind und Wechten. Es fehlen noch Gesteinskarten (die freie Schnittstelle macrostrat.org antwortet, ist aber grob) und eine feste Umrechnung der Klettergrade anderer Länder in UIAA.
+| Schritt | Inhalt | Stand |
+|---|---|---|
+| 1 | Recherche nur für El Capitan, alle Routen in `daten/routen.json` (25) nach `recherche/FORMAT_RECHERCHE.md` | freigegeben |
+| 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | wartet auf Freigabe |
+| 3 | Recherche für den Mount Everest (17 Routen) und Bau der Khumbu-Gegend (Nr. 1) | wartet auf Freigabe |
+| 4 | Danach immer ein Massiv auf einmal, erst Recherche, dann Bau | wartet auf Freigabe |
 
-Noch keins fertig. Die ganze Liste steht in `daten/`.
+## Was schon da ist
 
-| Nr. | Massiv | Welle | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
-|---|---|---|---|---|---|---|
-| 1 | Everest-Gegend | 1 | offen | | | |
-| 2 | Baltoro | 1 | offen | | | |
-| 3 | Mont Blanc | 1 | offen | | | |
-| 4 | Berner Alpen | 1 | offen | | | |
-| 5 | Walliser Alpen | 1 | offen | | | |
-| 6 | Dolomiten | 1 | offen | | | |
-| 7 | Yosemite | 1 | offen | | | |
-| 8 | Chaltén | 1 | offen | | | |
-| 9 | Annapurna und Dhaulagiri | 1 | offen | | | |
-| 10 | Nanga Parbat | 1 | offen | | | |
-| 11 | Alaska Range | 1 | offen | | | |
-| 12 | Torres del Paine | 1 | offen | | | |
+- Festgelegt sind `REGELN.md`, `FORMAT.md` (Datenformat), `verfahren/BAUPLAN.md` (Verfahren) und `recherche/FORMAT_RECHERCHE.md` (Recherche und Umrechnung der Grade).
+- Fertige Werkzeuge für Höhen (`werkzeug/laender.py`), Gletscher und Bilder (`daten.py`), Spalten (`spalten.py`), Wind und Wechten (`wind.py`).
+- Angefangen und unfertig sind `verfahren/erkundung/quellen.py` (Höhendaten je Gebiet, Yosemite 1 m), `ansicht/test/mach_testmassiv.py` (Testdaten für die Ansicht) und die Umstellung des Gletscherarchivs in `werkzeug/daten.py` auf einen erreichbaren Spiegel.
+- Ergebnisse der Routenrecherche gibt es noch keine.
 
-## Zwischenstand 17.12.2026, pausiert
+## Was noch fehlt
 
-Noch kein Massiv fertig. Festgelegt sind `FORMAT.md` (Datenformat), `verfahren/BAUPLAN.md` (Verfahren) und `recherche/FORMAT_RECHERCHE.md` (Routenrecherche). Angefangen und unfertig sind `verfahren/erkundung/quellen.py` (Höhendaten je Gebiet, Yosemite 1 m), `ansicht/test/mach_testmassiv.py` (Testdaten für die Ansicht) und die Umstellung des Gletscherarchivs in `werkzeug/daten.py` auf einen erreichbaren Spiegel. Als Nächstes Verfahren und Ansicht nach dem Bauplan bauen, zuerst Khumbu mit Everest (Nr. 1), dann Cho Oyu (Nr. 2), dann Yosemite (Nr. 9). Die Routenrecherche für diese drei war gestartet, Ergebnisse liegen noch keine vor.
+- Gesteinskarten. Die freie Schnittstelle macrostrat.org antwortet, ist aber grob.
+- Genaue Höhen für Österreich und Teile Kanadas.
+
+## Massive der Welle 1
+
+Nr. ist die Nummer aus `daten/massivliste.json`.
+
+| Nr. | Gebiet | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
+|---|---|---|---|---|---|
+| 1 | Khumbu mit Everest | offen | | | |
+| 2 | Cho Oyu und Gyachung Kang | offen | | | |
+| 3 | Baltoro mit K2 | offen | | | |
+| 4 | Trango | offen | | | |
+| 5 | Mont Blanc | offen | | | |
+| 6 | Berner Alpen | offen | | | |
+| 7 | Walliser Alpen | offen | | | |
+| 8 | Dolomiten | offen | | | |
+| 9 | Yosemite-Tal | offen | | | |
+| 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
+| 11 | Annapurna | offen | | | |
+| 12 | Dhaulagiri | offen | | | |
+| 13 | Nanga Parbat | offen | | | |
+| 14 | Alaska Range | offen | | | |
+| 15 | Torres del Paine | offen | | | |

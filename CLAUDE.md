@@ -7,4 +7,6 @@
 - Keine GitHub Actions anlegen, die kosten Geld.
 - Nie Schlüssel oder Passwörter ins Projekt legen. Der NASA-Schlüssel liegt nur in `~/.nasa.hdr`.
 - Rohdaten (Höhenkacheln, Gletscherarchiv) nicht hochladen, sie lassen sich neu laden.
-- Nicht von sich aus anhalten. Fragen stellen und an allem weiterarbeiten, was nicht daran hängt.
+- **Schritt für Schritt, das Limit ist knapp (gilt seit 17.12.2026).** Gemacht wird nur der Schritt, der in `STAND.md` freigegeben ist. Innerhalb eines Schritts nicht von sich aus anhalten. Ist er fertig, alles hochladen, kurz berichten und auf die Freigabe des nächsten warten.
+- Keine Unteragenten, solange der Auftraggeber sie nicht ausdrücklich erlaubt.
+- Sparsam arbeiten. Nur lesen, was der Schritt braucht, nichts recherchieren oder bauen, was erst später dran ist.
