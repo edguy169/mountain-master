@@ -1,4 +1,4 @@
-Mountain Master Konzept v151
+Mountain Master Konzept v152
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P134. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P135. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -9297,14 +9297,23 @@ Was wann gebaut wird
 
  Erster Test                      Eine Tour auf Papier
 
- Erstes gebautes Massiv           Eiger, Mönch und Jungfrau mit allen Routen
-
- Fertiges Spiel                   Alle 868 Ziele aus der Datenbank
 
 
 
                                                                                                         165 / 174
-Dazwischen gibt es keine feste Reihenfolge der Massive. Am Ende fehlt kein Berg.
+ Stand                            Inhalt
+
+ Prototyp, sobald das ganze       Einzelne Touren ohne Karriere, aber mit allem, was
+ Konzept steht (P135)             am Berg geplant ist. Gebiete sind das Yosemite-Tal,
+                                  Eiger, Mönch und Jungfrau und die Everest-
+                                  Gegend, jeweils mit allen Routen. Läuft eine Tour
+                                  von unten bis oben rund, kommt er als kostenlose
+                                  Testversion auf itch.io
+
+ Fertiges Spiel                   Dazu die Karriere und alle 980 Ziele aus der
+                                  Massivliste
+
+Dazwischen gibt es keine feste Reihenfolge der Massive. Am Ende fehlt kein Berg.
 
 
 5. Übernahme aus dem alten Regelwerk
@@ -9313,144 +9322,151 @@ Reihe nach durchgegangen werden. Gutes kommt hier rein, Weggelassenes steht mit 
 zweiten Tabelle.
 
 Stand der Übernahme
- Teil                Thema                                                 Stand
+ Teil                Thema                                                       Stand
 
- 1                   Spielidee und Grundsätze                              Fertig
+ 1                   Spielidee und Grundsätze                                    Fertig
 
- 2                   Zeit                                                  Fertig
+ 2                   Zeit                                                        Fertig
 
- 3                   Fähigkeiten, Talent, Eigenschaften                    Fertig
+ 3                   Fähigkeiten, Talent, Eigenschaften                          Fertig
 
- 4                   Kraft, Höhe, Verletzungen, Alter                      Fertig
+ 4                   Kraft, Höhe, Verletzungen, Alter                            Fertig
 
- 5                   Wetter, Verhältnisse, Gefahren                        Fertig
+ 5                   Wetter, Verhältnisse, Gefahren                              Fertig
 
- 6                   Berge, Routen, Abschnitte                             Fertig
+ 6                   Berge, Routen, Abschnitte                                   Fertig
 
- 7                   Schwierigkeit                                         Fertig
+ 7                   Schwierigkeit                                               Fertig
 
- 8                   Expedition, Stil und Taktik                           Fertig
+ 8                   Expedition, Stil und Taktik                                 Fertig
 
- 9                   Team, Rollen, Träger                                  Fertig
+ 9                   Team, Rollen, Träger                                        Fertig
 
- 10                  Ausrüstung und Last                                   Fertig
+ 10                  Ausrüstung und Last                                         Fertig
 
- 11                  Lager, Hütten, Depots                                 Fertig
+ 11                  Lager, Hütten, Depots                                       Fertig
 
- 12                  Überschreitungen                                      Fertig
+ 12                  Überschreitungen                                            Fertig
 
- 13                  Ereignisse                                            Fertig
+ 13                  Ereignisse                                                  Fertig
 
- 14                  Rettung                                               Fertig
+ 14                  Rettung                                                     Fertig
 
- 15                  Vorlagen und freies Spiel                             Fertig
+ 15                  Vorlagen und freies Spiel                                   Fertig
 
- 16                  Oberfläche                                            Fertig
-
- 17                  Start 1963 und Geschichte                             Fertig
-
- 18                  Karriere, rund 60 % des ganzen Regelwerks             Fertig
-
- 19                  Recherche und Quellen                                 Fertig
-
- 20 bis 22           Arbeitsregeln fürs Programmieren und Testen           Fertig
-
- Eigene Dateien      Routenbau, Schwierigkeit von Abschnitten,             Fertig
-                     gemeinsame Lager
-
-
+ 16                  Oberfläche                                                  Fertig
 
 
                                                                                                 166 / 174
-Bewusst weggelassen
- Alte Regel                                        Warum nicht                    Stattdessen
+ Teil                 Thema                                                   Stand
 
- Eine halbe Woche hat 100 Zeiteinheiten zu         Niemand kann damit             Minuten im Hintergrund,
- je gut 50 Minuten (§ 3)                           rechnen                        volle Stunden in der
-                                                                                  Anzeige (P38)
+ 17                   Start 1963 und Geschichte                               Fertig
 
- Genaue Lawinenphysik (§ 20)                       Viel Aufwand, den man          Grobe Stufen (P8)
-                                                   nicht merkt
+ 18                   Karriere, rund 60 % des ganzen Regelwerks               Fertig
 
- Planungssaisons ohne Sommer (§ 12.3)              Verwirrt nur                   Vier normale
-                                                                                  Jahreszeiten (P11)
+ 19                   Recherche und Quellen                                   Fertig
 
- Der erste einfache Beruf gilt lebenslang (§       Ohne Nutzen fürs Spiel         Frei wechselbar (P14)
+ 20 bis 22            Arbeitsregeln fürs Programmieren und Testen             Fertig
+
+ Eigene Dateien       Routenbau, Schwierigkeit von Abschnitten,               Fertig
+                      gemeinsame Lager
+
+
+Bewusst weggelassen
+ Alte Regel                                    Warum nicht                     Stattdessen
+
+ Eine halbe Woche hat 100 Zeiteinheiten zu     Niemand kann damit              Minuten im Hintergrund,
+ je gut 50 Minuten (§ 3)                       rechnen                         volle Stunden in der
+                                                                               Anzeige (P38)
+
+ Genaue Lawinenphysik (§ 20)                   Viel Aufwand, den man           Grobe Stufen (P8)
+                                               nicht merkt
+
+ Planungssaisons ohne Sommer (§ 12.3)          Verwirrt nur                    Vier normale
+                                                                               Jahreszeiten (P11)
+
+ Der erste einfache Beruf gilt lebenslang (§   Ohne Nutzen fürs Spiel          Frei wechselbar (P14)
  61.4.1)
 
- Rettungsspezialist als Eigenschaft (§             Erfahrung ist keine            Zählt aus der Laufbahn
- 61.6.3a)                                          Eigenschaft                    (P15)
+ Rettungsspezialist als Eigenschaft (§         Erfahrung ist keine             Zählt aus der Laufbahn
+ 61.6.3a)                                      Eigenschaft                     (P15)
 
- Überschreitungen nur dort, wo sie von             Die Felder zeigen selbst, ob   Wegsuche über die
- Hand eingetragen sind (§ 39)                      es einen Weg gibt              Felder (P20)
+ Überschreitungen nur dort, wo sie von         Die Felder zeigen selbst, ob    Wegsuche über die
+ Hand eingetragen sind (§ 39)                  es einen Weg gibt               Felder (P20)
 
- Gemeinsame Abschnitte von Hand                    Dasselbe Feld ist dieselbe     Felder (P20)
- verknüpfen (§ 35, § 36)                           Stelle
+ Gemeinsame Abschnitte von Hand                Dasselbe Feld ist dieselbe      Felder (P20)
+ verknüpfen (§ 35, § 36)                       Stelle
 
- Ausrüstung in drei Güteklassen und mit            Zu viele Zahlen für            Jahrzehnt und drei
- Zustand in Prozent (§ 28.1)                       denselben Effekt               Zustände (P10)
+ Ausrüstung in drei Güteklassen und mit        Zu viele Zahlen für             Jahrzehnt und drei
+ Zustand in Prozent (§ 28.1)                   denselben Effekt                Zustände (P10)
 
- Ansehen als Zahl von 0 bis 100 (alter Code)       Schneidet die größten          Wert ohne Obergrenze
-                                                   Leistungen oben ab             (P33)
+ Ansehen als Zahl von 0 bis 100 (alter Code)   Schneidet die größten           Wert ohne Obergrenze
+                                               Leistungen oben ab              (P33)
 
 
 6. Lücken
 Am meisten fehlte beim Wettrennen um Erstbesteigungen, also beim Kern des Spiels. Im alten Plan
 standen dazu Ziele und Regeln (Phasen 12 bis 17), aber keine Zahlen.
 
-Mit Vorschlag
- Nr.     Was fehlt                                    Vorschlag
-
- L1      Chronik und Rekorde                          Entschieden (P32)
-
- L2      Prestige. Von 868 Bergen gelten 443          Entschieden, Berg mal Route mal Rekorde (P33),
-         als „ikonisch“ oder „legendär“, das ist      dazu der Rang der Expedition (P126), große Preise
-         wertlos                                      und Sammelziele (P127). Die Zahlen sind ein
-                                                      Vorschlag
-
- L3      Wirkung von Ruf                              Aus dem alten Plan übernommen (P34)
-
- L4      Wie Konkurrenten ihre Ziele wählen           Entschieden, gehört zu den Entscheidungen fürs
-                                                      Leben (P30)
 
 
 
-                                                                                                       167 / 174
+                                                                                                    167 / 174
+Mit Vorschlag
+Nr.   Was fehlt                                 Vorschlag
+
+L1    Chronik und Rekorde                       Entschieden (P32)
+
+L2    Prestige. Von 868 Bergen gelten 443       Entschieden, Berg mal Route mal Rekorde (P33),
+      als „ikonisch“ oder „legendär“, das ist   dazu der Rang der Expedition (P126), große Preise
+      wertlos                                   und Sammelziele (P127). Die Zahlen sind ein
+                                                Vorschlag
+
+L3    Wirkung von Ruf                           Aus dem alten Plan übernommen (P34)
+
+L4    Wie Konkurrenten ihre Ziele wählen        Entschieden, gehört zu den Entscheidungen fürs
+                                                Leben (P30)
+
+L5    Wie eine neue Route entsteht              Gelöst durch die Felder (P20). Jeder Weg ist
+                                                möglich, ab 30 % neuen Feldern ist es eine neue
+                                                Route
+
+L6    Einladungen. Im Testjahr kam keine        Gelöst durch die Kindheit (P35). Die ersten
+      einzige                                   Einladungen kommen von Leuten, die man dort
+                                                kennengelernt hat
+
+L7    Nachrichten. Im Testjahr gab es keine     News und persönliche Nachrichten sind getrennt,
+                                                steht in Kapitel 3
+
+L8    Wie viel man pro Tour entscheidet         Entschieden, keine feste Zahl, es hängt von der
+                                                Route ab
+
+L9    Karriereende                              Entschieden, steht in Kapitel 3
+
+L10   Kindheit und Jugend                       Entschieden, Kindheit ab etwa 4 Jahren als Tutorial
+                                                (P35). Die Zahlen sind ein Vorschlag
+
+L11   Startregionen                             Erledigt. Zum Testen reicht ein Berg, im fertigen
+                                                Spiel sind alle drin (Kapitel 4)
+
+L12   Speichern und Tod                         Entschieden mit zwei Modi (P22)
+
+L13   Startmonat. Der Plan sagt Januar 1963,    Entschieden, Januar 1963
+      das alte Spiel begann im März
+
+L14   Reihenfolge beim Bauen                    Entschieden (P135). Erst der Prototyp mit allem am
+                                                Berg, auch großen Expeditionen, dann Kalender,
+                                                andere Kletterer und Chronik, zuletzt Alltag und
+                                                Geld
+
+L15   Absicherung für die Rettung. Im alten     Entschieden mit Alpenverein und Versicherung
+      Plan zahlt der Spieler alles selbst       (P28)
+
+
+
+
+                                                                                                168 / 174
  Nr.     Was fehlt                                 Vorschlag
-
- L5      Wie eine neue Route entsteht              Gelöst durch die Felder (P20). Jeder Weg ist
-                                                   möglich, ab 30 % neuen Feldern ist es eine neue
-                                                   Route
-
- L6      Einladungen. Im Testjahr kam keine        Gelöst durch die Kindheit (P35). Die ersten
-         einzige                                   Einladungen kommen von Leuten, die man dort
-                                                   kennengelernt hat
-
- L7      Nachrichten. Im Testjahr gab es keine     News und persönliche Nachrichten sind getrennt,
-                                                   steht in Kapitel 3
-
- L8      Wie viel man pro Tour entscheidet         Entschieden, keine feste Zahl, es hängt von der
-                                                   Route ab
-
- L9      Karriereende                              Entschieden, steht in Kapitel 3
-
- L10     Kindheit und Jugend                       Entschieden, Kindheit ab etwa 4 Jahren als Tutorial
-                                                   (P35). Die Zahlen sind ein Vorschlag
-
- L11     Startregionen                             Erledigt. Zum Testen reicht ein Berg, im fertigen
-                                                   Spiel sind alle drin (Kapitel 4)
-
- L12     Speichern und Tod                         Entschieden mit zwei Modi (P22)
-
- L13     Startmonat. Der Plan sagt Januar 1963,    Entschieden, Januar 1963
-         das alte Spiel begann im März
-
- L14     Reihenfolge beim Bauen                    Entschieden. Erst die Tour selbst an einem Berg,
-                                                   dann Kalender, andere Kletterer und Chronik, dann
-                                                   Alltag und Geld, zuletzt große Expeditionen
-
- L15     Absicherung für die Rettung. Im alten     Entschieden mit Alpenverein und Versicherung
-         Plan zahlt der Spieler alles selbst       (P28)
 
  L16     Ausrüstung kaufen. Im alten Plan hat      Entschieden, die zwölf Teile werden einzeln gekauft
          ein Teil keinen Preis. Man kauft nur      (P31)
@@ -9470,41 +9486,43 @@ Tour am ersten Massiv spielbar ist.
 
 Das fehlt noch, damit das Konzept fertig ist. Ein Thema nach dem anderen. Die kleinen Reste bei
 Beziehungen, Reisen und Weltmodus sind erledigt. Jetzt kommen Ökonomie, Privatleben, Kindheit,
-
-
-                                                                                                   168 / 174
-Routen, Entscheidungen am Berg, Entscheidungen fürs Leben und zum Schluss Ansicht und Technik. Erst
+Routen, Entscheidungen am Berg, Entscheidungen fürs Leben und zum Schluss Ansicht und Technik. Erst
 wenn es besprochen ist, gilt es.
 
- Nr.    Thema                                   Stand
+ Nr.     Thema                                     Stand
 
- 1      Beziehungen                             Fertig besprochen (P48 bis P53, P130), die Zahlen
-                                                sind Startwerte. Codierbar
+ 1       Beziehungen                               Fertig besprochen (P48 bis P53, P130), die Zahlen
+                                                   sind Startwerte. Codierbar
 
- 2      Verfassung                              Fertig besprochen (P54, P129), die Zahlen sind
-                                                Startwerte. Codierbar
+ 2       Verfassung                                Fertig besprochen (P54, P129), die Zahlen sind
+                                                   Startwerte. Codierbar
 
- 3      Lernen                                  Besprochen (P55 bis P57), die Zahlen sind
-                                                Startwerte. Codierbar
+ 3       Lernen                                    Besprochen (P55 bis P57), die Zahlen sind
+                                                   Startwerte. Codierbar
 
- 4      Große Expedition, Lager und Lasten      Fertig besprochen (P66 bis P69, P98 bis P100), die
-                                                Zahlen sind Startwerte
+ 4       Große Expedition, Lager und Lasten        Fertig besprochen (P66 bis P69, P98 bis P100), die
+                                                   Zahlen sind Startwerte
 
- 5      Körper, also Höhe, Kälte, Medizin und   Besprochen (P60 bis P65, P120 und P121), die
-        Form                                    Zahlen sind Startwerte
+ 5       Körper, also Höhe, Kälte, Medizin und     Besprochen (P60 bis P65, P120 und P121), die
+         Form                                      Zahlen sind Startwerte
 
- 6      Klettern mit Haken                      Besprochen (P47, P70, P71, P123 bis P126), auch
-                                                Klettern ohne Seil. Die Zeiten stehen (P96). Die
-                                                Zahlen sind Startwerte
+ 6       Klettern mit Haken                        Besprochen (P47, P70, P71, P123 bis P126), auch
+                                                   Klettern ohne Seil. Die Zeiten stehen (P96). Die
+                                                   Zahlen sind Startwerte
 
- 7      Lawinen, Spalten und Bergung            Besprochen (P72, P101 bis P104, P111 bis P114), die
-                                                Zahlen sind Startwerte
+ 7       Lawinen, Spalten und Bergung              Besprochen (P72, P101 bis P104, P111 bis P114), die
+                                                   Zahlen sind Startwerte
 
- 8      Welt und Reisen                         Fertig besprochen (P73 bis P76, P131, P132), die
-                                                Zahlen sind Startwerte. Codierbar
+ 8       Welt und Reisen                           Fertig besprochen (P73 bis P76, P131, P132), die
+                                                   Zahlen sind Startwerte. Codierbar
 
- 9      Expeditionsmodus                        Besprochen (P78, P119, P120), dazu der Kalender in
-                                                Tagen (P77). Die Zahlen sind Startwerte
+ 9       Expeditionsmodus                          Besprochen (P78, P119, P120), dazu der Kalender in
+                                                   Tagen (P77). Die Zahlen sind Startwerte
+
+
+
+                                                                                                    169 / 174
+ Nr.    Thema                                   Stand
 
  10     Weltmodus                               Fertig besprochen, die Zahlen sind Startwerte.
                                                 Codierbar. Wochenplan (P77), Urlaub (P79),
@@ -9523,38 +9541,32 @@ wenn es besprochen ist, gilt es.
  12     Kindheit                                Ablauf, Alter und Startwerte stehen, die Szenen
                                                 fehlen
 
+ 13     Ökonomie                                Alles Geld einmal im Ganzen durchrechnen, also
+                                                Lohn und Leben je Herkunft, Ausrüstung, Reisen,
+                                                zusätzliches Gepäck, Expeditionen, Absicherung,
+                                                Kredit, Bücher, Vorträge und Geldgeber (A6, A7)
 
+ 14     Entscheidungen am Berg                  Vorschlag eingetragen, noch nicht besprochen.
+                                                Kommt erst, wenn alle Mechaniken stehen
 
+ 15     Entscheidungen fürs Leben               Fragen und Anlässe stehen, die Rechnung fehlt. Sie
+                                                gilt auch für Vereine, Staaten und große Leiter
+                                                (P133). Kommt ebenfalls erst danach
 
-                                                                                                 169 / 174
- Nr.       Thema                                    Stand
+ 16     Ansicht (P24) und Technik (A12)         Die fünf Hauptseiten stehen. Hier wird geklärt, wie
+                                                die Felder am 3D-Berg aussehen und was man wann
+                                                davon sieht
 
- 13        Ökonomie                                 Alles Geld einmal im Ganzen durchrechnen, also
-                                                    Lohn und Leben je Herkunft, Ausrüstung, Reisen,
-                                                    zusätzliches Gepäck, Expeditionen, Absicherung,
-                                                    Kredit, Bücher, Vorträge und Geldgeber (A6, A7)
+ 17     Routen, kommt vor den                   Der Schritt vom Feld zur Stelle und zur Etappe fehlt
+        Entscheidungen
 
- 14        Entscheidungen am Berg                   Vorschlag eingetragen, noch nicht besprochen.
-                                                    Kommt erst, wenn alle Mechaniken stehen
-
- 15        Entscheidungen fürs Leben                Fragen und Anlässe stehen, die Rechnung fehlt. Sie
-                                                    gilt auch für Vereine, Staaten und große Leiter
-                                                    (P133). Kommt ebenfalls erst danach
-
- 16        Ansicht (P24) und Technik (A12)          Die fünf Hauptseiten stehen. Hier wird geklärt, wie
-                                                    die Felder am 3D-Berg aussehen und was man wann
-                                                    davon sieht
-
- 17        Routen, kommt vor den                    Der Schritt vom Feld zur Stelle und zur Etappe fehlt
-           Entscheidungen
-
- 18        Privatleben, kommt gleich nach der       War im alten Beta-Plan vorgesehen (Phase B5) und
-           Ökonomie                                 fehlte hier bisher. Kennenlernen und feste
-                                                    Beziehung, Heirat, Kinder, Zeit und Geld für die
-                                                    Familie, Streit oder Rückhalt bei gefährlichen
-                                                    Touren. Es soll echte Abwägungen bringen, aber
-                                                    kein Drama, das man mitmachen muss. Dazu
-                                                    umziehen (Phase B6)
+ 18     Privatleben, kommt gleich nach der      War im alten Beta-Plan vorgesehen (Phase B5) und
+        Ökonomie                                fehlte hier bisher. Kennenlernen und feste
+                                                Beziehung, Heirat, Kinder, Zeit und Geld für die
+                                                Familie, Streit oder Rückhalt bei gefährlichen
+                                                Touren. Es soll echte Abwägungen bringen, aber
+                                                kein Drama, das man mitmachen muss. Dazu
+                                                umziehen (Phase B6)
 
 Geldgeber, Bücher und Vorträge kommen beim Thema Ökonomie mit dran. Bis dahin sind ihre Summen
 zurückgestellt (A7).
@@ -9562,26 +9574,26 @@ zurückgestellt (A7).
 Die Liste darunter ist Datenarbeit beim Bauen oder Eichen nach dem Bauen. Zum Eichen gehören A1,
 A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 
-       ☐ A1 Maßstab. 20 bekannte Routen von leicht bis extrem festlegen, an denen alle anderen
-         gemessen werden. Dabei die 9 alten Abschnitte mit Wert 9 prüfen, von denen wohl nur die
-         Dawn Wall eine 9 bleibt. Warum 1963 trotzdem kaum jemand so schwer klettert, steht in
-         Kapitel 3 unter „Warum nicht alles schon 1965 passiert“
-       ☐ A2 Steckbriefe. Probelauf mit allen 56 Einträgen an Eiger, Mönch und Jungfrau, um zu sehen,
-         was die Quellen hergeben und wie lange ein ganzes Massiv dauert
-       ☐ A3 Berühmte Stellen. Mit 10 Routen anfangen, später 60 bis 80. Im alten Stand sind 85 Berge
-         dafür vorgemerkt
-       ☐ A4 Jahre vor 1963. Für alle 1.664 Routen, die laut Datenbank schon existierten, Jahr und
-         Erstbegeher prüfen, immer zusammen mit ihrem Massiv. Bei 33 fehlt das Jahr ganz. Zwei Routen
-         am Torre Central und Torre Sur del Paine wurden erst am 16. Januar und 9. Februar 1963
-         geklettert und müssen beim Start noch offen sein. Bei Wandrouten auch festhalten, ob sie schon
-         frei geklettert waren, sonst stimmt der Rekord für die erste freie Begehung nicht (P47). Dazu je
-         Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
-       ☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
-         nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
 
 
-                                                                                                   170 / 174
-  Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
+                                                                                               170 / 174
+☐ A1 Maßstab. 20 bekannte Routen von leicht bis extrem festlegen, an denen alle anderen
+  gemessen werden. Dabei die 9 alten Abschnitte mit Wert 9 prüfen, von denen wohl nur die
+  Dawn Wall eine 9 bleibt. Warum 1963 trotzdem kaum jemand so schwer klettert, steht in
+  Kapitel 3 unter „Warum nicht alles schon 1965 passiert“
+☐ A2 Steckbriefe. Probelauf mit allen 56 Einträgen an Eiger, Mönch und Jungfrau, um zu sehen,
+  was die Quellen hergeben und wie lange ein ganzes Massiv dauert
+☐ A3 Berühmte Stellen. Mit 10 Routen anfangen, später 60 bis 80. Im alten Stand sind 85 Berge
+  dafür vorgemerkt
+☐ A4 Jahre vor 1963. Für alle 1.664 Routen, die laut Datenbank schon existierten, Jahr und
+  Erstbegeher prüfen, immer zusammen mit ihrem Massiv. Bei 33 fehlt das Jahr ganz. Zwei Routen
+  am Torre Central und Torre Sur del Paine wurden erst am 16. Januar und 9. Februar 1963
+  geklettert und müssen beim Start noch offen sein. Bei Wandrouten auch festhalten, ob sie schon
+  frei geklettert waren, sonst stimmt der Rekord für die erste freie Begehung nicht (P47). Dazu je
+  Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
+☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
+  nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
+  Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
   selten sein
 ☐ A6 Geld. Prüfen, ob man mit normalem Lohn in sinnvoller Zeit eine Expedition bezahlen kann
 ☐ A7 Geldgeber. Budgets, Bedingungen und Laufzeiten festlegen. Bisher gibt es nur die Struktur
@@ -9615,7 +9627,9 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   Wechten stehen (P111 bis P114) und sind nur grob geeicht
 ☐ A19 Schwere Wandrouten. Nordwand des Eigers und The Nose vollständig von Hand eintragen
   und messen, wie lange das dauert
-☐ A20 Schmale Grate. Echte Lagerplätze, die das Raster nicht sieht, aus den 309 alten Einträgen
+
+                                                                                             171 / 174
+☐ A20 Schmale Grate. Echte Lagerplätze, die das Raster nicht sieht, aus den 309 alten Einträgen
   von Hand nachtragen
 ☐ A21 Regionen festlegen. Alle 868 Ziele auf der Karte verorten (Koordinaten fehlen in der alten
   Datenbank) und zu Regionen zusammenfassen
@@ -9630,10 +9644,7 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   kg (P66)
 ☐ A27 Absicherung. Preise von Alpenverein und Versicherung so wählen, dass es eine echte
   Entscheidung bleibt, und prüfen, ab wann es beides wirklich gab
-
-
-                                                                                             171 / 174
-☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
+☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
   einen festen Wert geben (P46)
 ☐ A29 Erstbesteigungen prüfen. 211 Ziele gelten 1963 als unbestiegen. Bei zwei stimmt das nicht,
   Muztagh Ata und Kongur Tiube wurden 1956 bestiegen. Die ganze Liste muss geprüft werden
@@ -9664,76 +9675,79 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   Rechnung liegt dort mit Höhe 3 bei 63 % und mit Höhe 5 bei 39 %, also zu hoch
 ☐ A39 Anmärsche. Für die übrigen der 69 Gebirge mit Anmarsch Gehtage, Startort und die Jahre
   neuer Straßen belegen. Der alte Stand liegt dort oft daneben, zu kurz wie zu lang
-☐ A40 Orte. Für 226 Gebirge, die Wohnorte aus P81 und P82 und rund 15 Häfen und Flugplätze
-  wie Genua, Bombay oder Skardu Längen- und Breitengrad eintragen. Dabei den Kongur nach
-  China und die Wüste Thar nach Indien verschieben
-☐ A41 Sperrjahre prüfen. Nun und Kun gelten im alten Stand ab etwa 1990 als gesperrt, 1991
-  waren dort aber noch Expeditionen unterwegs. Auch die Jahre für Peru und Kaschmir sind nur
-  grob
-☐ A42 Urlaub je Land belegen. Gut belegt sind Deutschland, Großbritannien bis 1980, Sowjetunion,
-  Australien und Neuseeland, für die USA, Japan und Peru nur die späteren Jahre. Der Rest ist
-  geschätzt
-☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
-  oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
-  Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
-☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
-  Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
-☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
-  rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
-  Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
 
-                                                                                          172 / 174
-7. Oberfläche und Arbeitsregeln
+
+
+
+                                                                                            172 / 174
+    ☐ A40 Orte. Für 226 Gebirge, die Wohnorte aus P81 und P82 und rund 15 Häfen und Flugplätze
+      wie Genua, Bombay oder Skardu Längen- und Breitengrad eintragen. Dabei den Kongur nach
+      China und die Wüste Thar nach Indien verschieben
+    ☐ A41 Sperrjahre prüfen. Nun und Kun gelten im alten Stand ab etwa 1990 als gesperrt, 1991
+      waren dort aber noch Expeditionen unterwegs. Auch die Jahre für Peru und Kaschmir sind nur
+      grob
+    ☐ A42 Urlaub je Land belegen. Gut belegt sind Deutschland, Großbritannien bis 1980, Sowjetunion,
+      Australien und Neuseeland, für die USA, Japan und Peru nur die späteren Jahre. Der Rest ist
+      geschätzt
+    ☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
+      oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
+      Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
+    ☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
+      Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
+    ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
+      rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
+      Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
+
+
+7. Oberfläche und Arbeitsregeln
 
 Oberfläche
 Das Spiel hat fünf Hauptseiten, dazu kommt die Ansicht am Berg.
 
- Seite          Was dort steht
+ Seite         Was dort steht
 
- Zuhause        Datum, Geld, Gesundheit, Arbeit und Training,
-                Termine, Einladungen und persönliche Nachrichten
+ Zuhause       Datum, Geld, Gesundheit, Arbeit und Training,
+               Termine, Einladungen und persönliche Nachrichten
 
- Welt           Regionen, Berge und Routen, Jahreszeit,
-                Genehmigungen, News, wer wo unterwegs ist
+ Welt          Regionen, Berge und Routen, Jahreszeit,
+               Genehmigungen, News, wer wo unterwegs ist
 
- Kletterer      Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
-                Beziehungen
+ Kletterer     Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
+               Beziehungen
 
- Planung        Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten,
-                Packliste
+ Planung       Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten,
+               Packliste
 
- Archiv         Rekorde, Chronik, Routen und vergangene Touren
+ Archiv        Rekorde, Chronik, Routen und vergangene Touren
 
- Am Berg        Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
-                Teams, die aktuelle Szene
+ Am Berg       Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
+               Teams, die aktuelle Szene
 
-    •     Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •     Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-    •     Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-    •     Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+   •      Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+   •      Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+   •      Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+   •      Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
           erfährt man nicht einfach so.
-    •     Man sieht, wo Geld und Zeit geblieben sind.
-    •     Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
+   •      Man sieht, wo Geld und Zeit geblieben sind.
+   •      Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
-Vorlagen und freies Spiel
+
+                                                                                                173 / 174
+Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
-    •     Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
-          zur Elite. Danach kann man alles noch ändern.
-    •     Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
-    •     Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
+    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+         zur Elite. Danach kann man alles noch ändern.
+    •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
+    •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
 
 Recherche und Quellen
-    •     Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
-          steht als Schätzung in den Daten.
-    •     Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
-    •     Ein berühmter Name macht aus einer Variante noch keine Route.
+    •    Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
+         steht als Schätzung in den Daten.
+    •    Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
+    •    Ein berühmter Name macht aus einer Variante noch keine Route.
 
-
-
-
-                                                                                                    173 / 174
-Regeln fürs Programmieren
+Regeln fürs Programmieren
  Regel                                              Warum
 
  Jede Sache wird nur an einer Stelle berechnet      Sonst zeigt die Planung etwas anderes an als der
@@ -9770,8 +9784,6 @@ Teile des Spiels müssen sich auf dieselbe beziehen.
 Eine Lehre kommt dazu. Das alte Regelwerk war am Ende über 450.000 Zeichen lang, und das Spiel war
 trotzdem nicht rund. Deshalb bleibt dieses Konzept kurz, Regeln werden ersetzt statt angehängt, und
 jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
-
-
 
 
                                                                                                       174 / 174
