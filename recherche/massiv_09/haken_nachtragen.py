@@ -9,8 +9,9 @@ for r in D['routen']:
     for a in r['abschnitte']:
         if a['fels']<6:a['haken']=0;continue
         n=a['name'];b=a['baustein']
-        if re.search('Bohrhaken|Nieten',n):h=4
-        elif b in('Riss','Kamin'):h=max(1,basis-1)
+        if b in('Riss','Verschneidung') and re.search('Bohrhaken|Nieten',n):h=2      # Riss mit einzelnen Bohrhaken: es zählt der Riss
+        elif re.search('Bohrhaken|Nieten',n):h=4
+        elif b in('Riss','Kamin','Verschneidung'):h=max(1,basis-1)      # wo ein Riss oder eine Verschneidung ist, gibt es Risse für Haken, also höchstens 2
         elif b=='Leichter Fels':h=1
         elif a.get('griffe')==5:h=min(basis+1,3)
         else:h=basis

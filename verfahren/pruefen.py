@@ -11,7 +11,9 @@ class Daten:
         d=gzip.decompress(open(s.O+'gelaende/%d_%d_%d.mmk'%(st,X,Y),'rb').read());assert d[:4]==b'MMK1';n,_,z0,zs=struct.unpack('<HHff',d[4:16]);q=np.frombuffer(d,'<u2',n*n,16).reshape(n,n).astype(np.int64)
         q[:,0]=np.cumsum(q[:,0])%65536;q=np.cumsum(q,1)%65536;return z0+q*zs,np.frombuffer(d,'<u4',n*n,16+2*n*n).reshape(n,n)
     def wand(s,kurz):
-        d=gzip.decompress(open(s.O+'waende/%s.mmw'%kurz,'rb').read());assert d[:4]==b'MMW1';l=struct.unpack('<I',d[4:8])[0];k=json.loads(d[8:8+l]);n=k['nu']*k['nv'];o=8+l;sh=(k['nv'],k['nu'])
+        if not hasattr(s,'_wd'):      # alle Wandnetze stehen in einer Datei (MMW2)
+            d=gzip.decompress(open(s.O+s.kopf.get('wandnetze_datei','waende/netze.mmw'),'rb').read());assert d[:4]==b'MMW2';l=struct.unpack('<I',d[4:8])[0];s._wk={k['kurz']:k for k in json.loads(d[8:8+l])};s._wd=d;s._wo=8+l
+        d=s._wd;k=dict(s._wk[kurz]);n=k['nu']*k['nv'];o=s._wo+k['von'];sh=(k['nv'],k['nu'])
         k['X']=np.frombuffer(d,'<f4',n,o).reshape(sh);k['Y']=np.frombuffer(d,'<f4',n,o+4*n).reshape(sh);k['g']=np.frombuffer(d,'u1',n,o+8*n).reshape(sh)>0;k['feld']=np.frombuffer(d,'<u4',n,o+9*n).reshape(sh);k['steil']=np.frombuffer(d,'u1',n,o+13*n).reshape(sh);return k
 def pruefen(nr):
     D=Daten(nr);K=D.kopf;Mliste=[];py=K['pyramide'];gesehen=np.zeros(D.n,bool);ohne=0;risse=0;punkte=0;fein=py['stufen'][-1]['stufe'];raender={}
@@ -69,16 +71,27 @@ def pruefen(nr):
         if j0==0:rand[f[:hh,0]]=True
         if i0+513>=ny:rand[f[ny-1-i0,:min(513,nx-j0)]]=True
         if j0+513>=nx:rand[f[:min(513,ny-i0),nx-1-j0]]=True
-    fehl=0;stuecke=0
+    fehl=0;stuecke=0;schl=[0,0];loch=[0,0]
     for k in K.get('wandnetze',[]):
         W=D.wand(k);g=W['g'];Z=(W['h0']+np.arange(W['nv'])*W['dh'])[:,None]+0*W['X'];Xn=np.where(g,W['X'],np.nan);Yn=np.where(g,W['Y'],np.nan)
         dux=np.gradient(Xn,axis=1);duy=np.gradient(Yn,axis=1);dvx=np.gradient(Xn,axis=0);dvy=np.gradient(Yn,axis=0);dh=W['dh'];ar=np.sqrt((duy*dh)**2+(dux*dh)**2+(dux*dvy-duy*dvx)**2);ar=np.where(np.isfinite(ar),np.clip(ar,4,400),W['ds']*dh)
         ar=form.wandflaeche(W['X'],W['Y'],g,W['ds'],W['dh'])
         dazu(W['feld'][g],W['X'][g],W['Y'][g],Z[g],ar[g]);hat=g.any(0);c=np.flatnonzero(hat);fehl+=int((~hat[c[0]:c[-1]+1]).sum());stuecke+=ndi.label(g)[1]-1
-    M=form.masse(S,lo,hi);ortf=[o['feld'] for o in D.orte if o['art']!='gipfel'];frei=(F['grat']==1)|(F['art']==3)|(F['art']==0);frei[ortf]=True;eng,hoch=form.verstoss(M,frei)
-    fr2=F['art']==3;fr2[ortf]=True;um=int((form.umschlossen(np.stack([a,b],1),D.n,rand,fr2)>=0).sum());hw=int((hoch&(F['wand']>0)).sum());hg=int((hoch&(F['wand']==0)).sum());ne=int(eng.sum())
+        # Schlitze: Luecken in einer Zeile bis 3 Punkte breit, die ueber mindestens 4 Zeilen reichen. Loecher: mitten in der Wand fehlt etwas
+        lu=np.zeros(g.shape,bool)
+        for q in (1,2,3):
+            for r in range(1,q+1):lu[:,r:g.shape[1]-q-1+r]|=g[:,:-q-1]&g[:,q+1:]&~g[:,r:g.shape[1]-q-1+r]
+        cl,nc=ndi.label(lu,np.ones((3,3)));e=int(bool(W.get('selbst')))
+        if nc:schl[e]+=int(sum(1 for o in ndi.find_objects(cl) if o[0].stop-o[0].start>=4))
+        loch[e]+=int(ndi.label(ndi.binary_fill_holes(g)&~g)[1])
+    M=form.masse(S,lo,hi);M['H']=np.where(M['N']>0,F['zmax'].astype('f8')-F['zmin'],0)      # Hoehe von der tiefsten bis zur hoechsten Kante, wie gespeichert
+    ortf=[o['feld'] for o in D.orte if o['art']!='gipfel'];frei=(F['grat']==1)|(F['art']==3)|(F['art']==0);frei[ortf]=True;freih=F['art']==3;freih[ortf]=True;eng,hoch=form.verstoss(M,frei,freih)      # Gratfelder und Wege sind nur von Breite und Laenge ausgenommen
+    wa=F['art']==3;wn=np.zeros(D.n,bool);mw=wa[a]&wa[b];wn[a[mw]]=True;wn[b[mw]]=True;fr2=wa&((F['flaeche']>=400)|wn);fr2[ortf]=True      # ein Wasserfleck unter 400 m2 ohne Wasser daneben ist keine Ausnahme
+    zu=form.umschlossen(np.stack([a,b],1),D.n,rand,fr2)>=0;um=int(zu.sum());uw=int((zu&wa).sum());gw=int(((F['grat']==1)&(F['wand']>0)).sum());gh=int((hoch&(F['grat']==1)).sum());hw=int((hoch&(F['wand']>0)).sum());hg=int((hoch&(F['wand']==0)).sum());ne=int(eng.sum())
+    if os.environ.get('MM_DUMP'):np.savez(os.environ['MM_DUMP'],eng=eng,hoch=hoch,N=M['N'],W=M['W'],L=M['L'],H=M['H'],zu=zu,frei=frei)      # zum Nachsehen, welche Felder gemeint sind
     print('7. Felder in Feldern: %d (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: %d (davon im Wandnetz %d) | höher als %d m: im Wandnetz %d, im Gelände von oben %d (dort lässt es das Gitter nicht feiner zu)'%(um,ne,int((eng&(F['wand']>0)).sum()),form.HOCH,hw,hg))
-    print('   Fehlende Säulen in Wandnetzen: %d | abgerissene Stücke: %d'%(fehl,stuecke))
-    if um or ne or hw or fehl or stuecke:Mliste.append('Formregeln')
+    print('   davon kleine Wasserflecken in einem anderen Feld: %d | Gratfelder im Wandnetz: %d | Gratfelder höher als %d m: %d'%(uw,gw,form.HOCH,gh))
+    print('   Fehlende Säulen in Wandnetzen: %d | abgerissene Stücke: %d | Schlitze: %d in Wänden von Hand, %d in selbst gefundenen | Löcher: %d und %d'%(fehl,stuecke,schl[0],schl[1],loch[0],loch[1]))
+    if um or ne or hw or fehl or stuecke or gw or gh or schl[0] or loch[0]:Mliste.append('Formregeln')
     print('6. Datenmenge %.1f MB'%D.mb);print('FERTIG: ja' if not Mliste else 'FERTIG: nein, offen: '+', '.join(Mliste));return not Mliste
 if __name__=='__main__':sys.exit(0 if pruefen(int(sys.argv[1])) else 1)

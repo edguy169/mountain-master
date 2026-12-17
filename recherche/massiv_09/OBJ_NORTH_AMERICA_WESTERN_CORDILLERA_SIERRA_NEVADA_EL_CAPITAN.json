@@ -354,6 +354,8 @@
    "wichtig": "A",
    "jahr": 1958,
    "erstbegeher": "Warren Harding, Wayne Merry, George Whitmore",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
    "grad_original": "VI 5.9 C2, frei 5.14a (Lynn Hill 1993), 31 Seillängen, rund 900 m",
    "grad_uiaa": "frei X+, sonst VI und A2",
    "wert_fels": 8,
@@ -594,7 +596,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
-     "haken": 4
+     "haken": 2
     }
    ],
    "stufe": "A",
@@ -603,7 +605,7 @@
     "https://climbing-history.org/crag/8023/el-capitan",
     "https://en.wikipedia.org/wiki/El_Capitan"
    ],
-   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Freie Grade der einzelnen Abschnitte teils geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge."
+   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Freie Grade der einzelnen Abschnitte teils geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge. Rang und frei bis 1962: Erstbegehung 1958 mit eigenen Fixseilen über viele Wochen, die zweite Begehung 1960 ging in einem Zug ohne Fixseile. Aus allgemein bekanntem Wissen eingetragen, nicht aus einer gelesenen Quelle."
   },
   {
    "id": "ROUTE_EL_CAPITAN_SALATH_WALL",
@@ -612,6 +614,8 @@
    "wichtig": "A",
    "jahr": 1961,
    "erstbegeher": "Royal Robbins, Tom Frost, Chuck Pratt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
    "grad_original": "VI 5.9 C2, frei 5.13b (Skinner, Piana 1988), 35 Seillängen, rund 1060 m Kletterstrecke",
    "grad_uiaa": "frei X-, sonst VI und A2",
    "wert_fels": 8,
@@ -845,7 +849,7 @@
     "https://climbing-history.org/crag/8023/el-capitan",
     "https://en.wikipedia.org/wiki/Salath%C3%A9_Wall"
    ],
-   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt.  Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge."
+   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt.  Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge. Rang und frei bis 1962: Erstbegehung 1961 mit eigenen Fixseilen im unteren Teil, die zweite Begehung 1962 ging in einem Zug. Aus allgemein bekanntem Wissen eingetragen, nicht aus einer gelesenen Quelle."
   },
   {
    "id": "ROUTE_EL_CAPITAN_FREERIDER",
@@ -854,6 +858,8 @@
    "wichtig": "A",
    "jahr": 1998,
    "erstbegeher": "Alexander Huber, Thomas Huber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.13a frei, 30 Seillängen, rund 1000 m Kletterstrecke",
    "grad_uiaa": "IX+",
    "wert_fels": 8,
@@ -1104,6 +1110,8 @@
    "wichtig": "A",
    "jahr": 2000,
    "erstbegeher": "Alexander Huber, Thomas Huber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.13a bzw. E8 frei, rund 40 Seillängen",
    "grad_uiaa": "IX+ bis X-",
    "wert_fels": 8,
@@ -1280,7 +1288,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://climbing-history.org/crag/8023/el-capitan",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "A5 Traverse und Ausstieg",
@@ -1314,6 +1322,8 @@
    "wichtig": "B",
    "jahr": 1970,
    "erstbegeher": "Chuck Kroger, Scott Davis",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A4, frei 5.13b V10 (26 Seillängen)",
    "grad_uiaa": "frei X-, sonst VI und A4",
    "wert_fels": 8,
@@ -1477,6 +1487,8 @@
    "wichtig": "B",
    "jahr": 1972,
    "erstbegeher": "Hugh Burton, Steve Sutton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.10 A4 (Erstbegehung), heute 5.7 A3, frei 5.14a (Caldwell, Sjong 2008), 31 Seillängen",
    "grad_uiaa": "frei X+, sonst V+ und A3",
    "wert_fels": 8,
@@ -1597,7 +1609,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://climbing-history.org/crag/8023/el-capitan",
-     "haken": 3
+     "haken": 2
     },
     {
      "name": "Ausstieg",
@@ -1631,6 +1643,8 @@
    "wichtig": "A",
    "jahr": 1972,
    "erstbegeher": "Charlie Porter, Gary Bocarde",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.8 A3 (clean C4), 30 Seillängen, rund 880 m",
    "grad_uiaa": "VI- und A3",
    "wert_fels": 8,
@@ -1801,6 +1815,8 @@
    "wichtig": "A",
    "jahr": 1965,
    "erstbegeher": "Yvon Chouinard, TM Herbert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A4 (Erstbegehung), heute 5.10 C3-, 33 Seillängen",
    "grad_uiaa": "VI+ und A3",
    "wert_fels": 8,
@@ -1905,7 +1921,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://climbing-history.org/crag/8023/el-capitan",
-     "haken": 3
+     "haken": 2
     },
     {
      "name": "Dünne Risse der oberen Wand",
@@ -1956,6 +1972,8 @@
    "wichtig": "A",
    "jahr": 1962,
    "erstbegeher": "Ed Cooper, Jim Baldwin, Glen Denny",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
    "grad_original": "VI 5.8 C3-, frei 5.14a (Caldwell 2004), 26 Seillängen, rund 900 m",
    "grad_uiaa": "frei X+, sonst VI- und A3",
    "wert_fels": 8,
@@ -2036,7 +2054,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/119775252/dihedral-wall",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "Verschneidungen zum Biwakband",
@@ -2052,7 +2070,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/119775252/dihedral-wall",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "The Flake und nasse Länge",
@@ -2068,7 +2086,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/119775252/dihedral-wall",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "Zur Thanksgiving Ledge",
@@ -2109,7 +2127,7 @@
     "https://climbing-history.org/crag/8023/el-capitan",
     "https://www.summitpost.org/mountain/150993"
    ],
-   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt.  Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge."
+   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt.  Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge. Rang und frei bis 1962: Erstbegehung 1962 mit eigenen Fixseilen über viele Wochen, bis Ende 1962 keine weitere Begehung bekannt. Aus allgemein bekanntem Wissen eingetragen, nicht aus einer gelesenen Quelle."
   },
   {
    "id": "ROUTE_EL_CAPITAN_EXCALIBUR",
@@ -2118,6 +2136,8 @@
    "wichtig": "B",
    "jahr": 1975,
    "erstbegeher": "Charlie Porter, Hugh Burton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A3 (auch 5.8 A3), 28 Seillängen, rund 820 m",
    "grad_uiaa": "VI und A3",
    "wert_fels": 8,
@@ -2249,6 +2269,8 @@
    "wichtig": "B",
    "jahr": 1971,
    "erstbegeher": "Jim Bridwell, Kim Schmitz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.7 C2+ (Erstbegehung 5.9 A4), 20 Seillängen, rund 600 m",
    "grad_uiaa": "V+ und A2",
    "wert_fels": 7,
@@ -2403,6 +2425,8 @@
    "wichtig": "B",
    "jahr": 1963,
    "erstbegeher": "Layton Kor, Steve Roper",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A3 (auch 5.10 A3+), frei 5.13c (Caldwell 2003), 21 Seillängen, rund 610 m",
    "grad_uiaa": "frei X, sonst VI und A3",
    "wert_fels": 8,
@@ -2534,6 +2558,8 @@
    "wichtig": "A",
    "jahr": 1976,
    "erstbegeher": "Dave Bircheff, Phil Bircheff, Jim Pettigrew",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.7 C2, frei 5.13c (Caldwell, Rodden 2000), 19 Seillängen, rund 610 m",
    "grad_uiaa": "frei X, sonst V+ und A2",
    "wert_fels": 8,
@@ -2696,6 +2722,8 @@
    "wichtig": "B",
    "jahr": 1967,
    "erstbegeher": "TM Herbert, Royal Robbins",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "V 5.11c frei (Jardine, Price 1979), Erstbegehung 5.9 A4, rund 20 Seillängen",
    "grad_uiaa": "VIII-",
    "wert_fels": 8,
@@ -2827,6 +2855,8 @@
    "wichtig": "B",
    "jahr": 1970,
    "erstbegeher": "Warren Harding, Dean Caldwell",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A2+ (auch 5.7 A3), 24 bis 27 Seillängen",
    "grad_uiaa": "VI und A3",
    "wert_fels": 8,
@@ -2931,7 +2961,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://climbing-history.org/climb/4994/wall-of-early-morning-light",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "Vom Wino Tower zum Ausstieg",
@@ -2967,6 +2997,8 @@
    "wichtig": "A",
    "jahr": 2015,
    "erstbegeher": "Tommy Caldwell, Kevin Jorgeson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.14d frei, 32 Seillängen, rund 760 m",
    "grad_uiaa": "XI",
    "wert_fels": 9,
@@ -3151,7 +3183,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/109951912/the-dawn-wall",
-     "haken": 3
+     "haken": 2
     },
     {
      "name": "Obere Wand zum Ship's Bow",
@@ -3201,6 +3233,8 @@
    "wichtig": "A",
    "jahr": 1973,
    "erstbegeher": "Charlie Porter, Hugh Burton, Steve Sutton, Chris Nelson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9+ A3 (auch 5.8 A3), 26 Seillängen, rund 850 m",
    "grad_uiaa": "VI und A3",
    "wert_fels": 8,
@@ -3364,6 +3398,8 @@
    "wichtig": "B",
    "jahr": 1995,
    "erstbegeher": "Steve Gerberding, Scott Stowe, Laurie Reddel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A5 (auch A4+), 21 Seillängen",
    "grad_uiaa": "VI und A5",
    "wert_fels": 8,
@@ -3495,6 +3531,8 @@
    "wichtig": "B",
    "jahr": 1978,
    "erstbegeher": "Walter Rosenthal, Tom Carter, Allan Bard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.8 A3+ (auch A4), 29 Seillängen mit dem Zustieg über die Nose",
    "grad_uiaa": "VI- und A3",
    "wert_fels": 8,
@@ -3633,6 +3671,8 @@
    "wichtig": "A",
    "jahr": 1975,
    "erstbegeher": "Jim Bridwell, Billy Westbay, Jay Fiske, Fred East",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A4 (heute 5.9+ A3+ R), 28 Seillängen, rund 850 m",
    "grad_uiaa": "VI und A4",
    "wert_fels": 8,
@@ -3764,6 +3804,8 @@
    "wichtig": "A",
    "jahr": 1978,
    "erstbegeher": "Jim Bridwell, Dale Bard, Dave Diegelman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A4 (Erstbegehung A5), 26 Seillängen, rund 730 m",
    "grad_uiaa": "VI und A4",
    "wert_fels": 8,
@@ -3895,6 +3937,8 @@
    "wichtig": "A",
    "jahr": 1964,
    "erstbegeher": "Royal Robbins, Tom Frost, Chuck Pratt, Yvon Chouinard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.8 A3 (clean C3), 28 Seillängen",
    "grad_uiaa": "VI- und A3",
    "wert_fels": 8,
@@ -4023,7 +4067,7 @@
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/106312050/north-america-wall",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "Black Cave und Cyclops Eye",
@@ -4075,6 +4119,8 @@
    "wichtig": "A",
    "jahr": 1973,
    "erstbegeher": "Charlie Porter, Jean-Paul de St. Croix",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.9 A3+ (clean C3), rund 18 Seillängen",
    "grad_uiaa": "VI und A3",
    "wert_fels": 8,
@@ -4131,7 +4177,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.summitpost.org/mountain/150993",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "Quergänge und Hängestände",
@@ -4182,6 +4228,8 @@
    "wichtig": "A",
    "jahr": 1972,
    "erstbegeher": "Charlie Porter",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "VI 5.7 C3 (Erstbegehung A3), frei 5.13d (Huber, Huber 2003), 16 Seillängen, rund 545 m",
    "grad_uiaa": "frei X, sonst V+ und A3",
    "wert_fels": 8,
@@ -4278,7 +4326,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/106152347/zodiac",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "Nipple",
@@ -4310,7 +4358,7 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/106152347/zodiac",
-     "haken": 2
+     "haken": 1
     },
     {
      "name": "Ausstieg",
@@ -4345,6 +4393,8 @@
    "wichtig": "A",
    "jahr": 1953,
    "erstbegeher": "Allen Steck, Will Siri, Bill Long, Willi Unsoeld",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
    "grad_original": "IV 5.10b, rund 11 bis 13 Seillängen, rund 350 m",
    "grad_uiaa": "VII-",
    "wert_fels": 7,
@@ -4465,7 +4515,7 @@
     "https://www.mountainproject.com/area/105833392/el-capitan",
     "https://climbing-history.org/crag/8023/el-capitan"
    ],
-   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Belegt sind Jahr, Grad und Allen Steck als Erstbegeher. Die übrigen Namen, die Zahl der Seillängen und der Verlauf sind aus dem Gedächtnis eingetragen und geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge."
+   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Belegt sind Jahr, Grad und Allen Steck als Erstbegeher. Die übrigen Namen, die Zahl der Seillängen und der Verlauf sind aus dem Gedächtnis eingetragen und geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge. Rang und frei bis 1962: Wie die Erstbegehung 1953 ablief und ob die Route bis 1962 frei geklettert wurde, steht in keiner gelesenen Quelle. Aus allgemein bekanntem Wissen eingetragen, nicht aus einer gelesenen Quelle."
   }
  ]
 }

@@ -2,50 +2,65 @@
 - keine Felder in Feldern: was ganz von einem einzigen Feld umschlossen ist, gehoert dazu (ausser Wasser und Orten aus orte.json)
 - keine schmalen Streifen: im Schnitt mindestens 10 m breit, hoechstens dreimal so lang wie breit, hoechstens rund 100 m hoch (ausser Gratfeldern, Wegen, Wasser, Orten)"""
 import os,ctypes,numpy as np
+from scipy import ndimage as ndi
 BREIT=10.;LANG=3.;HOCH=110.
 _L=None
-def cc(lab):
+def _kern():
     global _L
     if _L is None:
         _L=ctypes.CDLL(os.path.join(os.path.dirname(os.path.abspath(__file__)),'kern.so'));_L.zusammenhang.argtypes=[ctypes.c_int,ctypes.c_int,np.ctypeslib.ndpointer(np.int32,flags='C')];_L.zusammenhang.restype=ctypes.c_int
-    return _L.zusammenhang(lab.shape[0],lab.shape[1],lab)
+        _L.spanne.argtypes=[ctypes.c_long,np.ctypeslib.ndpointer(np.int32,flags='C'),np.ctypeslib.ndpointer(np.float32,flags='C'),np.ctypeslib.ndpointer(np.float32,flags='C'),np.ctypeslib.ndpointer(np.float64,flags='C'),np.ctypeslib.ndpointer(np.float64,flags='C')];_L.spanne.restype=None
+    return _L
+def cc(lab):return _kern().zusammenhang(lab.shape[0],lab.shape[1],lab)
+def spanne(l,a,b,n):
+    """tiefster Wert von a und hoechster von b je Feld"""
+    lo=np.full(n,1e9);hi=np.full(n,-1e9);_kern().spanne(len(l),np.ascontiguousarray(l,np.int32),np.ascontiguousarray(a,np.float32),np.ascontiguousarray(b,np.float32),lo,hi);return lo,hi
 def summen(l,x,y,z,a,n):
     x=x.astype('f8');y=y.astype('f8');z=z.astype('f8');f=lambda w:np.bincount(l,w,n)
     S=np.stack([np.bincount(l,minlength=n).astype('f8'),f(x),f(y),f(z),f(x*x),f(y*y),f(z*z),f(x*y),f(x*z),f(y*z),f(a.astype('f8'))],1)
-    lo=np.full(n,1e9);hi=np.full(n,-1e9);np.minimum.at(lo,l,z);np.maximum.at(hi,l,z);return S,lo,hi
+    lo,hi=spanne(l,z,z,n);return S,lo,hi
 def masse(S,lo,hi):
     N=np.maximum(S[:,0],1);m=S[:,1:4]/N[:,None];C=np.zeros((len(N),3,3));q=lambda i:S[:,i]/N
     C[:,0,0]=q(4)-m[:,0]**2;C[:,1,1]=q(5)-m[:,1]**2;C[:,2,2]=q(6)-m[:,2]**2;C[:,0,1]=C[:,1,0]=q(7)-m[:,0]*m[:,1];C[:,0,2]=C[:,2,0]=q(8)-m[:,0]*m[:,2];C[:,1,2]=C[:,2,1]=q(9)-m[:,1]*m[:,2]
     w,v=np.linalg.eigh(C);L=np.sqrt(12*np.maximum(w[:,2],0))+4.;A=S[:,10];return dict(N=S[:,0],m=m,L=L,W=A/L,ax=v[:,:,2],H=np.where(S[:,0]>0,hi-lo,0),A=A)
 def wandflaeche(X,Y,g,ds,dh):
     """Flaeche je Punkt eines Wandnetzes, fuer Bau und Pruefung gleich gerechnet"""
-    Xn=np.where(g,X,np.nan);Yn=np.where(g,Y,np.nan);dux=np.gradient(Xn,axis=1);duy=np.gradient(Yn,axis=1);dvx=np.gradient(Xn,axis=0);dvy=np.gradient(Yn,axis=0)
+    Xn=np.where(g,X,np.nan);Yn=np.where(g,Y,np.nan)
+    def abl(A,ax):      # am Rand der Wand einseitig, sonst wird die Flaeche dort zu klein und schmale Felder zu schmal gemessen
+        d=np.gradient(A,axis=ax);v=np.moveaxis(A,ax,0);o=np.moveaxis(d,ax,0);vor=np.full(v.shape,np.nan,v.dtype);vor[:-1]=v[1:]-v[:-1];rueck=np.full(v.shape,np.nan,v.dtype);rueck[1:]=v[1:]-v[:-1]
+        e=np.isnan(o);o[e]=vor[e];e=np.isnan(o);o[e]=rueck[e];return d
+    dux=abl(Xn,1);duy=abl(Yn,1);dvx=abl(Xn,0);dvy=abl(Yn,0)
     ar=np.sqrt((duy*dh)**2+(dux*dh)**2+(dux*dvy-duy*dvx)**2);return np.where(np.isfinite(ar),np.clip(ar,4,400),ds*dh).astype('f4')
-def verstoss(M,frei):
-    da=(M['N']>0)&~frei;return da&((M['W']<BREIT)|(M['L']/M['W']>LANG)),da&(M['H']>HOCH)
-def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,pfad=None,mit=()):
+def verstoss(M,frei,freih=None):
+    """frei: von Breite und Laenge ausgenommen (Grat, Weg, Wasser, Orte). freih: auch von der Hoehe ausgenommen (nur Wasser und Orte)"""
+    da=M['N']>0;fh=frei if freih is None else freih;return da&~frei&((M['W']<BREIT)|(M['L']/M['W']>LANG)),da&~fh&(M['H']>HOCH)
+def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,pfad=None,mit=(),zr=None):
     """bringt die Felder eines Rasters in Form. lab -1 = kein Feld. Rueckgabe Zahl der Felder."""
     for r in range(runden):
-        n=cc(lab);g=lab>=0;l=lab[g];S,lo,hi=summen(l,X[g],Y[g],Z[g],area[g],n);M=masse(S,lo,hi);N=np.maximum(M['N'],1)
+        n=cc(lab);g=lab>=0;l=lab[g];S,lo,hi=summen(l,X[g],Y[g],Z[g],area[g],n)
+        if zr is not None:      # Hoehe von der tiefsten bis zur hoechsten Kante des Felds
+            lo,hi=spanne(l,zr[0][g],zr[1][g],n)
+        M=masse(S,lo,hi);N=np.maximum(M['N'],1)
         fp=freipix[g].astype(np.int64);frei=np.zeros(n,bool);cls=np.zeros(n,np.int64)
         for c_ in np.unique(fp):
             if c_>0:
                 m_=np.bincount(l,fp==c_,n)/N>.5;frei|=m_;cls[m_]=c_      # je Art einzeln (1 Grat, 2 Wasser, 3 Weg), wie in der Pruefung
+        freih=cls==2      # Gratfelder und Wege sind nur von Breite und Laenge ausgenommen, nicht von der Hoehe
         for v,u in punkte:
-            if lab[v,u]>=0:frei[lab[v,u]]=True
+            if lab[v,u]>=0:frei[lab[v,u]]=True;freih[lab[v,u]]=True
         st=np.bincount(l,steil[g],n)/N;rmax=np.zeros(n,np.int64)
         if rv is not None:
             k=rv[g]>0;np.maximum.at(rmax,l[k],rv[g][k].astype(np.int64))
         hasp=np.ones(n,bool)
         if pfad is not None:      # ein Routenwert zaehlt nur, wo die Route wirklich durchlaeuft. Abgetrennte Reste ohne Linie sind gewoehnliche Felder
             hasp[:]=False;hasp[np.unique(l[pfad[g]>0])]=True;rmax[~hasp]=0
-        hoch=~frei&(M['H']>HOCH-12);lang=~frei&~hoch&(M['W']>=BREIT+1)&(M['L']/M['W']>LANG-.25);eng=~frei&~hoch&~lang&((M['W']<BREIT+.5)|(M['L']/M['W']>LANG-.25))
-        if not teilen:hoch[:]=False;lang[:]=False;eng=~frei&((M['W']<BREIT+.5)|(M['L']/M['W']>LANG-.1))
+        hoch=~freih&(M['H']>HOCH-12);lang=~frei&~hoch&(M['W']>=BREIT+1)&(M['L']/M['W']>LANG-.25);eng=~frei&~hoch&~lang&((M['W']<BREIT+.5)|(M['L']/M['W']>LANG-.25))
+        if not teilen:hoch[:]=False;lang[:]=False;eng=~frei&((M['W']<BREIT+.15)|(M['L']/M['W']>LANG-.03))      # beim reinen Zusammenlegen fast genau die Grenze der Pruefung, sonst wird ein fertiges Feld wieder angefasst
         if not(hoch.any() or lang.any() or eng.any()) or r==runden-1:
-            e_,h_=verstoss(M,frei);print('   Form nach',r,'Runden: Felder',n,'zu schmal',int(e_.sum()),'zu hoch',int(h_.sum()),flush=True);return n
+            e_,h_=verstoss(M,frei,freih);print('   Form nach',r,'Runden: Felder',n,'zu schmal',int(e_.sum()),'zu hoch',int(h_.sum()),flush=True);return n
         if (hoch.any() or lang.any()) and (r%2==0 or not eng.any()):        # quer teilen (abwechselnd mit dem Zusammenlegen): zu hohe nach der Hoehe, zu lange entlang ihrer Laengsachse
-            k=np.ones(n,np.int64);k[hoch]=np.ceil(M['H'][hoch]/(HOCH-25));k[lang]=np.ceil(M['L'][lang]/((LANG-.6)*M['W'][lang]));b=np.zeros(len(l),np.int64)
-            zz=Z[g];h_=hoch[l];lh=l[h_];ah=np.hypot(M['ax'][lh,0],M['ax'][lh,1])>.3;seite=(np.where(ah,(X[g][h_]-M['m'][lh,0])*M['ax'][lh,0]+(Y[g][h_]-M['m'][lh,1])*M['ax'][lh,1],X[g][h_]-M['m'][lh,0])>0)&(M['W'][lh]>=2.2*BREIT)
+            k=np.ones(n,np.int64);k[hoch]=np.maximum(np.ceil(M['H'][hoch]/(HOCH-25)),np.ceil(M['H'][hoch]/((LANG-.6)*np.maximum(M['W'][hoch],BREIT))));k[lang]=np.ceil(M['L'][lang]/((LANG-.6)*M['W'][lang]));b=np.zeros(len(l),np.int64)
+            zz=Z[g];h_=hoch[l];lh=l[h_];ah=np.hypot(M['ax'][lh,0],M['ax'][lh,1])>.3;seite=(np.where(ah,(X[g][h_]-M['m'][lh,0])*M['ax'][lh,0]+(Y[g][h_]-M['m'][lh,1])*M['ax'][lh,1],X[g][h_]-M['m'][lh,0])>0)&(M['W'][lh]>=2.2*BREIT)&(M['W'][lh]>=M['H'][lh]/k[lh]/1.2)      # laengs nur halbieren, wenn die Haelften nicht zu schmal werden
             b[h_]=np.minimum(((zz[h_]-lo[lh])/(M['H'][lh]/k[lh]+1e-6)).astype(np.int64),k[lh]-1)*2+seite;k[hoch]*=2
             g_=lang[l];lg=l[g_];t=(X[g][g_]-M['m'][lg,0])*M['ax'][lg,0]+(Y[g][g_]-M['m'][lg,1])*M['ax'][lg,1]+(zz[g_]-M['m'][lg,2])*M['ax'][lg,2];Lr=M['L'][lg]-4.
             b[g_]=np.clip(((t+Lr/2)/(Lr/k[lg]+1e-6)).astype(np.int64),0,k[lg]-1);off=np.cumsum(k)-k;lab[g]=(off[l]+b).astype(np.int32);continue
@@ -69,10 +84,16 @@ def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,
         if not len(a):continue
         Mz=masse(S[a]+S[b],np.minimum(lo[a],lo[b]),np.maximum(hi[a],hi[b]));schlecht=(Mz['L']/Mz['W']>LANG-.2)|(Mz['H']>HOCH-5)|(Mz['W']<BREIT)   # so zusammenlegen, dass das neue Feld die Regeln haelt
         # ein Feld, das an ein Gratfeld, einen Weg oder einen Ort kommt, gehoert danach dazu und ist damit in Ordnung. Land kommt nie ins Wasser
-        key=np.where(cls[b]==2,1e9,np.where(frei[b],1e6,np.where(schlecht,1e7+np.minimum(Mz['L']/Mz['W'],90)*1e5,0)))+np.round(np.abs(st[a]-st[b])/6)*1e3-np.minimum(c,900);o=np.lexsort((key,a));a,b=a[o],b[o];erst=np.r_[True,a[1:]!=a[:-1]];ziel=np.arange(n);ziel[a[erst]]=b[erst]
+        zusteil=((cls[b]==1)&(st[a]>55))|((cls[b]==3)&(st[a]>45))      # steile Streifen werden kein Grat und kein Weg
+        key=np.where(cls[b]==2,1e9,np.where(zusteil,5e8,np.where(frei[b],1e6,np.where(schlecht,1e7+np.minimum(Mz['L']/Mz['W'],90)*1e5,0))))+np.round(np.abs(st[a]-st[b])/6)*1e3-np.minimum(c,900);o=np.lexsort((key,a));a,b=a[o],b[o];erst=np.r_[True,a[1:]!=a[:-1]];ziel=np.arange(n);ziel[a[erst]]=b[erst]
+        # passt auch der beste Nachbar nicht, warten zu lange Felder auf das Teilen. Zu schmale kommen trotzdem zum besten Nachbarn, das neue Feld wird danach passend geteilt
+        qa=a[erst];warte=(key[o][erst]>=1e7)&(M['W'][qa]>=BREIT+1);ziel[qa[warte]]=qa[warte]
+        if (ziel==np.arange(n)).all():
+            if teilen and (hoch.any() or lang.any()) and r%2==1:continue
+            e_,h_=verstoss(M,frei,freih);print('   Form nach',r,'Runden: Felder',n,'zu schmal',int(e_.sum()),'zu hoch',int(h_.sum()),flush=True);return n
         gegen=(ziel[ziel]==np.arange(n))&(ziel!=np.arange(n))&(np.arange(n)<ziel);ziel[gegen]=np.flatnonzero(gegen)
         for _ in range(12):ziel=ziel[ziel]
-        um=(ziel[l]!=l)&(cls[ziel[l]]>0)&(cls[ziel[l]]!=2)
+        um=(ziel[l]!=l)&(cls[ziel[l]]>0)&(cls[ziel[l]]!=2)&~(((cls[ziel[l]]==1)&(st[l]>55))|((cls[ziel[l]]==3)&(st[l]>45)))&(steil[g]<np.where(cls[ziel[l]]==1,58,50))      # nur Punkte, die selbst flach genug sind
         if um.any():
             fpn=freipix[g];fpn[um]=cls[ziel[l]][um].astype(freipix.dtype);freipix[g]=fpn
         if rv is not None and pfad is not None:

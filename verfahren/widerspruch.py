@@ -30,7 +30,7 @@ def regeln(D,f):
     F_('Höhe liegt nicht zwischen tiefstem und höchstem Punkt',(f.z<f.zmin-1)|(f.z>f.zmax+1)|~np.isfinite(f.z),dict(z=-500))
     F_('Höher als 110 m',(dz>110)&(f.art!=3)&(f.art!=0),dict(zmin=1000,zmax=1300,art=2))
     F_('Zwischen zwei Nachbarfeldern fehlen mehr als 15 m Höhe',luecke>15,dict(zmin=9000,zmax=9010,z=9005))
-    F_('Mittlere Steilheit liegt nicht zwischen leichtester und steilster Stelle',(f.steil_leicht>f.steil+1)|(f.steil_schwer<f.steil-1),dict(steil_leicht=89,steil=20))
+    F_('Mittlere Steilheit liegt nicht zwischen leichtester und steilster Stelle',(f.steil_leicht.astype(int)>f.steil.astype(int)+1)|(f.steil_schwer.astype(int)<f.steil.astype(int)-1),dict(steil_leicht=89,steil=20))
     # Schwierigkeit
     F_('Spiegelglatt ab 70 Grad, aber frei unter 9 (ohne echte Route)',fels&~route&(g==5)&(f.steil>=70)&(f.fels<9),dict(art=2,griffe=5,steil=85,fels=6,routen=0))
     F_('Schwierigkeit passt nicht zu Steilheit und Griffen (ohne echte Route)',fels&~route&(g>0)&((f.fels<lo-np.select([g<=2,g==3],[2,1],0))|(f.fels>hi+np.select([g<=2,g==3,g==4],[0,1,2],3))),dict(art=2,griffe=3,steil=85,fels=2,routen=0))

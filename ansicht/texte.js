@@ -1,6 +1,6 @@
 // Alle sichtbaren Texte der Ansicht an einer Stelle
 export const T={fehler:'Das hat nicht geklappt.',laedt:'lädt, noch',alt:'Dieser Browser ist zu alt für die Ansicht.',
-g1:'Henkel',g2:'gute Griffe',g3:'mäßige Griffe',g4:'kleine Leisten',g5:'spiegelglatt',h1:'gute Risse',h2:'dünne Risse',h3:'kaum Risse',h4:'glatt, nur mit Bohrhaken',
+g1:'Henkel',g2:'gute Griffe',g3:'mäßige Griffe',g4:'kleine Leisten',g5:'spiegelglatt',h1:'gute Risse, Haken halten meistens',h2:'dünne Risse, Haken halten oft nicht',h3:'kaum Risse, Haken halten fast nie',h4:'nur mit Bohrhaken, die halten gut',frei:'Frei',mitHaken:'mit Haken',unkletterbar:'frei praktisch unkletterbar',
 l0:'nur Sitzbiwak',l1:'Notbiwak',l2:'enger Platz',l3:'guter Platz',unbekannt:'unbekannt',feld:'Feld',baustein:'Gelände',boden:'Untergrund',gestein:'Gestein',hoehe:'Höhe',steil:'Steilheit',richtung:'Schaut nach',flach:'flach',flaeche:'Fläche',
 schwer:'Schwierigkeit',griffe:'Griffe',haken:'Mit Haken',wert:'Wert',lager:'Lagerplatz',stein:'Steinschlag',stufe:'Stufe',jeh:'Treffer je Stunde',keine:'keine',lawine:'Lawinen',eisschlag:'Eisschlag',grat:'Grat oder Kante',ja:'ja',routen:'Routen',
 geschaetzt:'geschätzt',berechnet:'berechnet',keinNachbar:'Das ist kein Nachbarfeld. Tippe ein Feld an, das an das letzte grenzt.',meine:'Meine Route',planStart:'Tippe das Startfeld an.',planZiel:'Tippe jetzt das Zielfeld an.',

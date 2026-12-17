@@ -108,3 +108,8 @@ int zusammenhang(int h,int w,int32_t*lab){
     nf++; }
   memcpy(lab,neu,sizeof(int32_t)*n); free(neu); free(q); return nf;
 }
+
+/* tiefster und hoechster Wert je Feld (lab<0 zaehlt nicht) */
+void spanne(long n,const int*lab,const float*a,const float*b,double*lo,double*hi){
+    for(long i=0;i<n;i++){int l=lab[i];if(l<0)continue;if(a[i]<lo[l])lo[l]=a[i];if(b[i]>hi[l])hi[l]=b[i];}
+}

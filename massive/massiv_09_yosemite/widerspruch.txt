@@ -1,99 +1,75 @@
-Widersprüche im Massiv 9, 75854 Felder geprüft, 34 Regeln
-Felder mit mindestens einem Fehler: 6364
-FEHLER   2686  Steil ab 60 Grad, aber unter 5 m Höhenunterschied
-             Feld 4151 (x 14248, y 676) 2292 bis 2292 m, 69 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 31090 (x 12276, y 4176) 2216 bis 2216 m, 86 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
-             Feld 41143 (x 8112, y 5248) 1710 bis 1710 m, 68 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 59605 (x 5984, y 7224) 1999 bis 1999 m, 76 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
-             Feld 75843 (x 3066, y 5493) 2156 bis 2160 m, 83 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 3, Haken 1, Lager 1
-FEHLER     90  Höher als 110 m
-             Feld 1652 (x 17171, y 394) 2667 bis 2848 m, 32 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 29143 (x 12441, y 3933) 2270 bis 2475 m, 80 Grad, Felsgrat, Boden Fels, Fels 7, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 43770 (x 3117, y 5543) 2068 bis 2188 m, 57 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 60213 (x 2257, y 7308) 1467 bis 1584 m, 78 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 75737 (x 2937, y 5221) 2056 bis 2204 m, 70 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
-FEHLER   4978  Zwischen zwei Nachbarfeldern fehlen mehr als 15 m Höhe
-             Feld 2303 (x 14540, y 371) 2383 bis 2413 m, 73 Grad, Steile Wand, Boden Fels, Fels 5, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 29303 (x 12432, y 3936) 2291 bis 2291 m, 88 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 40739 (x 5208, y 5214) 1567 bis 1589 m, 83 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 59323 (x 2256, y 7196) 1476 bis 1476 m, 87 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 71064 (x 1430, y 8601) 2172 bis 2211 m, 68 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 4, Haken 0, Lager 0
-FEHLER    162  Mittlere Steilheit liegt nicht zwischen leichtester und steilster Stelle
-             Feld 1549 (x 16507, y 239) 2355 bis 2445 m, 75 Grad, Steile Wand, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 33954 (x 12471, y 4540) 2142 bis 2189 m, 76 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
-             Feld 45855 (x 6800, y 5756) 1510 bis 1544 m, 75 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
-             Feld 60627 (x 5782, y 7349) 1889 bis 1907 m, 74 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75179 (x 3128, y 5571) 1716 bis 1764 m, 86 Grad, Kamin, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
-FEHLER    251  Spiegelglatt ab 70 Grad, aber frei unter 9 (ohne echte Route)
-             Feld 4334 (x 14276, y 727) 2233 bis 2280 m, 73 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
-             Feld 34041 (x 12420, y 4552) 2280 bis 2320 m, 73 Grad, Felsgrat, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
-             Feld 43701 (x 8607, y 5527) 1972 bis 2033 m, 71 Grad, Felsgrat, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
-             Feld 59510 (x 5760, y 7216) 1935 bis 1935 m, 83 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 4, Lager 0
-             Feld 75625 (x 3177, y 5600) 1980 bis 1992 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
-FEHLER      6  Schwierigkeit passt nicht zu Steilheit und Griffen (ohne echte Route)
-             Feld 43929 (x 3718, y 5541) 1440 bis 1517 m, 72 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 74848 (x 3260, y 5725) 1540 bis 1568 m, 73 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
-             Feld 74913 (x 3179, y 5642) 1572 bis 1592 m, 73 Grad, Platte, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 1, Lager 0
-             Feld 74946 (x 3185, y 5638) 1596 bis 1608 m, 72 Grad, Platte, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 1, Lager 0
-             Feld 75716 (x 2908, y 5291) 2044 bis 2072 m, 61 Grad, Riss, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 1, Lager 0
-FEHLER     13  Gehgelände steiler als 50 Grad
-             Feld 16684 (x 14671, y 2475) 2079 bis 2103 m, 51 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 31094 (x 12315, y 4196) 2649 bis 2675 m, 51 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 40744 (x 7650, y 5215) 1852 bis 1862 m, 52 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 60746 (x 3199, y 7365) 2015 bis 2026 m, 55 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 69975 (x 1200, y 8452) 2135 bis 2165 m, 53 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-FEHLER      6  Spiegelglatt ab 70 Grad, aber nicht „nur mit Bohrhaken“ (ohne echte Route)
-             Feld 74567 (x 3275, y 5804) 1268 bis 1304 m, 74 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
-             Feld 74669 (x 3273, y 5759) 1436 bis 1480 m, 75 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
-             Feld 75135 (x 3641, y 5539) 1692 bis 1708 m, 89 Grad, Quergang, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
-             Feld 75351 (x 2846, y 5363) 1816 bis 1828 m, 84 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 2, Lager 0
-             Feld 75625 (x 3177, y 5600) 1980 bis 1992 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
-FEHLER     14  Riss oder Verschneidung, aber kaum Risse oder nur Bohrhaken
-             Feld 75157 (x 3601, y 5545) 1700 bis 1712 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75467 (x 3265, y 5661) 1872 bis 1916 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75634 (x 3162, y 5587) 1984 bis 2008 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75705 (x 3165, y 5588) 2040 bis 2084 m, 88 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75796 (x 3231, y 5635) 2104 bis 2144 m, 71 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 4, Lager 3
-FEHLER      3  Dach oder Überhang unter 75 Grad
-             Feld 74927 (x 3121, y 5608) 1588 bis 1628 m, 70 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 74998 (x 3133, y 5594) 1624 bis 1672 m, 69 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75097 (x 3133, y 5582) 1672 bis 1700 m, 72 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-FEHLER     15  Leichter Fels mit Wert über 5 oder steiler als 75 Grad
-             Feld 74920 (x 4102, y 5576) 1576 bis 1844 m, 85 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 75369 (x 4057, y 5559) 1820 bis 1848 m, 86 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 75779 (x 2926, y 5346) 2092 bis 2136 m, 74 Grad, Leichter Fels, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
-             Feld 75801 (x 3028, y 5439) 2108 bis 2140 m, 81 Grad, Leichter Fels, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
-             Feld 75850 (x 3048, y 5427) 2180 bis 2212 m, 66 Grad, Leichter Fels, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
-FEHLER     13  Weg und Geröll steiler als 50 Grad
-             Feld 16684 (x 14671, y 2475) 2079 bis 2103 m, 51 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 31094 (x 12315, y 4196) 2649 bis 2675 m, 51 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 40744 (x 7650, y 5215) 1852 bis 1862 m, 52 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 60746 (x 3199, y 7365) 2015 bis 2026 m, 55 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 69975 (x 1200, y 8452) 2135 bis 2165 m, 53 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-FEHLER     12  Wiese, Wald, Geröll, Moräne oder Weg steiler als 65 Grad
-             Feld 7188 (x 7496, y 1168) 2281 bis 2281 m, 69 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 45659 (x 11552, y 5720) 1772 bis 1772 m, 68 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 55438 (x 10000, y 6784) 1410 bis 1410 m, 74 Grad, Steile Wand, Boden Wiese, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 64086 (x 9716, y 7756) 1836 bis 1836 m, 84 Grad, Steile Wand, Boden Wiese, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
-             Feld 71115 (x 3300, y 8600) 1915 bis 1915 m, 68 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-FEHLER    838  Grat in einer Wand von vorn oder steiler als 70 Grad
-             Feld 6775 (x 13762, y 1123) 2364 bis 2399 m, 72 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 30661 (x 12367, y 4134) 2545 bis 2687 m, 84 Grad, Felsgrat, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
-             Feld 45180 (x 4233, y 5682) 1478 bis 1517 m, 71 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 58550 (x 5851, y 7120) 1878 bis 1999 m, 78 Grad, Felsgrat, Boden Fels, Fels 7, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75848 (x 2973, y 5290) 2176 bis 2216 m, 68 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-FEHLER      1  Enger Platz steiler als 55 Grad (ohne belegten Ort)
-             Feld 74977 (x 2791, y 5333) 1604 bis 1608 m, 64 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 2
+Widersprüche im Massiv 9, 83124 Felder geprüft, 34 Regeln
+Felder mit mindestens einem Fehler: 190
+FEHLER     10  Steil ab 60 Grad, aber unter 5 m Höhenunterschied
+             Feld 63776 (x 3099, y 5550) 1938 bis 1942 m, 88 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 2, Lager 3
+             Feld 69760 (x 6305, y 3005) 2118 bis 2122 m, 73 Grad, Steile Wand, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 71378 (x 3815, y 7545) 1658 bis 1662 m, 85 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 76094 (x 5117, y 4271) 2150 bis 2154 m, 67 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 82781 (x 4452, y 5036) 1802 bis 1806 m, 82 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
+FEHLER    120  Höher als 110 m
+             Feld 9627 (x 13592, y 1576) 2163 bis 2297 m, 88 Grad, Felsgrat, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 50323 (x 3300, y 7344) 1730 bis 1860 m, 88 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 74674 (x 5112, y 8154) 1862 bis 2018 m, 74 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 81394 (x 3437, y 7256) 1494 bis 1802 m, 73 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 83080 (x 5744, y 7242) 1774 bis 1974 m, 83 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+FEHLER      9  Mittlere Steilheit liegt nicht zwischen leichtester und steilster Stelle
+             Feld 26604 (x 8779, y 4047) 1213 bis 1213 m, 0 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 3
+             Feld 38491 (x 15175, y 5774) 1866 bis 1867 m, 0 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 3
+             Feld 44526 (x 4017, y 6508) 1210 bis 1210 m, 0 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 60795 (x 15190, y 8988) 2457 bis 2458 m, 0 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 3
+             Feld 60971 (x 15173, y 8999) 2458 bis 2458 m, 0 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 3
+FEHLER      3  Spiegelglatt ab 70 Grad, aber frei unter 9 (ohne echte Route)
+             Feld 63346 (x 3641, y 5539) 1690 bis 1710 m, 89 Grad, Quergang, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+             Feld 63578 (x 3194, y 5616) 1814 bis 1838 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+             Feld 63831 (x 3177, y 5600) 1978 bis 1994 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+FEHLER      4  Schwierigkeit passt nicht zu Steilheit und Griffen (ohne echte Route)
+             Feld 63129 (x 3179, y 5642) 1570 bis 1594 m, 73 Grad, Platte, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 1, Lager 0
+             Feld 63161 (x 3185, y 5638) 1594 bis 1610 m, 72 Grad, Platte, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 1, Lager 0
+             Feld 63352 (x 3054, y 5522) 1694 bis 1718 m, 88 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 2, Haken 1, Lager 0
+             Feld 64039 (x 2959, y 5281) 2174 bis 2186 m, 50 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 1
+FEHLER      5  Klettern ohne Schwierigkeit
+             Feld 62892 (x 3273, y 5759) 1434 bis 1482 m, 75 Grad, Steile Wand, Boden Fels, Fels 0, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 62927 (x 2886, y 5487) 1458 bis 1514 m, 72 Grad, Platte, Boden Fels, Fels 0, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 63067 (x 3260, y 5725) 1538 bis 1570 m, 73 Grad, Riss, Boden Fels, Fels 0, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 63604 (x 3094, y 5555) 1826 bis 1858 m, 86 Grad, Kamin, Boden Fels, Fels 0, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 63882 (x 3064, y 5512) 2010 bis 2046 m, 88 Grad, Riss, Boden Fels, Fels 0, Eis 0, Griffe 3, Haken 0, Lager 0
+FEHLER      3  Spiegelglatt ab 70 Grad, aber nicht „nur mit Bohrhaken“ (ohne echte Route)
+             Feld 63346 (x 3641, y 5539) 1690 bis 1710 m, 89 Grad, Quergang, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+             Feld 63578 (x 3194, y 5616) 1814 bis 1838 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+             Feld 63831 (x 3177, y 5600) 1978 bis 1994 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+FEHLER     12  Riss oder Verschneidung, aber kaum Risse oder nur Bohrhaken
+             Feld 63543 (x 3210, y 5637) 1794 bis 1826 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 3, Haken 3, Lager 0
+             Feld 63678 (x 3268, y 5662) 1870 bis 1918 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 63841 (x 3162, y 5587) 1982 bis 2010 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 63911 (x 3165, y 5588) 2038 bis 2086 m, 88 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 63995 (x 3230, y 5634) 2102 bis 2146 m, 70 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 4, Lager 3
+FEHLER      4  Dach oder Überhang unter 75 Grad
+             Feld 63152 (x 3125, y 5607) 1590 bis 1634 m, 69 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 63159 (x 3107, y 5604) 1594 bis 1626 m, 71 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 63232 (x 3133, y 5594) 1626 bis 1674 m, 69 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 63310 (x 3133, y 5581) 1670 bis 1702 m, 72 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+FEHLER     13  Leichter Fels mit Wert über 5 oder steiler als 75 Grad
+             Feld 63522 (x 4072, y 5566) 1782 bis 1802 m, 88 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 63971 (x 2912, y 5403) 2082 bis 2118 m, 75 Grad, Leichter Fels, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
+             Feld 63981 (x 3018, y 5440) 2090 bis 2106 m, 84 Grad, Leichter Fels, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
+             Feld 64004 (x 2918, y 5386) 2110 bis 2138 m, 55 Grad, Leichter Fels, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 1
+             Feld 64040 (x 3047, y 5427) 2178 bis 2214 m, 65 Grad, Leichter Fels, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
+FEHLER     15  Grat in einer Wand von vorn oder steiler als 70 Grad
+             Feld 9626 (x 13588, y 1576) 2199 bis 2302 m, 83 Grad, Felsgrat, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 9659 (x 13592, y 1580) 2058 bis 2199 m, 89 Grad, Felsgrat, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 31968 (x 2931, y 4895) 1925 bis 2018 m, 77 Grad, Felsgrat, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
+             Feld 33703 (x 2900, y 5131) 1906 bis 1977 m, 78 Grad, Felsgrat, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
+             Feld 40419 (x 6960, y 5980) 2048 bis 2063 m, 71 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
 HINWEIS     58  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
-             Feld 1023 (x 15364, y 126) 1871 bis 1880 m, 43 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 17078 (x 13180, y 2516) 1438 bis 1438 m, 69 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 32966 (x 12028, y 4408) 2157 bis 2157 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 51146 (x 6404, y 6252) 1614 bis 1614 m, 77 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 75748 (x 2914, y 5241) 2072 bis 2080 m, 49 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    110  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 344 (x 16903, y 9) 2468 bis 2488 m, 38 Grad, Leichter Fels, Boden Geröll, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 50259 (x 7528, y 6164) 2197 bis 2197 m, 45 Grad, Felsgrat, Boden Wald, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 74701 (x 3181, y 5705) 1456 bis 1492 m, 76 Grad, Platte, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 2, Lager 0
-             Feld 75099 (x 3298, y 5705) 1672 bis 1696 m, 75 Grad, Quergang, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 3, Lager 0
-             Feld 75853 (x 2969, y 5221) 2200 bis 2204 m, 58 Grad, Platte, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 1009 (x 15364, y 126) 1870 bis 1880 m, 43 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 16445 (x 13044, y 2579) 1386 bis 1410 m, 56 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 23523 (x 3712, y 3552) 2403 bis 2408 m, 52 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 50836 (x 3580, y 7412) 1539 bis 1557 m, 74 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 77850 (x 2300, y 6998) 1306 bis 1322 m, 39 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS     77  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 8949 (x 14733, y 1486) 1761 bis 1793 m, 45 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 40277 (x 6976, y 5964) 2054 bis 2061 m, 60 Grad, Felsgrat, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 62796 (x 3333, y 5779) 1282 bis 1310 m, 73 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 3, Haken 2, Lager 0
+             Feld 63335 (x 3265, y 5683) 1686 bis 1714 m, 75 Grad, Quergang, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 3, Lager 0
+             Feld 81367 (x 12385, y 4130) 2638 bis 2666 m, 74 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
 WIDERSPRUCHSFREI: nein

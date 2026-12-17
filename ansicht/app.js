@@ -33,7 +33,7 @@ const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;uniform sampler2D uMaske,tNorm
 void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vWelt=w.xyz;vN=normal;
 #ifndef WAND
  // unter einem Wandnetz tritt das Gelaende ein Stueck in den Berg zurueck, so gibt es weder Loecher noch doppelte Flaechen
- if(uHatMaske>.5){float m=texture(uMaske,(w.xz/uRes+.5)/uMaskeGr).r;vec3 n=texture(tNormal,uv).xyz*2.-1.;w.xz-=normalize(n.xz+vec2(1e-4))*16.*m;w.y-=9.*m;}
+ if(uHatMaske>.5){float m=smoothstep(.75,1.,texture(uMaske,(w.xz/uRes+.5)/uMaskeGr).r);vec3 n=texture(tNormal,uv).xyz*2.-1.;w.xz-=normalize(n.xz+vec2(1e-4))*16.*m;w.y-=9.*m;}
 #endif
  gl_Position=projectionMatrix*viewMatrix*w;}`;
 const FS=`precision highp float;precision highp sampler2D;
@@ -113,7 +113,7 @@ async function ladeMassiv(e){
  const py=K.pyramide,st=py.stufen[Math.min(1,py.stufen.length-1)];S.gn=[st.nx,st.ny];S.gres=st.res;S.gh=new Float32Array(st.nx*st.ny);
  await Promise.all(py.vorhanden[st.stufe].map(async([X,Y])=>{const k=await holKachel(st.stufe,X,Y);for(let i=0;i<513;i++){const gi=Y*512+i;if(gi>=st.ny)break;for(let j=0;j<513;j++){const gj=X*512+j;if(gj>=st.nx)break;S.gh[gi*st.nx+gj]=k.h[i*513+j]}}}));
  schatten();
- S.fest=[];for(const k of K.wandnetze||[]){const w=await ladeWand(O+'waende/'+k+'.mmw');wandnetze.push(w);S.fest.push(w.box)}
+ S.fest=[];if((K.wandnetze||[]).length)for(const w of await ladeWaende(O+(K.wandnetze_datei||'waende/netze.mmw'))){wandnetze.push(w);if(!w.selbst)S.fest.push(w.box)}
  $('quellen').textContent=(K.hinweise||[]).join(' · ');liste();legende();wandwahl();
  const g=K.groesse,ziel0=K.waende&&K.waende[0]?K.waende[0].mitte:[g[0]/2,g[1]/2,(K.zmin+K.zmax)/2];
  strg.target.set(ziel0[0],ziel0[2],ziel0[1]);kam.position.set(ziel0[0]-2200,ziel0[2]+900,ziel0[1]+4200);strg.update();orteBauen();neu();
@@ -159,7 +159,9 @@ function lod(){if(!S.K)return;const py=S.K.pyramide,max=py.stufen.length-1,c=kam
  if(kacheln.size>(mobil?40:90)){const alt=[...kacheln.values()].filter(k=>k.z==='da'&&!k.mesh.visible&&k.st>1).sort((a,b)=>a.zuletzt-b.zuletzt);for(const k of alt.slice(0,kacheln.size-(mobil?40:90))){k.weg();kacheln.delete(k.st+'_'+k.X+'_'+k.Y)}}}
 S.bildCache=new Map();
 // ---------- Wandnetz ----------
-async function ladeWand(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.getUint32(4,true),k=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l))),n=k.nu*k.nv,o=8+l;
+// alle Wandnetze eines Massivs stehen in einer Datei (MMW2), es koennen Hunderte sein
+async function ladeWaende(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.getUint32(4,true),liste=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l))),aus=[];
+ for(const k of liste){const n=k.nu*k.nv,o=8+l+k.von;
  k.X=new Float32Array(b.slice(o,o+4*n));k.Y=new Float32Array(b.slice(o+4*n,o+8*n));k.g=new Uint8Array(b.slice(o+8*n,o+9*n));k.feld=new Uint32Array(b.slice(o+9*n,o+13*n));k.steil=new Uint8Array(b.slice(o+13*n,o+14*n));
  const {nu,nv}=k,pos=new Float32Array(n*3),uv=new Float32Array(n*2),ix=[];let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
  for(let v=0;v<nv;v++)for(let u2=0;u2<nu;u2++){const i=v*nu+u2;pos[3*i]=k.X[i];pos[3*i+1]=k.h0+v*k.dh;pos[3*i+2]=k.Y[i];uv[2*i]=(u2+.5)/nu;uv[2*i+1]=(v+.5)/nv;if(k.g[i]){x0=Math.min(x0,k.X[i]);x1=Math.max(x1,k.X[i]);y0=Math.min(y0,k.Y[i]);y1=Math.max(y1,k.Y[i])}}
@@ -171,7 +173,7 @@ async function ladeWand(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.get
  k.mesh=new THREE.Mesh(geo,mat(true,{tId:{value:idTex(idf,nu,nv)},tNormal:{value:null},tBild:{value:null},uIdGr:{value:new THREE.Vector2(nu,nv)},uBildT:{value:new THREE.Vector4(0,0,1,1)}}));welt.add(k.mesh);
  // Mittelpunkte der Felder im Wandbild
  const cu=new Map();for(let v=0;v<nv;v++)for(let u2=0;u2<nu;u2++){const i=v*nu+u2;if(!k.g[i])continue;let e=cu.get(k.feld[i]);if(!e){e=[0,0,0,u2,u2,v,v];cu.set(k.feld[i],e)}e[0]+=u2;e[1]+=v;e[2]++;e[3]=Math.min(e[3],u2);e[4]=Math.max(e[4],u2);e[5]=Math.min(e[5],v);e[6]=Math.max(e[6],v)}
- k.mitte=cu;return k}
+ k.mitte=cu;k.mesh.material.polygonOffset=true;k.mesh.material.polygonOffsetFactor=-2;k.mesh.material.polygonOffsetUnits=-2;aus.push(k)}return aus}
 // ---------- Feld- und Zustandstextur ----------
 function feldTex(){const F=S.F,d=S.feldDat;for(let i=0;i<S.n;i++){d[4*i]=wert(i);d[4*i+1]=F.art[i]|(F.grat[i]<<2);d[4*i+2]=F.gefahr_law[i]|(F.gefahr_stein[i]<<2)|(F.gefahr_serac[i]<<4)|(Math.min(F.spalten[i],3)<<6);d[4*i+3]=F.lager[i]|(F.wechte[i]<<2)}U.uFeld.value.needsUpdate=true;S.wandAlt=true;neu()}
 function zustTex(){const d=S.zustDat;d.fill(0);if(S.route)for(const f of S.route.felder)d[4*f]=2;for(const f of S.paint)d[4*f]=1;U.uZust.value.needsUpdate=true;S.wandAlt=true;linien();neu()}
@@ -211,7 +213,9 @@ function spanne(i,w){if(S.wissen===0)return''+w;if(S.wissen===3)return T.unbekan
 function feldTipp(i){if(S.zustand===1){malen(i);return}karte(i)}
 function karte(i){const F=S.F,V=S.fj.verzeichnis,gs=h=>h>=2?` <span class="gs">${h===3?T.geschaetzt:T.berechnet}</span>`:'',k=$('karte'),a=F.art[i],z=(a,b)=>`<tr><td>${a}</td><td>${b}</td></tr>`;
  let h=`<b>${T.feld} ${i}</b> · ${V.art[a]}<table>`+z(T.baustein,V.baustein[F.baustein[i]])+z(T.boden,V.boden[F.boden[i]])+z(T.gestein,V.gestein[F.gestein[i]]+', '+V.fest[F.fest[i]])+z(T.hoehe,Math.round(F.zmin[i])+' bis '+Math.round(F.zmax[i])+' m')+z(T.steil,`${F.steil[i]}° (${F.steil_leicht[i]}° bis ${F.steil_schwer[i]}°)`)+z(T.richtung,F.richtung[i]===255?T.flach:RI[Math.round(F.richtung[i]*2/45)%8])+z(T.flaeche,Math.round(F.flaeche[i])+' m²');
- if(a===2){h+=z(T.schwer,spanne(i,Math.max(F.fels[i],F.eis[i]))+gs(F.h_fels[i]))+z(T.griffe,GR[F.griffe[i]]+gs(F.h_griffe[i]));if(F.haken[i])h+=z(T.haken,HK[F.haken[i]]+' ('+T.wert+' '+HW[F.haken[i]]+')'+gs(F.h_haken[i]))}
+ if(a===2){const w=Math.max(F.fels[i],F.eis[i]),sp=spanne(i,w);let t=sp;      // nur, was man zum Entscheiden braucht (P128): frei, mit Haken, wie gut die Haken halten
+  if(S.wissen!==3&&F.fels[i]>=F.eis[i]){t=T.frei+' '+sp;if(w>=9)t+=', '+T.unkletterbar;if(F.haken[i])t+=', '+T.mitHaken+' '+HW[F.haken[i]]+', '+HK[F.haken[i]]}
+  h+=z(T.schwer,t+gs(Math.max(F.h_fels[i],F.haken[i]?F.h_haken[i]:0)))}
  h+=z(T.lager,LG[F.lager[i]]+gs(F.h_lager[i]))+z(T.stein,F.gefahr_stein[i]?T.stufe+' '+F.gefahr_stein[i]+', '+F.stein[i].toFixed(3)+' '+T.jeh:T.keine)+z(T.lawine,F.gefahr_law[i]?T.stufe+' '+F.gefahr_law[i]:T.keine)+z(T.eisschlag,F.gefahr_serac[i]?T.stufe+' '+F.gefahr_serac[i]:T.keine);
  if(F.grat[i])h+=z(T.grat,T.ja);if(F.routen[i])h+=z(T.routen,F.routen[i]);k.innerHTML=h+'</table>';k.style.display=S.zustand===2?'none':'block'}
 // ---------- Route malen ----------
