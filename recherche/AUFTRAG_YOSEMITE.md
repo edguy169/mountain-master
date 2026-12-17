@@ -28,4 +28,4 @@ Nur was im Spiel gebraucht wird, also Straßen, Wanderwege, Zeltplätze (Camp 4)
 - Wände ohne Route behalten die Schätzung aus der Steilheit.
 
 ## Fertig
-Alle 62 Einträge sind im Modell, `pruefen.py 9` meldet `FERTIG: ja` und `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Jede neue Route einmal auf einem Bild angesehen. Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen, hochladen, kurz berichten, anhalten. Schritt 4 (Khumbu) ist nicht freigegeben.
+Alle 62 Einträge sind im Modell, `pruefen.py 9` meldet `FERTIG: ja` und `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Jede neue Route einmal auf einem Bild angesehen. Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen, hochladen, kurz berichten, anhalten. Schritt 4 (Eiger, Mönch und Jungfrau) ist nicht freigegeben.
