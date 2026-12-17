@@ -1,6 +1,6 @@
 # Zwei Kleinigkeiten zum Yosemite-Tal
 
-Grundlage ist der Stand 8c4e908. Der dritte Teil ist nachgeprüft und erledigt. Danach ist Schritt 2 abgeschlossen.
+Grundlage ist der Stand 8c4e908. Der dritte Teil ist nachgeprüft und erledigt. Danach geht es mit den Routen weiter.
 
 ## 1. Wände sehen in der Ansicht schlecht aus, zum Beispiel Half Dome von hinten
 Die Form stimmt und bleibt, wie sie ist. Auch die Rückseite (Südostseite) ist in echt fast so steil wie die Vorderseite und nur oben rund. Schlecht ist nur die Bemalung.
@@ -18,4 +18,4 @@ Neue Regel in `REGELN.md` (Abschnitt 2, „Weitab große Felder“). Im Yosemite
 - Formregeln gelten weiter (keine Felder in Feldern, höchstens rund 100 m hoch).
 
 ## Ende
-`pruefen.py 9` meldet `FERTIG: ja` und `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen (neue Felderzahl, Bauzeit, Datenmenge), hochladen, kurz berichten, anhalten. Schritt 3 ist nicht freigegeben.
+`pruefen.py 9` meldet `FERTIG: ja` und `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen (neue Felderzahl, Bauzeit, Datenmenge), hochladen. Danach gleich weiter mit Schritt 3 (`recherche/AUFTRAG_YOSEMITE.md`), der ist freigegeben.

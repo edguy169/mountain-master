@@ -1,0 +1,31 @@
+# Schritt 3, Yosemite-Tal fertig machen
+
+Freigegeben am 17.12.2026. Erst die zwei Kleinigkeiten aus `verfahren/NACHARBEIT.md` abschließen, dann das hier.
+
+## 1. Routen recherchieren
+Die übrigen 37 Einträge aus `daten/routen.json` nach `recherche/FORMAT_RECHERCHE.md`, je Ziel eine Datei in `recherche/massiv_09/`.
+
+| Ziel | Einträge |
+|---|---|
+| Half Dome | 15, davon einer ein Versuch von 1954 |
+| Middle Cathedral Rock | 6 |
+| Washington Column | 4 |
+| Lost Arrow Spire | 3 |
+| Mount Watkins | 3 |
+| Sentinel Rock | 3 |
+| Leaning Tower | 3 |
+
+- Mehr Routen nicht. Ausnahme sind die leichteste Route und der übliche Abstieg, die braucht jedes Ziel. Fehlt einer davon in der Liste, kommt er dazu, zum Beispiel der Weg mit den Stahlseilen am Half Dome. Den Abstieg auch für den El Capitan nachtragen.
+- Je Abschnitt `haken` angeben, je Route `rang_bis_1962` und `frei_bis_1962`.
+- Höhen gleich gegen das Höhenmodell prüfen, damit der Fehler vom El Capitan (Wegpunkte zu tief) nicht noch einmal vorkommt.
+
+## 2. Was 1963 im Tal stand
+Nur was im Spiel gebraucht wird, also Straßen, Wanderwege, Zeltplätze (Camp 4), Unterkünfte, Rettung und wo man einkauft. Mit Baujahr, in `orte.json`.
+
+## 3. Neu bauen
+- Auf den Feldern der Routen zählt der echte Grad. Der Vergleichswert jeder Wand kommt danach aus ihrer leichtesten echten Route. Der von Hand eingetragene Wert für Half Dome in `verfahren/konfig/massiv_09.json` fällt weg.
+- Wände mit recherchierten Routen brauchen ein gutes Netz. Verläuft eine Route am Rand oder über zwei Netze, muss sie trotzdem durchgehend sein.
+- Wände ohne Route behalten die Schätzung aus der Steilheit.
+
+## Fertig
+Alle 62 Einträge sind im Modell, `pruefen.py 9` meldet `FERTIG: ja` und `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Jede neue Route einmal auf einem Bild angesehen. Ansicht im selben Artifact aktualisieren, `STAND.md` pflegen, hochladen, kurz berichten, anhalten. Schritt 4 (Khumbu) ist nicht freigegeben.
