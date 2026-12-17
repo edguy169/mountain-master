@@ -12,11 +12,13 @@ import pruefen
 DAT=pruefen.Daten(9);DAT.wand(DAT.kopf['wandnetze'][0])
 from skimage.graph import route_through_array
 _gy,_gx=np.gradient(M.z,res);_st=np.degrees(np.arctan(np.hypot(_gx,_gy)));_mk=np.load(os.path.expanduser('~/mm_arbeit/09/stand.npz'))['maske']
+from scipy import ndimage as _ndi
+_st3=_ndi.uniform_filter(_st,3)
 KOST=(1+(_st/22.)**3+np.where(_mk,400.,0.))[::2,::2]      # Kosten je 8 m: steil ist teuer, ein Wandnetz fast verboten. Höhere Kosten für die Netze geben kilometerlange Umwege, die es in echt nicht gibt
 def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5,pfad=False,fest=False):
     """Wegpunkte von unten nach oben. Mit netz: die Säule des Wandnetzes, die dem Punkt bei (x,y) am nächsten liegt, von ihrem Fuß (oder z0) bis zu ihrem Kopf (oder z1, oder hoch Meter über dem Fuß).
     Mit pts: eine Linie über das Gelände durch diese Punkte (x,y), die Höhen aus dem Höhenmodell."""
-    out=[]
+    out=[];linie.abseil=[]
     if netz:
         w=DAT.wand(netz);g=w['g'];vv,uu=np.nonzero(g);u=int(uu[np.argmin(np.hypot(w['X'][g]-bei[0],w['Y'][g]-bei[1]))]);v=np.flatnonzero(g[:,u]);zz=w['h0']+v*w['dh']
         a=zz[0] if z0 is None else max(z0,zz[0]);e=zz[-1] if z1 is None else min(z1,zz[-1])
@@ -29,7 +31,15 @@ def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5,pfad=False,f
             Q=[]
             for (xa,ya),(xb,yb) in zip(pts,pts[1:]):
                 w_,_=route_through_array(KOST,(int(ya/8),int(xa/8)),(int(yb/8),int(xb/8)),fully_connected=True,geometric=True);Q+=[(j*8.+4,i*8.+4) for i,j in w_]
-            P=np.array(Q,float)
+            P=np.array(Q,float);zp=M.zbei(P[:,0],P[:,1]).astype(float);steil=_st3[(P[:,1]/res).astype(int).clip(0,M.ny-1),(P[:,0]/res).astype(int).clip(0,M.nx-1)]>=60;i=0
+            while i<len(P):      # Abseilstellen: wo der Weg über Gelände ab 60 Grad führt (Nachtrag 2 zum Auftrag, Abseilen hat nichts mit der Kletterschwierigkeit zu tun)
+                if steil[i]:
+                    j=i
+                    while j+1<len(P) and (steil[j+1] or (j+2<len(P) and steil[j+2])):j+=1
+                    a_,b_=max(i-1,0),min(j+1,len(P)-1);lo,hi=float(zp[a_:b_+1].min()),float(zp[a_:b_+1].max())
+                    if hi-lo>=10:linie.abseil.append((lo,hi))
+                    i=j+1
+                else:i+=1
         d=np.r_[0,np.cumsum(np.hypot(*np.diff(P,axis=0).T))]
         for q in (d if fest else np.linspace(0,d[-1],n)):      # fest: die Wegpunkte sind genau die angegebenen Punkte
             x=float(np.interp(q,d,P[:,0]));y=float(np.interp(q,d,P[:,1]));lat,lon=M.welt(x,y);out.append(dict(lat=round(lat,6),lon=round(lon,6),z=int(round(float(M.zbei(np.array([x]),np.array([y]))[0]))),genau='geschätzt'))
@@ -80,8 +90,23 @@ def route(id,name,jahr,wer,grad,uiaa,wert,art_l,wichtig,stufe,rang,frei,geo,absc
     ab=[];z0=zu
     for nm,f,bs,fe,hk in abschn:
         z1=int(round(f if f>10 else zu+f*(zo-zu)));ab.append(dict(name=nm,von_z=z0,bis_z=z1,baustein=bs,fels=fe,eis=0,griffe=0,haken=hk if fe>=6 else 0,fest='fest',markant=fe==wert and fe>=6,gefahr=None,quelle=quellen[0] if quellen else None));z0=z1
+    if linie.abseil:      # Abseilstellen als eigene Abschnitte dazwischensetzen
+        R=[];
+        for lo,hi in sorted(linie.abseil):
+            lo,hi=max(int(lo)-3,zu),min(int(hi)+3,zo)
+            if R and lo<=R[-1][1]:R[-1]=(R[-1][0],max(R[-1][1],hi))
+            elif hi>lo:R.append((lo,hi))
+        gr=sorted({zu,zo}|{a['von_z'] for a in ab}|{a['bis_z'] for a in ab}|{v for q in R for v in q});neu=[]
+        for a_,b_ in zip(gr,gr[1:]):
+            m_=(a_+b_)/2;ist=any(lo<=m_<=hi for lo,hi in R)
+            if ist:
+                if neu and neu[-1].get('abseilen'):neu[-1]['bis_z']=b_;neu[-1]['hoehe_m']=b_-neu[-1]['von_z']
+                else:neu.append(dict(name='Abseilstelle',von_z=a_,bis_z=b_,baustein='Steile Wand',fels=0,eis=0,griffe=0,haken=0,fest='fest',markant=False,gefahr=None,quelle=None,abseilen=True,hoehe_m=b_-a_))
+            else:
+                q=next((x for x in ab if x['von_z']<=m_<=x['bis_z']),ab[-1]);neu.append(dict(q,von_z=a_,bis_z=b_))
+        ab=neu;offen+=' Abseilstellen stehen dort, wo der Weg im Höhenmodell über Gelände ab 60 Grad führt. Die Felder behalten dort ihre eigene Schwierigkeit, im Aufstieg muss man sie klettern.'
     r=dict(id=id,name=name,art=art,wichtig=wichtig,jahr=jahr,erstbegeher=wer,rang_bis_1962=rang,frei_bis_1962=frei,grad_original=grad,grad_uiaa=uiaa,wert_fels=wert,wert_eis=0,mixed=None,linie_art=art_l,wegpunkte=wp,abschnitte=ab,stufe=stufe,quellen=quellen,
-        offen='Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. '+offen)
+        offen='Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. '+offen)
     if gel:r['verlauf']='gelaende'
     return r
 def rim(S,a,b):      # Punkt am Wandrand: vom Gipfel a Meter quer zur Blickrichtung (nach rechts, wenn man aus der Wand herausschaut)

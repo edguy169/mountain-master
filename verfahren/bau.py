@@ -360,7 +360,13 @@ class Massiv:
                 for f in ket:
                     if f in k2:del k2[k2.index(f)+1:]
                     else:k2.append(f)
-                ket=k2;ab=r['abschnitte'];ob=np.array([a['bis_z'] for a in ab]);sek=np.maximum.accumulate(np.clip(np.searchsorted(ob,F['z'][ket],side='left'),0,len(ab)-1));alle.append((D,r,ket,lin,net,sek))
+                if gel:      # ein Weg ueber das Gelaende endet am Rand einer Wand, nicht auf ihrem obersten Feld (der Gipfelpunkt liegt oft unter dem Wandnetz)
+                    while len(k2)>2 and F['wand'][k2[-1]]>0 and F['steil'][k2[-1]]>60:k2.pop()
+                    while len(k2)>2 and F['wand'][k2[0]]>0 and F['steil'][k2[0]]>60:k2.pop(0)
+                ket=k2;ab=r['abschnitte'];ob=np.array([a['bis_z'] for a in ab]);sek=np.maximum.accumulate(np.clip(np.searchsorted(ob,F['z'][ket],side='left'),0,len(ab)-1))
+                # Abseilen hat nichts mit der Kletterschwierigkeit zu tun (Nachtrag 2): Abseilstelle ist jeder Abschnitt mit abseilen aus der Recherche und auf Wegen ueber das Gelaende jedes Feld ueber 60 Grad ohne belegten Klettergrad
+                r['_abm']=np.array([bool(ab[j_].get('abseilen')) or (gel and F['steil'][f]>60 and (ab[j_].get('fels') or 0)<4) for f,j_ in zip(ket,sek)])
+                alle.append((D,r,ket,lin,net,sek))
         # Werte: je Feld der leichteste Abschnitt aller Routen, die darueber laufen
         rang={'A':0,'B':1,'C':2};fw={};alt=F['routen']>0      # Felder echter Routen der Handwand bleiben
         ortf={int(o['feld']) for o in s.orte if o['art']!='gipfel'};s.geh_zu_klettern=0
@@ -370,9 +376,10 @@ class Massiv:
                 if o['art']!='gipfel':ortf.add(punkt(*s.lokal(o['lat'],o['lon']),float(o['z']),o['art'] not in ('scharte','lager','markant'))[0])
         for n_,(D,r,ket,lin,net,sek) in enumerate(alle):
             ab=r['abschnitte']
-            for f,j_ in zip(ket,sek):
+            for q_,(f,j_) in enumerate(zip(ket,sek)):
                 a=ab[int(j_)]
-                if alt[f] or not a.get('fels'):continue
+                if alt[f] or not a.get('fels') or r['_abm'][q_]:continue      # an einer Abseilstelle behaelt das Feld seine eigene Schwierigkeit (Nachtrag 2)
+                if r.get('verlauf')=='gelaende' and a['fels']<4 and F['steil'][f]>60:continue      # ein Weg ueber das Gelaende macht keine steile Wand leicht: ohne belegten Grad zaehlt die Schaetzung aus der Steilheit
                 if F['art'][f]!=2:      # Gehfeld in einem Abschnitt ab Fels 3: der Wert des Abschnitts muss im Feld stehen (Nachtrag 17.12.2026)
                     if a['fels']<3 or F['art'][f]==3 or f in ortf or F['h_lager'][f]==1:continue
                     F['art'][f]=2;s.geh_zu_klettern+=1
@@ -395,27 +402,40 @@ class Massiv:
         # schwerste Stelle je Route
         aufw={}
         for n_,(D,r,ket,lin,net,sek) in enumerate(alle):
-            for f in set(ket):aufw.setdefault(f,[]).append(int(r.get('wert_fels') or 0))
+            for f,m_ in zip(ket,r['_abm']):
+                if not m_:aufw.setdefault(f,[]).append(int(r.get('wert_fels') or 0))
         for n_,(D,r,ket,lin,net,sek) in sorted(enumerate(alle),key=lambda x:-(x[1][1].get('wert_fels') or 0)):
-            w_=int(r.get('wert_fels') or 0);kl=[f for f in dict.fromkeys(ket) if F['art'][f]==2];mx=max([int(F['fels'][f]) for f in ket]+[0]);ab=r['abschnitte'];ob=np.array([a['bis_z'] for a in ab])
+            w_=int(r.get('wert_fels') or 0);ab=r['abschnitte'];ob=np.array([a['bis_z'] for a in ab]);ket_=[f for f,m_ in zip(ket,r['_abm']) if not m_];kl=[f for f in ket_ if F['art'][f]==2];mx=max([int(F['fels'][f]) for f in ket_]+[0])      # Abseilabschnitte zaehlen im Wert der Route nicht mit
             if mx>w_:
                 for f in kl:      # ein Feld der Kette ist schwerer als die Route: nur moeglich auf Feldern einer anderen echten Route
-                    if F['fels'][f]>w_ and not alt[f]:setze(f,w_,ab[int(np.clip(np.searchsorted(ob,F['z'][f],side='left'),0,len(ab)-1))])
-                mx=max([int(F['fels'][f]) for f in ket]+[0])
+                    if F['fels'][f]>w_ and not alt[f] and f in fw:setze(f,w_,ab[int(np.clip(np.searchsorted(ob,F['z'][f],side='left'),0,len(ab)-1))])
+                mx=max([int(F['fels'][f]) for f in ket_]+[0])
             if mx<w_ and kl:
                 kand=[f for f in kl if not alt[f] and min(aufw[f])>=w_]
                 if kand:
                     sek=lambda f:ab[int(np.clip(np.searchsorted(ob,F['z'][f],side='left'),0,len(ab)-1))];f=max(kand,key=lambda f:(int(sek(f).get('fels') or 0)==w_,int(F['wand'][f])==0,-abs(int(F0[f])-w_),int(F['steil'][f])));setze(f,w_,sek(f));mx=w_      # am liebsten im passenden Abschnitt, sonst abseits der Wandnetze dort, wo das Gelände dem Wert am nächsten kommt
-            r['_wert']=max([int(F['fels'][f]) for f in ket]+[0])
+            r['_wert']=max([int(F['fels'][f]) for f in ket_]+[0])
             if r['_wert']!=w_:s.routen_warn.append((r['name'],w_,r['_wert']))
         # Ausgabe
         for D,r,ket,lin,net,sek in alle:
-            F['routen'][np.unique(ket)]+=1;wz=np.bincount(F['wand'][ket].astype(int),minlength=len(s.W)+1);wi=int(np.argmax(wz[1:]))+1 if wz[1:].sum()>0 else 0;w=s.W[wi-1] if wi else None;st=max(1,len(lin)//300)
+            abm=r['_abm'];F['routen'][np.unique(np.array(ket)[~abm])]+=1;wz=np.bincount(F['wand'][ket].astype(int),minlength=len(s.W)+1);wi=int(np.argmax(wz[1:]))+1 if wz[1:].sum()>0 else 0;w=s.W[wi-1] if wi else None;st=max(1,len(lin)//300)
             L_=[[round(x,1),round(y,1),round(z,1)] for x,y,z in lin[::st]]+[[round(v,1) for v in lin[-1]]]
             lw=[[round(float(w['sm'][int(round((o[2]-w['h0'])/w['dh'])),nu_[1]]) if not w['W'].get('selbst') else w['s0']+nu_[1]*w['ds'],1),round(o[2],1)] for o,nu_ in zip(lin,net) if nu_ is not None and nu_[0]==wi-1][::st] if w is not None else []
             hz=np.array([F['z'][f] for f in ket]);ab=[]
+            lauf=[]      # Stuecke der Kette mit gleichem Abschnitt, Abseilstellen als eigene Stuecke
+            for i_,(j_,m_) in enumerate(zip(sek,abm)):
+                if lauf and lauf[-1][1]==bool(m_) and (m_ or lauf[-1][0]==int(j_)):      # Abseilstellen direkt hintereinander sind eine
+                    lauf[-1][3]=i_
+                    if m_ and r['abschnitte'][int(j_)].get('abseilen'):lauf[-1][0]=int(j_)
+                else:lauf.append([int(j_),bool(m_),i_,i_])
             for j_,a in enumerate(r['abschnitte']):
-                ix=np.flatnonzero(sek==j_);ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=int(ix[0]) if len(ix) else 0,felder_bis=int(ix[-1]) if len(ix) else -1))
+                st_=[l for l in lauf if l[0]==j_]
+                if not st_:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=0,felder_bis=-1,**(dict(abseilen=True,hoehe_m=int(a.get('hoehe_m') or 0)) if a.get('abseilen') else {})))
+                for _,m_,v_,b_ in st_:
+                    if m_:
+                        fu,fo=ket[v_],ket[b_];un=[round(float(F['x'][fu]),1),round(float(F['y'][fu]),1),round(float(F['zmin'][fu]),1)];ob_=[round(float(F['x'][fo]),1),round(float(F['y'][fo]),1),round(float(F['zmax'][fo]),1)]
+                        ab.append(dict(name=a['name'] if a.get('abseilen') else 'Abseilstelle',von=int(un[2]),bis=int(ob_[2]),baustein='Steile Wand',fels=0,eis=0,haken=0,markant=False,felder_von=v_,felder_bis=b_,abseilen=True,hoehe_m=int(round(ob_[2]-un[2])),unten=un,oben=ob_))
+                    else:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=v_,felder_bis=b_))
             pk=[punkt(*s.lokal(p['lat'],p['lon']),float(p['z']),r.get('verlauf')=='gelaende')[1] for p in r['wegpunkte']]
             s.routen_out.append(dict(id=r['id'],ziel=D['ziel'],name=r['name'],jahr=r.get('jahr'),erstbegeher=r.get('erstbegeher'),art=r.get('art','ROUTE'),wichtig=r.get('wichtig'),grad_original=r.get('grad_original'),grad_uiaa=r.get('grad_uiaa'),wert_fels=r['_wert'] if (r.get('verlauf')=='gelaende' and (r.get('wert_fels') or 0)<=2) else r.get('wert_fels'),wert_eis=r.get('wert_eis',0),stufe=r.get('stufe'),wand=w['kurz'] if w is not None else None,
                 laenge_m=int(sum(math.sqrt((b[0]-a[0])**2+(b[1]-a[1])**2+(b[2]-a[2])**2) for a,b in zip(L_,L_[1:]))),hoehenmeter=int(L_[-1][2]-L_[0][2]),felder=[int(f) for f in ket],wegpunkte=[dict(name=p.get('name'),x=round(o[0],1),y=round(o[1],1),z=p['z'],lat=p['lat'],lon=p['lon'],genau=p.get('genau')) for p,o in zip(r['wegpunkte'],pk)],

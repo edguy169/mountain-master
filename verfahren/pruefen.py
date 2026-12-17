@@ -51,7 +51,7 @@ def pruefen(nr):
     if not g_ok:Mliste.append('Gipfelhöhen')
     nb=set(zip(a.tolist(),b.tolist()));bad=0;st={'A':0,'B':0,'C':0}
     for r in D.routen:
-        k=r['felder'];br=sum(1 for x,y in zip(k,k[1:]) if (min(x,y),max(x,y)) not in nb);mx=int(D.F['fels'][k].max());st[r.get('stufe','C')]=st.get(r.get('stufe','C'),0)+1
+        k=r['felder'];br=sum(1 for x,y in zip(k,k[1:]) if (min(x,y),max(x,y)) not in nb);ohne=np.ones(len(k),bool);[ohne.__setitem__(slice(a_['felder_von'],a_['felder_bis']+1),False) for a_ in r['abschnitte'] if a_.get('abseilen') and a_.get('felder_bis',-1)>=a_.get('felder_von',0)];mx=int(D.F['fels'][np.array(k)[ohne]].max()) if ohne.any() else 0;st[r.get('stufe','C')]=st.get(r.get('stufe','C'),0)+1
         if br or mx!=r['wert_fels']:bad+=1;print('   Route %s: Lücken in der Kette %d, schwerstes Feld %d, Grad %s'%(r['name'],br,mx,r['wert_fels']))
     print('3. Routen %d (belegt %d, teilweise %d, geschätzt %d), davon fehlerhaft %d'%(len(D.routen),st['A'],st['B'],st['C'],bad))
     if bad:Mliste.append('Routen')

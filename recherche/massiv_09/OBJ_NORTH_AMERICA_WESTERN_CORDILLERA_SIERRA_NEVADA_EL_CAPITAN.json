@@ -4650,6 +4650,36 @@
     {
      "name": "Bänder und Rinnen",
      "von_z": 1442,
+     "bis_z": 1774,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": null
+    },
+    {
+     "name": "Abseilstelle",
+     "von_z": 1774,
+     "bis_z": 1870,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 96
+    },
+    {
+     "name": "Bänder und Rinnen",
+     "von_z": 1870,
      "bis_z": 1945,
      "baustein": "Leichter Fels",
      "fels": 2,
@@ -4664,7 +4694,7 @@
    ],
    "stufe": "C",
    "quellen": [],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json. Die schwerste Stelle (3) setzt das Programm auf das steilste Kletterfeld des Wegs.",
+   "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json. Die schwerste Stelle (3) setzt das Programm auf das steilste Kletterfeld des Wegs. Abseilstellen stehen dort, wo der Weg im Höhenmodell über Gelände ab 60 Grad führt. Die Felder behalten dort ihre eigene Schwierigkeit, im Aufstieg muss man sie klettern.",
    "verlauf": "gelaende"
   },
   {
@@ -4800,7 +4830,7 @@
    ],
    "stufe": "C",
    "quellen": [],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichtester Weg auf den Gipfel, Verlauf geschätzt. Steht nicht in daten/routen.json.",
+   "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichtester Weg auf den Gipfel, Verlauf geschätzt. Steht nicht in daten/routen.json.",
    "verlauf": "gelaende"
   }
  ]
