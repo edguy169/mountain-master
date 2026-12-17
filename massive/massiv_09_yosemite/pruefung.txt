@@ -1,4 +1,4 @@
-1. Felder 104905, Punkte im Gelände 17895492, Punkte in Wandnetzen 80475
+1. Felder 75854, Punkte im Gelände 17895492, Punkte in Wandnetzen 77249
    Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
 2. Gipfel El Capitan               echt  2307 Modell  2307 
 2. Gipfel Half Dome                echt  2694 Modell  2694 
@@ -10,5 +10,7 @@
 2. Gipfel Leaning Tower            echt  1787 Modell  1790 
 3. Routen 25 (belegt 7, teilweise 17, geschätzt 1), davon fehlerhaft 0
 4. Bekannte Lagerplätze 23, davon im Feld zu klein eingetragen 0 []
-6. Datenmenge 29.2 MB
-FERTIG: ja
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 29 (davon im Wandnetz 11) | höher als 110 m: im Wandnetz 0, im Gelände von oben 21 (dort lässt es das Gitter nicht feiner zu)
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0
+6. Datenmenge 25.9 MB
+FERTIG: nein, offen: Formregeln

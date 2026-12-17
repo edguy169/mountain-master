@@ -99,7 +99,7 @@
    "name": "El Capitan",
    "kurz": "elcap",
    "recherche": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN",
-   "null_ecke": 7,
+   "null_ecke": 7, "s_bereich": [-800, 1050],
    "fuss": [
     [
      37.74102,
@@ -167,17 +167,14 @@
      "name": "El Capitan, Südwestwand",
      "blick_grad": 45,
      "s": [
-      -640,
+      -800,
       0
      ]
     },
     {
      "name": "El Capitan, Südostwand",
      "blick_grad": 340,
-     "s": [
-      0,
-      1100
-     ]
+     "s": [0, 1050]
     }
    ]
   }

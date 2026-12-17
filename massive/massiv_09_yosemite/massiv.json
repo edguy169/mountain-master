@@ -353,15 +353,15 @@
    "name": "El Capitan, Südwestwand",
    "wand": "elcap",
    "mitte": [
-    3062.4,
-    5542.1,
-    1783.9
+    3032.7,
+    5501.2,
+    1805.4
    ],
    "blick_grad": 45,
-   "breite": 640,
+   "breite": 800,
    "hoehe": 948,
    "s": [
-    -640,
+    -800,
     0
    ]
   },
@@ -369,21 +369,21 @@
    "name": "El Capitan, Südostwand",
    "wand": "elcap",
    "mitte": [
-    3569.4,
-    5610.7,
-    1722.8
+    3555.4,
+    5611.2,
+    1724.6
    ],
    "blick_grad": 340,
-   "breite": 1100,
+   "breite": 1050,
    "hoehe": 892,
    "s": [
     0,
-    1100
+    1050
    ]
   }
  ],
- "felder": 104905,
- "felder_gelaende": 103141,
+ "felder": 75854,
+ "felder_gelaende": 74564,
  "routen": 25,
  "quellen": [
   {

@@ -6,6 +6,7 @@ from scipy import ndimage as ndi
 from scipy.spatial import cKDTree
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 from laden import konfig,arbeit,laden
+import form
 from pyproj import Transformer
 L=ctypes.CDLL(os.path.join(H,'kern.so'))
 FP=np.ctypeslib.ndpointer(np.float32,flags='C');IP=np.ctypeslib.ndpointer(np.int32,flags='C')
@@ -84,6 +85,32 @@ class Massiv:
         g=np.isfinite(WX);WZ=np.broadcast_to(hh[:,None],WX.shape).astype('f4')
         # wo sich Saeulen doch ueberholen, zaehlt die Wand nicht doppelt
         vor=np.zeros(WX.shape,bool);vor[:,1:]=((WX[:,1:]-WX[:,:-1])*tan[1:,0]+(WY[:,1:]-WY[:,:-1])*tan[1:,1])<.4;g&=~np.nan_to_num(vor,nan=0).astype(bool);WX[~g]=np.nan;WY[~g]=np.nan;WT[~g]=np.nan
+        # nur der Teil der Wand, in dem Routen laufen (s_bereich). Dann fehlende Saeulen und Loecher aus den Nachbarn und dem Hoehenmodell auffuellen,
+        # denn an Ecken der Fusslinie faellt sonst echter Fels aus der Wand von vorn
+        sv=ss-s0;ber=W.get('s_bereich')
+        if ber:
+            aus_s=(sv<ber[0])|(sv>ber[1]);g[:,aus_s]=False;WX[:,aus_s]=np.nan;WY[:,aus_s]=np.nan;WT[:,aus_s]=np.nan
+        for durchgang in range(2):
+            hat=g.any(0);cols=np.flatnonzero(hat)
+            if len(cols)<2:break
+            unten=g.argmax(0).astype('f8');oben=(nv-1-g[::-1].argmax(0)).astype('f8');alle=np.arange(cols[0],cols[-1]+1)
+            soll=np.zeros(g.shape,bool);vv=np.arange(nv)[:,None];soll[:,alle]=(vv>=np.round(np.interp(alle,cols,unten[cols]))[None,:])&(vv<=np.round(np.interp(alle,cols,oben[cols]))[None,:]);fehl=soll&~g
+            if not fehl.any():break
+            for v in np.flatnonzero(fehl.any(1)):
+                k=np.flatnonzero(g[v])
+                if len(k)<2:continue
+                f=np.flatnonzero(fehl[v]);f=f[(f>k[0])&(f<k[-1])];WX[v,f]=np.interp(f,k,WX[v,k]);WY[v,f]=np.interp(f,k,WY[v,k])
+            neu=fehl&np.isfinite(WX)
+            if not neu.any():break
+            vi,ui=np.nonzero(neu);tq=np.arange(-40,41,1.);PX=WX[vi,ui][:,None]+nor[ui,0][:,None]*tq;PY=WY[vi,ui][:,None]+nor[ui,1][:,None]*tq;PZ=np.maximum.accumulate(s.zbei(PX,PY),1);j=np.argmin(np.abs(PZ-hh[vi][:,None]),1)
+            WX[vi,ui]=PX[np.arange(len(vi)),j];WY[vi,ui]=PY[np.arange(len(vi)),j];g|=neu;WT[neu]=np.nanmedian(WT)
+            if True:
+                daneben=np.abs(PZ[np.arange(len(vi)),j]-hh[vi])>3;rnd=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0);w_=daneben&rnd[vi,ui];g[vi[w_],ui[w_]]=False;WX[vi[w_],ui[w_]]=np.nan;WY[vi[w_],ui[w_]]=np.nan
+        ii=np.clip(np.floor(np.nan_to_num(WY)/res).astype(int),0,s.ny-2);jj=np.clip(np.floor(np.nan_to_num(WX)/res).astype(int),0,s.nx-2);q4=np.stack([s.z[ii,jj],s.z[ii+1,jj],s.z[ii,jj+1],s.z[ii+1,jj+1]])
+        weg=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0)&((hh[:,None]<q4.min(0)-6)|(hh[:,None]>q4.max(0)+6));g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan      # Randpunkte muessen auf der Gelaendeflaeche liegen
+        cl,nc=ndi.label(g)      # nur das groesste zusammenhaengende Stueck ist die Wand, einzelne Stuecke daneben bleiben Gelaende
+        if nc>1:
+            gr=np.bincount(cl.ravel());gr[0]=0;weg=g&(cl!=gr.argmax());g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan
         # Flaechenrichtung, Steilheit und Groesse je Punkt
         def abl(A,ax):
             B=np.where(g,A,np.nan);d=np.full(A.shape,np.nan,'f4');sl=[slice(None)]*2
@@ -93,8 +120,8 @@ class Massiv:
         steil=np.degrees(np.arccos(np.clip(np.abs(cz)/ln,0,1))).astype('f4');steil[~g]=0;pix=np.sqrt(np.clip(ln,4,400)).astype('f4')
         st_gl=ndi.uniform_filter(np.where(g,steil,70),5);tg=np.where(g,WT,np.nan);tf=np.where(g,WT,np.nanmedian(WT))
         form=ndi.gaussian_filter1d(tf,3,axis=1)-ndi.gaussian_filter1d(tf,12,axis=1)     # tiefer als die Umgebung = Verschneidung, weiter vorn = Pfeiler
-        kl=np.ones(WX.shape,np.int32);kl[st_gl<52]=2;kl[form>2.]+=4;kl[form<-2.]+=8
-        riss=rausch(((ss-s0)[None,:]+0*WZ)/14,WZ/170,s.K['nr']+wi)*.75+rausch(((ss-s0)[None,:]+0*WZ)/45,WZ/60,s.K['nr']+9)*.25;kl[riss<.2]+=64;w_riss=riss
+        kl=np.ones(WX.shape,np.int32);kl[st_gl<52]=2   # Risse, Verschneidungen und Pfeiler sind Eigenschaften des Felds, keine eigenen Felder
+        riss=rausch(((ss-s0)[None,:]+0*WZ)/14,WZ/170,s.K['nr']+wi)*.75+rausch(((ss-s0)[None,:]+0*WZ)/45,WZ/60,s.K['nr']+9)*.25;w_riss=riss
         ar=g&(form<-9)&(ndi.uniform_filter1d(form,3,axis=1)<=ndi.minimum_filter1d(form,9,axis=1)+1.5);kl[ar]=16;gest=np.zeros(WX.shape,'u1');fest=np.full(WX.shape,s.K['gestein'].get('fest',1),'u1');sm=(ss-s0)[None,:]+0*WZ
         for i,fl in enumerate(s.K['gestein'].get('flaechen',[])):
             if fl.get('wand')==W['name']:
@@ -102,7 +129,7 @@ class Massiv:
         kl[~g]=0;S=np.where(kl==16,60,45).astype('f4');lab=np.zeros(WX.shape,np.int32)
         # kein Schachbrett: die Felder folgen den senkrechten Risssystemen des Gesteins, dafuer wird der Ort fuer das Zusammenwachsen leicht verzogen
         vz=rausch(sm/38,WZ/26,s.K['nr']+3)-.5;vs=rausch(sm/30,WZ/95,s.K['nr']+5)-.5;tx=tan[None,:,0]+0*WZ;ty=tan[None,:,1]+0*WZ
-        n=L.felder(nv,nu,f32(np.nan_to_num(WX)+tx*vs*34),f32(np.nan_to_num(WY)+ty*vs*34),f32(WZ*.62+vz*30),f32(cx/ln),f32(cy/ln),f32(cz/ln),np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,4,1.0,6,10)
+        n=L.felder(nv,nu,f32(np.nan_to_num(WX)+tx*vs*34),f32(np.nan_to_num(WY)+ty*vs*34),f32(WZ*.85+vz*26),f32(cx/ln),f32(cy/ln),f32(cz/ln),np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,4,1.0,6,10)
         return dict(riss=w_riss,name=W['name'],kurz=W['kurz'],W=W,nu=nu,nv=nv,ds=ds,dh=dh,h0=float(h0),s0=float(-s0),X=WX,Y=WY,Z=WZ,g=g,lab=lab,n=n,steil=steil,flaeche=ln.astype('f4'),kl=kl,form=form,grat=ar,gest=gest,fest=fest,sm=sm.astype('f4'),nor=nor,wi=wi)
     # ---------- alles zusammen ----------
     def bauen(s):
@@ -121,7 +148,42 @@ class Massiv:
         n0=L.felder(s.ny,s.nx,f32(xx),f32(yy),f32(s.z),s.n[0],s.n[1],s.n[2],np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,4,.8,5,6);s.lab=lab;s.n0=n0;print('Gelaendefelder',n0,flush=True)
         off=n0
         for w in s.W:w['off']=off;off+=w['n'];print('Wand',w['name'],'Felder',w['n'],'Punkte',int(w['g'].sum()),flush=True)
-        s.nf=off;s.steinlast();s.routen();s.maskenfelder();s.statistik();s.nachbarn()
+        s.nf=off;s.steinlast();s.routen();s.formen(True)
+        for runde in range(12):
+            s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+            if not s.umschlossen_weg():break
+            s.formen(False)      # danach nur noch zusammenlegen, sonst entstehen beim Teilen wieder Felder in Feldern
+        else:
+            s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+        for nach in range(3):      # Nachlese: was das Zusammenlegen zu hoch oder zu lang gemacht hat, noch einmal teilen
+            s.formen(True,8);s.formen(False,30);s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+            if not s.umschlossen_weg():break
+            s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+    def formen(s,teilen,runden=44):
+        # Formregeln (form.py): keine schmalen Streifen, hoechstens rund 100 m hoch
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
+        s.lab[s.maske]=-1;fp=np.where(s.boden==7,2,np.where(s.boden==8,3,s.grat.astype('u1'))).astype('u1');s.n0=form.formen(s.lab,xx,yy,s.z,area,s.steil,fp,teilen=teilen,runden=runden);s.grat=fp==1;s.boden[fp==3]=8
+        for w in s.W:
+            pk=[]
+            if 'D' in w:
+                g=w['g'];vu=np.argwhere(g);b3=cKDTree(np.stack([w['X'][g],w['Y'][g],w['Z'][g]*3],1))
+                for o in w['D'].get('orte',[]):
+                    if o['art']=='gipfel':continue
+                    x,y=s.lokal(o['lat'],o['lon']);q=b3.query([x,y,o['z']*3])
+                    if q[0]<120:pk.append(tuple(vu[q[1]]))
+            fp=w['grat'].astype('u1');w['n']=form.formen(w['lab'],np.nan_to_num(w['X']),np.nan_to_num(w['Y']),w['Z'],w['flaeche'],w['steil'],fp,w.get('RW'),pk,teilen=teilen,runden=runden);w['grat']=fp==1
+    def nummern(s):
+        s.lab[s.maske]=-1;s.n0=form.cc(s.lab);off=s.n0
+        for w in s.W:w['lab'][~w['g']]=-1;w['n']=form.cc(w['lab']);w['off']=off;off+=w['n']
+        s.nf=off
+    def umschlossen_weg(s):
+        # keine Felder in Feldern: was ganz in einem einzigen Feld steckt, gehoert dazu. Ausnahmen sind Wasser und die Orte aus der Recherche
+        ids=np.where(s.maske,s.masken_feld,s.lab);rand=np.zeros(s.nf,bool);rand[np.unique(np.r_[ids[0],ids[-1],ids[:,0],ids[:,-1]])]=True
+        frei=s.F['art']==3;frei[[o['feld'] for o in s.orte if o['art']!='gipfel']]=True;ziel=form.umschlossen(s.P,s.nf,rand,frei);n=0
+        m=np.arange(s.nf);ok=(ziel>=0)&(m<s.n0)&(ziel<s.n0);m[ok]=ziel[ok];n+=int(ok.sum());gm=~s.maske;s.lab[gm]=m[s.lab[gm]]
+        for w in s.W:
+            a,e=w['off'],w['off']+w['n'];mw=np.arange(s.nf);ok=(ziel>=0)&(mw>=a)&(mw<e)&(ziel>=a)&(ziel<e);mw[ok]=ziel[ok];n+=int(ok.sum());g=w['g'];w['lab'][g]=(mw[w['lab'][g]+a]-a).astype(np.int32)
+        s.umschl=int((ziel>=0).sum());print('umschlossen',s.umschl,'zusammengelegt',n,flush=True);return n>0
     def steinlast(s):
         gew=np.where((s.boden==0)&(s.steil>45),np.clip((s.steil-40)/20,.25,1.5),0).astype('f4');R=np.zeros(s.z.shape,'f4');L.steinschlag(s.ny,s.nx,f32(s.z),s.res,gew,R,6,7);s.R=R
     # ---------- Routen ----------
@@ -147,44 +209,36 @@ class Massiv:
                         if not g[v,u]:v,u=vu[baum.query([u*w['ds'],v*w['dh']])[1]]
                         if not weg or weg[-1]!=(v,u):weg.append((int(v),int(u)))
                 weg.append(px[-1]);pfade.append((r,weg))
+            nu_=lab.shape[1];RW=np.zeros(lab.shape,'u1');RA=np.zeros(lab.shape,np.int32);RP=np.zeros(lab.shape,'u1');w['abs']=[]
             for r,weg in pfade:
                 ab=r['abschnitte'];hz=np.array([w['h0']+v*w['dh'] for v,u in weg]);ai=np.clip(np.searchsorted([a['bis_z'] for a in ab],hz,side='left'),0,len(ab)-1)
-                ai=np.maximum.accumulate(ai)
+                ai=np.maximum.accumulate(ai);nr0=len(w['abs']);w['abs']+=[dict(a,_r=r['id']) for a in ab]
                 for k,(v,u) in enumerate(weg):
-                    a=ab[ai[k]];d=int(a['fels']);Lb=int(lab[v,u]);alt=w['wert'].get(Lb)
-                    if alt is None:w['wert'][Lb]=dict(fels=d,a=a,r=r['id'],ai=int(ai[k]));continue
-                    if alt['fels']==d:continue
-                    mf=lab==Lb
-                    if alt['r']==r['id'] and alt['ai']!=ai[k]:     # neuer Abschnitt derselben Route: Feld in der Hoehe teilen
-                        mm=mf&(np.arange(nv)[:,None]>=v)
-                    else:                                          # andere Route, mindestens einen Punkt anders: eigener Streifen
-                        pm=np.zeros(lab.shape,'u1')
-                        for kk in range(len(weg)):
-                            if ai[kk]==ai[k]:pm[weg[kk]]=1
-                        mm=mf&(cv2.dilate(pm,np.ones((5,5),'u1'))>0)
-                    if mm.sum()==0 or mm.sum()==mf.sum():
-                        if d>alt['fels']:w['wert'][Lb]=dict(fels=d,a=a,r=r['id'],ai=int(ai[k]))
-                        continue
-                    w['wert'][neu_feld(mm)]=dict(fels=d,a=a,r=r['id'],ai=int(ai[k]))
-            # Zusammenhang nach dem Teilen wiederherstellen
-            geaendert=True
-            for Lb in range(w['n']):
-                m=lab==Lb
-                if not m.any():continue
-                cl,nc=ndi.label(m)
-                if nc>1:
-                    gr=np.bincount(cl.ravel())[1:];haupt=1+int(np.argmax(gr))
-                    for c in range(1,nc+1):
-                        if c!=haupt:
-                            neu=neu_feld(cl==c)
-                            if Lb in w['wert']:w['wert'][neu]=w['wert'][Lb]
+                    a=ab[ai[k]];d=int(a['fels'])
+                    Lb=int(lab[v,u]);alt=int(RW[v,u]);ia=nr0+int(ai[k])+1
+                    if alt==0:
+                        mf=lab==Lb;RW[mf]=d;RA[mf]=ia
+                    elif alt!=d:
+                        mf=lab==Lb
+                        if w['abs'][RA[v,u]-1]['_r']==r['id']:mm=mf&(np.arange(nv)[:,None]>=v)      # neuer Abschnitt derselben Route: in der Hoehe teilen
+                        else:                                                                    # andere Route: das Feld zwischen beiden Linien teilen
+                            pn=np.array([weg[kk] for kk in range(len(weg)) if ai[kk]==ai[k] and lab[weg[kk]]==Lb]);po=np.argwhere(mf&(RP>0));pm=np.argwhere(mf)
+                            mm=np.zeros(lab.shape,bool)
+                            if len(po):
+                                nah=cKDTree(pn).query(pm)[0]<cKDTree(po).query(pm)[0];mm[pm[nah,0],pm[nah,1]]=True
+                            if not mm[v,u]:mm=mf&(np.abs(np.arange(nv)[:,None]-v)<=2)&(np.abs(np.arange(nu_)[None,:]-u)<=1)      # Kreuzung zweier Routen: eine kleine eigene Stelle
+                        if mm.sum()==0 or mm.sum()==mf.sum():
+                            if d>alt:RW[mf]=d;RA[mf]=ia
+                        else:lab[mm]=w['n'];w['n']+=1;RW[mm]=d;RA[mm]=ia
+                    RP[v,u]=1
+            w['RW']=RW;w['RA']=RA
             w['pfade']=pfade
         off=s.n0
         for w in s.W:w['off']=off;off+=w['n']
         s.nf=off
     # ---------- Angaben je Feld ----------
     def statistik(s):
-        n=s.nf;res=s.res;F={};neu=lambda t:np.zeros(n,t)
+        s.orte=[];n=s.nf;res=s.res;F={};neu=lambda t:np.zeros(n,t)
         for k,t in [('x','f4'),('y','f4'),('z','f4'),('flaeche','f4'),('zmin','f4'),('zmax','f4'),('serac','f4'),('stein','f4'),('law_hang','u4'),('law_1','u2'),('law_2','u2'),('law_3','u2'),('law_4','u2'),('routen','u2')]:F[k]=neu(t)
         for k in 'steil steil_leicht steil_schwer richtung art baustein boden gletscher gestein griffe haken fest fels eis anteil_eis lager law_richtung law_wand spalten spalten_richtung randkluft h_spalten grat wechte wechte_richtung wechte_mittel wechte_gross gefahr_law gefahr_stein gefahr_serac h_griffe h_haken h_fels h_eis h_fest h_gestein h_lager h_wechte wand'.split():F[k]=neu('u1')
         F['spalten_richtung'][:]=255;F['wechte_richtung'][:]=255;F['h_spalten'][:]=3;F['h_wechte'][:]=3;F['h_griffe'][:]=3;F['h_haken'][:]=3;F['h_fels'][:]=2;F['h_fest'][:]=3;F['h_gestein'][:]=1;F['h_lager'][:]=2
@@ -219,8 +273,10 @@ class Massiv:
             F['baustein'][sl]=np.select([stl<52,fo>2.5,gf<=2,stm<70],[10,15,13,12],16);F['lager'][sl]=np.where((stl<45)&(F['flaeche'][sl]>120),2,np.where(stl<52,1,0))
             ry=np.clip(np.round(np.nan_to_num(w['Y'])/res).astype(int),0,s.ny-1);rx=np.clip(np.round(np.nan_to_num(w['X'])/res).astype(int),0,s.nx-1);rw=s.R[ry,rx];rl=mit(rw);F['stein'][sl]=rl*.002;F['gefahr_stein'][sl]=np.select([rl>STEIN[2],rl>STEIN[1],rl>STEIN[0]],[3,2,1],0)
             # echte Routen: Werte der Recherche auf die Felder der Kette
-            for Lb,e in w['wert'].items():
-                a=e['a'];i=off+Lb;F['fels'][i]=e['fels'];F['h_fels'][i]=1
+            kmax=np.zeros(nn,np.int64)
+            if 'RW' in w:np.maximum.at(kmax,l,(w['RW'].astype(np.int64)*100000+w['RA'])[g])
+            for Lb in np.flatnonzero(kmax>0):
+                a=w['abs'][int(kmax[Lb]%100000)-1];i=off+Lb;F['fels'][i]=kmax[Lb]//100000;F['h_fels'][i]=1
                 if a.get('baustein') in BAUSTEIN:F['baustein'][i]=BAUSTEIN.index(a['baustein'])
                 if a.get('griffe'):F['griffe'][i]=a['griffe'];F['h_griffe'][i]=1
                 if a.get('haken'):F['haken'][i]=a['haken'];F['h_haken'][i]=1
@@ -288,6 +344,7 @@ class Massiv:
             s.reste=len(zus);P=np.unique(np.concatenate([P,np.array(zus)]),axis=0)
         F=s.F;dx=F['x'][P[:,1]]-F['x'][P[:,0]];dy=F['y'][P[:,1]]-F['y'][P[:,0]];dz=F['z'][P[:,1]]-F['z'][P[:,0]];s.P=P;s.Pl=np.clip(np.sqrt(dx*dx+dy*dy+dz*dz),1,65535).astype('u2');s.Pdz=np.clip(np.round(dz),-32768,32767).astype('i2')
         # Routen als Ketten von Feldern
+        s.routen_out=[]
         from scipy.sparse.csgraph import shortest_path
         nb={};[nb.setdefault(int(a),set()).add(int(b)) or nb.setdefault(int(b),set()).add(int(a)) for a,b in P]
         def bfs(a,b):

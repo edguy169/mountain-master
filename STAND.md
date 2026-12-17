@@ -24,6 +24,21 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 - Das private Artifact mit der Ansicht hat die Kennung `bfb36060-3187-4733-95f1-e59002ab7020`. Für ein neues Massiv `python3 ansicht/packen.py` laufen lassen und dasselbe Artifact um die neuen Dateien ergänzen, dann bleibt es bei einem Link.
 - Noch offen in der Ansicht: Muster für Spalten und Wechten (kommen mit dem Everest).
 
+## Nacharbeit zu Schritt 2 (17.12.2026), Form der Felder
+
+Regeln stehen in `REGELN.md` (Abschnitt 2, Form der Felder) und `verfahren/BAUPLAN.md`, gerechnet wird in `verfahren/form.py`, `pruefen.py` zählt mit (Punkt 7).
+
+| Zahl im Yosemite-Tal | vorher | nachher |
+|---|---|---|
+| Felder in Feldern | 10.535 | 0 |
+| Fehlende Säulen im Wandnetz El Capitan, abgerissene Stücke | mehrere Lücken, mehrere Stücke | 0 und 0 |
+| Zu schmale oder zu lange Felder | 478 allein am El Capitan | 29 im ganzen Tal, davon 11 im Wandnetz |
+| Felder höher als 110 m im Wandnetz | 23 | 0 |
+| Felder höher als 110 m im Gelände von oben | 385 | 21 |
+| Felder gesamt | 104.905 | 75.854 |
+
+Offen: Die letzten 29 zu schmalen Felder bekommt das Verfahren noch nicht weg (sie pendeln zwischen Teilen und Zusammenlegen), deshalb meldet die Prüfung `FERTIG: nein`. Die 21 hohen Felder im Gelände entstehen, wenn ein umschlossenes Feld höher liegt als das Feld drumherum. In der Wand von vorn ist links oben noch ein schmaler senkrechter Schlitz. Ein Bau dauert jetzt rund 5 Minuten statt einer.
+
 ## Was noch fehlt
 
 - Yosemite, wichtig für Schritt 2. `werkzeug/laender.py` hebt die genauen USGS-Höhen dort um 10,9 m an, weil es sie an die groben Copernicus-Daten angleicht. Das ist an der steilen Wand falsch (Gipfel El Capitan 2.317,5 statt 2.307 m). Beim Bau die Angleichung für Yosemite abschalten oder abziehen.
@@ -46,7 +61,7 @@ Nr. ist die Nummer aus `daten/massivliste.json`.
 | 6 | Berner Alpen | offen | | | |
 | 7 | Walliser Alpen | offen | | | |
 | 8 | Dolomiten | offen | | | |
-| 9 | Yosemite-Tal | fertig (Prüfung bestanden) | 104.905 | 7, 17, 1 (nur El Capitan) | Wandnetze für Half Dome und die übrigen Wände, siehe `massive/massiv_09_yosemite/offen.md` |
+| 9 | Yosemite-Tal | gebaut, Nacharbeit Form der Felder fast fertig (Prüfung meldet noch 29 zu schmale Felder) | 75.854 | 7, 17, 1 (nur El Capitan) | 29 zu schmale oder zu lange Felder (11 im Wandnetz), 21 Felder im Gelände von oben höher als 110 m, Wandnetze für Half Dome und die übrigen Wände |
 | 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
 | 11 | Annapurna | offen | | | |
 | 12 | Dhaulagiri | offen | | | |

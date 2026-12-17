@@ -1,6 +1,6 @@
 """Schritt 6: liest ein Massiv nur ueber das gespeicherte Format und prueft es nach Abschnitt 8 der Regeln. python3 verfahren/pruefen.py NN"""
 import sys,os,json,gzip,struct,glob,numpy as np
-H=os.path.dirname(os.path.abspath(__file__))
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 class Daten:
     def __init__(s,nr):
         I=json.load(open(os.path.join(H,'..','massive','index.json')));e=[x for x in I if x['nr']==nr][0];s.O=os.path.join(H,'..','massive',e['ordner'])+'/'
@@ -14,7 +14,7 @@ class Daten:
         d=gzip.decompress(open(s.O+'waende/%s.mmw'%kurz,'rb').read());assert d[:4]==b'MMW1';l=struct.unpack('<I',d[4:8])[0];k=json.loads(d[8:8+l]);n=k['nu']*k['nv'];o=8+l;sh=(k['nv'],k['nu'])
         k['X']=np.frombuffer(d,'<f4',n,o).reshape(sh);k['Y']=np.frombuffer(d,'<f4',n,o+4*n).reshape(sh);k['g']=np.frombuffer(d,'u1',n,o+8*n).reshape(sh)>0;k['feld']=np.frombuffer(d,'<u4',n,o+9*n).reshape(sh);k['steil']=np.frombuffer(d,'u1',n,o+13*n).reshape(sh);return k
 def pruefen(nr):
-    D=Daten(nr);K=D.kopf;M=[];py=K['pyramide'];gesehen=np.zeros(D.n,bool);ohne=0;risse=0;punkte=0;fein=py['stufen'][-1]['stufe'];raender={}
+    D=Daten(nr);K=D.kopf;Mliste=[];py=K['pyramide'];gesehen=np.zeros(D.n,bool);ohne=0;risse=0;punkte=0;fein=py['stufen'][-1]['stufe'];raender={}
     for st,L in py['vorhanden'].items():
         for X,Y in L:
             z,f=D.kachel(int(st),X,Y);punkte+=f.size;ohne+=int((f==0xFFFFFFFF).sum())+int((f>=D.n).sum())
@@ -41,19 +41,43 @@ def pruefen(nr):
     from scipy.sparse import coo_matrix;from scipy.sparse.csgraph import connected_components
     nc=connected_components(coo_matrix((np.ones(len(a)),(a,b)),shape=(D.n,D.n)),directed=False)[0]
     print('1. Felder %d, Punkte im Gelände %d, Punkte in Wandnetzen %d'%(D.n,punkte,wp));print('   Punkte ohne Feld: %d | Felder, die nirgends vorkommen: %d | Felder ohne Nachbarn: %d | Stücke: %d | Risse an Kachelrändern: %d | Randpunkte der Wandnetze neben der Geländefläche: %d'%(ohne,nie,allein,nc,risse,naht))
-    if ohne or nie or allein or nc!=1 or risse or naht:M.append('Felder oder Nähte')
+    if ohne or nie or allein or nc!=1 or risse or naht:Mliste.append('Felder oder Nähte')
     g_ok=True
     for o in D.orte:
         if o['art']=='gipfel':
             d=abs(o['hoehe_modell']-o['hoehe_echt']);print('2. Gipfel %-24s echt %5.0f Modell %5.0f %s'%(o['name'],o['hoehe_echt'],o['hoehe_modell'],'' if d<=30 else 'ZU WEIT'));g_ok&=d<=30
-    if not g_ok:M.append('Gipfelhöhen')
+    if not g_ok:Mliste.append('Gipfelhöhen')
     nb=set(zip(a.tolist(),b.tolist()));bad=0;st={'A':0,'B':0,'C':0}
     for r in D.routen:
         k=r['felder'];br=sum(1 for x,y in zip(k,k[1:]) if (min(x,y),max(x,y)) not in nb);mx=int(D.F['fels'][k].max());st[r.get('stufe','C')]=st.get(r.get('stufe','C'),0)+1
         if br or mx!=r['wert_fels']:bad+=1;print('   Route %s: Lücken in der Kette %d, schwerstes Feld %d, Grad %s'%(r['name'],br,mx,r['wert_fels']))
     print('3. Routen %d (belegt %d, teilweise %d, geschätzt %d), davon fehlerhaft %d'%(len(D.routen),st['A'],st['B'],st['C'],bad))
-    if bad:M.append('Routen')
+    if bad:Mliste.append('Routen')
     lg=[o for o in D.orte if o.get('lager') is not None and o['lager']>=2];lb=[o['name'] for o in lg if D.F['lager'][o['feld']]<2];print('4. Bekannte Lagerplätze %d, davon im Feld zu klein eingetragen %d %s'%(len(lg),len(lb),lb[:5]))
-    if lb:M.append('Lagerplätze')
-    print('6. Datenmenge %.1f MB'%D.mb);print('FERTIG: ja' if not M else 'FERTIG: nein, offen: '+', '.join(M));return not M
+    if lb:Mliste.append('Lagerplätze')
+    # Formregeln (form.py, Konzept P105): keine Felder in Feldern, keine schmalen Streifen, keine fehlenden Saeulen
+    import form,cv2;from scipy import ndimage as ndi
+    res=K['raster']['res'];nx,ny=K['raster']['nx'],K['raster']['ny'];mk=cv2.imread(D.O+K['maske'],0)>127 if K.get('maske') else np.zeros((ny,nx),bool)
+    S=np.zeros((D.n,11));lo=np.full(D.n,1e9);hi=np.full(D.n,-1e9);rand=np.zeros(D.n,bool);F=D.F
+    def dazu(l,x,y,z,ar):
+        nonlocal S,lo,hi
+        s_,a_,b_=form.summen(l.astype(np.int64),x,y,z,ar,D.n);S+=s_;lo=np.minimum(lo,a_);hi=np.maximum(hi,b_)
+    for X,Y in py['vorhanden'][str(fein)]:
+        z,f=D.kachel(fein,X,Y);i0,j0=Y*512,X*512;hh=min(512,ny-i0);ww=min(512,nx-j0);gy,gx=np.gradient(z,res);ar=res*res*np.sqrt(1+gx*gx+gy*gy);sel=~mk[i0:i0+hh,j0:j0+ww]
+        xx,yy=np.meshgrid((j0+np.arange(ww))*res,(i0+np.arange(hh))*res);dazu(f[:hh,:ww][sel],xx[sel],yy[sel],z[:hh,:ww][sel],ar[:hh,:ww][sel])
+        if i0==0:rand[f[0,:ww]]=True
+        if j0==0:rand[f[:hh,0]]=True
+        if i0+513>=ny:rand[f[ny-1-i0,:min(513,nx-j0)]]=True
+        if j0+513>=nx:rand[f[:min(513,ny-i0),nx-1-j0]]=True
+    fehl=0;stuecke=0
+    for k in K.get('wandnetze',[]):
+        W=D.wand(k);g=W['g'];Z=(W['h0']+np.arange(W['nv'])*W['dh'])[:,None]+0*W['X'];Xn=np.where(g,W['X'],np.nan);Yn=np.where(g,W['Y'],np.nan)
+        dux=np.gradient(Xn,axis=1);duy=np.gradient(Yn,axis=1);dvx=np.gradient(Xn,axis=0);dvy=np.gradient(Yn,axis=0);dh=W['dh'];ar=np.sqrt((duy*dh)**2+(dux*dh)**2+(dux*dvy-duy*dvx)**2);ar=np.where(np.isfinite(ar),np.clip(ar,4,400),W['ds']*dh)
+        dazu(W['feld'][g],W['X'][g],W['Y'][g],Z[g],ar[g]);hat=g.any(0);c=np.flatnonzero(hat);fehl+=int((~hat[c[0]:c[-1]+1]).sum());stuecke+=ndi.label(g)[1]-1
+    M=form.masse(S,lo,hi);ortf=[o['feld'] for o in D.orte if o['art']!='gipfel'];frei=(F['grat']==1)|(F['art']==3)|(F['art']==0);frei[ortf]=True;eng,hoch=form.verstoss(M,frei)
+    fr2=F['art']==3;fr2[ortf]=True;um=int((form.umschlossen(np.stack([a,b],1),D.n,rand,fr2)>=0).sum());hw=int((hoch&(F['wand']>0)).sum());hg=int((hoch&(F['wand']==0)).sum());ne=int(eng.sum())
+    print('7. Felder in Feldern: %d (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: %d (davon im Wandnetz %d) | höher als %d m: im Wandnetz %d, im Gelände von oben %d (dort lässt es das Gitter nicht feiner zu)'%(um,ne,int((eng&(F['wand']>0)).sum()),form.HOCH,hw,hg))
+    print('   Fehlende Säulen in Wandnetzen: %d | abgerissene Stücke: %d'%(fehl,stuecke))
+    if um or ne or hw or fehl or stuecke:Mliste.append('Formregeln')
+    print('6. Datenmenge %.1f MB'%D.mb);print('FERTIG: ja' if not Mliste else 'FERTIG: nein, offen: '+', '.join(Mliste));return not Mliste
 if __name__=='__main__':sys.exit(0 if pruefen(int(sys.argv[1])) else 1)

@@ -14,6 +14,11 @@ Stand 17.12.2026. Prüfung nach Abschnitt 8 der Regeln steht in `pruefung.txt` (
 - Steinschlag nach der Formel aus der Probe. Die Grenzen der drei Stufen sind noch nicht an Unfallzahlen geeicht.
 - Gipfel, deren Koordinaten in der Liste ungenau waren, sind auf den passenden Hochpunkt in der Nähe gesetzt (in `orte.json` als geschätzt markiert).
 
+## Stand nach der Nacharbeit (Form der Felder)
+- 75.854 Felder. 0 Felder in Feldern, 0 fehlende Säulen, 0 abgerissene Stücke, 0 zu hohe Felder im Wandnetz.
+- Noch 29 zu schmale oder zu lange Felder (11 im Wandnetz) und 21 Felder im Gelände von oben über 110 m. Die Zahlen weiter unten zu hohen Feldern sind damit überholt.
+- Wanderwege sind wie Gratfelder von der Breitenregel ausgenommen, weil ein Weg von Natur aus schmal ist. Schmale Reste neben einem Weg oder Grat gehören jetzt zu dessen Feld.
+
 ## Was fehlt
 - **Wandnetze für die übrigen Wände.** Half Dome, Sentinel Rock, Washington Column, Lost Arrow, Middle Cathedral Rock, Leaning Tower und Mount Watkins sind bisher nur Gelände von oben. Dort sind 385 Felder höher als 110 m, weil eine Gitterzelle in der senkrechten Wand so hoch ist. Abhilfe ist je Wand eine Fußlinie in `verfahren/konfig/massiv_09.json`, den Rest macht das Verfahren.
 - Im Wandnetz des El Capitan sind 23 schmale Felder höher als 110 m. Die Westwand links des West Buttress ist nur stückweise im Wandnetz.

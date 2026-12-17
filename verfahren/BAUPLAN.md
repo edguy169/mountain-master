@@ -66,6 +66,15 @@ Die Recherche liefert je Ziel eine Datei `recherche/massiv_NN/ZIEL.json` nach `r
 
 Einträge mit `ATTEMPT` werden als Versuch gespeichert und formen Felder genauso.
 
+## Form der Felder (`form.py`, nach Schritt 4)
+
+Dieselben Regeln benutzen `bau.py` und `pruefen.py` (REGELN Abschnitt 2, Konzept P105).
+
+1. **Formen.** Je Raster (Gelände von oben, jedes Wandnetz) im Wechsel teilen und zusammenlegen, bis nichts mehr zu tun ist. Zu hohe Felder werden nach der Höhe geteilt, zu lange entlang ihrer Längsachse. Zu schmale kommen zu dem Nachbarn, mit dem das neue Feld die Regeln hält und dessen Steilheit am besten passt, dann zählt die längste gemeinsame Grenze. Länge und Breite kommen aus der Verteilung der Punkte im Raum (Länge ist die Hauptachse, Breite ist Fläche durch Länge).
+2. **Umschlossene Felder.** Auf der fertigen Nachbarliste alle Felder und Gruppen suchen, die nur über ein einziges Feld am Rest hängen und den Rand des Massivs nicht berühren, und sie diesem Feld geben. Danach neu nummerieren, Angaben und Nachbarn neu rechnen, wiederholen bis 0.
+3. **Wandnetz ohne Lücken.** In `wand()` werden die Säulenrichtungen stark geglättet, damit sie sich an Ecken nicht kreuzen. Was trotzdem fehlt, wird zeilenweise aus den Nachbarsäulen gefüllt und auf die Geländefläche in der gewollten Höhe gesetzt. `s_bereich` in der Konfig begrenzt das Wandnetz auf den Teil mit Routen, nur das größte zusammenhängende Stück bleibt.
+4. **Routen.** Die Werte der Routen liegen je Punkt des Wandnetzes vor, nicht je Feldnummer. So bleiben sie beim Teilen und Zusammenlegen erhalten.
+
 ## Prüfung (Schritt 6)
 
 Nach Abschnitt 8 der Regeln, über das gespeicherte Format gelesen, nicht über den Arbeitsordner.
@@ -74,4 +83,5 @@ Nach Abschnitt 8 der Regeln, über das gespeicherte Format gelesen, nicht über 
 2. Gipfelhöhen auf 30 m.
 3. Jede Route durchgehend (Nachbarn), schwerstes Feld gleich Grad.
 4. Bekannte Lager auf Normalwegen haben Lagerplatz mindestens 2, markante Gefahrenstellen haben Stufe mindestens 2.
+7. Formregeln: 0 Felder in Feldern (außer Wasser und Orten), 0 zu schmale oder zu lange Felder, 0 zu hohe Felder im Wandnetz, 0 fehlende Säulen und 0 abgerissene Stücke in Wandnetzen.
 5. und 6. macht die Ansicht (Bildschirmfotos, Fehler, Ladezeit). Datenmenge je Massiv steht im Bericht.

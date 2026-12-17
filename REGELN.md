@@ -39,6 +39,12 @@ Maßgeblich ist `konzept/Konzept_v141.txt`. Wichtige Stellen per Suche: "Berge a
   - Gefahren nach Abschnitt 4
   - Herkunft je Angabe (gemessen, belegt, berechnet, geschätzt)
 
+### Form der Felder (P105, gilt für jedes Massiv, geprüft von `verfahren/pruefen.py`)
+- **Keine Felder in Feldern.** Ein Feld oder eine Gruppe von Feldern, die ganz von einem einzigen anderen Feld umschlossen ist, gehört zu diesem Feld, auch wenn der Untergrund anders ist. Das wird wiederholt, bis keins mehr übrig ist. Ausnahmen sind nur echte Lagerplätze und Bänder aus `orte.json` und Wasser.
+- **Keine schmalen Streifen.** Jedes Feld ist im Schnitt mindestens 10 m breit, höchstens dreimal so lang wie breit (egal in welcher Richtung) und höchstens rund 100 m hoch. Ausgenommen sind Gratfelder, Wanderwege und die Ausnahmen von oben. Zu schmale Felder kommen zu dem Nachbarn, der in der Schwierigkeit am besten passt, bei Gleichstand zu dem mit der längsten gemeinsamen Grenze. Zu hohe und zu lange werden quer geteilt. Ein Riss ist nur eine Eigenschaft des Felds (Gelände, Griffe, Haken) und bekommt kein eigenes Feld. An steilen Wänden ohne Wandnetz gilt das, so weit es das Gitter zulässt.
+- **Keine fehlenden Säulen in der Wand von vorn.** Ein Wandnetz ist innerhalb seiner Wand lückenlos, auch um Ecken der Fußlinie herum. Fehlende Säulen werden aus ihren Nachbarn und dem Höhenmodell aufgefüllt. Einzelne Stücke abseits der Wand, in denen keine Route läuft, bleiben Gelände von oben.
+- Wird ein Routenfeld mit einem anderen zusammengelegt, gilt der Wert der Route. Felder zweier Routen mit verschiedenem Wert werden nie zusammengelegt. Kreuzen sich zwei solche Routen, bekommt die Kreuzung eine kleine eigene Stelle.
+
 ## 3. Routen und Griffe
 - Auf Fotos und Höhendaten sieht man keine Griffe. Die Griffe kommen deshalb aus dem Klettergrad der echten Route, abseits davon aus Gestein und Steilheit. Grade werden recherchiert.
 - Umrechnung UIAA in Feldwert I=1, II=2, III=3, IV=4, V=5, VI=6, VII=7, VIII bis X=8, XI=9, XII=10. 9 nur mit Beleg für genau diese Stelle, 10 nie auf einer Route.

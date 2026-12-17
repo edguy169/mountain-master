@@ -98,3 +98,13 @@ void steinschlag(int h,int w,const float*z,float res,const float*gew,float*R,int
         cur=t; prev=d; if(v2>9.f) R[cur]+=g0; }
     } }
 }
+
+/* Jedes zusammenhaengende Stueck gleicher Nummer bekommt eine eigene, dichte Nummer. lab wird ueberschrieben, -1 bleibt. Rueckgabe Zahl der Felder. */
+int zusammenhang(int h,int w,int32_t*lab){
+  long n=(long)h*w; int32_t*neu=malloc(sizeof(int32_t)*n); long*q=malloc(sizeof(long)*n); int nf=0; const int di[4]={-1,1,0,0},dj[4]={0,0,-1,1};
+  for(long i=0;i<n;i++) neu[i]=-1;
+  for(long p0=0;p0<n;p0++){ if(lab[p0]<0||neu[p0]>=0) continue; long a=0,b=0; q[b++]=p0; neu[p0]=nf; int l0=lab[p0];
+    while(a<b){ long p=q[a++]; int i=p/w,j=p%w; for(int d=0;d<4;d++){ int ii=i+di[d],jj=j+dj[d]; if(ii<0||jj<0||ii>=h||jj>=w) continue; long t=(long)ii*w+jj; if(neu[t]<0&&lab[t]==l0){neu[t]=nf;q[b++]=t;} } }
+    nf++; }
+  memcpy(lab,neu,sizeof(int32_t)*n); free(neu); free(q); return nf;
+}
