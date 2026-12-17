@@ -106,8 +106,15 @@ class Massiv:
             WX[vi,ui]=PX[np.arange(len(vi)),j];WY[vi,ui]=PY[np.arange(len(vi)),j];g|=neu;WT[neu]=np.nanmedian(WT)
             if True:
                 daneben=np.abs(PZ[np.arange(len(vi)),j]-hh[vi])>3;rnd=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0);w_=daneben&rnd[vi,ui];g[vi[w_],ui[w_]]=False;WX[vi[w_],ui[w_]]=np.nan;WY[vi[w_],ui[w_]]=np.nan
-        ii=np.clip(np.floor(np.nan_to_num(WY)/res).astype(int),0,s.ny-2);jj=np.clip(np.floor(np.nan_to_num(WX)/res).astype(int),0,s.nx-2);q4=np.stack([s.z[ii,jj],s.z[ii+1,jj],s.z[ii,jj+1],s.z[ii+1,jj+1]])
-        weg=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0)&((hh[:,None]<q4.min(0)-6)|(hh[:,None]>q4.max(0)+6));g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan      # Randpunkte muessen auf der Gelaendeflaeche liegen
+        for v in range(nv):      # schmale Schlitze in einer Zeile (bis 5 Punkte) schliessen
+            k=np.flatnonzero(g[v])
+            if len(k)<2:continue
+            for a_,b_ in zip(k[:-1],k[1:]):
+                if 1<b_-a_<=6:
+                    f=np.arange(a_+1,b_);WX[v,f]=np.interp(f,[a_,b_],[WX[v,a_],WX[v,b_]]);WY[v,f]=np.interp(f,[a_,b_],[WY[v,a_],WY[v,b_]]);WT[v,f]=WT[v,a_];g[v,f]=True
+        for _ in range(5):      # mehrmals, weil nach dem Wegnehmen neue Randpunkte entstehen
+            ii=np.clip(np.floor(np.nan_to_num(WY)/res).astype(int),0,s.ny-2);jj=np.clip(np.floor(np.nan_to_num(WX)/res).astype(int),0,s.nx-2);q4=np.stack([s.z[ii,jj],s.z[ii+1,jj],s.z[ii,jj+1],s.z[ii+1,jj+1]])
+            weg=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0)&((hh[:,None]<q4.min(0)-6)|(hh[:,None]>q4.max(0)+6));g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan      # Randpunkte muessen auf der Gelaendeflaeche liegen
         cl,nc=ndi.label(g)      # nur das groesste zusammenhaengende Stueck ist die Wand, einzelne Stuecke daneben bleiben Gelaende
         if nc>1:
             gr=np.bincount(cl.ravel());gr[0]=0;weg=g&(cl!=gr.argmax());g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan
@@ -155,8 +162,8 @@ class Massiv:
             s.formen(False)      # danach nur noch zusammenlegen, sonst entstehen beim Teilen wieder Felder in Feldern
         else:
             s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
-        for nach in range(3):      # Nachlese: was das Zusammenlegen zu hoch oder zu lang gemacht hat, noch einmal teilen
-            s.formen(True,8);s.formen(False,30);s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+        for nach in range(6):      # Nachlese: was das Zusammenlegen zu hoch oder zu lang gemacht hat, noch einmal teilen
+            s.formen(True,10);s.formen(False,60);s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
             if not s.umschlossen_weg():break
             s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
     def formen(s,teilen,runden=44):
@@ -171,7 +178,7 @@ class Massiv:
                     if o['art']=='gipfel':continue
                     x,y=s.lokal(o['lat'],o['lon']);q=b3.query([x,y,o['z']*3])
                     if q[0]<120:pk.append(tuple(vu[q[1]]))
-            fp=w['grat'].astype('u1');w['n']=form.formen(w['lab'],np.nan_to_num(w['X']),np.nan_to_num(w['Y']),w['Z'],w['flaeche'],w['steil'],fp,w.get('RW'),pk,teilen=teilen,runden=runden);w['grat']=fp==1
+            fp=w['grat'].astype('u1');w['flaeche']=form.wandflaeche(w['X'],w['Y'],w['g'],w['ds'],w['dh']);w['n']=form.formen(w['lab'],np.nan_to_num(w['X']),np.nan_to_num(w['Y']),w['Z'],w['flaeche'],w['steil'],fp,w.get('RW'),pk,teilen=teilen,runden=runden,pfad=w.get('RP'),mit=(w['RW'],w['RA']) if 'RW' in w else ());w['grat']=fp==1
     def nummern(s):
         s.lab[s.maske]=-1;s.n0=form.cc(s.lab);off=s.n0
         for w in s.W:w['lab'][~w['g']]=-1;w['n']=form.cc(w['lab']);w['off']=off;off+=w['n']
@@ -231,7 +238,7 @@ class Massiv:
                             if d>alt:RW[mf]=d;RA[mf]=ia
                         else:lab[mm]=w['n'];w['n']+=1;RW[mm]=d;RA[mm]=ia
                     RP[v,u]=1
-            w['RW']=RW;w['RA']=RA
+            w['RW']=RW;w['RA']=RA;w['RP']=RP
             w['pfade']=pfade
         off=s.n0
         for w in s.W:w['off']=off;off+=w['n']

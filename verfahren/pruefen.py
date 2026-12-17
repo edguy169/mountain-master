@@ -73,6 +73,7 @@ def pruefen(nr):
     for k in K.get('wandnetze',[]):
         W=D.wand(k);g=W['g'];Z=(W['h0']+np.arange(W['nv'])*W['dh'])[:,None]+0*W['X'];Xn=np.where(g,W['X'],np.nan);Yn=np.where(g,W['Y'],np.nan)
         dux=np.gradient(Xn,axis=1);duy=np.gradient(Yn,axis=1);dvx=np.gradient(Xn,axis=0);dvy=np.gradient(Yn,axis=0);dh=W['dh'];ar=np.sqrt((duy*dh)**2+(dux*dh)**2+(dux*dvy-duy*dvx)**2);ar=np.where(np.isfinite(ar),np.clip(ar,4,400),W['ds']*dh)
+        ar=form.wandflaeche(W['X'],W['Y'],g,W['ds'],W['dh'])
         dazu(W['feld'][g],W['X'][g],W['Y'][g],Z[g],ar[g]);hat=g.any(0);c=np.flatnonzero(hat);fehl+=int((~hat[c[0]:c[-1]+1]).sum());stuecke+=ndi.label(g)[1]-1
     M=form.masse(S,lo,hi);ortf=[o['feld'] for o in D.orte if o['art']!='gipfel'];frei=(F['grat']==1)|(F['art']==3)|(F['art']==0);frei[ortf]=True;eng,hoch=form.verstoss(M,frei)
     fr2=F['art']==3;fr2[ortf]=True;um=int((form.umschlossen(np.stack([a,b],1),D.n,rand,fr2)>=0).sum());hw=int((hoch&(F['wand']>0)).sum());hg=int((hoch&(F['wand']==0)).sum());ne=int(eng.sum())
