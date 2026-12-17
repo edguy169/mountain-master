@@ -1,4 +1,4 @@
-Mountain Master Konzept v163
+Mountain Master Konzept v164
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -7630,64 +7630,86 @@ Regeln für den Expeditionstopf
 
 Verträge mit Verlag, Presse und Film. Wie frei das Geld ist, hängt davon ab, ob man bisher geliefert hat.
 
- Vertrag            Was mit dem Vorschuss ist               Wer ihn bekommt
+ Vertrag             Was mit dem Vorschuss ist                     Wer ihn bekommt
 
- Frei               Alles gehört sofort dir                 Wer schon mindestens drei Verträge erfüllt
-                                                            hat
+ Frei                Alles gehört sofort dir                       Wer schon mindestens drei Verträge
+                                                                   erfüllt hat
 
- Erst die Tour,     Zuerst zahlt er die Expedition, was     Der Normalfall, ab dem ersten erfüllten
- Rest für dich      übrig bleibt, gehört dir                Vertrag
+ Erst die Tour,      Zuerst zahlt er die Expedition, was übrig     Der Normalfall, ab dem ersten
+ Rest für dich       bleibt, gehört dir                            erfüllten Vertrag
 
- Nur für die        Der Rest geht zurück                    Neulinge und wer zuletzt nicht geliefert hat
- Tour
+ Nur für die Tour    Der Rest geht zurück                          Neulinge
 
     •   Im Vertrag stehen das Ziel und eine einzige Frist, nämlich das fertige Buch in drei Jahren. Der Stil
         steht nicht drin. Wer den Berg klein und billig macht, behält also mehr. Ein anderes Buch zählt
         nur, wenn der Verlag zustimmt.
-    •   Der Vorschuss ist die Hälfte von dem, was der Verlag erwartet. Den Rest gibt es in den zwölf
-        Monaten nach dem Erscheinen.
+    •   Der Vorschuss ist die Hälfte von dem, was der Verlag erwartet. Er rechnet dabei mit einem
+        Erfolg am Ziel (P143). Den Rest gibt es in den zwölf Monaten nach dem Erscheinen.
     •   Der Gipfel ist dem Verlag egal, er will ein Buch, das sich verkauft. Wie viel es einbringt,
-        entscheidet der Ruhm. Ein knappes Überleben zählt dort wie ein Rekord mal 2, ein Drama kann
-        sich also besser verkaufen als ein glatter Gipfel.
+        entscheidet vor allem die Geschichte (P143).
     •   Ist das Geld weg, bevor die Tour bezahlt ist, verbietet das Spiel nichts. Es zeigt, wie viel für die
         Tour noch fehlt. Man kann sie billiger planen, andere Geldgeber suchen, einen Kredit nehmen,
         etwas verkaufen oder einmal um ein Jahr Aufschub bitten.
-    •   Wer nicht liefert, zahlt alles zurück. Geht das nicht, wird es eine normale Schuld. Danach gibt es
-        nur noch strenge Verträge, bis wieder einer erfüllt ist.
+    •   Wer nicht liefert, zahlt alles zurück. Geht das nicht, wird es eine normale Schuld. Danach gilt
+        dasselbe wie nach einem Flop.
     •   Andere Kletterer stecken genauso in solchen Verträgen. Offene Verträge zählen bei ihren
         Entscheidungen mit. Stirbt jemand, endet der Vertrag. Was im Expeditionstopf noch da ist, geht
         zurück, von der Familie holt der Verlag nichts. Ein Partner von der Tour kann das Buch
         übernehmen.
 
-Was es einbringt (P143, Vorschlag, noch nicht bestätigt). Alles ist Ruhm mal eine feste Zahl. Es zählt der
-Ruhm nach der Tour.
+Flop. Bringt das Buch weniger ein als den Vorschuss, darf man ihn behalten, aber kein Verlag, keine
+Zeitung und kein Sender zahlt danach noch einen Vorschuss. Bücher schreiben und Vorträge halten kann
+man weiter, bezahlt wird nur, was sich verkauft. Das endet erst, wenn eine Tour wieder eine Geschichte
+ab 200 Punkten bringt.
 
- Art                      Ruhm mal       Ab Ruhm       Bei 440, im       Bei 3.000,        Bei 5.000,
-                                                       ganzen Land       weltweit          Legende
-                                                       bekannt           bekannt
+Zwei Sorten Geldgeber. Verlag, Presse, Film und Werbung wollen verdienen und schauen nur auf Ruhm
+und Geschichte. Förderer, Vereine und Staaten wollen, dass der Berg bestiegen wird, und schauen auf
+Ansehen und Ziel. Ein Flop ist ihnen egal. Die beiden laufen nebeneinander, man kann also mit einem
+Förderer zurückkommen.
 
- Buch                     30 M           300           13.200 M          90.000 M          150.000 M
+Was es einbringt (P143). Wert der Tour = 10 M mal Ruhm plus 20 M mal Geschichte. Die Zahlen sind
+Startwerte.
 
- Vortrag, ein Abend       0,50 M         100           220 M             1.500 M           2.500 M
+ Was passiert ist                                         Punkte für die Geschichte
 
- Interviews und           2M             100           880 M             6.000 M           10.000 M
- Artikel zu einer Tour
-
+ Rekord, etwa eine Erstbesteigung                         Wie beim Ruhm, Berg mal Rekord
 
                                                                                                      136 / 184
- Art                      Ruhm mal        Ab Ruhm     Bei 440, im      Bei 3.000,         Bei 5.000,
-                                                      ganzen Land      weltweit           Legende
-                                                      bekannt          bekannt
+ Was passiert ist                                         Punkte für die Geschichte
 
- Exklusivrechte vor       10 M            300         4.400 M          30.000 M           50.000 M
- der Tour
 
- Film                     20 M            2.000       Keiner           60.000 M           100.000 M
 
- Werbung, im Jahr         10 M            300         4.400 M          30.000 M           50.000 M
+ Drama, also Unglück, Rettung oder knappes                Berg mal 2, kommt obendrauf
+ Überleben
 
-   •      Ohne neue Geschichte die Hälfte. Das gilt für Bücher und Vorträge, wenn die Tour selbst keinen
-          Ruhm gebracht hat, und für das zweite Buch über dieselbe Tour.
+ Gipfel ohne Rekord                                       Berg mal 0,5
+
+ Nichts davon, etwa vier Wochen im Zelt gewartet          0
+
+
+
+ Art                            Anteil am Wert der Tour       Im ganzen Land          Weltstar, Ruhm
+                                                              bekannt, Ruhm 440,      3.000, Geschichte
+                                                              Geschichte 400          2.700
+
+ Buch                           Ganz                          12.400 M                84.000 M
+
+ Vortrag, ein Abend             Ein Sechzigstel               210 M                   1.400 M
+
+ Interviews und Artikel         Ein Fünfzehntel               830 M                   5.600 M
+ danach
+
+ Exklusivrechte                 Ein Drittel                   4.100 M                 28.000 M
+
+ Film, ab Ruhm 2.000            Zwei Drittel                  Keiner                  56.000 M
+
+ Werbung im Jahr, ab Ruhm       Nur der Name, 10 M mal        4.400 M                 30.000 M
+ 300                            Ruhm
+
+   •      Beispiele für ein Buch. Ein Unbekannter mit Ruhm 50 und einer großen Erstbesteigung (400
+          Punkte) bekommt 8.500 M. Ohne jede Geschichte bekommt ein Weltstar 30.000 M und jemand
+          mit Ruhm 440 4.400 M. Beides liegt unter dem üblichen Vorschuss und ist damit ein Flop.
+   •      Das zweite Buch über dieselbe Tour bringt nur die Hälfte.
    •      Zeit. Ein Buch dauert vier Monate. Auf einer Vortragsreise schafft man 20 Abende im Monat,
           höchstens 40 im Jahr. Für den Film muss die Kamera mit auf den Berg.
 
@@ -7696,54 +7718,56 @@ Was der alte Plan je Geldgeber festlegt
 Der Aufbau stammt aus dem alten Regelwerk (§ 61.7.2 bis 61.7.5). Summen und Mindestwerte werden
 erst festgelegt, wenn Geld, Ansehen und Ruhm im Spiel getestet sind (A7).
 
- Geldgeber               Wen er nimmt               Wie viele     Was sonst gilt
+ Geldgeber                Wen er nimmt             Wie viele       Was sonst gilt
 
- Verein                  Nur eigenes Land, die      Je nach       Jahresbudget und ein Ziel, wie viele
-                         passendsten Kletterer,     Größe,        Touren im Jahr er in der Region und
-                         ohne Mitgliedschaft        klein oder    im Ausland macht
-                         (P133)                     groß
+ Verein                   Nur eigenes Land, die    Je nach         Jahresbudget und ein Ziel, wie viele
+                          passendsten Kletterer,   Größe,          Touren im Jahr er in der Region und
+                          ohne Mitgliedschaft      klein oder      im Ausland macht
+                          (P133)                   groß
 
- Staat                   Eigenes Land               Fester        Wie beim Verein, aber wer im Kader
-                                                    Kader         ist, darf nichts Eigenes planen
-                                                    möglich
-
- Privater Förderer       Wer das                    1 bis 3       Jahresbudget und Höchstbetrag je
-                         Mindestansehen hat                       Person. Man darf nebenher andere
-                         und zu ihm passt, etwa                   Geldgeber haben
-                         junge Leute
-
- Firma                   Wer das                    1 bis         Gehalt und Expeditionsgeld sind
-                         Mindestansehen hat         mehrere       getrennt
-                         und das richtige Profil,
-                         etwa Bigwall
-
- Medien                  Wer eine gute              Je Vertrag    Gilt für ein Projekt oder eine Art von
-                         Geschichte hat             festgelegt    Projekten. Bei mehreren Bewerbern
-                                                                  bekommt einer den Hauptvertrag
-
-Vereine haben verschiedene Schwerpunkte. Ein Land kann mehrere Vereine haben, die ganz
-Verschiedenes wollen. Wichtigstes Beispiel ist Japan, wo manche Vereine alpin planen und andere auf
-den Himalaya gehen. Wer zu welchem Verein passt, hängt also von den eigenen Zielen ab.
+ Staat                    Eigenes Land             Fester          Wie beim Verein, aber wer im Kader
+                                                   Kader           ist, darf nichts Eigenes planen
+                                                   möglich
 
 
 
 
                                                                                                     137 / 184
-Chronik und Rekorde
+ Geldgeber               Wen er nimmt               Wie viele      Was sonst gilt
+
+ Privater Förderer       Wer das                    1 bis 3        Jahresbudget und Höchstbetrag je
+                         Mindestansehen hat                        Person. Man darf nebenher andere
+                         und zu ihm passt, etwa                    Geldgeber haben
+                         junge Leute
+
+ Firma                   Wer das                    1 bis          Gehalt und Expeditionsgeld sind
+                         Mindestansehen hat         mehrere        getrennt
+                         und das richtige Profil,
+                         etwa Bigwall
+
+ Medien                  Wer eine gute              Je Vertrag     Gilt für ein Projekt oder eine Art von
+                         Geschichte hat             festgelegt     Projekten. Bei mehreren Bewerbern
+                                                                   bekommt einer den Hauptvertrag
+
+Vereine haben verschiedene Schwerpunkte. Ein Land kann mehrere Vereine haben, die ganz
+Verschiedenes wollen. Wichtigstes Beispiel ist Japan, wo manche Vereine alpin planen und andere auf
+den Himalaya gehen. Wer zu welchem Verein passt, hängt also von den eigenen Zielen ab.
+
+Chronik und Rekorde
 Jede Tour wird ein Eintrag in der Chronik (P32). Auch Versuche, Umkehr, Rettungen und Tote stehen
 darin. Rekorde werden nicht extra gespeichert, das Spiel liest sie aus der Chronik ab. Die echte
 Geschichte bis Ende 1962 ist von Anfang an eingetragen.
 
- Im Eintrag steht                          Beispiel
+ Im Eintrag steht                            Beispiel
 
- Wer, wann und in welcher Rolle            Leiter, Gipfelteam, Hochträger
+ Wer, wann und in welcher Rolle              Leiter, Gipfelteam, Hochträger
 
- Berg und genaue Linie                     Daraus ergibt sich, ob es eine neue Route ist
+ Berg und genaue Linie                       Daraus ergibt sich, ob es eine neue Route ist
 
- Stil                                      Art der Expedition, frei ja oder nein, Bohrhaken,
-                                           dazu Winter, ohne Sauerstoff, Überschreitung
+ Stil                                        Art der Expedition, frei ja oder nein, Bohrhaken,
+                                             dazu Winter, ohne Sauerstoff, Überschreitung
 
- Zeit, höchster Punkt und Ausgang          Gipfel, Umkehr auf 7.900 m, Rettung, Tod
+ Zeit, höchster Punkt und Ausgang            Gipfel, Umkehr auf 7.900 m, Rettung, Tod
 
 Andere Kletterer können Rekorde holen und brechen. Altersrekorde und höchste erreichte Punkte
 stehen in der Chronik, bringen aber keinen Zuschlag.
@@ -7757,9 +7781,13 @@ Der Aufbau ist entschieden, und nach oben gibt es keine Grenze. Einen Rekord gib
 und für die erste Wiederholung. Danach zählt, wie schwer es war, und ein kleiner Zuschlag für den Stil.
 Die übrigen Zahlen und Zusatzregeln sind ein erster Vorschlag.
 
- Berg               Wert    Ungefähre Anzahl
+ Berg                Wert    Ungefähre Anzahl
 
- Weltberühmt        100     40
+ Weltberühmt         100     40
+
+
+                                                                                                     138 / 184
+ Berg               Wert    Ungefähre Anzahl
 
  Berühmt            50      120
 
@@ -7782,22 +7810,16 @@ Bei der Route zählt, wie schwer die Tour wirklich war. Ausgangspunkt ist die sc
 
  Höhe ab 8.500 m ohne Flasche                           3
 
-
-
-
-                                                                                                  138 / 184
- Umstand                                                  Stufen dazu
-
- Gefahr, auch gute Leute sterben dort in mindestens       1
+ Gefahr, auch gute Leute sterben dort in mindestens     1
  1 % der Begehungen
 
- Gefahr ab 3 %                                            2
+ Gefahr ab 3 %                                          2
 
- Gefahr ab 6 %                                            3
+ Gefahr ab 6 %                                          3
 
- Im Winter über 8.000 m                                   2
+ Im Winter über 8.000 m                                 2
 
- Schon mehrere sind daran gescheitert, bis es             1
+ Schon mehrere sind daran gescheitert, bis es           1
  jemand schafft
 
 Aus jeder Gruppe zählt nur die höchste Zeile, bei der Höhe also nie 1 und 2 zusammen. Die Gefahr
@@ -7808,19 +7830,23 @@ den Bergwert 25, ab 8.000 m mindestens 50.
 
 Wer an fremden Fixseilen hochgeht, bekommt eine Stufe weniger.
 
- Stufe der Tour      Mal
+ Stufe der Tour     Mal
 
- Bis 4               0,2
+ Bis 4              0,2
 
- 5                   0,5
+ 5                  0,5
 
- 6                   1
+ 6                  1
 
- 7                   2
+ 7                  2
 
- 8                   3
+ 8                  3
 
- 9                   5
+ 9                  5
+
+
+                                                                                                  139 / 184
+ Stufe der Tour      Mal
 
  10                  7
 
@@ -7834,35 +7860,30 @@ Wer an fremden Fixseilen hochgeht, bekommt eine Stufe weniger.
 
 Die Stufe gilt nur für diese Rechnung. Die Schwierigkeit einer Stelle am Berg ändert sich dadurch nicht.
 
- Rekord                                               Erster            Erste Wiederholung      Danach
+ Rekord                                               Erster          Erste Wiederholung        Danach
 
- Auf dem Berg                                         5                 2                       1
+ Auf dem Berg                                         5               2                         1
 
- Auf der Route                                        3                 1,5                     1
+ Auf der Route                                        3               1,5                       1
 
- Ohne Sauerstoff (ab 8.000 m)                         2                 1,75                    1,5
+ Ohne Sauerstoff (ab 8.000 m)                         2               1,75                      1,5
 
+ Im Winter oder als Überschreitung                    Je 2            Je 1,5                    Je 1,1
 
+ Im Winter, aber nur auf dieser Route neu             Je 1,5          Je 1,1                    Je 1,1
 
-                                                                                                    139 / 184
- Rekord                                                Erster            Erste Wiederholung        Danach
-
- Im Winter oder als Überschreitung                     Je 2              Je 1,5                    Je 1,1
-
- Im Winter, aber nur auf dieser Route neu              Je 1,5            Je 1,1                    Je 1,1
-
- Frei auf der Route, wo es vorher nur mit Haken        1,25 bis 2        1,1 bis 1,5               1
+ Frei auf der Route, wo es vorher nur mit Haken       1,25 bis 2      1,1 bis 1,5               1
  ging
 
- Frei auf dem Berg, wo vorher alle Haken               1,5 bis 2,25      1,35 bis 1,75             1
+ Frei auf dem Berg, wo vorher alle Haken              1,5 bis 2,25    1,35 bis 1,75             1
  brauchten (P126)
 
- Höherer Rang der Expedition als je zuvor auf dem      2                 1,5                       1
+ Höherer Rang der Expedition als je zuvor auf dem     2               1,5                       1
  Berg (P126)
 
- Höherer Rang, aber nur auf dieser Route neu           1,5               1,1                       1
+ Höherer Rang, aber nur auf dieser Route neu          1,5             1,1                       1
 
- Schnellste Zeit, mindestens 10 % schneller als die    1,25              1                         1
+ Schnellste Zeit, mindestens 10 % schneller als die   1,25            1                         1
  alte
 
 Mehrere Rekorde auf derselben Tour werden miteinander malgenommen. Die 2 gibt es nur für den
@@ -7874,95 +7895,95 @@ gilt auch, wenn es keinen Rekord mehr gibt. Für die Ränge 2 bis 4 gibt es ihn 
 für allein überall (P127). Wer als Erster einen höheren Rang schafft, bekommt den Rekord aus der
 Tabelle oben noch dazu.
 
- Rang     Art                 Was es am Berg heißt                                     Zuschlag   Rekord
+ Rang     Art               Was es am Berg heißt                                    Zuschlag   Rekord
+                                                                                               möglich
+
+ 1        Belagerung        Ab 13 Hochträger über dem Basislager, oder man          Keiner     Nein
+                            ist an fremden Fixseilen hochgegangen
+
+
+
+                                                                                                    140 / 184
+ Rang        Art                Was es am Berg heißt                                 Zuschlag     Rekord
                                                                                                   möglich
 
- 1        Belagerung          Ab 13 Hochträger über dem Basislager, oder man           Keiner     Nein
-                              ist an fremden Fixseilen hochgegangen
+ 2           Unterstützt        1 bis 12 Hochträger über dem Basislager              Mal 1,05     Nein
 
- 2        Unterstützt         1 bis 12 Hochträger über dem Basislager                  Mal 1,05   Nein
+ 3           Selbstständig      Eigene Lager oder Fixseile, keine Hochträger über    Mal 1,1      Ja
+                                dem Basislager
 
- 3        Selbstständig       Eigene Lager oder Fixseile, keine Hochträger über        Mal 1,1    Ja
-                              dem Basislager
+ 4           Alpinstil          In einem Zug, ohne vorbereitete Lager und            Mal 1,25     Ja
+                                Fixseile
 
- 4        Alpinstil           In einem Zug, ohne vorbereitete Lager und                Mal 1,25   Ja
-                              Fixseile
+ 5           Allein             Niemand sonst dabei und keine Hilfe von              Mal 1,5      Ja
+                                anderen
 
- 5        Allein              Niemand sonst dabei und keine Hilfe von                  Mal 1,5    Ja
-                              anderen
+ 6           Allein ohne Seil   Wie allein, dazu ohne Seil und ganz frei             Mal 1,5      Ja
 
- 6        Allein ohne Seil    Wie allein, dazu ohne Seil und ganz frei                 Mal 1,5    Ja
-
-     •   Es zählt, was wirklich passiert ist, nicht der Plan. Tragen die zwei Hochträger einer Alpinstil-Tour
-         über das Basislager hinaus, zählt sie als unterstützt.
-     •   Ränge kann man überspringen. War schon jemand allein oben, gibt es für den ersten Aufstieg
-         im Alpinstil keinen Rekord mehr. Eine erste Wiederholung ist der nächste Aufstieg mit
-         demselben Rang.
-
-
-
-                                                                                                       140 / 184
-    •     Erstbesteigung. Auf einem unbestiegenen Berg gibt es keinen Rekord für den Rang, nur den
+     •    Es zählt, was wirklich passiert ist, nicht der Plan. Tragen die zwei Hochträger einer Alpinstil-Tour
+          über das Basislager hinaus, zählt sie als unterstützt.
+     •    Ränge kann man überspringen. War schon jemand allein oben, gibt es für den ersten Aufstieg
+          im Alpinstil keinen Rekord mehr. Eine erste Wiederholung ist der nächste Aufstieg mit
+          demselben Rang.
+     •    Erstbesteigung. Auf einem unbestiegenen Berg gibt es keinen Rekord für den Rang, nur den
           Zuschlag. Bei einer neuen Route zählt der Rekord, wenn der Rang höher ist als alles, was es auf
           diesem Berg schon gab.
-    •     Rekorde gibt es erst ab Rang 3. Sonst könnte man 12 statt 13 Hochträger mitnehmen und den
+     •    Rekorde gibt es erst ab Rang 3. Sonst könnte man 12 statt 13 Hochträger mitnehmen und den
           Wert verdoppeln.
-    •     Berg oder Route. Ist der Rang auf beiden neu, zählt nur der höhere Wert.
-    •     Warum erst ab 6.000 m? In den Alpen geht fast jeder ohne Lager und Fixseile, dort ist alpin
+     •    Berg oder Route. Ist der Rang auf beiden neu, zählt nur der höhere Wert.
+     •    Warum erst ab 6.000 m? In den Alpen geht fast jeder ohne Lager und Fixseile, dort ist alpin
           nichts Besonderes. Der Rekord für den Ersten gilt trotzdem überall, also auch an einer
           Alpenwand, die vorher nur mit Fixseilen ging.
 
- Everest, Normalweg, mit Sauerstoff             Ohne Rekord       Als Erster mit diesem Rang
+ Everest, Normalweg, mit Sauerstoff               Ohne Rekord       Als Erster mit diesem Rang
 
- Belagerung                                     100               Gibt es nicht
+ Belagerung                                       100               Gibt es nicht
 
- Selbstständig                                  110               220
+ Selbstständig                                    110               220
 
- Alpinstil                                      125               250
+ Alpinstil                                        125               250
 
- Allein                                         150               300
+ Allein                                           150               300
 
 Frei oder mit Haken sind zwei verschiedene Leistungen (P47). Die Zahlen sind ein Vorschlag.
 
- Wie geklettert       Was es heißt                                         Welcher Wert zählt
+ Wie geklettert          Was es heißt                                        Welcher Wert zählt
 
- Frei                 Nur mit Händen und Füßen. Haken und Seil             Der volle Wert der Stelle
-                      fangen einen Sturz ab, mehr nicht
+ Frei                    Nur mit Händen und Füßen. Haken und Seil            Der volle Wert der Stelle
+                         fangen einen Sturz ab, mehr nicht
 
- Mit Haken            Man hat sich an der Stelle daran hochgezogen         An dieser Stelle der Wert mit
-                      oder stand in der Trittleiter                        Haken, meist niedriger
+ Mit Haken               Man hat sich an der Stelle daran hochgezogen        An dieser Stelle der Wert mit
+                         oder stand in der Trittleiter                       Haken, meist niedriger
 
- Mit Bohrhaken        Man hat sich den Weg selbst in den Fels gebohrt      Wert 4, egal wie glatt die
-                                                                           Wand ist
-
-    •     Ganz oder gar nicht. Frei heißt eine Route nur, wenn man sich an keiner einzigen Stelle
-          hochgezogen hat. Einmal am Haken hochgezogen, auch im Notfall, und dieser Versuch ist nicht
-          mehr frei (P126). Stürzen darf man, wenn man die Stelle danach sauber klettert. Fixseile zählen
-          hier nicht, sie stecken schon im Rang der Expedition.
-    •     Für den Wert zählt jede Stelle so, wie sie geklettert wurde. Die schwerste davon bestimmt die
-          Stufe der Tour. Wer nur an einer einzigen Stelle die Leiter nimmt, verliert also nicht den Wert
-          der übrigen. Ein Beispiel steht unter der Liste.
-    •     Jede Route hat zwei Erste. In der Chronik stehen die erste Begehung und die erste freie
-          Begehung getrennt. Wer eine alte Hakenroute als Erster frei klettert, hat also einen echten
-          Rekord. War die Route von Anfang an frei, gibt es dafür keinen Zuschlag extra.
-    •     Der Zuschlag wächst mit der Zeit. 1963 interessiert das die wenigsten, da gibt es für die erste
-          freie Begehung nur mal 1,25. Jede erste freie Begehung ab Grad 7, egal von wem, hebt ihn
-          weltweit um 0,05, höchstens bis mal 2. Auf dem Berg ist er immer um 0,25 höher als auf der
-          Route, und es zählt nur der höhere von beiden. In Sachsen gilt die 2 von Anfang an.
-    •     Wer dieselbe Route erst mit Haken und später frei schafft, bekommt den höheren Wert und
-          nicht beide.
+ Mit Bohrhaken           Man hat sich den Weg selbst in den Fels gebohrt     Wert 4, egal wie glatt die
+                                                                             Wand ist
 
 
+                                                                                                          141 / 184
+    •   Ganz oder gar nicht. Frei heißt eine Route nur, wenn man sich an keiner einzigen Stelle
+        hochgezogen hat. Einmal am Haken hochgezogen, auch im Notfall, und dieser Versuch ist nicht
+        mehr frei (P126). Stürzen darf man, wenn man die Stelle danach sauber klettert. Fixseile zählen
+        hier nicht, sie stecken schon im Rang der Expedition.
+    •   Für den Wert zählt jede Stelle so, wie sie geklettert wurde. Die schwerste davon bestimmt die
+        Stufe der Tour. Wer nur an einer einzigen Stelle die Leiter nimmt, verliert also nicht den Wert
+        der übrigen. Ein Beispiel steht unter der Liste.
+    •   Jede Route hat zwei Erste. In der Chronik stehen die erste Begehung und die erste freie
+        Begehung getrennt. Wer eine alte Hakenroute als Erster frei klettert, hat also einen echten
+        Rekord. War die Route von Anfang an frei, gibt es dafür keinen Zuschlag extra.
+    •   Der Zuschlag wächst mit der Zeit. 1963 interessiert das die wenigsten, da gibt es für die erste
+        freie Begehung nur mal 1,25. Jede erste freie Begehung ab Grad 7, egal von wem, hebt ihn
+        weltweit um 0,05, höchstens bis mal 2. Auf dem Berg ist er immer um 0,25 höher als auf der
+        Route, und es zählt nur der höhere von beiden. In Sachsen gilt die 2 von Anfang an.
+    •   Wer dieselbe Route erst mit Haken und später frei schafft, bekommt den höheren Wert und
+        nicht beide.
 
+ Beispiel, Berg mit Wert 100      Stellen bis Grad 7        Eine Stelle mit 9, gute Risse    Stufe    Wert
 
-                                                                                                        141 / 184
- Beispiel, Berg mit Wert 100       Stellen bis Grad 7       Eine Stelle mit 9, gute Risse    Stufe    Wert
+ Ganz frei                        Frei, zählt 7             Frei, zählt 9                    9        500
 
- Ganz frei                         Frei, zählt 7            Frei, zählt 9                    9        500
+ Nur an der 9 die Leiter          Frei, zählt 7             Leiter, zählt 4                  7        200
 
- Nur an der 9 die Leiter           Frei, zählt 7            Leiter, zählt 4                  7        200
-
- Überall die Leiter                Leiter, zählt 4          Leiter, zählt 4                  4        20
+ Überall die Leiter               Leiter, zählt 4           Leiter, zählt 4                  4        20
 
 Frei bekommt keinen weiteren festen Zuschlag, weil der volle Wert der Stelle schon der Lohn dafür ist.
 Alle Beispiele hier und weiter unten rechnen ohne den Zuschlag für die Art, außer sie steht dabei.
@@ -7994,29 +8015,27 @@ Alle Beispiele hier und weiter unten rechnen ohne den Zuschlag für die Art, au�
 
  Eiger-Nordwand, kein Rekord mehr                       8          100 mal 3                         300
 
- Schwerer berühmter Berg wie der Cerro Torre,           8          50 mal 3 mal 5                    750
- Erstbesteigung
-
- Gasherbrum IV, Erstbesteigung, selbstständig           8          50 mal 3 mal 5 mal 1,1            825
-
- Shishapangma, Erstbesteigung mit Sauerstoff            6          50 mal 1 mal 5 plus 5.000         5.250
-
- Everest als Erster im Winter, mit Sauerstoff           8          100 mal 3 mal 2 plus 1.500        2.100
-
- Matterhorn-Nordwand, neue Route allein im              8          100 mal 3 mal 3 mal 1,5 mal       7.025
- Winter, wie Bonatti 1965                                          1,5 plus 5.000
-
- K2-Südwand, neue Route alpin ohne Sauerstoff, wie      12         100 mal 15 mal 3 mal 1,5          8.438
- die Polish Line 1986                                              mal 1,25
-
- K2 als letzter Achttausender im Winter, mit            11         100 mal 10 mal 2 mal 1,1          17.200
- Sauerstoff, selbstständig                                         plus 15.000
-
-
-
 
                                                                                                       142 / 184
  Beispiel                                                Stufe    Rechnung                        Wert
+
+ Schwerer berühmter Berg wie der Cerro Torre,            8        50 mal 3 mal 5                  750
+ Erstbesteigung
+
+ Gasherbrum IV, Erstbesteigung, selbstständig            8        50 mal 3 mal 5 mal 1,1          825
+
+ Shishapangma, Erstbesteigung mit Sauerstoff             6        50 mal 1 mal 5 plus 5.000       5.250
+
+ Everest als Erster im Winter, mit Sauerstoff            8        100 mal 3 mal 2 plus 1.500      2.100
+
+ Matterhorn-Nordwand, neue Route allein im               8        100 mal 3 mal 3 mal 1,5 mal     7.025
+ Winter, wie Bonatti 1965                                         1,5 plus 5.000
+
+ K2-Südwand, neue Route alpin ohne Sauerstoff, wie       12       100 mal 15 mal 3 mal 1,5        8.438
+ die Polish Line 1986                                             mal 1,25
+
+ K2 als letzter Achttausender im Winter, mit             11       100 mal 10 mal 2 mal 1,1        17.200
+ Sauerstoff, selbstständig                                        plus 15.000
 
  Dasselbe ohne Sauerstoff, wie Nims 2021                 13       100 mal 23 mal 2 mal 1,5        22.590
                                                                   mal 1,1 plus 15.000
@@ -8052,23 +8071,21 @@ genauso verteilt wie der Wert. Mehrere Preise auf einer Tour zählen zusammen.
                                weltberühmten Berg. Erster mit allen 14
                                Achttausendern im Winter
 
- 2, historisch      15.000     Letzter noch offener Achttausender im Winter.
-                               Erster allein auf dem Everest. Erster ohne Sauerstoff
-                               auf dem Everest, wenn der K2 schon gefallen ist
-
- 3, brutal          5.000      Zweiter mit allen 14. Erster Achttausender allein.
-                               Erster Achttausender im Alpinstil. Erster ohne
-                               Sauerstoff auf dem K2, wenn der Everest schon
-                               gefallen ist. Erstbesteigung der Shishapangma.
-                               Weltgrenze an einem weltberühmten Berg. Jede
-                               weitere große, sehr schwere Wand ohne Seil an
-                               einem anderen weltberühmten Berg
-
-
-
 
                                                                                                     143 / 184
  Level               Preis      Wofür
+
+ 2, historisch       15.000     Letzter noch offener Achttausender im Winter.
+                                Erster allein auf dem Everest. Erster ohne Sauerstoff
+                                auf dem Everest, wenn der K2 schon gefallen ist
+
+ 3, brutal           5.000      Zweiter mit allen 14. Erster Achttausender allein.
+                                Erster Achttausender im Alpinstil. Erster ohne
+                                Sauerstoff auf dem K2, wenn der Everest schon
+                                gefallen ist. Erstbesteigung der Shishapangma.
+                                Weltgrenze an einem weltberühmten Berg. Jede
+                                weitere große, sehr schwere Wand ohne Seil an
+                                einem anderen weltberühmten Berg
 
  4, besonders        1.500      Erster im Winter auf jedem anderen Achttausender.
                                 Erster ohne Sauerstoff auf Kangchendzönga, Lhotse,
@@ -8092,39 +8109,37 @@ Rekorde und Preise wert war. Davon gibt es 10 % je Berg auf der Liste, höchsten
 Schwierigkeit stecken so schon drin. Danach wird einmal malgenommen, es zählt nur der höchste
 Faktor.
 
- Faktor                                                   Erster    Zweiter        Danach
+ Faktor                                                   Erster    Zweiter      Danach
 
- Liste geschafft                                          5         2              1
+ Liste geschafft                                          5         2            1
 
- Alle ohne Sauerstoff, alle im Winter, alle allein oder   3         1,5            1
+ Alle ohne Sauerstoff, alle im Winter, alle allein oder   3         1,5          1
  alle im Alpinstil
 
- Höchstens halb so lange gebraucht wie der alte           2         1              1
+ Höchstens halb so lange gebraucht wie der alte           2         1            1
  Rekord
 
- Mindestens 10 % schneller als der alte Rekord            1,25      1              1
+ Mindestens 10 % schneller als der alte Rekord            1,25      1            1
 
 Wer dieselbe Liste später besser schafft, bekommt nur, was über dem alten Wert liegt.
 
- Sammelziel                                               Danach        Als Erster, mit Preis
-
- 14 Achttausender an fremden Fixseilen                    686           28.430
-
- 14 Achttausender mit Sauerstoff                          1.400         32.000, als Zweiter 7.800
-
- 14 Achttausender ohne Sauerstoff                         4.515         47.575, wenn es zugleich der Erste
-                                                                        überhaupt ist, sonst 13.545
-
- 14 Achttausender im Winter, mit Sauerstoff               4.389         38.167
-
- Alle 82 Viertausender der Alpen                          645           Schon vor 1963 vergeben, alle im
-                                                                        Winter 2.129
 
 
 
-
-                                                                                                     144 / 184
+                                                                                                    144 / 184
  Sammelziel                                             Danach        Als Erster, mit Preis
+
+ 14 Achttausender an fremden Fixseilen                  686           28.430
+
+ 14 Achttausender mit Sauerstoff                        1.400         32.000, als Zweiter 7.800
+
+ 14 Achttausender ohne Sauerstoff                       4.515         47.575, wenn es zugleich der Erste
+                                                                      überhaupt ist, sonst 13.545
+
+ 14 Achttausender im Winter, mit Sauerstoff             4.389         38.167
+
+ Alle 82 Viertausender der Alpen                        645           Schon vor 1963 vergeben, alle im
+                                                                      Winter 2.129
 
  Drei große Nordwände, Eiger, Matterhorn und            240           Schon vor 1963 vergeben, alle im
  Grandes Jorasses                                                     Winter 792
@@ -8140,50 +8155,47 @@ Wer dieselbe Liste später besser schafft, bekommt nur, was über dem alten Wert
 Probe mit echten Kletterern. Gerechnet sind nur ihre bekanntesten Touren mit geschätzten Stufen. Das
 Verhältnis zueinander ist so entschieden, spätere Änderungen an den Zahlen müssen es erhalten.
 
- Kletterer               Lebenswerk rund       Was am meisten bringt
+ Kletterer              Lebenswerk rund        Was am meisten bringt
 
- Reinhold Messner        114.300               Alle 14 als Erster, Everest ohne Sauerstoff, Everest
+ Reinhold Messner       114.300                Alle 14 als Erster, Everest ohne Sauerstoff, Everest
                                                allein
 
- Jerzy Kukuczka          37.300                Alle 14 als Zweiter, Polish Line am K2, erste
+ Jerzy Kukuczka         37.300                 Alle 14 als Zweiter, Polish Line am K2, erste
                                                Winteraufstiege
 
- Alex Honnold            31.300                El Capitan ohne Seil
+ Alex Honnold           31.300                 El Capitan ohne Seil
 
- Nirmal Purja            27.900                K2 im Winter ohne Sauerstoff
+ Nirmal Purja           27.900                 K2 im Winter ohne Sauerstoff
 
- Walter Bonatti          12.200                Matterhorn-Nordwand allein im Winter, Dru-Pfeiler
+ Walter Bonatti         12.200                 Matterhorn-Nordwand allein im Winter, Dru-Pfeiler
                                                allein
 
- Ueli Steck              9.400                 Annapurna-Südwand allein
+ Ueli Steck             9.400                  Annapurna-Südwand allein
 
- Alexander Huber         9.000                 Neue freie Routen an den Drei Zinnen und am El
+ Alexander Huber        9.000                  Neue freie Routen an den Drei Zinnen und am El
                                                Capitan
 
- Dani Arnold             3.800                 Alle sechs großen Nordwände allein in Rekordzeit
+ Dani Arnold            3.800                  Alle sechs großen Nordwände allein in Rekordzeit
 
 
 Ansehen in der Szene und Ruhm
 Das sind zwei getrennte Werte (P34), so stand es auch im alten Plan (Phase 13). Viele der besten
 Kletterer kennt außerhalb der Szene niemand.
 
- Was                         Woher es kommt                                 Was es bringt
-
- Ansehen in der Szene,       Der Wert der Touren, also Berg mal             Sponsoren, Förderer,
- eine einzige Zahl           Route mal Rekorde. Alle, die oben              Einladungen, gute Partner.
-                             waren, bekommen dasselbe                       Der Lohn als Bergführer hängt
-                                                                            am Lebenswerk (P89)
-
- Ruhm in der                 Schlagzeilen, und wer sie für sich nutzt       Talkshows, Buchverkäufe,
- Öffentlichkeit                                                             Vorträge, Film
-
-
 
 
                                                                                                       145 / 184
- Was                             Woher es kommt                            Was es bringt
+ Was                             Woher es kommt                              Was es bringt
 
- Ruf als Partner, in             Nur was andere erlebt oder erfahren       Ob Leute mit einem gehen
+ Ansehen in der Szene,           Der Wert der Touren, also Berg mal          Sponsoren, Förderer,
+ eine einzige Zahl               Route mal Rekorde. Alle, die oben           Einladungen, gute Partner.
+                                 waren, bekommen dasselbe                    Der Lohn als Bergführer hängt
+                                                                             am Lebenswerk (P89)
+
+ Ruhm in der                     Schlagzeilen, und wer sie für sich nutzt    Talkshows, Buchverkäufe,
+ Öffentlichkeit                                                              Vorträge, Film
+
+ Ruf als Partner, in             Nur was andere erlebt oder erfahren         Ob Leute mit einem gehen
  Worten wie zuverlässig,         haben, die Regeln stehen bei den
  rücksichtslos, egoistisch,      Beziehungen (P130)
  guter Leiter
@@ -8218,24 +8230,26 @@ Ansehen steigt und sinkt (P86). Nach oben gibt es keine Grenze.
    •    Neue Tour. Ihr voller Wert kommt zum Ansehen dazu, höchstens bis zum Lebenswerk.
    •    Nach dem Tod bleibt das Lebenswerk stehen.
 
- Ohne neue Tour               Am Anfang     Nach 1 Jahr    Nach 5 Jahren    Nach 10         Grundlage
-                                                                            Jahren
+ Ohne neue Tour               Am Anfang      Nach 1 Jahr     Nach 5 Jahren    Nach 10          Grundlage
+                                                                              Jahren
 
- Fleißiger Kletterer          600           570            477              405             300
+ Fleißiger Kletterer          600            570             477              405              300
 
- Guter Kletterer              1.200         1.140          954              809             600
+ Guter Kletterer              1.200          1.140           954              809              600
 
- Star                         3.700         3.515          2.942            2.495           1.850
 
- Legende                      13.000        12.350         10.338           8.766           6.500
+
+                                                                                                     146 / 184
+ Ohne neue Tour           Am Anfang     Nach 1 Jahr     Nach 5 Jahren      Nach 10        Grundlage
+                                                                           Jahren
+
+ Star                     3.700         3.515           2.942              2.495          1.850
+
+ Legende                  13.000        12.350          10.338             8.766          6.500
 
 Ab welchem Ansehen ein Verein oder eine Firma zahlt und wie viel, kommt mit der Ökonomie.
 
-
-
-
-                                                                                                    146 / 184
-Wie Ruhm entsteht
+Wie Ruhm entsteht
 
 Ruhm kommt nicht von selbst, man muss sich aktiv vermarkten. Das ist entschieden, die Zahlen und
 Zusatzregeln sind ein Vorschlag.
@@ -8248,17 +8262,17 @@ keinen Ruhm, außer bei einem Drama wie einem Unglück, einer Rettung oder einem
 die Stufen für Ruhm viel niedriger liegen als die Werte in der Szene. Bei einem Sammelziel steht die
 Summe der Bergwerte für den Berg.
 
- Vermarktung                             Wert       Was es kostet
+ Vermarktung                           Wert         Was es kostet
 
- Nichts tun, nur die Schlagzeile         0,1        Nichts
+ Nichts tun, nur die Schlagzeile       0,1          Nichts
 
- Interviews und Zeitungsartikel          Plus 0,2   Ein paar Tage
+ Interviews und Zeitungsartikel        Plus 0,2     Ein paar Tage
 
- Vortragsreise                           Plus 0,3   Ein bis zwei Monate
+ Vortragsreise                         Plus 0,3     Ein bis zwei Monate
 
- Buch                                    Plus 0,5   Mehrere Monate
+ Buch                                  Plus 0,5     Mehrere Monate
 
- Film                                    Plus 0,5   Die Kamera muss mit auf den Berg
+ Film                                  Plus 0,5     Die Kamera muss mit auf den Berg
 
    •    Die Zeit fehlt woanders, also beim Training, bei der Arbeit und bei der nächsten Tour. Dafür
         bringen Bücher, Vorträge und Filme Geld.
@@ -8278,7 +8292,11 @@ Summe der Bergwerte für den Berg.
 
 Großer Ruhm verändert die Welt. Die Stufen sind ebenfalls ein Vorschlag.
 
- Ruhm         Was in der Welt passiert
+
+
+
+                                                                                                  147 / 184
+ Ruhm         Was in der Welt passiert
 
  Ab 100       Lokalzeitung, Ehrung im Heimatort
 
@@ -8286,12 +8304,6 @@ Großer Ruhm verändert die Welt. Die Stufen sind ebenfalls ein Vorschlag.
               verkauft sich
 
  Ab 2.000     Weltweit bekannt, Film, Empfang beim Staatschef
-
-
-
-
-                                                                                                147 / 184
- Ruhm         Was in der Welt passiert
 
  Ab 5.000     Legende. Schulen, Straßen und Hütten werden nach
               einem benannt
@@ -8305,16 +8317,16 @@ der Hälfte und 10 % Rückgang im Jahr. Gerechnet wird mit dem Ruhm jeder Tour.
         Namen bleiben.
     •   Nach dem Tod bleibt das Lebenswerk stehen.
 
- Ohne neuen Ruhm                     Am Anfang     Nach 1 Jahr      Nach 5        Nach 10     Nach 20
-                                                                    Jahren        Jahren      Jahren
+ Ohne neuen Ruhm                     Am Anfang     Nach 1 Jahr      Nach 5      Nach 10       Nach 20
+                                                                    Jahren      Jahren        Jahren
 
- Nur im Heimatort bekannt            200           160              66            21          0
+ Nur im Heimatort bekannt            200           160              66          21            0
 
- Ein großer Rekord mit Buch          440           418              350           297         247
+ Ein großer Rekord mit Buch          440           418              350         297           247
 
- Weltweit bekannt                    3.000         2.850            2.386         2.023       1.682
+ Weltweit bekannt                    3.000         2.850            2.386       2.023         1.682
 
- Legende                             8.000         7.600            6.362         5.395       4.486
+ Legende                             8.000         7.600            6.362       5.395         4.486
 
 
 News und Nachrichten
@@ -8339,16 +8351,13 @@ News
 Zum Rückblick am Monatsende kommt eine Zeitungsseite. Was gemeldet wird, stammt aus dem alten
 Plan (Phase 16).
 
- Was gemeldet wird                                Beispiel
-
- Erstbesteigungen, neue Routen, Rekorde           Jemand hat dir dein Ziel weggeschnappt
-
- Große Expeditionen, Rettungen, Tote              Eine Expedition wird vermisst
-
-
 
                                                                                                     148 / 184
  Was gemeldet wird                                  Beispiel
+
+ Erstbesteigungen, neue Routen, Rekorde             Jemand hat dir dein Ziel weggeschnappt
+
+ Große Expeditionen, Rettungen, Tote                Eine Expedition wird vermisst
 
  Wer aufhört oder zurückkommt                       Ein alter Rivale ist wieder da
 
@@ -8397,13 +8406,11 @@ Die Grundlage ist der alte Plan (Phase 17).
  Aufhören, jederzeit möglich          Derselbe Rückblick. Der alte Kletterer lebt in der
                                       Welt weiter und kann dem neuen als Mentor helfen
 
-    •   Niemand zwingt einen aufzuhören. Der Körper lässt ab etwa 35 langsam nach, und man merkt
-        selbst, wann es reicht.
-
-
 
                                                                                                    149 / 184
-    •   Der Rückblick zeigt nur, was wirklich passiert ist, also die größten Touren, Erstbesteigungen,
+    •   Niemand zwingt einen aufzuhören. Der Körper lässt ab etwa 35 langsam nach, und man merkt
+        selbst, wann es reicht.
+    •   Der Rückblick zeigt nur, was wirklich passiert ist, also die größten Touren, Erstbesteigungen,
         Rekorde, Partner, Rivalen, Rettungen, Verletzungen, Ansehen, Ruhm und den Platz in der
         Geschichte.
     •   Was bleibt, sind die Chronik, Routen mit dem eigenen Namen und bei Legenden die Schule.
@@ -8455,11 +8462,12 @@ Was man schon besitzt, wird dadurch nicht besser.
 
  Material, in M                     125        119          106          94           88       81      75
 
- Medizin, in M                      20         19           18           17           17       17      17
-
-
                                                                                                         150 / 184
  In Stufen                          1963          1970         1980     1990      2000       2010     2020
+
+
+
+ Medizin, in M                      20            19           18       17        17         17       17
 
  Volle Sauerstoffflasche, in M      100           90           80       72        68         65       65
 
@@ -8511,12 +8519,11 @@ Wie oft die Vorhersage stimmt, gilt für den einzelnen Tag.
     •   Ein Funkspruch darf jede Stunde neu versucht werden. Im Sturm ist die Chance halb so hoch.
     •   Nach 2020 bleibt alles auf dem letzten Wert stehen.
 
-Andere Werte nach Jahr stehen dort, wo sie gebraucht werden, also Urlaub je Land (P79), Fixseile (P69),
-Zeit mit Haken (P70), Suche nach Verschütteten (P72) und der Anteil der Frauen. Alle Modelle der
-
 
                                                                                                        151 / 184
-Ausrüstung stehen im Abschnitt Ausrüstung (P139). Die alte Datei equipment_technology_timeline wird
+Andere Werte nach Jahr stehen dort, wo sie gebraucht werden, also Urlaub je Land (P79), Fixseile (P69),
+Zeit mit Haken (P70), Suche nach Verschütteten (P72) und der Anteil der Frauen. Alle Modelle der
+Ausrüstung stehen im Abschnitt Ausrüstung (P139). Die alte Datei equipment_technology_timeline wird
 nicht übernommen.
 
 Was Kletterer für möglich halten, hat vier Stufen (§ 59.1).
@@ -8568,12 +8575,12 @@ Gebremst wird deshalb durch drei Dinge.
                          es nicht (§ 59.1)                            man am Everest oder wird
                                                                       hirngeschädigt
 
- Lohnendere Ziele        Die Besten nehmen zuerst, was mehr           211 unbestiegene Gipfel und fast
-                         bringt und als machbar gilt                  1.700 offene Routen
-
 
                                                                                                     152 / 184
  Bremse                  Wie sie wirkt                               Beispiel 1963
+
+ Lohnendere Ziele        Die Besten nehmen zuerst, was mehr          211 unbestiegene Gipfel und fast
+                         bringt und als machbar gilt                 1.700 offene Routen
 
  Gelegenheit             Es muss jemand hinkommen, mit Geld,         Nepal vergibt am Berg einen Platz
                          Genehmigung und Partnern, die               je Saison
@@ -8622,8 +8629,6 @@ immer dieselbe Zeit, es geht also keine verloren und es gibt keine geschenkt (§
 4. Berge und Routen
 Die Bergdatenbank hat 868 Einträge, davon waren 211 im Jahr 1963 unbestiegen. Die Routendatenbank
 hat 3.401 Einträge, davon gab es 1.691 im Jahr 1963 noch nicht.
-
-
 
 
                                                                                                    153 / 184
@@ -10043,11 +10048,10 @@ wenn es besprochen ist, gilt es.
                                            Alles Geld einmal im Ganzen durchrechnen, also
                                            Lohn und Leben je Herkunft, Ausrüstung, Reisen,
                                            zusätzliches Gepäck, Expeditionen, Absicherung. Bei
-                                           der Profi-Finanzierung stehen die zwei Töpfe und
-                                           die Verträge (P142), die Summen für Bücher,
-                                           Vorträge, Presse, Film und Werbung sind
-                                           vorgeschlagen (P143). Es fehlen Firmen, Förderer,
-                                           Vereine und Staaten (A6, A7)
+                                           der Profi-Finanzierung stehen die zwei Töpfe, die
+                                           Verträge (P142) und was Bücher, Vorträge, Presse,
+                                           Film und Werbung einbringen (P143). Es fehlen
+                                           Firmen, Förderer, Vereine und Staaten (A6, A7)
 
 14    Entscheidungen am Berg               Vorschlag eingetragen, noch nicht besprochen.
                                            Kommt erst, wenn alle Mechaniken stehen
