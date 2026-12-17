@@ -114,6 +114,9 @@ Eigene kleine Art, einzelne Felsen mit Griffen, ohne Gletscher und Lawinen. Höh
 4. Auf den Normalwegen finden sich die bekannten Lager, und bekannte Gefahrenstellen sind auch im Modell gefährlich.
 5. Echte Bildschirmfotos aus drei Blickrichtungen angesehen, nicht nur der Code.
 6. Keine Fehler im Browser, Ladezeit und Datenmenge notiert.
+7. **Keine Widersprüche.** `python3 verfahren/widerspruch.py NN` prüft jedes einzelne Feld gegen alle Regeln. Es müssen 0 FEHLER sein, sonst ist das Massiv nicht fertig. Jeden HINWEIS ansehen. Vorher `--selbst` laufen lassen, dabei müssen alle eingebauten Fehler gefunden werden.
+8. **Stichprobe lesen.** `python3 verfahren/widerspruch.py NN --stichprobe` schreibt 40 Felder so aus, wie der Spieler sie sieht. Jedes lesen und fragen, ob es das in echt geben kann.
+9. **Jeder Fehler nur einmal.** Wird ein Fehler gefunden, den das Programm nicht kannte, kommt zuerst eine neue Regel in `widerspruch.py`, dann wird die Ursache im Verfahren behoben und nicht das einzelne Feld. Danach alle schon gebauten Massive noch einmal prüfen. Regeln nie lockern oder löschen, nur damit die Prüfung durchgeht. Passt eine Regel wirklich nicht, mit Grund in `offen.md` schreiben und melden.
 
 ## 9. So werden die Daten gespeichert
 Je Massiv ein Ordner `massive/massiv_NN_name/`. Alle Längen in Metern, Koordinaten im UTM-Netz der Gegend, Ursprung und EPSG stehen in `massiv.json`. Nummern von Feldern und Routen bleiben in neuen Versionen gleich, soweit es geht.
