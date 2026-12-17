@@ -1,0 +1,579 @@
+{
+ "stand": "v158, P139",
+ "waehrung": "M ohne Inflation",
+ "regeln": {
+  "auslauf_rabatt": 0.3,
+  "auslauf_jahre": 5,
+  "verkauf_anteil": 0.5,
+  "verschlechtern_je_einsatztag": {
+   "seil": 0.01,
+   "stoff": 0.005,
+   "metall": 0.0025
+  },
+  "seil_schlechter_je_gehaltenem_sturz": 0.1,
+  "zustaende": [
+   "gut",
+   "angeschlagen",
+   "kaputt"
+  ]
+ },
+ "teile": [
+  {
+   "teil": "Seil",
+   "wem": "persoenlich_oder_team",
+   "haelt_jahre": 7,
+   "klasse": "seil",
+   "ohne": "Ohne geht nur ohne Seil klettern",
+   "angeschlagen": "Reißt bei 1 von 100 gehaltenen Stürzen",
+   "modelle": [
+    {
+     "id": "seil_1963",
+     "name": "Nylonseil",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": 1984,
+     "preis": 90,
+     "auslauf_ab": 1980,
+     "auslauf_preis": 63,
+     "kg": 3.5,
+     "wirkung": "Gehaltener Sturz: nichts 63 %, leicht verletzt 25 %, schwer 10 %, tot 2 %",
+     "werte": {
+      "sturz": [
+       63,
+       25,
+       10,
+       2
+      ]
+     }
+    },
+    {
+     "id": "seil_1980",
+     "name": "Dehnbares Seil",
+     "kaufbar_ab": 1980,
+     "kaufbar_bis": 2004,
+     "preis": 90,
+     "auslauf_ab": 2000,
+     "auslauf_preis": 63,
+     "kg": 3.5,
+     "wirkung": "Gehaltener Sturz: 75 %, 20 %, 4,5 % und 0,5 %",
+     "werte": {
+      "sturz": [
+       75,
+       20,
+       4.5,
+       0.5
+      ]
+     }
+    },
+    {
+     "id": "seil_2000",
+     "name": "Modernes Seil",
+     "kaufbar_ab": 2000,
+     "kaufbar_bis": null,
+     "preis": 90,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 3.0,
+     "wirkung": "Gehaltener Sturz: 80 %, 16,7 %, 3 % und 0,3 %",
+     "werte": {
+      "sturz": [
+       80,
+       16.7,
+       3,
+       0.3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Steigeisen",
+   "wem": "persoenlich",
+   "haelt_jahre": 24,
+   "klasse": "metall",
+   "ohne": "Ab 35 Grad im Eis und harten Firn 4 Punkte weniger",
+   "angeschlagen": "0,5 Punkte weniger",
+   "modelle": [
+    {
+     "id": "steigeisen",
+     "name": "Steigeisen",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 40,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 0.9,
+     "wirkung": "Kein Abzug im Eis",
+     "werte": {
+      "ohne": -4
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Eispickel",
+   "wem": "persoenlich",
+   "haelt_jahre": 30,
+   "klasse": "metall",
+   "ohne": "Im Eis und Schnee 2,25 Punkte weniger",
+   "angeschlagen": "0,5 Punkte weniger",
+   "modelle": [
+    {
+     "id": "pickel",
+     "name": "Eispickel",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 35,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 0.5,
+     "wirkung": "Kein Abzug bis Eiswert 4",
+     "werte": {
+      "ohne": -2.25
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Eisgeräte, ein Paar",
+   "wem": "persoenlich",
+   "haelt_jahre": 20,
+   "klasse": "metall",
+   "ohne": "Ab Eiswert 5 wie gerade Geräte und noch 2,25 Punkte weniger, dazu keine Sicherung im Eis",
+   "angeschlagen": "0,5 Punkte weniger",
+   "modelle": [
+    {
+     "id": "eis_1963",
+     "name": "Gerade Geräte mit Eishaken",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": 1974,
+     "preis": 70,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 1.4,
+     "wirkung": "1, 2 oder 3 Punkte weniger bei Eiswert 5, 6 und ab 7, dazu dreimal so lang. Ein Eishaken hält zu 60 %",
+     "werte": {
+      "abzug": {
+       "5": -1,
+       "6": -2,
+       "7": -3
+      },
+      "zeit": 3,
+      "eis_haelt": 60
+     }
+    },
+    {
+     "id": "eis_1970",
+     "name": "Gebogene Geräte mit Eisschrauben",
+     "kaufbar_ab": 1970,
+     "kaufbar_bis": null,
+     "preis": 120,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 1.4,
+     "wirkung": "Kein Abzug, normale Zeit. Eine Eisschraube hält zu 95 %",
+     "werte": {
+      "abzug": {
+       "5": 0,
+       "6": 0,
+       "7": 0
+      },
+      "zeit": 1,
+      "eis_haelt": 95
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Helm",
+   "wem": "persoenlich",
+   "haelt_jahre": 8,
+   "klasse": "stoff",
+   "ohne": "Kein Schutz",
+   "angeschlagen": "Nur noch ein Viertel seltener",
+   "modelle": [
+    {
+     "id": "helm",
+     "name": "Helm",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 25,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 0.4,
+     "wirkung": "Gehirnerschütterung durch Sturz oder Steinschlag halb so oft",
+     "werte": {
+      "kopf": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Felssicherung",
+   "wem": "team",
+   "haelt_jahre": 28,
+   "klasse": "metall",
+   "ohne": "Kein Sichern und kein Stand möglich, außer an Haken, die schon stecken",
+   "angeschlagen": "Jedes Teil hält nur 0,9-mal so oft",
+   "modelle": [
+    {
+     "id": "fels_1963",
+     "name": "Hakensatz mit Hammer",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": 1974,
+     "preis": 70,
+     "auslauf_ab": 1970,
+     "auslauf_preis": 49,
+     "kg": 4.0,
+     "wirkung": "5 Minuten je Teil. Hält in guten Rissen 70 %, in dünnen 45 %, in kaum Rissen 15 %",
+     "werte": {
+      "minuten": 5,
+      "haelt": [
+       70,
+       45,
+       15
+      ]
+     }
+    },
+    {
+     "id": "fels_1970",
+     "name": "Klemmkeile",
+     "kaufbar_ab": 1970,
+     "kaufbar_bis": null,
+     "preis": 70,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 3.0,
+     "wirkung": "4 Minuten je Teil. Hält 78 %, 55 % und 21 %",
+     "werte": {
+      "minuten": 4,
+      "haelt": [
+       78,
+       55,
+       21
+      ]
+     }
+    },
+    {
+     "id": "fels_1980",
+     "name": "Klemmgeräte und Keile",
+     "kaufbar_ab": 1980,
+     "kaufbar_bis": 2004,
+     "preis": 220,
+     "auslauf_ab": 2000,
+     "auslauf_preis": 154,
+     "kg": 3.5,
+     "wirkung": "3 Minuten je Teil. Hält 90 %, 70 % und 30 %",
+     "werte": {
+      "minuten": 3,
+      "haelt": [
+       90,
+       70,
+       30
+      ]
+     }
+    },
+    {
+     "id": "fels_2000",
+     "name": "Moderne Klemmgeräte und Keile",
+     "kaufbar_ab": 2000,
+     "kaufbar_bis": null,
+     "preis": 220,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 3.0,
+     "wirkung": "2 Minuten je Teil. Hält 95 %, 80 % und 40 %",
+     "werte": {
+      "minuten": 2,
+      "haelt": [
+       95,
+       80,
+       40
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Steigklemmen",
+   "wem": "persoenlich",
+   "haelt_jahre": 18,
+   "klasse": "metall",
+   "ohne": "Der Zweite muss jede Stelle selbst klettern",
+   "angeschlagen": "Rutscht einmal in 5.000 Seillängen ab",
+   "modelle": [
+    {
+     "id": "steigklemmen",
+     "name": "Steigklemmen",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 60,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 0.7,
+     "wirkung": "Der Zweite steigt am Seil hoch, dann zählen fast nur Ausdauer und Kraft",
+     "werte": {}
+    }
+   ]
+  },
+  {
+   "teil": "Nachzugsystem",
+   "wem": "team",
+   "haelt_jahre": 16,
+   "klasse": "metall",
+   "ohne": "Alles muss auf den Rücken",
+   "angeschlagen": "75 statt 50 % mehr Zeit",
+   "modelle": [
+    {
+     "id": "nachzug",
+     "name": "Seil, Rolle und Sack",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 60,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 2.0,
+     "wirkung": "Das Gepäck wird nachgezogen und zählt nicht als Last. Kostet 50 % mehr Zeit",
+     "werte": {
+      "zeit": 1.5
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Trittleitern und 60 Haken",
+   "wem": "team",
+   "haelt_jahre": 18,
+   "klasse": "metall",
+   "ohne": "Es geht nur frei",
+   "angeschlagen": "Dauert 10 % länger",
+   "modelle": [
+    {
+     "id": "haken_1963",
+     "name": "Haken mit Hammer",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": 1974,
+     "preis": 250,
+     "auslauf_ab": 1970,
+     "auslauf_preis": 175,
+     "kg": 10,
+     "wirkung": "Normale Dauer mit Haken. Je 100 m gehen 5 Stück verloren",
+     "werte": {
+      "dauer": 1,
+      "verlust": 5,
+      "ersatz": 4
+     }
+    },
+    {
+     "id": "haken_1970",
+     "name": "Haken und Klemmkeile",
+     "kaufbar_ab": 1970,
+     "kaufbar_bis": null,
+     "preis": 250,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 8,
+     "wirkung": "15 % kürzer, 3 Stück verloren",
+     "werte": {
+      "dauer": 0.85,
+      "verlust": 3,
+      "ersatz": 4
+     }
+    },
+    {
+     "id": "haken_1980",
+     "name": "Mit Klemmgeräten",
+     "kaufbar_ab": 1980,
+     "kaufbar_bis": 1994,
+     "preis": 400,
+     "auslauf_ab": 1990,
+     "auslauf_preis": 280,
+     "kg": 8,
+     "wirkung": "35 % kürzer, 2 Stück verloren",
+     "werte": {
+      "dauer": 0.65,
+      "verlust": 2,
+      "ersatz": 7
+     }
+    },
+    {
+     "id": "haken_1990",
+     "name": "Mit sehr feinen Haken",
+     "kaufbar_ab": 1990,
+     "kaufbar_bis": null,
+     "preis": 400,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 8,
+     "wirkung": "40 % kürzer, 2 Stück verloren",
+     "werte": {
+      "dauer": 0.6,
+      "verlust": 2,
+      "ersatz": 7
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Biwaksack",
+   "wem": "persoenlich",
+   "haelt_jahre": 10,
+   "klasse": "stoff",
+   "ohne": "Ohne Schutz im Freien, siehe Kälte",
+   "angeschlagen": "Hilft im Sturm nicht mehr",
+   "modelle": [
+    {
+     "id": "biwaksack",
+     "name": "Biwaksack",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 40,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 0.7,
+     "wirkung": "Hält den Wind ab, es zählt die nächste wärmere Zeile",
+     "werte": {}
+    }
+   ]
+  },
+  {
+   "teil": "Schlafsack für Biwaks",
+   "wem": "persoenlich",
+   "haelt_jahre": 12,
+   "klasse": "stoff",
+   "ohne": "Die Nacht kostet doppelt so viel Energie",
+   "angeschlagen": "Die Nacht kostet 1,3-mal so viel Energie",
+   "modelle": [
+    {
+     "id": "daune",
+     "name": "Daune",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 150,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 1.3,
+     "wirkung": "Normale Nacht. Durchnässt kühlt man doppelt so schnell aus",
+     "werte": {
+      "nass": 2
+     }
+    },
+    {
+     "id": "kunstfaser",
+     "name": "Kunstfaser",
+     "kaufbar_ab": 1980,
+     "kaufbar_bis": null,
+     "preis": 100,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 1.8,
+     "wirkung": "Normale Nacht. Nässe macht nichts aus",
+     "werte": {
+      "nass": 1
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Schlafplatz in der Wand",
+   "wem": "team",
+   "haelt_jahre": 12,
+   "klasse": "stoff",
+   "ohne": "Im Seil hängen, 10 Energie je Nacht",
+   "angeschlagen": "10 Energie weniger je Nacht",
+   "modelle": [
+    {
+     "id": "haengematte",
+     "name": "Hängematte, für einen",
+     "kaufbar_ab": 1963,
+     "kaufbar_bis": null,
+     "preis": 30,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 1.0,
+     "wirkung": "30 Energie je Nacht, ab 60 Grad, 30 Minuten Aufbau. Im Sturm völlig durchnässt",
+     "werte": {
+      "energie": 30,
+      "personen": 1,
+      "trocken": false
+     }
+    },
+    {
+     "id": "portaledge",
+     "name": "Portaledge, für zwei",
+     "kaufbar_ab": 1980,
+     "kaufbar_bis": 1990,
+     "preis": 300,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 6.0,
+     "wirkung": "40 Energie, ab 70 Grad, 1 Stunde Aufbau. Im Sturm völlig durchnässt",
+     "werte": {
+      "energie": 40,
+      "personen": 2,
+      "trocken": false
+     }
+    },
+    {
+     "id": "portaledge_sturm",
+     "name": "Portaledge mit Sturmzelt, für zwei",
+     "kaufbar_ab": 1986,
+     "kaufbar_bis": null,
+     "preis": 450,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 6.0,
+     "wirkung": "40 Energie, ab 70 Grad, 1 Stunde Aufbau. Schützt wie ein Zelt",
+     "werte": {
+      "energie": 40,
+      "personen": 2,
+      "trocken": true
+     }
+    }
+   ]
+  },
+  {
+   "teil": "Suchgerät für Lawinen",
+   "wem": "persoenlich",
+   "haelt_jahre": 10,
+   "klasse": "stoff",
+   "ohne": "Suche mit Stangen wie 1963",
+   "angeschlagen": "Fällt in 1 von 10 Fällen aus",
+   "modelle": [
+    {
+     "id": "such_1980",
+     "name": "Erstes Suchgerät",
+     "kaufbar_ab": 1980,
+     "kaufbar_bis": 2004,
+     "preis": 100,
+     "auslauf_ab": 2000,
+     "auslauf_preis": 70,
+     "kg": 0.3,
+     "wirkung": "Ausgraben in 15 Minuten flach und 35 Minuten tief. Beide brauchen eins",
+     "werte": {
+      "minuten": [
+       15,
+       35
+      ]
+     }
+    },
+    {
+     "id": "such_2000",
+     "name": "Gutes Suchgerät",
+     "kaufbar_ab": 2000,
+     "kaufbar_bis": null,
+     "preis": 100,
+     "auslauf_ab": null,
+     "auslauf_preis": null,
+     "kg": 0.3,
+     "wirkung": "10 und 20 Minuten. Beide brauchen eins",
+     "werte": {
+      "minuten": [
+       10,
+       20
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
