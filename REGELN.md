@@ -2,7 +2,7 @@
 
 Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
 
-Maßgeblich ist `konzept/Konzept_v142.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
+Maßgeblich ist `konzept/Konzept_v143.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
 
 ## 1. Ein Massiv
 - Gebaut wird massivweise, nicht bergweise. "Bauen als" in der Liste sagt, was zusammengehört.
@@ -48,7 +48,7 @@ Maßgeblich ist `konzept/Konzept_v142.txt`. Wichtige Stellen per Suche: "Berge a
 ## 3. Routen und Griffe
 - Auf Fotos und Höhendaten sieht man keine Griffe. Die Griffe kommen deshalb aus dem Klettergrad der echten Route, abseits davon aus Gestein und Steilheit. Grade werden recherchiert.
 - Umrechnung UIAA in Feldwert I=1, II=2, III=3, IV=4, V=5, VI=6, VII=7, VIII bis X=8, XI=9, XII=10. 9 nur mit Beleg für genau diese Stelle, 10 nie auf einer Route.
-- Griffe so setzen, dass Steilheit, Griffe und Feldwert zusammenpassen. Griffe liegen nie zufällig verteilt, sondern ziehen sich als Risse, Bänder, Kamine und Rinnen durch die Wand.
+- Griffe so setzen, dass Steilheit, Griffe und Feldwert zusammenpassen. Griffe liegen nie zufällig verteilt, sondern ziehen sich als Risse, Bänder, Kamine und Rinnen durch die Wand. Abseits echter Routen ist spiegelglatter Fels ab 70 Grad frei 9 oder 10 und geht nur mit Bohrhaken (P128).
 - **Haken.** Die meisten Kletterer von 1963 kommen an großen Wänden nur mit Haken hoch. Jedes Felsfeld ab Wert 6 bekommt deshalb zusätzlich `haken` (1 gute Risse, 2 dünne Risse, 3 kaum Risse, 4 nur mit Bohrhaken). Auf echten Routen kommt es aus dem technischen Grad und der Beschreibung, sonst aus Gestein, Griffen und Rissen. Ohne diese Angabe sähe ein El Capitan überall gleich schwer aus, denn zwei Drittel der Höhenmeter haben frei geklettert den Wert 8.
 - Jede echte Route ist eine Kette benachbarter Felder vom Einstieg bis zum Gipfel. Die schwerste Stelle der Route hat den Wert ihres Grades, die übrigen Felder passen zur Beschreibung und sind meist leichter.
 - `daten/routen.json` hat je Berg die Routen des alten Stands, teils mit physischer Linie, Abschnitten (Höhe von bis, Gelände) und Quellen. Das sind Hinweise. Die alten Schwierigkeitswerte (fels, eis) sind uneinheitlich und werden nicht übernommen. Einträge mit entry_type ATTEMPT sind Versuche und keine fertigen Routen.

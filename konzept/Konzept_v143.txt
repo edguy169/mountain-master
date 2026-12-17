@@ -1,4 +1,4 @@
-Mountain Master Konzept v142
+Mountain Master Konzept v143
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P127. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P128. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -8643,31 +8643,36 @@ Umrechnung (Vorschlag).
            4 bis 5, bis senkrecht 6 bis 7, darüber 8. Große Griffe machen es 1 bis 2 Punkte leichter, fast
            keine Griffe 1 bis 3 schwerer. Kommt dabei 9 oder 10 heraus, ist es ein unkletterbarer Bereich.
            Auf einer echten Route steht eine 9 nur mit Beleg.
-       •   Ganz ohne Griffe und Risse geht es nur mit Haken und Trittleiter oder gar nicht.
+       •   Spiegelglatter Fels ab 70 Grad ist frei immer 9 oder 10, also praktisch unkletterbar. Hoch geht es
+           dort nur mit Bohrhaken (P128). Auf echten Routen zählt der echte Klettergrad.
+       •   Die Griffe stecken schon im Wert (P128). Beim freien Klettern ist eine 8 eine 8, egal warum. Der
+           Spieler sieht deshalb keine eigene Angabe zu Griffen, sondern nur, was er zum Entscheiden
+           braucht, zum Beispiel „Frei 8, mit Haken 6, dünne Risse, Haken halten oft nicht“. Die Griffe
+           bleiben im Hintergrund für Szenentexte und für Kletterer, denen Finger fehlen.
 
 Im Eis
 
 Für Eis gilt eine eigene Umrechnung nach Steilheit und Eisgrad (Vorschlag).
 
- Steilheit                                                 Eisgrad           Wert
+ Steilheit                                                 Eisgrad          Wert
 
- Bis 30 Grad                                                                 1
+ Bis 30 Grad                                                                1
 
- Bis 40 Grad                                                                 2
+ Bis 40 Grad                                                                2
 
- Bis 50 Grad                                                                 3
+ Bis 50 Grad                                                                3
 
- Bis 60 Grad                                               WI1 bis WI2       4
+ Bis 60 Grad                                               WI1 bis WI2      4
 
- 60 bis 75 Grad                                            WI3               5
+ 60 bis 75 Grad                                            WI3              5
 
- Um 80 Grad                                                WI4               6
+ Um 80 Grad                                                WI4              6
 
- 85 bis 90 Grad                                            WI5               7
+ 85 bis 90 Grad                                            WI5              7
 
- Lange senkrecht                                           WI6               8
+ Lange senkrecht                                           WI6              8
 
- Überhängend oder morsch, kaum zu sichern                  WI7               9
+ Überhängend oder morsch, kaum zu sichern                  WI7              9
 
        •   Eine 10 gibt es im Eis nicht. Schwerer wird es nur, wenn Fels dazukommt.
        •   Eis ändert sich, Fels nicht. Dieselbe Rinne kann in einem Jahr eine 4 und im nächsten eine 6 sein
@@ -8677,53 +8682,51 @@ Für Eis gilt eine eigene Umrechnung nach Steilheit und Eisgrad (Vorschlag).
            Stufenschlagens ist vorbei.
        •   Eishaken von 1963 halten einen Sturz nur in rund 60 % der Fälle, spätere Eisschrauben 95 %
            (Testwerte).
-       •   Die alten Eiswerte sind oft zu hoch. Die Matterhorn-Nordwand steht unten mit 60 Grad bei 6
-           statt 4, der Flaschenhals am K2 bei 8. Dort ist vor allem die Gefahr groß, nicht die Schwierigkeit.
 
+                                                                                                       154 / 170
+    •     Die alten Eiswerte sind oft zu hoch. Die Matterhorn-Nordwand steht unten mit 60 Grad bei 6
+          statt 4, der Flaschenhals am K2 bei 8. Dort ist vor allem die Gefahr groß, nicht die Schwierigkeit.
 
-
-
-                                                                                                        154 / 170
-Im Mixed
+Im Mixed
 
 Mixed-Grade geben beide Werte für das schwerste Feld der Route vor (P97). Der feste Punkt ist M6 an
 der Eiger-Nordwand, der Rest ist geschätzt.
 
- Mixed-Grad       Fels     Eis
+ Mixed-Grad         Fels    Eis
 
- Bis M3           3        4
+ Bis M3             3       4
 
- M4               4        5
+ M4                 4       5
 
- M5               5        5
+ M5                 5       5
 
- M6               5        6
+ M6                 5       6
 
- M7               6        7
+ M7                 6       7
 
- M8               7        7
+ M8                 7       7
 
- M9 bis M10       7        8
+ M9 bis M10         7       8
 
- Ab M11           8        8
+ Ab M11             8       8
 
 
 Unkletterbare Bereiche
 Es gibt keine unsichtbaren Wände (P41). Wo in echt niemand hochgeht, hat das Gelände einen Grund
 dafür, und der steht auch im Spiel. Versuchen darf man es trotzdem.
 
- Grund             Wie es im Spiel aussieht         Was passiert, wenn man es versucht
+ Grund              Wie es im Spiel aussieht          Was passiert, wenn man es versucht
 
- Zu wenig          Felder mit 9 und 10              Man kommt nicht weiter und dreht um, ohne Seil
- Griffe                                             stürzt man oft
+ Zu wenig           Felder mit 9 und 10               Man kommt nicht weiter und dreht um, ohne Seil
+ Griffe                                               stürzt man oft
 
- Steinschlag,      Die Schwierigkeit bleibt, wie    Man kommt vielleicht durch, aber jede Stunde dort
- Eisschlag,        sie ist, aber es kommt ständig   kann die letzte sein
- Lawinen           etwas herunter
+ Steinschlag,       Die Schwierigkeit bleibt, wie     Man kommt vielleicht durch, aber jede Stunde dort
+ Eisschlag,         sie ist, aber es kommt ständig    kann die letzte sein
+ Lawinen            etwas herunter
 
- Beides            Glatte Wand unter einem          Der häufigste Fall. Weil es so schwer ist, braucht
-                   Serac                            man ewig, und so lange kann etwas
-                                                    herunterkommen
+ Beides             Glatte Wand unter einem           Der häufigste Fall. Weil es so schwer ist, braucht
+                    Serac                             man ewig, und so lange kann etwas
+                                                      herunterkommen
 
 Das Spiel bremst nie künstlich (P43). Es gibt keine Grenze, wie oft man es versuchen darf. Es hört auf,
 weil die Energie weg ist, weil man verletzt ist oder weil man stürzt. Wer mit Glück eine Stelle schafft,
@@ -8734,15 +8737,14 @@ XI und XII ist viel größer als der von III zu IV, deshalb rechnet eine 9 beim 
 10 wie eine 13 (Testwerte). So geht es über fünf Stellen am Stück aus, also rund 500 m, gesichert und
 ohne jede Grenze für Versuche.
 
- Können und Wert         Chance je            Oben an         Oben mit zehn           Tot in zehn Tagen
-                         Versuch              einem Tag       Tagen in der Wand
-
- 8 an einer 9            3%                   Nie             2%                      29 %
 
 
-                                                                                                    155 / 170
+
+                                                                                                       155 / 170
  Können und Wert          Chance je         Oben an           Oben mit zehn            Tot in zehn Tagen
                           Versuch           einem Tag         Tagen in der Wand
+
+ 8 an einer 9             3%                Nie               2%                       29 %
 
  9 an einer 9             15 %              3%                65 %                     11 %
 
@@ -8794,12 +8796,12 @@ an sicheren Plätzen.
 
  Wert 8 ohne Gefahr, Können 8                      10                Fast immer                    0,2 %
 
- Wert 8 in der Schusslinie, Können 8               10                78 %                          19 %
-
 
                                                                                                     156 / 170
  Wand                                            Stunden in der   Oben                           Tot
                                                  Wand
+
+ Wert 8 in der Schusslinie, Können 8             10               78 %                           19 %
 
  Wert 9 ohne Gefahr, Können 9                    23               46 %                           10 %
 
@@ -8849,11 +8851,11 @@ sieht eine schwere Wand ohne Steine anders aus als eine leichte mit Steinen.
 
  Steinschlag            Punkte
 
- Eisschlag              Zacken
-
 
                                                                                                   157 / 170
  Was                     Darstellung
+
+ Eisschlag               Zacken
 
  Spalten                 Kurze gezackte Risse in der Richtung, in der die
                          Spalten laufen, die Randkluft als durchgehende Linie
@@ -8903,7 +8905,6 @@ sieht aber nur, was sein Kletterer weiß oder glaubt. Je kräftiger die Farbe, d
 
  Bekannt                            Selbst geklettert oder aus dem       Volle Farbe, eine Zahl
                                     Nachbarfeld gesehen
-
 
 
 

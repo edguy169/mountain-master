@@ -42,8 +42,12 @@ FEHLER     13  Gehgelände steiler als 50 Grad
              Feld 40744 (x 7650, y 5215) 1852 bis 1862 m, 52 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
              Feld 60746 (x 3199, y 7365) 2015 bis 2026 m, 55 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
              Feld 69975 (x 1200, y 8452) 2135 bis 2165 m, 53 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-FEHLER      1  Spiegelglatt, aber Risse für Haken
+FEHLER      6  Spiegelglatt ab 70 Grad, aber nicht „nur mit Bohrhaken“ (ohne echte Route)
+             Feld 74567 (x 3275, y 5804) 1268 bis 1304 m, 74 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+             Feld 74669 (x 3273, y 5759) 1436 bis 1480 m, 75 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
+             Feld 75135 (x 3641, y 5539) 1692 bis 1708 m, 89 Grad, Quergang, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
              Feld 75351 (x 2846, y 5363) 1816 bis 1828 m, 84 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 2, Lager 0
+             Feld 75625 (x 3177, y 5600) 1980 bis 1992 m, 89 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 5, Haken 3, Lager 0
 FEHLER     14  Riss oder Verschneidung, aber kaum Risse oder nur Bohrhaken
              Feld 75157 (x 3601, y 5545) 1700 bis 1712 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
              Feld 75467 (x 3265, y 5661) 1872 bis 1916 m, 89 Grad, Verschneidung, Boden Fels, Fels 8, Eis 0, Griffe 4, Haken 3, Lager 0
