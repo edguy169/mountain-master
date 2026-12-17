@@ -15,6 +15,7 @@ BODEN=["Fels","Geröll","Wiese","Wald","Firn","Eis","Moräne","Wasser","Weg"]
 BAUSTEIN=["Weg und Geröll","Flacher Gletscher","Gletscherbruch","Randkluft","Firnhang","Firngrat","Eiswand","Rinne","Steiles und dünnes Eis","Raueis und Eispilz","Leichter Fels","Felsgrat","Platte","Riss","Kamin","Verschneidung","Steile Wand","Dach und Überhang","Quergang","Fels mit Schnee und Eis"]
 ART=["Wanderweg","Gehgelände","Klettern","Wasser"];FEST=["fest","normal","brüchig","sehr brüchig"];HERK=["gemessen","belegt","berechnet","geschätzt"]
 f32=lambda a:np.ascontiguousarray(a,np.float32)
+STEIN=(8.,30.,90.)   # Grenzen der Steinlast fuer die drei Stufen der Anzeige, fuer alle Massive gleich (noch nicht an Unfallzahlen geeicht)
 def rausch(a,b,saat):
     ia=np.floor(a);ib=np.floor(b);fa=a-ia;fb=b-ib;fa=fa*fa*(3-2*fa);fb=fb*fb*(3-2*fb)
     hsh=lambda i,j:(np.sin(i*127.1+j*311.7+saat*74.7)*43758.5453)%1
@@ -52,11 +53,11 @@ class Massiv:
             for f in o.get('wasser_linien',[]):
                 if f.get('art') in('river',):cv2.polylines(w,[pl(f['linie'])],False,1,3)
             bo[(w>0)&(s.steil<20)]=7;s.hat_wasser=True;w[:]=0
-            for f in o.get('wege',[]):cv2.polylines(w,[pl(f['linie'])],False,1,1)
+            for f in o.get('wege',[]):cv2.polylines(w,[pl(f['linie'])],False,1,2)
             bo[(w>0)&(bo!=7)&(s.steil<50)]=8;s.orte_osm=o.get('punkte',[])
         s.boden=bo
-        c=ndi.gaussian_filter(z,8/res)-ndi.gaussian_filter(z,32/res);g=(c>2.)&(c>=.7*ndi.maximum_filter(c,5))&(bo<7)
-        lab,n=ndi.label(g,np.ones((3,3)));cnt=np.bincount(lab.ravel());g&=cnt[lab]>=10;s.grat=g
+        c=ndi.gaussian_filter(z,8/res)-ndi.gaussian_filter(z,32/res);g=(c>4.5)&(c>=.75*ndi.maximum_filter(c,5))&(bo<7)
+        lab,n=ndi.label(g,np.ones((3,3)));cnt=np.bincount(lab.ravel());g&=cnt[lab]>=25;s.grat=ndi.binary_dilation(g,ndi.generate_binary_structure(2,1))&(bo<7)   # rund 12 m breit und zusammenhaengend
     # ---------- Wandnetz von vorn ----------
     def wand(s,W,wi):
         res=s.res;ds=dh=4.;P=np.array([s.lokal(la,lo) for la,lo in W['fuss']]);seg=np.hypot(*np.diff(P,axis=0).T);cum=np.r_[0,np.cumsum(seg)];s0=cum[W.get('null_ecke',0)]
@@ -109,10 +110,11 @@ class Massiv:
         # Wandmaske auf dem Gelaendegitter
         mk=np.zeros(s.z.shape,'u1')
         for w in s.W:
-            g=w['g'];mk[np.clip(np.round(w['Y'][g]/res).astype(int),0,s.ny-1),np.clip(np.round(w['X'][g]/res).astype(int),0,s.nx-1)]=1
-        mk=cv2.erode(cv2.morphologyEx(mk,cv2.MORPH_CLOSE,np.ones((3,3),'u1')),np.ones((3,3),'u1'));s.maske=mk>0
+            g=w['g'];q=g[:-1,:-1]&g[1:,:-1]&g[:-1,1:]&g[1:,1:];vv,uu=np.nonzero(q);px=lambda dv,du:np.stack([w['X'][vv+dv,uu+du]/res,w['Y'][vv+dv,uu+du]/res],1)
+            cv2.fillPoly(mk,list(np.round(np.stack([px(0,0),px(0,1),px(1,1),px(1,0)],1)).astype(np.int32)),1)
+        mk=cv2.erode(mk,np.ones((5,5),'u1'));s.maske=mk>0
         # Kanten ueber Waenden sind Gratfelder (P114): flaches Gelaende direkt oberhalb der Wandmaske
-        rand=cv2.dilate(mk,np.ones((7,7),'u1'))>0;s.grat|=rand&~s.maske&(s.steil<45)&(s.z>ndi.maximum_filter(np.where(s.maske,s.z,-1e9),7)-6)&(s.boden<7)
+        rand=cv2.dilate(mk,np.ones((7,7),'u1'))>0;s.grat|=ndi.binary_opening(rand&~s.maske&(s.steil<45)&(s.z>ndi.maximum_filter(np.where(s.maske,s.z,-1e9),7)-6)&(s.boden<7),np.ones((2,2)))
         kl=(1+s.boden.astype(np.int32))+16*s.grat;kl[(s.boden>=7)]=1+s.boden[s.boden>=7];kl[s.maske]=0
         S=np.clip(300-(s.steil-10)*10,100,300);S[s.boden==0]=100;S[s.grat]=100;S[s.boden==8]=150;S[s.boden==7]=300
         xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);pix=res/np.maximum(s.n[2],.08);lab=np.zeros(s.z.shape,np.int32)
@@ -207,7 +209,7 @@ class Massiv:
         F['griffe'][sl]=np.where(kl,gf,0);F['fels'][sl]=np.where(kl,wert_fels(np.maximum(stl,stm-8),gf),0)
         F['baustein'][sl]=np.select([art!=2,F['grat'][sl]==1,stm<55,stm<70],[0,11,10,12],16)
         F['lager'][sl]=np.select([(stm<8)&(F['flaeche'][sl]>400),stm<15,stm<30],[3,2,1],0);F['lager'][sl][bo==7]=0
-        rl=mit(s.R);F['stein'][sl]=rl*.002;F['gefahr_stein'][sl]=np.select([rl>25,rl>8,rl>2],[3,2,1],0)
+        rl=mit(s.R);F['stein'][sl]=rl*.002;F['gefahr_stein'][sl]=np.select([rl>STEIN[2],rl>STEIN[1],rl>STEIN[0]],[3,2,1],0)
         for w in s.W:
             off,nn=w['off'],w['n'];g=w['g'];l,c,mit=teil(w['lab'],g,off,nn,w['X'],w['Y'],w['Z'],w['steil'],w['flaeche'],None);sl=slice(off,off+nn);F['wand'][sl]=w['wi']+1
             az=(np.degrees(np.arctan2(-w['nor'][:,0],w['nor'][:,1]))%360)[None,:]+0*w['Z'];si=np.bincount(l,np.sin(np.radians(az[g])),nn);co=np.bincount(l,np.cos(np.radians(az[g])),nn);F['richtung'][sl]=np.round((np.degrees(np.arctan2(si,co))%360)/2)%180
@@ -215,7 +217,7 @@ class Massiv:
             v=mit(w['riss']);gf=np.select([v<.2,v<.52,v<.8],[2,3,4],5);gf=np.where(fo>2,np.maximum(gf-1,1),gf);gf=np.where(stl<52,2,gf).astype('u1')
             F['art'][sl]=2;F['boden'][sl]=0;F['griffe'][sl]=gf;F['fels'][sl]=wert_fels(stm,gf)
             F['baustein'][sl]=np.select([stl<52,fo>2.5,gf<=2,stm<70],[10,15,13,12],16);F['lager'][sl]=np.where((stl<45)&(F['flaeche'][sl]>120),2,np.where(stl<52,1,0))
-            ry=np.clip(np.round(np.nan_to_num(w['Y'])/res).astype(int),0,s.ny-1);rx=np.clip(np.round(np.nan_to_num(w['X'])/res).astype(int),0,s.nx-1);rw=s.R[ry,rx];rl=mit(rw);F['stein'][sl]=rl*.002;F['gefahr_stein'][sl]=np.select([rl>25,rl>8,rl>2],[3,2,1],0)
+            ry=np.clip(np.round(np.nan_to_num(w['Y'])/res).astype(int),0,s.ny-1);rx=np.clip(np.round(np.nan_to_num(w['X'])/res).astype(int),0,s.nx-1);rw=s.R[ry,rx];rl=mit(rw);F['stein'][sl]=rl*.002;F['gefahr_stein'][sl]=np.select([rl>STEIN[2],rl>STEIN[1],rl>STEIN[0]],[3,2,1],0)
             # echte Routen: Werte der Recherche auf die Felder der Kette
             for Lb,e in w['wert'].items():
                 a=e['a'];i=off+Lb;F['fels'][i]=e['fels'];F['h_fels'][i]=1

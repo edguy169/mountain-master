@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Mountain Master, Berge in 3D</title>
+<meta name="claude:search" content="Drehbare 3D-Ansicht der Berge für das Bergsteigerspiel Mountain Master. Man wählt ein Massiv, dreht und zoomt, sieht die Felder mit Schwierigkeit und Gefahr und malt Feld für Feld eine Route, am Berg oder in der Wand von vorn. Geländekarte, Kletterrouten, Bigwall, Topo.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style>
+:root{--bg:#12161c;--fl:#1b222bee;--li:#2c3743;--tx:#e6ebf0;--t2:#9fb0bf;--ak:#f0b24a}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:14px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+canvas#gl{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.leiste{position:fixed;left:10px;top:10px;display:flex;flex-direction:column;gap:8px;max-height:calc(100% - 20px);width:268px;z-index:5}
+.kasten{background:var(--fl);border:1px solid var(--li);border-radius:10px;padding:10px;backdrop-filter:blur(6px)}
+.kasten h1{font-size:15px;margin:0 0 6px;letter-spacing:.02em}
+select,button,input[type=range]{font:inherit;color:var(--tx)}
+select,button{background:#232c37;border:1px solid var(--li);border-radius:7px;padding:6px 8px;cursor:pointer}
+select{width:100%}button:hover{border-color:#51667c}button.an{background:var(--ak);color:#1a1408;border-color:var(--ak);font-weight:600}
+.reihe{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.reihe>button{flex:1}
+label.z{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;color:var(--t2);font-size:13px}label.z select{width:150px}label.z input[type=range]{width:140px}
+.klapp{overflow:auto}.klein{font-size:12px;color:var(--t2)}
+#karte,#liste,#summe{position:fixed;right:10px;width:300px;z-index:5;max-height:46%;overflow:auto}
+#karte{top:10px}#liste{top:10px}#summe{bottom:34px}
+#karte table{width:100%;border-collapse:collapse;font-size:13px}#karte td{padding:2px 0;vertical-align:top}#karte td:first-child{color:var(--t2);width:42%}
+.gs{color:var(--ak);font-size:11px}
+.route{padding:6px 4px;border-bottom:1px solid var(--li);cursor:pointer}.route:hover{background:#ffffff10}.route.an{background:#f0b24a22}.route b{display:block}.route a{color:#8fc1ff;font-size:11px;margin-right:6px}
+.stufe{display:inline-block;min-width:18px;text-align:center;border-radius:4px;padding:0 4px;font-size:11px;font-weight:700;color:#111}.sA{background:#7fd38a}.sB{background:#f0d06a}.sC{background:#e39a6a}
+#schild{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.ort{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:12px;text-shadow:0 1px 3px #000,0 0 2px #000;padding-bottom:9px}.ort:after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:8px;background:#fffc}.ort.g{font-weight:700;font-size:13px}.ort.l{color:#ffe2a8}
+#lade{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:6;font-size:12px;color:var(--t2);background:var(--fl);border-radius:8px;padding:3px 10px}
+#fehler{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);z-index:9;background:#5b1f1fee;border:1px solid #c66;border-radius:10px;padding:14px 18px;max-width:80%;display:none}
+#quellen{position:fixed;right:10px;bottom:6px;z-index:4;font-size:10.5px;color:#c8d2dc;text-shadow:0 1px 2px #000;text-align:right;max-width:60%}
+#wand{position:fixed;inset:0;z-index:7;background:#0d1116;display:none}#wand canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#wandkopf{position:absolute;left:10px;top:10px;z-index:2;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#legende{display:flex;gap:2px;margin-top:8px;align-items:center;font-size:11px;color:var(--t2);flex-wrap:wrap}#legende i{display:inline-block;width:17px;height:12px;border-radius:2px;font-style:normal;text-align:center;font-size:9px;line-height:12px;color:#000a}
+#mehr{display:none}
+@media (max-width:700px){.leiste{width:214px;font-size:12px}.kasten{padding:7px}#mehr{display:block}.klapp{display:none}.klapp.auf{display:block}#karte,#liste,#summe{left:8px;right:8px;width:auto;top:auto;bottom:8px;max-height:36%;font-size:12px}label.z select{width:112px}label.z input[type=range]{width:100px}#quellen{display:none}.ort{font-size:10px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="gl"></canvas><div id="schild"></div>
+<div class="leiste">
+ <div class="kasten"><h1>Mountain Master</h1><select id="massiv"></select>
+  <div class="reihe"><button id="z0" class="an">Anschauen</button><button id="z1">Route malen</button><button id="z2">Routen</button></div>
+  <div class="reihe"><button id="vorn">Wand von vorn</button><button id="hin">Diese Wand</button><button id="mehr">Mehr</button></div>
+ </div>
+ <div class="kasten klapp">
+  <label class="z">Farbe zeigt<select id="farbe"><option value="0">Schwierigkeit</option><option value="1">Gefahr, alle</option><option value="2">Lawinen</option><option value="3">Steinschlag</option><option value="4">Eisschlag</option><option value="5">Wechten</option><option value="6">Lagerplätze</option></select></label>
+  <label class="z">Klettern<select id="haken"><option value="0">frei geklettert</option><option value="1">mit Haken</option></select></label>
+  <label class="z">Wissen<select id="wissen"><option value="0">alles bekannt</option><option value="1">mit Fernglas gesehen</option><option value="2">nur Foto</option><option value="3">nie gesehen</option></select></label>
+  <label class="z">Tageszeit<input id="zeit" type="range" min="6" max="19" step="0.25" value="15"></label>
+  <label class="z">Neuschnee<input id="schnee" type="range" min="0" max="1" step="0.05" value="0"></label>
+  <label class="z">Farben für Rot-Grün-Schwäche<input id="blind" type="checkbox"></label>
+  <div id="legende"></div>
+ </div>
+</div>
+<div id="karte" class="kasten" style="display:none"></div>
+<div id="liste" class="kasten" style="display:none"></div>
+<div id="summe" class="kasten" style="display:none"></div>
+<div id="wand"><div id="wandkopf"><button id="wzu">Zurück zum Berg</button><select id="wwahl" style="width:auto"></select><span class="klein" id="winfo"></span></div><canvas id="wc"></canvas></div>
+<div id="lade">lädt</div><div id="fehler"></div><div id="quellen"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

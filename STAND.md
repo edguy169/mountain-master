@@ -5,7 +5,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | Schritt | Inhalt | Stand |
 |---|---|---|
 | 1 | Recherche nur für El Capitan, alle Routen in `daten/routen.json` (25) nach `recherche/FORMAT_RECHERCHE.md` | fertig am 17.12.2026, geprüft und Höhen berichtigt. Beim Start von Schritt 2 noch `haken` je Abschnitt nachtragen (siehe `recherche/FORMAT_RECHERCHE.md`) |
-| 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | freigegeben am 17.12.2026, in Arbeit |
+| 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | fertig am 17.12.2026 |
 | 3 | Recherche für den Mount Everest (17 Routen) und Bau der Khumbu-Gegend (Nr. 1) | wartet auf Freigabe |
 | 4 | Danach immer ein Massiv auf einmal, erst Recherche, dann Bau | wartet auf Freigabe |
 
@@ -15,6 +15,13 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 - Fertige Werkzeuge für Höhen (`werkzeug/laender.py`), Gletscher und Bilder (`daten.py`), Spalten (`spalten.py`), Wind und Wechten (`wind.py`).
 - Angefangen und unfertig sind `verfahren/erkundung/quellen.py` (Höhendaten je Gebiet, Yosemite 1 m), `ansicht/test/mach_testmassiv.py` (Testdaten für die Ansicht) und die Umstellung des Gletscherarchivs in `werkzeug/daten.py` auf einen erreichbaren Spiegel.
 - Routenrecherche El Capitan liegt in `recherche/massiv_09/` (25 Routen, 7 belegt, 17 teilweise belegt, 1 geschätzt, dazu 29 Orte wie Bänder und Biwakplätze und das Gestein). Das kleine Programm `el_capitan_wegpunkte.py` daneben zeigt, wie die Wegpunkte auf das Höhenmodell gesetzt wurden (Säule entlang des Wandfußes ab der Nose plus Höhe).
+
+## Verfahren und Ansicht (seit Schritt 2)
+
+- `sh verfahren/bau.sh NN` baut ein Massiv von vorn bis zur Prüfung (Yosemite in rund einer Minute). Je Massiv gibt es nur `verfahren/konfig/massiv_NN.json` und die Recherche.
+- Gelände ist ein Netz von oben. Steile Wände bekommen zusätzlich ein Wandnetz von vorn, wenn in der Konfig ihre Fußlinie steht. Felder, Routen und die Wand von vorn in der Ansicht benutzen dasselbe Wandnetz.
+- `ansicht/` ist die gemeinsame Ansicht (siehe `ansicht/LIESMICH.md`). Sie kann Anschauen, Route malen (am Berg und in der Wand von vorn), Routenliste, Farbe nach Schwierigkeit oder Gefahr, frei oder mit Haken, Wissen, Tageszeit, Neuschnee, zweite Farbreihe.
+- Noch offen in der Ansicht: Muster für Spalten und Wechten (kommen mit dem Everest).
 
 ## Was noch fehlt
 
@@ -38,7 +45,7 @@ Nr. ist die Nummer aus `daten/massivliste.json`.
 | 6 | Berner Alpen | offen | | | |
 | 7 | Walliser Alpen | offen | | | |
 | 8 | Dolomiten | offen | | | |
-| 9 | Yosemite-Tal | Recherche El Capitan fertig, Bau offen | | El Capitan 7, 17, 1 | Bau in Schritt 2 |
+| 9 | Yosemite-Tal | fertig (Prüfung bestanden) | 104.905 | 7, 17, 1 (nur El Capitan) | Wandnetze für Half Dome und die übrigen Wände, siehe `massive/massiv_09_yosemite/offen.md` |
 | 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
 | 11 | Annapurna | offen | | | |
 | 12 | Dhaulagiri | offen | | | |
