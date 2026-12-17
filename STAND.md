@@ -16,3 +16,7 @@ Noch keins fertig. Die ganze Liste steht in `daten/`.
 | 10 | Nanga Parbat | 1 | offen | | | |
 | 11 | Alaska Range | 1 | offen | | | |
 | 12 | Torres del Paine | 1 | offen | | | |
+
+## Zwischenstand 17.12.2026, pausiert
+
+Noch kein Massiv fertig. Festgelegt sind `FORMAT.md` (Datenformat), `verfahren/BAUPLAN.md` (Verfahren) und `recherche/FORMAT_RECHERCHE.md` (Routenrecherche). Angefangen und unfertig sind `verfahren/erkundung/quellen.py` (Höhendaten je Gebiet, Yosemite 1 m), `ansicht/test/mach_testmassiv.py` (Testdaten für die Ansicht) und die Umstellung des Gletscherarchivs in `werkzeug/daten.py` auf einen erreichbaren Spiegel. Als Nächstes Verfahren und Ansicht nach dem Bauplan bauen, zuerst Khumbu mit Everest (Nr. 1), dann Cho Oyu (Nr. 2), dann Yosemite (Nr. 9). Die Routenrecherche für diese drei war gestartet, Ergebnisse liegen noch keine vor.

@@ -57,13 +57,17 @@ def gletscher(la0,lo0,la1,lo1,epsg,ziel,form,region):
     import geopandas as gpd
     n='%02d_rgi62_%s'%(region,RG[region]);d=os.path.join(O,n)
     if not os.path.isdir(d):
-        g=holen('https://www.glims.org/RGI/rgi62_files/rgi62.zip','rgi62.zip')      # 402 MB, einmal
+        g=holen('https://cluster.klima.uni-bremen.de/~oggm/rgi/rgi62.zip','rgi62.zip')      # 402 MB, einmal (Spiegel, die alte glims-Adresse ist tot)
         with zipfile.ZipFile(g) as z:z.extract(n+'.zip',O)
         with zipfile.ZipFile(os.path.join(O,n+'.zip')) as z:z.extractall(d)
     s=[x for x in glob.glob(d+'/**/*.shp',recursive=True)][0];k=gpd.read_file(s,bbox=(lo0,la0,lo1,la1)).to_crs(epsg)
     return rasterize(k.geometry,out_shape=form,transform=ziel).astype(bool) if len(k) else np.zeros(form,bool)
-def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None,wolken=8,anzahl=6):
-    """Farbbild 0..1 (rot, gruen, blau), mehrere Aufnahmen uebereinander, Median je Pixel. monate z. B. (10,11) im Himalaya, (8,9) in den Alpen"""
+def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None,wolken=8,anzahl=6,nir=False,einzeln=None,info=None):
+    """Farbbild 0..1 (rot, gruen, blau), mehrere Aufnahmen uebereinander, Median je Pixel. monate z. B. (10,11) im Himalaya, (8,9) in den Alpen.
+    nir=True      liefert zusaetzlich das nahe Infrarot (fuer Pflanzen), Rueckgabe dann (bild, nir)
+    einzeln=f     f(szene, sonne_azimut, sonne_hoehe) wird auf jede Aufnahme (h, w, 3) angewandt, bevor der Median gebildet wird (z. B. Schatten herausteilen)
+    info={}       wird mit Aufnahmen, Datum und Sonnenstand gefuellt
+    Gerechnet wird sparsam (16 Bit, zeilenweise), damit auch 20 Mio. Punkte in wenig Speicher gehen."""
     J=dict(collections=['sentinel-2-l2a'],bbox=[lo0,la0,lo1,la1],datetime='/'.join(t+('T00:00:00Z' if i==0 else 'T23:59:59Z') for i,t in enumerate(zeit.split('/'))),limit=100,sortby=[dict(field='properties.eo:cloud_cover',direction='asc')],query={'eo:cloud_cover':{'lt':wolken}})
     f=requests.post('https://earth-search.aws.element84.com/v1/search',json=J,timeout=90).json()
     if 'features' not in f:raise RuntimeError(str(f)[:400])
@@ -71,27 +75,83 @@ def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None
     if monate:f=[x for x in f if int(x['properties']['datetime'][5:7]) in monate]
     f.sort(key=lambda x:x['properties']['eo:cloud_cover']);K={}
     for x in f:K.setdefault(x['properties'].get('grid:code',x['id'][4:9]),[]).append(x)
-    o=[]
-    for x in [y for k in K.values() for y in k[:anzahl]]:
-        b=[]
-        for c in('red','green','blue'):
-            with rasterio.open(x['assets'][c]['href']) as d:
-                w=from_bounds(*transform_bounds('EPSG:4326',d.crs,lo0,la0,lo1,la1),d.transform).round_offsets().round_lengths()
-                try:w=w.intersection(rasterio.windows.Window(0,0,d.width,d.height))
-                except rasterio.errors.WindowError:break
-                b.append(auf(d.read(1,window=w).astype('f4'),d.crs,d.window_transform(w),ziel,epsg,form,0,Resampling.bilinear))
-        if len(b)==3:o.append(np.stack(b,-1));print(x['id'],x['properties']['eo:cloud_cover'])
-    return np.clip(np.nanmedian(np.stack(o),0)/10000,0,1.5)
-def osm(la0,lo0,la1,lo1,teile=4):
-    """Punkte mit Namen aus der normalen OSM-Schnittstelle (Overpass ist von hier nicht erreichbar). Kleine Kacheln, sonst lehnt der Server ab."""
-    import xml.etree.ElementTree as E,time;P={}
+    S=os.path.join(O,'s2');os.makedirs(S,exist_ok=True);sch='%d_%d_%d_%d_%d'%(ziel.c,ziel.f,ziel.a*100,form[0],form[1])
+    def band(x,c):
+        """ein Band einer Aufnahme auf das Raster, 16 Bit (0 = keine Daten), im Rohdatenordner aufgehoben"""
+        p=os.path.join(S,'%s_%s_%s.npy'%(x['id'],c,sch))
+        if os.path.exists(p):return np.load(p)
+        with rasterio.open(x['assets'][c]['href']) as d:
+            w=from_bounds(*transform_bounds('EPSG:4326',d.crs,lo0,la0,lo1,la1),d.transform).round_offsets().round_lengths()
+            try:w=w.intersection(rasterio.windows.Window(0,0,d.width,d.height))
+            except rasterio.errors.WindowError:return None
+            a=auf(d.read(1,window=w).astype('f4'),d.crs,d.window_transform(w),ziel,epsg,form,0,Resampling.bilinear)
+        # ab 2022 liegen die Werte um 1000 hoeher (Verarbeitung 04.00), earth-search gleicht das meist schon aus
+        v=x['properties'];off=1000 if (str(v.get('s2:processing_baseline','0'))>='04.00' and v.get('earthsearch:boa_offset_applied') is False) else 0
+        a=np.where(np.isfinite(a),np.clip(a-off,1,65535),0).astype('u2');np.save(p,a);return a
+    o=[];N=None;inf=[]
+    for k,xs in K.items():
+        n=0
+        for x in xs:
+            if n>=anzahl:break
+            b=[band(x,c) for c in('red','green','blue')]
+            if any(y is None for y in b) or (b[0]>0).mean()<.02:continue
+            v=x['properties'];az,el=v.get('view:sun_azimuth'),v.get('view:sun_elevation');a=np.stack(b,-1)
+            if einzeln is not None and az is not None:
+                ok=a[...,0]>0;a=np.clip(einzeln(a.astype('f4')/10000,az,el)*10000,1,65535).astype('u2');a[~ok]=0
+            o.append(a);n+=1;inf.append(dict(id=x['id'],datum=v['datetime'][:10],wolken=v['eo:cloud_cover'],sonne_azimut=az,sonne_hoehe=el,kachel=k));print(x['id'],v['eo:cloud_cover'],flush=True)
+            if nir and n==1:
+                q=band(x,'nir')
+                if q is not None:N=q if N is None else np.where(N>0,N,q)
+    if not o:raise RuntimeError('kein Satellitenbild gefunden, wolken oder monate lockern')
+    if info is not None:info['aufnahmen']=inf
+    B=np.zeros(form+(3,),'f4');st=256
+    for r in range(0,form[0],st):
+        t=np.stack([a[r:r+st] for a in o]).astype('f4');t[t==0]=np.nan
+        with np.errstate(all='ignore'):B[r:r+st]=np.nan_to_num(np.nanmedian(t,0)/10000)
+    B=np.clip(B,0,1.5)
+    return (B,(np.zeros(form,'f4') if N is None else N.astype('f4')/10000)) if nir else B
+def osm_alles(la0,lo0,la1,lo1,teile=4,name=None):
+    """Alles Noetige aus der normalen OSM-Schnittstelle (Overpass ist von hier nicht erreichbar). Kleine Kacheln, lehnt der Server eine ab, wird sie geviertelt.
+    Liefert dict(punkte=[...], wege=[dict(art, name, linie=[(la,lo),...])], wasser_flaechen=[[(la,lo),...]], wasser_linien=[dict(art, linie)]).
+    name: Dateiname zum Aufheben im Rohdatenordner."""
+    import xml.etree.ElementTree as E,time
+    p=os.path.join(O,name) if name else None
+    if p and os.path.exists(p):return json.load(open(p))
+    P={};W={};FL={};WL={};REL=[]
+    WEG=('path','footway','track','bridleway','steps','cycleway','pedestrian','unclassified','residential','service','tertiary','secondary','primary','trunk','road','living_street','via_ferrata')
+    def kachel(b,tiefe=0):
+        for versuch in range(3):
+            try:
+                r=requests.get('https://api.openstreetmap.org/api/0.6/map',params=dict(bbox='%f,%f,%f,%f'%b),headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=120);break
+            except requests.RequestException:time.sleep(5);r=None
+        if r is None or r.status_code!=200:
+            if tiefe<3 and (r is None or r.status_code in(400,509,500,502,503,504)):
+                mx,my=(b[0]+b[2])/2,(b[1]+b[3])/2;time.sleep(2)
+                for q in((b[0],b[1],mx,my),(mx,b[1],b[2],my),(b[0],my,mx,b[3]),(mx,my,b[2],b[3])):kachel(q,tiefe+1)
+            else:print('OSM',b,r.status_code if r is not None else 'kein Netz')
+            return
+        X=E.fromstring(r.content);N={}
+        for n in X.findall('node'):
+            N[n.get('id')]=(float(n.get('lat')),float(n.get('lon')));t={x.get('k'):x.get('v') for x in n.findall('tag')}
+            if t.get('natural') in('peak','saddle','cliff','cave_entrance','glacier') or t.get('tourism') in('alpine_hut','wilderness_hut','camp_site','hotel','guest_house','hostel') or t.get('place') in('village','hamlet','town','locality') or t.get('mountain_pass')=='yes' or 'climbing' in t or t.get('sport')=='climbing':P[n.get('id')]=dict(la=float(n.get('lat')),lo=float(n.get('lon')),**t)
+        for w in X.findall('way'):
+            t={x.get('k'):x.get('v') for x in w.findall('tag')};l=[N[x.get('ref')] for x in w.findall('nd') if x.get('ref') in N]
+            if len(l)<2:continue
+            i=w.get('id')
+            if t.get('highway') in WEG:W[i]=dict(art=t['highway'],name=t.get('name',''),linie=l)
+            elif t.get('natural')=='water' or t.get('waterway')=='riverbank' or t.get('water'):FL[i]=l
+            elif t.get('waterway') in('river','stream'):WL[i]=dict(art=t['waterway'],linie=l)
+            else:FL['_'+i]=l           # vielleicht Aussenrand eines Sees, der als Relation gespeichert ist
+        for q in X.findall('relation'):
+            t={x.get('k'):x.get('v') for x in q.findall('tag')}
+            if t.get('natural')=='water' or t.get('water'):REL.extend('_'+m.get('ref') for m in q.findall('member') if m.get('type')=='way' and m.get('role') in('outer',''))
+        time.sleep(1)
     for i in range(teile):
-        for j in range(teile):
-            b=(lo0+(lo1-lo0)*i/teile,la0+(la1-la0)*j/teile,lo0+(lo1-lo0)*(i+1)/teile,la0+(la1-la0)*(j+1)/teile)
-            r=requests.get('https://api.openstreetmap.org/api/0.6/map',params=dict(bbox='%f,%f,%f,%f'%b),headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=90)
-            if r.status_code!=200:print('OSM',b,r.status_code);continue
-            for n in E.fromstring(r.content).findall('node'):
-                t={x.get('k'):x.get('v') for x in n.findall('tag')}
-                if t.get('natural') in('peak','saddle','cliff','cave_entrance') or t.get('tourism') in('alpine_hut','wilderness_hut','camp_site') or 'climbing' in t or t.get('sport')=='climbing':P[n.get('id')]=dict(la=float(n.get('lat')),lo=float(n.get('lon')),**t)
-            time.sleep(1)
-    return list(P.values())
+        for j in range(teile):kachel((lo0+(lo1-lo0)*i/teile,la0+(la1-la0)*j/teile,lo0+(lo1-lo0)*(i+1)/teile,la0+(la1-la0)*(j+1)/teile))
+    fl=[v for k,v in FL.items() if not k.startswith('_')]+[FL[k] for k in dict.fromkeys(REL) if k in FL]
+    o=dict(punkte=list(P.values()),wege=list(W.values()),wasser_flaechen=fl,wasser_linien=list(WL.values()))
+    if p:json.dump(o,open(p,'w'))
+    return o
+def osm(la0,lo0,la1,lo1,teile=4):
+    """Punkte mit Namen (Gipfel, Scharten, Huetten, Kletterfelsen). Wege und Wasser liefert osm_alles()."""
+    return osm_alles(la0,lo0,la1,lo1,teile)['punkte']
