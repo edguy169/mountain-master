@@ -1,4 +1,4 @@
-Mountain Master Konzept v154
+Mountain Master Konzept v155
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P136. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P137. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -1182,8 +1182,8 @@ später fertig, fliegt aber nicht raus. Auf Lehramt lernt man in diesen Tagen ha
 Beruf Lehrer, die anderen Fächer bringen fürs Klettern nichts (alter Stand, § 61.4.6). Wohnen kostet 20
 
                                                                                                      21 / 176
-bis 250 M im Monat, Essen zuhause etwa 40 bis 160 M. Einen Kredit gibt es bis zu zehn
-Monatseinkommen.
+bis 250 M im Monat, Essen zuhause etwa 40 bis 160 M. Wie viel Kredit man bekommt, hängt am Lohn
+(P137).
 
 Wohnen und Essen verändern, wie gut man sich zuhause erholt (§ 61.4.9, § 61.4.10).
 
@@ -1204,9 +1204,9 @@ Die Miete läuft weiter, wenn man unterwegs ist.
 Wohnen und Essen zählen nur für Auszehrung und Verfassung. Verletzungen heilen überall gleich
 schnell (P134).
 
-Lifestyle (Vorschlag, noch nicht bestätigt) ist der dritte Posten neben Miete und Essen, also alles von
-Kleidung und Heizung bis Kneipe und Kino. Gewechselt wird zum nächsten Monat. Unterwegs fallen
-Essen und Lifestyle weg, Miete und Auto laufen weiter.
+Lifestyle (P137) ist der dritte Posten neben Miete und Essen, also alles von Kleidung und Heizung bis
+Kneipe und Kino. Gewechselt wird zum nächsten Monat. Unterwegs fallen Essen und Lifestyle weg,
+Miete und Auto laufen weiter.
 
  Lifestyle    Im Monat        Verfassung am Arbeitstag     Am freien Tag       Neue Bekannte im Jahr
 
@@ -1220,7 +1220,7 @@ Für neue Bekannte gelten dieselben Grenzen wie im Klettergarten (P87). Die ande
 nach Charakter und danach, wofür sie sparen. Ein Hilfsarbeiter behält mit allem auf Normal 260 M im
 Monat übrig und kann sich alle zwei Jahre eine kleine Expedition selbst bezahlen.
 
-Kaufen statt mieten (Vorschlag, noch nicht bestätigt). Jede Wohnung kostet 20 Jahresmieten.
+Kaufen statt mieten (P137). Jede Wohnung kostet 20 Jahresmieten.
 
  Wohnung               Miete       Kaufpreis     Instandhaltung im Monat
 
@@ -1308,9 +1308,9 @@ Wenn das Geld ausgeht, ist das Spiel nicht vorbei (§ 61.4.11).
     •     Einen Kredit gibt es für 1, 3 oder 5 Jahre zu 6, 8 oder 10 % im Jahr (§ 61.4.12). Wer eine Rate
           nicht zahlt, bekommt keinen neuen.
 
-Eine Prüfung für alle Kredite (Vorschlag, noch nicht bestätigt). Alle Raten zusammen dürfen höchstens
-ein Viertel vom Monatslohn sein. Das würde die Grenze von zehn Monatseinkommen ersetzen. Wofür
-man das Geld nimmt, ist egal.
+Eine Prüfung für alle Kredite (P137). Alle Raten zusammen dürfen höchstens ein Viertel vom
+Monatslohn sein. Das ersetzt die alte Grenze von zehn Monatseinkommen. Bei schwankendem
+Einkommen zählt der Schnitt der letzten 12 Monate. Wofür man das Geld nimmt, ist egal.
 
  Laufzeit                                Zinsen    Mit 600 M Lohn             Mit 1.200 M Lohn
                                                    höchstens                  höchstens
@@ -2750,20 +2750,23 @@ kann ein Plan falsch sein.
 
 
                                                                                                    49 / 176
- Wo man plant              Was man sieht                              Was man nicht weiß
+ Wo man plant             Was man sieht                               Was man nicht weiß
 
- Zuhause mit Fotos,        Grate, Wände und grobe Steilheit der       Was hinter der Kante liegt, wie gut
- Karten und Berichten      fotografierten Seite                       der Fels ist
+ Zuhause mit Fotos,       Grate, Wände und grobe Steilheit der        Was hinter der Kante liegt, wie gut
+ Karten und Berichten     fotografierten Seite                        der Fels ist
 
- Unten mit Fernglas        Eis, Schnee, große Risse und wo etwas      Kleine Griffe und verdeckte
-                           herunterkommt                              Rinnen
+ Unten mit Fernglas       Eis, Schnee, große Risse und wo etwas       Kleine Griffe und verdeckte
+                          herunterkommt                               Rinnen
 
- In der Wand               Die Nachbarfelder genau                    Ob es weiter oben noch geht
+ In der Wand              Die Nachbarfelder genau                     Ob es weiter oben noch geht
 
     •   Der Spieler zeichnet die Linie selbst. Der Kletterer sagt seine Meinung dazu. Was er nicht sehen
         kann, ist als unbekannt markiert. Wer nicht zeichnen will, lässt ihn Linien vorschlagen (P136).
         Das sind nicht nur bekannte Routen, sondern auch neue, die es in echt nie gab. Er sucht sie mit
-        seinem eigenen Wissen und Können, genau wie die anderen Kletterer.
+        dem, was er weiß oder glaubt, und mit seinem eigenen Können. Es ist derselbe Planer, den auch
+        die anderen Kletterer benutzen. Er schlägt zwei oder drei Linien vor und sagt zu jeder kurz seine
+        Meinung. Man kann eine nehmen, sie ändern oder selbst zeichnen. Ob der Vorschlag gut ist,
+        sagt das Spiel nicht dazu.
     •   Orientierung entscheidet, wie viel man aus einem Foto liest. Die anderen Kletterer benutzen
         dieselbe Suche mit ihrem eigenen Wissen und Können.
     •   Fotos und Berichte sind etwas wert. Man kann sie kaufen, tauschen oder verschweigen. Eine
@@ -2798,14 +2801,15 @@ und wie es läuft.
 
     •   Gefragt wird nur, wenn etwas auf dem Spiel steht. Alles andere wird in einem Satz erzählt.
 
-Überspringen
+
+
+                                                                                                    50 / 176
+Überspringen
 
 Bei jeder Tour wählt der Spieler, wie er sie spielen will (P36). Das geht bei der Trainingsrunde genauso
 wie am 8.000er, er entscheidet das selbst.
 
-
-                                                                                                    50 / 176
- Einstellung                                   Was passiert
+ Einstellung                                   Was passiert
 
  Selbst spielen                                Der Spieler trifft alle Entscheidungen
 
@@ -2851,16 +2855,19 @@ daraus (P39, ersetzt die Anzahl aus P17). Ein Ereignis ist einfach eine Lage, di
  Partner                   Seine eigene Entscheidung nach       Toni bleibt stehen und will umkehren
                            Charakter und Zustand
 
- Markante Stelle           Nur wo sie eingetragen ist           Ein oder zwei eigene Sätze, etwa am
-                                                                Flaschenhals des K2
 
-    •   Nur was im Spiel wirklich so ist, steht im Text. Was keine Regel hat, kann auch nicht passieren.
-    •   Man liest nur, was der Kletterer bemerkt. Wer Risiken schlecht einschätzt, bekommt den
-        Hinweis auf die Lawine nicht.
 
 
                                                                                                        51 / 176
-   •    Nur das Auffällige. Höchstens vier Sätze je Szene, das Wichtigste zuerst. Alles Normale bleibt
+ Woher es kommt           Was sich ändert                      Beispiel für den Satz
+
+ Markante Stelle          Nur wo sie eingetragen ist           Ein oder zwei eigene Sätze, etwa am
+                                                               Flaschenhals des K2
+
+   •    Nur was im Spiel wirklich so ist, steht im Text. Was keine Regel hat, kann auch nicht passieren.
+   •    Man liest nur, was der Kletterer bemerkt. Wer Risiken schlecht einschätzt, bekommt den
+        Hinweis auf die Lawine nicht.
+   •    Nur das Auffällige. Höchstens vier Sätze je Szene, das Wichtigste zuerst. Alles Normale bleibt
         weg.
    •    Ganze Sätze, keine Lückentexte. Häufige Lagen bekommen viele Varianten, seltene kommen
         mit einer aus. Kein Satz kommt kurz hintereinander zweimal. Im Spiel sind alle Texte auf Englisch
@@ -2900,20 +2907,20 @@ Lagen fehlte eine Regel im Konzept.
                         dieser Lage auskennt, danach Führung, Wissen,
                         Vertrauen und Rolle
 
- Wenn einer nicht       Er geht mit, geht murrend mit, widerspricht oder         Alter Stand
- will                   weigert sich. Zwingen kann man niemanden. Bei
-                        einer Weigerung trennt sich das Team, zu zweit ist
-                        dann jeder allein
-
- Verirren               Hängt ab von Orientierung, Sicht, Gelände,               Alter Stand
-                        Müdigkeit und wie gut man die Route kennt. Nachts
-                        1,42-mal, beim schnellen Gehen 1,22-mal so leicht
-
 
 
 
                                                                                                    52 / 176
  Lage                    Regel                                                    Woher
+
+ Wenn einer nicht        Er geht mit, geht murrend mit, widerspricht oder         Alter Stand
+ will                    weigert sich. Zwingen kann man niemanden. Bei
+                         einer Weigerung trennt sich das Team, zu zweit ist
+                         dann jeder allein
+
+ Verirren                Hängt ab von Orientierung, Sicht, Gelände,               Alter Stand
+                         Müdigkeit und wie gut man die Route kennt. Nachts
+                         1,42-mal, beim schnellen Gehen 1,22-mal so leicht
 
  Hunger                  Gezählt werden fehlende Tagesrationen. Ab einer          Alter Stand
                          halben spürt man es, ab 1,5 sinkt die Ausdauer, ab 3
@@ -2957,18 +2964,15 @@ Jede Route hat ein Zustandsblatt mit Schnee, Spur, Seilen und Lagern (P2). Jeder
 und jeder findet es so vor, auch Monate später. Die Spur bleibt, bis es schneit oder der Wind sie zuweht.
 Seile bleiben länger, werden aber unsicher, also muss man entscheiden, ob man ihnen traut.
 
-Die Dauer einer Etappe ergibt sich aus Gelände, Können und Zustandsblatt (P4). Die Werte sind
+                                                                                                       53 / 176
+Die Dauer einer Etappe ergibt sich aus Gelände, Können und Zustandsblatt (P4). Die Werte sind
 Startwerte zum Testen, hier für eine mittelschwere Firnflanke mit 400 Höhenmetern.
 
- Lage                                    Dauer
+ Lage                                     Dauer
 
- Normal                                  3 Stunden
+ Normal                                   3 Stunden
 
- Knietiefer Schnee                       6 Stunden
-
-
-                                                                                                       53 / 176
- Lage                                     Dauer
+ Knietiefer Schnee                        6 Stunden
 
  Knietiefer Schnee mit Spur               4 Stunden
 
@@ -3001,10 +3005,10 @@ Damit das Einstellen nicht ausufert, gelten diese Regeln als Vorschlag.
  Mindestzeit           Niemand ist schneller, als es Strecke und
                        Höhenmeter körperlich zulassen (§ 17.4)
 
-    •     Beim Tempo zählt eine Mischung der Fähigkeiten. Am Fels sind es im alten Stand 72 % Fels und
+   •      Beim Tempo zählt eine Mischung der Fähigkeiten. Am Fels sind es im alten Stand 72 % Fels und
           28 % Ausdauer, im Eis 68 % Eis und 32 % Ausdauer. Kommt beides im selben Feld vor, zählt der
           Anteil (P97).
-    •     Jede neue Bestzeit steht in der Chronik. Einen Zuschlag gibt es erst ab 10 % schneller.
+   •      Jede neue Bestzeit steht in der Chronik. Einen Zuschlag gibt es erst ab 10 % schneller.
 
 Wie lange eine Strecke dauert (P96)
 
@@ -3014,14 +3018,13 @@ Routen und Kletterer. Pausen kommen extra dazu. Bis Wert 2 wird gegangen, ab Wer
 Gehen. Der Wert ist die Mischung fürs Tempo, auf dem Weg also 62 % Ausdauer und 38 % Orientierung.
 Bergauf schafft man je Stunde 150 Höhenmeter und 50 je Punkt dazu. Bergab ist es das 1,67-fache. In
 der Ebene sind es 3,25 km und 0,25 je Punkt dazu. Gerechnet werden die Zeit für die Höhenmeter und
-die Zeit für die Strecke. Die längere zählt ganz, die kürzere halb. Mit Wert 3 kommt genau die Regel der
+
+
+                                                                                                 54 / 176
+die Zeit für die Strecke. Die längere zählt ganz, die kürzere halb. Mit Wert 3 kommt genau die Regel der
 Alpenvereine heraus.
 
-
-
-
-                                                                                                  54 / 176
- Wer                           Normal in der         Normal bergauf    Schnell in der      Schnell bergauf
+ Wer                           Normal in der         Normal bergauf    Schnell in der      Schnell bergauf
                                Ebene                 je Stunde         Ebene               je Stunde
 
  3, normaler Wanderer          4 km/h                300 m             4 km/h              300 m
@@ -3074,13 +3077,17 @@ also mit allen Zuschlägen und mit dem Einüben.
 
  -2                1,45-mal
 
- -4                2,2-mal
 
-Schnell gehen verkürzt die Zeit je nach Wert in der Mischung fürs Tempo.
 
 
                                                                                                        55 / 176
- Wert                               4 und weniger     5       6       7        8       9        10
+ Summe            Zeit
+
+ -4               2,2-mal
+
+Schnell gehen verkürzt die Zeit je nach Wert in der Mischung fürs Tempo.
+
+ Wert                               4 und weniger     5       6       7        8       9        10
 
  Anteil der eigenen normalen        100 %             92 %    85 %    75 %     65 %    55 %     45 %
  Zeit
@@ -3131,14 +3138,14 @@ Probe an echten Zeiten.
 
  Matterhorn-Nordwand allein, Dani Arnold 2015          1:46                  1:38
 
- Everest ab Südsattel ohne Flasche, Messner und        Knapp 8 Stunden       7:55
- Habeler 1978
-
-
-
 
                                                                                                  56 / 176
-Die Formel liegt bei allen höchstens 20 % daneben. Bei den alten Zeiten am Eiger ist unklar, wie viel
+ Tour                                                     Echt                   Formel
+
+ Everest ab Südsattel ohne Flasche, Messner und           Knapp 8 Stunden        7:55
+ Habeler 1978
+
+Die Formel liegt bei allen höchstens 20 % daneben. Bei den alten Zeiten am Eiger ist unklar, wie viel
 davon Pausen waren. Eine Rekordzeit entsteht also aus drei Dingen zusammen, nämlich ohne Seil oder
 gleichzeitig, gut eingeübt und schnell.
 
@@ -3183,24 +3190,24 @@ Wetter gibt es nicht je Berg, sondern je Zone (P11). Alle 868 Berge sind im alte
 
  Berg                 Höhe und Lage machen es härter           Unten Regen, am Gipfel Sturm
 
-K2, Broad Peak und die Gasherbrums liegen in derselben Zone, genau wie Everest und Lhotse oder Cerro
+
+
+
+                                                                                                      57 / 176
+K2, Broad Peak und die Gasherbrums liegen in derselben Zone, genau wie Everest und Lhotse oder Cerro
 Torre und Fitz Roy. Wer am Broad Peak im Sturm sitzt, weiß also, dass am K2 auch keiner weiterkommt.
 
 Jede Zone hat für jeden Monat eigene Werte für Kälte, Schnee, Sturm, Wind und die Länge der
 Wetterfenster. Das sind Spielwerte, keine Messdaten.
 
+ Zone                              Typisches Wetterfenster                 Was das heißt
 
-
-
-                                                                                                      57 / 176
- Zone                              Typisches Wetterfenster                  Was das heißt
-
- Everest und Lhotse                Juli knapp 2 Tage, November fast 6       Im Monsun geht fast nichts
+ Everest und Lhotse                Juli knapp 2 Tage, November fast 6      Im Monsun geht fast nichts
                                    Tage
 
- K2 und Broad Peak                 Januar gut 2 Tage, Juli 4 Tage           Der Sommer ist die Chance
+ K2 und Broad Peak                 Januar gut 2 Tage, Juli 4 Tage          Der Sommer ist die Chance
 
- Cerro Torre und Fitz Roy          Ganzjährig höchstens 2 Tage              Warten, dann sofort los
+ Cerro Torre und Fitz Roy          Ganzjährig höchstens 2 Tage             Warten, dann sofort los
 
       •    Das Wetter läuft weiter, auch wenn niemand hinschaut. Was es angerichtet hat, steht danach im
            Zustandsblatt der Routen.
@@ -3239,16 +3246,15 @@ an den Gipfel. Diese Dinge machen eine Stelle gefährlicher oder anstrengender, 
 bleibt gleich (§ 18.3).
 
       •    Steinschlag, Lawinen und Eisschlag
-      •    Wetter und Höhe, denn beides hat eigene Regeln
-      •    Müdigkeit, denn die bringt der Kletterer schon mit
-      •    Das Jahr 1963, denn das steckt in Ausrüstung, Wissen und Rettung
-      •    Ein berühmter Name oder ein historischer Abbruch an dieser Stelle (§ 18.8)
 
 
+                                                                                                     58 / 176
+    •   Wetter und Höhe, denn beides hat eigene Regeln
+    •   Müdigkeit, denn die bringt der Kletterer schon mit
+    •   Das Jahr 1963, denn das steckt in Ausrüstung, Wissen und Rettung
+    •   Ein berühmter Name oder ein historischer Abbruch an dieser Stelle (§ 18.8)
 
-
-                                                                                                      58 / 176
-Ereignisse richten sich nach dem Feld. Sie dürfen eine Stelle etwas verändern, aber eine schwere Wand
+Ereignisse richten sich nach dem Feld. Sie dürfen eine Stelle etwas verändern, aber eine schwere Wand
 nie plötzlich leicht machen (§ 17.1A).
 
 Klettern
@@ -3294,15 +3300,17 @@ einem Sturz irgendwo hängen bleibt.
 
  Haken oder Schlingen dazwischen                           Je nach Fels und Jahr, siehe P124
 
- Weicher Firn, der Partner passt auf                       40 bis 60 %
-
- Harter Firn oder Eis                                      10 %
-
- Glatte Wand, nichts dazwischen                            5 %, der eine reißt den anderen mit
-
 
                                                                                                          59 / 176
-    •   Unter etwa 50 % ist das Seil schlechter als keins, weil dann zwei sterben statt einer.
+ Was zwischen beiden liegt                                   Der Sturz wird gehalten (Testwert)
+
+ Weicher Firn, der Partner passt auf                         40 bis 60 %
+
+ Harter Firn oder Eis                                        10 %
+
+ Glatte Wand, nichts dazwischen                              5 %, der eine reißt den anderen mit
+
+    •   Unter etwa 50 % ist das Seil schlechter als keins, weil dann zwei sterben statt einer.
     •   Der Kletterer schätzt den Halt selbst ein und kann sich irren. Der Spieler sieht keine Zahl,
         sondern etwa „Das Seil liegt gut um den Zacken“.
     •   Die Haken zählen. In brüchigem Fels hält auch der beste Haken schlecht.
@@ -3313,23 +3321,23 @@ Wie gut Haken halten (P124)
 Es zählt, welche Risse das Feld hat, wie fest der Fels ist und aus welchem Jahr die Ausrüstung stammt.
 Zwischen den Jahren steigt alles gleichmäßig. Wer mit alten Sachen geht, hat die alten Werte.
 
-                                            1963     1980      Ab 2000
+                                            1963     1980       Ab 2000
 
- Gute Risse, ein Teil hält                  70 %     90 %      95 %
+ Gute Risse, ein Teil hält                  70 %     90 %       95 %
 
- Dünne Risse                                45 %     70 %      80 %
+ Dünne Risse                                45 %     70 %       80 %
 
- Kaum Risse                                 15 %     30 %      40 %
+ Kaum Risse                                 15 %     30 %       40 %
 
- Bohrhaken                                  80 %     95 %      99 %
+ Bohrhaken                                  80 %     95 %       99 %
 
- Gehaltener Sturz, nichts passiert          63 %     75 %      80 %
+ Gehaltener Sturz, nichts passiert          63 %     75 %       80 %
 
- Leicht verletzt                            25 %     20 %      16,7 %
+ Leicht verletzt                            25 %     20 %       16,7 %
 
- Schwer verletzt                            10 %     4,5 %     3%
+ Schwer verletzt                            10 %     4,5 %      3%
 
- Tot                                        2%       0,5 %     0,3 %
+ Tot                                        2%       0,5 %      0,3 %
 
     •   Brüchiger Fels. Jedes Teil hält nur 0,6-mal so oft.
     •   Reißt eines aus, fällt man auf das nächste. Jedes ausgerissene Teil verdoppelt die Chance,
@@ -3349,24 +3357,27 @@ Zeit sich der Vorsteiger dafür nimmt. Der Spieler stellt das nie ein.
 
  Klemmgerät, 1980                                        3
 
- Ab 2000                                                 2
 
- Bohrhaken                                               40
 
- Steckt schon, nur einhängen                             0,5
+                                                                                                       60 / 176
+ So lange dauert ein Teil, samt Herausholen             Minuten
+
+ Ab 2000                                                2
+
+ Bohrhaken                                              40
+
+ Steckt schon, nur einhängen                            0,5
 
 In dünnen Rissen dauert es 1,5-mal so lang, wo es kaum Risse gibt 3-mal. Das gilt nicht für Bohrhaken
 und für Teile, die schon stecken.
 
+ Je Seillänge von 50 Metern kommt ihm die Stelle vor        Zeit fürs Sichern
 
-                                                                                                       60 / 176
- Je Seillänge von 50 Metern kommt ihm die Stelle vor     Zeit fürs Sichern
+ Leicht, er ist mindestens 2 Punkte besser                  15 Minuten
 
- Leicht, er ist mindestens 2 Punkte besser               15 Minuten
+ Normal                                                     30 Minuten
 
- Normal                                                  30 Minuten
-
- Schwer, er ist gleich gut oder schlechter               60 Minuten
+ Schwer, er ist gleich gut oder schlechter                  60 Minuten
 
     •   Charakter. Die Zeit wird durch die Werte geteilt, die sagen, wie viel Gefahr jemand in Kauf
         nimmt, also waghalsig 1,4 und vorsichtig 0,77, dazu ehrgeizig, abenteuerlustig und stur, wann
@@ -3386,13 +3397,13 @@ und für Teile, die schon stecken.
 
 So oft stirbt der Vorsteiger, wenn er in festem Fels stürzt und normal gesichert hat.
 
- Im Feld           1963      1980    Ab 2000
+ Im Feld           1963    1980      Ab 2000
 
- Gute Risse        5%        0,7 %   0,3 %
+ Gute Risse        5%      0,7 %     0,3 %
 
- Dünne Risse       17 %      2,4 %   0,8 %
+ Dünne Risse       17 %    2,4 %     0,8 %
 
- Kaum Risse        63 %      32 %    15 %
+ Kaum Risse        63 %    32 %      15 %
 
 1963 darf der Vorsteiger also nicht stürzen. Später kann man sich an einer schweren Stelle eher einen
 Sturz leisten, deshalb werden schwere Routen öfter versucht. Alle Zahlen sind geschätzt.
@@ -3401,20 +3412,22 @@ Abseilen (P125)
 
     •   Dauer. Eine Seillänge dauert zu zweit 20 Minuten und kostet einen Haken, außer es steckt schon
         ein Stand.
-    •   Das Seil klemmt beim Abziehen mit 2 % je Seillänge, im Sturm oder in brüchigem Fels mit 5 %.
-        Dann klettert man noch einmal hinauf oder schneidet es ab und hat nur noch das halbe Seil.
-    •   Ein Fehler, der zum Absturz führt, passiert einmal in 50.000 Seillängen. Wer wenig Energie hat,
-        macht ihn fünfmal so oft, im Dunkeln und im Sturm jeweils doppelt so oft. Bei 20 Seillängen sind
-        das ausgeruht am Tag 1 zu 2.500 und müde bei Nacht und Sturm 1 zu 125.
+
+
+
+                                                                                                   61 / 176
+      •   Das Seil klemmt beim Abziehen mit 2 % je Seillänge, im Sturm oder in brüchigem Fels mit 5 %.
+          Dann klettert man noch einmal hinauf oder schneidet es ab und hat nur noch das halbe Seil.
+      •   Ein Fehler, der zum Absturz führt, passiert einmal in 50.000 Seillängen. Wer wenig Energie hat,
+          macht ihn fünfmal so oft, im Dunkeln und im Sturm jeweils doppelt so oft. Bei 20 Seillängen sind
+          das ausgeruht am Tag 1 zu 2.500 und müde bei Nacht und Sturm 1 zu 125.
 
 Die Zahlen sind geschätzt.
 
 Grundwerte fürs Klettern
 Die Grundkurve ist entschieden (P44). Bei gleich gut klappt es zu 85 %, einen Punkt drunter zu 50 % und
 zwei Punkte drunter zu 15 %. Die Zuschläge und Abzüge weiter unten sind noch ein Vorschlag. Sie
-
-                                                                                                   61 / 176
-werden an den 20 Vergleichsrouten geprüft (A1). Gerechnet wird immer in Punkten. Erst zählt Können
+werden an den 20 Vergleichsrouten geprüft (A1). Gerechnet wird immer in Punkten. Erst zählt Können
 minus Schwere, dann kommen Zuschläge und Abzüge dazu. Aus der Summe folgt die Chance.
 
 Die Chance an einer Stelle
@@ -3424,24 +3437,24 @@ Gerechnet wird der Weg des Kletterers und nicht das Feld (P105). Eine Stelle ist
 Metern. Eine kleine Wand ist eine einzige Stelle. Neutral heißt ausgeruht, trocken, hell, kein Sturm und
 richtige Ausrüstung.
 
- Summe             Klappt beim          Mit bis zu fünf         Sturz je          Dauer (P96)
-                   ersten Versuch       Versuchen               Versuch
+ Summe              Klappt beim          Mit bis zu fünf       Sturz je           Dauer (P96)
+                    ersten Versuch       Versuchen             Versuch
 
- +3 und mehr       Immer                Immer                   Nie               0,9-fach und weniger
+ +3 und mehr        Immer                Immer                 Nie                0,9-fach und weniger
 
- +2                99,5 %               Immer                   0,015 %           0,95-fach
+ +2                 99,5 %               Immer                 0,015 %            0,95-fach
 
- +1                97 %                 Immer                   0,05 %            Normal
+ +1                 97 %                 Immer                 0,05 %             Normal
 
- 0                 85 %                 Fast immer              0,2 %             1,1-fach
+ 0                  85 %                 Fast immer            0,2 %              1,1-fach
 
- -1                50 %                 97 %                    1,2 %             1,2-fach
+ -1                 50 %                 97 %                  1,2 %              1,2-fach
 
- -2                15 %                 56 %                    4%                1,45-fach
+ -2                 15 %                 56 %                  4%                 1,45-fach
 
- -3                3%                   14 %                    8%                1,8-fach
+ -3                 3%                   14 %                  8%                 1,8-fach
 
- -4                0,5 %                3%                      12 %              2,2-fach
+ -4                 0,5 %                3%                    12 %               2,2-fach
 
 Die Kurve ist nach unten steiler als im alten Stand (§ 18.4), dort waren es bei -2 noch 50 % und bei -3 ein
 Drittel. Das passte nicht mehr, seit ein Punkt ein ganzer Klettergrad ist. Wer Grad VI sicher klettert,
@@ -3456,7 +3469,10 @@ Klettern ohne Seil (P71). Mit Seil setzt man sich nach einem Fehlversuch rein un
 einmal. Ohne Seil gibt es das nicht. Wer mitten in einer schweren Stelle nicht weiterkommt, fällt fast
 immer. Nur in leichterem Fels kann man oft zurückklettern.
 
- Grad der Stelle      So oft wird ein Fehlversuch zum Absturz
+
+
+                                                                                                     62 / 176
+ Grad der Stelle      So oft wird ein Fehlversuch zum Absturz
 
  Bis 3                1%
 
@@ -3470,123 +3486,123 @@ immer. Nur in leichterem Fels kann man oft zurückklettern.
 
  8                    90 %
 
+ 9 und 10             95 %
 
-
-                                                                                                     62 / 176
- Grad der Stelle       So oft wird ein Fehlversuch zum Absturz
-
- 9 und 10              95 %
-
-    •     Ein Absturz ist tödlich. Nur auf den ersten 5 Metern verletzt man sich bloß, bis 10 Meter
-          schwer.
-    •     Wer drei Punkte besser ist, macht keinen eigenen Fehler. Gemeint ist die Summe nach allen
-          Abzügen. Ein 9er fällt also nicht aus einer Sechser-Wand. Erst wenn er völlig erschöpft ist, im
-          Sturm geht oder der Fels nass ist, kann auch ihm wieder etwas passieren.
-    •     Umkehren muss man vorher. Vor jeder schweren Stelle sagt das Spiel, wie sich der Kletterer
-          fühlt. Dann kann man noch zurück, wenn darunter nichts über Grad 6 kommt, sonst nur, wenn
-          jemand ein Seil bringt.
-    •     Nerven zählen ohne Seil direkt mit, aber nur so weit, wie einen die Stelle wirklich fordert. An
-          der eigenen Grenze gilt der volle Abzug. Mit Nerven 10 ist er null, je Punkt darunter ein
-          Viertelpunkt und unter 6 ein halber. Mit 8 fehlt also ein halber Punkt, mit 6 ein ganzer und mit 4
-          fehlen zwei. Ist man einen Punkt besser als die Stelle, gelten davon zwei Drittel, bei zwei
-          Punkten ein Drittel und ab drei Punkten gar nichts. Einüben zählt dabei mit. Wer Fels 9 hat,
-          denkt im Dreiergelände nicht einmal darüber nach.
-    •     Ob ein Griff ausbricht oder ein Stein kommt, ist Pech und hat nichts damit zu tun, ob jemand 3
-          oder 10 hat. Ob man sich dann noch hält, hängt daran, wie man klettert. Wer vorsichtig geht,
-          hält sich in 98 % der Fälle mit der anderen Hand oder den Füßen, normal sind es 90 % und wer
-          rennt, schafft es nur in 75 %. Der Schreck kostet Verfassung wie beinahe abgestürzt. Ein leichter
-          Steintreffer wirft einen ohne Seil in der Hälfte der Fälle aus der Wand, ein schwerer immer. Wie
-          oft Steine kommen, steht bei den Gefahren am Berg.
+     •   Ein Absturz ist tödlich. Nur auf den ersten 5 Metern verletzt man sich bloß, bis 10 Meter
+         schwer.
+     •   Wer drei Punkte besser ist, macht keinen eigenen Fehler. Gemeint ist die Summe nach allen
+         Abzügen. Ein 9er fällt also nicht aus einer Sechser-Wand. Erst wenn er völlig erschöpft ist, im
+         Sturm geht oder der Fels nass ist, kann auch ihm wieder etwas passieren.
+     •   Umkehren muss man vorher. Vor jeder schweren Stelle sagt das Spiel, wie sich der Kletterer
+         fühlt. Dann kann man noch zurück, wenn darunter nichts über Grad 6 kommt, sonst nur, wenn
+         jemand ein Seil bringt.
+     •   Nerven zählen ohne Seil direkt mit, aber nur so weit, wie einen die Stelle wirklich fordert. An
+         der eigenen Grenze gilt der volle Abzug. Mit Nerven 10 ist er null, je Punkt darunter ein
+         Viertelpunkt und unter 6 ein halber. Mit 8 fehlt also ein halber Punkt, mit 6 ein ganzer und mit 4
+         fehlen zwei. Ist man einen Punkt besser als die Stelle, gelten davon zwei Drittel, bei zwei
+         Punkten ein Drittel und ab drei Punkten gar nichts. Einüben zählt dabei mit. Wer Fels 9 hat,
+         denkt im Dreiergelände nicht einmal darüber nach.
+     •   Ob ein Griff ausbricht oder ein Stein kommt, ist Pech und hat nichts damit zu tun, ob jemand 3
+         oder 10 hat. Ob man sich dann noch hält, hängt daran, wie man klettert. Wer vorsichtig geht,
+         hält sich in 98 % der Fälle mit der anderen Hand oder den Füßen, normal sind es 90 % und wer
+         rennt, schafft es nur in 75 %. Der Schreck kostet Verfassung wie beinahe abgestürzt. Ein leichter
+         Steintreffer wirft einen ohne Seil in der Hälfte der Fälle aus der Wand, ein schwerer immer. Wie
+         oft Steine kommen, steht bei den Gefahren am Berg.
 
 Eine Route einüben (P71). Wie gut man eine Route kennt, macht einen großen Unterschied. Am Anfang
 lernt man schnell dazu, danach immer langsamer.
 
- Wie gut man sie kennt                                Punkte ab Grad 7       Eine Stelle im 8er mit Fels 7
-                                                                             klappt am Seil beim ersten
-                                                                             Versuch
+ Wie gut man sie kennt                               Punkte ab Grad 7       Eine Stelle im 8er mit Fels 7
+                                                                            klappt am Seil beim ersten
+                                                                            Versuch
 
- Nie gesehen                                          0                      50 %
+ Nie gesehen                                         0                      50 %
 
- Flash, also erster Versuch, aber man weiß von        0,25                   61 %
+ Flash, also erster Versuch, aber man weiß von       0,25                   61 %
  anderen, wie es geht
 
- Einmal geklettert                                    0,5                    70 %
+ Einmal geklettert                                   0,5                    70 %
 
- 1 Woche geübt                                        0,75                   79 %
+ 1 Woche geübt                                       0,75                   79 %
 
- 1 Monat                                              1                      85 %
 
- 3 Monate                                             1,5                    93 %
 
- 1 Jahr                                               2                      97 %
+                                                                                                     63 / 176
+ Wie gut man sie kennt                                 Punkte ab Grad 7        Eine Stelle im 8er mit Fels 7
+                                                                               klappt am Seil beim ersten
+                                                                               Versuch
 
- 3 Jahre und mehr                                     2,5                    99 %
+ 1 Monat                                               1                       85 %
+
+ 3 Monate                                              1,5                     93 %
+
+ 1 Jahr                                                2                       97 %
+
+ 3 Jahre und mehr                                      2,5                     99 %
 
 Dazwischen wird gleichmäßig gerechnet. Die Punkte gelten nur für diese Route, mit und ohne Seil.
 Gemeint ist die Zeit, in der man wirklich regelmäßig an der Route ist. Bis Grad 6 bringt Üben höchstens
-
-
-
-                                                                                                      63 / 176
-0,5, denn da gibt es nicht viel einzustudieren. In der Chronik steht, ob jemand eine Route im ersten
+0,5, denn da gibt es nicht viel einzustudieren. In der Chronik steht, ob jemand eine Route im ersten
 Versuch oder nach langem Üben geschafft hat.
 
 So viele sterben ohne Seil am Freerider am El Capitan, 900 Meter bis Grad 8. Alex Honnold hat das 2017
 nach über einem Jahr Vorbereitung geschafft.
 
- Fels und          Nie         Flash     Einmal           1 Monat    3 Monate      1 Jahr            3 Jahre
- Nerven            gesehen               geklettert
+ Fels und           Nie         Flash     Einmal           1 Monat    3 Monate        1 Jahr         3 Jahre
+ Nerven             gesehen               geklettert
 
- 8 und 5           94 %        83 %      65 %             28 %       9%            2%                0,9 %
+ 8 und 5            94 %        83 %      65 %             28 %       9%              2%             0,9 %
 
- 8 und 8           55 %        39 %      27 %             11 %       4%            1,4 %             0,7 %
+ 8 und 8            55 %        39 %      27 %             11 %       4%              1,4 %          0,7 %
 
- 9 und 9           9%          6%        4%               1,1 %      0,5 %         Nur Pech          Nur Pech
+ 9 und 9            9%          6%        4%               1,1 %      0,5 %           Nur Pech       Nur Pech
 
- 9 und 10          7%          4%        3%               1%         0,5 %         Nur Pech          Nur Pech
+ 9 und 10           7%          4%        3%               1%         0,5 %           Nur Pech       Nur Pech
 
- 10 und 10         1%          0,7 %     0,5 %            Nur Pech   Nur Pech      Nur Pech          Nur Pech
+ 10 und 10          1%          0,7 %     0,5 %            Nur Pech   Nur Pech        Nur Pech       Nur Pech
 
 Und so viele an einer Wand mit acht gleich schweren Stellen, nie gemacht. Die erste Zahl gilt mit Nerven
 8, die zweite mit Nerven 5.
 
- Fels gegenüber der          Grad 4              Grad 5              Grad 6              Grad 7
+ Fels gegenüber der           Grad 4              Grad 5              Grad 6             Grad 7
  Wand
 
- Gleich                      11 und 40 %         18 und 55 %         48 und 90 %         84 und fast 100 %
+ Gleich                       11 und 40 %         18 und 55 %         48 und 90 %        84 und fast 100 %
 
- 1 besser                    2 und 5 %           3 und 8 %           9 und 25 %          23 und 56 %
+ 1 besser                     2 und 5 %           3 und 8 %           9 und 25 %         23 und 56 %
 
- 2 besser                    0,3 und 0,4 %       0,4 und 0,7 %       1,2 und 2 %         3 und 6 %
+ 2 besser                     0,3 und 0,4 %       0,4 und 0,7 %       1,2 und 2 %        3 und 6 %
 
- 3 besser und mehr           Nur Pech            Nur Pech            Nur Pech            Nur Pech
+ 3 besser und mehr            Nur Pech            Nur Pech            Nur Pech           Nur Pech
 
 So oft stürzt man ohne Seil an einer Wand von 800 Metern ab, weil ein Griff ausbricht. Steine kommen
 extra dazu.
 
- Fels                           Ein Griff bricht je 100     Vorsichtig        Normal              Schnell
-                                Meter
+ Fels                            Ein Griff bricht je 100     Vorsichtig        Normal             Schnell
+                                 Meter
 
- Fest, etwa Granit im           0,02 %                      1 von 31.000      1 von 6.000         1 von 2.500
- Yosemite
-
- Normal                         0,1 %                       1 von 6.000       1 von 1.250         1 von 500
-
- Brüchig                        0,5 %                       1 von 1.250       1 von 250           1 von 100
-
- Sehr brüchig                   2%                          1 von 300         1 von 60            1 von 25
-
-Welches Können zählt
-
- Stelle                          Mischung
-
- Fels                            90 % Fels, 10 % Kraft
-
- Überhang, Riss und Dach         75 % Fels, 25 % Kraft
+ Fest, etwa Granit im            0,02 %                      1 von 31.000      1 von 6.000        1 von 2.500
 
 
                                                                                                              64 / 176
- Stelle                              Mischung
+ Fels                             Ein Griff bricht je 100    Vorsichtig        Normal        Schnell
+                                  Meter
+
+ Yosemite
+
+ Normal                           0,1 %                      1 von 6.000       1 von 1.250   1 von 500
+
+ Brüchig                          0,5 %                      1 von 1.250       1 von 250     1 von 100
+
+ Sehr brüchig                     2%                         1 von 300         1 von 60      1 von 25
+
+Welches Können zählt
+
+ Stelle                              Mischung
+
+ Fels                                90 % Fels, 10 % Kraft
+
+ Überhang, Riss und Dach             75 % Fels, 25 % Kraft
 
  Eis und Firn                        85 % Eis, 15 % Kraft
 
@@ -3616,15 +3632,17 @@ beides vor, hat es drei Angaben.
     •     Wetter und Jahreszeit verschieben den Anteil. Dasselbe Feld kann im trockenen August reiner
           Fels sein und im Winter 40 zu 60.
 
- Kletterer an einem Feld mit Fels 6 und Eis 6               Klappt beim ersten Versuch
+ Kletterer an einem Feld mit Fels 6 und Eis 6                Klappt beim ersten Versuch
 
- Fels 6, Eis 6                                              85 %
+ Fels 6, Eis 6                                               85 %
 
- Fels 8, Eis 4                                              Rund 60 %
+ Fels 8, Eis 4                                               Rund 60 %
 
- Fels 8, Eis 8                                              99,5 %
+ Fels 8, Eis 8                                               99,5 %
 
-Ist das Eis dagegen leicht, etwa Fels 6 und Eis 3, kommt der Kletterer mit Fels 8 und Eis 4 zu rund 98 %
+
+                                                                                                        65 / 176
+Ist das Eis dagegen leicht, etwa Fels 6 und Eis 3, kommt der Kletterer mit Fels 8 und Eis 4 zu rund 98 %
 durch.
 
 Ausdauer zählt hier nicht mit. Sie wirkt über Energie und Tempo, sonst würde sie doppelt zählen.
@@ -3633,110 +3651,105 @@ Was dazukommt und abgeht
 
 Überall
 
- Einfluss                                                   Punkte                       Woher
+ Einfluss                                                   Punkte                      Woher
 
- Energie 30, 20, 10, 0                                      -0,5, -1, -2, -2,5           Alter Stand
+ Energie 30, 20, 10, 0                                      -0,5, -1, -2, -2,5          Alter Stand
 
- Sturm oder Gewitter                                        -1,5                         Testwert
+ Sturm oder Gewitter                                        -1,5                        Testwert
 
+ Dunkel                                                     -1, auf bekannter Route     Neu
+                                                            oder Firn -0,5
 
+ Leicht verletzt                                            -1                          Neu
 
+ Schwerer Rucksack                                          -0,5                        Neu
 
-                                                                                                       65 / 176
- Einfluss                                                       Punkte                      Woher
+ Route schon geklettert, eingeübt bis +2,5 (P71)            +0,5                        Neu
 
- Dunkel                                                         -1, auf bekannter Route     Neu
-                                                                oder Firn -0,5
-
- Leicht verletzt                                                -1                          Neu
-
- Schwerer Rucksack                                              -0,5                        Neu
-
- Route schon geklettert, eingeübt bis +2,5 (P71)                +0,5                        Neu
-
- Ohne Sauerstoff auf 7.000, 8.000, 8.800 m, bei Höhe            -0,5, -1,5, -2,5            Neu, siehe unten
+ Ohne Sauerstoff auf 7.000, 8.000, 8.800 m, bei Höhe        -0,5, -1,5, -2,5            Neu, siehe unten
  5
 
- Anderes wichtiges Teil der Ausrüstung fehlt                    -2,25                       Alter Stand
+ Anderes wichtiges Teil der Ausrüstung fehlt                -2,25                       Alter Stand
 
- Schnell gehen                                                  Fehler 1,25-mal so oft      Alter Stand
+ Schnell gehen                                              Fehler 1,25-mal so oft      Alter Stand
 
 Am Fels
 
- Einfluss                              Punkte                                                     Woher
+ Einfluss                          Punkte                                                     Woher
 
- Nass                                  Bis -1,4                                                   Alter Stand
+ Nass                              Bis -1,4                                                   Alter Stand
 
- Vereist                               Wird zu Fels mit Eis, das Eiskönnen zählt mit. Mit         Neu
-                                       Steigeisen und Pickel -1, ohne -3
+ Vereist                           Wird zu Fels mit Eis, das Eiskönnen zählt mit. Mit         Neu
+                                   Steigeisen und Pickel -1, ohne -3
 
- Brüchig                               -0,5, dazu können Griffe ausbrechen                        Neu
+ Brüchig                           -0,5, dazu können Griffe ausbrechen                        Neu
 
- Klamme Finger bei großer              -0,5                                                       Neu
+ Klamme Finger bei großer          -0,5                                                       Neu
  Kälte
 
 Im Eis
 
- Einfluss                                         Punkte                             Woher
+ Einfluss                                     Punkte                             Woher
 
- Gutes Eis, ein paar Grad unter null              0, das ist der Normalfall          Neu
+ Gutes Eis, ein paar Grad unter null          0, das ist der Normalfall          Neu
 
- Sehr kalt, das Eis splittert                     -0,5 bis -1                        Alter Stand, Zahl neu
+ Sehr kalt, das Eis splittert                 -0,5 bis -1                        Alter Stand, Zahl neu
 
- Weich, über null Grad                            -1, Schrauben halten schlecht,     Alter Stand, Zahl neu
-                                                  es kann alles herunterkommen
+ Weich, über null Grad                        -1, Schrauben halten schlecht,     Alter Stand, Zahl neu
+                                              es kann alles herunterkommen
 
- Dünn, hohl oder aus einzelnen Röhren             -1,5, kaum Sicherung               Neu
 
- Blankeis, wo sonst Firn liegt                    -1                                 Neu
 
- Neuschnee auf dem Eis                            -0,5, dazu langsamer               Neu
 
- Fertige Stufen oder guter Trittfirn              +1                                 Neu
+                                                                                                      66 / 176
+ Einfluss                                     Punkte                               Woher
 
- Keine Steigeisen                                 -4 ab etwa 35 Grad                 Neu
+ Dünn, hohl oder aus einzelnen Röhren         -1,5, kaum Sicherung                 Neu
 
- Stumpfe Steigeisen oder stumpfer                 -0,5                               Neu
+ Blankeis, wo sonst Firn liegt                -1                                   Neu
+
+ Neuschnee auf dem Eis                        -0,5, dazu langsamer                 Neu
+
+ Fertige Stufen oder guter Trittfirn          +1                                   Neu
+
+ Keine Steigeisen                             -4 ab etwa 35 Grad                   Neu
+
+ Stumpfe Steigeisen oder stumpfer             -0,5                                 Neu
  Pickel
 
-
-
-                                                                                                          66 / 176
- Einfluss                                       Punkte                               Woher
-
- Gerader Pickel wie 1963                        -1 an Wert 5, -2 an Wert 6, -3       Neu
-                                                ab Wert 7, dazu dreimal so lang
+ Gerader Pickel wie 1963                      -1 an Wert 5, -2 an Wert 6, -3       Neu
+                                              ab Wert 7, dazu dreimal so lang
 
 Im Schnee
 
- Einfluss                   Punkte                                                   Woher
+ Einfluss                 Punkte                                                   Woher
 
- Harter Firn                0 mit Steigeisen, +0,5 wenn die Tritte gut halten        Neu
+ Harter Firn              0 mit Steigeisen, +0,5 wenn die Tritte gut halten        Neu
 
- Weich und nass             -0,5                                                     Neu
+ Weich und nass           -0,5                                                     Neu
 
- Bruchharsch                -0,5, kostet vor allem Energie                           Neu
+ Bruchharsch              -0,5, kostet vor allem Energie                           Neu
 
- Tiefer Neuschnee           Keine Punkte, dafür viel Zeit und Energie                Alter Stand
+ Tiefer Neuschnee         Keine Punkte, dafür viel Zeit und Energie                Alter Stand
 
 In der Höhe
 
 Wie stark die Höhe trifft, hängt an der Fähigkeit Höhe. Der Wert 5 ist der Standard. Bis 6.000 m gibt es
 keinen Abzug, dazwischen steigt er gleichmäßig.
 
- Fähigkeit Höhe           7.000 m    8.000 m      8.800 m     Mehrverbrauch an Energie (neu)
+ Fähigkeit Höhe        7.000 m     8.000 m      8.800 m     Mehrverbrauch an Energie (neu)
 
- 1                        -0,9       -2,7         -4,5        Ein Viertel höher
+ 1                     -0,9        -2,7         -4,5        Ein Viertel höher
 
- 3                        -0,7       -2,1         -3,5        Etwas höher
+ 3                     -0,7        -2,1         -3,5        Etwas höher
 
- 5                        -0,5       -1,5         -2,5        Standard
+ 5                     -0,5        -1,5         -2,5        Standard
 
- 7                        -0,4       -1,1         -1,9        Etwas geringer
+ 7                     -0,4        -1,1         -1,9        Etwas geringer
 
- 8                        -0,3       -0,9         -1,5        Ein Fünftel geringer
+ 8                     -0,3        -0,9         -1,5        Ein Fünftel geringer
 
- 10                       -0,2       -0,6         -1          Knapp ein Drittel geringer
+ 10                    -0,2        -0,6         -1          Knapp ein Drittel geringer
 
       •   Mit Flaschensauerstoff halbiert sich der Abzug.
       •   Wer nicht angepasst ist, verliert je fehlende 1.000 m einen weiteren Punkt. Angepasst ist man
@@ -3746,42 +3759,40 @@ keinen Abzug, dazwischen steigt er gleichmäßig.
 Gefährlicher als der Abzug ist der Energieverbrauch. Er stammt aus dem alten Stand und gilt für
 jemanden, der angepasst ist.
 
- Höhe          Energie ohne Sauerstoff       Mit Sauerstoff      Zusätzlicher Verlust je Stunde, im Sitzen
-                                                                 rund ein Fünftel weniger
 
- 6.000 m       1,3-fach                      1,3-fach            Keiner
+                                                                                                    67 / 176
+ Höhe        Energie ohne Sauerstoff     Mit Sauerstoff      Zusätzlicher Verlust je Stunde, im Sitzen
+                                                             rund ein Fünftel weniger
 
- 7.000 m       1,7-fach                      1,2-fach            Fast keiner
+ 6.000 m     1,3-fach                    1,3-fach            Keiner
 
- 8.000 m       2,3-fach                      1,4-fach            0,4
+ 7.000 m     1,7-fach                    1,2-fach            Fast keiner
 
- 8.850 m       2,9-fach                      1,5-fach            1,1
+ 8.000 m     2,3-fach                    1,4-fach            0,4
 
+ 8.850 m     2,9-fach                    1,5-fach            1,1
 
-
-
-                                                                                                       67 / 176
-Probe am Everest mit Lagern und Nächten. Niemand geht vom Basislager zum Gipfel. Gerechnet wird
+Probe am Everest mit Lagern und Nächten. Niemand geht vom Basislager zum Gipfel. Gerechnet wird
 ab dem vorgeschobenen Lager auf 6.400 m, ausgeruht und angepasst. Dann folgen eine Nacht auf 7.300
 m, eine Nacht am Südsattel auf 7.900 m und der Gipfeltag. Das Wetter ist gut, die Spur liegt schon, und
 niemand dreht um. Mal hat man einen guten Tag, mal einen schlechten. Lawinen sind nicht dabei, denn
 die treffen einen mit 4 und 4 genauso wie einen mit 10 und 10. Stürze zählen extra, sie hängen an Fels
 und Eis.
 
- Ausdauer und Höhe        Ohne Flasche am          Ohne Flasche heil          Mit Flasche heil zurück
-                          Gipfel                   zurück
+ Ausdauer und Höhe       Ohne Flasche am            Ohne Flasche heil      Mit Flasche heil zurück
+                         Gipfel                     zurück
 
- 5 und 5                  1%                       0%                         Fast 100 %
+ 5 und 5                 1%                         0%                     Fast 100 %
 
- 6 und 6                  15 %                     2%                         Fast 100 %
+ 6 und 6                 15 %                       2%                     Fast 100 %
 
- 7 und 7                  59 %                     22 %                       Fast 100 %
+ 7 und 7                 59 %                       22 %                   Fast 100 %
 
- 8 und 8                  93 %                     74 %                       Fast 100 %
+ 8 und 8                 93 %                       74 %                   Fast 100 %
 
- 9 und 9                  Fast 100 %               93 %                       Fast 100 %
+ 9 und 9                 Fast 100 %                 93 %                   Fast 100 %
 
- 10 und 10                Fast 100 %               Fast 100 %                 Fast 100 %
+ 10 und 10               Fast 100 %                 Fast 100 %             Fast 100 %
 
    •    Ohne Flasche sind 8 bei Ausdauer und bei Höhe das Minimum. Damit hat man eine echte
         Chance, mit 9 wie Messner und Habeler eine sehr gute. Mit 7 stirbt der größte Teil, wenn er
@@ -3801,27 +3812,25 @@ zählen davon nur rund 70 %, weil dort jeder langsam und gleichmäßig geht (Vor
 Firn werden 2,9 und aus 9 im Knietiefen 6,5. Danach kommt der Aufschlag für die Höhe dazu. Die Probe
 oben gilt für festen Firn oder eine fertige Spur. So ändert sie sich mit dem Boden am Gipfeltag.
 
- Boden am Gipfeltag                                 8 und 8 ohne       9 und 9 ohne        5 und 5 mit
-                                                    Flasche heil       Flasche heil        Flasche heil
-                                                    zurück             zurück              zurück
-
- Fester Firn oder fertige Spur                      74 %               93 %                Fast 100 %
-
- Knöcheltief, zu viert abwechselnd gespurt          38 %               78 %                99 %
-
- Knöcheltief, zu zweit abwechselnd gespurt          27 %               65 %                97 %
-
- Knöcheltief, allein gespurt                        20 %               56 %                95 %
-
- Bruchharsch                                        0%                 2%                  60 %
 
 
-                                                                                                        68 / 176
- Boden am Gipfeltag                                    8 und 8 ohne     9 und 9 ohne     5 und 5 mit
-                                                       Flasche heil     Flasche heil     Flasche heil
-                                                       zurück           zurück           zurück
 
- Alles knietief oder tiefer, ohne Spur                 0%               0%               2%
+                                                                                                     68 / 176
+ Boden am Gipfeltag                                    8 und 8 ohne     9 und 9 ohne    5 und 5 mit
+                                                       Flasche heil     Flasche heil    Flasche heil
+                                                       zurück           zurück          zurück
+
+ Fester Firn oder fertige Spur                         74 %             93 %            Fast 100 %
+
+ Knöcheltief, zu viert abwechselnd gespurt             38 %             78 %            99 %
+
+ Knöcheltief, zu zweit abwechselnd gespurt             27 %             65 %            97 %
+
+ Knöcheltief, allein gespurt                           20 %             56 %            95 %
+
+ Bruchharsch                                           0%               2%              60 %
+
+ Alles knietief oder tiefer, ohne Spur                 0%               0%              2%
 
 Im Knietiefen muss ohne Flasche also auch der Beste umkehren. Mit Flasche kommen nur sehr Starke
 durch, und sie brauchen dafür mehr Sauerstoff, weil es doppelt so lang dauert. Das ist gewollt, denn
@@ -3862,32 +3871,32 @@ die Kondition im Moment von 0 bis 100. Die Verfassung von 0 bis 100 ist dasselbe
 
  Höhe                        Abzug und Mehrverbrauch über 6.000 m                  Siehe oben
 
- Nerven                      Wie schnell die Verfassung sinkt, dazu den Partner    Verlust alter Stand,
-                             halten. Unter 40 zögert man und braucht ein Viertel   Grenzen neu
-                             länger, unter 20 klettert man 1 Punkt schlechter,
-                             unter 10 will man nur noch runter
-
- Überleben                   Zurechtkommen, wenn der Plan nicht mehr aufgeht.      Alter Stand (§ 6.6)
-                             Schutz bauen, warm bleiben, Wasser, reparieren,
-                             Erste Hilfe, sich selbst retten. Siehe unten
 
 
+                                                                                                     69 / 176
+ Fähigkeit                Wirkung am Berg (neue Werte sind ein Vorschlag)       Woher
 
-                                                                                                    69 / 176
- Fähigkeit                Wirkung am Berg (neue Werte sind ein Vorschlag)        Woher
+ Nerven                   Wie schnell die Verfassung sinkt, dazu den Partner    Verlust alter Stand,
+                          halten. Unter 40 zögert man und braucht ein Viertel   Grenzen neu
+                          länger, unter 20 klettert man 1 Punkt schlechter,
+                          unter 10 will man nur noch runter
 
- Orientierung             Tempo auf Weg und Gletscher und ob man die             Verirren alter Stand,
-                          leichteste Linie findet. Wer sie verfehlt, steht an    Linie neu
+ Überleben                Zurechtkommen, wenn der Plan nicht mehr aufgeht.      Alter Stand (§ 6.6)
+                          Schutz bauen, warm bleiben, Wasser, reparieren,
+                          Erste Hilfe, sich selbst retten. Siehe unten
+
+ Orientierung             Tempo auf Weg und Gletscher und ob man die            Verirren alter Stand,
+                          leichteste Linie findet. Wer sie verfehlt, steht an   Linie neu
                           einer Stelle, die rund 1 schwerer ist, und verliert
                           Zeit. Bei Orientierung 5 passiert das auf
                           unbekanntem Gelände an 5 % der Stellen, je Punkt
                           weniger rund ein Drittel öfter
 
- Risikoeinschätzung       Ob man Steinschlag, Lawinenhang und schlechten         Erkennen alter Stand,
-                          Halt vorher erkennt. Je Punkt wird man rund ein        Zahl neu
+ Risikoeinschätzung       Ob man Steinschlag, Lawinenhang und schlechten        Erkennen alter Stand,
+                          Halt vorher erkennt. Je Punkt wird man rund ein       Zahl neu
                           Achtel seltener oder öfter getroffen
 
- Führung                  Macht niemanden zum besseren Kletterer. Sie hält       Alter Stand
+ Führung                  Macht niemanden zum besseren Kletterer. Sie hält      Alter Stand
                           die Verfassung der anderen hoch und entscheidet
                           mit, ob das Team mitzieht
 
@@ -3911,27 +3920,26 @@ Notbiwak, Kälte, improvisierter Schutz, Vorräte einteilen, verlorene Ausrüstu
 Selbstrettung (§ 6.6). Wer das gut kann, baut sich einen besseren Platz, und der Platz bringt die
 Erholung.
 
- Lage                     Am Berg                     Auf Expedition       Was Überleben ändert
+ Lage                     Am Berg                     Auf Expedition      Was Überleben ändert
                                                       ohne Klettern
 
- Schutz bauen             Schneehöhle oder            Dasselbe auf dem     Dauer der Schneehöhle mit
-                          Windmauer, wenn das         Eis, Schatten in     2, 5 und 8 rund 5, 3 und 2
-                          Zelt fehlt                  der Wüste            Stunden. Mit wenig Können
-                                                                           wird sie öfter nichts
-
- Kälte und Nässe          Finger und Zehen            Jeden Tag,           Man merkt Erfrierungen
-                          retten, Sachen              wochenlang           früher und wird schneller
-                          trocknen                                         trocken
-
- Wasser und Essen         Schnee schmelzen, Gas       Vorräte einteilen,   Brennstoff und Essen
-                          sparen                      Wasser finden        reichen länger
+ Schutz bauen             Schneehöhle oder            Dasselbe auf dem    Dauer der Schneehöhle mit
+                          Windmauer, wenn das         Eis, Schatten in    2, 5 und 8 rund 5, 3 und 2
+                          Zelt fehlt                  der Wüste           Stunden. Mit wenig Können
 
 
-
-
-                                                                                                  70 / 176
+                                                                                                 70 / 176
  Lage                     Am Berg                      Auf Expedition       Was Überleben ändert
                                                        ohne Klettern
+
+                                                                            wird sie öfter nichts
+
+ Kälte und Nässe          Finger und Zehen             Jeden Tag,           Man merkt Erfrierungen
+                          retten, Sachen               wochenlang           früher und wird schneller
+                          trocknen                                          trocken
+
+ Wasser und Essen         Schnee schmelzen, Gas        Vorräte einteilen,   Brennstoff und Essen
+                          sparen                       Wasser finden        reichen länger
 
  Kaputt oder verloren     Riemen am Steigeisen,        Schlitten, Kocher,   Ein Notbehelf kostet nur 1
                           Zeltstange                   Ski                  Punkt statt 2,25
@@ -3977,19 +3985,17 @@ oben und 10 Tote je 1.000 Seilschaften.
 
  Ausdauer                         Nie oben                   11 Stunden schneller, ein Biwak weniger
 
- Überleben                        Kein Unterschied           Kein Unterschied
-
- Orientierung                     2 Stunden länger           1 Stunde schneller
-
- Risikoeinschätzung               14 Tote je 1.000           6 Tote je 1.000
-
- Nerven                           Kein Unterschied           Kein Unterschied
-
-
-
 
                                                                                                     71 / 176
  Nur diese Fähigkeit anders           Auf 3                    Auf 9
+
+ Überleben                            Kein Unterschied         Kein Unterschied
+
+ Orientierung                         2 Stunden länger         1 Stunde schneller
+
+ Risikoeinschätzung                   14 Tote je 1.000         6 Tote je 1.000
+
+ Nerven                               Kein Unterschied         Kein Unterschied
 
  Höhe, an einem 7.000er               89 statt 99 % oben       9 Stunden schneller
 
@@ -4036,17 +4042,17 @@ durch sind.
 
     •    Beispiel Firnflanke mit 400 Metern Höhe. Normal sind es 3 Stunden, knietief 6, hüfttief gut 10
          und brusttief 18. Über 7.000 m kommt der Aufschlag für die Höhe dazu (P96), knietief sind es
-         dort rund 12. Allein reicht die Energie im Hüfttiefen nicht ganz bis oben, zu viert abwechselnd
-         schon.
-    •    In der fertigen Spur braucht man für dieselbe Flanke auch im Hüfttiefen nur rund 4,5 Stunden.
+
+
+                                                                                                        72 / 176
+           dort rund 12. Allein reicht die Energie im Hüfttiefen nicht ganz bis oben, zu viert abwechselnd
+           schon.
+   •       In der fertigen Spur braucht man für dieselbe Flanke auch im Hüfttiefen nur rund 4,5 Stunden.
 
 Es macht einen großen Unterschied, ob man vorn geht oder hinterher (Vorschlag). Der Erste tritt die
 Spur, der Zweite tritt sie fest, ab dem Dritten läuft man fast wie auf einem Weg.
 
-
-
-                                                                                                        72 / 176
- Platz in der Reihe         Knöcheltief       Knietief   Hüfttief   Brusttief
+ Platz in der Reihe         Knöcheltief       Knietief   Hüfttief   Brusttief
 
  Erster                     5                 9          10         11
 
@@ -4056,13 +4062,13 @@ Spur, der Zweite tritt sie fest, ab dem Dritten läuft man fast wie auf einem We
 
  Ab dem Vierten             4                 4,5        5          5,5
 
-    •      Schneller ist man hinten nicht. Solange man zusammen geht, sind alle so langsam wie der Erste.
+   •       Schneller ist man hinten nicht. Solange man zusammen geht, sind alle so langsam wie der Erste.
            Man spart nur Kraft.
-    •      Abwechseln lohnt sich. Zu zweit kostet knietiefer Schnee jeden im Schnitt 7,5 je Stunde, zu viert
+   •       Abwechseln lohnt sich. Zu zweit kostet knietiefer Schnee jeden im Schnitt 7,5 je Stunde, zu viert
            6, allein die vollen 9. Im Hüfttiefen sind es zu zweit 8,5, zu viert knapp 7 und allein 10.
-    •      Wer später kommt, hat die fertige Spur und ist auch schneller, bis es wieder schneit oder weht.
+   •       Wer später kommt, hat die fertige Spur und ist auch schneller, bis es wieder schneit oder weht.
            Das gilt auch für fremde Teams.
-    •      Wer nie vorn geht, fällt auf. Die anderen merken, wer sich drückt und wer für alle spurt.
+   •       Wer nie vorn geht, fällt auf. Die anderen merken, wer sich drückt und wer für alle spurt.
 
 Eine Spur bleibt im Feld liegen, auch wenn niemand mehr da ist, und jeder kann sie benutzen. In ihr
 zählt nur der Schnee, der seitdem dazugekommen ist, denn darunter ist es festgetreten (Vorschlag). Im
@@ -4093,28 +4099,27 @@ Wochen weg, so lange hielt sie im alten Stand.
 
  Schneefall                       Der ganze Neuschnee                     30 cm Neuschnee
 
-Bei 10 bis 30 cm entscheidet die Orientierung, ob man die alte Spur trifft. Wer danebentritt, steht im
+
+
+                                                                                                      73 / 176
+Bei 10 bis 30 cm entscheidet die Orientierung, ob man die alte Spur trifft. Wer danebentritt, steht im
 vollen Schnee.
 
 Ein Fehlversuch kostet 3. Ab 40 wird man schlechter. Die Unterschiede zwischen den Stufen stammen
 aus dem alten Stand.
 
-
-
-
-                                                                                                      73 / 176
- Ausdauer     Energie je Stunde       Müde nach        Leer nach     Wand mit 16 Stellen, samt Biwaks
+ Ausdauer     Energie je Stunde    Müde nach          Leer nach     Wand mit 16 Stellen, samt Biwaks
               Klettern
 
- 2            8,8                     7 Stunden        11 Stunden    82 Stunden
+ 2            8,8                  7 Stunden          11 Stunden    82 Stunden
 
- 4            6,7                     9 Stunden        15 Stunden    66 Stunden
+ 4            6,7                  9 Stunden          15 Stunden    66 Stunden
 
- 6            5,4                     11 Stunden       18 Stunden    57 Stunden
+ 6            5,4                  11 Stunden         18 Stunden    57 Stunden
 
- 8            4,5                     13 Stunden       22 Stunden    48 Stunden
+ 8            4,5                  13 Stunden         22 Stunden    48 Stunden
 
- 10           3,8                     16 Stunden       27 Stunden    40 Stunden
+ 10           3,8                  16 Stunden         27 Stunden    40 Stunden
 
 
 
@@ -4141,29 +4146,27 @@ Was daraus wird
 Eine Wand mit acht gleich schweren Stellen, neutral, ohne Wetter und Steinschlag. Gesichert wird, wo
 es nötig ist.
 
- Können gegenüber der Wand             Mit Seil oben       Tote je 1.000
+ Können gegenüber der Wand            Mit Seil oben       Tote je 1.000
 
- +2                                    100 %               0,4
+ +2                                   100 %               0,4
 
- +1                                    100 %               0,3
+ +1                                   100 %               0,3
 
- 0                                     99 %                1
+ 0                                    99 %                1
 
- -1                                    36 %                13
+ -1                                   36 %                13
 
- -2                                    Nie                 17
+ -2                                   Nie                 17
 
 Wie es ohne Seil ausgeht, steht bei P71.
 
-Derselbe Test am Mittellegigrat mit dem Großen Turm als 6.
-
- Können     Mit Seil oben        Tote je 1.000     Stunden
-
- 4          54 %                 13                19
-
 
                                                                                                     74 / 176
- Können       Mit Seil oben        Tote je 1.000          Stunden
+Derselbe Test am Mittellegigrat mit dem Großen Turm als 6.
+
+ Können       Mit Seil oben        Tote je 1.000          Stunden
+
+ 4            54 %                 13                     19
 
  5            96 %                 2                      14
 
@@ -4214,13 +4217,13 @@ Was das Ziehen bringt, wenn der Bessere +2 hat, gesichert und ohne Quergänge.
 
  -3                              8 Stellen      Nie                 8          50 %          33
 
- -1                              16 Stellen     80 %                58         97 %          64
-
- -2                              16 Stellen     8%                  37         89 %          85
-
 
                                                                                                        75 / 176
  Partner                       Wand            Ohne Ziehen        Stunden       Mit Ziehen     Stunden
+
+ -1                            16 Stellen      80 %               58            97 %           64
+
+ -2                            16 Stellen      8%                 37            89 %           85
 
  -3                            16 Stellen      Nie                8             19 %           52
 
@@ -4270,14 +4273,15 @@ Der Mittellegigrat wurde einmal Szene für Szene gespielt, August 1963, zwei Kle
  Etappe                    Wahl                         Was passiert ist                      Uhrzeit danach
 
  Erster Grat               Ohne Seil                    Einer versteigt sich und muss         Gegen 6 Uhr
-                                                        zurück
-
- Türme und Großer          Erst gleichzeitig am         Beide brauchen am Großen              Gegen 10 Uhr
- Turm                      Seil, dann gesichert         Turm zwei Versuche
 
 
                                                                                                              76 / 176
  Etappe                    Wahl                    Was passiert ist                       Uhrzeit danach
+
+                                                   zurück
+
+ Türme und Großer          Erst gleichzeitig am    Beide brauchen am Großen               Gegen 10 Uhr
+ Turm                      Seil, dann gesichert    Turm zwei Versuche
 
  Bis zum Gipfel            Gleichzeitig am Seil    Alles klappt                           Gegen 12 Uhr
 
@@ -4325,46 +4329,46 @@ kommt aus den echten Graden und der Umrechnung in Kapitel 4. Alles hier ist ein 
 
  Eiger, Mittellegigrat        IV mit Fixseilen                  5 und 4               4 und 2
 
- Großglockner,                55 Grad, III                      5 und 5               3 und 4
- Pallavicinirinne
-
- Denali, West Buttress        45 bis 50 Grad                    2 und 6               0 und 3
-
 
 
 
                                                                                                        77 / 176
- Route                         Echter Grad                       Alt Fels und Eis   Neu Fels und Eis
+ Route                        Echter Grad                   Alt Fels und Eis       Neu Fels und Eis
 
- Everest, Südostgrat           Noch zu prüfen                    5 und 5            Offen
+ Großglockner,                55 Grad, III                  5 und 5                3 und 4
+ Pallavicinirinne
 
- K2, Abruzzi                   Etwa V im House-Kamin, 50         5 und 8            5 und 4
-                               bis 60 Grad im Flaschenhals
+ Denali, West Buttress        45 bis 50 Grad                2 und 6                0 und 3
 
- Piz Badile, Cassin            VI+                               6 und 0            6 und 0
+ Everest, Südostgrat          Noch zu prüfen                5 und 5                Offen
 
- Walkerpfeiler                 VI mit Haken, frei 6a+            6 und 5            6 und 4
+ K2, Abruzzi                  Etwa V im House-Kamin, 50     5 und 8                5 und 4
+                              bis 60 Grad im Flaschenhals
 
- Eiger-Nordwand                V, 60 Grad, heute auch WI5        7 und 5            5 und 6
-                               und M6
+ Piz Badile, Cassin           VI+                           6 und 0                6 und 0
 
- Matterhorn-Nordwand           V, bis WI4+                       6 und 6            5 und 6
+ Walkerpfeiler                VI mit Haken, frei 6a+        6 und 5                6 und 4
 
- Alpamayo, Ferrari             45 bis 55 Grad, kurz 70           7 und 8            0 und 5
+ Eiger-Nordwand               V, 60 Grad, heute auch WI5    7 und 5                5 und 6
+                              und M6
 
- Point Five Gully              V,5, etwa WI4+                    5 und 7            4 und 6
+ Matterhorn-Nordwand          V, bis WI4+                   6 und 6                5 und 6
 
- Denali, Cassin                5.8 (VI-) und AI4                 7 und 6            6 und 6
+ Alpamayo, Ferrari            45 bis 55 Grad, kurz 70       7 und 8                0 und 5
 
- Supercanaleta                 5.9 bis 5.10 und WI4              6 und 7            6 und 6
+ Point Five Gully             V,5, etwa WI4+                5 und 7                4 und 6
 
- Große Zinne, Comici           VII, mit Haken VI                 7 und 0            7 und 0
+ Denali, Cassin               5.8 (VI-) und AI4             7 und 6                6 und 6
 
- Freerider                     5.12d bis 5.13a                   8 und 0            8 und 0
+ Supercanaleta                5.9 bis 5.10 und WI4          6 und 7                6 und 6
 
- Nose, frei                    5.14a                             8 und 0            8 und 0
+ Große Zinne, Comici          VII, mit Haken VI             7 und 0                7 und 0
 
- Dawn Wall                     5.14d                             9 und 0            9 und 0
+ Freerider                    5.12d bis 5.13a               8 und 0                8 und 0
+
+ Nose, frei                   5.14a                         8 und 0                8 und 0
+
+ Dawn Wall                    5.14d                         9 und 0                9 und 0
 
     •    Reiner Fels war im alten Stand gut. Badile, Comici, Freerider, Nose und Dawn Wall bleiben
          gleich.
@@ -4383,29 +4387,29 @@ Kletterstrecke und nicht der Höhenunterschied.
 Damit kommt für zwei Leute, die 1 Punkt besser sind als die Route, heute das hier heraus, jeweils nur
 das Klettern im Aufstieg. An Stellen mit Wert 3 wird etwa die Hälfte gesichert, darüber alles.
 
- Route                       Echt, Stunden         Alter Stand      Neu
-
- Hörnligrat                  4 bis 6               18               5
-
- Stüdlgrat                   4,5                   7,5              3,5
-
- Mittellegigrat              4 bis 8               9                4,5
 
 
-                                                                                                   78 / 176
- Route                        Echt, Stunden       Alter Stand     Neu
 
- Pallavicinirinne             4                   6,5             3,5
+                                                                                                  78 / 176
+ Route                       Echt, Stunden       Alter Stand     Neu
 
- Piz Badile, Cassin           6 bis 10            8               8,5
+ Hörnligrat                  4 bis 6             18              5
 
- Große Zinne, Comici          6                   5,5             6
+ Stüdlgrat                   4,5                 7,5             3,5
 
- Alpamayo, Ferrari            5 bis 7             4               4,5
+ Mittellegigrat              4 bis 8             9               4,5
 
- Eiger-Nordwand               20 bis 24           30              21,5
+ Pallavicinirinne            4                   6,5             3,5
 
- Matterhorn-Nordwand          10 bis 20           13              13
+ Piz Badile, Cassin          6 bis 10            8               8,5
+
+ Große Zinne, Comici         6                   5,5             6
+
+ Alpamayo, Ferrari           5 bis 7             4               4,5
+
+ Eiger-Nordwand              20 bis 24           30              21,5
+
+ Matterhorn-Nordwand         10 bis 20           13              13
 
 Alle neun liegen damit höchstens ein Viertel daneben, so wie es die Regel zum Eichen erlaubt. An der
 Matterhorn-Nordwand standen hier früher 6 Stunden, das gilt nur für sehr schnelle Leute. Wie sich die
@@ -4419,15 +4423,15 @@ Wer kommt hoch
 
 So oft kommen zwei gleich gute Leute oben an, ohne Wetter und Steinschlag.
 
- Route                      1 besser      Gleich gut    1 schlechter
+ Route                     1 besser      Gleich gut    1 schlechter
 
- Hörnligrat                 100 %         100 %         84 %
+ Hörnligrat                100 %         100 %         84 %
 
- Stüdlgrat                  100 %         100 %         97 %
+ Stüdlgrat                 100 %         100 %         97 %
 
- Piz Badile, Comici         100 %         100 %         93 %
+ Piz Badile, Comici        100 %         100 %         93 %
 
- Eiger-Nordwand             100 %         93 %          57 %
+ Eiger-Nordwand            100 %         93 %          57 %
 
 Die Unterschiede kommen aus der Länge. An einer kurzen Wand kann man eine zu schwere Stelle
 aussitzen, an einer langen nicht.
@@ -4438,21 +4442,23 @@ Ist eine Stelle frei zu schwer, schlägt man Haken und steigt in Trittleitern da
 mehr die Griffe, sondern ob ein Haken hält. Der alte Stand legt fest, welches Können zählt, nämlich 55 %
 Fels, 30 % Risikoeinschätzung und 15 % Ausdauer. Die Zeiten und Werte sind ein Vorschlag.
 
- Fels                               Wert mit Haken      100 Meter im Jahr 1963
+ Fels                              Wert mit Haken      100 Meter im Jahr 1963
 
- Haken stecken schon                3                   2 Stunden
+ Haken stecken schon               3                   2 Stunden
 
- Gute Risse                         4                   6 Stunden
-
- Dünne Risse                        6                   10 Stunden
-
- Kaum Risse                         8                   15 Stunden
-
- Glatt, nur mit Bohrhaken           4                   Rund 37 Stunden, also 40 Minuten je Bohrhaken
+ Gute Risse                        4                   6 Stunden
 
 
                                                                                                     79 / 176
-      •   Man braucht Seil, Trittleitern, Hammer und Haken. Ohne geht es nur frei, außer man zieht sich
+ Fels                              Wert mit Haken       100 Meter im Jahr 1963
+
+ Dünne Risse                       6                    10 Stunden
+
+ Kaum Risse                        8                    15 Stunden
+
+ Glatt, nur mit Bohrhaken          4                    Rund 37 Stunden, also 40 Minuten je Bohrhaken
+
+      •   Man braucht Seil, Trittleitern, Hammer und Haken. Ohne geht es nur frei, außer man zieht sich
           im Notfall an einem Haken hoch, der schon steckt (P126).
       •   Energie. Eine Stunde kostet halb so viel wie beim freien Klettern. Teuer wird es trotzdem, weil es
           so lange dauert. Und so lange kann auch etwas herunterkommen.
@@ -4487,27 +4493,26 @@ Wo schon Haken stecken, bleibt es bei 2 Stunden je 100 Meter.
 Probe an El Capitan mit 10 Kletterstunden am Tag. Wie viel davon frei und wie viel mit Haken ging, ist
 geschätzt.
 
- Tour                                 Echt                                                Rechnung
+ Tour                                  Echt                                               Rechnung
 
- Nose, Wiederholung 1960              7 Tage                                              6,5 Tage
+ Nose, Wiederholung 1960               7 Tage                                             6,5 Tage
 
- Salathé, Erstbegehung 1961           9,5 Tage mit 484 Haken und 13 Bohrhaken             Rund 10 Tage
+ Salathé, Erstbegehung 1961            9,5 Tage mit 484 Haken und 13 Bohrhaken            Rund 10 Tage
 
- Salathé, Wiederholung 1962           4 bis 5 Tage mit 60 Haken im Gepäck                 5 Tage
+ Salathé, Wiederholung 1962            4 bis 5 Tage mit 60 Haken im Gepäck                5 Tage
 
 Die Zahlen stammen aus dem American Alpine Journal. An der ersten Besteigung der Nose sieht man,
 was Bohrhaken kosten. Es waren 125 Stück, das allein sind nach dieser Rechnung gut 80 Stunden.
 
-Steinschlag am Goûter
+                                                                                                      80 / 176
+Steinschlag am Goûter
 
 Im Sommer 2019 wurden dort 17.768 Durchgänge gezählt, im Schnitt sterben 3,7 Menschen im Jahr. Das
 sind höchstens 0,2 Tote je 1.000 Durchgänge. Als Schusslinie mit 5 % je Stunde kämen bei zwei Minuten
 Querung 0,7 heraus, also zu viel. Mit der Stufe gefährdet sind es 0,07. Der echte Wert liegt dazwischen.
 Die Schusslinie bleibt damit den wirklich schlimmen Stellen vorbehalten.
 
-
-                                                                                                      80 / 176
-Was noch offen ist
+Was noch offen ist
 
     •    Große Berge wie Everest, K2 und Denali werden erst geeicht, wenn sie mit ihren Routen gebaut
          sind. Gemessen wird dann an den Quoten des jeweiligen Jahrzehnts (A15) und nicht an
@@ -4552,16 +4557,16 @@ So schwer sind die drei gebauten im alten Stand, jeweils die schwerste Stelle.
     •    Jedes Abenteuer hat genau eine Route. Neue Linien kann man dort nicht suchen. Ob man allein
          oder im Team geht, ist nicht vorgegeben. Das wählt man bei der Planung, genau wie bei einer
          Bergroute.
-    •    Ansehen und Ruhm gibt es nur für diese Route. Es zählt ihr fester Wert mal Rekorde. Rekorde
-         sind der Erste überhaupt, der Schnellste, der Erste im Winter und der Erste allein, mit denselben
-         Zahlen wie am Berg. Für den Ersten überhaupt gilt die Zeile „Auf dem Berg“, die Zeile für neue
-         Routen und der Zuschlag für Überschreitungen fallen weg.
-    •    Überleben, Ausdauer, Orientierung und Nerven sind hier das, was Fels und Eis an der Wand
-         sind.
 
 
                                                                                                         81 / 176
-    •   Gespielt wird in Tagen statt in Stellen. Ein ruhiger Tag ist ein Satz. Eine Szene gibt es, wenn sich
+    •   Ansehen und Ruhm gibt es nur für diese Route. Es zählt ihr fester Wert mal Rekorde. Rekorde
+        sind der Erste überhaupt, der Schnellste, der Erste im Winter und der Erste allein, mit denselben
+        Zahlen wie am Berg. Für den Ersten überhaupt gilt die Zeile „Auf dem Berg“, die Zeile für neue
+        Routen und der Zuschlag für Überschreitungen fallen weg.
+    •   Überleben, Ausdauer, Orientierung und Nerven sind hier das, was Fels und Eis an der Wand
+        sind.
+    •   Gespielt wird in Tagen statt in Stellen. Ein ruhiger Tag ist ein Satz. Eine Szene gibt es, wenn sich
         etwas ändert, wie bei jeder Tour (P39).
     •   Die Vorräte sind die eigentliche Uhr. Man zieht oder trägt alles selbst, und umkehren kostet
         genauso viel wie der Hinweg.
@@ -4584,20 +4589,20 @@ Anstrengung, Dauer, Last, Höhe und Kälte (§ 9).
 
 Abends stellt sich die Frage, ob man weitergeht oder bleibt.
 
- Lage                                                Was meistens vernünftig ist
+ Lage                                               Was meistens vernünftig ist
 
- Noch ein bis zwei Stunden bis zum Lager             Weitergehen, auch im Dunkeln
+ Noch ein bis zwei Stunden bis zum Lager            Weitergehen, auch im Dunkeln
 
- Erschöpft, Sturm oder schwere Stelle im             Biwakieren
+ Erschöpft, Sturm oder schwere Stelle im            Biwakieren
  Dunkeln
 
- Platz liegt unter einem Serac oder                  Erst raus aus der Gefahr, ein Zelt schützt davor nicht
- Lawinenhang                                         (§ 3.4.7)
+ Platz liegt unter einem Serac oder                 Erst raus aus der Gefahr, ein Zelt schützt davor nicht
+ Lawinenhang                                        (§ 3.4.7)
 
- Über etwa 7.000 m                                   Absteigen, denn Schlaf hilft dort kaum noch
+ Über etwa 7.000 m                                  Absteigen, denn Schlaf hilft dort kaum noch
 
- Über 8.000 m                                        Runter, auch nachts, außer Bewegung ist gerade
-                                                     noch gefährlicher (§ 3.4.4)
+ Über 8.000 m                                       Runter, auch nachts, außer Bewegung ist gerade
+                                                    noch gefährlicher (§ 3.4.4)
 
 Akklimatisation hilft nur bis ungefähr 7.000 m. Darüber baut der Körper auch beim Liegen ab (§ 9.3).
 
@@ -4606,17 +4611,16 @@ einer guten Nacht nicht mehr ganz voll. Deshalb kann nicht jeder wochenlang oben
 Wetter warten. Wie schnell es geht, hängt stark an der Fähigkeit Höhe. Mit 10 spürt man es kaum. Die
 Zahlen sind Startwerte.
 
- Wo man ist              Verlust je Woche mit Höhe 3        Mit Höhe 5      Mit Höhe 8       Mit Höhe 10
-
- 5.500 bis 6.000 m       3                                  2               1                Fast nichts
-
- 6.000 bis 6.500 m       7,5                                5               2                0,5
-
- 6.500 bis 7.000 m       15                                 10              4                1
 
 
-                                                                                                       82 / 176
+                                                                                                      82 / 176
  Wo man ist             Verlust je Woche mit Höhe 3       Mit Höhe 5     Mit Höhe 8     Mit Höhe 10
+
+ 5.500 bis 6.000 m      3                                 2              1              Fast nichts
+
+ 6.000 bis 6.500 m      7,5                               5              2              0,5
+
+ 6.500 bis 7.000 m      15                                10             4              1
 
  7.000 bis 7.500 m      30                                20             8              2
 
@@ -4664,15 +4668,14 @@ danach aus eigener Kraft wieder hinunter, gerechnet ohne Flasche und ohne Lawine
  Vom K2-Gipfel zurück, dann 5 Tage Sturm auf       0%          0%        26 %            99 %
  8.000 m
 
-Die letzte Zeile ist die Katastrophe am K2 von 1986. Sieben Leute saßen nach dem Gipfelversuch
+
+
+                                                                                                  83 / 176
+Die letzte Zeile ist die Katastrophe am K2 von 1986. Sieben Leute saßen nach dem Gipfelversuch
 tagelang auf 8.000 m fest, nur zwei kamen hinunter, beide mit schweren Erfrierungen. Einer davon war
 Kurt Diemberger, der im Spiel Höhe 10 hat.
 
-
-
-
-                                                                                                 83 / 176
-Kälte (P63). Erfrierungen und Unterkühlung werden getrennt gerechnet. Finger und Zehen erfrieren
+Kälte (P63). Erfrierungen und Unterkühlung werden getrennt gerechnet. Finger und Zehen erfrieren
 lange bevor der ganze Körper auskühlt. Im alten Stand war es umgekehrt, deshalb blieb dort nach einem
 Biwak auf 8.500 m alles heil.
 
@@ -4725,29 +4728,28 @@ Für Erfrierungen sammeln die Füße Frostpunkte. Es zählt die gefühlte Temper
 
    •      Hände rechnen genauso, sammeln aber nur die Hälfte, weil man sie unter der Jacke wärmen
           kann.
-   •      Ein Biwaksack hält den Wind ab. Damit zählt die nächste wärmere Zeile.
-   •      Warm werden nimmt 5 Punkte je Stunde weg. Was ab 40 schon erfroren ist, bleibt aber
-          erfroren.
-
 
 
                                                                                                   84 / 176
-   •     Gegenseitig wärmen. Im Biwak kann einer dem anderen die Füße am Bauch wärmen. Dessen
+   •     Ein Biwaksack hält den Wind ab. Damit zählt die nächste wärmere Zeile.
+   •     Warm werden nimmt 5 Punkte je Stunde weg. Was ab 40 schon erfroren ist, bleibt aber
+         erfroren.
+   •     Gegenseitig wärmen. Im Biwak kann einer dem anderen die Füße am Bauch wärmen. Dessen
          Punkte sinken dann auch um 5 je Stunde, die eigenen steigen normal weiter.
    •     Wer nichts mehr spürt, merkt nichts. Das Spiel meldet, wenn es taub wird. Danach kommt
          nichts mehr, bis jemand nachsieht. Wer Überleben gut kann, sieht von selbst nach.
 
- Probe                                                   Was herauskommt
+ Probe                                                  Was herauskommt
 
- Everest 1963, Gipfeltag und Biwak auf 8.500 m           46 % schwer erfroren, 51 % tief, 3 % leicht
+ Everest 1963, Gipfeltag und Biwak auf 8.500 m          46 % schwer erfroren, 51 % tief, 3 % leicht
 
- Normaler Gipfeltag am Everest mit Flasche               Höchstens taub
+ Normaler Gipfeltag am Everest mit Flasche              Höchstens taub
 
- Normaler Gipfeltag am Everest ohne Flasche              42 % leicht erfroren, der Rest taub
+ Normaler Gipfeltag am Everest ohne Flasche             42 % leicht erfroren, der Rest taub
 
- 2 Tage Sturm auf 8.300 m im Zelt                        31 % leicht erfroren, der Rest taub
+ 2 Tage Sturm auf 8.300 m im Zelt                       31 % leicht erfroren, der Rest taub
 
- K2 1986, 5 Tage Sturm und Abstieg                       Alle schwer erfroren
+ K2 1986, 5 Tage Sturm und Abstieg                      Alle schwer erfroren
 
 In echt blieben 1963 zwei von vier schwer erfroren zurück, einer war leichter erwischt und einer blieb
 heil. Das war Tom Hornbein, dem Willi Unsoeld die Füße am Bauch gewärmt hatte. Unsoeld selbst verlor
@@ -4755,42 +4757,41 @@ neun Zehen und hatte in der Nacht nichts gemerkt.
 
 Unterkühlung behält die Rechnung aus dem alten Stand, nur das Tempo ändert sich.
 
- Wo man ist                  Tempo gegenüber       Beispiel
-                             dem alten Stand
+ Wo man ist                 Tempo gegenüber       Beispiel
+                            dem alten Stand
 
- Unterwegs                   Gleich                Wer sich bewegt, bleibt meist warm
+ Unterwegs                  Gleich                Wer sich bewegt, bleibt meist warm
 
- Biwaksack im Freien         Gleich                12 Stunden Sturm enden mit leichter Unterkühlung
+ Biwaksack im Freien        Gleich                12 Stunden Sturm enden mit leichter Unterkühlung
 
- Ohne Schutz im Freien       3-mal so schnell      Im Sturm auf 8.300 m nach 12 Stunden tot, in
-                                                   ruhiger Nacht nur leicht unterkühlt
+ Ohne Schutz im Freien      3-mal so schnell      Im Sturm auf 8.300 m nach 12 Stunden tot, in
+                                                  ruhiger Nacht nur leicht unterkühlt
 
- Im Zelt oder in der         0,4-mal so schnell    2 Tage Sturm auf 8.300 m enden mit leichter
- Schneehöhle                                       Unterkühlung, 5 Tage sind lebensgefährlich
+ Im Zelt oder in der        0,4-mal so schnell    2 Tage Sturm auf 8.300 m enden mit leichter
+ Schneehöhle                                      Unterkühlung, 5 Tage sind lebensgefährlich
 
 Gezählt wird von 0 bis 100. Das Tempo von oben ist hier schon drin.
 
- Gefühlt                                   Unterwegs,      Biwaksack       Ohne          Zelt oder
-                                           je Stunde                       Schutz im     Schneehöhle
-                                                                           Freien
+ Gefühlt                                  Unterwegs,      Biwaksack       Ohne          Zelt oder
+                                          je Stunde                       Schutz im     Schneehöhle
+                                                                          Freien
 
- Wärmer als minus 10 Grad                  1 weniger       1 weniger       1 weniger     1 weniger
+ Wärmer als minus 10 Grad                 1 weniger       1 weniger       1 weniger     1 weniger
 
- Minus 10 bis minus 20 Grad                0,7 weniger     0,1             0,3           0,2 weniger
+ Minus 10 bis minus 20 Grad               0,7 weniger     0,1             0,3           0,2 weniger
 
- Minus 20 bis minus 30 Grad                0               0,6             1,9           0,1
+ Minus 20 bis minus 30 Grad               0               0,6             1,9           0,1
 
- Minus 30 bis minus 45 Grad                0,6             1,2             3,5           0,2
+ Minus 30 bis minus 45 Grad               0,6             1,2             3,5           0,2
 
- Kälter, also auch Sturm ganz oben         2,8             3,4             10,2          0,8
-
-   •     Ab 34 ist man leicht unterkühlt, ab 60 mittel und ab 82 schwer. Wer drei Stunden bei 100 bleibt,
-         stirbt.
+ Kälter, also auch Sturm ganz oben        2,8             3,4             10,2          0,8
 
 
 
-                                                                                                       85 / 176
-      •   Mit Energie unter 30 geht es 1,2-mal so schnell, völlig durchnässt 2-mal, kälteresistent 0,88-mal
+                                                                                                      85 / 176
+      •   Ab 34 ist man leicht unterkühlt, ab 60 mittel und ab 82 schwer. Wer drei Stunden bei 100 bleibt,
+          stirbt.
+      •   Mit Energie unter 30 geht es 1,2-mal so schnell, völlig durchnässt 2-mal, kälteresistent 0,88-mal
           und kälteempfindlich 1,12-mal.
       •   Im warmen Lager oder im Tal geht es um 1,4 je Stunde zurück.
 
@@ -4844,8 +4845,7 @@ macht, gibt es nicht.
 
 
 
-
-                                                                                                      86 / 176
+                                                                                                     86 / 176
 So wird gerechnet. Krankheit läuft von 0 bis 100. Änderung je Tag = 45 mal (Höhe minus Anpassung, mal
 Glück der Tour, minus das Stück aus der Tabelle) geteilt durch 1.000 m. Ist das Ergebnis unter null, wird
 man gesund, höchstens 40 je Tag.
@@ -9616,17 +9616,20 @@ wenn es besprochen ist, gilt es.
 12    Kindheit                                Ablauf, Alter und Startwerte stehen, die Szenen
                                               fehlen
 
-13    Ökonomie                                Alles Geld einmal im Ganzen durchrechnen, also
-                                              Lohn und Leben je Herkunft, Ausrüstung, Reisen,
-                                              zusätzliches Gepäck, Expeditionen, Absicherung,
-                                              Kredit, Bücher, Vorträge und Geldgeber (A6, A7)
+13    Ökonomie                                Läuft. Fertig sind Lifestyle, Kaufen und Kredite
+                                              (P137). Alles Geld einmal im Ganzen durchrechnen,
+                                              also Lohn und Leben je Herkunft, Ausrüstung,
+                                              Reisen, zusätzliches Gepäck, Expeditionen,
+                                              Absicherung, Kredit, Bücher, Vorträge und
+                                              Geldgeber (A6, A7)
 
-14    Entscheidungen am Berg                  Vorschlag eingetragen, noch nicht besprochen.
-                                              Kommt erst, wenn alle Mechaniken stehen
 
 
                                                                                                171 / 176
  Nr.       Thema                                    Stand
+
+ 14        Entscheidungen am Berg                   Vorschlag eingetragen, noch nicht besprochen.
+                                                    Kommt erst, wenn alle Mechaniken stehen
 
  15        Entscheidungen fürs Leben                Fragen und Anlässe stehen, die Rechnung fehlt. Sie
                                                     gilt auch für Vereine, Staaten und große Leiter
@@ -9636,8 +9639,12 @@ wenn es besprochen ist, gilt es.
                                                     die Felder am 3D-Berg aussehen und was man wann
                                                     davon sieht
 
- 17        Routen, kommt vor den                    Der Schritt vom Feld zur Stelle und zur Etappe fehlt
-           Entscheidungen
+ 17        Routen, kommt vor den                    Der Schritt vom Feld zur Stelle und zur Etappe fehlt.
+           Entscheidungen                           Dazu ein Berg als Vorhaben über Jahre, also wie
+                                                    man nach und nach durch Bilder, Berichte, Besuche
+                                                    und Versuche herausfindet, wo etwas gehen könnte
+                                                    und wie die Gegend dort ist, wie das gespeichert
+                                                    wird und wie der Planer daraus seine Linie zieht
 
  18        Privatleben, kommt gleich nach der       War im alten Beta-Plan vorgesehen (Phase B5) und
            Ökonomie                                 fehlte hier bisher. Kennenlernen und feste
@@ -9669,17 +9676,16 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
          Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
        ☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
          nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
-         Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
-         selten sein
-       ☐ A6 Geld. Prüfen, ob man mit normalem Lohn in sinnvoller Zeit eine Expedition bezahlen kann
-       ☐ A7 Geldgeber. Budgets, Bedingungen und Laufzeiten festlegen. Bisher gibt es nur die Struktur
-       ☐ A8 Kletterer ergänzen. Unter den 90 sind 29 Amerikaner, aber nur ein Nepalese und kein
-         Pakistaner
-
 
 
                                                                                                    172 / 176
-☐ A9 Namen prüfen. Vor einer Veröffentlichung klären, ob die erfundenen Namen zu nah an
+  Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
+  selten sein
+☐ A6 Geld. Prüfen, ob man mit normalem Lohn in sinnvoller Zeit eine Expedition bezahlen kann
+☐ A7 Geldgeber. Budgets, Bedingungen und Laufzeiten festlegen. Bisher gibt es nur die Struktur
+☐ A8 Kletterer ergänzen. Unter den 90 sind 29 Amerikaner, aber nur ein Nepalese und kein
+  Pakistaner
+☐ A9 Namen prüfen. Vor einer Veröffentlichung klären, ob die erfundenen Namen zu nah an
   echten Personen sind
 ☐ A10 Ereignisse. Erst auszählen, welche Lagen wie oft vorkommen, und danach die Anzahl Sätze
   je Lage festlegen. Die 731 alten Ereignisse sind geprüft, die fehlenden Regeln stehen in Kapitel 3
@@ -9722,16 +9728,16 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   kg (P66)
 ☐ A27 Absicherung. Preise von Alpenverein und Versicherung so wählen, dass es eine echte
   Entscheidung bleibt, und prüfen, ab wann es beides wirklich gab
-☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
+
+
+                                                                                             173 / 176
+☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
   einen festen Wert geben (P46)
 ☐ A29 Erstbesteigungen prüfen. 211 Ziele gelten 1963 als unbestiegen. Bei zwei stimmt das nicht,
   Muztagh Ata und Kongur Tiube wurden 1956 bestiegen. Die ganze Liste muss geprüft werden
 ☐ A30 Zahlen für Ansehen und Ruhm testen. Viele Karrieren durchlaufen lassen und prüfen, ob
   niemand durch leichte Ziele berühmt wird
-
-
-                                                                                             173 / 176
-☐ A31 Mittellegigrat prüfen. Welche Fixseile hingen 1963 schon, wie gut hielten damals Haken,
+☐ A31 Mittellegigrat prüfen. Welche Fixseile hingen 1963 schon, wie gut hielten damals Haken,
   und was weicht von den alten Daten ab. Der Grad IV gilt mit den Fixseilen von heute. Beim Test
   stand der Große Turm auf 6, also wie ohne Seile
 ☐ A32 Zeiten eichen. Die Formel (P96) passt auf Papier bei neun Routen und sieben echten Zeiten.
@@ -9773,9 +9779,6 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
   rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
   Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
-
-
-
 
                                                                                           174 / 176
 7. Oberfläche und Arbeitsregeln
