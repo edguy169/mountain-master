@@ -6,7 +6,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 |---|---|---|
 | 1 | Recherche nur für El Capitan, alle Routen in `daten/routen.json` (25) nach `recherche/FORMAT_RECHERCHE.md` | fertig am 17.12.2026, geprüft und Höhen berichtigt. Beim Start von Schritt 2 noch `haken` je Abschnitt nachtragen (siehe `recherche/FORMAT_RECHERCHE.md`) |
 | 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | Verfahren und Ansicht fertig am 17.12.2026 mit allen drei Nacharbeiten. Das Massiv selbst ist erst mit Schritt 3 fertig. `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja` |
-| 3 | Yosemite-Tal fertig machen. Die übrigen 37 Einträge in `daten/routen.json` recherchieren (Half Dome 15, Middle Cathedral Rock 6, Washington Column 4, Lost Arrow Spire 3, Mount Watkins 3, Sentinel Rock 3, Leaning Tower 3), dazu was 1963 im Tal stand, dann neu bauen. Auftrag in `recherche/AUFTRAG_YOSEMITE.md` | **freigegeben am 17.12.2026**, nach den zwei Kleinigkeiten |
+| 3 | Yosemite-Tal fertig machen. Die übrigen 37 Einträge in `daten/routen.json` recherchieren (Half Dome 15, Middle Cathedral Rock 6, Washington Column 4, Lost Arrow Spire 3, Mount Watkins 3, Sentinel Rock 3, Leaning Tower 3), dazu was 1963 im Tal stand, dann neu bauen. Auftrag in `recherche/AUFTRAG_YOSEMITE.md` | fertig am 17.12.2026. Alle 62 Einträge sind im Modell, dazu 9 leichteste Wege und Abstiege und 26 Orte von 1963. `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja`. Einzelheiten unten und in `massive/massiv_09_yosemite/offen.md` |
 | 4 | Gegend um Eiger, Mönch und Jungfrau mit 20 Bergen (Teil von Nr. 6, Höhendaten 2 m). Erst die 56 Routen an Eiger (38), Mönch (9) und Jungfrau (9) recherchieren, dann die ganze Gegend bauen. Danach zwei Proben (P136). Erstens an Eiger, Mönch und Jungfrau neue Linien suchen lassen, die nicht in unseren Daten stehen, und prüfen, ob sie realistisch sind. Zweitens die Blindprobe, an den anderen 17 Bergen sucht das Programm selbst Linien und speichert sie ab, bevor jemand die echten Routen dort nachliest. Erst dann die übrigen 68 Routen recherchieren, vergleichen und neu bauen. Bis dahin sind die 17 nur ein vorläufiger Stand und nicht fertig. Die 17 sind Trugberg, Gletscherhorn, Ebnefluh, Lauterbrunner Breithorn, Gross und Hinteres Fiescherhorn, Grünhorn, Aletschhorn, Schreckhorn, Agassizhorn, Lauteraarhorn, Finsteraarhorn, Gross Wannenhorn, Gspaltenhorn, Wetterhorn, Mittelhorn und Rosenhorn | wartet auf Freigabe |
 | 5 | Khumbu-Gegend (Nr. 1). Erst alle 79 Routen der 17 Berge recherchieren, nicht nur den Everest, dann bauen | wartet auf Freigabe |
 | 6 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
@@ -22,11 +22,27 @@ Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
 
 ## Verfahren und Ansicht (seit Schritt 2)
 
-- `sh verfahren/bau.sh NN` baut ein Massiv von vorn bis zu beiden Prüfungen (`pruefen.py` und `widerspruch.py`). Yosemite dauert rund 4 Minuten und braucht 39 MB. Je Massiv gibt es nur `verfahren/konfig/massiv_NN.json` und die Recherche.
+- `sh verfahren/bau.sh NN` baut ein Massiv von vorn bis zu beiden Prüfungen (`pruefen.py` und `widerspruch.py`). Yosemite dauert rund 4 Minuten und braucht 37 MB. Je Massiv gibt es nur `verfahren/konfig/massiv_NN.json` und die Recherche.
 - Gelände ist ein Netz von oben. Jede Wand ab rund 70 Grad und 80 m Höhe bekommt zusätzlich ein Wandnetz von vorn. Das Verfahren findet diese Wände selbst, eine Fußlinie von Hand in der Konfig brauchen nur Wände mit recherchierten Routen. Felder, Routen und die Wand von vorn in der Ansicht benutzen dasselbe Wandnetz.
 - `ansicht/` ist die gemeinsame Ansicht (siehe `ansicht/LIESMICH.md`). Sie kann Anschauen, Route malen (am Berg und in der Wand von vorn), Routenliste, Farbe nach Schwierigkeit oder Gefahr, frei oder mit Haken, Wissen, Tageszeit, Neuschnee, zweite Farbreihe.
 - Das private Artifact mit der Ansicht hat die Kennung `bfb36060-3187-4733-95f1-e59002ab7020`. Für ein neues Massiv `python3 ansicht/packen.py` laufen lassen und dasselbe Artifact um die neuen Dateien ergänzen, dann bleibt es bei einem Link.
 - Noch offen in der Ansicht: Muster für Spalten und Wechten (kommen mit dem Everest).
+
+## Schritt 3, Yosemite-Tal fertig (17.12.2026)
+
+- **Recherche.** Sieben neue Dateien in `recherche/massiv_09/`, je Ziel eine, dazu `MM_TAL_YOSEMITE_1963.json` mit dem, was 1963 im Tal stand. Erzeugt werden sie von `recherche/massiv_09/yosemite_routen.py`, dort stehen alle Fakten mit Quelle in einer Tabelle. Jede Linie liegt auf einer Säule eines Wandnetzes oder auf dem Gelände, die Höhen der Wegpunkte kommen deshalb aus dem Modell selbst.
+- **Verfahren.** Neu ist `routen_felder` in `bau.py` für Routen über selbst gefundene Wände und über das Gelände (siehe `verfahren/BAUPLAN.md`). Der Handwert für Half Dome in der Konfig ist weg. Der Gipfel des Mount Watkins stand in der Konfig rund 2 km zu weit südöstlich und ist berichtigt.
+- **Zwei Klarstellungen an den Regeln, beide gemeldet.** Erstens zählt für den Vergleichswert einer Wand nur eine Route, die oben in der Wand ankommt, und kein Versuch (sonst hätte der Versuch von 1954 die Nordwestwand des Half Dome auf 6 gesetzt). Zweitens darf die Sperre in einer Wand um 65 Grad ein spiegelglattes Feld mit 8 setzen, wenn der Vergleichswert 8 ist (drei über dem Grundwert, wie im Konzept), sonst ließ sich die Wand am Mount Watkins nicht sperren.
+
+| Zahl im Yosemite-Tal | Stand |
+|---|---|
+| Felder | 69.056, davon 2.002 große Felder weitab |
+| Routen | 71 (25 El Capitan, 37 neue aus der Liste, 9 leichteste Wege und Abstiege), fehlerhaft 0 |
+| Orte | 63, davon 26 aus dem Tal von 1963 (Zeltplätze, Unterkünfte, Läden, Rettung, Straßen, Wege) |
+| Wände mit Vergleichswert aus einer echten Route | El Capitan 7, Half Dome Nordwest 8 und Süd 8, Middle Cathedral Rock 7, Washington Column 6, Lost Arrow 7, Mount Watkins 8, Sentinel Rock Nord 7 und West 8, Leaning Tower 8 |
+| Wände gesperrt, Felder glatter, Durchschlupf | 114, 205, 12 |
+| Widersprüche | 0 (36 Regeln, Selbsttest 33 von 33) |
+| Bauzeit und Datenmenge | rund 4 Minuten, 37 MB |
 
 ## Nacharbeit zu Schritt 2 (17.12.2026)
 
@@ -71,14 +87,13 @@ Nr. ist die Nummer aus `daten/massivliste.json`.
 |---|---|---|---|---|---|
 | 1 | Khumbu mit Everest | offen | | | |
 | 2 | Cho Oyu und Gyachung Kang | offen | | | |
-| 3 | Yosemite-Tal fertig machen. Die übrigen 37 Einträge in `daten/routen.json` recherchieren (Half Dome 15, Middle Cathedral Rock 6, Washington Column 4, Lost Arrow Spire 3, Mount Watkins 3, Sentinel Rock 3, Leaning Tower 3), dazu was 1963 im Tal stand, dann neu bauen | wartet auf Freigabe |
-| 4 | Khumbu-Gegend (Nr. 1). Erst alle 79 Routen der 17 Berge recherchieren, nicht nur den Everest, dann bauen | wartet auf Freigabe |
-| 5 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
+| 3 | Baltoro mit K2 | offen | | | |
+| 4 | Trango | offen | | | |
 | 5 | Mont Blanc | offen | | | |
 | 6 | Berner Alpen | offen | | | |
 | 7 | Walliser Alpen | offen | | | |
 | 8 | Dolomiten | offen | | | |
-| 9 | Yosemite-Tal | Gelände gebaut, Routen erst am El Capitan, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 82.421 | 7, 17, 1 (nur El Capitan) | Vergleichswerte der Wände außer El Capitan und Half Dome sind aus der Steilheit geschätzt, siehe `offen.md` |
+| 9 | Yosemite-Tal | fertig am 17.12.2026, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 69.056 | 12, 44, 15 (71 Einträge, davon 62 aus der Liste und 9 leichteste Wege und Abstiege) | Die Lage der neuen Linien ist geschätzt, siehe `offen.md` |
 | 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
 | 11 | Annapurna | offen | | | |
 | 12 | Dhaulagiri | offen | | | |

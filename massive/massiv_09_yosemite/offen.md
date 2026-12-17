@@ -4,12 +4,12 @@ Stand 17.12.2026 nach allen Nacharbeiten. Die Prüfungen stehen in `pruefung.txt
 
 ## Stand der Prüfungen
 - `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja` (36 Regeln, Selbsttest 33 von 33).
-- **Hinweise aus `widerspruch.py`** (keine Fehler). 50 Felder, deren Nachbarn alle mindestens 4 Punkte leichter oder schwerer sind (meist glatte Sperren und Felder auf einer Route), und 65 seltene Kombinationen.
+- **Hinweise aus `widerspruch.py`** (keine Fehler). 39 Felder, deren Nachbarn alle mindestens 4 Punkte leichter oder schwerer sind (meist glatte Sperren und Felder auf einer Route), und 116 seltene Kombinationen.
 - **Kerben an selbst gefundenen Netzen.** `pruefen.py` zählt an den Rändern der Netze selbst noch 45 Kerben. In der Ansicht von vorn fallen sie nicht mehr auf, weil dort das Nachbarnetz oder das Gelände anschließt.
 
 ## Keine Wand zu leicht
-- Der Vergleichswert steht nur für El Capitan (leichteste echte Route, 7) und Half Dome Nordwestwand (Konfig, 8) fest. Für alle anderen Wände ist er aus der mittleren Steilheit geschätzt. Wer es für eine Wand besser weiß, trägt den Wert unter `leichteste_frei` in die Konfig ein.
-- 115 Wände wurden gesperrt, 191 Felder sind dafür glatter geworden. Ab 70 Grad sind das spiegelglatte Felder (frei 9 oder 10, nur mit Bohrhaken), darunter Felder mit schlechteren Griffen.
+- Der Vergleichswert kommt jetzt in zehn Wänden aus der leichtesten echten Route: El Capitan 7, Half Dome Nordwestwand 8 und Südwand 8, Middle Cathedral Rock Nordwand 7, Washington Column Südwand 6, Lost Arrow 7, Mount Watkins 8, Sentinel Rock Nordwand 7 und Westwand 8, Leaning Tower 8. Es zählen nur Routen, die oben in der Wand ankommen, keine Versuche. Für alle anderen Wände ist er aus der mittleren Steilheit geschätzt. Der Handwert für Half Dome in der Konfig ist entfernt.
+- 114 Wände wurden gesperrt, 205 Felder sind dafür glatter geworden, 12 Felder sind als Durchschlupf gesetzt. Ab 70 Grad sind die Sperren spiegelglatte Felder (frei 9 oder 10, nur mit Bohrhaken), darunter Felder mit schlechteren Griffen. Am Mount Watkins (Wand um 65 Grad, Vergleichswert 8) sind es spiegelglatte Felder mit 8.
 - In 27 Wänden ist der leichteste freie Weg von Natur aus schwerer als der geschätzte Vergleichswert (6 oder 7 statt 5 oder 6). Die sind unverändert, das Verfahren macht keine Wand leichter.
 
 ## Gemessen oder belegt
@@ -27,10 +27,20 @@ Stand 17.12.2026 nach allen Nacharbeiten. Die Prüfungen stehen in `pruefung.txt
 - Gipfel, deren Koordinaten in der Liste ungenau waren, sind auf den passenden Hochpunkt in der Nähe gesetzt (in `orte.json` als geschätzt markiert).
 - Wanderwege sind wie Gratfelder von Breite und Länge ausgenommen, weil ein Weg von Natur aus schmal ist.
 
+## Routen und Orte aus Schritt 3
+- **Lage der Linien geschätzt.** Für die 37 neuen Routen stand kein Topo zur Verfügung. Belegt sind Jahr, Erstbegeher und Grad (Quellen je Route), die Reihenfolge der Routen in der Nordwestwand des Half Dome von links nach rechts und grob der Wandteil. Die Linie selbst ist eine Säule des Wandnetzes an dieser Stelle. Die Abschnitte sind nach Dritteln geschätzt.
+- **Technische Routen.** Ist kein freier Grad bekannt, zählt wie am El Capitan A1 gleich 6, A2 gleich 7, A3 und mehr gleich 8.
+- **Fast alles geschätzt (Stufe C).** Blond Ike am Half Dome (Erstbegeher und Grad fehlen), Roulette und Jesus Built My Hot Rod am Leaning Tower (Grad fehlt), Bob Locke Memorial Buttress (Grad und Gefährten fehlen) und Northwest Face am Mount Watkins. Für die letzte gibt es nur die alte Liste. Die Nordwestseite des Bergs liegt außerhalb des Modells, die Linie steht deshalb am linken Rand der großen Wand über dem Tenaya Canyon.
+- **Jahre anders als in der alten Liste.** Lost Arrow Chimney 1947 statt 1954 (1954 war die zweite Begehung), Lost Arrow Direct 1968 statt 1947, Lost Arrow Spire Tip 1946 statt 1947, Direct North Buttress am Middle Cathedral Rock 1962 statt 1961. `daten/routen.json` ist nicht geändert.
+- **Kurze Routen.** East Buttress, Central Pillar of Frenzy, Stoner's Highway und Paradise Lost am Middle Cathedral Rock enden wie in echt unterhalb des Gipfels. Astroman ist im Modell nur rund 150 m hoch statt 330 m, weil das Wandnetz an der Ostseite der Washington Column nicht höher reicht.
+- **Leichteste Wege und Abstiege.** Je Ziel einer, am El Capitan zwei (East Ledges und der Wanderweg von Norden), am Half Dome der Weg mit den Stahlseilen. Ihr Verlauf ist der bequemste Weg über das Gelände zwischen Anfang und Ende, an den Wandnetzen vorbei. Drei davon sind im Modell reines Gehgelände und haben deshalb den Wert 0 (Wanderweg am El Capitan, Rücken am Mount Watkins, Seilquergang am Lost Arrow).
+- **Gipfel.** Der Mount Watkins stand in der Konfig rund 2 km zu weit südöstlich und liegt jetzt auf dem Hochpunkt mit 2.590 m am Nordrand des Modells. Wände, die vorher nach ihm hießen, gehören zum Clouds Rest und heißen jetzt nur noch nach der Richtung.
+- **Orte von 1963.** 26 Orte mit Baujahr in `orte.json` (Schlüssel `dienst`). Die Lage ist auf rund 200 m geschätzt, nur Camp 4 ist belegt. Die Zeltplätze stehen auf der Karte des Parks von 1941, ihr Baujahr ist das späteste mögliche. Mehrere Baujahre stammen aus allgemein bekanntem Wissen und sind noch nicht einzeln nachgelesen, für die Talstraßen, die Straße zum Mirror Lake und den Snow Creek Trail fehlt das Baujahr. Die Liste steht in `recherche/massiv_09/MM_TAL_YOSEMITE_1963.json`.
+
 ## Was fehlt
 - Die Namen der selbst gefundenen Wände sind nur der nächste Gipfel der Massivliste und die Himmelsrichtung. Wände fern der acht Gipfel heißen nur nach der Richtung.
 - Zellen unter einem Wandnetz, die das Netz selbst nicht mit Punkten trifft (schmale Rinnen, fast senkrechte Randzellen), gehören dem nächsten Feld des Netzes, ohne eigene Punkte im Netz.
 - Echte Dächer und Überhänge stehen als Angabe im Feld, ihre Form zeigt das Netz nicht.
 - Lawinen sind nicht gerechnet (überall 0). Gletscher, Spalten, Seracs und Wechten gibt es hier nicht.
-- Routen und Hütten gibt es nur für El Capitan (so beauftragt). Bauten im Tal, die es 1963 gab, sind nicht recherchiert.
+- Kletterausrüstung gab es 1963 im Tal nicht zu kaufen, und eine eigene Rettungsgruppe gab es nicht. Beides steht deshalb nicht als Ort im Modell.
 - Ansicht. Die Muster für Spalten und Wechten fehlen noch (hier ohne Daten, sie kommen mit dem Everest). Was ein Grat verdeckt, zeigt die Umschaltung „Wissen“ noch nicht. Bei weit entfernten selbst gefundenen Wänden kann grobes Gelände vor dem Netz stehen, aus der Nähe nicht.

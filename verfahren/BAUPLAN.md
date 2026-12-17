@@ -67,6 +67,18 @@ Die Recherche liefert je Ziel eine Datei `recherche/massiv_NN/ZIEL.json` nach `r
 
 Einträge mit `ATTEMPT` werden als Versuch gespeichert und formen Felder genauso.
 
+## Routen über selbst gefundene Wände und über das Gelände (`bau.py`, `routen_felder`, vorletzter Schritt)
+
+Das Pixelverfahren oben gilt nur für Wände von Hand (El Capitan). Alle anderen recherchierten Routen laufen über die fertigen Felder.
+
+1. Zwischen zwei Wegpunkten wird alle 6 m der nächste Wandpunkt gesucht (die Höhe zählt dreifach), sonst das Gelände darunter. Routen mit `"verlauf":"gelaende"` nehmen immer das Gelände.
+2. Die Felder darunter sind die Kette. Sind zwei Felder keine Nachbarn, schließt der kürzeste Weg über Nachbarn die Lücke. So bleibt eine Route auch am Rand eines Netzes und über zwei Netze durchgehend.
+3. Auf den Kletterfeldern der Kette zählt der Grad des Abschnitts in dieser Höhe, mit Baustein und Haken. Die Griffe werden so gesetzt, dass sie zu Wert und Steilheit passen. Gehgelände bleibt Gehgelände.
+4. Teilen sich mehrere Routen ein Feld, zählt die leichteste. Jede Route bekommt ihre schwerste Stelle auf einem Feld, das sie mit keiner leichteren Route teilt.
+5. Orte aus Recherchedateien ohne Handwand (auch das Tal von 1963) kommen hier in `orte.json`.
+
+Für den Vergleichswert einer Wand zählt eine Route nur, wenn mehr als die Hälfte ihrer Felder in der Wand liegt, sie im obersten Achtel der Wand ankommt und kein Versuch ist. Ist der Vergleichswert 8 und die Wand zwischen 60 und 70 Grad steil, darf die Sperre dort spiegelglatte Felder mit 8 setzen (drei über dem Grundwert).
+
 ## Wandnetze für alle hohen Wände (`bau.py`, `waende_auto` und `wandstueck`)
 
 Gilt für jedes Massiv, abschalten nur mit `"waende_auto": false` in der Einstellungsdatei. Wände mit recherchierten Routen behalten ihre Fußlinie von Hand (`waende` in der Einstellungsdatei) und kommen zuerst.

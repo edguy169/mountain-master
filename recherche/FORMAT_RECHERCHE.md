@@ -35,3 +35,10 @@ Je Ziel (Berg oder Wand) eine Datei `recherche/massiv_NN/ZIEL_ID.json`. Nur Fakt
 - **Stufe.** A, wenn Verlauf und Grad aus Quellen belegt sind. B, wenn eines von beiden geschätzt ist. C, wenn fast alles geschätzt ist.
 - **Quellen.** American Alpine Journal (publications.americanalpineclub.org), Alpine Journal, Himalayan Journal, Himalayan Database, SummitPost, Alpenvereine, camptocamp, Mountain Project, Wikipedia. Sperrt eine Seite, eine andere nehmen. `daten/routen.json` und `daten/lager_und_huetten.json` sind der Ausgangspunkt (dort stehen schon Quellen und Abschnitte), die alten Werte fels und eis darin sind unzuverlässig und werden neu bestimmt.
 - Am Ende je Ziel prüfen: gültiges JSON, jede Route hat Wegpunkte mit Höhen, die nach oben führen, und Abschnitte ohne Lücke.
+
+## Ergänzungen seit dem Yosemite-Tal (17.12.2026)
+
+- **`"verlauf":"gelaende"`** an einer Route heißt, dass sie nicht durch die Wand läuft, sondern über das Gelände (Abstieg, Wanderweg, Plattenroute auf dem Rücken eines Doms). Das Programm sucht dann keine Wandpunkte.
+- **Leichteste Route und üblicher Abstieg** braucht jedes Ziel. Fehlen sie in `daten/routen.json`, bekommen sie eine Kennung `MM_NEU_ZIEL_NAME`.
+- **Orte ohne Berg.** Was in einem Tal stand (Straßen, Wege, Zeltplätze, Unterkünfte, Rettung, Läden), kommt in eine eigene Datei ohne Routen. Jeder Ort bekommt zusätzlich `"dienst"`, einer von `strasse`, `weg`, `zeltplatz`, `unterkunft`, `rettung`, `einkauf`, und das Baujahr.
+- **Linien aus dem Modell.** Gibt es kein Topo, wird die Linie auf eine Säule des Wandnetzes gelegt (`recherche/massiv_09/yosemite_routen.py`). Dann stimmen die Höhen der Wegpunkte von selbst, und `genau` ist `geschätzt`.
