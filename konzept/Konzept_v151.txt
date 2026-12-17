@@ -1,4 +1,4 @@
-Mountain Master Konzept v150
+Mountain Master Konzept v151
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -9469,12 +9469,12 @@ Erst alles fertig planen, dann eichen. Die Grundwerte sind Startwerte und bleibe
 Tour am ersten Massiv spielbar ist.
 
 Das fehlt noch, damit das Konzept fertig ist. Ein Thema nach dem anderen. Die kleinen Reste bei
-Beziehungen, Reisen und Weltmodus sind erledigt. Jetzt kommen Ökonomie, Kindheit, Routen,
+Beziehungen, Reisen und Weltmodus sind erledigt. Jetzt kommen Ökonomie, Privatleben, Kindheit,
 
 
                                                                                                    168 / 174
-Entscheidungen am Berg, Entscheidungen fürs Leben und zum Schluss Ansicht und Technik. Erst wenn es
-besprochen ist, gilt es.
+Routen, Entscheidungen am Berg, Entscheidungen fürs Leben und zum Schluss Ansicht und Technik. Erst
+wenn es besprochen ist, gilt es.
 
  Nr.    Thema                                   Stand
 
@@ -9548,6 +9548,14 @@ besprochen ist, gilt es.
  17        Routen, kommt vor den                    Der Schritt vom Feld zur Stelle und zur Etappe fehlt
            Entscheidungen
 
+ 18        Privatleben, kommt gleich nach der       War im alten Beta-Plan vorgesehen (Phase B5) und
+           Ökonomie                                 fehlte hier bisher. Kennenlernen und feste
+                                                    Beziehung, Heirat, Kinder, Zeit und Geld für die
+                                                    Familie, Streit oder Rückhalt bei gefährlichen
+                                                    Touren. Es soll echte Abwägungen bringen, aber
+                                                    kein Drama, das man mitmachen muss. Dazu
+                                                    umziehen (Phase B6)
+
 Geldgeber, Bücher und Vorträge kommen beim Thema Ökonomie mit dran. Bis dahin sind ihre Summen
 zurückgestellt (A7).
 
@@ -9570,18 +9578,16 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
          Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
        ☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
          nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
-         Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
-         selten sein
-       ☐ A6 Geld. Prüfen, ob man mit normalem Lohn in sinnvoller Zeit eine Expedition bezahlen kann
-       ☐ A7 Geldgeber. Budgets, Bedingungen und Laufzeiten festlegen. Bisher gibt es nur die Struktur
-       ☐ A8 Kletterer ergänzen. Unter den 90 sind 29 Amerikaner, aber nur ein Nepalese und kein
-         Pakistaner
-
-
 
 
                                                                                                    170 / 174
-☐ A9 Namen prüfen. Vor einer Veröffentlichung klären, ob die erfundenen Namen zu nah an
+  Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
+  selten sein
+☐ A6 Geld. Prüfen, ob man mit normalem Lohn in sinnvoller Zeit eine Expedition bezahlen kann
+☐ A7 Geldgeber. Budgets, Bedingungen und Laufzeiten festlegen. Bisher gibt es nur die Struktur
+☐ A8 Kletterer ergänzen. Unter den 90 sind 29 Amerikaner, aber nur ein Nepalese und kein
+  Pakistaner
+☐ A9 Namen prüfen. Vor einer Veröffentlichung klären, ob die erfundenen Namen zu nah an
   echten Personen sind
 ☐ A10 Ereignisse. Erst auszählen, welche Lagen wie oft vorkommen, und danach die Anzahl Sätze
   je Lage festlegen. Die 731 alten Ereignisse sind geprüft, die fehlenden Regeln stehen in Kapitel 3
@@ -9624,16 +9630,16 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   kg (P66)
 ☐ A27 Absicherung. Preise von Alpenverein und Versicherung so wählen, dass es eine echte
   Entscheidung bleibt, und prüfen, ab wann es beides wirklich gab
-☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
+
+
+                                                                                             171 / 174
+☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
   einen festen Wert geben (P46)
 ☐ A29 Erstbesteigungen prüfen. 211 Ziele gelten 1963 als unbestiegen. Bei zwei stimmt das nicht,
   Muztagh Ata und Kongur Tiube wurden 1956 bestiegen. Die ganze Liste muss geprüft werden
 ☐ A30 Zahlen für Ansehen und Ruhm testen. Viele Karrieren durchlaufen lassen und prüfen, ob
   niemand durch leichte Ziele berühmt wird
-
-
-                                                                                             171 / 174
-☐ A31 Mittellegigrat prüfen. Welche Fixseile hingen 1963 schon, wie gut hielten damals Haken,
+☐ A31 Mittellegigrat prüfen. Welche Fixseile hingen 1963 schon, wie gut hielten damals Haken,
   und was weicht von den alten Daten ab. Der Grad IV gilt mit den Fixseilen von heute. Beim Test
   stand der Große Turm auf 6, also wie ohne Seile
 ☐ A32 Zeiten eichen. Die Formel (P96) passt auf Papier bei neun Routen und sieben echten Zeiten.
@@ -9675,9 +9681,6 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
   rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
   Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
-
-
-
 
                                                                                           172 / 174
 7. Oberfläche und Arbeitsregeln
