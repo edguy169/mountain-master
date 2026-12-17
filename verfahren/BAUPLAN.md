@@ -21,6 +21,7 @@ Dieses Dokument legt fest, wie aus Rohdaten ein Massiv wird. Es ergänzt `REGELN
 | 4 | `routen.py NN` | Wegpunkte einrasten, Linie suchen, Felder an Abschnittsgrenzen teilen, Werte und Griffe setzen, markante Stellen |
 | 5 | `ausgabe.py NN` | Ordner `massive/massiv_NN_name/` nach FORMAT.md, dazu `massive/index.json` |
 | 6 | `pruefen.py NN` | Bericht nach Abschnitt 8 der Regeln, `FERTIG: ja` oder die Liste der Mängel |
+| 7 | `widerspruch.py NN` | Jedes Feld gegen alle Regeln, erst `--selbst`, dann die Prüfung, am Ende `--stichprobe` lesen. `WIDERSPRUCHSFREI: ja` oder die Liste. `bau.sh` ruft 6 und 7 immer beide auf |
 
 ## Einstellungsdatei konfig/massiv_NN.json
 
@@ -66,6 +67,23 @@ Die Recherche liefert je Ziel eine Datei `recherche/massiv_NN/ZIEL.json` nach `r
 
 Einträge mit `ATTEMPT` werden als Versuch gespeichert und formen Felder genauso.
 
+## Wandnetze für alle hohen Wände (`bau.py`, `waende_auto` und `wandstueck`)
+
+Gilt für jedes Massiv, abschalten nur mit `"waende_auto": false` in der Einstellungsdatei. Wände mit recherchierten Routen behalten ihre Fußlinie von Hand (`waende` in der Einstellungsdatei) und kommen zuerst.
+
+1. **Finden.** Alle Zellen ab 65 Grad, die noch kein Wandnetz zeigt, zu Stücken verbinden. Ein Stück zählt als Wand, wenn es mindestens 80 m Höhenunterschied hat.
+2. **Aufteilen nach Blickrichtung.** In jedem Stück die häufigste Richtung der geglätteten Flächennormale suchen, alles bis 50 Grad daneben gehört dazu, dann die nächste Richtung. Jeder zusammenhängende Teil ab 40 Zellen ist ein Wandstück.
+3. **Netz von vorn.** Das Wandstück wird gerade von vorn angeschaut. Die Säulen stehen alle 4 m nebeneinander und laufen gleich gerichtet in den Berg, sie können sich also nie kreuzen. Je Säule wird wie bei der Wand von Hand der steile Teil gesucht (im Mittel über 55 Grad, mindestens 24 m hoch). Kerben bis 3 Säulen Breite werden bis zur Höhe der Nachbarn aufgefüllt. Zipfel unter 12 m Breite fallen weg, daraus kann nie ein Feld von 10 m Breite werden.
+4. **Nichts doppelt.** Große Stücke zuerst. Was schon ein anderes Netz zeigt, lässt das nächste weg. Von jedem Netz bleibt nur das größte zusammenhängende Stück, es braucht mindestens 150 Punkte, 6 Säulen und eine Säule von 80 m.
+5. **Drei Durchgänge.** Danach wird noch zweimal nach steilen Zellen gesucht, die übrig geblieben sind (zweite Wandstufe hinter einer Kante, Nischen, Seitenwände). Die Blickrichtung kommt dabei aus einer weniger geglätteten Normale (6, dann 2, dann 1 Gitterschritt), sonst bekommt eine schmale Seitenwand die Richtung der großen Wand daneben und wird nur von der Kante gesehen. Ein Wandstück zählt auch mit wenigen Zellen, wenn seine Fläche von vorn mindestens 2.400 m² hat, denn eine senkrechte Wand hat von oben fast keine Fläche. Jeder Punkt wird am Ende genau auf die Geländefläche nachgezogen.
+6. **Maske.** Was ein Netz abdeckt, gehört dessen Feldern. Fast senkrechte Zellen direkt am Rand eines Netzes (über 40 m Höhe in einer Zelle) und Inseln unter 40 Zellen zwischen den Netzen gehören auch dazu. Rinnen bis rund 15 m Breite zwischen zwei Netzen ebenso. `maske.png` hat zwei Stufen, 255 heißt die Ansicht blendet das Gelände darunter aus, 160 heißt es gehört nur zum Netz.
+7. **Namen.** Nächster Gipfel der Massivliste und Himmelsrichtung, zum Beispiel „Half Dome, Nordwestwand“. In der Liste „Wand von vorn“ stehen nur Netze ab 2.500 Punkten.
+
+8. **Streifen am Netz.** Ein steiler Geländestreifen direkt an einem Netz, der auch nach dem Formen zu schmal, zu lang oder zu hoch ist (ab 40 Grad oder ohne jeden Nachbarn im Gelände), gehört zum Netz. Ein Geländefeld, das ganz in einem Feld eines Netzes steckt, ebenso.
+9. **Nachbarn.** Felder eines Netzes grenzen an das Gelände und an andere Netze über die Nähe im Raum (bis 12 m) und zusätzlich über das Gitter von oben. Wem die Zellen unter einem Netz gehören, der grenzt an das Feld der Nachbarzelle, wenn zwischen beiden Feldern höchstens 15 m Höhe fehlen.
+
+Im Yosemite-Tal sind das rund 480 Netze mit 1,2 Millionen Punkten, die Suche dauert unter 30 Sekunden.
+
 ## Form der Felder (`form.py`, nach Schritt 4)
 
 Dieselben Regeln benutzen `bau.py` und `pruefen.py` (REGELN Abschnitt 2, Konzept P105).
@@ -73,7 +91,20 @@ Dieselben Regeln benutzen `bau.py` und `pruefen.py` (REGELN Abschnitt 2, Konzept
 1. **Formen.** Je Raster (Gelände von oben, jedes Wandnetz) im Wechsel teilen und zusammenlegen, bis nichts mehr zu tun ist. Zu hohe Felder werden nach der Höhe geteilt, zu lange entlang ihrer Längsachse. Zu schmale kommen zu dem Nachbarn, mit dem das neue Feld die Regeln hält und dessen Steilheit am besten passt, dann zählt die längste gemeinsame Grenze. Länge und Breite kommen aus der Verteilung der Punkte im Raum (Länge ist die Hauptachse, Breite ist Fläche durch Länge).
 2. **Umschlossene Felder.** Auf der fertigen Nachbarliste alle Felder und Gruppen suchen, die nur über ein einziges Feld am Rest hängen und den Rand des Massivs nicht berühren, und sie diesem Feld geben. Danach neu nummerieren, Angaben und Nachbarn neu rechnen, wiederholen bis 0.
 3. **Wandnetz ohne Lücken.** In `wand()` werden die Säulenrichtungen stark geglättet, damit sie sich an Ecken nicht kreuzen. Was trotzdem fehlt, wird zeilenweise aus den Nachbarsäulen gefüllt und auf die Geländefläche in der gewollten Höhe gesetzt. `s_bereich` in der Konfig begrenzt das Wandnetz auf den Teil mit Routen, nur das größte zusammenhängende Stück bleibt.
-4. **Routen.** Die Werte der Routen liegen je Punkt des Wandnetzes vor, nicht je Feldnummer. So bleiben sie beim Teilen und Zusammenlegen erhalten.
+4. **Routen.** Die Werte der Routen liegen je Punkt des Wandnetzes vor, nicht je Feldnummer. So bleiben sie beim Teilen und Zusammenlegen erhalten. Sie gelten nur für Felder, durch die die Linie wirklich läuft.
+5. **Grat.** Gratpunkte gibt es nur, wo das Gelände unter 50 Grad steil ist (man geht oben entlang). Im Wandnetz gibt es keine. Gratfelder und Wege sind von Breite und Länge ausgenommen, von der Höhe nicht, sie werden wie alle anderen quer geteilt.
+6. **Wasser.** Wasserflecken unter 400 m² werden schon im Raster gestrichen, übrig bleiben Seen und durchgehende Flüsse.
+7. **Höhe.** Ein Gitterpunkt steht für seine Zelle, sie reicht bis zur Mitte zum Nachbarn. Daraus kommen `zmin` und `zmax` und die Höhe für die Formregeln.
+8. **Breite.** Die Breite eines Felds ist Fläche durch Länge, aber nie mehr als seine Ausdehnung quer zur Länge. Sonst gilt ein einzelner Punkt oder eine einzelne Reihe im steilen Fels als breit, nur weil die Fläche dort groß ist.
+9. **Kuppe.** Würde ein umschlossenes Feld zusammen mit dem Feld drumherum zu hoch, wird nicht zusammengelegt. Das Feld drumherum wird durch die Mitte des umschlossenen in zwei Hälften geteilt, dann grenzt das innere an zwei Felder.
+10. **Nicht hin und her.** Stücke, die beim Teilen aus demselben Feld kamen, werden im selben Durchgang nicht wieder zusammengelegt. Passt beim Zusammenlegen auch der beste Nachbar nicht, wartet ein zu langes Feld auf das nächste Teilen. Zu hohe Felder werden in so viele Bänder geteilt, dass keins zu schmal wird.
+
+## Werte, die zusammenpassen müssen (`widerspruch.py`)
+
+- Spiegelglatter Fels ab 70 Grad ist abseits echter Routen frei 9 (bis 82 Grad) oder 10 und hat `haken` 4. Zwischen 70 und 75 Grad vergibt das Verfahren kein „spiegelglatt“, weil dort die Regel zur Steilheit höchstens 8 erlaubt.
+- Riss und Verschneidung haben höchstens `haken` 2. Leichter Fels hat höchstens Wert 5 und 75 Grad, sonst heißt das Feld Platte oder Steile Wand.
+- Ein Dach aus der Recherche hat mindestens 95 Grad, das Höhenmodell zeigt keine Dächer. Ein belegter Lagerplatz oder ein Band hat höchstens 35 Grad, das Höhenmodell zeigt keine schmalen Bänder.
+- Wald, Wiese, Geröll und Moräne gibt es nur bis 65 Grad, Wege und Gehgelände nur bis 50 Grad.
 
 ## Prüfung (Schritt 6)
 
@@ -83,5 +114,6 @@ Nach Abschnitt 8 der Regeln, über das gespeicherte Format gelesen, nicht über 
 2. Gipfelhöhen auf 30 m.
 3. Jede Route durchgehend (Nachbarn), schwerstes Feld gleich Grad.
 4. Bekannte Lager auf Normalwegen haben Lagerplatz mindestens 2, markante Gefahrenstellen haben Stufe mindestens 2.
-7. Formregeln: 0 Felder in Feldern (außer Wasser und Orten), 0 zu schmale oder zu lange Felder, 0 zu hohe Felder im Wandnetz, 0 fehlende Säulen und 0 abgerissene Stücke in Wandnetzen.
+7. Formregeln: 0 Felder in Feldern (außer Wasser ab 400 m² und Orten), 0 zu schmale oder zu lange Felder, 0 zu hohe Felder im Wandnetz, 0 Gratfelder im Wandnetz, 0 Gratfelder über 110 m, 0 fehlende Säulen und 0 abgerissene Stücke in Wandnetzen, 0 Schlitze und Löcher in Wänden von Hand.
+8. `widerspruch.py`: 0 Fehler, jeden Hinweis ansehen, Stichprobe lesen.
 5. und 6. macht die Ansicht (Bildschirmfotos, Fehler, Ladezeit). Datenmenge je Massiv steht im Bericht.

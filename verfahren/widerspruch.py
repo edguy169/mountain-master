@@ -54,6 +54,8 @@ def regeln(D,f):
     F_('Wasser steiler als 35 Grad',ist('boden','boden','Wasser')&(f.steil>35),dict(boden='Wasser',steil=80))
     F_('Eis-Schwierigkeit ohne Firn, Eis oder vereisten Fels',(f.eis>0)&~eis&(f.gletscher==0)&~ist('baustein','baustein','Fels mit Schnee und Eis','Steiles und dünnes Eis','Raueis und Eispilz','Rinne'),dict(eis=5,boden='Wiese',gletscher=0,baustein='Platte'))
     F_('Spalten oder Randkluft ohne Gletscher',((f.spalten>0)|(f.randkluft>0))&(f.gletscher==0),dict(spalten=2,gletscher=0))
+    vs=ist('baustein','baustein','Verschneidung')&(f.wand>0)&~route;nw=max(int(((f.wand>0)&~route).sum()),1)      # gefunden beim Lesen der Stichprobe am 17.12.2026: am Rand jedes Wandnetzes stand Verschneidung
+    F_('Mehr als ein Viertel der Felder in Wandnetzen ist Verschneidung (ohne echte Route)',vs&(vs.sum()/nw>.25))
     # Grat und Wechten
     F_('Grat in einer Wand von vorn oder steiler als 70 Grad',(f.grat>0)&((f.steil>70)|((f.wand>0)&(f.steil>60))),dict(grat=1,steil=88))
     F_('Wechte ohne Grat oder ohne Richtung',(f.wechte>0)&((f.grat==0)|(f.wechte_richtung==255)),dict(wechte=2,grat=0))

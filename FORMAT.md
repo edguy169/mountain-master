@@ -154,3 +154,10 @@ Die Schwierigkeit eines Felds für Farbe und Zahl ist der höhere Wert aus fels 
 - **Felder.** Zusätzliche Spalten `wand` (0 Gelände, sonst Nummer des Wandnetzes plus 1) und `h_haken`.
 - **Pyramide.** `pyramide.z0` und `pyramide.zschritt` stehen auch im Kopf.
 - **Im Artifact** liegen `.bin`, `.mmk` und `.mmw` verlustfrei als PNG vor (`ansicht/packen.py`, drei Byte je Bildpunkt, die ersten vier Byte sind die Länge, gzip ist dort schon ausgepackt). Die Ansicht liest beide Fassungen.
+
+## Ergänzungen seit den Wandnetzen für alle hohen Wände (17.12.2026)
+
+- **Alle Wandnetze in einer Datei.** Ein Massiv kann Hunderte Wandnetze haben. Sie stehen deshalb zusammen in `waende/netze.mmw` (gzip), der Name steht in `massiv.json` unter `wandnetze_datei`. Aufbau: `MMW2`, u4 Länge des Kopfs, Kopf als JSON mit einer Liste der Netze (`name`, `kurz`, `nu`, `nv`, `ds`, `dh`, `h0`, `s0`, `felder_von`, `felder`, `von`, `selbst`), danach die Blöcke der Netze hintereinander. `von` ist der Anfang des Blocks in Byte hinter dem Kopf, `selbst` sagt, ob das Verfahren die Wand selbst gefunden hat. Ein Block ist wie bisher aufgebaut (X, Y als f4, vorhanden als u1, Feldnummer als u4, Steilheit als u1, je Punkt). Einzelne `waende/KURZ.mmw` gibt es nicht mehr.
+- **Wandmaske mit zwei Stufen.** In `gelaende/maske.png` heißt 255, dass die Ansicht das Gelände darunter ausblendet, und 160, dass der Punkt nur zu einem Wandnetz gehört (schmale Wände und Ränder). Alles ab 128 trägt in den Kacheln die Feldnummer des nächsten Wandpunkts.
+- **Felder.** Die Spalte `wand` ist jetzt u2, weil es mehr als 254 Wandnetze geben kann. `zmin` und `zmax` gehen von der tiefsten bis zur höchsten Kante des Felds.
+- **Ansichten.** In `waende` in `massiv.json` stehen nur Wände von Hand und selbst gefundene Wände ab 2.500 Punkten.

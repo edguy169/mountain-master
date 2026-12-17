@@ -22,7 +22,9 @@ def summen(l,x,y,z,a,n):
 def masse(S,lo,hi):
     N=np.maximum(S[:,0],1);m=S[:,1:4]/N[:,None];C=np.zeros((len(N),3,3));q=lambda i:S[:,i]/N
     C[:,0,0]=q(4)-m[:,0]**2;C[:,1,1]=q(5)-m[:,1]**2;C[:,2,2]=q(6)-m[:,2]**2;C[:,0,1]=C[:,1,0]=q(7)-m[:,0]*m[:,1];C[:,0,2]=C[:,2,0]=q(8)-m[:,0]*m[:,2];C[:,1,2]=C[:,2,1]=q(9)-m[:,1]*m[:,2]
-    w,v=np.linalg.eigh(C);L=np.sqrt(12*np.maximum(w[:,2],0))+4.;A=S[:,10];return dict(N=S[:,0],m=m,L=L,W=A/L,ax=v[:,:,2],H=np.where(S[:,0]>0,hi-lo,0),A=A)
+    w,v=np.linalg.eigh(C);L=np.sqrt(12*np.maximum(w[:,2],0))+4.;A=S[:,10]
+    # Breite: Flaeche durch Laenge, aber nie mehr als die Ausdehnung quer. Sonst gilt ein einzelner Punkt oder eine einzelne Reihe im steilen Fels als breit, weil ihre Flaeche gross ist
+    return dict(N=S[:,0],m=m,L=L,W=np.minimum(A/L,np.sqrt(12*np.maximum(w[:,1],0))+4.),ax=v[:,:,2],H=np.where(S[:,0]>0,hi-lo,0),A=A)
 def wandflaeche(X,Y,g,ds,dh):
     """Flaeche je Punkt eines Wandnetzes, fuer Bau und Pruefung gleich gerechnet"""
     Xn=np.where(g,X,np.nan);Yn=np.where(g,Y,np.nan)
@@ -36,6 +38,7 @@ def verstoss(M,frei,freih=None):
     da=M['N']>0;fh=frei if freih is None else freih;return da&~frei&((M['W']<BREIT)|(M['L']/M['W']>LANG)),da&~fh&(M['H']>HOCH)
 def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,pfad=None,mit=(),zr=None):
     """bringt die Felder eines Rasters in Form. lab -1 = kein Feld. Rueckgabe Zahl der Felder."""
+    eltern=np.full(lab.shape,-1,np.int64);zaehler=0      # aus welchem Feld ein Stueck beim Teilen kam. Geschwister werden nicht wieder zusammengelegt, sonst dreht sich Teilen und Zusammenlegen im Kreis
     for r in range(runden):
         n=cc(lab);g=lab>=0;l=lab[g];S,lo,hi=summen(l,X[g],Y[g],Z[g],area[g],n)
         if zr is not None:      # Hoehe von der tiefsten bis zur hoechsten Kante des Felds
@@ -63,14 +66,15 @@ def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,
             zz=Z[g];h_=hoch[l];lh=l[h_];ah=np.hypot(M['ax'][lh,0],M['ax'][lh,1])>.3;seite=(np.where(ah,(X[g][h_]-M['m'][lh,0])*M['ax'][lh,0]+(Y[g][h_]-M['m'][lh,1])*M['ax'][lh,1],X[g][h_]-M['m'][lh,0])>0)&(M['W'][lh]>=2.2*BREIT)&(M['W'][lh]>=M['H'][lh]/k[lh]/1.2)      # laengs nur halbieren, wenn die Haelften nicht zu schmal werden
             b[h_]=np.minimum(((zz[h_]-lo[lh])/(M['H'][lh]/k[lh]+1e-6)).astype(np.int64),k[lh]-1)*2+seite;k[hoch]*=2
             g_=lang[l];lg=l[g_];t=(X[g][g_]-M['m'][lg,0])*M['ax'][lg,0]+(Y[g][g_]-M['m'][lg,1])*M['ax'][lg,1]+(zz[g_]-M['m'][lg,2])*M['ax'][lg,2];Lr=M['L'][lg]-4.
-            b[g_]=np.clip(((t+Lr/2)/(Lr/k[lg]+1e-6)).astype(np.int64),0,k[lg]-1);off=np.cumsum(k)-k;lab[g]=(off[l]+b).astype(np.int32);continue
+            b[g_]=np.clip(((t+Lr/2)/(Lr/k[lg]+1e-6)).astype(np.int64),0,k[lg]-1);off=np.cumsum(k)-k;lab[g]=(off[l]+b).astype(np.int32)
+            e_=eltern[g];t_=(hoch|lang)[l];e_[t_]=zaehler+l[t_];eltern[g]=e_;zaehler+=n;continue
         # zu schmale an den Nachbarn mit der passendsten Schwierigkeit, bei Gleichstand an den mit der laengsten gemeinsamen Grenze
         P=[]
         for a,b in ((lab[:,:-1],lab[:,1:]),(lab[:-1],lab[1:])):
             m=(a!=b)&(a>=0)&(b>=0);P+=[np.stack([a[m],b[m]],1),np.stack([b[m],a[m]],1)]
         P=np.concatenate(P).astype(np.int64);P=P[eng[P[:,0]]]
         if not len(P):continue
-        u,c=np.unique(P[:,0]*n+P[:,1],return_counts=True);a=u//n;b=u%n;ok=~((rmax[a]>0)&(rmax[b]>0)&(rmax[a]!=rmax[b]));a,b,c=a[ok],b[ok],c[ok]
+        u,c=np.unique(P[:,0]*n+P[:,1],return_counts=True);a=u//n;b=u%n;el=np.full(n,-1,np.int64);el[l]=eltern[g];ok=~((rmax[a]>0)&(rmax[b]>0)&(rmax[a]!=rmax[b]))&~((el[a]>=0)&(el[a]==el[b]));a,b,c=a[ok],b[ok],c[ok]
         fest=eng&hasp&(rmax>0);fest[a]=False
         if fest.any() and rv is not None:      # schmales Routenfeld zwischen anders schweren Routen: es waechst um einen Punkt in die Nachbarn, die Linien der anderen bleiben unberuehrt
             from scipy import ndimage as ndi
@@ -85,7 +89,7 @@ def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,
         Mz=masse(S[a]+S[b],np.minimum(lo[a],lo[b]),np.maximum(hi[a],hi[b]));schlecht=(Mz['L']/Mz['W']>LANG-.2)|(Mz['H']>HOCH-5)|(Mz['W']<BREIT)   # so zusammenlegen, dass das neue Feld die Regeln haelt
         # ein Feld, das an ein Gratfeld, einen Weg oder einen Ort kommt, gehoert danach dazu und ist damit in Ordnung. Land kommt nie ins Wasser
         zusteil=((cls[b]==1)&(st[a]>55))|((cls[b]==3)&(st[a]>45))      # steile Streifen werden kein Grat und kein Weg
-        key=np.where(cls[b]==2,1e9,np.where(zusteil,5e8,np.where(frei[b],1e6,np.where(schlecht,1e7+np.minimum(Mz['L']/Mz['W'],90)*1e5,0))))+np.round(np.abs(st[a]-st[b])/6)*1e3-np.minimum(c,900);o=np.lexsort((key,a));a,b=a[o],b[o];erst=np.r_[True,a[1:]!=a[:-1]];ziel=np.arange(n);ziel[a[erst]]=b[erst]
+        key=np.where(cls[b]==2,1e9,np.where(zusteil,5e8,np.where(frei[b],np.where(Mz['H']>HOCH-5,2e7,1e6),np.where(schlecht,1e7+np.minimum(Mz['L']/Mz['W'],90)*1e5,0))))+np.round(np.abs(st[a]-st[b])/6)*1e3-np.minimum(c,900);o=np.lexsort((key,a));a,b=a[o],b[o];erst=np.r_[True,a[1:]!=a[:-1]];ziel=np.arange(n);ziel[a[erst]]=b[erst]
         # passt auch der beste Nachbar nicht, warten zu lange Felder auf das Teilen. Zu schmale kommen trotzdem zum besten Nachbarn, das neue Feld wird danach passend geteilt
         qa=a[erst];warte=(key[o][erst]>=1e7)&(M['W'][qa]>=BREIT+1);ziel[qa[warte]]=qa[warte]
         if (ziel==np.arange(n)).all():

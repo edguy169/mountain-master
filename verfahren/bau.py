@@ -140,7 +140,8 @@ class Massiv:
         dux[(dux==0)&(duy==0)]=1e-3;cx=duy*dvz-duz*dvy;cy=duz*dvx-dux*dvz;cz=dux*dvy-duy*dvx;ln=np.sqrt(cx*cx+cy*cy+cz*cz)+1e-6
         steil=np.degrees(np.arccos(np.clip(np.abs(cz)/ln,0,1))).astype('f4');steil[~g]=0;pix=np.sqrt(np.clip(ln,4,400)).astype('f4')
         st_gl=ndi.uniform_filter(np.where(g,steil,70),5);tg=np.where(g,WT,np.nan);tf=np.where(g,WT,np.nanmedian(WT))
-        form=ndi.gaussian_filter1d(tf,3,axis=1)-ndi.gaussian_filter1d(tf,12,axis=1)     # tiefer als die Umgebung = Verschneidung, weiter vorn = Pfeiler
+        # tiefer als die Umgebung = Verschneidung, weiter vorn = Pfeiler. Gemittelt wird nur ueber Punkte der Wand, sonst sieht jeder Rand eines Netzes wie eine Verschneidung aus
+        g_=g.astype('f4');t0=np.where(g,WT,0).astype('f4');mittel=lambda sg:ndi.gaussian_filter1d(t0,sg,axis=1)/np.maximum(ndi.gaussian_filter1d(g_,sg,axis=1),1e-3);form=np.where(g,mittel(3)-mittel(12),0).astype('f4')
         kl=np.ones(WX.shape,np.int32);kl[st_gl<52]=2   # Risse, Verschneidungen und Pfeiler sind Eigenschaften des Felds, keine eigenen Felder
         riss=rausch(((ss-s0)[None,:]+0*WZ)/14,WZ/170,s.K['nr']+wi)*.75+rausch(((ss-s0)[None,:]+0*WZ)/45,WZ/60,s.K['nr']+9)*.25;w_riss=riss
         ar=np.zeros(WX.shape,bool)      # im Wandnetz gibt es keine Gratfelder, eine Pfeilerkante ist kein Grat
@@ -162,9 +163,10 @@ class Massiv:
         """findet alle hohen Waende selbst (ab rund 70 Grad und 80 m) und legt je Wandstueck ein Wandnetz von vorn an.
         Ein Stueck ist ein zusammenhaengender Teil der Wand, der ungefaehr in eine Richtung schaut. Es wird gerade von vorn angeschaut, die Saeulen laufen also nie ineinander."""
         res=s.res;A=dict(steil=65,hoch=80,stueck=40);A.update(s.K['waende_auto'] if isinstance(s.K.get('waende_auto'),dict) else {})
-        gx=ndi.gaussian_filter(s.n[0],6);gy=ndi.gaussian_filter(s.n[1],6);ln=np.hypot(gx,gy)+1e-6;s.gnx=gx/ln;s.gny=gy/ln;win=np.degrees(np.arctan2(s.gny,s.gnx))
         gp=[(q['name'],)+tuple(s.lokal(q['lat'],q['lon'])) for q in s.K.get('gipfel',[])];zahl={}
         for durchgang in range(3):
+            # Blickrichtung aus der geglaetteten Flaechennormale. In den spaeteren Durchgaengen weniger geglaettet, damit auch schmale Seitenwaende ihre eigene Richtung bekommen
+            gl=(6,2,1)[durchgang];gx=ndi.gaussian_filter(s.n[0],gl);gy=ndi.gaussian_filter(s.n[1],gl);ln=np.hypot(gx,gy)+1e-6;s.gnx=gx/ln;s.gny=gy/ln;win=np.degrees(np.arctan2(s.gny,s.gnx))
             bel=mk>0;st=(s.steil>=A['steil'])&~bel&(s.boden!=7);st=ndi.binary_closing(st,np.ones((3,3)))&~bel;lab,n=ndi.label(st,np.ones((3,3)))
             if not n:break
             idx=np.arange(1,n+1);hz=np.r_[0,ndi.maximum(s.zhi,lab,idx)-ndi.minimum(s.zlo,lab,idx)];ii,jj=np.nonzero((hz>=A['hoch'])[lab]&(lab>0))
@@ -180,7 +182,7 @@ class Massiv:
                     cl,nc=ndi.label(bild==q+1,np.ones((3,3)))
                     for c in range(1,nc+1):
                         pi,pj=np.nonzero(cl==c)
-                        if len(pi)>=A['stueck']:stk.append((pi+i0,pj+j0))
+                        if len(pi)>=A['stueck'] or float((s.zhi[pi+i0,pj+j0]-s.zlo[pi+i0,pj+j0]).sum())*res>=2400:stk.append((pi+i0,pj+j0))      # eine senkrechte Wand hat von oben fast keine Flaeche, deshalb zaehlt auch ihre Flaeche von vorn
             stk.sort(key=lambda t:-len(t[0]));neu=0
             for pi,pj in stk:
                 w=s.wandstueck(pi,pj,len(s.W),cv2.erode(mk,np.ones((3,3),'u1'))>0,gp,zahl)
@@ -213,6 +215,9 @@ class Massiv:
             if fa2[u]<fa[u]-1e-6:
                 zd=np.minimum.accumulate(Z[u,a_::-1])-1e-4*np.arange(a_+1);sel=(hh>=max(fa2[u],zd[-1]))&(hh<fa[u])
                 if sel.any():tv=np.interp(hh[sel],zd[::-1],tt[:a_+1]);WX[sel,u]=pts[u,0]+d[0]*tv;WY[sel,u]=pts[u,1]+d[1]*tv;WT[sel,u]=b0[u]+tv
+        for _ in range(3):      # nachziehen, bis jeder Punkt genau auf der Gelaendeflaeche liegt (an Zellgrenzen in sehr steilem Fels liegt er sonst daneben)
+            da_=np.isfinite(WX);x=WX[da_].astype('f8');y=WY[da_].astype('f8');hz=np.broadcast_to(hh[:,None],WX.shape)[da_];stg=(s.zbei(x+d[0]*.25,y+d[1]*.25)-s.zbei(x-d[0]*.25,y-d[1]*.25))/.5
+            dt=np.clip((hz-s.zbei(x,y))/np.maximum(stg,.2),-1,1);WX[da_]=x+d[0]*dt;WY[da_]=y+d[1]*dt;WT[da_]+=dt
         g=np.isfinite(WX);g&=~bel[np.clip(np.round(np.nan_to_num(WY)/res).astype(int),0,s.ny-1),np.clip(np.round(np.nan_to_num(WX)/res).astype(int),0,s.nx-1)]      # was schon ein anderes Wandnetz zeigt, nicht doppelt
         g=ndi.binary_opening(g,np.ones((3,3)))      # Zipfel unter 3 Punkten Breite (12 m) koennen nie ein Feld von 10 m Breite werden, sie bleiben Gelaende
         cl,nc=ndi.label(g)
@@ -237,7 +242,10 @@ class Massiv:
                 dazu=(mk==0)&(cv2.dilate(mk,np.ones((3,3),'u1'))>0)&(s.zhi-s.zlo>40)
                 if not dazu.any():break
                 mk[dazu]=1
+            mk[:]=cv2.morphologyEx(mk,cv2.MORPH_CLOSE,np.ones((5,5),'u1'))      # Rinnen bis rund 15 m Breite zwischen zwei Wandnetzen gehoeren zur Wand
             insel,_=ndi.label(mk==0);mk[(np.bincount(insel.ravel())<40)[insel]&(mk==0)]=1
+            # die Hoehe einer Gelaendezelle reicht nur bis zur Mitte zu Nachbarn, die selbst Gelaende sind. Den Rest der Wand zeigt das Wandnetz
+            s.zlo=np.where(mk>0,s.zlo,(s.z+ndi.minimum_filter(np.where(mk>0,1e9,s.z),3))/2).astype('f4');s.zhi=np.where(mk>0,s.zhi,(s.z+ndi.maximum_filter(np.where(mk>0,-1e9,s.z),3))/2).astype('f4')
         s.maske=mk>0;s.maske_bild=np.where(cv2.erode(mk,np.ones((5,5),'u1'))>0,255,np.where(mk>0,160,0)).astype('u1')      # 255: die Ansicht blendet das Gelaende darunter aus, 160: gehoert nur zum Wandnetz
         # Kanten ueber Waenden sind Gratfelder (P114): flaches Gelaende direkt oberhalb der Wandmaske
         rand=cv2.dilate(mk,np.ones((7,7),'u1'))>0;s.grat|=ndi.binary_opening(rand&~s.maske&(s.steil<45)&(s.z>ndi.maximum_filter(np.where(s.maske,s.z,-1e9),7)-6)&(s.boden<7),np.ones((2,2)))
@@ -258,7 +266,23 @@ class Massiv:
             s.formen(True,10);s.formen(False,60);s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
             if not s.umschlossen_weg():break
             s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+        verlauf=[]
+        for runde in range(8):      # Schluss: bis nichts mehr umschlossen ist und kein Streifen ohne Form mehr an einem Wandnetz haengt
+            a_=s.umschlossen_weg();verlauf.append(s.umschl)
+            if a_:s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+            b_=s.rand_an_netz()
+            if not(a_ or b_):break
+            if not b_ and len(verlauf)>=3 and verlauf[-1]==verlauf[-2]==verlauf[-3]:      # dreht sich im Kreis: aufhoeren, solange nichts umschlossen ist
+                print('Schluss nach',runde+1,'Runden, es bleiben einzelne Felder, die sich nicht loesen lassen',flush=True);break
+            s.formen(True,10);s.formen(False,60);s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
         np.savez(s.A+'stand.npz',lab=s.lab,maske=s.maske,grat=s.grat,boden=s.boden)      # zum Nachsehen, wird nicht hochgeladen
+    def rand_an_netz(s):
+        res=s.res;n=s.n0;g=~s.maske;l=s.lab[g];xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
+        S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
+        ort=[o['feld'] for o in s.orte if o['art']!='gipfel' and o['feld']<n];frei[ort]=True;freih[ort]=True;eng,hoch=form.verstoss(form.masse(S,lo,hi),frei,freih)
+        an=np.zeros(n,bool);m=(s.P[:,0]<n)&(s.P[:,1]>=n);an[s.P[m,0]]=True;ohne=np.ones(n,bool);m2=(s.P[:,0]<n)&(s.P[:,1]<n);ohne[s.P[m2,0]]=False;ohne[s.P[m2,1]]=False;weg=(eng|hoch)&an&((F['steil'][:n]>=40)|ohne)      # steil oder ganz ohne Nachbarn im Gelaende
+        if not weg.any():return False
+        px=np.zeros(s.z.shape,bool);px[g]=weg[l];s.maske[px]=True;s.maske_bild[px]=np.maximum(s.maske_bild[px],160);print('Streifen am Rand von Wandnetzen an die Netze gegeben',int(weg.sum()),flush=True);return True
     def formen(s,teilen,runden=44):
         # Formregeln (form.py): keine schmalen Streifen, hoechstens rund 100 m hoch
         res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
@@ -280,9 +304,24 @@ class Massiv:
         # keine Felder in Feldern: was ganz in einem einzigen Feld steckt, gehoert dazu. Ausnahmen sind Wasser und die Orte aus der Recherche
         ids=np.where(s.maske,s.masken_feld,s.lab);rand=np.zeros(s.nf,bool);rand[np.unique(np.r_[ids[0],ids[-1],ids[:,0],ids[:,-1]])]=True
         wa=s.F['art']==3;wn=np.zeros(s.nf,bool);mw=wa[s.P[:,0]]&wa[s.P[:,1]];wn[s.P[mw,0]]=True;wn[s.P[mw,1]]=True;frei=wa&((s.F['flaeche']>=400)|wn);frei[[o['feld'] for o in s.orte if o['art']!='gipfel']]=True;ziel=form.umschlossen(s.P,s.nf,rand,frei);n=0
-        m=np.arange(s.nf);ok=(ziel>=0)&(m<s.n0)&(ziel<s.n0);m[ok]=ziel[ok];n+=int(ok.sum());gm=~s.maske;s.lab[gm]=m[s.lab[gm]]
+        m=np.arange(s.nf);ok=(ziel>=0)&(m<s.n0)&(ziel<s.n0)
+        # Kuppe: wuerde das Feld drumherum mit dem umschlossenen zusammen zu hoch, wird nicht zusammengelegt (das Teilen nach der Hoehe macht sonst wieder eine Kuppe im Ring).
+        # Stattdessen wird das Feld drumherum durch die Mitte des umschlossenen in zwei Haelften geteilt, dann grenzt es an zwei Felder
+        F=s.F;zu=np.maximum(F['zmax'],F['zmax'][np.maximum(ziel,0)])-np.minimum(F['zmin'],F['zmin'][np.maximum(ziel,0)])>form.HOCH-5;kuppe=np.flatnonzero(ok&zu);gm=~s.maske;erledigt=set();haelften=[]
+        for e in kuppe:
+            Z=int(ziel[e])
+            if Z in erledigt:continue
+            erledigt.add(Z);ii,jj=np.nonzero((s.lab==Z)&gm)
+            if not len(ii):continue
+            quer=(jj.max()-jj.min())>=(ii.max()-ii.min());seite=(jj*s.res>F['x'][e]) if quer else (ii*s.res>F['y'][e])
+            if seite.any() and not seite.all():haelften.append((ii[seite],jj[seite]));n+=1
+        ok&=~np.isin(ziel,list(erledigt));m[ok]=ziel[ok];n+=int(ok.sum());s.lab[gm]=m[s.lab[gm]]
+        for k,(ii,jj) in enumerate(haelften):s.lab[ii,jj]=s.nf+k      # neue Nummer, nummern() zaehlt danach neu durch
         for w in s.W:
             a,e=w['off'],w['off']+w['n'];mw=np.arange(s.nf);ok=(ziel>=0)&(mw>=a)&(mw<e)&(ziel>=a)&(ziel<e);mw[ok]=ziel[ok];n+=int(ok.sum());g=w['g'];w['lab'][g]=(mw[w['lab'][g]+a]-a).astype(np.int32)
+        kr=(ziel>=s.n0)&(np.arange(s.nf)<s.n0)      # Gelaendefeld, das ganz in einem Feld eines Wandnetzes steckt: es gehoert zum Netz
+        if kr.any():
+            px=kr[np.where(s.maske,0,s.lab)]&~s.maske;s.maske[px]=True;s.maske_bild[px]=np.maximum(s.maske_bild[px],160);n+=int(kr.sum())
         s.umschl=int((ziel>=0).sum());print('umschlossen',s.umschl,'zusammengelegt',n,flush=True);return n>0
     def steinlast(s):
         gew=np.where((s.boden==0)&(s.steil>45),np.clip((s.steil-40)/20,.25,1.5),0).astype('f4');R=np.zeros(s.z.shape,'f4');L.steinschlag(s.ny,s.nx,f32(s.z),s.res,gew,R,6,7);s.R=R
@@ -370,9 +409,10 @@ class Massiv:
             off,nn=w['off'],w['n'];g=w['g'];l,c,mit=teil(w['lab'],g,off,nn,w['X'],w['Y'],w['Z'],w['steil'],w['flaeche'],None,w['Z']-w['dh']/2,w['Z']+w['dh']/2);sl=slice(off,off+nn);F['wand'][sl]=w['wi']+1
             az=(np.degrees(np.arctan2(-w['nor'][:,0],w['nor'][:,1]))%360)[None,:]+0*w['Z'];si=np.bincount(l,np.sin(np.radians(az[g])),nn);co=np.bincount(l,np.cos(np.radians(az[g])),nn);F['richtung'][sl]=np.round((np.degrees(np.arctan2(si,co))%360)/2)%180
             F['grat'][sl]=mit(w['grat'])>.5;F['gestein'][sl]=np.round(mit(w['gest']));F['fest'][sl]=np.round(mit(w['fest']));sm=mit(w['sm']);fo=mit(w['form']);stm=F['steil'][sl].astype('f4');stl=F['steil_leicht'][sl].astype('f4')
-            v=mit(w['riss']);gf=np.select([v<.2,v<.52,v<.8],[2,3,4],5);gf=np.where(fo>2,np.maximum(gf-1,1),gf);gf=np.where(stl<52,2,gf);gf=np.where(fo>2.5,np.minimum(gf,3),gf);gf=np.where((gf==5)&(stm>=70)&(stm<=75),4,gf).astype('u1')      # in einer Verschneidung gibt es Risse
+            v=mit(w['riss']);gf=np.select([v<.2,v<.52,v<.8],[2,3,4],5);gf=np.where(fo>2,np.maximum(gf-1,1),gf);gf=np.where(stl<52,2,gf);tief=fo>max(2.5,float(np.percentile(fo,85))) if nn else fo>2.5;gf=np.where(tief,np.minimum(gf,3),gf);      # Verschneidung ist nur, was deutlich tiefer liegt als der Rest der Wand: mindestens 2,5 m und das tiefste Siebtel der Felder
+            gf=np.where((gf==5)&(stm>=70)&(stm<=75),4,gf).astype('u1')      # in einer Verschneidung gibt es Risse
             F['art'][sl]=2;F['boden'][sl]=0;F['griffe'][sl]=gf;F['fels'][sl]=wert_fels(stm,gf)
-            F['baustein'][sl]=np.select([stm<55,fo>2.5,gf<=2,stm<70],[10,15,13,12],16);F['lager'][sl]=np.where((stl<45)&(F['flaeche'][sl]>120),2,np.where(stl<52,1,0))
+            F['baustein'][sl]=np.select([stm<55,tief,gf<=2,stm<70],[10,15,13,12],16);F['lager'][sl]=np.where((stl<45)&(stm<=55)&(F['flaeche'][sl]>120),2,np.where(stl<52,1,0))
             ry=np.clip(np.round(np.nan_to_num(w['Y'])/res).astype(int),0,s.ny-1);rx=np.clip(np.round(np.nan_to_num(w['X'])/res).astype(int),0,s.nx-1);rw=s.R[ry,rx];rl=mit(rw);F['stein'][sl]=rl*.002;F['gefahr_stein'][sl]=np.select([rl>STEIN[2],rl>STEIN[1],rl>STEIN[0]],[3,2,1],0)
             # echte Routen: Werte der Recherche auf die Felder der Kette
             kmax=np.zeros(nn,np.int64);band=[]
@@ -398,9 +438,7 @@ class Massiv:
                     fi=off+int(w['lab'][v,u]) if v is not None else int(s.feld_bei(int(np.clip(round(s.lokal(o['lat'],o['lon'])[1]/res),0,s.ny-1)),int(np.clip(round(s.lokal(o['lat'],o['lon'])[0]/res),0,s.nx-1))))
                     if o.get('lager') is not None and v is not None:
                         F['lager'][fi]=int(o['lager']);F['h_lager'][fi]=1
-                        if o['lager']>=2:
-                            F['steil'][fi]=min(F['steil'][fi],35);F['steil_leicht'][fi]=min(F['steil_leicht'][fi],F['steil'][fi])
-                            if F['h_fels'][fi]!=1:band.append(fi)
+                        if o['lager']>=2 and F['zmax'][fi]-F['zmin'][fi]<12:band.append(fi)      # das Feld ist nur das Band selbst
                     x,y=(float(w['X'][v,u]),float(w['Y'][v,u])) if v is not None else s.lokal(o['lat'],o['lon'])
                     s.orte.append(dict(art=o['art'],name=o['name'],x=round(x,1),y=round(y,1),z=o['z'],feld=fi,hoehe_echt=o['z'],hoehe_modell=round(float(F['z'][fi])),baujahr=o.get('baujahr'),lager=o.get('lager'),quelle=o.get('quelle'),herkunft='belegt' if o.get('genau')=='belegt' else 'geschätzt'))
             for i in band:      # belegtes Band oder Lagerplatz, auf dem man steht und geht
@@ -444,6 +482,11 @@ class Massiv:
             for c in range(3):
                 m=np.isfinite(d[:,c]);P.append(np.stack([WI[m],tid[k[m,c]]],1))
             bw=cKDTree(WP);pr=bw.query_pairs(6.,output_type='ndarray');m=WI[pr[:,0]]!=WI[pr[:,1]];P.append(np.stack([WI[pr[m,0]],WI[pr[m,1]]],1))
+        if s.W:      # Nachbarn auch ueber das Gitter von oben: wem die Zellen unter den Wandnetzen gehoeren, der grenzt an das Feld daneben, wenn die Hoehen zusammenpassen
+            ids=np.where(s.maske,s.masken_feld,s.lab)
+            for a,b,ma,mb in ((ids[:,:-1],ids[:,1:],s.maske[:,:-1],s.maske[:,1:]),(ids[:-1],ids[1:],s.maske[:-1],s.maske[1:])):
+                m=(a!=b)&(ma|mb)&(a>=0)&(b>=0);q=np.unique(np.stack([a[m],b[m]],1),axis=0)
+                if len(q):P.append(q[np.maximum(s.F['zmin'][q[:,0]],s.F['zmin'][q[:,1]])-np.minimum(s.F['zmax'][q[:,0]],s.F['zmax'][q[:,1]])<=15])
         P=np.concatenate(P).astype(np.int64);P.sort(1);P=np.unique(P[P[:,0]!=P[:,1]],axis=0)
         # ein Stueck? Einzelne Reste an das naechste Feld haengen und zaehlen
         from scipy.sparse import coo_matrix;from scipy.sparse.csgraph import connected_components
