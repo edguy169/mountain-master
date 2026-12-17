@@ -1,135 +1,15 @@
-Widersprüche im Massiv 9, 82591 Felder geprüft, 35 Regeln
+Widersprüche im Massiv 9, 82421 Felder geprüft, 36 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS     55  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS     50  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 1002 (x 15364, y 126) 1870 bis 1880 m, 43 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 15747 (x 12466, y 2497) 1300 bis 1321 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 31028 (x 12808, y 4850) 1971 bis 1999 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 49708 (x 12240, y 7492) 2199 bis 2211 m, 42 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 82281 (x 1872, y 8003) 1718 bis 1730 m, 46 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS     62  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 8906 (x 14733, y 1486) 1761 bis 1793 m, 45 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 39232 (x 14353, y 5968) 1888 bis 1905 m, 63 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 54849 (x 1116, y 8273) 2014 bis 2031 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 61181 (x 3298, y 5705) 1670 bis 1698 m, 75 Grad, Quergang, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 3, Lager 0
-             Feld 63974 (x 10229, y 7144) 1706 bis 1738 m, 57 Grad, Riss, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
-FEHLER    119  Wand, durch die frei ein leichterer Weg führt als die leichteste echte Route
-             Lost Arrow Spire, Südwand, 556 m hoch, leichtester Weg 4 statt mindestens 7 (geschätzt aus 76 Grad), Felder 66136 66149 66155 66173 66198 66214 66224 66233 66234 66283 66321 66352 ...
-             El Capitan, Südwand 2, 528 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 83 Grad), Felder 73260 73267 73271 73272 73280 73290 73293 73299 73306 73320
-             Washington Column, Ostwand, 516 m hoch, leichtester Weg 4 statt mindestens 6 (geschätzt aus 70 Grad), Felder 66976 66983 66995 67008 67038 67047 67073 67087 67112 67136 67154 67165
-             Middle Cathedral Rock, Nordwand 4, 464 m hoch, leichtester Weg 5 statt mindestens 7 (geschätzt aus 77 Grad), Felder 73349 73361 73380 73397 73418 73438 73455 73467 73474
-             Middle Cathedral Rock, Nordwestwand, 444 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 85 Grad), Felder 78284 78295 78317 78340 78348 78356 78363 78368
-             Middle Cathedral Rock, Nordwand 17, 416 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 84 Grad), Felder 81441 81446 81453 81457 81460 81464 81472 81480
-             Leaning Tower, Westwand 2, 360 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 82 Grad), Felder 78582 78587 78592 78602 78608 78614 78620
-             Leaning Tower, Westwand, 340 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 80 Grad), Felder 78531 78539 78547 78557 78561 78568
-             a217, 324 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 82 Grad), Felder 79436 79439 79443 79446 79451 79453 79457 79461
-             Leaning Tower, Nordwestwand 5, 304 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 80 Grad), Felder 76511 76513 76518 76537 76549 76554 76559
-             a201, 296 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 82 Grad), Felder 79201 79205 79208 79213 79217 79221 79227
-             a121, 276 m hoch, leichtester Weg 5 statt mindestens 7 (geschätzt aus 75 Grad), Felder 77204 77206 77210 77213 77215 77219 77224
-             a172, 248 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 81 Grad), Felder 78702 78707 78711 78715 78723
-             a108, 244 m hoch, leichtester Weg 4 statt mindestens 6 (geschätzt aus 73 Grad), Felder 76757 76760 76766 76772 76779 76783
-             a245, 184 m hoch, leichtester Weg 5 statt mindestens 7 (geschätzt aus 79 Grad), Felder 79739 79741 79743 79747
-             a178, 176 m hoch, leichtester Weg 6 statt mindestens 8 (geschätzt aus 81 Grad), Felder 78814 78820 78827 78833 78846
-             a146, 156 m hoch, leichtester Weg 4 statt mindestens 6 (geschätzt aus 70 Grad), Felder 78009 78021 78024 78026 78031
-             a162, 152 m hoch, leichtester Weg 3 statt mindestens 5 (geschätzt aus 68 Grad), Felder 78444 78448 78452 78455 78460
-             Half Dome, Nordwestwand, 1360 m hoch, leichtester Weg 7 statt mindestens 8 (Konfig), Felder 62741 62767 62786 62804 62818 62838 62853 62886 62900 62893 62892 62908 ...
-             Sentinel Rock, Südostwand, 816 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 62002 62045 62097 62137 62155 62166 62223 62269 62274 62329 62361 62422 ...
-             Sentinel Rock, Nordwand, 788 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 67199 67214 67220 67251 67259 67321 67366 67407 67428 67456 67491 67523 ...
-             Sentinel Rock, Nordwand 2, 748 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 69387 69392 69397 69409 69415 69428 69448 69458 69475 69497 69518 69538 ...
-             Mount Watkins, Südostwand, 720 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 74 Grad), Felder 64335 64362 64395 64403 64445 64469 64492 64507 64549 64588 64611 64660 ...
-             Middle Cathedral Rock, Nordwand, 720 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 74 Grad), Felder 64839 64852 64873 64904 64948 64977 65014 65050 65088 65119 65146 65147 ...
-             Nordwestwand, 640 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 63678 63690 63693 63719 63763 63797 63831 63927 63988 64051 64109 64127 ...
-             El Capitan, Südwand, 640 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 77 Grad), Felder 70307 70316 70338 70360 70380 70401 70424 70450 70476 70504 70509 70532 ...
-             Sentinel Rock, Südwestwand, 612 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 71 Grad), Felder 72536 72540 72545 72551 72561 72565 72576 72583 72588 72594 72608 72618
-             Sentinel Rock, Nordostwand, 596 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 65916 65922 65923 65920 65927 65936 65941 65948 65957 65974 65994 66008 ...
-             Half Dome, Südostwand, 560 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 65307 65353 65371 65415 65440 65462 65499 65552 65582 65613 65602 65631 ...
-             Half Dome, Nordwestwand 2, 544 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 73 Grad), Felder 68705 68713 68723 68738 68758 68768 68790 68782 68792 68802 68863 68903 ...
-             Washington Column, Südwand, 532 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 73 Grad), Felder 67665 67688 67704 67738 67743 67740 67739 67766 67767 67768 67808 67811 ...
-             Leaning Tower, Nordwand, 528 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 76 Grad), Felder 70695 70703 70732 70750 70769 70797 70821 70842 70866 70880
-             a133, 524 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 77 Grad), Felder 77638 77641 77646 77647 77650 77653 77655 77659 77662 77666 77672 77673 ...
-             Washington Column, Südostwand 2, 516 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 71760 71773 71779 71788 71813 71814 71832 71860 71871 71880 71893 71906 ...
-             Half Dome, Nordwestwand 13, 512 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 87 Grad), Felder 81783 81789 81795 81802 81806 81811 81817 81824 81830 81834 81838
-             El Capitan, Südostwand, 508 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 68360 68364 68368 68373 68387 68398 68401 68410 68424 68434 68444 68451 ...
-             Lost Arrow Spire, Ostwand, 504 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 68039 68066 68094 68119 68156 68198 68238 68291 68314
-             Sentinel Rock, Nordwestwand, 492 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 66504 66517 66539 66584 66605 66653 66652 66701 66738 66751 66757 66763
-             Mount Watkins, Nordwestwand, 472 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 73 Grad), Felder 68482 68502 68521 68532 68559 68568 68595 68625 68648 68667 68676 68682
-             Half Dome, Nordwestwand 3, 464 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 67 Grad), Felder 69796 69819 69836 69870 69880 69907 69919 69928 69946 69950 69945 69961 ...
-             El Capitan, Westwand 2, 460 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 80175 80180 80182 80186 80191 80200 80202 80208 80219 80222 80226
-             Sentinel Rock, Nordwestwand 3, 452 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 70928 70944 70968 70988 70997 71018 71017 71040 71053 71065 71072
-             Half Dome, Südwestwand, 436 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 74 Grad), Felder 72901 72914 72933 72955 72967 72983 72987 72996 73007
-             Leaning Tower, Nordwestwand 4, 436 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 76 Grad), Felder 75806 75808 75821 75824 75830 75836 75845 75851 75857
-             Middle Cathedral Rock, Nordwand 3, 432 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 74 Grad), Felder 71634 71641 71650 71678 71697 71719 71730 71732 71729 71734 71742
-             El Capitan, Ostwand 3, 408 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 80 Grad), Felder 77566 77571 77578 77587 77590 77594 77597 77602 77605
-             Leaning Tower, Nordwand 2, 400 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 73556 73566 73573 73581 73592 73607 73618 73639 73652 73658
-             a345, 400 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 77 Grad), Felder 81387 81389 81392 81397 81399 81402 81403 81405 81406
-             Leaning Tower, Nordwestwand 3, 396 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 80 Grad), Felder 75448 75452 75459 75478 75487 75505 75513 75525
-             Sentinel Rock, Südostwand 2, 388 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 72078 72087 72119 72127 72169 72195 72218 72231
-             a080, 384 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 76 Grad), Felder 75603 75609 75611 75619 75624 75635 75642 75647 75651 75653
-             Half Dome, Nordwestwand 4, 380 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 69 Grad), Felder 72254 72265 72276 72286 72307 72329 72331 72360 72370
-             Sentinel Rock, Nordwestwand 4, 380 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 72649 72666 72676 72692 72714 72731 72745 72750
-             Nordwestwand 3, 380 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 71 Grad), Felder 74062 74065 74073 74079 74086 74090 74101 74104 74121 74124 74137 74141
-             Nordwestwand 2, 376 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 73488 73493 73498 73500 73506 73511 73520 73526 73521 73536 73544
-             Leaning Tower, Nordostwand 2, 376 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 79 Grad), Felder 77805 77811 77817 77820 77830 77835 77838 77845
-             Half Dome, Südwand 2, 372 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 73 Grad), Felder 73118 73133 73150 73166 73177 73191 73206 73219 73236 73242
-             El Capitan, Südwand 3, 372 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 71 Grad), Felder 74001 74004 74007 74011 74013 74016 74015 74021 74023 74019 74030 74029 ...
-             Middle Cathedral Rock, Ostwand 2, 368 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 74 Grad), Felder 75168 75169 75173 75177 75179 75185 75192 75204 75212 75218
-             El Capitan, Südwand 4, 360 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 74154 74160 74169 74180 74189 74200 74215 74221
-             Leaning Tower, Nordostwand, 360 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 78 Grad), Felder 77448 77449 77455 77461 77465 77469 77478 77484 77489
-             a031, 356 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 71 Grad), Felder 71245 71247 71253 71259 71264 71266 71270 71276
-             Middle Cathedral Rock, Westwand 2, 340 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 74 Grad), Felder 76974 76980 76982 76996 77002 77011 77016 77018
-             Middle Cathedral Rock, Ostwand, 332 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 79 Grad), Felder 69288 69303 69315 69330 69353 69362
-             a083, 332 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 75757 75759 75764 75767 75766 75782 75793 75799
-             Sentinel Rock, Westwand 3, 332 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 78 Grad), Felder 75864 75871 75878 75888 75903 75907
-             Mount Watkins, Südwestwand, 328 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 76430 76437 76444 76452 76451 76460 76467 76473
-             a325, 320 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 77 Grad), Felder 81049 81052 81057 81060 81062 81064 81069 81072
-             a104, 316 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 76636 76641 76645 76644 76649 76656 76660 76659 76669 76674
-             El Capitan, Südostwand 9, 316 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 68 Grad), Felder 80280 80288 80289 80294 80301 80312 80325 80340 80344
-             Half Dome, Südwand, 312 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 71283 71286 71293 71313 71330 71323 71350 71337 71363 71379 71402
-             a152, 308 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 80 Grad), Felder 78146 78152 78154 78157 78160 78162 78164
-             Mount Watkins, Nordwestwand 2, 300 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 71 Grad), Felder 71941 71966 72007 72029 72059
-             El Capitan, Südwand 5, 300 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 76 Grad), Felder 74499 74501 74503 74519 74525 74549
-             a071, 300 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 77 Grad), Felder 75036 75042 75043 75048 75055 75065 75068 75080 75088
-             El Capitan, Südwestwand, 296 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 69 Grad), Felder 75714 75717 75724 75718 75728 75738 75740 75744 75748 75751
-             Lost Arrow Spire, Südostwand 2, 284 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 73928 73943 73952 73965 73966 73978 73986
-             a161, 284 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 78 Grad), Felder 78411 78418 78423 78429 78433 78437
-             Südostwand, 268 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 72779 72783 72784 72797 72819 72842 72849 72865 72880
-             Lost Arrow Spire, Ostwand 2, 268 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 67 Grad), Felder 74289 74294 74307 74317 74326 74336 74342
-             Washington Column, Nordwestwand 2, 268 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 66 Grad), Felder 75334 75337 75339 75348 75350 75360 75371 75388
-             a195, 268 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 79103 79104 79106 79108 79111 79112 79114 79117
-             Südwestwand 2, 260 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 71 Grad), Felder 75662 75664 75680 75688 75696 75703
-             a117, 260 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 73 Grad), Felder 77076 77090 77099 77107 77111
-             Mount Watkins, Ostwand, 252 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 65 Grad), Felder 74885 74894 74909 74925 74935 74944
-             a377, 244 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 80 Grad), Felder 81847 81848 81849 81851 81856
-             a358, 236 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 81 Grad), Felder 81586 81588 81591 81594 81595 81598 81599 81602
-             Half Dome, Nordwestwand 5, 228 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 74775 74780 74779 74787 74798 74806 74809 74824
-             a382, 224 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 77 Grad), Felder 81902 81904 81905 81907 81910
-             a135, 216 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 77 Grad), Felder 77717 77724 77726 77732 77736 77739 77742 77745
-             Südwestwand, 212 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 74 Grad), Felder 74953 74969 74998 75006 75020
-             a176, 208 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 76 Grad), Felder 78784 78788 78789 78791 78795 78796 78798
-             a321, 204 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 65 Grad), Felder 80949 80951 80965 80969 80972
-             Washington Column, Westwand 2, 192 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 77253 77262 77271 77285 77296
-             a333, 192 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 81205 81209 81216 81218 81220
-             a367, 184 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 84 Grad), Felder 81676 81678 81687
-             a432, 184 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 80 Grad), Felder 82228 82231 82232 82235 82236
-             a480, 184 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 83 Grad), Felder 82584 82586 82588 82590
-             a077, 180 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 75399 75405 75424 75435
-             a088, 180 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 76003 76004 76018 76027 76036
-             a351, 180 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 81510 81511 81512 81513 81514 81515
-             a171, 176 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 78684 78688 78694 78699
-             a359, 176 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 64 Grad), Felder 81606 81609 81611 81614
-             a456, 176 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 80 Grad), Felder 82351 82352 82353 82355 82357
-             a093, 172 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 68 Grad), Felder 76213 76218 76219 76225 76233 76234 76243
-             a139, 172 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 67 Grad), Felder 77854 77861 77868 77872
-             a163, 172 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 78463 78468 78471 78474
-             a106, 168 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 67 Grad), Felder 76719 76725 76735 76738
-             a326, 168 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 71 Grad), Felder 81075 81079 81085 81090
-             a170, 164 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 72 Grad), Felder 78673 78674 78676 78680
-             a389, 164 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 81950 81951 81952 81953
-             a393, 164 m hoch, leichtester Weg 7 statt mindestens 8 (geschätzt aus 80 Grad), Felder 81978 81981 81985 81988
-             a211, 160 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 64 Grad), Felder 79355 79360 79361 79364
-             a224, 160 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 76 Grad), Felder 79540 79543 79548 79547
-             a252, 160 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 79804 79810 79809 79813
-             a322, 156 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 73 Grad), Felder 80975 80979 80984 80986 80991
-             a361, 156 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 81620 81622 81624 81626
-             a120, 152 m hoch, leichtester Weg 5 statt mindestens 6 (geschätzt aus 70 Grad), Felder 77167 77174 77175 77191
-             a380, 152 m hoch, leichtester Weg 6 statt mindestens 7 (geschätzt aus 75 Grad), Felder 81879 81884 81888 81889 81890
-WIDERSPRUCHSFREI: nein
+             Feld 13404 (x 6468, y 2148) 2122 bis 2128 m, 51 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 23086 (x 3712, y 3552) 2403 bis 2408 m, 52 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 48678 (x 5504, y 7312) 1636 bis 1641 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 74064 (x 1308, y 5928) 1726 bis 1754 m, 75 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS     65  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 8984 (x 14734, y 1487) 1763 bis 1793 m, 45 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 42325 (x 7048, y 6350) 2125 bis 2136 m, 51 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 60759 (x 3333, y 5779) 1282 bis 1310 m, 73 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 3, Haken 2, Lager 0
+             Feld 61517 (x 4081, y 5567) 1798 bis 1826 m, 85 Grad, Steile Wand, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 81477 (x 4426, y 5460) 1478 bis 1510 m, 75 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+WIDERSPRUCHSFREI: ja

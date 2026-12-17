@@ -164,6 +164,8 @@ class Massiv:
         Ein Stueck ist ein zusammenhaengender Teil der Wand, der ungefaehr in eine Richtung schaut. Es wird gerade von vorn angeschaut, die Saeulen laufen also nie ineinander."""
         res=s.res;A=dict(steil=65,hoch=80,stueck=40);A.update(s.K['waende_auto'] if isinstance(s.K.get('waende_auto'),dict) else {})
         gp=[(q['name'],)+tuple(s.lokal(q['lat'],q['lon'])) for q in s.K.get('gipfel',[])];zahl={}
+        for w in s.W:      # Namen der Waende von Hand und ihrer Ansichten sind vergeben
+            for nm in [w['name']]+[a['name'] for a in w['W'].get('ansichten',[])]:zahl[nm]=1
         for durchgang in range(3):
             # Blickrichtung aus der geglaetteten Flaechennormale. In den spaeteren Durchgaengen weniger geglaettet, damit auch schmale Seitenwaende ihre eigene Richtung bekommen
             gl=(6,2,1)[durchgang];gx=ndi.gaussian_filter(s.n[0],gl);gy=ndi.gaussian_filter(s.n[1],gl);ln=np.hypot(gx,gy)+1e-6;s.gnx=gx/ln;s.gny=gy/ln;win=np.degrees(np.arctan2(s.gny,s.gnx))
@@ -219,7 +221,7 @@ class Massiv:
             da_=np.isfinite(WX);x=WX[da_].astype('f8');y=WY[da_].astype('f8');hz=np.broadcast_to(hh[:,None],WX.shape)[da_];stg=(s.zbei(x+d[0]*.25,y+d[1]*.25)-s.zbei(x-d[0]*.25,y-d[1]*.25))/.5
             dt=np.clip((hz-s.zbei(x,y))/np.maximum(stg,.2),-1,1);WX[da_]=x+d[0]*dt;WY[da_]=y+d[1]*dt;WT[da_]+=dt
         g=np.isfinite(WX);g&=~bel[np.clip(np.round(np.nan_to_num(WY)/res).astype(int),0,s.ny-1),np.clip(np.round(np.nan_to_num(WX)/res).astype(int),0,s.nx-1)]      # was schon ein anderes Wandnetz zeigt, nicht doppelt
-        g=ndi.binary_opening(g,np.ones((3,3)))      # Zipfel unter 3 Punkten Breite (12 m) koennen nie ein Feld von 10 m Breite werden, sie bleiben Gelaende
+        g=ndi.binary_opening(g,np.ones((3,5)))      # Arme unter 5 Saeulen Breite (20 m) und Zipfel unter 3 Punkten Hoehe gehoeren nicht ins Netz, sie bleiben Gelaende oder kommen zum Nachbarnetz
         cl,nc=ndi.label(g)
         if nc>1:gr=np.bincount(cl.ravel());gr[0]=0;g&=cl==gr.argmax()
         if g.sum()<150 or g.any(0).sum()<6 or g.sum(0).max()*dh<80:return None
@@ -275,7 +277,134 @@ class Massiv:
             if not b_ and len(verlauf)>=3 and verlauf[-1]==verlauf[-2]==verlauf[-3]:      # dreht sich im Kreis: aufhoeren, solange nichts umschlossen ist
                 print('Schluss nach',runde+1,'Runden, es bleiben einzelne Felder, die sich nicht loesen lassen',flush=True);break
             s.formen(True,10);s.formen(False,60);s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+        s.waende_sperren()
         np.savez(s.A+'stand.npz',lab=s.lab,maske=s.maske,grat=s.grat,boden=s.boden)      # zum Nachsehen, wird nicht hochgeladen
+    # ---------- Ansicht von vorn fuer selbst gefundene Waende ----------
+    def ansicht_bild(s,w,baum,aid,ast,ids):
+        """Bild von vorn fuer eine selbst gefundene Wand: das eigene Netz, dazu aus derselben Richtung gesehen die Nachbarnetze und das Gelaende davor und dahinter.
+        Je Saeule und Hoehe der erste Punkt der Gelaendeflaeche, den ein Blick gerade in den Berg trifft. Sein Feld ist das des naechsten Wandpunkts (bis 7 m), sonst das Gelaendefeld. Felder und Netze bleiben, wie sie sind."""
+        res=s.res;g=w['g'];nv,nu=g.shape;d=w['nor'][0].astype('f8');e=np.array([-d[1],d[0]]);ds,dh=w['ds'],w['dh'];X=w['X'].astype('f8');Y=w['Y'].astype('f8')
+        A=np.where(g,X*e[0]+Y*e[1],np.nan);B=np.where(g,X*d[0]+Y*d[1],np.nan);a0=float(np.nanmedian(A[:,0]));mu=max(12,nu//4);mo=max(12,nv//4);mun=max(8,nv//6)
+        au=a0+ds*np.arange(-mu,nu+mu);hh=w['h0']+dh*np.arange(-mun,nv+mo);NU,NV=len(au),len(hh);bmax=float(np.nanmax(B))
+        def blick(bs):      # je Saeule von bs aus gerade in den Berg: bei welcher Tiefe erreicht das Gelaende jede Hoehe zum ersten Mal
+            tt=np.arange(0,bmax-float(bs.min())+400,2.);PX=au[:,None]*e[0]+(bs[:,None]+tt[None,:])*d[0];PY=au[:,None]*e[1]+(bs[:,None]+tt[None,:])*d[1];aus=(PX<0)|(PY<0)|(PX>(s.nx-1)*res)|(PY>(s.ny-1)*res)
+            Z=s.zbei(PX,PY).astype('f8');b=np.full((NV,NU),np.nan)
+            for u in range(NU):
+                k=np.flatnonzero(~aus[u])
+                if not len(k):continue
+                z=Z[u,k[0]:k[-1]+1];env=np.maximum.accumulate(z)+1e-4*np.arange(len(z));ok=(hh>env[0])&(hh<=env[-1])      # beginnt der Blick ausserhalb der Daten, zaehlt der erste Punkt darin
+                if ok.any():b[ok,u]=bs[u]+np.interp(hh[ok],env,tt[k[0]:k[-1]+1])
+            return b
+        vorn=np.nanmin(B,0);vorn=np.r_[np.full(mu,vorn[0]),vorn,np.full(mu,vorn[-1])];t=blick(np.full(NU,float(np.nanmin(B))-150.))
+        nah=blick(ndi.minimum_filter1d(vorn,31,mode='nearest')-20.);t=np.where(np.isfinite(t),t,nah)      # was 150 m vor der Wand schon im Boden steckt, noch einmal von dicht vor der Wand aus
+        for u in range(NU):      # zwischen dem untersten und dem obersten Punkt einer Saeule gibt es keine Luecke
+            k=np.flatnonzero(np.isfinite(t[:,u]))
+            if len(k)>1 and k[-1]-k[0]+1>len(k):f=np.arange(k[0],k[-1]+1);t[f,u]=np.interp(f,k,t[k,u])
+        b0=0.
+        feld=np.full((NV,NU),0xFFFFFFFF,np.uint32);steil=np.zeros((NV,NU),'u1');vv,uu=np.nonzero(np.isfinite(t));x=au[uu]*e[0]+(b0+t[vv,uu])*d[0];y=au[uu]*e[1]+(b0+t[vv,uu])*d[1]
+        dq,k=baum.query(np.stack([x,y,hh[vv]],1),distance_upper_bound=7.,workers=2);nah=np.isfinite(dq);k=np.minimum(k,len(aid)-1);ii=np.clip(np.round(y/res).astype(int),0,s.ny-1);jj=np.clip(np.round(x/res).astype(int),0,s.nx-1)
+        feld[vv,uu]=np.where(nah,aid[k],ids[ii,jj]);steil[vv,uu]=np.where(nah,ast[k],np.clip(s.steil[ii,jj],0,90))
+        feld[mun:mun+nv,mu:mu+nu][g]=(w['lab'][g]+w['off']).astype(np.uint32);steil[mun:mun+nv,mu:mu+nu][g]=np.clip(w['steil'][g],0,90)
+        return dict(nu=NU,nv=NV,ds=ds,dh=dh,h0=float(hh[0]),s0=float(w['s0']-mu*ds),feld=feld,steil=steil)
+    # ---------- keine Wand zu leicht ----------
+    def wandname(s,w):      # wie in widerspruch.py: der Name der ersten Ansicht, sonst das Kuerzel
+        a=w['W'].get('ansichten');return (a[0]['name'] if a else w['kurz']) if a is not None else w['name']
+    def waende_sperren(s):
+        """Keine Wand zu leicht (REGELN Abschnitt 8, Punkt 10). Durch jede Wand ab 150 m darf frei kein Weg fuehren, der leichter ist als der Vergleichswert
+        (Konfig leichteste_frei, sonst die leichteste echte Route dort, sonst geschaetzt aus der mittleren Steilheit). Zu leichte Wege werden mit glatten Stellen versperrt:
+        gesucht wird das kleinste Band von Feldern quer durch die Wand, das alle zu leichten Wege trennt. Ab 70 Grad werden diese Felder spiegelglatt (frei 9 oder 10, nur mit Bohrhaken),
+        wo die Wand flacher ist, werden die Griffe so viel schlechter wie noetig. Felder auf echten Routen bleiben. Ein freier Weg mit genau dem Vergleichswert bleibt uebrig."""
+        import heapq
+        from scipy.sparse import csr_matrix
+        from scipy.sparse.csgraph import maximum_flow,breadth_first_order
+        F=s.F;P=s.P;kfg=s.K.get('leichteste_frei',{});routen=[np.array(r['felder']) for r in s.routen_out];UN=10**6;s.sperren=dict(waende=0,felder=0,tore=0,offen=[])
+        wp=F['wand'][P[:,0]];PA=P[(wp>0)&(wp==F['wand'][P[:,1]])]
+        def engpass(Wm,nb,start,ziel):      # leichtester Weg von unten nach oben: wie schwer ist seine schwerste Stelle
+            dist={int(i):int(Wm[i]) for i in np.flatnonzero(start)};q=[(d,i) for i,d in dist.items()];heapq.heapify(q)
+            while q:
+                d,i=heapq.heappop(q)
+                if d!=dist[i]:continue
+                if ziel[i]:return d
+                for j in nb[i]:
+                    e=max(d,int(Wm[j]))
+                    if j not in dist or e<dist[j]:dist[j]=e;heapq.heappush(q,(e,j))
+            return 99
+        for wi,w in enumerate(s.W):
+            off,nn=w['off'],w['n'];m=np.arange(off,off+nn)
+            if not nn:continue
+            z0,z1=float(F['zmin'][m].min()),float(F['zmax'][m].max());H=z1-z0
+            if H<150:continue
+            Wg=np.maximum(F['fels'],F['eis']).astype(int);name=s.wandname(w)
+            if name in kfg:soll=int(kfg[name])
+            else:
+                r=[int(Wg[q].max()) for q in routen if len(q) and (F['wand'][q]==wi+1).mean()>.5]
+                if r:soll=min(r)
+                else:
+                    st_=np.average(F['steil'][m],weights=np.maximum(F['flaeche'][m],1));soll=8 if st_>=80 else 7 if st_>=75 else 6 if st_>=70 else 5
+            pp=PA[(PA[:,0]>=off)&(PA[:,0]<off+nn)]-off;nb=[[] for _ in range(nn)]
+            for a,b in pp.tolist():nb[a].append(b);nb[b].append(a)
+            start=F['zmin'][m]<z0+.15*H;ziel=F['zmax'][m]>z1-.12*H;Wm=Wg[m].copy()
+            if engpass(Wm,nb,start,ziel)>=soll:continue
+            st=F['steil'][m].astype('f4');g0=F['griffe'][m].astype(int);bs0=F['baustein'][m].copy();fest=(F['routen'][m]>0)|(F['h_fels'][m]==1)|(F['art'][m]!=2);L=Wm<soll
+            stufen=np.stack([wert_fels(st,np.full(nn,q)) for q in range(1,6)],1).astype(int)      # Wert je Feld bei Griffen 1 bis 5
+            ab=np.arange(1,6)[None,:]>=np.maximum(g0,1)[:,None];flach_g=np.where((ab&(stufen>=soll)).any(1),(ab&(stufen>=soll)).argmax(1)+1,0);genau_g=np.where((ab&(stufen==soll)).any(1),(ab&(stufen==soll)).argmax(1)+1,0)
+            glatt=st>=70;kann=L&~fest&(glatt|(flach_g>0));riss=np.isin(bs0,(13,14,15))
+            # kleinstes Band: jedes Feld ist eine Kante von seinem Eingang zu seinem Ausgang. Zwischen Rissen ist die Sperre billiger als auf einem Riss, flache Felder kosten etwas mehr
+            kap=np.where(kann,np.where(glatt,np.where(riss,1200,1000),1100)-np.where(genau_g>0,40,0),UN);idx=np.flatnonzero(L);S_,T_=2*nn,2*nn+1;zz=[];ss=[]
+            for a,b in pp.tolist():
+                if L[a] and L[b]:zz+=[2*a+1,2*b+1];ss+=[2*b,2*a]
+            for i in idx:
+                if start[i]:zz.append(S_);ss.append(2*i)
+                if ziel[i]:zz.append(2*i+1);ss.append(T_)
+            def schnitt(kp):      # kleinstes Band bei diesen Kosten, None wenn es keins gibt
+                C=csr_matrix((np.r_[kp[idx],np.full(len(zz),UN)].astype(np.int32),(np.r_[2*idx,zz],np.r_[2*idx+1,ss])),shape=(2*nn+2,2*nn+2));C.sum_duplicates();fl=maximum_flow(C,S_,T_)
+                if fl.flow_value>=UN:return None
+                R=(C-fl.flow).tocsr();R.data=(R.data>0).astype(np.int8);R.eliminate_zeros();er=np.zeros(2*nn+2,bool);er[breadth_first_order(R,S_,return_predecessors=False)]=True;return idx[er[2*idx]&~er[2*idx+1]]
+            sperr_g=np.where(glatt,5,flach_g)
+            def probe(bd,tor):      # leichtester Weg, wenn dieses Band gesperrt ist und tor genau den Vergleichswert bekommt
+                Wt=Wm.copy();Wt[bd]=stufen[bd,sperr_g[bd]-1]
+                if tor is not None:Wt[tor]=soll
+                return engpass(Wt,nb,start,ziel)
+            band=schnitt(kap)
+            if band is None:      # ein zu leichter Weg fuehrt nur ueber Felder, die bleiben muessen (echte Routen, Baender) oder zu flach sind
+                s.sperren['offen'].append((name,soll,'geht nicht zu sperren'));continue
+            tor=None;e=probe(band,None)
+            if e>soll:      # kein freier Weg mehr: ein Feld des Bands bekommt genau den Vergleichswert und bleibt als Durchschlupf, am liebsten an einem Riss
+                for i in sorted(band[genau_g[band]>0],key=lambda i:(not riss[i],-st[i])):
+                    if probe(band,i)==soll:tor=i;e=soll;break
+            if e>soll:      # im Band geht das nicht: einen Weg von unten nach oben festhalten, auf ihm ein Feld als Durchschlupf setzen und das Band um diesen Weg herum neu suchen
+                def kette(von,nach,erlaubt):      # kuerzester Weg ueber erlaubte Felder
+                    vor={int(i):-1 for i in von};q=list(vor)
+                    for i in q:
+                        if nach[i]:
+                            k_=[i]
+                            while vor[k_[-1]]>=0:k_.append(vor[k_[-1]])
+                            return k_[::-1]
+                        for j_ in nb[i]:
+                            if erlaubt[j_] and j_ not in vor:vor[j_]=i;q.append(j_)
+                    return None
+                xyz=np.stack([F['x'][m],F['y'][m],F['z'][m]],1);kand=np.flatnonzero(L&~fest&(genau_g>0)&~np.isin(np.arange(nn),band))
+                if len(kand):kand=kand[np.argsort(cKDTree(xyz[band]).query(xyz[kand])[0])][:40]      # am liebsten nah am gefundenen Band
+                best=None
+                for x in kand:
+                    nur=np.zeros(nn,bool);nur[x]=True;q1=kette(np.flatnonzero(start&L),nur,L)
+                    if q1 is None:continue
+                    frei_=L.copy();frei_[q1[:-1]]=False;q2=kette([int(x)],ziel,frei_)
+                    if q2 is None:continue
+                    k2=kap.copy();k2[q1]=UN;k2[q2]=UN;k2[x]=0;b2=schnitt(k2)
+                    if b2 is None:continue
+                    b2=b2[b2!=x]
+                    if (best is None or len(b2)<len(best[0])) and probe(b2,x)==soll:best=(b2,x)
+                if best:band,tor=best;e=soll
+            def setze(i,g):
+                j=off+i;F['griffe'][j]=g;F['fels'][j]=stufen[i,g-1];F['haken'][j]=0 if F['fels'][j]<6 else (1,1,2,3,4)[g-1]
+                if ((F['haken'][j]>=3 or g>=4) and bs0[i] in (13,14,15)) or (bs0[i]==10 and (F['fels'][j]>5 or st[i]>75)):F['baustein'][j]=16 if st[i]>=70 else 12      # ein glattes Feld ist kein Riss mehr
+            for i in band:
+                if i!=tor:setze(i,sperr_g[i])
+            if tor is not None:setze(tor,genau_g[tor]);s.sperren['tore']+=1
+            s.sperren['waende']+=1;s.sperren['felder']+=len(set(band.tolist())|({int(tor)} if tor is not None else set()))
+            if e!=soll:s.sperren['offen'].append((name,soll,'leichtester Weg jetzt %d'%e))
+        print('Wände gesperrt',s.sperren['waende'],'Felder glatter',s.sperren['felder'],'Durchschlupf gesetzt',s.sperren['tore'],'offen',len(s.sperren['offen']),s.sperren['offen'][:12],flush=True)
     def rand_an_netz(s):
         res=s.res;n=s.n0;g=~s.maske;l=s.lab[g];xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
         S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
@@ -399,7 +528,7 @@ class Massiv:
         bo=mehr(s.boden,9).astype('u1');F['boden'][sl]=bo;F['grat'][sl]=(mit(s.grat)>.5)&(F['steil'][sl]<=65);F['gestein'][sl]=0;F['fest'][sl]=s.K['gestein'].get('fest',1)
         gf=np.select([(v:=rausch(F['x'][sl]/60,F['y'][sl]/60,saat))<.15,v<.55,v<.88],[2,3,4],5).astype('u1')
         stl,stm=F['steil_leicht'][sl].astype('f4'),F['steil'][sl].astype('f4');bo[np.isin(bo,(1,2,3,6))&(stm>65)]=0;bo[(bo==8)&(stm>50)]=0;F['boden'][sl]=bo      # so steil haelt kein Wald, kein Geroell und kein Weg
-        gf=np.where((gf==5)&(stm>=70)&(stm<=75),4,gf).astype('u1');fels_b=bo==0;geh=np.where(fels_b|(bo==1),stl<35,stl<32)&(stm<=50)
+        fels_b=bo==0;geh=np.where(fels_b|(bo==1),stl<35,stl<32)&(stm<=50)
         art=np.where(bo==7,3,np.where(bo==8,0,np.where(geh,1,2))).astype('u1');F['art'][sl]=art;kl=art==2
         F['griffe'][sl]=np.where(kl,gf,0);F['fels'][sl]=np.where(kl,wert_fels(stm,gf),0)
         F['baustein'][sl]=np.select([art!=2,F['grat'][sl]==1,stm<55,stm<70],[0,11,10,12],16)
@@ -409,8 +538,7 @@ class Massiv:
             off,nn=w['off'],w['n'];g=w['g'];l,c,mit=teil(w['lab'],g,off,nn,w['X'],w['Y'],w['Z'],w['steil'],w['flaeche'],None,w['Z']-w['dh']/2,w['Z']+w['dh']/2);sl=slice(off,off+nn);F['wand'][sl]=w['wi']+1
             az=(np.degrees(np.arctan2(-w['nor'][:,0],w['nor'][:,1]))%360)[None,:]+0*w['Z'];si=np.bincount(l,np.sin(np.radians(az[g])),nn);co=np.bincount(l,np.cos(np.radians(az[g])),nn);F['richtung'][sl]=np.round((np.degrees(np.arctan2(si,co))%360)/2)%180
             F['grat'][sl]=mit(w['grat'])>.5;F['gestein'][sl]=np.round(mit(w['gest']));F['fest'][sl]=np.round(mit(w['fest']));sm=mit(w['sm']);fo=mit(w['form']);stm=F['steil'][sl].astype('f4');stl=F['steil_leicht'][sl].astype('f4')
-            v=mit(w['riss']);gf=np.select([v<.2,v<.52,v<.8],[2,3,4],5);gf=np.where(fo>2,np.maximum(gf-1,1),gf);gf=np.where(stl<52,2,gf);tief=fo>max(2.5,float(np.percentile(fo,85))) if nn else fo>2.5;gf=np.where(tief,np.minimum(gf,3),gf);      # Verschneidung ist nur, was deutlich tiefer liegt als der Rest der Wand: mindestens 2,5 m und das tiefste Siebtel der Felder
-            gf=np.where((gf==5)&(stm>=70)&(stm<=75),4,gf).astype('u1')      # in einer Verschneidung gibt es Risse
+            v=mit(w['riss']);gf=np.select([v<.2,v<.52,v<.8],[2,3,4],5);gf=np.where(fo>2,np.maximum(gf-1,1),gf);gf=np.where(stl<52,2,gf);tief=fo>max(2.5,float(np.percentile(fo,85))) if nn else fo>2.5;gf=np.where(tief,np.minimum(gf,3),gf).astype('u1');      # Verschneidung ist nur, was deutlich tiefer liegt als der Rest der Wand: mindestens 2,5 m und das tiefste Siebtel der Felder
             F['art'][sl]=2;F['boden'][sl]=0;F['griffe'][sl]=gf;F['fels'][sl]=wert_fels(stm,gf)
             F['baustein'][sl]=np.select([stm<55,tief,gf<=2,stm<70],[10,15,13,12],16);F['lager'][sl]=np.where((stl<45)&(stm<=55)&(F['flaeche'][sl]>120),2,np.where(stl<52,1,0))
             ry=np.clip(np.round(np.nan_to_num(w['Y'])/res).astype(int),0,s.ny-1);rx=np.clip(np.round(np.nan_to_num(w['X'])/res).astype(int),0,s.nx-1);rw=s.R[ry,rx];rl=mit(rw);F['stein'][sl]=rl*.002;F['gefahr_stein'][sl]=np.select([rl>STEIN[2],rl>STEIN[1],rl>STEIN[0]],[3,2,1],0)

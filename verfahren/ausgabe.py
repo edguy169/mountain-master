@@ -30,7 +30,10 @@ def schreiben(M):
                 if im is not None:
                     t=kacheln(im,X,Y)[:KACHEL,:KACHEL];cv2.imwrite(O+'gelaende/%d_%d_%d.jpg'%(st,X,Y),t,[cv2.IMWRITE_JPEG_QUALITY,84]);mb+=os.path.getsize(O+'gelaende/%d_%d_%d.jpg'%(st,X,Y))
     cv2.imwrite(O+'gelaende/maske.png',M.maske_bild)
-    F=M.F;wl=[];wk=[];wb=[];wv=0
+    F=M.F;wl=[];wk=[];wb=[];wv=0;ak=[];ab=[];av=0
+    from scipy.spatial import cKDTree
+    if M.W:      # fuer die Ansichten von vorn: alle Wandpunkte mit Feld und Steilheit
+        alle=np.concatenate([np.stack([w['X'][w['g']],w['Y'][w['g']],w['Z'][w['g']]],1) for w in M.W]);aid=np.concatenate([(w['lab'][w['g']]+w['off']) for w in M.W]).astype(np.uint32);ast=np.concatenate([np.clip(w['steil'][w['g']],0,90) for w in M.W]).astype('u1');baum=cKDTree(alle)
     for w in M.W:
         g=w['g'];kopf=dict(name=w['name'],kurz=w['kurz'],nu=w['nu'],nv=w['nv'],ds=w['ds'],dh=w['dh'],h0=w['h0'],s0=w['s0'],felder_von=int(w['off']),felder=int(w['n']),von=wv,selbst=bool(w['W'].get('selbst')))
         fe=np.where(g,w['lab']+w['off'],-1).astype(np.int64)%(2**32)
@@ -38,7 +41,11 @@ def schreiben(M):
         for a in w['W'].get('ansichten',[{'name':w['name'],'blick_grad':0,'s':[-1e9,1e9]}]):
             m=g&(w['sm']>=a['s'][0])&(w['sm']<=a['s'][1])
             if m.any():wl.append(dict(name=a['name'],wand=w['kurz'],mitte=[round(float(w['X'][m].mean()),1),round(float(w['Y'][m].mean()),1),round(float(w['Z'][m].mean()),1)],blick_grad=a['blick_grad'],breite=round(float(a['s'][1]-a['s'][0]) if abs(a['s'][0])<1e8 else w['nu']*w['ds']),hoehe=round(float(w['Z'][m].max()-w['Z'][m].min())),s=a['s']))
+            if m.any() and w['W'].get('selbst'):      # selbst gefundene Wand: Bild von vorn mit Nachbarnetzen und Gelaende
+                B=M.ansicht_bild(w,baum,aid,ast,ids);wl[-1]['bild']=len(ak);b=B['feld'].astype('<u4').tobytes()+B['steil'].tobytes();ak.append(dict(name=a['name'],wand=w['kurz'],nu=B['nu'],nv=B['nv'],ds=B['ds'],dh=B['dh'],h0=B['h0'],s0=B['s0'],von=av));ab.append(b);av+=len(b)
     kj=json.dumps(wk,ensure_ascii=False).encode();d=gzip.compress(b'MMW2'+struct.pack('<I',len(kj))+kj+b''.join(wb),6);open(O+'waende/netze.mmw','wb').write(d);mb+=len(d)      # alle Wandnetze in einer Datei, es koennen Hunderte sein
+    if ak:
+        kj=json.dumps(ak,ensure_ascii=False).encode();d=gzip.compress(b'MMA1'+struct.pack('<I',len(kj))+kj+b''.join(ab),6);open(O+'waende/ansichten.mmw','wb').write(d);mb+=len(d)
     sp=[];von=0;bl=[]
     for k,a in F.items():
         t={'float32':'f4','uint8':'u1','uint16':'u2','uint32':'u4','int16':'i2'}[str(a.dtype)];sp.append(dict(name=k,typ=t,von=von));b=a.astype('<'+t).tobytes();bl.append(b);von+=len(b)
@@ -52,7 +59,7 @@ def schreiben(M):
     kopf=dict(format=1,nr=K['nr'],name=K['name'],ordner=K['ordner'],art=K.get('art','Massiv'),version=1,epsg=K['epsg'],ursprung=[a[2]+.5*a[0],a[5]+.5*a[4]],groesse=[(nx-1)*res,(ny-1)*res],zmin=float(z.min()),zmax=float(z.max()),
         halbkugel=K.get('halbkugel','N'),hauptwind_grad=K.get('hauptwind_grad'),baumgrenze=K.get('baumgrenze'),schneegrenze=K.get('schneegrenze'),raster=dict(res=res,nx=nx,ny=ny),
         pyramide=dict(kachel=KACHEL,z0=z0,zschritt=zs,stufen=stufen,vorhanden=vorh),bild=dict(res=10.0,bis_stufe=bis,quelle='Sentinel-2 L2A',datum=str(bi.get('datum',bi.get('zeit','')))[:80]) if img is not None else None,
-        maske='gelaende/maske.png',wandnetze=[w['kurz'] for w in M.W],wandnetze_datei='waende/netze.mmw',waende=wl,felder=int(M.nf),felder_gelaende=int(M.n0),routen=len(M.routen_out),
+        maske='gelaende/maske.png',wandnetze=[w['kurz'] for w in M.W],wandnetze_datei='waende/netze.mmw',ansichten_datei='waende/ansichten.mmw' if ak else None,waende=wl,felder=int(M.nf),felder_gelaende=int(M.n0),routen=len(M.routen_out),
         quellen=[dict(was='Höhen',name=K.get('hoehen_name','')),dict(was='Bild',name='Sentinel-2 L2A (Copernicus)'),dict(was='Wege und Wasser',name='OpenStreetMap')],
         hinweise=['Höhen: U.S. Geological Survey, 3D Elevation Program','Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
     json.dump(kopf,open(O+'massiv.json','w'),ensure_ascii=False,indent=1)

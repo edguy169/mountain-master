@@ -93,5 +93,14 @@ def pruefen(nr):
     print('   davon kleine Wasserflecken in einem anderen Feld: %d | Gratfelder im Wandnetz: %d | Gratfelder höher als %d m: %d'%(uw,gw,form.HOCH,gh))
     print('   Fehlende Säulen in Wandnetzen: %d | abgerissene Stücke: %d | Schlitze: %d in Wänden von Hand, %d in selbst gefundenen | Löcher: %d und %d'%(fehl,stuecke,schl[0],schl[1],loch[0],loch[1]))
     if um or ne or hw or fehl or stuecke or gw or gh or schl[0] or loch[0]:Mliste.append('Formregeln')
+    # Bilder von vorn fuer selbst gefundene Waende: jede gelistete Wand hat eins, ohne Loecher mitten im Bild und ohne falsche Felder
+    if K.get('ansichten_datei'):
+        d=gzip.decompress(open(D.O+K['ansichten_datei'],'rb').read());assert d[:4]==b'MMA1';l=struct.unpack('<I',d[4:8])[0];AL=json.loads(d[8:8+l]);al=0;af=0;fremd=[]
+        for k in AL:
+            n=k['nu']*k['nv'];fe=np.frombuffer(d,'<u4',n,8+l+k['von']).reshape(k['nv'],k['nu']);da=fe<D.n;af+=int(((fe>=D.n)&(fe!=0xFFFFFFFF)).sum());al+=int(ndi.label(ndi.binary_fill_holes(da)&~da)[1])
+            eigen=D._wk[k['wand']];fremd.append(1-float(((fe[da]>=eigen['felder_von'])&(fe[da]<eigen['felder_von']+eigen['felder'])).mean()))
+        ohne=sum(1 for a_ in K['waende'] if D._wk[a_['wand']].get('selbst') and a_.get('bild') is None)
+        print('   Bilder von vorn für selbst gefundene Wände: %d, ohne Bild: %d | Löcher mitten im Bild: %d | Punkte mit falscher Feldnummer: %d | Anteil Nachbarnetze und Gelände im Bild im Mittel %d %%'%(len(AL),ohne,al,af,round(100*np.mean(fremd)) if fremd else 0))
+        if ohne or al or af:Mliste.append('Bilder von vorn')
     print('6. Datenmenge %.1f MB'%D.mb);print('FERTIG: ja' if not Mliste else 'FERTIG: nein, offen: '+', '.join(Mliste));return not Mliste
 if __name__=='__main__':sys.exit(0 if pruefen(int(sys.argv[1])) else 1)

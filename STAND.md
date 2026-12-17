@@ -5,7 +5,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | Schritt | Inhalt | Stand |
 |---|---|---|
 | 1 | Recherche nur für El Capitan, alle Routen in `daten/routen.json` (25) nach `recherche/FORMAT_RECHERCHE.md` | fertig am 17.12.2026, geprüft und Höhen berichtigt. Beim Start von Schritt 2 noch `haken` je Abschnitt nachtragen (siehe `recherche/FORMAT_RECHERCHE.md`) |
-| 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | gebaut am 17.12.2026, beide Nacharbeiten eingebaut. `widerspruch.py` meldet widerspruchsfrei. `pruefen.py` meldet wegen 2 Feldern noch `FERTIG: nein`, sie stehen in `massive/massiv_09_yosemite/offen.md` |
+| 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | fertig am 17.12.2026 mit allen drei Nacharbeiten. `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja` |
 | 3 | Recherche für den Mount Everest (17 Routen) und Bau der Khumbu-Gegend (Nr. 1) | wartet auf Freigabe |
 | 4 | Danach immer ein Massiv auf einmal, erst Recherche, dann Bau | wartet auf Freigabe |
 
@@ -18,7 +18,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 
 ## Verfahren und Ansicht (seit Schritt 2)
 
-- `sh verfahren/bau.sh NN` baut ein Massiv von vorn bis zu beiden Prüfungen (`pruefen.py` und `widerspruch.py`). Yosemite dauert rund 9 Minuten und braucht 36 MB. Je Massiv gibt es nur `verfahren/konfig/massiv_NN.json` und die Recherche.
+- `sh verfahren/bau.sh NN` baut ein Massiv von vorn bis zu beiden Prüfungen (`pruefen.py` und `widerspruch.py`). Yosemite dauert rund 4 Minuten und braucht 39 MB. Je Massiv gibt es nur `verfahren/konfig/massiv_NN.json` und die Recherche.
 - Gelände ist ein Netz von oben. Jede Wand ab rund 70 Grad und 80 m Höhe bekommt zusätzlich ein Wandnetz von vorn. Das Verfahren findet diese Wände selbst, eine Fußlinie von Hand in der Konfig brauchen nur Wände mit recherchierten Routen. Felder, Routen und die Wand von vorn in der Ansicht benutzen dasselbe Wandnetz.
 - `ansicht/` ist die gemeinsame Ansicht (siehe `ansicht/LIESMICH.md`). Sie kann Anschauen, Route malen (am Berg und in der Wand von vorn), Routenliste, Farbe nach Schwierigkeit oder Gefahr, frei oder mit Haken, Wissen, Tageszeit, Neuschnee, zweite Farbreihe.
 - Das private Artifact mit der Ansicht hat die Kennung `bfb36060-3187-4733-95f1-e59002ab7020`. Für ein neues Massiv `python3 ansicht/packen.py` laufen lassen und dasselbe Artifact um die neuen Dateien ergänzen, dann bleibt es bei einem Link.
@@ -26,25 +26,28 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 
 ## Nacharbeit zu Schritt 2 (17.12.2026)
 
-Drei Aufträge. Erstens Form der Felder, zweitens Grat, Wasser, Schlitz und die Angaben bis 1962, drittens Widersprüche, Wandnetze für alle hohen Wände, spiegelglatter Fels und die Feldkarte. Die Regeln stehen in `REGELN.md` (Abschnitt 2 und 8) und `verfahren/BAUPLAN.md`. Gerechnet wird in `verfahren/bau.py` und `form.py`, geprüft in `pruefen.py` (Punkt 7) und `widerspruch.py`.
+Vier Aufträge. Erstens Form der Felder, zweitens Grat, Wasser, Schlitz und die Angaben bis 1962, drittens Widersprüche, Wandnetze für alle hohen Wände, spiegelglatter Fels und die Feldkarte, viertens keine Wand zu leicht, spiegelglatt ab 70 Grad, schmale Arme und die Ansicht von vorn. Die Regeln stehen in `REGELN.md` (Abschnitt 2 und 8) und `verfahren/BAUPLAN.md`. Gerechnet wird in `verfahren/bau.py` und `form.py`, geprüft in `pruefen.py` (Punkt 7) und `widerspruch.py`.
 
-| Zahl im Yosemite-Tal | Stand 8f4c1c4 | jetzt |
-|---|---|---|
-| Felder mit mindestens einem Widerspruch | 6.364 von 75.854 | 0 von 82.591 |
-| Wandnetze von vorn | 1 (El Capitan) | 481, davon 480 selbst gefunden, 1,23 Millionen Punkte, rund 21.900 Felder |
-| Felder höher als 110 m | 90 | 0 |
-| Steile Felder mit unter 5 m Höhe (einzelne Zellen in der Wand) | 2.686 | 0 |
-| Nachbarfelder, zwischen denen über 15 m Höhe fehlen | 4.978 | 0 |
-| Gratfelder im Wandnetz, Gratfelder über 110 m | 69 und 5 | 0 und 0 |
-| Kleine Wasserflecken in einem anderen Feld | rund 100 | 0 |
-| Felder in Feldern | 0 | 0 |
-| Zu schmale oder zu lange Felder | 29 | 2, beide in kleinen selbst gefundenen Netzen am Leaning Tower |
-| Schlitze und Löcher in der Wand von vorn am El Capitan | 1 Schlitz | 0 |
-| Bauzeit und Datenmenge | rund 5 Minuten, 29 MB | rund 9 Minuten, 36 MB |
+| Zahl im Yosemite-Tal | Stand 8f4c1c4 | Stand 6eb51ea | jetzt |
+|---|---|---|---|
+| Felder mit mindestens einem Widerspruch | 6.364 von 75.854 | 0 | 0 von 82.421 |
+| Wände ab 150 m, durch die ein zu leichter Weg führt | nicht geprüft | 119 von 263 | 0 |
+| Wandnetze von vorn | 1 (El Capitan) | 481 | 460, 1,22 Millionen Punkte, rund 21.669 Felder |
+| Felder höher als 110 m | 90 | 0 | 0 |
+| Gratfelder im Wandnetz, Gratfelder über 110 m | 69 und 5 | 0 und 0 | 0 und 0 |
+| Kleine Wasserflecken in einem anderen Feld | rund 100 | 0 | 0 |
+| Felder in Feldern | 0 | 0 | 0 |
+| Zu schmale oder zu lange Felder | 29 | 2 | 0 |
+| Schlitze und Löcher in der Wand von vorn am El Capitan | 1 Schlitz | 0 | 0 |
+| Bilder von vorn für selbst gefundene Wände, Löcher darin | keine | keine | 103, 0 Löcher |
+| Bauzeit und Datenmenge | rund 5 Minuten, 29 MB | rund 9 Minuten, 36 MB | rund 4 Minuten, 39 MB |
 
+- **Keine Wand zu leicht.** 115 Wände wurden gesperrt, dafür sind 191 Felder glatter geworden (bei rund 21.700 Feldern in Wandnetzen). In 12 Wänden blieb sonst kein freier Weg, dort hat ein Feld genau den Vergleichswert bekommen. Jetzt hat in 213 Wänden der leichteste freie Weg genau den Vergleichswert, in 27 ist er von Natur aus schwerer (die blieben unverändert), in keiner leichter. Half Dome Nordwestwand hat einen Weg mit 8.
+- Die Sonderregel für spiegelglatt zwischen 70 und 75 Grad ist wieder heraus. Arme unter 5 Säulen Breite gehören nicht mehr ins Wandnetz.
+- Die Ansicht von vorn zeigt bei selbst gefundenen Wänden jetzt auch die Nachbarnetze und das Gelände (`waende/ansichten.mmw`, siehe `FORMAT.md`). `pruefen.py` zählt Löcher in diesen Bildern.
+- Aus der Stichprobe kam noch eine Regel in `widerspruch.py` dazu (ein Riss kann nicht spiegelglatt sein), es sind jetzt 36.
 - Die Wandnetze stehen jetzt alle in einer Datei (`waende/netze.mmw`), siehe `FORMAT.md`.
 - In `widerspruch.py` ist ein Rechenfehler behoben (bei Steilheit 0 lief die Zahl unter 0 durch und meldete einen falschen Fehler). Die Regel selbst ist unverändert. Dazu kam eine neue Regel aus der Stichprobe (zu viele Verschneidungen in Wandnetzen).
-- Zwei Regeln widersprechen sich bei spiegelglattem Fels zwischen 70 und 75 Grad. Die eine verlangt frei 9 oder 10, die andere erlaubt dort höchstens 8. Das Verfahren vergibt in diesem Bereich deshalb kein „spiegelglatt“.
 - Recherche El Capitan hat je Route `rang_bis_1962` und `frei_bis_1962` (`recherche/massiv_09/bis_1962_nachtragen.py`). Nose und Salathé Wall Rang 4, Dihedral Wall Rang 3, alle drei nicht frei. East Buttress bleibt leer, weil der Ablauf nirgends gelesen wurde. Alle anderen Routen sind erst nach 1962 begangen worden.
 - Die Angabe `haken` in der Recherche ist für Risse und Verschneidungen auf höchstens 2 gesetzt.
 
@@ -70,7 +73,7 @@ Nr. ist die Nummer aus `daten/massivliste.json`.
 | 6 | Berner Alpen | offen | | | |
 | 7 | Walliser Alpen | offen | | | |
 | 8 | Dolomiten | offen | | | |
-| 9 | Yosemite-Tal | gebaut, widerspruchsfrei, `pruefen.py` meldet noch 2 zu lange Felder | 82.591 | 7, 17, 1 (nur El Capitan) | 2 zu lange Felder am Leaning Tower, Ansicht der selbst gefundenen Wände von vorn ist an den Rändern gezackt, siehe `offen.md` |
+| 9 | Yosemite-Tal | fertig, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 82.421 | 7, 17, 1 (nur El Capitan) | Vergleichswerte der Wände außer El Capitan und Half Dome sind aus der Steilheit geschätzt, siehe `offen.md` |
 | 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
 | 11 | Annapurna | offen | | | |
 | 12 | Dhaulagiri | offen | | | |

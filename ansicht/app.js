@@ -114,6 +114,7 @@ async function ladeMassiv(e){
  await Promise.all(py.vorhanden[st.stufe].map(async([X,Y])=>{const k=await holKachel(st.stufe,X,Y);for(let i=0;i<513;i++){const gi=Y*512+i;if(gi>=st.ny)break;for(let j=0;j<513;j++){const gj=X*512+j;if(gj>=st.nx)break;S.gh[gi*st.nx+gj]=k.h[i*513+j]}}}));
  schatten();
  S.fest=[];if((K.wandnetze||[]).length)for(const w of await ladeWaende(O+(K.wandnetze_datei||'waende/netze.mmw'))){wandnetze.push(w);if(!w.selbst)S.fest.push(w.box)}
+ S.ansichten=K.ansichten_datei?await ladeAnsichten(O+K.ansichten_datei):[];
  $('quellen').textContent=(K.hinweise||[]).join(' · ');liste();legende();wandwahl();
  const g=K.groesse,ziel0=K.waende&&K.waende[0]?K.waende[0].mitte:[g[0]/2,g[1]/2,(K.zmin+K.zmax)/2];
  strg.target.set(ziel0[0],ziel0[2],ziel0[1]);kam.position.set(ziel0[0]-2200,ziel0[2]+900,ziel0[1]+4200);strg.update();orteBauen();neu();
@@ -159,6 +160,11 @@ function lod(){if(!S.K)return;const py=S.K.pyramide,max=py.stufen.length-1,c=kam
  if(kacheln.size>(mobil?40:90)){const alt=[...kacheln.values()].filter(k=>k.z==='da'&&!k.mesh.visible&&k.st>1).sort((a,b)=>a.zuletzt-b.zuletzt);for(const k of alt.slice(0,kacheln.size-(mobil?40:90))){k.weg();kacheln.delete(k.st+'_'+k.X+'_'+k.Y)}}}
 S.bildCache=new Map();
 // ---------- Wandnetz ----------
+// Mittelpunkte der Felder in einem Wandbild
+function mitten(k){const {nu,nv}=k,cu=new Map();for(let v=0;v<nv;v++)for(let u2=0;u2<nu;u2++){const i=v*nu+u2;if(!k.g[i])continue;let e=cu.get(k.feld[i]);if(!e){e=[0,0,0,u2,u2,v,v];cu.set(k.feld[i],e)}e[0]+=u2;e[1]+=v;e[2]++;e[3]=Math.min(e[3],u2);e[4]=Math.max(e[4],u2);e[5]=Math.min(e[5],v);e[6]=Math.max(e[6],v)}return cu}
+// Bilder von vorn fuer selbst gefundene Waende (MMA1): das eigene Netz, dazu die Nachbarnetze und das Gelaende aus derselben Richtung
+async function ladeAnsichten(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.getUint32(4,true),liste=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l)));
+ for(const k of liste){const n=k.nu*k.nv,o=8+l+k.von;k.kurz=k.wand;k.feld=new Uint32Array(b.slice(o,o+4*n));k.steil=new Uint8Array(b.slice(o+4*n,o+5*n));k.g=new Uint8Array(n);for(let i=0;i<n;i++)k.g[i]=k.feld[i]<S.n?1:0}return liste}
 // alle Wandnetze eines Massivs stehen in einer Datei (MMW2), es koennen Hunderte sein
 async function ladeWaende(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.getUint32(4,true),liste=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l))),aus=[];
  for(const k of liste){const n=k.nu*k.nv,o=8+l+k.von;
@@ -239,7 +245,7 @@ function legende(){const e=$('legende'),p=pal();if(S.farbe===0)e.innerHTML=[1,2,
 // ---------- Wand von vorn (abgewickelt, dieselben Felder) ----------
 let WV={w:null,z:1,x:0,y:0,bild:null};
 function wandwahl(){const s=$('wwahl');s.innerHTML='';(S.K.waende||[]).forEach((w,i)=>{const o=document.createElement('option');o.value=i;o.textContent=w.name;s.appendChild(o)});$('vorn').style.display=(S.K.waende||[]).length?'':'none'}
-function wandAuf(i){$('wwahl').value=i;const a=S.K.waende[i],w=wandnetze.find(x=>x.kurz===a.wand);if(!w)return;WV.w=w;WV.a=a;$('wand').style.display='block';const c=$('wc');c.width=c.clientWidth*devicePixelRatio;c.height=c.clientHeight*devicePixelRatio;
+function wandAuf(i){$('wwahl').value=i;const a=S.K.waende[i];let w=wandnetze.find(x=>x.kurz===a.wand);if(!w)return;const b=a.bild!=null&&S.ansichten?S.ansichten[a.bild]:null;if(b){if(!b.mitte)b.mitte=mitten(b);w=b}WV.w=w;WV.a=a;$('wand').style.display='block';const c=$('wc');c.width=c.clientWidth*devicePixelRatio;c.height=c.clientHeight*devicePixelRatio;
  const u0=Math.max(0,(a.s[0]-w.s0)/w.ds),u1=Math.min(w.nu,(a.s[1]-w.s0)/w.ds);WV.z=Math.min(c.width/((u1-u0)*1.04),c.height/(w.nv*1.15));WV.x=-u0*WV.z+(c.width-(u1-u0)*WV.z)/2;WV.y=c.height*.1;S.wandAlt=true;S.wandNeu=true;orte()}
 function wandBild(){const w=WV.w,{nu,nv}=w,m=3,W=nu*m,H=nv*m,c=WV.bild||(WV.bild=document.createElement('canvas'));c.width=W;c.height=H;const x=c.getContext('2d'),im=x.createImageData(W,H),d=im.data,F=S.F,n=S.n,zust=S.zustDat,gz=S.zustand;
  const idv=(u,v)=>{u=Math.min(Math.max(u,0),nu-1);v=Math.min(Math.max(v,0),nv-1);const i=v*nu+u;return w.g[i]?w.feld[i]:-1};

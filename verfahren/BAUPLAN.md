@@ -73,16 +73,27 @@ Gilt für jedes Massiv, abschalten nur mit `"waende_auto": false` in der Einstel
 
 1. **Finden.** Alle Zellen ab 65 Grad, die noch kein Wandnetz zeigt, zu Stücken verbinden. Ein Stück zählt als Wand, wenn es mindestens 80 m Höhenunterschied hat.
 2. **Aufteilen nach Blickrichtung.** In jedem Stück die häufigste Richtung der geglätteten Flächennormale suchen, alles bis 50 Grad daneben gehört dazu, dann die nächste Richtung. Jeder zusammenhängende Teil ab 40 Zellen ist ein Wandstück.
-3. **Netz von vorn.** Das Wandstück wird gerade von vorn angeschaut. Die Säulen stehen alle 4 m nebeneinander und laufen gleich gerichtet in den Berg, sie können sich also nie kreuzen. Je Säule wird wie bei der Wand von Hand der steile Teil gesucht (im Mittel über 55 Grad, mindestens 24 m hoch). Kerben bis 3 Säulen Breite werden bis zur Höhe der Nachbarn aufgefüllt. Zipfel unter 12 m Breite fallen weg, daraus kann nie ein Feld von 10 m Breite werden.
+3. **Netz von vorn.** Das Wandstück wird gerade von vorn angeschaut. Die Säulen stehen alle 4 m nebeneinander und laufen gleich gerichtet in den Berg, sie können sich also nie kreuzen. Je Säule wird wie bei der Wand von Hand der steile Teil gesucht (im Mittel über 55 Grad, mindestens 24 m hoch). Kerben bis 3 Säulen Breite werden bis zur Höhe der Nachbarn aufgefüllt. Arme unter 5 Säulen Breite (20 m) und Zipfel unter 3 Punkten Höhe fallen weg, sie bleiben Gelände oder kommen zum Nachbarnetz.
 4. **Nichts doppelt.** Große Stücke zuerst. Was schon ein anderes Netz zeigt, lässt das nächste weg. Von jedem Netz bleibt nur das größte zusammenhängende Stück, es braucht mindestens 150 Punkte, 6 Säulen und eine Säule von 80 m.
 5. **Drei Durchgänge.** Danach wird noch zweimal nach steilen Zellen gesucht, die übrig geblieben sind (zweite Wandstufe hinter einer Kante, Nischen, Seitenwände). Die Blickrichtung kommt dabei aus einer weniger geglätteten Normale (6, dann 2, dann 1 Gitterschritt), sonst bekommt eine schmale Seitenwand die Richtung der großen Wand daneben und wird nur von der Kante gesehen. Ein Wandstück zählt auch mit wenigen Zellen, wenn seine Fläche von vorn mindestens 2.400 m² hat, denn eine senkrechte Wand hat von oben fast keine Fläche. Jeder Punkt wird am Ende genau auf die Geländefläche nachgezogen.
 6. **Maske.** Was ein Netz abdeckt, gehört dessen Feldern. Fast senkrechte Zellen direkt am Rand eines Netzes (über 40 m Höhe in einer Zelle) und Inseln unter 40 Zellen zwischen den Netzen gehören auch dazu. Rinnen bis rund 15 m Breite zwischen zwei Netzen ebenso. `maske.png` hat zwei Stufen, 255 heißt die Ansicht blendet das Gelände darunter aus, 160 heißt es gehört nur zum Netz.
-7. **Namen.** Nächster Gipfel der Massivliste und Himmelsrichtung, zum Beispiel „Half Dome, Nordwestwand“. In der Liste „Wand von vorn“ stehen nur Netze ab 2.500 Punkten.
+7. **Namen.** Nächster Gipfel der Massivliste und Himmelsrichtung, zum Beispiel „Half Dome, Nordwestwand“. Kein Name kommt doppelt vor, auch nicht mit einer Wand von Hand. In der Liste „Wand von vorn“ stehen nur Netze ab 2.500 Punkten. Jede davon bekommt ein Bild von vorn (`ansicht_bild`), das auch die Nachbarnetze und das Gelände aus derselben Richtung zeigt, siehe `FORMAT.md`.
 
 8. **Streifen am Netz.** Ein steiler Geländestreifen direkt an einem Netz, der auch nach dem Formen zu schmal, zu lang oder zu hoch ist (ab 40 Grad oder ohne jeden Nachbarn im Gelände), gehört zum Netz. Ein Geländefeld, das ganz in einem Feld eines Netzes steckt, ebenso.
 9. **Nachbarn.** Felder eines Netzes grenzen an das Gelände und an andere Netze über die Nähe im Raum (bis 12 m) und zusätzlich über das Gitter von oben. Wem die Zellen unter einem Netz gehören, der grenzt an das Feld der Nachbarzelle, wenn zwischen beiden Feldern höchstens 15 m Höhe fehlen.
 
 Im Yosemite-Tal sind das rund 480 Netze mit 1,2 Millionen Punkten, die Suche dauert unter 30 Sekunden.
+
+## Keine Wand zu leicht (`bau.py`, `waende_sperren`, letzter Schritt)
+
+Regel aus REGELN Abschnitt 8, Punkt 10. Läuft für jedes Massiv von selbst, nachdem Felder, Werte und Nachbarn fertig sind.
+
+1. Je Wandnetz ab 150 m Höhe den Vergleichswert holen, genau wie `widerspruch.py` (Konfig `leichteste_frei`, sonst leichteste echte Route in der Wand, sonst geschätzt aus der mittleren Steilheit).
+2. Den leichtesten freien Weg von unten nach oben suchen. Ist seine schwerste Stelle mindestens so schwer wie der Vergleichswert, bleibt die Wand, wie sie ist.
+3. Sonst das kleinste Band von Feldern suchen, das alle zu leichten Wege trennt (kleinster Schnitt im Netz der zu leichten Felder). Felder auf echten Routen und belegte Bänder sind nie Teil des Bands. Zwischen Rissen ist die Sperre billiger als auf einem Riss, so liegen die glatten Zonen zwischen den Rissen.
+4. Felder des Bands ab 70 Grad werden spiegelglatt (frei 9 oder 10, `haken` 4). Wo die Wand flacher ist, werden die Griffe nur so viel schlechter wie nötig. Ein Feld, das dadurch kein Riss mehr sein kann, heißt danach Platte oder Steile Wand.
+5. Gibt es danach keinen freien Weg mit dem Vergleichswert mehr, bekommt ein Feld des Bands genau diesen Wert und bleibt als Durchschlupf, am liebsten an einem Riss.
+6. Der Bau schreibt, wie viele Wände und Felder geändert wurden und welche Wände sich nicht sperren ließen (ein zu leichter Weg nur über echte Routen, Bänder oder zu flache Felder).
 
 ## Form der Felder (`form.py`, nach Schritt 4)
 
@@ -101,7 +112,7 @@ Dieselben Regeln benutzen `bau.py` und `pruefen.py` (REGELN Abschnitt 2, Konzept
 
 ## Werte, die zusammenpassen müssen (`widerspruch.py`)
 
-- Spiegelglatter Fels ab 70 Grad ist abseits echter Routen frei 9 (bis 82 Grad) oder 10 und hat `haken` 4. Zwischen 70 und 75 Grad vergibt das Verfahren kein „spiegelglatt“, weil dort die Regel zur Steilheit höchstens 8 erlaubt.
+- Spiegelglatter Fels ab 70 Grad ist abseits echter Routen frei 9 (bis 82 Grad) oder 10 und hat `haken` 4.
 - Riss und Verschneidung haben höchstens `haken` 2. Leichter Fels hat höchstens Wert 5 und 75 Grad, sonst heißt das Feld Platte oder Steile Wand.
 - Ein Dach aus der Recherche hat mindestens 95 Grad, das Höhenmodell zeigt keine Dächer. Ein belegter Lagerplatz oder ein Band hat höchstens 35 Grad, das Höhenmodell zeigt keine schmalen Bänder.
 - Wald, Wiese, Geröll und Moräne gibt es nur bis 65 Grad, Wege und Gehgelände nur bis 50 Grad.

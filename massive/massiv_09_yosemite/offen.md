@@ -1,14 +1,16 @@
 # Yosemite-Tal (Nr. 9), was geschätzt ist und was fehlt
 
-Stand 17.12.2026 nach beiden Nacharbeiten. Die Prüfungen stehen in `pruefung.txt` und `widerspruch.txt`. 82.591 Felder, davon rund 21.900 in 481 Wandnetzen, 25 echte Routen am El Capitan.
+Stand 17.12.2026 nach allen Nacharbeiten. Die Prüfungen stehen in `pruefung.txt` und `widerspruch.txt`. 82.421 Felder, davon rund 21.669 in 460 Wandnetzen, 25 echte Routen am El Capitan.
 
-## Offen aus den Prüfungen
-- **Zwei zu lange Felder**, deshalb meldet `pruefen.py` noch `FERTIG: nein`. Beide liegen in kleinen selbst gefundenen Wandnetzen am Leaning Tower.
-  - Feld im Netz „Leaning Tower, Nordostwand 9“ bei x 2036, y 7766, 1578 bis 1638 m, rund 17 m breit und 58 m lang.
-  - Feld im Netz „Leaning Tower, Südwand 2“ bei x 2220, y 7617, 1638 bis 1678 m, rund 14 m breit und 43 m lang.
-  - Grund: Beide Netze haben dort einen Arm von nur 3 Säulen Breite. Als ein Feld ist der Arm zu lang. Teilt man ihn, hängt das untere Stück nur noch an einem einzigen Feld und gilt als Feld im Feld, denn unter dem Arm fehlen mehr als 15 m Wand bis zum nächsten Geländefeld. Die Regeln „nicht zu lang“ und „keine Felder in Feldern“ lassen sich dort nicht zugleich halten. Versucht wurden Nachbarn über das Gitter von oben (erst bis 8 m, dann bis 15 m fehlende Höhe) und das Teilen des Felds drumherum.
-- **Ansicht von vorn bei selbst gefundenen Wänden.** Ein Netz zeigt nur, was kein größeres Netz daneben schon zeigt. Von vorn sieht eine solche Wand deshalb an den Rändern gezackt aus und kann gerade Schnittkanten zum Nachbarnetz haben. `pruefen.py` zählt dort 63 Kerben und 3 Löcher. Am Berg selbst gibt es keine Lücken, dort schließt das Nachbarnetz an. Die Wand von Hand (El Capitan) hat 0 Schlitze und 0 Löcher.
-- **Hinweise aus `widerspruch.py`** (keine Fehler). Rund 55 Felder, deren Nachbarn alle mindestens 4 Punkte leichter oder schwerer sind (meist Felder auf einer Route mitten in leichtem Gelände oder umgekehrt), und rund 62 seltene Kombinationen.
+## Stand der Prüfungen
+- `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja` (36 Regeln, Selbsttest 33 von 33).
+- **Hinweise aus `widerspruch.py`** (keine Fehler). 50 Felder, deren Nachbarn alle mindestens 4 Punkte leichter oder schwerer sind (meist glatte Sperren und Felder auf einer Route), und 65 seltene Kombinationen.
+- **Kerben an selbst gefundenen Netzen.** `pruefen.py` zählt an den Rändern der Netze selbst noch 45 Kerben. In der Ansicht von vorn fallen sie nicht mehr auf, weil dort das Nachbarnetz oder das Gelände anschließt.
+
+## Keine Wand zu leicht
+- Der Vergleichswert steht nur für El Capitan (leichteste echte Route, 7) und Half Dome Nordwestwand (Konfig, 8) fest. Für alle anderen Wände ist er aus der mittleren Steilheit geschätzt. Wer es für eine Wand besser weiß, trägt den Wert unter `leichteste_frei` in die Konfig ein.
+- 115 Wände wurden gesperrt, 191 Felder sind dafür glatter geworden. Ab 70 Grad sind das spiegelglatte Felder (frei 9 oder 10, nur mit Bohrhaken), darunter Felder mit schlechteren Griffen.
+- In 27 Wänden ist der leichteste freie Weg von Natur aus schwerer als der geschätzte Vergleichswert (6 oder 7 statt 5 oder 6). Die sind unverändert, das Verfahren macht keine Wand leichter.
 
 ## Gemessen oder belegt
 - Gelände aus USGS 3DEP (Lidar) auf einem 4-m-Gitter, Bild aus Sentinel-2, Wege und Wasser aus OpenStreetMap.
@@ -16,7 +18,7 @@ Stand 17.12.2026 nach beiden Nacharbeiten. Die Prüfungen stehen in `pruefung.tx
 - Auf den Feldern der 25 Routen stehen Schwierigkeit, Gelände, Griffe, Haken und Festigkeit aus der Recherche (Herkunft belegt). Die Lage der Linien ist geschätzt, siehe Recherche.
 
 ## Berechnet oder geschätzt
-- Schwierigkeit abseits der Routen aus Steilheit und Griffen (berechnet). Griffe und Haken abseits der Routen aus einem festen Muster senkrechter Risssysteme für Granit (geschätzt). Spiegelglatter Fels ab 76 Grad ist frei 9 oder 10 und geht nur mit Bohrhaken, das sind 46 Felder.
+- Schwierigkeit abseits der Routen aus Steilheit und Griffen (berechnet). Griffe und Haken abseits der Routen aus einem festen Muster senkrechter Risssysteme für Granit (geschätzt). Spiegelglatter Fels ab 70 Grad ist frei 9 oder 10 und geht nur mit Bohrhaken, das sind 199 Felder abseits der Routen.
 - Verschneidung heißt abseits der Routen ein Feld, das mindestens 2,5 m tiefer liegt als die Wand daneben und zum tiefsten Siebtel seines Netzes gehört.
 - Ein Dach aus der Recherche steht mit 95 Grad im Feld, ein belegtes Band mit höchstens 35 Grad. Das Höhenmodell zeigt beides nicht.
 - Untergrund (Fels, Geröll, Wiese, Wald) aus der Farbe des Satellitenbilds und der Steilheit (geschätzt).

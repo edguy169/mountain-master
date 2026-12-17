@@ -45,6 +45,7 @@ def regeln(D,f):
     F_('Haken-Angabe, obwohl der Fels unter 6 ist',(f.haken>0)&(f.fels<6),dict(haken=2,fels=3))
     F_('Spiegelglatt ab 70 Grad, aber nicht „nur mit Bohrhaken“ (ohne echte Route)',fels&~route&(g==5)&(f.steil>=70)&(f.haken!=4),dict(art=2,griffe=5,haken=1,fels=9,steil=85,routen=0))
     F_('Riss oder Verschneidung, aber kaum Risse oder nur Bohrhaken',ist('baustein','baustein','Riss','Verschneidung')&(f.haken>=3),dict(baustein='Riss',haken=4,fels=8))
+    F_('Riss oder Verschneidung, aber kleine Leisten oder spiegelglatt (ohne echte Route)',ist('baustein','baustein','Riss','Verschneidung')&~route&(g>=4),dict(baustein='Riss',griffe=5,routen=0,art=2,fels=5,steil=60,haken=0))      # gefunden beim Lesen der Stichprobe am 17.12.2026, nach dem Sperren zu leichter Wände
     # Gelaende
     F_('Steile Wand unter 60 Grad',ist('baustein','baustein','Steile Wand')&(f.steil<60),dict(baustein='Steile Wand',steil=30))
     F_('Dach oder Überhang unter 75 Grad',ist('baustein','baustein','Dach und Überhang')&(f.steil<75),dict(baustein='Dach und Überhang',steil=40))
