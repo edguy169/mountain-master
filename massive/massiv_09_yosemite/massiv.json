@@ -1,0 +1,407 @@
+{
+ "format": 1,
+ "nr": 9,
+ "name": "Yosemite-Tal",
+ "ordner": "massiv_09_yosemite",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32611,
+ "ursprung": [
+  264402.0,
+  4184798.0
+ ],
+ "groesse": [
+  17192.0,
+  9368.0
+ ],
+ "zmin": 1173.0794677734375,
+ "zmax": 3026.3671875,
+ "halbkugel": "N",
+ "hauptwind_grad": 250,
+ "baumgrenze": 2900,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 4.0,
+  "nx": 4299,
+  "ny": 2343
+ },
+ "pyramide": {
+  "kachel": 512,
+  "z0": 1160.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 32.0,
+    "nx": 538,
+    "ny": 293
+   },
+   {
+    "stufe": 1,
+    "res": 16.0,
+    "nx": 1075,
+    "ny": 586
+   },
+   {
+    "stufe": 2,
+    "res": 8.0,
+    "nx": 2150,
+    "ny": 1172
+   },
+   {
+    "stufe": 3,
+    "res": 4.0,
+    "nx": 4299,
+    "ny": 2343
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ]
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": ""
+ },
+ "maske": "gelaende/maske.png",
+ "wandnetze": [
+  "elcap"
+ ],
+ "waende": [
+  {
+   "name": "El Capitan, Südwestwand",
+   "wand": "elcap",
+   "mitte": [
+    3062.4,
+    5542.1,
+    1783.9
+   ],
+   "blick_grad": 45,
+   "breite": 640,
+   "hoehe": 948,
+   "s": [
+    -640,
+    0
+   ]
+  },
+  {
+   "name": "El Capitan, Südostwand",
+   "wand": "elcap",
+   "mitte": [
+    3569.4,
+    5610.7,
+    1722.8
+   ],
+   "blick_grad": 340,
+   "breite": 1100,
+   "hoehe": 892,
+   "s": [
+    0,
+    1100
+   ]
+  }
+ ],
+ "felder": 137787,
+ "felder_gelaende": 136023,
+ "routen": 25,
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "USGS 3DEP (Lidar, über den Bilddienst auf 4 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege und Wasser",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

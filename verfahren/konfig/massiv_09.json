@@ -1,0 +1,186 @@
+{
+ "nr": 9,
+ "name": "Yosemite-Tal",
+ "ordner": "massiv_09_yosemite",
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": [
+  37.7,
+  -119.672,
+  37.78,
+  -119.48
+ ],
+ "epsg": 32611,
+ "res": 4,
+ "hoehen": "usa",
+ "hoehen_name": "USGS 3DEP (Lidar, über den Bilddienst auf 4 m)",
+ "rgi": null,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "halbkugel": "N",
+ "hauptwind_grad": 250,
+ "baumgrenze": 2900,
+ "schneegrenze": 9999,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": [
+   {
+    "name": "Diorit der North America Wall",
+    "gestein": "Diorit",
+    "fest": 2,
+    "wand": "El Capitan",
+    "s": [
+     330,
+     480
+    ],
+    "z": [
+     1500,
+     2000
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "El Capitan",
+   "lat": 37.734,
+   "lon": -119.6377,
+   "z": 2307
+  },
+  {
+   "name": "Half Dome",
+   "lat": 37.746,
+   "lon": -119.5332,
+   "z": 2694
+  },
+  {
+   "name": "Sentinel Rock",
+   "lat": 37.7286,
+   "lon": -119.5936,
+   "z": 2145
+  },
+  {
+   "name": "Mount Watkins",
+   "lat": 37.7686,
+   "lon": -119.497,
+   "z": 2590
+  },
+  {
+   "name": "Middle Cathedral Rock",
+   "lat": 37.7128,
+   "lon": -119.6447,
+   "z": 2026
+  },
+  {
+   "name": "Washington Column",
+   "lat": 37.7487,
+   "lon": -119.5602,
+   "z": 1800
+  },
+  {
+   "name": "Lost Arrow Spire",
+   "lat": 37.7563,
+   "lon": -119.5941,
+   "z": 2114
+  },
+  {
+   "name": "Leaning Tower",
+   "lat": 37.7111,
+   "lon": -119.6469,
+   "z": 1787
+  }
+ ],
+ "waende": [
+  {
+   "name": "El Capitan",
+   "kurz": "elcap",
+   "recherche": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN",
+   "null_ecke": 7,
+   "fuss": [
+    [
+     37.74102,
+     -119.63866
+    ],
+    [
+     37.74047,
+     -119.63932
+    ],
+    [
+     37.73773,
+     -119.64103
+    ],
+    [
+     37.73519,
+     -119.64162
+    ],
+    [
+     37.73259,
+     -119.6419
+    ],
+    [
+     37.73072,
+     -119.6401
+    ],
+    [
+     37.72932,
+     -119.63824
+    ],
+    [
+     37.72852,
+     -119.63708
+    ],
+    [
+     37.72896,
+     -119.63514
+    ],
+    [
+     37.72954,
+     -119.63466
+    ],
+    [
+     37.7306,
+     -119.6342
+    ],
+    [
+     37.7311,
+     -119.63104
+    ],
+    [
+     37.73099,
+     -119.62786
+    ],
+    [
+     37.73086,
+     -119.62559
+    ],
+    [
+     37.7301,
+     -119.62443
+    ]
+   ],
+   "ansichten": [
+    {
+     "name": "El Capitan, Südwestwand",
+     "blick_grad": 45,
+     "s": [
+      -640,
+      0
+     ]
+    },
+    {
+     "name": "El Capitan, Südostwand",
+     "blick_grad": 340,
+     "s": [
+      0,
+      1100
+     ]
+    }
+   ]
+  }
+ ],
+ "markant": []
+}

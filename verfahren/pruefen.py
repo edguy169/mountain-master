@@ -1,0 +1,59 @@
+"""Schritt 6: liest ein Massiv nur ueber das gespeicherte Format und prueft es nach Abschnitt 8 der Regeln. python3 verfahren/pruefen.py NN"""
+import sys,os,json,gzip,struct,glob,numpy as np
+H=os.path.dirname(os.path.abspath(__file__))
+class Daten:
+    def __init__(s,nr):
+        I=json.load(open(os.path.join(H,'..','massive','index.json')));e=[x for x in I if x['nr']==nr][0];s.O=os.path.join(H,'..','massive',e['ordner'])+'/'
+        s.kopf=json.load(open(s.O+'massiv.json'));fj=json.load(open(s.O+'felder.json'));s.n=fj['n'];s.fj=fj;b=open(s.O+'felder.bin','rb').read();s.F={c['name']:np.frombuffer(b,'<'+c['typ'],s.n,c['von']) for c in fj['spalten']}
+        nj=json.load(open(s.O+'nachbarn.json'));s.N=np.frombuffer(open(s.O+'nachbarn.bin','rb').read(),[('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')],nj['n'])
+        s.routen=json.load(open(s.O+'routen.json'));s.orte=json.load(open(s.O+'orte.json'));s.mb=sum(os.path.getsize(f) for f in glob.glob(s.O+'**',recursive=True) if os.path.isfile(f))/1e6
+    def kachel(s,st,X,Y):
+        d=gzip.decompress(open(s.O+'gelaende/%d_%d_%d.mmk'%(st,X,Y),'rb').read());assert d[:4]==b'MMK1';n,_,z0,zs=struct.unpack('<HHff',d[4:16]);q=np.frombuffer(d,'<u2',n*n,16).reshape(n,n).astype(np.int64)
+        q[:,0]=np.cumsum(q[:,0])%65536;q=np.cumsum(q,1)%65536;return z0+q*zs,np.frombuffer(d,'<u4',n*n,16+2*n*n).reshape(n,n)
+    def wand(s,kurz):
+        d=gzip.decompress(open(s.O+'waende/%s.mmw'%kurz,'rb').read());assert d[:4]==b'MMW1';l=struct.unpack('<I',d[4:8])[0];k=json.loads(d[8:8+l]);n=k['nu']*k['nv'];o=8+l;sh=(k['nv'],k['nu'])
+        k['X']=np.frombuffer(d,'<f4',n,o).reshape(sh);k['Y']=np.frombuffer(d,'<f4',n,o+4*n).reshape(sh);k['g']=np.frombuffer(d,'u1',n,o+8*n).reshape(sh)>0;k['feld']=np.frombuffer(d,'<u4',n,o+9*n).reshape(sh);k['steil']=np.frombuffer(d,'u1',n,o+13*n).reshape(sh);return k
+def pruefen(nr):
+    D=Daten(nr);K=D.kopf;M=[];py=K['pyramide'];gesehen=np.zeros(D.n,bool);ohne=0;risse=0;punkte=0;fein=py['stufen'][-1]['stufe'];raender={}
+    for st,L in py['vorhanden'].items():
+        for X,Y in L:
+            z,f=D.kachel(int(st),X,Y);punkte+=f.size;ohne+=int((f==0xFFFFFFFF).sum())+int((f>=D.n).sum())
+            if int(st)==fein:gesehen[np.unique(f[f<D.n])]=True
+            raender[(int(st),X,Y)]=(z[:,0].copy(),z[:,-1].copy(),z[0].copy(),z[-1].copy(),f[:,0].copy(),f[:,-1].copy(),f[0].copy(),f[-1].copy())
+    for (st,X,Y),r in raender.items():
+        a=raender.get((st,X+1,Y))
+        if a is not None:risse+=int((np.abs(r[1]-a[0])>.05).sum())+int((r[5]!=a[4]).sum())
+        a=raender.get((st,X,Y+1))
+        if a is not None:risse+=int((np.abs(r[3]-a[2])>.05).sum())+int((r[7]!=a[6]).sum())
+    wp=0;naht=0
+    zf={}
+    for k in K.get('wandnetze',[]):
+        W=D.wand(k);g=W['g'];wp+=int(g.sum());ohne+=int((W['feld'][g]>=D.n).sum());gesehen[np.unique(W['feld'][g])]=True
+        # Naht: jeder Randpunkt des Wandnetzes muss auf der Gelaendeflaeche liegen (Hoehe zwischen den vier Gitterpunkten ringsum, 3 m Spiel)
+        res=K['raster']['res'];rd=g.copy();rd[1:-1,1:-1]&=~(g[:-2,1:-1]&g[2:,1:-1]&g[1:-1,:-2]&g[1:-1,2:]);vv,uu=np.nonzero(rd);hz=W['h0']+vv*W['dh']
+        for x,y,h in zip(W['X'][vv,uu],W['Y'][vv,uu],hz):
+            i,j=int(y/res),int(x/res);key=(i//512,j//512)
+            if key not in zf:zf[key]=D.kachel(fein,key[1],key[0])[0]
+            q=zf[key][i%512:i%512+2,j%512:j%512+2]
+            if not(q.min()-W['dh']-3<=h<=q.max()+W['dh']+3):naht+=1
+    nie=int((~gesehen).sum())
+    a,b=D.N['a'].astype(np.int64),D.N['b'].astype(np.int64);grad=np.bincount(np.r_[a,b],minlength=D.n);allein=int((grad==0).sum())
+    from scipy.sparse import coo_matrix;from scipy.sparse.csgraph import connected_components
+    nc=connected_components(coo_matrix((np.ones(len(a)),(a,b)),shape=(D.n,D.n)),directed=False)[0]
+    print('1. Felder %d, Punkte im Gelände %d, Punkte in Wandnetzen %d'%(D.n,punkte,wp));print('   Punkte ohne Feld: %d | Felder, die nirgends vorkommen: %d | Felder ohne Nachbarn: %d | Stücke: %d | Risse an Kachelrändern: %d | Randpunkte der Wandnetze neben der Geländefläche: %d'%(ohne,nie,allein,nc,risse,naht))
+    if ohne or nie or allein or nc!=1 or risse or naht:M.append('Felder oder Nähte')
+    g_ok=True
+    for o in D.orte:
+        if o['art']=='gipfel':
+            d=abs(o['hoehe_modell']-o['hoehe_echt']);print('2. Gipfel %-24s echt %5.0f Modell %5.0f %s'%(o['name'],o['hoehe_echt'],o['hoehe_modell'],'' if d<=30 else 'ZU WEIT'));g_ok&=d<=30
+    if not g_ok:M.append('Gipfelhöhen')
+    nb=set(zip(a.tolist(),b.tolist()));bad=0;st={'A':0,'B':0,'C':0}
+    for r in D.routen:
+        k=r['felder'];br=sum(1 for x,y in zip(k,k[1:]) if (min(x,y),max(x,y)) not in nb);mx=int(D.F['fels'][k].max());st[r.get('stufe','C')]=st.get(r.get('stufe','C'),0)+1
+        if br or mx!=r['wert_fels']:bad+=1;print('   Route %s: Lücken in der Kette %d, schwerstes Feld %d, Grad %s'%(r['name'],br,mx,r['wert_fels']))
+    print('3. Routen %d (belegt %d, teilweise %d, geschätzt %d), davon fehlerhaft %d'%(len(D.routen),st['A'],st['B'],st['C'],bad))
+    if bad:M.append('Routen')
+    lg=[o for o in D.orte if o.get('lager') is not None and o['lager']>=2];lb=[o['name'] for o in lg if D.F['lager'][o['feld']]<2];print('4. Bekannte Lagerplätze %d, davon im Feld zu klein eingetragen %d %s'%(len(lg),len(lb),lb[:5]))
+    if lb:M.append('Lagerplätze')
+    print('6. Datenmenge %.1f MB'%D.mb);print('FERTIG: ja' if not M else 'FERTIG: nein, offen: '+', '.join(M));return not M
+if __name__=='__main__':sys.exit(0 if pruefen(int(sys.argv[1])) else 1)
