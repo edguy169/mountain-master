@@ -1,0 +1,156 @@
+{
+ "stand": "v160, P141, Vorschlag",
+ "jahre": [
+  1963,
+  1970,
+  1980,
+  1990,
+  2000,
+  2010,
+  2020
+ ],
+ "stufen": {
+  "voll": "alles aus ausruestung.json",
+  "halb": "was es vor zehn Jahren im vollen Markt gab, gleicher Preis",
+  "gebraucht": "nur Seil, Steigeisen, Eispickel, Steigklemmen, Schlafsack, Biwaksack, Modelle von vor zehn Jahren, angeschlagen, halber Preis",
+  "nichts": "alles mitbringen oder bestellen"
+ },
+ "quelle": "resource_market_availability.json (Alpha 0.6), Spalte MATERIAL. Nepal neu von Indien getrennt",
+ "regionen": {
+  "Westeuropa": [
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Nordamerika": [
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Japan": [
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Ozeanien": [
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Osteuropa": [
+   "halb",
+   "halb",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Sowjetunion": [
+   "halb",
+   "halb",
+   "voll",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Südamerika": [
+   "halb",
+   "halb",
+   "halb",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Indien": [
+   "halb",
+   "halb",
+   "halb",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Nepal": [
+   "nichts",
+   "gebraucht",
+   "halb",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "China mit Tibet": [
+   "gebraucht",
+   "halb",
+   "halb",
+   "voll",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Pakistan": [
+   "gebraucht",
+   "gebraucht",
+   "halb",
+   "halb",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Afghanistan": [
+   "gebraucht",
+   "gebraucht",
+   "gebraucht",
+   "halb",
+   "halb",
+   "voll",
+   "voll"
+  ],
+  "Afrika": [
+   "gebraucht",
+   "halb",
+   "halb",
+   "halb",
+   "voll",
+   "voll",
+   "voll"
+  ],
+  "Arktis": [
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts"
+  ],
+  "Antarktis": [
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts"
+  ]
+ }
+}
