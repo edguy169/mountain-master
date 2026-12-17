@@ -1,0 +1,142 @@
+# Format der Massivdaten (gilt für alle Massive)
+
+Festgelegt am Everest, Stand v1. Ansicht (`ansicht/`) und Verfahren (`verfahren/`) halten sich beide genau daran. Wer das Format ändert, ändert diese Datei, die Ansicht und das Prüfprogramm im selben Zug.
+
+Alle Längen in Metern. Koordinaten im UTM-Netz der Gegend. Lokale Koordinaten zählen ab der linken oberen Ecke des Massivs, x nach Osten, y nach Süden, z ist die Höhe über dem Meer. Alle Binärdateien sind Little Endian.
+
+## Ordner
+
+```
+massive/index.json                       Liste aller fertigen Massive für die Auswahl in der Ansicht
+massive/massiv_NN_name/massiv.json       Kopf
+massive/massiv_NN_name/felder.json       Beschreibung der Spalten, Verzeichnis der Abkürzungen, Hütten
+massive/massiv_NN_name/felder.bin        Die Spalten selbst, eine nach der anderen
+massive/massiv_NN_name/nachbarn.json     Kopf der Nachbarliste
+massive/massiv_NN_name/nachbarn.bin      Paare von Feldern
+massive/massiv_NN_name/routen.json       Alle Routen
+massive/massiv_NN_name/orte.json         Gipfel, Scharten, Hütten, Lagerplätze, markante Stellen
+massive/massiv_NN_name/offen.md          Was geschätzt ist und was fehlt
+massive/massiv_NN_name/gelaende/         Kacheln mit Höhen, Feldkarte und Bild
+```
+
+`name` ist klein geschrieben, ohne Umlaute und Leerzeichen, zum Beispiel `massiv_01_everest`.
+
+## massive/index.json
+
+```
+[{"nr":1,"ordner":"massiv_01_everest","name":"Everest-Gegend, Khumbu","art":"Massiv","welle":1,
+  "felder":123456,"routen":79,"mb":41.2,"version":1}]
+```
+
+## massiv.json
+
+```
+{"format":1,"nr":1,"name":"Everest-Gegend, Khumbu","ordner":"massiv_01_everest","art":"Massiv","version":1,
+ "epsg":32645,"ursprung":[x_utm_links, y_utm_oben],"groesse":[breite_m, hoehe_m],
+ "zmin":2500.0,"zmax":8849.0,
+ "halbkugel":"N","hauptwind_grad":270,"baumgrenze":4000,"schneegrenze":5600,
+ "raster":{"res":10.0,"nx":4400,"ny":4400},
+ "pyramide":{"kachel":512,"stufen":[{"stufe":0,"res":80.0,"nx":550,"ny":550}, ... ,{"stufe":3,"res":10.0,"nx":4400,"ny":4400}],
+             "vorhanden":{"0":[[0,0],[1,0],...],"1":[...]}},
+ "bild":{"res":10.0,"bis_stufe":3,"quelle":"Sentinel-2 L2A","datum":"2019 bis 2025, Oktober und November"},
+ "waende":[{"name":"Lhotse Südwand","mitte":[x,y,z],"blick_grad":0,"breite":4000,"hoehe":3300}],
+ "felder":123456,"routen":79,
+ "quellen":[{"was":"Höhen","name":"NASA HMA 8 m","anteil":0.93,"datum":"2002 bis 2016"},{"was":"Höhen","name":"Copernicus GLO-30"}, ...],
+ "hinweise":["Copernicus (ESA, DLR, Airbus)", ...]}
+```
+
+- `raster` ist das feinste Gitter. Darauf sind die Felder gerechnet. Punkt (i, j) liegt bei x = i mal res, y = j mal res.
+- `blick_grad` einer Wand ist die Richtung, in die man schaut, wenn man vor der Wand steht (0 heißt, man schaut nach Norden, also auf eine Südwand).
+
+## Kacheln in gelaende/
+
+Das Gelände liegt als Pyramide vor. Stufe 0 ist die grobe Übersicht des ganzen Massivs, jede weitere Stufe ist doppelt so fein, die letzte ist das feinste Gitter. Eine Kachel hat 512 mal 512 Zellen und speichert 513 mal 513 Punkte (die letzte Zeile und Spalte gehört auch der Nachbarkachel, so gibt es keine Naht). Kachel (X, Y) der Stufe S beginnt bei Punkt (X mal 512, Y mal 512) des Gitters dieser Stufe. Am Rand des Massivs ist die Kachel mit dem Randwert aufgefüllt (Höhe und Feldnummer des letzten echten Punkts). Feine Stufen dürfen Löcher haben, wo es nichts Feines zu zeigen gibt (`vorhanden` listet je Stufe die Kacheln als [spalte, zeile]). Stufe 0 ist immer vollständig und so grob gewählt, dass das ganze Massiv in höchstens 2 mal 2 Kacheln passt. Hat eine Stufe eine Kachel, dann gibt es auch alle ihre Vorfahren in den gröberen Stufen.
+
+Je Kachel bis zu zwei Dateien
+
+- `gelaende/S_X_Y.mmk` (S Stufe, X Spalte, Y Zeile), gzip, Inhalt
+  - 16 Byte Kopf, `MMK1`, u2 n (513), u2 frei, f4 z0, f4 zschritt
+  - n mal n u2 Höhen, z = z0 + wert mal zschritt, zeilenweise von Nord nach Süd. Vor dem Packen je Zeile als Differenz zum linken Nachbarn gespeichert (erster Wert der Zeile als Differenz zum ersten Wert der Zeile darüber, der allererste Wert unverändert), modulo 65536
+  - n mal n u4 Feldnummern, zeilenweise, ohne Differenz. Jeder Punkt hat eine Feldnummer, 4294967295 kommt nie vor (das wäre eine Lücke)
+- `gelaende/S_X_Y.jpg`, Satellitenbild der Kachel, 512 mal 512 Bildpunkte (1024 mal 1024, wenn das Bild feiner ist als das Gitter der Stufe), deckt genau die 512 mal 512 Zellen. Es gibt sie nur bis zu der Stufe, deren Gitter so fein ist wie das Bild (`bild.bis_stufe` in massiv.json). Feinere Kacheln benutzen den passenden Ausschnitt aus dem Bild ihres Vorfahren.
+
+In gröberen Stufen ist die Feldnummer die des Punkts an derselben Stelle im feinsten Gitter.
+
+## felder.json und felder.bin
+
+```
+{"n":123456,
+ "spalten":[{"name":"x","typ":"f4","von":0,"einheit":"m","herkunft":"gemessen"},
+            {"name":"steil","typ":"u1","von":493824,"einheit":"Grad","herkunft":"gemessen"}, ...],
+ "verzeichnis":{"art":["Wanderweg","Gehgelände","Klettern","Wasser"],"baustein":[...20...],"boden":[...],
+                "gestein":[...],"fest":["fest","normal","brüchig","sehr brüchig"],"herkunft":["gemessen","belegt","berechnet","geschätzt"]},
+ "huetten":{"4711":{"name":"...","baujahr":1930}}}
+```
+
+`von` ist die Stelle in felder.bin in Byte, jede Spalte hat n Werte. Typen u1, u2, u4, i2, f4. Spalten (Reihenfolge frei, Namen fest)
+
+| Name | Typ | Inhalt |
+|---|---|---|
+| x, y, z | f4 | Mittelpunkt lokal |
+| steil | u1 | mittlere Steilheit in Grad (0 bis 90) |
+| steil_leicht, steil_schwer | u1 | leichteste und steilste Stelle im Feld (30 und 90 Prozent) |
+| richtung | u1 | Himmelsrichtung in Schritten von 2 Grad (0 Nord, 45 Ost), 255 flach |
+| flaeche | f4 | echte Fläche in m² (schräg gemessen) |
+| zmin, zmax | f4 | tiefster und höchster Punkt |
+| art | u1 | 0 Wanderweg, 1 Gehgelände, 2 Klettern, 3 Wasser |
+| baustein | u1 | Nummer im Verzeichnis (20 Bausteine aus dem Konzept) |
+| boden | u1 | Nummer im Verzeichnis (Fels, Geröll, Wiese, Wald, Firn, Eis, Moräne, Wasser, Weg) |
+| gletscher | u1 | 0 oder 1 |
+| gestein | u1 | Nummer im Verzeichnis |
+| griffe | u1 | 1 Henkel bis 5 spiegelglatt, 0 wenn nicht gebraucht |
+| fest | u1 | 0 fest, 1 normal, 2 brüchig, 3 sehr brüchig |
+| fels, eis | u1 | Wert 0 bis 10, 0 heißt wird nicht gebraucht |
+| anteil_eis | u1 | Anteil Eis in Prozent bei Mixed, sonst 0 oder 100 |
+| lager | u1 | 0 Sitzbiwak, 1 Notbiwak, 2 enger Platz, 3 guter Platz |
+| law_hang | u4 | Nummer des Lawinenhangs, zu dem das Feld gehört, 0 keiner |
+| law_1 bis law_4 | u2 | wie viele Hänge das Feld bei Stufe 1 bis 4 treffen |
+| law_richtung | u1 | Bitmaske, aus welchen der 8 Himmelsrichtungen die Hänge kommen (Bit 0 Nord, Bit 1 Nordost, ...) |
+| law_wand | u1 | 1, wenn es darunter über eine Felswand geht |
+| serac | f4 | Treffer je Tag durch Eisschlag |
+| stein | f4 | Treffer je Stunde durch Steinschlag (Tagesmittel, ungefroren) |
+| spalten | u1 | 0 keine, 1 wenige, 2 viele, 3 sehr viele (überwiegender Wert im Feld, aus `werkzeug/spalten.py`) |
+| spalten_richtung | u1 | Richtung, in der die Risse laufen, in Schritten von 1 Grad als Kompassrichtung 0 bis 179 (0 Nord-Süd, 90 Ost-West), 255 keine |
+| randkluft | u1 | 0 oder 1 |
+| h_spalten | u1 | 0 gemessen, 3 geschätzt, 1 von Hand nach Satellitenbild ergänzt |
+| wechte | u1 | 0 bis 3 |
+| gefahr_law, gefahr_stein, gefahr_serac | u1 | Stufe 0 bis 3 für die Anzeige (Dichte der Muster) |
+| routen | u2 | Zahl der echten Routen über das Feld |
+| h_griffe, h_fels, h_eis, h_fest, h_gestein, h_lager, h_wechte | u1 | Herkunft je Angabe (0 gemessen, 1 belegt, 2 berechnet, 3 geschätzt) |
+
+Die Schwierigkeit eines Felds für Farbe und Zahl ist der höhere Wert aus fels und eis. Bei art 0, 1 und 3 sind beide 0.
+
+## nachbarn.json und nachbarn.bin
+
+`nachbarn.json` ist `{"n":paare,"satz":12}`. In nachbarn.bin je Paar u4 a, u4 b (a kleiner b), u2 Weglänge von Mitte zu Mitte in m (höchstens 65535), i2 Höhenunterschied z(b) minus z(a) in m. Sortiert nach a, dann b. Jedes Paar steht einmal.
+
+## routen.json
+
+```
+[{"id":"alte Kennung oder MM_NEU_...","ziel":"OBJ_...","name":"Südostgrat (Normalweg Nepal)","jahr":1953,
+  "erstbegeher":"Hillary, Tenzing","art":"ROUTE oder ATTEMPT","wichtig":"A",
+  "grad_original":"PD+ / AD, 45 Grad","grad_uiaa":"II","wert_fels":2,"wert_eis":3,
+  "stufe":"A","laenge_m":10400,"hoehenmeter":3500,
+  "felder":[12,13,57, ...],
+  "wegpunkte":[{"name":"Basislager","x":1,"y":2,"z":5360,"lat":28.0,"lon":86.85,"genau":"belegt"}],
+  "abschnitte":[{"name":"Khumbu-Eisbruch","von":5400,"bis":6000,"baustein":"Gletscherbruch","fels":0,"eis":4,"markant":true,"felder_von":0,"felder_bis":14}],
+  "linie":[[x,y,z], ...],
+  "quellen":["https://..."],"offen":"..."}]
+```
+
+`felder` ist die Kette vom Einstieg bis zum Gipfel, aufeinanderfolgende Felder sind Nachbarn. `linie` ist der genaue Weg für die Anzeige (höchstens rund 400 Punkte). `stufe` A belegt, B teilweise belegt, C geschätzt.
+
+## orte.json
+
+```
+[{"art":"gipfel|scharte|huette|lager|markant|ort","name":"Mount Everest","x":1,"y":2,"z":8849,"feld":123,
+  "hoehe_echt":8849,"hoehe_modell":8841,"baujahr":null,"lager":3,"quelle":"...","herkunft":"belegt"}]
+```
+
+## Prüfung
+
+`python3 verfahren/pruefen.py NN` liest alles über genau dieses Format ein und meldet nach Abschnitt 8 der Regeln. Fertig ist ein Massiv nur bei `FERTIG: ja`.

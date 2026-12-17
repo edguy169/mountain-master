@@ -1,0 +1,33 @@
+# Format der Routenrecherche
+
+Je Ziel (Berg oder Wand) eine Datei `recherche/massiv_NN/ZIEL_ID.json`. Nur Fakten, keine abgeschriebenen Texte oder Topos. Jede Angabe, die aus einer Quelle stammt, hat die Adresse der Quelle.
+
+```
+{"ziel":"OBJ_...","name":"Mount Everest","hoehe":8849,"lat":27.98806,"lon":86.925,
+ "gestein":[{"was":"Gipfelaufbau über 8600 m","gestein":"Kalk","fest":"normal","quelle":"https://..."}],
+ "orte":[{"art":"scharte|lager|huette|markant|gipfel|ort","name":"Südsattel","lat":27.9733,"lon":86.9297,"z":7906,
+          "genau":"belegt|geschätzt","baujahr":null,"lager":3,"quelle":"https://..."}],
+ "routen":[{
+   "id":"Kennung aus daten/routen.json, sonst MM_NEU_ZIEL_KURZNAME",
+   "name":"Südostgrat über den Südsattel","art":"ROUTE|ATTEMPT","wichtig":"A|B|C",
+   "jahr":1953,"erstbegeher":"Hillary, Tenzing",
+   "grad_original":"wie in der Quelle, mit Skala","grad_uiaa":"II","wert_fels":2,"wert_eis":3,"mixed":null,
+   "linie_art":"grat|rinne|wand|gletscher|pfeiler|flanke",
+   "wegpunkte":[{"name":"Basislager","lat":28.0043,"lon":86.8573,"z":5364,"genau":"belegt"},
+                {"name":"Lager 1 über dem Eisbruch","lat":27.988,"lon":86.877,"z":6065,"genau":"geschätzt"}],
+   "abschnitte":[{"name":"Khumbu-Eisbruch","von_z":5400,"bis_z":6000,"baustein":"Gletscherbruch",
+                  "fels":0,"eis":4,"steil_grad":40,"griffe":0,"fest":null,"markant":true,
+                  "gefahr":"serac|stein|lawine|spalten|wechte|null","alle_tage":30,"quelle":"https://..."}],
+   "stufe":"A|B|C","quellen":["https://..."],"offen":"was unsicher ist"}]}
+```
+
+## Regeln
+
+- **Alle echten Routen** des Ziels, auch die, die nicht in `daten/routen.json` stehen. Wichtige (A und B) zuerst und am genauesten. Einträge mit ATTEMPT bleiben Versuche.
+- **Umrechnung** in den Feldwert nach dem Konzept. Fels UIAA I=1, II=2, III=3, IV=4, V=5, VI=6, VII=7, VIII bis X=8, XI=9. Französisch, YDS, sächsisch und andere erst in UIAA umrechnen, beides speichern. Eis nach Steilheit, bis 30 Grad 1, bis 40 Grad 2, bis 50 Grad 3, bis 60 Grad oder WI2 4, 60 bis 75 Grad oder WI3 5, um 80 Grad oder WI4 6, 85 bis 90 Grad oder WI5 7, lange senkrecht oder WI6 8. Mixed bis M3 Fels 3 und Eis 4, M4 4 und 5, M5 5 und 5, M6 5 und 6, M7 6 und 7, M8 7 und 7, M9 bis M10 7 und 8. Technisches Klettern (A1 bis A5) zusätzlich in `grad_original` lassen, als Feldwert zählt der freie Grad, wenn bekannt, sonst A1=6, A2=7, A3 und mehr=8, und `offen` sagt das.
+- `wert_fels` und `wert_eis` der Route sind die Werte der schwersten Stelle. Die Abschnitte sind meist leichter. 9 nur mit Beleg für genau diese Stelle, 10 nie.
+- **Wegpunkte** vom Einstieg (oder Basislager) bis zum Gipfel in der Reihenfolge des Aufstiegs, mindestens 3, besser 5 bis 12, je mit Breite, Länge und Höhe. Die Höhe ist das Wichtigste, weil das Programm den Punkt in der Nähe sucht, dessen Höhe passt. Scharten, Lager, Pfeilerköpfe, Einstieg und Ausstieg von Rinnen, Bänder. Koordinaten bekannter Punkte aus Karten, Wikipedia, OpenStreetMap, Peakbagger, Geländebeschreibungen. Wo nur die Lage beschrieben ist („am Südostgrat auf 8.400 m“), die Koordinate aus Gipfel, Richtung und Höhe schätzen und als geschätzt markieren.
+- **Abschnitte** decken die Route von unten nach oben lückenlos nach Höhe. `baustein` ist einer von: Weg und Geröll, Flacher Gletscher, Gletscherbruch, Randkluft, Firnhang, Firngrat, Eiswand, Rinne, Steiles und dünnes Eis, Raueis und Eispilz, Leichter Fels, Felsgrat, Platte, Riss, Kamin, Verschneidung, Steile Wand, Dach und Überhang, Quergang, Fels mit Schnee und Eis. `griffe` 1 Henkel bis 5 spiegelglatt, 0 im Eis. `fest` fest, normal, brüchig oder sehr brüchig.
+- **Stufe.** A, wenn Verlauf und Grad aus Quellen belegt sind. B, wenn eines von beiden geschätzt ist. C, wenn fast alles geschätzt ist.
+- **Quellen.** American Alpine Journal (publications.americanalpineclub.org), Alpine Journal, Himalayan Journal, Himalayan Database, SummitPost, Alpenvereine, camptocamp, Mountain Project, Wikipedia. Sperrt eine Seite, eine andere nehmen. `daten/routen.json` und `daten/lager_und_huetten.json` sind der Ausgangspunkt (dort stehen schon Quellen und Abschnitte), die alten Werte fels und eis darin sind unzuverlässig und werden neu bestimmt.
+- Am Ende je Ziel prüfen: gültiges JSON, jede Route hat Wegpunkte mit Höhen, die nach oben führen, und Abschnitte ohne Lücke.

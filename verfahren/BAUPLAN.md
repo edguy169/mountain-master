@@ -1,0 +1,77 @@
+# Bauplan des Verfahrens
+
+Dieses Dokument legt fest, wie aus Rohdaten ein Massiv wird. Es ergänzt `REGELN.md` (was verlangt ist) und `FORMAT.md` (wie gespeichert wird). Bei Widerspruch gilt REGELN.md, dann das Konzept.
+
+## Grundentscheidungen
+
+1. **Ein Gitter, ein Netz, keine Naht.** Jedes Massiv wird auf einem einzigen gleichmäßigen Gitter gerechnet (`raster.res`). Die sichtbare Oberfläche ist genau dieses Gitter als Dreiecksnetz. Jeder Gitterpunkt bekommt eine Feldnummer, damit hat jedes Dreieck eine (P109) und es gibt keine Risse zwischen Wand und Gelände, weil es nur ein Netz gibt.
+2. **Auflösung.** Himalaya und Karakorum mit NASA 8 m auf 10 m, ohne auf 20 m. Alpen mit Landesdaten 5 m. Bigwall-Gebiete (Yosemite, Trango, Chaltén, Dolomitenwände) so fein, dass an der steilsten großen Wand ein Gitterschritt höchstens rund 12 m Wandhöhe überspannt, also 2 m bei 80 Grad. Fehlen dafür feine Höhendaten, wird trotzdem auf das feine Gitter gerechnet und die Wand nach Abschnitt 6 der Regeln nachgeformt.
+3. **Senkrechte Wände.** Das Gitter ist von oben gespeichert. Damit eine Wand trotzdem genug Punkte hat, wird fein gerechnet (Punkt 2). Die Wand von vorn ist dieselbe Oberfläche, von der Ansicht waagerecht und ohne Perspektive betrachtet (`waende` in massiv.json). Echte Überhänge und Dächer kann das Gitter nicht als Form zeigen. Sie stehen als Baustein „Dach und Überhang“ mit ihrem Wert im Feld und in `offen.md`.
+4. **Ausgabe als Pyramide.** Gerechnet wird gleichmäßig, gespeichert in Kacheln mit mehreren Stufen (FORMAT.md). Feinste Kacheln nur dort, wo es steil ist oder Routen laufen (mittlere Steilheit der Kachel über 25 Grad oder Route oder Hütte darin), sonst reicht die Stufe darüber.
+5. **Schwere Rechnung in C** (`kern.c`), Steuerung, Laden und Ausgabe in Python. Austausch über rohe Binärdateien im Arbeitsordner `~/mm_arbeit/NN/`, der nicht hochgeladen wird.
+6. **Alles wiederholbar.** Kein Zufall ohne festen Startwert. `bau.sh NN` baut ein Massiv von vorn bis zur Prüfung. Je Massiv gibt es nur eine Einstellungsdatei `verfahren/konfig/massiv_NN.json` und die Recherche in `recherche/massiv_NN/`.
+
+## Schritte
+
+| Schritt | Programm | Ergebnis |
+|---|---|---|
+| 1 | `laden.py NN` | Höhen, Gletscher, Bild, Wege, Wasser, Orte als Raster im Arbeitsordner. Gipfel gegen echte Höhe prüfen und nachformen, wenn mehr als 30 m fehlen |
+| 2 | `kern` (C) | Steilheit, Himmelsrichtung, Formen (Grat, Rinne, Absatz), Bodenklassen, Felder, Nachbarn, Lawinen, Seracs, Steinschlag, Wechten, Lagerplätze |
+| 3 | `spalten_feld.py NN` | Spalten aus `werkzeug/spalten.py` auf die Felder, Abgleich mit dem Satellitenbild |
+| 4 | `routen.py NN` | Wegpunkte einrasten, Linie suchen, Felder an Abschnittsgrenzen teilen, Werte und Griffe setzen, markante Stellen |
+| 5 | `ausgabe.py NN` | Ordner `massive/massiv_NN_name/` nach FORMAT.md, dazu `massive/index.json` |
+| 6 | `pruefen.py NN` | Bericht nach Abschnitt 8 der Regeln, `FERTIG: ja` oder die Liste der Mängel |
+
+## Einstellungsdatei konfig/massiv_NN.json
+
+```
+{"nr":1,"name":"Everest-Gegend, Khumbu","ordner":"massiv_01_everest",
+ "grenzen":[lat_sued, lon_west, lat_nord, lon_ost],"epsg":32645,"res":10,
+ "rgi":15,"hma":true,"bild_monate":[10,11],"halbkugel":"N",
+ "hauptwind_grad":270,"baumgrenze":4000,"schneegrenze":5600,
+ "gestein":{"standard":"Gneis","flaechen":[{"name":"Gelbes Band","gestein":"Kalk","von_z":8200,"bis_z":8600,"umkreis":[lat,lon,meter]}]},
+ "gipfel_nachformen":[],
+ "waende":[{"name":"Lhotse Südwand","gipfel":[lat,lon],"blick_grad":0,"breite":4000,"hoehe":3300}],
+ "markant":[{"name":"Khumbu-Eisbruch","art":"serac|rinne|spalten|wechte","lat":0,"lon":0,"z":0,"alle_tage":30,"quelle":"..."}],
+ "spalten_von_hand":[{"name":"Oberer Rongbuk","umriss":[[lat,lon],...],"stufe":2,"richtung":90}]}
+```
+
+## Felder (Schritt 2)
+
+- Zuerst Klassen je Gitterpunkt, über die ein Feld nie hinausgeht. Wasser, Wanderweg (Wege aus OpenStreetMap, ein Streifen von mindestens einem Gitterschritt, höchstens 300 m lang), Gletscher oder nicht, Boden (Fels, Geröll, Wiese, Wald, Firn, Eis, Moräne aus Bild und Steilheit), Gestein.
+- Dann wachsen Felder in 3D zusammen (Abstand auf der Oberfläche plus Unterschied der Flächenrichtung), wie SLIC. Zielgröße 100 m in allem, was steiler als 30 Grad ist oder über Fels führt, 300 m in Tal und flachem Gletscher, dazwischen fließend. Die Größe zählt schräg gemessen, eine 900 m hohe Wand hat also mindestens neun Felder übereinander.
+- Natürliche Formen sind Grenzen. Gratlinien, Rinnenlinien und Knicke der Steilheit (Absatz, Wandfuß, Wandkante) ziehen Feldgrenzen an. Kein Schachbrett.
+- Feiner als 100 m nur, wo man die Änderung kennt (Schritt 4 teilt Felder an Routen, genaue Höhendaten zeigen Absätze). Kleinstes Feld rund 10 m.
+- Am Ende hängt jedes Feld in einem Stück zusammen, hat mindestens einen Nachbarn, und alle Felder bilden ein Stück.
+
+## Werte abseits der Routen
+
+Nach dem Konzept, Kapitel „Wie schwer ein Feld ist“. Fels bis 45 Grad 1 bis 2, bis 60 Grad 3, bis 75 Grad 4 bis 5, bis senkrecht 6 bis 7, darüber 8, Griffe verschieben um bis zu 2 leichter und 3 schwerer. Eis nach der Tabelle der Steilheit. Gehgelände ist, was ohne Hände geht (Fels und Geröll unter 35 Grad, Schnee und Eis unter 30 Grad). Maßgeblich ist `steil_schwer` für Wände und `steil_leicht` für das Durchkommen, also der Wert an der leichtesten durchgehenden Linie durch das Feld, geschätzt als Steilheit bei 30 Prozent.
+
+Griffe liegen nicht zufällig. Sie entstehen aus einem festen Rauschmuster je Massiv, das in Granit lange senkrechte Risssysteme, in Kalk und Dolomit waagerechte Bänder und in Gneis Stufen bildet, moduliert durch Rinnen (mehr Griffe) und glatte gewölbte Platten (weniger). Herkunft „geschätzt“.
+
+## Gefahren
+
+Formeln und Eichwerte aus `referenz/rechnung/` und dem Konzept (P101 bis P103, P111). Fallwege laufen im Kern einmal beim Bauen. `gefahr_law`, `gefahr_stein`, `gefahr_serac` sind die drei Stufen für die Muster, mit festen Grenzen, die in `kern.c` oben als Konstanten stehen und für alle Massive gleich sind.
+
+## Routen (Schritt 4)
+
+Die Recherche liefert je Ziel eine Datei `recherche/massiv_NN/ZIEL.json` nach `recherche/FORMAT_RECHERCHE.md`. Schritt 4
+
+1. rastet Wegpunkte ein (im Umkreis den Punkt suchen, dessen Höhe am besten passt, bei Graten den höchsten Formwert, Umkreis 150 m bei belegten und 500 m bei geschätzten Punkten),
+2. sucht zwischen den Wegpunkten den Weg auf dem Gitter (Kosten nach Steilheit und Art des Abschnitts, ein Grat bleibt auf dem Grat, eine Rinne in der Rinne, eine Wand direkt),
+3. teilt Felder dort, wo ein Abschnitt mit anderem Wert beginnt, und dort, wo zwei Routen an derselben Stelle mindestens einen Punkt auseinanderliegen (die zweite Route weicht dann ins Nachbarfeld aus oder das Feld wird längs geteilt),
+4. setzt auf den Feldern der Kette Fels, Eis, Baustein, Griffe und Festigkeit aus der Recherche (Herkunft „belegt“), so dass das schwerste Feld genau den Grad trägt und Steilheit, Griffe und Wert zusammenpassen,
+5. schreibt Kette, Linie und Stufe A bis C.
+
+Einträge mit `ATTEMPT` werden als Versuch gespeichert und formen Felder genauso.
+
+## Prüfung (Schritt 6)
+
+Nach Abschnitt 8 der Regeln, über das gespeicherte Format gelesen, nicht über den Arbeitsordner.
+
+1. 0 Punkte ohne Feld in allen Kacheln, 0 Dreiecke ohne Feld, 0 Felder ohne Nachbarn, ein zusammenhängendes Stück, Kachelränder gleich (0 Risse).
+2. Gipfelhöhen auf 30 m.
+3. Jede Route durchgehend (Nachbarn), schwerstes Feld gleich Grad.
+4. Bekannte Lager auf Normalwegen haben Lagerplatz mindestens 2, markante Gefahrenstellen haben Stufe mindestens 2.
+5. und 6. macht die Ansicht (Bildschirmfotos, Fehler, Ladezeit). Datenmenge je Massiv steht im Bericht.
