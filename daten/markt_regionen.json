@@ -1,5 +1,5 @@
 {
- "stand": "v179, P141",
+ "stand": "v180, P141",
  "jahre": [
   1963,
   1970,
@@ -10,9 +10,9 @@
   2020
  ],
  "stufen": {
-  "aktuell": "alles aus ausruestung.json, was in diesem Jahr kaufbar ist",
-  "zehn_jahre_alt": "neue Ware, Modelle von vor zehn Jahren, Preis von damals",
-  "gebraucht": "nur Seil, Steigeisen, Eispickel, Steigklemmen, Schlafsack, Biwaksack, Modelle von vor zehn Jahren, angeschlagen, halber Preis",
+  "aktuell": "neu alles, was in diesem Jahr kaufbar ist, gebraucht alle Teile",
+  "zehn_jahre_alt": "neu die Modelle von vor zehn Jahren zum Preis von damals, gebraucht alle Teile",
+  "gebraucht": "nur gebraucht und nur Seil, Steigeisen, Eispickel, Steigklemmen, Schlafsack, Biwaksack",
   "nichts": "nichts"
  },
  "sauerstoff": [
@@ -161,5 +161,12 @@
    "nichts",
    "nichts"
   ]
+ },
+ "gebraucht": {
+  "modell": "von vor zehn Jahren, vor 1973 das von 1963",
+  "zustand": "angeschlagen",
+  "preis_anteil": 0.5,
+  "flicken": false,
+  "verkaufen": false
  }
 }
