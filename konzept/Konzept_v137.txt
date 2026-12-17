@@ -1,4 +1,4 @@
-Mountain Master Konzept v136
+Mountain Master Konzept v137
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -7841,14 +7841,20 @@ eine Wand geteilt ist, macht sie deshalb weder schwerer noch leichter.
 
 
                                                                                                      139 / 162
-    •   Routen teilen sich Felder. Der Fels formt die Felder, eine Route ist nur ein Weg darüber. Wo
-        zwei Routen durch ähnlichen Fels gehen, ist es dasselbe Feld. Ist die eine dort mindestens einen
-        Punkt schwerer, ist auch der Fels anders, und dann beginnt ein neues Feld. Alle Felder
-        gemeinsam haben zwei echte Routen nie, sonst wäre es dieselbe Route.
-    •   Zwischen den Routen. Dort füllt das Spiel die Wand nach Gestein und Steilheit auf. Man darf
-        queren und so neue Varianten finden.
-    •   Was man nicht weiß. Fein wird es nur, wo man die Änderung kennt, also auf beschriebenen
-        Routen und in genauen Höhendaten. Sonst bleibt es bei rund 100 Metern.
+   •   Keine Felder in Feldern. Ein Feld, das ganz von einem einzigen anderen umschlossen ist, hat für
+       eine Route keinen Sinn und gehört zum Feld drumherum. Erlaubt sind nur zwei Ausnahmen,
+       echte Lagerplätze und Bänder in einer Wand und Wasser.
+   •   Keine schmalen Streifen. Ein Feld ist im Schnitt mindestens 10 Meter breit und höchstens
+       dreimal so lang wie breit. Nur Gratfelder dürfen schmaler sein. Ein Riss ist eine Eigenschaft des
+       Felds und kein eigenes Feld.
+   •   Routen teilen sich Felder. Der Fels formt die Felder, eine Route ist nur ein Weg darüber. Wo
+       zwei Routen durch ähnlichen Fels gehen, ist es dasselbe Feld. Ist die eine dort mindestens einen
+       Punkt schwerer, ist auch der Fels anders, und dann beginnt ein neues Feld. Alle Felder
+       gemeinsam haben zwei echte Routen nie, sonst wäre es dieselbe Route.
+   •   Zwischen den Routen. Dort füllt das Spiel die Wand nach Gestein und Steilheit auf. Man darf
+       queren und so neue Varianten finden.
+   •   Was man nicht weiß. Fein wird es nur, wo man die Änderung kennt, also auf beschriebenen
+       Routen und in genauen Höhendaten. Sonst bleibt es bei rund 100 Metern.
 
 Wie viele Felder eine Wand hat, hängt also vom Fels ab und nicht von der Zahl der Routen. Klettergärten
 wie in Sachsen sind deshalb eine eigene kleine Art, mit einzelnen Felsen und ohne Gletscher und
@@ -7887,16 +7893,17 @@ zu welcher Klasse es gehört.
 
  Wetterzonen                        187
 
- Höhenstufen von rund 300 m         Bis zu 15
-
- Himmelsrichtungen                  8
-
- Steilheit                          3, also flach, mittel und steil
-
-
 
                                                                                                   140 / 162
-Das sind höchstens rund 67.000 Werte für die ganze Welt. Einzeln gespeichert wird nur, was jemand
+ Was                                  Wie viele Klassen (Vorschlag)
+
+ Höhenstufen von rund 300 m           Bis zu 15
+
+ Himmelsrichtungen                    8
+
+ Steilheit                            3, also flach, mittel und steil
+
+Das sind höchstens rund 67.000 Werte für die ganze Welt. Einzeln gespeichert wird nur, was jemand
 hinterlassen hat, also Spuren, Seile, Lager und abgegangene Lawinen. Wo gerade niemand ist, wird der
 Schnee erst ausgerechnet, wenn jemand hinkommt. Für Spuren hat jede Schneeklasse einen Zähler, wie
 viel Schnee bisher gefallen oder hineingeweht ist. Wer eine Spur tritt, schreibt den Stand ins Feld.
@@ -7907,12 +7914,12 @@ Was am Berg war, bevor man kommt (P115)
 Kommt jemand an einen Berg, findet er ihn so vor, wie er nach den letzten Monaten aussehen muss.
 Das Spiel holt die Zeit vorher nach.
 
- Wer kommt           Was nachgeholt wird             Danach
+ Wer kommt           Was nachgeholt wird                 Danach
 
- Spieler             Die ganze Region                Alles läuft genau mit, solange er dort ist
+ Spieler             Die ganze Region                    Alles läuft genau mit, solange er dort ist
 
- Anderes Team        Nur der Streifen um seine       Das Ergebnis wird mit diesem Zustand gewürfelt
-                     Route                           (P93, P116)
+ Anderes Team        Nur der Streifen um seine           Das Ergebnis wird mit diesem Zustand gewürfelt
+                     Route                               (P93, P116)
 
 Nachgeholt wird Tag für Tag ab dem letzten Stand, höchstens ein Jahr zurück. Was Menschen
 zurückgelassen haben, zählt auch, wenn es älter ist.
@@ -7940,16 +7947,12 @@ Spalten und Fels bleiben, wie sie sind.
 
 Was ein Team vorfindet, zählt bei seinem Ergebnis mit.
 
- Am Berg liegt                 Wirkung
 
- Alte Spur                     Schneller, und weniger Gefahr durch Spalten und
-                               Wechten
-
-
-
-
-                                                                                                  141 / 162
+                                                                                                      141 / 162
  Am Berg liegt                  Wirkung
+
+ Alte Spur                      Schneller, und weniger Gefahr durch Spalten und
+                                Wechten
 
  Altes Fixseil                  Schneller, aber ein angeschlagenes kann reißen
                                 (P99). Ob man ihm traut, entscheidet die
@@ -7999,14 +8002,14 @@ Wann welcher Boden entsteht
 Der alte Stand hatte dafür schon ein Modell, das etwa alle acht Stunden weiterrechnet. Die Zeiten unten
 sind daraus abgeleitet.
 
- Was passiert          Folge                                     Wie lange es bleibt
 
- Regen auf Fels        Nass, die Stelle wird bis zu 1,4 Punkte   Nach einem Schauer bei klarem Wetter
-                       schwerer                                  rund 17 Stunden, nach Dauerregen fast
+
 
                                                                                                     142 / 162
  Was passiert           Folge                                     Wie lange es bleibt
 
+ Regen auf Fels         Nass, die Stelle wird bis zu 1,4 Punkte   Nach einem Schauer bei klarem Wetter
+                        schwerer                                  rund 17 Stunden, nach Dauerregen fast
                                                                   2 Tage, bei Wolken doppelt so lang
 
  Nasser Fels und        Vereist                                   Rund einen Tag bei klarem Wetter,
@@ -8056,12 +8059,13 @@ Boden.
 
  Randkluft            Eis, Kraft                Schneebrücke bricht          Firnanker, Eisschrauben
 
- Firnhang             Ausdauer, Eis             Lawine, Abrutschen           Pickel, im harten Firn fast
-                                                                             nichts
 
 
                                                                                                        143 / 162
  Baustein            Vor allem gefragt          Typische Gefahr              Was einen Sturz hält
+
+ Firnhang            Ausdauer, Eis              Lawine, Abrutschen           Pickel, im harten Firn fast
+                                                                             nichts
 
  Firngrat            Eis, Nerven                Wechte, Wind                 Partner auf der anderen Seite
 
@@ -8112,13 +8116,12 @@ ausbricht (Vorschlag).
 
  Granit, etwa               Wenige, viel        Durchgehende          Meist fest            Platten werden
  Yosemite, Montblanc,       Reibung             Risse, sehr gut                             sehr glatt
- Fitz Roy
-
-
 
 
                                                                                                         144 / 162
  Gestein                 Griffe                Sichern             Festigkeit          Bei Nässe
+
+ Fitz Roy
 
  Gneis, etwa             Leisten und           Gut                 Sehr verschieden, Wie Granit
  Matterhorn              Stufen                                    auf Graten oft lose
@@ -8170,8 +8173,6 @@ Umrechnung (Vorschlag).
  XI                     9         Dawn Wall am El Capitan
 
  XII                    10        Auf keiner Route, nur in unkletterbaren Bereichen
-
-
 
 
                                                                                                    145 / 162
