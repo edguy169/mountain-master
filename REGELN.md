@@ -2,7 +2,7 @@
 
 Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
 
-Maßgeblich ist `konzept/Konzept_v127.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P109. Bei Widerspruch gilt das Konzept.
+Maßgeblich ist `konzept/Konzept_v129.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P111. Bei Widerspruch gilt das Konzept.
 
 ## 1. Ein Massiv
 - Gebaut wird massivweise, nicht bergweise. "Bauen als" in der Liste sagt, was zusammengehört.
@@ -51,7 +51,7 @@ Maßgeblich ist `konzept/Konzept_v127.txt`. Wichtige Stellen per Suche: "Berge a
 - **Schneelawinen (P101).** Hänge rund 280 mal 280 m, 30 bis 55 Grad, gleiche Himmelsrichtung. Jeder Hang läuft einmal je Stufe (4 Stufen) ins Tal. Das Feld merkt sich, zu welchem Hang es gehört und wie viele Hänge es je Stufe und Himmelsrichtung treffen. Dazu ja oder nein, ob es darunter über eine Felswand geht.
 - **Seracs (P102).** Gletscherkante ab 48 Grad mit mindestens 3 ha Nachschub von oben. Das Feld merkt sich die Treffer je Tag.
 - **Steinschlag (P103).** Steiler Fels ab 45 Grad, der durch das Feld entwässert, mal Festigkeit. Das Feld merkt sich die Treffer je Stunde.
-- **Spalten.** Noch keine Regel, also Schätzung und so markieren. Viele, wo der Gletscher steiler wird, sich krümmt oder schmaler wird, wenige auf flachem, gleichmäßigem Eis. Auf dem 10-m-Satellitenbild sieht man die großen Zonen. 4 Stufen.
+- **Spalten (P111).** `werkzeug/spalten.py` benutzen. Es rechnet aus der gemessenen Fließgeschwindigkeit (NASA ITS_LIVE, frei, ohne Schlüssel), wo das Eis auseinandergezogen wird. Getestet am Everest, am Mont Blanc und am Fitz Roy, je Massiv wenige Sekunden. Ergebnis ist die Stufe 0 bis 3, die Richtung der Risse, die Randkluft und ob gemessen oder geschätzt. Das Feld merkt sich die Stufe (überwiegender Wert), die Richtung und Randkluft ja oder nein. Danach am Satellitenbild prüfen. Sichtbare Spaltenfelder, die fehlen, von Hand ergänzen, am Everest etwa das obere Ende des Zentralen Rongbuk-Gletschers.
 - **Wechten.** Noch keine Regel, also Schätzung und so markieren. Schneegrate, auf der windabgewandten Seite, 4 Stufen. Hauptwind je Region angeben.
 - **Markante Stellen von Hand**, etwa der Flaschenhals am K2, die Weiße Spinne am Eiger oder das Couloir du Goûter. In `daten/routen.json` sind sie bei den Abschnitten mit markant=true markiert. Eintragen, wo Serac oder Rinne liegt, wie steil und wie oft etwas kommt. Den Fallweg rechnet das Programm.
 
@@ -63,9 +63,9 @@ Maßgeblich ist `konzept/Konzept_v127.txt`. Wichtige Stellen per Suche: "Berge a
   - Route gewählt. Eine Linie am Berg, nur ihre Felder haben Farbe und Muster.
 - **Farbe und Muster (P107)**, Bild `beispielbilder/Everest_Farbe_und_Muster_v1.jpg`
   - Farbe gleich Schwierigkeit, grün über gelb und rot bis dunkelrot (1 bis 8, 9 und 10 fast schwarz), dazu die Zahl. Wanderweg, Gehgelände und Wasser haben eigene Farben außerhalb dieser Reihe. Bei Fels und Eis im selben Feld zählt für die Farbe der höhere Wert.
-  - Muster gleich Gefahr. Striche sind Lawinen, Punkte Steinschlag, Zacken Eisschlag. Je dichter, desto gefährlicher, in drei Stufen. Mehrere Muster liegen übereinander.
+  - Muster gleich Gefahr. Striche sind Lawinen, Punkte Steinschlag, Zacken Eisschlag. Spalten sind kurze gezackte Risse, gezeichnet in der Richtung, in der sie laufen, die Randkluft ist eine durchgehende Linie (Bild `beispielbilder/Spalten_Everest_v1.jpg`). Je dichter, desto gefährlicher, in drei Stufen. Mehrere Muster liegen übereinander.
   - Das Muster läuft über benachbarte Felder durch, damit man von weitem Gefahrenzonen sieht. Es wird in Bildschirmgröße gezeichnet, also weder im Steilen verzerrt noch von weitem zu Brei. Keine Symbole je Feld, die verdecken an großen Bergen alles.
-  - Umschalten. Die Farbe zeigt dann die Gefahr von grün bis rot, für alle zusammen oder für eine allein. Dasselbe für Spalten, Wechten und Lagerplätze. Das Gelände darunter bleibt sichtbar.
+  - Umschalten. Die Farbe zeigt dann die Gefahr von grün bis rot, für alle zusammen oder für eine allein. Dasselbe für Wechten und Lagerplätze. Das Gelände darunter bleibt sichtbar.
   - Auch für Menschen mit Rot-Grün-Schwäche eine zweite Farbreihe anbieten.
 - **Route malen (P108)**
   - Jede steile Wand gibt es zusätzlich flach von vorn, mit Farbe, Muster, Schwierigkeit und Steilheit in jedem Feld. Sind die Felder zu klein, erscheinen die Zahlen erst beim Heranzoomen. Vorbild ist `referenz/alte_wand_von_vorn` (unten auf der Seite, El Capitan), die mag der Auftraggeber besonders. Dort steht als zweite Zahl noch der Griffwert, künftig die Schwierigkeit. Die Felder folgen jetzt dem Fels und sind keine gleichen Kästchen mehr.
