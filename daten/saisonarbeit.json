@@ -1,0 +1,910 @@
+{
+ "quelle": "alter Stand, character_origin_home_authority.json, seasonal_jobs",
+ "regel": "P158. ski_ab ist das Jahr, ab dem es Skiarbeit gibt, null heisst nie. Wer woanders wohnt, bekommt den Job nicht angeboten.",
+ "gebirge": {
+  "AFRICA__AHAGGAR_MOUNTAINS__HOGGAR_AHAGGAR": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "AFRICA__ATLAS_MOUNTAINS__HIGH_ATLAS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "AFRICA__CAMEROON_VOLCANIC_LINE__MOUNT_CAMEROON": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__CAPE_FOLD_MOUNTAINS__CAPE_PENINSULA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__DRAKENSBERG__DRAKENSBERG": {
+   "ski_ab": 1970,
+   "wald": true
+  },
+  "AFRICA__ETHIOPIAN_HIGHLANDS__ETHIOPIAN_HIGHLANDS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__KILIMANJARO_MASSIF__KILIMANJARO": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__KILIMANJARO_MASSIF__MERU_MASSIF": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__MOUNT_KENYA_MASSIF__MOUNT_KENYA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__MULANJE_MASSIF__MULANJE_MASSIF": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__NAMIBIAN_HIGHLANDS_INSELBERGS__DAMARALAND_SPITZKOPPE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "AFRICA__NDOTO_MOUNTAINS__NDOTO_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "AFRICA__RWENZORI_MOUNTAINS__RWENZORI": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "AFRICA__SAHARA_DESERT__TRANS_SAHARA": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "AFRICA__SAHARA_DESERT__TENERE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "AFRICA__TIBESTI_MOUNTAINS__TIBESTI": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "AFRICA__VIRUNGA_MOUNTAINS__VIRUNGA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ANTARCTICA__ANTARCTIC_INTERIOR__SOUTH_POLE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__ANTARCTIC_INTERIOR__TRANSCONTINENTAL_TRAVERSE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__ANTARCTIC_PENINSULA__ANTARCTIC_PENINSULA": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__DRYGALSKI_MOUNTAINS__FENRISKJEFTEN": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__ELLSWORTH_MOUNTAINS__HERITAGE_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__ELLSWORTH_MOUNTAINS__SENTINEL_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__ROSS_ISLAND_VOLCANOES__ROSS_ISLAND": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__SOUTHERN_OCEAN_ANTARCTIC_PENINSULA__HISTORIC_EXPEDITIONS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__TRANSANTARCTIC_MOUNTAINS__ADMIRALTY_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__TRANSANTARCTIC_MOUNTAINS__QUEEN_ALEXANDRA_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__TRANSANTARCTIC_MOUNTAINS__ROYAL_SOCIETY_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ANTARCTICA__WOHLTHAT_MOUNTAINS__HUMBOLDT_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ARCTIC__ARCTIC_OCEAN__HISTORIC_EXPEDITIONS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ARCTIC__ARCTIC_OCEAN__NORTH_POLE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__ALTAI_MOUNTAINS__ALTAI": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__ASIAN_DESERTS__GOBI": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__ASIAN_DESERTS__TAKLAMAKAN": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__ASIAN_DESERTS__THAR_DESERT": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__ECHIGO_MOUNTAINS__TANIGAWA_RANGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "ASIA__HENGDUAN_MOUNTAINS__DAXUE_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HENGDUAN_MOUNTAINS__MEILI_SNOW_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HENGDUAN_MOUNTAINS__QIONGLAI_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HENGDUAN_MOUNTAINS__YULONG_SNOW_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__ANNAPURNA_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__BHUTAN_HIMALAYA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__DHAULAGIRI_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__GANESH_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__GARHWAL_HIMALAYA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__GURANS_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__HIMACHAL_HIMALAYA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__JANAK_HIMAL": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__HIMALAYA__JUGAL_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__KANGCHENJUNGA_JANAK_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__KANGCHENJUNGA_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__KASHMIR_HIMALAYA": {
+   "ski_ab": 1970,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__KHUMBU_MAHALANGUR_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__KISHTWAR_HIMALAYA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__KUMAON_HIMALAYA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__LABUCHE_LAPCHE_KANG_GROUP": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__HIMALAYA__LANGTANG_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__MAHALANGUR_HIMAL": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__HIMALAYA__MANASLU_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__NALAKANKAR_HIMAL": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__HIMALAYA__NAMCHA_BARWA_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__ROLWALING_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__SRINGI_HIMAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HIMALAYA__WESTERN_HIMALAYA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__HINDU_KUSH__CENTRAL_HINDU_KUSH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__HINDU_KUSH__HIGH_HINDU_KUSH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__HUANGSHAN__HUANGSHAN_MASSIF": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__JAPANESE_ALPS__AKAISHI_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "ASIA__JAPANESE_ALPS__HIDA_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "ASIA__JAPANESE_ALPS__TATEYAMA_HIDA_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "ASIA__JAPANESE_VOLCANOES__MOUNT_FUJI": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "ASIA__KARAKORAM__BALTORO_MUZTAGH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__BATURA_MUZTAGH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__HISPAR_MUZTAGH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__MASHERBRUM_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__PANMAH_MUZTAGH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__RAKAPOSHI_HARAMOSH_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__SALTORO_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__SIACHEN_MUZTAGH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__SPANTIK_SOSBUN_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__KARAKORAM__TRANGO_GROUP": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__PAMIR__ACADEMY_OF_SCIENCES_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__PAMIR__KONGUR_SHAN": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__PAMIR__SHAKHDARA_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__PAMIR__TRANS_ALAY_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__PAMIR__YAZGULEM_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__PAMIR_ALAI__PAMIR_ALAI": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__TIEN_SHAN__ALA_ARCHA_KYRGYZ_ALA_TOO": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__TIEN_SHAN__WESTERN_KOKSHAAL_TOO": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__TRANSHIMALAYA__GANGDISE_KAILASH_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__WADI_RUM_SANDSTONE_MASSIFS__WADI_RUM": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "ASIA__YATSUGATAKE_MOUNTAINS__YATSUGATAKE_MASSIF": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__ADAMELLO_PRESANELLA_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__BERCHTESGADEN_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__BERNESE_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__BERNINA_RANGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__BREGAGLIA_RANGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__BRENTA_DOLOMITES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__DACHSTEIN_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__DOLOMITES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__ENNSTAL_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__GLOCKNER_GROUP": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__GRAIAN_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__HOHE_TAUERN": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__JULIAN_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__KAISER_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__LECHTAL_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__MONT_BLANC_MASSIF": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__ORTLER_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__PENNINE_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__RIESERFERNER_GROUP": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__SILVRETTA": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__STUBAI_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__TOTES_GEBIRGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__WETTERSTEIN_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__ZILLERTAL_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__ECRINS_MASSIF": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__OETZTAL_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__APENNINES__APENNINES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__BAETIC_MOUNTAINS__SIERRA_NEVADA": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__CAIRNGORMS__CENTRAL_CAIRNGORMS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__CANTABRIAN_MOUNTAINS__PICOS_DE_EUROPA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__CARPATHIANS__HIGH_TATRAS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__CARPATHIANS__SOUTHERN_CARPATHIANS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__CAUCASUS__GREATER_CAUCASUS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__CUILLIN__BLACK_CUILLIN": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "EUROPE__ERYRI_SNOWDONIA__GLYDERAU": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__ERYRI_SNOWDONIA__SNOWDON_MASSIF": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__GRAMPIAN_MOUNTAINS__GLENCOE_ETIVE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__GRAMPIAN_MOUNTAINS__LOCHABER_BEN_NEVIS": {
+   "ski_ab": 1990,
+   "wald": true
+  },
+  "EUROPE__LAKE_DISTRICT__PILLAR_ENNERDALE": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__LAKE_DISTRICT__SCAFELL_MASSIF": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__MONTE_CINTO_MASSIF__CORSICA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__OER_FAJOEKULL__VATNAJOEKULL_OER_FI": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "EUROPE__OLYMPUS_MASSIF__OLYMPUS_MASSIF": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__PIRIN_MOUNTAINS__PIRIN": {
+   "ski_ab": 1970,
+   "wald": true
+  },
+  "EUROPE__PYRENEES__PYRENEES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__RILA_MOUNTAINS__RILA": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__SCANDINAVIAN_MOUNTAINS__JOSTEDALSBREEN": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__SCANDINAVIAN_MOUNTAINS__JOTUNHEIMEN": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__SCANDINAVIAN_MOUNTAINS__KEBNEKAISE_MASSIF": {
+   "ski_ab": 1963,
+   "wald": false
+  },
+  "EUROPE__SCANDINAVIAN_MOUNTAINS__LOFOTEN": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "EUROPE__SCANDINAVIAN_MOUNTAINS__LYNGEN_ALPS": {
+   "ski_ab": 1963,
+   "wald": false
+  },
+  "EUROPE__SCANDINAVIAN_MOUNTAINS__NORDLAND_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__SCANDINAVIAN_MOUNTAINS__ROMSDAL_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__SCOTTISH_ISLANDS_SEA_CLIFFS__ORKNEY": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "GLOBAL__GLOBAL_EXPEDITIONS__GLOBAL_EXPEDITIONS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__ALASKA_RANGE__ALASKA_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__ALASKA_YUKON_INTERIOR__WILDERNESS_TRAVERSE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND_AUYUITTUQ": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__ARCTIC_CORDILLERA__ELLESMERE_ISLAND": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__BLACK_HILLS__NORTHWESTERN_BLACK_HILLS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__CASCADE_RANGE__CALIFORNIA_CASCADES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__CASCADE_RANGE__CENTRAL_WASHINGTON_CASCADES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__CASCADE_RANGE__NORTH_CASCADES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__CASCADE_RANGE__OREGON_CASCADES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__CASCADE_RANGE__SOUTHERN_WASHINGTON_CASCADES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__CENTRAL_AMERICAN_VOLCANIC_ARC__COSTA_RICA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__CENTRAL_AMERICAN_VOLCANIC_ARC__GUATEMALAN_HIGHLANDS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__COAST_MOUNTAINS__WADDINGTON_RANGE": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__COLORADO_PLATEAU__GRAND_CANYON": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__COLORADO_PLATEAU__NAVAJO_VOLCANIC_FIELD": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__COLUMBIA_MOUNTAINS__BUGABOOS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__COLUMBIA_MOUNTAINS__SELKIRK_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__GREENLAND_ICE_SHEET__GREENLAND_ICE_SHEET": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__MACKENZIE_MOUNTAINS__MACKENZIE_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__OLYMPIC_MOUNTAINS__OLYMPIC_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__ROCKY_MOUNTAINS__CANADIAN_ROCKIES": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__ROCKY_MOUNTAINS__FRONT_RANGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__ROCKY_MOUNTAINS__SAWATCH_RANGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__ROCKY_MOUNTAINS__WIND_RIVER_RANGE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__SAINT_ELIAS_MOUNTAINS__SAINT_ELIAS_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__SCHWEIZERLAND__SCHWEIZERLAND": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__SIERRA_MADRE_ORIENTAL__SIERRA_MADRE_ORIENTAL": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__SIERRA_NEVADA__HIGH_SIERRA": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_TUOLUMNE": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_VALLEY": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "NORTH_AMERICA__SOUTH_GREENLAND__TASERMIUT_FJORD": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__SOUTH_GREENLAND__TORSUKATTAK_FJORD": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__TRANS_MEXICAN_VOLCANIC_BELT__CENTRAL_MEXICAN_VOLCANOES": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__TRANS_MEXICAN_VOLCANIC_BELT__COLIMA_VOLCANIC_COMPLEX": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__WATKINS_RANGE__WATKINS_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__WRANGELL_MOUNTAINS__WRANGELL_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "OCEANIA__AUSTRALIAN_ALPS__SNOWY_MOUNTAINS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "OCEANIA__AUSTRALIAN_ALPS__VICTORIAN_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "OCEANIA__BLUE_MOUNTAINS__MOUNT_PIDDINGTON": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "OCEANIA__EASTERN_ARTHUR_RANGE__EASTERN_ARTHUR_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "OCEANIA__LORD_HOWE_ISLAND_GROUP__LORD_HOWE_ISLAND": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "OCEANIA__NEW_GUINEA_CENTRAL_RANGE__JAYAWIJAYA_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "OCEANIA__NEW_GUINEA_CENTRAL_RANGE__SUDIRMAN_RANGE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "OCEANIA__SOUTHERN_ALPS__NEW_ZEALAND_SOUTHERN_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "OCEANIA__SOUTHERN_ALPS__SOUTH_ISLAND": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "OCEANIA__TASMANIAN_SEA_CLIFFS__TASMAN_PENINSULA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "OCEANIA__WARRUMBUNGLE_RANGE__WARRUMBUNGLES": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__AMAZON_BASIN__EXPEDITION_TRAVERSES": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__ANDES__CENTRAL_VOLCANIC_ZONE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__ANDES__COLOMBIAN_ANDES": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "SOUTH_AMERICA__ANDES__CORDILLERA_BLANCA": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__ANDES__CORDILLERA_HUAYHUASH": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__ANDES__CORDILLERA_OCCIDENTAL": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__ANDES__CORDILLERA_REAL": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__ANDES__ECUADORIAN_ANDES": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "SOUTH_AMERICA__ANDES__PRINCIPAL_CORDILLERA": {
+   "ski_ab": 1963,
+   "wald": false
+  },
+  "SOUTH_AMERICA__GUIANA_HIGHLANDS__GUIANA_HIGHLANDS": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__PATAGONIAN_ANDES__CHALTEN_MASSIF": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__PATAGONIAN_ANDES__CORDILLERA_DARWIN": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__PATAGONIAN_ANDES__NORTHERN_PATAGONIAN_ICEFIELD": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__PATAGONIAN_ANDES__SOUTHERN_PATAGONIAN_ICEFIELD": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "SOUTH_AMERICA__PATAGONIAN_ANDES__TORRES_DEL_PAINE": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "EUROPE__ALPS__URI_ALPS": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__RATIKON": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__ALPS__KARWENDEL": {
+   "ski_ab": 1963,
+   "wald": true
+  },
+  "EUROPE__PROVENCE_LIMESTONE__VERDON_GORGE": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__ELBE_SANDSTONE_MOUNTAINS__SAXON_SWITZERLAND": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__FRANCONIAN_JURA__NORTHERN_FRANCONIAN_JURA": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "EUROPE__PINDUS_MOUNTAINS__METEORA": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__COAST_MOUNTAINS__SQUAMISH_SEA_TO_SKY": {
+   "ski_ab": 1970,
+   "wald": true
+  },
+  "NORTH_AMERICA__COLORADO_PLATEAU__ZION_CANYON": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__BLACK_CANYON_OF_THE_GUNNISON__BLACK_CANYON_OF_THE_GUNNISON": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__SMITH_ROCK__SMITH_ROCK_STATE_PARK": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__PENINSULAR_RANGES__SAN_JACINTO_MOUNTAINS": {
+   "ski_ab": null,
+   "wald": true
+  },
+  "NORTH_AMERICA__COLORADO_PLATEAU__CASTLE_VALLEY": {
+   "ski_ab": null,
+   "wald": false
+  },
+  "NORTH_AMERICA__COLORADO_PLATEAU__FISHER_TOWERS": {
+   "ski_ab": null,
+   "wald": false
+  }
+ }
+}
