@@ -4,7 +4,9 @@ Grundlage ist der Stand 6eb51ea. Die neun Punkte aus dem zweiten Teil sind nachg
 
 ## 1. Wände sind zu leicht
 Im Konzept steht unter „Damit die Berge nicht zu leicht werden“, dass kein Weg durch eine Wand leichter sein darf als die leichteste echte Route dort. Diese Regel fehlte bisher in `REGELN.md` und in der Prüfung. Beides ist nachgetragen (Abschnitt 8, Punkt 10). `widerspruch.py` meldet jetzt 119 von 263 Wänden ab 150 m, 101 davon sind nur einen Punkt zu leicht. Beispiele sind Half Dome Nordwestwand (leichtester Weg 7 statt 8) und Lost Arrow Spire Südwand (4 statt mindestens 7, geschätzt).
-- So beheben: je Wand den leichtesten Weg suchen, auf ihm die passendsten Felder glatter machen (Griffe eine Stufe schlechter, Schwierigkeit und Haken neu rechnen), wieder suchen, bis es stimmt. Am besten Felder nehmen, die ein durchgehendes Band quer über die Wand bilden, sonst wird zu viel geändert. Im Konzept reichten am El Capitan 18 von 191 Feldern.
+- So beheben: je Wand den leichtesten Weg suchen und ihn mit glatten Stellen versperren, dann wieder suchen, bis es stimmt. 9 und 10 sind dafür da, sie sind als Sperre gedacht. Ab 70 Grad also am liebsten spiegelglatte Felder nehmen (frei 9 oder 10, `haken` 4), als zusammenhängende glatte Zonen zwischen den Rissen. Nur wo die Wand flacher ist, die Griffe eine Stufe schlechter machen.
+- Ein freier Weg muss übrig bleiben, und zwar genau mit dem Vergleichswert. Am Half Dome bleibt also ein Weg mit 8, alles Leichtere endet an einer glatten Stelle. Eine Wand ganz ohne freien Weg gibt es nur, wenn sie in echt auch keinen hat.
+- Nur so viele Felder ändern wie nötig. Im Konzept reichten am El Capitan 18 von 191 Feldern.
 - Felder auf echten Routen bleiben, wie sie sind.
 - Das gehört fest in `bau.py`, damit es für jedes Massiv von selbst läuft.
 - `leichteste_frei` in `verfahren/konfig/massiv_NN.json` nimmt den genauen Namen der Wand. Half Dome ist eingetragen.
