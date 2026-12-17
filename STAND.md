@@ -33,6 +33,7 @@ Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
 - **Recherche.** Sieben neue Dateien in `recherche/massiv_09/`, je Ziel eine, dazu `MM_TAL_YOSEMITE_1963.json` mit dem, was 1963 im Tal stand. Erzeugt werden sie von `recherche/massiv_09/yosemite_routen.py`, dort stehen alle Fakten mit Quelle in einer Tabelle. Jede Linie liegt auf einer Säule eines Wandnetzes oder auf dem Gelände, die Höhen der Wegpunkte kommen deshalb aus dem Modell selbst.
 - **Verfahren.** Neu ist `routen_felder` in `bau.py` für Routen über selbst gefundene Wände und über das Gelände (siehe `verfahren/BAUPLAN.md`). Der Handwert für Half Dome in der Konfig ist weg. Der Gipfel des Mount Watkins stand in der Konfig rund 2 km zu weit südöstlich und ist berichtigt.
 - **Zwei Klarstellungen an den Regeln, beide gemeldet.** Erstens zählt für den Vergleichswert einer Wand nur eine Route, die oben in der Wand ankommt, und kein Versuch (sonst hätte der Versuch von 1954 die Nordwestwand des Half Dome auf 6 gesetzt). Zweitens darf die Sperre in einer Wand um 65 Grad ein spiegelglattes Feld mit 8 setzen, wenn der Vergleichswert 8 ist (drei über dem Grundwert, wie im Konzept), sonst ließ sich die Wand am Mount Watkins nicht sperren.
+- **Nachtrag Plattenrouten am Half Dome (17.12.2026).** Neue Regel in `widerspruch.py`: In einem Abschnitt ab Fels 3 darf kein Gehfeld liegen, außer dort ist ein Band oder Lager eingetragen. Snake Dike, Southwest Face, Autobahn und Blond Ike lagen zu weit oben auf dem flachen Rücken. Sie beginnen jetzt am Fuß der Südwestseite, klettern über die 50 bis 75 Grad steilen Platten und folgen dann dem Pfad zum Gipfel, wie er in OpenStreetMap steht (dort endet der Snake Dike auf 2.424 m). Der Weg mit den Stahlseilen liegt jetzt auf den Seilen aus OpenStreetMap. Bleibt irgendwo doch ein Gehfeld in einem schweren Abschnitt, macht `routen_felder` daraus ein Kletterfeld mit dem Wert des Abschnitts.
 
 | Zahl im Yosemite-Tal | Stand |
 |---|---|
@@ -41,7 +42,7 @@ Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
 | Orte | 63, davon 26 aus dem Tal von 1963 (Zeltplätze, Unterkünfte, Läden, Rettung, Straßen, Wege) |
 | Wände mit Vergleichswert aus einer echten Route | El Capitan 7, Half Dome Nordwest 8 und Süd 8, Middle Cathedral Rock 7, Washington Column 6, Lost Arrow 7, Mount Watkins 8, Sentinel Rock Nord 7 und West 8, Leaning Tower 8 |
 | Wände gesperrt, Felder glatter, Durchschlupf | 114, 205, 12 |
-| Widersprüche | 0 (36 Regeln, Selbsttest 33 von 33) |
+| Widersprüche | 0 (37 Regeln, Selbsttest 34 von 34) |
 | Bauzeit und Datenmenge | rund 4 Minuten, 37 MB |
 
 ## Nacharbeit zu Schritt 2 (17.12.2026)

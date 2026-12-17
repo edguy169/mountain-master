@@ -73,8 +73,8 @@ Das Pixelverfahren oben gilt nur für Wände von Hand (El Capitan). Alle anderen
 
 1. Zwischen zwei Wegpunkten wird alle 6 m der nächste Wandpunkt gesucht (die Höhe zählt dreifach), sonst das Gelände darunter. Routen mit `"verlauf":"gelaende"` nehmen immer das Gelände.
 2. Die Felder darunter sind die Kette. Sind zwei Felder keine Nachbarn, schließt der kürzeste Weg über Nachbarn die Lücke. So bleibt eine Route auch am Rand eines Netzes und über zwei Netze durchgehend.
-3. Auf den Kletterfeldern der Kette zählt der Grad des Abschnitts in dieser Höhe, mit Baustein und Haken. Die Griffe werden so gesetzt, dass sie zu Wert und Steilheit passen. Gehgelände bleibt Gehgelände.
-4. Teilen sich mehrere Routen ein Feld, zählt die leichteste. Jede Route bekommt ihre schwerste Stelle auf einem Feld, das sie mit keiner leichteren Route teilt.
+3. Auf den Kletterfeldern der Kette zählt der Grad des Abschnitts in dieser Höhe, mit Baustein und Haken. Die Griffe werden so gesetzt, dass sie zu Wert und Steilheit passen. Gehgelände bleibt Gehgelände, solange der Abschnitt unter Fels 3 liegt. In einem Abschnitt ab Fels 3 wird ein Gehfeld zum Kletterfeld mit dem Wert des Abschnitts, außer dort ist ein Band oder Lager eingetragen (`widerspruch.py` prüft das). Jedes Feld der Kette gehört zu genau einem Abschnitt (`felder_von` bis `felder_bis`), Schleifen in der Kette fallen weg.
+4. Teilen sich mehrere Routen ein Feld, zählt die leichteste. Jede Route bekommt ihre schwerste Stelle auf einem Feld, das sie mit keiner leichteren Route teilt, am liebsten im passenden Abschnitt, sonst abseits der Wandnetze dort, wo das Gelände dem Wert am nächsten kommt.
 5. Orte aus Recherchedateien ohne Handwand (auch das Tal von 1963) kommen hier in `orte.json`.
 
 Für den Vergleichswert einer Wand zählt eine Route nur, wenn mehr als die Hälfte ihrer Felder in der Wand liegt, sie im obersten Achtel der Wand ankommt und kein Versuch ist. Ist der Vergleichswert 8 und die Wand zwischen 60 und 70 Grad steil, darf die Sperre dort spiegelglatte Felder mit 8 setzen (drei über dem Grundwert).

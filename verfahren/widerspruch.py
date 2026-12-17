@@ -40,6 +40,7 @@ def regeln(D,f):
     F_('Fels ohne Angabe zu Griffen',fels&(g==0),dict(art=2,fels=5,griffe=0))
     F_('Wert 9 oder 10 auf einer echten Route ohne Beleg',route&(w>=9)&(f.h_fels!=1),dict(routen=1,fels=9,h_fels=3,art=2))
     F_('Eis gibt es nur bis 9',f.eis>9,dict(eis=10))
+    F_('Gehfeld in einem Abschnitt ab Fels 3 einer echten Route (ohne eingetragenes Band oder Lager)',gehfelder(D,f,ort))      # Nachtrag vom 17.12.2026: Plattenrouten am Half Dome standen auf Gehgelände mit Fels 0
     # Haken
     F_('Fels ab 6 ohne Angabe zu Haken',fels&(f.fels>=6)&(f.haken==0),dict(art=2,fels=7,haken=0))
     F_('Haken-Angabe, obwohl der Fels unter 6 ist',(f.haken>0)&(f.fels<6),dict(haken=2,fels=3))
@@ -76,6 +77,14 @@ def regeln(D,f):
     for x in k:s=s*23+np.asarray(x).astype(np.int64)
     u,inv,c=np.unique(s,return_inverse=True,return_counts=True);H_('Kombination, die es im ganzen Massiv höchstens zweimal gibt',c[inv.ravel()]<=2)
     return R
+def gehfelder(D,f,ort):
+    """Felder einer Route, die in einem Abschnitt ab Fels 3 liegen (felder_von bis felder_bis) und trotzdem Gehgelaende oder Wanderweg sind. Ausnahme: ein eingetragener Ort (Band, Lagerplatz) oder ein belegter Lagerplatz."""
+    m=np.zeros(D.n,bool)
+    for r in D.routen:
+        k=np.array(r['felder'])
+        for a in r['abschnitte']:
+            if a.get('fels',0)>=3 and a.get('felder_bis',-1)>=a.get('felder_von',0):m[k[a['felder_von']:a['felder_bis']+1]]=True
+    return m&(f.art!=2)&~ort&(f.h_lager!=1)
 def wandname(D,k):      # wand im Feld zaehlt die Wandnetze, nicht die Ansichten (El Capitan hat ein Netz und zwei Ansichten)
     kurz=D.kopf['wandnetze'][k];return next((x['name'] for x in D.kopf['waende'] if x['wand']==kurz),kurz)
 def mindestwert(D,f,k,m):
@@ -148,6 +157,12 @@ def selbsttest(nr):
         k=int(np.bincount(wa)[1:].argmax());F={q:np.array(v) for q,v in D.F.items()};m=wa==k+1;F['fels'][m]=1;F['eis'][m]=0;n+=1
         if durchstiege(D,Z(F,D.n),k):ok+=1
         else:sch.append('Leichter Weg durch die Wand')
+    q=next((i for i,x in enumerate(R) if x[1].startswith('Gehfeld in einem Abschnitt ab Fels 3')),None);kand=[int(x['felder'][a['felder_von']]) for x in D.routen for a in x['abschnitte'] if a.get('fels',0)>=3 and a.get('felder_bis',-1)>=a.get('felder_von',0)]
+    ort={o['feld'] for o in D.orte if o['art']!='gipfel'};kand=[i for i in kand if D.F['art'][i]==2 and i not in ort and D.F['h_lager'][i]!=1]
+    if q is not None and kand:      # ein Kletterfeld in einem schweren Abschnitt zu Gehgelaende machen
+        F={k_:np.array(v) for k_,v in D.F.items()};F['art'][kand[0]]=1;F['fels'][kand[0]]=0;n+=1
+        if regeln(D,Z(F,D.n))[q][2][kand[0]]:ok+=1
+        else:sch.append('Gehfeld in einem schweren Abschnitt')
     print('Selbsttest: %d von %d eingebauten Fehlern gefunden'%(ok,n));[print('  NICHT GEFUNDEN',s) for s in sch];return not sch
 def stichprobe(nr):
     D=Daten(nr);f=Z(D.F,D.n);r=np.random.default_rng(D.n);sel=np.zeros(D.n,bool)

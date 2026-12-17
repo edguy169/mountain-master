@@ -4634,11 +4634,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Bänder und Abseilstellen",
+     "name": "Zustieg durch den Wald",
      "von_z": 1227,
-     "bis_z": 1658,
-     "baustein": "Leichter Fels",
-     "fels": 3,
+     "bis_z": 1442,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
      "eis": 0,
      "griffe": 0,
      "haken": 0,
@@ -4648,8 +4648,8 @@
      "quelle": null
     },
     {
-     "name": "Platten zum Rand",
-     "von_z": 1658,
+     "name": "Bänder und Rinnen",
+     "von_z": 1442,
      "bis_z": 1945,
      "baustein": "Leichter Fels",
      "fels": 2,
@@ -4664,7 +4664,7 @@
    ],
    "stufe": "C",
    "quellen": [],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json.",
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json. Die schwerste Stelle (3) setzt das Programm auf das steilste Kletterfeld des Wegs.",
    "verlauf": "gelaende"
   },
   {

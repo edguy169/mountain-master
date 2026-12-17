@@ -824,46 +824,102 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "lat": 37.741014,
-     "lon": -119.539912,
-     "z": 2293,
+     "lat": 37.738952,
+     "lon": -119.53941,
+     "z": 2161,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.74214,
-     "lon": -119.53806,
-     "z": 2474,
+     "lat": 37.739946,
+     "lon": -119.539308,
+     "z": 2305,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.743267,
-     "lon": -119.536208,
-     "z": 2609,
+     "lat": 37.740943,
+     "lon": -119.539002,
+     "z": 2401,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.74455,
-     "lon": -119.534534,
-     "z": 2672,
+     "lat": 37.740614,
+     "lon": -119.538401,
+     "z": 2424,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 3"
     },
     {
-     "lat": 37.745895,
-     "lon": -119.53293,
-     "z": 2688,
+     "lat": 37.741476,
+     "lon": -119.536864,
+     "z": 2524,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.741925,
+     "lon": -119.536528,
+     "z": 2552,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.742153,
+     "lon": -119.535957,
+     "z": 2585,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.74245,
+     "lon": -119.535581,
+     "z": 2606,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.743224,
+     "lon": -119.53521,
+     "z": 2647,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.743896,
+     "lon": -119.534518,
+     "z": 2677,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.744169,
+     "lon": -119.534017,
+     "z": 2685,
+     "genau": "geschätzt",
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.744764,
+     "lon": -119.533561,
+     "z": 2679,
+     "genau": "geschätzt",
+     "name": "Punkt 11"
+    },
+    {
+     "lat": 37.745933,
+     "lon": -119.533237,
+     "z": 2693,
+     "genau": "geschätzt",
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Platten und Risse",
-     "von_z": 2293,
-     "bis_z": 2490,
+     "von_z": 2161,
+     "bis_z": 2290,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -876,8 +932,8 @@
     },
     {
      "name": "Steile Platten",
-     "von_z": 2490,
-     "bis_z": 2688,
+     "von_z": 2290,
+     "bis_z": 2410,
      "baustein": "Platte",
      "fels": 7,
      "eis": 0,
@@ -887,13 +943,27 @@
      "markant": true,
      "gefahr": null,
      "quelle": "https://www.mountainproject.com/route/106186913/the-southwest-face"
+    },
+    {
+     "name": "Gipfelplatten",
+     "von_z": 2410,
+     "bis_z": 2693,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/106186913/the-southwest-face"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/106186913/the-southwest-face"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Rang bis 1962 aus allgemein bekanntem Wissen.",
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Rang bis 1962 aus allgemein bekanntem Wissen. Der obere Teil folgt dem Pfad über die Platten zum Gipfel, wie er in OpenStreetMap steht. Der Kletterteil liegt in der Falllinie darunter, seine genaue Lage ist geschätzt.",
    "verlauf": "gelaende"
   },
   {
@@ -913,46 +983,102 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "lat": 37.740758,
-     "lon": -119.539223,
-     "z": 2374,
+     "lat": 37.739043,
+     "lon": -119.538971,
+     "z": 2160,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.741941,
-     "lon": -119.537516,
-     "z": 2502,
+     "lat": 37.7396,
+     "lon": -119.539058,
+     "z": 2272,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.743125,
-     "lon": -119.535809,
-     "z": 2624,
+     "lat": 37.740102,
+     "lon": -119.538724,
+     "z": 2355,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.744482,
-     "lon": -119.534333,
+     "lat": 37.740614,
+     "lon": -119.538401,
+     "z": 2424,
+     "genau": "geschätzt",
+     "name": "Punkt 3"
+    },
+    {
+     "lat": 37.741476,
+     "lon": -119.536864,
+     "z": 2524,
+     "genau": "geschätzt",
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.741925,
+     "lon": -119.536528,
+     "z": 2552,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.742153,
+     "lon": -119.535957,
+     "z": 2585,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.74245,
+     "lon": -119.535581,
+     "z": 2606,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.743224,
+     "lon": -119.53521,
+     "z": 2647,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.743896,
+     "lon": -119.534518,
      "z": 2677,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 9"
     },
     {
-     "lat": 37.745895,
-     "lon": -119.53293,
-     "z": 2688,
+     "lat": 37.744169,
+     "lon": -119.534017,
+     "z": 2685,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.744764,
+     "lon": -119.533561,
+     "z": 2679,
+     "genau": "geschätzt",
+     "name": "Punkt 11"
+    },
+    {
+     "lat": 37.745933,
+     "lon": -119.533237,
+     "z": 2693,
+     "genau": "geschätzt",
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Platten zum Dike",
-     "von_z": 2374,
-     "bis_z": 2452,
+     "von_z": 2160,
+     "bis_z": 2240,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
@@ -965,8 +1091,8 @@
     },
     {
      "name": "Der Dike",
-     "von_z": 2452,
-     "bis_z": 2562,
+     "von_z": 2240,
+     "bis_z": 2424,
      "baustein": "Platte",
      "fels": 4,
      "eis": 0,
@@ -979,8 +1105,8 @@
     },
     {
      "name": "Gipfelplatten",
-     "von_z": 2562,
-     "bis_z": 2688,
+     "von_z": 2424,
+     "bis_z": 2693,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -996,7 +1122,7 @@
    "quellen": [
     "https://www.mountainproject.com/route/105836362/snake-dike"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. ",
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad.  Das Ende der Kletterei auf 2.424 m ist der Anfang des Pfads in OpenStreetMap. Der obere Teil folgt dem Pfad über die Platten zum Gipfel, wie er in OpenStreetMap steht. Der Kletterteil liegt in der Falllinie darunter, seine genaue Lage ist geschätzt.",
    "verlauf": "gelaende"
   },
   {
@@ -1016,46 +1142,88 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "lat": 37.740317,
-     "lon": -119.536303,
-     "z": 2321,
+     "lat": 37.739466,
+     "lon": -119.536455,
+     "z": 2100,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.741678,
-     "lon": -119.535373,
-     "z": 2522,
+     "lat": 37.740457,
+     "lon": -119.536489,
+     "z": 2367,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.74304,
-     "lon": -119.534442,
-     "z": 2650,
+     "lat": 37.741087,
+     "lon": -119.53651,
+     "z": 2492,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.744467,
-     "lon": -119.533684,
-     "z": 2683,
+     "lat": 37.741925,
+     "lon": -119.536528,
+     "z": 2552,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 3"
     },
     {
-     "lat": 37.745895,
-     "lon": -119.53293,
-     "z": 2688,
+     "lat": 37.742153,
+     "lon": -119.535957,
+     "z": 2585,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.74245,
+     "lon": -119.535581,
+     "z": 2606,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.743224,
+     "lon": -119.53521,
+     "z": 2647,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.743896,
+     "lon": -119.534518,
+     "z": 2677,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.744169,
+     "lon": -119.534017,
+     "z": 2685,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.744764,
+     "lon": -119.533561,
+     "z": 2679,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.745933,
+     "lon": -119.533237,
+     "z": 2693,
+     "genau": "geschätzt",
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Platten",
-     "von_z": 2321,
-     "bis_z": 2468,
+     "von_z": 2100,
+     "bis_z": 2300,
      "baustein": "Platte",
      "fels": 6,
      "eis": 0,
@@ -1068,8 +1236,8 @@
     },
     {
      "name": "Schwere Platten",
-     "von_z": 2468,
-     "bis_z": 2615,
+     "von_z": 2300,
+     "bis_z": 2500,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
@@ -1081,11 +1249,11 @@
      "quelle": "https://www.mountainproject.com/route/105939157/autobahn"
     },
     {
-     "name": "Ausstieg",
-     "von_z": 2615,
-     "bis_z": 2688,
+     "name": "Ausstieg über die Platten",
+     "von_z": 2500,
+     "bis_z": 2693,
      "baustein": "Leichter Fels",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
      "griffe": 0,
      "haken": 0,
@@ -1100,7 +1268,7 @@
     "https://www.mountainproject.com/route/105939157/autobahn",
     "https://www.summitpost.org/mountain/150378"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. ",
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad.  Der obere Teil folgt dem Pfad über die Platten zum Gipfel, wie er in OpenStreetMap steht. Der Kletterteil liegt in der Falllinie darunter, seine genaue Lage ist geschätzt.",
    "verlauf": "gelaende"
   },
   {
@@ -1120,46 +1288,95 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "lat": 37.740464,
-     "lon": -119.537828,
-     "z": 2434,
+     "lat": 37.739073,
+     "lon": -119.537974,
+     "z": 2151,
      "genau": "geschätzt",
-     "name": "Einstieg"
+     "name": "Beginn"
     },
     {
-     "lat": 37.741773,
-     "lon": -119.536517,
-     "z": 2547,
+     "lat": 37.739971,
+     "lon": -119.538118,
+     "z": 2356,
      "genau": "geschätzt",
-     "name": "unteres Drittel"
+     "name": "Punkt 1"
     },
     {
-     "lat": 37.743082,
-     "lon": -119.535206,
-     "z": 2642,
+     "lat": 37.740973,
+     "lon": -119.537641,
+     "z": 2477,
      "genau": "geschätzt",
-     "name": "Wandmitte"
+     "name": "Punkt 2"
     },
     {
-     "lat": 37.744482,
-     "lon": -119.534057,
-     "z": 2680,
+     "lat": 37.741476,
+     "lon": -119.536864,
+     "z": 2524,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Punkt 3"
     },
     {
-     "lat": 37.745895,
-     "lon": -119.53293,
-     "z": 2688,
+     "lat": 37.741925,
+     "lon": -119.536528,
+     "z": 2552,
      "genau": "geschätzt",
-     "name": "Ausstieg"
+     "name": "Punkt 4"
+    },
+    {
+     "lat": 37.742153,
+     "lon": -119.535957,
+     "z": 2585,
+     "genau": "geschätzt",
+     "name": "Punkt 5"
+    },
+    {
+     "lat": 37.74245,
+     "lon": -119.535581,
+     "z": 2606,
+     "genau": "geschätzt",
+     "name": "Punkt 6"
+    },
+    {
+     "lat": 37.743224,
+     "lon": -119.53521,
+     "z": 2647,
+     "genau": "geschätzt",
+     "name": "Punkt 7"
+    },
+    {
+     "lat": 37.743896,
+     "lon": -119.534518,
+     "z": 2677,
+     "genau": "geschätzt",
+     "name": "Punkt 8"
+    },
+    {
+     "lat": 37.744169,
+     "lon": -119.534017,
+     "z": 2685,
+     "genau": "geschätzt",
+     "name": "Punkt 9"
+    },
+    {
+     "lat": 37.744764,
+     "lon": -119.533561,
+     "z": 2679,
+     "genau": "geschätzt",
+     "name": "Punkt 10"
+    },
+    {
+     "lat": 37.745933,
+     "lon": -119.533237,
+     "z": 2693,
+     "genau": "geschätzt",
+     "name": "Ende"
     }
    ],
    "abschnitte": [
     {
      "name": "Platten",
-     "von_z": 2434,
-     "bis_z": 2536,
+     "von_z": 2151,
+     "bis_z": 2300,
      "baustein": "Platte",
      "fels": 6,
      "eis": 0,
@@ -1172,8 +1389,8 @@
     },
     {
      "name": "Dike und Platten",
-     "von_z": 2536,
-     "bis_z": 2637,
+     "von_z": 2300,
+     "bis_z": 2475,
      "baustein": "Platte",
      "fels": 7,
      "eis": 0,
@@ -1186,8 +1403,8 @@
     },
     {
      "name": "Gipfelplatten",
-     "von_z": 2637,
-     "bis_z": 2688,
+     "von_z": 2475,
+     "bis_z": 2693,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -1203,7 +1420,7 @@
    "quellen": [
     "https://www.mountainproject.com/area/105833395/half-dome"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher und Grad standen in keiner gelesenen Quelle, beides ist geschätzt.",
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher und Grad standen in keiner gelesenen Quelle, beides ist geschätzt. Der obere Teil folgt dem Pfad über die Platten zum Gipfel, wie er in OpenStreetMap steht. Der Kletterteil liegt in der Falllinie darunter, seine genaue Lage ist geschätzt.",
    "verlauf": "gelaende"
   },
   {
@@ -1516,100 +1733,65 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "lat": 37.748331,
-     "lon": -119.526499,
-     "z": 2399,
+     "lat": 37.74833,
+     "lon": -119.526544,
+     "z": 2400,
      "genau": "geschätzt",
      "name": "Beginn"
     },
     {
-     "lat": 37.748461,
-     "lon": -119.527147,
-     "z": 2415,
+     "lat": 37.747483,
+     "lon": -119.528218,
+     "z": 2483,
      "genau": "geschätzt",
      "name": "Punkt 1"
     },
     {
-     "lat": 37.748092,
-     "lon": -119.527667,
-     "z": 2452,
+     "lat": 37.746707,
+     "lon": -119.529928,
+     "z": 2570,
      "genau": "geschätzt",
      "name": "Punkt 2"
     },
     {
-     "lat": 37.747861,
-     "lon": -119.528264,
-     "z": 2491,
+     "lat": 37.746506,
+     "lon": -119.530477,
+     "z": 2559,
      "genau": "geschätzt",
      "name": "Punkt 3"
     },
     {
-     "lat": 37.747566,
-     "lon": -119.528826,
-     "z": 2524,
+     "lat": 37.746307,
+     "lon": -119.530935,
+     "z": 2560,
      "genau": "geschätzt",
      "name": "Punkt 4"
     },
     {
-     "lat": 37.747232,
-     "lon": -119.529312,
-     "z": 2548,
+     "lat": 37.746135,
+     "lon": -119.531417,
+     "z": 2593,
      "genau": "geschätzt",
      "name": "Punkt 5"
     },
     {
-     "lat": 37.746798,
-     "lon": -119.529742,
-     "z": 2568,
+     "lat": 37.745953,
+     "lon": -119.531888,
+     "z": 2633,
      "genau": "geschätzt",
      "name": "Punkt 6"
     },
     {
-     "lat": 37.746485,
-     "lon": -119.530293,
-     "z": 2563,
+     "lat": 37.745626,
+     "lon": -119.532853,
+     "z": 2680,
      "genau": "geschätzt",
      "name": "Punkt 7"
     },
     {
-     "lat": 37.746722,
-     "lon": -119.530798,
-     "z": 2530,
-     "genau": "geschätzt",
-     "name": "Punkt 8"
-    },
-    {
-     "lat": 37.746632,
-     "lon": -119.530679,
-     "z": 2543,
-     "genau": "geschätzt",
-     "name": "Punkt 9"
-    },
-    {
-     "lat": 37.746282,
-     "lon": -119.530977,
-     "z": 2561,
-     "genau": "geschätzt",
-     "name": "Punkt 10"
-    },
-    {
-     "lat": 37.745988,
-     "lon": -119.531539,
-     "z": 2606,
-     "genau": "geschätzt",
-     "name": "Punkt 11"
-    },
-    {
-     "lat": 37.745901,
-     "lon": -119.532218,
-     "z": 2656,
-     "genau": "geschätzt",
-     "name": "Punkt 12"
-    },
-    {
-     "lat": 37.746032,
-     "lon": -119.532866,
-     "z": 2687,
+     "lat": 37.745933,
+     "lon": -119.533237,
+     "z": 2693,
      "genau": "geschätzt",
      "name": "Ende"
     }
@@ -1617,8 +1799,8 @@
    "abschnitte": [
     {
      "name": "Stufen am Subdome",
-     "von_z": 2399,
-     "bis_z": 2557,
+     "von_z": 2400,
+     "bis_z": 2562,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
@@ -1631,8 +1813,8 @@
     },
     {
      "name": "Platte mit den Stahlseilen",
-     "von_z": 2557,
-     "bis_z": 2687,
+     "von_z": 2562,
+     "bis_z": 2693,
      "baustein": "Platte",
      "fels": 2,
      "eis": 0,
@@ -1648,7 +1830,7 @@
    "quellen": [
     "https://en.wikipedia.org/wiki/Half_Dome"
    ],
-   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichteste Route und üblicher Abstieg. Anderson stieg 1875 allein mit selbst gesetzten Ösen auf, die Stahlseile gibt es seit 1919. Steht nicht in daten/routen.json.",
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichteste Route und üblicher Abstieg. Anderson stieg 1875 allein mit selbst gesetzten Ösen auf, die Stahlseile gibt es seit 1919. Steht nicht in daten/routen.json. Die Lage der Stahlseile stammt aus OpenStreetMap.",
    "verlauf": "gelaende"
   }
  ]

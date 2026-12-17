@@ -12,8 +12,8 @@ import pruefen
 DAT=pruefen.Daten(9);DAT.wand(DAT.kopf['wandnetze'][0])
 from skimage.graph import route_through_array
 _gy,_gx=np.gradient(M.z,res);_st=np.degrees(np.arctan(np.hypot(_gx,_gy)));_mk=np.load(os.path.expanduser('~/mm_arbeit/09/stand.npz'))['maske']
-KOST=(1+(_st/22.)**3+np.where(_mk,400.,0.))[::2,::2]      # Kosten je 8 m: steil ist teuer, ein Wandnetz fast verboten
-def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5,pfad=False):
+KOST=(1+(_st/22.)**3+np.where(_mk,400.,0.))[::2,::2]      # Kosten je 8 m: steil ist teuer, ein Wandnetz fast verboten. Höhere Kosten für die Netze geben kilometerlange Umwege, die es in echt nicht gibt
+def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5,pfad=False,fest=False):
     """Wegpunkte von unten nach oben. Mit netz: die Säule des Wandnetzes, die dem Punkt bei (x,y) am nächsten liegt, von ihrem Fuß (oder z0) bis zu ihrem Kopf (oder z1, oder hoch Meter über dem Fuß).
     Mit pts: eine Linie über das Gelände durch diese Punkte (x,y), die Höhen aus dem Höhenmodell."""
     out=[]
@@ -31,7 +31,7 @@ def linie(netz=None,bei=None,z0=None,z1=None,hoch=None,pts=None,n=5,pfad=False):
                 w_,_=route_through_array(KOST,(int(ya/8),int(xa/8)),(int(yb/8),int(xb/8)),fully_connected=True,geometric=True);Q+=[(j*8.+4,i*8.+4) for i,j in w_]
             P=np.array(Q,float)
         d=np.r_[0,np.cumsum(np.hypot(*np.diff(P,axis=0).T))]
-        for q in np.linspace(0,d[-1],n):
+        for q in (d if fest else np.linspace(0,d[-1],n)):      # fest: die Wegpunkte sind genau die angegebenen Punkte
             x=float(np.interp(q,d,P[:,0]));y=float(np.interp(q,d,P[:,1]));lat,lon=M.welt(x,y);out.append(dict(lat=round(lat,6),lon=round(lon,6),z=int(round(float(M.zbei(np.array([x]),np.array([y]))[0]))),genau='geschätzt'))
     return out,out[0]['z'],out[-1]['z']
 # Lage der Linien: Wandnetz (Kürzel aus dem letzten Bau) und ein Punkt (x,y) im Modell, dessen nächste Säule die Linie ist, oder eine Linie über das Gelände
@@ -55,15 +55,31 @@ GEO={'ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE':dict(netz='a002',bei=k(30)),'ATTEM
  'ROUTE_LEANING_TOWER_WEST_FACE':dict(netz='a167',bei=(2228,7666)),'ROUTE_LEANING_TOWER_ROULETTE':dict(netz='a167',bei=(2228,7705)),'ROUTE_LEANING_TOWER_JESUS_BUILT_MY_HOT_ROD':dict(netz='a167',bei=(2228,7625)),
  'MM_NEU_LEANING_TOWER_ABSTIEG':dict(pts=[(2420,7500),(2245,7690)],pfad=True),
  'MM_NEU_EL_CAPITAN_EAST_LEDGES':dict(pts=[(4400,5850),(4000,5380)],pfad=True),'MM_NEU_EL_CAPITAN_WANDERWEG':dict(pts=[(3168,4300),(3168,5184)],pfad=True)}
+# Half Dome, Südwestseite: in OpenStreetMap steht der Pfad, auf dem man vom Ende der Kletterei über die Platten zum Gipfel geht. Er beginnt auf 2.424 m, dort endet der Snake Dike.
+# Die Kletterteile der vier Plattenrouten liegen in der Falllinie darunter (50 bis 75 Grad steil), danach folgen alle diesem Pfad. Auch die Stahlseile stehen in OpenStreetMap.
+PF=[(11932,4728),(12070,4636),(12101,4587),(12152,4563),(12186,4531),(12221,4446),(12284,4373),(12329,4344),(12371,4279),(12403,4150)]
+GEO.update({'ROUTE_HALF_DOME_SNAKE_DIKE':dict(pts=[(11877,4901),(11871,4839),(11902,4784)]+PF,fest=True),'ROUTE_HALF_DOME_SOUTHWEST_FACE':dict(pts=[(11838,4910),(11850,4800),(11880,4690)]+PF,fest=True),
+ 'ROUTE_HALF_DOME_BLONDIKE':dict(pts=[(11965,4900),(11955,4800),(12000,4690)]+PF[1:],fest=True),'ROUTE_HALF_DOME_AUTOBAHN':dict(pts=[(12100,4860),(12100,4750),(12100,4680)]+PF[2:],fest=True),
+ 'MM_NEU_HALF_DOME_CABLE_ROUTE':dict(pts=[(13000,3900),(12850,3990),(12697,4072),(12648,4093),(12607,4114),(12564,4132),(12522,4151),(12436,4185),(12403,4150)],fest=True)})
+AB={'ROUTE_HALF_DOME_SNAKE_DIKE':[('Platten zum Dike',2240,'Platte',5,0),('Der Dike',2424,'Platte',4,0),('Gipfelplatten',1.,'Leichter Fels',2,0)],
+ 'ROUTE_HALF_DOME_SOUTHWEST_FACE':[('Platten und Risse',2290,'Riss',6,1),('Steile Platten',2410,'Platte',7,2),('Gipfelplatten',1.,'Leichter Fels',2,0)],
+ 'ROUTE_HALF_DOME_BLONDIKE':[('Platten',2300,'Platte',6,3),('Dike und Platten',2475,'Platte',7,4),('Gipfelplatten',1.,'Leichter Fels',2,0)],
+ 'ROUTE_HALF_DOME_AUTOBAHN':[('Platten',2300,'Platte',6,3),('Schwere Platten',2500,'Platte',8,4),('Ausstieg über die Platten',1.,'Leichter Fels',2,0)],
+ 'MM_NEU_HALF_DOME_CABLE_ROUTE':[('Stufen am Subdome',2562,'Leichter Fels',1,0),('Platte mit den Stahlseilen',1.,'Platte',2,0)],
+ 'MM_NEU_EL_CAPITAN_EAST_LEDGES':[('Zustieg durch den Wald',.3,'Weg und Geröll',1,0),('Bänder und Rinnen',1.,'Leichter Fels',2,0)],
+ 'MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK':[('Rinne',.6,'Rinne',2,0),('Bänder des Kat Walk',1.,'Leichter Fels',2,0)]}
+_pf=' Der obere Teil folgt dem Pfad über die Platten zum Gipfel, wie er in OpenStreetMap steht. Der Kletterteil liegt in der Falllinie darunter, seine genaue Lage ist geschätzt.'
+OFFEN={'ROUTE_HALF_DOME_SNAKE_DIKE':' Das Ende der Kletterei auf 2.424 m ist der Anfang des Pfads in OpenStreetMap.'+_pf,'ROUTE_HALF_DOME_SOUTHWEST_FACE':_pf,'ROUTE_HALF_DOME_BLONDIKE':_pf,'ROUTE_HALF_DOME_AUTOBAHN':_pf,
+ 'MM_NEU_HALF_DOME_CABLE_ROUTE':' Die Lage der Stahlseile stammt aus OpenStreetMap.','MM_NEU_EL_CAPITAN_EAST_LEDGES':' Die schwerste Stelle (3) setzt das Programm auf das steilste Kletterfeld des Wegs.','MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK':' Die schwerste Stelle (3) setzt das Programm auf das steilste Kletterfeld des Wegs.'}
 def route(id,name,jahr,wer,grad,uiaa,wert,art_l,wichtig,stufe,rang,frei,geo,abschn,quellen,offen,art='ROUTE',gel=False,punkte=('Einstieg','unteres Drittel','Wandmitte','oberes Drittel','Ausstieg')):
-    g_=dict(GEO[id]);gel=gel or 'pts' in g_
+    g_=dict(GEO[id]);gel=gel or 'pts' in g_;abschn=AB.get(id,abschn);offen=offen+OFFEN.get(id,'')
     if g_.get('pfad'):g_['n']=14
     wp,zu,zo=linie(**g_)
     for i,p in enumerate(wp):p['name']=punkte[i] if len(punkte)==len(wp) else ('Beginn' if i==0 else 'Ende' if i==len(wp)-1 else 'Punkt %d'%i)
     if zo<zu+20:zu,zo=min(p['z'] for p in wp),max(p['z'] for p in wp)
     ab=[];z0=zu
     for nm,f,bs,fe,hk in abschn:
-        z1=int(round(zu+f*(zo-zu)));ab.append(dict(name=nm,von_z=z0,bis_z=z1,baustein=bs,fels=fe,eis=0,griffe=0,haken=hk if fe>=6 else 0,fest='fest',markant=fe==wert and fe>=6,gefahr=None,quelle=quellen[0] if quellen else None));z0=z1
+        z1=int(round(f if f>10 else zu+f*(zo-zu)));ab.append(dict(name=nm,von_z=z0,bis_z=z1,baustein=bs,fels=fe,eis=0,griffe=0,haken=hk if fe>=6 else 0,fest='fest',markant=fe==wert and fe>=6,gefahr=None,quelle=quellen[0] if quellen else None));z0=z1
     r=dict(id=id,name=name,art=art,wichtig=wichtig,jahr=jahr,erstbegeher=wer,rang_bis_1962=rang,frei_bis_1962=frei,grad_original=grad,grad_uiaa=uiaa,wert_fels=wert,wert_eis=0,mixed=None,linie_art=art_l,wegpunkte=wp,abschnitte=ab,stufe=stufe,quellen=quellen,
         offen='Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. '+offen)
     if gel:r['verlauf']='gelaende'

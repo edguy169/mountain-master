@@ -42,3 +42,4 @@ Je Ziel (Berg oder Wand) eine Datei `recherche/massiv_NN/ZIEL_ID.json`. Nur Fakt
 - **Leichteste Route und üblicher Abstieg** braucht jedes Ziel. Fehlen sie in `daten/routen.json`, bekommen sie eine Kennung `MM_NEU_ZIEL_NAME`.
 - **Orte ohne Berg.** Was in einem Tal stand (Straßen, Wege, Zeltplätze, Unterkünfte, Rettung, Läden), kommt in eine eigene Datei ohne Routen. Jeder Ort bekommt zusätzlich `"dienst"`, einer von `strasse`, `weg`, `zeltplatz`, `unterkunft`, `rettung`, `einkauf`, und das Baujahr.
 - **Linien aus dem Modell.** Gibt es kein Topo, wird die Linie auf eine Säule des Wandnetzes gelegt (`recherche/massiv_09/yosemite_routen.py`). Dann stimmen die Höhen der Wegpunkte von selbst, und `genau` ist `geschätzt`.
+- **Kein Gehgelände in schweren Abschnitten.** Ein Abschnitt ab Fels 3 muss dort liegen, wo das Gelände auch steil ist. Für Zustieg, Ausstieg und Gipfelplatten eigene Abschnitte mit Fels 0 bis 2 anlegen. Bänder und Lagerplätze als Ort eintragen.
