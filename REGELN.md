@@ -1,0 +1,124 @@
+# Mountain Master, Regeln für den Bau der 3D-Massive
+
+Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
+
+Maßgeblich ist `konzept/Konzept_v127.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P109. Bei Widerspruch gilt das Konzept.
+
+## 1. Ein Massiv
+- Gebaut wird massivweise, nicht bergweise. "Bauen als" in der Liste sagt, was zusammengehört.
+- Grenzen liegen in tiefen Tälern, nie auf einem Grat.
+- Richtgröße je Teil höchstens rund 40 mal 40 km. Größere Gebiete (Dolomiten, Walliser Alpen, Alaska Range, Neuseeländische Alpen) in benachbarte Teile schneiden. Liegen Ziele weit auseinander, bekommt jede Gruppe ihren eigenen Teil.
+- Der Anmarsch außerhalb der Region wird nicht gebaut.
+
+## 2. Felder
+- Ein Feld ist nur der Untergrund mit seinen Informationen. Das Spiel rechnet den Weg des Kletterers, einen Wurf je rund 100 m Weg an der schwersten Stelle darin. Wie fein eine Wand geteilt ist, macht sie also weder schwerer noch leichter (P105).
+- Ein neues Feld beginnt nach oben und zur Seite, wenn sich etwas ändert (Steilheit, Griffe, Fels oder Eis, Gestein, Absatz, Gefahr), spätestens nach rund 100 m. Das gilt am El Capitan wie am Everest.
+- Tal und flacher Gletscher bis rund 300 m je Feld.
+- Kleinstes Feld rund 10 m. An kleinen Wänden darf es kleiner sein, wenn der Fels dort auf kurzem Stück wechselt.
+- **Der Fels formt die Felder, nicht die Route.** Eine Route ist nur ein Weg über die Felder, und Routen teilen sich Felder ganz normal. Die echten Routen verraten aber, wo der Fels sich ändert. Sind zwei Routen an derselben Stelle ähnlich schwer, ist es ein gemeinsames Feld. Ist eine dort mindestens einen Punkt schwerer, ist der Fels dort anders, und ein neues Feld beginnt.
+- Zwei echte Routen haben nie genau dieselben Felder, sonst wäre es dieselbe Route. Wo sie wirklich auseinandergehen, gibt es mindestens ein eigenes Feld.
+- Zwischen den Routen wird nach Gestein und Steilheit aufgefüllt, und Queren zum Nachbarfeld ist möglich.
+- Fein wird es nur, wo man die Änderung kennt, also auf beschriebenen Routen und in genauen Höhendaten. Sonst bleibt es bei rund 100 m.
+- Felder folgen natürlichen Formen (Grat, Rinne, Pfeiler, Band), kein Schachbrett.
+- **Keine Lücken (P109).** Alles Feste im 3D-Modell gehört zu genau einem Feld, nur Luft hat keins. Jedes Dreieck der sichtbaren Oberfläche trägt eine Feldnummer, auch Dächer, Überhänge, Höhlen, Blöcke, Wandränder, flache Absätze in der Wand und die Rückseite von Türmen. Praktisch unmögliche Stellen bekommen eine 9 oder 10 und kein Loch. In der alten El-Capitan-Probe fehlen Felder, das darf nicht mehr vorkommen.
+- **Vier Arten von Feldern**, jede mit eigener Darstellung
+  - Wanderweg (Wege, Pfade, Straßen, aus OpenStreetMap). Schwierigkeit 0, eigene Farbe.
+  - Gehgelände (Wiese, Wald, Geröll, flacher Schnee, flacher Gletscher). Alles ohne Hände, Schwierigkeit 0, eigene Farbe. Gefahren wie Spalten gelten trotzdem.
+  - Klettern (alles mit Händen, Pickel oder Seil). Schwierigkeit 1 bis 10.
+  - Wasser (Seen und Flüsse). Kein Klettern, im Winter vielleicht zugefroren.
+- Wand und Gelände hängen ohne Naht zusammen. Von jedem Feld kommt man über Nachbarfelder zu jedem anderen.
+- Senkrechte Wände (El Capitan, Cerro Torre, Trango, Drei Zinnen) haben von oben gesehen kaum Fläche. Sie bekommen ein eigenes Wandnetz von vorn, mit den Geländefeldern oben und unten verbunden.
+- Je Feld speichern
+  - Mittelpunkt, Höhe, Steilheit, Himmelsrichtung, Fläche, Nachbarn
+  - Baustein (einer von 20 aus dem Konzept), Boden, Gletscher ja oder nein
+  - Gestein, Griffe 1 (Henkel) bis 5 (spiegelglatt), Festigkeit (fest, normal, brüchig, sehr brüchig)
+  - Art (Wanderweg, Gehgelände, Klettern, Wasser)
+  - Wert Fels und Wert Eis von 0 bis 10 (0 heißt, es wird nicht gebraucht), dazu der Anteil Fels zu Eis bei Mixed (P97)
+  - Lagerplatz 0 bis 3 (Sitzbiwak, Notbiwak, enger Platz, guter Platz), bei Hütten Name und Baujahr
+  - Gefahren nach Abschnitt 4
+  - Herkunft je Angabe (gemessen, belegt, berechnet, geschätzt)
+
+## 3. Routen und Griffe
+- Auf Fotos und Höhendaten sieht man keine Griffe. Die Griffe kommen deshalb aus dem Klettergrad der echten Route, abseits davon aus Gestein und Steilheit. Grade werden recherchiert.
+- Umrechnung UIAA in Feldwert I=1, II=2, III=3, IV=4, V=5, VI=6, VII=7, VIII bis X=8, XI=9, XII=10. 9 nur mit Beleg für genau diese Stelle, 10 nie auf einer Route.
+- Griffe so setzen, dass Steilheit, Griffe und Feldwert zusammenpassen. Griffe liegen nie zufällig verteilt, sondern ziehen sich als Risse, Bänder, Kamine und Rinnen durch die Wand.
+- Jede echte Route ist eine Kette benachbarter Felder vom Einstieg bis zum Gipfel. Die schwerste Stelle der Route hat den Wert ihres Grades, die übrigen Felder passen zur Beschreibung und sind meist leichter.
+- `daten/routen.json` hat je Berg die Routen des alten Stands, teils mit physischer Linie, Abschnitten (Höhe von bis, Gelände) und Quellen. Das sind Hinweise. Die alten Schwierigkeitswerte (fels, eis) sind uneinheitlich und werden nicht übernommen. Einträge mit entry_type ATTEMPT sind Versuche und keine fertigen Routen.
+- Die Linie entsteht aus Wegpunkten mit Koordinaten (Scharten, Pfeiler, Lager, Couloirs) und der Wegsuche dazwischen. Je Route eine Stufe angeben. A belegt, B teilweise belegt, C geschätzt.
+- Texte und Topos aus Quellen nie abschreiben, nur Fakten übernehmen und die Adresse notieren.
+
+## 4. Gefahren (Zahlen im Konzept, hier nur, was je Feld gespeichert wird)
+- **Schneelawinen (P101).** Hänge rund 280 mal 280 m, 30 bis 55 Grad, gleiche Himmelsrichtung. Jeder Hang läuft einmal je Stufe (4 Stufen) ins Tal. Das Feld merkt sich, zu welchem Hang es gehört und wie viele Hänge es je Stufe und Himmelsrichtung treffen. Dazu ja oder nein, ob es darunter über eine Felswand geht.
+- **Seracs (P102).** Gletscherkante ab 48 Grad mit mindestens 3 ha Nachschub von oben. Das Feld merkt sich die Treffer je Tag.
+- **Steinschlag (P103).** Steiler Fels ab 45 Grad, der durch das Feld entwässert, mal Festigkeit. Das Feld merkt sich die Treffer je Stunde.
+- **Spalten.** Noch keine Regel, also Schätzung und so markieren. Viele, wo der Gletscher steiler wird, sich krümmt oder schmaler wird, wenige auf flachem, gleichmäßigem Eis. Auf dem 10-m-Satellitenbild sieht man die großen Zonen. 4 Stufen.
+- **Wechten.** Noch keine Regel, also Schätzung und so markieren. Schneegrate, auf der windabgewandten Seite, 4 Stufen. Hauptwind je Region angeben.
+- **Markante Stellen von Hand**, etwa der Flaschenhals am K2, die Weiße Spinne am Eiger oder das Couloir du Goûter. In `daten/routen.json` sind sie bei den Abschnitten mit markant=true markiert. Eintragen, wo Serac oder Rinne liegt, wie steil und wie oft etwas kommt. Den Fallweg rechnet das Programm.
+
+## 5. Aussehen
+- Das Gelände soll richtig gut aussehen. Echtes Satellitenbild als Grundlage, beim Näherkommen feine Struktur für Fels, Schnee und Eis, Sonne mit Schatten, Dunst in der Ferne, Himmel, weiche Kamera. Schatten aus dem Satellitenbild möglichst aufhellen, damit sie nicht doppelt liegen.
+- **Drei Zustände (P106)**
+  - Anschauen. Nur der drehbare Berg. Um die Maus herum erscheinen die Ränder der Felder und werden nach außen blasser, das Feld unter der Maus leuchtet, ein Klick zeigt alle Werte. Bild A in `beispielbilder/Feldansicht_Everest_v1.jpg`. Kein Netz über dem ganzen Berg.
+  - Route malen. Alle Felder in Farbe und mit Muster.
+  - Route gewählt. Eine Linie am Berg, nur ihre Felder haben Farbe und Muster.
+- **Farbe und Muster (P107)**, Bild `beispielbilder/Everest_Farbe_und_Muster_v1.jpg`
+  - Farbe gleich Schwierigkeit, grün über gelb und rot bis dunkelrot (1 bis 8, 9 und 10 fast schwarz), dazu die Zahl. Wanderweg, Gehgelände und Wasser haben eigene Farben außerhalb dieser Reihe. Bei Fels und Eis im selben Feld zählt für die Farbe der höhere Wert.
+  - Muster gleich Gefahr. Striche sind Lawinen, Punkte Steinschlag, Zacken Eisschlag. Je dichter, desto gefährlicher, in drei Stufen. Mehrere Muster liegen übereinander.
+  - Das Muster läuft über benachbarte Felder durch, damit man von weitem Gefahrenzonen sieht. Es wird in Bildschirmgröße gezeichnet, also weder im Steilen verzerrt noch von weitem zu Brei. Keine Symbole je Feld, die verdecken an großen Bergen alles.
+  - Umschalten. Die Farbe zeigt dann die Gefahr von grün bis rot, für alle zusammen oder für eine allein. Dasselbe für Spalten, Wechten und Lagerplätze. Das Gelände darunter bleibt sichtbar.
+  - Auch für Menschen mit Rot-Grün-Schwäche eine zweite Farbreihe anbieten.
+- **Route malen (P108)**
+  - Jede steile Wand gibt es zusätzlich flach von vorn, mit Farbe, Muster, Schwierigkeit und Steilheit in jedem Feld. Sind die Felder zu klein, erscheinen die Zahlen erst beim Heranzoomen. Vorbild ist `referenz/alte_wand_von_vorn` (unten auf der Seite, El Capitan), die mag der Auftraggeber besonders. Dort steht als zweite Zahl noch der Griffwert, künftig die Schwierigkeit. Die Felder folgen jetzt dem Fels und sind keine gleichen Kästchen mehr.
+  - Man tippt Nachbarfelder an, nach oben, zur Seite oder nach unten. Letzten Schritt zurücknehmen, alles löschen. Gemalt wird in der Wand von vorn oder am drehbaren Berg, es ist dieselbe Linie.
+  - Beim Malen Zusammenfassung zeigen, also Länge, Höhenmeter, schwerste Stelle und schlimmste Gefahr.
+  - Wissen mit Foto, Fernglas oder alles wissen umschaltbar, wie in den alten Proben. Geschätzte Werte sind erkennbar.
+  - Knopf „Kletterer planen lassen“ schlägt eine Linie vor.
+- Die Bilder zeigen nur die Art der Anzeige. Gelände und Farben darin sind grob und sollen deutlich schöner werden, die Schwierigkeit kommt dort nur aus der Steilheit, und Steinschlag fehlt am Everest noch.
+- Am Handy ersetzt Antippen die Maus.
+- Gipfel, Hütten und Lagerplätze haben Schilder, die sich nicht überdecken.
+- Tages- und Jahreszeit verstellbar, Neuschnee zuschaltbar, wenn es die Geschwindigkeit nicht verdirbt.
+- Läuft im normalen Browser auf einem durchschnittlichen Rechner flüssig, auch am Handy bedienbar.
+- Eine Ansicht für alle Massive. Ansicht und Daten sind getrennt, damit eine Verbesserung überall wirkt. Anzeigetexte stehen gesammelt an einer Stelle, jetzt auf Deutsch, weil das Spiel später auf Englisch kommt.
+
+## 6. Daten und ihre Fallen
+`werkzeug/daten.py` lädt Höhen, Gletscher, Satellitenbilder und OpenStreetMap. Am Everest, am Wetterstein und am Fitz Roy getestet.
+- Im Himalaya und Karakorum liefert die NASA 8 m (braucht den Schlüssel). Diese Höhen liegen rund 25 m zu tief, weil sie eine andere Nullhöhe haben. `dem()` gleicht das an Copernicus an und füllt Lücken damit. Kacheln 677 Everest, 371 K2, 370 Trango, 369 Nanga Parbat, 641 Annapurna und Dhaulagiri.
+- Scharfe Gipfel fehlen in groben Daten. Am Fitz Roy kommen nur 2.875 m statt 3.405 m heraus. Jeder Gipfel wird mit der echten Höhe verglichen. Weicht er mehr als 30 m ab, wird er von Hand nachgeformt, mit Grundriss, Wandhöhen und Graten aus Beschreibungen und Bildern.
+- Schweiz 2 m (swissALTI3D) über https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items?bbox=...
+- Frankreich 1 bis 5 m über https://data.geopf.fr/wms-r/wms, Ebene ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES, Format image/geotiff, EPSG:2154
+- USA rund 10 m über https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n38w120/USGS_13_n38w120.tif, feinere Daten (1 m) über die Suche https://tnmaccess.nationalmap.gov/api/v1/products
+- Alaska, Grönland und Antarktis 2 m über https://pgc-opendata-dems.s3.us-west-2.amazonaws.com (arcticdem und rema)
+- Neuseeland über https://nz-elevation.s3.ap-southeast-2.amazonaws.com/catalog.json, Kanada über https://canelevation-dem.s3.ca-central-1.amazonaws.com
+- Südtirol über https://geoservices.buergernetz.bz.it
+- Alles Übrige 30 m (Copernicus). Overpass ist aus der Arbeitsumgebung nicht erreichbar, die normale OSM-Schnittstelle geht in kleinen Ausschnitten.
+- Koordinaten in der Liste mit "gut" passen zu Name und Höhe. "prüfen", "geschätzt" und "fehlt" nachsehen. Mount Baker in den North Cascades und Mount Russell in der High Sierra sind im alten Stand falsch zugeordnet.
+- Quellenangaben gehören in die Ansicht. Copernicus (ESA, DLR, Airbus), Sentinel-2 (Copernicus), Randolph Glacier Inventory (CC BY 4.0), NASA NSIDC HMA, OpenStreetMap (ODbL), dazu die Landesämter.
+
+## 7. Klettergärten
+Eigene kleine Art, einzelne Felsen mit Griffen, ohne Gletscher und Lawinen. Höhendaten helfen bei 20 bis 60 m hohen Felsen nicht. Der Fels wird nach Höhe, Breite, Form und Gestein nachgebaut und steht in einem kleinen Stück echter Umgebung. Meist sind es 2 bis 5 Felder übereinander, und daneben beginnt ein neues, sobald der Fels wechselt. Das schwerste Feld einer Route hat den Wert ihres Grades. Routen teilen sich auch hier Felder. Grade aus der sächsischen oder einer anderen Skala erst in UIAA umrechnen und beide speichern.
+
+## 8. Geprüft wird jedes Massiv
+1. Keine Lücken. Das Prüfprogramm zählt die Dreiecke der Oberfläche ohne Feldnummer, es müssen genau 0 sein. Ebenso 0 Felder ohne Nachbarn, 0 Risse zwischen Wandnetz und Gelände, und alle Felder hängen in einem Stück zusammen. Zusätzlich die Wand in Feldfarben ansehen, es darf kein ungefärbter Fleck bleiben.
+2. Alle Gipfelhöhen passen auf 30 m.
+3. Jede Route ist durchgehend, und ihr schwerstes Feld passt zum Grad.
+4. Auf den Normalwegen finden sich die bekannten Lager, und bekannte Gefahrenstellen sind auch im Modell gefährlich.
+5. Echte Bildschirmfotos aus drei Blickrichtungen angesehen, nicht nur der Code.
+6. Keine Fehler im Browser, Ladezeit und Datenmenge notiert.
+
+## 9. So werden die Daten gespeichert
+Je Massiv ein Ordner `massive/massiv_NN_name/`. Alle Längen in Metern, Koordinaten im UTM-Netz der Gegend, Ursprung und EPSG stehen in `massiv.json`. Nummern von Feldern und Routen bleiben in neuen Versionen gleich, soweit es geht.
+
+| Datei | Inhalt |
+|---|---|
+| `massiv.json` | Name, Nummer aus der Liste, Version, Grenzen, EPSG, Ursprung, Wetterrichtung, Quellen der Höhen und Bilder mit Datum, Zahl der Felder und Routen |
+| `felder.json` | Eine Liste je Angabe (spaltenweise, damit es klein bleibt), Reihenfolge gleich Feldnummer. Alle Angaben aus Abschnitt 2 und 4, dazu ein Verzeichnis der Abkürzungen |
+| `nachbarn.json` | Paare von Feldern mit Länge des Wegs und Höhenunterschied |
+| `routen.json` | Kennung aus dem alten Stand (neue Routen bekommen eine eigene), Name, Jahr, Grad im Original und in UIAA, Feldkette, Wegpunkte mit Koordinaten, Stufe A bis C, Quellen |
+| `orte.json` | Gipfel, Scharten, Hütten mit Baujahr, bekannte Lagerplätze, markante Stellen |
+| `gelaende/` | Höhen, Wandnetze, Bild und Feldkarte (welcher Punkt gehört zu welchem Feld) für die Ansicht |
+| `offen.md` | Was geschätzt ist und was noch fehlt |
+
+Die Dateien dürfen gepackt sein. Gespeichert wird auf GitHub, einzelne Dateien bis 50 MB. Große Bilder und Höhen erst hochladen, wenn das Massiv fertig ist, damit das Projekt nicht durch viele Zwischenstände aufbläht. Das Format einmal am Everest festlegen, in `FORMAT.md` beschreiben und danach für alle Massive gleich lassen. Ein kleines Prüfprogramm liest jeden Datensatz ein und meldet Lücken, etwa Routen mit nicht benachbarten Feldern.
+
+## 10. Referenz
+`referenz/` enthält die bisherigen Versuche, `muster_am_everest.py` zeigt, wie die Muster im Beispielbild gezeichnet sind. Die alte 3D-Ansicht zeigt, was schon gefallen hat, sieht aber noch grob aus und darf ganz ersetzt werden. `rechnung/` enthält die Skripte, mit denen die Zahlen zu Lawinen, Seracs, Steinschlag und Sicht geeicht wurden. Pfade darin zeigen auf eine alte Umgebung, die Formeln stimmen.
