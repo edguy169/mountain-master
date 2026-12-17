@@ -1,5 +1,9 @@
 # Stand der Massive
 
+**Pause seit 17.12.2026, 01:35 Uhr.** Der Bau ruht auf Wunsch des Auftraggebers. Nicht von selbst weiterbauen, erst wenn er es sagt.
+
+Für den Neustart fertig sind Regeln, Datenformat (`FORMAT.md`), Bauplan (`verfahren/BAUPLAN.md`), Massivliste und die Werkzeuge für Höhen, Bilder, Spalten, Wind und Wechten. Es fehlen noch Gesteinskarten (die freie Schnittstelle macrostrat.org antwortet, ist aber grob) und eine feste Umrechnung der Klettergrade anderer Länder in UIAA.
+
 Noch keins fertig. Die ganze Liste steht in `daten/`.
 
 | Nr. | Massiv | Welle | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
