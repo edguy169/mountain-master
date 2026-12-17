@@ -4,7 +4,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 
 | Schritt | Inhalt | Stand |
 |---|---|---|
-| 1 | Recherche nur für El Capitan, alle Routen in `daten/routen.json` (25) nach `recherche/FORMAT_RECHERCHE.md` | freigegeben |
+| 1 | Recherche nur für El Capitan, alle Routen in `daten/routen.json` (25) nach `recherche/FORMAT_RECHERCHE.md` | fertig am 17.12.2026 |
 | 2 | Yosemite-Tal in 3D (Nr. 9), Verfahren und gemeinsame Ansicht nach `verfahren/BAUPLAN.md`. Echte Routen nur für El Capitan, die übrigen Wände bekommen geschätzte Werte | wartet auf Freigabe |
 | 3 | Recherche für den Mount Everest (17 Routen) und Bau der Khumbu-Gegend (Nr. 1) | wartet auf Freigabe |
 | 4 | Danach immer ein Massiv auf einmal, erst Recherche, dann Bau | wartet auf Freigabe |
@@ -14,9 +14,12 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 - Festgelegt sind `REGELN.md`, `FORMAT.md` (Datenformat), `verfahren/BAUPLAN.md` (Verfahren) und `recherche/FORMAT_RECHERCHE.md` (Recherche und Umrechnung der Grade).
 - Fertige Werkzeuge für Höhen (`werkzeug/laender.py`), Gletscher und Bilder (`daten.py`), Spalten (`spalten.py`), Wind und Wechten (`wind.py`).
 - Angefangen und unfertig sind `verfahren/erkundung/quellen.py` (Höhendaten je Gebiet, Yosemite 1 m), `ansicht/test/mach_testmassiv.py` (Testdaten für die Ansicht) und die Umstellung des Gletscherarchivs in `werkzeug/daten.py` auf einen erreichbaren Spiegel.
-- Ergebnisse der Routenrecherche gibt es noch keine.
+- Routenrecherche El Capitan liegt in `recherche/massiv_09/` (25 Routen, 7 belegt, 17 teilweise belegt, 1 geschätzt, dazu 24 Orte wie Bänder und Biwakplätze und das Gestein). Das kleine Programm `el_capitan_wegpunkte.py` daneben zeigt, wie die Wegpunkte auf das Höhenmodell gesetzt wurden (Säule entlang des Wandfußes ab der Nose plus Höhe).
 
 ## Was noch fehlt
+
+- Yosemite, wichtig für Schritt 2. `werkzeug/laender.py` hebt die genauen USGS-Höhen dort um 10,9 m an, weil es sie an die groben Copernicus-Daten angleicht. Das ist an der steilen Wand falsch (Gipfel El Capitan 2.317,5 statt 2.307 m). Beim Bau die Angleichung für Yosemite abschalten oder abziehen.
+- El Capitan. Die Berichte im American Alpine Journal waren gesperrt, die Seite zur Reticent Wall war wegen einer Zugriffsgrenze nicht lesbar. Koordinaten aller Wegpunkte sind geschätzt (Lage in der Wand und Zahl der Seillängen), die Höhen passen zum Höhenmodell. Nicht recherchiert sind die rund 45 weiteren Routen der Wand, die nicht im alten Stand stehen.
 
 - Gesteinskarten. Die freie Schnittstelle macrostrat.org antwortet, ist aber grob.
 - Genaue Höhen für Österreich und Teile Kanadas.
@@ -35,7 +38,7 @@ Nr. ist die Nummer aus `daten/massivliste.json`.
 | 6 | Berner Alpen | offen | | | |
 | 7 | Walliser Alpen | offen | | | |
 | 8 | Dolomiten | offen | | | |
-| 9 | Yosemite-Tal | offen | | | |
+| 9 | Yosemite-Tal | Recherche El Capitan fertig, Bau offen | | El Capitan 7, 17, 1 | Bau in Schritt 2 |
 | 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
 | 11 | Annapurna | offen | | | |
 | 12 | Dhaulagiri | offen | | | |
