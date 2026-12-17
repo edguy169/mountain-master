@@ -16,7 +16,7 @@ Je Ziel (Berg oder Wand) eine Datei `recherche/massiv_NN/ZIEL_ID.json`. Nur Fakt
    "wegpunkte":[{"name":"Basislager","lat":28.0043,"lon":86.8573,"z":5364,"genau":"belegt"},
                 {"name":"Lager 1 über dem Eisbruch","lat":27.988,"lon":86.877,"z":6065,"genau":"geschätzt"}],
    "abschnitte":[{"name":"Khumbu-Eisbruch","von_z":5400,"bis_z":6000,"baustein":"Gletscherbruch",
-                  "fels":0,"eis":4,"steil_grad":40,"griffe":0,"fest":null,"markant":true,
+                  "fels":0,"eis":4,"steil_grad":40,"griffe":0,"haken":0,"fest":null,"markant":true,
                   "gefahr":"serac|stein|lawine|spalten|wechte|null","alle_tage":30,"quelle":"https://..."}],
    "stufe":"A|B|C","quellen":["https://..."],"offen":"was unsicher ist"}]}
 ```
@@ -28,6 +28,8 @@ Je Ziel (Berg oder Wand) eine Datei `recherche/massiv_NN/ZIEL_ID.json`. Nur Fakt
 - `wert_fels` und `wert_eis` der Route sind die Werte der schwersten Stelle. Die Abschnitte sind meist leichter. 9 nur mit Beleg für genau diese Stelle, 10 nie.
 - **Wegpunkte** vom Einstieg (oder Basislager) bis zum Gipfel in der Reihenfolge des Aufstiegs, mindestens 3, besser 5 bis 12, je mit Breite, Länge und Höhe. Die Höhe ist das Wichtigste, weil das Programm den Punkt in der Nähe sucht, dessen Höhe passt. Scharten, Lager, Pfeilerköpfe, Einstieg und Ausstieg von Rinnen, Bänder. Koordinaten bekannter Punkte aus Karten, Wikipedia, OpenStreetMap, Peakbagger, Geländebeschreibungen. Wo nur die Lage beschrieben ist („am Südostgrat auf 8.400 m“), die Koordinate aus Gipfel, Richtung und Höhe schätzen und als geschätzt markieren.
 - **Abschnitte** decken die Route von unten nach oben lückenlos nach Höhe. `baustein` ist einer von: Weg und Geröll, Flacher Gletscher, Gletscherbruch, Randkluft, Firnhang, Firngrat, Eiswand, Rinne, Steiles und dünnes Eis, Raueis und Eispilz, Leichter Fels, Felsgrat, Platte, Riss, Kamin, Verschneidung, Steile Wand, Dach und Überhang, Quergang, Fels mit Schnee und Eis. `griffe` 1 Henkel bis 5 spiegelglatt, 0 im Eis. `fest` fest, normal, brüchig oder sehr brüchig.
+- **Haken.** Je Felsabschnitt ab Wert 6 angeben, wie man technisch hochkommt. 1 gute Risse (A1, C1, leichtes A2), 2 dünne Risse (A2 bis A3), 3 kaum Risse (A4, A5, Cliffs und Nähte), 4 glatt, nur über Bohrhaken und Nieten. 0, wenn keine nötig sind. Bei gemischten Abschnitten zählt, was überwiegt.
+- **Höhen in steilen Wänden.** Auf dem Höhengitter springt die Höhe in einer senkrechten Wand von einer Zelle zur nächsten um bis zu 190 m. Eingetragen wird immer die gewollte Höhe des Punkts, nie die der Zelle. Danach prüfen, dass kein Wegpunkt ohne Grund tiefer liegt als der vorige.
 - **Stufe.** A, wenn Verlauf und Grad aus Quellen belegt sind. B, wenn eines von beiden geschätzt ist. C, wenn fast alles geschätzt ist.
 - **Quellen.** American Alpine Journal (publications.americanalpineclub.org), Alpine Journal, Himalayan Journal, Himalayan Database, SummitPost, Alpenvereine, camptocamp, Mountain Project, Wikipedia. Sperrt eine Seite, eine andere nehmen. `daten/routen.json` und `daten/lager_und_huetten.json` sind der Ausgangspunkt (dort stehen schon Quellen und Abschnitte), die alten Werte fels und eis darin sind unzuverlässig und werden neu bestimmt.
 - Am Ende je Ziel prüfen: gültiges JSON, jede Route hat Wegpunkte mit Höhen, die nach oben führen, und Abschnitte ohne Lücke.

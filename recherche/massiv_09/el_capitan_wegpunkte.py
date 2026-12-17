@@ -70,7 +70,10 @@ def ort(s,h):
     for i in range(len(zz)-1):
         if zz[i]<=h<zz[i+1] or (i==0 and zz[0]>h): k=i; break
     if k is None: k=int(np.argmin(np.abs(zz-h)))
-    la,lo=ij2ll(r[k],c[k]); return round(la,5),round(lo,5),int(round(float(zz[k]))),(float(c[k]),float(r[k]))
+    la,lo=ij2ll(r[k],c[k])
+    # In der steilen Wand springt das 4-m-Gitter bis 190 m von einer Zelle zur naechsten. Es zaehlt die gesuchte Hoehe, nicht die der unteren Zelle.
+    z_=h if k+1<len(zz) and min(zz[k],zz[k+1])-2<=h<=max(zz[k],zz[k+1])+2 else zz[k]
+    return round(la,5),round(lo,5),int(round(float(z_))),(float(c[k]),float(r[k]))
 MP='https://www.mountainproject.com/route/';CH='https://climbing-history.org/crag/8023/el-capitan';SWF='https://www.mountainproject.com/area/113804909/southwest-face';SEF='https://www.mountainproject.com/area/113804935/southeast-face';GR='https://gripped.com/?p=39445';SP='https://www.summitpost.org/mountain/150993';WK='https://en.wikipedia.org/wiki/El_Capitan'
 R=[]
 def route(id,name,jahr,erst,gorig,guiaa,fels,art,stufe,wichtig,wp,ab,quellen,offen,lage=None,typ='ROUTE'):

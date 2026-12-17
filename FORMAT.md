@@ -91,6 +91,7 @@ In gröberen Stufen ist die Feldnummer die des Punkts an derselben Stelle im fei
 | griffe | u1 | 1 Henkel bis 5 spiegelglatt, 0 wenn nicht gebraucht |
 | fest | u1 | 0 fest, 1 normal, 2 brüchig, 3 sehr brüchig |
 | fels, eis | u1 | Wert 0 bis 10, 0 heißt wird nicht gebraucht |
+| haken | u1 | Wie gut man hier mit Haken klettern kann. 0 braucht keine oder nicht bekannt, 1 gute Risse, 2 dünne Risse, 3 kaum Risse, 4 glatt, nur mit Bohrhaken. Das Spiel macht daraus Wert und Zeit (Konzept, „Klettern mit Haken“) |
 | anteil_eis | u1 | Anteil Eis in Prozent bei Mixed, sonst 0 oder 100 |
 | lager | u1 | 0 Sitzbiwak, 1 Notbiwak, 2 enger Platz, 3 guter Platz |
 | law_hang | u4 | Nummer des Lawinenhangs, zu dem das Feld gehört, 0 keiner |
