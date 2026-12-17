@@ -1,0 +1,1588 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME",
+ "name": "Half Dome",
+ "hoehe": 2694,
+ "lat": 37.7461,
+ "lon": -119.53314,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": null
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Stahlseile am Half Dome",
+   "lat": 37.74649448822985,
+   "lon": -119.53145226510578,
+   "z": 2620,
+   "genau": "geschätzt",
+   "baujahr": 1919,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Half_Dome"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE",
+   "name": "Regular Northwest Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Royal Robbins, Mike Sherrick, Jerry Gallwas",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "VI 5.9 C1, frei 5.12 (23 Seillängen, rund 670 m)",
+   "grad_uiaa": "frei IX-, sonst VI und A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.746625,
+     "lon": -119.533968,
+     "z": 2116,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.746446,
+     "lon": -119.5338,
+     "z": 2256,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.7463,
+     "lon": -119.533662,
+     "z": 2400,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.746197,
+     "lon": -119.533566,
+     "z": 2540,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.745987,
+     "lon": -119.533369,
+     "z": 2684,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse im linken, gegliederten Wandteil",
+     "von_z": 2116,
+     "bis_z": 2343,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
+    },
+    {
+     "name": "Robbins Traverse und Kamine",
+     "von_z": 2343,
+     "bis_z": 2514,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
+    },
+    {
+     "name": "Zickzack-Risse und Thank God Ledge",
+     "von_z": 2514,
+     "bis_z": 2684,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome",
+    "https://www.mountainproject.com/route/105912416/regular-northwest-face-of-half-dome-rnwf"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erste Route des Grads VI in den USA. Rang bis 1962 aus allgemein bekanntem Wissen (fünf Tage in einem Zug)."
+  },
+  {
+   "id": "ATTEMPT_HALF_DOME_1954_062",
+   "name": "Versuch 1954 in der Nordwestwand",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Versuch, Umkehr nach rund 55 m",
+   "grad_uiaa": "VI und A1",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.746647,
+     "lon": -119.533932,
+     "z": 2116,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.746609,
+     "lon": -119.533896,
+     "z": 2144,
+     "genau": "geschätzt",
+     "name": "Mitte"
+    },
+    {
+     "lat": 37.746575,
+     "lon": -119.533864,
+     "z": 2172,
+     "genau": "geschätzt",
+     "name": "höchster Punkt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Risse",
+     "von_z": 2116,
+     "bis_z": 2172,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Wer 1954 dabei war, steht in der gelesenen Quelle nicht. Höchster Punkt rund 175 Fuß."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_DIRECT_NORTHWEST_FACE",
+   "name": "Direct Northwest Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Royal Robbins, Dick McCracken",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A5 (Erstbegehung), heute 5.10 A3+, frei 5.13c/d (Skinner, Piana 1993)",
+   "grad_uiaa": "frei X, sonst VI+ und A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.746018,
+     "lon": -119.534586,
+     "z": 2080,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.745874,
+     "lon": -119.534451,
+     "z": 2228,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.745754,
+     "lon": -119.534338,
+     "z": 2372,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.745659,
+     "lon": -119.534249,
+     "z": 2520,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.745542,
+     "lon": -119.534139,
+     "z": 2668,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2080,
+     "bis_z": 2274,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/127036236/northwest-face-direct"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2274,
+     "bis_z": 2492,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/127036236/northwest-face-direct"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2492,
+     "bis_z": 2668,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/127036236/northwest-face-direct"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/127036236/northwest-face-direct",
+    "https://www.summitpost.org/mountain/150378"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegehung im Juni 1963, also nach Spielbeginn."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_TIS_SA_ACK",
+   "name": "Tis-sa-ack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Royal Robbins, Don Peterson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A4 (22 Seillängen, rund 550 m)",
+   "grad_uiaa": "VI und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.745477,
+     "lon": -119.535154,
+     "z": 2064,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.745321,
+     "lon": -119.535007,
+     "z": 2208,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.745226,
+     "lon": -119.534918,
+     "z": 2356,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.745179,
+     "lon": -119.534874,
+     "z": 2500,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.745093,
+     "lon": -119.534793,
+     "z": 2648,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2064,
+     "bis_z": 2257,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Half_Dome"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2257,
+     "bis_z": 2473,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Half_Dome"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2473,
+     "bis_z": 2648,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Half_Dome"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Half_Dome",
+    "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, der freie Grad ist nicht bekannt, als Wert zählt A3 und mehr gleich 8."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_ZENITH",
+   "name": "Zenith",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Jim Bridwell, Kim Schmitz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A4 (21 Seillängen)",
+   "grad_uiaa": "VI und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.745139,
+     "lon": -119.535742,
+     "z": 2020,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.744877,
+     "lon": -119.535496,
+     "z": 2172,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.744787,
+     "lon": -119.535411,
+     "z": 2328,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.744768,
+     "lon": -119.535393,
+     "z": 2480,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.744694,
+     "lon": -119.535324,
+     "z": 2636,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2020,
+     "bis_z": 2223,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2223,
+     "bis_z": 2451,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2451,
+     "bis_z": 2636,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park",
+    "https://www.planetmountain.com/en/news/climbing/help-jim-bridwell.html"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, der freie Grad ist nicht bekannt, als Wert zählt A3 und mehr gleich 8. Führt oben durch das Dach des Visor."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_BIG_CHILL",
+   "name": "Big Chill",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Jim Bridwell, Peter Mayfield, Sean Plunkett, Steve Bosque",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A4",
+   "grad_uiaa": "VI und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.744641,
+     "lon": -119.536407,
+     "z": 1992,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.74432,
+     "lon": -119.536105,
+     "z": 2148,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.744297,
+     "lon": -119.536083,
+     "z": 2300,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.744284,
+     "lon": -119.536071,
+     "z": 2456,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.744245,
+     "lon": -119.536035,
+     "z": 2612,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1992,
+     "bis_z": 2197,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/150378"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2197,
+     "bis_z": 2426,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/150378"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2426,
+     "bis_z": 2612,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/150378"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/150378",
+    "https://en.wikipedia.org/wiki/Half_Dome"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, der freie Grad ist nicht bekannt, als Wert zählt A3 und mehr gleich 8."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_BUSHIDO",
+   "name": "Bushido",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": "Jim Bridwell, Dale Bard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A4",
+   "grad_uiaa": "VI und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.744288,
+     "lon": -119.536924,
+     "z": 2004,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.743974,
+     "lon": -119.536629,
+     "z": 2148,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.743959,
+     "lon": -119.536615,
+     "z": 2296,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.743947,
+     "lon": -119.536604,
+     "z": 2440,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.743906,
+     "lon": -119.536565,
+     "z": 2588,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2004,
+     "bis_z": 2197,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2197,
+     "bis_z": 2413,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2413,
+     "bis_z": 2588,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park",
+    "https://www.planetmountain.com/en/news/climbing/help-jim-bridwell.html"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, der freie Grad ist nicht bekannt, als Wert zählt A3 und mehr gleich 8. Liegt im rechten Wandteil an der Bushido-Rinne."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_JET_STREAM",
+   "name": "Jet Stream",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Sean Plunkett, Bill Russell",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A4",
+   "grad_uiaa": "VI und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.744006,
+     "lon": -119.537168,
+     "z": 2032,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.743777,
+     "lon": -119.536954,
+     "z": 2168,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.743767,
+     "lon": -119.536944,
+     "z": 2300,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.743755,
+     "lon": -119.536933,
+     "z": 2436,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.743715,
+     "lon": -119.536895,
+     "z": 2572,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2032,
+     "bis_z": 2210,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/150378"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2210,
+     "bis_z": 2410,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/150378"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2410,
+     "bis_z": 2572,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/150378"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/150378",
+    "https://publications.americanalpineclub.org/articles/12200017600"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, der freie Grad ist nicht bekannt, als Wert zählt A3 und mehr gleich 8. Ganz rechts in der Nordwestwand."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_SOUTHWEST_FACE",
+   "name": "Southwest Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "John Salathé, Anton Nelson",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "5.10 frei (7 Seillängen), Erstbegehung mit Haken",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.743785,
+     "lon": -119.540529,
+     "z": 1859,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.744363,
+     "lon": -119.538682,
+     "z": 2060,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.744941,
+     "lon": -119.536835,
+     "z": 1956,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.74552,
+     "lon": -119.534988,
+     "z": 2084,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.746098,
+     "lon": -119.533141,
+     "z": 2694,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse",
+     "von_z": 1859,
+     "bis_z": 2276,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/106186913/the-southwest-face"
+    },
+    {
+     "name": "Steile Platten",
+     "von_z": 2276,
+     "bis_z": 2694,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/106186913/the-southwest-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106186913/the-southwest-face"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Rang bis 1962 aus allgemein bekanntem Wissen."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_SNAKE_DIKE",
+   "name": "Snake Dike",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Eric Beck, Jim Bridwell, Chris Fredericks",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7 R (8 Seillängen), danach lange Platten zum Gipfel",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "lat": 37.740863,
+     "lon": -119.539385,
+     "z": 2362,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.742172,
+     "lon": -119.537824,
+     "z": 2487,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.74348,
+     "lon": -119.536263,
+     "z": 2613,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.744789,
+     "lon": -119.534702,
+     "z": 2660,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.746098,
+     "lon": -119.533141,
+     "z": 2694,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten zum Dike",
+     "von_z": 2362,
+     "bis_z": 2445,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105836362/snake-dike"
+    },
+    {
+     "name": "Der Dike",
+     "von_z": 2445,
+     "bis_z": 2561,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105836362/snake-dike"
+    },
+    {
+     "name": "Gipfelplatten",
+     "von_z": 2561,
+     "bis_z": 2694,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105836362/snake-dike"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105836362/snake-dike"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. "
+  },
+  {
+   "id": "ROUTE_HALF_DOME_AUTOBAHN",
+   "name": "Autobahn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Charles Cole, Rusty Reno, John Middendorf",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11+ R",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.740317,
+     "lon": -119.536303,
+     "z": 2321,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.741762,
+     "lon": -119.535512,
+     "z": 2543,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.743207,
+     "lon": -119.534722,
+     "z": 2654,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.744652,
+     "lon": -119.533931,
+     "z": 2678,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.746098,
+     "lon": -119.533141,
+     "z": 2694,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten",
+     "von_z": 2321,
+     "bis_z": 2470,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105939157/autobahn"
+    },
+    {
+     "name": "Schwere Platten",
+     "von_z": 2470,
+     "bis_z": 2619,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105939157/autobahn"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2619,
+     "bis_z": 2694,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105939157/autobahn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105939157/autobahn",
+    "https://www.summitpost.org/mountain/150378"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. "
+  },
+  {
+   "id": "ROUTE_HALF_DOME_BLONDIKE",
+   "name": "Blond Ike",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt, geschätzt 5.10 R",
+   "grad_uiaa": "VII (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "lat": 37.740464,
+     "lon": -119.537828,
+     "z": 2434,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.741872,
+     "lon": -119.536656,
+     "z": 2543,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.743281,
+     "lon": -119.535485,
+     "z": 2642,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.744689,
+     "lon": -119.534313,
+     "z": 2672,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.746098,
+     "lon": -119.533141,
+     "z": 2694,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten",
+     "von_z": 2434,
+     "bis_z": 2538,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/area/105833395/half-dome"
+    },
+    {
+     "name": "Dike und Platten",
+     "von_z": 2538,
+     "bis_z": 2642,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/area/105833395/half-dome"
+    },
+    {
+     "name": "Gipfelplatten",
+     "von_z": 2642,
+     "bis_z": 2694,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/area/105833395/half-dome"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105833395/half-dome"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher und Grad standen in keiner gelesenen Quelle, beides ist geschätzt."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_SOUTHERN_BELLE",
+   "name": "Southern Belle",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Dave Schultz, Walt Shipley (frei 1988 Schultz, Scott Cosgrove)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.12d R/X",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.741901,
+     "lon": -119.532829,
+     "z": 2128,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.74214,
+     "lon": -119.533068,
+     "z": 2256,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.742386,
+     "lon": -119.533314,
+     "z": 2384,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.742681,
+     "lon": -119.533609,
+     "z": 2512,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.742977,
+     "lon": -119.533905,
+     "z": 2640,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse im unteren Teil",
+     "von_z": 2128,
+     "bis_z": 2307,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/area/105833395/half-dome"
+    },
+    {
+     "name": "Glatte Platten mit weiten Hakenabständen",
+     "von_z": 2307,
+     "bis_z": 2563,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/area/105833395/half-dome"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2563,
+     "bis_z": 2640,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/area/105833395/half-dome"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/area/105833395/half-dome",
+    "https://publications.americanalpineclub.org/articles/12200810400/Growing-Up-On-the-South-Face-of-Half-Dome-Yosemite"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher aus allgemein bekanntem Wissen."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_KARMA",
+   "name": "Karma",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Dave Schultz, Ken Yager, Jim Campbell",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.11d A0 R/X",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.743445,
+     "lon": -119.531476,
+     "z": 2212,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.74366,
+     "lon": -119.531691,
+     "z": 2312,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.743898,
+     "lon": -119.531929,
+     "z": 2416,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.74402,
+     "lon": -119.532051,
+     "z": 2516,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.744293,
+     "lon": -119.532324,
+     "z": 2620,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2212,
+     "bis_z": 2375,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216723"
+    },
+    {
+     "name": "Der große Dike",
+     "von_z": 2375,
+     "bis_z": 2559,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216723"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2559,
+     "bis_z": 2620,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216723"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216723"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher aus allgemein bekanntem Wissen."
+  },
+  {
+   "id": "ROUTE_HALF_DOME_GROWING_UP",
+   "name": "Growing Up",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "erstbegeher": "Sean Jones, Doug Robinson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.13a A0 (21 Seillängen)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.740729,
+     "lon": -119.534554,
+     "z": 2108,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.740865,
+     "lon": -119.53469,
+     "z": 2208,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.741084,
+     "lon": -119.534909,
+     "z": 2312,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.741314,
+     "lon": -119.535139,
+     "z": 2412,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.741613,
+     "lon": -119.535439,
+     "z": 2516,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungen im unteren Teil",
+     "von_z": 2108,
+     "bis_z": 2292,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200810400/Growing-Up-On-the-South-Face-of-Half-Dome-Yosemite"
+    },
+    {
+     "name": "Platten im oberen Teil",
+     "von_z": 2292,
+     "bis_z": 2516,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200810400/Growing-Up-On-the-South-Face-of-Half-Dome-Yosemite"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200810400/Growing-Up-On-the-South-Face-of-Half-Dome-Yosemite"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. "
+  },
+  {
+   "id": "MM_NEU_HALF_DOME_CABLE_ROUTE",
+   "name": "Weg mit den Stahlseilen (Cable Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1875,
+   "erstbegeher": "George Anderson",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit Stahlseilen über eine Platte von rund 45 Grad, ohne Seile etwa 5.4",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "lat": 37.74833,
+     "lon": -119.526544,
+     "z": 2400,
+     "genau": "geschätzt",
+     "name": "Unter dem Subdome"
+    },
+    {
+     "lat": 37.747883,
+     "lon": -119.52825,
+     "z": 2489,
+     "genau": "geschätzt",
+     "name": "Subdome"
+    },
+    {
+     "lat": 37.747323,
+     "lon": -119.529898,
+     "z": 2532,
+     "genau": "geschätzt",
+     "name": "Sattel"
+    },
+    {
+     "lat": 37.74671,
+     "lon": -119.531519,
+     "z": 2525,
+     "genau": "geschätzt",
+     "name": "Seile"
+    },
+    {
+     "lat": 37.746098,
+     "lon": -119.533141,
+     "z": 2694,
+     "genau": "geschätzt",
+     "name": "Gipfel"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufen am Subdome",
+     "von_z": 2400,
+     "bis_z": 2562,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Half_Dome"
+    },
+    {
+     "name": "Platte mit den Stahlseilen",
+     "von_z": 2562,
+     "bis_z": 2694,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Half_Dome"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Half_Dome"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichteste Route und üblicher Abstieg. Anderson stieg 1875 allein mit selbst gesetzten Ösen auf, die Stahlseile gibt es seit 1919. Steht nicht in daten/routen.json.",
+   "verlauf": "gelaende"
+  }
+ ]
+}

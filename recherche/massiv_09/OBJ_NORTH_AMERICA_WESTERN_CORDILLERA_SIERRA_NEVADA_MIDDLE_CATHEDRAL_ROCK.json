@@ -1,0 +1,644 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK",
+ "name": "Middle Cathedral Rock",
+ "hoehe": 2026,
+ "lat": 37.7147,
+ "lon": -119.63656,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": null
+  }
+ ],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS",
+   "name": "East Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "Warren Harding, Jack Davis, Bob Swift",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "IV 5.10c oder 5.9 A0 (11 Seillängen)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "lat": 37.718968,
+     "lon": -119.633829,
+     "z": 1248,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.718696,
+     "lon": -119.633816,
+     "z": 1332,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.718243,
+     "lon": -119.633793,
+     "z": 1416,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.717982,
+     "lon": -119.63378,
+     "z": 1504,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.717727,
+     "lon": -119.633768,
+     "z": 1588,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse am Pfeilerfuß",
+     "von_z": 1248,
+     "bis_z": 1384,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://summitpost.org/east-buttress-middle-cathedral-rock/198534"
+    },
+    {
+     "name": "Bohrhakenleiter oder schwere Platte",
+     "von_z": 1384,
+     "bis_z": 1418,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://summitpost.org/east-buttress-middle-cathedral-rock/198534"
+    },
+    {
+     "name": "Risse und Verschneidungen",
+     "von_z": 1418,
+     "bis_z": 1588,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://summitpost.org/east-buttress-middle-cathedral-rock/198534"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/east-buttress-middle-cathedral-rock/198534",
+    "https://publications.americanalpineclub.org/articles/12196541701"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher und Rang aus allgemein bekanntem Wissen. Endet am Kat Walk unter dem Gipfel."
+  },
+  {
+   "id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_CENTRAL_PILLAR_OF_FRENZY",
+   "name": "Central Pillar of Frenzy",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": "Jim Bridwell, Roger Breedlove, Ed Barry",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 (5 Seillängen), danach wird abgeseilt",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "lat": 37.719242,
+     "lon": -119.634524,
+     "z": 1256,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.71905,
+     "lon": -119.634514,
+     "z": 1304,
+     "genau": "geschätzt",
+     "name": "zweite Länge"
+    },
+    {
+     "lat": 37.718854,
+     "lon": -119.634505,
+     "z": 1356,
+     "genau": "geschätzt",
+     "name": "vierte Länge"
+    },
+    {
+     "lat": 37.718665,
+     "lon": -119.634495,
+     "z": 1404,
+     "genau": "geschätzt",
+     "name": "Abseilstelle"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse am Pfeiler",
+     "von_z": 1256,
+     "bis_z": 1404,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105862930/central-pillar-of-frenzy"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105862930/central-pillar-of-frenzy"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher aus allgemein bekanntem Wissen."
+  },
+  {
+   "id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_STONERS_HIGHWAY",
+   "name": "Stoner's Highway",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": "Kevin Worrall, John Long, George Meyers",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10c R (rund 10 Seillängen)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.71942,
+     "lon": -119.635214,
+     "z": 1252,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.719173,
+     "lon": -119.635201,
+     "z": 1328,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.718892,
+     "lon": -119.635187,
+     "z": 1400,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.718576,
+     "lon": -119.635172,
+     "z": 1476,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.718258,
+     "lon": -119.635156,
+     "z": 1552,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten",
+     "von_z": 1252,
+     "bis_z": 1402,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.edhartouni.net/middle-cathedral-commentary.html"
+    },
+    {
+     "name": "Schwere Platten",
+     "von_z": 1402,
+     "bis_z": 1552,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.edhartouni.net/middle-cathedral-commentary.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.edhartouni.net/middle-cathedral-commentary.html"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher aus allgemein bekanntem Wissen."
+  },
+  {
+   "id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_PARADISE_LOST",
+   "name": "Paradise Lost",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Ray Jardine",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10a PG13 (7 Seillängen)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.71934,
+     "lon": -119.636571,
+     "z": 1264,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.719124,
+     "lon": -119.636561,
+     "z": 1316,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.718889,
+     "lon": -119.636549,
+     "z": 1368,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.718755,
+     "lon": -119.636542,
+     "z": 1420,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.718595,
+     "lon": -119.636534,
+     "z": 1472,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse",
+     "von_z": 1264,
+     "bis_z": 1472,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/108134044/paradise-lost"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108134044/paradise-lost"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Der Partner von Jardine stand in keiner gelesenen Quelle."
+  },
+  {
+   "id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_DIRECT_NORTH_BUTTRESS",
+   "name": "Direct North Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Yvon Chouinard, Steve Roper",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V 5.10b (17 Seillängen, rund 515 m), frei 1965 (Sacherer, Beck)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "lat": 37.718315,
+     "lon": -119.637519,
+     "z": 1348,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.717829,
+     "lon": -119.637495,
+     "z": 1488,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.717474,
+     "lon": -119.637477,
+     "z": 1628,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.717231,
+     "lon": -119.637465,
+     "z": 1772,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.716978,
+     "lon": -119.637453,
+     "z": 1912,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse am Pfeilerfuß",
+     "von_z": 1348,
+     "bis_z": 1517,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105874557/direct-north-buttress-dnb"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 1517,
+     "bis_z": 1743,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105874557/direct-north-buttress-dnb"
+    },
+    {
+     "name": "Kamine zum Ausstieg",
+     "von_z": 1743,
+     "bis_z": 1912,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105874557/direct-north-buttress-dnb"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105874557/direct-north-buttress-dnb",
+    "https://publications.americanalpineclub.org/articles/12196347703"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Die alte Liste nennt 1961, die Quellen Juni 1962."
+  },
+  {
+   "id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Bob Kamps, Chuck Pratt, Steve Roper",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V, Erstbegehung mit Haken in zweieinhalb Tagen, Grad nicht belegt",
+   "grad_uiaa": "VI und A3 (geschätzt)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.717766,
+     "lon": -119.639217,
+     "z": 1420,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.717381,
+     "lon": -119.639198,
+     "z": 1552,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.717222,
+     "lon": -119.63919,
+     "z": 1688,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.716663,
+     "lon": -119.639162,
+     "z": 1820,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.71646,
+     "lon": -119.639152,
+     "z": 1956,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1420,
+     "bis_z": 1597,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012402"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1597,
+     "bis_z": 1795,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012402"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1795,
+     "bis_z": 1956,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012402"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196012402"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Der Grad stand nicht in der gelesenen Quelle, als Wert zählt A3 gleich 8 (geschätzt)."
+  },
+  {
+   "id": "MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK",
+   "name": "Kat Walk und Rinne zum Higher Cathedral Rock",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kletterei im 4. Grad der amerikanischen Skala, Bänder und eine Rinne",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "lat": 37.718114,
+     "lon": -119.630786,
+     "z": 1290,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.71669,
+     "lon": -119.631621,
+     "z": 1386,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.715497,
+     "lon": -119.632869,
+     "z": 1485,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.714994,
+     "lon": -119.634628,
+     "z": 1687,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.714687,
+     "lon": -119.636563,
+     "z": 2026,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne",
+     "von_z": 1290,
+     "bis_z": 1732,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://summitpost.org/cathedral-rocks-spires/climbers-log/151611/d-5754"
+    },
+    {
+     "name": "Bänder des Kat Walk",
+     "von_z": 1732,
+     "bis_z": 2026,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://summitpost.org/cathedral-rocks-spires/climbers-log/151611/d-5754"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/cathedral-rocks-spires/climbers-log/151611/d-5754"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichteste Route und üblicher Abstieg, Verlauf und Grad geschätzt. Steht nicht in daten/routen.json.",
+   "verlauf": "gelaende"
+  }
+ ]
+}

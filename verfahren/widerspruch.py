@@ -85,7 +85,8 @@ def mindestwert(D,f,k,m):
     if os.path.exists(kf):
         for n,v in json.load(open(kf,encoding='utf8')).get('leichteste_frei',{}).items():
             if name==n:return int(v),'Konfig'
-    W=np.maximum(f.fels,f.eis);r=[int(W[q].max()) for q in (np.array(x['felder']) for x in D.routen) if len(q) and (f.wand[q]==k+1).mean()>.5]
+    W=np.maximum(f.fels,f.eis);oben=float(f.zmax[m].max());oben-=.12*(oben-float(f.zmin[m].min()))      # nur Routen, die oben ankommen, und keine Versuche: alles andere ist kein Weg durch die Wand (gefunden am 17.12.2026 mit den Routen im Tal)
+    r=[int(W[q].max()) for q in (np.array(x['felder']) for x in D.routen if x.get('art')!='ATTEMPT') if len(q) and (f.wand[q]==k+1).mean()>.5 and f.zmax[q[f.wand[q]==k+1]].max()>oben]
     if r:return min(r),'leichteste echte Route'
     st=np.average(f.steil[m],weights=np.maximum(f.flaeche[m],1));return (8 if st>=80 else 7 if st>=75 else 6 if st>=70 else 5),'geschätzt aus %d Grad'%st
 def durchstiege(D,f,nur=None):

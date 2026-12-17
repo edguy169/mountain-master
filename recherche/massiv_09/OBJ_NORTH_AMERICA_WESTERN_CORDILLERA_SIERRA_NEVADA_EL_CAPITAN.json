@@ -4516,6 +4516,166 @@
     "https://climbing-history.org/crag/8023/el-capitan"
    ],
    "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Belegt sind Jahr, Grad und Allen Steck als Erstbegeher. Die übrigen Namen, die Zahl der Seillängen und der Verlauf sind aus dem Gedächtnis eingetragen und geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge. Rang und frei bis 1962: Wie die Erstbegehung 1953 ablief und ob die Route bis 1962 frei geklettert wurde, steht in keiner gelesenen Quelle. Aus allgemein bekanntem Wissen eingetragen, nicht aus einer gelesenen Quelle."
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_EAST_LEDGES",
+   "name": "East Ledges",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abstieg über Bänder mit Abseilstellen, 3. Grad der amerikanischen Skala",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "lat": 37.729078,
+     "lon": -119.624027,
+     "z": 1271,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.730302,
+     "lon": -119.624589,
+     "z": 1454,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.731443,
+     "lon": -119.625378,
+     "z": 1765,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.732179,
+     "lon": -119.626666,
+     "z": 1859,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.732771,
+     "lon": -119.628128,
+     "z": 1945,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bänder und Abseilstellen",
+     "von_z": 1271,
+     "bis_z": 1675,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": null
+    },
+    {
+     "name": "Platten zum Rand",
+     "von_z": 1675,
+     "bis_z": 1945,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_WANDERWEG",
+   "name": "Wanderweg von Norden",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg über die Hochfläche",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "lat": 37.742284,
+     "lon": -119.637906,
+     "z": 2317,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.740294,
+     "lon": -119.637835,
+     "z": 2262,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.738305,
+     "lon": -119.637764,
+     "z": 2286,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.736315,
+     "lon": -119.637694,
+     "z": 2305,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.734325,
+     "lon": -119.637623,
+     "z": 2308,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hochfläche",
+     "von_z": 2317,
+     "bis_z": 2308,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichtester Weg auf den Gipfel, Verlauf geschätzt. Steht nicht in daten/routen.json.",
+   "verlauf": "gelaende"
   }
  ]
 }

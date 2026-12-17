@@ -1,0 +1,517 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_WASHINGTON_COLUMN",
+ "name": "Washington Column",
+ "hoehe": 1800,
+ "lat": 37.74851,
+ "lon": -119.56005,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": null
+  }
+ ],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_WASHINGTON_COLUMN_SOUTH_FACE",
+   "name": "South Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Layton Kor, Chris Fredericks",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.8 C1 (Erstbegehung F9 A3, rund 370 m)",
+   "grad_uiaa": "VI- und A1",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.746884,
+     "lon": -119.560921,
+     "z": 1320,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.747034,
+     "lon": -119.560936,
+     "z": 1428,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.747254,
+     "lon": -119.560958,
+     "z": 1532,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.747468,
+     "lon": -119.560979,
+     "z": 1640,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.747779,
+     "lon": -119.56101,
+     "z": 1748,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse zum Dinner Ledge",
+     "von_z": 1320,
+     "bis_z": 1448,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196532900/South-Face-of-Washington-Column"
+    },
+    {
+     "name": "Kor Roof",
+     "von_z": 1448,
+     "bis_z": 1491,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196532900/South-Face-of-Washington-Column"
+    },
+    {
+     "name": "Risse und Kamin zum Ausstieg",
+     "von_z": 1491,
+     "bis_z": 1748,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196532900/South-Face-of-Washington-Column"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196532900/South-Face-of-Washington-Column"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, als Wert zählt A1 gleich 6."
+  },
+  {
+   "id": "ROUTE_WASHINGTON_COLUMN_ASTROMAN",
+   "name": "Astroman (East Face)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Warren Harding, Glen Denny, Chuck Pratt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "V 5.11c frei (Bachar, Kauk, Long 1975), Erstbegehung technisch",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.748858,
+     "lon": -119.558842,
+     "z": 1508,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.74897,
+     "lon": -119.558853,
+     "z": 1544,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.74902,
+     "lon": -119.558858,
+     "z": 1580,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.749048,
+     "lon": -119.558861,
+     "z": 1620,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.749073,
+     "lon": -119.558863,
+     "z": 1656,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse und Boulder-Länge",
+     "von_z": 1508,
+     "bis_z": 1552,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.yosemiteclimbing.org/weekly-newsletter/edition29"
+    },
+    {
+     "name": "Enduro Corner und Harding Slot",
+     "von_z": 1552,
+     "bis_z": 1604,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.yosemiteclimbing.org/weekly-newsletter/edition29"
+    },
+    {
+     "name": "Changing Corners und Ausstieg",
+     "von_z": 1604,
+     "bis_z": 1656,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.yosemiteclimbing.org/weekly-newsletter/edition29"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemiteclimbing.org/weekly-newsletter/edition29",
+    "https://www.mountainproject.com/route/105845493/astroman"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Rang bis 1962 aus allgemein bekanntem Wissen (mehrere Anläufe mit Fixseilen)."
+  },
+  {
+   "id": "ROUTE_WASHINGTON_COLUMN_PROW",
+   "name": "The Prow",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Royal Robbins, Glen Denny",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.6 C2 (12 Seillängen, rund 370 m)",
+   "grad_uiaa": "V und A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "lat": 37.74813,
+     "lon": -119.559589,
+     "z": 1464,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.748285,
+     "lon": -119.559604,
+     "z": 1536,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.748424,
+     "lon": -119.559618,
+     "z": 1608,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.748512,
+     "lon": -119.559627,
+     "z": 1684,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.748908,
+     "lon": -119.559666,
+     "z": 1756,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1464,
+     "bis_z": 1560,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197012403/North-America-United-States-California-Yosemite-The-Prow-Washington-Column"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1560,
+     "bis_z": 1668,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197012403/North-America-United-States-California-Yosemite-The-Prow-Washington-Column"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1668,
+     "bis_z": 1756,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197012403/North-America-United-States-California-Yosemite-The-Prow-Washington-Column"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197012403/North-America-United-States-California-Yosemite-The-Prow-Washington-Column"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, als Wert zählt A2 gleich 7."
+  },
+  {
+   "id": "ROUTE_WASHINGTON_COLUMN_TEN_DAYS_AFTER",
+   "name": "Ten Days After",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "John Barbella, Eric Brand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.8 A2 (13 Seillängen, rund 340 m)",
+   "grad_uiaa": "VI- und A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.747534,
+     "lon": -119.560121,
+     "z": 1432,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.747694,
+     "lon": -119.560137,
+     "z": 1520,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.74773,
+     "lon": -119.560141,
+     "z": 1604,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.747795,
+     "lon": -119.560147,
+     "z": 1692,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.747973,
+     "lon": -119.560165,
+     "z": 1780,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1432,
+     "bis_z": 1547,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://bigwalladventures.se/ten-days-after/"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1547,
+     "bis_z": 1676,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://bigwalladventures.se/ten-days-after/"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1676,
+     "bis_z": 1780,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://bigwalladventures.se/ten-days-after/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bigwalladventures.se/ten-days-after/",
+    "https://www.thecrag.com/en/climbing/united-states/yosemite-national-park"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Technische Route, als Wert zählt A2 gleich 7."
+  },
+  {
+   "id": "MM_NEU_WASHINGTON_COLUMN_NORTH_DOME_GULLY",
+   "name": "North Dome Gully",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abstieg über Bänder und eine Rinne, 3. Grad der amerikanischen Skala",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "lat": 37.747305,
+     "lon": -119.553178,
+     "z": 1283,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.749535,
+     "lon": -119.553657,
+     "z": 1366,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.750671,
+     "lon": -119.555515,
+     "z": 1649,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.749963,
+     "lon": -119.557927,
+     "z": 1607,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.748454,
+     "lon": -119.560049,
+     "z": 1807,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne",
+     "von_z": 1283,
+     "bis_z": 1597,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/151630"
+    },
+    {
+     "name": "Bänder zum Gipfel",
+     "von_z": 1597,
+     "bis_z": 1807,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.summitpost.org/mountain/151630"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/151630"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichteste Route und üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json.",
+   "verlauf": "gelaende"
+  }
+ ]
+}

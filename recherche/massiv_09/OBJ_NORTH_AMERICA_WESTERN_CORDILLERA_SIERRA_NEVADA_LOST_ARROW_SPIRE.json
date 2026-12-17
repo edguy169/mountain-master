@@ -1,0 +1,345 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_LOST_ARROW_SPIRE",
+ "name": "Lost Arrow Spire",
+ "hoehe": 2114,
+ "lat": 37.75647,
+ "lon": -119.59378,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": null
+  }
+ ],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY",
+   "name": "Lost Arrow Chimney",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": "John Salathé, Anton Nelson",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V 5.10a frei (Pratt, Sacherer 1964), Erstbegehung 5.5 A3 in fünfeinhalb Tagen",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "lat": 37.75571,
+     "lon": -119.59355,
+     "z": 1736,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.755968,
+     "lon": -119.593643,
+     "z": 1820,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.756123,
+     "lon": -119.5937,
+     "z": 1904,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.756179,
+     "lon": -119.59372,
+     "z": 1988,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.756329,
+     "lon": -119.593775,
+     "z": 2068,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamine im unteren Teil",
+     "von_z": 1736,
+     "bis_z": 1902,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow"
+    },
+    {
+     "name": "Enger Kamin und Risse",
+     "von_z": 1902,
+     "bis_z": 2028,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow"
+    },
+    {
+     "name": "Spitze ab der Scharte",
+     "von_z": 2028,
+     "bis_z": 2068,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200202400/1947-The-Lost-Arrow",
+    "https://www.mountainproject.com/route/107871190/lost-arrow-chimney"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Die alte Liste nennt 1954, das war die zweite Begehung. Die Spitze frei ist 5.12b, eingetragen ist der Kamin."
+  },
+  {
+   "id": "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_SPIRE_TIP_DIRECT_TYROLEAN_ROUTE",
+   "name": "Lost Arrow Spire Tip",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "Fritz Lippmann, Jack Arnold, Anton Nelson, Robin Hansen",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "5.7 C2 oder frei 5.12b (2 Seillängen ab der Scharte), Rückweg als Seilquergang zum Rand",
+   "grad_uiaa": "frei IX, sonst V+ und A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "lat": 37.756329,
+     "lon": -119.593775,
+     "z": 2068,
+     "genau": "geschätzt",
+     "name": "Scharte"
+    },
+    {
+     "lat": 37.756344,
+     "lon": -119.59378,
+     "z": 2080,
+     "genau": "geschätzt",
+     "name": "Salathé Ledge"
+    },
+    {
+     "lat": 37.756399,
+     "lon": -119.5938,
+     "z": 2092,
+     "genau": "geschätzt",
+     "name": "Spitze"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spitze ab der Scharte",
+     "von_z": 2068,
+     "bis_z": 2092,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/105912192/lost-arrow-tip"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105912192/lost-arrow-tip",
+    "https://en.wikipedia.org/wiki/Lost_Arrow_Spire"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. 1946 über ein geworfenes Seil vom Rand aus erreicht. Leichteste Route auf die Spitze. Rang bis 1962 aus allgemein bekanntem Wissen."
+  },
+  {
+   "id": "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_DIRECT",
+   "name": "Lost Arrow Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "Pat Callis, Warren Harding",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.8 A3, frei bis 5.11 (16 Seillängen, rund 425 m)",
+   "grad_uiaa": "VI- und A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.755717,
+     "lon": -119.593458,
+     "z": 1740,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.755974,
+     "lon": -119.593551,
+     "z": 1828,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.756109,
+     "lon": -119.5936,
+     "z": 1916,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.756135,
+     "lon": -119.59361,
+     "z": 2004,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.75633,
+     "lon": -119.593681,
+     "z": 2092,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1740,
+     "bis_z": 1856,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/107313025/lost-arrow-spire-direct"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1856,
+     "bis_z": 1986,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/107313025/lost-arrow-spire-direct"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1986,
+     "bis_z": 2092,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://www.mountainproject.com/route/107313025/lost-arrow-spire-direct"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/107313025/lost-arrow-spire-direct"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Die alte Liste nennt 1947, die Quelle den 21. Juni 1968. Technische Route, als Wert zählt A3 gleich 8."
+  },
+  {
+   "id": "MM_NEU_LOST_ARROW_SEILQUERGANG",
+   "name": "Seilquergang von der Spitze zum Rand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abstieg am gespannten Seil zum Talrand",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "lat": 37.75651,
+     "lon": -119.593785,
+     "z": 2098,
+     "genau": "geschätzt",
+     "name": "Spitze"
+    },
+    {
+     "lat": 37.756825,
+     "lon": -119.593796,
+     "z": 2101,
+     "genau": "geschätzt",
+     "name": "Mitte"
+    },
+    {
+     "lat": 37.75714,
+     "lon": -119.593807,
+     "z": 2105,
+     "genau": "geschätzt",
+     "name": "Talrand"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seilquergang",
+     "von_z": 2098,
+     "bis_z": 2105,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lost_Arrow_Spire"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lost_Arrow_Spire"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg. Steht nicht in daten/routen.json.",
+   "verlauf": "gelaende"
+  }
+ ]
+}

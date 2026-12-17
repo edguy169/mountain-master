@@ -1,0 +1,412 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_LEANING_TOWER",
+ "name": "Leaning Tower",
+ "hoehe": 1787,
+ "lat": 37.71283,
+ "lon": -119.64779,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": null
+  }
+ ],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_LEANING_TOWER_WEST_FACE",
+   "name": "West Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Warren Harding, Glen Denny, Al MacDonald",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "V 5.7 C2 (11 Seillängen), frei 5.13b",
+   "grad_uiaa": "frei X-, sonst V+ und A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.711767,
+     "lon": -119.647696,
+     "z": 1512,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.71175,
+     "lon": -119.647547,
+     "z": 1580,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.711718,
+     "lon": -119.647262,
+     "z": 1652,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.711715,
+     "lon": -119.647234,
+     "z": 1720,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.711709,
+     "lon": -119.647184,
+     "z": 1792,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bohrhakenleiter im überhängenden Wandfuß",
+     "von_z": 1512,
+     "bis_z": 1596,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196221104"
+    },
+    {
+     "name": "Ahwahnee Ledge und Risse",
+     "von_z": 1596,
+     "bis_z": 1708,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196221104"
+    },
+    {
+     "name": "Überhängende Risse zum Ausstieg",
+     "von_z": 1708,
+     "bis_z": 1792,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196221104"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196221104",
+    "https://www.mountainproject.com/user/107194281/harry-marinakis/ticks"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Rang bis 1962 und freier Grad aus allgemein bekanntem Wissen (Fixseile über Monate)."
+  },
+  {
+   "id": "ROUTE_LEANING_TOWER_ROULETTE",
+   "name": "Roulette",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A4 (geschätzt), fertig am 7. März 1984",
+   "grad_uiaa": "A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.711408,
+     "lon": -119.647736,
+     "z": 1532,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.711377,
+     "lon": -119.647467,
+     "z": 1604,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.711374,
+     "lon": -119.647438,
+     "z": 1672,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.711371,
+     "lon": -119.647412,
+     "z": 1744,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.711367,
+     "lon": -119.647372,
+     "z": 1816,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1532,
+     "bis_z": 1626,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://c498469.r69.cf2.rackcdn.com/1985/184_lower48_aaj1985.pdf"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1626,
+     "bis_z": 1731,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://c498469.r69.cf2.rackcdn.com/1985/184_lower48_aaj1985.pdf"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1731,
+     "bis_z": 1816,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://c498469.r69.cf2.rackcdn.com/1985/184_lower48_aaj1985.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://c498469.r69.cf2.rackcdn.com/1985/184_lower48_aaj1985.pdf"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erstbegeher und Grad standen in keiner gelesenen Quelle. Technische Route, der freie Grad ist nicht bekannt, als Wert zählt A3 und mehr gleich 8."
+  },
+  {
+   "id": "ROUTE_LEANING_TOWER_JESUS_BUILT_MY_HOT_ROD",
+   "name": "Jesus Built My Hot Rod",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Eric Kohl, Pete Rasmussen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A4 (9 Seillängen, geschätzt)",
+   "grad_uiaa": "A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "lat": 37.71216,
+     "lon": -119.64795,
+     "z": 1472,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.71212,
+     "lon": -119.6476,
+     "z": 1544,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.712111,
+     "lon": -119.647517,
+     "z": 1612,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.712091,
+     "lon": -119.647341,
+     "z": 1684,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.712058,
+     "lon": -119.647051,
+     "z": 1756,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1472,
+     "bis_z": 1566,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199413604/North-America-United-States-California-Yosemite-Climbing-1991-1993"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1566,
+     "bis_z": 1671,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199413604/North-America-United-States-California-Yosemite-Climbing-1991-1993"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1671,
+     "bis_z": 1756,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199413604/North-America-United-States-California-Yosemite-Climbing-1991-1993"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199413604/North-America-United-States-California-Yosemite-Climbing-1991-1993"
+   ],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Der Grad stand in keiner gelesenen Quelle. Technische Route, der freie Grad ist nicht bekannt, als Wert zählt A3 und mehr gleich 8."
+  },
+  {
+   "id": "MM_NEU_LEANING_TOWER_ABSTIEG",
+   "name": "Abseilen durch die Rinne auf der Südseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abstieg mit mehreren Abseilstellen und leichtem Fels",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "lat": 37.709676,
+     "lon": -119.645459,
+     "z": 1767,
+     "genau": "geschätzt",
+     "name": "Einstieg"
+    },
+    {
+     "lat": 37.710088,
+     "lon": -119.645845,
+     "z": 1773,
+     "genau": "geschätzt",
+     "name": "unteres Drittel"
+    },
+    {
+     "lat": 37.710501,
+     "lon": -119.646231,
+     "z": 1788,
+     "genau": "geschätzt",
+     "name": "Wandmitte"
+    },
+    {
+     "lat": 37.710883,
+     "lon": -119.646664,
+     "z": 1807,
+     "genau": "geschätzt",
+     "name": "oberes Drittel"
+    },
+    {
+     "lat": 37.711261,
+     "lon": -119.647104,
+     "z": 1820,
+     "genau": "geschätzt",
+     "name": "Ausstieg"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne",
+     "von_z": 1767,
+     "bis_z": 1804,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": null
+    },
+    {
+     "name": "Fels zum Gipfel",
+     "von_z": 1804,
+     "bis_z": 1820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [],
+   "offen": "Lage der Linie geschätzt: ein Punkt oben und die Richtung der Wand, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg und leichtester Weg, Verlauf geschätzt. Steht nicht in daten/routen.json.",
+   "verlauf": "gelaende"
+  }
+ ]
+}
