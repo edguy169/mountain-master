@@ -191,6 +191,15 @@
    "Überleben und Entdecken": 2,
    "Expeditionsleitung": 1
   },
+  "Sherpas": {
+   "Allrounder": 5,
+   "Fels und Big Wall": 2,
+   "Eis und Mixed": 5,
+   "Höhe": 58,
+   "Ausdauer und Tempo": 15,
+   "Überleben und Entdecken": 10,
+   "Expeditionsleitung": 5
+  },
   "Pakistan": {
    "Allrounder": 1.4,
    "Fels und Big Wall": 1,
@@ -309,6 +318,13 @@
    "Kälteempfindlich": 1.4,
    "Hitzeresistent": 2,
    "Hitzeempfindlich": 0.6
+  },
+  "Sherpas": {
+   "Kälteresistent": 1.4,
+   "Kälteempfindlich": 0.6,
+   "Mag große Höhe": 2,
+   "Mag frei allein": 0.2,
+   "Mag Bigwall": 0.2
   }
  },
  "talent_wirkt": {
@@ -1808,5 +1824,14 @@
    "Mag Winter",
    0.6
   ]
- ]
+ ],
+ "sherpas": {
+  "quelle": "P207, Startwerte",
+  "anteil_nepal": 0.67,
+  "indien": "alle aus Darjeeling",
+  "wohnort_nepal": {
+   "Khumbu": 0.9,
+   "Kathmandu": 0.1
+  }
+ }
 }
