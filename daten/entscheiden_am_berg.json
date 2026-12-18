@@ -1,0 +1,317 @@
+{
+ "_hinweis": "Entscheiden am Berg (P170). Alle Zahlen sind Startwerte. Gerechnet wird in verfahren/spiel/entscheiden.py.",
+ "ziel": {
+  "training": 25,
+  "normal": 40,
+  "gross": 55,
+  "traum": 70
+ },
+ "rettung": {
+  "fremder": 40,
+  "bekannter": 50,
+  "team": 55,
+  "freund": 60,
+  "eng": 70
+ },
+ "rettung_abzug_ziel": {
+  "training": 0,
+  "normal": 0,
+  "gross": 10,
+  "traum": 20
+ },
+ "rettung_abzug_naehe": {
+  "fremder": 1,
+  "bekannter": 1,
+  "team": 0.5,
+  "freund": 0,
+  "eng": 0
+ },
+ "grundgefahr": 8,
+ "chance_stufen": [
+  [
+   0.05,
+   70
+  ],
+  [
+   0.01,
+   45
+  ],
+  [
+   0.003,
+   25
+  ],
+  [
+   0.0005,
+   10
+  ]
+ ],
+ "je_punkt_zu_schwer": 5.5,
+ "je_fehlversuch": 12,
+ "zu_schwer_ab": 3,
+ "wetter": {
+  "gut": 0,
+  "wind": 7,
+  "schnee": 9,
+  "wind_schnee": 16,
+  "sturm": 20
+ },
+ "verletzung": [
+  0,
+  4,
+  12,
+  24,
+  24
+ ],
+ "kaelte": [
+  0,
+  8,
+  20,
+  36
+ ],
+ "hoehe": [
+  0,
+  8,
+  16,
+  25
+ ],
+ "andere": [
+  0,
+  3,
+  6,
+  11
+ ],
+ "vorrat_knapp": 6,
+ "weg_weit": 5,
+ "rueckweg": [
+  [
+   1.5,
+   0
+  ],
+  [
+   1.25,
+   10
+  ],
+  [
+   1.0,
+   25
+  ],
+  [
+   0.9,
+   40
+  ]
+ ],
+ "nacht": 15,
+ "faktor_energie": [
+  [
+   70,
+   0
+  ],
+  [
+   45,
+   0.04
+  ],
+  [
+   25,
+   0.07
+  ],
+  [
+   10,
+   0.16
+  ],
+  [
+   -1,
+   0.26
+  ]
+ ],
+ "faktor_verfassung": [
+  [
+   65,
+   0
+  ],
+  [
+   40,
+   0.02
+  ],
+  [
+   20,
+   0.05
+  ],
+  [
+   -1,
+   0.11
+  ]
+ ],
+ "faktor_verletzung": [
+  0,
+  0.04,
+  0.1,
+  0.3,
+  0.3
+ ],
+ "abstand": {
+  "normal": 10,
+  "entschlossen": 5,
+  "unentschlossen": 15
+ },
+ "deckel": 95,
+ "grenze": {
+  "waghalsig": 1.4,
+  "vorsichtig": 0.77,
+  "ehrgeizig": 1.28,
+  "ohne_ehrgeiz": 0.78,
+  "abenteuerlustig": 1.3,
+  "stur": 1.25,
+  "wetteifernd": 1.2,
+  "stolz": 1.1
+ },
+ "helfen": {
+  "aufopfernd": 1.35,
+  "teamspieler": 1.2,
+  "mitfuehlend": 1.2,
+  "treu": 1.2,
+  "egoistisch": 0.65,
+  "gefuehlskalt": 0.65
+ },
+ "helfen_spanne": [
+  0.5,
+  1.5
+ ],
+ "stimme": {
+  "koennen": 42,
+  "fuehrung": 22,
+  "wissen": 13,
+  "vertrauen": 10,
+  "fuehrer_expedition": 20,
+  "fuehrer_freunde": 7,
+  "rolle": 6
+ },
+ "umstimmen": {
+  "stur": 10,
+  "selbstsicher": 5,
+  "kontrollierend": 5,
+  "starr": 5,
+  "unsicher": -10,
+  "gelassen": -5
+ },
+ "umstimmen_je_weitere": 5,
+ "umstimmen_hoechstens": 10,
+ "stimme_energie": [
+  [
+   50,
+   1
+  ],
+  [
+   30,
+   0.82
+  ],
+  [
+   15,
+   0.62
+  ],
+  [
+   -1,
+   0.35
+  ]
+ ],
+ "koennen_je_lage": {
+  "stelle": {
+   "fels_oder_eis": 0.6,
+   "risiko": 0.4
+  },
+  "gefahr": {
+   "risiko": 0.7,
+   "ueberleben": 0.3
+  },
+  "wetter": {
+   "risiko": 0.5,
+   "ueberleben": 0.5
+  },
+  "koerper": {
+   "ueberleben": 0.5,
+   "hoehe": 0.3,
+   "risiko": 0.2
+  },
+  "ausruestung": {
+   "ueberleben": 0.7,
+   "risiko": 0.3
+  },
+  "verirrt": {
+   "orientierung": 0.7,
+   "risiko": 0.3
+  },
+  "not": {
+   "ueberleben": 0.5,
+   "risiko": 0.3,
+   "nerven": 0.2
+  },
+  "rueckzug": {
+   "risiko": 0.5,
+   "ueberleben": 0.3,
+   "ausdauer": 0.2
+  }
+ },
+ "mitgehen": {
+  "vertrauen_je": 5,
+  "fuehrung_je": 2,
+  "auftrag": 5,
+  "verantwortungsbewusst": 5,
+  "verantwortungslos": -5,
+  "unabhaengig": -5,
+  "unsicher": 5,
+  "selbstsicher": -5,
+  "geborener_anfuehrer": 5,
+  "murrt": 0,
+  "widerspricht": -10,
+  "weigert": -20
+ },
+ "suche_verirrt": {
+  "grund": 0.18,
+  "orientierung": 0.065,
+  "bekannt": 0.035,
+  "stunde": 0.025,
+  "wetter": {
+   "gut": 0,
+   "wind": 0.08,
+   "schnee": 0.2,
+   "wind_schnee": 0.2,
+   "sturm": 0.3
+  },
+  "nacht": 0.12
+ },
+ "vermisst_nach_stunden": 3,
+ "sauerstoffgeraet_kaputt_je_tag": {
+  "bis_1979": 0.02,
+  "danach": 0.01
+ },
+ "sauerstoffgeraet_flicken_je_punkt_ueberleben": 0.1,
+ "seilschaft": {
+  "fels_und_steiles_eis": [
+   2,
+   3
+  ],
+  "grat_und_firn": [
+   2,
+   4
+  ],
+  "gletscher": [
+   3,
+   6
+  ],
+  "dreier_im_fels_dauer": 1.3
+ },
+ "suche_vermisst": {
+  "grund": 0.08,
+  "orientierung": 0.045,
+  "ueberleben": 0.025,
+  "ort_bekannt": 0.12,
+  "stunde": 0.055,
+  "stunden_max": 4,
+  "wetter": {
+   "gut": 0,
+   "wind": 0.05,
+   "schnee": 0.1,
+   "wind_schnee": 0.1,
+   "sturm": 0.2
+  }
+ }
+}
