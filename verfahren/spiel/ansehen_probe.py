@@ -1,15 +1,24 @@
-"""Probe zur Verteilung des Ansehens im Team (P189), der Herrligkoffer-Test.
-Wert = Berg mal Stufe mal Rekorde (P127). Die Stufen sind geschätzt, bis die Berge gebaut sind."""
+"""Proben zur Verteilung des Ansehens im Team (P189).
+Wert = Berg mal Stufe mal Rekorde mal Rang plus Preis (P127). Die Stufen sind geschätzt, bis die Berge gebaut sind."""
 MAL={5:.5,6:1,7:2,8:3,9:5,10:7,11:10,12:15,13:23}
-ANTEIL={'chef_von_beidem':1,'chef_gipfelteam':.8,'teilnehmer_oben':.6,'leiter_unten':.25,'team_unten':.10,'ohne_chef_oben':1}
+ANTEIL={'chef_von_beidem':1,'chef_gipfelteam':.8,'teilnehmer_oben':.4,'leiter_unten':.25,'team_unten':.10,'ohne_chef_oben':1}
 def summe(l):return sum(x*.95**i for i,x in enumerate(sorted(l,reverse=True)))
-# Nanga Parbat: Stelle + Höhe ohne Flasche + Gefahr + oft gescheitert
-N53=100*MAL[4+2+2+1]*5*2            # Erstbesteigung, erster ohne Sauerstoff
-N62=100*MAL[5+2+2]*3*1.75           # neue Route Diamir, erste Wiederholung ohne Sauerstoff
-N70=100*MAL[6+2+2+1]*3*1.5          # neue Route Rupal
+def w(stelle,hoehe,gefahr,gescheitert,mal=1,preis=0,berg=100):return berg*MAL[stelle+hoehe+gefahr+gescheitert]*mal+preis
+N53=w(4,2,2,1,5*2); N62=w(5,2,2,0,3*1.75); N70=w(6,2,2,1,3*1.5)          # Nanga Parbat
+LEUTE={                                                                    # nur Touren, auf denen sie oben waren, aber nicht Chef
+ 'Lachenal, Annapurna 1950':[w(4,2,2,0,5*2)],
+ 'Lacedelli, K2 1954':[w(5,1,2,1,5)],
+ 'Löw und Mannhardt, Nanga Parbat 1962':[N62],
+ 'Kuen und Scholz, Nanga Parbat 1970':[N70],
+ 'Cichy, Everest im Winter 1980':[w(4,1,1,2,2,1500)],                  # 2.100 wie im Beispiel im Konzept
+ 'Kammerlander, 7 Achttausender mit Messner':[w(6,2,2,0,3*1.5*1.25),w(5,2,1,0,2*1.5*1.25),w(5,2,1,0,1.5*1.25)]+[w(5,2,1,0,1.5*1.25)]*4,
+ 'Habeler, Hidden Peak 1975 und Everest 1978':[w(5,2,1,0,3*1.5*2*1.25,5000),26050],
+}
 if __name__=='__main__':
-    print('Werte 1953, 1962, 1970:',N53,N62,N70)
-    for a in(.5,.25):print('Leiter unten %d %%: Anfang 1963 %d, nach 1970 %d'%(a*100,summe([N53*a,N62*a]),summe([N53*a,N62*a,N70*a])))
-    print('Buhl 1953',N53*ANTEIL['chef_gipfelteam'],'| Kinshofer 1962',N62*.8,'| Teilnehmer oben 1962',N62*.6)
-    print('Nur dabei 1953: bisher',N53*.25,'neu',N53*ANTEIL['team_unten'])
+    for a in(.5,.25):print('Herrligkoffer mit %d %%: Anfang 1963 %d, nach 1970 %d'%(a*100,summe([N53*a,N62*a]),summe([N53*a,N62*a,N70*a])))
+    print('Buhl 1953',N53*ANTEIL['chef_gipfelteam'])
+    for n,l in LEUTE.items():print('%-46s voll %6d | 60 %% %6d | 40 %% %6d | 30 %% %6d'%(n,summe(l),*[summe(l)*a for a in(.6,.4,.3)]))
     h=summe([N53*.25,N62*.25]);assert 1000<=h<3000 and h<N53*.8
+    for n,l in LEUTE.items():
+        v=summe(l)*ANTEIL['teilnehmer_oben']
+        assert (v>3700) if 'Habeler' in n else 300<=v<3000,(n,v)
