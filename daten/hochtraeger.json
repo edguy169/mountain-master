@@ -1,5 +1,5 @@
 {
- "stand": "v206, P163 und P164, Startwerte",
+ "stand": "v207, P163 bis P165, Startwerte",
  "hinweis": "Punkte und Profile aus dem alten Stand. Neu sind die Mindestkraft, die Regel fuer Fixseile und das Fuehren eines Trupps. Gipfel nie.",
  "stufen": {
   "einfach": {
@@ -187,5 +187,21 @@
     "spitze": 0
    }
   }
+ },
+ "herkunft": "Land der Bergseite, Ausnahme Spitze im Himalaya immer Sherpa aus Nepal",
+ "entdeckung": {
+  "infrage": [
+   "100 Punkte",
+   "aussergewoehnliches Talent (1 von 100) und mindestens 50 Punkte"
+  ],
+  "erkennt_prozent_nach_fuehrung": {
+   "5": 4,
+   "6": 14,
+   "7": 33,
+   "8": 58,
+   "9": 82,
+   "10": 94
+  },
+  "unter_5": "nie"
  }
 }
