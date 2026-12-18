@@ -1,0 +1,30 @@
+{
+  "quelle": "P198, Startwerte",
+  "offen_fuer": [
+    "niemanden",
+    "Frauen",
+    "Männer",
+    "beide"
+  ],
+  "ab_alter": 18,
+  "begegnung_je_woche_zuhause": 0.025,
+  "treffen_gut": {
+    "passt": 0.55,
+    "weder_noch": 0.4,
+    "gegensatz": 0.2
+  },
+  "unternehmung_gefaellt": 0.2,
+  "unternehmung_gefaellt_nicht": -0.2,
+  "rest_geht_schief": 0.4,
+  "sympathie": {
+    "gut": 6,
+    "geht_so": 2,
+    "schlecht": -5
+  },
+  "paar_ab_sympathie": 68,
+  "vorbei_unter_sympathie": 45,
+  "vorbei_nach_wochen_ohne_treffen": 8,
+  "kletterer_fragen_ab": "Freund",
+  "nach_absage_wieder_fragen_nach_monaten": 12,
+  "hoechstens_treffen": 6
+}
