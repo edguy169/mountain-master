@@ -1,14 +1,75 @@
-{"regel":"P188","startwerte":true,
-"fassungen":{"alpin":["Bayern","Österreich","Schweiz","Norditalien","Französische Alpen","Rockies"],"big_wall":["Kalifornien"]},
-"lernen_bis_14_mal":0.5,
-"von_selbst":{"tage_7_bis_10":8,"tage_11_bis_12":12},
-"wochenplan_ab":13,"schule_tage_im_monat":11,"geld":false,
-"mentor_touren_im_jahr":{"9_bis_12":2,"13_bis_14":6},
-"mentor_1":{"ab_alter":9,"woher":"Bekannter vom Opa","beste_faehigkeit":5},
-"freund":{"ab_alter":11,"schwerpunkt":"wie Spieler","talent":"gleich oder eine Stufe darunter, je 50 %","wird_npc":true},
-"mentor_2":{"alter":16,"woher":"bester vorhandener Kletterer oder Organisator, höchstens 100 km vom Wohnort","noetig":"Fels oder Eis mindestens 5","einladung_ab":18},
-"ferientouren_ab":15,
-"beispiele":{
- "wenig":{"training_tage_im_monat":3,"touren_tage_im_jahr":6,"schwere":4},
- "normal":{"training_tage_im_monat":7,"touren_tage_im_jahr":20,"schwere":5},
- "alles":{"training_tage_im_monat":12,"touren_tage_im_jahr":50,"schwere":7}}}
+{
+ "regel": "P188",
+ "startwerte": true,
+ "fassungen": {
+  "alpin": [
+   "Bayern",
+   "Österreich",
+   "Schweiz",
+   "Norditalien",
+   "Französische Alpen",
+   "Rockies"
+  ],
+  "big_wall": [
+   "Kalifornien"
+  ]
+ },
+ "lernen_bis_14_mal": 0.5,
+ "von_selbst": {
+  "tage_7_bis_10": 8,
+  "tage_11_bis_12": 12
+ },
+ "wochenplan_ab": 13,
+ "schule_tage_im_monat": 11,
+ "geld": false,
+ "mentor_touren_im_jahr": {
+  "9_bis_12": 2,
+  "13_bis_14": 6
+ },
+ "mentor_1": {
+  "ab_alter": 9,
+  "woher": "Bekannter vom Opa",
+  "beste_faehigkeit": 5
+ },
+ "freund": {
+  "ab_alter": 11,
+  "schwerpunkt": "wie Spieler",
+  "talent": "gleich oder eine Stufe darunter, je 50 %",
+  "wird_npc": true
+ },
+ "mentor_2": {
+  "alter": 16,
+  "woher": "bester vorhandener Kletterer oder Organisator, höchstens 100 km vom Wohnort",
+  "noetig": "Fels oder Eis mindestens 5",
+  "einladung_ab": 18
+ },
+ "ferientouren_ab": 15,
+ "beispiele": {
+  "wenig": {
+   "training_tage_im_monat": 3,
+   "touren_tage_im_jahr": 6,
+   "schwere": 4
+  },
+  "normal": {
+   "training_tage_im_monat": 7,
+   "touren_tage_im_jahr": 20,
+   "schwere": 5
+  },
+  "alles": {
+   "training_tage_im_monat": 12,
+   "touren_tage_im_jahr": 50,
+   "schwere": 7
+  }
+ },
+ "frueh_gut": {
+  "bis_alter": 17,
+  "voll_bis_wert": {
+   "niedrig": 4,
+   "normal": 5,
+   "gut": 5,
+   "elite": 6,
+   "aussergewoehnlich": 7
+  },
+  "darueber_mal": 0.1
+ }
+}

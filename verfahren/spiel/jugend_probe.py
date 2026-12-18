@@ -25,6 +25,7 @@ def jugend(art,talent,bis=18,haupt=('fels','nerven')):
                 v=S[k];x,s=J[k];f=q*TALENT[talent]*(1.18 if k in haupt else 1)*(1 if v<=4 else 1-.045*(v-4))
                 p=x/20*SATZ[k]*passung(min(s,v+1)-v)
                 if tr and k in TEILE and v<DAHEIM[k]:p+=tr/20*TRAINING*TEILE[k]
+                if v>=D['frueh_gut']['voll_bis_wert'][talent]:f*=D['frueh_gut']['darueber_mal']
                 S[k]=min(10,v+p*f/NOETIG[int(v)])
     return S
 def punkte(S):return 3+sum(KOSTEN[int(v)] for v in S.values())
@@ -36,4 +37,5 @@ if __name__=='__main__':
             print('%-8s%-18s mit 18 Fels %.1f Eis %.1f Nerven %.1f Ausd %.1f Kraft %.1f, %2d Punkte | mit 16 Fels %.1f %s'%(e,t,S['fels'],S['eis'],S['nerven'],S['ausdauer'],S['kraft'],punkte(S),m['fels'],'zweiter Mentor' if max(m['fels'],m['eis'])>=5 else ''))
     m=jugend('alles','aussergewoehnlich')                      # Vorbild ist Reinhold Falkner mit 18, Fels 7 und 50 Punkte
     assert 7<=m['fels']<8 and 42<=punkte(m)<=52
+    for t in('niedrig','normal','gut','elite'):assert jugend('alles',t)['fels']<6.5 and punkte(jugend('alles',t))<punkte(m)
     assert punkte(jugend('wenig','normal'))<=22
