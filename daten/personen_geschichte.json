@@ -1,0 +1,3130 @@
+{
+ "quelle": "P211",
+ "regel": "Hall of Fame hat ein Profil zum Anklicken, die anderen sind nur ein Name bei Berg und Route",
+ "leute": [
+  {
+   "name": "Herbert Tischler",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Cho Oyu",
+     "route_id": "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE",
+     "jahr": 1954
+    }
+   ]
+  },
+  {
+   "name": "Sepp Jöchner",
+   "geboren": 1923,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Cho Oyu",
+     "route_id": "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE",
+     "jahr": 1954
+    }
+   ]
+  },
+  {
+   "name": "Pasang Norbu Lama",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Indien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Cho Oyu",
+     "route_id": "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE",
+     "jahr": 1954
+    }
+   ]
+  },
+  {
+   "name": "Attilio Compagni",
+   "geboren": 1914,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "K2",
+     "route_id": "ROUTE_K2_ABRUZZI_SPUR",
+     "jahr": 1954
+    }
+   ]
+  },
+  {
+   "name": "George Bandon",
+   "geboren": 1929,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Kangchenjunga",
+     "route_id": "ROUTE_KANGCHENJUNGA_SOUTHWEST_FACE_YALUNG_NORMAL_ROUTE",
+     "jahr": 1955
+    }
+   ]
+  },
+  {
+   "name": "Ernst Reissner",
+   "geboren": 1920,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Schweiz",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Lhotse",
+     "route_id": "ROUTE_LHOTSE_WEST_FACE_REISS_COULOIR_NORMAL_ROUTE",
+     "jahr": 1956
+    }
+   ]
+  },
+  {
+   "name": "Andrew Kaufner",
+   "geboren": 1920,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Gasherbrum I",
+     "route_id": "ROUTE_GASHERBRUM_I_SOUTHEAST_RIDGE_AMERICAN_ROUTE",
+     "jahr": 1958
+    }
+   ]
+  },
+  {
+   "name": "Fritz Winterstätter",
+   "geboren": 1927,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Broad Peak",
+     "route_id": "ROUTE_BROAD_PEAK_ORIGINAL_1957_WEST_SIDE_ROUTE",
+     "jahr": 1957
+    },
+    {
+     "berg": "Skil Brum",
+     "route_id": "ROUTE_SKIL_BRUM_SOUTHWEST_FIRST_ASCENT_ROUTE",
+     "jahr": 1957
+    }
+   ]
+  },
+  {
+   "name": "Andreas Heckmoser",
+   "geboren": 1906,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Deutschland",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Oberreintalturm",
+     "route_id": "ROUTE_OBERREINTALTURM_EAST_NORTHEAST_WALL_ERTLHECKMAIR",
+     "jahr": 1928
+    },
+    {
+     "berg": "Eiger",
+     "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+     "jahr": 1938
+    }
+   ]
+  },
+  {
+   "name": "Franz Schmidinger",
+   "geboren": 1905,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Deutschland",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Matterhorn",
+     "route_id": "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Rudolf Petri",
+   "geboren": 1913,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Deutschland",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Grandes Jorasses",
+     "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_CROZ_SPUR",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Pierre Allard",
+   "geboren": 1904,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Frankreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille du Dru",
+     "route_id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_ALLAIN_LEININGER",
+     "jahr": 1935
+    },
+    {
+     "berg": "La Meije",
+     "route_id": "ROUTE_LA_MEIJE_SOUTH_FACE_DIRECT_ALLAIN_LEININGER",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Armand Charlier",
+   "geboren": 1900,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Frankreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_COUTURIER_COULOIR",
+     "jahr": 1932
+    },
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_FACE_CHARLET_PLATONOV",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Mathias Rebhahn",
+   "geboren": 1911,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Laliderer Spitze",
+     "route_id": "ROUTE_LALIDERER_SPITZE_DIRECT_NORTH_WALL_REBITSCH",
+     "jahr": 1946
+    },
+    {
+     "berg": "Laliderer Spitze",
+     "route_id": "ROUTE_LALIDERER_SPITZE_NORDVERSCHNEIDUNG_REBITSCHLORENZ",
+     "jahr": 1947
+    }
+   ]
+  },
+  {
+   "name": "Bruno Detomas",
+   "geboren": 1910,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Crozzon di Brenta",
+     "route_id": "ROUTE_CROZZON_DI_BRENTA_WEST_WALL_CASTIGLIONIDETASSIS",
+     "jahr": 1933
+    },
+    {
+     "berg": "Sass Maor",
+     "route_id": "ROUTE_SASS_MAOR_SOUTHEAST_EDGE_CASTIGLIONIDETASSIS",
+     "jahr": 1934
+    },
+    {
+     "berg": "Crozzon di Brenta",
+     "route_id": "ROUTE_CROZZON_DI_BRENTA_VIA_DELLE_GUIDE",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Yutaka Makino",
+   "geboren": 1894,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Japan",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Eiger",
+     "route_id": "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE",
+     "jahr": 1921
+    },
+    {
+     "berg": "Mount Alberta",
+     "route_id": "ROUTE_MOUNT_ALBERTA_JAPANESE_ROUTE_NORTHEAST_RIDGE",
+     "jahr": 1925
+    },
+    {
+     "berg": "Manaslu",
+     "route_id": "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE",
+     "jahr": 1956
+    }
+   ]
+  },
+  {
+   "name": "Erwin Schnitzler",
+   "geboren": 1906,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Lenin Peak",
+     "route_id": "ROUTE_LENIN_PEAK_RAZDELNAYA_NORMAL_ROUTE",
+     "jahr": 1928
+    },
+    {
+     "berg": "Huascarán Sur",
+     "route_id": "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA",
+     "jahr": 1932
+    },
+    {
+     "berg": "Artesonraju",
+     "route_id": "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE",
+     "jahr": 1932
+    },
+    {
+     "berg": "Siula Grande",
+     "route_id": "ROUTE_SIULA_GRANDE_NORTH_RIDGE_ORIGINAL_ROUTE",
+     "jahr": 1936
+    }
+   ]
+  },
+  {
+   "name": "Harold Tilford",
+   "geboren": 1898,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Batian",
+     "route_id": "ROUTE_BATIAN_WEST_RIDGE",
+     "jahr": 1930
+    },
+    {
+     "berg": "Nanda Devi",
+     "route_id": "ROUTE_NANDA_DEVI_SOUTH_RIDGE_ORIGINAL_ROUTE",
+     "jahr": 1936
+    }
+   ]
+  },
+  {
+   "name": "Neville Odlum",
+   "geboren": 1890,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Nanda Devi",
+     "route_id": "ROUTE_NANDA_DEVI_SOUTH_RIDGE_ORIGINAL_ROUTE",
+     "jahr": 1936
+    }
+   ]
+  },
+  {
+   "name": "Bradley Washbrook",
+   "geboren": 1910,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Lucania",
+     "route_id": "ROUTE_MOUNT_LUCANIA_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1937
+    },
+    {
+     "berg": "Mount Hayes",
+     "route_id": "ROUTE_MOUNT_HAYES_EAST_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1941
+    },
+    {
+     "berg": "Denali",
+     "route_id": "ROUTE_DENALI_WEST_BUTTRESS",
+     "jahr": 1951
+    }
+   ]
+  },
+  {
+   "name": "Fritz Wiesinger",
+   "geboren": 1900,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Waddington",
+     "route_id": "ROUTE_MOUNT_WADDINGTON_SOUTH_FACE_SOUTHEAST_CHIMNEY_NORMAL_ROUTE",
+     "jahr": 1936
+    },
+    {
+     "berg": "Devils Tower",
+     "route_id": "ROUTE_DEVILS_TOWER_WIESSNER_ROUTE",
+     "jahr": 1937
+    }
+   ]
+  },
+  {
+   "name": "John Salvard",
+   "geboren": 1899,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Half Dome",
+     "route_id": "ROUTE_HALF_DOME_SOUTHWEST_FACE",
+     "jahr": 1946
+    },
+    {
+     "berg": "Sentinel Rock",
+     "route_id": "ROUTE_SENTINEL_ROCK_STECKSALATH",
+     "jahr": 1950
+    },
+    {
+     "berg": "Lost Arrow Spire",
+     "route_id": "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY",
+     "jahr": 1954
+    },
+    {
+     "berg": "El Capitan",
+     "route_id": "ROUTE_EL_CAPITAN_SALATH_WALL",
+     "jahr": 1961
+    }
+   ]
+  },
+  {
+   "name": "Hermann Buchler",
+   "geboren": 1924,
+   "gestorben": 1957,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Nanga Parbat",
+     "route_id": "ROUTE_NANGA_PARBAT_RAKHIOT_FLANK_1953_FIRST_ASCENT_ROUTE",
+     "jahr": 1953
+    },
+    {
+     "berg": "Broad Peak",
+     "route_id": "ROUTE_BROAD_PEAK_ORIGINAL_1957_WEST_SIDE_ROUTE",
+     "jahr": 1957
+    }
+   ]
+  },
+  {
+   "name": "Louis Lachaud",
+   "geboren": 1921,
+   "gestorben": 1955,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Annapurna I",
+     "route_id": "ROUTE_ANNAPURNA_I_NORTH_NORTHWEST_FACE_1950_FRENCH_ROUTE",
+     "jahr": 1950
+    }
+   ]
+  },
+  {
+   "name": "Jean Couzet",
+   "geboren": 1923,
+   "gestorben": 1958,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Makalu",
+     "route_id": "ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE",
+     "jahr": 1955
+    },
+    {
+     "berg": "Grandes Jorasses",
+     "route_id": "ROUTE_GRANDES_JORASSES_POINTE_MARGUERITE_NORTH_FACE_COUZYDESMAISON",
+     "jahr": 1958
+    }
+   ]
+  },
+  {
+   "name": "Toni Eggler",
+   "geboren": 1926,
+   "gestorben": 1959,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Jirishanca",
+     "route_id": "ROUTE_JIRISHANCA_EAST_BUTTRESS_EGGER_JUNGMAIR",
+     "jahr": 1957
+    }
+   ]
+  },
+  {
+   "name": "Frank Smithson",
+   "geboren": 1900,
+   "gestorben": 1949,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_SENTINELLE_ROUGE",
+     "jahr": 1927
+    },
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_ROUTE_MAJOR",
+     "jahr": 1928
+    },
+    {
+     "berg": "Kamet",
+     "route_id": "ROUTE_KAMET_EAST_KAMET_GLACIER_MEADE_S_COL_NORTHEAST_EDGE_NORMAL_FIRST_ASCENT_ROUTE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Emilio Comisso",
+   "geboren": 1901,
+   "gestorben": 1940,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Monte Civetta",
+     "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_COMICI_BENEDETTI",
+     "jahr": 1931
+    },
+    {
+     "berg": "Tre Cime di Lavaredo",
+     "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_COMICI_DIMAI",
+     "jahr": 1933
+    },
+    {
+     "berg": "Tre Cime di Lavaredo",
+     "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLA_YELLOW_EDGE",
+     "jahr": 1933
+    }
+   ]
+  },
+  {
+   "name": "Ettore Castellani",
+   "geboren": 1908,
+   "gestorben": 1944,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Torre Trieste",
+     "route_id": "ROUTE_TORRE_TRIESTE_CASTIGLIONIKAHN_SOUTH_FACE",
+     "jahr": 1929
+    },
+    {
+     "berg": "Crozzon di Brenta",
+     "route_id": "ROUTE_CROZZON_DI_BRENTA_NORTHEAST_WALL_CASTIGLIONI_VARIANT",
+     "jahr": 1929
+    },
+    {
+     "berg": "Crozzon di Brenta",
+     "route_id": "ROUTE_CROZZON_DI_BRENTA_WEST_WALL_CASTIGLIONIDETASSIS",
+     "jahr": 1933
+    },
+    {
+     "berg": "Sass Maor",
+     "route_id": "ROUTE_SASS_MAOR_SOUTHEAST_EDGE_CASTIGLIONIDETASSIS",
+     "jahr": 1934
+    }
+   ]
+  },
+  {
+   "name": "Emil Sollinger",
+   "geboren": 1899,
+   "gestorben": 1931,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Monte Civetta",
+     "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_SOLLEDER_LETTENBAUER",
+     "jahr": 1925
+    },
+    {
+     "berg": "Sass Maor",
+     "route_id": "ROUTE_SASS_MAOR_EAST_WALL_VIA_SOLLEDER",
+     "jahr": 1926
+    }
+   ]
+  },
+  {
+   "name": "Hans Laubscher",
+   "geboren": 1895,
+   "gestorben": 1936,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Mönch",
+     "route_id": "ROUTE_MOENCH_NORTH_FACE_LAUPER_ROUTE",
+     "jahr": 1921
+    },
+    {
+     "berg": "Eiger",
+     "route_id": "ROUTE_EIGER_NORTHEAST_FACE_LAUPER_ROUTE",
+     "jahr": 1932
+    }
+   ]
+  },
+  {
+   "name": "Giusto Gervasoni",
+   "geboren": 1909,
+   "gestorben": 1946,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Mont Blanc du Tacul",
+     "route_id": "ROUTE_MONT_BLANC_DU_TACUL_GERVASUTTI_COULOIR",
+     "jahr": 1934
+    },
+    {
+     "berg": "Tour Ronde",
+     "route_id": "ROUTE_TOUR_RONDE_GERVASUTTI_COULOIR",
+     "jahr": 1940
+    }
+   ]
+  },
+  {
+   "name": "Wilhelm Welzhofer",
+   "geboren": 1900,
+   "gestorben": 1934,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille des Grands Charmoz",
+     "route_id": "ROUTE_AIGUILLE_DES_GRANDS_CHARMOZ_NORTH_FACE_MERKL_WELZENBACH",
+     "jahr": 1925
+    },
+    {
+     "berg": "Breithorn",
+     "route_id": "ROUTE_BREITHORN_NNW_FACE_WELZENBACH_ROUTE",
+     "jahr": 1930
+    }
+   ]
+  },
+  {
+   "name": "Claudine Kolmar",
+   "geboren": 1919,
+   "gestorben": 1959,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Nun",
+     "route_id": "ROUTE_NUN_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1953
+    }
+   ]
+  },
+  {
+   "name": "Jewgeni Balakow",
+   "geboren": 1907,
+   "gestorben": 1948,
+   "lebt_1963": false,
+   "land": "Sowjetunion",
+   "hall_of_fame": true,
+   "erste_begehungen": []
+  },
+  {
+   "name": "Michail Pogodin",
+   "geboren": 1892,
+   "gestorben": 1956,
+   "lebt_1963": false,
+   "land": "Sowjetunion",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Khan Tengri",
+     "route_id": "ROUTE_KHAN_TENGRI_WEST_RIDGE_NORMAL_ROUTE_FROM_SOUTH",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Terrence Mohr",
+   "geboren": 1908,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Fairweather",
+     "route_id": "ROUTE_MOUNT_FAIRWEATHER_CARP_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1931
+    },
+    {
+     "berg": "Minya Konka",
+     "route_id": "ROUTE_MINYA_KONKA_NORTHWEST_RIDGE_1932_FIRST_ASCENT_ROUTE",
+     "jahr": 1932
+    },
+    {
+     "berg": "Mount Sanford",
+     "route_id": "ROUTE_MOUNT_SANFORD_NORTHWEST_RIDGE_SHEEP_GLACIER_ROUTE",
+     "jahr": 1938
+    }
+   ]
+  },
+  {
+   "name": "Robert Batten",
+   "geboren": 1911,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Lucania",
+     "route_id": "ROUTE_MOUNT_LUCANIA_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1937
+    }
+   ]
+  },
+  {
+   "name": "William Howes",
+   "geboren": 1913,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Waddington",
+     "route_id": "ROUTE_MOUNT_WADDINGTON_SOUTH_FACE_SOUTHEAST_CHIMNEY_NORMAL_ROUTE",
+     "jahr": 1936
+    },
+    {
+     "berg": "Devils Tower",
+     "route_id": "ROUTE_DEVILS_TOWER_WIESSNER_ROUTE",
+     "jahr": 1937
+    }
+   ]
+  },
+  {
+   "name": "Raffi Bedian",
+   "geboren": 1915,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Shiprock",
+     "route_id": "ROUTE_SHIPROCK_REGULAR_ROUTE_FIRST_ASCENT_ROUTE",
+     "jahr": 1939
+    },
+    {
+     "berg": "Snowpatch Spire",
+     "route_id": "ROUTE_SNOWPATCH_SPIRE_SNOWPATCH_ROUTE_SOUTHEAST_CORNER",
+     "jahr": 1940
+    }
+   ]
+  },
+  {
+   "name": "David Browder",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Shiprock",
+     "route_id": "ROUTE_SHIPROCK_REGULAR_ROUTE_FIRST_ASCENT_ROUTE",
+     "jahr": 1939
+    }
+   ]
+  },
+  {
+   "name": "Dave Harran",
+   "geboren": 1926,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Yerupajá",
+     "route_id": "ROUTE_YERUPAJ_WEST_FACE_NORMAL_WEST_SIDE_LINE",
+     "jahr": 1950
+    }
+   ]
+  },
+  {
+   "name": "Robert Underwood",
+   "geboren": 1889,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Grand Teton",
+     "route_id": "ROUTE_GRAND_TETON_NORTH_RIDGE",
+     "jahr": 1931
+    },
+    {
+     "berg": "Grand Teton",
+     "route_id": "ROUTE_GRAND_TETON_UNDERHILL_RIDGE",
+     "jahr": 1931
+    },
+    {
+     "berg": "Mount Whitney",
+     "route_id": "ROUTE_MOUNT_WHITNEY_EAST_FACE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Jack Durant",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Grand Teton",
+     "route_id": "ROUTE_GRAND_TETON_COMPLETE_EXUM_RIDGE",
+     "jahr": 1936
+    },
+    {
+     "berg": "Devils Tower",
+     "route_id": "ROUTE_DEVILS_TOWER_DURRANCE_ROUTE",
+     "jahr": 1938
+    }
+   ]
+  },
+  {
+   "name": "Anton Nielson",
+   "geboren": 1918,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Half Dome",
+     "route_id": "ROUTE_HALF_DOME_SOUTHWEST_FACE",
+     "jahr": 1946
+    },
+    {
+     "berg": "Lost Arrow Spire",
+     "route_id": "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY",
+     "jahr": 1954
+    }
+   ]
+  },
+  {
+   "name": "Norman Clive",
+   "geboren": 1885,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Whitney",
+     "route_id": "ROUTE_MOUNT_WHITNEY_EAST_FACE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Jules Eichner",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Whitney",
+     "route_id": "ROUTE_MOUNT_WHITNEY_EAST_FACE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Glen Dawes",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Whitney",
+     "route_id": "ROUTE_MOUNT_WHITNEY_EAST_FACE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "John Mendel",
+   "geboren": 1911,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Tahquitz Rock",
+     "route_id": "ROUTE_TAHQUITZ_ROCK_OPEN_BOOK",
+     "jahr": 1947
+    }
+   ]
+  },
+  {
+   "name": "Charles Wiltse",
+   "geboren": 1919,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Tahquitz Rock",
+     "route_id": "ROUTE_TAHQUITZ_ROCK_THE_BLANK",
+     "jahr": 1954
+    }
+   ]
+  },
+  {
+   "name": "Norris Hardman",
+   "geboren": 1924,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Neuseeland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Kangchenjunga",
+     "route_id": "ROUTE_KANGCHENJUNGA_SOUTHWEST_FACE_YALUNG_NORMAL_ROUTE",
+     "jahr": 1955
+    }
+   ]
+  },
+  {
+   "name": "Harry Eyres",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Neuseeland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aoraki / Mount Cook",
+     "route_id": "ROUTE_AORAKI_MOUNT_COOK_HILLARY_RIDGE",
+     "jahr": 1948
+    }
+   ]
+  },
+  {
+   "name": "Percy Wynne",
+   "geboren": 1903,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Batian",
+     "route_id": "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE",
+     "jahr": 1929
+    },
+    {
+     "berg": "Nelion",
+     "route_id": "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE",
+     "jahr": 1929
+    },
+    {
+     "berg": "Nelion",
+     "route_id": "ROUTE_NELION_NELION_BATIAN_TRAVERSE_VIA_GATES_OF_MIST",
+     "jahr": 1929
+    }
+   ]
+  },
+  {
+   "name": "Graham Burnett",
+   "geboren": 1882,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_SENTINELLE_ROUGE",
+     "jahr": 1927
+    },
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_ROUTE_MAJOR",
+     "jahr": 1928
+    }
+   ]
+  },
+  {
+   "name": "Ronald Mossley",
+   "geboren": 1931,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Snowdon",
+     "route_id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_WHITE_SLAB",
+     "jahr": 1956
+    },
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_PHOENIX_EAST_BUTTRESS",
+     "jahr": 1962
+    }
+   ]
+  },
+  {
+   "name": "Raffaele Carletto",
+   "geboren": 1908,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Torre Trieste",
+     "route_id": "ROUTE_TORRE_TRIESTE_CARLESSOSANDRI_SOUTH_FACE",
+     "jahr": 1934
+    }
+   ]
+  },
+  {
+   "name": "Alvise Andreis",
+   "geboren": 1915,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Torre Trieste",
+     "route_id": "ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTH_FACE",
+     "jahr": 1930
+    },
+    {
+     "berg": "Torre Trieste",
+     "route_id": "ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTHWEST_EDGE",
+     "jahr": 1931
+    },
+    {
+     "berg": "Monte Civetta",
+     "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_ANDRICH_FA",
+     "jahr": 1943
+    }
+   ]
+  },
+  {
+   "name": "Renato Chabloz",
+   "geboren": 1909,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Gran Paradiso",
+     "route_id": "ROUTE_GRAN_PARADISO_NW_FACE_CRETIER_BON_CHABOD_1930",
+     "jahr": 1930
+    },
+    {
+     "berg": "Mont Blanc du Tacul",
+     "route_id": "ROUTE_MONT_BLANC_DU_TACUL_GERVASUTTI_COULOIR",
+     "jahr": 1934
+    }
+   ]
+  },
+  {
+   "name": "Fosco Marani",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Saraghrar",
+     "route_id": "ROUTE_SARAGHRAR_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1959
+    }
+   ]
+  },
+  {
+   "name": "Peter Aschbacher",
+   "geboren": 1902,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Schüsselkarspitze",
+     "route_id": "ROUTE_SCHUSSELKARSPITZE_DIRECT_SOUTH_WALL_ASCHENBRENNERRAINER",
+     "jahr": 1939
+    }
+   ]
+  },
+  {
+   "name": "Eugen Allgaier",
+   "geboren": 1900,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Lenin Peak",
+     "route_id": "ROUTE_LENIN_PEAK_RAZDELNAYA_NORMAL_ROUTE",
+     "jahr": 1928
+    }
+   ]
+  },
+  {
+   "name": "Samuel Brand",
+   "geboren": 1898,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Eiger",
+     "route_id": "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE",
+     "jahr": 1921
+    }
+   ]
+  },
+  {
+   "name": "Pierre Vittel",
+   "geboren": 1926,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Nun",
+     "route_id": "ROUTE_NUN_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1953
+    }
+   ]
+  },
+  {
+   "name": "Wiktor Ostrowiak",
+   "geboren": 1905,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Polen",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aconcagua",
+     "route_id": "ROUTE_ACONCAGUA_POLISH_GLACIER_ORIGINAL_ROUTE",
+     "jahr": 1934
+    },
+    {
+     "berg": "Cerro Mercedario",
+     "route_id": "ROUTE_CERRO_MERCEDARIO_INCAS_ROUTE_NORMAL_ROUTE",
+     "jahr": 1934
+    }
+   ]
+  },
+  {
+   "name": "Stanisław Daszkiewicz",
+   "geboren": 1903,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Polen",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aconcagua",
+     "route_id": "ROUTE_ACONCAGUA_POLISH_GLACIER_ORIGINAL_ROUTE",
+     "jahr": 1934
+    }
+   ]
+  },
+  {
+   "name": "Joža Čopič",
+   "geboren": 1893,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Slowenien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Triglav",
+     "route_id": "ROUTE_TRIGLAV_NORTH_FACE_OP_PILLAR",
+     "jahr": 1945
+    }
+   ]
+  },
+  {
+   "name": "Beknu Kheradze",
+   "geboren": 1913,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Sowjetunion",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Ushba",
+     "route_id": "ROUTE_USHBA_SOUTH_PEAK_KHERGIANI_GABRIELI_NORMAL_ROUTE",
+     "jahr": 1937
+    },
+    {
+     "berg": "Shkhara",
+     "route_id": "ROUTE_SHKHARA_BEKNU_KHERGIANI_SOUTH_PILLAR",
+     "jahr": 1938
+    }
+   ]
+  },
+  {
+   "name": "Attilio Tessari",
+   "geboren": 1900,
+   "gestorben": 1959,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Torre Trieste",
+     "route_id": "ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTH_FACE",
+     "jahr": 1930
+    },
+    {
+     "berg": "Torre Trieste",
+     "route_id": "ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTHWEST_EDGE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Colin Kirkby",
+   "geboren": 1910,
+   "gestorben": 1942,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_MICKLEDORE_GROOVES",
+     "jahr": 1931
+    },
+    {
+     "berg": "Snowdon",
+     "route_id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_GREAT_SLAB",
+     "jahr": 1932
+    },
+    {
+     "berg": "Bhagirathi III",
+     "route_id": "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE",
+     "jahr": 1933
+    }
+   ]
+  },
+  {
+   "name": "Robin Smeaton",
+   "geboren": 1938,
+   "gestorben": 1962,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_ORION_DIRECT",
+     "jahr": 1960
+    },
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_SMITH_S_ROUTE",
+     "jahr": 1960
+    }
+   ]
+  },
+  {
+   "name": "Wilfrid Noakes",
+   "geboren": 1917,
+   "gestorben": 1962,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Trivor",
+     "route_id": "ROUTE_TRIVOR_NORTHWEST_RIDGE",
+     "jahr": 1960
+    }
+   ]
+  },
+  {
+   "name": "Dieter Marchner",
+   "geboren": 1939,
+   "gestorben": 1962,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Distaghil Sar",
+     "route_id": "ROUTE_DISTAGHIL_SAR_WEST_SOUTH_FACE_SOUTHWEST_RIDGE",
+     "jahr": 1960
+    }
+   ]
+  },
+  {
+   "name": "Karl Wiener",
+   "geboren": 1906,
+   "gestorben": 1937,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Lenin Peak",
+     "route_id": "ROUTE_LENIN_PEAK_RAZDELNAYA_NORMAL_ROUTE",
+     "jahr": 1928
+    },
+    {
+     "berg": "Siniolchu",
+     "route_id": "ROUTE_SINIOLCHU_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+     "jahr": 1931
+    }
+   ]
+  },
+  {
+   "name": "Edward Whymark",
+   "geboren": 1840,
+   "gestorben": 1911,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_WHYMPER_COULOIR_EAST_RIDGE_1864",
+     "jahr": 1864
+    },
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_WHYMPER_COULOIR",
+     "jahr": 1865
+    },
+    {
+     "berg": "Matterhorn",
+     "route_id": "ROUTE_MATTERHORN_H_RNLI_RIDGE",
+     "jahr": 1865
+    },
+    {
+     "berg": "Chimborazo",
+     "route_id": "ROUTE_CHIMBORAZO_WHYMPER_DIRECT_EL_CORREDOR",
+     "jahr": 1880
+    }
+   ]
+  },
+  {
+   "name": "Jean-Antoine Carrier",
+   "geboren": 1829,
+   "gestorben": 1890,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Matterhorn",
+     "route_id": "ROUTE_MATTERHORN_LION_RIDGE",
+     "jahr": 1865
+    }
+   ]
+  },
+  {
+   "name": "Albert Mumford",
+   "geboren": 1855,
+   "gestorben": 1895,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Matterhorn",
+     "route_id": "ROUTE_MATTERHORN_ZMUTT_RIDGE",
+     "jahr": 1879
+    },
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_Y_COULOIR_LEFT_BRANCH",
+     "jahr": 1881
+    }
+   ]
+  },
+  {
+   "name": "Paul Preisner",
+   "geboren": 1886,
+   "gestorben": 1913,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Tre Cime di Lavaredo",
+     "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_PREUSS_ROUTE",
+     "jahr": 1911
+    },
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_PREUSS_ROUTE_PREUSSWAND",
+     "jahr": 1911
+    },
+    {
+     "berg": "Großer Donnerkogel",
+     "route_id": "ROUTE_GROSSER_DONNERKOGEL_PREUSS_HISTORIC_CLIMBING_LINE",
+     "jahr": 1911
+    }
+   ]
+  },
+  {
+   "name": "Hans Dülmer",
+   "geboren": 1892,
+   "gestorben": 1915,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Fleischbank",
+     "route_id": "ROUTE_FLEISCHBANK_EAST_FACE_DUELFER_ROUTE",
+     "jahr": 1912
+    },
+    {
+     "berg": "Tre Cime di Lavaredo",
+     "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_D_LFER_ROUTE",
+     "jahr": 1913
+    },
+    {
+     "berg": "Totenkirchl",
+     "route_id": "ROUTE_TOTENKIRCHL_WEST_FACE_DUELFER_ROUTE",
+     "jahr": 1913
+    }
+   ]
+  },
+  {
+   "name": "Angelo Dibella",
+   "geboren": 1879,
+   "gestorben": 1956,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Tofana di Mezzo",
+     "route_id": "ROUTE_TOFANA_DI_MEZZO_DIBONA_DIRETTISSIMA",
+     "jahr": 1905
+    },
+    {
+     "berg": "Tre Cime di Lavaredo",
+     "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_DIBONA_EDGE",
+     "jahr": 1909
+    },
+    {
+     "berg": "La Meije",
+     "route_id": "ROUTE_LA_MEIJE_SOUTH_FACE_TO_BR_CHE_DIBONA_ROUTE",
+     "jahr": 1912
+    }
+   ]
+  },
+  {
+   "name": "Matthias Zurbuchen",
+   "geboren": 1856,
+   "gestorben": 1917,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Gran Paradiso",
+     "route_id": "ROUTE_GRAN_PARADISO_EAST_FACE_MILLS_ZURBRIGGEN_TRUFFER_1889",
+     "jahr": 1889
+    },
+    {
+     "berg": "Pioneer Peak",
+     "route_id": "ROUTE_PIONEER_PEAK_BALTORO_KANGRI_APPROACH_CONWAY_BRUCE_ZURBRIGGEN_1892",
+     "jahr": 1892
+    },
+    {
+     "berg": "Aoraki / Mount Cook",
+     "route_id": "ROUTE_AORAKI_MOUNT_COOK_ZURBRIGGEN_RIDGE",
+     "jahr": 1895
+    },
+    {
+     "berg": "Aconcagua",
+     "route_id": "ROUTE_ACONCAGUA_NORMAL_ROUTE_NORTHWEST_RIDGE",
+     "jahr": 1897
+    }
+   ]
+  },
+  {
+   "name": "Conrad Kern",
+   "geboren": 1883,
+   "gestorben": 1934,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Robson",
+     "route_id": "ROUTE_MOUNT_ROBSON_KAIN_FACE",
+     "jahr": 1913
+    },
+    {
+     "berg": "Bugaboo Spire",
+     "route_id": "ROUTE_BUGABOO_SPIRE_KAIN_ROUTE_SOUTH_RIDGE",
+     "jahr": 1916
+    },
+    {
+     "berg": "Mount Louis",
+     "route_id": "ROUTE_MOUNT_LOUIS_KAIN_ROUTE",
+     "jahr": 1916
+    }
+   ]
+  },
+  {
+   "name": "Michel Crozet",
+   "geboren": 1830,
+   "gestorben": 1865,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Castor",
+     "route_id": "ROUTE_CASTOR_WNW_FLANK_NORMAL_ROUTE_VIA_ZWILLINGSJOCH",
+     "jahr": 1861
+    },
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_WHYMPER_COULOIR_EAST_RIDGE_1864",
+     "jahr": 1864
+    },
+    {
+     "berg": "Matterhorn",
+     "route_id": "ROUTE_MATTERHORN_H_RNLI_RIDGE",
+     "jahr": 1865
+    }
+   ]
+  },
+  {
+   "name": "Christian Allmen",
+   "geboren": 1826,
+   "gestorben": 1898,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Eiger",
+     "route_id": "ROUTE_EIGER_WEST_FLANK",
+     "jahr": 1858
+    },
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_WHYMPER_COULOIR_EAST_RIDGE_1864",
+     "jahr": 1864
+    },
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_WHYMPER_COULOIR",
+     "jahr": 1865
+    },
+    {
+     "berg": "Ushba",
+     "route_id": "ROUTE_USHBA_NORTH_PEAK_COCKIN_ALMER_ROUTE",
+     "jahr": 1888
+    }
+   ]
+  },
+  {
+   "name": "Ludwig Portscher",
+   "geboren": 1849,
+   "gestorben": 1900,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "La Meije",
+     "route_id": "ROUTE_LA_MEIJE_MEIJE_TRAVERSE_EAST_TO_WEST",
+     "jahr": 1885
+    },
+    {
+     "berg": "Kilimanjaro",
+     "route_id": "ROUTE_KILIMANJARO_MARANGU_ROUTE",
+     "jahr": 1889
+    }
+   ]
+  },
+  {
+   "name": "William Cooledge",
+   "geboren": 1850,
+   "gestorben": 1926,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Piz Badile",
+     "route_id": "ROUTE_PIZ_BADILE_SOUTH_RIDGE_NORMAL_ROUTE",
+     "jahr": 1867
+    },
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_COOLIDGE_DIRECT_1870",
+     "jahr": 1870
+    }
+   ]
+  },
+  {
+   "name": "Geoffrey Younger",
+   "geboren": 1876,
+   "gestorben": 1958,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Weisshorn",
+     "route_id": "ROUTE_WEISSHORN_YOUNGGRAT",
+     "jahr": 1900
+    },
+    {
+     "berg": "Breithorn",
+     "route_id": "ROUTE_BREITHORN_YOUNG_CHLI_TRIFTJIGRAT",
+     "jahr": 1906
+    }
+   ]
+  },
+  {
+   "name": "Alexander Burgdorfer",
+   "geboren": 1845,
+   "gestorben": 1910,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Dent du Géant",
+     "route_id": "ROUTE_DENT_DU_G_ANT_SOUTHWEST_FACE_BURGENER_ROUTE_NORMAL_ROUTE",
+     "jahr": 1865
+    },
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_Y_COULOIR_LEFT_BRANCH",
+     "jahr": 1881
+    },
+    {
+     "berg": "Mont Maudit",
+     "route_id": "ROUTE_MONT_MAUDIT_KUFFNER_RIDGE_FRONTIER_RIDGE",
+     "jahr": 1887
+    }
+   ]
+  },
+  {
+   "name": "John Tyndale",
+   "geboren": 1820,
+   "gestorben": 1893,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Weisshorn",
+     "route_id": "ROUTE_WEISSHORN_EAST_RIDGE_NORMAL_ROUTE",
+     "jahr": 1861
+    }
+   ]
+  },
+  {
+   "name": "Georg Winkelmann",
+   "geboren": 1869,
+   "gestorben": 1888,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Vajolet Towers",
+     "route_id": "ROUTE_VAJOLET_TOWERS_WINKLERTURM_SOUTHEAST_WALL_WINKLER_ROUTE",
+     "jahr": 1887
+    },
+    {
+     "berg": "Totenkirchl",
+     "route_id": "ROUTE_TOTENKIRCHL_WINKLER_GULLY_HISTORIC_ACCESS",
+     "jahr": 1888
+    }
+   ]
+  },
+  {
+   "name": "Paul Grohnert",
+   "geboren": 1838,
+   "gestorben": 1908,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Marmolada",
+     "route_id": "ROUTE_MARMOLADA_NORTH_GLACIER_NORMAL_ROUTE",
+     "jahr": 1864
+    },
+    {
+     "berg": "Tre Cime di Lavaredo",
+     "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORMAL_ROUTE",
+     "jahr": 1869
+    }
+   ]
+  },
+  {
+   "name": "Julius Kugler",
+   "geboren": 1858,
+   "gestorben": 1944,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Jalovec",
+     "route_id": "ROUTE_JALOVEC_KUGY_COULOIR",
+     "jahr": 1905
+    }
+   ]
+  },
+  {
+   "name": "Owen Johns",
+   "geboren": 1867,
+   "gestorben": 1899,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": true,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_JONES_S_ROUTE_DIRECT",
+     "jahr": 1898
+    }
+   ]
+  },
+  {
+   "name": "Freda du Four",
+   "geboren": 1882,
+   "gestorben": 1935,
+   "lebt_1963": false,
+   "land": "Australien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aoraki / Mount Cook",
+     "route_id": "ROUTE_AORAKI_MOUNT_COOK_GRAND_TRAVERSE",
+     "jahr": 1913
+    }
+   ]
+  },
+  {
+   "name": "Paul Güssmann",
+   "geboren": 1840,
+   "gestorben": 1920,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Piz Bernina",
+     "route_id": "ROUTE_PIZ_BERNINA_BIANCOGRAT",
+     "jahr": 1878
+    }
+   ]
+  },
+  {
+   "name": "Charles Barrow",
+   "geboren": 1834,
+   "gestorben": 1901,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Eiger",
+     "route_id": "ROUTE_EIGER_WEST_FLANK",
+     "jahr": 1858
+    }
+   ]
+  },
+  {
+   "name": "Charles Hodson",
+   "geboren": 1828,
+   "gestorben": 1865,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_MOINE_RIDGE",
+     "jahr": 1865
+    },
+    {
+     "berg": "Matterhorn",
+     "route_id": "ROUTE_MATTERHORN_H_RNLI_RIDGE",
+     "jahr": 1865
+    }
+   ]
+  },
+  {
+   "name": "Horace Walkley",
+   "geboren": 1838,
+   "gestorben": 1908,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_WHYMPER_COULOIR_EAST_RIDGE_1864",
+     "jahr": 1864
+    },
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_BRENVA_SPUR",
+     "jahr": 1865
+    },
+    {
+     "berg": "Grandes Jorasses",
+     "route_id": "ROUTE_GRANDES_JORASSES_SOUTHWEST_NORMAL_ROUTE",
+     "jahr": 1868
+    }
+   ]
+  },
+  {
+   "name": "Adolphus Mohun",
+   "geboren": 1841,
+   "gestorben": 1887,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_WHYMPER_COULOIR_EAST_RIDGE_1864",
+     "jahr": 1864
+    },
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_BRENVA_SPUR",
+     "jahr": 1865
+    }
+   ]
+  },
+  {
+   "name": "Leslie Stevens",
+   "geboren": 1832,
+   "gestorben": 1904,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_GO_TER_ROUTE",
+     "jahr": 1861
+    }
+   ]
+  },
+  {
+   "name": "Emile Boisleau",
+   "geboren": 1857,
+   "gestorben": 1923,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "La Meije",
+     "route_id": "ROUTE_LA_MEIJE_PROMONTOIRE_NORMAL_ROUTE_TO_GRAND_PIC",
+     "jahr": 1877
+    }
+   ]
+  },
+  {
+   "name": "Pierre Gaspardin",
+   "geboren": 1834,
+   "gestorben": 1915,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "La Meije",
+     "route_id": "ROUTE_LA_MEIJE_PROMONTOIRE_NORMAL_ROUTE_TO_GRAND_PIC",
+     "jahr": 1877
+    },
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_SOUTH_RIDGE_DUHAMEL_GASPARD_1880",
+     "jahr": 1880
+    }
+   ]
+  },
+  {
+   "name": "Henry Duhautel",
+   "geboren": 1853,
+   "gestorben": 1917,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_SOUTH_RIDGE_DUHAMEL_GASPARD_1880",
+     "jahr": 1880
+    }
+   ]
+  },
+  {
+   "name": "Otto Ampfinger",
+   "geboren": 1875,
+   "gestorben": 1947,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_VIA_NORMALE_AMPFERER_ROUTE",
+     "jahr": 1899
+    }
+   ]
+  },
+  {
+   "name": "Rudolf Fehrenbach",
+   "geboren": 1886,
+   "gestorben": 1948,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_FEHRMANN_ROUTE_SUEDWESTVERSCHNEIDUNG",
+     "jahr": 1908
+    }
+   ]
+  },
+  {
+   "name": "Giorgio Graffini",
+   "geboren": 1912,
+   "gestorben": 1940,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_SPIGOLO_GRAFFER",
+     "jahr": 1934
+    },
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_VIA_GRAFFER_MIOTTO",
+     "jahr": 1934
+    }
+   ]
+  },
+  {
+   "name": "Matteo Armellini",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_VIA_ARMANI_NORTH_WALL",
+     "jahr": 1934
+    },
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_FEDRIZZI_ARMANI_SOUTH_WALL",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Pino Foss",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Campanile Basso",
+     "route_id": "ROUTE_CAMPANILE_BASSO_SPIGOLO_FOX",
+     "jahr": 1937
+    }
+   ]
+  },
+  {
+   "name": "Beatrice Thomason",
+   "geboren": 1859,
+   "gestorben": 1947,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Marmolada",
+     "route_id": "ROUTE_MARMOLADA_SOUTH_FACE_TOMASSON_ROUTE",
+     "jahr": 1901
+    }
+   ]
+  },
+  {
+   "name": "Luigi Carrier",
+   "geboren": 1901,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Matterhorn",
+     "route_id": "ROUTE_MATTERHORN_FURGGEN_RIDGE",
+     "jahr": 1941
+    }
+   ]
+  },
+  {
+   "name": "William Mathewson",
+   "geboren": 1828,
+   "gestorben": 1901,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Castor",
+     "route_id": "ROUTE_CASTOR_WNW_FLANK_NORMAL_ROUTE_VIA_ZWILLINGSJOCH",
+     "jahr": 1861
+    }
+   ]
+  },
+  {
+   "name": "Jules Jacquet",
+   "geboren": 1828,
+   "gestorben": 1868,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Pollux",
+     "route_id": "ROUTE_POLLUX_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+     "jahr": 1864
+    }
+   ]
+  },
+  {
+   "name": "Johann Coray",
+   "geboren": 1822,
+   "gestorben": 1918,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Piz Bernina",
+     "route_id": "ROUTE_PIZ_BERNINA_EAST_RIDGE",
+     "jahr": 1850
+    }
+   ]
+  },
+  {
+   "name": "Alfred Pallanza",
+   "geboren": 1848,
+   "gestorben": 1886,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Großglockner",
+     "route_id": "ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR",
+     "jahr": 1876
+    }
+   ]
+  },
+  {
+   "name": "Johann Stadler",
+   "geboren": 1839,
+   "gestorben": 1925,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Großglockner",
+     "route_id": "ROUTE_GROSSGLOCKNER_ST_DLGRAT",
+     "jahr": 1864
+    }
+   ]
+  },
+  {
+   "name": "Valentin Stanek",
+   "geboren": 1774,
+   "gestorben": 1847,
+   "lebt_1963": false,
+   "land": "Slowenien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Watzmann",
+     "route_id": "ROUTE_WATZMANN_HOCHECK_NORMAL_APPROACH",
+     "jahr": 1800
+    }
+   ]
+  },
+  {
+   "name": "Johann Grillmair",
+   "geboren": 1835,
+   "gestorben": 1917,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Watzmann",
+     "route_id": "ROUTE_WATZMANN_WATZMANN_TRAVERSE",
+     "jahr": 1868
+    }
+   ]
+  },
+  {
+   "name": "Josef Aschinger",
+   "geboren": 1902,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Watzmann",
+     "route_id": "ROUTE_WATZMANN_EAST_FACE_BERCHTESGADENER_WEG",
+     "jahr": 1947
+    }
+   ]
+  },
+  {
+   "name": "Hudson Stock",
+   "geboren": 1863,
+   "gestorben": 1920,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Denali",
+     "route_id": "ROUTE_DENALI_MULDROW_GLACIER",
+     "jahr": 1913
+    }
+   ]
+  },
+  {
+   "name": "Elton Thaxter",
+   "geboren": null,
+   "gestorben": 1954,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Denali",
+     "route_id": "ROUTE_DENALI_SOUTH_BUTTRESS_WYOMING_RIB",
+     "jahr": 1954
+    }
+   ]
+  },
+  {
+   "name": "Tony Solana",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Devils Tower",
+     "route_id": "ROUTE_DEVILS_TOWER_SOLER",
+     "jahr": 1951
+    }
+   ]
+  },
+  {
+   "name": "Walt Bayley",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Devils Tower",
+     "route_id": "ROUTE_DEVILS_TOWER_WALT_BAILEY_MEMORIAL",
+     "jahr": 1959
+    }
+   ]
+  },
+  {
+   "name": "William Owens",
+   "geboren": 1859,
+   "gestorben": 1947,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Grand Teton",
+     "route_id": "ROUTE_GRAND_TETON_OWEN_SPALDING",
+     "jahr": 1898
+    }
+   ]
+  },
+  {
+   "name": "Paul Stettler",
+   "geboren": 1906,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Grand Teton",
+     "route_id": "ROUTE_GRAND_TETON_STETTNER_COULOIR",
+     "jahr": 1941
+    }
+   ]
+  },
+  {
+   "name": "Martin Klotzner",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Großglockner",
+     "route_id": "ROUTE_GROSSGLOCKNER_NORMAL_ROUTE_VIA_ADLERSRUHE",
+     "jahr": 1800
+    }
+   ]
+  },
+  {
+   "name": "Howard Stephens",
+   "geboren": 1842,
+   "gestorben": 1918,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Rainier",
+     "route_id": "ROUTE_MOUNT_RAINIER_GIBRALTAR_LEDGES",
+     "jahr": 1870
+    }
+   ]
+  },
+  {
+   "name": "Ole Daibler",
+   "geboren": 1908,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Rainier",
+     "route_id": "ROUTE_MOUNT_RAINIER_LIBERTY_RIDGE",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Wolf Baumann",
+   "geboren": 1912,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Rainier",
+     "route_id": "ROUTE_MOUNT_RAINIER_PTARMIGAN_RIDGE",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Hans Führmann",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Rainier",
+     "route_id": "ROUTE_MOUNT_RAINIER_FUHRER_FINGER",
+     "jahr": 1920
+    },
+    {
+     "berg": "Mount Robson",
+     "route_id": "ROUTE_MOUNT_ROBSON_FUHRER_RIDGE",
+     "jahr": 1938
+    }
+   ]
+  },
+  {
+   "name": "Albert MacCarron",
+   "geboren": 1876,
+   "gestorben": 1956,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Robson",
+     "route_id": "ROUTE_MOUNT_ROBSON_KAIN_FACE",
+     "jahr": 1913
+    },
+    {
+     "berg": "Mount Louis",
+     "route_id": "ROUTE_MOUNT_LOUIS_KAIN_ROUTE",
+     "jahr": 1916
+    },
+    {
+     "berg": "Mount Logan",
+     "route_id": "ROUTE_MOUNT_LOGAN_KING_TRENCH",
+     "jahr": 1925
+    }
+   ]
+  },
+  {
+   "name": "Everard im Turm",
+   "geboren": 1852,
+   "gestorben": 1932,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Roraima",
+     "route_id": "ROUTE_MOUNT_RORAIMA_1884_RAMP_IM_THURN_PERKINS_ROUTE",
+     "jahr": 1884
+    }
+   ]
+  },
+  {
+   "name": "Walter Rischer",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Piz Badile",
+     "route_id": "ROUTE_PIZ_BADILE_NORTH_RIDGE_NORDKANTE",
+     "jahr": 1923
+    }
+   ]
+  },
+  {
+   "name": "Mario Molteno",
+   "geboren": null,
+   "gestorben": 1937,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Piz Badile",
+     "route_id": "ROUTE_PIZ_BADILE_SOUTHEAST_FACE_MOLTENI_ROUTE",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Wilhelm Reisig",
+   "geboren": 1838,
+   "gestorben": 1908,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Cotopaxi",
+     "route_id": "ROUTE_COTOPAXI_NORMAL_ROUTE_VIA_YANASACHA",
+     "jahr": 1872
+    }
+   ]
+  },
+  {
+   "name": "Henri Maillard",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Breithorn",
+     "route_id": "ROUTE_BREITHORN_WEST_SUMMIT_NORMAL_ROUTE_SSW_FLANK",
+     "jahr": 1813
+    }
+   ]
+  },
+  {
+   "name": "Harold Rayburn",
+   "geboren": 1865,
+   "gestorben": 1926,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_OBSERVATORY_RIDGE",
+     "jahr": 1901
+    },
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_OBSERVATORY_BUTTRESS",
+     "jahr": 1902
+    },
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_GREEN_GULLY",
+     "jahr": 1906
+    }
+   ]
+  },
+  {
+   "name": "Norman Collier",
+   "geboren": 1859,
+   "gestorben": 1942,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_MOSS_GHYLL",
+     "jahr": 1892
+    },
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_CASTLE_RIDGE",
+     "jahr": 1895
+    }
+   ]
+  },
+  {
+   "name": "John Hopkins",
+   "geboren": 1849,
+   "gestorben": 1898,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_TOWER_RIDGE",
+     "jahr": 1892
+    },
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_NORTH_EAST_BUTTRESS",
+     "jahr": 1892
+    }
+   ]
+  },
+  {
+   "name": "Graham MacPhail",
+   "geboren": 1898,
+   "gestorben": 1963,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Ben Nevis",
+     "route_id": "ROUTE_BEN_NEVIS_GLOVER_S_CHIMNEY",
+     "jahr": 1935
+    }
+   ]
+  },
+  {
+   "name": "Walter Haskell",
+   "geboren": 1859,
+   "gestorben": 1946,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_DEEP_GHYLL",
+     "jahr": 1886
+    },
+    {
+     "berg": "Pillar Rock",
+     "route_id": "ROUTE_PILLAR_ROCK_NORTH_CLIMB",
+     "jahr": 1891
+    }
+   ]
+  },
+  {
+   "name": "Fred Butterfield",
+   "geboren": 1882,
+   "gestorben": 1920,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_BOTTERILL_S_SLAB",
+     "jahr": 1903
+    },
+    {
+     "berg": "Pillar Rock",
+     "route_id": "ROUTE_PILLAR_ROCK_NORTH_WEST_CLIMB",
+     "jahr": 1906
+    }
+   ]
+  },
+  {
+   "name": "Siegfried Hereford",
+   "geboren": 1891,
+   "gestorben": 1916,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_CENTRAL_BUTTRESS",
+     "jahr": 1914
+    }
+   ]
+  },
+  {
+   "name": "Harry Kelsey",
+   "geboren": 1884,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Pillar Rock",
+     "route_id": "ROUTE_PILLAR_ROCK_APPIAN_WAY",
+     "jahr": 1923
+    },
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_MOSS_GHYLL_GROOVES",
+     "jahr": 1926
+    }
+   ]
+  },
+  {
+   "name": "Maurice Lindell",
+   "geboren": 1909,
+   "gestorben": 1934,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_GREAT_EASTERN",
+     "jahr": 1932
+    }
+   ]
+  },
+  {
+   "name": "Geoff Olivier",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Scafell",
+     "route_id": "ROUTE_SCAFELL_ICHABOD_EAST_BUTTRESS",
+     "jahr": 1960
+    }
+   ]
+  },
+  {
+   "name": "John Atkins",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Pillar Rock",
+     "route_id": "ROUTE_PILLAR_ROCK_OLD_WEST_ROUTE",
+     "jahr": 1826
+    }
+   ]
+  },
+  {
+   "name": "George Abram",
+   "geboren": 1871,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Pillar Rock",
+     "route_id": "ROUTE_PILLAR_ROCK_NEW_WEST_CLIMB",
+     "jahr": 1901
+    }
+   ]
+  },
+  {
+   "name": "Charles Hollis",
+   "geboren": 1886,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Pillar Rock",
+     "route_id": "ROUTE_PILLAR_ROCK_RIB_AND_SLAB_CLIMB",
+     "jahr": 1919
+    }
+   ]
+  },
+  {
+   "name": "Edward Steel",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Tryfan",
+     "route_id": "ROUTE_TRYFAN_GROOVED_ARETE",
+     "jahr": 1911
+    }
+   ]
+  },
+  {
+   "name": "Guy Barlowe",
+   "geboren": 1877,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Tryfan",
+     "route_id": "ROUTE_TRYFAN_MILESTONE_BUTTRESS_DIRECT_ROUTE",
+     "jahr": 1910
+    }
+   ]
+  },
+  {
+   "name": "Archer Thomas",
+   "geboren": 1863,
+   "gestorben": 1912,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Tryfan",
+     "route_id": "ROUTE_TRYFAN_PINNACLE_RIB_ROUTE_SECOND_PINNACLE_RIB",
+     "jahr": 1902
+    }
+   ]
+  },
+  {
+   "name": "Hans Meyring",
+   "geboren": 1858,
+   "gestorben": 1929,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Kilimanjaro",
+     "route_id": "ROUTE_KILIMANJARO_MARANGU_ROUTE",
+     "jahr": 1889
+    }
+   ]
+  },
+  {
+   "name": "Eduard Öhler",
+   "geboren": 1881,
+   "gestorben": 1941,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mawenzi",
+     "route_id": "ROUTE_MAWENZI_HANS_MEYER_PEAK_OEHLER_COULOIR_NORMAL_ROUTE",
+     "jahr": 1912
+    }
+   ]
+  },
+  {
+   "name": "Arthur Firth",
+   "geboren": 1912,
+   "gestorben": 1955,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Batian",
+     "route_id": "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE",
+     "jahr": 1944
+    },
+    {
+     "berg": "Batian",
+     "route_id": "ROUTE_BATIAN_SOUTHWEST_RIDGE",
+     "jahr": 1946
+    }
+   ]
+  },
+  {
+   "name": "Platon Tschichatow",
+   "geboren": 1812,
+   "gestorben": 1892,
+   "lebt_1963": false,
+   "land": "Russland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aneto",
+     "route_id": "ROUTE_ANETO_NORTH_PORTILL_N_NORMAL_ROUTE",
+     "jahr": 1842
+    }
+   ]
+  },
+  {
+   "name": "Guillaume Delfour",
+   "geboren": 1766,
+   "gestorben": 1815,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Pic du Midi d'Ossau",
+     "route_id": "ROUTE_PIC_DU_MIDI_D_OSSAU_NORMAL_ROUTE",
+     "jahr": 1797
+    }
+   ]
+  },
+  {
+   "name": "John Cocking",
+   "geboren": 1846,
+   "gestorben": 1900,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Ushba",
+     "route_id": "ROUTE_USHBA_NORTH_PEAK_COCKIN_ALMER_ROUTE",
+     "jahr": 1888
+    }
+   ]
+  },
+  {
+   "name": "Adolf Schulzer",
+   "geboren": 1880,
+   "gestorben": 1971,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Ushba",
+     "route_id": "ROUTE_USHBA_SOUTH_PEAK_SCHULZE_RED_CORNER_ROUTE",
+     "jahr": 1903
+    }
+   ]
+  },
+  {
+   "name": "Rolf Rittmann",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Bauernpredigtstuhl",
+     "route_id": "ROUTE_BAUERNPREDIGTSTUHL_SW_EDGE_RITTLERKANTE",
+     "jahr": 1930
+    }
+   ]
+  },
+  {
+   "name": "Emile Fontanel",
+   "geboren": 1859,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille du Fou",
+     "route_id": "ROUTE_AIGUILLE_DU_FOU_FONTAINE_LEDGES_NORMAL_ROUTE",
+     "jahr": 1884
+    },
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_SANS_NOM_RIDGE",
+     "jahr": 1902
+    }
+   ]
+  },
+  {
+   "name": "Marcel Coutelier",
+   "geboren": 1897,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_COUTURIER_COULOIR",
+     "jahr": 1932
+    }
+   ]
+  },
+  {
+   "name": "Pierre Dallon",
+   "geboren": 1900,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_GRANDS_MONTETS_RIDGE",
+     "jahr": 1925
+    }
+   ]
+  },
+  {
+   "name": "Edouard Frendeau",
+   "geboren": 1910,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Barre des Écrins",
+     "route_id": "ROUTE_BARRE_DES_ECRINS_DIAGONALE_FRENDO_HERAUD_1941",
+     "jahr": 1941
+    },
+    {
+     "berg": "Aiguille du Midi",
+     "route_id": "ROUTE_AIGUILLE_DU_MIDI_FRENDO_SPUR",
+     "jahr": 1960
+    }
+   ]
+  },
+  {
+   "name": "Jacques Lagrange",
+   "geboren": 1900,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Aiguille Verte",
+     "route_id": "ROUTE_AIGUILLE_VERTE_GRANDS_MONTETS_RIDGE",
+     "jahr": 1925
+    }
+   ]
+  },
+  {
+   "name": "Achille Rattazzi",
+   "geboren": 1857,
+   "gestorben": 1939,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_GONELLA_AIGUILLES_GRISES_ROUTE",
+     "jahr": 1890
+    }
+   ]
+  },
+  {
+   "name": "Giuseppe Guglielmi",
+   "geboren": 1872,
+   "gestorben": 1960,
+   "lebt_1963": false,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_BROUILLARD_RIDGE",
+     "jahr": 1901
+    }
+   ]
+  },
+  {
+   "name": "Samuel Courtney",
+   "geboren": 1876,
+   "gestorben": 1947,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mont Blanc",
+     "route_id": "ROUTE_MONT_BLANC_INNOMINATA_RIDGE",
+     "jahr": 1919
+    }
+   ]
+  },
+  {
+   "name": "Karl Hauptner",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Deutschland",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Monte Civetta",
+     "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEI_TEDESCHI_HAUPT_LOMPEL",
+     "jahr": 1910
+    }
+   ]
+  },
+  {
+   "name": "William Douglass",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "USA",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Mount Assiniboine",
+     "route_id": "ROUTE_MOUNT_ASSINIBOINE_NORTH_RIDGE",
+     "jahr": 1903
+    }
+   ]
+  },
+  {
+   "name": "Eric Aspert",
+   "geboren": 1926,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Grand Capucin",
+     "route_id": "ROUTE_GRAND_CAPUCIN_VOIE_DES_SUISSES_SWISS_ROUTE",
+     "jahr": 1956
+    }
+   ]
+  },
+  {
+   "name": "Edward Broom",
+   "geboren": 1847,
+   "gestorben": 1920,
+   "lebt_1963": false,
+   "land": "Großbritannien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Weisshorn",
+     "route_id": "ROUTE_WEISSHORN_SCHALIGRAT_SOUTHWEST_RIDGE",
+     "jahr": 1895
+    }
+   ]
+  },
+  {
+   "name": "Henri Biehler",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Schweiz",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Weisshorn",
+     "route_id": "ROUTE_WEISSHORN_NORTH_RIDGE",
+     "jahr": 1898
+    }
+   ]
+  },
+  {
+   "name": "Karl Königer",
+   "geboren": null,
+   "gestorben": null,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Triglav",
+     "route_id": "ROUTE_TRIGLAV_NORTH_FACE_GERMAN_ROUTE",
+     "jahr": 1906
+    }
+   ]
+  },
+  {
+   "name": "Robert Schmitter",
+   "geboren": 1870,
+   "gestorben": 1899,
+   "lebt_1963": false,
+   "land": "Österreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Fünffingerspitze",
+     "route_id": "ROUTE_FUENFFINGERSPITZE_NORMAL_ROUTE",
+     "jahr": 1890
+    }
+   ]
+  },
+  {
+   "name": "Jean Ravanel",
+   "geboren": 1933,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Frankreich",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Pic du Midi d'Ossau",
+     "route_id": "ROUTE_PIC_DU_MIDI_D_OSSAU_SOUTH_PILLAR",
+     "jahr": 1959
+    }
+   ]
+  },
+  {
+   "name": "Guido Monselli",
+   "geboren": 1928,
+   "gestorben": null,
+   "lebt_1963": true,
+   "land": "Italien",
+   "hall_of_fame": false,
+   "erste_begehungen": [
+    {
+     "berg": "Torre Norte del Paine",
+     "route_id": "ROUTE_TORRE_NORTE_DEL_PAINE_MONZINO_ROUTE",
+     "jahr": 1958
+    }
+   ]
+  }
+ ]
+}
