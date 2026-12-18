@@ -1,4 +1,4 @@
-Mountain Master Konzept v243
+Mountain Master Konzept v244
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P188. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P189. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -343,64 +343,69 @@ Was dabei herauskommt, gerechnet ab 18 ohne Verletzungen. Ehrgeizig heißt 40 Be
 alle drei Jahre zwei Expeditionen, eine davon auf einen 8.000er. Wer dafür lebt, hat 100 Bergtage und
 fast zwei Expeditionen im Jahr. Elite und Außergewöhnlich stehen für das Hauptfeld.
 
- Fähigkeit                   Ehrgeizig, normales            Lebt dafür, Elite, Wert       Lebt dafür,
-                             Talent, Wert 8                 9                             außergewöhnlich, Wert
-                                                                                          10
+ Fähigkeit                    Ehrgeizig, normales          Lebt dafür, Elite, Wert       Lebt dafür,
+                              Talent, Wert 8               9                             außergewöhnlich, Wert
+                                                                                         10
 
- Fels                        52 Jahre                       32 Jahre                      37 Jahre
+ Fels                         52 Jahre                     32 Jahre                      37 Jahre
 
- Eis                         56 Jahre                       32 Jahre                      37 Jahre
+ Eis                          56 Jahre                     32 Jahre                      37 Jahre
 
- Ausdauer                    30 Jahre                       24 Jahre                      27 Jahre
+ Ausdauer                     30 Jahre                     24 Jahre                      27 Jahre
 
- Kraft                       35 Jahre                       32 Jahre                      41 Jahre
+ Kraft                        35 Jahre                     32 Jahre                      41 Jahre
 
- Höhe                        Nach 2 Achttausendern          Nach 2                        Nach 4 Achttausendern
-                             ohne Flasche                   Achttausendern ohne           ohne Flasche
-                                                            Flasche
+ Höhe                         Nach 2 Achttausendern        Nach 2                        Nach 4 Achttausendern
+                              ohne Flasche                 Achttausendern ohne           ohne Flasche
+                                                           Flasche
 
- Überleben                   48 Jahre                       29 Jahre                      40 Jahre
+ Überleben                    48 Jahre                     29 Jahre                      40 Jahre
 
- Orientierung                51 Jahre                       30 Jahre                      33 Jahre
+ Orientierung                 51 Jahre                     30 Jahre                      33 Jahre
 
- Risikoeinschätzung          52 Jahre                       30 Jahre                      34 Jahre
+ Risikoeinschätzung           52 Jahre                     30 Jahre                      34 Jahre
 
- Nerven                      47 Jahre                       28 Jahre                      32 Jahre
+ Nerven                       47 Jahre                     28 Jahre                      32 Jahre
 
- Führung                     Nie, bleibt bei 7              31 Jahre                      46 Jahre
+ Führung                      Nie, bleibt bei 7            31 Jahre                      46 Jahre
 
        •   Nur leichte Sachen machen bringt einen nicht weit. Wer 20 Jahre lang nur leichten Fels klettert,
            im Wald zeltet oder einfache Wege führt, bleibt bei 5 oder 6 stehen.
+       •   Wer gut werden will, muss Schweres geschafft haben (P189, Startwerte). Das gilt bei Fels und
+           Eis für jeden, auch zuhause und im Klettergarten. Für eine 7 muss man eine Route mit
+           Schwierigkeit 6 ganz geschafft haben, für eine 8 eine mit 7 und für 9 und 10 eine mit 8. Wer nie
+           über 5 geklettert ist, bleibt also bei 6 stehen. Im Nachstieg zählt es auch. Bei der Höhe gibt es so
+           eine Regel schon (P57).
        •   Ein Hobbykletterer mit 15 Bergtagen im Jahr hat mit 40 in den meisten Fähigkeiten eine 5 oder
            6, bei Ausdauer und Kraft eine 7.
 
 Lernen im Beruf bringt halb so viel wie im alten Stand, weil auch das Training weniger bringt. Die Werte
 gelten für eine normale Arbeitswoche in diesem Beruf.
 
- Beruf                            Lernpunkte je Arbeitswoche                          Schwere
+ Beruf                             Lernpunkte je Arbeitswoche                        Schwere
 
- Hilfsarbeit                      Ausdauer 2, Kraft 1                                 4
-
- Fabrik                           Ausdauer 1,5, Kraft 1                               4
-
- Handwerk                         Kraft 2, Ausdauer 1                                 Kraft 5, Ausdauer 4
-
- Skigebiet                        Ausdauer 3,8, Kraft 2,3                             Ausdauer 5, Kraft 4
+ Hilfsarbeit                       Ausdauer 2, Kraft 1                               4
 
 
-                                                                                                            7 / 238
- Beruf                            Lernpunkte je Arbeitswoche                   Schwere
+                                                                                                           7 / 238
+ Beruf                            Lernpunkte je Arbeitswoche                      Schwere
 
- Waldarbeit                       Kraft 4,5, Ausdauer 3                        5
+ Fabrik                           Ausdauer 1,5, Kraft 1                           4
 
- Bau                              Kraft 3,1, Ausdauer 1,9                      Kraft 5, Ausdauer 4
+ Handwerk                         Kraft 2, Ausdauer 1                             Kraft 5, Ausdauer 4
 
- Lehrer                           Führung 1,5                                  5
+ Skigebiet                        Ausdauer 3,8, Kraft 2,3                         Ausdauer 5, Kraft 4
 
- Bergführer, bei 6 Tagen          Orientierung und Risikoeinschätzung je 5,    Orientierung und
-                                  Führung 4, Ausdauer 2, Fels und Eis je 1     Risikoeinschätzung 7,
-                                                                               Führung und Ausdauer 6,
-                                                                               Fels und Eis 5
+ Waldarbeit                       Kraft 4,5, Ausdauer 3                           5
+
+ Bau                              Kraft 3,1, Ausdauer 1,9                         Kraft 5, Ausdauer 4
+
+ Lehrer                           Führung 1,5                                     5
+
+ Bergführer, bei 6 Tagen          Orientierung und Risikoeinschätzung je 5,       Orientierung und
+                                  Führung 4, Ausdauer 2, Fels und Eis je 1        Risikoeinschätzung 7,
+                                                                                  Führung und Ausdauer 6,
+                                                                                  Fels und Eis 5
 
 
 Eigenschaften
@@ -412,41 +417,39 @@ geduldig und ungeduldig schließen sich aus.
 Die gedachten Wirkungen aus dem alten Stand gelten weiter. Jede Eigenschaft muss aber an mindestens
 einer Stelle spürbar sein, und das Spiel nennt den Grund, wenn jemand ihretwegen etwas tut.
 
- Paar                                                Wirkung
+ Paar                                                   Wirkung
 
- Kälteresistent, kälteempfindlich                    Kühlt 12 % langsamer oder schneller aus
+ Kälteresistent, kälteempfindlich                       Kühlt 12 % langsamer oder schneller aus
 
- Hitzeresistent, hitzeempfindlich                    Hitze trifft ihn 12 % schwächer oder stärker
+ Hitzeresistent, hitzeempfindlich                       Hitze trifft ihn 12 % schwächer oder stärker
 
- Tiefe Reserven, flache Reserven                     Funktioniert völlig erschöpft noch oder bricht früh
-                                                     ein. Abzüge bei wenig Energie sind 18 % kleiner oder
-                                                     größer
+ Tiefe Reserven, flache Reserven                        Funktioniert völlig erschöpft noch oder bricht früh
+                                                        ein. Abzüge bei wenig Energie sind 18 % kleiner oder
+                                                        größer
 
- Schnelle Erholung, langsame Erholung                Holt aus derselben Pause 12 % mehr oder weniger
-                                                     heraus
+ Schnelle Erholung, langsame Erholung                   Holt aus derselben Pause 12 % mehr oder weniger
+                                                        heraus
 
- Robust, verletzungsanfällig                         12 % weniger oder 15 % mehr Zerrungen und
-                                                     Überlastung, hilft nicht beim Sturz
+ Robust, verletzungsanfällig                            12 % weniger oder 15 % mehr Zerrungen und
+                                                        Überlastung, hilft nicht beim Sturz
 
- Starker Magen, schwacher Magen                      Verträgt Expeditionsessen gut oder schlecht.
-                                                     Durchfall kommt 25 % seltener oder 30 % öfter
+ Starker Magen, schwacher Magen                         Verträgt Expeditionsessen gut oder schlecht.
+                                                        Durchfall kommt 25 % seltener oder 30 % öfter
 
- Appetit in der Höhe, kein Appetit in der Höhe       Isst oben weiter oder bekommt nichts mehr runter
+ Appetit in der Höhe, kein Appetit in der Höhe          Isst oben weiter oder bekommt nichts mehr runter
 
- Leichter Schlaf, tiefer Schlaf                      Wer leicht schläft, den stören Nächte 15 % mehr, er
-                                                     merkt Gefahren aber 20 % eher. Wer tief schläft,
-                                                     den stören sie 15 % weniger, und er merkt Gefahren
-                                                     22 % seltener
-
-Vier Charaktereigenschaften liegen nah beieinander und werden so getrennt.
-
- Eigenschaft               Was ihn kaltlässt                                       Hilft er?
-
- Furchtlos                 Der Serac, der ihn fast getroffen hätte                 Normal
+ Leichter Schlaf, tiefer Schlaf                         Wer leicht schläft, den stören Nächte 15 % mehr, er
+                                                        merkt Gefahren aber 20 % eher. Wer tief schläft,
+                                                        den stören sie 15 % weniger, und er merkt Gefahren
+                                                        22 % seltener
 
 
-                                                                                                     8 / 238
- Eigenschaft               Was ihn kaltlässt                                        Hilft er?
+                                                                                                        8 / 238
+Vier Charaktereigenschaften liegen nah beieinander und werden so getrennt.
+
+ Eigenschaft               Was ihn kaltlässt                                        Hilft er?
+
+ Furchtlos                 Der Serac, der ihn fast getroffen hätte                  Normal
 
  Abgebrüht (früher         Dass es seinen Partner erwischt hat, er trauert          Normal
  kaltblütig)               später oder gar nicht
@@ -497,13 +500,12 @@ Am Berg
  Stolz, bescheiden                             Kann vor anderen schwer umkehren oder Fehler
                                                zugeben, oder es fällt ihm leicht
 
-Im Team
-
-
 
 
                                                                                                       9 / 238
- Eigenschaft                                 Wo man es merkt
+Im Team
+
+ Eigenschaft                                 Wo man es merkt
 
  Teamspieler, egoistisch                     Gibt den eigenen Gipfel für andere auf oder nicht
 
@@ -556,8 +558,6 @@ Fürs Leben
                                        lässt es eher bleiben
 
  Abenteuerlustig                       Will neue Routen und unbekannte Gegenden
-
-
 
 
                                                                                               10 / 238
@@ -1908,35 +1908,35 @@ echten Geschichte, erst ab 1963 ist sie frei.
 So läuft die Kindheit ab (P188). Sie ist eine durchgehende Geschichte. Am Anfang läuft fast alles von
 selbst, und je älter man wird, desto mehr entscheidet man.
 
- Alter           Was passiert                                           Was man entscheidet
+ Alter           Was passiert                                          Was man entscheidet
 
- 4 bis 6         Man klettert auf alles, was da ist, und übt dabei      Nichts, das läuft von selbst
+ 4 bis 6         Man klettert auf alles, was da ist, und übt dabei     Nichts, das läuft von selbst
 
- 7               Die erste Tour mit dem Opa                             Kleinigkeiten unterwegs, etwa
-                                                                        Pause machen oder umkehren
+ 7               Die erste Tour mit dem Opa                            Kleinigkeiten unterwegs, etwa
+                                                                       Pause machen oder umkehren
 
- 8 bis 12        Man klettert einfach weiter, so oft es geht            Nichts, das läuft von selbst
+ 8 bis 12        Man klettert einfach weiter, so oft es geht           Nichts, das läuft von selbst
 
- 9               Ein Bekannter vom Opa nimmt einen auf                  Kleinigkeiten unterwegs
+ 9               Ein Bekannter vom Opa nimmt einen auf                 Kleinigkeiten unterwegs
                  schwerere Touren mit und wird der erste Mentor.
                  Dazu kommen Seil und Sichern
 
- 11              Ein Freund aus der Schule wird der erste Partner       Wie man mit ihm umgeht
+ 11              Ein Freund aus der Schule wird der erste Partner      Wie man mit ihm umgeht
 
- 13              Die erste Eistour mit dem Mentor. Danach denkt         Der erste eigene Wochenplan
+ 13              Die erste Eistour mit dem Mentor. Danach denkt        Der erste eigene Wochenplan
                  man zum ersten Mal über Training nach
 
- 15              Schule, Lehre oder arbeiten                            Der Beruf für später. Am Zeitplan
-                                                                        ändert das bis 18 nichts
+ 15              Schule, Lehre oder arbeiten                           Der Beruf für später. Am Zeitplan
+                                                                       ändert das bis 18 nichts
 
- 15 bis 17       In den Ferien plant man eigene Touren mit dem          Ziel, Route und wie viel man sich
-                 Partner                                                traut. Ab hier gelten alle normalen
-                                                                        Regeln
+ 15 bis 17       In den Ferien plant man eigene Touren mit dem         Ziel, Route und wie viel man sich
+                 Partner                                               traut. Ab hier gelten alle normalen
+                                                                       Regeln
 
- 16              Auf einer Tour mit dem Mentor trifft man einen         Nichts, es zählt, was man kann
+ 16              Auf einer Tour mit dem Mentor trifft man einen        Nichts, es zählt, was man kann
                  der Besten aus der Gegend
 
- 18              Die Karriere beginnt                                   Die ersten Ziele
+ 18              Die Karriere beginnt                                  Die ersten Ziele
 
 Training ab 13 (P188). Ab da gilt das normale Training mit dem Wochenplan (P77), damit man gleich
 sieht, wie es funktioniert.
@@ -1947,44 +1947,51 @@ sieht, wie es funktioniert.
            Plan läuft dann bis 18 von selbst weiter, und man kann ihn jederzeit ändern.
       •    Der Freund trainiert mit, wenn man ihn einträgt.
 
-Was mit 18 dabei herauskommt (Startwerte). Neben dem Talent entscheidet, wie viel man ab 13
-trainiert und ab 15 in den Ferien klettert. Bis 12 ist es bei allen gleich.
+Was mit 18 dabei herauskommt (Startwerte). Früh richtig gut wird nur, wer beides hat, also sehr viel
+Talent und nichts anderes im Kopf. Bis 12 klettern alle gleich viel, danach zählt, wie viel man trainiert
+und ab 15 in den Ferien klettert.
 
- Beispiel                   Training im Monat        Eigene          Mit 18 hat man rund
-                                                     Touren im
-                                                     Jahr
+ Talent                    Wenig, 3 Tage Training im       Normal, 7 und 20        Alles fürs Klettern, 12
+                           Monat und 6 Tourentage im       Tage                    und 50 Tage
+                           Jahr
 
- Wenig                      3 Tage                   6 Tage          Fels 3 bis 5, zusammen 15 bis 22
-                                                                     Punkte
+ Niedrig                   Fels 3, 15 Punkte               Fels 4, 21 Punkte       Fels 4, 26 Punkte
 
- Normal                     7 Tage                   20 Tage         Fels 5 bis 6, zusammen 21 bis 31
-                                                                     Punkte
+ Normal                    Fels 4, 18 Punkte               Fels 5, 24 Punkte       Fels 5, 32 Punkte
 
 
-                                                                                                         35 / 238
- Beispiel                 Training im Monat        Eigene         Mit 18 hat man rund
-                                                   Touren im
-                                                   Jahr
 
- Alles fürs Klettern      12 Tage                  50 Tage        Fels 6 bis 7, zusammen 29 bis 43
-                                                                  Punkte
+                                                                                                        35 / 238
+ Talent                  Wenig, 3 Tage Training im       Normal, 7 und 20            Alles fürs Klettern, 12
+                         Monat und 6 Tourentage im       Tage                        und 50 Tage
+                         Jahr
 
-    •    Vorbild Messner. Sein Gegenstück Reinhold Falkner hat 1963 mit 18 Jahren Fels 7 und 50
-         Punkte. Dahin kommt nur ungefähr, wer außergewöhnliches Talent hat und alles fürs Klettern
-         gibt. Wer direkt mit 18 startet, hat höchstens 30 Punkte.
-    •    Gelernt wird wie immer (P55, P56). Nur bis 14 bringt jede Stunde die Hälfte.
+ Gut                     Fels 4, 18 Punkte               Fels 5, 27 Punkte           Fels 5, 34 Punkte
+
+ Elite                   Fels 4, 21 Punkte               Fels 6, 30 Punkte           Fels 6, 39 Punkte
+
+ Außergewöhnlich         Fels 5, 22 Punkte               Fels 6, 31 Punkte           Fels 7, 43 Punkte
+
+    •     Vorbild Messner. Sein Gegenstück Reinhold Falkner hat 1963 mit 18 Jahren Fels 7 und 50
+          Punkte. Dahin kommt nur ungefähr, wer außergewöhnliches Talent hat und alles fürs Klettern
+          gibt. Wer direkt mit 18 startet, hat höchstens 30 Punkte.
+    •     Gelernt wird wie immer (P55, P56). Nur bis 14 bringt jede Stunde die Hälfte.
+    •     Talent zeigt sich früh. Bis zum 18. Geburtstag lernt man mit niedrigem Talent nur bis Wert 4
+          normal, mit normalem und gutem bis 5, mit Elite bis 6 und mit außergewöhnlichem bis 7.
+          Darüber bringt alles nur noch ein Zehntel. Ab 18 fällt diese Grenze weg, und jeder kann mit
+          genug Arbeit weiterkommen.
 
 Die drei wichtigen Leute (P188). Alle drei sind richtige Figuren und bleiben nach der Kindheit in der
 Welt.
 
-    •    Der erste Mentor ist ein guter Amateur. Seine beste Fähigkeit ist eine 5. Irgendwann ist man
-         besser als er.
-    •    Der Freund ist so alt wie man selbst und hat denselben Schwerpunkt. Sein Talent ist gleich hoch
-         oder eine Stufe niedriger, je zur Hälfte. Wer selbst niedriges Talent hat, bekommt einen Freund
-         mit niedrigem. Er lernt nur, was er wirklich mitmacht.
-    •    Der zweite Mentor ist jemand, den es in der Welt schon gibt, also der beste Kletterer oder ein
-         Organisator, der höchstens 100 km entfernt wohnt. In Berchtesgaden kann das Karl Hellerkamm
-         sein.
+    •     Der erste Mentor ist ein guter Amateur. Seine beste Fähigkeit ist eine 5. Irgendwann ist man
+          besser als er.
+    •     Der Freund ist so alt wie man selbst und hat denselben Schwerpunkt. Sein Talent ist gleich hoch
+          oder eine Stufe niedriger, je zur Hälfte. Wer selbst niedriges Talent hat, bekommt einen Freund
+          mit niedrigem. Er lernt nur, was er wirklich mitmacht.
+    •     Der zweite Mentor ist jemand, den es in der Welt schon gibt, also der beste Kletterer oder ein
+          Organisator, der höchstens 100 km entfernt wohnt. In Berchtesgaden kann das Karl Hellerkamm
+          sein.
 
 Das Treffen mit 16 (P188). Wer dann in Fels oder Eis mindestens eine 5 hat, fällt ihm auf. Er nimmt
 einen auf Touren in der Gegend mit, und wenn er etwas organisiert, lädt er einen ab 18 auch dazu ein.
@@ -1996,28 +2003,26 @@ Eigene Touren in den Ferien (P188). Mit dem Partner darf man auch Dummes machen.
 Messner-Brüder. Reinhold stieg mit 16 mit seinem Bruder Günther durch die Nordwand des Sass Rigais
 und kam bis 20 auf rund 500 Touren.
 
- Was man sich traut        Wie schwer
+ Was man sich traut         Wie schwer
 
- Vernünftig                Höchstens so schwer wie das eigene Können
+ Vernünftig                 Höchstens so schwer wie das eigene Können
 
- Mutig                     Bis 1 darüber. So lernt man am schnellsten
+ Mutig                      Bis 1 darüber. So lernt man am schnellsten
 
- Verrückt                  Bis 2 darüber oder ohne Seil. Das ist sehr gefährlich,
-                           bringt aber viel für die Nerven
+ Verrückt                   Bis 2 darüber oder ohne Seil. Das ist sehr gefährlich,
+                            bringt aber viel für die Nerven
 
-Man muss nichts davon machen. Man startet dann eben schwächer und wird später gut.
-
-Alpin oder Big Wall. Nur die Touren unterscheiden sich.
-
- Wann                  Alpin                                     Big Wall
-
- Mit dem Mentor        Leichte Grate und Gletscher, Eis in den   Risse, Haken und Trittleitern, Eis in der
-                       Bergen der Gegend                         High Sierra
+Man muss nichts davon machen. Man startet dann eben schwächer und wird später gut. Auf Fels 7
+kommt man aber nur, wenn man auch schon eine Route mit Schwierigkeit 6 geschafft hat (P189).
 
 
+                                                                                                         36 / 238
+Alpin oder Big Wall. Nur die Touren unterscheiden sich.
 
-                                                                                                      36 / 238
- Wann                  Alpin                                      Big Wall
+ Wann                  Alpin                                      Big Wall
+
+ Mit dem Mentor        Leichte Grate und Gletscher, Eis in den    Risse, Haken und Trittleitern, Eis in der
+                       Bergen der Gegend                          High Sierra
 
  In den Ferien         Gratüberschreitungen und erste             Längere Wände und die erste Nacht in
                        Nordwände                                  der Wand
@@ -2063,25 +2068,25 @@ und mit dem Schiff kommen 30 % Umweg dazu. Preis und Tempo hängen nur am Verkeh
 
  Motorrad                  4M                        400 km                  Tempo nach Jahr (P80)
 
- Auto, für alle            10 M                      500 km                  Tempo nach Jahr (P80)
- zusammen
-
- Bahn                      8M                        900 km                  Tempo nach Jahr (P80)
-
 
                                                                                                        37 / 238
- Reiseart                   Preis 1963 je 100 km         Am Tag                 Was sich ändert
+ Reiseart                   Preis 1963 je 100 km     Am Tag                 Was sich ändert
 
- Bus und Bahn in armen      3M                           300 km                 Tempo nach Jahr (P80)
+ Auto, für alle             10 M                     500 km                 Tempo nach Jahr (P80)
+ zusammen
+
+ Bahn                       8M                       900 km                 Tempo nach Jahr (P80)
+
+ Bus und Bahn in armen      3M                       300 km                 Tempo nach Jahr (P80)
  Ländern
 
- Überlandbus von            10 M mit Essen und           250 km                 Ab 1970 4,50 M, nach 1979
- Europa nach Asien          Schlafplatz                                         vorbei
+ Überlandbus von            10 M mit Essen und       250 km                 Ab 1970 4,50 M, nach 1979
+ Europa nach Asien          Schlafplatz                                     vorbei
 
- Schiff                     8M                           700 km                 Nur bis 1975
+ Schiff                     8M                       700 km                 Nur bis 1975
 
- Flugzeug                   100 M fest, dazu 15          1 bis 4 Tage für die   Siehe unten
-                            M, ab 6.000 km nur           ganze Reise
+ Flugzeug                   100 M fest, dazu 15      1 bis 4 Tage für die   Siehe unten
+                            M, ab 6.000 km nur       ganze Reise
                             noch 9 M
 
     •     Flugpreise sinken gegenüber 1963 auf 80 % im Jahr 1970, 40 % (1980), 35 % (1990), 28 % (2000),
@@ -2099,35 +2104,33 @@ und mit dem Schiff kommen 30 % Umweg dazu. Preis und Tempo hängen nur am Verkeh
     •     Straßen, Bahnlinien und Fahrpläne gibt es nicht einzeln. Zu sehen ist höchstens eine flache
           Weltkarte mit Punkten, kein Globus.
 
- Beispiel 1963, einfache Strecke            Womit               Preis       Dauer
+ Beispiel 1963, einfache Strecke          Womit             Preis       Dauer
 
- München bis Chamonix                       Bahn                45 M        1 Tag
+ München bis Chamonix                     Bahn              45 M        1 Tag
 
- New York bis Yosemite                      Auto                510 M       10 Tage
+ New York bis Yosemite                    Auto              510 M       10 Tage
 
- München bis New York                       Flugzeug            1.050 M     2 Tage
+ München bis New York                     Flugzeug          1.050 M     2 Tage
 
- Genua bis Bombay                           Schiff              660 M       12 Tage
+ Genua bis Bombay                         Schiff            660 M       12 Tage
 
- München bis Kathmandu                      Flugzeug            1.700 M     3 Tage
+ München bis Kathmandu                    Flugzeug          1.700 M     3 Tage
 
- München bis Kathmandu                      Überlandbus         860 M       5 Wochen
+ München bis Kathmandu                    Überlandbus       860 M       5 Wochen
 
- München bis Kathmandu                      Trampen             Nichts      6 Wochen
+ München bis Kathmandu                    Trampen           Nichts      6 Wochen
 
 Wer selbst fahren will, braucht ein eigenes Fahrzeug.
 
- Fahrzeug           Kauf         Im Monat       Plätze
-
- Motorrad           800 M        10 M           1
-
- Kleines Auto       4.000 M      25 M           2
 
 
 
-
-                                                                                                        38 / 238
+                                                                                                    38 / 238
  Fahrzeug            Kauf        Im Monat        Plätze
+
+ Motorrad            800 M       10 M            1
+
+ Kleines Auto        4.000 M     25 M            2
 
  Großes Auto         8.000 M     40 M            4
 
@@ -2175,14 +2178,14 @@ ein Flugplatz den Weg verkürzt hat.
           beim Schwächsten.
       •   Pausen für die Höhe sind nicht eingerechnet. Die legt der Leiter fest (P171). Wer durchrennt,
           riskiert die Höhenkrankheit (P64).
-      •   Das letzte Stück vom Rand der Region an geht man über die Felder. Es ist in den Gehtagen
-          schon enthalten und wird nicht doppelt gezählt.
-
 
 
 
                                                                                                      39 / 238
-Welches Basislager wie lange braucht (P171). Die Liste daten/anmarsch.json hat 108 Einträge in 80
+    •   Das letzte Stück vom Rand der Region an geht man über die Felder. Es ist in den Gehtagen
+        schon enthalten und wird nicht doppelt gezählt.
+
+Welches Basislager wie lange braucht (P171). Die Liste daten/anmarsch.json hat 108 Einträge in 80
 Gebirgen, je mit Startort, Höhe, Gehtagen und den Jahren, ab denen eine Straße oder ein Flugplatz den
 Weg verkürzt. Was nicht darin steht, erreicht man in höchstens einem Tag, und der gehört zur Tour. Die
 meisten Zeiten sind geschätzt und so markiert. Genauer werden sie, wenn das Massiv gebaut wird.
@@ -2233,13 +2236,15 @@ jederzeit ändern. Der Anmarsch läuft von selbst und hält nur an, wenn etwas p
 
  Last verloren           0,5 % am Tag                                Nichts, das Teil fehlt
 
- Andere Leute,           Wie im Basislager                           Wie im Basislager
+
+
+                                                                                                   40 / 238
+ Was passiert              Wie oft (Startwerte)                         Was man tun kann
+
+ Andere Leute,             Wie im Basislager                            Wie im Basislager
  Gespräche, Streit
 
-
-
-                                                                                                  40 / 238
-    •     Jemand ist krank. Bei etwas Leichtem geht er ohne Last weiter, oder alle machen Pause. Dauert
+    •     Jemand ist krank. Bei etwas Leichtem geht er ohne Last weiter, oder alle machen Pause. Dauert
           es länger, bleibt er im nächsten Dorf und kommt nach. Ist es ernst, wird er zum nächsten Arzt
           gebracht. Allein bleibt er dabei nie, es geht immer jemand mit. Wer einen Kranken allein liegen
           lässt, hat ihn zurückgelassen, mit allen Folgen wie am Berg.
@@ -2270,15 +2275,15 @@ oben (P139).
 
 
 
- Vorrat                                          Preis 1963      Preis 2020
+ Vorrat                                           Preis 1963     Preis 2020
 
- Essen für eine Person und einen Tag             2M              2M
+ Essen für eine Person und einen Tag              2M             2M
 
- Material                                        125 M           75 M
+ Material                                         125 M          75 M
 
- Medizin                                         20 M            17 M
+ Medizin                                          20 M           17 M
 
- Volle Sauerstoffflasche                         100 M           65 M
+ Volle Sauerstoffflasche                          100 M          65 M
 
 Essen gibt es überall. Gutes Material, Medizin und Sauerstoff gibt es nicht in jeder Region, dann muss
 man sie mitbringen (§ 61.5.5b).
@@ -2288,16 +2293,14 @@ Eine Expedition ist ein Projekt und kein einzelner Gipfelversuch (§ 19). Sie da
 mehrere Hauptziele und Nebenziele haben (§ 21). Alles Vorbereitete bleibt am Berg, also Seile, Lager
 und Depots.
 
-Fünf Dinge werden getrennt gewählt und stecken nicht in einem einzigen Menü (§ 20).
-
- Wahl                   Beispiele                                 Was sie verändert
-
- Organisation           Vereinsfahrt, große Expedition, privat    Geld, Teamgröße, Nachschub
 
 
                                                                                                    41 / 238
- Wahl                   Beispiele                                Was sie verändert
+Fünf Dinge werden getrennt gewählt und stecken nicht in einem einzigen Menü (§ 20).
 
+ Wahl                   Beispiele                                Was sie verändert
+
+ Organisation           Vereinsfahrt, große Expedition, privat   Geld, Teamgröße, Nachschub
                         zu zweit
 
  Stil                   Mit vielen Lagern und Seilen oder        Plan und Last, nicht die Schwierigkeit
@@ -2309,29 +2312,29 @@ Fünf Dinge werden getrennt gewählt und stecken nicht in einem einzigen Menü (
 
  Frei                   Ja oder nein (P126)                      Ob man sich an Haken hochziehen darf
 
-      •   Allein ohne Seil bekommt denselben Zuschlag wie allein und nicht mehr. Nur wer es als Erster
+    •     Allein ohne Seil bekommt denselben Zuschlag wie allein und nicht mehr. Nur wer es als Erster
           schafft, bekommt dafür einen Rekord (P126). Es gibt keinen Partner und nichts, was einen Sturz
           hält (§ 20.2).
-      •   Schnell gehen ist weder immer gut noch immer schlecht (§ 20.3). Wer knapp gut genug ist,
+    •     Schnell gehen ist weder immer gut noch immer schlecht (§ 20.3). Wer knapp gut genug ist,
           macht mehr Fehler. Wer viel Reserve hat, kommt schneller aus der Gefahr.
-      •   Ein gescheiterter Versuch, ein neuer Versuch und eine Wiederholung werden in der Chronik
+    •     Ein gescheiterter Versuch, ein neuer Versuch und eine Wiederholung werden in der Chronik
           unterschieden (§ 21.1).
 
 Für die Planung gibt es sechs Arten, sie unterscheiden sich in der üblichen Größe.
 
- Art                    Kletterer      Hochträger
+ Art                    Kletterer    Hochträger
 
- Allein                 1              Keine
+ Allein                 1            Keine
 
- Allein ohne Seil       1              Keine
+ Allein ohne Seil       1            Keine
 
- Alpinstil              2 bis 4        Bis 2
+ Alpinstil              2 bis 4      Bis 2
 
- Selbstständig          1 bis 6        Keine
+ Selbstständig          1 bis 6      Keine
 
- Unterstützt            2 bis 8        1 bis 12
+ Unterstützt            2 bis 8      1 bis 12
 
- Belagerung             8 bis 20       13 bis 40
+ Belagerung             8 bis 20     13 bis 40
 
 Die Art ist nur ein Plan und kein Verbot (P29). Zur Belagerung gehören Hochträger, aber sie bringt von
 sich aus keinen Vorteil (§ 27). Was hilft, sind die Leute, die tragen und Seile legen. In den Alpen kann
@@ -2344,70 +2347,70 @@ jeder Art der Expedition. Frei heißt, dass sich niemand an einem Haken hochzieh
 stellt, auch nicht ein einziges Mal. Haken zum Sichern sind immer erlaubt, und ein paar dabei zu haben
 ist auch beim freien Versuch klug.
 
- Schalter „Frei“        Was passiert
-
- An                     Niemand zieht sich hoch. Geht eine Stelle nicht,
-                        kommt die Notfallentscheidung weiter unten
 
 
 
                                                                                                       42 / 238
- Schalter „Frei“       Was passiert
+ Schalter „Frei“        Was passiert
 
- Aus                   Das Team klettert alles frei, was es sich zutraut. Die
-                       Leiter kommt nur an Stellen dran, an denen die
-                       Chance frei bei 50 % oder weniger liegt
+ An                     Niemand zieht sich hoch. Geht eine Stelle nicht,
+                        kommt die Notfallentscheidung weiter unten
 
- Allein ohne Seil      Immer an. Nimmt man ihn vor dem Start raus, wird
-                       daraus normales Allein
+ Aus                    Das Team klettert alles frei, was es sich zutraut. Die
+                        Leiter kommt nur an Stellen dran, an denen die
+                        Chance frei bei 50 % oder weniger liegt
+
+ Allein ohne Seil       Immer an. Nimmt man ihn vor dem Start raus, wird
+                        daraus normales Allein
 
 Die Notfallentscheidung kommt nur, wenn der Schalter an ist, höchstens einmal je Stelle und nur in zwei
 Fällen. Entweder klappt eine Stelle nicht, oder es wird gefährlich. Gefährlich heißt Sturm, Dunkelheit,
 eine schwere Verletzung oder Energie unter 20.
 
- Auswahl                      Folge
+ Auswahl                       Folge
 
- Noch einmal probieren        Bleibt frei, kostet rund 25 Minuten und Energie
+ Noch einmal probieren         Bleibt frei, kostet rund 25 Minuten und Energie
 
- Am Haken hochziehen          Meist viel sicherer. Dauer und Wert stehen unter
-                              „Klettern mit Haken“. Der Versuch ist nicht mehr frei
+ Am Haken hochziehen           Meist viel sicherer. Dauer und Wert stehen unter
+                               „Klettern mit Haken“. Der Versuch ist nicht mehr frei
 
- Umkehren                     Der nächste Versuch kann wieder frei sein
+ Umkehren                      Der nächste Versuch kann wieder frei sein
 
-   •     Endgültig für diesen Versuch. Nach dem Hochziehen ist der Schalter für den Rest der Tour aus,
-         und es wird nicht noch einmal gefragt. Beim nächsten Versuch fängt man neu an.
-   •     Es muss ein Haken da sein. Entweder steckt schon einer oder man hat welche dabei.
-   •     Allein ohne Seil geht es nur an einem Haken, der schon steckt, mit Wert 3. Danach zählt die
-         Tour als normales Allein und nicht mehr als frei.
-   •     Andere Kletterer haben denselben Schalter. In Gefahr ziehen sie sich hoch, sobald das die
-         bessere Chance ist. Klappt nur eine Stelle nicht, probieren sie es noch einmal oder drehen um,
-         weil frei ihr Ziel war.
-   •     Am Ende zählt, was wirklich passiert ist. War der Schalter aus und niemand hat sich
-         hochgezogen, ist die Tour trotzdem frei.
+      •   Endgültig für diesen Versuch. Nach dem Hochziehen ist der Schalter für den Rest der Tour aus,
+          und es wird nicht noch einmal gefragt. Beim nächsten Versuch fängt man neu an.
+      •   Es muss ein Haken da sein. Entweder steckt schon einer oder man hat welche dabei.
+      •   Allein ohne Seil geht es nur an einem Haken, der schon steckt, mit Wert 3. Danach zählt die
+          Tour als normales Allein und nicht mehr als frei.
+      •   Andere Kletterer haben denselben Schalter. In Gefahr ziehen sie sich hoch, sobald das die
+          bessere Chance ist. Klappt nur eine Stelle nicht, probieren sie es noch einmal oder drehen um,
+          weil frei ihr Ziel war.
+      •   Am Ende zählt, was wirklich passiert ist. War der Schalter aus und niemand hat sich
+          hochgezogen, ist die Tour trotzdem frei.
 
 Team und Rollen
 Rollen sind Verantwortung und keine Klassen (§ 23). Wer Materialchef ist, trägt deshalb nicht mehr, und
 wer Kletterchef ist, klettert nicht besser. Ab vier Leuten kann man Rollen vergeben, einer darf auch
 mehrere haben. Wer allein geht, hat keine.
 
- Rolle                                  Wofür sie da ist
+ Rolle                                   Wofür sie da ist
 
- Expeditionsleiter                      Entscheidet über Plan, Einteilung, Gipfelteam und
-                                        Abbruch
+ Expeditionsleiter                       Entscheidet über Plan, Einteilung, Gipfelteam und
+                                         Abbruch
 
- Stellvertreter                         Springt ein oder führt eine zweite Gruppe
+ Stellvertreter                          Springt ein oder führt eine zweite Gruppe
 
- Kletterchef                            Beurteilt schwere Stellen und berät den Leiter
+ Kletterchef                             Beurteilt schwere Stellen und berät den Leiter
 
- Seilchef                               Kümmert sich um feste Seile
+ Seilchef                                Kümmert sich um feste Seile
+
+
+
+                                                                                                   43 / 238
+ Rolle                                  Wofür sie da ist
 
  Materialchef                           Teilt Lasten, Lager und Depots ein
 
  Verbindung zu den Hochträgern          Spricht für beide Seiten
-
-
-                                                                                                  43 / 238
- Rolle                                  Wofür sie da ist
 
  Expeditionsarzt (P120)                 Versorgt Kranke und sagt dem Leiter, wer hinunter
                                         muss
@@ -2454,15 +2457,14 @@ Wie der Spieler plant (P182)
 Eintragen muss man nichts. Die eigene Figur macht überall einen Vorschlag und sagt, warum. Man
 nimmt ihn oder stellt ihn in groben Schritten um. Die Punkte und Prozente dahinter sieht man nie.
 
- Was                                               So stellt man um
-
- Uhrzeit zum Losgehen                              So machen, früher oder später, je Klick eine Stunde.
-                                                   Minuten gibt es nicht
 
 
 
                                                                                                      44 / 238
  Was                                              So stellt man um
+
+ Uhrzeit zum Losgehen                             So machen, früher oder später, je Klick eine Stunde.
+                                                  Minuten gibt es nicht
 
  Reserve bei Essen, Sauerstoff und Material       Knapp, normal oder mit Spielraum
 
@@ -2512,13 +2514,14 @@ läuft es so.
                      Am Berg hat er die 7 Punkte aus P170. Bei fünf
                      Freunden gibt es ihn in knapp jeder dritten Gruppe
 
-Bei seiner eigenen Idee macht der Spieler den Plan, und die anderen sagen ihre Meinung. Bei der Idee
+
+
+                                                                                                  45 / 238
+Bei seiner eigenen Idee macht der Spieler den Plan, und die anderen sagen ihre Meinung. Bei der Idee
 eines Freundes bekommt er dessen Plan und kann zustimmen, etwas anderes vorschlagen oder
 absagen.
 
-
-                                                                                                 45 / 238
-Gipfel und Route sind zwei Ziele (P183)
+Gipfel und Route sind zwei Ziele (P183)
 
 Kaum jemand fährt los, um irgendwo ein bisschen zu klettern. Man will einen bestimmten Gipfel und
 meistens auch eine bestimmte Route. Beide haben ein eigenes Gewicht, also Training, normal, großes
@@ -2565,14 +2568,14 @@ Lust hat. Verboten ist nichts davon, es sind nur Neigungen.
    •    Der Spieler wählt beim Planen, worum es ihm geht, also Gipfel, Route, beides oder egal. Bei den
         anderen kommt es aus ihren Entscheidungen fürs Leben (P145).
 
-Was beim Planen gilt (P68).
-
-   •    Der Knopf macht einen Vorschlag. Man sieht, wer was wohin trägt, und kann einzelne Gruppen
-        umstellen, bevor es losgeht.
 
 
                                                                                                   46 / 238
-      •   Planen kann nur der Leiter. Ist der Spieler normales Mitglied, plant der Leiter und er bekommt
+Was beim Planen gilt (P68).
+
+      •   Der Knopf macht einen Vorschlag. Man sieht, wer was wohin trägt, und kann einzelne Gruppen
+          umstellen, bevor es losgeht.
+      •   Planen kann nur der Leiter. Ist der Spieler normales Mitglied, plant der Leiter und er bekommt
           einen Auftrag. Er kann ablehnen, aber das merkt sich der Leiter. Vertraut der Leiter ihm, kann er
           ihm einen Teil überlassen, zum Beispiel als Materialchef alle Lasten.
       •   Führung entscheidet, wie gut der Leiter schätzt. Rechnen kann jeder, aber bei den Tagen irrt er
@@ -2620,14 +2623,14 @@ Diese Aufträge kann eine Gruppe bekommen, sie stammen aus dem alten Stand.
       •   Das Wetter der Woche bestimmt, was sinnvoll ist. Bei Sturm sichert man Lager, bei Wind wird
           unten gearbeitet und repariert, bei gutem Wetter rücken die Lasten vor.
 
-Lager bauen und Fixseile legen (P69). Ein Zelt für zwei aufstellen dauert zu zweit je nach Platz
-verschieden lang.
-
 
 
 
                                                                                                        47 / 238
- Platz                                                     Dauer
+Lager bauen und Fixseile legen (P69). Ein Zelt für zwei aufstellen dauert zu zweit je nach Platz
+verschieden lang.
+
+ Platz                                                     Dauer
 
  Flacher Schnee oder Gletscher                             1 Stunde
 
@@ -2643,20 +2646,20 @@ Wie lange ein Fixseil hält, hängt vom Stand der Technik und vom Platz ab. Jede
 einen Zustand wie andere Ausrüstung auch, also gut, angeschlagen oder kaputt (P10). Jede Woche kann
 es eine Stufe schlechter werden.
 
- Ab        Seil und Anker                           50 m        Chance je       Nach 10          Vom
-                                                    wiegen      Woche,          Wochen           Vorjahr
-                                                                schlechter zu   nicht mehr       nicht mehr
-                                                                werden          gut              gut
+ Ab        Seil und Anker                           50 m        Chance je       Nach 10        Vom
+                                                    wiegen      Woche,          Wochen         Vorjahr
+                                                                schlechter zu   nicht mehr     nicht mehr
+                                                                werden          gut            gut
 
- 1963      Hanf und frühes Nylon, Haken und         4 kg        4%              34 %             88 %
+ 1963      Hanf und frühes Nylon, Haken und         4 kg        4%              34 %           88 %
            erste Eisschrauben
 
- 1970      Besserer Kunststoff, bessere             3,5 kg      3%              26 %             80 %
+ 1970      Besserer Kunststoff, bessere             3,5 kg      3%              26 %           80 %
            Eisschrauben, Firnanker
 
- 1990      Dünne, leichte Seile                     2,5 kg      2%              18 %             65 %
+ 1990      Dünne, leichte Seile                     2,5 kg      2%              18 %           65 %
 
- 2010      Sehr leichte, feste Seile                2 kg        1,5 %           14 %             54 %
+ 2010      Sehr leichte, feste Seile                2 kg        1,5 %           14 %           54 %
 
       •   Im Gletscherbruch bewegt sich das Eis, dort ist die Chance dreimal so hoch. In einer trockenen,
           geschützten Felswand ist sie halb so hoch.
@@ -2676,14 +2679,18 @@ ausgewürfelt, wenn er entsteht.
                  Seil ausgebleicht und steif, Eisschraube halb           Risikoeinschätzung
                  herausgeschmolzen
 
- Versteckt       Keine. Der Anker liegt unter Schnee oder der Kern       Nur wer gezielt prüft
-                 ist innen kaputt
 
 
 
+                                                                                                      48 / 238
+ Schaden        Anzeichen                                                 Wer es merkt
 
-                                                                                                        48 / 238
- Risikoeinschätzung          Sieht sichtbare Schäden          Findet versteckte, wenn er gezielt prüft
+ Versteckt      Keine. Der Anker liegt unter Schnee oder der Kern         Nur wer gezielt prüft
+                ist innen kaputt
+
+
+
+ Risikoeinschätzung          Sieht sichtbare Schäden          Findet versteckte, wenn er gezielt prüft
 
  3                           50 %                             25 %
 
@@ -2732,17 +2739,17 @@ mit späteren Eisschrauben zu 95 %.
 
 Danach fehlt das Seil an dieser Stelle.
 
-      •   Wer weiter oben ist, muss ohne Fixseil hinunter. Mit eigenem Seil kann er sich abseilen oder
-          das Stück flicken.
-      •   Der Nachschub steht, bis das Stück neu gelegt ist.
-      •   Die Last des Gestürzten ist bei einem Absturz weg.
-
-Probe für eine große Expedition 1963, mit 20 Stücken Fixseil in steilem Eis und 32 Leuten, die je zehnmal
-daran gehen. Ungefähr bei jeder vierzehnten reißt einmal ein Seil, bei jeder dreißigsten stirbt jemand
 
 
                                                                                                          49 / 238
-daran. Wird gezielt geprüft und geflickt, ist es seltener. Eine echte Statistik dazu wurde nicht gefunden,
+    •     Wer weiter oben ist, muss ohne Fixseil hinunter. Mit eigenem Seil kann er sich abseilen oder
+          das Stück flicken.
+    •     Der Nachschub steht, bis das Stück neu gelegt ist.
+    •     Die Last des Gestürzten ist bei einem Absturz weg.
+
+Probe für eine große Expedition 1963, mit 20 Stücken Fixseil in steilem Eis und 32 Leuten, die je zehnmal
+daran gehen. Ungefähr bei jeder vierzehnten reißt einmal ein Seil, bei jeder dreißigsten stirbt jemand
+daran. Wird gezielt geprüft und geflickt, ist es seltener. Eine echte Statistik dazu wurde nicht gefunden,
 die Zahlen sind geschätzt.
 
 Der Planer (P98). Es gibt nur einen Planer für alle Leiter der Spielwelt, und der Knopf „Planen lassen“
@@ -2769,26 +2776,29 @@ Expedition einmal grob durch. Das sind die Schritte 1 bis 3 weiter unten. Daraus
 Träger und Kosten. Im Basislager fängt also niemand bei null an, dort wird der Plan nur noch genauer
 gemacht und angepasst.
 
- Was                   Zuhause                               Im Basislager und am Berg
+ Was                    Zuhause                              Im Basislager und am Berg
 
- Zeit                  Anmarsch, Anpassen an die Höhe,       Jeden Tag neu gerechnet
-                       Lager aufbauen, Gipfel, Rückweg
-                       und Reserve
+ Zeit                   Anmarsch, Anpassen an die Höhe,      Jeden Tag neu gerechnet
+                        Lager aufbauen, Gipfel, Rückweg
+                        und Reserve
 
- Rollen                Stehen fest                           Nur geändert, wenn jemand ausfällt oder
+ Rollen                 Stehen fest                          Nur geändert, wenn jemand ausfällt oder
                                                              es nicht kann
 
- Gruppen               Grob, wer mit wem geht und wer        Umgestellt, wenn jemand krank, müde,
-                       Weg, Lasten oder Reserve              stärker als gedacht oder zerstritten ist
-                       übernimmt
+ Gruppen                Grob, wer mit wem geht und wer       Umgestellt, wenn jemand krank, müde,
+                        Weg, Lasten oder Reserve             stärker als gedacht oder zerstritten ist
+                        übernimmt
 
- Gipfel                Wer in Frage kommt                    Endgültig erst, wenn man sieht, wer die
+ Gipfel                 Wer in Frage kommt                   Endgültig erst, wenn man sieht, wer die
                                                              Höhe verträgt und in Form ist
 
- Route und Lager       So weit Fotos, Karten und             Genauer mit Fernglas und Erkundung
-                       Berichte reichen                      (P171)
+ Route und Lager        So weit Fotos, Karten und            Genauer mit Fernglas und Erkundung
+                        Berichte reichen                     (P171)
 
-Die Leute kennen den Plan vor der Abreise. Wer mit seiner Aufgabe nicht einverstanden ist, kann es da
+
+
+                                                                                                      50 / 238
+Die Leute kennen den Plan vor der Abreise. Wer mit seiner Aufgabe nicht einverstanden ist, kann es da
 schon sagen. Leitet der Spieler, sieht er den Vorschlag bei der Planung und stellt um, was er will. Ist er
 nur Mitglied, erfährt er seine Aufgabe vom Leiter. Allein und zu zweit bleibt davon nur Zeit, Route und
 Lager übrig.
@@ -2796,9 +2806,7 @@ Lager übrig.
 1. Lager aussuchen. Feste Lager gibt es nicht, der Berg liefert nur Plätze (P23, siehe „Lagerplätze“). Der
 Planer geht sie vom Basislager nach oben durch.
 
-
-                                                                                                      50 / 238
-    1. Er kennt nur Plätze, die der Leiter für flach genug und sicher hält. Einen Lawinenhang nimmt er
+    1. Er kennt nur Plätze, die der Leiter für flach genug und sicher hält. Einen Lawinenhang nimmt er
        nie absichtlich. Mit schlechter Risikoeinschätzung erkennt er ihn aber vielleicht nicht.
     2. Er nimmt den höchsten guten Platz, den auch der Langsamste mit halber Last in 6 Stunden
        erreicht (Zeiten aus P96).
@@ -2842,76 +2850,77 @@ drei Pläne durch und nimmt den mit den meisten Lagern, der höchstens ein Zehnt
 der schnellste. Mutige Leiter nehmen gleich wenige Lager, vorsichtige lassen sich dafür ein Viertel mehr
 Zeit. Der Spieler kann die Lager selbst setzen, auf jeden Platz, der groß und sicher genug aussieht.
 
-2. Das große Lager. Der letzte gute Platz, bevor es steil wird (Felder ab Wert 3), wird zum
+
+
+
+                                                                                                      51 / 238
+2. Das große Lager. Der letzte gute Platz, bevor es steil wird (Felder ab Wert 3), wird zum
 vorgeschobenen Basislager. Dorthin kommt fast alles, darüber nur das Nötigste.
 
- Lager                           Was dort liegen muss, vor der Reserve
+ Lager                            Was dort liegen muss, vor der Reserve
 
- Unter dem großen Lager          Zelte für höchstens 10 Leute und je 2 Tage Essen
+ Unter dem großen Lager           Zelte für höchstens 10 Leute und je 2 Tage Essen
 
- Großes Lager                    Zelte für gut die Hälfte des Teams, je 15 Tage Essen,
-                                 dazu 40 kg Seile und Material
+ Großes Lager                     Zelte für gut die Hälfte des Teams, je 15 Tage Essen,
+                                  dazu 40 kg Seile und Material
 
+ Darüber                          Zelte für ein Viertel des Teams (2 bis 6 Leute), je 3
+                                  Tage Essen, 15 kg Seile, mit Sauerstoff 2 Flaschen
 
-                                                                                                     51 / 238
- Lager                              Was dort liegen muss, vor der Reserve
-
- Darüber                            Zelte für ein Viertel des Teams (2 bis 6 Leute), je 3
-                                    Tage Essen, 15 kg Seile, mit Sauerstoff 2 Flaschen
-
- Letztes Lager                      Zelte für ein Gipfelpaar und die Helfer (bis 6 Leute),
-                                    je 3 Tage Essen, 10 kg Material, mit Sauerstoff 3
-                                    Flaschen je Gipfelmann und 4 für die Helfer
+ Letztes Lager                    Zelte für ein Gipfelpaar und die Helfer (bis 6 Leute),
+                                  je 3 Tage Essen, 10 kg Material, mit Sauerstoff 3
+                                  Flaschen je Gipfelmann und 4 für die Helfer
 
 Ein Schlafplatz wiegt 4 kg, ein Tag Essen und Brennstoff 1 kg. Dazu kommt die Reserve des Leiters (P68).
 Jedes Lager muss auch das bekommen, was danach noch weiter hinauf soll.
 
 3. Leute einteilen.
 
- Aufgabe                     1953                       Im Spiel
+ Aufgabe                   1953                       Im Spiel
 
- Weg vorbereiten             Lowe, Band,                Vier starke Kletterer oder Hochträger, die nicht als
-                             Westmacott und 4           Erste zum Gipfel sollen. Zwei Seilschaften wechseln
-                             Sherpas                    sich ab
+ Weg vorbereiten           Lowe, Band,                Vier starke Kletterer oder Hochträger, die nicht als
+                           Westmacott und 4           Erste zum Gipfel sollen. Zwei Seilschaften wechseln
+                           Sherpas                    sich ab
 
- Lasten pendeln              Drei Trupps, jeder mit Trupps bis 7 Hochträger, immer zwischen denselben
-                             eigener Strecke        Lagern. Führen kann ein Kletterer oder ein
-                                                    Hochträger mit Führung ab 5 (P163)
+ Lasten pendeln            Drei Trupps, jeder mit Trupps bis 7 Hochträger, immer zwischen denselben
+                           eigener Strecke        Lagern. Führen kann ein Kletterer oder ein
+                                                  Hochträger mit Führung ab 5 (P163)
 
- Erstes Gipfelpaar           Evans und Bourdillon       Die zwei mit der besten Chance, heil
-                                                        zurückzukommen. Sie werden vorher geschont
+ Erstes Gipfelpaar         Evans und Bourdillon       Die zwei mit der besten Chance, heil
+                                                      zurückzukommen. Sie werden vorher geschont
 
- Zweites Gipfelpaar          Hillary und Tenzing        Die nächsten zwei. Sie gehen, wenn die Ersten es
-                                                        nicht schaffen, sonst wenn Wetter und Vorräte
-                                                        reichen
+ Zweites Gipfelpaar        Hillary und Tenzing        Die nächsten zwei. Sie gehen, wenn die Ersten es
+                                                      nicht schaffen, sonst wenn Wetter und Vorräte
+                                                      reichen
 
- Helfer                      Hunt, Gregory und 4        Tragen das letzte Lager hoch
-                             Sherpas
+ Helfer                    Hunt, Gregory und 4        Tragen das letzte Lager hoch
+                           Sherpas
 
- Reserve                     Ward                       Springt ein, wenn jemand ausfällt
+ Reserve                   Ward                       Springt ein, wenn jemand ausfällt
 
 
 
- Teamgröße          Einteilung
+ Teamgröße        Einteilung
 
- 2 bis 3            Alle machen alles nacheinander, ein Gipfelpaar
+ 2 bis 3          Alle machen alles nacheinander, ein Gipfelpaar
 
- 4 bis 7            Eine Seilschaft geht vor, der Rest trägt, ein
-                    Gipfelpaar
+ 4 bis 7          Eine Seilschaft geht vor, der Rest trägt, ein
+                  Gipfelpaar
 
- Ab 8               Alle Aufgaben wie oben, zwei Gipfelpaare
+ Ab 8             Alle Aufgaben wie oben, zwei Gipfelpaare
 
-    •      Der Spieler wird eingeteilt wie alle anderen. Wer stark klettert, bereitet den Weg vor, wer die
-           beste Chance hat, kommt ins Gipfelpaar, der Rest führt einen Trupp oder trägt.
-    •      Alpinstil und allein benutzen dieselben Regeln, nur wandert das Zelt mit und niemand pendelt.
+
+
+                                                                                                      52 / 238
+      •   Der Spieler wird eingeteilt wie alle anderen. Wer stark klettert, bereitet den Weg vor, wer die
+          beste Chance hat, kommt ins Gipfelpaar, der Rest führt einen Trupp oder trägt.
+      •   Alpinstil und allein benutzen dieselben Regeln, nur wandert das Zelt mit und niemand pendelt.
 
 4. Jeden Tag neu.
 
-    •      Bei gutem Wetter arbeiten alle. Bei Wind wird nur unter etwa 6.800 m getragen. Bei Sturm
-           bleiben alle im Zelt.
-
-                                                                                                        52 / 238
-      •   Pause gibt es unten nach jeder fünften Last einen Tag, über 6.800 m nach jeder Last zwei Tage.
+      •   Bei gutem Wetter arbeiten alle. Bei Wind wird nur unter etwa 6.800 m getragen. Bei Sturm
+          bleiben alle im Zelt.
+      •   Pause gibt es unten nach jeder fünften Last einen Tag, über 6.800 m nach jeder Last zwei Tage.
       •   Anpassung geht vor. Niemand trägt höher, als sein Körper schon mitmacht.
       •   Fällt jemand aus oder kippt das Wetter, rechnet der Planer mit dem weiter, was wirklich oben
           liegt.
@@ -2919,61 +2928,61 @@ Jedes Lager muss auch das bekommen, was danach noch weiter hinauf soll.
 
 Große Teams ruhen zusätzlich alle gemeinsam. Das wird mit den Jahrzehnten weniger.
 
- Ab        Nach 10 Arbeitstagen          Bevor es in den steilen Teil geht
+ Ab        Nach 10 Arbeitstagen           Bevor es in den steilen Teil geht
 
- 1963      2 Tage                        3 Tage
+ 1963      2 Tage                         3 Tage
 
- 1970      1 Tag                         1 Tag
+ 1970      1 Tag                          1 Tag
 
- 1980      Nur wer müde ist              Nur wer müde ist
+ 1980      Nur wer müde ist               Nur wer müde ist
 
 Probe, vom Basislager bis zum Gipfel. Gerechnet mit gewöhnlichen Kletterern (Wert 5), normaler
 Reserve und je 300 Durchläufen. Am Everest und K2 waren ungeeignete Stücke von Hand gesperrt, im
 Spiel kommt das aus dem Gelände.
 
- Berg, 1963                Team                                  Dauer         Meistens
+ Berg, 1963                 Team                                  Dauer         Meistens
 
- Everest                   4 Kletterer                           84 Tage       78 bis 92
+ Everest                    4 Kletterer                           84 Tage       78 bis 92
 
- Everest                   8 Kletterer, 4 Hochträger             55 Tage       48 bis 64
+ Everest                    8 Kletterer, 4 Hochträger             55 Tage       48 bis 64
 
- Everest                   12 Kletterer, 20 Hochträger           41 Tage       34 bis 48
+ Everest                    12 Kletterer, 20 Hochträger           41 Tage       34 bis 48
 
- Everest                   19 Kletterer, 37 Hochträger           40 Tage       32 bis 47
+ Everest                    19 Kletterer, 37 Hochträger           40 Tage       32 bis 47
 
- K2, Abruzzi               11 Kletterer, 10 Hochträger           55 Tage       43 bis 70
+ K2, Abruzzi                11 Kletterer, 10 Hochträger           55 Tage       43 bis 70
 
- 7.000er ab 4.600 m        4 Kletterer                           23 Tage       19 bis 28
+ 7.000er ab 4.600 m         4 Kletterer                           23 Tage       19 bis 28
 
- 6.500er ab 4.500 m        2 Kletterer                           20 Tage       17 bis 25
+ 6.500er ab 4.500 m         2 Kletterer                           20 Tage       17 bis 25
 
 
 
- Vergleich am Everest                     Planer                             Echt
+ Vergleich am Everest                      Planer                             Echt
 
- 1953                                     41 Tage, meist 33 bis 48           47 Tage
+ 1953                                      41 Tage, meist 33 bis 48           47 Tage
 
- 1963                                     40 Tage, meist 32 bis 47           41 Tage
+ 1963                                      40 Tage, meist 32 bis 47           41 Tage
 
- 1978, mit weniger Ruhetagen              37 Tage, meist 30 bis 45           Rund 30 Tage
+ 1978, mit weniger Ruhetagen               37 Tage, meist 30 bis 45           Rund 30 Tage
 
 Mehr als etwa 30 Leute machen es kaum noch schneller, denn den Weg kann immer nur eine Gruppe
 öffnen. Große Teams bringen dafür mehr Leute auf den Gipfel und verkraften Ausfälle.
 
-Im Basislager
+
+                                                                                                    53 / 238
+Im Basislager
 Die Ebene zwischen Welt und Berg (P78). Der Expeditionsmodus beginnt mit dem ersten Tag des
 Anmarschs und endet mit dem Rückmarsch. Er läuft im selben Kalender wie zuhause, es gibt nur andere
 Dinge zu tun. Sobald die eigene Gruppe losgeht, wechselt das Spiel an den Berg und rechnet in Stunden.
 
 Jeder Tag im Basislager hat drei Teile.
 
-
-                                                                                                    53 / 238
-   1. Lage ansehen. Man sieht den Berg mit allen Lagern und Vorräten, die Vorhersage und den
-      Zustand der Leute. Wo die anderen Gruppen sind, weiß man nur so weit, wie der Funk reicht.
-   2. Gruppen losschicken. Das macht der Leiter, mit dem Knopf oder selbst (P67). Wer nur Mitglied
-      ist, bekommt hier Arbeit vom Leiter.
-   3. Selbst etwas tun. Wer keinen Auftrag hat, sucht sich eine Sache für den Tag aus.
+    1. Lage ansehen. Man sieht den Berg mit allen Lagern und Vorräten, die Vorhersage und den
+       Zustand der Leute. Wo die anderen Gruppen sind, weiß man nur so weit, wie der Funk reicht.
+    2. Gruppen losschicken. Das macht der Leiter, mit dem Knopf oder selbst (P67). Wer nur Mitglied
+       ist, bekommt hier Arbeit vom Leiter.
+    3. Selbst etwas tun. Wer keinen Auftrag hat, sucht sich eine Sache für den Tag aus.
 
  Was                                      Wofür
 
@@ -2997,92 +3006,89 @@ Jeder Tag im Basislager hat drei Teile.
  Andere Teams besuchen                    Wetter und Neuigkeiten, Seile teilen, Essen
                                           tauschen, neue Bekannte
 
-   •   Weiter, bis etwas passiert. Der Knopf überspringt ruhige Tage. Er hält an, wenn gutes Wetter
-       kommt, eine Gruppe zurück ist, der Leiter einen Auftrag hat, jemand krank wird, ein Notruf
-       kommt oder das Essen knapp wird. Vorher wählt man, was man in der Zeit macht, sonst ruht
-       man sich aus.
-   •   Aus dem Gespräch mit dem Leiter kann mehr werden. Man kann sich für eine Gruppe oder den
-       Gipfel melden. Ob er zustimmt, hängt an Vertrauen und Können (P119).
-   •   Bei kleinen Touren ist das Basislager die Hütte oder der Zeltplatz im Tal. Dann fällt alles weg,
-       was man dort nicht braucht.
-   •   Eine Tagestour geht ohne diese Ebene direkt an den Berg.
-   •   Schluss machen kann der Leiter jeden Tag. Er bricht ab oder geht noch ein zweites Ziel an. Wer
-       nur Mitglied ist, kann allein heimgehen, das merken sich die anderen.
+    •   Weiter, bis etwas passiert. Der Knopf überspringt ruhige Tage. Er hält an, wenn gutes Wetter
+        kommt, eine Gruppe zurück ist, der Leiter einen Auftrag hat, jemand krank wird, ein Notruf
+        kommt oder das Essen knapp wird. Vorher wählt man, was man in der Zeit macht, sonst ruht
+        man sich aus.
+    •   Aus dem Gespräch mit dem Leiter kann mehr werden. Man kann sich für eine Gruppe oder den
+        Gipfel melden. Ob er zustimmt, hängt an Vertrauen und Können (P119).
+    •   Bei kleinen Touren ist das Basislager die Hütte oder der Zeltplatz im Tal. Dann fällt alles weg,
+        was man dort nicht braucht.
+    •   Eine Tagestour geht ohne diese Ebene direkt an den Berg.
+    •   Schluss machen kann der Leiter jeden Tag. Er bricht ab oder geht noch ein zweites Ziel an. Wer
+        nur Mitglied ist, kann allein heimgehen, das merken sich die anderen.
 
 Was ein Tag im Basislager bringt (P119)
 
 Alles aus der Liste oben kann man sich selbst aussuchen oder vom Leiter als Auftrag bekommen. Nur
 Reden, Mut machen und Streit klären kann niemand befehlen.
 
- Was man macht                            Was es an einem Tag bringt
-
- Ausruhen                                 Mit der Nacht im Zelt zusammen rund 70 Energie,
-                                          Verfassung +1,7
-
- Trainieren                               Ein halber Trainingstag, über 5.000 m nichts
 
 
 
+                                                                                                  54 / 238
+ Was man macht                           Was es an einem Tag bringt
 
-                                                                                                 54 / 238
- Was man macht                            Was es an einem Tag bringt
+ Ausruhen                                Mit der Nacht im Zelt zusammen rund 70 Energie,
+                                         Verfassung +1,7
 
- Kleine Tour                              Lernen und Höhenanpassung wie auf jeder anderen
-                                          Tour
+ Trainieren                              Ein halber Trainingstag, über 5.000 m nichts
 
- Berg mit dem Fernglas ansehen            Die Gefahren, die man von dort sehen kann (P104),
-                                          und neue Felder (P110)
+ Kleine Tour                             Lernen und Höhenanpassung wie auf jeder anderen
+                                         Tour
 
- Ausrüstung flicken                       Ein Teil wird eine Stufe besser, auch ein
-                                          angeschlagenes Zelt oder Seil. Kaputtes bleibt
-                                          kaputt
+ Berg mit dem Fernglas ansehen           Die Gefahren, die man von dort sehen kann (P104),
+                                         und neue Felder (P110)
 
- Kranke versorgen                         Siehe Expeditionsarzt (P120)
+ Ausrüstung flicken                      Ein Teil wird eine Stufe besser, auch ein
+                                         angeschlagenes Zelt oder Seil. Kaputtes bleibt
+                                         kaputt
 
- Mit jemandem reden                       Vertrauen und Sympathie je +1, bei derselben
-                                          Person höchstens einmal je Woche
+ Kranke versorgen                        Siehe Expeditionsarzt (P120)
 
- Mut machen                               Verfassung des anderen +1 bei Führung bis 4, +2 bis
-                                          7 und +3 ab 8, bei derselben Person höchstens
-                                          einmal je Woche
+ Mit jemandem reden                      Vertrauen und Sympathie je +1, bei derselben
+                                         Person höchstens einmal je Woche
 
- Streit klären                            Nimmt er die Entschuldigung an, gelten die Werte
-                                          dafür aus der Tabelle bei den Beziehungen
+ Mut machen                              Verfassung des anderen +1 bei Führung bis 4, +2 bis
+                                         7 und +3 ab 8, bei derselben Person höchstens
+                                         einmal je Woche
 
- Andere Teams besuchen                    Was sie über Wetter und Route wissen, tauschen,
-                                          höchstens zwei neue Leute am Abend (P87)
+ Streit klären                           Nimmt er die Entschuldigung an, gelten die Werte
+                                         dafür aus der Tabelle bei den Beziehungen
+
+ Andere Teams besuchen                   Was sie über Wetter und Route wissen, tauschen,
+                                         höchstens zwei neue Leute am Abend (P87)
 
 Reden bringt absichtlich wenig. Freunde wird man am Berg.
 
 Aufträge vom Leiter
 
- Auftrag                Wofür                                            Wer dafür gut ist
+ Auftrag               Wofür                                            Wer dafür gut ist
 
- Kranke versorgen       Leute schneller wieder einsetzen                 Hohes Überleben oder Arzt
-                                                                         (P120)
+ Kranke versorgen      Leute schneller wieder einsetzen                 Hohes Überleben oder Arzt
+                                                                        (P120)
 
- Flicken                Seile, Zelte und Steigeisen für die nächste      Hohes Überleben
-                        Gruppe
+ Flicken               Seile, Zelte und Steigeisen für die nächste      Hohes Überleben
+                       Gruppe
 
- Fernglas               Route und Lawinenhänge beobachten                Hohe Risikoeinschätzung
+ Fernglas              Route und Lawinenhänge beobachten                Hohe Risikoeinschätzung
 
- Tour                   Höhe gewöhnen oder eine andere Seite des         Wer noch nicht angepasst ist
-                        Bergs ansehen
+ Tour                  Höhe gewöhnen oder eine andere Seite des         Wer noch nicht angepasst ist
+                       Bergs ansehen
 
- Ausruhen               Schonen, vor allem die Leute für den Gipfel      Wer wenig Energie hat oder
-                                                                         krank war
+ Ausruhen              Schonen, vor allem die Leute für den Gipfel      Wer wenig Energie hat oder
+                                                                        krank war
 
 Plant die eigene Figur oder ein anderer Leiter, geht er in dieser Reihenfolge vor. Jeder bekommt
 höchstens einen Auftrag am Tag.
 
-    1.   Ist jemand krank, wird einer zum Versorgen eingeteilt.
-    2.   Wer oben gebraucht wird, geht hoch.
-    3.   Wer für den Gipfel vorgesehen ist oder wenig Energie hat, ruht.
-    4.   Was die nächste Gruppe braucht und angeschlagen ist, wird geflickt.
-
 
                                                                                                    55 / 238
-     5. Ist die Route über dem letzten Lager unbekannt oder hat es geschneit, geht einer ans Fernglas.
+     1. Ist jemand krank, wird einer zum Versorgen eingeteilt.
+     2. Wer oben gebraucht wird, geht hoch.
+     3. Wer für den Gipfel vorgesehen ist oder wenig Energie hat, ruht.
+     4. Was die nächste Gruppe braucht und angeschlagen ist, wird geflickt.
+     5. Ist die Route über dem letzten Lager unbekannt oder hat es geschneit, geht einer ans Fernglas.
      6. Wer für das nächste Lager noch nicht angepasst ist, geht auf seine nächste
         Akklimatisierungsrunde (P173).
      7. Alle anderen haben frei und suchen sich nach Charakter und Zustand selbst etwas aus.
@@ -3102,52 +3108,53 @@ Runden. Es geht immer ein Stück höher, dort wird geschlafen, dann wieder runte
 wird die Höhe und nicht die Nummer des Lagers, weil jeder Plan andere Lager hat (P174). So machen es
 auch echte Expeditionen.
 
- Runde     Schlafen im höchsten Lager bis             Nächte oben      Danach unten
+ Runde      Schlafen im höchsten Lager bis             Nächte oben      Danach unten
 
- 1         Rund 900 m über dem Basislager             1 bis 2          3 Tage
+ 1          Rund 900 m über dem Basislager             1 bis 2          3 Tage
 
- 2         Rund 900 m über Runde 1                    2                4 Tage
+ 2          Rund 900 m über Runde 1                    2                4 Tage
 
- 3         Rund 7.300 m                               1                5 Tage, danach warten auf gutes
-                                                                       Wetter
+ 3          Rund 7.300 m                               1                5 Tage, danach warten auf gutes
+                                                                        Wetter
 
-     •   Nicht höher als rund 7.300 m und nie im letzten Lager wird zum Anpassen geschlafen. Weiter
-         oben baut der Körper schneller ab, als er sich anpasst. Tagsüber kurz höher steigen und weiter
-         unten schlafen ist erlaubt. Das letzte Lager ist für die Nacht vor und nach dem Gipfel, für Vorräte
-         und als Schutz im Notfall da. Auf gutes Wetter wartet man unten.
-     •   Die Zahl der Lager ändert wenig daran. Stehen viele Lager, lässt man die dazwischen aus und
-         schläft nur, wo der Tag endet. Stehen wenige, geht man öfter ins selbe. Am Everest braucht man
-         mit Höhe 5 bei vier Lagern drei Runden und bei zwei Lagern vier. An einem 7.000er reichen ein
-         bis zwei, an einem 6.000er meistens der Anmarsch.
-     •   So viele, wie der Einzelne braucht. Der Planer rechnet für jeden mit seiner Fähigkeit Höhe (P64),
-         ob er beim Gipfelgang gesund bleibt. Reicht es nicht, wird die letzte Runde wiederholt. Wer
-         Höhe 8 hat, braucht am Everest kaum welche.
-     •   Arbeit zählt mit. Wer Lager aufbaut und oben schläft, passt sich dabei an und braucht weniger
-         eigene Runden.
-     •   Ein Nachbarberg geht auch. Die erste Runde kann auf einen leichten Berg in der Nähe führen,
-         wenn der Weg zu Lager 1 gefährlich ist.
-     •   Kopfweh heißt runter und dieselbe Runde noch einmal. Höher geht erst, wer sie gut vertragen
-         hat. Wer alles leicht wegsteckt, darf eine Runde auslassen.
-     •   Mit Flasche wird trotzdem so geplant, als gäbe es keine. Sonst wird es lebensgefährlich, sobald
+     •    Nicht höher als rund 7.300 m und nie im letzten Lager wird zum Anpassen geschlafen. Weiter
+          oben baut der Körper schneller ab, als er sich anpasst. Tagsüber kurz höher steigen und weiter
+          unten schlafen ist erlaubt. Das letzte Lager ist für die Nacht vor und nach dem Gipfel, für Vorräte
+          und als Schutz im Notfall da. Auf gutes Wetter wartet man unten.
+     •    Die Zahl der Lager ändert wenig daran. Stehen viele Lager, lässt man die dazwischen aus und
+          schläft nur, wo der Tag endet. Stehen wenige, geht man öfter ins selbe. Am Everest braucht man
+          mit Höhe 5 bei vier Lagern drei Runden und bei zwei Lagern vier. An einem 7.000er reichen ein
+          bis zwei, an einem 6.000er meistens der Anmarsch.
+     •    So viele, wie der Einzelne braucht. Der Planer rechnet für jeden mit seiner Fähigkeit Höhe (P64),
+          ob er beim Gipfelgang gesund bleibt. Reicht es nicht, wird die letzte Runde wiederholt. Wer
+          Höhe 8 hat, braucht am Everest kaum welche.
+     •    Arbeit zählt mit. Wer Lager aufbaut und oben schläft, passt sich dabei an und braucht weniger
+          eigene Runden.
+     •    Ein Nachbarberg geht auch. Die erste Runde kann auf einen leichten Berg in der Nähe führen,
+          wenn der Weg zu Lager 1 gefährlich ist.
+     •    Kopfweh heißt runter und dieselbe Runde noch einmal. Höher geht erst, wer sie gut vertragen
+          hat. Wer alles leicht wegsteckt, darf eine Runde auslassen.
+
+
+                                                                                                      56 / 238
+     •   Mit Flasche wird trotzdem so geplant, als gäbe es keine. Sonst wird es lebensgefährlich, sobald
          sie oben ausfällt.
      •   Der Sprint ist eine eigene Taktik und wird zuhause so geplant. Dann fallen die Runden weg,
          siehe „Höhenkrankheit“ (P64).
 
-
-                                                                                                     56 / 238
-Mit vier Lagern und drei Runden am Everest, ohne Flasche, werden so viele beim Gipfelgang ernsthaft
+Mit vier Lagern und drei Runden am Everest, ohne Flasche, werden so viele beim Gipfelgang ernsthaft
 höhenkrank (ab 46).
 
- Fähigkeit Höhe        Drei Runden, rund 20        Eine mehr, rund 28            Zwei mehr, rund 36 Tage
-                       Tage                        Tage
+ Fähigkeit Höhe       Drei Runden, rund 20        Eine mehr, rund 28            Zwei mehr, rund 36 Tage
+                      Tage                        Tage
 
- 3                     60 %                        38 %                          20 %
+ 3                    60 %                        38 %                          20 %
 
- 4                     21 %                        7%                            Fast nie
+ 4                    21 %                        7%                            Fast nie
 
- 5                     Fast nie                    Fast nie                      Fast nie
+ 5                    Fast nie                    Fast nie                      Fast nie
 
- 6 und mehr            Nie                         Nie                           Nie
+ 6 und mehr           Nie                         Nie                           Nie
 
 Geprüft mit echten Programmen vom Everest 1953 und 2024 und vom Gasherbrum I. 1953 waren es
 erst drei Wochen mit Ausflügen auf 5.500 m und Erholung auf 4.000 m, dann kam das Anpassen beim
@@ -3156,42 +3163,41 @@ Flasche erwischt es 13 %. Das Programm liegt in verfahren/spiel/akklimatisieren_
 
 Training, Kranke und Reden (P175)
 
- Entscheidung                                       Wann und wie
+ Entscheidung                                      Wann und wie
 
- Trainieren                                         Nur wer fit und angepasst ist und keine Aufgabe hat.
-                                                    Über 5.000 m bringt es nichts, am Everest fällt es
-                                                    also weg
+ Trainieren                                        Nur wer fit und angepasst ist und keine Aufgabe hat.
+                                                   Über 5.000 m bringt es nichts, am Everest fällt es
+                                                   also weg
 
- Kranke bei Kopfweh (ab 24)                         Nicht höher, bis es weg ist. Wird es nach einer Nacht
-                                                    nicht besser, runter
+ Kranke bei Kopfweh (ab 24)                        Nicht höher, bis es weg ist. Wird es nach einer Nacht
+                                                   nicht besser, runter
 
- Kranke bei Übelkeit und Schwindel (ab 46)          Runter, bis es besser wird
+ Kranke bei Übelkeit und Schwindel (ab 46)         Runter, bis es besser wird
 
- Kranke ab 72 oder mit Ödem                         Sofort runter und nie allein, auch nachts, wenn der
-                                                    Weg es zulässt
+ Kranke ab 72 oder mit Ödem                        Sofort runter und nie allein, auch nachts, wenn der
+                                                   Weg es zulässt
 
- Auf den Arzt hören                                 Der Leiter folgt seinem Rat. Nur wer ihm wenig
-                                                    vertraut (unter 40), waghalsig oder egoistisch ist,
-                                                    übergeht ihn auch mal. Geht es schief, gilt es als
-                                                    schlecht geführt (P120)
+ Auf den Arzt hören                                Der Leiter folgt seinem Rat. Nur wer ihm wenig
+                                                   vertraut (unter 40), waghalsig oder egoistisch ist,
+                                                   übergeht ihn auch mal. Geht es schief, gilt es als
+                                                   schlecht geführt (P120)
 
- Krankheit zugeben oder verheimlichen               Die meisten sagen es gleich. Ehrgeizige und Stolze
-                                                    verschweigen leichte Beschwerden, wenn sonst ihr
-                                                    Platz für den Gipfel weg ist. Ab 46 sieht es jeder
+ Krankheit zugeben oder verheimlichen              Die meisten sagen es gleich. Ehrgeizige und Stolze
+                                                   verschweigen leichte Beschwerden, wenn sonst ihr
+                                                   Platz für den Gipfel weg ist. Ab 46 sieht es jeder
 
- Reden, Mut machen, Streit klären                   Der Leiter geht zuerst zu dem, dem es am
-                                                    schlechtesten geht, oder zu zweien, die Streit
-                                                    haben. Gute Leiter merken das früher und tun es
-                                                    öfter
-
-     •   Verheimlichtes kann trotzdem auffallen. Der Arzt bemerkt es mit der Chance aus P120, wer im
-         selben Zelt schläft oft auch. Er kann es dem Leiter sagen oder für sich behalten, je nachdem, wie
-         er zu dem Kranken steht.
+ Reden, Mut machen, Streit klären                  Der Leiter geht zuerst zu dem, dem es am
+                                                   schlechtesten geht, oder zu zweien, die Streit
+                                                   haben. Gute Leiter merken das früher und tun es
+                                                   öfter
 
 
 
-                                                                                                     57 / 238
-   •    Kommt es heraus, verliert der Leiter Vertrauen, weil der andere sich und die Gruppe in Gefahr
+                                                                                                    57 / 238
+   •    Verheimlichtes kann trotzdem auffallen. Der Arzt bemerkt es mit der Chance aus P120, wer im
+        selben Zelt schläft oft auch. Er kann es dem Leiter sagen oder für sich behalten, je nachdem, wie
+        er zu dem Kranken steht.
+   •    Kommt es heraus, verliert der Leiter Vertrauen, weil der andere sich und die Gruppe in Gefahr
         gebracht hat.
    •    Auch der Spieler darf schweigen. Er sieht seine eigenen Anzeichen immer und entscheidet
         selbst, ob er etwas sagt. Von den anderen erfährt er nur, was sie zugeben oder was man ihnen
@@ -3242,9 +3248,6 @@ Vorräte, Wetter und Funk planen (P176)
 Zuhause steht fest, wie viele Leute wie lange und wie hoch unterwegs sind (P172). Daraus rechnet der
 Planer den Bedarf aus und legt die Reserve aus P68 drauf, also knapp (10 %), normal (30 %) oder mit
 Spielraum (50 %). Das gilt für Essen, Brennstoff, Seile, Zelte und Sauerstoff gleich.
-
-
-
 
                                                                                                     58 / 238
  Was            Wie es geplant wird
