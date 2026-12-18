@@ -41,7 +41,16 @@
   "ab_alter": 11,
   "schwerpunkt": "wie Spieler",
   "talent": "gleich oder eine Stufe darunter, je 50 %",
-  "wird_npc": true
+  "wird_npc": true,
+  "beziehung": "bester Freund",
+  "vertrauen": 85,
+  "sympathie": 85,
+  "charakter": "wird mit 18 passend zum Spieler festgelegt, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
+  "streit_wuerfeln": false,
+  "rivale_moeglich": false,
+  "ziele": "wie Spieler",
+  "hoert_auf": "nie, solange der Spieler klettert",
+  "kann_sterben_ab": 15
  },
  "mentor_2": {
   "alter": 16,
