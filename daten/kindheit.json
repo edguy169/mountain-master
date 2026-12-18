@@ -194,7 +194,8 @@
     "trinken",
     "bei Verschlechterung absteigen"
    ],
-   "wann": "Frühling, vor der ersten eigenen Tour"
+   "wann": "Frühling, vor der ersten eigenen Tour",
+   "krankheit_fest": "Kopfweh, nicht mehr"
   },
   {
    "alter": 16,
@@ -212,7 +213,10 @@
    ],
    "nur_mit": "mentor_2",
    "ort": "ziele",
-   "gelernt": []
+   "gelernt": [
+    "mehrere Tage planen",
+    "Gewöhnen planen"
+   ]
   }
  ],
  "einladungen_ab": 18,
@@ -224,7 +228,7 @@
    "13": "Blaueis am Hochkalter",
    "15": "Großglockner, Nacht auf der Adlersruhe",
    "16": "Oberreintal im Wetterstein",
-   "17": "Piz Bernina, Biancograt"
+   "17": "Piz Palü, dann Piz Bernina Biancograt"
   },
   "Österreich": {
    "7": "Stripsenkopf",
@@ -233,7 +237,7 @@
    "13": "Großvenediger",
    "15": "Großglockner, Nacht auf der Adlersruhe",
    "16": "Stripsenjochhaus",
-   "17": "Piz Bernina, Biancograt"
+   "17": "Piz Palü, dann Piz Bernina Biancograt"
   },
   "Schweiz": {
    "7": "Männlichen",
@@ -242,7 +246,7 @@
    "13": "Aletschgletscher",
    "15": "Mönch, Bahn aufs Jungfraujoch",
    "16": "Kleine Scheidegg",
-   "17": "Eiger, Mittellegigrat"
+   "17": "Mönch, dann Eiger Mittellegigrat"
   },
   "Norditalien": {
    "7": "Seceda",
@@ -251,16 +255,16 @@
    "13": "Marmolada, Nordseite",
    "15": "Gran Paradiso",
    "16": "Drei-Zinnen-Hütte",
-   "17": "Marmolada, Südwand"
+   "17": "Monte Cevedale, dann Ortler Hintergrat"
   },
   "Französische Alpen": {
    "7": "Brévent",
    "11": "Mont Buet",
    "12": "Aiguille de l'Index, Südostgrat",
    "13": "Aiguille du Tour",
-   "15": "Mont Blanc, Goûterhütte",
+   "15": "Mont Blanc du Tacul, Seilbahn Aiguille du Midi",
    "16": "Montenvers",
-   "17": "Aiguille du Grépon"
+   "17": "Aiguille du Tour, dann Mont Blanc Brenvasporn"
   },
   "Rockies": {
    "7": "Green Mountain bei Boulder",
@@ -269,7 +273,7 @@
    "13": "Andrews Glacier",
    "15": "Longs Peak, Keyhole Route",
    "16": "Unter der Ostwand des Longs Peak",
-   "17": "Longs Peak, Kiener's Route"
+   "17": "Grand Teton, Nordgrat"
   },
   "Kalifornien": {
    "7": "Lembert Dome",
@@ -278,8 +282,17 @@
    "13": "Riss am Tahquitz mit Haken; Palisade Glacier",
    "15": "Mount Whitney",
    "16": "Camp 4 im Yosemite",
-   "17": "Sentinel Rock, Steck-Salathé",
+   "17": "Half Dome, Nordwestwand",
    "14": "Royal Arches im Yosemite"
   }
+ },
+ "tage_mit_17": {
+  "Bayern": 5,
+  "Österreich": 5,
+  "Schweiz": 4,
+  "Norditalien": 4,
+  "Französische Alpen": 5,
+  "Rockies": 4,
+  "Kalifornien": 3
  }
 }
