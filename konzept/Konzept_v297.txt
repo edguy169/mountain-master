@@ -1,4 +1,4 @@
-Mountain Master Konzept v296
+Mountain Master Konzept v297
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -1299,14 +1299,14 @@ Freie Tage gehören einem selbst. In jedem Beruf darf man an freien Tagen machen
 auch auf Tour gehen. Man muss nur rechtzeitig wieder bei der Arbeit sein. Wer am Montag noch am
 Berg hängt, bekommt für jeden verpassten Arbeitstag keinen Lohn und etwas Ärger.
 
- Unangekündigte Fehltage in 12 Monaten              Was passiert
+ Unangekündigte Fehltage in 12 Monaten             Was passiert
 
- 1 bis 2                                            Kein Lohn für den Tag, ein Spruch vom Chef
+ 1 bis 2                                           Kein Lohn für den Tag, ein Spruch vom Chef
 
- 3 bis 9                                            Kein Lohn, dazu eine Verwarnung
+ 3 bis 9                                           Kein Lohn, dazu eine Verwarnung
 
- Ab 10                                              Kündigung. Eine neue Stelle findet man nach einem
-                                                    Monat
+ Ab 10                                             Kündigung. Eine neue Stelle findet man nach einem
+                                                   Monat
 
 Wer verletzt ist, gerettet wurde oder jemandem in Not geholfen hat, gilt als entschuldigt. Dann fehlt nur
 der Lohn. Arzt und Anwalt haben keinen Chef, bei ihnen fehlt immer nur der Lohn.
@@ -1320,19 +1320,20 @@ zuhause etwa 40 bis 160 M. Wie viel Kredit man bekommt, hängt an Lohn, Ruhm und
 
 Wohnen und Essen verändern, wie gut man sich zuhause erholt (§ 61.4.9, § 61.4.10).
 
- Wohnen                 Im Monat      Erholung
+ Wohnen                 Im Monat     Erholung
 
- Camping                20 M          10 % schlechter
+ Camping                20 M         10 % schlechter
 
- Kleine Wohnung         60 M          Normal
+ Kleine Wohnung         60 M         Normal
 
- Große Wohnung          120 M         5 % besser
+ Große Wohnung          120 M        5 % besser
 
- Haus                   250 M         10 % besser
+ Haus                   250 M        10 % besser
 
 Essen gibt es sparsam, normal oder gut, das macht noch einmal 5 % nach unten oder oben aus. Camping
 geht nur ohne festen Vollzeitberuf, also als Student, Teilzeitkraft, Saisonarbeiter, Bergführer oder Profi.
-Die Miete läuft weiter, wenn man unterwegs ist.
+Ein Partner kann mit einziehen, wenn auch er keine volle Stelle hat. Ob er Lust darauf hat, regelt die
+Decision Engine. Mit Kindern geht es nicht. Die Miete läuft weiter, wenn man unterwegs ist.
 
 Wohnen und Essen zählen nur für Auszehrung und Verfassung. Verletzungen heilen überall gleich
 schnell (P134).
@@ -1341,13 +1342,13 @@ Lifestyle (P137) ist der dritte Posten neben Miete und Essen, also alles von Kle
 Kneipe und Kino. Gewechselt wird zum nächsten Monat. Unterwegs fallen Essen und Lifestyle weg,
 Miete und Auto laufen weiter.
 
- Lifestyle       Im Monat      Verfassung am Arbeitstag    Am freien Tag       Neue Bekannte im Jahr
 
- Sparsam         60 M          0                           +2                  Keine
 
 
                                                                                                      24 / 260
  Lifestyle       Im Monat       Verfassung am Arbeitstag    Am freien Tag     Neue Bekannte im Jahr
+
+ Sparsam         60 M           0                           +2                Keine
 
  Normal          200 M          +1                          +3                1
 
@@ -1399,12 +1400,12 @@ steht (P81, P82). Was es kostet, hängt an der alten Wohnung und am Weg.
 
  Berlin nach München, allein, kleine Wohnung               462 M     52 M         514 M
 
- München nach Innsbruck, zu viert, große Wohnung           504 M     42 M         546 M
-
 
 
                                                                                                      25 / 260
  Beispiel 1963                                          Umzug       Fahrt      Zusammen
+
+ München nach Innsbruck, zu viert, große Wohnung        504 M       42 M       546 M
 
  München nach Chamonix, zu viert, Haus                  1.272 M     180 M      1.452 M
 
@@ -1457,10 +1458,10 @@ wieder ab.
 
  Unter 300        Neu         50 M        9.000 M
 
-
-
                                                                                                     26 / 260
  Lebenswerk      Stufe          Am Tag    Im Jahr höchstens
+
+
 
  Ab 300          Etabliert      65 M      11.700 M
 
@@ -1511,11 +1512,14 @@ Tour (P36). Man stellt das einmal für alle Führungen ein und kann es bei jeder
 
  Stufe 5, etwa das Matterhorn                     12 %         Rund 8              Etabliert
 
- Stufe 6, lange Grate oder die Nose mit Haken     3%           Rund 2              Gut
-
 
                                                                                                 27 / 260
-Schwerer als Stufe 6 wird nie geführt, denn mehr schafft ein Hobbykletterer auch am Seil nicht. Kunden
+ Schwere der Führung                                 Anteil      Bei 65 Touren im      Ab welcher Stufe
+                                                                 Jahr                  als Bergführer
+
+ Stufe 6, lange Grate oder die Nose mit Haken        3%          Rund 2                Gut
+
+Schwerer als Stufe 6 wird nie geführt, denn mehr schafft ein Hobbykletterer auch am Seil nicht. Kunden
 dürfen sich an Haken und Seil hochziehen, und danach richtet sich die Stufe. Sucht jemand einen
 bezahlten Partner für die Eiger-Nordwand, ist er eine feste Figur und schickt eine normale Einladung mit
 Bezahlung (P84).
@@ -1533,16 +1537,16 @@ Eine Prüfung für alle Kredite (P138). Die Bank leiht höchstens den Lohn-Teil 
 man das Geld nimmt, ist egal. Beim Lohn-Teil dürfen alle Raten zusammen höchstens ein Viertel vom
 Monatslohn sein. Raten für den Besitz-Teil zählen dabei nicht mit.
 
- Laufzeit                                Zinsen     Mit 600 M Lohn               Mit 1.200 M Lohn
-                                                    höchstens                    höchstens
+ Laufzeit                                Zinsen     Mit 600 M Lohn             Mit 1.200 M Lohn
+                                                    höchstens                  höchstens
 
- 1 Jahr                                  6%         1.700 M                      3.500 M
+ 1 Jahr                                  6%         1.700 M                    3.500 M
 
- 3 Jahre                                 8%         4.800 M                      9.600 M
+ 3 Jahre                                 8%         4.800 M                    9.600 M
 
- 5 Jahre                                 10 %       7.100 M                      14.100 M
+ 5 Jahre                                 10 %       7.100 M                    14.100 M
 
- 25 Jahre, nur mit eigener Wohnung       5%         25.700 M                     51.300 M
+ 25 Jahre, nur mit eigener Wohnung       5%         25.700 M                   51.300 M
  oder Haus als Sicherheit
 
 Was als Monatslohn zählt. Alle Einnahmen der letzten 12 Monate, geteilt durch 12, also Arbeit, Saison,
@@ -1551,28 +1555,26 @@ Anteil nach seinem Ruhm dazu, weil er mit seinem Namen immer etwas verdienen kö
 Vorschuss zählt erst, wenn das Buch abgegeben ist. Nicht mit zählen geliehenes Geld, der Verkauf von
 Auto oder Wohnung und Expeditionsgeld von Geldgebern.
 
- Ruhm                                      Promi-Anteil im Monat           So viel mehr Kredit auf 5 Jahre
+ Ruhm                                      Promi-Anteil im Monat          So viel mehr Kredit auf 5 Jahre
 
- Unter 300                                 Nichts                          Nichts
+ Unter 300                                 Nichts                         Nichts
 
- Ab 300, im ganzen Land bekannt            400 M                           4.700 M
+ Ab 300, im ganzen Land bekannt            400 M                          4.700 M
 
- Ab 2.000, weltweit bekannt                3.000 M                         35.300 M
+ Ab 2.000, weltweit bekannt                3.000 M                        35.300 M
 
- Ab 5.000, Legende                         4.500 M                         52.900 M
+ Ab 5.000, Legende                         4.500 M                        52.900 M
 
 Die Beträge sind Startwerte. Sie liegen bei dem, was Werbung und Vorträge auch ohne neue Tour
 einbringen, oder darunter (P162). Mit Ruhm 300 sind das rund 420 M im Monat.
 
-Was als Besitz zählt. Immer minus das, was darauf noch offen ist.
 
- Besitz                     Zählt mit                         Längste Laufzeit
+                                                                                                     28 / 260
+Was als Besitz zählt. Immer minus das, was darauf noch offen ist.
 
- Wohnung oder Haus          80 % vom Kaufpreis                25 Jahre
+ Besitz                     Zählt mit                       Längste Laufzeit
 
-
-                                                                                                      28 / 260
- Besitz                     Zählt mit                       Längste Laufzeit
+ Wohnung oder Haus          80 % vom Kaufpreis              25 Jahre
 
  Auto oder Motorrad         Die Hälfte vom Kaufpreis        5 Jahre
 
@@ -1594,21 +1596,21 @@ Wo man mit Kindheit startet (P81). Man beginnt irgendwo in den Alpen, in den Roc
 Kalifornien. Das Gerüst ist überall gleich, nur die Touren sind alpin oder Big Wall (P188). Wer ohne
 Kindheit startet, kann jedes Land nehmen (P186). Herkunft gibt keine Bonuspunkte.
 
- Start                      Wohnort zur Wahl                                         Fassung
+ Start                      Wohnort zur Wahl                                        Fassung
 
- Bayern                     Berchtesgaden, Garmisch, München, Nürnberg               Alpin
+ Bayern                     Berchtesgaden, Garmisch, München, Nürnberg              Alpin
 
- Österreich                 Innsbruck, Salzburg, Kufstein, Wien                      Alpin
+ Österreich                 Innsbruck, Salzburg, Kufstein, Wien                     Alpin
 
- Schweiz                    Grindelwald, Zermatt, Zürich                             Alpin
+ Schweiz                    Grindelwald, Zermatt, Zürich                            Alpin
 
- Norditalien                Bozen, Cortina, Lecco, Turin                             Alpin
+ Norditalien                Bozen, Cortina, Lecco, Turin                            Alpin
 
- Französische Alpen         Chamonix, Grenoble                                       Alpin
+ Französische Alpen         Chamonix, Grenoble                                      Alpin
 
- Rockies                    Denver                                                   Alpin
+ Rockies                    Denver                                                  Alpin
 
- Kalifornien                Los Angeles, San Francisco, Bishop                       Big Wall
+ Kalifornien                Los Angeles, San Francisco, Bishop                      Big Wall
 
 Berge, Verein und Namen kommen immer aus der eigenen Gegend.
 
@@ -1621,14 +1623,15 @@ neue Kletterer auch.
 
  Land                          Jedes der 35 Länder
 
- Wohnort                       Jede Stadt und jede Bergregion, die es für das Land
-                               gibt (P82)
-
- Können mit 18 und 19          14, 20 oder 30 Punkte
 
 
                                                                                                        29 / 260
  Was                            Regel
+
+ Wohnort                        Jede Stadt und jede Bergregion, die es für das Land
+                                gibt (P82)
+
+ Können mit 18 und 19           14, 20 oder 30 Punkte
 
  Können von 20 bis 23           20, 30, 40 oder 50 Punkte
 
@@ -1677,14 +1680,12 @@ Hat ein Land keine seltene Bergregion, kommt deren Anteil zu den häufigen.
  Frankreich, Italien, Spanien                         Paris, Grenoble, Lyon. Mailand, Turin, Bozen, Lecco.
                                                       Madrid, Barcelona, Bilbao
 
- Großbritannien, Norwegen, Schweden                   London, Manchester, Sheffield, Glasgow. Oslo,
-                                                      Bergen. Stockholm
-
-
-
 
                                                                                                       30 / 260
  Land                                             Städte
+
+ Großbritannien, Norwegen, Schweden               London, Manchester, Sheffield, Glasgow. Oslo,
+                                                  Bergen. Stockholm
 
  Polen, Tschechien, Slowakei, Slowenien           Krakau, Warschau. Prag, Brünn. Bratislava, Poprad.
                                                   Ljubljana
@@ -1737,8 +1738,6 @@ den Jahren ändern kann.
  USA, Schweiz                         Reich      Reich      Reich     Reich      Reich      Reich
 
  Norwegen                             Normal     Normal     Normal    Normal     Reich      Reich
-
-
 
 
                                                                                                   31 / 260
@@ -14195,24 +14194,24 @@ besprochen ist, gilt es.
                                                                                                    253 / 260
 Angefangen
 
- Nr.    Thema     Was zu tun ist                                           Gehört dazu
+ Nr.    Thema     Was zu tun ist                                          Gehört dazu
 
- 6.1    Ansicht   Wie die Felder am 3D-Berg aussehen und was man           P24, P106
+ 6.1    Ansicht   Wie die Felder am 3D-Berg aussehen und was man          P24, P106
                   wann davon sieht
 
  6.2    Ansicht   Der Rest der Oberfläche, die fünf Hauptseiten
                   stehen schon
 
- 6.3    Ansicht   Gesichter der Kletterer                                  L42
+ 6.3    Ansicht   Gesichter der Kletterer                                 L42
 
 Ganz offen
 
- Nr.    Thema                      Was zu tun ist                                         Gehört dazu
+ Nr.    Thema                      Was zu tun ist                                        Gehört dazu
 
- 9.1    Entscheidungen fürs        Wie Eigenschaften und Vorlieben verteilt sind und      L21 bis L23,
-        Leben                      ob es daneben eine eigene Haltung braucht              L25
+ 9.1    Entscheidungen fürs        Wie Eigenschaften und Vorlieben verteilt sind und     L21 bis L23,
+        Leben                      ob es daneben eine eigene Haltung braucht             L25
 
- 9.2    Entscheidungen fürs        Die Rechnung dahinter, also nächstes Projekt, Job,     P145, L24
+ 9.2    Entscheidungen fürs        Die Rechnung dahinter, also nächstes Projekt, Job,    P145, L24
         Leben                      Urlaub, Geld, Ausrüstung, Training, Einladungen,
                                    Verträge, aufhören oder zurückkommen, wem man
                                    wie viel über einen Berg erzählt und was es
@@ -14234,19 +14233,19 @@ Ganz offen
                                    Ebenso, ob der Partner bei gefährlichen Touren zu
                                    einem hält oder streitet, und wann sich jemand
                                    trennt (P202). Dazu, wann und warum jemand
-                                   umzieht und ob der Partner mitkommt (P205). Wer
-                                   ängstlich und vorsichtig ist, hat mit fast allem ein
-                                   Problem
+                                   umzieht und ob der Partner mitkommt (P205), auch
+                                   auf den Campingplatz. Wer ängstlich und vorsichtig
+                                   ist, hat mit fast allem ein Problem
 
- 9.3    Entscheidungen fürs        Wie Vereine, Staaten und große Leiter entscheiden,     P133, P147
+ 9.3    Entscheidungen fürs        Wie Vereine, Staaten und große Leiter entscheiden,    P133, P147
         Leben                      wann ein Verein seinen Organisator austauscht und
                                    wann ein Kletterer selbst einer wird
 
- 9.4    Entscheidungen fürs        Klettern ohne Genehmigung und was es kostet,           L41
+ 9.4    Entscheidungen fürs        Klettern ohne Genehmigung und was es kostet,          L41
         Leben                      erwischt zu werden
 
 
-                                                                                                254 / 260
+                                                                                               254 / 260
  Nr.     Thema                     Was zu tun ist                                          Gehört dazu
 
  9.5     Entscheidungen fürs       Nachtrag zum Zusammenschließen am Berg, sobald          P170
