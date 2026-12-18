@@ -71,3 +71,115 @@ if __name__=='__main__':
     for w in(7,21,42):
         r=random.Random(1);R=[plan(5,'Everest',0,0,0,r,False,w) for _ in range(N)]
         print('  %d Tage: krank beim Gipfelgang %2.0f %%'%(w,100*sum(x[3]>=46 for x in R)/N))
+
+def stufen(h,ziel,naechte,pause,runden,r,arzt=True):
+    """Ablauf aus P173: jede Runde ein Lager höher, oben naechte Nächte, dann ins Basislager. Auf dem Weg je Lager eine Nacht.
+    Wer Stufe 2 erreicht, bricht die Runde ab und wiederholt das Lager."""
+    bl,L,_=LAGER[ziel];p=anmarsch(h,r,bl);t=0;i=0;ab=0;n=0
+    while i<runden and n<12:
+        n+=1;ok=True
+        for x in L[:i]+[L[i]]*naechte:
+            p.tag(x);t+=1
+            if arzt and p.k>=24:ok=False;ab+=1;break
+        for _ in range(pause):p.tag(bl);t+=1
+        while p.k>=10:p.tag(bl);t+=1
+        if ok:i+=1
+    vor=p.max;a=p.a;de=p.deckel;p.max=0
+    for x in L+[L[-1],bl]:p.tag(x);t+=1
+    return t-len(L)-2,ab,vor,p.max,a,de
+if __name__=='__main__':
+    print('\nP173, Lager für Lager. Everest mit Lagern auf 6.065, 6.400, 7.200, 7.900 m')
+    for h in(3,4,5,6,8):
+        for na in(1,2):
+            for ru in(1,2,3):
+                r=random.Random(1);R=[stufen(h,'Everest',na,3,ru,r) for _ in range(N)];m=lambda i:sum(x[i] for x in R)/N
+                print('  Höhe %d, %d Nächte, bis Lager %d: %4.1f Tage, abgebrochen %.1f, krank beim Anpassen %2.0f %%, beim Gipfelgang leicht %2.0f %% ernst %2.0f %%, angepasst %.0f m, Obergrenze %3.0f'%(h,na,ru,m(0),m(1),100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N,m(4),m(5)))
+
+def ablauf(h,ziel,folge,naechte,r,gipfel,warm=0,pause=3):
+    """folge: Lagernummer je Runde. gipfel: Schlafhöhen beim Gipfelgang. warm: Nächte vorher an einem anderen Berg auf 6.000 m."""
+    bl,L,_=LAGER[ziel];p=anmarsch(h,r,bl);t=0
+    for _ in range(warm):p.tag(6000)
+    for i in folge:
+        for x in L[:i]+[L[i]]*naechte:
+            p.tag(x);t+=1
+            if p.k>=24:break
+        for _ in range(pause):p.tag(bl);t+=1
+        while p.k>=10:p.tag(bl);t+=1
+    vor=p.max;p.max=0
+    for x in gipfel+[bl]:p.tag(x);t+=1
+    return t-len(gipfel)-1,0,vor,p.max,p.a,p.deckel
+if __name__=='__main__':
+    def z(name,h,*a,**k):
+        r=random.Random(1);R=[ablauf(h,*a[:3],r,*a[3:],**k) for _ in range(N)]
+        print('  Höhe %d %-44s %4.1f Tage, krank beim Anpassen %2.0f %%, beim Gipfelgang leicht %2.0f %% ernst %2.0f %%, Ödemgefahr (ab 72) %2.0f %%'%(h,name,sum(x[0] for x in R)/N,100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N,100*sum(x[3]>=72 for x in R)/N))
+    G=LAGER['Everest'][1]+[7900]
+    print('\nSchwächere brauchen mehr Runden, das letzte Lager wird wiederholt')
+    for h in(3,4):
+        for f in([0,1,2],[0,1,2,2],[0,1,1,2,2],[0,0,1,1,2,2]):z('Runden '+'-'.join(str(i+1) for i in f)+', 2 Nächte',h,'Everest',f,2,G)
+    print('7.000er, Runden bis vorletztes Lager')
+    for h in(3,5,8):
+        for f in([0],[0,1]):
+            for na in(1,2):z('Runden bis %d, %d Nächte'%(f[-1]+1,na),h,'7.000er',f,na,LAGER['7.000er'][1]+[6600])
+    print('6.000er ohne Runde')
+    for h in(1,3,5):z('keine Runde',h,'6.000er',[],1,LAGER['6.000er'][1]+[5100])
+    print('Sprint am Everest: normale Runden oder keine, dann mit wenigen Nächten hoch und runter')
+    for h in(5,6,8,10):
+        z('ohne Runde, 4 Lager',h,'Everest',[],1,G)
+        z('ohne Runde, 2 Nächte',h,'Everest',[],1,[6400,7900])
+        z('ohne Runde, 1 Nacht auf 7.900',h,'Everest',[],1,[7900])
+        z('bis Lager 2, 1 Nacht auf 7.900',h,'Everest',[0,1],1,[7900])
+        z('bis Lager 3, 1 Nacht auf 7.900',h,'Everest',[0,1,2],2,[7900])
+
+# Echte Programme, Nacht für Nacht. Quellen: Pugh und Ward 1957 (Alpine Journal), IMG Everest 2024, Global Summit Guide Gasherbrum I
+def anm(bis,tage):return [2800+(bis-2800)*min(1,(i+1)/(tage-1)) for i in range(tage)]
+ECHT={
+ 'Everest 1953 (Hunt)':(anm(4000,16)+([5500]*3+[4000]*3)*3+[5000,5460]+([5460]*2+[5900,6200,6460]+[5460]*2)*4+[5000]*3+[5460,6200,6460],[7000,7300,7900,8500,7900]),
+ 'Everest 2024 (IMG)':(anm(5364,10)+[5364]*3+[4900,5300]+[5364]*5+[6065]*2+[6400]*2+[6065]+[5364]*5+[6400]*2+[7200,6400]+[5364]*5,[6400,6400,7200,7900,7900]),
+ 'Gasherbrum I, drei Runden':(anm(5000,10)+[5000]*3+[5900]+[5000]*3+[5900,6400,6400]+[5000]*4+[5900,6400,7100]+[5000]*6,[5900,6400,7100,7100]),
+ 'Everest, nur Basislager':(anm(5364,14)+[5364]*21,[6065,6400,7200,7900,7900]),
+}
+def echt(h,vor,gipfel,r,o2):
+    p=P(h,2500,r)
+    for x in vor:p.tag(x)
+    a=p.a;v=p.max;p.max=0
+    for x in gipfel:
+        if o2 and x>=7000:          # Flasche: Lücke zählt über 6.000 m nur halb (P64)
+            g=p.g;d=x-p.a;dk=45*(d/2*g-zw(STUECK,h))/1000;p.k=min(100,max(0,p.k+max(-40,dk)));p.max=max(p.max,p.k)
+        else:p.tag(x)
+    return v,p.max,a,p.deckel
+if __name__=='__main__':
+    print('\nEchte Programme mit unseren Regeln')
+    for n,(v,g) in ECHT.items():
+        for o2 in(False,True):
+            for h in(3,4,5,6,8):
+                r=random.Random(1);R=[echt(h,v,g,r,o2) for _ in range(N)]
+                print('  %-26s %-12s Höhe %d, %d Tage vorher, angepasst %.0f m, beim Anpassen ernst %2.0f %%, beim Gipfelgang leicht %2.0f %% ernst %2.0f %%, Obergrenze %3.0f'%(n,'mit Flasche' if o2 else 'ohne',h,len(v),sum(x[2] for x in R)/N,100*sum(x[0]>=46 for x in R)/N,100*sum(24<=x[1]<46 for x in R)/N,100*sum(x[1]>=46 for x in R)/N,sum(x[3] for x in R)/N))
+
+def p173(h,ziel,extra,r,gipfel):
+    """Regel P173: Runde 1 bis Lager 1 (2 Nächte), Runde 2 bis Lager 2 (2 Nächte), Runde 3 bis Lager 3 (1 Nacht), nicht über 7.300 m,
+    nie ins letzte Lager. Pausen unten 3, 4, 5 Tage. Kopfweh: runter und Runde wiederholen. extra: letzte Runde so oft zusätzlich."""
+    bl,L,_=LAGER[ziel];p=anmarsch(h,r,bl);t=0;ziele=[i for i,x in enumerate(L[:-1]) if x<=7300]
+    plan=[(i,[2,2,1][min(i,2)]) for i in ziele]+[(ziele[-1],1)]*extra if ziele else []
+    i=0;wdh=0
+    while i<len(plan) and t<90:
+        k,na=plan[i];ok=True
+        for x in L[:k]+[L[k]]*na:
+            p.tag(x);t+=1
+            if p.k>=24:ok=False;break
+        for _ in range([3,4,5][min(k,2)]):p.tag(bl);t+=1
+        while p.k>=10:p.tag(bl);t+=1
+        if ok:i+=1
+        else:
+            wdh+=1
+            if wdh>4:i+=1
+    v=p.max;p.max=0;a=p.a
+    for x in gipfel:p.tag(x)
+    return t,wdh,v,p.max,a,p.deckel
+if __name__=='__main__':
+    print('\nRegel P173 (ohne Flasche)')
+    for z in LAGER:
+        L=LAGER[z][1]
+        for h in(3,4,5,6,8):
+            for e in(0,1,2):
+                r=random.Random(1);R=[p173(h,z,e,r,L+[L[-1]]) for _ in range(N)]
+                print('  %-8s Höhe %d, %d Zusatzrunden: %4.1f Tage, wiederholt %.1f, beim Anpassen ernst %2.0f %%, Gipfelgang leicht %2.0f %% ernst %2.0f %%'%(z,h,e,sum(x[0] for x in R)/N,sum(x[1] for x in R)/N,100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N))
