@@ -1,17 +1,61 @@
 {
   "quelle": "P200, Startwerte",
   "stufen": [
-    {"ab": 7, "was": "leichte Wanderung", "kinder_je_erwachsenem": 3},
-    {"ab": 9, "was": "Klettergarten, Seil und Sichern", "kinder_je_erwachsenem": 3},
-    {"ab": 12, "was": "Wand mit mehreren Seillängen", "kinder_je_erwachsenem": 2},
-    {"ab": 13, "was": "Eistour", "kinder_je_erwachsenem": 2},
-    {"ab": 15, "was": "hohe Tour", "kinder_je_erwachsenem": 2}
+    {
+      "ab": 7,
+      "was": "leichte Wanderung",
+      "kinder_je_erwachsenem": 3
+    },
+    {
+      "ab": 9,
+      "was": "Klettergarten, Seil und Sichern",
+      "kinder_je_erwachsenem": 3
+    },
+    {
+      "ab": 12,
+      "was": "Wand mit mehreren Seillängen",
+      "kinder_je_erwachsenem": 2
+    },
+    {
+      "ab": 13,
+      "was": "Eistour",
+      "kinder_je_erwachsenem": 2
+    },
+    {
+      "ab": 15,
+      "was": "hohe Tour",
+      "kinder_je_erwachsenem": 2
+    }
   ],
   "keine_unfaelle_bis": 15,
-  "passt": ["Abenteuerlustig", "Furchtlos", "Ehrgeizig", "Wetteifernd", "Widerstandsfähig", "Unabhängig"],
-  "passt_nicht": ["Ängstlich", "Neigt zu Panik", "Leicht entmutigt", "Ohne Ehrgeiz"],
-  "chance_mit_18": {"grund": 0.05, "je_stufe": 0.08, "je_passende_eigenschaft": 0.15, "passende_hoechstens": 2, "je_unpassende_eigenschaft": -0.25, "gezwungen_je_tour": -0.1, "hoechstens": 0.9},
+  "passt": [
+    "Abenteuerlustig",
+    "Furchtlos",
+    "Ehrgeizig",
+    "Wetteifernd",
+    "Widerstandsfähig",
+    "Unabhängig"
+  ],
+  "passt_nicht": [
+    "Ängstlich",
+    "Neigt zu Panik",
+    "Leicht entmutigt",
+    "Ohne Ehrgeiz"
+  ],
+  "chance_mit_18": {
+    "grund": 0.02,
+    "je_stufe": 0.08,
+    "je_stufe_und_passender_eigenschaft": 0.03,
+    "passende_hoechstens": 2,
+    "je_stufe_und_unpassender_eigenschaft": -0.05,
+    "gezwungen_je_tour": -0.1,
+    "mindestens": 0
+  },
   "niedriges_talent": "klettert höchstens als Hobby und wird keine feste Kletterfigur",
   "gezwungen_sympathie": -5,
-  "koennen_mit_18": {"unter_3_stufen": "Wenig", "ab_3_stufen": "Normal", "alle_5_und_15_weitere_touren": "Alles fürs Klettern"}
+  "koennen_mit_18": {
+    "unter_3_stufen": "Wenig",
+    "ab_3_stufen": "Normal",
+    "alle_5_und_15_weitere_touren": "Alles fürs Klettern"
+  }
 }

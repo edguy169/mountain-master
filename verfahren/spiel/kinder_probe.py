@@ -3,8 +3,8 @@ import json,pathlib
 D=json.loads((pathlib.Path(__file__).parents[2]/'daten/kinder_klettern.json').read_text());C=D['chance_mit_18']
 def chance(stufen,passend,unpassend=0,gezwungen=0,talent='Normal'):
     if talent=='Niedrig':return 0
-    p=C['grund']+C['je_stufe']*stufen+C['je_passende_eigenschaft']*min(passend,C['passende_hoechstens'])+C['je_unpassende_eigenschaft']*unpassend+C['gezwungen_je_tour']*gezwungen
-    return round(min(C['hoechstens'],max(0,p)),2)
+    je=max(0,C['je_stufe']+C['je_stufe_und_passender_eigenschaft']*min(passend,C['passende_hoechstens'])+C['je_stufe_und_unpassender_eigenschaft']*unpassend)
+    return round(max(0,C['grund']+je*stufen+C['gezwungen_je_tour']*gezwungen),2)
 def naechste_stufe(geschafft,alter):
     """Stufen gehen nur der Reihe nach, jede ab ihrem Alter."""
     return geschafft if geschafft<len(D['stufen']) and alter>=D['stufen'][geschafft]['ab'] else None
