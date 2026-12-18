@@ -243,7 +243,7 @@
    "risiko": 0.3,
    "nerven": 0.2
   },
-  "rueckzug": {
+  "planen":{"orientierung":0.4,"risiko":0.4,"ueberleben":0.2},"rueckzug": {
    "risiko": 0.5,
    "ueberleben": 0.3,
    "ausdauer": 0.2

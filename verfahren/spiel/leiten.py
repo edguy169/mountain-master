@@ -1,6 +1,6 @@
 # Leiten einer Expedition (P175, P176, P177, P178, P180, P181). Baut auf entscheiden.py (P170), krise.py (P178) und karte.py (P179) auf.
 # Gewürfelt wird nur, wo jemand etwas bemerken muss. Sonst gibt die Lage die Antwort.
-import json,os,math
+import json,os,math,copy
 import entscheiden as E, krise as KR
 Z=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/leiten.json'),encoding='utf8'))
 def nach_stufe(tab,x):return next(v for g,v in tab if x>=g)
@@ -167,3 +167,33 @@ def abbauen(leiter,lager,tage,leute):
             tage-=t;m=min(kg,T['kg_je_person']*len(fit));holt.append((n,m));kg-=m
         if kg>0:bleibt.append((n,kg))
     return holt,bleibt
+
+# ---------- Gruppen ohne Chef (P182)
+def _gewicht(p,gruppe):
+    an=[o for o in gruppe if o is not p];return 10*p.k['fuehrung']+(sum(o.v(p) for o in an)/len(an) if an else 50)
+def wer_plant(gruppe,idee,hat_lust=True):
+    """Wer die Tour vorgeschlagen hat, macht den Plan. Kann oder will er nicht, der mit der besten Führung."""
+    if hat_lust and idee.k['fuehrung']>=Z['ohne_chef']['fuehrung_mindestens'] and 'verantwortungslos' not in idee.eig:return idee
+    return max(gruppe,key=lambda p:p.k['fuehrung'])
+def anfuehrer(gruppe):
+    """Ab vier Leuten, wenn einer deutlich vorne liegt. Er bekommt am Berg die 7 Punkte aus P170."""
+    T=Z['ohne_chef']
+    if len(gruppe)<T['anfuehrer_ab_leuten']:return None
+    r=sorted(gruppe,key=lambda p:-_gewicht(p,gruppe));return r[0] if _gewicht(r[0],gruppe)-_gewicht(r[1],gruppe)>=T['anfuehrer_vorsprung'] else None
+def plan_einigen(gruppe,plaene,planer,grenzen):
+    """plaene: Name -> Liste von Möglichkeiten, der erste ist der Plan, dahinter Änderungen. Gibt (Nummer, wer mitkommt, wer absagt).
+    Anders als am Berg zählt nicht das Schnellste, sondern was am nächsten an der Idee bleibt."""
+    def ordnen(l):
+        r=[copy.copy(m) for m in l]
+        for i,m in enumerate(r):m.stunden=i
+        return r
+    plaene={n:ordnen(l) for n,l in plaene.items()}
+    e=E.gruppe_entscheidet(gruppe,plaene,grenzen,'planen',fuehrer=planer,art='freunde');ab=[p.name for p in gruppe if e['haltung'][p.name] in('weigert sich',)]
+    return e['plan'],[p.name for p in gruppe if p.name not in ab],ab
+def aufgaben_verteilen(gruppe):
+    """Route, Wetter und Packen, jeder was er am besten kann. Zu zweit macht man alles zusammen."""
+    if len(gruppe)<=2:return {a:[p.name for p in gruppe] for a in('Route','Wetter','Packen')}
+    R={};frei=list(gruppe)
+    for a,k in(('Route','orientierung'),('Wetter','risiko'),('Packen','ueberleben')):
+        p=max(frei or gruppe,key=lambda p:p.k[k]);R[a]=[p.name];frei=[x for x in frei if x is not p]
+    return R

@@ -20,4 +20,6 @@
 "zweites_ziel":{"energie_grenze_ab":70,"mindestens":2},
 "aussteigen":{"nicht_mit_ihm_hoch":40,"bleibt_unten":30,"geht_heim":20},
 "heimgehen":{"allein_tage":2,"allein_tage_erfahren":4,"erfahren_ueberleben":6},
+"ohne_chef":{"fuehrung_mindestens":3,"anfuehrer_ab_leuten":4,"anfuehrer_vorsprung":15},
+"spieler_stufen":{"uhrzeit_schritt_stunden":1,"reserve":["knapp","normal","mit Spielraum"],"lager":["wenige","normal","viele"]},
 "abbau":{"ziel":"normal","energie_ab":50,"kg_je_person":15}}
