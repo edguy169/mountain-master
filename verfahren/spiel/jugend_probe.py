@@ -1,14 +1,6 @@
 # Rechnet die Jugend (P188) mit den normalen Lernregeln (P55, P56) und dem normalen Training (P77) durch.
 import json,os
 D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/kindheit.json'),encoding='utf8'))
-G=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/lernen_grenzen.json'),encoding='utf8'))
-def hoechster_wert(haerteste):
-    """So weit kommen Fels und Eis (P189). Wer nie etwas Schweres geschafft hat, bleibt stehen."""
-    w=G['frei_bis_wert']
-    for ziel in range(w+1,11):
-        if haerteste>=G['fuer_wert_geklettert'][str(ziel)]:w=ziel
-        else:break
-    return 10 if w==10 else w
 NOETIG={1:45,2:60,3:80,4:110,5:155,6:300,7:600,8:700,9:850}
 SATZ=dict(fels=.8,eis=1.2,ausdauer=.3,kraft=.3,ueberleben=1,orientierung=.4,risiko=.4,nerven=.45)
 TALENT=dict(niedrig=.72,normal=1,gut=1.22,elite=1.46,aussergewoehnlich=1.72)
@@ -22,7 +14,6 @@ def tour(t,a,sw):
 def jugend(art,talent,bis=18,haupt=('fels','nerven')):
     """Alle Werte mit dem Alter bis. Höhe und Führung fehlen, sie zählen zusammen 3 Punkte."""
     e=D['beispiele'][art];S={k:1. for k in SATZ};v_=D['von_selbst'];m=D['mentor_touren_im_jahr']
-    hart=0
     for a in range(7,bis):
         if a<13:t=(v_['tage_7_bis_10'] if a<11 else v_['tage_11_bis_12'])+(m['9_bis_12'] if a>=9 else 0);J=tour(t,a,2 if a<9 else 3);tr=0
         else:
@@ -36,8 +27,6 @@ def jugend(art,talent,bis=18,haupt=('fels','nerven')):
                 if tr and k in TEILE and v<DAHEIM[k]:p+=tr/20*TRAINING*TEILE[k]
                 if v>=D['frueh_gut']['voll_bis_wert'][talent]:f*=D['frueh_gut']['darueber_mal']
                 S[k]=min(10,v+p*f/NOETIG[int(v)])
-                if k in G['gilt_fuer']:S[k]=min(S[k],hoechster_wert(max(hart,s)))
-            hart=max(hart,e['schwere'] if a>=15 else 4)
     return S
 def punkte(S):return 3+sum(KOSTEN[int(v)] for v in S.values())
 if __name__=='__main__':
@@ -49,5 +38,4 @@ if __name__=='__main__':
     m=jugend('alles','aussergewoehnlich')                      # Vorbild ist Reinhold Falkner mit 18, Fels 7 und 50 Punkte
     assert 7<=m['fels']<8 and 42<=punkte(m)<=52
     for t in('niedrig','normal','gut','elite'):assert jugend('alles',t)['fels']<6.5 and punkte(jugend('alles',t))<punkte(m)
-    assert [hoechster_wert(x) for x in(4,5,6,7,8)]==[6,6,7,8,10]          # nie über 5 geklettert heißt höchstens 6
     assert punkte(jugend('wenig','normal'))<=22
