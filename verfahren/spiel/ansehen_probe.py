@@ -6,7 +6,7 @@ def summe(l):return sum(x*.95**i for i,x in enumerate(sorted(l,reverse=True)))
 def w(stelle,hoehe,gefahr,gescheitert,mal=1,preis=0,berg=100):return berg*MAL[stelle+hoehe+gefahr+gescheitert]*mal+preis
 N53=w(4,2,2,1,5*2,5000); N62=w(5,2,2,0,3*1.75); N70=w(6,2,2,1,3*1.5)          # Nanga Parbat
 LEUTE={                                                                    # nur Touren, auf denen sie oben waren, aber nicht Chef
- 'Lachenal, Annapurna 1950':[w(4,2,2,0,5*2,15000)],
+ 'Lachenal, Annapurna 1950':[w(4,2,2,0,5*2,5000+10000)],
  'Lacedelli, K2 1954':[w(5,1,2,1,5,15000)],
  'Löw und Mannhardt, Nanga Parbat 1962':[N62],
  'Kuen und Scholz, Nanga Parbat 1970':[N70],
@@ -22,7 +22,7 @@ def hoechster_punkt(voll,hoehe_anteil,bisher):
     return voll*.03 if bisher is not None else 0
 if __name__=='__main__':
     for a in(.5,.25):print('Herrligkoffer mit %d %%: Anfang 1963 %d, nach 1970 %d'%(a*100,summe([N53*a,N62*a]),summe([N53*a,N62*a,N70*a])))
-    print('Buhl 1953',N53*ANTEIL['chef_gipfelteam'],'| Herzog 1950',w(4,2,2,0,5*2,15000),'| Hilliard und Norbu 1953 je',w(4,2,1,0,5,40000)*.8)
+    print('Buhl 1953',N53*ANTEIL['chef_gipfelteam'],'| Herzog 1950',w(4,2,2,0,5*2,5000+10000),'| Hilliard und Norbu 1953 je',w(4,2,1,0,5,40000)*.8)
     # P212: Der Everest 1953 bleibt die größte einzelne Leistung, erst alle 14 sind mehr
     e=w(4,2,1,0,5,40000)*.8;assert 26050<e and 26500<e<47575
     for n,l in LEUTE.items():print('%-46s voll %6d | 60 %% %6d | 40 %% %6d | 30 %% %6d'%(n,summe(l),*[summe(l)*a for a in(.6,.4,.3)]))
