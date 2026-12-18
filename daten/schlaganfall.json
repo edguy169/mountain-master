@@ -1,0 +1,14 @@
+{
+ "quelle": "P210, Startwerte",
+ "gilt_fuer": "Jeder, der schon einmal einen Schlaganfall hatte",
+ "ab_m": 4300,
+ "chance_je_tag_bei_ab_m": 0.005,
+ "verdoppelt_je_m": 1000,
+ "formel": "0.005 * 2 ** ((hoehe - 4300) / 1000), darunter 0",
+ "hilft_nicht": [
+  "Fähigkeit Höhe",
+  "Anpassung an die Höhe"
+ ],
+ "wirkung_am_berg": "Wie ein schweres Hirnödem",
+ "bleibt": "Für immer"
+}

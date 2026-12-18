@@ -2088,23 +2088,23 @@
    "home_class": "COMMON",
    "job_id": "FORESTRY",
    "starting_qualifications": [],
-   "skill_budget_id": "ELITE",
+   "skill_budget_id": "WORLD_CLASS",
    "skill_distribution_profile_id": "EXPEDITION_LEADER",
    "talent_level_id": "ELITE",
    "talent_template_id": "EXPEDITION_LEADER",
    "skills": {
-    "rock_climbing": 4,
+    "rock_climbing": 5,
     "ice_climbing": 6,
     "endurance": 5,
     "strength": 5,
-    "altitude": 2,
-    "survival": 6,
-    "navigation": 6,
+    "altitude": 8,
+    "survival": 7,
+    "navigation": 7,
     "risk_assessment": 8,
-    "mental": 7,
+    "mental": 8,
     "leadership": 9
    },
-   "skill_budget_weighted_cost": 65,
+   "skill_budget_weighted_cost": 80,
    "personality_trait_ids": [
     "NATURAL_LEADER",
     "DECISIVE",
@@ -2113,7 +2113,7 @@
     "RESPONSIBLE"
    ],
    "physical_trait_ids": [
-    "SLOW_RECOVERY"
+    "DEEP_RESERVES"
    ],
    "positive_preference_ids": [
     "FIRST_ASCENTS",
@@ -2131,7 +2131,14 @@
    "stelle_1963": {
     "art": "frei, zusätzlich",
     "land": "Neuseeland"
-   }
+   },
+   "vorgeschichte": [
+    {
+     "was": "Schlaganfall",
+     "jahr": 1961,
+     "regel": "P210"
+    }
+   ]
   },
   {
    "id": 131,
