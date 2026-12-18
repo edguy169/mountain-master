@@ -67,7 +67,6 @@
   "alter": 16,
   "einladung_ab": 18,
   "zweite_chance_mit": 17,
-  "ansehen_mindestens": 300,
   "fels_oder_eis_mindestens": 5,
   "anlass": "sein Partner ist krank",
   "pruefung": {
@@ -114,7 +113,14 @@
   ],
   "treffpunkt_ausnahme": {
    "Vittorio Bernaschi": "Courmayeur"
-  }
+  },
+  "bonus": {
+   "einzelne_leistung_ab_wert": 100,
+   "sympathie": 9,
+   "extra_satz": true,
+   "ersetzt_koennen": false
+  },
+  "freund": "wird einzeln mit denselben Regeln geprüft, kann auch sein Schüler werden"
  },
  "beispiele": {
   "wenig": {
@@ -265,7 +271,8 @@
   {
    "alter": 16,
    "mit": [
-    "mentor_1"
+    "mentor_1",
+    "freund"
    ],
    "gelernt": [],
    "dabei": "mentor_2 wird getroffen",
@@ -281,7 +288,8 @@
    "gelernt": [
     "mehrere Tage planen",
     "Gewöhnen planen"
-   ]
+   ],
+   "freund_nur_wenn": "Prüfung mit 16 auch geschafft"
   }
  ],
  "einladungen_ab": 18,
