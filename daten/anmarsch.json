@@ -1,0 +1,3736 @@
+{
+ "_hinweis": "Anmarsch je Basislager (P74, P171). Gehtage sind reine Gehtage mit Trägern. Alles, was hier nicht steht, ist in höchstens einem Tag von der Straße erreichbar und gehört zur Tour. Luftlinie dient nur zur Kontrolle.",
+ "basislager": [
+  {
+   "massiv": 1,
+   "basislager": "Everest Süd",
+   "berge": "Everest, Lhotse, Nuptse, Pumori",
+   "hoehe_m": 5364,
+   "lage": [
+    28.0,
+    86.85
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Banepa bei Kathmandu",
+     "hoehe_m": 1440,
+     "lage": [
+      27.63,
+      85.52
+     ],
+     "gehtage": 22,
+     "luftlinie_km": 137,
+     "beleg": "Konzept P74"
+    },
+    {
+     "ab": 1967,
+     "ort": "Lamosangu",
+     "hoehe_m": 740,
+     "lage": [
+      27.73,
+      85.82
+     ],
+     "gehtage": 18,
+     "luftlinie_km": 106,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1984,
+     "ort": "Jiri",
+     "hoehe_m": 1900,
+     "lage": [
+      27.63,
+      86.23
+     ],
+     "gehtage": 14,
+     "luftlinie_km": 74,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1964,
+     "ziel": "Lukla",
+     "gehtage": 7
+    },
+    {
+     "ab": 2003,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 1,
+   "basislager": "Everest Nord (Rongbuk)",
+   "berge": "Everest, Changtse",
+   "hoehe_m": 5180,
+   "lage": [
+    28.14,
+    86.85
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße bis ins Basislager",
+     "hoehe_m": 5180,
+     "lage": [
+      28.14,
+      86.85
+     ],
+     "gehtage": 0,
+     "luftlinie_km": 0,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 1,
+   "basislager": "Makalu",
+   "berge": "Makalu, Baruntse, Chamlang",
+   "hoehe_m": 4870,
+   "lage": [
+    27.85,
+    87.09
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Dharan",
+     "hoehe_m": 350,
+     "lage": [
+      26.81,
+      87.28
+     ],
+     "gehtage": 22,
+     "luftlinie_km": 117,
+     "beleg": "Konzept P74"
+    },
+    {
+     "ab": 1985,
+     "ort": "Hile",
+     "hoehe_m": 1850,
+     "lage": [
+      27.04,
+      87.32
+     ],
+     "gehtage": 17,
+     "luftlinie_km": 93,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2015,
+     "ort": "Num",
+     "hoehe_m": 1500,
+     "lage": [
+      27.55,
+      87.28
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 38,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1975,
+     "ziel": "Tumlingtar",
+     "gehtage": 12
+    },
+    {
+     "ab": 2002,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 1,
+   "basislager": "Ama Dablam",
+   "berge": "Ama Dablam, Kangtega, Thamserku",
+   "hoehe_m": 4570,
+   "lage": [
+    27.85,
+    86.83
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Banepa bei Kathmandu",
+     "hoehe_m": 1440,
+     "lage": [
+      27.63,
+      85.52
+     ],
+     "gehtage": 19,
+     "luftlinie_km": 131,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1967,
+     "ort": "Lamosangu",
+     "hoehe_m": 740,
+     "lage": [
+      27.73,
+      85.82
+     ],
+     "gehtage": 15,
+     "luftlinie_km": 100,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1984,
+     "ort": "Jiri",
+     "hoehe_m": 1900,
+     "lage": [
+      27.63,
+      86.23
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 64,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1964,
+     "ziel": "Lukla",
+     "gehtage": 4
+    }
+   ]
+  },
+  {
+   "massiv": 2,
+   "basislager": "Cho Oyu Süd (Gokyo)",
+   "berge": "Cho Oyu, Gyachung Kang",
+   "hoehe_m": 5200,
+   "lage": [
+    28.03,
+    86.69
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Banepa bei Kathmandu",
+     "hoehe_m": 1440,
+     "lage": [
+      27.63,
+      85.52
+     ],
+     "gehtage": 21,
+     "luftlinie_km": 123,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1967,
+     "ort": "Lamosangu",
+     "hoehe_m": 740,
+     "lage": [
+      27.73,
+      85.82
+     ],
+     "gehtage": 17,
+     "luftlinie_km": 92,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1984,
+     "ort": "Jiri",
+     "hoehe_m": 1900,
+     "lage": [
+      27.63,
+      86.23
+     ],
+     "gehtage": 13,
+     "luftlinie_km": 63,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1964,
+     "ziel": "Lukla",
+     "gehtage": 6
+    }
+   ]
+  },
+  {
+   "massiv": 2,
+   "basislager": "Cho Oyu Nord (Tibet)",
+   "berge": "Cho Oyu, Gyachung Kang",
+   "hoehe_m": 5650,
+   "lage": [
+    28.14,
+    86.59
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Tingri",
+     "hoehe_m": 4300,
+     "lage": [
+      28.58,
+      86.6
+     ],
+     "gehtage": 6,
+     "luftlinie_km": 49,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1988,
+     "ort": "Kyetrak",
+     "hoehe_m": 4900,
+     "lage": [
+      28.3,
+      86.6
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 18,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 3,
+   "basislager": "K2",
+   "berge": "K2, Broad Peak, Skil Brum, Angel",
+   "hoehe_m": 5000,
+   "lage": [
+    35.83,
+    76.5
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 14,
+     "luftlinie_km": 98,
+     "beleg": "Konzept P74"
+    },
+    {
+     "ab": 1980,
+     "ort": "Dassu",
+     "hoehe_m": 2430,
+     "lage": [
+      35.72,
+      75.52
+     ],
+     "gehtage": 12,
+     "luftlinie_km": 89,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Askole",
+     "hoehe_m": 3050,
+     "lage": [
+      35.68,
+      75.82
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 64,
+     "beleg": "Konzept P74"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 3,
+   "basislager": "Gasherbrum",
+   "berge": "Gasherbrum I bis IV, Baltoro Kangri, Chogolisa",
+   "hoehe_m": 5150,
+   "lage": [
+    35.69,
+    76.67
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 16,
+     "luftlinie_km": 104,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1980,
+     "ort": "Dassu",
+     "hoehe_m": 2430,
+     "lage": [
+      35.72,
+      75.52
+     ],
+     "gehtage": 13,
+     "luftlinie_km": 104,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Askole",
+     "hoehe_m": 3050,
+     "lage": [
+      35.68,
+      75.82
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 77,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 3,
+   "basislager": "K2 Nord",
+   "berge": "K2, Skyang Kangri von China",
+   "hoehe_m": 3850,
+   "lage": [
+    36.05,
+    76.45
+   ],
+   "start": [
+    {
+     "ab": 1980,
+     "ort": "Mazar an der Straße nach Yecheng",
+     "hoehe_m": 3700,
+     "lage": [
+      36.42,
+      77.0
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 64,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 4,
+   "basislager": "Trango",
+   "berge": "Trango-Türme, Uli Biaho, Paiju",
+   "hoehe_m": 4000,
+   "lage": [
+    35.75,
+    76.17
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 70,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1980,
+     "ort": "Dassu",
+     "hoehe_m": 2430,
+     "lage": [
+      35.72,
+      75.52
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 59,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Askole",
+     "hoehe_m": 3050,
+     "lage": [
+      35.68,
+      75.82
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 33,
+     "beleg": "Straße belegt, Tage geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 10,
+   "basislager": "Río Blanco",
+   "berge": "Fitz Roy, Poincenot, Cerro Torre",
+   "hoehe_m": 750,
+   "lage": [
+    -49.28,
+    -72.95
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Estancia am Río de las Vueltas",
+     "hoehe_m": 400,
+     "lage": [
+      -49.33,
+      -72.88
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 8,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1985,
+     "ort": "El Chaltén",
+     "hoehe_m": 400,
+     "lage": [
+      -49.33,
+      -72.88
+     ],
+     "gehtage": 0,
+     "luftlinie_km": 8,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 11,
+   "basislager": "Annapurna Süd",
+   "berge": "Annapurna I, Hiunchuli, Machapuchare",
+   "hoehe_m": 4130,
+   "lage": [
+    28.53,
+    83.88
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pokhara",
+     "hoehe_m": 820,
+     "lage": [
+      28.21,
+      83.99
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 37,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1992,
+     "ort": "Nayapul",
+     "hoehe_m": 1070,
+     "lage": [
+      28.3,
+      83.83
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 26,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2015,
+     "ort": "Siwai",
+     "hoehe_m": 1530,
+     "lage": [
+      28.38,
+      83.8
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 18,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 2008,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 11,
+   "basislager": "Annapurna Nord",
+   "berge": "Annapurna I, Nilgiri",
+   "hoehe_m": 4190,
+   "lage": [
+    28.62,
+    83.75
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pokhara",
+     "hoehe_m": 820,
+     "lage": [
+      28.21,
+      83.99
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 51,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1992,
+     "ort": "Beni",
+     "hoehe_m": 830,
+     "lage": [
+      28.34,
+      83.57
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 36,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2010,
+     "ort": "Narchyang",
+     "hoehe_m": 1500,
+     "lage": [
+      28.52,
+      83.68
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 13,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 11,
+   "basislager": "Annapurna II und IV",
+   "berge": "Annapurna II, III, IV, Gangapurna",
+   "hoehe_m": 4650,
+   "lage": [
+    28.58,
+    84.08
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pokhara",
+     "hoehe_m": 820,
+     "lage": [
+      28.21,
+      83.99
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 42,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1973,
+     "ort": "Dumre",
+     "hoehe_m": 330,
+     "lage": [
+      27.97,
+      84.4
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 75,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Besisahar",
+     "hoehe_m": 760,
+     "lage": [
+      28.23,
+      84.38
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 49,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2013,
+     "ort": "Manang",
+     "hoehe_m": 3540,
+     "lage": [
+      28.67,
+      84.02
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 12,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 12,
+   "basislager": "Dhaulagiri",
+   "berge": "Dhaulagiri I, Tukuche",
+   "hoehe_m": 4740,
+   "lage": [
+    28.75,
+    83.5
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pokhara",
+     "hoehe_m": 820,
+     "lage": [
+      28.21,
+      83.99
+     ],
+     "gehtage": 12,
+     "luftlinie_km": 77,
+     "beleg": "Konzept P74"
+    },
+    {
+     "ab": 1992,
+     "ort": "Beni",
+     "hoehe_m": 830,
+     "lage": [
+      28.34,
+      83.57
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 46,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 2006,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 12,
+   "basislager": "Dhaulagiri II bis VI",
+   "berge": "Dhaulagiri II bis VI, Churen Himal",
+   "hoehe_m": 4000,
+   "lage": [
+    28.68,
+    83.25
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pokhara",
+     "hoehe_m": 820,
+     "lage": [
+      28.21,
+      83.99
+     ],
+     "gehtage": 13,
+     "luftlinie_km": 89,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1992,
+     "ort": "Beni",
+     "hoehe_m": 830,
+     "lage": [
+      28.34,
+      83.57
+     ],
+     "gehtage": 9,
+     "luftlinie_km": 49,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 13,
+   "basislager": "Nanga Parbat Rakhiot",
+   "berge": "Nanga Parbat von Norden",
+   "hoehe_m": 3970,
+   "lage": [
+    35.33,
+    74.58
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße am Indus",
+     "hoehe_m": 1250,
+     "lage": [
+      35.49,
+      74.59
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 18,
+     "beleg": "Konzept P74"
+    },
+    {
+     "ab": 1985,
+     "ort": "Tato",
+     "hoehe_m": 2300,
+     "lage": [
+      35.42,
+      74.58
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 10,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 13,
+   "basislager": "Nanga Parbat Diamir",
+   "berge": "Nanga Parbat von Westen",
+   "hoehe_m": 4250,
+   "lage": [
+    35.25,
+    74.48
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße am Indus bei Bunar",
+     "hoehe_m": 1200,
+     "lage": [
+      35.4,
+      74.28
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 25,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 13,
+   "basislager": "Nanga Parbat Rupal",
+   "berge": "Nanga Parbat von Süden",
+   "hoehe_m": 3560,
+   "lage": [
+    35.18,
+    74.6
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Astor",
+     "hoehe_m": 2350,
+     "lage": [
+      35.37,
+      74.86
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 32,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1985,
+     "ort": "Tarshing",
+     "hoehe_m": 2900,
+     "lage": [
+      35.25,
+      74.75
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 16,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 14,
+   "basislager": "Denali Wonder Lake",
+   "berge": "Denali und Foraker von Norden",
+   "hoehe_m": 1700,
+   "lage": [
+    63.25,
+    -150.7
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Wonder Lake",
+     "hoehe_m": 650,
+     "lage": [
+      63.47,
+      -150.87
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 26,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 14,
+   "basislager": "Kahiltna-Gletscher",
+   "berge": "Denali, Foraker, Hunter von Süden",
+   "hoehe_m": 2200,
+   "lage": [
+    62.97,
+    -151.17
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Petersville",
+     "hoehe_m": 300,
+     "lage": [
+      62.5,
+      -150.8
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 56,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf dem Gletscher",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 14,
+   "basislager": "Ruth-Gletscher",
+   "berge": "Moose’s Tooth, Mount Dickey, Huntington",
+   "hoehe_m": 1700,
+   "lage": [
+    62.97,
+    -150.72
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Petersville",
+     "hoehe_m": 300,
+     "lage": [
+      62.5,
+      -150.8
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 52,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf dem Gletscher",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 15,
+   "basislager": "Torres del Paine",
+   "berge": "Torres und Cuernos del Paine",
+   "hoehe_m": 900,
+   "lage": [
+    -50.95,
+    -72.95
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Estancia Cerro Castillo",
+     "hoehe_m": 150,
+     "lage": [
+      -51.26,
+      -72.34
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 55,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1980,
+     "ort": "Estancia Las Torres",
+     "hoehe_m": 130,
+     "lage": [
+      -50.97,
+      -72.87
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 6,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 74,
+   "basislager": "Kaukasus",
+   "berge": "Ushba, Schchelda, Dychtau",
+   "hoehe_m": 2500,
+   "lage": [
+    43.2,
+    42.65
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße im Tal",
+     "hoehe_m": 1800,
+     "lage": [
+      43.24,
+      42.6
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 6,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 88,
+   "basislager": "Cordillera Blanca",
+   "berge": "Huascarán, Alpamayo, Huandoy, Chacraraju",
+   "hoehe_m": 4300,
+   "lage": [
+    -9.0,
+    -77.6
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße im Santa-Tal",
+     "hoehe_m": 2500,
+     "lage": [
+      -9.1,
+      -77.75
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 20,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 89,
+   "basislager": "Mount Kenya",
+   "berge": "Batian, Nelion",
+   "hoehe_m": 4200,
+   "lage": [
+    -0.15,
+    37.32
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Naro Moru",
+     "hoehe_m": 2000,
+     "lage": [
+      -0.17,
+      37.02
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 33,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 94,
+   "basislager": "Nanda Devi",
+   "berge": "Nanda Devi",
+   "hoehe_m": 4900,
+   "lage": [
+    30.33,
+    79.95
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Joshimath",
+     "hoehe_m": 1890,
+     "lage": [
+      30.56,
+      79.56
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 45,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1966,
+     "ort": "Lata",
+     "hoehe_m": 2370,
+     "lage": [
+      30.5,
+      79.72
+     ],
+     "gehtage": 9,
+     "luftlinie_km": 29,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 94,
+   "basislager": "Changabang und Kalanka",
+   "berge": "Changabang, Kalanka, Dunagiri, Trisul",
+   "hoehe_m": 4600,
+   "lage": [
+    30.45,
+    79.9
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Joshimath",
+     "hoehe_m": 1890,
+     "lage": [
+      30.56,
+      79.56
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 35,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1966,
+     "ort": "Lata",
+     "hoehe_m": 2370,
+     "lage": [
+      30.5,
+      79.72
+     ],
+     "gehtage": 6,
+     "luftlinie_km": 18,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 94,
+   "basislager": "Kamet",
+   "berge": "Kamet, Abi Gamin, Mukut Parbat",
+   "hoehe_m": 4725,
+   "lage": [
+    30.9,
+    79.63
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Joshimath",
+     "hoehe_m": 1890,
+     "lage": [
+      30.56,
+      79.56
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 38,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1967,
+     "ort": "Malari",
+     "hoehe_m": 3050,
+     "lage": [
+      30.68,
+      79.88
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 34,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 94,
+   "basislager": "Gangotri (Tapovan, Nandanvan)",
+   "berge": "Shivling, Bhagirathi, Meru, Satopanth, Kedar Dome",
+   "hoehe_m": 4400,
+   "lage": [
+    30.91,
+    79.09
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Uttarkashi",
+     "hoehe_m": 1160,
+     "lage": [
+      30.73,
+      78.44
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 65,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1980,
+     "ort": "Gangotri",
+     "hoehe_m": 3050,
+     "lage": [
+      30.99,
+      78.94
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 17,
+     "beleg": "Straße belegt, Tage geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 94,
+   "basislager": "Trisul von Süden",
+   "berge": "Trisul, Mrigthuni, Nanda Ghunti",
+   "hoehe_m": 4300,
+   "lage": [
+    30.25,
+    79.75
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Gwaldam",
+     "hoehe_m": 1700,
+     "lage": [
+      30.02,
+      79.57
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 31,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1985,
+     "ort": "Wan",
+     "hoehe_m": 2500,
+     "lage": [
+      30.2,
+      79.62
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 14,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 95,
+   "basislager": "Kangchenjunga Süd (Yalung)",
+   "berge": "Kangchenjunga, Yalung Kang, Kabru",
+   "hoehe_m": 5500,
+   "lage": [
+    27.65,
+    88.1
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Darjeeling",
+     "hoehe_m": 2050,
+     "lage": [
+      27.04,
+      88.26
+     ],
+     "gehtage": 14,
+     "luftlinie_km": 70,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Taplejung",
+     "hoehe_m": 1820,
+     "lage": [
+      27.35,
+      87.67
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 54,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1976,
+     "ziel": "Taplejung",
+     "gehtage": 10
+    }
+   ]
+  },
+  {
+   "massiv": 95,
+   "basislager": "Kangchenjunga Nord (Pangpema)",
+   "berge": "Kangchenjunga, Wedge Peak, Tent Peak",
+   "hoehe_m": 5140,
+   "lage": [
+    27.78,
+    88.13
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Dharan",
+     "hoehe_m": 350,
+     "lage": [
+      26.81,
+      87.28
+     ],
+     "gehtage": 19,
+     "luftlinie_km": 137,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Taplejung",
+     "hoehe_m": 1820,
+     "lage": [
+      27.35,
+      87.67
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 66,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1976,
+     "ziel": "Taplejung",
+     "gehtage": 11
+    },
+    {
+     "ab": 2006,
+     "ziel": "Ghunsa",
+     "gehtage": 3
+    }
+   ]
+  },
+  {
+   "massiv": 95,
+   "basislager": "Jannu",
+   "berge": "Jannu, Sobithongje",
+   "hoehe_m": 4500,
+   "lage": [
+    27.66,
+    88.0
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Dharan",
+     "hoehe_m": 350,
+     "lage": [
+      26.81,
+      87.28
+     ],
+     "gehtage": 14,
+     "luftlinie_km": 118,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Taplejung",
+     "hoehe_m": 1820,
+     "lage": [
+      27.35,
+      87.67
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 47,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1976,
+     "ziel": "Taplejung",
+     "gehtage": 8
+    },
+    {
+     "ab": 2006,
+     "ziel": "Ghunsa",
+     "gehtage": 2
+    }
+   ]
+  },
+  {
+   "massiv": 95,
+   "basislager": "Sikkim (Zemu)",
+   "berge": "Siniolchu, Kangchenjunga von Osten",
+   "hoehe_m": 4500,
+   "lage": [
+    27.73,
+    88.4
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Lachen",
+     "hoehe_m": 2750,
+     "lage": [
+      27.72,
+      88.56
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 16,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 96,
+   "basislager": "Ecuador",
+   "berge": "Chimborazo, Cotopaxi, Cayambe, Antisana",
+   "hoehe_m": 4600,
+   "lage": [
+    -1.45,
+    -78.83
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße am Berg",
+     "hoehe_m": 4000,
+     "lage": [
+      -1.42,
+      -78.8
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 5,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 97,
+   "basislager": "Cordillera Real",
+   "berge": "Illimani, Huayna Potosí, Illampu",
+   "hoehe_m": 4500,
+   "lage": [
+    -16.6,
+    -67.8
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Mine oder Dorf an der Straße",
+     "hoehe_m": 4000,
+     "lage": [
+      -16.55,
+      -67.9
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 12,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 98,
+   "basislager": "Aconcagua Plaza de Mulas",
+   "berge": "Aconcagua von Westen",
+   "hoehe_m": 4300,
+   "lage": [
+    -32.65,
+    -70.06
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Puente del Inca",
+     "hoehe_m": 2750,
+     "lage": [
+      -32.82,
+      -69.91
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 24,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 99,
+   "basislager": "Südlicher Inyltschek",
+   "berge": "Pik Pobeda, Khan Tengri",
+   "hoehe_m": 4000,
+   "lage": [
+    42.16,
+    80.17
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Posten am Inyltschek",
+     "hoehe_m": 2500,
+     "lage": [
+      42.02,
+      79.08
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 91,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1990,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 101,
+   "basislager": "Manaslu",
+   "berge": "Manaslu",
+   "hoehe_m": 4800,
+   "lage": [
+    28.57,
+    84.65
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kathmandu",
+     "hoehe_m": 1400,
+     "lage": [
+      27.71,
+      85.32
+     ],
+     "gehtage": 16,
+     "luftlinie_km": 116,
+     "beleg": "Konzept P74"
+    },
+    {
+     "ab": 1975,
+     "ort": "Trisuli Bazar",
+     "hoehe_m": 540,
+     "lage": [
+      27.92,
+      85.15
+     ],
+     "gehtage": 14,
+     "luftlinie_km": 87,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2008,
+     "ort": "Arughat",
+     "hoehe_m": 600,
+     "lage": [
+      28.05,
+      84.81
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 60,
+     "beleg": "Straße belegt, Tage geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 2006,
+     "ziel": "Samagaon",
+     "gehtage": 1
+    },
+    {
+     "ab": 2015,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 101,
+   "basislager": "Himalchuli und Ngadi Chuli",
+   "berge": "Himalchuli, Ngadi Chuli, Baudha",
+   "hoehe_m": 4200,
+   "lage": [
+    28.4,
+    84.65
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kathmandu",
+     "hoehe_m": 1400,
+     "lage": [
+      27.71,
+      85.32
+     ],
+     "gehtage": 13,
+     "luftlinie_km": 101,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1982,
+     "ort": "Gorkha",
+     "hoehe_m": 1100,
+     "lage": [
+      28.0,
+      84.63
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 45,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 102,
+   "basislager": "Sierra Nevada de Santa Marta und Cocuy",
+   "berge": "Pico Cristóbal Colón, Ritacuba Blanco",
+   "hoehe_m": 4300,
+   "lage": [
+    10.8,
+    -73.67
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "San Sebastián de Rábago",
+     "hoehe_m": 2000,
+     "lage": [
+      10.56,
+      -73.6
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 28,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 104,
+   "basislager": "Rakaposhi und Diran",
+   "berge": "Rakaposhi, Diran",
+   "hoehe_m": 3800,
+   "lage": [
+    36.17,
+    74.6
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Gilgit",
+     "hoehe_m": 1480,
+     "lage": [
+      35.92,
+      74.31
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 38,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1978,
+     "ort": "Straße im Hunzatal",
+     "hoehe_m": 2000,
+     "lage": [
+      36.25,
+      74.5
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 13,
+     "beleg": "Straße belegt, Tage geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 104,
+   "basislager": "Haramosh und Malubiting",
+   "berge": "Haramosh, Malubiting",
+   "hoehe_m": 4000,
+   "lage": [
+    35.87,
+    74.93
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Sassi am Indus",
+     "hoehe_m": 1500,
+     "lage": [
+      35.77,
+      74.72
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 22,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 105,
+   "basislager": "Minya Konka",
+   "berge": "Minya Konka und Nachbarn",
+   "hoehe_m": 4400,
+   "lage": [
+    29.6,
+    101.8
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kangding",
+     "hoehe_m": 2560,
+     "lage": [
+      30.05,
+      101.97
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 53,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Liuba oder Moxi",
+     "hoehe_m": 2000,
+     "lage": [
+      29.65,
+      102.1
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 30,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 106,
+   "basislager": "Siguniangshan",
+   "berge": "Siguniang, Celestial Peak",
+   "hoehe_m": 4000,
+   "lage": [
+    31.1,
+    102.88
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Rilong",
+     "hoehe_m": 3200,
+     "lage": [
+      31.0,
+      102.83
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 12,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 107,
+   "basislager": "Langtang",
+   "berge": "Langtang Lirung, Langshisa Ri",
+   "hoehe_m": 4400,
+   "lage": [
+    28.23,
+    85.55
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kathmandu",
+     "hoehe_m": 1400,
+     "lage": [
+      27.71,
+      85.32
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 62,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1970,
+     "ort": "Trisuli Bazar",
+     "hoehe_m": 540,
+     "lage": [
+      27.92,
+      85.15
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 52,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1985,
+     "ort": "Dhunche",
+     "hoehe_m": 1950,
+     "lage": [
+      28.11,
+      85.3
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 28,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2000,
+     "ort": "Syabrubesi",
+     "hoehe_m": 1470,
+     "lage": [
+      28.16,
+      85.34
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 22,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1993,
+     "ziel": "Hubschrauber ins Tal",
+     "gehtage": 1
+    }
+   ]
+  },
+  {
+   "massiv": 108,
+   "basislager": "Batura",
+   "berge": "Batura, Passu Sar, Shispare, Muchu Chhish",
+   "hoehe_m": 4000,
+   "lage": [
+    36.5,
+    74.6
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Gilgit",
+     "hoehe_m": 1480,
+     "lage": [
+      35.92,
+      74.31
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 70,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1978,
+     "ort": "Passu",
+     "hoehe_m": 2500,
+     "lage": [
+      36.48,
+      74.9
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 27,
+     "beleg": "Straße belegt, Tage geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 109,
+   "basislager": "Deo Tibba und Indrasan",
+   "berge": "Deo Tibba, Indrasan, Mukar Beh",
+   "hoehe_m": 3800,
+   "lage": [
+    32.18,
+    77.35
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Manali",
+     "hoehe_m": 2050,
+     "lage": [
+      32.24,
+      77.19
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 16,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 112,
+   "basislager": "Nun und Kun",
+   "berge": "Nun, Kun, Pinnacle Peak",
+   "hoehe_m": 4500,
+   "lage": [
+    34.0,
+    76.03
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pahalgam",
+     "hoehe_m": 2130,
+     "lage": [
+      34.01,
+      75.32
+     ],
+     "gehtage": 9,
+     "luftlinie_km": 65,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1980,
+     "ort": "Straße nach Zanskar",
+     "hoehe_m": 3500,
+     "lage": [
+      34.03,
+      76.1
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 7,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 121,
+   "basislager": "Panch Chuli und Nanda Kot",
+   "berge": "Nanda Kot, Panch Chuli",
+   "hoehe_m": 4000,
+   "lage": [
+    30.28,
+    80.07
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kapkot",
+     "hoehe_m": 1150,
+     "lage": [
+      29.95,
+      79.9
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 40,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1975,
+     "ort": "Munsiari",
+     "hoehe_m": 2200,
+     "lage": [
+      30.07,
+      80.24
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 29,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 163,
+   "basislager": "Cordillera Huayhuash",
+   "berge": "Yerupajá, Siula Grande, Jirishanca",
+   "hoehe_m": 4200,
+   "lage": [
+    -10.27,
+    -76.9
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Chiquian",
+     "hoehe_m": 3350,
+     "lage": [
+      -10.15,
+      -77.15
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 30,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2000,
+     "ort": "Llamac",
+     "hoehe_m": 3250,
+     "lage": [
+      -10.2,
+      -77.02
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 15,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 164,
+   "basislager": "Bugaboos",
+   "berge": "Snowpatch, Bugaboo Spire, Howser",
+   "hoehe_m": 2200,
+   "lage": [
+    50.74,
+    -116.78
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Waldstraße bei Spillimacheen",
+     "hoehe_m": 1400,
+     "lage": [
+      50.75,
+      -116.7
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 6,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 165,
+   "basislager": "Karavshin und Ak-Su",
+   "berge": "Pik 4810, Ak-Su, Slesov",
+   "hoehe_m": 2900,
+   "lage": [
+    39.65,
+    70.28
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Worukh oder Katran",
+     "hoehe_m": 1500,
+     "lage": [
+      39.85,
+      70.45
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 27,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 166,
+   "basislager": "Mount Logan",
+   "berge": "Mount Logan",
+   "hoehe_m": 2700,
+   "lage": [
+    60.55,
+    -140.7
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "McCarthy",
+     "hoehe_m": 450,
+     "lage": [
+      61.43,
+      -142.93
+     ],
+     "gehtage": 20,
+     "luftlinie_km": 155,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf dem Gletscher",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 166,
+   "basislager": "Mount Saint Elias",
+   "berge": "Mount Saint Elias",
+   "hoehe_m": 800,
+   "lage": [
+    60.15,
+    -141.0
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Küste bei der Icy Bay, mit dem Boot",
+     "hoehe_m": 0,
+     "lage": [
+      59.98,
+      -141.4
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 29,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf dem Gletscher",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 167,
+   "basislager": "Masherbrum und Hushe-Tal",
+   "berge": "Masherbrum, K6, K7, Link Sar",
+   "hoehe_m": 4300,
+   "lage": [
+    35.58,
+    76.33
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 71,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1975,
+     "ort": "Khapalu",
+     "hoehe_m": 2600,
+     "lage": [
+      35.15,
+      76.33
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 48,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1989,
+     "ort": "Hushe",
+     "hoehe_m": 3050,
+     "lage": [
+      35.45,
+      76.37
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 15,
+     "beleg": "Straße belegt, Tage geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 168,
+   "basislager": "Biafo und Choktoi",
+   "berge": "Ogre, Latok",
+   "hoehe_m": 4500,
+   "lage": [
+    35.9,
+    75.83
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 12,
+     "luftlinie_km": 69,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1980,
+     "ort": "Dassu",
+     "hoehe_m": 2430,
+     "lage": [
+      35.72,
+      75.52
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 34,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Askole",
+     "hoehe_m": 3050,
+     "lage": [
+      35.68,
+      75.82
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 24,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 169,
+   "basislager": "Vinson",
+   "berge": "Vinson, Tyree, Epperly",
+   "hoehe_m": 2100,
+   "lage": [
+    -78.5,
+    -86.0
+   ],
+   "start": [],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf dem Gletscher",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 170,
+   "basislager": "Auyuittuq",
+   "berge": "Mount Asgard, Mount Thor",
+   "hoehe_m": 700,
+   "lage": [
+    66.65,
+    -65.25
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Fjord bei Pangnirtung, mit dem Boot",
+     "hoehe_m": 0,
+     "lage": [
+      66.35,
+      -65.5
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 35,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf einem See",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 171,
+   "basislager": "Kilimandscharo",
+   "berge": "Kibo, Mawenzi",
+   "hoehe_m": 4700,
+   "lage": [
+    -3.08,
+    37.4
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Marangu",
+     "hoehe_m": 1850,
+     "lage": [
+      -3.25,
+      37.52
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 23,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 172,
+   "basislager": "Cordillera Darwin",
+   "berge": "Monte Sarmiento, Monte Darwin",
+   "hoehe_m": 300,
+   "lage": [
+    -54.7,
+    -69.6
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Fjord, mit dem Schiff",
+     "hoehe_m": 0,
+     "lage": [
+      -54.65,
+      -69.6
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 6,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 173,
+   "basislager": "Roraima",
+   "berge": "Roraima",
+   "hoehe_m": 1000,
+   "lage": [
+    5.2,
+    -60.75
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kamarang, dorthin mit dem Flugzeug",
+     "hoehe_m": 500,
+     "lage": [
+      5.87,
+      -60.6
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 76,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1975,
+     "ort": "Paraitepui",
+     "hoehe_m": 1250,
+     "lage": [
+      5.03,
+      -61.0
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 34,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 174,
+   "basislager": "Shishapangma Nord",
+   "berge": "Shishapangma",
+   "hoehe_m": 5000,
+   "lage": [
+    28.48,
+    85.72
+   ],
+   "start": [
+    {
+     "ab": 1964,
+     "ort": "Straße bis ins Basislager",
+     "hoehe_m": 5000,
+     "lage": [
+      28.48,
+      85.72
+     ],
+     "gehtage": 0,
+     "luftlinie_km": 0,
+     "beleg": "Straße belegt, Tage geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 174,
+   "basislager": "Shishapangma Süd",
+   "berge": "Shishapangma, Nyanang Ri",
+   "hoehe_m": 5200,
+   "lage": [
+    28.28,
+    85.87
+   ],
+   "start": [
+    {
+     "ab": 1980,
+     "ort": "Nyalam",
+     "hoehe_m": 3750,
+     "lage": [
+      28.16,
+      85.98
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 17,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 176,
+   "basislager": "Carstensz",
+   "berge": "Carstensz-Pyramide",
+   "hoehe_m": 4200,
+   "lage": [
+    -4.08,
+    137.18
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Ilaga, dorthin mit dem Flugzeug",
+     "hoehe_m": 2300,
+     "lage": [
+      -3.98,
+      137.62
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 50,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 2005,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 178,
+   "basislager": "Cirque of the Unclimbables",
+   "berge": "Lotus Flower Tower, Proboscis",
+   "hoehe_m": 1600,
+   "lage": [
+    62.12,
+    -127.67
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kein Weg zu Fuß, nur Flug",
+     "hoehe_m": 1100,
+     "lage": [
+      62.1,
+      -127.7
+     ],
+     "gehtage": 0,
+     "luftlinie_km": 3,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf dem Glacier Lake",
+     "gehtage": 1
+    }
+   ]
+  },
+  {
+   "massiv": 179,
+   "basislager": "Tirich Mir",
+   "berge": "Tirich Mir, Istor-o-Nal, Noghor Zom",
+   "hoehe_m": 4700,
+   "lage": [
+    36.25,
+    71.88
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Chitral",
+     "hoehe_m": 1500,
+     "lage": [
+      35.85,
+      71.79
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 45,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Shagrom",
+     "hoehe_m": 2750,
+     "lage": [
+      36.28,
+      72.05
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 16,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 179,
+   "basislager": "Noshaq",
+   "berge": "Noshaq, Darban Zom von Afghanistan",
+   "hoehe_m": 4550,
+   "lage": [
+    36.5,
+    71.82
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Qazi Deh im Wakhan",
+     "hoehe_m": 2600,
+     "lage": [
+      36.62,
+      71.63
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 22,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 179,
+   "basislager": "Saraghrar",
+   "berge": "Saraghrar, Udren Zom",
+   "hoehe_m": 4300,
+   "lage": [
+    36.55,
+    72.1
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Chitral",
+     "hoehe_m": 1500,
+     "lage": [
+      35.85,
+      71.79
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 83,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Zundrangram",
+     "hoehe_m": 2800,
+     "lage": [
+      36.4,
+      72.2
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 19,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 180,
+   "basislager": "Zentraler Hindukusch",
+   "berge": "Koh-e Bandaka, Mir Samir",
+   "hoehe_m": 4200,
+   "lage": [
+    36.15,
+    70.95
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Ende der Straße im Tal",
+     "hoehe_m": 2300,
+     "lage": [
+      36.02,
+      70.72
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 25,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 181,
+   "basislager": "Ojos del Salado",
+   "berge": "Ojos del Salado, Incahuasi, Llullaillaco",
+   "hoehe_m": 4500,
+   "lage": [
+    -27.1,
+    -68.55
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Maricunga, weiter mit Geländewagen",
+     "hoehe_m": 3800,
+     "lage": [
+      -27.1,
+      -69.0
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 45,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Straße bis ins Basislager",
+     "hoehe_m": 4500,
+     "lage": [
+      -27.1,
+      -68.55
+     ],
+     "gehtage": 0,
+     "luftlinie_km": 0,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 182,
+   "basislager": "Hispar",
+   "berge": "Distaghil Sar, Kunyang Chhish, Kanjut Sar, Trivor",
+   "hoehe_m": 4300,
+   "lage": [
+    36.17,
+    75.2
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Chalt",
+     "hoehe_m": 1900,
+     "lage": [
+      36.25,
+      74.32
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 79,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1979,
+     "ort": "Nagar",
+     "hoehe_m": 2400,
+     "lage": [
+      36.27,
+      74.72
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 44,
+     "beleg": "Straße belegt, Tage geschätzt"
+    },
+    {
+     "ab": 2000,
+     "ort": "Hispar",
+     "hoehe_m": 3250,
+     "lage": [
+      36.17,
+      74.98
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 20,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 183,
+   "basislager": "Mount Waddington",
+   "berge": "Waddington, Combatant, Tiedemann",
+   "hoehe_m": 2000,
+   "lage": [
+    51.35,
+    -125.2
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Küste am Knight Inlet, mit dem Boot",
+     "hoehe_m": 0,
+     "lage": [
+      51.08,
+      -125.6
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 41,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf See oder Gletscher",
+     "gehtage": 1
+    }
+   ]
+  },
+  {
+   "massiv": 186,
+   "basislager": "Siachen",
+   "berge": "Teram Kangri, Sia Kangri, Saltoro Kangri von Osten",
+   "hoehe_m": 4800,
+   "lage": [
+    35.45,
+    77.05
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 16,
+     "luftlinie_km": 130,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1978,
+     "ort": "Dzingrulma im Nubratal",
+     "hoehe_m": 3550,
+     "lage": [
+      35.2,
+      77.2
+     ],
+     "gehtage": 6,
+     "luftlinie_km": 31,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 187,
+   "basislager": "Südliches Eisfeld",
+   "berge": "Cerro Murallón, Lautaro, Riso Patrón",
+   "hoehe_m": 1200,
+   "lage": [
+    -49.1,
+    -73.35
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Estancia am See",
+     "hoehe_m": 300,
+     "lage": [
+      -49.3,
+      -72.9
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 40,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 188,
+   "basislager": "Wind River Range",
+   "berge": "Cirque of the Towers, Gannett Peak",
+   "hoehe_m": 3100,
+   "lage": [
+    42.77,
+    -109.22
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Big Sandy",
+     "hoehe_m": 2770,
+     "lage": [
+      42.69,
+      -109.27
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 10,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 189,
+   "basislager": "Kishtwar",
+   "berge": "Kishtwar Shivling, Sickle Moon, Brammah",
+   "hoehe_m": 4000,
+   "lage": [
+    33.5,
+    76.1
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kishtwar",
+     "hoehe_m": 1640,
+     "lage": [
+      33.31,
+      75.77
+     ],
+     "gehtage": 6,
+     "luftlinie_km": 37,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Galhar",
+     "hoehe_m": 1500,
+     "lage": [
+      33.33,
+      75.98
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 22,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 190,
+   "basislager": "Rolwaling",
+   "berge": "Gauri Shankar, Menlungtse, Melungtse",
+   "hoehe_m": 4500,
+   "lage": [
+    27.93,
+    86.35
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Banepa bei Kathmandu",
+     "hoehe_m": 1440,
+     "lage": [
+      27.63,
+      85.52
+     ],
+     "gehtage": 12,
+     "luftlinie_km": 88,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1967,
+     "ort": "Lamosangu",
+     "hoehe_m": 740,
+     "lage": [
+      27.73,
+      85.82
+     ],
+     "gehtage": 9,
+     "luftlinie_km": 57,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1985,
+     "ort": "Charikot",
+     "hoehe_m": 1550,
+     "lage": [
+      27.67,
+      86.03
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 43,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2008,
+     "ort": "Singati",
+     "hoehe_m": 950,
+     "lage": [
+      27.77,
+      86.15
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 27,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 191,
+   "basislager": "Rwenzori",
+   "berge": "Margherita, Alexandra",
+   "hoehe_m": 4000,
+   "lage": [
+    0.37,
+    29.9
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Ibanda",
+     "hoehe_m": 1450,
+     "lage": [
+      0.33,
+      30.05
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 17,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 192,
+   "basislager": "Ganesh Himal",
+   "berge": "Ganesh I bis IV",
+   "hoehe_m": 4500,
+   "lage": [
+    28.35,
+    85.15
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kathmandu",
+     "hoehe_m": 1400,
+     "lage": [
+      27.71,
+      85.32
+     ],
+     "gehtage": 13,
+     "luftlinie_km": 73,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1970,
+     "ort": "Trisuli Bazar",
+     "hoehe_m": 540,
+     "lage": [
+      27.92,
+      85.15
+     ],
+     "gehtage": 9,
+     "luftlinie_km": 48,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Syabrubesi",
+     "hoehe_m": 1470,
+     "lage": [
+      28.16,
+      85.34
+     ],
+     "gehtage": 6,
+     "luftlinie_km": 28,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 193,
+   "basislager": "Westlicher Kokschaal-Too",
+   "berge": "Kyzyl Asker, Pik Dankowa",
+   "hoehe_m": 3900,
+   "lage": [
+    41.05,
+    77.3
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Geländewagen bis an den Gletscher",
+     "hoehe_m": 3800,
+     "lage": [
+      41.1,
+      77.3
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 6,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 194,
+   "basislager": "Baffin, Sam Ford Fjord",
+   "berge": "Große Wände an der Ostküste",
+   "hoehe_m": 100,
+   "lage": [
+    70.6,
+    -71.3
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Clyde River, mit Schlitten oder Boot",
+     "hoehe_m": 0,
+     "lage": [
+      70.47,
+      -68.6
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 101,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1963,
+     "ziel": "Landung auf dem Fjord",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 195,
+   "basislager": "Jomolhari",
+   "berge": "Jomolhari, Jitchu Drake",
+   "hoehe_m": 4040,
+   "lage": [
+    27.78,
+    89.33
+   ],
+   "start": [
+    {
+     "ab": 1983,
+     "ort": "Drukgyel bei Paro",
+     "hoehe_m": 2580,
+     "lage": [
+      27.5,
+      89.33
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 31,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 195,
+   "basislager": "Gangkhar Puensum",
+   "berge": "Gangkhar Puensum und Nachbarn",
+   "hoehe_m": 5000,
+   "lage": [
+    28.0,
+    90.47
+   ],
+   "start": [
+    {
+     "ab": 1983,
+     "ort": "Bumthang",
+     "hoehe_m": 2600,
+     "lage": [
+      27.55,
+      90.73
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 56,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 196,
+   "basislager": "Tasermiut Fjord",
+   "berge": "Ulamertorsuaq, Nalumasortoq, Ketil",
+   "hoehe_m": 100,
+   "lage": [
+    60.4,
+    -44.5
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Nanortalik, mit dem Boot",
+     "hoehe_m": 0,
+     "lage": [
+      60.14,
+      -45.24
+     ],
+     "gehtage": 0,
+     "luftlinie_km": 50,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 197,
+   "basislager": "Pik Kommunismus",
+   "berge": "Pik Kommunismus, Pik Korschenewskaja",
+   "hoehe_m": 4200,
+   "lage": [
+    38.95,
+    72.0
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Altyn Masar",
+     "hoehe_m": 2780,
+     "lage": [
+      39.13,
+      72.27
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 31,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1974,
+     "ziel": "Hubschrauber bis ins Basislager",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 201,
+   "basislager": "Kongur und Muztagh Ata",
+   "berge": "Kongur, Muztagh Ata",
+   "hoehe_m": 4400,
+   "lage": [
+    38.4,
+    75.1
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Karakul-See an der Straße",
+     "hoehe_m": 3650,
+     "lage": [
+      38.44,
+      75.05
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 6,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 202,
+   "basislager": "San Valentín",
+   "berge": "San Valentín, San Lorenzo",
+   "hoehe_m": 900,
+   "lage": [
+    -46.65,
+    -73.3
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Puerto Murta",
+     "hoehe_m": 220,
+     "lage": [
+      -46.46,
+      -72.67
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 53,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Puerto Guadal und Valle Leones",
+     "hoehe_m": 300,
+     "lage": [
+      -46.75,
+      -73.0
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 25,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 203,
+   "basislager": "Belucha",
+   "berge": "Belucha",
+   "hoehe_m": 2000,
+   "lage": [
+    49.88,
+    86.55
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Tjungur",
+     "hoehe_m": 850,
+     "lage": [
+      50.16,
+      86.3
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 36,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 207,
+   "basislager": "Schachdara",
+   "berge": "Pik Karl Marx, Pik Engels",
+   "hoehe_m": 4300,
+   "lage": [
+    37.15,
+    72.5
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Javshangoz",
+     "hoehe_m": 3400,
+     "lage": [
+      37.35,
+      72.45
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 23,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 209,
+   "basislager": "Api",
+   "berge": "Api, Nampa",
+   "hoehe_m": 4000,
+   "lage": [
+    29.97,
+    80.95
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pithoragarh",
+     "hoehe_m": 1500,
+     "lage": [
+      29.58,
+      80.22
+     ],
+     "gehtage": 13,
+     "luftlinie_km": 83,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Dharchula",
+     "hoehe_m": 900,
+     "lage": [
+      29.85,
+      80.53
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 43,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 209,
+   "basislager": "Saipal",
+   "berge": "Saipal",
+   "hoehe_m": 4200,
+   "lage": [
+    29.85,
+    81.48
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Pithoragarh",
+     "hoehe_m": 1500,
+     "lage": [
+      29.58,
+      80.22
+     ],
+     "gehtage": 18,
+     "luftlinie_km": 125,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1977,
+     "ziel": "Chainpur in Bajhang",
+     "gehtage": 7
+    }
+   ]
+  },
+  {
+   "massiv": 211,
+   "basislager": "Meili Xueshan",
+   "berge": "Kawagebo",
+   "hoehe_m": 3500,
+   "lage": [
+    28.42,
+    98.75
+   ],
+   "start": [
+    {
+     "ab": 1980,
+     "ort": "Deqin",
+     "hoehe_m": 3300,
+     "lage": [
+      28.48,
+      98.9
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 16,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 214,
+   "basislager": "Saltoro und Kondus",
+   "berge": "Saltoro Kangri, Sherpi Kangri, Ghent",
+   "hoehe_m": 4300,
+   "lage": [
+    35.35,
+    76.75
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 102,
+     "beleg": "belegt"
+    },
+    {
+     "ab": 1975,
+     "ort": "Khapalu",
+     "hoehe_m": 2600,
+     "lage": [
+      35.15,
+      76.33
+     ],
+     "gehtage": 7,
+     "luftlinie_km": 44,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 215,
+   "basislager": "Pik Lenin",
+   "berge": "Pik Lenin",
+   "hoehe_m": 3600,
+   "lage": [
+    39.47,
+    72.9
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße bis Atschik-Tasch",
+     "hoehe_m": 3600,
+     "lage": [
+      39.47,
+      72.9
+     ],
+     "gehtage": 0,
+     "luftlinie_km": 0,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 217,
+   "basislager": "Jasgulem",
+   "berge": "Pik Revolution",
+   "hoehe_m": 4300,
+   "lage": [
+    38.45,
+    72.3
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Wantsch-Tal",
+     "hoehe_m": 2500,
+     "lage": [
+      38.6,
+      71.95
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 35,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 220,
+   "basislager": "Kailash-Kette",
+   "berge": "Kailash und Nachbarn",
+   "hoehe_m": 5000,
+   "lage": [
+    31.07,
+    81.31
+   ],
+   "start": [
+    {
+     "ab": 1980,
+     "ort": "Darchen, mit Geländewagen",
+     "hoehe_m": 4600,
+     "lage": [
+      30.97,
+      81.29
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 11,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 221,
+   "basislager": "Janak Himal",
+   "berge": "Jongsong Peak",
+   "hoehe_m": 5200,
+   "lage": [
+    27.85,
+    88.1
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Dharan",
+     "hoehe_m": 350,
+     "lage": [
+      26.81,
+      87.28
+     ],
+     "gehtage": 20,
+     "luftlinie_km": 141,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1976,
+     "ziel": "Taplejung",
+     "gehtage": 12
+    },
+    {
+     "ab": 2006,
+     "ziel": "Ghunsa",
+     "gehtage": 4
+    }
+   ]
+  },
+  {
+   "massiv": 233,
+   "basislager": "Trikora",
+   "berge": "Trikora, Mandala",
+   "hoehe_m": 3700,
+   "lage": [
+    -4.26,
+    138.68
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Wamena, dorthin mit dem Flugzeug",
+     "hoehe_m": 1650,
+     "lage": [
+      -4.1,
+      138.95
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 35,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 234,
+   "basislager": "Labuche Kang",
+   "berge": "Labuche Kang",
+   "hoehe_m": 5000,
+   "lage": [
+    28.3,
+    86.3
+   ],
+   "start": [
+    {
+     "ab": 1980,
+     "ort": "Tingri",
+     "hoehe_m": 4300,
+     "lage": [
+      28.58,
+      86.6
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 43,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 237,
+   "basislager": "Gurla Mandhata",
+   "berge": "Gurla Mandhata",
+   "hoehe_m": 5000,
+   "lage": [
+    30.45,
+    81.2
+   ],
+   "start": [
+    {
+     "ab": 1980,
+     "ort": "Geländewagen bis an den Berg",
+     "hoehe_m": 4700,
+     "lage": [
+      30.5,
+      81.25
+     ],
+     "gehtage": 1,
+     "luftlinie_km": 7,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 238,
+   "basislager": "Namcha Barwa",
+   "berge": "Namcha Barwa, Gyala Peri",
+   "hoehe_m": 3500,
+   "lage": [
+    29.62,
+    95.0
+   ],
+   "start": [
+    {
+     "ab": 1980,
+     "ort": "Pe am Tsangpo",
+     "hoehe_m": 2950,
+     "lage": [
+      29.52,
+      94.9
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 15,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 240,
+   "basislager": "Sringi Himal",
+   "berge": "Sringi Himal, Chamar",
+   "hoehe_m": 4500,
+   "lage": [
+    28.5,
+    84.98
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kathmandu",
+     "hoehe_m": 1400,
+     "lage": [
+      27.71,
+      85.32
+     ],
+     "gehtage": 14,
+     "luftlinie_km": 94,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1982,
+     "ort": "Gorkha",
+     "hoehe_m": 1100,
+     "lage": [
+      28.0,
+      84.63
+     ],
+     "gehtage": 11,
+     "luftlinie_km": 65,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 2008,
+     "ort": "Arughat",
+     "hoehe_m": 600,
+     "lage": [
+      28.05,
+      84.81
+     ],
+     "gehtage": 8,
+     "luftlinie_km": 53,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 241,
+   "basislager": "Tibesti",
+   "berge": "Emi Koussi",
+   "hoehe_m": 1500,
+   "lage": [
+    19.8,
+    18.5
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Geländewagen und Kamele ab Faya",
+     "hoehe_m": 300,
+     "lage": [
+      17.93,
+      19.1
+     ],
+     "gehtage": 6,
+     "luftlinie_km": 217,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 247,
+   "basislager": "Schweizerland",
+   "berge": "Mont Forel",
+   "hoehe_m": 1500,
+   "lage": [
+    66.93,
+    -36.8
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Ammassalik, auf Ski",
+     "hoehe_m": 0,
+     "lage": [
+      65.61,
+      -37.64
+     ],
+     "gehtage": 16,
+     "luftlinie_km": 152,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1972,
+     "ziel": "Hubschrauber",
+     "gehtage": 0
+    }
+   ]
+  },
+  {
+   "massiv": 248,
+   "basislager": "Spantik",
+   "berge": "Spantik",
+   "hoehe_m": 4300,
+   "lage": [
+    36.0,
+    75.0
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Skardu",
+     "hoehe_m": 2230,
+     "lage": [
+      35.3,
+      75.63
+     ],
+     "gehtage": 10,
+     "luftlinie_km": 96,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Arandu",
+     "hoehe_m": 2770,
+     "lage": [
+      35.87,
+      75.35
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 35,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": []
+  },
+  {
+   "massiv": 251,
+   "basislager": "Watkins-Berge",
+   "berge": "Gunnbjørn Fjeld",
+   "hoehe_m": 2300,
+   "lage": [
+    68.92,
+    -29.9
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Küste bei Kangerlussuaq, auf Ski",
+     "hoehe_m": 0,
+     "lage": [
+      68.2,
+      -31.5
+     ],
+     "gehtage": 14,
+     "luftlinie_km": 103,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1988,
+     "ziel": "Landung auf dem Gletscher",
+     "gehtage": 0
+    }
+   ]
+  }
+ ]
+}
