@@ -1,4 +1,4 @@
-Mountain Master Konzept v238
+Mountain Master Konzept v239
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -1540,34 +1540,38 @@ Geschrieben wird zuerst Bayern, dann Kalifornien, dann die übrigen Alpen.
 Direkt losspielen (P186). Wer das Tutorial nicht will, startet gleich als Erwachsener, so wie jeder andere
 neue Kletterer auch.
 
- Was                             Regel
+ Was                          Regel
 
- Alter                           Frei wählbar von 18 bis 23
+ Alter                        Frei wählbar von 18 bis 23
 
- Land                            Jedes der 35 Länder
+ Land                         Jedes der 35 Länder
 
- Wohnort                         Jede Stadt und jede Bergregion, die es für das Land
-                                 gibt (P82)
+ Wohnort                      Jede Stadt und jede Bergregion, die es für das Land
+                              gibt (P82)
 
- Können mit 18 und 19            14, 20 oder 30 Punkte
+ Können mit 18 und 19         14, 20 oder 30 Punkte
 
- Können von 20 bis 23            20, 30, 40 oder 50 Punkte
+ Können von 20 bis 23         20, 30, 40 oder 50 Punkte
 
- Talent und Höchstwerte          Wie bei den anderen Kletterern mit diesem Alter
-                                 und aus diesem Land
+ Talent                       Stufe und Schwerpunkt wählt man selbst. Nur im
+                              Staatskader sind die niedrigen Stufen gesperrt
 
- Geld und Beruf                  Startgeld ist frei wählbar, Lohn und Kosten wie im
-                                 Land (P160)
+ Geld und Beruf               Startgeld ist frei wählbar, Lohn und Kosten wie im
+                              Land (P160)
 
-    •    Sonderfälle gelten auch für den Spieler. Als Sherpa hat man 20 oder 30 Punkte, von 20 bis 23
-         auch bis 65. In der Sowjetunion bis 1989 und in China immer startet man mit 20 bis 23, gutem
-         Talent und 30 bis 50 Punkten.
-    •    Staatskader. In der Sowjetunion bis 1989 und in China gibt es nur den. Wer dort startet, ist also
-         drin. Der Staat zahlt 900 M im Monat und bestimmt Training, Touren und Expeditionen (P83).
-         Das Spiel sagt das vor dem Start deutlich.
+    •     Sonderfälle gelten auch für den Spieler. Als Sherpa hat man 20 oder 30 Punkte, von 20 bis 23
+          auch bis 65. In der Sowjetunion bis 1989 und in China immer startet man mit 20 bis 23 und 30
+          bis 50 Punkten. Beim Talent sind Niedrig und Normal gesperrt, denn der Kader nimmt solche
+          Leute nicht.
+
+
+
 
                                                                                                      28 / 236
-    •   China nimmt von 1966 bis 1972 niemanden auf. In diesen Jahren kann man dort nicht
+    •   Staatskader. In der Sowjetunion bis 1989 und in China gibt es nur den. Wer dort startet, ist also
+        drin. Der Staat zahlt 900 M im Monat und bestimmt Training, Touren und Expeditionen (P83).
+        Das Spiel sagt das vor dem Start deutlich.
+    •   China nimmt von 1966 bis 1972 niemanden auf. In diesen Jahren kann man dort nicht
         anfangen.
     •   Polen und die Tschechoslowakei zahlen bis 1989 auch das Gehalt, aber man plant selbst. Für
         Reisen in den Westen braucht man den Pass (P83).
@@ -1618,14 +1622,16 @@ Hat ein Land keine seltene Bergregion, kommt deren Anteil zu den häufigen.
  Südamerika                                         Buenos Aires, Mendoza. Santiago. Lima, Huaraz. La
                                                     Paz. Quito. Bogotá
 
- Australien, Neuseeland                             Sydney, Melbourne. Christchurch, Wellington
-
- Kenia, Südafrika                                   Nairobi. Kapstadt, Johannesburg
-
 
 
                                                                                                     29 / 236
-Der Wohnort entscheidet bei allen über vier Dinge.
+ Land                                             Städte
+
+ Australien, Neuseeland                           Sydney, Melbourne. Christchurch, Wellington
+
+ Kenia, Südafrika                                 Nairobi. Kapstadt, Johannesburg
+
+Der Wohnort entscheidet bei allen über vier Dinge.
 
    •      Weg. Die Entfernung zu jedem Berg wird von dort gerechnet (P73).
    •      Hausberge. Alles bis 250 km Fahrweg. Dort kennt man von Anfang an 90 % der Felder bekannter
@@ -1676,18 +1682,16 @@ den Jahren ändern kann.
 
  Polen, Russland, Kasachstan          Staat      Staat      Staat     Niedrig    Niedrig    Mittel
 
- Georgien, Kirgistan                  Staat      Staat      Staat     Niedrig    Arm        Niedrig
-
- Peru, Kolumbien, Ecuador,            Niedrig    Niedrig    Niedrig   Niedrig    Niedrig    Niedrig
- Südafrika
-
-
-
 
                                                                                                  30 / 236
- Land                                  1963        1970          1980         1990   2000       Ab 2010
+ Land                                  1963        1970        1980         1990      2000       Ab 2010
 
- Indien, Pakistan, Nepal, Kenia,       Arm         Arm           Arm          Arm    Arm        Arm
+ Georgien, Kirgistan                   Staat       Staat       Staat        Niedrig   Arm        Niedrig
+
+ Peru, Kolumbien, Ecuador,             Niedrig     Niedrig     Niedrig      Niedrig   Niedrig    Niedrig
+ Südafrika
+
+ Indien, Pakistan, Nepal, Kenia,       Arm         Arm         Arm          Arm       Arm        Arm
  Bolivien
 
 Staat heißt, es gibt 900 M Gehalt, und das Leben kostet wie bei Normal. Das gilt in China immer. Die DDR
@@ -1712,37 +1716,36 @@ planen die Kletterer selbst und bekommen vom Staat nur ihr Gehalt. Vereine gibt 
 dafür je Land ein Ministerium (P153). Startet der Spieler in so einem Land, gilt das alles auch für ihn
 (P186).
 
-                   Sowjetunion      China              Polen und Tschechoslowakei     DDR bis 1989
-                   bis 1989                            bis 1989
+                  Sowjetunion       China            Polen und Tschechoslowakei        DDR bis 1989
+                  bis 1989                           bis 1989
 
- Wer plant         Der Staat        Der Staat          Die Kletterer selbst           Die Kletterer
-                                                                                      selbst
+ Wer plant        Der Staat         Der Staat        Die Kletterer selbst              Die Kletterer
+                                                                                       selbst
 
- Geld vom          900 M im         900 M im           900 M im Monat                 Keins, normaler
- Staat             Monat            Monat                                             Beruf
+ Geld vom         900 M im          900 M im         900 M im Monat                    Keins, normaler
+ Staat            Monat             Monat                                              Beruf
 
- Eigene            Keine            Keine, ab          Im Ostblock, in der            Im Ostblock, in der
- Touren                             2000 erlaubt       Sowjetunion nur auf            Sowjetunion nur
-                                                       Einladung                      auf Einladung
+ Eigene           Keine             Keine, ab        Im Ostblock, in der               Im Ostblock, in der
+ Touren                             2000 erlaubt     Sowjetunion nur auf               Sowjetunion nur
+                                                     Einladung                         auf Einladung
 
- Allein oder       Nie              Nie                Erlaubt                        Erlaubt
+ Allein oder      Nie               Nie              Erlaubt                           Erlaubt
  ohne Seil
 
- Einladung aus     Nur beim         Nie, ab 1980       Ja, vor allem die Besten.      Nie
- dem Westen        Gegenbesuch      nur vom            Zahlen in der nächsten
-                                    Staat              Tabelle
+ Einladung aus    Nur beim          Nie, ab 1980     Ja, vor allem die Besten.         Nie
+ dem Westen       Gegenbesuch       nur vom          Zahlen in der nächsten
+                                    Staat            Tabelle
 
-Mit westlichen Gruppen unterwegs. Die besten Polen waren auch im Westen gefragt. Wird jemand
+
+
+
+                                                                                                       31 / 236
+Mit westlichen Gruppen unterwegs. Die besten Polen waren auch im Westen gefragt. Wird jemand
 eingeladen und will mit, entscheidet der Pass, ob er darf.
 
- Der Pass klappt                                1963 bis 1969       1970 bis 1979    1980 bis 1989
+ Der Pass klappt                               1963 bis 1969         1970 bis 1979   1980 bis 1989
 
- Polen, die zehn Besten                         50 %                Immer            Immer
-
-                                                                                                      31 / 236
- Der Pass klappt                               1963 bis 1969         1970 bis 1979   1980 bis 1989
-
-
+ Polen, die zehn Besten                        50 %                  Immer           Immer
 
  Polen, alle anderen                           Nie                   50 %            50 %
 
@@ -1790,13 +1793,11 @@ ausgeschlossen.
 
 Das Jahr in der Sowjetunion
 
- Zeit                         Was der Staat ansetzt
-
- September bis Juni           Training, 20 volle Tage im Monat. Trainiert wird
 
                                                                                                      32 / 236
  Zeit                             Was der Staat ansetzt
 
+ September bis Juni               Training, 20 volle Tage im Monat. Trainiert wird
                                   immer, was bei Fels, Eis, Ausdauer und Kraft am
                                   niedrigsten ist
 
@@ -1818,10 +1819,10 @@ Expedition. Ziel ist immer der höchste unbestiegene Berg in China, danach der E
 Kader ist eine kleine Elitetruppe von rund 20 Leuten (P153). Von 1966 bis 1972 kommt niemand Neues
 dazu, er schrumpft dann auf rund 14.
 
- China                1963 bis         1966 bis 1972            1973 bis 1979        1980 bis        Ab 2000
-                      1965                                                           1999
+ China                1963 bis         1966 bis 1972             1973 bis 1979        1980 bis        Ab 2000
+                      1965                                                            1999
 
- Expeditionen         1 im Jahr        Keine,                   Alle 2 Jahre eine    1 im Jahr       2 im Jahr
+ Expeditionen         1 im Jahr        Keine,                    Alle 2 Jahre eine    1 im Jahr       2 im Jahr
                                        Kulturrevolution
 
 Das Ministerium (P153). Polen und die Tschechoslowakei haben bis Ende 1989 je eines. Es ist ein ganz
@@ -1833,44 +1834,45 @@ gelten dort Vereine, Stiftungen und Förderer wie im Westen.
 
 Expeditionen außerhalb des Ostblocks
 
- Land                       1963 bis 1969           1970 bis 1979        1980 bis 1989
+ Land                       1963 bis 1969            1970 bis 1979        1980 bis 1989
 
- Polen                      1 im Jahr               3 im Jahr            6 im Jahr
+ Polen                      1 im Jahr                3 im Jahr            6 im Jahr
 
- Tschechoslowakei           Alle 3 Jahre eine       1 im Jahr            2 im Jahr
+ Tschechoslowakei           Alle 3 Jahre eine        1 im Jahr            2 im Jahr
 
- Sowjetunion                Keine                   Keine                Ab 1982 alle 3 Jahre eine
+ Sowjetunion                Keine                    Keine                Ab 1982 alle 3 Jahre eine
 
- DDR                        Keine                   Keine                Keine
+ DDR                        Keine                    Keine                Keine
 
     •    DDR gilt für alle, die in Dresden oder der Sächsischen Schweiz wohnen.
     •    Slowenien gehörte zu Jugoslawien. Dort durfte man reisen, es gelten die Regeln des Westens.
-    •    Treffen kann der Spieler diese Kletterer im Basislager, als Gast in der Sowjetunion, in den Lagern
-         dort und beim Gegenbesuch.
 
 
-                                                                                                           33 / 236
-    •      Am 1. Januar 1990 enden diese Regeln überall außer in China. Die Kletterer suchen sich normale
+
+                                                                                                            33 / 236
+    •      Treffen kann der Spieler diese Kletterer im Basislager, als Gast in der Sowjetunion, in den Lagern
+           dort und beim Gegenbesuch.
+    •      Am 1. Januar 1990 enden diese Regeln überall außer in China. Die Kletterer suchen sich normale
            Berufe und planen selbst.
 
 Kindheit und Jugend
 Die Kindheit ist das Tutorial (P35). Sie stand im alten Regelwerk (§ 62) und ausführlich im Beta-Plan. Aus
 dem, was man dort macht, entsteht der Kletterer, mit dem man ab 18 spielt.
 
- Was aus der Jugend kommt                            Wirkung später
+ Was aus der Jugend kommt                             Wirkung später
 
- Erste Kontakte, also Jugendfreunde, ein             Von ihnen kommen die ersten Einladungen
+ Erste Kontakte, also Jugendfreunde, ein              Von ihnen kommen die ersten Einladungen
  Mentor, der Verein
 
- Fähigkeiten und Eigenschaften                       Startwerte mit 18. Führung kommt höchstens auf 2
-                                                     bis 3 (§ 7.3)
+ Fähigkeiten und Eigenschaften                        Startwerte mit 18. Führung kommt höchstens auf 2
+                                                      bis 3 (§ 7.3)
 
- Erste Touren, auch Unfälle                          Erfahrung, Verletzungen, etwas Ansehen
+ Erste Touren, auch Unfälle                           Erfahrung, Verletzungen, etwas Ansehen
 
- Schule, Ausbildung, erste Jobs                      Beruf und Startgeld
+ Schule, Ausbildung, erste Jobs                       Beruf und Startgeld
 
- Heimatregion                                        Welche Berge man kennt und wie dort geklettert
-                                                     wird
+ Heimatregion                                         Welche Berge man kennt und wie dort geklettert
+                                                      wird
 
     •      Wenige wichtige Entscheidungen statt Woche für Woche zu verplanen. So stand es auch im
            Beta-Plan.
@@ -1884,27 +1886,25 @@ Die Kindheit beginnt mit etwa 4 Jahren, und man sammelt Stück für Stück auf r
 Fähigkeiten. Wer 1963 achtzehn ist, fängt also um 1949 an. Bis Ende 1962 läuft die Welt fest nach der
 echten Geschichte, erst ab 1963 ist sie frei.
 
- Alter           Was man erlebt (Beispiele)                            Szenen im Jahr (Vorschlag)
+ Alter           Was man erlebt (Beispiele)                              Szenen im Jahr (Vorschlag)
 
- 4 bis 6         Auf den Baum klettern, erste Wanderung mit den        1
+ 4 bis 6         Auf den Baum klettern, erste Wanderung mit den          1
                  Eltern
 
- 7 bis 10        Felsblock hinterm Haus, erster kleiner Gipfel,        1
+ 7 bis 10        Felsblock hinterm Haus, erster kleiner Gipfel,          1
                  Übernachten auf der Hütte, ein Schulfreund, der
                  mitmacht
 
- 11 bis 14       Verein, erstes Mal am Seil, ein Mentor, schlechtes    2
+ 11 bis 14       Verein, erstes Mal am Seil, ein Mentor, schlechtes      2
                  Wetter unterwegs
 
- 15 bis 17       Erste Touren ohne Erwachsene, erster Vorstieg,        3
+ 15 bis 17       Erste Touren ohne Erwachsene, erster Vorstieg,          3
                  Lehre oder Schule, erstes eigenes Geld
 
 Das sind rund 24 Szenen.
 
 
-
-
-                                                                                                    34 / 236
+                                                                                                       34 / 236
 Wie gut man mit 18 ist, entscheidet nur, was man bis dahin gemacht hat. Talent gibt keinen Startwert.
 Es wirkt in der Kindheit genauso wie später, man lernt also schneller und kann am Ende höher kommen
 (P55). Ein Jahrhunderttalent, das kaum geklettert ist, kann mit 18 schlechter sein als ein normaler
@@ -8337,9 +8337,9 @@ Je höher der Wert, desto teurer wird er.
 
 
                                                                                                       148 / 236
- Punkte                Höchster Wert       18 bis 20 Jahre        20 bis 23   24 bis 26      Ab 27
+ Punkte                Höchster Wert        18 bis 20 Jahre        20 bis 23   24 bis 26      Ab 27
 
- 100, Legende          Nach Talent         Keiner                 Keiner      Keiner         1%
+ 100, Legende          Nach Talent          Keiner                 Keiner      Keiner         1%
 
     •     Alter. Von den 620 zum Start sind 5 % zwischen 18 und 20, 20 % zwischen 20 und 23, 20 %
           zwischen 24 und 26 und 55 % älter. Beim Nachwuchs sind es 30, 50 und 20 %, älter ist dort
@@ -8347,33 +8347,34 @@ Je höher der Wert, desto teurer wird er.
     •     Mit 18 bis 20 hat niemand niedriges Talent, denn der wäre noch nicht aufgefallen. Die übrigen
           Anteile wachsen entsprechend.
     •     Vorher ausgesiebt. Sherpas beginnen mit 20 oder 30 Punkten und haben mit 20 bis 23 schon 30
-          bis 65. Aus der Sowjetunion kommen mit 20 bis 23 bis 1989 nur Leute mit gutem Talent und 30
-          bis 50 Punkten, aus China gilt das immer. Niedriges Talent gibt es bei Sherpas nie, bei Chinesen
-          auch nie und bis 1989 nicht in der Sowjetunion und ab 24 in Osteuropa.
+          bis 65. Aus der Sowjetunion kommen mit 20 bis 23 bis 1989 nur Leute mit mindestens gutem
+          Talent und 30 bis 50 Punkten, aus China gilt das immer. Niedriges Talent gibt es bei Sherpas nie,
+          bei Chinesen auch nie und bis 1989 nicht in der Sowjetunion und ab 24 in Osteuropa.
     •     Wer als Spieler ohne Kindheit startet, bekommt dieselben Punkte (P186). Die Stufe sucht man
-          sich aus und verteilt selbst. Die Grenzen für Werte und Talent gelten auch dort.
+          sich aus und verteilt selbst. Die Grenzen für die Werte gelten auch dort. Sein Talent wählt er frei,
+          nur im Staatskader sind Niedrig und Normal gesperrt.
 
 Wohin die Punkte gehen, bestimmt ein Profil. Meist passt es zum Schwerpunkt des Talents.
 
- Profil                            Mehr Gewicht                                           Weniger Gewicht
+ Profil                             Mehr Gewicht                                           Weniger Gewicht
 
- Allrounder                        Keins                                                  Keins
+ Allrounder                         Keins                                                  Keins
 
- Fels                              Fels 2, Kraft 1, Nerven 1                              Höhe 1
+ Fels                               Fels 2, Kraft 1, Nerven 1                              Höhe 1
 
- Big Wall                          Fels 2, Kraft 1, Überleben 1                           Führung 1
+ Big Wall                           Fels 2, Kraft 1, Überleben 1                           Führung 1
 
- Eis und Mixed                     Eis 2, Risikoeinschätzung 1, Überleben 1               Fels 1
+ Eis und Mixed                      Eis 2, Risikoeinschätzung 1, Überleben 1               Fels 1
 
- Höhe                              Höhe 2, Ausdauer 2, Überleben 1                        Fels 1
+ Höhe                               Höhe 2, Ausdauer 2, Überleben 1                        Fels 1
 
- Ausdauer und Tempo                Ausdauer 2, Nerven 1, Orientierung 1                   Kraft 1
+ Ausdauer und Tempo                 Ausdauer 2, Nerven 1, Orientierung 1                   Kraft 1
 
- Überleben und Entdecken           Überleben 2, Orientierung 2,                           Fels 1
-                                   Risikoeinschätzung 1
+ Überleben und Entdecken            Überleben 2, Orientierung 2,                           Fels 1
+                                    Risikoeinschätzung 1
 
- Expeditionsleitung                Führung 2, Risikoeinschätzung 1, Nerven 1,             Kraft 1
-                                   Orientierung 1
+ Expeditionsleitung                 Führung 2, Risikoeinschätzung 1, Nerven 1,             Kraft 1
+                                    Orientierung 1
 
     •     So wird gerechnet. Jede Fähigkeit hat das Gewicht 10, dazu kommt der Wert aus der Tabelle.
           Gesucht ist die Verteilung, bei der die Punkte genau aufgehen und die Summe aus Gewicht mal
@@ -8385,14 +8386,13 @@ Wohin die Punkte gehen, bestimmt ein Profil. Meist passt es zum Schwerpunkt des 
 Feste Figuren und Hobbyleute (P91). Wer am Berg etwas Wichtiges macht, ist immer eine feste Figur.
 Alle anderen erfindet das Spiel erst, wenn man ihnen begegnet.
 
-                         Feste Figur                  Hobbyleute
+                          Feste Figur                  Hobbyleute
 
- Wer                     Vorgefertigte, erzeugte      Freizeitgruppen am Berg und Kunden von
-                         und Nachwuchs                Bergführern
+ Wer                      Vorgefertigte, erzeugte      Freizeitgruppen am Berg und Kunden von
+                          und Nachwuchs                Bergführern
 
 
-
-                                                                                                      149 / 236
+                                                                                                       149 / 236
                        Feste Figur                  Hobbyleute
 
  Können                1 bis 10                     Meist 1 bis 4, höchstens zweimal eine 5 oder
