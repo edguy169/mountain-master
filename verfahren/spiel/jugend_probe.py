@@ -34,7 +34,7 @@ if __name__=='__main__':
         assert D['beispiele'][e]['training_tage_im_monat']+D['beispiele'][e]['touren_tage_im_jahr']/12<=30-D['schule_tage_im_monat']
         for t in TALENT:
             S=jugend(e,t);m=jugend(e,t,16)
-            print('%-8s%-18s mit 18 Fels %.1f Eis %.1f Nerven %.1f Ausd %.1f Kraft %.1f, %2d Punkte | mit 16 Fels %.1f %s'%(e,t,S['fels'],S['eis'],S['nerven'],S['ausdauer'],S['kraft'],punkte(S),m['fels'],'zweiter Mentor' if max(m['fels'],m['eis'])>=5 else ''))
+            print('%-8s%-18s mit 18 Fels %.1f Eis %.1f Nerven %.1f Ausd %.1f Kraft %.1f, %2d Punkte | mit 16 Fels %.1f %s'%(e,t,S['fels'],S['eis'],S['nerven'],S['ausdauer'],S['kraft'],punkte(S),m['fels'],'gut genug fuers Treffen' if max(m['fels'],m['eis'])>=5 else ''))
     m=jugend('alles','aussergewoehnlich')                      # Vorbild ist Reinhold Falkner mit 18, Fels 7 und 50 Punkte
     assert 7<=m['fels']<8 and 42<=punkte(m)<=52
     for t in('niedrig','normal','gut','elite'):assert jugend('alles',t)['fels']<6.5 and punkte(jugend('alles',t))<punkte(m)

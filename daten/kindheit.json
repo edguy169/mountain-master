@@ -65,11 +65,56 @@
  },
  "mentor_2": {
   "alter": 16,
-  "woher": "bester vorhandener Kletterer oder Organisator, höchstens 100 km vom Wohnort",
-  "noetig": "Fels oder Eis mindestens 5",
   "einladung_ab": 18,
   "zweite_chance_mit": 17,
-  "sonst": "der Nächste, der weiter weg wohnt"
+  "ansehen_mindestens": 300,
+  "fels_oder_eis_mindestens": 5,
+  "anlass": "sein Partner ist krank",
+  "pruefung": {
+   "schwerste_stelle_ueber_koennen": 1,
+   "durchgefallen": [
+    "er muss wegen einem umkehren",
+    "er muss einen herausholen"
+   ],
+   "tod_moeglich": false
+  },
+  "wer": {
+   "Bayern": [
+    "Dietrich Hauser",
+    "Anton Kirchmair"
+   ],
+   "Österreich": [
+    "Helga Schirmer",
+    "Konrad Dürnberger"
+   ],
+   "Schweiz": [
+    "Michel Vaudrin",
+    "Michel Darvet"
+   ],
+   "Norditalien": [
+    "Carlo Mestrani",
+    "Vittorio Bernaschi"
+   ],
+   "Französische Alpen": [
+    "Robert Paradis",
+    "Lucien Terral"
+   ],
+   "Rockies": [
+    "Layton Kerr",
+    "Thomas Hornby"
+   ],
+   "Kalifornien": [
+    "Roy Robson",
+    "Roy Robson"
+   ]
+  },
+  "wer_spalten": [
+   "Fels und Allrounder",
+   "Eis und Höhe"
+  ],
+  "treffpunkt_ausnahme": {
+   "Vittorio Bernaschi": "Courmayeur"
+  }
  },
  "beispiele": {
   "wenig": {
