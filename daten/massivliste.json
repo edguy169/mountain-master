@@ -488,7 +488,8 @@
 "lat": 45.86808,
 "lon": 6.98892,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
@@ -499,7 +500,8 @@
 "lat": 45.83278,
 "lon": 6.865,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN",
@@ -521,7 +523,8 @@
 "lat": 45.93472,
 "lon": 6.97,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
@@ -620,7 +623,8 @@
 "lat": 45.82444,
 "lon": 6.88278,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_CHARDONNET",
@@ -642,7 +646,8 @@
 "lat": 45.82808,
 "lon": 6.88019,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GREPON",
@@ -686,7 +691,8 @@
 "lat": 45.86194,
 "lon": 6.95167,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROC",
@@ -730,7 +736,8 @@
 "lat": "",
 "lon": "",
 "koord": "fehlt",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_ROCHER_DE_LA_TOURNETTE",
@@ -763,7 +770,8 @@
 "lat": 45.85479,
 "lon": 6.89046,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DU_TACUL",
@@ -774,7 +782,8 @@
 "lat": 45.85639,
 "lon": 6.88778,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_LES_DROITES",
@@ -785,7 +794,8 @@
 "lat": 45.93306,
 "lon": 6.98917,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_LES_COURTES",
@@ -829,7 +839,8 @@
 "lat": 45.84778,
 "lon": 6.87583,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_TOUR_RONDE",
@@ -884,7 +895,8 @@
 "lat": 45.83583,
 "lon": 6.81806,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_DOLENT",
@@ -906,7 +918,8 @@
 "lat": 45.8175,
 "lon": 6.865,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE",
@@ -961,7 +974,8 @@
 "lat": 45.86194,
 "lon": 6.95944,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN",
@@ -972,7 +986,8 @@
 "lat": 45.93389,
 "lon": 6.97583,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DE_ROCHEFORT",
@@ -983,7 +998,8 @@
 "lat": 45.86433,
 "lon": 6.96764,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER",
@@ -994,7 +1010,8 @@
 "lat": 45.84167,
 "lon": 6.84333,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE",
@@ -1005,7 +1022,8 @@
 "lat": 45.93444,
 "lon": 6.97278,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DE_COURMAYEUR",
@@ -1016,7 +1034,125 @@
 "lat": 45.82838,
 "lon": 6.86967,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Whymper",
+"name": "Grandes Jorasses, Pointe Whymper",
+"hoehe": 4184.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Grandes Jorasses",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Croz",
+"name": "Grandes Jorasses, Pointe Croz",
+"hoehe": 4110.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Grandes Jorasses",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Marguerite",
+"name": "Grandes Jorasses, Pointe Marguerite",
+"hoehe": 4065.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Grandes Jorasses",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Elena",
+"name": "Grandes Jorasses, Pointe Elena",
+"hoehe": 4045.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Grandes Jorasses",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Carmen",
+"name": "Aiguilles du Diable, Pointe Carmen",
+"hoehe": 4109.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Aiguilles du Diable",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Médiane",
+"name": "Aiguilles du Diable, Pointe Médiane",
+"hoehe": 4097.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Aiguilles du Diable",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Chaubert",
+"name": "Aiguilles du Diable, Pointe Chaubert",
+"hoehe": 4074.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Aiguilles du Diable",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Aiguilles du Diable, Corne du Diable",
+"name": "Aiguilles du Diable, Corne du Diable",
+"hoehe": 4064.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Aiguilles du Diable",
+"viertausender": true
+},
+{
+"id": "NEU|Mont Blanc|Punta Baretti",
+"name": "Punta Baretti",
+"hoehe": 4013.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Mont Brouillard",
+"viertausender": true
 }
 ]
 },
@@ -1064,7 +1200,8 @@
 "lat": 46.53694,
 "lon": 7.9625,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_MONCH",
@@ -1075,7 +1212,8 @@
 "lat": 46.55833,
 "lon": 7.99722,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN",
@@ -1086,7 +1224,8 @@
 "lat": 46.46528,
 "lon": 7.99361,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN",
@@ -1097,7 +1236,8 @@
 "lat": 46.53736,
 "lon": 8.12609,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN",
@@ -1108,7 +1248,8 @@
 "lat": 46.58993,
 "lon": 8.11816,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_WETTERHORN",
@@ -1141,7 +1282,8 @@
 "lat": 46.58339,
 "lon": 8.12842,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_DOLDENHORN",
@@ -1174,7 +1316,8 @@
 "lat": 46.532,
 "lon": 8.07772,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_MITTELHORN",
@@ -1218,7 +1361,8 @@
 "lat": 46.55139,
 "lon": 8.06111,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNESE_ALPS_GSPALTENHORN",
@@ -1361,7 +1505,8 @@
 "lat": 46.54639,
 "lon": 8.06778,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 }
 ]
 },
@@ -1387,7 +1532,8 @@
 "lat": 45.97639,
 "lon": 7.65861,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN",
@@ -1398,7 +1544,8 @@
 "lat": 46.10167,
 "lon": 7.71611,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN",
@@ -1409,7 +1556,8 @@
 "lat": 45.94111,
 "lon": 7.74722,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR",
@@ -1420,7 +1568,8 @@
 "lat": 45.92086,
 "lon": 7.79333,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX",
@@ -1431,7 +1580,8 @@
 "lat": 45.93333,
 "lon": 7.78333,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE",
@@ -1442,7 +1592,8 @@
 "lat": 46.03417,
 "lon": 7.61194,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN",
@@ -1453,7 +1604,8 @@
 "lat": 45.9375,
 "lon": 7.29917,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA",
@@ -1464,7 +1616,8 @@
 "lat": 45.93692,
 "lon": 7.86676,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LISKAMM",
@@ -1475,7 +1628,8 @@
 "lat": 45.9225,
 "lon": 7.83556,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN",
@@ -1486,7 +1640,8 @@
 "lat": 46.08361,
 "lon": 7.85722,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM",
@@ -1497,7 +1652,8 @@
 "lat": 46.09391,
 "lon": 7.85886,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_AIGUILLE_DE_LA_TSA",
@@ -1519,7 +1675,8 @@
 "lat": 45.97006,
 "lon": 7.60508,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LA_RUINETTE",
@@ -1552,7 +1709,8 @@
 "lat": 46.12778,
 "lon": 8.01194,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_FLETSCHHORN",
@@ -1585,7 +1743,8 @@
 "lat": 45.92722,
 "lon": 7.87694,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN",
@@ -1596,7 +1755,8 @@
 "lat": 46.03833,
 "lon": 7.66778,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZINALROTHORN",
@@ -1607,7 +1767,8 @@
 "lat": 46.06472,
 "lon": 7.69,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL",
@@ -1618,7 +1779,8 @@
 "lat": 46.06294,
 "lon": 7.86391,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BISHORN",
@@ -1629,7 +1791,8 @@
 "lat": 46.11794,
 "lon": 7.71506,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LAGGINHORN",
@@ -1640,7 +1803,8 @@
 "lat": 46.15722,
 "lon": 8.00306,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE",
@@ -1651,7 +1815,8 @@
 "lat": 46.10464,
 "lon": 7.86844,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STRAHLHORN",
@@ -1662,7 +1827,8 @@
 "lat": 46.01322,
 "lon": 7.90175,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER",
@@ -1695,7 +1861,8 @@
 "lat": 46.10875,
 "lon": 7.86417,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALLALINHORN",
@@ -1706,7 +1873,8 @@
 "lat": 46.04614,
 "lon": 7.89481,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN",
@@ -1717,7 +1885,8 @@
 "lat": 46.02306,
 "lon": 7.88389,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PIGNE_D_AROLLA",
@@ -1761,7 +1930,8 @@
 "lat": 45.94199,
 "lon": 7.86993,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN",
@@ -1772,7 +1942,8 @@
 "lat": 46.11957,
 "lon": 7.84827,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN",
@@ -1783,7 +1954,8 @@
 "lat": 46.11255,
 "lon": 7.85385,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE",
@@ -1794,7 +1966,8 @@
 "lat": 45.91667,
 "lon": 7.86389,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE",
@@ -1805,7 +1978,8 @@
 "lat": 45.91972,
 "lon": 7.87139,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN",
@@ -1816,7 +1990,8 @@
 "lat": 46.11153,
 "lon": 7.85967,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID",
@@ -1827,7 +2002,8 @@
 "lat": 45.9077,
 "lon": 7.86209,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA",
@@ -1838,7 +2014,125 @@
 "lat": 45.93194,
 "lon": 7.87139,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Liskamm Westgipfel",
+"name": "Liskamm Westgipfel",
+"hoehe": 4479.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Liskamm",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Schwarzhorn (Corno Nero)",
+"name": "Schwarzhorn (Corno Nero)",
+"hoehe": 4321.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Ludwigshöhe",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Combin de Valsorey",
+"name": "Combin de Valsorey",
+"hoehe": 4184.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Grand Combin",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Combin de la Tsessette",
+"name": "Combin de la Tsessette",
+"hoehe": 4132.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Grand Combin",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Breithorn Mittelgipfel",
+"name": "Breithorn Mittelgipfel",
+"hoehe": 4154.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Breithorn",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Östliches Breithorn",
+"name": "Östliches Breithorn",
+"hoehe": 4138.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Breithorn",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Breithorn, Gendarm",
+"name": "Breithorn, Gendarm",
+"hoehe": 4106.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Breithorn",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Breithorn, Roccia Nera",
+"name": "Breithorn, Roccia Nera",
+"hoehe": 4075.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Breithorn",
+"viertausender": true
+},
+{
+"id": "NEU|Walliser Alpen|Punta Giordani",
+"name": "Punta Giordani",
+"hoehe": 4046.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Vincent Pyramid",
+"viertausender": true
 }
 ]
 },
@@ -3664,7 +3958,8 @@
 "lat": 46.38239,
 "lon": 9.90811,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "OBJ_ALPS_BERNINA_RANGE_PIZ_PALU",
@@ -3955,7 +4250,8 @@
 "lat": 44.92216,
 "lon": 6.35955,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 },
 {
 "id": "NEU|Écrins|Mont Pelvoux",
@@ -4000,6 +4296,19 @@
 "lon": 6.33611,
 "koord": "gut",
 "neu": true
+},
+{
+"id": "NEU|Écrins|Dôme de Neige des Écrins",
+"name": "Dôme de Neige des Écrins",
+"hoehe": 4015.0,
+"wichtig": "",
+"routen": 0,
+"lat": "",
+"lon": "",
+"koord": "fehlt",
+"neu": true,
+"nebengipfel_von": "Barre des Écrins",
+"viertausender": true
 }
 ]
 },
@@ -4073,7 +4382,8 @@
 "lat": 45.53333,
 "lon": 7.26667,
 "koord": "gut",
-"neu": false
+"neu": false,
+"viertausender": true
 }
 ]
 },
@@ -7882,7 +8192,8 @@
 "lat": 42.21083,
 "lon": 80.175,
 "koord": "gut",
-"neu": false
+"neu": false,
+"schneeleopard": true
 },
 {
 "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_JENGISH_CHOKUSU",
@@ -7893,7 +8204,8 @@
 "lat": 42.03466,
 "lon": 80.12871,
 "koord": "gut",
-"neu": false
+"neu": false,
+"schneeleopard": true
 },
 {
 "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MILITARY_TOPOGRAPHERS_PEAK",
@@ -12487,7 +12799,8 @@
 "lat": 38.94273,
 "lon": 72.01535,
 "koord": "gut",
-"neu": false
+"neu": false,
+"schneeleopard": true
 },
 {
 "id": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_PEAK_OZODI",
@@ -12498,7 +12811,9 @@
 "lat": 39.05586,
 "lon": 72.01174,
 "koord": "gut",
-"neu": false
+"neu": false,
+"schneeleopard": true,
+"name_1963": "Pik Korschenewskaja"
 },
 {
 "id": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_MOUNT_GARMO",
@@ -13208,7 +13523,8 @@
 "lat": 39.34368,
 "lon": 72.8779,
 "koord": "gut",
-"neu": false
+"neu": false,
+"schneeleopard": true
 }
 ]
 },
