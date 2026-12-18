@@ -183,3 +183,47 @@ if __name__=='__main__':
             for e in(0,1,2):
                 r=random.Random(1);R=[p173(h,z,e,r,L+[L[-1]]) for _ in range(N)]
                 print('  %-8s Höhe %d, %d Zusatzrunden: %4.1f Tage, wiederholt %.1f, beim Anpassen ernst %2.0f %%, Gipfelgang leicht %2.0f %% ernst %2.0f %%'%(z,h,e,sum(x[0] for x in R)/N,sum(x[1] for x in R)/N,100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N))
+
+def nach_hoehe(h,bl,L,extra,r,schritt=900,top=7300,start=14):
+    """P173 ohne feste Lagerzahl: Jede Runde endet im höchsten Lager, das höchstens 'schritt' über dem Schlafplatz der letzten Runde liegt.
+    Unterwegs wird nur geschlafen, wo der Tag endet (rund 900 Höhenmeter)."""
+    p=anmarsch(h,r,bl);t=0;ziele=[];letzt=bl;frei=[x for x in L[:-1] if x<=top]
+    while True:
+        k=[x for x in frei if letzt<x<=letzt+schritt]
+        if not k:
+            k=[x for x in frei if x>letzt][:1]
+            if not k:break
+        letzt=k[-1];ziele.append(letzt)
+    ziele+=ziele[-1:]*extra
+    def weg(a,z):
+        o=[];c=a
+        while z-c>900:
+            k=[x for x in L if c<x<=c+900 and x<z] or [x for x in L if c<x<z][:1]
+            if not k:break
+            c=k[-1];o.append(c)
+        return o
+    for n,z in enumerate(ziele):
+        for x in weg(bl,z)+[z]*(1 if z>=7000 else 2):
+            p.tag(x);t+=1
+            if p.k>=24:break
+        for _ in range(min(3+n,5)):p.tag(bl);t+=1
+        while p.k>=10:p.tag(bl);t+=1
+    v=p.max;p.max=0
+    for x in weg(bl,L[-1])+[L[-1]]*2:p.tag(x)
+    return t,ziele,v,p.max
+if __name__=='__main__':
+    print('\nRunden nach Höhe, gleicher Berg mit verschiedenen Lagerplänen')
+    PL={'Everest 1953, acht Lager':(5460,[5900,6200,6460,6700,7000,7300,7900,8500]),'Everest heute, vier Lager':(5364,[6065,6400,7200,7900]),
+        'Everest mit drei Lagern':(5364,[6400,7200,7900]),'Everest mit zwei Lagern':(5364,[6400,7900]),'7.000er mit fünf Lagern':(4600,[5000,5400,5800,6200,6600]),'7.000er mit zwei Lagern':(4600,[5500,6400])}
+    for n,(b,L) in PL.items():
+        for h in(4,5,6,8):
+            r=random.Random(1);R=[nach_hoehe(h,b,L,0,r) for _ in range(N)]
+            print('  %-26s Höhe %d, Runden bis %s: %4.1f Tage, beim Anpassen ernst %2.0f %%, Gipfelgang leicht %2.0f %% ernst %2.0f %%'%(n,h,R[0][1],sum(x[0] for x in R)/N,100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N))
+    print('\nHöhe 5: so viele Zusatzrunden, bis höchstens 10 % ernst krank werden')
+    for n,(b,L) in PL.items():
+        for h in(4,5,6):
+            for e in range(8):
+                r=random.Random(1);R=[nach_hoehe(h,b,L,e,r) for _ in range(800)]
+                q=100*sum(x[3]>=46 for x in R)/800
+                if q<=10:break
+            print('  %-26s Höhe %d: %d Runden %s, %3.0f Tage, ernst %2.0f %%'%(n,h,len(R[0][1]),R[0][1],sum(x[0] for x in R)/800,q))
