@@ -1,0 +1,15 @@
+{
+ "regel": "P189",
+ "gilt_fuer": [
+  "fels",
+  "eis"
+ ],
+ "frei_bis_wert": 6,
+ "fuer_wert_geklettert": {
+  "7": 6,
+  "8": 7,
+  "9": 8,
+  "10": 8
+ },
+ "hinweis": "Schwere auf der Skala 1 bis 10. Es zählt eine ganz geschaffte Route mit dieser Schwere, auch im Nachstieg."
+}
