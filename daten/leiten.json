@@ -25,6 +25,4 @@
 "rueckmarsch":{"tempo_mal":0.8,"packen_tage":2,"kg_je_traeger":30,"verletzter_getragen_tempo_mal":2,"verletzter_geht_tempo_mal":1.5,"traeger_fuer_verletzten":6,"traeger_leer_tempo_mal":0.67},
 "ohne_chef":{"fuehrung_mindestens":3,"anfuehrer_ab_leuten":4,"anfuehrer_vorsprung":15},
 "spieler_stufen":{"uhrzeit_schritt_stunden":1,"reserve":["knapp","normal","mit Spielraum"],"lager":["wenige","normal","viele"]},
-"abbau":{"ziel":"normal","energie_ab":50,"kg_je_person":15},
-"letztes_wort":{"auftrag":"leiter","grosser_leiter":"leiter","freunde":"stimmen"},
-"eigenes_projekt":{"vertrauen_nie_unter":40,"vertrauen_ab":60,"kontrollierend":75,"gelassen":50,"chance_verlust_hoechstens":5}}
+"abbau":{"ziel":"normal","energie_ab":50,"kg_je_person":15}}
