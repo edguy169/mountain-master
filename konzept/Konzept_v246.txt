@@ -1,4 +1,4 @@
-Mountain Master Konzept v245
+Mountain Master Konzept v246
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P189. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P188. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -343,69 +343,64 @@ Was dabei herauskommt, gerechnet ab 18 ohne Verletzungen. Ehrgeizig heißt 40 Be
 alle drei Jahre zwei Expeditionen, eine davon auf einen 8.000er. Wer dafür lebt, hat 100 Bergtage und
 fast zwei Expeditionen im Jahr. Elite und Außergewöhnlich stehen für das Hauptfeld.
 
- Fähigkeit                    Ehrgeizig, normales          Lebt dafür, Elite, Wert       Lebt dafür,
-                              Talent, Wert 8               9                             außergewöhnlich, Wert
-                                                                                         10
+ Fähigkeit                   Ehrgeizig, normales            Lebt dafür, Elite, Wert       Lebt dafür,
+                             Talent, Wert 8                 9                             außergewöhnlich, Wert
+                                                                                          10
 
- Fels                         52 Jahre                     32 Jahre                      37 Jahre
+ Fels                        52 Jahre                       32 Jahre                      37 Jahre
 
- Eis                          56 Jahre                     32 Jahre                      37 Jahre
+ Eis                         56 Jahre                       32 Jahre                      37 Jahre
 
- Ausdauer                     30 Jahre                     24 Jahre                      27 Jahre
+ Ausdauer                    30 Jahre                       24 Jahre                      27 Jahre
 
- Kraft                        35 Jahre                     32 Jahre                      41 Jahre
+ Kraft                       35 Jahre                       32 Jahre                      41 Jahre
 
- Höhe                         Nach 2 Achttausendern        Nach 2                        Nach 4 Achttausendern
-                              ohne Flasche                 Achttausendern ohne           ohne Flasche
-                                                           Flasche
+ Höhe                        Nach 2 Achttausendern          Nach 2                        Nach 4 Achttausendern
+                             ohne Flasche                   Achttausendern ohne           ohne Flasche
+                                                            Flasche
 
- Überleben                    48 Jahre                     29 Jahre                      40 Jahre
+ Überleben                   48 Jahre                       29 Jahre                      40 Jahre
 
- Orientierung                 51 Jahre                     30 Jahre                      33 Jahre
+ Orientierung                51 Jahre                       30 Jahre                      33 Jahre
 
- Risikoeinschätzung           52 Jahre                     30 Jahre                      34 Jahre
+ Risikoeinschätzung          52 Jahre                       30 Jahre                      34 Jahre
 
- Nerven                       47 Jahre                     28 Jahre                      32 Jahre
+ Nerven                      47 Jahre                       28 Jahre                      32 Jahre
 
- Führung                      Nie, bleibt bei 7            31 Jahre                      46 Jahre
+ Führung                     Nie, bleibt bei 7              31 Jahre                      46 Jahre
 
        •   Nur leichte Sachen machen bringt einen nicht weit. Wer 20 Jahre lang nur leichten Fels klettert,
            im Wald zeltet oder einfache Wege führt, bleibt bei 5 oder 6 stehen.
-       •   Wer gut werden will, muss Schweres geschafft haben (P189, Startwerte). Das gilt bei Fels und
-           Eis für jeden, auch zuhause und im Klettergarten. Für eine 7 muss man eine Route mit
-           Schwierigkeit 6 ganz geschafft haben, für eine 8 eine mit 7 und für 9 und 10 eine mit 8. Wer nie
-           über 5 geklettert ist, bleibt also bei 6 stehen. Im Nachstieg zählt es auch. Bei der Höhe gibt es so
-           eine Regel schon (P57).
        •   Ein Hobbykletterer mit 15 Bergtagen im Jahr hat mit 40 in den meisten Fähigkeiten eine 5 oder
            6, bei Ausdauer und Kraft eine 7.
 
 Lernen im Beruf bringt halb so viel wie im alten Stand, weil auch das Training weniger bringt. Die Werte
 gelten für eine normale Arbeitswoche in diesem Beruf.
 
- Beruf                             Lernpunkte je Arbeitswoche                        Schwere
+ Beruf                            Lernpunkte je Arbeitswoche                          Schwere
 
- Hilfsarbeit                       Ausdauer 2, Kraft 1                               4
+ Hilfsarbeit                      Ausdauer 2, Kraft 1                                 4
+
+ Fabrik                           Ausdauer 1,5, Kraft 1                               4
+
+ Handwerk                         Kraft 2, Ausdauer 1                                 Kraft 5, Ausdauer 4
+
+ Skigebiet                        Ausdauer 3,8, Kraft 2,3                             Ausdauer 5, Kraft 4
 
 
-                                                                                                           7 / 239
- Beruf                            Lernpunkte je Arbeitswoche                      Schwere
+                                                                                                            7 / 239
+ Beruf                            Lernpunkte je Arbeitswoche                   Schwere
 
- Fabrik                           Ausdauer 1,5, Kraft 1                           4
+ Waldarbeit                       Kraft 4,5, Ausdauer 3                        5
 
- Handwerk                         Kraft 2, Ausdauer 1                             Kraft 5, Ausdauer 4
+ Bau                              Kraft 3,1, Ausdauer 1,9                      Kraft 5, Ausdauer 4
 
- Skigebiet                        Ausdauer 3,8, Kraft 2,3                         Ausdauer 5, Kraft 4
+ Lehrer                           Führung 1,5                                  5
 
- Waldarbeit                       Kraft 4,5, Ausdauer 3                           5
-
- Bau                              Kraft 3,1, Ausdauer 1,9                         Kraft 5, Ausdauer 4
-
- Lehrer                           Führung 1,5                                     5
-
- Bergführer, bei 6 Tagen          Orientierung und Risikoeinschätzung je 5,       Orientierung und
-                                  Führung 4, Ausdauer 2, Fels und Eis je 1        Risikoeinschätzung 7,
-                                                                                  Führung und Ausdauer 6,
-                                                                                  Fels und Eis 5
+ Bergführer, bei 6 Tagen          Orientierung und Risikoeinschätzung je 5,    Orientierung und
+                                  Führung 4, Ausdauer 2, Fels und Eis je 1     Risikoeinschätzung 7,
+                                                                               Führung und Ausdauer 6,
+                                                                               Fels und Eis 5
 
 
 Eigenschaften
@@ -417,39 +412,41 @@ geduldig und ungeduldig schließen sich aus.
 Die gedachten Wirkungen aus dem alten Stand gelten weiter. Jede Eigenschaft muss aber an mindestens
 einer Stelle spürbar sein, und das Spiel nennt den Grund, wenn jemand ihretwegen etwas tut.
 
- Paar                                                   Wirkung
+ Paar                                                Wirkung
 
- Kälteresistent, kälteempfindlich                       Kühlt 12 % langsamer oder schneller aus
+ Kälteresistent, kälteempfindlich                    Kühlt 12 % langsamer oder schneller aus
 
- Hitzeresistent, hitzeempfindlich                       Hitze trifft ihn 12 % schwächer oder stärker
+ Hitzeresistent, hitzeempfindlich                    Hitze trifft ihn 12 % schwächer oder stärker
 
- Tiefe Reserven, flache Reserven                        Funktioniert völlig erschöpft noch oder bricht früh
-                                                        ein. Abzüge bei wenig Energie sind 18 % kleiner oder
-                                                        größer
+ Tiefe Reserven, flache Reserven                     Funktioniert völlig erschöpft noch oder bricht früh
+                                                     ein. Abzüge bei wenig Energie sind 18 % kleiner oder
+                                                     größer
 
- Schnelle Erholung, langsame Erholung                   Holt aus derselben Pause 12 % mehr oder weniger
-                                                        heraus
+ Schnelle Erholung, langsame Erholung                Holt aus derselben Pause 12 % mehr oder weniger
+                                                     heraus
 
- Robust, verletzungsanfällig                            12 % weniger oder 15 % mehr Zerrungen und
-                                                        Überlastung, hilft nicht beim Sturz
+ Robust, verletzungsanfällig                         12 % weniger oder 15 % mehr Zerrungen und
+                                                     Überlastung, hilft nicht beim Sturz
 
- Starker Magen, schwacher Magen                         Verträgt Expeditionsessen gut oder schlecht.
-                                                        Durchfall kommt 25 % seltener oder 30 % öfter
+ Starker Magen, schwacher Magen                      Verträgt Expeditionsessen gut oder schlecht.
+                                                     Durchfall kommt 25 % seltener oder 30 % öfter
 
- Appetit in der Höhe, kein Appetit in der Höhe          Isst oben weiter oder bekommt nichts mehr runter
+ Appetit in der Höhe, kein Appetit in der Höhe       Isst oben weiter oder bekommt nichts mehr runter
 
- Leichter Schlaf, tiefer Schlaf                         Wer leicht schläft, den stören Nächte 15 % mehr, er
-                                                        merkt Gefahren aber 20 % eher. Wer tief schläft,
-                                                        den stören sie 15 % weniger, und er merkt Gefahren
-                                                        22 % seltener
+ Leichter Schlaf, tiefer Schlaf                      Wer leicht schläft, den stören Nächte 15 % mehr, er
+                                                     merkt Gefahren aber 20 % eher. Wer tief schläft,
+                                                     den stören sie 15 % weniger, und er merkt Gefahren
+                                                     22 % seltener
+
+Vier Charaktereigenschaften liegen nah beieinander und werden so getrennt.
+
+ Eigenschaft               Was ihn kaltlässt                                       Hilft er?
+
+ Furchtlos                 Der Serac, der ihn fast getroffen hätte                 Normal
 
 
-                                                                                                        8 / 239
-Vier Charaktereigenschaften liegen nah beieinander und werden so getrennt.
-
- Eigenschaft               Was ihn kaltlässt                                        Hilft er?
-
- Furchtlos                 Der Serac, der ihn fast getroffen hätte                  Normal
+                                                                                                     8 / 239
+ Eigenschaft               Was ihn kaltlässt                                        Hilft er?
 
  Abgebrüht (früher         Dass es seinen Partner erwischt hat, er trauert          Normal
  kaltblütig)               später oder gar nicht
@@ -500,12 +497,13 @@ Am Berg
  Stolz, bescheiden                             Kann vor anderen schwer umkehren oder Fehler
                                                zugeben, oder es fällt ihm leicht
 
+Im Team
+
+
 
 
                                                                                                       9 / 239
-Im Team
-
- Eigenschaft                                 Wo man es merkt
+ Eigenschaft                                 Wo man es merkt
 
  Teamspieler, egoistisch                     Gibt den eigenen Gipfel für andere auf oder nicht
 
@@ -558,6 +556,8 @@ Fürs Leben
                                        lässt es eher bleiben
 
  Abenteuerlustig                       Will neue Routen und unbekannte Gegenden
+
+
 
 
                                                                                               10 / 239
@@ -2035,8 +2035,8 @@ immer gleich ablaufen. Nur der Ort passt zur eigenen Gegend.
 
 Echte Einladungen aus dem laufenden Spiel gibt es erst ab 18, auch von allen anderen.
 
-Man muss keine eigenen Touren machen. Man startet dann eben schwächer und wird später gut. Auf
-Fels 7 kommt man aber nur, wenn man auch schon eine Route mit Schwierigkeit 6 geschafft hat (P189).
+Man muss keine eigenen Touren machen. Man startet dann eben schwächer und wird später gut. Wer
+schnell gut werden will, muss sich fordern, denn zu leichte Routen bringen wie immer kaum etwas (P55).
 
 Alpin oder Big Wall. Nur die Touren unterscheiden sich.
 
