@@ -88,7 +88,8 @@
    8
   ],
   "kosten": 0,
-  "allein_erlaubt": true
+  "allein_erlaubt": true,
+  "erst_nach": "feste Tour mit 15"
  },
  "feste_touren": [
   {
@@ -174,6 +175,10 @@
     "Nacht draußen",
     "Weg im Nebel",
     "Verletzten versorgen"
+   ],
+   "big_wall_dazu": [
+    "Nacht in der Wand",
+    "Säcke nachziehen"
    ]
   },
   {
@@ -188,7 +193,8 @@
     "tief schlafen",
     "trinken",
     "bei Verschlechterung absteigen"
-   ]
+   ],
+   "wann": "Frühling, vor der ersten eigenen Tour"
   },
   {
    "alter": 16,
@@ -206,9 +212,7 @@
    ],
    "nur_mit": "mentor_2",
    "ort": "ziele",
-   "gelernt": [
-    "große Wand oder langer Grat"
-   ]
+   "gelernt": []
   }
  ],
  "einladungen_ab": 18,
@@ -274,7 +278,8 @@
    "13": "Riss am Tahquitz mit Haken; Palisade Glacier",
    "15": "Mount Whitney",
    "16": "Camp 4 im Yosemite",
-   "17": "Sentinel Rock, Steck-Salathé"
+   "17": "Sentinel Rock, Steck-Salathé",
+   "14": "Royal Arches im Yosemite"
   }
  }
 }
