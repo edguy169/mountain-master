@@ -1,21 +1,73 @@
 {
   "quelle": "P196, Startwerte. Geeicht an deutschen Daten (Erstheiratsalter, Familienstand mit 30 und 45)",
   "es_zaehlt": "das Jahr, in dem die Person 25 wird, dazwischen wird gemittelt",
-  "jahre": [1960, 1980, 2000, 2020],
-  "heirat_alter_mann": [26, 27, 31, 33],
-  "heirat_alter_frau": [24, 24, 28, 31],
+  "jahre": [
+    1960,
+    1980,
+    2000,
+    2020
+  ],
+  "heirat_alter_mann": [
+    26,
+    27,
+    31,
+    33
+  ],
+  "heirat_alter_frau": [
+    24,
+    24,
+    28,
+    31
+  ],
   "streuung_jahre": 5,
-  "heiratet_nie": [0.10, 0.14, 0.22, 0.28],
-  "nie_verheiratet_aber_fest_zusammen": [0.2, 0.4, 0.5, 0.5],
-  "zusammen_jahre_vor_heirat": [2, 3, 5, 6],
-  "kinder_anteil": [0.88, 0.82, 0.78, 0.75],
+  "heiratet_nie": [
+    0.1,
+    0.14,
+    0.22,
+    0.28
+  ],
+  "nie_verheiratet_aber_fest_zusammen": [
+    0.2,
+    0.4,
+    0.5,
+    0.5
+  ],
+  "zusammen_jahre_vor_heirat": [
+    2,
+    3,
+    5,
+    6
+  ],
+  "kinder_anteil": [
+    0.88,
+    0.82,
+    0.78,
+    0.75
+  ],
   "erstes_kind_jahre_nach_heirat": 2,
-  "anzahl_kinder": {"1": 0.28, "2": 0.45, "3": 0.19, "4": 0.08},
+  "anzahl_kinder": {
+    "1": 0.28,
+    "2": 0.45,
+    "3": 0.19,
+    "4": 0.08
+  },
   "abstand_kinder_jahre": 3,
   "mutter_hoechstens": 43,
-  "trennung": [0.18, 0.30, 0.35, 0.35],
+  "trennung": [
+    0.18,
+    0.3,
+    0.35,
+    0.35
+  ],
   "trennung_nach_jahren": 13,
   "trennung_streuung": 6,
   "danach_neu_zusammen": 0.5,
-  "partner_klettert_wenn_enger_freund_frei": 0.2
+  "partner_klettert_wenn_enger_freund_frei": 0.2,
+  "kind_klettert": {
+    "quelle": "P197, Startwerte",
+    "chance_mit_18": 0.02,
+    "ersetzt_neuen_aus_demselben_land": true,
+    "schwerpunkt_wie_eltern": 0.75,
+    "lebenswerk_der_eltern_zaehlt_bis_alter": 25
+  }
 }
