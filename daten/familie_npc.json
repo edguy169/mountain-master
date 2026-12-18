@@ -69,5 +69,19 @@
     "ersetzt_neuen_aus_demselben_land": true,
     "schwerpunkt_wie_eltern": 0.75,
     "lebenswerk_der_eltern_zaehlt_bis_alter": 25
+  },
+  "kletterinnen": {
+    "quelle": "P196, Startwerte",
+    "erstes_kind_spaet_ab": 35,
+    "ehrgeizig_oder_wetteifernd": {
+      "keine": 0.5,
+      "spaet": 0.4,
+      "normal": 0.1
+    },
+    "sonst": {
+      "keine": 0.25,
+      "spaet": 0.35,
+      "normal": 0.4
+    }
   }
 }

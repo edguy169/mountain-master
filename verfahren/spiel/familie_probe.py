@@ -20,6 +20,16 @@ def plan(geburt,frau,r):
     if r.random()<wert('trennung',j):p['getrennt']=h+max(2,r.gauss(D['trennung_nach_jahren'],D['trennung_streuung']))
     if p['getrennt']:p['kinder']=[k for k in p['kinder'] if k<p['getrennt']]
     return p
+def kletterin(p,ehrgeizig,r):
+    """Kletterinnen schieben Kinder oft auf oder lassen es. Nur wer sonst Kinder hätte, wird verschoben."""
+    if not p['kinder']:return p
+    w=D['kletterinnen']['ehrgeizig_oder_wetteifernd' if ehrgeizig else 'sonst']
+    was=r.choices(list(w),list(w.values()))[0]
+    if was=='keine':p['kinder']=[]
+    elif was=='spaet':
+        v=max(0,D['kletterinnen']['erstes_kind_spaet_ab']+r.random()*4-p['kinder'][0])
+        p['kinder']=[k+v for k in p['kinder'] if k+v<=D['mutter_hoechstens'] and (not p['getrennt'] or k+v<p['getrennt'])]
+    return p
 def stand(p,alter):
     if p['getrennt'] and alter>=p['getrennt']:s='getrennt'
     elif p['heirat'] and alter>=p['heirat']:s='verheiratet'
@@ -38,3 +48,12 @@ if __name__=='__main__':
     for jahr,alter,soll in((1988,30,66),(2023,30,30),(2023,45,60)):
         v=sum(stand(plan(jahr-alter,r.random()<.5,r),alter)[0]=='verheiratet' for _ in range(N))/N*100
         print('Vergleich',jahr,alter,'echt',soll,'Spiel',round(v))
+    for name,e in(('ehrgeizige Kletterin',True),('andere Kletterin',False),('Frau, die nicht klettert',None)):
+        for jahr in(1963,2000):
+            z={30:0,35:0,45:0}
+            for _ in range(N):
+                for a in z:
+                    q=plan(jahr-a,True,r)
+                    if e is not None:q=kletterin(q,e,r)
+                    z[a]+=stand(q,a)[1]>0
+            print(name,jahr,{f'mit {a}':round(100*v/N) for a,v in z.items()},'% haben Kinder')
