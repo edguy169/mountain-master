@@ -1,4 +1,4 @@
-Mountain Master Konzept v277
+Mountain Master Konzept v278
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P194. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P195. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -11793,30 +11793,30 @@ passiert, die man kennt, kommt immer rein. Eine Wiederholung ohne Rekord ist son
 
 
                                                                                                    210 / 249
- Wo                                    Rekord, neue Route oder        Ein Toter, der aufhört oder
-                                       Expedition ab Wert             zurückkommt, ab Ansehen
+ Wo                                     Rekord, neue Route oder          Wer stirbt, aufhört oder
+                                        Expedition ab Wert               zurückkommt, ab Ansehen
 
- Eigene Region                         25                             100
+ Eigene Region                          25                               100
 
- Eigenes Land oder Leute von dort      100                            300
+ Eigenes Land oder Leute von dort       100                              300
 
- Rest der Welt                         500                            3.000
+ Rest der Welt                          500                              3.000
 
 
 
- Probe für einen Spieler in Bayern                     Wert      Steht drin?
+ Probe für einen Spieler in Bayern                      Wert      Steht drin?
 
- Neue Route im Wetterstein                             30        Ja
+ Neue Route im Wetterstein                              30        Ja
 
- Dieselbe Route in Patagonien                          30        Nein
+ Dieselbe Route in Patagonien                           30        Nein
 
- Erstbesteigung des Cerro Torre                        750       Ja
+ Erstbesteigung des Cerro Torre                         750       Ja
 
- Neue Route durch die Eiger-Nordwand                   900       Ja
+ Neue Route durch die Eiger-Nordwand                    900       Ja
 
- Japaner wiederholen die Eiger-Nordwand                300       Nein
+ Japaner wiederholen die Eiger-Nordwand                 300       Nein
 
- Kaum bekannter 6.000er zum ersten Mal bestiegen       25        Nein
+ Kaum bekannter 6.000er zum ersten Mal bestiegen        25        Nein
 
    •    So viele, wie passieren. Zuerst kommen die eigenen Ziele, dann Leute, die man kennt, dann der
         höchste Wert. Eine Obergrenze gibt es nicht. In der Saison sind es mehr, in einem ruhigen
@@ -11833,18 +11833,18 @@ passiert, die man kennt, kommt immer rein. Eine Wiederholung ohne Rekord ist son
 
 Nachrichten
 
- Was kommt                                           Was man tun kann
+ Was kommt                                            Was man tun kann
 
- Ein früherer Partner ist verletzt oder tot          Nur lesen. Ausnahme siehe unten
+ Ein früherer Partner ist verletzt oder tot           Nur lesen. Ausnahme siehe unten
 
- Einladung zu einer Tour, Zusage oder Absage         Annehmen, ablehnen, verhandeln
+ Einladung zu einer Tour, Zusage oder Absage          Annehmen, ablehnen, verhandeln
 
- Der Mentor, ein Freund oder die Familie meldet      Nur lesen
+ Der Mentor, ein Freund oder die Familie meldet       Nur lesen
  sich
 
- Gerücht, was ein anderer vorhat                     Schneller sein, mitmachen oder abwarten
+ Gerücht, was ein anderer vorhat                      Schneller sein, mitmachen oder abwarten
 
- Sponsor oder Verlag                                 Angebot annehmen oder ablehnen
+ Sponsor oder Verlag                                  Angebot annehmen oder ablehnen
 
    •    Wer sich meldet, hängt von der Beziehung ab. Von einem engen Freund erfährt man es gleich,
         von einem alten Bekannten vielleicht erst Monate später über andere oder gar nicht.
@@ -11962,17 +11962,17 @@ Wie oft die Vorhersage stimmt, gilt für den einzelnen Tag.
  1 bis 3 Tage voraus             71 %      75 %         81 %     86 %        90 %         93 %      94 %
 
                                                                                                                  213 / 249
- Wetterbericht im Radio         1963    1970     1980     1990    2000     2010     2020
+ Wetterbericht im Radio         1963    1970      1980    1990     2000    2010      2020
 
 
 
- 4 bis 7 Tage                   60 %    63 %     68 %     72 %    76 %     78 %     80 %
+ 4 bis 7 Tage                   60 %    63 %      68 %    72 %     76 %    78 %      80 %
 
- 8 bis 10 Tage                  49 %    52 %     56 %     59 %    62 %     64 %     65 %
+ 8 bis 10 Tage                  49 %    52 %      56 %    59 %     62 %    64 %      65 %
 
- 11 bis 14 Tage                 41 %    43 %     47 %     49 %    51 %     53 %     54 %
+ 11 bis 14 Tage                 41 %    43 %      47 %    49 %     51 %    53 %      54 %
 
- Kosten am Tag, in M            1,40    1,40     1,30     1,20    1,10     1,10     1,10
+ Kosten am Tag, in M            1,40    1,40      1,30    1,20     1,10    1,10      1,10
 
     •    Ein eigener Wetterdienst für die Expedition trifft in den ersten drei Tagen um 8 Punkte besser,
          bis Tag 7 um 7, bis Tag 10 um 6 und danach um 5. Er kostet in denselben Jahren 7,10, 6,80, 6,10,
@@ -11992,17 +11992,37 @@ Zeit mit Haken (P70), Suche nach Verschütteten (P72) und der Anteil der Frauen.
 Ausrüstung stehen im Abschnitt Ausrüstung (P139). Die alte Datei equipment_technology_timeline wird
 nicht übernommen.
 
-Was Kletterer für möglich halten, hat vier Stufen (§ 59.1).
+Was Kletterer für unmöglich halten (P195). Einen Block im Kopf gibt es nur dort, wo man 1963 glaubte,
+dass der menschliche Körper es nicht schafft. Alles andere, etwa allein, zu zweit in einem Zug, ohne Seil
+oder alle 14 Achttausender, schätzt jeder selbst nach Können und Risiko ein (P170).
 
- Stufe                        Beispiel Everest ohne Sauerstoff
+ Block               Was man 1963 denkt        Wie weit man denken kann              1963 heißt das
 
- Unmöglich                    1963 denken das fast alle
+ Ohne Sauerstoff     Man stirbt oder           350 m höher als der höchste Gipfel,   Bis 8.517 m, also
+                     behält einen              auf dem schon jemand ohne war         Makalu und Lhotse
+                     Hirnschaden                                                     gerade noch, K2 und
+                                                                                     Everest nicht
 
- Möglich, aber extrem         Einzelne Querköpfe glauben daran
+ Frei klettern       VI+ ist die Grenze des    Ein Grad schwerer als das             VI+, in Sachsen
+                     Menschen                  Schwerste, von dem man gehört         schon mehr
+                                               hat
 
- Etwas für die Elite          Nachdem es jemand überlebt hat
+ Achttausender       Kälte und Sturm           Erst wenn jemand im Winter auf        Nicht denkbar
+ im Winter           überlebt da oben          einem Siebentausender war
+                     keiner
 
- Normal                       Wenn es viele geschafft haben
+Drei Hürden hintereinander. Wer etwas Geblocktes versucht, muss alle drei nehmen.
+
+    1. Können. Er traut es sich von seinen Fähigkeiten her zu.
+
+
+                                                                                                       214 / 249
+    2. Risiko. Es ist ihm die Gefahr wert (P170).
+    3. Glaube. Er ist visionär. Nur wer diese Eigenschaft hat, hält etwas Geblocktes überhaupt für
+       möglich. Sie ist selten, rund jeder Fünfzigste hat sie. Unter den 90 vorgefertigten Figuren ist es
+       nur Reinhold Falkner, dessen Vorbild Messner ist.
+
+Fällt der Block, bleiben nur noch die ersten beiden Hürden.
 
 Es gibt kein festes Jahr, ab dem etwas erlaubt ist. Schafft es jemand früher, spricht es sich herum, aber
 nicht über Nacht. Der Glaube ändert nur, wer es versucht, und nie, wie schwer es ist.
@@ -12016,12 +12036,7 @@ Leute körperlich gekonnt. Gebremst hat sie der Kopf, und zwar aus zwei verschie
 
  Es geht, ist mir aber zu riskant          Nimmt die Flasche
 
-
-
-                                                                                                    214 / 249
- Was er denkt                               Was er macht
-
- Es geht, und das ist es mir wert           Versucht es ohne
+ Es geht, und das ist es mir wert          Versucht es ohne
 
     •   Gelingt es jemandem, rücken die meisten nur eine Zeile weiter. Sie glauben es jetzt, nehmen
         aber trotzdem die Flasche. Versuchen wollen es vor allem Ehrgeizige, Waghalsige und Leute mit
@@ -12030,8 +12045,7 @@ Leute körperlich gekonnt. Gebremst hat sie der Kopf, und zwar aus zwei verschie
         plötzlich alle los.
     •   Der Glaube gilt je Höhe, nicht für ohne Flasche allgemein. Am Nanga Parbat war es 1963 längst
         geschafft.
-    •   Dasselbe gilt für schweres freies Klettern, Alleingänge und Winter. Die Rechnung dazu kommt
-        beim Thema Entscheidungen fürs Leben.
+    •   Dasselbe gilt für freies Klettern und Achttausender im Winter (P195).
 
 Warum nicht alles schon 1965 passiert
 
@@ -12057,32 +12071,34 @@ Seit es die großen Preise gibt (P127), bremst der Wert allein nicht mehr. Der E
 bringt dem Ersten rund 26.000. Es bremst also der Glaube. Wer es für unmöglich hält, denkt nicht daran,
 und wer es für möglich hält, rechnet mit dem eigenen Tod. Ob das reicht, zeigt der Testlauf (A5).
 
-Fürs Klettern gilt dasselbe.
 
- Was man 1963 glaubt                                Folge
+                                                                                                    215 / 249
+Fürs Klettern gilt dasselbe.
 
- Grad VI+ ist die Grenze des                        Ab Wert 7 denken die meisten gar nicht an freies
- Menschenmöglichen                                  Klettern, sie nehmen Haken und Trittleiter
+ Was man 1963 glaubt                              Folge
 
- In Sachsen und an wenigen anderen Orten            Der Glaube hängt an der Region und reist mit den
- klettert man längst schwerer                       Leuten
+ Grad VI+ ist die Grenze des                      Ab Wert 7 denken die meisten gar nicht an freies
+ Menschenmöglichen                                Klettern, sie nehmen Haken und Trittleiter
 
- Frei oder mit Haken ist den meisten egal           Wer etwas Schweres frei klettert, bekommt den
-                                                    vollen Wert, aber für die erste freie Begehung gibt
-                                                    es am Anfang kaum einen Zuschlag (P47). Das
-                                                    ändert sich, wenn bekannte Leute es vormachen
+ In Sachsen und an wenigen anderen Orten          Der Glaube hängt an der Region und reist mit den
+ klettert man längst schwerer                     Leuten
 
+ Frei oder mit Haken ist den meisten egal         Wer etwas Schweres frei klettert, bekommt den
+                                                  vollen Wert, aber für die erste freie Begehung gibt
+                                                  es am Anfang kaum einen Zuschlag (P47). Das
+                                                  ändert sich, wenn bekannte Leute es vormachen
 
-                                                                                                   215 / 249
-So verschiebt sich der Glaube (Vorschlag).
+So fällt ein Block (P195).
 
-    •   Er geht in kleinen Schritten. Gelingt ein 8.000er ohne Sauerstoff, gilt der nächsthöhere eher als
-        möglich. Gelingt Grad VII, denkt man über VIII nach.
-    •   Ein Toter schiebt ihn zurück. Wer beim Versuch stirbt, bestätigt alle Zweifler.
-    •   Querköpfe gibt es immer. Wer visionär, stur oder waghalsig ist, glaubt eher daran. Sie sind
-        selten und finden schwer Partner und Geldgeber.
-    •   Der Spieler darf alles versuchen. Er muss aber Partner finden, die nicht ablehnen, und der Berg
-        ist für ihn genauso schwer.
+    •   In kleinen Schritten. Was jemand geschafft hat, macht für alle den nächsten Schritt denkbar, wie
+        in der Tabelle oben. Beim Sauerstoff kommt so die echte Reihenfolge heraus. Nach dem Makalu
+        1975 (8.485 m) ist der K2 denkbar, nach dem Lhotse 1977 (8.516 m) der Everest, und der fiel
+        1978.
+    •   Man muss davon gehört haben, also aus den News (P194) oder von jemandem, den man kennt.
+    •   Visionäre warten nicht auf die Schritte. Sie finden aber schwer Partner und Geldgeber, denn die
+        anderen halten es weiter für unmöglich.
+    •   Der Spieler darf alles versuchen. Er hat keinen Block. Er muss aber Partner finden, die nicht
+        ablehnen, und der Berg ist für ihn genauso schwer.
 
 Die Ausrüstung von 1963 macht eine Kletterstelle nicht schwerer (§ 60). Sie macht den Versuch
 riskanter, weil Haken schlechter halten und Stürze mit dem Seil von damals gefährlicher sind.
@@ -12099,56 +12115,56 @@ immer dieselbe Zeit, es geht also keine verloren und es gibt keine geschenkt (§
 Die Bergdatenbank hat 868 Einträge, davon waren 211 im Jahr 1963 unbestiegen. Die Routendatenbank
 hat 3.401 Einträge, davon gab es 1.691 im Jahr 1963 noch nicht.
 
- Bestand                                                 Übernehmen?
+ Bestand                                                Übernehmen?
 
- Berge mit Höhe, Region und Stand 1963                   Ja
+ Berge mit Höhe, Region und Stand 1963                  Ja
 
- Routennamen, Land und ob es die Route 1963              Ja
+ Routennamen, Land und ob es die Route 1963             Ja
  schon gab
 
- 128 Hütten und andere Bauten von vor 1963, dazu         Ja
+ 128 Hütten und andere Bauten von vor 1963, dazu        Ja
  181 bekannte Lagerplätze ohne Bau
 
- Gemeinsame Zustiege                                     Ja
 
- Genehmigungen für 12 Länder im Jahr 1963 und 20         Ja, vollständig (P12)
+
+                                                                                                 216 / 249
+ Bestand                                                  Übernehmen?
+
+ Gemeinsame Zustiege                                      Ja
+
+ Genehmigungen für 12 Länder im Jahr 1963 und 20          Ja, vollständig (P12)
  Sperrungen
 
- Technik und Vorhersage je Jahrzehnt                     Ja
+ Technik und Vorhersage je Jahrzehnt                      Ja
 
- 187 Wetterzonen mit Klima je Monat, jeder Berg          Ja (P11)
+ 187 Wetterzonen mit Klima je Monat, jeder Berg           Ja (P11)
  zugeordnet
 
- 90 vorgefertigte Kletterer                              Ja
+ 90 vorgefertigte Kletterer                               Ja
 
- Berufe mit Zeitaufwand, Lohn und freien Zeiten          Ja (P14)
+ Berufe mit Zeitaufwand, Lohn und freien Zeiten           Ja (P14)
 
- Eigenschaften mit ihren gedachten Wirkungen             Ja, 66 von 69 (P15)
+ Eigenschaften mit ihren gedachten Wirkungen              Ja, 66 von 69 (P15)
 
- Genaue Erstbegehungsjahre                               Vor 1963 ja, geprüft und sichtbar. Ab 1963
-                                                         nicht nötig, die Route gilt als offen (P6)
+ Genaue Erstbegehungsjahre                                Vor 1963 ja, geprüft und sichtbar. Ab 1963
+                                                          nicht nötig, die Route gilt als offen (P6)
 
+ Prestigewerte der Berge                                  Nein, neu (P33)
 
-
-                                                                                                   216 / 249
- Bestand                                                    Übernehmen?
-
- Prestigewerte der Berge                                    Nein, neu (P33)
-
- Kletterzeiten, Schwierigkeiten und Abschnitte              Nein, entsteht neu aus den Feldern (P20)
+ Kletterzeiten, Schwierigkeiten und Abschnitte            Nein, entsteht neu aus den Feldern (P20)
 
 Für den Start bieten sich diese Regionen an. Gut belegt heißt hier, dass die Route eine Quelle, eine hohe
 Verlässlichkeit und kein erkennbar geschätztes Jahr hat.
 
- Region          Berge     1963 unbestiegen        Routen     1963 noch offen       Gut belegt
+ Region         Berge      1963 unbestiegen      Routen        1963 noch offen    Gut belegt
 
- Alpen           209       0                       1.131      441                   618
+ Alpen          209        0                     1.131         441                618
 
- Karakorum       52        32                      183        151                   65
+ Karakorum      52         32                    183           151                65
 
- Patagonien      38        27                      181        141                   50
+ Patagonien     38         27                    181           141                50
 
- Himalaya        110       53                      363        264                   76
+ Himalaya       110        53                    363           264                76
 
 In den Alpen gibt es 1963 keinen unbestiegenen Gipfel mehr. Dort geht es um neue Routen, die ersten
 freien Gipfel warten in den anderen Regionen. Das passt gut zum Aufstieg einer Karriere.
@@ -12158,13 +12174,19 @@ Gebaut werden nicht einzelne Routen, sondern ganze Massive (P20). Das Gelände b
 und eine Route ist ein Weg durch diese Felder. So gibt es auch Routen, die in echt nie jemand geklettert
 ist.
 
- Was in einem Feld steht                             Woher es kommt
+ Was in einem Feld steht                           Woher es kommt
 
- Höhe, Steilheit, Himmelsrichtung                    Frei nutzbare Höhendaten
+ Höhe, Steilheit, Himmelsrichtung                  Frei nutzbare Höhendaten
 
- Gletscher oder Fels                                 Weltweite Gletscherkarte
+ Gletscher oder Fels                               Weltweite Gletscherkarte
 
- Steinschlag, Eisschlag, Lawinen, Spalten            Berechnet aus Steilheit und Fallwegen
+ Steinschlag, Eisschlag, Lawinen, Spalten          Berechnet aus Steilheit und Fallwegen
+
+
+
+
+                                                                                                     217 / 249
+ Was in einem Feld steht                             Woher es kommt
 
  Griffe, von Henkel bis spiegelglatt                 Auf echten Routen aus dem Klettergrad, sonst aus
                                                      der Gesteinsart erzeugt
@@ -12183,26 +12205,21 @@ die Wand. Daraus entstehen logische Linien.
 
     •    Flaches Gelände und Grate werden von oben gespeichert, steile Wände in einer eigenen
          Ansicht von vorn. Von oben gesehen hat El Capitan sonst fast keine Felder.
-
-
-
-
-                                                                                                       217 / 249
-    •    Gemeinsame Zustiege und Abschnitte müssen nicht mehr verknüpft werden, denn dasselbe
+    •    Gemeinsame Zustiege und Abschnitte müssen nicht mehr verknüpft werden, denn dasselbe
          Feld ist dieselbe Stelle.
     •    Überschreitungen, Notabstiege und Rettungswege ergeben sich aus den Nachbarfeldern.
     •    Der Anmarsch bis zum Berg nutzt die 154 vorhandenen Zustiege bis an den Rand der Region.
          Danach geht man über die Felder.
     •    Geladen wird nur, wo gerade jemand unterwegs ist.
 
- Anteil neuer Felder gegenüber jeder bekannten         Zählt als
+ Anteil neuer Felder gegenüber jeder bekannten           Zählt als
  Route
 
- Ab 30 %                                               Neue Route, der Erste gibt ihr den Namen
+ Ab 30 %                                                 Neue Route, der Erste gibt ihr den Namen
 
- Darunter                                              Variante
+ Darunter                                                Variante
 
- Nichts neu                                            Wiederholung
+ Nichts neu                                              Wiederholung
 
 Andere Kletterer suchen zuerst logische Linien wie Grat, Rinne oder Pfeiler. Direktlinien kommen, wenn
 das Leichte vergeben ist.
@@ -12211,38 +12228,39 @@ Lagerplätze
 Feste Lager gibt es nicht mehr (P23). Das Gelände liefert nur Plätze, an denen ein Lager möglich ist. Ein
 Lager steht dort erst, wenn es jemand geplant und gebaut hat.
 
- Platz                                                   Was dort geht
+ Platz                                                     Was dort geht
 
- Gut, also flach, groß und kaum Gefahr von oben          Lager mit mehreren Zelten
+ Gut, also flach, groß und kaum Gefahr von oben            Lager mit mehreren Zelten
 
- Eng oder etwas gefährdet                                Ein kleines Zelt
+ Eng oder etwas gefährdet                                  Ein kleines Zelt
 
- Nur ein paar flache Meter                               Notbiwak
+ Nur ein paar flache Meter                                 Notbiwak
 
- Steil oder in der Schusslinie                           Höchstens ein Sitzbiwak
+ Steil oder in der Schusslinie                             Höchstens ein Sitzbiwak
 
     •    Bauen kostet wie bisher eine Einheit Material je Schlafplatz, also 4 kg (§ 29.2).
-    •    Stehen bleibt es, bis es jemand abbaut oder das Wetter es zerstört. Andere finden es so vor, wie
-         es ist (§ 34, P118).
-    •    Ein Zelt schützt nicht vor Lawinen, Eisschlag oder Steinschlag (§ 3.4).
-    •    In steilen Wänden hängt man Hängematten auf, später Portaledges (P123).
-    •    Hütten und andere Bauten stehen von Anfang an, wenn es sie 1963 schon gab (§ 38). Das sind
-         128 der 309 alten Einträge.
-    •    Die übrigen 181 Einträge sind bekannte gute Plätze. Dort steht nichts, aber erfahrene Kletterer
-         kennen sie. Die meisten findet schon die Rechnung. Enge Plätze auf schmalen Graten, die in den
-         Höhendaten fehlen, werden von Hand als Platz eingetragen, nie als fertiges Lager. So ein Fall ist
-         der Platz der Mittellegihütte am Eiger.
-         Vorgängerbauten zählen mit ihrem Zustand von 1963. Ein Neubau von heute steht zum Start
-         nicht da (§ 38.1), er kommt in seinem Baujahr dazu (P169). Depots gehen überall, wo etwas
-         liegen bleiben kann. Essen, Seile und Sauerstoff bleiben dort, bis sie jemand holt oder der Berg
-         sie nimmt (§ 34).
+
+                                                                                                      218 / 249
+    •     Stehen bleibt es, bis es jemand abbaut oder das Wetter es zerstört. Andere finden es so vor, wie
+          es ist (§ 34, P118).
+    •     Ein Zelt schützt nicht vor Lawinen, Eisschlag oder Steinschlag (§ 3.4).
+    •     In steilen Wänden hängt man Hängematten auf, später Portaledges (P123).
+    •     Hütten und andere Bauten stehen von Anfang an, wenn es sie 1963 schon gab (§ 38). Das sind
+          128 der 309 alten Einträge.
+    •     Die übrigen 181 Einträge sind bekannte gute Plätze. Dort steht nichts, aber erfahrene Kletterer
+          kennen sie. Die meisten findet schon die Rechnung. Enge Plätze auf schmalen Graten, die in den
+          Höhendaten fehlen, werden von Hand als Platz eingetragen, nie als fertiges Lager. So ein Fall ist
+          der Platz der Mittellegihütte am Eiger.
+          Vorgängerbauten zählen mit ihrem Zustand von 1963. Ein Neubau von heute steht zum Start
+          nicht da (§ 38.1), er kommt in seinem Baujahr dazu (P169). Depots gehen überall, wo etwas
+          liegen bleiben kann. Essen, Seile und Sauerstoff bleiben dort, bis sie jemand holt oder der Berg
+          sie nimmt (§ 34).
 
 Hütten (P169)
 
 Die Zahlen sind Startwerte.
 
-                                                                                                    218 / 249
- Punkt                   Regel
+ Punkt                   Regel
 
  Plätze                  Die echte Zahl, wenn sie bekannt ist. Sonst 40 für
                          eine bewirtschaftete Hütte und 10 für eine
@@ -12272,44 +12290,46 @@ Die Zahlen sind Startwerte.
     •     Leute und Wissen. In der Hütte lernt man Leute kennen (P87) und hört, was sie über den Berg
           erzählen wollen (P168).
 
-Wo man was aufbauen kann (P123)
+
+
+
+                                                                                                    219 / 249
+Wo man was aufbauen kann (P123)
 
 Es zählt, was das Feld hergibt, also Lagerwert, Steilheit, Untergrund und Haken. Für Spieler und andere
 Kletterer gilt dasselbe.
 
- Was                    Wo es geht
+ Was                      Wo es geht
 
- Mehrere Zelte          Guter Platz
+ Mehrere Zelte            Guter Platz
 
- Ein kleines Zelt       Enger Platz, oder man gräbt eine Stufe in Schnee
-                        und Eis (P69)
+ Ein kleines Zelt         Enger Platz, oder man gräbt eine Stufe in Schnee
+                          und Eis (P69)
 
- Schneehöhle            Genug Schnee
+ Schneehöhle              Genug Schnee
 
- Biwaksack              Überall. Liegen kann man ab ein paar flachen
-                        Metern, sonst sitzt man
+ Biwaksack                Überall. Liegen kann man ab ein paar flachen
+                          Metern, sonst sitzt man
 
- Hängematte             Fels ab 60 Grad, an dem Haken halten
+ Hängematte               Fels ab 60 Grad, an dem Haken halten
 
- Portaledge             Fels ab 70 Grad, an dem Haken halten
+ Portaledge               Fels ab 70 Grad, an dem Haken halten
 
 Haken halten, wo es gute oder dünne Risse gibt. Sonst setzt man zwei Bohrhaken, 40 Minuten je Stück
 wie beim Klettern mit Haken. Sie bleiben stecken und helfen allen danach.
 
+ Ab          Schlafplatz in der         Energie    Kälte                     Gewicht          Aufbau
+             Wand                       je Nacht
 
-                                                                                                  219 / 249
- Ab          Schlafplatz in der      Energie      Kälte                       Gewicht          Aufbau
-             Wand                    je Nacht
+ Immer       Im Seil hängen             10         Ohne Schutz, mit          Nichts           Keiner
+                                                   Biwaksack wie
+                                                   Biwaksack
 
- Immer       Im Seil hängen          10           Ohne Schutz, mit            Nichts           Keiner
-                                                  Biwaksack wie
-                                                  Biwaksack
+ 1963        Hängematte                 30         Wie Biwaksack             1 kg je Person   30 Minuten
 
- 1963        Hängematte              30           Wie Biwaksack               1 kg je Person   30 Minuten
+ 1980        Portaledge                 40         Wie Biwaksack             6 kg für zwei    1 Stunde
 
- 1980        Portaledge              40           Wie Biwaksack               6 kg für zwei    1 Stunde
-
- 1986        Portaledge mit          40           Wie Zelt                    6 kg für zwei    1 Stunde
+ 1986        Portaledge mit             40         Wie Zelt                  6 kg für zwei    1 Stunde
              Sturmzelt
 
       •   Regen und Sturm. In der Hängematte und im Portaledge ohne Sturmzelt wird man völlig
@@ -12324,7 +12344,11 @@ wie beim Klettern mit Haken. Sie bleiben stecken und helfen allen danach.
 
 Die 10 Energie im Seil, die 60 und 70 Grad, Gewicht und Aufbauzeit sind geschätzt.
 
-Verlassene Lager (P118)
+
+
+
+                                                                                                       220 / 249
+Verlassene Lager (P118)
 
 Jedes Zelt hat einen Zustand wie andere Ausrüstung auch, also gut, angeschlagen oder kaputt (P10).
 Steht ein Lager leer, kann jeder Tag es eine Stufe schlechter machen. Gerechnet wird das beim
@@ -12333,98 +12357,90 @@ Nachholen (P115) und solange jemand in der Region ist, immer nach derselben Rege
 Wie geschützt der Platz ist, rechnet das Spiel einmal beim Bauen der Region aus dem Gelände in der
 Hauptwindrichtung bis 200 Meter.
 
- Platz            Erkennt man an                                             Schnee bleibt liegen
+ Platz           Erkennt man an                                            Schnee bleibt liegen
 
- Geschützt        Gegen den Wind steigt das Gelände um mehr als 15           1,5-mal
-                  Meter an
+ Geschützt       Gegen den Wind steigt das Gelände um mehr als 15          1,5-mal
+                 Meter an
 
- Normal           Alles dazwischen                                           1-mal
+ Normal          Alles dazwischen                                          1-mal
 
- Ausgesetzt       Gratfeld, Sattel, oder das Gelände fällt gegen den         0,2-mal
-                  Wind ab
+ Ausgesetzt      Gratfeld, Sattel, oder das Gelände fällt gegen den        0,2-mal
+                 Wind ab
 
 Was ein Zelt eine Stufe schlechter macht
 
- Auslöser                                 Geschützt       Normal     Ausgesetzt
+ Auslöser                               Geschützt      Normal     Ausgesetzt
 
- Sturmtag                                 5%              15 %       35 %
+ Sturmtag                               5%             15 %       35 %
 
- Orkantag                                 10 %            30 %       70 %
+ Orkantag                               10 %           30 %       70 %
 
- Jeder andere Tag                         0,3 %           0,3 %      0,3 %
+ Jeder andere Tag                       0,3 %          0,3 %      0,3 %
 
+ Je 50 cm Schnee auf dem Zelt           Sicher         Sicher     Sicher
 
-                                                                                                        220 / 249
- Auslöser                                Geschützt      Normal     Ausgesetzt
-
- Je 50 cm Schnee auf dem Zelt            Sicher         Sicher     Sicher
-
-    •     Bewohnt ist es nur ein Fünftel davon, weil jemand abspannt und den Schnee wegräumt.
-    •     Flachgelegt ist es auch nur ein Fünftel, und Schneelast schadet nicht. Das kostet 30 Minuten je
-          Zelt, und das Aufstellen dauert danach halb so lang wie beim ersten Mal.
-    •     Ab 1980 halten die Zelte besser, dann gelten bei Sturm 0,7-mal so hohe Chancen.
-    •     Lawine, Eisschlag oder Wechte in der Bahn, und das Lager ist ganz weg.
+    •    Bewohnt ist es nur ein Fünftel davon, weil jemand abspannt und den Schnee wegräumt.
+    •    Flachgelegt ist es auch nur ein Fünftel, und Schneelast schadet nicht. Das kostet 30 Minuten je
+         Zelt, und das Aufstellen dauert danach halb so lang wie beim ersten Mal.
+    •    Ab 1980 halten die Zelte besser, dann gelten bei Sturm 0,7-mal so hohe Chancen.
+    •    Lawine, Eisschlag oder Wechte in der Bahn, und das Lager ist ganz weg.
 
 Wie viel Schnee darauf liegt. Gezählt wird der Neuschnee und Triebschnee der Schneeklasse seit dem
 letzten Aufenthalt (P58), mal den Wert des Platzes, davon die Hälfte, weil er sich setzt. An Tagen über
 null Grad gehen 3 cm ab, bei Regen 6 cm.
 
- Schnee auf dem Lager           Finden                                                 Freilegen zu zweit
+ Schnee auf dem Lager          Finden                                                   Freilegen zu zweit
 
- Bis 50 cm                      Man sieht es sofort                                    30 Minuten je Zelt
-                                                                                       oder Depot
+ Bis 50 cm                     Man sieht es sofort                                      30 Minuten je Zelt
+                                                                                        oder Depot
 
- 50 bis 150 cm                  Man sieht Stangen oder Stoff                           1 Stunde
+ 50 bis 150 cm                 Man sieht Stangen oder Stoff                             1 Stunde
 
- 150 cm bis 5 Meter             Nur wer den Platz kennt, kann suchen. Je Stunde        1 Stunde je Meter
-                                klappt es mit 5 % je Punkt Orientierung, höchstens
-                                45 %, mit aufgestellter Stange doppelt so oft
+ 150 cm bis 5 Meter            Nur wer den Platz kennt, kann suchen. Je Stunde          1 Stunde je Meter
+                               klappt es mit 5 % je Punkt Orientierung, höchstens
+                               45 %, mit aufgestellter Stange doppelt so oft
 
- Über 5 Meter                   Gar nicht mehr, es ist verloren
+ Über 5 Meter                  Gar nicht mehr, es ist verloren
 
-Allein dauert das Freilegen doppelt so lang, über 7.000 Meter anderthalbmal so lang (P69). Den Platz
+
+
+                                                                                                    221 / 249
+Allein dauert das Freilegen doppelt so lang, über 7.000 Meter anderthalbmal so lang (P69). Den Platz
 kennt, wer selbst dort war, wem es jemand erzählt hat oder wer einen Bericht mit dem Lager gelesen
 hat.
 
 Was man mit dem Zelt noch anfangen kann
 
- Zustand             Nutzen
+ Zustand              Nutzen
 
- Gut                 Wie ein eigenes Zelt
+ Gut                  Wie ein eigenes Zelt
 
- Angeschlagen        Wie ein eigenes Zelt, verträgt aber nur noch eine
-                     Stufe. Wer Überleben ab 3 hat, flickt es in 1 Stunde
+ Angeschlagen         Wie ein eigenes Zelt, verträgt aber nur noch eine
+                      Stufe. Wer Überleben ab 3 hat, flickt es in 1 Stunde
 
- Kaputt              Kein Zelt mehr. Die Reste zählen für die Energie wie
-                     eine Windmauer (30) und gegen die Kälte wie ein
-                     Biwaksack. Am Berg nicht zu reparieren
+ Kaputt               Kein Zelt mehr. Die Reste zählen für die Energie wie
+                      eine Windmauer (30) und gegen die Kälte wie ein
+                      Biwaksack. Am Berg nicht zu reparieren
 
 Vorräte
 
- Was                       Verdirbt                                         Weht davon, je Sturmtag,
-                                                                            geschützt, normal und
-                                                                            ausgesetzt
+ Was                       Verdirbt                                          Weht davon, je Sturmtag,
+                                                                             geschützt, normal und
+                                                                             ausgesetzt
 
- Essen                     Über 5.000 Meter nie, ab 3.000 Meter nach 2      1, 2 und 4 %
+ Essen                     Über 5.000 Meter nie, ab 3.000 Meter nach 2       1, 2 und 4 %
                            Jahren, darunter nach 2 Monaten
 
+ Gas und Benzin            Nie                                               1, 2 und 4 %
 
+ Seile und Material        Seile halb so schnell wie ein Fixseil (P69)       1, 2 und 4 %
 
-                                                                                                    221 / 249
- Was                      Verdirbt                                          Weht davon, je Sturmtag,
-                                                                            geschützt, normal und
-                                                                            ausgesetzt
+ Sauerstoffflaschen        Jede volle verliert im Jahr 1 von 16 Teilen       Nie, zu schwer
 
- Gas und Benzin           Nie                                               1, 2 und 4 %
-
- Seile und Material       Seile halb so schnell wie ein Fixseil (P69)       1, 2 und 4 %
-
- Sauerstoffflaschen       Jede volle verliert im Jahr 1 von 16 Teilen       Nie, zu schwer
-
-    •    Es weht nur davon, wenn das Zelt kaputt ist oder keins darüber steht, und nur solange weniger
-         als 50 cm Schnee darauf liegen.
-    •    Depot anlegen. Mit Steinen oder Schnee abgedeckt ist es ein Fünftel. Das dauert 30 Minuten.
-         Eine Stange dazu wiegt 0,5 kg und macht es leichter zu finden.
+    •     Es weht nur davon, wenn das Zelt kaputt ist oder keins darüber steht, und nur solange weniger
+          als 50 cm Schnee darauf liegen.
+    •     Depot anlegen. Mit Steinen oder Schnee abgedeckt ist es ein Fünftel. Das dauert 30 Minuten.
+          Eine Stange dazu wiegt 0,5 kg und macht es leichter zu finden.
 
 Gletscher. Im Eisbruch ist ein verlassenes Lager nach einem Jahr weg. Auf einem Gletscher, auf dem im
 Sommer Schnee liegen bleibt, ist es nach drei Jahren verloren. Auf Fels, Moräne und abgewehten Graten
@@ -12443,19 +12459,22 @@ Sturm oder der normale Tag, zuletzt die Vorräte. Ist ein Zelt kaputt, wird es n
 
 Gespeichert wird je Lager das Feld, der Besitzer und ob seine Expedition noch läuft, der Tag, an dem es
 zuletzt jemand benutzt hat, Zahl und Zustand der Zelte, ob sie flachliegen, der Schneezähler von damals,
-die Vorräte in Kilo, die Flaschen mit ihren Teilen, ob es abgedeckt ist, ob eine Stange steht und wer den
+
+
+                                                                                                   222 / 249
+die Vorräte in Kilo, die Flaschen mit ihren Teilen, ob es abgedeckt ist, ob eine Stange steht und wer den
 Platz kennt.
 
 So sehen stehen gelassene Zelte aus, gerechnet für ein Hochlager in einer guten Zeit mit rund drei
 Sturmtagen in zwei Wochen.
 
- Platz            Nach 1 Woche gut, angeschlagen, kaputt           Nach 4 Wochen       Nach 8 Wochen
+ Platz           Nach 1 Woche gut, angeschlagen, kaputt          Nach 4 Wochen         Nach 8 Wochen
 
- Geschützt        90, 10 und 0 %                                   46, 39 und 15 %     5, 32 und 63 %
+ Geschützt       90, 10 und 0 %                                  46, 39 und 15 %       5, 32 und 63 %
 
- Normal           76, 21 und 3 %                                   32, 38 und 31 %     5, 17 und 78 %
+ Normal          76, 21 und 3 %                                  32, 38 und 31 %       5, 17 und 78 %
 
- Ausgesetzt       54, 35 und 11 %                                  8, 22 und 70 %      1, 3 und 96 %
+ Ausgesetzt      54, 35 und 11 %                                 8, 22 und 70 %        1, 3 und 96 %
 
 Flachgelegt sind nach 4 Wochen noch 92, 81 und 62 % gut. Nach einem Jahr steht oben kein Zelt mehr,
 egal wo. Das passt zu echten Fällen. Vom Schweizer Zelt von 1952 am Everest war ein Jahr später nur
@@ -12463,46 +12482,45 @@ noch das Gestänge da. Am K2 zerstörte im Januar 2021 eine Woche Sturm das Lage
 nach sieben Sturmtagen an einem ausgesetzten Platz 82 %. Und im Jahr 2000 wurden 631 alte
 Sauerstoffflaschen vom Südsattel heruntergeholt. Die Chancen selbst sind geschätzt.
 
-
-
-
-                                                                                                     222 / 249
-Ganze Regionen
+Ganze Regionen
 Gebaut werden zusammenhängende Regionen statt einzelner Berge (P25). Am Everest liegen viele Ziele
 rund um dasselbe Tal, und in den Alpen kann man von Berg zu Berg laufen.
 
-   •   Die Grenzen einer Region liegen in tiefen Tälern, nie auf einem Grat.
-   •   Felder im Tal sind groß, Felder in steilem Gelände klein, nämlich höchstens rund 100 Meter. Das
-       gilt an jedem Berg, am El Capitan genauso wie am Everest. Wann es feiner wird, steht gleich
-       darunter (P105).
-   •   Innerhalb einer Region sind alle Wege möglich, also auch Anmarsch, Überschreitung und
-       Rettung zum Nachbarberg.
+    •    Die Grenzen einer Region liegen in tiefen Tälern, nie auf einem Grat.
+    •    Felder im Tal sind groß, Felder in steilem Gelände klein, nämlich höchstens rund 100 Meter. Das
+         gilt an jedem Berg, am El Capitan genauso wie am Everest. Wann es feiner wird, steht gleich
+         darunter (P105).
+    •    Innerhalb einer Region sind alle Wege möglich, also auch Anmarsch, Überschreitung und
+         Rettung zum Nachbarberg.
 
 Wo ein neues Feld beginnt (P105). Ein Feld ist nur der Untergrund mit seinen Informationen. Wie fein
 eine Wand geteilt ist, macht sie deshalb weder schwerer noch leichter.
 
-   •   Neues Feld. Es beginnt nach oben und zur Seite, wenn sich etwas ändert, also Steilheit, Griffe,
-       Fels oder Eis, Gestein, ein Absatz oder eine Gefahr. Spätestens nach rund 100 Metern beginnt es
-       auf jeden Fall.
-   •   Tal und flacher Gletscher. Dort ändert sich wenig, ein Feld darf bis rund 300 Meter groß sein.
-   •   Kleinstes Feld. Rund 10 Meter. Nur an kleinen Wänden darf es kleiner sein, wenn der Fels dort
-       auf kurzem Stück wechselt.
-   •   Grate. Jeder Grat bekommt oben eigene schmale Felder, egal ob eine Wechte daran hängt
-       (P114).
-   •   Keine Felder in Feldern. Ein Feld, das ganz von einem einzigen anderen umschlossen ist, hat für
-       eine Route keinen Sinn und gehört zum Feld drumherum. Erlaubt sind nur zwei Ausnahmen,
-       echte Lagerplätze und Bänder in einer Wand und Wasser.
-   •   Keine schmalen Streifen. Ein Feld ist im Schnitt mindestens 10 Meter breit und höchstens
-       dreimal so lang wie breit. Nur Gratfelder dürfen schmaler sein. Ein Riss ist eine Eigenschaft des
-       Felds und kein eigenes Feld.
-   •   Routen teilen sich Felder. Der Fels formt die Felder, eine Route ist nur ein Weg darüber. Wo
-       zwei Routen durch ähnlichen Fels gehen, ist es dasselbe Feld. Ist die eine dort mindestens einen
-       Punkt schwerer, ist auch der Fels anders, und dann beginnt ein neues Feld. Alle Felder
-       gemeinsam haben zwei echte Routen nie, sonst wäre es dieselbe Route.
-   •   Zwischen den Routen. Dort füllt das Spiel die Wand nach Gestein und Steilheit auf. Man darf
-       queren und so neue Varianten finden.
-   •   Was man nicht weiß. Fein wird es nur, wo man die Änderung kennt, also auf beschriebenen
-       Routen und in genauen Höhendaten. Sonst bleibt es bei rund 100 Metern.
+    •    Neues Feld. Es beginnt nach oben und zur Seite, wenn sich etwas ändert, also Steilheit, Griffe,
+         Fels oder Eis, Gestein, ein Absatz oder eine Gefahr. Spätestens nach rund 100 Metern beginnt es
+         auf jeden Fall.
+    •    Tal und flacher Gletscher. Dort ändert sich wenig, ein Feld darf bis rund 300 Meter groß sein.
+    •    Kleinstes Feld. Rund 10 Meter. Nur an kleinen Wänden darf es kleiner sein, wenn der Fels dort
+         auf kurzem Stück wechselt.
+    •    Grate. Jeder Grat bekommt oben eigene schmale Felder, egal ob eine Wechte daran hängt
+         (P114).
+    •    Keine Felder in Feldern. Ein Feld, das ganz von einem einzigen anderen umschlossen ist, hat für
+         eine Route keinen Sinn und gehört zum Feld drumherum. Erlaubt sind nur zwei Ausnahmen,
+         echte Lagerplätze und Bänder in einer Wand und Wasser.
+    •    Keine schmalen Streifen. Ein Feld ist im Schnitt mindestens 10 Meter breit und höchstens
+         dreimal so lang wie breit. Nur Gratfelder dürfen schmaler sein. Ein Riss ist eine Eigenschaft des
+         Felds und kein eigenes Feld.
+    •    Routen teilen sich Felder. Der Fels formt die Felder, eine Route ist nur ein Weg darüber. Wo
+         zwei Routen durch ähnlichen Fels gehen, ist es dasselbe Feld. Ist die eine dort mindestens einen
+
+
+                                                                                                     223 / 249
+        Punkt schwerer, ist auch der Fels anders, und dann beginnt ein neues Feld. Alle Felder
+        gemeinsam haben zwei echte Routen nie, sonst wäre es dieselbe Route.
+    •   Zwischen den Routen. Dort füllt das Spiel die Wand nach Gestein und Steilheit auf. Man darf
+        queren und so neue Varianten finden.
+    •   Was man nicht weiß. Fein wird es nur, wo man die Änderung kennt, also auf beschriebenen
+        Routen und in genauen Höhendaten. Sonst bleibt es bei rund 100 Metern.
 
 Wie viele Felder eine Wand hat, hängt also vom Fels ab und nicht von der Zahl der Routen. Klettergärten
 wie in Sachsen sind deshalb eine eigene kleine Art, mit einzelnen Felsen und ohne Gletscher und
@@ -12516,20 +12534,14 @@ oder 10 und keine Lücke.
 
  Wanderweg       Wege, Pfade und Straßen                               0, eigene Farbe
 
-
-
-
-                                                                                                 223 / 249
- Art             Was dazugehört                                           Schwierigkeit
-
- Gehgelände      Wiese, Wald, Geröll, flacher Schnee und Gletscher,       0, eigene Farbe
+ Gehgelände      Wiese, Wald, Geröll, flacher Schnee und Gletscher,    0, eigene Farbe
                  alles ohne Hände
 
- Klettern        Alles, wofür man Hände, Pickel oder Seil braucht,        1 bis 10
+ Klettern        Alles, wofür man Hände, Pickel oder Seil braucht,     1 bis 10
                  auch Dächer, Überhänge, Höhlen und die Rückseite
                  von Türmen
 
- Wasser          Seen und Flüsse, im Winter vielleicht zugefroren         Kein Klettern
+ Wasser          Seen und Flüsse, im Winter vielleicht zugefroren      Kein Klettern
 
 Wand und Gelände hängen ohne Naht zusammen. Von jedem Feld kommt man über Nachbarfelder zu
 jedem anderen.
@@ -12555,7 +12567,10 @@ zu welcher Klasse es gehört.
 
 Das sind höchstens rund 67.000 Werte für die ganze Welt. Einzeln gespeichert wird nur, was jemand
 hinterlassen hat, also Spuren, Seile, Lager und abgegangene Lawinen. Wo gerade niemand ist, wird der
-Schnee erst ausgerechnet, wenn jemand hinkommt. Für Spuren hat jede Schneeklasse einen Zähler, wie
+
+
+                                                                                                224 / 249
+Schnee erst ausgerechnet, wenn jemand hinkommt. Für Spuren hat jede Schneeklasse einen Zähler, wie
 viel Schnee bisher gefallen oder hineingeweht ist. Wer eine Spur tritt, schreibt den Stand ins Feld.
 Kommt später jemand, ist die Differenz der neue Schnee in der Spur. Ab 30 cm oder nach 6 Wochen
 wird sie gelöscht.
@@ -12564,17 +12579,14 @@ Was am Berg war, bevor man kommt (P115)
 Kommt jemand an einen Berg, findet er ihn so vor, wie er nach den letzten Monaten aussehen muss.
 Das Spiel holt die Zeit vorher nach.
 
- Wer kommt          Was nachgeholt wird                Danach
+ Wer kommt           Was nachgeholt wird              Danach
 
- Spieler            Die ganze Region                   Alles läuft genau mit, solange er dort ist
+ Spieler             Die ganze Region                 Alles läuft genau mit, solange er dort ist
 
- Anderes Team       Nur der Streifen um seine          Das Ergebnis wird mit diesem Zustand gewürfelt
-                    Route                              (P93, P116)
+ Anderes Team        Nur der Streifen um seine        Das Ergebnis wird mit diesem Zustand gewürfelt
+                     Route                            (P93, P116)
 
-
-
-                                                                                                    224 / 249
-Nachgeholt wird Tag für Tag ab dem letzten Stand, höchstens ein Jahr zurück. Was Menschen
+Nachgeholt wird Tag für Tag ab dem letzten Stand, höchstens ein Jahr zurück. Was Menschen
 zurückgelassen haben, zählt auch, wenn es älter ist.
 
     1. Schnee. Jeder Tag bringt Neuschnee, Wind oder Tauwetter.
@@ -12586,28 +12598,33 @@ zurückgelassen haben, zählt auch, wenn es älter ist.
 
 Spalten und Fels bleiben, wie sie sind.
 
-    •    Unfälle passen zusammen. Ist ein Team im Mai in einer Lawine gestorben, ist genau dieser Hang
-         an dem Tag abgegangen. Was den Teams passiert ist, steht zuerst fest, die Natur füllt nur den
-         Rest auf.
-    •    Fester Wurf. Jeder Ort hat für jeden Tag seinen festen Würfelwurf. An einer Route kommt
-         deshalb dasselbe heraus, egal ob nur ihr Streifen oder die ganze Region gerechnet wird. Wer
-         neu lädt, findet denselben Berg vor.
-    •    Nur Spuren davon. Das Spiel erzählt nicht, was war. Man findet einen Lawinenkegel, ein
-         zerrissenes Seil oder ein leeres Zelt, oder jemand erzählt es einem.
-    •    Hobbyleute werden nicht einzeln nachgeholt. An beliebten Normalwegen entscheidet der
-         Andrang, ob eine Spur liegt. Am Matterhorn ist im August fast immer eine da, an einer
-         abgelegenen Wand nie.
+    •   Unfälle passen zusammen. Ist ein Team im Mai in einer Lawine gestorben, ist genau dieser Hang
+        an dem Tag abgegangen. Was den Teams passiert ist, steht zuerst fest, die Natur füllt nur den
+        Rest auf.
+    •   Fester Wurf. Jeder Ort hat für jeden Tag seinen festen Würfelwurf. An einer Route kommt
+        deshalb dasselbe heraus, egal ob nur ihr Streifen oder die ganze Region gerechnet wird. Wer
+        neu lädt, findet denselben Berg vor.
+    •   Nur Spuren davon. Das Spiel erzählt nicht, was war. Man findet einen Lawinenkegel, ein
+        zerrissenes Seil oder ein leeres Zelt, oder jemand erzählt es einem.
+    •   Hobbyleute werden nicht einzeln nachgeholt. An beliebten Normalwegen entscheidet der
+        Andrang, ob eine Spur liegt. Am Matterhorn ist im August fast immer eine da, an einer
+        abgelegenen Wand nie.
 
 Was ein Team vorfindet, zählt bei seinem Ergebnis mit.
 
- Am Berg liegt                  Wirkung
+ Am Berg liegt                 Wirkung
 
- Alte Spur                      Schneller, und weniger Gefahr durch Spalten und
-                                Wechten
+ Alte Spur                     Schneller, und weniger Gefahr durch Spalten und
+                               Wechten
 
- Altes Fixseil                  Schneller, aber ein angeschlagenes kann reißen
-                                (P99). Ob man ihm traut, entscheidet die
-                                Risikoeinschätzung
+ Altes Fixseil                 Schneller, aber ein angeschlagenes kann reißen
+                               (P99). Ob man ihm traut, entscheidet die
+                               Risikoeinschätzung
+
+
+
+                                                                                                   225 / 249
+ Am Berg liegt                  Wirkung
 
  Altes Lager oder Depot         Was noch brauchbar ist, kann man benutzen (P118)
 
@@ -12620,32 +12637,26 @@ Gleich viel Detail an jedem Berg
 Die feinen Felder vom El Capitan gibt es an jedem Berg (P27). Nur das, worauf es ankommt, ist ein
 anderes. An der Bigwall sind es die Griffe, am 8.000er ist es der Boden.
 
- Boden                    Was er bewirkt                                     Was hilft
+ Boden                    Was er bewirkt                                      Was hilft
 
- Harter Firn              Schnell und angenehm, aber ein Ausrutscher         Steigeisen
+ Harter Firn              Schnell und angenehm, aber ein Ausrutscher          Steigeisen
                           wird nicht gebremst
 
+ Tiefer Neuschnee         Mehrfache Zeit und viel Energie, auch für die       Eine fertige Spur
+                          Besten (§ 17.5A)
 
+ Bruchharsch              Man bricht bei jedem Schritt ein                    Früh gehen, wenn er trägt
 
+ Triebschnee              Sieht gut aus und kann abgehen                      Erkennen und umgehen
 
-                                                                                                    225 / 249
- Boden                 Was er bewirkt                                          Was hilft
+ Blankeis                 Langsam und rutschig, Sichern nötig                 Können im Eis, gute
+                                                                              Steigeisen
 
- Tiefer Neuschnee      Mehrfache Zeit und viel Energie, auch für die           Eine fertige Spur
-                       Besten (§ 17.5A)
+ Vereister Fels           Griffe sind da, aber nicht zu gebrauchen            Warten oder umgehen
 
- Bruchharsch           Man bricht bei jedem Schritt ein                        Früh gehen, wenn er trägt
+ Nasser Fels              Reibung fehlt                                       Warten, bis es trocknet
 
- Triebschnee           Sieht gut aus und kann abgehen                          Erkennen und umgehen
-
- Blankeis              Langsam und rutschig, Sichern nötig                     Können im Eis, gute
-                                                                               Steigeisen
-
- Vereister Fels        Griffe sind da, aber nicht zu gebrauchen                Warten oder umgehen
-
- Nasser Fels           Reibung fehlt                                           Warten, bis es trocknet
-
- Schutt und Geröll     Kostet Energie, löst Steine                             Abstand halten
+ Schutt und Geröll        Kostet Energie, löst Steine                         Abstand halten
 
 Der Boden ändert sich mit Wetter, Sonne, Tageszeit und Jahreszeit. Derselbe Hang kann morgens tragen
 und mittags gefährlich sein. Die Tabelle ist ein Vorschlag, Schutt und Bruchharsch sind neu, der Rest
@@ -12659,104 +12670,108 @@ Wann welcher Boden entsteht
 Der alte Stand hatte dafür schon ein Modell, das etwa alle acht Stunden weiterrechnet. Die Zeiten unten
 sind daraus abgeleitet.
 
- Was passiert         Folge                                     Wie lange es bleibt
+ Was passiert          Folge                                     Wie lange es bleibt
 
- Regen auf Fels       Nass, die Stelle wird bis zu 1,4 Punkte   Nach einem Schauer bei klarem Wetter
-                      schwerer                                  rund 17 Stunden, nach Dauerregen fast
-                                                                2 Tage, bei Wolken doppelt so lang
-
- Nasser Fels und      Vereist                                   Rund einen Tag bei klarem Wetter,
- dann Kälte                                                     sonst länger
-
- Frost und Tauen im   Der Fels wird brüchiger, Haken halten     Geht nur sehr langsam zurück
- Wechsel              schlechter
-
- Schneefall           Tiefer Neuschnee, die Spur schneit        Setzt sich in 2 bis 3 Tagen
-                      ein
-
- Wind auf losem       Triebschnee auf der                       Nach rund 20 Stunden ohne Wind noch
- Schnee               windabgewandten Seite                     die Hälfte
-
- Ende eines Sturms    Lawinengefahr am höchsten, auch           1 bis 2 Tage
-                      bei blauem Himmel
-
- Große Kälte          Eis wird hart und splittert               Solange es kalt ist
-
- Wärme, Regen         Eis wird weich, Schrauben halten          Solange es warm ist, danach langsam
- oder Sturm           schlechter, Seracs sind aktiver           besser
+ Regen auf Fels        Nass, die Stelle wird bis zu 1,4 Punkte   Nach einem Schauer bei klarem Wetter
+                       schwerer                                  rund 17 Stunden, nach Dauerregen fast
+                                                                 2 Tage, bei Wolken doppelt so lang
 
 
-                                                                                                     226 / 249
-Neu dazu kommt der Tagesgang, den es im alten Stand nicht gab (Vorschlag).
 
-    •     Nach einer klaren Nacht ist Firn hart und trägt. In der Sonne wird er zu Bruchharsch, dann zu
-          Matsch.
-    •     Osthänge werden am Morgen weich, Südhänge gegen Mittag, Westhänge am Nachmittag. Auf
-          der Nordhalbkugel bleiben Nordhänge am längsten hart, auf der Südhalbkugel ist es umgekehrt.
-    •     Nach einer bewölkten Nacht friert es schlecht, dann ist der Schnee schon morgens weich.
-    •     Steine lösen sich vor allem, wenn die Sonne in die Wand kommt.
+
+                                                                                                    226 / 249
+ Was passiert           Folge                                      Wie lange es bleibt
+
+ Nasser Fels und        Vereist                                    Rund einen Tag bei klarem Wetter,
+ dann Kälte                                                        sonst länger
+
+ Frost und Tauen im     Der Fels wird brüchiger, Haken halten      Geht nur sehr langsam zurück
+ Wechsel                schlechter
+
+ Schneefall             Tiefer Neuschnee, die Spur schneit         Setzt sich in 2 bis 3 Tagen
+                        ein
+
+ Wind auf losem         Triebschnee auf der                        Nach rund 20 Stunden ohne Wind noch
+ Schnee                 windabgewandten Seite                      die Hälfte
+
+ Ende eines Sturms      Lawinengefahr am höchsten, auch            1 bis 2 Tage
+                        bei blauem Himmel
+
+ Große Kälte            Eis wird hart und splittert                Solange es kalt ist
+
+ Wärme, Regen           Eis wird weich, Schrauben halten           Solange es warm ist, danach langsam
+ oder Sturm             schlechter, Seracs sind aktiver            besser
+
+Neu dazu kommt der Tagesgang, den es im alten Stand nicht gab (Vorschlag).
+
+    •   Nach einer klaren Nacht ist Firn hart und trägt. In der Sonne wird er zu Bruchharsch, dann zu
+        Matsch.
+    •   Osthänge werden am Morgen weich, Südhänge gegen Mittag, Westhänge am Nachmittag. Auf
+        der Nordhalbkugel bleiben Nordhänge am längsten hart, auf der Südhalbkugel ist es umgekehrt.
+    •   Nach einer bewölkten Nacht friert es schlecht, dann ist der Schnee schon morgens weich.
+    •   Steine lösen sich vor allem, wenn die Sonne in die Wand kommt.
 
 Geländebausteine
 Jedes Feld bekommt einen von 20 Bausteinen (Vorschlag). Er bringt mit, was man dort können muss,
 was passieren kann und wie gut ein Seil hält. Wie schwer das Feld ist, kommt aus Steilheit, Griffen und
 Boden.
 
- Baustein             Vor allem gefragt         Typische Gefahr            Was einen Sturz hält
+ Baustein             Vor allem gefragt          Typische Gefahr              Was einen Sturz hält
 
- Weg und Geröll       Ausdauer,                 Umknicken, lose Steine     Nicht nötig
+ Weg und Geröll       Ausdauer,                  Umknicken, lose Steine       Nicht nötig
                       Orientierung
 
- Flacher Gletscher    Ausdauer,                 Spalten                    Seil zwischen den Leuten
+ Flacher Gletscher    Ausdauer,                  Spalten                      Seil zwischen den Leuten
                       Orientierung
 
- Gletscherbruch       Eis, Orientierung         Spalten, Eisschlag         Eisschrauben, Seil zwischen
-                                                                           den Leuten
+ Gletscherbruch       Eis, Orientierung          Spalten, Eisschlag           Eisschrauben, Seil zwischen
+                                                                              den Leuten
 
- Randkluft            Eis, Kraft                Schneebrücke bricht        Firnanker, Eisschrauben
+ Randkluft            Eis, Kraft                 Schneebrücke bricht          Firnanker, Eisschrauben
 
- Firnhang             Ausdauer, Eis             Lawine, Abrutschen         Pickel, im harten Firn fast
-                                                                           nichts
+ Firnhang             Ausdauer, Eis              Lawine, Abrutschen           Pickel, im harten Firn fast
+                                                                              nichts
 
- Firngrat             Eis, Nerven               Wechte, Wind               Partner auf der anderen Seite
+ Firngrat             Eis, Nerven                Wechte, Wind                 Partner auf der anderen Seite
 
- Eiswand              Eis, Ausdauer             Abrutschen, Eis von        Eisschrauben
+
+                                                                                                        227 / 249
+ Baustein            Vor allem gefragt          Typische Gefahr              Was einen Sturz hält
+
+ Eiswand             Eis, Ausdauer              Abrutschen, Eis von          Eisschrauben
                                                 oben
 
- Rinne                Eis, Risikoeinschätzung   Alles, was von oben        Eisschrauben, Haken am
-                                                kommt                      Rand
+ Rinne               Eis, Risikoeinschätzung    Alles, was von oben          Eisschrauben, Haken am
+                                                kommt                        Rand
 
- Steiles und          Eis, Kraft                Eis bricht aus             Eisschrauben, nur wenn es
- dünnes Eis                                                                dick genug ist
+ Steiles und         Eis, Kraft                 Eis bricht aus               Eisschrauben, nur wenn es
+ dünnes Eis                                                                  dick genug ist
 
- Raueis und           Eis, Nerven               Bricht ab                  So gut wie nichts
+ Raueis und          Eis, Nerven                Bricht ab                    So gut wie nichts
  Eispilz
 
- Leichter Fels        Ausdauer,                 Lose Steine, Verirren      Zacken
-                      Orientierung
+ Leichter Fels       Ausdauer,                  Lose Steine, Verirren        Zacken
+                     Orientierung
 
- Felsgrat             Fels, Nerven              Blitz, Wind                Seil um Zacken
+ Felsgrat            Fels, Nerven               Blitz, Wind                  Seil um Zacken
 
- Platte               Fels                      Nässe, weite Stürze        Wenig, kaum Platz für Haken
+ Platte              Fels                       Nässe, weite Stürze          Wenig, kaum Platz für Haken
 
- Riss                 Fels, Kraft               Anstrengung                Keile und Haken, sehr gut
+ Riss                Fels, Kraft                Anstrengung                  Keile und Haken, sehr gut
 
- Kamin                Fels, Kraft               Steine, Nässe, Eis innen   Mal gut, mal gar nicht
+ Kamin               Fels, Kraft                Steine, Nässe, Eis innen     Mal gut, mal gar nicht
 
+ Verschneidung       Fels                       Nässe                        Haken im Grund, gut
 
-                                                                                                     227 / 249
- Baustein             Vor allem gefragt           Typische Gefahr              Was einen Sturz hält
+ Steile Wand         Fels, Nerven               Griff bricht aus             Je nach Gestein
 
- Verschneidung        Fels                        Nässe                        Haken im Grund, gut
+ Dach und            Fels, Kraft                Freier Sturz, schwerer       Haken und Trittleiter
+ Überhang                                       Rückzug
 
- Steile Wand          Fels, Nerven                Griff bricht aus             Je nach Gestein
+ Quergang            Fels oder Eis, Nerven      Pendelsturz, Rückweg         Trifft Vor- und Nachsteiger
+                                                abgeschnitten
 
- Dach und             Fels, Kraft                 Freier Sturz, schwerer       Haken und Trittleiter
- Überhang                                         Rückzug
-
- Quergang             Fels oder Eis, Nerven       Pendelsturz, Rückweg         Trifft Vor- und Nachsteiger
-                                                  abgeschnitten
-
- Fels mit Schnee      Fels und Eis                Nichts sitzt richtig fest    Meist mäßig
+ Fels mit Schnee     Fels und Eis               Nichts sitzt richtig fest    Meist mäßig
  und Eis
 
 Ein Pfeiler ist eine steile Wand mit Grat, ein Absatz ist ein Lagerplatz. Ob ein Serac darüber hängt oder
@@ -12766,97 +12781,96 @@ Gestein
 Das Gestein entscheidet, was man zum Festhalten findet, wo man sichern kann und wie oft etwas
 ausbricht (Vorschlag).
 
- Gestein                     Griffe               Sichern               Festigkeit           Bei Nässe
+ Gestein                    Griffe              Sichern               Festigkeit            Bei Nässe
 
- Granit, etwa                Wenige, viel         Durchgehende          Meist fest           Platten werden
- Yosemite, Montblanc,        Reibung              Risse, sehr gut                            sehr glatt
+ Granit, etwa               Wenige, viel        Durchgehende          Meist fest            Platten werden
+ Yosemite, Montblanc,       Reibung             Risse, sehr gut                             sehr glatt
  Fitz Roy
 
- Gneis, etwa                 Leisten und          Gut                   Sehr verschieden, Wie Granit
- Matterhorn                  Stufen                                     auf Graten oft lose
+ Gneis, etwa                Leisten und         Gut                   Sehr verschieden, Wie Granit
+ Matterhorn                 Stufen                                    auf Graten oft lose
 
- Kalk, etwa Eiger,           Viele, Leisten und   Haken in kleinen      Von sehr fest bis    Rutschig
- Verdon                      Löcher               Rissen,               sehr brüchig
-                                                  Sanduhren
 
- Dolomit, etwa Große         Viele kleine, auch   Haken, viele          Oft brüchig          Trocknet im
- Zinne                       im Steilen           schlechte Stellen                          Steilen schnell
 
- Sandstein, etwa             Rund, viel           Schlingen und         Trocken fest         Bricht leichter,
- Sächsische Schweiz          Reibung              Ringe                                      besser warten
+                                                                                                        228 / 249
+ Gestein                     Griffe                Sichern             Festigkeit            Bei Nässe
 
- Schiefer                    Scharf oder gar      Schlecht              Blättert ab          Sehr rutschig
+ Kalk, etwa Eiger,           Viele, Leisten und    Haken in kleinen    Von sehr fest bis     Rutschig
+ Verdon                      Löcher                Rissen,             sehr brüchig
+                                                   Sanduhren
+
+ Dolomit, etwa Große         Viele kleine, auch    Haken, viele        Oft brüchig           Trocknet im
+ Zinne                       im Steilen            schlechte Stellen                         Steilen schnell
+
+ Sandstein, etwa             Rund, viel            Schlingen und       Trocken fest          Bricht leichter,
+ Sächsische Schweiz          Reibung               Ringe                                     besser warten
+
+ Schiefer                    Scharf oder gar       Schlecht            Blättert ab           Sehr rutschig
                              keine
 
- Vulkangestein               Sehr verschieden     Oft schlecht          Oft lose, im         Verschieden
-                                                                        Winter durch Eis
-                                                                        gehalten
+ Vulkangestein               Sehr verschieden      Oft schlecht        Oft lose, im          Verschieden
+                                                                       Winter durch Eis
+                                                                       gehalten
 
 Das Gestein eines Bergs kommt aus freien geologischen Weltkarten. Die sind grob, deshalb wird es an
 bekannten Wänden von Hand geprüft.
 
-
-
-
-                                                                                                         228 / 249
-Wie schwer ein Feld ist
+Wie schwer ein Feld ist
 Auf echten Routen zählt immer der Klettergrad. Die alten Werte passen nicht zusammen, der Hörnligrat
 am Matterhorn steht dort bei 6 und der schwerere Mittellegigrat bei 5. Deshalb gilt jetzt eine feste
 Umrechnung (Vorschlag).
 
- Klettergrad (UIAA)          Wert    Beispiel
+ Klettergrad (UIAA)          Wert     Beispiel
 
- I                           1       Gehgelände mit Händen
+ I                           1        Gehgelände mit Händen
 
- II                          2       Leichte Grate
+ II                          2        Leichte Grate
 
- III                         3       Hörnligrat
+ III                         3        Hörnligrat
 
- IV                          4       Mittellegigrat
+ IV                          4        Mittellegigrat
 
  V                           5
 
- VI                          6       Eiger-Nordwand, Heckmair-Route im Fels
+ VI                          6        Eiger-Nordwand, Heckmair-Route im Fels
 
  VII                         7
 
- VIII bis X                  8       Weg durch den Fisch an der Marmolada, Odyssee
-                                     am Eiger
+ VIII bis X                  8        Weg durch den Fisch an der Marmolada, Odyssee
+                                      am Eiger
 
- XI                          9       Dawn Wall am El Capitan
+ XI                          9        Dawn Wall am El Capitan
 
- XII                         10      Auf keiner Route, nur in unkletterbaren Bereichen
+ XII                         10       Auf keiner Route, nur in unkletterbaren Bereichen
 
        •   Vereister oder nasser Fels, schlechte Haken und Müdigkeit kommen im Spiel dazu und stecken
            nicht im Wert.
        •   Wo es keine Route gibt, rechnet das Spiel. Bis 45 Grad ist Fels 1 bis 2, bis 60 Grad 3, bis 75 Grad
            4 bis 5, bis senkrecht 6 bis 7, darüber 8. Große Griffe machen es 1 bis 2 Punkte leichter, fast
-           keine Griffe 1 bis 3 schwerer. Kommt dabei 9 oder 10 heraus, ist es ein unkletterbarer Bereich.
-           Auf einer echten Route steht eine 9 nur mit Beleg.
-       •   Spiegelglatter Fels ab 70 Grad ist frei immer 9 oder 10, also praktisch unkletterbar. Hoch geht es
-           dort nur mit Bohrhaken (P128). Auf echten Routen zählt der echte Klettergrad.
-       •   Die Griffe stecken schon im Wert (P128). Beim freien Klettern ist eine 8 eine 8, egal warum. Der
-           Spieler sieht deshalb keine eigene Angabe zu Griffen, sondern nur, was er zum Entscheiden
-           braucht, zum Beispiel „Frei 8, mit Haken 6, dünne Risse, Haken halten oft nicht“. Die Griffe
-           bleiben im Hintergrund für Szenentexte und für Kletterer, denen Finger fehlen.
+
+                                                                                                         229 / 249
+          keine Griffe 1 bis 3 schwerer. Kommt dabei 9 oder 10 heraus, ist es ein unkletterbarer Bereich.
+          Auf einer echten Route steht eine 9 nur mit Beleg.
+    •     Spiegelglatter Fels ab 70 Grad ist frei immer 9 oder 10, also praktisch unkletterbar. Hoch geht es
+          dort nur mit Bohrhaken (P128). Auf echten Routen zählt der echte Klettergrad.
+    •     Die Griffe stecken schon im Wert (P128). Beim freien Klettern ist eine 8 eine 8, egal warum. Der
+          Spieler sieht deshalb keine eigene Angabe zu Griffen, sondern nur, was er zum Entscheiden
+          braucht, zum Beispiel „Frei 8, mit Haken 6, dünne Risse, Haken halten oft nicht“. Die Griffe
+          bleiben im Hintergrund für Szenentexte und für Kletterer, denen Finger fehlen.
 
 Im Eis
 
 Für Eis gilt eine eigene Umrechnung nach Steilheit und Eisgrad (Vorschlag).
 
- Steilheit                                                 Eisgrad          Wert
+ Steilheit                                                Eisgrad          Wert
 
- Bis 30 Grad                                                                1
+ Bis 30 Grad                                                               1
 
- Bis 40 Grad                                                                2
+ Bis 40 Grad                                                               2
 
- Bis 50 Grad                                                                3
+ Bis 50 Grad                                                               3
 
- Bis 60 Grad                                               WI1 bis WI2      4
-
-
-                                                                                                       229 / 249
- Steilheit                                                Eisgrad          Wert
+ Bis 60 Grad                                              WI1 bis WI2      4
 
  60 bis 75 Grad                                           WI3              5
 
@@ -12890,28 +12904,28 @@ der Eiger-Nordwand, der Rest ist geschätzt.
 
  M4                 4       5
 
- M5                 5       5
 
- M6                 5       6
+                                                                                                      230 / 249
+ Mixed-Grad       Fels     Eis
 
- M7                 6       7
+ M5               5        5
 
- M8                 7       7
+ M6               5        6
 
- M9 bis M10         7       8
+ M7               6        7
 
- Ab M11             8       8
+ M8               7        7
+
+ M9 bis M10       7        8
+
+ Ab M11           8        8
 
 
 Unkletterbare Bereiche
 Es gibt keine unsichtbaren Wände (P41). Wo in echt niemand hochgeht, hat das Gelände einen Grund
 dafür, und der steht auch im Spiel. Versuchen darf man es trotzdem.
 
-
-
-
-                                                                                                      230 / 249
- Grund             Wie es im Spiel aussieht          Was passiert, wenn man es versucht
+ Grund             Wie es im Spiel aussieht          Was passiert, wenn man es versucht
 
  Zu wenig          Felder mit 9 und 10               Man kommt nicht weiter und dreht um, ohne Seil
  Griffe                                              stürzt man oft
@@ -12933,20 +12947,26 @@ XI und XII ist viel größer als der von III zu IV, deshalb rechnet eine 9 beim 
 10 wie eine 13 (Testwerte). So geht es über fünf Stellen am Stück aus, also rund 500 m, gesichert und
 ohne jede Grenze für Versuche.
 
- Können und Wert        Chance je             Oben an          Oben mit zehn           Tot in zehn Tagen
-                        Versuch               einem Tag        Tagen in der Wand
+ Können und Wert         Chance je            Oben an          Oben mit zehn           Tot in zehn Tagen
+                         Versuch              einem Tag        Tagen in der Wand
 
- 8 an einer 9           3%                    Nie              2%                      29 %
+ 8 an einer 9            3%                   Nie              2%                      29 %
 
- 9 an einer 9           15 %                  3%               65 %                    11 %
+ 9 an einer 9            15 %                 3%               65 %                    11 %
 
- 10 an einer 9          50 %                  83 %             98 %                    1%
+ 10 an einer 9           50 %                 83 %             98 %                    1%
 
- 8 an einer 10          0,1 %                 Nie              Nie                     Über 30 %
+ 8 an einer 10           0,1 %                Nie              Nie                     Über 30 %
 
- 9 an einer 10          0,5 %                 Nie              Nie                     31 %
+ 9 an einer 10           0,5 %                Nie              Nie                     31 %
 
- 10 an einer 10         3%                    Nie              2%                      29 %
+
+
+                                                                                                     231 / 249
+ Können und Wert           Chance je        Oben an           Oben mit zehn           Tot in zehn Tagen
+                           Versuch          einem Tag         Tagen in der Wand
+
+ 10 an einer 10            3%               Nie               2%                      29 %
 
 Nach etwa 17 Versuchen an einem Tag ist die Energie weg. Wer zehn Tage lang weitermacht, verletzt
 sich an einer 10 meistens schwer. Gerechnet ist das für jemanden, der nie von selbst aufgibt.
@@ -12963,11 +12983,7 @@ In den Alpen hält vor allem die Gefahr die Leute fern. Rund um Eiger, Mönch un
 groben Raster nur 0,1 % der Fläche zu glatt, im Yosemite 1,6 %. Wie gefährlich ein Bereich ist, hat vier
 Stufen (Testwerte).
 
-
-
-
-                                                                                                     231 / 249
- Stufe             Getroffen je Stunde      Tot nach drei Stunden
+ Stufe             Getroffen je Stunde      Tot nach drei Stunden
 
  Sicher            0,002 %                  Unter 0,01 %
 
@@ -12985,26 +13001,30 @@ Meistens ist es beides zusammen. Dafür braucht es keine eigene Regel, denn die 
 und schwere Stellen dauern lange. So sieht es über fünf schwere Stellen aus, gesichert und mit Biwaks
 an sicheren Plätzen.
 
- Wand                                             Stunden in der    Oben                         Tot
+ Wand                                             Stunden in der    Oben                           Tot
                                                   Wand
 
- Leicht, schnell durch eine Schusslinie           1                 Fast immer, 3 % verletzt     2%
+ Leicht, schnell durch eine Schusslinie           1                 Fast immer, 3 % verletzt       2%
 
- Wert 8 ohne Gefahr, Können 8                     10                Fast immer                   0,2 %
+ Wert 8 ohne Gefahr, Können 8                     10                Fast immer                     0,2 %
 
- Wert 8 in der Schusslinie, Können 8              10                78 %                         19 %
+ Wert 8 in der Schusslinie, Können 8              10                78 %                           19 %
 
- Wert 9 ohne Gefahr, Können 9                     23                46 %                         10 %
+ Wert 9 ohne Gefahr, Können 9                     23                46 %                           10 %
 
- Wert 9 in der Schusslinie, Können 9              16                16 %                         40 %
+ Wert 9 in der Schusslinie, Können 9              16                16 %                           40 %
 
     •     Die Tageszeit verschiebt die Stufe. Dieselbe Rinne kann um 4 Uhr ruhig und um 14 Uhr eine
           Schusslinie sein.
-    •     Andere Kletterer meiden solche Bereiche, wenn sie die Gefahr erkennen. Wer schlecht
-          einschätzt, geht hinein.
-    •     Mit Bohrhaken kommt man auch durch glatten Fels. Das gab es schon damals, an der Dawn
-          Wall 1970 und am Cerro Torre. Es dauert rund vier Tage je 100 m und braucht sehr viel Material.
-          Als frei geklettert zählt es nicht.
+
+
+
+                                                                                                    232 / 249
+    •   Andere Kletterer meiden solche Bereiche, wenn sie die Gefahr erkennen. Wer schlecht
+        einschätzt, geht hinein.
+    •   Mit Bohrhaken kommt man auch durch glatten Fels. Das gab es schon damals, an der Dawn
+        Wall 1970 und am Cerro Torre. Es dauert rund vier Tage je 100 m und braucht sehr viel Material.
+        Als frei geklettert zählt es nicht.
 
 Was man vom Berg sieht
 Für den Plan ist die Ansicht egal, denn das Spiel rechnet nur mit den Feldern (P24). Die Massive werden
@@ -13012,18 +13032,12 @@ als drehbare Berge in 3D gebaut (P106).
 
 So sieht man die Felder (P106).
 
- Wann                 Was man sieht
+ Wann                Was man sieht
 
- Anschauen            Den drehbaren Berg in 3D. Um die Maus herum
-                      erscheinen die Ränder der Felder und werden nach
-                      außen blasser. Das Feld unter der Maus leuchtet,
-                      ein Klick zeigt alle Werte
-
-
-
-
-                                                                                                  232 / 249
- Wann                Was man sieht
+ Anschauen           Den drehbaren Berg in 3D. Um die Maus herum
+                     erscheinen die Ränder der Felder und werden nach
+                     außen blasser. Das Feld unter der Maus leuchtet,
+                     ein Klick zeigt alle Werte
 
  Route malen         Alle Felder in Farbe und mit Muster, drehbar oder
                      als Wand von vorn
@@ -13059,7 +13073,12 @@ sieht eine schwere Wand ohne Steine anders aus als eine leichte mit Steinen.
  Wie gefährlich         Je dichter das Muster, desto gefährlicher, in drei
                         Stufen
 
- Mehrere Gefahren       Die Muster liegen übereinander
+
+
+                                                                                                  233 / 249
+ Was                     Darstellung
+
+ Mehrere Gefahren        Die Muster liegen übereinander
 
     •   Umschalten. Die Farbe kann auch die Gefahr zeigen, dann geht sie von grün bis rot, für alle
         Gefahren zusammen oder für eine allein. Wechten und Lagerplätze gibt es genauso zum
@@ -13076,14 +13095,11 @@ Route malen (P108). Das geht an jedem Berg gleich.
     •   Wand von vorn. Jede steile Wand kann man auch flach von vorn ansehen. In den Feldern stehen
         dann Schwierigkeit und Steilheit. Sind sie zu klein dafür, erscheinen die Zahlen erst beim
         Heranzoomen. Gemalt wird dort oder am drehbaren Berg, es ist dieselbe Linie.
-
-
-                                                                                                    233 / 249
-    •     Feld für Feld. Man tippt immer ein Nachbarfeld an, nach oben, zur Seite oder nach unten. Der
-          letzte Schritt lässt sich zurücknehmen.
-    •     Wissen zählt. Mit einem Foto sind Farben und Zahlen nur geschätzt, mit dem Fernglas werden
-          sie genauer. Wie das aussieht, steht gleich darunter (P110).
-    •     Planen lassen. Auf Wunsch schlägt der eigene Kletterer eine Linie vor.
+    •   Feld für Feld. Man tippt immer ein Nachbarfeld an, nach oben, zur Seite oder nach unten. Der
+        letzte Schritt lässt sich zurücknehmen.
+    •   Wissen zählt. Mit einem Foto sind Farben und Zahlen nur geschätzt, mit dem Fernglas werden
+        sie genauer. Wie das aussieht, steht gleich darunter (P110).
+    •   Planen lassen. Auf Wunsch schlägt der eigene Kletterer eine Linie vor.
 
 Was der Kletterer weiß (P110). Die Daten enthalten immer die Wahrheit über den Berg. Der Spieler
 sieht aber nur, was sein Kletterer weiß oder glaubt. Je kräftiger die Farbe, desto sicherer ist er sich.
@@ -13102,75 +13118,80 @@ sieht aber nur, was sein Kletterer weiß oder glaubt. Je kräftiger die Farbe, d
  Bekannt                            Selbst geklettert oder aus dem       Volle Farbe, eine Zahl
                                     Nachbarfeld gesehen
 
-    •     Meinungen können falsch sein. Steht dort „4 bis 7“, kann es trotzdem eine 8 sein. Das merkt
-          man erst in der Wand.
-    •     Können zählt mit. Wer gute Orientierung hat, liest aus demselben Foto mehr. Seine Spanne ist
-          enger und stimmt öfter.
-    •     Erzählen. Beschreibt jemand seine Route, ist das eine Meinung und kein sicheres Wissen. Wie
-          gut sie ist, hängt daran, wie gut er selbst ist und ob er ehrlich ist.
-    •     Gefahr zählt getrennt. Man kann ein Feld genau kennen und den Serac darüber trotzdem nicht
-          bemerkt haben (P104). Woher das Wissen kommt und wie daraus eine Route wird, steht in
-          P168.
-    •     Fels vergisst man nicht. Was man über Schnee und Lawinen weiß, gilt dagegen nur, bis es
+    •   Meinungen können falsch sein. Steht dort „4 bis 7“, kann es trotzdem eine 8 sein. Das merkt
+        man erst in der Wand.
+    •   Können zählt mit. Wer gute Orientierung hat, liest aus demselben Foto mehr. Seine Spanne ist
+        enger und stimmt öfter.
+    •   Erzählen. Beschreibt jemand seine Route, ist das eine Meinung und kein sicheres Wissen. Wie
+        gut sie ist, hängt daran, wie gut er selbst ist und ob er ehrlich ist.
+    •   Gefahr zählt getrennt. Man kann ein Feld genau kennen und den Serac darüber trotzdem nicht
+        bemerkt haben (P104). Woher das Wissen kommt und wie daraus eine Route wird, steht in
+        P168.
+
+
+                                                                                                     234 / 249
+   •      Fels vergisst man nicht. Was man über Schnee und Lawinen weiß, gilt dagegen nur, bis es
           wieder schneit oder weht (P104).
 
- Arbeit                                                   Fällt an
+ Arbeit                                                 Fällt an
 
- Ansicht in 3D programmieren                              Einmal für das ganze Spiel
+ Ansicht in 3D programmieren                            Einmal für das ganze Spiel
 
- Gelände, Felder und Bild einer Region                    Automatisch
+ Gelände, Felder und Bild einer Region                  Automatisch
 
- Bekannte Routen eintragen und prüfen                     Je Route von Hand, mit oder ohne 3D
+ Bekannte Routen eintragen und prüfen                   Je Route von Hand, mit oder ohne 3D
 
- Griffe und Schlüsselstellen schwerer Wände               Je Wand von Hand, mit oder ohne 3D
+ Griffe und Schlüsselstellen schwerer Wände             Je Wand von Hand, mit oder ohne 3D
 
 
 Ergebnis der Probe
 Die Probe umfasst Eiger, Mönch und Jungfrau als ein Massiv, das Yosemite als Bigwall-Gebiet und die
 ganze Everest-Gegend als Region.
 
- Frage                                               Ergebnis
+ Frage                                             Ergebnis
 
- Findet die Suche echte Wege?                        Zehn bekannte Routen brauchten nur zwei oder drei
+ Findet die Suche echte Wege?                      Zehn bekannte Routen brauchten nur zwei oder drei
+                                                   Punkte, dazu die Vorgabe, ob es ein Grat ist
 
-                                                                                                     234 / 249
- Frage                                            Ergebnis
+ Findet sie Überschreitungen?                      Eiger, Mönch, Jungfrau mit fünf Punkten, an allen
+                                                   vier echten Sätteln weniger als 100 m vorbei
 
-                                                  Punkte, dazu die Vorgabe, ob es ein Grat ist
+ Geht es ohne Hilfe?                               Am Half Dome kam der leichteste Weg 23 m am
+                                                   echten Seilaufstieg vorbei
 
- Findet sie Überschreitungen?                     Eiger, Mönch, Jungfrau mit fünf Punkten, an allen
-                                                  vier echten Sätteln weniger als 100 m vorbei
+ Reichen die Daten für Bigwalls?                   Für die Form ja, mit der Ansicht von vorn. Griffe,
+                                                   Risse und Dächer fehlen ganz
 
- Geht es ohne Hilfe?                              Am Half Dome kam der leichteste Weg 23 m am
-                                                  echten Seilaufstieg vorbei
+ Stimmen die Gefahren?                             Das Muster passt, die Nordwand des Eigers ist rot
+                                                   und die Grate sind sicherer. Die Stufen sind noch
+                                                   nicht geeicht
 
- Reichen die Daten für Bigwalls?                  Für die Form ja, mit der Ansicht von vorn. Griffe,
-                                                  Risse und Dächer fehlen ganz
+ Findet die Rechnung Lagerplätze?                  Teilweise. Eigergletscher, Jungfraujoch und der Platz
+                                                   neben der Mönchsjochhütte werden als gut
+                                                   erkannt. Die Mittellegihütte fehlt, ihr Grat ist für das
+                                                   Raster zu schmal
 
- Stimmen die Gefahren?                            Das Muster passt, die Nordwand des Eigers ist rot
-                                                  und die Grate sind sicherer. Die Stufen sind noch
-                                                  nicht geeicht
+ Geht eine Ansicht in 3D?                          Ja, aus denselben Daten, ohne zusätzliche Arbeit je
+                                                   Berg
 
- Findet die Rechnung Lagerplätze?                 Teilweise. Eigergletscher, Jungfraujoch und der Platz
-                                                  neben der Mönchsjochhütte werden als gut
-                                                  erkannt. Die Mittellegihütte fehlt, ihr Grat ist für das
-                                                  Raster zu schmal
+ Geht eine ganze Region am Stück?                  Ja. Everest-Gegend von Namche bis Cho Oyu und
+                                                   Makalu, 1.957 km², 40.678 Felder, in 14 Sekunden
+                                                   gebaut, rund 5 MB mit Bild
 
- Geht eine Ansicht in 3D?                         Ja, aus denselben Daten, ohne zusätzliche Arbeit je
-                                                  Berg
+ Findet die Suche den Weg auf den Everest?         Ja, ohne Vorgabe. Der leichteste Weg führt durch
+                                                   das Western Cwm und die Lhotseflanke und kommt
+                                                   182 m am Südsattel vorbei
 
- Geht eine ganze Region am Stück?                 Ja. Everest-Gegend von Namche bis Cho Oyu und
-                                                  Makalu, 1.957 km², 40.678 Felder, in 14 Sekunden
-                                                  gebaut, rund 5 MB mit Bild
 
- Findet die Suche den Weg auf den Everest?        Ja, ohne Vorgabe. Der leichteste Weg führt durch
-                                                  das Western Cwm und die Lhotseflanke und kommt
-                                                  182 m am Südsattel vorbei
 
- Was geht bei groben Daten verloren?              Steilheit. Am Eiger sind mit feinen Daten 5,1 % der
-                                                  Fläche steiler als 60°, mit groben nur 3,4 %. Spitze
-                                                  Gipfel werden zu niedrig, der Kangtega um rund 260
-                                                  m
+
+                                                                                                     235 / 249
+ Frage                                              Ergebnis
+
+ Was geht bei groben Daten verloren?                Steilheit. Am Eiger sind mit feinen Daten 5,1 % der
+                                                    Fläche steiler als 60°, mit groben nur 3,4 %. Spitze
+                                                    Gipfel werden zu niedrig, der Kangtega um rund 260
+                                                    m
 
 Feine Daten gibt es für die Schweiz und die USA. Für Hochasien gibt es ein Raster mit 8 m, kostenlos
 nach Anmeldung bei der NASA. Wo nichts Feineres zu haben ist, bleibt das weltweite Raster mit 30 m.
@@ -13180,24 +13201,19 @@ Reicht das für alle Berge?
 Hochgerechnet aus der Everest-Gegend, mit Feldern von 100 m im steilen Gelände und der Annahme,
 dass alle 175 Untergebiete so groß sind.
 
- Frage                               Ergebnis
+ Frage                                Ergebnis
 
- Felder je Region                    Rund 118.000
+ Felder je Region                     Rund 118.000
 
- Felder im ganzen Spiel              Rund 21 Millionen
+ Felder im ganzen Spiel               Rund 21 Millionen
 
+ Speicherplatz ohne Bilder            Knapp 1 GB, geladen wird nur die Region, in der
+                                      jemand ist
 
+ Gelände, Boden und Gefahren          Automatisch
 
-                                                                                                    235 / 249
- Frage                                 Ergebnis
-
- Speicherplatz ohne Bilder             Knapp 1 GB, geladen wird nur die Region, in der
-                                       jemand ist
-
- Gelände, Boden und Gefahren           Automatisch
-
- Griffe und Risse                      Automatisch erfunden, auf bekannten Routen von
-                                       Hand angepasst
+ Griffe und Risse                     Automatisch erfunden, auf bekannten Routen von
+                                      Hand angepasst
 
 Echte Griffe für alle Wände der Welt gibt es nicht. Stimmen müssen sie nur auf den bekannten Routen,
 dazwischen darf das Spiel ausschmücken (P3).
@@ -13218,17 +13234,21 @@ So entstehen die Routen
 Eine Route wird so gebaut, wie sie in echt ist (P3). Ob sie 1963 schon jemand kannte, entscheidet nur,
 was die Kletterer darüber wissen.
 
- Muss stimmen                                 Darf das Spiel ausschmücken
 
- Berg, Höhe und Lage                          Wie eine normale Etappe genau aussieht
 
- Routenname und ob es sie 1963 gab            Länge der einzelnen Etappen
 
- Klettergrad und Wandhöhe                     Kleine Stellen ohne bekannten Namen
+                                                                                                  236 / 249
+ Muss stimmen                                   Darf das Spiel ausschmücken
 
- Art des Geländes                             Ereignisse und Begegnungen
+ Berg, Höhe und Lage                            Wie eine normale Etappe genau aussieht
 
- Berühmte Schlüsselstellen                    Zustand an diesem Tag
+ Routenname und ob es sie 1963 gab              Länge der einzelnen Etappen
+
+ Klettergrad und Wandhöhe                       Kleine Stellen ohne bekannten Namen
+
+ Art des Geländes                               Ereignisse und Begegnungen
+
+ Berühmte Schlüsselstellen                      Zustand an diesem Tag
 
 Im Spiel steht ein Hinweis, dass Berge und Routen echt, Details aber frei gestaltet sind.
 
@@ -13239,11 +13259,7 @@ Im Spiel steht ein Hinweis, dass Berge und Routen echt, Details aber frei gestal
        immer vor berechneten Werten.
     4. Jede Geländeart bringt Fähigkeiten, Gefahren, Ereignisse und Ausrüstung schon mit. Berühmte
        Stellen bekommen Namen und eigene Sätze.
-
-
-
-                                                                                                  236 / 249
-    5. Nach 1963 eröffnete Routen werden nicht als Vorgabe gesetzt. Sie sind mögliche Linien, die
+    5. Nach 1963 eröffnete Routen werden nicht als Vorgabe gesetzt. Sie sind mögliche Linien, die
        jeder zuerst klettern kann.
 
 Findet sich keine Schlüsselstelle, wird auch keine erfunden. Eine Route kommt erst ins Spiel, wenn die
@@ -13251,66 +13267,64 @@ linke Spalte stimmt.
 
 Bevor eine Route eingetragen wird, steht fest, was sie überhaupt ist.
 
- Einordnung                            Was passiert
+ Einordnung                           Was passiert
 
- Eigene Route                          Wird eingetragen
+ Eigene Route                         Wird eingetragen
 
- Alter Versuch, nie vollendet          Wird bis zum Gipfel gebaut, der Umkehrpunkt steht
-                                       nur in der Geschichte
+ Alter Versuch, nie vollendet         Wird bis zum Gipfel gebaut, der Umkehrpunkt steht
+                                      nur in der Geschichte
 
- Variante oder anderer Name            Wird keine eigene Route
+ Variante oder anderer Name           Wird keine eigene Route
 
- Unsicher belegt                       Bleibt draußen, bis es Belege gibt
+ Unsicher belegt                      Bleibt draußen, bis es Belege gibt
 
 Fertig ist eine Route, wenn diese Fragen mit Ja beantwortet sind.
 
-    •    Endet sie am richtigen Gipfel, auch bei Vorgipfeln und Türmen?
-    •    Stimmen Seite, Land und Genehmigung?
-    •    Liegt die schwerste Stelle dort, wo sie in echt liegt, und sind die leichten Teile wirklich leichter?
-    •    Kommt man wieder herunter?
-    •    Sind vergleichbare Stellen an anderen Bergen gleich bewertet?
-    •    Ist geschätzt, was geschätzt ist, und steht das auch dabei?
-    •    Wurde sie einmal im Spiel gegangen, hoch und wieder runter?
+    •   Endet sie am richtigen Gipfel, auch bei Vorgipfeln und Türmen?
+    •   Stimmen Seite, Land und Genehmigung?
+    •   Liegt die schwerste Stelle dort, wo sie in echt liegt, und sind die leichten Teile wirklich leichter?
+    •   Kommt man wieder herunter?
+    •   Sind vergleichbare Stellen an anderen Bergen gleich bewertet?
+    •   Ist geschätzt, was geschätzt ist, und steht das auch dabei?
+    •   Wurde sie einmal im Spiel gegangen, hoch und wieder runter?
 
 Eine niedrige Erfolgsquote in der Geschichte ist nur ein Grund, noch einmal hinzuschauen. Sie macht die
 Route nicht automatisch schwerer.
 
-Gebaut wird Massiv für Massiv, und dann gleich mit allen echten Routen dort. Die alte Einteilung der
+
+
+
+                                                                                                       237 / 249
+Gebaut wird Massiv für Massiv, und dann gleich mit allen echten Routen dort. Die alte Einteilung der
 Routen in A, B und C entfällt. Draußen bleiben nur unsicher belegte Routen, bis es Belege gibt.
 
- Beispiel Eiger, Mönch und Jungfrau             Einträge in der Datenbank
+ Beispiel Eiger, Mönch und Jungfrau           Einträge in der Datenbank
 
- Eiger                                          38
+ Eiger                                        38
 
- Mönch                                          9
+ Mönch                                        9
 
- Jungfrau                                       9
+ Jungfrau                                     9
 
- Zusammen                                       56, davon gab es 18 im Jahr 1963 schon
+ Zusammen                                     56, davon gab es 18 im Jahr 1963 schon
 
 
 Was wann gebaut wird
- Stand                            Inhalt
+ Stand                          Inhalt
 
- Erster Test                      Eine Tour auf Papier
+ Erster Test                    Eine Tour auf Papier
 
+ Prototyp, sobald das ganze     Einzelne Touren ohne Karriere, aber mit allem, was
+ Konzept steht (P135)           am Berg geplant ist. Man klettert mit selbst
+                                erstellten oder zufällig erzeugten Leuten. Gebiete
+                                sind das Yosemite-Tal, die Gegend um Eiger,
+                                Mönch und Jungfrau mit 20 Bergen und die
+                                Everest-Gegend. Läuft eine Tour von unten bis
+                                oben rund, kommt er als kostenlose Testversion
+                                auf itch.io
 
-
-
-                                                                                                        237 / 249
- Stand                           Inhalt
-
- Prototyp, sobald das ganze      Einzelne Touren ohne Karriere, aber mit allem, was
- Konzept steht (P135)            am Berg geplant ist. Man klettert mit selbst
-                                 erstellten oder zufällig erzeugten Leuten. Gebiete
-                                 sind das Yosemite-Tal, die Gegend um Eiger,
-                                 Mönch und Jungfrau mit 20 Bergen und die
-                                 Everest-Gegend. Läuft eine Tour von unten bis
-                                 oben rund, kommt er als kostenlose Testversion
-                                 auf itch.io
-
- Fertiges Spiel                  Dazu die Karriere und alle 980 Ziele aus der
-                                 Massivliste
+ Fertiges Spiel                 Dazu die Karriere und alle 980 Ziele aus der
+                                Massivliste
 
 Dazwischen gibt es keine feste Reihenfolge der Massive. Am Ende fehlt kein Berg.
 
@@ -13334,12 +13348,14 @@ denn ohne die echten Routen ist ein Berg nicht realistisch genug.
 
     •    Gefunden gilt eine echte Route, wenn weniger als 30 % der Felder anders sind, also nach
          derselben Regel wie im Spiel.
-    •    Den Normalweg muss die Suche an fast jedem Berg finden, dazu logische Grate, Rinnen und
-         Pfeiler.
-    •    Neue Linien müssen auch dabei sein. Sie dürfen nicht leichter sein als die leichteste echte Route
-         und nicht ohne Grund unter Seracs oder durch Steinschlag führen.
-    •    Die geschätzten Schwierigkeiten werden mit den echten verglichen. Liegen sie oft mehr als
-         einen Punkt daneben, wird die Schätzung für alle Massive angepasst.
+
+                                                                                                   238 / 249
+      •   Den Normalweg muss die Suche an fast jedem Berg finden, dazu logische Grate, Rinnen und
+          Pfeiler.
+      •   Neue Linien müssen auch dabei sein. Sie dürfen nicht leichter sein als die leichteste echte Route
+          und nicht ohne Grund unter Seracs oder durch Steinschlag führen.
+      •   Die geschätzten Schwierigkeiten werden mit den echten verglichen. Liegen sie oft mehr als
+          einen Punkt daneben, wird die Schätzung für alle Massive angepasst.
 
 
 5. Übernahme aus dem alten Regelwerk
@@ -13347,91 +13363,87 @@ Am Ende stehen alle Regeln und Pläne in diesem Konzept (P19). Das alte Regelwer
 Reihe nach durchgegangen werden. Gutes kommt hier rein, Weggelassenes steht mit Grund in der
 zweiten Tabelle.
 
+Stand der Übernahme
+ Teil                  Thema                                                   Stand
+
+ 1                     Spielidee und Grundsätze                                Fertig
+
+ 2                     Zeit                                                    Fertig
+
+ 3                     Fähigkeiten, Talent, Eigenschaften                      Fertig
+
+ 4                     Kraft, Höhe, Verletzungen, Alter                        Fertig
+
+ 5                     Wetter, Verhältnisse, Gefahren                          Fertig
+
+ 6                     Berge, Routen, Abschnitte                               Fertig
+
+ 7                     Schwierigkeit                                           Fertig
+
+ 8                     Expedition, Stil und Taktik                             Fertig
+
+ 9                     Team, Rollen, Träger                                    Fertig
+
+ 10                    Ausrüstung und Last                                     Fertig
+
+ 11                    Lager, Hütten, Depots                                   Fertig
+
+ 12                    Überschreitungen                                        Fertig
+
+ 13                    Ereignisse                                              Fertig
+
+ 14                    Rettung                                                 Fertig
+
+ 15                    Vorlagen und freies Spiel                               Fertig
+
+ 16                    Oberfläche                                              Fertig
+
+ 17                    Start 1963 und Geschichte                               Fertig
+
+ 18                    Karriere, rund 60 % des ganzen Regelwerks               Fertig
+
+ 19                    Recherche und Quellen                                   Fertig
+
+ 20 bis 22             Arbeitsregeln fürs Programmieren und Testen             Fertig
 
 
+                                                                                                    239 / 249
+ Teil                 Thema                                                       Stand
 
-                                                                                                   238 / 249
-Stand der Übernahme
-Teil               Thema                                                 Stand
-
-1                  Spielidee und Grundsätze                              Fertig
-
-2                  Zeit                                                  Fertig
-
-3                  Fähigkeiten, Talent, Eigenschaften                    Fertig
-
-4                  Kraft, Höhe, Verletzungen, Alter                      Fertig
-
-5                  Wetter, Verhältnisse, Gefahren                        Fertig
-
-6                  Berge, Routen, Abschnitte                             Fertig
-
-7                  Schwierigkeit                                         Fertig
-
-8                  Expedition, Stil und Taktik                           Fertig
-
-9                  Team, Rollen, Träger                                  Fertig
-
-10                 Ausrüstung und Last                                   Fertig
-
-11                 Lager, Hütten, Depots                                 Fertig
-
-12                 Überschreitungen                                      Fertig
-
-13                 Ereignisse                                            Fertig
-
-14                 Rettung                                               Fertig
-
-15                 Vorlagen und freies Spiel                             Fertig
-
-16                 Oberfläche                                            Fertig
-
-17                 Start 1963 und Geschichte                             Fertig
-
-18                 Karriere, rund 60 % des ganzen Regelwerks             Fertig
-
-19                 Recherche und Quellen                                 Fertig
-
-20 bis 22          Arbeitsregeln fürs Programmieren und Testen           Fertig
-
-Eigene Dateien     Routenbau, Schwierigkeit von Abschnitten,             Fertig
-                   gemeinsame Lager
+ Eigene Dateien       Routenbau, Schwierigkeit von Abschnitten,                   Fertig
+                      gemeinsame Lager
 
 
 Bewusst weggelassen
-Alte Regel                                       Warum nicht              Stattdessen
+ Alte Regel                                        Warum nicht                     Stattdessen
 
-Eine halbe Woche hat 100 Zeiteinheiten zu        Niemand kann damit       Minuten im Hintergrund,
-je gut 50 Minuten (§ 3)                          rechnen                  volle Stunden in der
-                                                                          Anzeige (P38)
+ Eine halbe Woche hat 100 Zeiteinheiten zu         Niemand kann damit              Minuten im Hintergrund,
+ je gut 50 Minuten (§ 3)                           rechnen                         volle Stunden in der
+                                                                                   Anzeige (P38)
 
-Genaue Lawinenphysik (§ 20)                      Viel Aufwand, den man    Grobe Stufen (P8)
-                                                 nicht merkt
+ Genaue Lawinenphysik (§ 20)                       Viel Aufwand, den man           Grobe Stufen (P8)
+                                                   nicht merkt
 
+ Planungssaisons ohne Sommer (§ 12.3)              Verwirrt nur                    Vier normale
+                                                                                   Jahreszeiten (P11)
 
-                                                                                              239 / 249
- Alte Regel                                        Warum nicht                    Stattdessen
-
- Planungssaisons ohne Sommer (§ 12.3)              Verwirrt nur                   Vier normale
-                                                                                  Jahreszeiten (P11)
-
- Der erste einfache Beruf gilt lebenslang (§       Ohne Nutzen fürs Spiel         Frei wechselbar (P14)
+ Der erste einfache Beruf gilt lebenslang (§       Ohne Nutzen fürs Spiel          Frei wechselbar (P14)
  61.4.1)
 
- Rettungsspezialist als Eigenschaft (§             Erfahrung ist keine            Zählt aus der Laufbahn
- 61.6.3a)                                          Eigenschaft                    (P15)
+ Rettungsspezialist als Eigenschaft (§             Erfahrung ist keine             Zählt aus der Laufbahn
+ 61.6.3a)                                          Eigenschaft                     (P15)
 
- Überschreitungen nur dort, wo sie von             Die Felder zeigen selbst, ob   Wegsuche über die
- Hand eingetragen sind (§ 39)                      es einen Weg gibt              Felder (P20)
+ Überschreitungen nur dort, wo sie von             Die Felder zeigen selbst, ob    Wegsuche über die
+ Hand eingetragen sind (§ 39)                      es einen Weg gibt               Felder (P20)
 
- Gemeinsame Abschnitte von Hand                    Dasselbe Feld ist dieselbe     Felder (P20)
+ Gemeinsame Abschnitte von Hand                    Dasselbe Feld ist dieselbe      Felder (P20)
  verknüpfen (§ 35, § 36)                           Stelle
 
- Ausrüstung in drei Güteklassen und mit            Zu viele Zahlen für            Jahrzehnt und drei
- Zustand in Prozent (§ 28.1)                       denselben Effekt               Zustände (P10)
+ Ausrüstung in drei Güteklassen und mit            Zu viele Zahlen für             Jahrzehnt und drei
+ Zustand in Prozent (§ 28.1)                       denselben Effekt                Zustände (P10)
 
- Ansehen als Zahl von 0 bis 100 (alter Code)       Schneidet die größten          Wert ohne Obergrenze
-                                                   Leistungen oben ab             (P33)
+ Ansehen als Zahl von 0 bis 100 (alter Code)       Schneidet die größten           Wert ohne Obergrenze
+                                                   Leistungen oben ab              (P33)
 
 
 6. Lücken
@@ -13448,134 +13460,133 @@ Mit Vorschlag
          wertlos                                      und Sammelziele (P127). Die Zahlen sind ein
                                                       Vorschlag
 
- L3      Wirkung von Ruf                              Aus dem alten Plan übernommen (P34)
 
- L4      Wie Konkurrenten ihre Ziele wählen           Entschieden, gehört zu den Entscheidungen fürs
-                                                      Leben (P30)
+                                                                                                        240 / 249
+Nr.   Was fehlt                                Vorschlag
 
- L5      Wie eine neue Route entsteht                 Gelöst durch die Felder (P20). Jeder Weg ist
-                                                      möglich, ab 30 % neuen Feldern ist es eine neue
-                                                      Route
+L3    Wirkung von Ruf                          Aus dem alten Plan übernommen (P34)
 
- L6      Einladungen. Im Testjahr kam keine           Gelöst durch die Kindheit (P35). Die ersten
-         einzige                                      Einladungen kommen von Leuten, die man dort
-                                                      kennengelernt hat
+L4    Wie Konkurrenten ihre Ziele wählen       Entschieden, gehört zu den Entscheidungen fürs
+                                               Leben (P30)
 
+L5    Wie eine neue Route entsteht             Gelöst durch die Felder (P20). Jeder Weg ist
+                                               möglich, ab 30 % neuen Feldern ist es eine neue
+                                               Route
 
+L6    Einladungen. Im Testjahr kam keine       Gelöst durch die Kindheit (P35). Die ersten
+      einzige                                  Einladungen kommen von Leuten, die man dort
+                                               kennengelernt hat
 
+L7    Nachrichten. Im Testjahr gab es keine    News und persönliche Nachrichten sind getrennt,
+                                               steht in Kapitel 3
 
-                                                                                                       240 / 249
- Nr.     Was fehlt                                 Vorschlag
+L8    Wie viel man pro Tour entscheidet        Entschieden, keine feste Zahl, es hängt von der
+                                               Route ab
 
- L7      Nachrichten. Im Testjahr gab es keine     News und persönliche Nachrichten sind getrennt,
-                                                   steht in Kapitel 3
+L9    Karriereende                             Entschieden, steht in Kapitel 3
 
- L8      Wie viel man pro Tour entscheidet         Entschieden, keine feste Zahl, es hängt von der
-                                                   Route ab
+L10   Kindheit und Jugend                      Entschieden, Kindheit ab etwa 4 Jahren als Tutorial
+                                               (P35, P186, P188)
 
- L9      Karriereende                              Entschieden, steht in Kapitel 3
+L11   Startregionen                            Erledigt. Zum Testen reicht ein Berg, im fertigen
+                                               Spiel sind alle drin (Kapitel 4)
 
- L10     Kindheit und Jugend                       Entschieden, Kindheit ab etwa 4 Jahren als Tutorial
-                                                   (P35, P186, P188)
+L12   Speichern und Tod                        Entschieden mit zwei Modi (P22)
 
- L11     Startregionen                             Erledigt. Zum Testen reicht ein Berg, im fertigen
-                                                   Spiel sind alle drin (Kapitel 4)
+L13   Startmonat. Der Plan sagt Januar 1963,   Entschieden, Januar 1963
+      das alte Spiel begann im März
 
- L12     Speichern und Tod                         Entschieden mit zwei Modi (P22)
+L14   Reihenfolge beim Bauen                   Entschieden (P135). Erst der Prototyp mit allem am
+                                               Berg, auch großen Expeditionen, dann Kalender,
+                                               andere Kletterer und Chronik, zuletzt Alltag und
+                                               Geld
 
- L13     Startmonat. Der Plan sagt Januar 1963,    Entschieden, Januar 1963
-         das alte Spiel begann im März
+L15   Absicherung für die Rettung. Im alten    Entschieden mit Alpenverein und Versicherung (P28,
+      Plan zahlt der Spieler alles selbst      P151)
 
- L14     Reihenfolge beim Bauen                    Entschieden (P135). Erst der Prototyp mit allem am
-                                                   Berg, auch großen Expeditionen, dann Kalender,
-                                                   andere Kletterer und Chronik, zuletzt Alltag und
-                                                   Geld
+L16   Ausrüstung kaufen. Im alten Plan hat     Entschieden, die zwölf Teile werden einzeln gekauft
+      ein Teil keinen Preis. Man kauft nur     (P31)
+      Material und daraus entstehen Seile
+      und Steigeisen (§ 61.5.5b.1)
 
- L15     Absicherung für die Rettung. Im alten     Entschieden mit Alpenverein und Versicherung (P28,
-         Plan zahlt der Spieler alles selbst       P151)
+L17   Warum jemand mitkommt                    Entschieden, gehört zur Entscheidungslogik der
+                                               Welt (P30)
 
- L16     Ausrüstung kaufen. Im alten Plan hat      Entschieden, die zwölf Teile werden einzeln gekauft
-         ein Teil keinen Preis. Man kauft nur      (P31)
-         Material und daraus entstehen Seile
-         und Steigeisen (§ 61.5.5b.1)
-
- L17     Warum jemand mitkommt                     Entschieden, gehört zur Entscheidungslogik der
-                                                   Welt (P30)
-
- L18     Wie viel Geldgeber zahlen. Im alten       Entschieden (P142 bis P149, P153 bis P157)
-         Plan steht keine einzige Summe
+L18   Wie viel Geldgeber zahlen. Im alten      Entschieden (P142 bis P149, P153 bis P157)
+      Plan steht keine einzige Summe
 
 
-Aus dem alten Stand noch nicht übernommen
+
+
+                                                                                               241 / 249
+Aus dem alten Stand noch nicht übernommen
 Am 17. Dezember 2026 wurde der alte Stand noch einmal durchgegangen und mit diesem Konzept
 verglichen. Diese Dinge standen dort und fehlen hier oder stehen nur halb drin. Erledigt sind schon L26,
 L27, L29 und L30 (P158), L28 (P141), L31 und L32 (P151). Vom Rest ist noch nichts entschieden. Jeder
 Punkt wird bei seinem Thema besprochen und danach hier gestrichen.
 
- Nr.     Was fehlt             Was dazu im alten Stand steht        Vorschlag         Thema
+ Nr.     Was fehlt             Was dazu im alten Stand steht        Vorschlag        Thema
 
- L19     Familien unter den    Geschwister, Zwillinge, Eltern und   Übernehmen        Privatleben
+ L19     Familien unter den    Geschwister, Zwillinge, Eltern und   Übernehmen       Privatleben
          Kletterern            Kinder, Cousins, auch beim
                                Nachwuchs. Selten, und Alter und
                                Herkunft müssen passen
 
+ L20     Beziehungen der       33 Paare mit gemeinsamer             Übernehmen,      Privatleben
+         90 Figuren zum        Vorgeschichte, darunter die          in Vertrauen
+         Start                 Brüder Falkner, das Ehepaar          und Sympathie
+                               Vaudrin und Robson und               umrechnen
+                               Hardwick als Freunde und Rivalen
 
-                                                                                                    241 / 249
-Nr.   Was fehlt             Was dazu im alten Stand steht        Vorschlag        Thema
+ L21     Wie viele             Charakter 3, 4, 5 oder 6 mit 15,     Übernehmen       Entscheidungen
+         Eigenschaften und     35, 35 und 15 %. Körper 0, 1 oder                     fürs Leben
+         Vorlieben jemand      2 mit 20, 60 und 20 %. Vorlieben
+         hat                   2, 3 oder 4 mit 35, 45 und 20 %.
+                               Macht nie 0, 1 oder 2 mit 65, 30
+                               und 5 %. Gegend 0, 1 oder 2 mit
+                               50, 40 und 10 %
 
-L20   Beziehungen der       33 Paare mit gemeinsamer             Übernehmen,      Privatleben
-      90 Figuren zum        Vorgeschichte, darunter die          in Vertrauen
-      Start                 Brüder Falkner, das Ehepaar          und Sympathie
-                            Vaudrin und Robson und               umrechnen
-                            Hardwick als Freunde und Rivalen
+ L22     Was bei einer         Liste, welche Eigenschaften und      Übernehmen       Entscheidungen
+         Person                Vorlieben oft zusammen                                fürs Leben
+         zusammenpasst         vorkommen. Alpinstil und
+                               Belagerung mag nie dieselbe
+                               Person
 
-L21   Wie viele             Charakter 3, 4, 5 oder 6 mit 15,     Übernehmen       Entscheidungen
-      Eigenschaften und     35, 35 und 15 %. Körper 0, 1 oder                     fürs Leben
-      Vorlieben jemand      2 mit 20, 60 und 20 %. Vorlieben
-      hat                   2, 3 oder 4 mit 35, 45 und 20 %.
-                            Macht nie 0, 1 oder 2 mit 65, 30
-                            und 5 %. Gegend 0, 1 oder 2 mit
-                            50, 40 und 10 %
+ L23     Was Leute je nach     Zwölf Regionen. Osteuropa mag        Übernehmen       Entscheidungen
+         Region mögen          Winter, Nordamerika Bigwalls,                         fürs Leben
+                               Japan Alpen und Himalaya, Nepal
+                               und Pakistan große Höhe
 
-L22   Was bei einer         Liste, welche Eigenschaften und      Übernehmen       Entscheidungen
-      Person                Vorlieben oft zusammen                                fürs Leben
-      zusammenpasst         vorkommen. Alpinstil und
-                            Belagerung mag nie dieselbe
-                            Person
+ L24     Wie viele Kletterer   Unter 30 Jahren 1 %, bis 39 2,5 %,   Nur als          Entscheidungen
+         im Jahr aufhören      bis 49 4,5 %, bis 59 8,5 %, bis 69   Kontrolle beim   fürs Leben
+                               18 %, danach 40 %                    Eichen, denn
+                                                                    jetzt
+                                                                    entscheidet
+                                                                    jeder selbst
 
-L23   Was Leute je nach     Zwölf Regionen. Osteuropa mag        Übernehmen       Entscheidungen
-      Region mögen          Winter, Nordamerika Bigwalls,                         fürs Leben
-                            Japan Alpen und Himalaya, Nepal
-                            und Pakistan große Höhe
-
-L24   Wie viele Kletterer   Unter 30 Jahren 1 %, bis 39 2,5 %,   Nur als          Entscheidungen
-      im Jahr aufhören      bis 49 4,5 %, bis 59 8,5 %, bis 69   Kontrolle beim   fürs Leben
-                            18 %, danach 40 %                    Eichen, denn
-                                                                 jetzt
-                                                                 entscheidet
-                                                                 jeder selbst
-
-L25   Wonach andere         Neben dem Charakter eine eigene      Weglassen,       Entscheidungen
-      planen                Haltung, etwa vorsichtig,            das steckt       fürs Leben
-                            ehrgeizig oder Team zuerst           schon in
-                                                                 Charakter und
-                                                                 Vorlieben
-
-L41   Klettern ohne         Im Beta-Plan mit Geldstrafe,         Übernehmen,      Entscheidungen
-      Genehmigung           Festnahme, Ausweisung und            passt zum        fürs Leben
-                            späterem Verbot. Geldgeber           Grundsatz,
-                            ziehen sich zurück, manche           dass dummes
-                            Partner gehen nicht mit              Zeug erlaubt
-                                                                 ist
-
-L42   Gesichter der         Baukasten aus Gesicht, Haaren,       Besprechen       Ansicht
-      Kletterer             Bart und Kleidung, dazu müde,
-                            verletzt und vereist
+ L25     Wonach andere         Neben dem Charakter eine eigene      Weglassen,       Entscheidungen
+         planen                Haltung, etwa vorsichtig,            das steckt       fürs Leben
+                               ehrgeizig oder Team zuerst           schon in
+                                                                    Charakter und
+                                                                    Vorlieben
 
 
+                                                                                                   242 / 249
+ Nr.     Was fehlt             Was dazu im alten Stand steht        Vorschlag         Thema
 
-                                                                                                242 / 249
-Arbeitspunkte
+ L41     Klettern ohne         Im Beta-Plan mit Geldstrafe,         Übernehmen,       Entscheidungen
+         Genehmigung           Festnahme, Ausweisung und            passt zum         fürs Leben
+                               späterem Verbot. Geldgeber           Grundsatz,
+                               ziehen sich zurück, manche           dass dummes
+                               Partner gehen nicht mit              Zeug erlaubt
+                                                                    ist
+
+ L42     Gesichter der         Baukasten aus Gesicht, Haaren,       Besprechen        Ansicht
+         Kletterer             Bart und Kleidung, dazu müde,
+                               verletzt und vereist
+
+
+Arbeitspunkte
 Erst alles fertig planen, dann eichen. Die Grundwerte sind Startwerte und bleiben so stehen, bis die
 Tour am ersten Massiv spielbar ist.
 
@@ -13598,9 +13609,9 @@ Angefangen
  6.3     Ansicht                 Gesichter der Kletterer                                 L42
 
  7       Offene Vorschläge       Durchgehen, was im Konzept noch als Vorschlag
-                                 steht und nicht zu den Themen oben gehört, vor
-                                 allem Ruhm, News und wie sich der Glaube an
-                                 Machbares verschiebt
+                                 steht und nicht zu den Themen oben gehört. Ruhm,
+                                 News und der Glaube an Machbares sind fertig
+                                 (P191, P194, P195)
 
 Ganz offen
 
@@ -13613,45 +13624,45 @@ Ganz offen
  8.2     Privatleben          Zeit und Geld für die Familie, Streit oder Rückhalt
                               bei gefährlichen Touren
 
- 8.3     Privatleben          Familien unter den Kletterern und die                 L19, L20
-                              Beziehungen der 90 Figuren zum Start
-
- 8.4     Privatleben          Umziehen
-
- 9.1     Entscheidungen       Wie Eigenschaften und Vorlieben verteilt sind und     L21 bis L23, L25
-         fürs Leben           ob es daneben eine eigene Haltung braucht
-
- 9.2     Entscheidungen       Die Rechnung dahinter, also nächstes Projekt, Job,    P145, L24
-         fürs Leben           Urlaub, Geld, Ausrüstung, Training, Einladungen,
-                              Verträge, aufhören oder zurückkommen, wem
-                              man wie viel über einen Berg erzählt und was es
-                              ausmacht, wie oft es zuletzt knapp war
-
 
 
 
                                                                                                    243 / 249
- Nr.     Thema                Was zu tun ist                                     Gehört dazu
+ Nr.     Thema               Was zu tun ist                                       Gehört dazu
 
- 9.3     Entscheidungen       Wie Vereine, Staaten und große Leiter              P133, P147
-         fürs Leben           entscheiden, wann ein Verein seinen Organisator
-                              austauscht und wann ein Kletterer selbst einer
-                              wird
+ 8.3     Privatleben         Familien unter den Kletterern und die                L19, L20
+                             Beziehungen der 90 Figuren zum Start
 
- 9.4     Entscheidungen       Klettern ohne Genehmigung und was es kostet,       L41
-         fürs Leben           erwischt zu werden
+ 8.4     Privatleben         Umziehen
 
- 9.5     Entscheidungen       Nachtrag zum Zusammenschließen am Berg,            P170
-         fürs Leben           sobald Ziele und Persönlichkeit stehen. Ob man
-                              sich mit einem Konkurrenten zusammentut, hängt
-                              stark an der Person, an seinem Ziel und am
-                              Verhältnis zueinander. Bis dahin heißt es bei
-                              derselben Erstbesteigung immer Nein. Dazu, was
-                              jemand macht, wenn sein Ziel nicht mehr geht,
-                              also Route oder Berg wechseln oder heimfahren
-                              (P183). Das hängt an seinen eigenen Zielen
+ 9.1     Entscheidungen      Wie Eigenschaften und Vorlieben verteilt sind und    L21 bis L23, L25
+         fürs Leben          ob es daneben eine eigene Haltung braucht
 
- 10      Technik              Programmiersprache und Oberfläche wählen           A12
+ 9.2     Entscheidungen      Die Rechnung dahinter, also nächstes Projekt, Job,   P145, L24
+         fürs Leben          Urlaub, Geld, Ausrüstung, Training, Einladungen,
+                             Verträge, aufhören oder zurückkommen, wem
+                             man wie viel über einen Berg erzählt und was es
+                             ausmacht, wie oft es zuletzt knapp war
+
+ 9.3     Entscheidungen      Wie Vereine, Staaten und große Leiter                P133, P147
+         fürs Leben          entscheiden, wann ein Verein seinen Organisator
+                             austauscht und wann ein Kletterer selbst einer
+                             wird
+
+ 9.4     Entscheidungen      Klettern ohne Genehmigung und was es kostet,         L41
+         fürs Leben          erwischt zu werden
+
+ 9.5     Entscheidungen      Nachtrag zum Zusammenschließen am Berg,              P170
+         fürs Leben          sobald Ziele und Persönlichkeit stehen. Ob man
+                             sich mit einem Konkurrenten zusammentut, hängt
+                             stark an der Person, an seinem Ziel und am
+                             Verhältnis zueinander. Bis dahin heißt es bei
+                             derselben Erstbesteigung immer Nein. Dazu, was
+                             jemand macht, wenn sein Ziel nicht mehr geht,
+                             also Route oder Berg wechseln oder heimfahren
+                             (P183). Das hängt an seinen eigenen Zielen
+
+ 10      Technik             Programmiersprache und Oberfläche wählen             A12
 
 Bei den Entscheidungen fürs Leben stehen die Fragen und Anlässe schon, nur die Rechnung fehlt. Sie
 kommen trotzdem erst nach dem Privatleben, weil Partner und Kinder dort mitzählen.
@@ -13670,47 +13681,46 @@ Fertige Themen
  2       Verfassung                              Fertig besprochen (P54, P129), die Zahlen sind
                                                  Startwerte. Codierbar
 
- 3       Lernen                                  Besprochen (P55 bis P57), die Zahlen sind
-                                                 Startwerte. Codierbar
-
- 4       Große Expedition, Lager und Lasten      Fertig besprochen (P66 bis P69, P98 bis P100), die
-                                                 Zahlen sind Startwerte
-
- 5       Körper, also Höhe, Kälte, Medizin und   Besprochen (P60 bis P65, P120 und P121), die
-         Form                                    Zahlen sind Startwerte
-
- 6       Klettern mit Haken                      Besprochen (P47, P70, P71, P123 bis P126), auch
-                                                 Klettern ohne Seil. Die Zeiten stehen (P96). Die
-                                                 Zahlen sind Startwerte
-
-
 
 
                                                                                                   244 / 249
- Nr.       Thema                                    Stand
+ Nr.       Thema                                   Stand
 
- 7         Lawinen, Spalten und Bergung             Besprochen (P72, P101 bis P104, P111 bis P114), die
-                                                    Zahlen sind Startwerte
+ 3         Lernen                                  Besprochen (P55 bis P57), die Zahlen sind
+                                                   Startwerte. Codierbar
 
- 8         Welt und Reisen                          Fertig besprochen (P73 bis P76, P131, P132), die
-                                                    Zahlen sind Startwerte. Codierbar
+ 4         Große Expedition, Lager und Lasten      Fertig besprochen (P66 bis P69, P98 bis P100), die
+                                                   Zahlen sind Startwerte
 
- 9         Expeditionsmodus                         Besprochen (P78, P119, P120), dazu der Kalender in
-                                                    Tagen (P77). Die Zahlen sind Startwerte
+ 5         Körper, also Höhe, Kälte, Medizin und   Besprochen (P60 bis P65, P120 und P121), die
+           Form                                    Zahlen sind Startwerte
 
- 10        Weltmodus                                Fertig besprochen, die Zahlen sind Startwerte.
-                                                    Codierbar. Wochenplan (P77), Urlaub (P79),
-                                                    Einladungen (P84), Wochenendtouren (P85),
-                                                    Kennenlernen (P87), Arbeit (P79, P89, P90) und
-                                                    Touren vorbereiten (P92). Training stand schon
-                                                    (P56, P62). Wer Touren organisiert, steht in P133,
-                                                    die Erholung zuhause in P134
+ 6         Klettern mit Haken                      Besprochen (P47, P70, P71, P123 bis P126), auch
+                                                   Klettern ohne Seil. Die Zeiten stehen (P96). Die
+                                                   Zahlen sind Startwerte
 
- 11        Fremde Touren im Hintergrund             Besprochen (P91, P93, P115 bis P117, P122). In der
-                                                    Nähe genau, weit weg nur das Ergebnis je Etappe,
-                                                    mit gemeinsamer Uhr je Berg. Verlassene Lager
-                                                    stehen in P118. Was eine Etappe ist, steht in P167.
-                                                    Codierbar
+ 7         Lawinen, Spalten und Bergung            Besprochen (P72, P101 bis P104, P111 bis P114), die
+                                                   Zahlen sind Startwerte
+
+ 8         Welt und Reisen                         Fertig besprochen (P73 bis P76, P131, P132), die
+                                                   Zahlen sind Startwerte. Codierbar
+
+ 9         Expeditionsmodus                        Besprochen (P78, P119, P120), dazu der Kalender in
+                                                   Tagen (P77). Die Zahlen sind Startwerte
+
+ 10        Weltmodus                               Fertig besprochen, die Zahlen sind Startwerte.
+                                                   Codierbar. Wochenplan (P77), Urlaub (P79),
+                                                   Einladungen (P84), Wochenendtouren (P85),
+                                                   Kennenlernen (P87), Arbeit (P79, P89, P90) und
+                                                   Touren vorbereiten (P92). Training stand schon
+                                                   (P56, P62). Wer Touren organisiert, steht in P133,
+                                                   die Erholung zuhause in P134
+
+ 11        Fremde Touren im Hintergrund            Besprochen (P91, P93, P115 bis P117, P122). In der
+                                                   Nähe genau, weit weg nur das Ergebnis je Etappe,
+                                                   mit gemeinsamer Uhr je Berg. Verlassene Lager
+                                                   stehen in P118. Was eine Etappe ist, steht in P167.
+                                                   Codierbar
 
 Die Liste darunter ist Datenarbeit beim Bauen oder Eichen nach dem Bauen. Zum Eichen gehören A1,
 A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
@@ -13726,21 +13736,20 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
        ☐ A4 Jahre vor 1963. Für alle 1.664 Routen, die laut Datenbank schon existierten, Jahr und
          Erstbegeher prüfen, immer zusammen mit ihrem Massiv. Bei 33 fehlt das Jahr ganz. Zwei Routen
          am Torre Central und Torre Sur del Paine wurden erst am 16. Januar und 9. Februar 1963
-         geklettert und müssen beim Start noch offen sein. Bei Wandrouten auch festhalten, ob sie schon
-         frei geklettert waren, sonst stimmt der Rekord für die erste freie Begehung nicht (P47). Dazu je
-         Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
-       ☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
-         nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
-         Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
-         selten sein
-       ☐ A6 Geld. Auf dem Papier geprüft (P162). Im fertigen Spiel nachsehen, ob die anderen Kletterer
-         wirklich so oft fahren
-       ☐ A7 Geldgeber. Budgets und Bedingungen eichen. Die Startwerte stehen in P142 bis P149 und
-         P153 bis P157
 
-
-                                                                                                   245 / 249
-☐ A8 Kletterer ergänzen. Unter den 90 sind 29 Amerikaner, aber nur ein Nepalese und kein
+                                                                                                  245 / 249
+  geklettert und müssen beim Start noch offen sein. Bei Wandrouten auch festhalten, ob sie schon
+  frei geklettert waren, sonst stimmt der Rekord für die erste freie Begehung nicht (P47). Dazu je
+  Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
+☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
+  nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
+  Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
+  selten sein
+☐ A6 Geld. Auf dem Papier geprüft (P162). Im fertigen Spiel nachsehen, ob die anderen Kletterer
+  wirklich so oft fahren
+☐ A7 Geldgeber. Budgets und Bedingungen eichen. Die Startwerte stehen in P142 bis P149 und
+  P153 bis P157
+☐ A8 Kletterer ergänzen. Unter den 90 sind 29 Amerikaner, aber nur ein Nepalese und kein
   Pakistaner
 ☐ A9 Namen prüfen. Vor einer Veröffentlichung klären, ob die erfundenen Namen zu nah an
   echten Personen sind
@@ -13777,7 +13786,12 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 ☐ A22 Feinere Höhendaten je Region suchen, zuerst für die 181 Ziele mit Wandklettern
 ☐ A23 Boden. Steht in Kapitel 4. Wie stark jeder Boden eine Stelle erschwert, steht in Kapitel 3
   unter „Was dazukommt und abgeht“
-☐ A24 Wechten. Regel steht (P114), berechnet werden sie aus Grat und Wind. Beim Bau der ersten
+
+
+
+
+                                                                                             246 / 249
+☐ A24 Wechten. Regel steht (P114), berechnet werden sie aus Grat und Wind. Beim Bau der ersten
   Schneeberge prüfen
 ☐ A25 Rettung je Region. Die Tabelle steht (P151), vieles darin ist geschätzt. Beim Bau jeder Region
   die Jahre belegen und jedes Gebirge einer Zeile zuordnen
@@ -13788,12 +13802,7 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   nicht belegt
 ☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
   einen festen Wert geben (P46)
-
-
-
-
-                                                                                             246 / 249
-☐ A29 Erstbesteigungen prüfen. 211 Ziele gelten 1963 als unbestiegen. Bei zwei stimmt das nicht,
+☐ A29 Erstbesteigungen prüfen. 211 Ziele gelten 1963 als unbestiegen. Bei zwei stimmt das nicht,
   Muztagh Ata und Kongur Tiube wurden 1956 bestiegen. Die ganze Liste muss geprüft werden
 ☐ A30 Zahlen für Ansehen und Ruhm testen. Viele Karrieren durchlaufen lassen und prüfen, ob
   niemand durch leichte Ziele berühmt wird
@@ -13828,25 +13837,28 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 ☐ A41 Sperrjahre prüfen. Nun und Kun gelten im alten Stand ab etwa 1990 als gesperrt, 1991
   waren dort aber noch Expeditionen unterwegs. Auch die Jahre für Peru und Kaschmir sind nur
   grob
-☐ A42 Urlaub je Land belegen. Gut belegt sind Deutschland, Großbritannien bis 1980, Sowjetunion,
-  Australien und Neuseeland, für die USA, Japan und Peru nur die späteren Jahre. Der Rest ist
-  geschätzt
-☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
-  oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
-  Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
-☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
-  Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
-☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
-  rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
-  Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
-☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
-  Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
 
-                                                                                          247 / 249
-       2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
-       2000 von selbst 930 bis 1.060 (P153)
-     ☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
-       Dorf sind. Bis dahin gelten die Schätzungen aus P192.
+
+
+
+                                                                                             247 / 249
+    ☐ A42 Urlaub je Land belegen. Gut belegt sind Deutschland, Großbritannien bis 1980, Sowjetunion,
+      Australien und Neuseeland, für die USA, Japan und Peru nur die späteren Jahre. Der Rest ist
+      geschätzt
+    ☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
+      oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
+      Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
+    ☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
+      Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
+    ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
+      rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
+      Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
+    ☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
+      Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
+      2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
+      2000 von selbst 930 bis 1.060 (P153)
+    ☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
+      Dorf sind. Bis dahin gelten die Schätzungen aus P192.
 
 
 7. Oberfläche und Arbeitsregeln
@@ -13854,48 +13866,48 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 Oberfläche
 Das Spiel hat fünf Hauptseiten, dazu kommt die Ansicht am Berg.
 
- Seite          Was dort steht
+ Seite         Was dort steht
 
- Zuhause        Datum, Geld, Gesundheit, Arbeit und Training,
-                Termine, Einladungen und persönliche Nachrichten
+ Zuhause       Datum, Geld, Gesundheit, Arbeit und Training,
+               Termine, Einladungen und persönliche Nachrichten
 
- Welt           Regionen, Berge und Routen, Jahreszeit,
-                Genehmigungen, News, wer wo unterwegs ist
+ Welt          Regionen, Berge und Routen, Jahreszeit,
+               Genehmigungen, News, wer wo unterwegs ist
 
- Kletterer      Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
-                Beziehungen
+ Kletterer     Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
+               Beziehungen
 
- Planung        Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten,
-                Packliste
+ Planung       Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten,
+               Packliste
 
- Archiv         Rekorde, Chronik, Routen und vergangene Touren
+ Archiv        Rekorde, Chronik, Routen und vergangene Touren
 
- Am Berg        Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
-                Teams, die aktuelle Szene
+ Am Berg       Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
+               Teams, die aktuelle Szene
 
-    •     Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •     Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-    •     Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-    •     Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+   •      Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+   •      Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+   •      Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+   •      Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
           erfährt man nicht einfach so.
-    •     Man sieht, wo Geld und Zeit geblieben sind.
-    •     Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
+   •      Man sieht, wo Geld und Zeit geblieben sind.
+   •      Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
-Vorlagen und freies Spiel
+
+                                                                                                248 / 249
+Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
-    •     Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
-          zur Elite. Danach kann man alles noch ändern.
-    •     Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
-    •     Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
+    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+         zur Elite. Danach kann man alles noch ändern.
+    •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
+    •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
 
 Recherche und Quellen
-    •     Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
-          steht als Schätzung in den Daten.
-    •     Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
-
-                                                                                                    248 / 249
-    •    Ein berühmter Name macht aus einer Variante noch keine Route.
+    •    Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
+         steht als Schätzung in den Daten.
+    •    Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
+    •    Ein berühmter Name macht aus einer Variante noch keine Route.
 
 Regeln fürs Programmieren
  Regel                                              Warum
@@ -13934,8 +13946,6 @@ Teile des Spiels müssen sich auf dieselbe beziehen.
 Eine Lehre kommt dazu. Das alte Regelwerk war am Ende über 450.000 Zeichen lang, und das Spiel war
 trotzdem nicht rund. Deshalb bleibt dieses Konzept kurz, Regeln werden ersetzt statt angehängt, und
 jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
-
-
 
 
                                                                                                       249 / 249
