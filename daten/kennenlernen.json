@@ -28,5 +28,24 @@
   "nach_absage_wieder_fragen_nach_monaten": 12,
   "hoechstens_treffen": 6,
   "kletterer_sieht_einen_nur_als_freund": 0.5,
-  "npc_steht_auf_eigenes_oder_beide": 0.04
+  "npc_steht_auf_eigenes_oder_beide": 0.04,
+  "person_von_ausserhalb": {
+    "eigenschaften": "dieselben 50 wie Kletterer, gleiche Verteilung",
+    "faehigkeiten_start": 1,
+    "sportlich_anteil": 0.33,
+    "sportlich_ausdauer_kraft": [
+      2,
+      3
+    ],
+    "talent_sportlich": [
+      "Normal",
+      "Gut"
+    ],
+    "talent_sonst": [
+      "Niedrig",
+      "Normal"
+    ],
+    "lernt_wie_alle": true,
+    "kommt_mit": "wenn sie es sich zutraut (P170)"
+  }
 }
