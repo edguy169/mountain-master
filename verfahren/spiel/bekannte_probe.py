@@ -18,7 +18,9 @@ L={ # Land: (Leute, Städte, Bergregionen)
 'Neuseeland':(9,[(-43.5,172.6),(-41.3,174.8)],[(-43.6,170.1)]),'Argentinien':(9,[(-34.6,-58.4),(-32.9,-68.8)],[(-41.1,-71.4)]),
 'Südkorea':(10,[(37.6,127),(35.9,128.6)],[]),'Spanien':(8,[(40.4,-3.7),(41.4,2.2),(43.3,-2.9)],[(42.6,.5)]),'Australien':(4,[(-33.9,151.2),(-37.8,145)],[(-33.7,150.3)]),
 'Chile':(2,[(-33.4,-70.7)],[]),'Peru':(2,[(-12,-77),(-9.5,-77.5)],[]),'Norwegen':(2,[(59.9,10.8),(60.4,5.3)],[]),'Schweden':(2,[(59.3,18.1)],[]),'Slowenien':(5,[(46.1,14.5)],[(46.4,13.8)]),'Südafrika':(2,[(-33.9,18.4),(-26.2,28)],[])}
-OST={'Polen','Tschechoslowakei','Sowjetunion','China'}
+def seite(a):
+    if a['l']=='China':return 'China'
+    return 'Ost' if a['l'] in('Polen','Tschechoslowakei','Sowjetunion') or a['o'] in((51,13.7),(50.9,14.2)) else 'West'
 E='abenteuerlustig geduldig ungeduldig vorsichtig waghalsig teamspieler egoistisch gesellig verschlossen unabhängig kontrollierend gelassen diszipliniert undiszipliniert verantwortungsbewusst verantwortungslos anpassungsfähig starr entschlossen unentschlossen wetteifernd mitfühlend gefühlskalt treu aufopfernd'.split()+['x%d'%i for i in range(24)]
 GEGEN=[('unabhängig','kontrollierend'),('vorsichtig','waghalsig'),('teamspieler','egoistisch'),('verantwortungsbewusst','verantwortungslos'),('mitfühlend','gefühlskalt'),('diszipliniert','undiszipliniert'),('anpassungsfähig','starr'),('geduldig','ungeduldig'),('entschlossen','unentschlossen'),('gesellig','verschlossen')]
 GLEICH=['geduldig','gesellig','vorsichtig','waghalsig','teamspieler','verantwortungsbewusst','treu']
@@ -29,7 +31,7 @@ def passung(a,b):
     e,f=a['e'],b['e'];s=sum(x in e and x in f for x in GLEICH)+('aufopfernd' in e and 'teamspieler' in f)+('unabhängig' in e and 'gelassen' in f)
     s+=G['gegensatz_P94']*sum((x in e and y in f)or(y in e and x in f) for x,y in GEGEN)
     return s+G['gleicher_schwerpunkt']*(a['sp']==b['sp'])+G['je_100_km']*km(a['o'],b['o'])/100
-def darf(a,b):return a['l']==b['l'] or not({a['l'],b['l']}&OST)
+def darf(a,b):return seite(a)==seite(b)
 def welt(r):
     W=[]
     for l,(n,st_,be) in L.items():
@@ -55,8 +57,29 @@ def verteilen(W,r):
         if w or s<G['mindestens']:continue
         if (W[i]['p'] or(0,0))[0]==j and W[i]['p']:continue
         if len(W[i]['t'])<platz[i]-1 and len(W[j]['t'])<platz[j]-1:W[i]['t'].add(j);W[j]['t'].add(i)
+def auffuellen(W,r):
+    """Wer in der Gegend nicht genug findet, bekommt Freunde von weiter weg, auch aus anderen Ländern."""
+    for i in r.sample(range(len(W)),len(W)):
+        a=W[i];ziel=1 if a['a']<24 else 2
+        while len(a['t'])+(a['p'] is not None)<ziel:
+            k=[j for j,b in enumerate(W) if j!=i and j not in a['t'] and not(a['p'] and a['p'][0]==j) and darf(a,b) and abs(a['b']-b['b'])<=2 and abs(a['a']-b['a'])<=15]
+            if not k:break
+            j=max(k,key=lambda j:passung(a,W[j])+r.random()*.5);a['t'].add(j);W[j]['t'].add(i)
+def bekannte(W,r):
+    h=D['bekannte_herkunft'];voll=[max(1,min(D['bekannte_hoechstens'],int(a['a']-18))) for a in W]
+    for a in W:a['k']=set()
+    for i in r.sample(range(len(W)),len(W)):
+        a=W[i]
+        for _ in range(voll[i]*3):
+            if len(a['k'])>=voll[i]:break
+            w=r.choices((0,1,2),list(h.values()))[0];j=r.randrange(len(W))
+            for _ in range(200):
+                b=W[j]
+                if j!=i and len(b['k'])<voll[j] and darf(a,b) and j not in a['k'] and j not in a['t'] and not(a['p'] and a['p'][0]==j) and (w==2 or (w==1 and km(a['o'],b['o'])<=2000) or (w==0 and km(a['o'],b['o'])<=250)):
+                    a['k'].add(j);b['k'].add(i);break
+                j=r.randrange(len(W))
 if __name__=='__main__':
-    r=random.Random(4);W=welt(r);verteilen(W,r);n=len(W)
+    r=random.Random(4);W=welt(r);verteilen(W,r);auffuellen(W,r);bekannte(W,r);n=len(W)
     print(n,'Leute, mit Partner',round(100*sum(a['p'] is not None for a in W)/n),'%, Partner im Umkreis',round(100*sum(a['p'] is not None and a['p'][1]<=250 for a in W)/n),'%')
     for lo,hi in((18,20),(20,24),(24,27),(27,61)):
         g=[a for a in W if lo<=a['a']<hi];print(lo,'bis',hi,'| Leute',len(g),'| Truppe ohne Partner',round(st.mean(len(a['t']) for a in g),1))
@@ -65,3 +88,10 @@ if __name__=='__main__':
         g=[a for a in W if a['l']==l];print(l,'Partner',round(100*sum(a['p'] is not None for a in g)/len(g)),'% Truppe',round(st.mean(len(a['t']) for a in g),1))
     gg=[sum((x in a['e'] and y in W[a['p'][0]]['e'])or(y in a['e'] and x in W[a['p'][0]]['e']) for x,y in GEGEN)>0 for a in W if a['p']]
     print('Partner mit Gegensatz',round(100*sum(gg)/len(gg)),'%')
+    alle=lambda i:W[i]['k']|W[i]['t']|({W[i]['p'][0]} if W[i]['p'] else set())
+    print('Bekannte im Schnitt',round(st.mean(len(a['k']) for a in W),1))
+    for l in ('Norwegen','Neuseeland','Schweiz','Deutschland','Großbritannien','USA','Japan','Polen','Tschechoslowakei','Sowjetunion','China'):
+        g=[i for i,a in enumerate(W) if a['l']==l]
+        aus=[sum(W[j]['l']!=l for j in alle(i)) for i in g]
+        uber=[len({k for j in alle(i) for k in alle(j)}|alle(i)) for i in g]
+        print(l,'| kennt',round(st.mean(len(alle(i)) for i in g),1),'| davon Ausland',round(st.mean(aus),1),'| ohne Ausland',round(100*sum(x==0 for x in aus)/len(g)),'% | über gemeinsame Bekannte erreichbar',round(st.mean(uber)))

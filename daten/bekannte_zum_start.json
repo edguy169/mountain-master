@@ -1,14 +1,54 @@
 {
   "quelle": "P204, Startwerte",
   "umkreis_km": 250,
-  "sonst": "nächster Passender im eigenen Land oder in einem Nachbarland, wo man ohne Pass hinkommt (P83)",
+  "sonst": "Findet sich in der Gegend niemand oder nicht genug, kommen Partner und Truppe von weiter weg, auch aus anderen Ländern, wo man ohne Pass hinkommt (P83)",
   "koennen_abstand_hoechstens": 2,
   "alter_abstand_hoechstens": 15,
-  "passung": {"passendes_paar_P94": 1, "gleicher_schwerpunkt": 1, "gegensatz_P94": -2, "je_100_km": -0.3, "mindestens": -1},
-  "partner_anteil": {"normal": 0.95, "Unabhängig oder Verschlossen": 0.75},
-  "truppe_groesse_mit_partner": {"18 bis 20": 2, "20 bis 23": 3, "24 bis 26": 4, "ab 27": 5, "Gesellig": 1, "Verschlossen": -1},
+  "passung": {
+    "passendes_paar_P94": 1,
+    "gleicher_schwerpunkt": 1,
+    "gegensatz_P94": -2,
+    "je_100_km": -0.3,
+    "mindestens": -1
+  },
+  "partner_anteil": {
+    "normal": 0.95,
+    "Unabhängig oder Verschlossen": 0.75
+  },
+  "truppe_groesse_mit_partner": {
+    "18 bis 20": 2,
+    "20 bis 23": 3,
+    "24 bis 26": 4,
+    "ab 27": 5,
+    "Gesellig": 1,
+    "Verschlossen": -1
+  },
   "bekannte_je_jahr_seit_18": 1,
   "bekannte_hoechstens": 15,
-  "werte": {"Partner": [70, 72], "Truppe": [60, 63], "Bekannte": [52, 53]},
-  "gilt_fuer": ["gewürfelte Kletterer 1963", "Vorgefertigte ohne eigenes Paar", "Neue ab 1964 nach Alter", "Spieler ohne Kindheit"]
+  "werte": {
+    "Partner": [
+      70,
+      72
+    ],
+    "Truppe": [
+      60,
+      63
+    ],
+    "Bekannte": [
+      52,
+      53
+    ]
+  },
+  "gilt_fuer": [
+    "gewürfelte Kletterer 1963",
+    "Vorgefertigte ohne eigenes Paar",
+    "Neue ab 1964 nach Alter",
+    "Spieler ohne Kindheit"
+  ],
+  "bekannte_herkunft": {
+    "aus der Gegend, bis 250 km": 0.5,
+    "von Touren, bis 2.000 km": 0.4,
+    "von weit weg, ganze Welt": 0.1
+  },
+  "ostblock": "Sowjetunion, Polen, Tschechoslowakei und DDR (Dresden, Sächsische Schweiz) nur untereinander, China nur unter sich"
 }
