@@ -1,4 +1,4 @@
-Mountain Master Konzept v306
+Mountain Master Konzept v307
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -12102,10 +12102,10 @@ Erster gemacht hat. Ob man auf den Namen klicken kann, hängt davon ab, wer es i
 
  Alle anderen                  Name und Jahr                     Nein, nur Text
 
-    •   Zum Start stehen 55 in der Hall of Fame. 22 davon leben noch, klettern aber nicht mehr und
-        können Mentor sein. 33 sind tot. Hinein kam, wer als Erster auf einem Achttausender stand,
-        eine der großen Wände oder Routen seiner Zeit eröffnet oder ein Gebirge über Jahre geprägt
-        hat.
+    •   Zum Start stehen 55 in der Hall of Fame, die nicht mehr klettern. 22 davon leben noch und
+        können Mentor sein, 33 sind tot. Dazu kommen acht Figuren, die 1963 noch klettern oder
+        organisieren (P212). Hinein kam, wer als Erster auf einem Achttausender stand, eine der großen
+        Wände oder Routen seiner Zeit eröffnet oder ein Gebirge über Jahre geprägt hat.
 
 
                                                                                                    215 / 271
@@ -12120,11 +12120,20 @@ für sein herausragendes Lebenswerk. Gemessen wird nur am Lebenswerk (P86), nich
 
    •   Kandidat ab 2.000. Damit ist jeder Kandidat, der bei der Erstbesteigung eines Achttausenders
        oben war. Das schwächste Lebenswerk unter ihnen ist 2.828.
+   •   Wann es so weit ist. Geehrt wird, wer genug Lebenswerk hat und gestorben ist, offiziell
+       aufgehört hat oder mindestens 45 ist und noch klettert. Als aufgehört zählt auch, wer nur noch
+       organisiert und nichts Gefährliches mehr macht. Das gilt genauso für den Preis für die
+       Lebensleistung. Wer erst nur den Preis bekommt, kann später noch in die Hall of Fame kommen,
+       und wer drin ist, bleibt drin.
    •   Wer 1963 schon drin ist, bleibt drin. 14 der 55 haben 2.000 oder mehr. Die anderen zählten in
        ihrer Zeit zu den Größten, nach heutigen Regeln waren ihre Routen aber leichter und bringen
        weniger Punkte.
-   •   Aktive. 32 der 139 vorgefertigten Aktiven und Organisatoren liegen Anfang 1963 schon über
-       2.000. Wann die Zeitung sie ehrt, gehört zu den Karrierephasen (9.7).
+   •   Aktive. 32 der 139 vorgefertigten Aktiven und Organisatoren haben Anfang 1963 schon 2.000
+       oder mehr. Acht davon erfüllen auch die zweite Bedingung und sind von Anfang an drin, nämlich
+       Tsering Norbu, Maurice Hertaud, Jean Franquet, Toshiro Imamura, Guido Magnani, Karl
+       Hellerkamm, Renato Caselli und Heinrich Hager. Mit den 55 sind es also 63. Louise Borel und
+       Witali Balakow haben den Preis für die Lebensleistung. Edward Hilliard ist erst 43 und kommt
+       1964 dazu.
    •   Eine Stufe darunter ab 1.000. Dafür gibt es von der Fachzeitung einen Preis für die
        Lebensleistung, aber keinen Platz in der Hall of Fame. Wer nur normale schwere Touren ohne
        Rekord macht, kommt auf höchstens rund 650.
@@ -12153,18 +12162,18 @@ Punkte, das Leiten einer Expedition und die erste Frau.
 
  Konrad Dürnberger                       6.400            5.400                500
 
-   •   Probe. Buchler und Dürnberger haben als Einzige zwei Achttausender als Erste bestiegen.
-       Hilliard ist trotzdem berühmter als beide zusammen, auch über das ganze Leben gerechnet.
-   •   Jahr für Jahr. Gerechnet wird vom ersten Erfolg an nach den normalen Regeln, also mit dem
-       Rückgang aus P86 und P88. Alte Erfolge sind deshalb beim Lebenswerk voll da, beim Ansehen
-       nur noch zum Teil.
-   •   Übliche Touren. Was jemand sonst noch geklettert ist, steht in keinem Buch. Dafür bekommt
-       jeder zwei verschiedene Touren im Jahr ab 18, zusammen mit den bekannten höchstens 30.
-       Jede dritte liegt eine Stufe unter seinem Können, höchstens auf Stufe 7, die anderen zwei
-       darunter, höchstens auf Stufe 6. So läuft es auch bei den gewürfelten Kletterern.
 
-                                                                                               216 / 271
-    •   Vorläufig. Die Bergwerte, Stufen und die Vermarktung sind geschätzt, bis alle Ziele eingeordnet
+                                                                                              216 / 271
+    •   Probe. Buchler und Dürnberger haben als Einzige zwei Achttausender als Erste bestiegen.
+        Hilliard ist trotzdem berühmter als beide zusammen, auch über das ganze Leben gerechnet.
+    •   Jahr für Jahr. Gerechnet wird vom ersten Erfolg an nach den normalen Regeln, also mit dem
+        Rückgang aus P86 und P88. Alte Erfolge sind deshalb beim Lebenswerk voll da, beim Ansehen
+        nur noch zum Teil.
+    •   Übliche Touren. Was jemand sonst noch geklettert ist, steht in keinem Buch. Dafür bekommt
+        jeder zwei verschiedene Touren im Jahr ab 18, zusammen mit den bekannten höchstens 30.
+        Jede dritte liegt eine Stufe unter seinem Können, höchstens auf Stufe 7, die anderen zwei
+        darunter, höchstens auf Stufe 6. So läuft es auch bei den gewürfelten Kletterern.
+    •   Vorläufig. Die Bergwerte, Stufen und die Vermarktung sind geschätzt, bis alle Ziele eingeordnet
         sind (A28). Dann rechnet das Programm neu.
     •   Daten. Alle Touren mit Punkten stehen in startansehen_1963.json.
 
@@ -12208,33 +12217,32 @@ Die übrigen Zahlen und Zusatzregeln sind ein erster Vorschlag.
 
  Kaum bekannt       5         Der Rest
 
-Bei der Route zählt, wie schwer die Tour wirklich war. Ausgangspunkt ist die schwerste Stelle von 1 bis
+
+
+                                                                                                 217 / 271
+Bei der Route zählt, wie schwer die Tour wirklich war. Ausgangspunkt ist die schwerste Stelle von 1 bis
 10. Dazu kommen Stufen für die Umstände (P127).
 
- Umstand                                                   Stufen dazu
+ Umstand                                                Stufen dazu
 
- Höhe ab 7.000 m                                           1
+ Höhe ab 7.000 m                                        1
 
- Höhe ab 8.000 m mit Flasche                               1
+ Höhe ab 8.000 m mit Flasche                            1
 
- Höhe ab 8.000 m ohne Flasche                              2
+ Höhe ab 8.000 m ohne Flasche                           2
 
+ Höhe ab 8.500 m ohne Flasche                           3
 
-                                                                                                  217 / 271
- Umstand                                                  Stufen dazu
-
- Höhe ab 8.500 m ohne Flasche                             3
-
- Gefahr, auch gute Leute sterben dort in mindestens       1
+ Gefahr, auch gute Leute sterben dort in mindestens     1
  1 % der Begehungen
 
- Gefahr ab 3 %                                            2
+ Gefahr ab 3 %                                          2
 
- Gefahr ab 6 %                                            3
+ Gefahr ab 6 %                                          3
 
- Im Winter über 8.000 m                                   2
+ Im Winter über 8.000 m                                 2
 
- Schon mehrere sind daran gescheitert, bis es             1
+ Schon mehrere sind daran gescheitert, bis es           1
  jemand schafft
 
 Aus jeder Gruppe zählt nur die höchste Zeile, bei der Höhe also nie 1 und 2 zusammen. Die Gefahr
@@ -12245,42 +12253,40 @@ den Bergwert 25, ab 8.000 m mindestens 50.
 
 Wer an fremden Fixseilen hochgeht, bekommt eine Stufe weniger.
 
- Stufe der Tour      Mal
+ Stufe der Tour     Mal
 
- Bis 4               0,2
+ Bis 4              0,2
 
- 5                   0,5
+ 5                  0,5
 
- 6                   1
+ 6                  1
 
- 7                   2
+ 7                  2
 
- 8                   3
+ 8                  3
 
- 9                   5
+ 9                  5
 
- 10                  7
+ 10                 7
 
- 11                  10
+ 11                 10
 
- 12                  15
+ 12                 15
 
- 13                  23
+ 13                 23
 
- Jede weitere        Noch einmal mal 1,5
-
-Die Stufe gilt nur für diese Rechnung. Die Schwierigkeit einer Stelle am Berg ändert sich dadurch nicht.
-
- Rekord                                               Erster            Erste Wiederholung      Danach
-
- Auf dem Berg                                         5                 2                       1
-
- Auf der Route                                        3                 1,5                     1
+ Jede weitere       Noch einmal mal 1,5
 
 
 
-                                                                                                    218 / 271
- Rekord                                               Erster           Erste Wiederholung       Danach
+                                                                                                  218 / 271
+Die Stufe gilt nur für diese Rechnung. Die Schwierigkeit einer Stelle am Berg ändert sich dadurch nicht.
+
+ Rekord                                               Erster           Erste Wiederholung       Danach
+
+ Auf dem Berg                                         5                2                        1
+
+ Auf der Route                                        3                1,5                      1
 
  Ohne Sauerstoff (ab 8.000 m)                         2                1,75                     1,5
 
@@ -12309,34 +12315,34 @@ Sauerstoff mal 1,5.
 Direttissima (P193). Die erste direkte Linie durch eine Wand ist mehr wert als eine normale neue Route.
 Sie zählt mal 1,5 obendrauf, zusammen also mal 4,5.
 
-   •     Was zählt. Die Linie geht vom Wandfuß bis zum Gipfel und weicht nie mehr als ein Zehntel der
+    •    Was zählt. Die Linie geht vom Wandfuß bis zum Gipfel und weicht nie mehr als ein Zehntel der
          Wandhöhe von der senkrechten Linie unter dem Gipfel ab. An der Eiger-Nordwand sind das
          rund 180 m. Das Spiel rechnet es aus den Feldern der Route aus.
-   •     Wo. In jeder Wand ab 300 m, und in jeder Wand nur einmal. Was vor 1963 schon gemacht war,
+    •    Wo. In jeder Wand ab 300 m, und in jeder Wand nur einmal. Was vor 1963 schon gemacht war,
          ist vergeben, etwa die Große Zinne 1958.
-   •     Haken sind erlaubt, Bohren nur wenig. Normale Haken und Trittleitern zählen nicht dagegen.
+    •    Haken sind erlaubt, Bohren nur wenig. Normale Haken und Trittleitern zählen nicht dagegen.
          Bohrhaken dürfen es höchstens 3 je 100 m Wand sein, die an den Ständen nicht mitgerechnet.
          Wer mehr setzt, bekommt nur die normale neue Route. Die Wand gilt dann weiter als offen.
          Einstellen oder zählen muss der Spieler nichts. Bohrhaken setzt der Kletterer von selbst und nur,
          wo sonst nichts hält, es hängt also nur an der gewählten Linie.
-   •     Frei muss sie nicht sein. Wer sie frei klettert, bekommt wie überall den vollen Wert der Stelle
+    •    Frei muss sie nicht sein. Wer sie frei klettert, bekommt wie überall den vollen Wert der Stelle
          (P47).
-   •     Beim Planen sagt einem der Kletterer, wenn es durch eine Wand noch keine Direttissima gibt,
+    •    Beim Planen sagt einem der Kletterer, wenn es durch eine Wand noch keine Direttissima gibt,
          und auch, wenn die gezeichnete Linie ohne viel Bohren nicht geht.
-   •     Beim Ruhm zählt sie genauso, denn den direktesten Weg versteht auch draußen jeder.
+    •    Beim Ruhm zählt sie genauso, denn den direktesten Weg versteht auch draußen jeder.
 
  Probe                                                    Ergebnis
 
  Eiger-Nordwand, normale neue Route                       900
 
- Eiger-Nordwand, Direttissima                             1.350
-
- Dasselbe im Winter, wie 1966                             Rund 2.030
-
-
-
                                                                                                     219 / 271
  Probe                                                     Ergebnis
+
+
+
+ Eiger-Nordwand, Direttissima                              1.350
+
+ Dasselbe im Winter, wie 1966                              Rund 2.030
 
  Bohrhaken, Salathé 1961                                   1,3 je 100 m, in Ordnung
 
@@ -12383,32 +12389,31 @@ Tabelle oben noch dazu.
          nichts Besonderes. Der Rekord für den Ersten gilt trotzdem überall, also auch an einer
          Alpenwand, die vorher nur mit Fixseilen ging.
 
- Everest, Normalweg, mit Sauerstoff             Ohne Rekord       Als Erster mit diesem Rang
-
- Belagerung                                     100               Gibt es nicht
-
- Selbstständig                                  110               220
 
 
                                                                                                        220 / 271
- Everest, Normalweg, mit Sauerstoff                  Ohne Rekord      Als Erster mit diesem Rang
+ Everest, Normalweg, mit Sauerstoff                  Ohne Rekord   Als Erster mit diesem Rang
 
- Alpinstil                                           125              250
+ Belagerung                                          100           Gibt es nicht
 
- Allein                                              150              300
+ Selbstständig                                       110           220
+
+ Alpinstil                                           125           250
+
+ Allein                                              150           300
 
 Frei oder mit Haken sind zwei verschiedene Leistungen (P47). Die Zahlen sind ein Vorschlag.
 
- Wie geklettert       Was es heißt                                                 Welcher Wert zählt
+ Wie geklettert       Was es heißt                                              Welcher Wert zählt
 
- Frei                 Nur mit Händen und Füßen. Haken und Seil                     Der volle Wert der Stelle
+ Frei                 Nur mit Händen und Füßen. Haken und Seil                  Der volle Wert der Stelle
                       fangen einen Sturz ab, mehr nicht
 
- Mit Haken            Man hat sich an der Stelle daran hochgezogen                 An dieser Stelle der Wert mit
-                      oder stand in der Trittleiter                                Haken, meist niedriger
+ Mit Haken            Man hat sich an der Stelle daran hochgezogen              An dieser Stelle der Wert mit
+                      oder stand in der Trittleiter                             Haken, meist niedriger
 
- Mit Bohrhaken        Man hat sich den Weg selbst in den Fels gebohrt              Wert 4, egal wie glatt die
-                                                                                   Wand ist
+ Mit Bohrhaken        Man hat sich den Weg selbst in den Fels gebohrt           Wert 4, egal wie glatt die
+                                                                                Wand ist
 
     •     Ganz oder gar nicht. Frei heißt eine Route nur, wenn man sich an keiner einzigen Stelle
           hochgezogen hat. Einmal am Haken hochgezogen, auch im Notfall, und dieser Versuch ist nicht
@@ -12427,85 +12432,85 @@ Frei oder mit Haken sind zwei verschiedene Leistungen (P47). Die Zahlen sind ein
     •     Wer dieselbe Route erst mit Haken und später frei schafft, bekommt den höheren Wert und
           nicht beide.
 
- Beispiel, Berg mit Wert 100         Stellen bis Grad 7          Eine Stelle mit 9, gute Risse      Stufe       Wert
+ Beispiel, Berg mit Wert 100         Stellen bis Grad 7       Eine Stelle mit 9, gute Risse      Stufe       Wert
 
- Ganz frei                           Frei, zählt 7               Frei, zählt 9                      9           500
+ Ganz frei                           Frei, zählt 7            Frei, zählt 9                      9           500
 
- Nur an der 9 die Leiter             Frei, zählt 7               Leiter, zählt 4                    7           200
+ Nur an der 9 die Leiter             Frei, zählt 7            Leiter, zählt 4                    7           200
 
- Überall die Leiter                  Leiter, zählt 4             Leiter, zählt 4                    4           20
+ Überall die Leiter                  Leiter, zählt 4          Leiter, zählt 4                    4           20
 
 Frei bekommt keinen weiteren festen Zuschlag, weil der volle Wert der Stelle schon der Lohn dafür ist.
 Alle Beispiele hier und weiter unten rechnen ohne den Zuschlag für die Art, außer sie steht dabei.
 
- Beispiel Nose am El Capitan                                 Stufe      Rechnung                 Wert
-
- Erste Begehung, mit Haken                                   6          100 mal 1 mal 3          300
-
- Wiederholung mit Haken, kein Rekord mehr                    6          100 mal 1                100
-
-
-                                                                                                                221 / 271
- Beispiel Nose am El Capitan                             Stufe    Rechnung               Wert
-
- Erste freie Begehung, wenn es allen wichtig ist         8        100 mal 3 mal 2        600
-
- Später frei, kein Rekord mehr                           8        100 mal 3              300
 
 
 
- Beispiel                                                Stufe    Rechnung                        Wert
+                                                                                                             221 / 271
+ Beispiel Nose am El Capitan                           Stufe    Rechnung             Wert
 
- Kaum bekannter 6.000er, Erstbesteigung                  6        5 mal 1 mal 5                   25
+ Erste Begehung, mit Haken                             6        100 mal 1 mal 3      300
 
- Matterhorn auf dem Normalweg an den Fixseilen           5        100 mal 0,5                     50
+ Wiederholung mit Haken, kein Rekord mehr              6        100 mal 1            100
 
- Everest auf dem Normalweg mit Sauerstoff                6        100 mal 1                       100
+ Erste freie Begehung, wenn es allen wichtig ist       8        100 mal 3 mal 2      600
 
- Dasselbe an fremden Fixseilen                           5        100 mal 0,5                     50
+ Später frei, kein Rekord mehr                         8        100 mal 3            300
 
- Everest auf dem Normalweg ohne Sauerstoff, kein         8        100 mal 3 mal 1,5               450
+
+
+ Beispiel                                              Stufe    Rechnung                        Wert
+
+ Kaum bekannter 6.000er, Erstbesteigung                6        5 mal 1 mal 5                   25
+
+ Matterhorn auf dem Normalweg an den Fixseilen         5        100 mal 0,5                     50
+
+ Everest auf dem Normalweg mit Sauerstoff              6        100 mal 1                       100
+
+ Dasselbe an fremden Fixseilen                         5        100 mal 0,5                     50
+
+ Everest auf dem Normalweg ohne Sauerstoff, kein       8        100 mal 3 mal 1,5               450
  Rekord mehr
 
- Eiger-Nordwand, kein Rekord mehr                        8        100 mal 3                       300
+ Eiger-Nordwand, kein Rekord mehr                      8        100 mal 3                       300
 
- Schwerer berühmter Berg wie der Cerro Torre,            8        50 mal 3 mal 5                  750
+ Schwerer berühmter Berg wie der Cerro Torre,          8        50 mal 3 mal 5                  750
  Erstbesteigung
 
- Gasherbrum IV, Erstbesteigung, selbstständig            8        50 mal 3 mal 5 mal 1,1          825
+ Gasherbrum IV, Erstbesteigung, selbstständig          8        50 mal 3 mal 5 mal 1,1          825
 
- Shishapangma, Erstbesteigung mit Sauerstoff             6        50 mal 1 mal 5 plus 5.000       5.250
+ Shishapangma, Erstbesteigung mit Sauerstoff           6        50 mal 1 mal 5 plus 5.000       5.250
 
- Everest als Erster im Winter, mit Sauerstoff            8        100 mal 3 mal 2 plus 1.500      2.100
+ Everest als Erster im Winter, mit Sauerstoff          8        100 mal 3 mal 2 plus 1.500      2.100
 
- Matterhorn-Nordwand, neue Route allein im               8        100 mal 3 mal 3 mal 1,5 mal     7.025
- Winter, wie Bonatti 1965                                         1,5 plus 5.000
+ Matterhorn-Nordwand, neue Route allein im             8        100 mal 3 mal 3 mal 1,5 mal     7.025
+ Winter, wie Bonatti 1965                                       1,5 plus 5.000
 
- K2-Südwand, neue Route alpin ohne Sauerstoff, wie       12       100 mal 15 mal 3 mal 1,5        8.438
- die Polish Line 1986                                             mal 1,25
+ K2-Südwand, neue Route alpin ohne Sauerstoff, wie     12       100 mal 15 mal 3 mal 1,5        8.438
+ die Polish Line 1986                                           mal 1,25
 
- K2 als letzter Achttausender im Winter, mit             11       100 mal 10 mal 2 mal 1,1        17.200
- Sauerstoff, selbstständig                                        plus 15.000
+ K2 als letzter Achttausender im Winter, mit           11       100 mal 10 mal 2 mal 1,1        17.200
+ Sauerstoff, selbstständig                                      plus 15.000
 
- Dasselbe ohne Sauerstoff, wie Nims 2021                 13       100 mal 23 mal 2 mal 1,5        22.590
-                                                                  mal 1,1 plus 15.000
+ Dasselbe ohne Sauerstoff, wie Nims 2021               13       100 mal 23 mal 2 mal 1,5        22.590
+                                                                mal 1,1 plus 15.000
 
- Everest als Erster ohne Sauerstoff, unterstützt         9        100 mal 5 mal 2 mal 1,05        26.050
-                                                                  plus 25.000
+ Everest als Erster ohne Sauerstoff, unterstützt       9        100 mal 5 mal 2 mal 1,05        26.050
+                                                                plus 25.000
 
- El Capitan als Erster ohne Seil, wie Honnold 2017       9        100 mal 5 mal 2 mal 1,5         26.500
-                                                                  plus 25.000
+ El Capitan als Erster ohne Seil, wie Honnold 2017     9        100 mal 5 mal 2 mal 1,5         26.500
+                                                                plus 25.000
 
 Die Stufen in den Beispielen sind geschätzt und ändern sich noch, wenn die Berge gebaut sind.
 
-   •    Die beste Leistung zählt immer voll, egal wie groß sie ist. Jede weitere zählt 5 % weniger als die
-        davor, sortiert nach Größe. Hundert kaum bekannte Erstbesteigungen ergeben so zusammen
-        497 und damit weniger als ein Cerro Torre.
 
 
 
-                                                                                                    222 / 271
-   •     Dieselbe Route noch einmal bringt nur etwas, wenn ein neuer Rekord dabei ist oder man sie
+                                                                                                 222 / 271
+   •     Die beste Leistung zählt immer voll, egal wie groß sie ist. Jede weitere zählt 5 % weniger als die
+         davor, sortiert nach Größe. Hundert kaum bekannte Erstbesteigungen ergeben so zusammen
+         497 und damit weniger als ein Cerro Torre.
+   •     Dieselbe Route noch einmal bringt nur etwas, wenn ein neuer Rekord dabei ist oder man sie
          diesmal frei statt mit Haken schafft.
    •     Wer bekommt den Wert? Das hängt von der Rolle ab, die Tabelle steht unter der Liste (P189).
    •     Sammelziele wie alle 14 Achttausender sind eine eigene Leistung und kommen zur letzten Tour
@@ -12514,18 +12519,18 @@ Die Stufen in den Beispielen sind geschätzt und ändern sich noch, wenn die Ber
 Wer im Team wie viel bekommt (P189). Den ganzen Wert bekommt nur, wer die Expedition geleitet
 und das Gipfelteam geführt hat.
 
- Rolle                                                  Anteil
+ Rolle                                                    Anteil
 
- Leiter der Expedition und Chef im Gipfelteam           100 %
+ Leiter der Expedition und Chef im Gipfelteam             100 %
 
- Nur Chef im Gipfelteam                                 80 %
+ Nur Chef im Gipfelteam                                   80 %
 
- Oben als normaler Teilnehmer, auch ein früherer        40 %
+ Oben als normaler Teilnehmer, auch ein früherer          40 %
  Hochträger, der als Kletterer ins Team geholt wurde
 
- Leiter der Expedition, nicht oben                      25 %
+ Leiter der Expedition, nicht oben                        25 %
 
- Im Team, nicht oben                                    10 %
+ Im Team, nicht oben                                      10 %
 
    •     Ohne Chef bekommt jeder, der oben war, den vollen Wert. Das gilt nur für normale Touren
          unter Freunden (P182). Eine Expedition hat immer einen Leiter, auch zu zweit, nämlich den, der
@@ -12546,22 +12551,23 @@ und das Gipfelteam geführt hat.
 Probe mit berühmten Partnern. Gezählt sind nur die Touren, auf denen sie oben waren, aber nicht der
 Chef. Ab 300 kennt einen das ganze Land, ab 3.000 gehört man zur Weltspitze.
 
- Wer                                                    Mit 60 %      Mit 40 %     Mit 30 %
+ Wer                                                      Mit 60 %      Mit 40 %      Mit 30 %
 
- Lachenal, Annapurna 1950 mit Herzog                    10.800        7.200        5.400
+ Lachenal, Annapurna 1950 mit Herzog                      10.800        7.200         5.400
 
- Lacedelli, K2 1954 mit Compagnoni                      10.500        7.000        5.250
+ Lacedelli, K2 1954 mit Compagnoni                        10.500        7.000         5.250
 
- Löw und Mannhardt, Nanga Parbat 1962                   1.575         1.050        790
-
- Kuen und Scholz, Nanga Parbat 1970                     2.700         1.800        1.350
-
- Cichy, Everest im Winter 1980 mit Wielicki             1.260         840          630
+ Löw und Mannhardt, Nanga Parbat 1962                     1.575         1.050         790
 
 
 
-                                                                                                  223 / 271
+
+                                                                                                     223 / 271
  Wer                                                      Mit 60 %   Mit 40 %         Mit 30 %
+
+ Kuen und Scholz, Nanga Parbat 1970                       2.700      1.800            1.350
+
+ Cichy, Everest im Winter 1980 mit Wielicki               1.260      840              630
 
  Kammerlander, sieben Achttausender mit Messner           4.380      2.920            2.190
 
@@ -12611,11 +12617,10 @@ genauso verteilt wie der Wert. Mehrere Preise auf einer Tour zählen zusammen.
 
  Einmalig             40.000   Erstbesteigung des Everest (P212)
 
-
-
-
                                                                                                  224 / 271
 Level              Preis      Wofür
+
+
 
 Einmalig           10.000     Erster Achttausender überhaupt, das war 1950 die
                               Annapurna. Kommt zu den 5.000 für ihre
@@ -12662,71 +12667,72 @@ Einmalig           10.000     Erster Achttausender überhaupt, das war 1950 die
         Stufe 8.
   •     Der Everest 1953 ist die größte einzelne Leistung von allen (P212). Jeder der beiden Ersten
         bekommt 80 %, mit dem normalen Wert sind das 32.800. Das schlägt auch den ersten Everest
-        ohne Sauerstoff (26.050) und den El Capitan ohne Seil (26.500). Mehr bringt nur, als Erster alle
-        14 Achttausender zu schaffen (47.575).
 
 
 
                                                                                                   225 / 271
-Sammelziele (P127). Man zählt zusammen, was die eigene beste Tour auf jeden Berg der Liste ohne
+          ohne Sauerstoff (26.050) und den El Capitan ohne Seil (26.500). Mehr bringt nur, als Erster alle
+          14 Achttausender zu schaffen (47.575).
+
+Sammelziele (P127). Man zählt zusammen, was die eigene beste Tour auf jeden Berg der Liste ohne
 Rekorde und Preise wert war. Davon gibt es 10 % je Berg auf der Liste, höchstens 150 %. Stil und
 Schwierigkeit stecken so schon drin. Danach wird einmal malgenommen, es zählt nur der höchste
 Faktor.
 
- Faktor                                                   Erster    Zweiter        Danach
+ Faktor                                                    Erster    Zweiter        Danach
 
- Liste geschafft                                          5         2              1
+ Liste geschafft                                           5         2              1
 
- Alle ohne Sauerstoff, alle im Winter, alle allein oder   3         1,5            1
+ Alle ohne Sauerstoff, alle im Winter, alle allein oder    3         1,5            1
  alle im Alpinstil
 
- Höchstens halb so lange gebraucht wie der alte           2         1              1
+ Höchstens halb so lange gebraucht wie der alte            2         1              1
  Rekord
 
- Mindestens 10 % schneller als der alte Rekord            1,25      1              1
+ Mindestens 10 % schneller als der alte Rekord             1,25      1              1
 
 Wer dieselbe Liste später besser schafft, bekommt nur, was über dem alten Wert liegt.
 
- Sammelziel                                               Danach        Als Erster, mit Preis
+ Sammelziel                                                Danach        Als Erster, mit Preis
 
- 14 Achttausender an fremden Fixseilen                    686           28.430
+ 14 Achttausender an fremden Fixseilen                     686           28.430
 
- 14 Achttausender mit Sauerstoff                          1.400         32.000, als Zweiter 7.800
+ 14 Achttausender mit Sauerstoff                           1.400         32.000, als Zweiter 7.800
 
- 14 Achttausender ohne Sauerstoff                         4.515         47.575, wenn es zugleich der Erste
-                                                                        überhaupt ist, sonst 13.545
+ 14 Achttausender ohne Sauerstoff                          4.515         47.575, wenn es zugleich der Erste
+                                                                         überhaupt ist, sonst 13.545
 
- 14 Achttausender im Winter, mit Sauerstoff               4.389         38.167
+ 14 Achttausender im Winter, mit Sauerstoff                4.389         38.167
 
- Alle 82 Viertausender der Alpen                          645           Schon vor 1963 vergeben, alle im
-                                                                        Winter 2.129
+ Alle 82 Viertausender der Alpen                           645           Schon vor 1963 vergeben, alle im
+                                                                         Winter 2.129
 
- Drei große Nordwände, Eiger, Matterhorn und              240           Schon vor 1963 vergeben, alle im
- Grandes Jorasses                                                       Winter 792
+ Drei große Nordwände, Eiger, Matterhorn und               240           Schon vor 1963 vergeben, alle im
+ Grandes Jorasses                                                        Winter 792
 
- Sechs große Nordwände, dazu Petit Dru, Piz Badile        660           Schon vor 1963 vergeben, alle im
- und Große Zinne                                                        Winter 2.178
+ Sechs große Nordwände, dazu Petit Dru, Piz Badile         660           Schon vor 1963 vergeben, alle im
+ und Große Zinne                                                         Winter 2.178
 
- Seven Summits                                            165           823
+ Seven Summits                                             165           823
 
- Schneeleopard, die fünf Siebentausender der              165           825
+ Schneeleopard, die fünf Siebentausender der               165           825
  Sowjetunion
 
 Probe mit echten Kletterern. Gerechnet sind nur ihre bekanntesten Touren mit geschätzten Stufen. Das
 Verhältnis zueinander ist so entschieden, spätere Änderungen an den Zahlen müssen es erhalten.
 
- Kletterer               Lebenswerk rund         Was am meisten bringt
+ Kletterer                 Lebenswerk rund       Was am meisten bringt
 
- Reinhold Messner        114.300                 Alle 14 als Erster, Everest ohne Sauerstoff, Everest
+ Reinhold Messner          114.300               Alle 14 als Erster, Everest ohne Sauerstoff, Everest
                                                  allein
-
- Jerzy Kukuczka          37.300                  Alle 14 als Zweiter, Polish Line am K2, erste
-                                                 Winteraufstiege
 
 
 
                                                                                                         226 / 271
  Kletterer                Lebenswerk rund       Was am meisten bringt
+
+ Jerzy Kukuczka           37.300                Alle 14 als Zweiter, Polish Line am K2, erste
+                                                Winteraufstiege
 
  Alex Honnold             31.300                El Capitan ohne Seil
 
@@ -12747,17 +12753,17 @@ Ansehen in der Szene und Ruhm
 Das sind zwei getrennte Werte (P34), so stand es auch im alten Plan (Phase 13). Viele der besten
 Kletterer kennt außerhalb der Szene niemand.
 
- Was                          Woher es kommt                             Was es bringt
+ Was                          Woher es kommt                              Was es bringt
 
- Ansehen in der Szene,        Der Wert der Touren, also Berg mal         Sponsoren, Förderer,
- eine einzige Zahl            Route mal Rekorde. Im Team wird nach       Einladungen, gute Partner.
-                              Rolle geteilt (P189)                       Der Lohn als Bergführer hängt
-                                                                         am Lebenswerk (P89)
+ Ansehen in der Szene,        Der Wert der Touren, also Berg mal          Sponsoren, Förderer,
+ eine einzige Zahl            Route mal Rekorde. Im Team wird nach        Einladungen, gute Partner.
+                              Rolle geteilt (P189)                        Der Lohn als Bergführer hängt
+                                                                          am Lebenswerk (P89)
 
- Ruhm in der                  Schlagzeilen, und wer sie für sich nutzt   Talkshows, Buchverkäufe,
- Öffentlichkeit                                                          Vorträge, Film
+ Ruhm in der                  Schlagzeilen, und wer sie für sich nutzt    Talkshows, Buchverkäufe,
+ Öffentlichkeit                                                           Vorträge, Film
 
- Ruf als Partner, in          Nur was andere erlebt oder erfahren        Ob Leute mit einem gehen
+ Ruf als Partner, in          Nur was andere erlebt oder erfahren         Ob Leute mit einem gehen
  Worten wie zuverlässig,      haben, die Regeln stehen bei den
  rücksichtslos, egoistisch,   Beziehungen (P130)
  guter Leiter
@@ -12774,15 +12780,14 @@ oder als Firma Leute für Bigwalls, schaut dort nach.
 
 Ansehen steigt und sinkt (P86). Nach oben gibt es keine Grenze.
 
- Wert              Wie er entsteht
-
- Lebenswerk        Summe aller Touren. Die beste zählt voll, jede
-                   weitere 5 % weniger als die davor. Sinkt nie
 
 
 
                                                                                                    227 / 271
  Wert              Wie er entsteht
+
+ Lebenswerk        Summe aller Touren. Die beste zählt voll, jede
+                   weitere 5 % weniger als die davor. Sinkt nie
 
  Grundlage         Die Hälfte des Lebenswerks, aber erst ab einem
                    Lebenswerk von 300. Tiefer fällt das Ansehen nicht
@@ -12797,16 +12802,16 @@ Ansehen steigt und sinkt (P86). Nach oben gibt es keine Grenze.
    •    Neue Tour. Ihr voller Wert kommt zum Ansehen dazu, höchstens bis zum Lebenswerk.
    •    Nach dem Tod bleibt das Lebenswerk stehen.
 
- Ohne neue Tour           Am Anfang      Nach 1 Jahr     Nach 5 Jahren    Nach 10         Grundlage
-                                                                          Jahren
+ Ohne neue Tour           Am Anfang       Nach 1 Jahr     Nach 5 Jahren    Nach 10        Grundlage
+                                                                           Jahren
 
- Fleißiger Kletterer      600            570             477              405             300
+ Fleißiger Kletterer      600             570             477              405            300
 
- Guter Kletterer          1.200          1.140           954              809             600
+ Guter Kletterer          1.200           1.140           954              809            600
 
- Star                     3.700          3.515           2.942            2.495           1.850
+ Star                     3.700           3.515           2.942            2.495          1.850
 
- Legende                  13.000         12.350          10.338           8.766           6.500
+ Legende                  13.000          12.350          10.338           8.766          6.500
 
 Ab welchem Ansehen Vereine und Förderer jemanden nehmen und was sie zahlen, steht in P146, für
 Firmen in P157.
@@ -12824,22 +12829,22 @@ keinen Ruhm, außer bei einem Drama wie einem Unglück, einer Rettung oder einem
 die Stufen für Ruhm viel niedriger liegen als die Werte in der Szene. Bei einem Sammelziel steht die
 Summe der Bergwerte für den Berg.
 
- Vermarktung                            Wert        Was es kostet
+ Vermarktung                             Wert        Was es kostet
 
- Nichts tun, nur die Schlagzeile        0,1         Nichts
+ Nichts tun, nur die Schlagzeile         0,1         Nichts
 
- Interviews und Zeitungsartikel         Plus 0,2    Ein paar Tage
+ Interviews und Zeitungsartikel          Plus 0,2    Ein paar Tage
 
- Vortragsreise                          Plus 0,3    Ein bis zwei Monate
-
- Buch                                   Plus 0,35   Mehrere Monate
-                                        bis 1,5
+ Vortragsreise                           Plus 0,3    Ein bis zwei Monate
 
 
 
 
                                                                                                   228 / 271
  Vermarktung                            Wert        Was es kostet
+
+ Buch                                   Plus 0,35   Mehrere Monate
+                                        bis 1,5
 
  Film                                   Plus 0,35   Die Kamera muss mit auf den Berg
                                         bis 1,5
@@ -12888,12 +12893,11 @@ Was für die Öffentlichkeit noch zählt (P191).
 
  Whittaker, erster Amerikaner auf dem Everest 1963      440
 
- Tabei, erste Frau auf dem Everest 1975                 440
-
-
 
                                                                                                   229 / 271
  Probe, Vermarktung geschätzt                           Ruhm
+
+ Tabei, erste Frau auf dem Everest 1975                 440
 
  Herrligkoffer, Nanga Parbat 1953                       600
 
@@ -12946,12 +12950,12 @@ Das sind zwei verschiedene Dinge, und beide sind entschieden (P194).
  Beispiel       Ein bekannter Bergsteiger ist     Dein alter Seilpartner, den sonst keiner kennt, ist
                 gestorben                         gestorben oder hat sich verletzt
 
- Wann           Einmal im Monat                   Sobald es dich erreicht
-
 
 
                                                                                                     230 / 271
                  News                             Nachrichten
+
+ Wann            Einmal im Monat                  Sobald es dich erreicht
 
  Wie viele       Je nachdem, was passiert         So viele, wie es gibt
 
@@ -13001,12 +13005,10 @@ passiert, die man kennt, kommt immer rein. Eine Wiederholung ohne Rekord ist son
 
  Kaum bekannter 6.000er zum ersten Mal bestiegen       25        Nein
 
-   •   So viele, wie passieren. Zuerst kommen die eigenen Ziele, dann Leute, die man kennt, dann der
-       höchste Wert. Eine Obergrenze gibt es nicht. In der Saison sind es mehr, in einem ruhigen
-       Monat wenige oder keine. Die wichtigsten stehen als Meldung da, der Rest darunter als
-       Schlagzeile.
-
-
+   •    So viele, wie passieren. Zuerst kommen die eigenen Ziele, dann Leute, die man kennt, dann der
+        höchste Wert. Eine Obergrenze gibt es nicht. In der Saison sind es mehr, in einem ruhigen
+        Monat wenige oder keine. Die wichtigsten stehen als Meldung da, der Rest darunter als
+        Schlagzeile.
 
 
                                                                                                    231 / 271
@@ -14868,12 +14870,11 @@ Ganz offen
                                   wechseln, oder später lieber Expeditionen leiten
                                   und andere klettern lassen. Das erste Kind kann der
                                   Anlass sein, aber auch Alter, Verletzungen oder ein
-                                  schlimmes Erlebnis. Dazu, wann die Fachzeitung
-                                  jemanden in die Hall of Fame aufnimmt oder ihm
-                                  den Preis für die Lebensleistung gibt, und was
-                                  beides bringt (P212). Die 22 Lebenden, die 1963
-                                  schon drin sind, brauchen noch Charakter und
-                                  Werte, damit sie Mentor sein können (P211)
+                                  schlimmes Erlebnis. Dazu, was die Hall of Fame und
+                                  der Preis für die Lebensleistung bringen (P212). Die
+                                  22 Lebenden, die 1963 schon drin sind, brauchen
+                                  noch Charakter und Werte, damit sie Mentor sein
+                                  können (P211)
 
  10      Technik                  Programmiersprache und Oberfläche wählen                A12
 
@@ -14890,6 +14891,7 @@ Fertige Themen
 
  1       Beziehungen                               Fertig besprochen (P48 bis P53, P130), die Zahlen
                                                    sind Startwerte. Codierbar
+
 
 
 
