@@ -2,9 +2,54 @@
   "quelle": "P201, Startwerte",
   "gemeinsames_konto_ab": "Zusammenziehen",
   "kinder_nur_wenn_beide_wollen": true,
-  "chance_je_monat_nach_alter_der_mutter": [[30, 0.20], [35, 0.15], [39, 0.08], [43, 0.03]],
+  "chance_je_monat_nach_alter_der_mutter": [
+    [
+      30,
+      0.2
+    ],
+    [
+      35,
+      0.15
+    ],
+    [
+      39,
+      0.08
+    ],
+    [
+      43,
+      0.03
+    ]
+  ],
   "ab_44": 0,
   "schwangerschaft_monate": 9,
-  "pause_mutter": {"ab_monat": 2, "bis_monate_nach_geburt": 12, "leichtes_zuhause_ab_monate_nach_geburt": 3},
-  "decision_engine": ["wann der Partner Heirat oder Kinder will", "wann Hinhalten ärgert", "wer zuhause bleibt", "Ärger über ausgegebenes Geld", "wie viel der Vater zuhause sein soll"]
+  "pause_mutter": {
+    "ab_monat": 2,
+    "bis_monate_nach_geburt": 12,
+    "leichtes_zuhause_ab_monate_nach_geburt": 3
+  },
+  "decision_engine": [
+    "wann der Partner Heirat oder Kinder will",
+    "wann Hinhalten ärgert",
+    "wer zuhause bleibt",
+    "Ärger über ausgegebenes Geld",
+    "wie viel der Vater zuhause sein soll"
+  ],
+  "kosten": {
+    "quelle": "P202",
+    "kind_anteil": 0.5,
+    "kind_bis": 18,
+    "unterwegs_faellt_nur_eigener_teil_weg": true
+  },
+  "trennung": {
+    "quelle": "P202",
+    "konto_und_schulden": 0.5,
+    "wohnung": "verkaufen und teilen oder auszahlen",
+    "behaelt_jeder": [
+      "Expeditionsgeld",
+      "Ausrüstung"
+    ],
+    "kinder_bei": "wer in den letzten 12 Monaten mehr zuhause war",
+    "unterhalt_je_kind": 140,
+    "unterhalt_mal_lebenskosten_des_landes": true
+  }
 }
