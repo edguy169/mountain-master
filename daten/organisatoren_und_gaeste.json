@@ -1,0 +1,22 @@
+{
+ "stand": "v197, P161, Startwerte",
+ "organisatoren": {
+  "mit_verein": "einer je Verein, aus dem Land des Vereins",
+  "freie_je_land": {"USA": 1, "Deutschland": 1, "Japan": 1, "Österreich": 1, "Schweiz": 1, "Großbritannien": 1, "Frankreich": 1, "Italien": 1, "Kanada": 1, "Indien": 1},
+  "kleine_laender": "neuer erst, wenn der Verein niemanden findet",
+  "alter_start": [35, 60],
+  "alter_neue": [35, 50],
+  "fuehrung": [5, 9]
+ },
+ "gaeste": {
+  "anzahl": 30,
+  "alter_start": [30, 60],
+  "alter_neue": [30, 50],
+  "klettern": [1, 4],
+  "nicht_aus": "Länder, in denen der Staat zahlt",
+  "anteile_von_30": {
+   "1963": {"USA": 8, "Großbritannien": 4, "Deutschland": 3, "Schweiz": 3, "Frankreich": 3, "Italien": 2, "Japan": 2, "Österreich": 1, "Kanada": 1, "Australien oder Neuseeland": 1, "Südkorea": 0, "übrige": 2},
+   "1990": {"USA": 8, "Großbritannien": 3, "Deutschland": 3, "Schweiz": 2, "Frankreich": 2, "Italien": 2, "Japan": 4, "Österreich": 1, "Kanada": 1, "Australien oder Neuseeland": 1, "Südkorea": 1, "übrige": 2}
+  }
+ }
+}
