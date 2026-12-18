@@ -84,26 +84,140 @@
  },
  "feste_touren": [
   {
+   "alter": 7,
+   "mit": [
+    "opa"
+   ],
+   "ort": "opa_touren 1",
+   "gelernt": [
+    "Kräfte einteilen",
+    "Pause",
+    "Essen und Trinken"
+   ],
+   "dabei": "mentor_1 wird unterwegs getroffen"
+  },
+  {
    "alter": 9,
-   "was": "erstes Mal am Seil"
+   "mit": [
+    "mentor_1",
+    "opa"
+   ],
+   "ort": "nächster Klettergarten",
+   "gelernt": [
+    "Anseilen",
+    "Sichern",
+    "Abseilen",
+    "Sturz ins Seil"
+   ]
+  },
+  {
+   "alter": 11,
+   "mit": [
+    "opa",
+    "mentor_1",
+    "freund"
+   ],
+   "ort": "opa_touren 2",
+   "gelernt": [
+    "früh los",
+    "Wetter lesen",
+    "Umkehren"
+   ]
+  },
+  {
+   "alter": 12,
+   "mit": [
+    "mentor_1"
+   ],
+   "ort": "nächste leichte Route mit mehreren Seillängen",
+   "hoechstens_schwierigkeit": 3,
+   "gelernt": [
+    "Standplatz",
+    "Steinschlag",
+    "Rückzug durch Abseilen"
+   ]
   },
   {
    "alter": 13,
-   "was": "erste Eistour"
+   "mit": [
+    "mentor_1"
+   ],
+   "ort": "nächster Gletscher",
+   "hoechstens_schwierigkeit": 3,
+   "gelernt": [
+    "Steigeisen und Pickel",
+    "Seilschaft am Gletscher",
+    "Spaltenbergung",
+    "Lawinenhang erkennen"
+   ]
   },
   {
    "alter": 14,
-   "was": "zwei Tage mit Übernachtung"
+   "mit": [
+    "mentor_1",
+    "freund"
+   ],
+   "ort": "Spieler plant",
+   "tage": 2,
+   "gelernt": [
+    "Route und Packliste",
+    "Vorstieg",
+    "Nacht draußen",
+    "Weg im Nebel",
+    "Verletzten versorgen"
+   ],
+   "big_wall_dazu": [
+    "Haken",
+    "Trittleitern"
+   ]
   },
   {
    "alter": 16,
-   "was": "Treffen mit einem der Besten"
+   "mit": [
+    "mentor_1"
+   ],
+   "gelernt": [],
+   "dabei": "mentor_2 wird getroffen"
   },
   {
    "alter": 17,
-   "was": "große Tour weit weg",
-   "nur_mit": "mentor_2"
+   "mit": [
+    "mentor_2"
+   ],
+   "nur_mit": "mentor_2",
+   "alpin": "erster Viertausender",
+   "big_wall": "erste Nacht in der Wand"
   }
  ],
- "einladungen_ab": 18
+ "einladungen_ab": 18,
+ "opa_touren": {
+  "Bayern": [
+   "Jenner",
+   "Watzmann bis Hocheck"
+  ],
+  "Österreich": [
+   "Stripsenkopf",
+   "Ellmauer Halt, Gamsängersteig"
+  ],
+  "Schweiz": [
+   "Männlichen",
+   "Schwarzhorn bei Grindelwald"
+  ],
+  "Norditalien": [
+   "Seceda",
+   "Sass Rigais"
+  ],
+  "Französische Alpen": [
+   "Brévent",
+   "Mont Buet"
+  ],
+  "Rockies": [
+   "Green Mountain bei Boulder",
+   "Hallett Peak"
+  ],
+  "Kalifornien": [
+   "Lembert Dome",
+   "Half Dome, Drahtseile"
+  ]
+ }
 }
