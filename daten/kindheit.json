@@ -1,0 +1,11 @@
+{"regel":"P188","startwerte":true,
+"fassungen":{"alpin":["Bayern","Österreich","Schweiz","Norditalien","Französische Alpen","Rockies"],"big_wall":["Kalifornien"]},
+"lernen_bis_14_mal":0.5,
+"einsatz":{
+ "nebenbei":{"tage_7_bis_10":5,"tage_11_bis_14":8,"tage_15_bis_17":10,"schwere":[2,3,4],"biwaknaechte":[1,3,3],"eisstunden":[0,2,3]},
+ "gern":{"tage_7_bis_10":10,"tage_11_bis_14":18,"tage_15_bis_17":28,"schwere":[2,4,5],"biwaknaechte":[1,3,6],"eisstunden":[0,2,10]},
+ "alles":{"tage_7_bis_10":15,"tage_11_bis_14":35,"tage_15_bis_17":65,"schwere":[3,5,7],"biwaknaechte":[1,3,15],"eisstunden":[0,2,20]}},
+"mentor_1":{"ab_alter":9,"woher":"Bekannter vom Opa","beste_faehigkeit":5},
+"freund":{"ab_alter":11,"schwerpunkt":"wie Spieler","talent":"gleich oder eine Stufe darunter, je 50 %","wird_npc":true},
+"mentor_2":{"alter":16,"woher":"bester vorhandener Kletterer oder Organisator, höchstens 100 km vom Wohnort","noetig":"Fels oder Eis mindestens 5","einladung_ab":18},
+"ferientouren_ab":15}
