@@ -328,9 +328,10 @@
   "abraten": "P170, normale Tour 40 mal Charakter, mit dem Können des Spielers, ab weniger als 10 Punkte Abstand",
   "ab_18": "nur abraten",
   "nennt_grund": true,
-  "weiss_nicht": [
-   "ohne Seil"
-  ],
-  "gilt_nur_fuer": "den Plan, nicht unterwegs"
+  "gilt_nur_fuer": "den Plan, nicht unterwegs",
+  "ohne_seil": {
+   "vor_18": "geheim, nur eigene Chronik, kein Ansehen",
+   "ab_18": "wird bekannt, Ansehen nachträglich, Mentor weiß es"
+  }
  }
 }
