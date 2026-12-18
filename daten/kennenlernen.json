@@ -64,31 +64,30 @@
     },
     "berufe_frauen_je_100": {
       "1963": {
-        "Büro": 28,
-        "Verkauf und Gastronomie": 20,
-        "Fabrik und Hilfsarbeit": 17,
-        "Haushalt und Landwirtschaft": 12,
-        "Pflege": 8,
-        "Handwerk": 8,
-        "Lehrerin und Erzieherin": 7,
-        "Ingenieurin, Ärztin, Anwältin": 0
+        "Büro": 34,
+        "Hilfsarbeit und Fabrik": 34,
+        "Teilzeit": 10,
+        "Handwerk": 10,
+        "Lehrer": 9,
+        "Arzt": 1,
+        "Ingenieur": 0,
+        "Anwalt": 0,
+        "Kameramann": 1,
+        "Reich": 1
       },
       "2020": {
-        "Büro": 24,
-        "Verkauf und Gastronomie": 16,
-        "Fabrik und Hilfsarbeit": 6,
-        "Haushalt und Landwirtschaft": 3,
-        "Pflege": 18,
-        "Handwerk": 5,
-        "Lehrerin und Erzieherin": 14,
-        "Ingenieurin, Ärztin, Anwältin": 14
+        "Büro": 34,
+        "Hilfsarbeit und Fabrik": 16,
+        "Teilzeit": 15,
+        "Handwerk": 8,
+        "Lehrer": 14,
+        "Arzt": 5,
+        "Ingenieur": 4,
+        "Anwalt": 2,
+        "Kameramann": 1,
+        "Reich": 1
       }
     },
-    "berufe_maenner": "Tabelle der Kletterer (P159) ohne Bergführer und Saisonarbeit",
-    "lohn_neue_berufe": {
-      "Verkauf und Gastronomie": "wie Hilfsarbeit",
-      "Haushalt und Landwirtschaft": "wie Hilfsarbeit",
-      "Pflege": "wie Büro"
-    }
+    "berufe_maenner": "Tabelle der Kletterer (P159) ohne Bergführer und Saisonarbeit"
   }
 }
