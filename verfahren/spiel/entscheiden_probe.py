@@ -84,6 +84,16 @@ for t,en,hk,(rb,rv),cb,au in (('Alpen, harmlos',(50,90),(0,),(2,2),.0006,'gut'),
             p=zufall(r,hoehenkrank=r.choice(hk));p.energie=r.randint(*en);p.verfassung=r.randint(40,90)
             c[helfen(p,nah,'traum',[('bringt ihn runter',M('a',3,cb,rueckweg=rb)),('versorgt ihn',M('b',.5,cb/3,rueckweg=rv))],au)]+=1
         print('     %-10s'%nah,', '.join('%s %d'%(k,round(v/40)) for k,v in c.most_common()))
+print('\nKeine Aussicht mehr auf 8.300 m. Wer bleibt, bis der andere tot ist? Reserve des Helfers danach')
+for rw in(1.6,1.3,1.1,.95):
+    o=[]
+    for nah in('team','freund','eng'):
+        j=0
+        for _ in range(4000):
+            p=zufall(r,hoehenkrank=r.choice((0,1)));p.energie=r.randint(25,60);p.verfassung=r.randint(30,80)
+            j+=helfen(p,nah,'traum',[],'keine',dableiben=M('bleiben',2,.0006,rueckweg=rw))!='geht'
+        o.append('%s %d'%(nah,j/40))
+    print('  %.2f: '%rw,', '.join(o))
 print('\nWeg wiederfinden in einer Stunde:',{(o,w):round(100*findet_weg(o,0,1,w)) for o in(3,5,8) for w in('gut','schnee','sturm')})
 print('Vermissten finden in 4 Stunden:',{(o,k):round(100*findet_vermissten(o,o,k,4,'gut')) for o in(3,5,8) for k in(0,1)})
 

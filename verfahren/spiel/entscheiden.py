@@ -66,10 +66,12 @@ def grenze_rettung(p,naehe,ziel,aussicht='gut'):
     x=W['rettung'][naehe]*m-W['rettung_abzug_ziel'][ziel]*W['rettung_abzug_naehe'][naehe]
     return min(100,x-(W['rettung_geringe_aussicht'][naehe] if aussicht=='gering' else 0))
 
-def helfen(p,naehe,ziel,formen,aussicht='gut',gruppe=()):
+def helfen(p,naehe,ziel,formen,aussicht='gut',gruppe=(),dableiben=None):
     """formen: Liste (Name, Möglichkeit), die wirksamste zuerst, nur was wirklich geht. aussicht: gut, gering, keine.
     Er macht das Wirksamste, was er sich traut. Rufen oder funken kostet nichts und geht immer."""
-    if aussicht=='keine':return 'bleibt bei ihm oder verabschiedet sich' if naehe in('freund','eng') else 'ruft Hilfe'
+    if aussicht=='keine':                              # dableiben, bis er tot ist, oder gehen. dableiben: Möglichkeit mit der Reserve danach
+        ja=naehe in('team','freund','eng') and dableiben and gefahr(p,dableiben,gruppe)<=W['dableiben_anteil_der_grenze']*grenze_rettung(p,naehe,ziel)
+        return 'bleibt, bis er tot ist' if ja else 'geht'
     gr=grenze_rettung(p,naehe,ziel,aussicht)
     for n,m in formen:
         if gefahr(p,m,gruppe)<=gr:return n
