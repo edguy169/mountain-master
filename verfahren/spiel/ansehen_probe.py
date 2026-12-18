@@ -14,6 +14,12 @@ LEUTE={                                                                    # nur
  'Kammerlander, 7 Achttausender mit Messner':[w(6,2,2,0,3*1.5*1.25),w(5,2,1,0,2*1.5*1.25),w(5,2,1,0,1.5*1.25)]+[w(5,2,1,0,1.5*1.25)]*4,
  'Habeler, Hidden Peak 1975 und Everest 1978':[w(5,2,1,0,3*1.5*2*1.25,5000),26050],
 }
+def hoechster_punkt(voll,hoehe_anteil,bisher):
+    """P190. voll = Wert der Erstbegehung ohne Preise, hoehe_anteil 0 bis 1 vom Einstieg bis oben, bisher = höchster Punkt anderer oder None."""
+    if hoehe_anteil>=1 or (bisher is not None and hoehe_anteil<=bisher):return 0
+    if hoehe_anteil>=.9:return voll*.25
+    if hoehe_anteil>=2/3:return voll*.10
+    return voll*.03 if bisher is not None else 0
 if __name__=='__main__':
     for a in(.5,.25):print('Herrligkoffer mit %d %%: Anfang 1963 %d, nach 1970 %d'%(a*100,summe([N53*a,N62*a]),summe([N53*a,N62*a,N70*a])))
     print('Buhl 1953',N53*ANTEIL['chef_gipfelteam'])
@@ -22,3 +28,6 @@ if __name__=='__main__':
     for n,l in LEUTE.items():
         v=summe(l)*ANTEIL['teilnehmer_oben']
         assert (v>3700) if 'Habeler' in n else 300<=v<3000,(n,v)
+    k2=hoechster_punkt(w(5,2,2,1,5*2),(8371-5000)/(8611-5000),.8);ev=hoechster_punkt(w(4,3,1,0,5*2),(8573-5150)/(8848-5150),.86)
+    print('Höchster Punkt: Wiessner %d, Norton %d'%(k2,ev))
+    assert k2==1750 and ev==750 and hoechster_punkt(900,.05,None)==0 and hoechster_punkt(900,.7,.8)==0 and hoechster_punkt(900,.5,.4)==27
