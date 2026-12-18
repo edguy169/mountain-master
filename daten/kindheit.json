@@ -45,7 +45,7 @@
   "beziehung": "bester Freund",
   "vertrauen": 85,
   "sympathie": 85,
-  "charakter": "ab 6 vorhanden, unpassende Eigenschaft ändert sich bis 18 mit, danach fest, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
+  "charakter": "fest ab dem ersten Treffen mit 6, passend zum Charakter des Spielers gewürfelt, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
   "ziele": "als Kind wie Spieler, ab 18 eigene Entscheidungen (P145)",
   "hoert_auf": "klettert weiter und bleibt im Spiel, solange der Spieler klettert",
   "kann_sterben_ab": 15,
@@ -407,5 +407,23 @@
   },
   "idee_und_fuehrung": "Mentor",
   "spieler": "einer der Erstbegeher"
+ },
+ "eigenschaften_spieler": {
+  "wann": "beim Erstellen, gilt ab dem ersten Tag",
+  "charakter": [
+   3,
+   6
+  ],
+  "koerper": [
+   0,
+   2
+  ],
+  "gegensaetze": "schließen sich aus",
+  "nicht_waehlbar": [
+   "Können (außer Start ohne Kindheit)",
+   "Ansehen",
+   "Beziehungen",
+   "bleibende Schäden"
+  ]
  }
 }
