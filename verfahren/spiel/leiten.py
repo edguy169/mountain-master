@@ -1,0 +1,169 @@
+# Leiten einer Expedition (P175, P176, P177, P178, P180, P181). Baut auf entscheiden.py (P170), krise.py (P178) und karte.py (P179) auf.
+# Gewürfelt wird nur, wo jemand etwas bemerken muss. Sonst gibt die Lage die Antwort.
+import json,os,math
+import entscheiden as E, krise as KR
+Z=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/leiten.json'),encoding='utf8'))
+def nach_stufe(tab,x):return next(v for g,v in tab if x>=g)
+def mal(p,tab):
+    m=1.
+    for n,f in tab.items():
+        if n in p.eig:m*=f
+    return m
+def plus(p,tab):return sum(f for n,f in tab.items() if n in p.eig and isinstance(f,(int,float)))
+def schwelle(p,tab,name):return next((tab[n] for n in('kontrollierend','gelassen') if n in p.eig),tab[name])
+
+# ---------- Leute fit machen (P175)
+def darf_trainieren(p,hoehe,krank=0,aufgabe=False):return hoehe<=Z['training']['hoechstens_m'] and p.energie>=Z['training']['energie_ab'] and krank<24 and p.verletzt==0 and not aufgabe
+def kranker(leiter,krank,nacht_vorher=None,oedem=False,arzt=None):
+    """Was der Leiter mit einem Höhenkranken macht. krank 0 bis 100 (P64), soweit er davon weiß. arzt: Person oder None."""
+    T=Z['krank_runter']
+    if oedem or krank>=T['sofort_ab']:return 'sofort runter'
+    if krank<T['nicht_hoeher_ab']:return 'nichts'
+    x=krank+((leiter.v(arzt)-50)/T['arzt_vertrauen_je']+T['arzt_koennen_je']*(arzt.k['ueberleben']-5) if arzt else 0)
+    gr=T['grenze']*mal(leiter,{n:v for n,v in T.items() if n in('waghalsig','vorsichtig','egoistisch','verantwortungslos','verantwortungsbewusst','mitfuehlend')})
+    if x>=gr or (nacht_vorher is not None and krank>=nacht_vorher and x>=gr-10):return 'runter'
+    return 'nicht höher'
+def verschweigt(p,krank,ziel,leiter,platz_in_gefahr=True):
+    T=Z['verschweigen']
+    if krank>=T['sichtbar_ab'] or krank<24 or not platz_in_gefahr:return False
+    return T['ziel'][ziel]+plus(p,T)-(p.v(leiter)-50)/T['vertrauen_je']-(krank-24)/T['krank_je']>=T['ab']
+def faellt_auf(krank,arzt,nachbar,naehe,zufall):
+    """Ein Tag. Gibt, wer es dem Leiter sagt, oder None."""
+    T=Z['verschweigen']
+    if krank>=T['sichtbar_ab']:return 'jeder sieht es'
+    if arzt and zufall.random()<.1*arzt.k['ueberleben']:return 'Arzt'
+    if nachbar and zufall.random()<T['nachbar_je_punkt']*nachbar.k['ueberleben']:
+        ab=24 if 'verantwortungsbewusst' in nachbar.eig else 46 if 'konfliktscheu' in nachbar.eig else T['freund_sagt_ab'] if naehe in('freund','eng') else 24
+        if krank>=ab:return 'Zeltnachbar'
+    return None
+def mit_wem_reden(leiter,leute,verfassung,sympathie,zuletzt,tag,zufall):
+    """Mit wem der Leiter heute redet. verfassung je Name, sympathie {(a,b)}, zuletzt je Name der Tag des letzten Gesprächs."""
+    T=Z['reden'];n=nach_stufe(T['je_tag'],leiter.k['fuehrung'])+('gesellig' in leiter.eig)-('verschlossen' in leiter.eig);wo=[]
+    sieht=lambda:zufall.random()<T['merkt_je_punkt']*leiter.k['fuehrung']
+    for (a,b),s in sympathie.items():
+        if s<T['streit_sympathie_unter'] and sieht():wo.append((0,s,'Streit klären',(a,b)))
+    for p in leute:
+        if tag-zuletzt.get(p.name,-99)<7:continue
+        if verfassung[p.name]<T['verfassung_unter'] and sieht():wo.append((1,verfassung[p.name],'Mut machen',p.name))
+        elif p.v(leiter)<T['vertrauen_unter'] and sieht():wo.append((2,p.v(leiter),'reden',p.name))
+    return [x[2:] for x in sorted(wo,key=lambda x:(x[0],x[1]))[:max(0,n)]]
+
+# ---------- Aufbauen (P176)
+def gruppenfuehrer(gruppe,schwerste,leiter,feld='eis',streit=()):
+    T=Z['gruppenfuehrer'];kann=[p for p in gruppe if p.k[feld]>=schwerste] or [max(gruppe,key=lambda p:p.k[feld])]
+    def w(p):
+        an=[o for o in gruppe if o is not p];x=T['fuehrung']*p.k['fuehrung']+T['leiter_vertrauen']*(leiter.v(p)-50)+plus(p,{n:T[n] for n in('geborener_anfuehrer','verantwortungslos')})
+        if an:x+=T['vertrauen']*(sum(o.v(p) for o in an)/len(an)-50)
+        return x+T['streit']*any(p.name in s and any(o.name in s for o in an) for s in streit)
+    return max(kann,key=w)
+def aufbruch(p,stunden,gefroren_bis_stunde_wege=None,ankunft=None):
+    """Uhrzeit zum Losgehen, unter 0 heißt am Abend davor. gefroren...: Gehstunden bis hinter die letzte Stelle, die gefroren sein muss. None: Es geht sich an einem Tag nicht aus."""
+    T=Z['aufbruch'];f=1+KR.reserve(p);t=(ankunft or T['ankunft_spaetestens'])-stunden*f
+    if gefroren_bis_stunde_wege:t=min(t,T['gefroren_bis']-gefroren_bis_stunde_wege*f)
+    if t<T['frueheste']:return None
+    t=min(t,7.);return math.floor(t*2)/2+T['undiszipliniert_spaeter']*('undiszipliniert' in p.eig)
+def depot(p,stunden_mit_last,stunden_ohne,bis_dunkel,kehrt_um=False):
+    return kehrt_um or p.energie<Z['depot']['energie_unter'] or (stunden_mit_last>bis_dunkel>=stunden_ohne)
+def seile_pruefen(tage_seit,sturm=False,lawine=False,neuschnee_cm=0,vorjahr=False):return vorjahr or sturm or lawine or neuschnee_cm>=30 or tage_seit>=Z['seile_pruefen_alle_tage']
+def weigerung(hochtraeger,leiter,moegl,andere_wege=(),geld=True):
+    """Der Leiter versucht es der Reihe nach: anderer Weg, mehr Lohn, lassen. moegl: geplante Möglichkeit (P170)."""
+    def geht(m,mehr=0):
+        a=[E.grenze(p,'normal')-E.gefahr(p,m)+E.zuschlag(p,[leiter],leiter,True)+mehr for p in hochtraeger];return sum(x>=Z['hochtraeger_weigern_unter'] for x in a)>=len(a)/2
+    if geht(moegl):return 'gehen',moegl
+    for m in andere_wege:
+        if geht(m):return 'gehen den anderen Weg',m
+    if geld and geht(moegl,KR.K['tod']['mehr_lohn']):return 'gehen für doppelten Lohn',moegl
+    return 'bleiben unten',None
+def abgeben(leiter,aufgaben,leute):
+    """Wie viele Aufgaben am Tag er selbst schafft, wer den Rest bekommt und was liegen bleibt."""
+    T=Z['abgeben'];selbst=int(T['grund']+T['je_fuehrung']*leiter.k['fuehrung']);gut=sorted((p for p in leute if leiter.v(p)>=schwelle(leiter,T,'vertrauen_ab')),key=lambda p:-leiter.v(p))
+    rest=max(0,aufgaben-selbst);an=gut[:rest];return selbst,[p.name for p in an],rest-len(an)
+def sauerstoff(p_leiter,leute):
+    """leute: Liste (Stunden Steigen mit Flasche, Nächte mit Flasche). Gibt volle Flaschen mit Reserve."""
+    T=Z['sauerstoff'];t=sum(s*T['steigen']+n*T['schlaf_stunden']*T['schlaf'] for s,n in leute);return math.ceil(t*(1+KR.reserve(p_leiter))/T['flasche'])
+
+# ---------- Warten und Gipfel (P177)
+def gipfelstart(p,vorhersage,tage_hin,tage_uebrig,tage_rest):
+    """vorhersage[d]: 'gut','schlecht' oder 'sturm' für heute+d. tage_hin: heute los, Gipfel an Tag tage_hin. tage_rest: Tage, die der ganze Gipfelgang samt Abstieg braucht."""
+    T=Z['gipfelstart'];luft=tage_uebrig-tage_rest
+    if luft<0:return 'zu spät'
+    n=next((T['fenster'][x] for x in('waghalsig','vorsichtig') if x in p.eig),T['fenster']['normal'])+('geduldig' in p.eig)*T['geduldig']+('ungeduldig' in p.eig)*T['ungeduldig'];n=max(1,n)
+    if luft<T['eng_ab_reserve_tage']:n=1                # es wird eng, jetzt reicht der Gipfeltag
+    tage=[tage_hin-(1 if n>=2 else 0)+i for i in range(n)]  # ab 2 Tagen zählt der Tag davor mit, ab 3 auch der Abstieg
+    v=[vorhersage[d] if d<len(vorhersage) else '?' for d in tage]
+    if all(x in('gut','?') for x in v) and v.count('?')<len(v):return 'los'
+    return 'los' if luft==0 and 'sturm' not in v else 'warten'
+def wie_lange_warten(hoehe,essen_tage,sauerstoff_tage=0,abstieg_gefaehrlicher=False):
+    if abstieg_gefaehrlicher:return 'bis es geht'
+    t=next(v for h,v in Z['warten'] if hoehe<=h)
+    if 7500<hoehe<=8100 and sauerstoff_tage>=2:t=Z['warten_mit_sauerstoff_8000']
+    return min(t,essen_tage)
+def umkehrzeit(p,dunkel,abstieg_stunden):return math.floor((dunkel-abstieg_stunden*(1+KR.reserve(p)))*2)/2
+def zweiter_versuch(leiter,stand,tage_rest,flaschen,leute,frisch=False):
+    """frisch: Die nächsten waren nicht mit oben und brauchen keine Pause. leute: (Person, Energie-Obergrenze). Gibt die Leute, mit denen es noch einmal geht, oder []."""
+    T=Z['zweiter_versuch'];f=1+KR.reserve(leiter)
+    if tage_rest+(0 if frisch else T['ruhe_tage'])>stand.tage or flaschen*f>stand.flaschen:return []
+    ok=[p for p,o in leute if o>=T['energie_grenze_ab'] and p.verletzt<=T['verletzt_hoechstens']];return ok if len(ok)>=2 else []
+def freie_hand(leiter,fuehrer):return leiter.v(fuehrer)>=schwelle(leiter,Z['freie_hand'],'vertrauen_ab') and fuehrer.k['risiko']>=Z['freie_hand']['risiko_ab']
+def haelt_absprache(p,leiter,ziel,stunden_bis_gipfel,rivale=False):
+    """Hält er sich an Umkehrzeit und Nachfragen? Bricht er sie, entscheidet danach immer noch P170, ob er sich das traut."""
+    T=Z['absprache'];b=T['grund']+(p.v(leiter)-50)/T['vertrauen_je']+plus(p,{n:T[n] for n in('diszipliniert','undiszipliniert','verantwortungsbewusst','verantwortungslos','unabhaengig','stur','egoistisch','treu')})
+    z=T['ziel'][ziel]+(T['noch_1_stunde'] if stunden_bis_gipfel<=1 else T['noch_2_stunden'] if stunden_bis_gipfel<=2 else 0)+T['ehrgeizig']*('ehrgeizig' in p.eig)+T['rivale']*rivale
+    return b>=z
+def alleingang(p,ziel,allein,leiter,krank=0,enttaeuscht=False,vorne=None):
+    """Geht er ohne Auftrag zum Gipfel? allein: Möglichkeit, so wie er sie einschätzt. vorne: eng, freund, rivale oder None."""
+    T=Z['alleingang']
+    if p.energie<T['energie_ab'] or krank>=T['krank_unter'] or allein.wetter not in('gut','wind') or E.verboten(p,allein):return False
+    if p.eig&{'teamspieler','treu','verantwortungsbewusst'} and vorne!='eng':return False
+    if not vorne and not(enttaeuscht and p.eig&{'ehrgeizig','wetteifernd','egoistisch','unabhaengig'}):return False   # es braucht einen Grund
+    return E.grenze(p,ziel)-E.gefahr(p,allein)-E.W['abstand']['normal']-T['ohne_auftrag']-max(0,E.zuschlag(p,[leiter],leiter,True))+T['enttaeuscht']*enttaeuscht+(T['vorne'][vorne] if vorne else 0)>0
+
+# ---------- In der Gruppe einen Weg vorschlagen (P179)
+def gemeinsam(gruppe,wissen,finde,schaetze):
+    """Jeder bringt ein, was er auf seiner Karte findet (finde(p) -> Liste (Art, Felder)). Er erklärt es den anderen, für sie ist es dann eine Stufe
+    unsicherer. Danach schätzt jeder jeden Vorschlag selbst (schaetze(p, art, felder) -> Möglichkeit). Gibt Vorschläge, Möglichkeiten je Name, Wissen je Vorschlag."""
+    V=[]
+    for p in gruppe:
+        for art,fe in finde(p):
+            if not any(a==art and (art=='zurück' or len(set(map(int,fe))&set(map(int,g)))>.7*len(fe)) for a,g,_ in V):V.append((art,fe,p))
+    for art,fe,von in V:
+        for p in gruppe:
+            if p is von:continue
+            for x,y in((wissen[p.name].s,wissen[von.name].s),(wissen[p.name].g,wissen[von.name].g)):
+                for f in fe:x[f]=max(x[f],max(0,int(y[f])-1))
+    return V,{p.name:[schaetze(p,a,f) for a,f,_ in V] for p in gruppe}
+
+# ---------- Andere Expeditionen (P180)
+def darf_mitbenutzen(gefragt,frager,sympathie,bietet=(),rivalen=False,not_=False):
+    if not_:return True
+    T=Z['teilen'];return T['grund']+(sympathie-50)/T['sympathie_je']+sum(T[b] for b in bietet)+plus(gefragt,{n:T[n] for n in('gesellig','teamspieler','egoistisch','misstrauisch')})+T['rivalen']*rivalen>=0
+def wer_zuerst(teams):
+    """teams: (Name, übrige Tage, wartet seit Tagen). Wer am wenigsten Zeit hat, geht zuerst, die anderen je einen Tag später."""
+    return [n for n,_,_ in sorted(teams,key=lambda t:(t[1],-t[2]))]
+STUFE=['training','normal','gross','traum']
+def erste_verloren(p,ziel,nur_erste):
+    """Ein anderes Team war zuerst oben. Gibt das neue Gewicht des Ziels."""
+    runter=(1 if nur_erste else 0)+(1 if nur_erste and p.eig&{'ehrgeizig','wetteifernd'} else 0);return STUFE[max(0,STUFE.index(ziel)-runter)]
+
+# ---------- Schluss (P181)
+def zweites_ziel(leiter,stand,tage_noetig,kosten,genehmigt,leute):
+    """leute: (Person, Energie-Obergrenze, will)."""
+    T=Z['zweites_ziel'];return genehmigt and kosten<=stand.geld and tage_noetig*(1+KR.reserve(leiter))<=stand.tage and sum(o>=T['energie_grenze_ab'] and w for _,o,w in leute)>=T['mindestens']
+def macht_noch_mit(p,leiter):
+    T=Z['aussteigen'];v=p.v(leiter);return 'geht heim' if v<T['geht_heim'] else 'bleibt unten' if v<T['bleibt_unten'] else 'nicht mit ihm hoch' if v<T['nicht_mit_ihm_hoch'] else 'macht mit'
+def kann_heim(p,gehtage,begleitung,essen_tage,geld,reisekosten,krank=0):
+    """Heimgehen hängt am Weg. Gibt (ja, Grund)."""
+    T=Z['heimgehen'];allein=T['allein_tage_erfahren'] if p.k['ueberleben']>=T['erfahren_ueberleben'] else T['allein_tage']
+    if krank>=24 and not begleitung:return False,'krank nicht allein'
+    if gehtage>allein and not begleitung:return False,'zu weit allein'
+    if essen_tage<gehtage:return False,'zu wenig Essen'
+    if geld<reisekosten:return False,'kein Geld für die Reise'
+    return True,''
+def abbauen(leiter,lager,tage,leute):
+    """lager: von oben nach unten (Name, kg, Wert in M, Gefahr, Tage). Gibt, was geholt wird und was bleibt."""
+    T=Z['abbau'];gr=E.grenze(leiter,T['ziel']);fit=[p for p in leute if p.energie>=T['energie_ab']];holt,bleibt=[],[]
+    for n,kg,wert,gef,t in lager:
+        if fit and gef<=gr and t<=tage:
+            tage-=t;m=min(kg,T['kg_je_person']*len(fit));holt.append((n,m));kg-=m
+        if kg>0:bleibt.append((n,kg))
+    return holt,bleibt
