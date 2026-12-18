@@ -138,11 +138,31 @@
   "begleiter": 1,
   "heimreise": "Flugzeug",
   "liegend_plaetze": 2,
-  "krankenhaus_ausland_m_je_tag": 30,
   "versicherung_zahlt": [
    "Rettung",
    "Krankenhaus",
    "Heimflug"
-  ]
+  ],
+  "krankenhaus_m_je_tag": {
+   "sonst": 30,
+   "USA": {
+    "1963": 150,
+    "1980": 350,
+    "2000": 800,
+    "2020": 1250
+   }
+  },
+  "zu_hause_zahlt": {
+   "kasse_oder_staat": [
+    "Europa",
+    "Kanada",
+    "Australien",
+    "Neuseeland",
+    "Japan",
+    "Länder mit Staatskader"
+   ],
+   "USA": "Versicherung vom Arbeitgeber, nur mit fester Arbeit",
+   "sonst": "selbst"
+  }
  }
 }
