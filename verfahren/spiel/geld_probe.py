@@ -1,4 +1,4 @@
-# Probe A6: Geld einmal im Ganzen durchrechnen (Konzept v199). Alle Preise aus dem Konzept, Annahmen stehen dabei.
+# Probe A6: Geld einmal im Ganzen durchrechnen (Konzept v200, P162). Alle Preise aus dem Konzept, Annahmen stehen dabei.
 J=[1963,1970,1980,1990,2000,2010,2020]
 FLUG=dict(zip(J,[1,.8,.4,.35,.28,.2,.15])); LUFT=dict(zip(J,[8,6.4,3.2,2.8,2.2,1.6,1.2]))
 MAT=dict(zip(J,[125,119,106,94,88,81,75])); MED=dict(zip(J,[20,19,18,17,17,17,17])); O2=dict(zip(J,[100,90,80,72,68,65,65]))
@@ -22,7 +22,7 @@ def gross(km,j,hp_zahlt=True):
     # Everest, 12 Kletterer, 20 Hochträger: Summen aus dem Konzept 1963 (44.000/52.000/4.000/23.000), Reise und Vorräte mit den Werten nach Jahr
     reise=12*2*flug(km,j); fr=max(0,(44000-12*2*flug(6600,1963)))/8*LUFT[j]
     vor=23000*(MAT[j]/125*.7+.3*O2[j]/100)
-    return reise,fr,52000,4000,vor,permit('E',j,32 if hp_zahlt else 12)
+    return reise,fr,52000,4000,vor,permit('E',j,17 if hp_zahlt else 12)  # 4 Hochträger zählen wie 1 Kletterer (P162)
 if __name__=='__main__':
     print('Kosten je Kopf, 7.000er Nepal, 4 Leute'); ORT={'München':6600,'Denver':12500,'Tokio':5200,'Buenos Aires':16500,'Delhi':800,'Kathmandu':0}
     print('%-14s'%'',*['%7d'%j for j in J])
@@ -30,7 +30,7 @@ if __name__=='__main__':
     print('%-14s'%'München Bus',*['%7d'%klein(6600,j,True) for j in J[:2]])
     print('Alpin 8.000er',*['%7d'%klein(6600,j,False,'8') for j in J])
     print('Everest Belagerung ab München, gesamt'); 
-    for hz in (True,False): print('Hochträger zahlen Genehmigung' if hz else 'ohne Hochträger            ',*['%7d'%sum(gross(6600,j,hz)) for j in J])
+    for hz in (True,False): print('Hochträger zahlen ein Viertel ' if hz else 'ohne Hochträger            ',*['%7d'%sum(gross(6600,j,hz)) for j in J])
     print(' Genehmigung davon',*['%7d'%gross(6600,j)[-1] for j in J])
     # Berufe in Deutschland: Jahreslohn, Monate Arbeit, Lohn weg je Monat Tour
     B={'Teilzeit 11 Tage':(300,12),'Hilfsarbeit':(600,12),'Lehrer':(900,12),'Kameramann':(1000,12),'Ingenieur':(1200,12),'Arzt':(2000,12),'Anwalt':(2250,12),
