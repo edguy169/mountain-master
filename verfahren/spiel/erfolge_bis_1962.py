@@ -25,9 +25,9 @@ E=[
 ('Tre Cime di Lavaredo','Cima Grande North Face',1953,WH,{'Vittorio Bernaschi':V,'Carlo Moreschi':V},1,'Zweite Begehung im Winter, Erste war 1938'),
 ('Aiguille du Dru','Southwest Pillar',1955,NR,{'Vittorio Bernaschi':V},1,'Allein, sechs Tage. Weltgrenze allein (P127)'),
 ("Grand Pilier d'Angle",'Bonatti',1957,NR,{'Vittorio Bernaschi':V},1,''),
-("Grand Pilier d'Angle",None,1962,NR,{'Vittorio Bernaschi':V},1,'Nordwand, Route fehlt im Spiel'),
+("Grand Pilier d'Angle",'Zappelli',1962,NR,{'Vittorio Bernaschi':V},1,'Nordwand'),
 ('Mont Blanc','Route Major',1959,AL,{'Vittorio Bernaschi':V},0,''),
-('Mont Blanc',None,1959,NR,{'Vittorio Bernaschi':V},1,'Roter Brouillardpfeiler, Route fehlt im Spiel'),
+('Mont Blanc','Red Pillar',1959,NR,{'Vittorio Bernaschi':V},1,'Roter Brouillardpfeiler'),
 ('Petites Jorasses','East Face',1962,NR,{'Vittorio Bernaschi':V,'Pierre Mazelin':V},1,''),
 ('Grandes Jorasses','Walker',1949,WH,{'Vittorio Bernaschi':V},1,'Vierte Begehung etwa'),
 ('Monte Sarmiento','South Ridge',1956,EB,{'Carlo Moreschi':C},0,'Rolle prüfen'),
@@ -35,18 +35,18 @@ E=[
 ('Skil Brum','First',1957,EB,{'Matthias Schober':V},1,'Zu zweit im Alpinstil'),
 ('Chogolisa I',None,1957,HP,{'Konrad Dürnberger':V},1,'Umkehr auf rund 7.300 m im Sturm'),
 ('Dhaulagiri I','Northeast Ridge Normal',1960,EB,{'Konrad Dürnberger':T,'Michel Vaudrin':T},1,'Ohne Sauerstoff. Vaudrin im zweiten Gipfelteam'),
-('Königspitze',None,1956,NR,{'Konrad Dürnberger':V},1,'Nordwand direkt über die Gipfelwechte, Route fehlt im Spiel'),
+('Königspitze','Direct',1956,NR,{'Konrad Dürnberger':V},1,'Nordwand direkt über die Gipfelwechte'),
 ('Eiger','Heckmair',1958,WH,{'Konrad Dürnberger':V},1,''),
 ('Grandes Jorasses','Walker',1958,WH,{'Konrad Dürnberger':V},1,''),
 ('Matterhorn','Schmid',1956,WH,{'Konrad Dürnberger':V},0,'Jahr prüfen'),
 ('Nanga Parbat','Rakhiot',1953,EB,{'Karl Hellerkamm':LU},1,''),
 ('Nanga Parbat','Kinshofer',1962,NR,{'Karl Hellerkamm':LU,'Anton Kirchmair':C,'Andreas Mairhofer':T},1,'Auch erste Wiederholung des Gipfels'),
 ('Eiger','Heckmair',1961,WI,{'Toni Hieber':V,'Anton Kirchmair':V,'Andreas Mairhofer':V,'Walter Almreiter':V},1,''),
-('Tre Cime di Lavaredo',None,1958,DI,{'Dietrich Hauser':V,'Lothar Brandner':V,'Jürgen Lehner':V},1,'Große Zinne. In den alten Daten steht sie fälschlich an der Westlichen Zinne'),
+('Tre Cime di Lavaredo','Hasse-Brandler',1958,DI,{'Dietrich Hauser':V,'Lothar Brandner':V,'Jürgen Lehner':V},1,'Große Zinne'),
 ('Aiguille du Dru','Magnone',1957,WI,{'Rémi Desforges':V},1,''),
 ('Olan',None,1956,NR,{'Rémi Desforges':V},1,'Nordwestwand direkt, Berg fehlt im Spiel'),
-('Grandes Jorasses',None,1958,NR,{'Rémi Desforges':V},1,'Pointe Marguerite, Route fehlt im Spiel'),
-('Tre Cime di Lavaredo',None,1959,NR,{'Rémi Desforges':V,'Pierre Mazelin':V},1,'Westliche Zinne Nordwand, Couzy, Route fehlt im Spiel'),
+('Grandes Jorasses','Couzy–Desmaison',1958,NR,{'Rémi Desforges':V},1,'Pointe Marguerite'),
+('Tre Cime di Lavaredo','Couzy',1959,NR,{'Rémi Desforges':V,'Pierre Mazelin':V},1,'Westliche Zinne Nordwand, Couzy'),
 ('Mont Blanc','Frêney',1961,NR,{'Donald Whittam':V,'Christopher Bonner':V,'Ian Clowes':V},1,''),
 ('Mont Blanc','Frêney',1961,W1,{'Rémi Desforges':V},1,'Am selben Tag hinter den Ersten'),
 ('Jannu','First',1962,EB,{'Lucien Terral':LO,'Rémi Desforges':T,'Robert Paradis':T},1,''),
@@ -57,8 +57,8 @@ E=[
 ('Fitz Roy','French',1952,EB,{'Lucien Terral':C},1,''),
 ('Huantsán',None,1952,EB,{'Lucien Terral':C},1,'Berg fehlt im Spiel'),
 ('Taulliraju','Terray',1956,EB,{'Lucien Terral':LO},1,''),
-('Chacraraju',None,1956,EB,{'Lucien Terral':LO},1,'Westgipfel. Der Berg gilt im Spiel fälschlich als offen'),
-('Chacraraju',None,1962,EB,{'Lucien Terral':LO},1,'Ostgipfel'),
+('Chacraraju','West Peak',1956,EB,{'Lucien Terral':LO},1,'Westgipfel'),
+('Chacraraju','East Peak',1962,EB,{'Lucien Terral':LO},1,'Ostgipfel'),
 ('Eiger','Heckmair',1947,W1,{'Lucien Terral':V},1,''),
 ('Grandes Jorasses','Walker',1946,WH,{'Lucien Terral':V},1,'Vierte Begehung'),
 ('Piz Badile','Cassin',1949,WH,{'Lucien Terral':V},1,''),
@@ -69,12 +69,12 @@ E=[
 ('Tre Cime di Lavaredo','Cima Grande North Face',1949,WH,{'Étienne Roubier':V},1,''),
 ('Eiger','Heckmair',1952,WH,{'Étienne Roubier':V},1,''),
 ('Sechs große Nordwände der Alpen',None,1952,SA,{'Étienne Roubier':V},1,'Als Erster alle sechs, damit auch die drei großen'),
-('Aiguille du Midi',None,1956,NR,{'Étienne Roubier':V},1,'Südwand, Route fehlt im Spiel'),
+('Aiguille du Midi','Rébuffat–Baquet',1956,NR,{'Étienne Roubier':V},1,'Südwand'),
 ('Aconcagua','South Face',1954,NR,{'Robert Paradis':T},1,''),
 ('Muztagh Tower','French',1956,NR,{'Robert Paradis':T},1,'Auch erste Wiederholung des Gipfels'),
 ('Mont Blanc','Frêney',1961,HP,{'Vittorio Bernaschi':V,'Pierre Mazelin':V},1,'Vier Tote beim Rückzug im Sturm'),
 ('Monte Civetta','Solleder',1952,AL,{'Carlo Mestrani':V},1,''),
-('Marmolada',None,1953,AL,{'Carlo Mestrani':V},1,'Soldà an der Südwestwand, Route fehlt im Spiel'),
+('Marmolada','Soldà',1953,AL,{'Carlo Mestrani':V},1,'Soldà an der Südwestwand'),
 ('Crozzon di Brenta','Via delle Guide',1953,AL,{'Carlo Mestrani':V},0,'1956 auch allein im Abstieg. Ob es die erste Alleinbegehung war, prüfen'),
 ('Matterhorn','Lion',1954,WI,{'Carlo Mestrani':V},0,'Allein. Jahr und ob wirklich die Erste prüfen'),
 ('Cerro Torre',None,1959,HP,{'Carlo Mestrani':V},1,'Behauptete Besteigung, nie bewiesen. Im Spiel ist der Gipfel offen'),
@@ -104,10 +104,10 @@ E=[
 ('Mount Edith Cavell','North Face',1961,NR,{'Yves Chardon':V,'Frederick Beckett':V},1,''),
 ('Castleton Tower','Kor',1961,EB,{'Layton Kerr':V},1,''),
 ('The Titan','Finger',1962,EB,{'Layton Kerr':V},1,''),
-('Longs Peak',None,1962,NR,{'Layton Kerr':V},1,'Zweite Route am Diamond, fehlt im Spiel'),
+('Longs Peak','Yellow',1962,NR,{'Layton Kerr':V},1,'Zweite Route am Diamond'),
 ('Painted Wall','Northern',1962,NR,{'Layton Kerr':V},0,'Prüfen'),
 ('Longs Peak','D1',1960,NR,{'Robert Kamper':V,'David Rerick':V},1,''),
-('The Thimble',None,1961,NR,{'John Gale':V},1,'Boulder ohne Seil, fehlt im Spiel'),
+('The Thimble',None,1961,NR,{'John Gale':V},1,'Boulder ohne Seil'),
 ('Stawamus Chief','Grand Wall',1961,NR,{'Edward Colton':V,'James Bramwell':V},1,''),
 ('Bugaboo Spire','Cooper',1960,NR,{'Edward Colton':V},1,''),
 ('Forbidden Peak','West Ridge',1940,EB,{'Frederick Beckett':V},1,'Alte Daten sagen 1946'),
@@ -158,6 +158,16 @@ E=[
 ('Grandes Jorasses','Croz',1935,W1,{'Louise Borel':V},1,'Auch erste Frau in der Nordwand'),
 ('Aiguille du Dru','Allain',1936,W1,{'Louise Borel':V},1,'Auch erste Frau in der Nordwand. Quellen sagen 1935 oder 1936'),
 ('Grandes Jorasses','Walker',1952,WH,{'Louise Borel':V},1,'Erste Frau am Walkerpfeiler'),
+('Middle Cathedral Rock','East Buttress',1955,NR,{'Warren Hardwick':V},1,''),
+('Middle Cathedral Rock','North Face',1959,NR,{'Charles Prentice':V,'Robert Kamper':V},1,''),
+('Middle Cathedral Rock','Direct North',1962,NR,{'Yves Chardon':V},1,''),
+('Mount Conness','Harding',1959,NR,{'Warren Hardwick':V},1,''),
+('Mount Sir Donald','Beckey-Chouinard',1961,NR,{'Frederick Beckett':V,'Yves Chardon':V},1,''),
+('Early Winters Spires','South Arête',1942,NR,{'Frederick Beckett':V},1,''),
+('Kirchlispitzen','Niedermann',1957,NR,{'Toni Hieber':V},0,'Name der Route nennt ihn, Jahr prüfen'),
+('Crozzon di Brenta','Asteverschneidung',1959,NR,{'Armando Astori':V},1,''),
+('Ben Nevis','Point Five',1959,NR,{'Ian Clowes':V},1,'Erste Begehung nach mehreren Tagen Belagerung'),
+('Tahquitz Rock','Whodunit',1957,NR,{'Joseph Fitch':V,'Roy Robson':V},0,'Prüfen'),
 ]
 # besondere Rekorde, die Leute ohne Figur im Spiel haben
 H=[
@@ -175,13 +185,13 @@ for b,r,j,rek,wer,s,n in E:
     k=None;rid=None;name=None
     if r:k,x=finde(b,r);rid,name=x['id'],x['name']
     ziel.append(dict(berg=b,ziel_id=k,route_id=rid,route=name,jahr=j,rekord=rek,wer=wer,sicher=bool(s),notiz=n))
-GELESEN={('Renato Caselli',j) for j in(1934,1935,1937,1938,1939,1961)}|{('Vittorio Bernaschi',1953),('Vittorio Bernaschi',1955),('Vittorio Bernaschi',1958),('Carlo Moreschi',1953),('Claude Barret',1961),('Claude Barret',1962),('Carlo Mestrani',1952),('Carlo Mestrani',1953),('Mikheil Kheradze',1956),('Mikheil Kheradze',1957),('George Browning',1955),('George Browning',1956),('Louise Borel',1935),('Louise Borel',1936),('Louise Borel',1952),('Xu Zhen',1956),('Xu Zhen',1960),('Wang Fusheng',1960),('Aleš Kranjc',1960),('Dougal Heston',1961)}|{('Lucien Terral',j) for j in(1952,1954,1955,1956,1962)}
+GELESEN={('Warren Hardwick',1955),('Warren Hardwick',1959),('Charles Prentice',1959),('Robert Kamper',1959),('Yves Chardon',1962)}|{('Renato Caselli',j) for j in(1934,1935,1937,1938,1939,1961)}|{('Vittorio Bernaschi',1953),('Vittorio Bernaschi',1955),('Vittorio Bernaschi',1958),('Carlo Moreschi',1953),('Claude Barret',1961),('Claude Barret',1962),('Carlo Mestrani',1952),('Carlo Mestrani',1953),('Mikheil Kheradze',1956),('Mikheil Kheradze',1957),('George Browning',1955),('George Browning',1956),('Louise Borel',1935),('Louise Borel',1936),('Louise Borel',1952),('Xu Zhen',1956),('Xu Zhen',1960),('Wang Fusheng',1960),('Aleš Kranjc',1960),('Dougal Heston',1961)}|{('Lucien Terral',j) for j in(1952,1954,1955,1956,1962)}
 for e in ziel:e['stand']='Unsicher' if not e['sicher'] else ('Nachgelesen' if all((f,e['jahr']) in GELESEN for f in e['wer']) else 'Aus bekannten Lebensläufen');del e['sicher']
 if __name__=='__main__':
     c=collections.Counter(f for e in ziel for f in e['wer']);print(len(ziel),'Leistungen',len(c),'Leute')
     print('ohne Eintrag:',[n for n,x in N.items() if x['entry_year']==1963 and n not in c])
     print(c.most_common(12));print('zu prüfen',sum(e['stand']=='Unsicher' for e in ziel));print('fehlt im Spiel',sum(e['route_id'] is None for e in ziel))
     for e in ziel:
-        if e['route_id'] and e['rekord'] in(EB,NR):
+        if e['route_id'] and e['rekord'] in(EB,NR,DI):
             y=next(x for x in R[e['ziel_id']] if x['id']==e['route_id']).get('first_success_year')
             if y and int(float(y))!=e['jahr']:print('Jahr alt',y,'echt',e['jahr'],e['berg'],e['route'])

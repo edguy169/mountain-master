@@ -210,15 +210,15 @@
   },
   {
    "berg": "Grand Pilier d'Angle",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE",
+   "route_id": "ROUTE_GRAND_PILIER_D_ANGLE_NORTH_FACE_BONATTIZAPPELLI",
+   "route": "North Face – Bonatti–Zappelli",
    "jahr": 1962,
    "rekord": "Neue Route",
    "wer": {
     "Vittorio Bernaschi": "Voll (Freunde)"
    },
-   "notiz": "Nordwand, Route fehlt im Spiel",
+   "notiz": "Nordwand",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -236,15 +236,15 @@
   },
   {
    "berg": "Mont Blanc",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
+   "route_id": "ROUTE_MONT_BLANC_RED_PILLAR_OF_BROUILLARD_BONATTIOGGIONI",
+   "route": "Red Pillar of Brouillard – Bonatti–Oggioni",
    "jahr": 1959,
    "rekord": "Neue Route",
    "wer": {
     "Vittorio Bernaschi": "Voll (Freunde)"
    },
-   "notiz": "Roter Brouillardpfeiler, Route fehlt im Spiel",
+   "notiz": "Roter Brouillardpfeiler",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -343,15 +343,15 @@
   },
   {
    "berg": "Königspitze",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE",
+   "route_id": "ROUTE_KONIGSPITZE_NORTH_FACE_DIRECT_DIEMBERGER_ROUTE",
+   "route": "North Face Direct – Diemberger Route",
    "jahr": 1956,
    "rekord": "Neue Route",
    "wer": {
     "Konrad Dürnberger": "Voll (Freunde)"
    },
-   "notiz": "Nordwand direkt über die Gipfelwechte, Route fehlt im Spiel",
+   "notiz": "Nordwand direkt über die Gipfelwechte",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -439,9 +439,9 @@
   },
   {
    "berg": "Tre Cime di Lavaredo",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER",
+   "route": "Cima Grande – Direttissima Hasse-Brandler",
    "jahr": 1958,
    "rekord": "Direttissima",
    "wer": {
@@ -449,7 +449,7 @@
     "Lothar Brandner": "Voll (Freunde)",
     "Jürgen Lehner": "Voll (Freunde)"
    },
-   "notiz": "Große Zinne. In den alten Daten steht sie fälschlich an der Westlichen Zinne",
+   "notiz": "Große Zinne",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -480,29 +480,29 @@
   },
   {
    "berg": "Grandes Jorasses",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_POINTE_MARGUERITE_NORTH_FACE_COUZYDESMAISON",
+   "route": "Pointe Marguerite North Face – Couzy–Desmaison",
    "jahr": 1958,
    "rekord": "Neue Route",
    "wer": {
     "Rémi Desforges": "Voll (Freunde)"
    },
-   "notiz": "Pointe Marguerite, Route fehlt im Spiel",
+   "notiz": "Pointe Marguerite",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
    "berg": "Tre Cime di Lavaredo",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_COUZY_ROUTE",
+   "route": "Cima Ovest – Couzy Route",
    "jahr": 1959,
    "rekord": "Neue Route",
    "wer": {
     "Rémi Desforges": "Voll (Freunde)",
     "Pierre Mazelin": "Voll (Freunde)"
    },
-   "notiz": "Westliche Zinne Nordwand, Couzy, Route fehlt im Spiel",
+   "notiz": "Westliche Zinne Nordwand, Couzy",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -642,22 +642,22 @@
   },
   {
    "berg": "Chacraraju",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU",
+   "route_id": "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE",
+   "route": "West Peak – Northeast Face / First-Ascent Route",
    "jahr": 1956,
    "rekord": "Erstbesteigung",
    "wer": {
     "Lucien Terral": "Leiter und oben"
    },
-   "notiz": "Westgipfel. Der Berg gilt im Spiel fälschlich als offen",
+   "notiz": "Westgipfel",
    "stand": "Nachgelesen"
   },
   {
    "berg": "Chacraraju",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU",
+   "route_id": "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "East Peak – Northeast Ridge / First-Ascent Route",
    "jahr": 1962,
    "rekord": "Erstbesteigung",
    "wer": {
@@ -798,15 +798,15 @@
   },
   {
    "berg": "Aiguille du Midi",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI",
+   "route_id": "ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_REBUFFATBAQUET",
+   "route": "South Face – Rébuffat–Baquet",
    "jahr": 1956,
    "rekord": "Neue Route",
    "wer": {
     "Étienne Roubier": "Voll (Freunde)"
    },
-   "notiz": "Südwand, Route fehlt im Spiel",
+   "notiz": "Südwand",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -864,15 +864,15 @@
   },
   {
    "berg": "Marmolada",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_ALPS_DOLOMITES_MARMOLADA",
+   "route_id": "ROUTE_MARMOLADA_SOUTHWEST_FACE_SOLDA_ROUTE",
+   "route": "Southwest Face – Soldà Route",
    "jahr": 1953,
    "rekord": "Erste allein",
    "wer": {
     "Carlo Mestrani": "Voll (Freunde)"
    },
-   "notiz": "Soldà an der Südwestwand, Route fehlt im Spiel",
+   "notiz": "Soldà an der Südwestwand",
    "stand": "Nachgelesen"
   },
   {
@@ -1187,7 +1187,7 @@
     "Yves Chardon": "Voll (Freunde)"
    },
    "notiz": "",
-   "stand": "Aus bekannten Lebensläufen"
+   "stand": "Nachgelesen"
   },
   {
    "berg": "Aiguille du Dru",
@@ -1274,15 +1274,15 @@
   },
   {
    "berg": "Longs Peak",
-   "ziel_id": null,
-   "route_id": null,
-   "route": null,
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK",
+   "route_id": "ROUTE_LONGS_PEAK_THE_DIAMOND_YELLOW_WALL",
+   "route": "The Diamond – Yellow Wall",
    "jahr": 1962,
    "rekord": "Neue Route",
    "wer": {
     "Layton Kerr": "Voll (Freunde)"
    },
-   "notiz": "Zweite Route am Diamond, fehlt im Spiel",
+   "notiz": "Zweite Route am Diamond",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -1322,7 +1322,7 @@
    "wer": {
     "John Gale": "Voll (Freunde)"
    },
-   "notiz": "Boulder ohne Seil, fehlt im Spiel",
+   "notiz": "Boulder ohne Seil",
    "stand": "Aus bekannten Lebensläufen"
   },
   {
@@ -1988,6 +1988,139 @@
    },
    "notiz": "Erste Frau am Walkerpfeiler",
    "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK",
+   "route_id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS",
+   "route": "East Buttress",
+   "jahr": 1955,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK",
+   "route_id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_NORTH_FACE",
+   "route": "North Face",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Charles Prentice": "Voll (Freunde)",
+    "Robert Kamper": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK",
+   "route_id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_DIRECT_NORTH_BUTTRESS",
+   "route": "Direct North Buttress",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Yves Chardon": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Mount Conness",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS",
+   "route_id": "ROUTE_MOUNT_CONNESS_HARDING_ROUTE_SOUTHWEST_FACE",
+   "route": "Harding Route / Southwest Face",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Mount Sir Donald",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SELKIRK_MOUNTAINS_MOUNT_SIR_DONALD",
+   "route_id": "ROUTE_MOUNT_SIR_DONALD_NORTH_FACE_BECKEY_CHOUINARD",
+   "route": "North Face – Beckey-Chouinard",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)",
+    "Yves Chardon": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Early Winters Spires",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES",
+   "route_id": "ROUTE_EARLY_WINTERS_SPIRES_SOUTH_SPIRE_SOUTH_ARETE",
+   "route": "South Spire South Arête",
+   "jahr": 1942,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Kirchlispitzen",
+   "ziel_id": "OBJ_ALPS_RATIKON_KIRCHLISPITZEN",
+   "route_id": "ROUTE_KIRCHLISPITZEN_SOUTH_FACE_NIEDERMANNHIEBELER",
+   "route": "South Face – Niedermann–Hiebeler",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Toni Hieber": "Voll (Freunde)"
+   },
+   "notiz": "Name der Route nennt ihn, Jahr prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Crozzon di Brenta",
+   "ziel_id": "OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA",
+   "route_id": "ROUTE_CROZZON_DI_BRENTA_ASTEVERSCHNEIDUNG_NNE_DIHEDRAL",
+   "route": "Asteverschneidung / NNE Dihedral",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Armando Astori": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Ben Nevis",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS",
+   "route_id": "ROUTE_BEN_NEVIS_POINT_FIVE_GULLY",
+   "route": "Point Five Gully",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Ian Clowes": "Voll (Freunde)"
+   },
+   "notiz": "Erste Begehung nach mehreren Tagen Belagerung",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tahquitz Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK",
+   "route_id": "ROUTE_TAHQUITZ_ROCK_WHODUNIT",
+   "route": "Whodunit",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Joseph Fitch": "Voll (Freunde)",
+    "Roy Robson": "Voll (Freunde)"
+   },
+   "notiz": "Prüfen",
+   "stand": "Unsicher"
   }
  ],
  "andere_rekorde": [
@@ -2116,7 +2249,7 @@
   {
    "berg": "Mount Everest",
    "route": "Westgrat / Hornbein Couloir",
-   "fehler": "Gilt als begangen, war aber erst im Mai 1963",
+   "fehler": "Galt als begangen, war aber erst im Mai 1963",
    "richtig": "Beim Start offen"
   },
   {
@@ -2168,34 +2301,184 @@
    "richtig": "Beim Start offen, Monat prüfen"
   },
   {
-   "berg": "Chacraraju",
-   "route": "Berg",
-   "fehler": "Gilt als unbestiegen",
-   "richtig": "Westgipfel 1956 und Ostgipfel 1962 durch Lucien Terral eintragen"
-  },
-  {
-   "berg": "Alpamayo",
-   "route": "Berg",
-   "fehler": "Gilt als unbestiegen",
-   "richtig": "Seit 20. Juni 1957 bestiegen, Grat prüfen, Quellen nennen Nord und Süd"
-  },
-  {
    "berg": "Tre Cime di Lavaredo",
-   "route": "Cima Ovest, Hasse-Brandler",
-   "fehler": "Steht an der falschen Zinne",
-   "richtig": "Gehört an die Große Zinne, Direttissima 1958"
+   "route": "Hasse-Brandler",
+   "fehler": "Stand an der Westlichen Zinne",
+   "richtig": "Gehört an die Große Zinne"
   },
   {
    "berg": "Aguja Poincenot",
    "route": "Berg",
    "fehler": "Steht zweimal in der Liste, auch als Cerro Poincenot",
-   "richtig": "Einen davon streichen"
+   "richtig": "Noch offen, einen davon streichen"
   },
   {
    "berg": "Great White Throne, Cerro Bonete Chico, Angels Landing",
    "route": "Berg",
    "fehler": "Gelten als unbestiegen, das ist zweifelhaft",
-   "richtig": "Prüfen"
+   "richtig": "Noch offen, prüfen"
+  },
+  {
+   "berg": "Machapuchare",
+   "route": "1957",
+   "fehler": "Galt als bestiegen, Umkehr war kurz unter dem Gipfel",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Dhaulagiri III",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1973",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Dhaulagiri V",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1975",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Dhaulagiri VI",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1970",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Gurja Himal",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1969",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Gangapurna",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1965",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Hiunchuli",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1971",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Taboche",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1974",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Lamjung Himal",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1974",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Lapche Kang I",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1987",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Salasungo",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1979",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Pabil",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1978",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Ganesh II",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1979",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Dorje Lakpa",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1981",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Sickle Moon Peak",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1975",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Kula Kangri",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1986",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Baudha",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1970",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Chacraraju",
+   "route": "West- und Ostgipfel",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Alpamayo",
+   "route": "Erstbesteigung 1957",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Königspitze",
+   "route": "Nordwand direkt",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "route": "Pointe Marguerite",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Aiguille du Midi",
+   "route": "Südwand",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Longs Peak",
+   "route": "Yellow Wall",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Marmolada",
+   "route": "Soldà",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Mont Blanc",
+   "route": "Roter Brouillardpfeiler",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Grand Pilier d'Angle",
+   "route": "Nordwand",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "route": "Couzy an der Westlichen Zinne",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
   },
   {
    "berg": "Petites Jorasses",
@@ -2250,6 +2533,30 @@
    "route": "Northeast Face (First-Ascent Route)",
    "fehler": "Falsches Jahr 1963",
    "richtig": "Richtig ist 1961"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "route": "East Buttress",
+   "fehler": "Falsches Jahr 1954",
+   "richtig": "Richtig ist 1955"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "route": "Direct North Buttress",
+   "fehler": "Falsches Jahr 1961",
+   "richtig": "Richtig ist 1962"
+  },
+  {
+   "berg": "Mount Conness",
+   "route": "Harding Route / Southwest Face",
+   "fehler": "Falsches Jahr 1961",
+   "richtig": "Richtig ist 1959"
+  },
+  {
+   "berg": "Ben Nevis",
+   "route": "Point Five Gully",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1959"
   }
  ]
 }

@@ -1844,7 +1844,7 @@
 "name": "Southeast Ridge",
 "route_family": "RIDGE",
 "route_country": "USA",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://publications.americanalpineclub.org/articles/12198708100/Foraker-Denalis-Neglected-Wife",
@@ -1917,7 +1917,8 @@
 "eis": 6,
 "markant": false
 }
-]
+],
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_MOUNT_FORAKER_FRENCH_RIDGE",
@@ -8947,6 +8948,20 @@
 "source_notes_from_mountain_master": "Wikipedia Marmolada; Dolomites",
 "notes": "ALPS_POST_PHASE3_REBALANCE_2026-09-05. Cluster: Dolomites. Face/sector: Marmolada south face. Grade/context: ~5.10b; major south-face line. Chronology: First ascent/opening year 1982 verified in cited route list/source. Duplicate audit: PASS; nearest existing route: South Face – Bruderliebe (similarity 0.4211). Curation: Independent major Marmolada south-face first ascent from the Mariacher/Schiestl free-climbing development; long-wall/historical merit justifies the slot even where the nominal rock grade is below later elite standards. Research-master route row only; runtime technical section authoring remains deferred. No shared/access/traverse/camp topology was inferred.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_MARMOLADA_SOUTHWEST_FACE_SOLDA_ROUTE",
+"name": "Southwest Face – Soldà Route",
+"route_family": "MIXED_GENERAL",
+"route_country": "Italy",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1936.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "A",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA": [
@@ -11246,7 +11261,7 @@
 },
 {
 "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER",
-"name": "Cima Ovest – Hasse-Brandler",
+"name": "Cima Grande – Direttissima Hasse-Brandler",
 "route_family": "FACE_WALL",
 "route_country": "Italy",
 "route_status_1963": "EXISTING_BY_1963",
@@ -11352,7 +11367,8 @@
 "eis": 0,
 "markant": false
 }
-]
+],
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_SPIGOLO_DEGLI_SCOIATTOLI",
@@ -11781,6 +11797,20 @@
 "source_notes_from_mountain_master": "Wikipedia Tre Cime di Lavaredo",
 "notes": "ALPS_POST_PHASE3_REBALANCE_2026-09-05. Cluster: Dolomites. Face/sector: Tre Cime north faces. Grade/context: 8a+. Chronology: First ascent/opening year 2014 verified in cited route list/source. Duplicate audit: PASS; nearest existing route: Cima Grande – Dülfer Route (similarity 0.4). Curation: Independent hard/elite Tre Cime north-face line; retained after removal of the earlier density cap. Exact subpeak is not inferred where the consolidated source list does not state it in text. Research-master route row only; runtime technical section authoring remains deferred. No shared/access/traverse/camp topology was inferred.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_COUZY_ROUTE",
+"name": "Cima Ovest – Couzy Route",
+"route_family": "MIXED_GENERAL",
+"route_country": "Italy",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1959.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "A",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ALPS_HOHE_TAUERN_GROSSGLOCKNER": [
@@ -17302,6 +17332,20 @@
 "source_notes_from_mountain_master": "Wikipedia: Mont Blanc massif; Massif du Mont-Blanc; Aiguilles de Chamonix; Les 100 plus belles courses; relevant individual peak pages",
 "notes": "ALPS_POST_PHASE3_REBALANCE_2026-09-05. Cluster: Mont Blanc Massif. Face/sector: North Face. Grade/context: ED WI4 6b A2. Chronology: First ascent/opening year 1992 verified in cited route list/source. Duplicate audit: PASS; nearest existing route: North Face – Directissime Pointe Walker (similarity 0.4583). Curation: Independent post-1963 major-wall line retained for advanced/pro/elite future-content density at a historically exceptional hub. Research-master route row only; runtime technical section authoring remains deferred. No shared/access/traverse/camp topology was inferred.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_GRANDES_JORASSES_POINTE_MARGUERITE_NORTH_FACE_COUZYDESMAISON",
+"name": "Pointe Marguerite North Face – Couzy–Desmaison",
+"route_family": "MIXED_GENERAL",
+"route_country": "France; Italy",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1958.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "A",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC": [
@@ -19165,6 +19209,20 @@
 "source_notes_from_mountain_master": "Wikipedia: Mont Blanc massif; Massif du Mont-Blanc; Aiguilles de Chamonix; Les 100 plus belles courses; relevant individual peak pages",
 "notes": "ALPS_POST_PHASE3_REBALANCE_2026-09-05. Cluster: Mont Blanc Massif. Face/sector: South Face. Grade/context: ED 6b. Chronology: First ascent/opening year 1995 verified in cited route list/source. Duplicate audit: PASS; nearest existing route: Central Pillar of Frêney (similarity 0.4865). Curation: Independent post-1963 major-wall line retained for advanced/pro/elite future-content density at a historically exceptional hub. Research-master route row only; runtime technical section authoring remains deferred. No shared/access/traverse/camp topology was inferred.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_MONT_BLANC_RED_PILLAR_OF_BROUILLARD_BONATTIOGGIONI",
+"name": "Red Pillar of Brouillard – Bonatti–Oggioni",
+"route_family": "MIXED_GENERAL",
+"route_country": "France; Italy",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1959.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "A",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN": [
@@ -22716,6 +22774,20 @@
 "markant": false
 }
 ]
+},
+{
+"id": "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE",
+"name": "1957 First-Ascent Route",
+"route_family": "MIXED_GENERAL",
+"route_country": "Peru",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1957.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "A",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ANDES_CORDILLERA_BLANCA_HUASCARAN_SUR": [
@@ -38082,7 +38154,7 @@
 "name": "West Ridge / Hornbein Couloir",
 "route_family": "COULOIR_GULLY",
 "route_country": "Nepal; China",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://publications.americanalpineclub.org/articles/12198818300/First-Ascents-of-Routes-on-Mount-Everest-1963-1987",
@@ -38141,7 +38213,8 @@
 "eis": 3,
 "markant": false
 }
-]
+],
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_MOUNT_EVEREST_SOUTHWEST_FACE",
@@ -62358,7 +62431,7 @@
 "name": "Bonington-Whillans Route",
 "route_family": "ROUTE",
 "route_country": "Chile",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://www.andeshandbook.org/montanismo/cerro/279/del_paine_central",
@@ -62453,7 +62526,8 @@
 "eis": 0,
 "markant": false
 }
-]
+],
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_TORRE_CENTRAL_DEL_PAINE_SOUTH_AFRICAN_ROUTE",
@@ -63033,7 +63107,7 @@
 "name": "Aste Route",
 "route_family": "ROUTE",
 "route_country": "Chile",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://www.andeshandbook.org/montanismo/cerro/278/del_paine_sur",
@@ -63128,7 +63202,8 @@
 "eis": 0,
 "markant": false
 }
-]
+],
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_TORRE_SUR_DEL_PAINE_HOTH_ROUTE",
@@ -72380,7 +72455,7 @@
 "name": "South Face – American Direct / Voie Américaine",
 "route_family": "FACE_WALL",
 "route_country": "France",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "LOW_MEDIUM",
 "source_url_primary": "https://www.summitpost.org/aiguille-du-fou/150997",
@@ -72388,7 +72463,8 @@
 "route_priority": "B",
 "source_notes_from_mountain_master": "Wikipedia: Mont Blanc massif; Massif du Mont-Blanc; Aiguilles de Chamonix; Les 100 plus belles courses; relevant individual peak pages",
 "notes": "1R-B Alps: independent route existence/name researched. Grades, exact geometry and detailed route-segment data remain implementation-layer work. | RESEARCH FINAL CLOSURE 2026-09-06: stale pending/orphan marker normalized after completed scope/FK closure.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_AIGUILLE_DU_FOU_FOU_BLAITI_RE_TRAVERSE",
@@ -73257,6 +73333,20 @@
 "source_notes_from_mountain_master": "Wikipedia: Mont Blanc massif; Massif du Mont-Blanc; Aiguilles de Chamonix; Les 100 plus belles courses; relevant individual peak pages",
 "notes": "ALPS_POST_PHASE3_REBALANCE_2026-09-05. Cluster: Mont Blanc Massif. Face/sector: North Face. Grade/context: TD+ WI6 X. Chronology: First ascent/opening year 1988 verified in cited route list/source. Duplicate audit: PASS; nearest existing route: North Face – Traces de Serpent (similarity 0.4). Curation: Independent post-1963 major-wall line retained for advanced/pro/elite future-content density at a historically exceptional hub. Research-master route row only; runtime technical section authoring remains deferred. No shared/access/traverse/camp topology was inferred.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_REBUFFATBAQUET",
+"name": "South Face – Rébuffat–Baquet",
+"route_family": "MIXED_GENERAL",
+"route_country": "France",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1956.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "B",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE": [
@@ -73319,6 +73409,20 @@
 "source_notes_from_mountain_master": "Wikipedia: Mont Blanc massif; Massif du Mont-Blanc; Aiguilles de Chamonix; Les 100 plus belles courses; relevant individual peak pages",
 "notes": "1R-B Alps: independent route existence/name researched. Grades, exact geometry and detailed route-segment data remain implementation-layer work. | RESEARCH FINAL CLOSURE 2026-09-06: stale pending/orphan marker normalized after completed scope/FK closure.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_GRAND_PILIER_D_ANGLE_NORTH_FACE_BONATTIZAPPELLI",
+"name": "North Face – Bonatti–Zappelli",
+"route_family": "MIXED_GENERAL",
+"route_country": "Italy",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1962.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "B",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLES_DU_DIABLE": [
@@ -73446,6 +73550,20 @@
 "source_notes_from_mountain_master": "Wikipedia Eastern Alps / Ortler",
 "notes": "PHASE3_EU3_POST1963_CONTENT_2026-09-05. Elite Königspitze north-wall mixed line selected for exceptional M10+/WI5 difficulty and 1000 m scale. Difficulty/context: about 1000 m; M10+ WI5 55°. Chronology note: First ascent 7 January 2010. Research-master route row only; runtime technical section authoring remains a separate later implementation step. No topology was invented for this route.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_KONIGSPITZE_NORTH_FACE_DIRECT_DIEMBERGER_ROUTE",
+"name": "North Face Direct – Diemberger Route",
+"route_family": "MIXED_GENERAL",
+"route_country": "Italy",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1956.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "B",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ALPS_ORTLER_ALPS_ORTLER": [
@@ -75290,15 +75408,16 @@
 "name": "Southeast Spur / 1937 Claimed Route",
 "route_family": "RIDGE",
 "route_country": "Bhutan",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1937.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1986.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://de.wikipedia.org/wiki/Kula_Kangri",
 "route_relevance": "normal/classic",
 "route_priority": "B",
 "source_notes_from_mountain_master": "Wikipedia Kula Kangri",
 "notes": "2R-B Himalaya. 1937 ascent claim is disputed but historically important.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_KULA_KANGRI_JAPANESE_1986_ROUTE",
@@ -76439,7 +76558,7 @@
 "name": "1957 North Ridge / Northeast Approach Attempt Line",
 "route_family": "MIXED_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "HISTORICAL_ATTEMPT_PRE_1963",
 "first_success_year": "1957.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://en.wikipedia.org/wiki/Wilfrid_Noyce",
@@ -76447,7 +76566,10 @@
 "route_priority": "B",
 "source_notes_from_mountain_master": "standard references",
 "notes": "Historical near-summit attempt line; summit remains unclimbed and restricted.",
-"entry_type": "ROUTE"
+"entry_type": "ATTEMPT",
+"attempt_year": "1957.0",
+"attempt_outcome": "Umkehr kurz unter dem Gipfel",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_III": [
@@ -79015,6 +79137,20 @@
 "source_notes_from_mountain_master": "NPS; Parks Canada; AAC/AAJ; CAJ; Yosemite/North American climbing histories",
 "notes": "4R-B final omission audit: First route climbed on the Diamond in 1960.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_LONGS_PEAK_THE_DIAMOND_YELLOW_WALL",
+"name": "The Diamond – Yellow Wall",
+"route_family": "MIXED_GENERAL",
+"route_country": "United States",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1962.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "B",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_MORAN": [
@@ -80212,6 +80348,34 @@
 "route_priority": "C",
 "notes": "5R-B Andes + Patagonia first pass.",
 "entry_type": "ROUTE"
+},
+{
+"id": "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE",
+"name": "West Peak – Northeast Face / First-Ascent Route",
+"route_family": "MIXED_GENERAL",
+"route_country": "Peru",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1956.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "B",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
+},
+{
+"id": "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+"name": "East Peak – Northeast Ridge / First-Ascent Route",
+"route_family": "MIXED_GENERAL",
+"route_country": "Peru",
+"route_status_1963": "EXISTING_BY_1963",
+"first_success_year": "1962.0",
+"research_confidence": "MEDIUM",
+"route_relevance": "MAJOR_RELEVANT",
+"route_priority": "B",
+"notes": "Nachgetragen für die Erfolge bis 1962, Abschnitte fehlen noch",
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_ANDES_CORDILLERA_BLANCA_TAULLIRAJU": [
@@ -86768,7 +86932,7 @@
 "name": "First-Ascent Route – Eiselin Expedition (1963)",
 "route_family": "RIDGE",
 "route_country": "Pakistan; Afghanistan",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%20199-214%20Chwascinski%20Hindu%20Kush.pdf",
@@ -86776,7 +86940,8 @@
 "route_priority": "C",
 "source_notes_from_mountain_master": "First ascent listed in 1963",
 "notes": "7C REAL scope round 1 backfill. Primary historic summit route; exact ridge/face name pending source pass. 7C DB work: first-ascent year confirmed at cutoff.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_NORTH_AFRICA_HIGH_ATLAS_M_GOUN": [
@@ -86907,7 +87072,7 @@
 "name": "Southeast Rib (1963)",
 "route_family": "FACE_WALL",
 "route_country": "Tajikistan",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://silkadv.com/en/content/peak-engels",
@@ -86915,7 +87080,8 @@
 "route_priority": "C",
 "source_notes_from_mountain_master": "Established by Soviet era",
 "notes": "7C REAL scope round 1 backfill. Major technical face; route chronology pending. 7C round2a closure.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 }
 ],
 "OBJ_PAMIR_SHAKHDARA_RANGE_KARL_MARX_PEAK": [
@@ -91411,7 +91577,7 @@
 "name": "Conway Saddle – Main Ridge Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Pakistan",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "HIGH",
 "source_url_primary": "https://www.himalayanclub.org/hj/25/15/the-ascent-of-baltoro-kangri-1963/",
@@ -91419,7 +91585,8 @@
 "route_priority": "C",
 "source_notes_from_mountain_master": "Japanese first ascent in 1963",
 "notes": "3C Karakoram completion. Pass 3 is Karakoram; Himalaya remains Pass 2.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_BALTORO_KANGRI_BALTORO_KANGRI_V_DYHRENFURTH_ROUTE",
@@ -91890,15 +92057,16 @@
 "name": "South Face / First-Ascent Route",
 "route_family": "MIXED_FACE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1965.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Himalayan Database/standard references",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed in 1963",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_GANGAPURNA_NORTH_FACE",
@@ -91922,15 +92090,16 @@
 "name": "Southeast Face / First-Ascent Route",
 "route_family": "MIXED_FACE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1971.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Nepal peak references",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "First ascent occurs after game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_HIUNCHULI_NORTHWEST_FACE",
@@ -91954,15 +92123,16 @@
 "name": "East Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1974.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Himalayan Database",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed at 1963 start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_LAMJUNG_HIMAL_SOUTH_FACE",
@@ -91986,15 +92156,16 @@
 "name": "Northeast Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1973.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Himalayan Database",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_DHAULAGIRI_III_SOUTH_FACE",
@@ -92066,15 +92237,16 @@
 "name": "South Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1975.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Himalayan Database",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_DHAULAGIRI_V_WEST_FACE",
@@ -92098,15 +92270,16 @@
 "name": "Southwest Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1970.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Himalayan Database",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_DHAULAGIRI_VI_NORTH_FACE",
@@ -92130,15 +92303,16 @@
 "name": "Northeast Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1969.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Himalayan Database",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_GURJA_HIMAL_SOUTH_FACE",
@@ -92162,15 +92336,16 @@
 "name": "Southeast Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1979.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Wikipedia Ganesh Himal",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Open at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_GANESH_II_WEST_FACE",
@@ -92194,15 +92369,16 @@
 "name": "Historic First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1978.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Wikipedia Ganesh Himal",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Open at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_PABIL_SOUTH_RIDGE",
@@ -92258,15 +92434,16 @@
 "name": "South Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal; China",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1979.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Wikipedia Ganesh Himal",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Open at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_SALASUNGO_NORTH_FACE",
@@ -92518,15 +92695,16 @@
 "name": "West Ridge / Normal Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1981.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "standard references",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Open in 1963",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_DORJE_LHAKPA_EAST_FACE",
@@ -92682,13 +92860,14 @@
 "name": "Southeast Ridge / Normal Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "India",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1975.0",
 "research_confidence": "MEDIUM",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_SICKLE_MOON_PEAK_NORTH_FACE",
@@ -93026,15 +93205,16 @@
 "name": "Southeast Ridge / First-Ascent Route",
 "route_family": "ROCK_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1974.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "standard Himalayan references",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_TABOCHE_EAST_FACE",
@@ -93058,15 +93238,16 @@
 "name": "West Ridge / Normal Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1981.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Himalayan Database",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Unclimbed at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_DORJE_LAKPA_EAST_FACE",
@@ -93122,15 +93303,16 @@
 "name": "South Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1970.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "standard Himalayan references",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Open at game start",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_BAUDHA_WEST_FACE",
@@ -93154,15 +93336,16 @@
 "name": "West Ridge / First-Ascent Route",
 "route_family": "GLACIER_RIDGE",
 "route_country": "China",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1955.0",
+"route_status_1963": "NOT_YET_EXISTING_1963",
+"first_success_year": "1987.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "Wikipedia Lapche Kang",
 "route_relevance": "CORE_NORMAL",
 "route_priority": "C",
 "source_notes_from_mountain_master": "Not climbed until 1987",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_LAPCHE_KANG_I_SOUTH_FACE",
@@ -93346,7 +93529,7 @@
 "name": "South Ridge",
 "route_family": "GLACIER_RIDGE",
 "route_country": "Nepal",
-"route_status_1963": "EXISTING_BY_1963",
+"route_status_1963": "NOT_YET_EXISTING_1963",
 "first_success_year": "1963.0",
 "research_confidence": "MEDIUM",
 "source_url_primary": "https://de.wikipedia.org/wiki/Saipal",
@@ -93354,7 +93537,8 @@
 "route_priority": "C",
 "source_notes_from_mountain_master": "First ascent 1963.",
 "notes": "2C complete; Pass 2 = entire Himalaya, not Nepal/Tibet only.",
-"entry_type": "ROUTE"
+"entry_type": "ROUTE",
+"nachtrag": "Erfolge bis 1962, 18.12.2026"
 },
 {
 "id": "ROUTE_SAIPAL_NORTH_FACE_RIDGE_ROUTE",
