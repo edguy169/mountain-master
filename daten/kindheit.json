@@ -50,7 +50,9 @@
   "hoert_auf": "klettert weiter und bleibt im Spiel, solange der Spieler klettert",
   "kann_sterben_ab": 15,
   "beziehungsregeln": "normal (P94, P130)",
-  "zusagen": "normal, je nach Charakter, Erfahrung, Zeit"
+  "zusagen": "normal, je nach Charakter, Erfahrung, Zeit",
+  "lernt_bis_18": "nur was er mitmacht",
+  "ab_18": "normaler NPC mit Beruf, Training, Zielen; Beziehung und gemeinsame Erfahrung bleiben"
  },
  "mentor_2": {
   "alter": 16,
