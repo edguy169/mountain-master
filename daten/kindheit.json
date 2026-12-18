@@ -395,7 +395,7 @@
   "freund_kann_mit": true,
   "zaehlt_als": "normale Erstbegehung",
   "regeln": "normal",
-  "name": "Spieler",
+  "name": "Mentor",
   "mit_mentor_2": {
    "schwierigkeit": "Können des Spielers",
    "einzelne_stellen_darueber": 1,
@@ -404,6 +404,8 @@
   "mit_mentor_1": {
    "hoechstens_schwierigkeit": 4,
    "berg": "kaum bekannt, in der Gegend"
-  }
+  },
+  "idee_und_fuehrung": "Mentor",
+  "spieler": "einer der Erstbegeher"
  }
 }
