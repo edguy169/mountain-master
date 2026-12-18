@@ -38,14 +38,14 @@
   "stirbt_nicht_bis": 18
  },
  "freund": {
-  "ab_alter": 11,
+  "ab_alter": 6,
   "schwerpunkt": "wie Spieler",
   "talent": "gleich oder eine Stufe darunter, je 50 %",
   "wird_npc": true,
   "beziehung": "bester Freund",
   "vertrauen": 85,
   "sympathie": 85,
-  "charakter": "ab 11 vorhanden, passend zu den bisherigen Entscheidungen, unpassende Eigenschaft ändert sich bis 18 mit, danach fest, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
+  "charakter": "ab 6 vorhanden, unpassende Eigenschaft ändert sich bis 18 mit, danach fest, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
   "ziele": "als Kind wie Spieler, ab 18 eigene Entscheidungen (P145)",
   "hoert_auf": "klettert weiter und bleibt im Spiel, solange der Spieler klettert",
   "kann_sterben_ab": 15,
@@ -54,7 +54,14 @@
   "ab_18": "normaler NPC mit Beruf, Training, Zielen; Beziehung und gemeinsame Erfahrung bleiben",
   "uebt_mindestens": "normal",
   "punkte_mit_18": "21 bis 31 je nach Talent, mehr wenn man mehr zusammen macht",
-  "beruf_geld_ausruestung_mit_18": "wie neuer NPC mit 18"
+  "beruf_geld_ausruestung_mit_18": "wie neuer NPC mit 18",
+  "woher": "Schule",
+  "mit_mentor_ab": 11,
+  "mentor_nimmt_mit_weil": [
+   "Spieler überredet ihn",
+   "Mentor sieht ihn klettern"
+  ],
+  "klappt_immer": true
  },
  "mentor_2": {
   "alter": 16,
