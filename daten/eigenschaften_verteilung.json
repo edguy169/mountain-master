@@ -1,0 +1,1812 @@
+{
+ "quelle": "P206, Startwerte. Listen aus dem alten Stand, Spalte Talent und die Grundgewichte der Vorlieben neu",
+ "reihenfolge": [
+  "Herkunft",
+  "Talent",
+  "Körper",
+  "Charakter",
+  "Macht nie",
+  "Mag",
+  "Mag eine Gegend"
+ ],
+ "mal": {
+  "typisch": 4,
+  "viel öfter": 2,
+  "öfter": 1.4,
+  "seltener": 0.6,
+  "selten": 0.2
+ },
+ "anzahl": {
+  "Charakter": {
+   "3": 15,
+   "4": 35,
+   "5": 35,
+   "6": 15
+  },
+  "Körper": {
+   "0": 20,
+   "1": 60,
+   "2": 20
+  },
+  "Mag": {
+   "2": 35,
+   "3": 45,
+   "4": 20
+  },
+  "Macht nie": {
+   "0": 65,
+   "1": 30,
+   "2": 5
+  },
+  "Mag eine Gegend": {
+   "0": 50,
+   "1": 40,
+   "2": 10
+  }
+ },
+ "grundgewicht": {
+  "Körper": {
+   "Kälteresistent": 1.0,
+   "Kälteempfindlich": 1.0,
+   "Hitzeresistent": 1.0,
+   "Hitzeempfindlich": 1.0,
+   "Tiefe Reserven": 0.55,
+   "Flache Reserven": 1.0,
+   "Schnelle Erholung": 0.55,
+   "Langsame Erholung": 1.0,
+   "Robust": 0.55,
+   "Verletzungsanfällig": 0.55,
+   "Starker Magen": 1.0,
+   "Schwacher Magen": 1.0,
+   "Appetit in der Höhe": 1.0,
+   "Kein Appetit in der Höhe": 1.0,
+   "Leichter Schlaf": 1.0,
+   "Tiefer Schlaf": 1.0
+  },
+  "Charakter": {
+   "Waghalsig": 0.85,
+   "Vorsichtig": 0.85,
+   "Furchtlos": 1.0,
+   "Ängstlich": 1.0,
+   "Stur": 1.0,
+   "Geduldig": 0.85,
+   "Ungeduldig": 0.85,
+   "Wetteifernd": 0.85,
+   "Unabhängig": 0.85,
+   "Teamspieler": 0.85,
+   "Egoistisch": 0.85,
+   "Abgebrüht": 1.0,
+   "Geborener Anführer": 0.55,
+   "Konfliktscheu": 1.0,
+   "Streitlustig": 1.0,
+   "Treu": 0.85,
+   "Ruhig unter Druck": 0.55,
+   "Neigt zu Panik": 0.55,
+   "Optimistisch": 0.85,
+   "Pessimistisch": 0.85,
+   "Selbstsicher": 0.85,
+   "Unsicher": 0.85,
+   "Diszipliniert": 0.85,
+   "Undiszipliniert": 0.85,
+   "Anpassungsfähig": 0.85,
+   "Starr": 0.85,
+   "Mitfühlend": 0.85,
+   "Gefühlskalt": 0.85,
+   "Verantwortungsbewusst": 0.85,
+   "Verantwortungslos": 0.85,
+   "Ehrgeizig": 0.85,
+   "Ohne Ehrgeiz": 0.85,
+   "Stolz": 0.85,
+   "Bescheiden": 0.85,
+   "Entschlossen": 0.85,
+   "Unentschlossen": 0.85,
+   "Kontrollierend": 0.85,
+   "Gelassen": 0.85,
+   "Gesellig": 0.85,
+   "Verschlossen": 0.85,
+   "Vertrauensvoll": 0.85,
+   "Misstrauisch": 0.85,
+   "Aufopfernd": 0.85,
+   "Widerstandsfähig": 0.85,
+   "Leicht entmutigt": 0.85,
+   "Abenteuerlustig": 0.85,
+   "Visionär": 0.55,
+   "Feminist": 0.55,
+   "Felskletterer": 0.85,
+   "Nur Fels": 0.35
+  },
+  "Mag": {
+   "Mag neue Routen": 4,
+   "Mag Erstbesteigungen": 2,
+   "Mag Alpinstil": 1,
+   "Mag Belagerung": 1,
+   "Mag Winter": 1,
+   "Mag Bigwall": 1,
+   "Mag große Höhe": 1,
+   "Mag angesehene Ziele": 0.6,
+   "Mag berühmte Ziele": 0.6,
+   "Mag allein": 0.6,
+   "Mag frei allein": 0.3
+  },
+  "Macht nie": {
+   "Nie Winter": 1,
+   "Nie Bigwall": 1,
+   "Nie allein": 1,
+   "Nie frei allein": 1
+  },
+  "Mag eine Gegend": {
+   "Mag Alpen": 1,
+   "Mag Patagonien": 1,
+   "Mag Himalaya": 1,
+   "Mag Westküste der USA": 1
+  }
+ },
+ "nur_mit_felstalent_oder_profil_big_wall": [
+  "Felskletterer",
+  "Nur Fels"
+ ],
+ "talent_je_region": {
+  "Westeuropa": {
+   "Allrounder": 2,
+   "Fels und Big Wall": 1.4,
+   "Eis und Mixed": 1.4,
+   "Höhe": 1,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 1,
+   "Expeditionsleitung": 1.4
+  },
+  "Osteuropa": {
+   "Allrounder": 1.4,
+   "Fels und Big Wall": 1,
+   "Eis und Mixed": 2,
+   "Höhe": 1,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 1.4,
+   "Expeditionsleitung": 1
+  },
+  "Sowjetunion": {
+   "Allrounder": 1,
+   "Fels und Big Wall": 0.6,
+   "Eis und Mixed": 2,
+   "Höhe": 1.4,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 1.4,
+   "Expeditionsleitung": 2
+  },
+  "China": {
+   "Allrounder": 0.6,
+   "Fels und Big Wall": 0.6,
+   "Eis und Mixed": 1,
+   "Höhe": 2,
+   "Ausdauer und Tempo": 1,
+   "Überleben und Entdecken": 1.4,
+   "Expeditionsleitung": 1.4
+  },
+  "Nepal, Indien": {
+   "Allrounder": 1,
+   "Fels und Big Wall": 1,
+   "Eis und Mixed": 1.4,
+   "Höhe": 2,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 2,
+   "Expeditionsleitung": 1
+  },
+  "Pakistan": {
+   "Allrounder": 1.4,
+   "Fels und Big Wall": 1,
+   "Eis und Mixed": 1.4,
+   "Höhe": 2,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 2,
+   "Expeditionsleitung": 1
+  },
+  "Japan, Südkorea": {
+   "Allrounder": 2,
+   "Fels und Big Wall": 1.4,
+   "Eis und Mixed": 2,
+   "Höhe": 1.4,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 1,
+   "Expeditionsleitung": 1.4
+  },
+  "Australien, Neuseeland": {
+   "Allrounder": 1.4,
+   "Fels und Big Wall": 1.4,
+   "Eis und Mixed": 1.4,
+   "Höhe": 1.4,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 1.4,
+   "Expeditionsleitung": 1
+  },
+  "USA, Kanada": {
+   "Allrounder": 1,
+   "Fels und Big Wall": 2,
+   "Eis und Mixed": 1,
+   "Höhe": 1,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 1.4,
+   "Expeditionsleitung": 1
+  },
+  "Südamerika": {
+   "Allrounder": 1.4,
+   "Fels und Big Wall": 2,
+   "Eis und Mixed": 1.4,
+   "Höhe": 1.4,
+   "Ausdauer und Tempo": 1.4,
+   "Überleben und Entdecken": 1.4,
+   "Expeditionsleitung": 1
+  },
+  "Afrika": {
+   "Allrounder": 1,
+   "Fels und Big Wall": 1.4,
+   "Eis und Mixed": 0.6,
+   "Höhe": 1,
+   "Ausdauer und Tempo": 1,
+   "Überleben und Entdecken": 1.4,
+   "Expeditionsleitung": 1
+  }
+ },
+ "region_wirkt": {
+  "Westeuropa": {
+   "Kälteresistent": 1.4,
+   "Mag Alpinstil": 1.4,
+   "Mag Belagerung": 1.4
+  },
+  "Osteuropa": {
+   "Kälteresistent": 1.4,
+   "Mag Alpinstil": 1.4,
+   "Mag Winter": 2
+  },
+  "Sowjetunion": {
+   "Kälteresistent": 2,
+   "Kälteempfindlich": 0.6,
+   "Mag Winter": 2,
+   "Mag frei allein": 0.2
+  },
+  "China": {
+   "Kälteresistent": 1.4,
+   "Hitzeresistent": 1.4,
+   "Mag große Höhe": 2,
+   "Mag frei allein": 0.2,
+   "Mag Bigwall": 0.2
+  },
+  "Nepal, Indien": {
+   "Kälteresistent": 1.4,
+   "Kälteempfindlich": 0.6,
+   "Mag große Höhe": 2,
+   "Mag frei allein": 0.2,
+   "Mag Bigwall": 0.2
+  },
+  "Pakistan": {
+   "Kälteresistent": 2,
+   "Kälteempfindlich": 0.6,
+   "Mag große Höhe": 2,
+   "Mag frei allein": 0.2,
+   "Mag Bigwall": 0.2
+  },
+  "Japan, Südkorea": {
+   "Kälteresistent": 1.4,
+   "Mag Alpen": 2,
+   "Mag Himalaya": 2
+  },
+  "Australien, Neuseeland": {
+   "Hitzeresistent": 1.4,
+   "Hitzeempfindlich": 0.6,
+   "Mag Alpen": 1.4,
+   "Mag Himalaya": 2
+  },
+  "USA, Kanada": {
+   "Mag Bigwall": 2,
+   "Mag frei allein": 1.4
+  },
+  "Südamerika": {
+   "Kälteresistent": 1.4,
+   "Hitzeresistent": 1.4,
+   "Mag Bigwall": 2
+  },
+  "Afrika": {
+   "Kälteresistent": 0.6,
+   "Kälteempfindlich": 1.4,
+   "Hitzeresistent": 2,
+   "Hitzeempfindlich": 0.6
+  }
+ },
+ "talent_wirkt": {
+  "Allrounder": {
+   "Mag Alpinstil": 2,
+   "Mag Alpen": 2
+  },
+  "Fels und Big Wall": {
+   "Felskletterer": 4,
+   "Nur Fels": 4,
+   "Mag Bigwall": 4,
+   "Mag frei allein": 2,
+   "Mag Westküste der USA": 2,
+   "Mag Winter": 0.6,
+   "Mag Himalaya": 0.2,
+   "Mag große Höhe": 0.2,
+   "Mag Belagerung": 0.2,
+   "Nie Bigwall": 0
+  },
+  "Eis und Mixed": {
+   "Kälteresistent": 4,
+   "Kälteempfindlich": 0.2,
+   "Mag Winter": 4,
+   "Mag Alpinstil": 2,
+   "Mag Bigwall": 0.6,
+   "Mag frei allein": 0.2,
+   "Nie Winter": 0
+  },
+  "Höhe": {
+   "Appetit in der Höhe": 2,
+   "Kein Appetit in der Höhe": 0.2,
+   "Tiefe Reserven": 1.4,
+   "Flache Reserven": 0.6,
+   "Mag große Höhe": 4,
+   "Mag Himalaya": 4,
+   "Mag Belagerung": 2,
+   "Mag Bigwall": 0.2,
+   "Mag frei allein": 0.2
+  },
+  "Ausdauer und Tempo": {
+   "Tiefe Reserven": 4,
+   "Schnelle Erholung": 4,
+   "Flache Reserven": 0.2,
+   "Langsame Erholung": 0.2,
+   "Mag Alpinstil": 2,
+   "Mag allein": 1.4
+  },
+  "Überleben und Entdecken": {
+   "Robust": 2,
+   "Starker Magen": 1.4,
+   "Verletzungsanfällig": 0.2,
+   "Abenteuerlustig": 4,
+   "Unabhängig": 1.4,
+   "Mag neue Routen": 2,
+   "Mag Erstbesteigungen": 2,
+   "Mag Patagonien": 2
+  },
+  "Expeditionsleitung": {
+   "Geborener Anführer": 4,
+   "Verantwortungsbewusst": 2,
+   "Entschlossen": 1.4,
+   "Verantwortungslos": 0.2,
+   "Unentschlossen": 0.2,
+   "Mag Belagerung": 4,
+   "Mag große Höhe": 2,
+   "Mag Himalaya": 2,
+   "Mag allein": 0.2,
+   "Mag frei allein": 0.2
+  }
+ },
+ "schliesst_aus": [
+  [
+   "Kälteresistent",
+   "Kälteempfindlich"
+  ],
+  [
+   "Hitzeresistent",
+   "Hitzeempfindlich"
+  ],
+  [
+   "Tiefe Reserven",
+   "Flache Reserven"
+  ],
+  [
+   "Schnelle Erholung",
+   "Langsame Erholung"
+  ],
+  [
+   "Robust",
+   "Verletzungsanfällig"
+  ],
+  [
+   "Starker Magen",
+   "Schwacher Magen"
+  ],
+  [
+   "Appetit in der Höhe",
+   "Kein Appetit in der Höhe"
+  ],
+  [
+   "Leichter Schlaf",
+   "Tiefer Schlaf"
+  ],
+  [
+   "Waghalsig",
+   "Vorsichtig"
+  ],
+  [
+   "Furchtlos",
+   "Ängstlich"
+  ],
+  [
+   "Geduldig",
+   "Ungeduldig"
+  ],
+  [
+   "Teamspieler",
+   "Egoistisch"
+  ],
+  [
+   "Konfliktscheu",
+   "Streitlustig"
+  ],
+  [
+   "Ruhig unter Druck",
+   "Neigt zu Panik"
+  ],
+  [
+   "Optimistisch",
+   "Pessimistisch"
+  ],
+  [
+   "Selbstsicher",
+   "Unsicher"
+  ],
+  [
+   "Diszipliniert",
+   "Undiszipliniert"
+  ],
+  [
+   "Anpassungsfähig",
+   "Starr"
+  ],
+  [
+   "Mitfühlend",
+   "Gefühlskalt"
+  ],
+  [
+   "Verantwortungsbewusst",
+   "Verantwortungslos"
+  ],
+  [
+   "Ehrgeizig",
+   "Ohne Ehrgeiz"
+  ],
+  [
+   "Stolz",
+   "Bescheiden"
+  ],
+  [
+   "Entschlossen",
+   "Unentschlossen"
+  ],
+  [
+   "Kontrollierend",
+   "Gelassen"
+  ],
+  [
+   "Gesellig",
+   "Verschlossen"
+  ],
+  [
+   "Vertrauensvoll",
+   "Misstrauisch"
+  ],
+  [
+   "Aufopfernd",
+   "Egoistisch"
+  ],
+  [
+   "Widerstandsfähig",
+   "Leicht entmutigt"
+  ],
+  [
+   "Felskletterer",
+   "Nur Fels"
+  ],
+  [
+   "Mag Alpinstil",
+   "Mag Belagerung"
+  ],
+  [
+   "Mag Winter",
+   "Nie Winter"
+  ],
+  [
+   "Mag Bigwall",
+   "Nie Bigwall"
+  ],
+  [
+   "Mag allein",
+   "Nie allein"
+  ],
+  [
+   "Mag frei allein",
+   "Nie frei allein"
+  ],
+  [
+   "Mag frei allein",
+   "Nie allein"
+  ],
+  [
+   "Felskletterer",
+   "Nie Bigwall"
+  ],
+  [
+   "Nur Fels",
+   "Nie Bigwall"
+  ],
+  [
+   "Ängstlich",
+   "Abenteuerlustig"
+  ],
+  [
+   "Waghalsig",
+   "Ängstlich"
+  ],
+  [
+   "Wetteifernd",
+   "Ohne Ehrgeiz"
+  ],
+  [
+   "Nur Fels",
+   "Mag große Höhe"
+  ],
+  [
+   "Nur Fels",
+   "Mag Winter"
+  ],
+  [
+   "Nur Fels",
+   "Mag Belagerung"
+  ],
+  [
+   "Nur Fels",
+   "Mag Himalaya"
+  ]
+ ],
+ "wirkt_auf": [
+  [
+   "Starker Magen",
+   "Appetit in der Höhe",
+   1.4
+  ],
+  [
+   "Schwacher Magen",
+   "Kein Appetit in der Höhe",
+   1.4
+  ],
+  [
+   "Tiefe Reserven",
+   "Schnelle Erholung",
+   1.4
+  ],
+  [
+   "Tiefe Reserven",
+   "Robust",
+   1.4
+  ],
+  [
+   "Flache Reserven",
+   "Langsame Erholung",
+   1.4
+  ],
+  [
+   "Flache Reserven",
+   "Verletzungsanfällig",
+   1.4
+  ],
+  [
+   "Schnelle Erholung",
+   "Robust",
+   1.4
+  ],
+  [
+   "Langsame Erholung",
+   "Verletzungsanfällig",
+   1.4
+  ],
+  [
+   "Tiefer Schlaf",
+   "Schnelle Erholung",
+   1.4
+  ],
+  [
+   "Waghalsig",
+   "Wetteifernd",
+   1.4
+  ],
+  [
+   "Furchtlos",
+   "Selbstsicher",
+   1.4
+  ],
+  [
+   "Stur",
+   "Starr",
+   1.4
+  ],
+  [
+   "Stur",
+   "Stolz",
+   1.4
+  ],
+  [
+   "Stur",
+   "Ehrgeizig",
+   1.4
+  ],
+  [
+   "Geduldig",
+   "Diszipliniert",
+   2
+  ],
+  [
+   "Wetteifernd",
+   "Ehrgeizig",
+   2
+  ],
+  [
+   "Wetteifernd",
+   "Stolz",
+   1.4
+  ],
+  [
+   "Unabhängig",
+   "Verschlossen",
+   1.4
+  ],
+  [
+   "Unabhängig",
+   "Misstrauisch",
+   1.4
+  ],
+  [
+   "Teamspieler",
+   "Treu",
+   2
+  ],
+  [
+   "Teamspieler",
+   "Mitfühlend",
+   1.4
+  ],
+  [
+   "Teamspieler",
+   "Verantwortungsbewusst",
+   1.4
+  ],
+  [
+   "Teamspieler",
+   "Bescheiden",
+   1.4
+  ],
+  [
+   "Teamspieler",
+   "Gesellig",
+   1.4
+  ],
+  [
+   "Teamspieler",
+   "Vertrauensvoll",
+   1.4
+  ],
+  [
+   "Egoistisch",
+   "Gefühlskalt",
+   1.4
+  ],
+  [
+   "Abgebrüht",
+   "Gefühlskalt",
+   2
+  ],
+  [
+   "Abgebrüht",
+   "Ruhig unter Druck",
+   1.4
+  ],
+  [
+   "Geborener Anführer",
+   "Verantwortungsbewusst",
+   2
+  ],
+  [
+   "Geborener Anführer",
+   "Kontrollierend",
+   1.4
+  ],
+  [
+   "Geborener Anführer",
+   "Entschlossen",
+   1.4
+  ],
+  [
+   "Geborener Anführer",
+   "Selbstsicher",
+   1.4
+  ],
+  [
+   "Geborener Anführer",
+   "Teamspieler",
+   1.4
+  ],
+  [
+   "Konfliktscheu",
+   "Gelassen",
+   1.4
+  ],
+  [
+   "Streitlustig",
+   "Selbstsicher",
+   1.4
+  ],
+  [
+   "Streitlustig",
+   "Stolz",
+   1.4
+  ],
+  [
+   "Treu",
+   "Mitfühlend",
+   1.4
+  ],
+  [
+   "Treu",
+   "Aufopfernd",
+   1.4
+  ],
+  [
+   "Treu",
+   "Verantwortungsbewusst",
+   1.4
+  ],
+  [
+   "Ruhig unter Druck",
+   "Entschlossen",
+   1.4
+  ],
+  [
+   "Ruhig unter Druck",
+   "Selbstsicher",
+   1.4
+  ],
+  [
+   "Ruhig unter Druck",
+   "Widerstandsfähig",
+   1.4
+  ],
+  [
+   "Neigt zu Panik",
+   "Ängstlich",
+   2
+  ],
+  [
+   "Neigt zu Panik",
+   "Unsicher",
+   1.4
+  ],
+  [
+   "Optimistisch",
+   "Widerstandsfähig",
+   2
+  ],
+  [
+   "Optimistisch",
+   "Abenteuerlustig",
+   1.4
+  ],
+  [
+   "Pessimistisch",
+   "Vorsichtig",
+   1.4
+  ],
+  [
+   "Pessimistisch",
+   "Leicht entmutigt",
+   2
+  ],
+  [
+   "Pessimistisch",
+   "Misstrauisch",
+   1.4
+  ],
+  [
+   "Selbstsicher",
+   "Entschlossen",
+   1.4
+  ],
+  [
+   "Diszipliniert",
+   "Verantwortungsbewusst",
+   1.4
+  ],
+  [
+   "Diszipliniert",
+   "Starr",
+   1.4
+  ],
+  [
+   "Undiszipliniert",
+   "Ungeduldig",
+   1.4
+  ],
+  [
+   "Undiszipliniert",
+   "Verantwortungslos",
+   1.4
+  ],
+  [
+   "Anpassungsfähig",
+   "Gelassen",
+   1.4
+  ],
+  [
+   "Anpassungsfähig",
+   "Abenteuerlustig",
+   1.4
+  ],
+  [
+   "Starr",
+   "Kontrollierend",
+   1.4
+  ],
+  [
+   "Mitfühlend",
+   "Aufopfernd",
+   2
+  ],
+  [
+   "Gefühlskalt",
+   "Egoistisch",
+   1.4
+  ],
+  [
+   "Verantwortungslos",
+   "Egoistisch",
+   1.4
+  ],
+  [
+   "Ehrgeizig",
+   "Stolz",
+   1.4
+  ],
+  [
+   "Ohne Ehrgeiz",
+   "Gelassen",
+   1.4
+  ],
+  [
+   "Ohne Ehrgeiz",
+   "Bescheiden",
+   1.4
+  ],
+  [
+   "Unentschlossen",
+   "Unsicher",
+   2
+  ],
+  [
+   "Unentschlossen",
+   "Ängstlich",
+   1.4
+  ],
+  [
+   "Gesellig",
+   "Vertrauensvoll",
+   1.4
+  ],
+  [
+   "Verschlossen",
+   "Misstrauisch",
+   1.4
+  ],
+  [
+   "Aufopfernd",
+   "Verantwortungsbewusst",
+   1.4
+  ],
+  [
+   "Widerstandsfähig",
+   "Selbstsicher",
+   1.4
+  ],
+  [
+   "Leicht entmutigt",
+   "Unsicher",
+   1.4
+  ],
+  [
+   "Waghalsig",
+   "Geduldig",
+   0.6
+  ],
+  [
+   "Waghalsig",
+   "Verantwortungsbewusst",
+   0.6
+  ],
+  [
+   "Waghalsig",
+   "Diszipliniert",
+   0.6
+  ],
+  [
+   "Vorsichtig",
+   "Wetteifernd",
+   0.6
+  ],
+  [
+   "Vorsichtig",
+   "Abenteuerlustig",
+   0.6
+  ],
+  [
+   "Furchtlos",
+   "Neigt zu Panik",
+   0.2
+  ],
+  [
+   "Ängstlich",
+   "Ruhig unter Druck",
+   0.6
+  ],
+  [
+   "Stur",
+   "Anpassungsfähig",
+   0.6
+  ],
+  [
+   "Ungeduldig",
+   "Diszipliniert",
+   0.6
+  ],
+  [
+   "Unabhängig",
+   "Teamspieler",
+   0.6
+  ],
+  [
+   "Teamspieler",
+   "Gefühlskalt",
+   0.6
+  ],
+  [
+   "Egoistisch",
+   "Treu",
+   0.6
+  ],
+  [
+   "Egoistisch",
+   "Mitfühlend",
+   0.6
+  ],
+  [
+   "Egoistisch",
+   "Verantwortungsbewusst",
+   0.6
+  ],
+  [
+   "Abgebrüht",
+   "Mitfühlend",
+   0.6
+  ],
+  [
+   "Geborener Anführer",
+   "Konfliktscheu",
+   0.6
+  ],
+  [
+   "Geborener Anführer",
+   "Unsicher",
+   0.6
+  ],
+  [
+   "Geborener Anführer",
+   "Unentschlossen",
+   0.6
+  ],
+  [
+   "Streitlustig",
+   "Gelassen",
+   0.6
+  ],
+  [
+   "Treu",
+   "Gefühlskalt",
+   0.6
+  ],
+  [
+   "Pessimistisch",
+   "Abenteuerlustig",
+   0.6
+  ],
+  [
+   "Diszipliniert",
+   "Verantwortungslos",
+   0.6
+  ],
+  [
+   "Anpassungsfähig",
+   "Kontrollierend",
+   0.6
+  ],
+  [
+   "Starr",
+   "Abenteuerlustig",
+   0.6
+  ],
+  [
+   "Gefühlskalt",
+   "Aufopfernd",
+   0.2
+  ],
+  [
+   "Stolz",
+   "Konfliktscheu",
+   0.6
+  ],
+  [
+   "Gesellig",
+   "Misstrauisch",
+   0.6
+  ],
+  [
+   "Widerstandsfähig",
+   "Unsicher",
+   0.6
+  ],
+  [
+   "Leicht entmutigt",
+   "Selbstsicher",
+   0.6
+  ],
+  [
+   "Mag allein",
+   "Mag frei allein",
+   2
+  ],
+  [
+   "Mag allein",
+   "Mag Alpinstil",
+   1.4
+  ],
+  [
+   "Mag Winter",
+   "Mag Alpinstil",
+   1.4
+  ],
+  [
+   "Mag Bigwall",
+   "Mag neue Routen",
+   1.4
+  ],
+  [
+   "Mag neue Routen",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Mag angesehene Ziele",
+   "Mag berühmte Ziele",
+   2
+  ],
+  [
+   "Mag neue Routen",
+   "Mag angesehene Ziele",
+   1.4
+  ],
+  [
+   "Mag Erstbesteigungen",
+   "Mag angesehene Ziele",
+   2
+  ],
+  [
+   "Mag Erstbesteigungen",
+   "Mag berühmte Ziele",
+   1.4
+  ],
+  [
+   "Mag Alpen",
+   "Mag Alpinstil",
+   2
+  ],
+  [
+   "Mag Patagonien",
+   "Mag Bigwall",
+   2
+  ],
+  [
+   "Mag Patagonien",
+   "Mag Alpinstil",
+   1.4
+  ],
+  [
+   "Mag Patagonien",
+   "Mag neue Routen",
+   1.4
+  ],
+  [
+   "Mag Himalaya",
+   "Mag große Höhe",
+   2
+  ],
+  [
+   "Mag Himalaya",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Mag Westküste der USA",
+   "Mag Bigwall",
+   2
+  ],
+  [
+   "Mag Westküste der USA",
+   "Mag frei allein",
+   1.4
+  ],
+  [
+   "Mag allein",
+   "Mag Belagerung",
+   0.6
+  ],
+  [
+   "Mag frei allein",
+   "Mag Belagerung",
+   0.2
+  ],
+  [
+   "Mag frei allein",
+   "Mag große Höhe",
+   0.6
+  ],
+  [
+   "Mag Winter",
+   "Mag frei allein",
+   0.6
+  ],
+  [
+   "Kälteresistent",
+   "Mag Winter",
+   2
+  ],
+  [
+   "Kälteempfindlich",
+   "Nie Winter",
+   2
+  ],
+  [
+   "Tiefe Reserven",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Tiefe Reserven",
+   "Mag Bigwall",
+   1.4
+  ],
+  [
+   "Tiefe Reserven",
+   "Mag Winter",
+   1.4
+  ],
+  [
+   "Starker Magen",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Appetit in der Höhe",
+   "Mag große Höhe",
+   2
+  ],
+  [
+   "Appetit in der Höhe",
+   "Mag Himalaya",
+   1.4
+  ],
+  [
+   "Waghalsig",
+   "Mag frei allein",
+   2
+  ],
+  [
+   "Waghalsig",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Waghalsig",
+   "Mag neue Routen",
+   1.4
+  ],
+  [
+   "Waghalsig",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Vorsichtig",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Vorsichtig",
+   "Nie frei allein",
+   1.4
+  ],
+  [
+   "Furchtlos",
+   "Mag frei allein",
+   1.4
+  ],
+  [
+   "Furchtlos",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Furchtlos",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Ängstlich",
+   "Nie frei allein",
+   1.4
+  ],
+  [
+   "Ängstlich",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Stur",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Stur",
+   "Mag angesehene Ziele",
+   1.4
+  ],
+  [
+   "Geduldig",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Geduldig",
+   "Mag Bigwall",
+   1.4
+  ],
+  [
+   "Geduldig",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Ungeduldig",
+   "Mag Alpinstil",
+   1.4
+  ],
+  [
+   "Ungeduldig",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Wetteifernd",
+   "Mag angesehene Ziele",
+   2
+  ],
+  [
+   "Wetteifernd",
+   "Mag berühmte Ziele",
+   2
+  ],
+  [
+   "Wetteifernd",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Wetteifernd",
+   "Mag neue Routen",
+   1.4
+  ],
+  [
+   "Unabhängig",
+   "Mag allein",
+   2
+  ],
+  [
+   "Unabhängig",
+   "Mag frei allein",
+   1.4
+  ],
+  [
+   "Unabhängig",
+   "Mag Alpinstil",
+   1.4
+  ],
+  [
+   "Teamspieler",
+   "Mag Belagerung",
+   2
+  ],
+  [
+   "Teamspieler",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Egoistisch",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Egoistisch",
+   "Mag angesehene Ziele",
+   1.4
+  ],
+  [
+   "Geborener Anführer",
+   "Mag Belagerung",
+   2
+  ],
+  [
+   "Geborener Anführer",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Geborener Anführer",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Geborener Anführer",
+   "Mag angesehene Ziele",
+   1.4
+  ],
+  [
+   "Treu",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Ruhig unter Druck",
+   "Mag frei allein",
+   1.4
+  ],
+  [
+   "Ruhig unter Druck",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Ruhig unter Druck",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Neigt zu Panik",
+   "Nie frei allein",
+   1.4
+  ],
+  [
+   "Optimistisch",
+   "Mag neue Routen",
+   1.4
+  ],
+  [
+   "Optimistisch",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Optimistisch",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Pessimistisch",
+   "Nie frei allein",
+   1.4
+  ],
+  [
+   "Selbstsicher",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Selbstsicher",
+   "Mag frei allein",
+   1.4
+  ],
+  [
+   "Selbstsicher",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Unsicher",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Unsicher",
+   "Nie frei allein",
+   1.4
+  ],
+  [
+   "Diszipliniert",
+   "Mag Winter",
+   1.4
+  ],
+  [
+   "Diszipliniert",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Diszipliniert",
+   "Mag Bigwall",
+   1.4
+  ],
+  [
+   "Diszipliniert",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Anpassungsfähig",
+   "Mag neue Routen",
+   2
+  ],
+  [
+   "Anpassungsfähig",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Anpassungsfähig",
+   "Mag Alpinstil",
+   1.4
+  ],
+  [
+   "Starr",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Mitfühlend",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Verantwortungsbewusst",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Verantwortungsbewusst",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Ehrgeizig",
+   "Mag angesehene Ziele",
+   2
+  ],
+  [
+   "Ehrgeizig",
+   "Mag berühmte Ziele",
+   2
+  ],
+  [
+   "Ehrgeizig",
+   "Mag Erstbesteigungen",
+   2
+  ],
+  [
+   "Ehrgeizig",
+   "Mag neue Routen",
+   1.4
+  ],
+  [
+   "Ehrgeizig",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Stolz",
+   "Mag angesehene Ziele",
+   1.4
+  ],
+  [
+   "Stolz",
+   "Mag berühmte Ziele",
+   1.4
+  ],
+  [
+   "Entschlossen",
+   "Mag Alpinstil",
+   1.4
+  ],
+  [
+   "Entschlossen",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Unentschlossen",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Kontrollierend",
+   "Mag Belagerung",
+   2
+  ],
+  [
+   "Kontrollierend",
+   "Mag angesehene Ziele",
+   1.4
+  ],
+  [
+   "Gesellig",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Verschlossen",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Vertrauensvoll",
+   "Mag Belagerung",
+   1.4
+  ],
+  [
+   "Misstrauisch",
+   "Mag allein",
+   1.4
+  ],
+  [
+   "Aufopfernd",
+   "Mag Belagerung",
+   2
+  ],
+  [
+   "Aufopfernd",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Widerstandsfähig",
+   "Mag Winter",
+   1.4
+  ],
+  [
+   "Widerstandsfähig",
+   "Mag große Höhe",
+   1.4
+  ],
+  [
+   "Widerstandsfähig",
+   "Mag Erstbesteigungen",
+   1.4
+  ],
+  [
+   "Widerstandsfähig",
+   "Mag neue Routen",
+   1.4
+  ],
+  [
+   "Abenteuerlustig",
+   "Mag neue Routen",
+   2
+  ],
+  [
+   "Abenteuerlustig",
+   "Mag Erstbesteigungen",
+   2
+  ],
+  [
+   "Abenteuerlustig",
+   "Mag Patagonien",
+   1.4
+  ],
+  [
+   "Abenteuerlustig",
+   "Mag Himalaya",
+   1.4
+  ],
+  [
+   "Abenteuerlustig",
+   "Mag Westküste der USA",
+   1.4
+  ],
+  [
+   "Kälteempfindlich",
+   "Mag Winter",
+   0.2
+  ],
+  [
+   "Flache Reserven",
+   "Mag große Höhe",
+   0.6
+  ],
+  [
+   "Flache Reserven",
+   "Mag Bigwall",
+   0.6
+  ],
+  [
+   "Flache Reserven",
+   "Mag Winter",
+   0.6
+  ],
+  [
+   "Schwacher Magen",
+   "Mag große Höhe",
+   0.6
+  ],
+  [
+   "Kein Appetit in der Höhe",
+   "Mag große Höhe",
+   0.6
+  ],
+  [
+   "Waghalsig",
+   "Mag Belagerung",
+   0.6
+  ],
+  [
+   "Waghalsig",
+   "Nie frei allein",
+   0.6
+  ],
+  [
+   "Vorsichtig",
+   "Mag frei allein",
+   0.2
+  ],
+  [
+   "Ängstlich",
+   "Mag frei allein",
+   0.2
+  ],
+  [
+   "Ungeduldig",
+   "Mag Belagerung",
+   0.2
+  ],
+  [
+   "Ungeduldig",
+   "Mag Bigwall",
+   0.6
+  ],
+  [
+   "Teamspieler",
+   "Mag allein",
+   0.6
+  ],
+  [
+   "Teamspieler",
+   "Mag frei allein",
+   0.6
+  ],
+  [
+   "Egoistisch",
+   "Mag Belagerung",
+   0.6
+  ],
+  [
+   "Pessimistisch",
+   "Mag Erstbesteigungen",
+   0.6
+  ],
+  [
+   "Pessimistisch",
+   "Mag neue Routen",
+   0.6
+  ],
+  [
+   "Unsicher",
+   "Mag frei allein",
+   0.2
+  ],
+  [
+   "Unsicher",
+   "Mag allein",
+   0.6
+  ],
+  [
+   "Undiszipliniert",
+   "Mag Belagerung",
+   0.6
+  ],
+  [
+   "Undiszipliniert",
+   "Mag große Höhe",
+   0.6
+  ],
+  [
+   "Undiszipliniert",
+   "Mag Winter",
+   0.6
+  ],
+  [
+   "Starr",
+   "Mag neue Routen",
+   0.6
+  ],
+  [
+   "Starr",
+   "Mag Erstbesteigungen",
+   0.6
+  ],
+  [
+   "Verantwortungslos",
+   "Mag Belagerung",
+   0.6
+  ],
+  [
+   "Verantwortungslos",
+   "Mag große Höhe",
+   0.6
+  ],
+  [
+   "Ohne Ehrgeiz",
+   "Mag angesehene Ziele",
+   0.2
+  ],
+  [
+   "Ohne Ehrgeiz",
+   "Mag berühmte Ziele",
+   0.2
+  ],
+  [
+   "Bescheiden",
+   "Mag angesehene Ziele",
+   0.6
+  ],
+  [
+   "Bescheiden",
+   "Mag berühmte Ziele",
+   0.6
+  ],
+  [
+   "Unentschlossen",
+   "Mag Alpinstil",
+   0.6
+  ],
+  [
+   "Unentschlossen",
+   "Mag allein",
+   0.6
+  ],
+  [
+   "Misstrauisch",
+   "Mag Belagerung",
+   0.6
+  ],
+  [
+   "Leicht entmutigt",
+   "Mag Erstbesteigungen",
+   0.6
+  ],
+  [
+   "Leicht entmutigt",
+   "Mag neue Routen",
+   0.6
+  ],
+  [
+   "Leicht entmutigt",
+   "Mag große Höhe",
+   0.6
+  ],
+  [
+   "Leicht entmutigt",
+   "Mag Winter",
+   0.6
+  ]
+ ]
+}
