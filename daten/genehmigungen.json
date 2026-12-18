@@ -556,30 +556,30 @@
   {
    "land": "Indonesien",
    "von": 1963,
-   "bis": 1979,
-   "art": "keine",
-   "vorlauf_monate": null,
-   "gueltig_wochen": null,
+   "bis": 1973,
+   "art": "gebiet",
+   "vorlauf_monate": 2,
+   "gueltig_wochen": 12,
    "platz": "frei",
-   "wer": "alle",
+   "wer": "auslaender",
    "saison": null,
    "hoechstens_leute": null,
    "einladung": false,
-   "hinweis": "Im alten Stand nicht geregelt"
+   "hinweis": "Reiseerlaubnis der Polizei, kostenlos. Vorlauf und Dauer geschätzt"
   },
   {
    "land": "Indonesien",
-   "von": 1980,
+   "von": 1974,
    "bis": 1989,
    "art": "zu",
    "vorlauf_monate": null,
    "gueltig_wochen": null,
    "platz": "frei",
-   "wer": "alle",
+   "wer": "auslaender",
    "saison": null,
    "hoechstens_leute": null,
    "einladung": false,
-   "hinweis": ""
+   "hinweis": "Kupfermine und Aufstand"
   },
   {
    "land": "Indonesien",
@@ -802,7 +802,7 @@
   "funk_tage": 1,
   "hinweis": "Ohne Funk kommen die Gehtage des Anmarschs dazu, ein Bote läuft doppelt so schnell, hin und zurück. Geschätzt."
  },
- "einzelne_berge_vorschlag": [
+ "einzelne_berge": [
   {
    "berge": [
     "Denali",
