@@ -28,4 +28,4 @@ if __name__=='__main__':
         for art in D['grundgewicht']:print('    ',art,[(k,round(100*c[k]/n)) for k in sorted(D['grundgewicht'][art],key=lambda k:-c[k])][:8 if art!='Mag' else 11])
     print('Je Region in %')
     for g in D['talent_je_region']:
-        c=collections.Counter(x for _ in range(n) for x in kletterer(r,g)[1]);print(' ',g,[(k,round(100*c[k]/n)) for k in('Kälteresistent','Mag neue Routen','Mag Erstbesteigungen','Mag Alpinstil','Mag Belagerung','Mag Winter','Mag Bigwall','Mag große Höhe','Mag allein','Mag frei allein','Mag Himalaya','Visionär')])
+        c=collections.Counter(x for _ in range(n) for x in kletterer(r,g)[1]);print(' ',g,[(k,round(100*c[k]/n)) for k in('Kälteresistent','Mag neue Routen','Mag Erstbesteigungen','Mag Alpinstil','Mag Belagerung','Mag Winter','Mag Bigwall','Mag große Höhe','Mag allein',"Mag frei allein","Mag Tempo","Mag Himalaya",'Visionär')])

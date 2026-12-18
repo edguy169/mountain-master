@@ -1,5 +1,5 @@
 {
- "quelle": "P206, Startwerte. Listen aus dem alten Stand, Spalte Talent und die Grundgewichte der Vorlieben neu",
+ "quelle": "P206, P207 und P208, Startwerte. Listen aus dem alten Stand, Talent, Grundgewichte der Vorlieben und die Ergänzungen aus P208 neu",
  "reihenfolge": [
   "Herkunft",
   "Talent",
@@ -126,7 +126,8 @@
    "Mag angesehene Ziele": 0.6,
    "Mag berühmte Ziele": 0.6,
    "Mag allein": 0.6,
-   "Mag frei allein": 0.3
+   "Mag frei allein": 0.3,
+   "Mag Tempo": 0.6
   },
   "Macht nie": {
    "Nie Winter": 1,
@@ -370,7 +371,8 @@
    "Flache Reserven": 0.2,
    "Langsame Erholung": 0.2,
    "Mag Alpinstil": 2,
-   "Mag allein": 1.4
+   "Mag allein": 1.4,
+   "Mag Tempo": 4
   },
   "Überleben und Entdecken": {
    "Robust": 2,
@@ -392,7 +394,8 @@
    "Mag große Höhe": 2,
    "Mag Himalaya": 2,
    "Mag allein": 0.2,
-   "Mag frei allein": 0.2
+   "Mag frei allein": 0.2,
+   "Mag Tempo": 0.2
   }
  },
  "schliesst_aus": [
@@ -571,6 +574,14 @@
   [
    "Nur Fels",
    "Mag Himalaya"
+  ],
+  [
+   "Ängstlich",
+   "Mag frei allein"
+  ],
+  [
+   "Neigt zu Panik",
+   "Mag frei allein"
   ]
  ],
  "wirkt_auf": [
@@ -1685,11 +1696,6 @@
    0.2
   ],
   [
-   "Ängstlich",
-   "Mag frei allein",
-   0.2
-  ],
-  [
    "Ungeduldig",
    "Mag Belagerung",
    0.2
@@ -1823,6 +1829,156 @@
    "Leicht entmutigt",
    "Mag Winter",
    0.6
+  ],
+  [
+   "Visionär",
+   "Mag neue Routen",
+   2.0
+  ],
+  [
+   "Visionär",
+   "Mag Erstbesteigungen",
+   2.0
+  ],
+  [
+   "Visionär",
+   "Mag Belagerung",
+   0.6
+  ],
+  [
+   "Felskletterer",
+   "Mag Bigwall",
+   2.0
+  ],
+  [
+   "Felskletterer",
+   "Mag frei allein",
+   1.4
+  ],
+  [
+   "Nur Fels",
+   "Mag Bigwall",
+   2.0
+  ],
+  [
+   "Nur Fels",
+   "Mag Westküste der USA",
+   2.0
+  ],
+  [
+   "Hitzeempfindlich",
+   "Mag Winter",
+   1.4
+  ],
+  [
+   "Hitzeresistent",
+   "Mag Westküste der USA",
+   1.4
+  ],
+  [
+   "Ängstlich",
+   "Nie allein",
+   2.0
+  ],
+  [
+   "Ängstlich",
+   "Nie Bigwall",
+   1.4
+  ],
+  [
+   "Unsicher",
+   "Nie allein",
+   2.0
+  ],
+  [
+   "Neigt zu Panik",
+   "Nie allein",
+   1.4
+  ],
+  [
+   "Gesellig",
+   "Nie allein",
+   1.4
+  ],
+  [
+   "Teamspieler",
+   "Nie allein",
+   1.4
+  ],
+  [
+   "Unabhängig",
+   "Nie allein",
+   0.2
+  ],
+  [
+   "Verschlossen",
+   "Nie allein",
+   0.6
+  ],
+  [
+   "Ungeduldig",
+   "Nie Bigwall",
+   2.0
+  ],
+  [
+   "Ungeduldig",
+   "Mag Tempo",
+   2.0
+  ],
+  [
+   "Flache Reserven",
+   "Nie Bigwall",
+   1.4
+  ],
+  [
+   "Flache Reserven",
+   "Mag Tempo",
+   0.6
+  ],
+  [
+   "Wetteifernd",
+   "Mag Tempo",
+   2.0
+  ],
+  [
+   "Schnelle Erholung",
+   "Mag Tempo",
+   2.0
+  ],
+  [
+   "Langsame Erholung",
+   "Mag Tempo",
+   0.6
+  ],
+  [
+   "Tiefe Reserven",
+   "Mag Tempo",
+   1.4
+  ],
+  [
+   "Geduldig",
+   "Mag Tempo",
+   0.6
+  ],
+  [
+   "Vorsichtig",
+   "Mag Tempo",
+   0.6
+  ],
+  [
+   "Mag Alpinstil",
+   "Mag Tempo",
+   1.4
+  ],
+  [
+   "Mag allein",
+   "Mag Tempo",
+   1.4
+  ],
+  [
+   "Mag Belagerung",
+   "Mag Tempo",
+   0.2
   ]
  ],
  "sherpas": {

@@ -1,17 +1,23 @@
 {
-  "quelle": "P195",
-  "hinweis": "Änderungen an den 90 vorgefertigten Figuren aus dem alten Stand",
-  "eigenschaft_dazu": {
-    "AUTHNPC_074_ANDRZEJ_ZAWORSKI": [
-      "VISIONARY"
-    ],
-    "AUTHNPC_043_JAMES_BRIDGER": [
-      "VISIONARY"
-    ]
-  },
-  "vorliebe_dazu": {
-    "AUTHNPC_081_JERZY_KUCZERA": [
-      "WINTER"
-    ]
-  }
+ "quelle": "P195, P208",
+ "hinweis": "Änderungen an den 90 vorgefertigten Figuren aus dem alten Stand",
+ "eigenschaft_dazu": {
+  "AUTHNPC_074_ANDRZEJ_ZAWORSKI": [
+   "VISIONARY"
+  ],
+  "AUTHNPC_043_JAMES_BRIDGER": [
+   "VISIONARY"
+  ]
+ },
+ "vorliebe_dazu": {
+  "AUTHNPC_081_JERZY_KUCZERA": [
+   "WINTER"
+  ],
+  "AUTHNPC_068_PETER_HABERL": [
+   "SPEED"
+  ],
+  "AUTHNPC_043_JAMES_BRIDGER": [
+   "SPEED"
+  ]
+ }
 }
