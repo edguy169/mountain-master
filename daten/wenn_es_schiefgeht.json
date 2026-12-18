@@ -1,0 +1,12 @@
+{"_hinweis":"Wenn auf einer Expedition etwas schiefgeht (P178). Alle Zahlen sind Startwerte. Gerechnet wird in verfahren/spiel/krise.py, die Grenzen und das Mitgehen kommen aus entscheiden_am_berg.json.",
+"reserve":{"waghalsig":0.1,"normal":0.3,"vorsichtig":0.5},
+"stur_rechnet_mit_reserve_mal":0.5,
+"irrtum_fuehrung":{"2":0.35,"4":0.25,"6":0.15,"8":0.08,"10":0.03},
+"ueberfaellig":{"mit_funk_verpasste_meldungen":2,"ohne_funk_tage_nach_verabredung":1},
+"haelt_durch_tage":{"zelt":[[6000,7],[7000,5],[8000,4],[9000,2]],"biwak":[[6000,6],[7000,4],[8000,2],[9000,1]],"nichts":[[6000,5],[7000,3],[8000,1],[9000,0.5]]},
+"zelt_zaehlt_essen_bis_m":7000,
+"rettung_helfer":{"gehen":1,"flach":6,"schnee":4,"steil":3,"ueber_7000_mehr":2},
+"bote_tempo_mal":2,
+"tod":{"pause_tage":3,"pause_enge_tage":5,"pause_je_weiteres_unglueck":10,"je_weiteres_unglueck":14,"unglueck_zaehlt_tage":21,"ursache":{"route":12,"fehler":5,"krankheit":3},"je_weiterer_toter":2.5,"mehr_tote_hoechstens":40,
+"naehe":{"fremder":0,"bekannter":4,"team":8,"freund":20,"eng":40},"eigenschaft":{"mitfuehlend":1.4,"treu":1.2,"gefuehlskalt":0.5,"abgebrueht":0.6},
+"hochtraeger_braucht_den_lohn":8,"mehr_lohn":8,"macht_weiter_ab":-10,"bleibt_unten_ab":-20,"hochtraeger_hoeren_auf_wenn_anteil_weg":0.5}}
