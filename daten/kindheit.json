@@ -1,4 +1,4 @@
-{
+{"geschlecht_spieler":"Junge (P199), ohne Kindheit frei, auch im Staatskader",
  "regel": "P188",
  "startwerte": true,
  "fassungen": {
@@ -39,7 +39,7 @@
  },
  "freund": {
   "ab_alter": 6,
-  "geschlecht": "wie Spieler", "schwerpunkt": "wie Spieler",
+  "schwerpunkt": "wie Spieler",
   "talent": "gleich oder eine Stufe darunter, je 50 %",
   "wird_npc": true,
   "beziehung": "bester Freund",
