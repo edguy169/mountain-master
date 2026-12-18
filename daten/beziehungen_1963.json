@@ -1,0 +1,474 @@
+{
+ "quelle": "P203, aus dem alten Stand (L20)",
+ "werte": "[Vertrauen, Sympathie]",
+ "paare": [
+  {
+   "a": "Vittorio Bernaschi",
+   "b": "Carlo Moreschi",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    76,
+    76
+   ],
+   "b_zu_a": [
+    76,
+    76
+   ]
+  },
+  {
+   "a": "Roy Robson",
+   "b": "Warren Hardwick",
+   "was": "Freunde und Rivalen",
+   "a_zu_b": [
+    62,
+    57
+   ],
+   "b_zu_a": [
+    62,
+    60
+   ]
+  },
+  {
+   "a": "Roy Robson",
+   "b": "Charles Prentice",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ]
+  },
+  {
+   "a": "Roy Robson",
+   "b": "Thomas Forster",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ]
+  },
+  {
+   "a": "Charles Prentice",
+   "b": "Thomas Forster",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ]
+  },
+  {
+   "a": "Roy Robson",
+   "b": "Joseph Fitch",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Charles Prentice",
+   "b": "Joseph Fitch",
+   "was": "Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ]
+  },
+  {
+   "a": "Thomas Forster",
+   "b": "Joseph Fitch",
+   "was": "Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ]
+  },
+  {
+   "a": "George Browning",
+   "b": "Donald Whittam",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    64,
+    54
+   ]
+  },
+  {
+   "a": "Donald Whittam",
+   "b": "Christopher Bonner",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    70,
+    62
+   ],
+   "b_zu_a": [
+    76,
+    76
+   ]
+  },
+  {
+   "a": "Anton Kirchmair",
+   "b": "Andreas Mairhofer",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ]
+  },
+  {
+   "a": "Reinhold Falkner",
+   "b": "Günther Falkner",
+   "was": "Brüder und beste Freunde",
+   "a_zu_b": [
+    85,
+    85
+   ],
+   "b_zu_a": [
+    85,
+    85
+   ]
+  },
+  {
+   "a": "Michel Vaudrin",
+   "b": "Yvette Vaudrin",
+   "was": "Ehepaar",
+   "a_zu_b": [
+    85,
+    88
+   ],
+   "b_zu_a": [
+    85,
+    88
+   ]
+  },
+  {
+   "a": "Yvette Vaudrin",
+   "b": "Louise Borel",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ]
+  },
+  {
+   "a": "Anton Kirchmair",
+   "b": "Toni Hieber",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Anton Kirchmair",
+   "b": "Walter Almreiter",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Andreas Mairhofer",
+   "b": "Toni Hieber",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Andreas Mairhofer",
+   "b": "Walter Almreiter",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Toni Hieber",
+   "b": "Walter Almreiter",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Yvette Vaudrin",
+   "b": "Michel Darvet",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Louise Borel",
+   "b": "Michel Vaudrin",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Louise Borel",
+   "b": "Michel Darvet",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Michel Vaudrin",
+   "b": "Michel Darvet",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Dietrich Hauser",
+   "b": "Lothar Brandner",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Dietrich Hauser",
+   "b": "Jürgen Lehner",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Lothar Brandner",
+   "b": "Jürgen Lehner",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Rémi Desforges",
+   "b": "Pierre Mazelin",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Rémi Desforges",
+   "b": "Robert Paradis",
+   "was": "Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ]
+  },
+  {
+   "a": "Rémi Desforges",
+   "b": "Lucien Terral",
+   "was": "Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ]
+  },
+  {
+   "a": "Robert Paradis",
+   "b": "Lucien Terral",
+   "was": "Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ]
+  },
+  {
+   "a": "Vittorio Bernaschi",
+   "b": "Renato Caselli",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Carlo Moreschi",
+   "b": "Renato Caselli",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  },
+  {
+   "a": "Christopher Bonner",
+   "b": "Ian Clowes",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ]
+  }
+ ],
+ "verwandte": {
+  "quelle": "P203, Startwerte",
+  "anteil_mit_verwandtem": 0.02,
+  "davon": {
+   "Geschwister": 0.75,
+   "Zwillinge": 0.05,
+   "Cousins": 0.2
+  },
+  "abstand_geschwister_jahre": [
+   1,
+   6
+  ],
+  "abstand_cousins_jahre": [
+   0,
+   10
+  ],
+  "gleich": [
+   "Nachname bei Geschwistern",
+   "Land",
+   "Heimatort bei Geschwistern"
+  ],
+  "schwerpunkt_gleich_geschwister": 0.75,
+  "beziehung": {
+   "Geschwister": [
+    75,
+    75
+   ],
+   "Eltern und Kind": [
+    75,
+    75
+   ],
+   "Cousins": [
+    60,
+    60
+   ]
+  },
+  "passendes_paar": 8,
+  "gegensatz": -20
+ }
+}
