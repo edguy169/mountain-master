@@ -34,7 +34,8 @@
    35,
    45
   ],
-  "trifft_man_mit": 7
+  "trifft_man_mit": 7,
+  "stirbt_nicht_bis": 18
  },
  "freund": {
   "ab_alter": 11,
@@ -46,7 +47,9 @@
   "alter": 16,
   "woher": "bester vorhandener Kletterer oder Organisator, höchstens 100 km vom Wohnort",
   "noetig": "Fels oder Eis mindestens 5",
-  "einladung_ab": 18
+  "einladung_ab": 18,
+  "zweite_chance_mit": 17,
+  "sonst": "der Nächste, der weiter weg wohnt"
  },
  "beispiele": {
   "wenig": {
@@ -93,7 +96,7 @@
    "mit": [
     "opa"
    ],
-   "ort": "opa_touren 1",
+   "ort": "ziele",
    "gelernt": [
     "Kräfte einteilen",
     "Pause",
@@ -122,7 +125,7 @@
     "mentor_1",
     "freund"
    ],
-   "ort": "opa_touren 2",
+   "ort": "ziele",
    "gelernt": [
     "früh los",
     "Wetter lesen",
@@ -134,12 +137,13 @@
    "mit": [
     "mentor_1"
    ],
-   "ort": "nächste leichte Route mit mehreren Seillängen",
-   "hoechstens_schwierigkeit": 3,
+   "ort": "ziele",
+   "hoechstens_schwierigkeit": 4,
    "gelernt": [
     "Standplatz",
     "Steinschlag",
-    "Rückzug durch Abseilen"
+    "Rückzug durch Abseilen",
+    "Frei oder mit Haken"
    ]
   },
   {
@@ -147,7 +151,7 @@
    "mit": [
     "mentor_1"
    ],
-   "ort": "nächster Gletscher",
+   "ort": "ziele",
    "hoechstens_schwierigkeit": 3,
    "gelernt": [
     "Steigeisen und Pickel",
@@ -170,10 +174,20 @@
     "Nacht draußen",
     "Weg im Nebel",
     "Verletzten versorgen"
+   ]
+  },
+  {
+   "alter": 15,
+   "mit": [
+    "mentor_1",
+    "freund"
    ],
-   "big_wall_dazu": [
-    "Haken",
-    "Trittleitern"
+   "ort": "ziele",
+   "gelernt": [
+    "langsam hoch",
+    "tief schlafen",
+    "trinken",
+    "bei Verschlechterung absteigen"
    ]
   },
   {
@@ -182,7 +196,8 @@
     "mentor_1"
    ],
    "gelernt": [],
-   "dabei": "mentor_2 wird getroffen"
+   "dabei": "mentor_2 wird getroffen",
+   "ort": "ziele"
   },
   {
    "alter": 17,
@@ -190,39 +205,76 @@
     "mentor_2"
    ],
    "nur_mit": "mentor_2",
-   "alpin": "erster Viertausender",
-   "big_wall": "erste Nacht in der Wand"
+   "ort": "ziele",
+   "gelernt": [
+    "große Wand oder langer Grat"
+   ]
   }
  ],
  "einladungen_ab": 18,
- "opa_touren": {
-  "Bayern": [
-   "Jenner",
-   "Watzmann bis Hocheck"
-  ],
-  "Österreich": [
-   "Stripsenkopf",
-   "Ellmauer Halt, Gamsängersteig"
-  ],
-  "Schweiz": [
-   "Männlichen",
-   "Schwarzhorn bei Grindelwald"
-  ],
-  "Norditalien": [
-   "Seceda",
-   "Sass Rigais"
-  ],
-  "Französische Alpen": [
-   "Brévent",
-   "Mont Buet"
-  ],
-  "Rockies": [
-   "Green Mountain bei Boulder",
-   "Hallett Peak"
-  ],
-  "Kalifornien": [
-   "Lembert Dome",
-   "Half Dome, Drahtseile"
-  ]
+ "ziele": {
+  "Bayern": {
+   "7": "Jenner",
+   "11": "Watzmann bis Hocheck",
+   "12": "Fleischbank, Nordgrat",
+   "13": "Blaueis am Hochkalter",
+   "15": "Großglockner, Nacht auf der Adlersruhe",
+   "16": "Oberreintal im Wetterstein",
+   "17": "Piz Bernina, Biancograt"
+  },
+  "Österreich": {
+   "7": "Stripsenkopf",
+   "11": "Ellmauer Halt, Gamsängersteig",
+   "12": "Totenkirchl, Führerweg",
+   "13": "Großvenediger",
+   "15": "Großglockner, Nacht auf der Adlersruhe",
+   "16": "Stripsenjochhaus",
+   "17": "Piz Bernina, Biancograt"
+  },
+  "Schweiz": {
+   "7": "Männlichen",
+   "11": "Schwarzhorn bei Grindelwald",
+   "12": "Kreuzberge im Alpstein",
+   "13": "Aletschgletscher",
+   "15": "Mönch, Bahn aufs Jungfraujoch",
+   "16": "Kleine Scheidegg",
+   "17": "Eiger, Mittellegigrat"
+  },
+  "Norditalien": {
+   "7": "Seceda",
+   "11": "Sass Rigais",
+   "12": "Große Zinne, Normalweg",
+   "13": "Marmolada, Nordseite",
+   "15": "Gran Paradiso",
+   "16": "Drei-Zinnen-Hütte",
+   "17": "Marmolada, Südwand"
+  },
+  "Französische Alpen": {
+   "7": "Brévent",
+   "11": "Mont Buet",
+   "12": "Aiguille de l'Index, Südostgrat",
+   "13": "Aiguille du Tour",
+   "15": "Mont Blanc, Goûterhütte",
+   "16": "Montenvers",
+   "17": "Aiguille du Grépon"
+  },
+  "Rockies": {
+   "7": "Green Mountain bei Boulder",
+   "11": "Hallett Peak",
+   "12": "Dritter Flatiron, Ostwand",
+   "13": "Andrews Glacier",
+   "15": "Longs Peak, Keyhole Route",
+   "16": "Unter der Ostwand des Longs Peak",
+   "17": "Longs Peak, Kiener's Route"
+  },
+  "Kalifornien": {
+   "7": "Lembert Dome",
+   "11": "Half Dome, Drahtseile",
+   "12": "Tahquitz, The Trough",
+   "13": "Riss am Tahquitz mit Haken; Palisade Glacier",
+   "15": "Mount Whitney",
+   "16": "Camp 4 im Yosemite",
+   "17": "Sentinel Rock, Steck-Salathé"
+  }
  }
 }
