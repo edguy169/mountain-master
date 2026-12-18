@@ -1,4 +1,4 @@
-Mountain Master Konzept v308
+Mountain Master Konzept v309
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -13103,9 +13103,11 @@ Großes riskiert.
    •     Halbrente am Berg. Es gibt keine großen Projekte mehr, und er nimmt nur noch so viel Gefahr in
          Kauf wie beim Training (25 Punkte, P170). Leichte neue Routen gehen also weiter.
    •     Halbrente und Abenteuer. Die 23 Abenteuer ohne Klettern darf er machen, auch als neuen
-         Traum, mit der Grenze einer normalen Tour (40 Punkte). Gefahr wird immer danach gerechnet,
-         was er selbst kann. Für einen wie Messner ist die Antarktis deshalb harmlos gegen die
-         Annapurna, für einen Anfänger ist sie Wahnsinn. Ansehen und Ruhm gibt es dafür ganz normal.
+         Traum, mit der Grenze einer normalen Tour (40 Punkte). Der Charakter verschiebt sie wie sonst
+         auch (P170), und Ehrgeiz zählt bei jedem dieser Abenteuer. Ein Ehrgeiziger wie Messner kommt
+         auf 51, ein Waghalsiger auf 56. Gefahr wird immer danach gerechnet, was er selbst kann. Für
+         einen wie Messner ist die Antarktis deshalb harmlos gegen die Annapurna, für einen Anfänger
+         ist sie Wahnsinn. Ansehen und Ruhm gibt es dafür ganz normal.
    •     Ganz aufhören kommt erst danach, wenn der Körper nicht mehr mitmacht oder nach einem
          schlimmen Erlebnis. Der beste Freund aus der Kindheit geht höchstens in Halbrente, solange der
          Spieler klettert.
@@ -13114,7 +13116,6 @@ Großes riskiert.
    •     Der Spieler entscheidet selbst. Er kann die Halbrente offiziell verkünden und weiterspielen.
          Verboten wird ihm danach nichts, eine große Tour ist dann eben ein Comeback. Hört er ganz
          auf, kommt der Rückblick.
-
 
 
 
@@ -14895,10 +14896,10 @@ Ganz offen
 
 
                                                                                          265 / 271
- Nr.     Thema                    Was zu tun ist                                           Gehört dazu
+ Nr.     Thema                    Was zu tun ist                                          Gehört dazu
 
- 9.6     Entscheidungen fürs      Decision Engine im World Mode, Teil Planerstellung.      P170, P182,
-         Leben                    Zwei Vorgaben stehen fest. Erstens kann man Teil         P195
+ 9.6     Entscheidungen fürs      Decision Engine im World Mode, Teil Planerstellung.     P170, P182,
+         Leben                    Zwei Vorgaben stehen fest. Erstens kann man Teil        P195
                                   einer Expedition sein und trotzdem unabhängig mit
                                   eigenem Ziel, wie Messner und Habeler 1978 bei
                                   Nairz. Zweitens hat am Berg jeder eine Stimme,
@@ -14907,9 +14908,9 @@ Ganz offen
                                   mit einem großen Leiter wie Hellerkamm hat der
                                   Leiter das letzte Wort
 
- 9.7     Entscheidungen fürs      Karrierephasen. Was aufgehört und Halbrente heißt,       P147, P152,
-         Leben                    steht (P213). Offen ist die Rechnung, also wie stark     P196, P211,
-                                  Alter, Verletzungen, das erste Kind und schlimme         L24
+ 9.7     Entscheidungen fürs      Karrierephasen. Was aufgehört und Halbrente heißt,      P147, P152,
+         Leben                    steht (P213). Offen ist die Rechnung, also wie stark    P196, P211,
+                                  Alter, Verletzungen, das erste Kind und schlimme        L24
                                   Erlebnisse daran drehen, was sich jemand noch
                                   zutraut und was ihm das Risiko wert ist. Sie kommt
                                   mit dem Lebenstraum (9.2). Dazu, was die Hall of
@@ -14918,7 +14919,14 @@ Ganz offen
                                   brauchen noch Charakter und Werte, damit sie
                                   Mentor sein können (P211)
 
- 10      Technik                  Programmiersprache und Oberfläche wählen                 A12
+ 9.8     Entscheidungen fürs      Eigenschaften anbinden. Großer Punkt, kommt nach        P15, P145,
+         Leben                    9.2 bis 9.7. Für alle 50 Eigenschaften vom Charakter    P170, P213
+                                  festlegen, welche Entscheidungen sie wie stark
+                                  verschieben, auch beim Lebenstraum, beim
+                                  Aufhören und in der Halbrente (P213). Am Berg
+                                  steht das schon (P170)
+
+ 10      Technik                  Programmiersprache und Oberfläche wählen                A12
 
 Bei den Entscheidungen fürs Leben stehen die Fragen und Anlässe schon, nur die Rechnung fehlt. Sie
 kommen trotzdem erst nach dem Privatleben, weil Partner und Kinder dort mitzählen.
@@ -14940,44 +14948,42 @@ Fertige Themen
  3       Lernen                                    Besprochen (P55 bis P57), die Zahlen sind
                                                    Startwerte. Codierbar
 
- 4       Große Expedition, Lager und Lasten        Fertig besprochen (P66 bis P69, P98 bis P100), die
-                                                   Zahlen sind Startwerte
-
- 5       Körper, also Höhe, Kälte, Medizin und     Besprochen (P60 bis P65, P120 und P121), die
-         Form                                      Zahlen sind Startwerte
-
-
-
 
                                                                                                     266 / 271
- Nr.       Thema                                    Stand
+ Nr.       Thema                                   Stand
 
- 6         Klettern mit Haken                       Besprochen (P47, P70, P71, P123 bis P126), auch
-                                                    Klettern ohne Seil. Die Zeiten stehen (P96). Die
-                                                    Zahlen sind Startwerte
+ 4         Große Expedition, Lager und Lasten      Fertig besprochen (P66 bis P69, P98 bis P100), die
+                                                   Zahlen sind Startwerte
 
- 7         Lawinen, Spalten und Bergung             Besprochen (P72, P101 bis P104, P111 bis P114), die
-                                                    Zahlen sind Startwerte
+ 5         Körper, also Höhe, Kälte, Medizin und   Besprochen (P60 bis P65, P120 und P121), die
+           Form                                    Zahlen sind Startwerte
 
- 8         Welt und Reisen                          Fertig besprochen (P73 bis P76, P131, P132), die
-                                                    Zahlen sind Startwerte. Codierbar
+ 6         Klettern mit Haken                      Besprochen (P47, P70, P71, P123 bis P126), auch
+                                                   Klettern ohne Seil. Die Zeiten stehen (P96). Die
+                                                   Zahlen sind Startwerte
 
- 9         Expeditionsmodus                         Besprochen (P78, P119, P120), dazu der Kalender in
-                                                    Tagen (P77). Die Zahlen sind Startwerte
+ 7         Lawinen, Spalten und Bergung            Besprochen (P72, P101 bis P104, P111 bis P114), die
+                                                   Zahlen sind Startwerte
 
- 10        Weltmodus                                Fertig besprochen, die Zahlen sind Startwerte.
-                                                    Codierbar. Wochenplan (P77), Urlaub (P79),
-                                                    Einladungen (P84), Wochenendtouren (P85),
-                                                    Kennenlernen (P87), Arbeit (P79, P89, P90) und
-                                                    Touren vorbereiten (P92). Training stand schon
-                                                    (P56, P62). Wer Touren organisiert, steht in P133,
-                                                    die Erholung zuhause in P134
+ 8         Welt und Reisen                         Fertig besprochen (P73 bis P76, P131, P132), die
+                                                   Zahlen sind Startwerte. Codierbar
 
- 11        Fremde Touren im Hintergrund             Besprochen (P91, P93, P115 bis P117, P122). In der
-                                                    Nähe genau, weit weg nur das Ergebnis je Etappe,
-                                                    mit gemeinsamer Uhr je Berg. Verlassene Lager
-                                                    stehen in P118. Was eine Etappe ist, steht in P167.
-                                                    Codierbar
+ 9         Expeditionsmodus                        Besprochen (P78, P119, P120), dazu der Kalender in
+                                                   Tagen (P77). Die Zahlen sind Startwerte
+
+ 10        Weltmodus                               Fertig besprochen, die Zahlen sind Startwerte.
+                                                   Codierbar. Wochenplan (P77), Urlaub (P79),
+                                                   Einladungen (P84), Wochenendtouren (P85),
+                                                   Kennenlernen (P87), Arbeit (P79, P89, P90) und
+                                                   Touren vorbereiten (P92). Training stand schon
+                                                   (P56, P62). Wer Touren organisiert, steht in P133,
+                                                   die Erholung zuhause in P134
+
+ 11        Fremde Touren im Hintergrund            Besprochen (P91, P93, P115 bis P117, P122). In der
+                                                   Nähe genau, weit weg nur das Ergebnis je Etappe,
+                                                   mit gemeinsamer Uhr je Berg. Verlassene Lager
+                                                   stehen in P118. Was eine Etappe ist, steht in P167.
+                                                   Codierbar
 
 Die Liste darunter ist Datenarbeit beim Bauen oder Eichen nach dem Bauen. Zum Eichen gehören A1,
 A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
@@ -14994,16 +15000,17 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
          Erstbegeher prüfen, immer zusammen mit ihrem Massiv. Bei 33 fehlt das Jahr ganz. Zwei Routen
          am Torre Central und Torre Sur del Paine wurden erst am 16. Januar und 9. Februar 1963
          geklettert und müssen beim Start noch offen sein. Bei Wandrouten auch festhalten, ob sie schon
-         frei geklettert waren, sonst stimmt der Rekord für die erste freie Begehung nicht (P47). Dazu je
-         Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
-       ☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
-         nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
-         Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
-         selten sein
 
 
-                                                                                                   267 / 271
-☐ A6 Geld. Auf dem Papier geprüft (P162). Im fertigen Spiel nachsehen, ob die anderen Kletterer
+
+                                                                                                  267 / 271
+  frei geklettert waren, sonst stimmt der Rekord für die erste freie Begehung nicht (P47). Dazu je
+  Berg und Route den höchsten Rang der Expedition bis Ende 1962 (P126)
+☐ A5 Tempo der Geschichte. Durchspielen lassen, wann die 211 freien Gipfel vergeben sind, damit
+  nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
+  Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
+  selten sein
+☐ A6 Geld. Auf dem Papier geprüft (P162). Im fertigen Spiel nachsehen, ob die anderen Kletterer
   wirklich so oft fahren
 ☐ A7 Geldgeber. Budgets und Bedingungen eichen. Die Startwerte stehen in P142 bis P149 und
   P153 bis P157
@@ -15046,16 +15053,14 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   unter „Was dazukommt und abgeht“
 ☐ A24 Wechten. Regel steht (P114), berechnet werden sie aus Grat und Wind. Beim Bau der ersten
   Schneeberge prüfen
-☐ A25 Rettung je Region. Die Tabelle steht (P151), vieles darin ist geschätzt. Beim Bau jeder Region
-  die Jahre belegen und jedes Gebirge einer Zeile zuordnen
-☐ A26 Traglast der Träger, erledigt. Am Everest 1963 waren es im Schnitt 28 kg, im Spiel sind es 30
-  kg (P66)
-
-
 
 
                                                                                              268 / 271
-☐ A27 Absicherung eichen. Zählen, wie oft jemand gerettet wird, und prüfen, ob Preise und Grenze
+☐ A25 Rettung je Region. Die Tabelle steht (P151), vieles darin ist geschätzt. Beim Bau jeder Region
+  die Jahre belegen und jedes Gebirge einer Zeile zuordnen
+☐ A26 Traglast der Träger, erledigt. Am Everest 1963 waren es im Schnitt 28 kg, im Spiel sind es 30
+  kg (P66)
+☐ A27 Absicherung eichen. Zählen, wie oft jemand gerettet wird, und prüfen, ob Preise und Grenze
   der Versicherung dazu passen (P151). Ab welchem Jahr es so einen Schutz wirklich gab, ist noch
   nicht belegt
 ☐ A28 Bergwerte. Alle 868 Ziele neu in die fünf Stufen einordnen und jedem der 23 Abenteuer
@@ -15098,25 +15103,26 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 ☐ A42 Urlaub je Land belegen. Gut belegt sind Deutschland, Großbritannien bis 1980, Sowjetunion,
   Australien und Neuseeland, für die USA, Japan und Peru nur die späteren Jahre. Der Rest ist
   geschätzt
-☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
-  oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
-  Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
-☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
-  Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
 
-                                                                                         269 / 271
-     ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
-       rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
-       Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
-     ☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
-       Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
-       2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
-       2000 von selbst 930 bis 1.060 (P153)
-     ☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
-       Dorf sind. Bis dahin gelten die Schätzungen aus P192.
-     ☐ A48 Startwerte. Was im Konzept noch Vorschlag oder Testwert heißt, gilt ab jetzt als Startwert.
-       Es wird so gebaut und beim Testen eingestellt, zum Beispiel wie schnell eine Spur im Schnee
-       verweht.
+
+                                                                                             269 / 271
+    ☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
+      oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
+      Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
+    ☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
+      Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
+    ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
+      rechnen, Reihenfolge und Abstände müssen bleiben (P127). Für die Sammelziele fehlen in den
+      Daten noch 18 der 82 Viertausender und der Pik Korschenewskaja.
+    ☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
+      Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
+      2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
+      2000 von selbst 930 bis 1.060 (P153)
+    ☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
+      Dorf sind. Bis dahin gelten die Schätzungen aus P192.
+    ☐ A48 Startwerte. Was im Konzept noch Vorschlag oder Testwert heißt, gilt ab jetzt als Startwert.
+      Es wird so gebaut und beim Testen eingestellt, zum Beispiel wie schnell eine Spur im Schnee
+      verweht.
 
 
 7. Oberfläche und Arbeitsregeln
@@ -15143,22 +15149,20 @@ Das Spiel hat fünf Hauptseiten, dazu kommt die Ansicht am Berg.
  Am Berg       Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
                Teams, die aktuelle Szene
 
-    •     Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •     Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-    •     Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-    •     Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+   •      Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+   •      Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+   •      Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+   •      Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
           erfährt man nicht einfach so.
-    •     Man sieht, wo Geld und Zeit geblieben sind.
-    •     Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
-
-Vorlagen und freies Spiel
-Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
-
-
+   •      Man sieht, wo Geld und Zeit geblieben sind.
+   •      Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
 
                                                                                                 270 / 271
-    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+Vorlagen und freies Spiel
+Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
+
+    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
          zur Elite. Danach kann man alles noch ändern.
     •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
     •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
@@ -15206,8 +15210,6 @@ Teile des Spiels müssen sich auf dieselbe beziehen.
 Eine Lehre kommt dazu. Das alte Regelwerk war am Ende über 450.000 Zeichen lang, und das Spiel war
 trotzdem nicht rund. Deshalb bleibt dieses Konzept kurz, Regeln werden ersetzt statt angehängt, und
 jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
-
-
 
 
                                                                                                       271 / 271
