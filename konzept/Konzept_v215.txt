@@ -1,4 +1,4 @@
-Mountain Master Konzept v214
+Mountain Master Konzept v215
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -1071,21 +1071,22 @@ Jahr nur klettert, hält also den Fels und verliert beim Eis.
 
  Kraft           0,25                          1,5 Punkte            6 Monaten
 
-   •      Halten ist leicht. Im Monat reicht eine Tour, die die Fähigkeit braucht, oder drei bis vier
+    •     Halten ist leicht. Im Monat reicht eine Tour, die die Fähigkeit braucht, oder drei bis vier
           Trainingstage für zwei Fähigkeiten. Passende Arbeit zählt auch, ein Bergführer bleibt also von
           selbst in Form.
-   •      Zurück geht es dreimal so schnell. Wer vier Monate verletzt war, hat seine Ausdauer nach
+    •     Zurück geht es dreimal so schnell. Wer vier Monate verletzt war, hat seine Ausdauer nach
           knapp sechs Wochen wieder.
-   •      Es gibt keinen Bonus für Topform. Volle Form heißt nur, dass man kann, was man gelernt hat.
-   •      Die anderen sechs Fähigkeiten rosten nicht.
-   •      Beispiel. Ein Kletterer mit Fels 7 und Ausdauer 6 liegt nach einem Beinbruch vier Monate.
+    •     Es gibt keinen Bonus für Topform. Volle Form heißt nur, dass man kann, was man gelernt hat.
+    •     Die anderen sechs Fähigkeiten rosten nicht.
+    •     Beispiel. Ein Kletterer mit Fels 7 und Ausdauer 6 liegt nach einem Beinbruch vier Monate.
           Danach klettert er wie mit gut 6,5 und hat eine Ausdauer von 4.
 
 Geld
-Es gibt eine feste Spielwährung (M) ohne Inflation (§ 61.4). Startgeld ist frei wählbar. Lohn gibt es
-monatlich. Wer unbezahlt fehlt, bekommt für jeden Arbeitstag den passenden Teil abgezogen, bei 600
-M im Monat sind das rund 28 M am Tag. Nur Bergführer werden nach Tagen bezahlt, an denen sie
-wirklich führen.
+Es gibt eine feste Spielwährung (M) ohne Inflation (§ 61.4). Cent gibt es nicht. Wo ein Satz je Tag, Kilo
+oder 100 km eine Kommazahl ist, wird erst der fertige Betrag auf ganze M gerundet. Startgeld ist frei
+wählbar. Lohn gibt es monatlich. Wer unbezahlt fehlt, bekommt für jeden Arbeitstag den passenden Teil
+abgezogen, bei 600 M im Monat sind das rund 28 M am Tag. Nur Bergführer werden nach Tagen
+bezahlt, an denen sie wirklich führen.
 
  Arbeit                Je Woche        Verdienst    Längste freie Zeit am        Besonderheit
                                        im Monat     Stück
@@ -1113,24 +1114,26 @@ wirklich führen.
  Anwalt                5 lange Tage    2.250 M      Beliebig, selbständig,       Kein Bergvorteil
                                                     freie Zeit nie bezahlt
 
- Kameramann            5 Tage          1.000 M      Beliebig, aber               Wird für Filme eingeladen,
-                                                    unbezahlt                    dort zahlt der Sender 50 M
-                                                                                 am Tag (P144)
+
 
 
                                                                                                        20 / 210
- Arbeit            Je Woche         Verdienst        Längste freie Zeit am      Besonderheit
-                                    im Monat         Stück
+ Arbeit            Je Woche         Verdienst     Längste freie Zeit am       Besonderheit
+                                    im Monat      Stück
 
- Skigebiet         6 Tage           1.500 M          April bis November         Saisonarbeit
+ Kameramann        5 Tage           1.000 M       Beliebig, aber              Wird für Filme eingeladen,
+                                                  unbezahlt                   dort zahlt der Sender 50 M
+                                                                              am Tag (P144)
 
- Waldarbeit        6 Tage           1.320 M          April bis Oktober          Saisonarbeit
+ Skigebiet         6 Tage           1.500 M       April bis November          Saisonarbeit
 
- Bau               5 lange Tage     950 M            November bis März          Saisonarbeit
+ Waldarbeit        6 Tage           1.320 M       April bis Oktober           Saisonarbeit
 
- Bergführer        Bis 18 Tage im   50 bis 150       Jederzeit, ohne Lohn       Ab 21 Jahren mit
-                   Monat            M am Tag                                    Mindestwerten, Lohn steigt
-                                                                                mit dem Lebenswerk (P89)
+ Bau               5 lange Tage     950 M         November bis März           Saisonarbeit
+
+ Bergführer        Bis 18 Tage im   50 bis 150    Jederzeit, ohne Lohn        Ab 21 Jahren mit
+                   Monat            M am Tag                                  Mindestwerten, Lohn steigt
+                                                                              mit dem Lebenswerk (P89)
 
 Der alte Berufsplan bleibt (P14). Der Beruf entscheidet mit, wohin man überhaupt fahren kann. Der
 Bauarbeiter hat Zeit für Patagonien im Dezember, der Mann vom Skilift für das Karakorum im Juli, und
@@ -1141,101 +1144,102 @@ Wo es Ski- und Waldarbeit gibt (P158). Die Liste je Gebirge kommt fertig aus dem
 saisonarbeit.json). Wer woanders wohnt, bekommt den Job nicht angeboten. Drakensberge, Kaschmir,
 Pirin und Squamish haben Skiarbeit ab 1970, der Ben Nevis ab 1990.
 
- Kontinent        Skiarbeit 1963            Waldarbeit          Skigebiete zum Beispiel
+ Kontinent        Skiarbeit 1963            Waldarbeit        Skigebiete zum Beispiel
 
- Europa           44 von 61 Gebirgen        54                  Alpen, Dolomiten, Pyrenäen, Tatra,
-                                                                Norwegen
+ Europa           44 von 61 Gebirgen        54                Alpen, Dolomiten, Pyrenäen, Tatra,
+                                                              Norwegen
 
- Nordamerika      16 von 45                 27                  Colorado, Tetons, High Sierra, Kaskaden,
-                                                                kanadische Rockies
+ Nordamerika      16 von 45                 27                Colorado, Tetons, High Sierra, Kaskaden,
+                                                              kanadische Rockies
 
- Asien            6 von 62                  33                  Nur Japan
+ Asien            6 von 62                  33                Nur Japan
 
- Ozeanien         4 von 11                  6                   Neuseeland, Südost-Australien
+ Ozeanien         4 von 11                  6                 Neuseeland, Südost-Australien
 
- Südamerika       1 von 15                  2                   Anden in Zentralchile und Argentinien
+ Südamerika       1 von 15                  2                 Anden in Zentralchile und Argentinien
 
- Afrika           1 von 17                  11                  Hoher Atlas
+ Afrika           1 von 17                  11                Hoher Atlas
 
 Wer welchen Beruf hat (P159, Startwerte). Das Spiel würfelt den Beruf der anderen Kletterer nach
 dieser Tabelle. Dazwischen ändern sich die Zahlen langsam. Die Vorgefertigten behalten ihren eigenen
 Beruf.
 
- Von 100 Kletterern sind                         1963      2020
+ Von 100 Kletterern sind                         1963    2020
 
- Büro                                            19        17
+ Büro                                            19      17
 
- Handwerk                                        15        13
+ Handwerk                                        15      13
 
- Hilfsarbeit und Fabrik                          15        8
-
- Lehrer                                          12        10
-
- Bergführer                                      10        14
-
- Ingenieur                                       9         13
+ Hilfsarbeit und Fabrik                          15      8
 
 
-                                                                                                        21 / 210
- Von 100 Kletterern sind                         1963       2020
 
- Saisonarbeit, also Ski, Wald und Bau            6          6
+                                                                                                      21 / 210
+ Von 100 Kletterern sind                          1963       2020
 
- Teilzeit                                        4          7
+ Lehrer                                           12         10
 
- Arzt                                            4          5
+ Bergführer                                       10         14
 
- Anwalt                                          2          3
+ Ingenieur                                        9          13
 
- Kameramann                                      3          3
+ Saisonarbeit, also Ski, Wald und Bau             6          6
 
- Reich                                           1          1
+ Teilzeit                                         4          7
 
-    •    Studenten werden nicht extra gewürfelt. Wer für seinen Beruf noch zu jung ist, studiert noch
-         und hat die Jahre seit 18 schon hinter sich. Student ist also, wer als Lehrer oder Ingenieur unter
-         21, als Arzt oder Anwalt unter 23 oder als Kameramann unter 19 ist.
-    •    Bergführer machen Saisonarbeit, bis sie 21 sind und genug können.
-    •    Profi wird niemand gewürfelt. Profi wird jemand von selbst, wenn er von Sponsoren, Büchern
-         und Vorträgen leben kann und seinen Beruf aufgibt.
-    •    Staat. In der Sowjetunion, in Polen und in der Tschechoslowakei bis 1989 und in China immer
-         zahlt der Staat, dort hat keiner einen Beruf.
-    •    Ärmere Länder. In Nepal, Pakistan, Indien, Südamerika und Afrika gibt es doppelt so viele
-         Bergführer und Hilfsarbeiter und halb so viele in Büro, Ingenieure, Ärzte und Anwälte. Danach
-         wird wieder auf 100 umgerechnet. In Nepal ist ab 1990 jeder zweite Kletterer Bergführer, weil
-         dort dann die Firmen mit ihren Kunden Arbeit bringen.
-    •    Organisatoren (P152). 30 % Arzt, 20 % Anwalt, 20 % Ingenieur, 20 % Büro, 10 % reich. Die im
-         Staatskader (P161) haben keinen anderen Beruf. Gäste mit Geld sind alle reich.
+ Arzt                                             4          5
+
+ Anwalt                                           2          3
+
+ Kameramann                                       3          3
+
+ Reich                                            1          1
+
+    •     Studenten werden nicht extra gewürfelt. Wer für seinen Beruf noch zu jung ist, studiert noch
+          und hat die Jahre seit 18 schon hinter sich. Student ist also, wer als Lehrer oder Ingenieur unter
+          21, als Arzt oder Anwalt unter 23 oder als Kameramann unter 19 ist.
+    •     Bergführer machen Saisonarbeit, bis sie 21 sind und genug können.
+    •     Profi wird niemand gewürfelt. Profi wird jemand von selbst, wenn er von Sponsoren, Büchern
+          und Vorträgen leben kann und seinen Beruf aufgibt.
+    •     Staat. In der Sowjetunion, in Polen und in der Tschechoslowakei bis 1989 und in China immer
+          zahlt der Staat, dort hat keiner einen Beruf.
+    •     Ärmere Länder. In Nepal, Pakistan, Indien, Südamerika und Afrika gibt es doppelt so viele
+          Bergführer und Hilfsarbeiter und halb so viele in Büro, Ingenieure, Ärzte und Anwälte. Danach
+          wird wieder auf 100 umgerechnet. In Nepal ist ab 1990 jeder zweite Kletterer Bergführer, weil
+          dort dann die Firmen mit ihren Kunden Arbeit bringen.
+    •     Organisatoren (P152). 30 % Arzt, 20 % Anwalt, 20 % Ingenieur, 20 % Büro, 10 % reich. Die im
+          Staatskader (P161) haben keinen anderen Beruf. Gäste mit Geld sind alle reich.
 
 Urlaub (P79). Wer fest angestellt ist, bekommt bezahlten Urlaub in Arbeitstagen. Wochenenden zählen
 nicht mit.
 
- Urlaubstage im Jahr                                 1963       1970   1980   1990   2000    2010    2020
+ Urlaubstage im Jahr                                  1963       1970   1980   1990   2000    2010    2020
 
- Deutschland                                         17         21     28     30     30      30      30
+ Deutschland                                          17         21     28     30     30      30      30
 
- Österreich, Schweiz                                 12         15     20     25     25      25      25
+ Österreich, Schweiz                                  12         15     20     25     25      25      25
 
- Frankreich, Norwegen, Schweden                      17         20     22     25     25      25      25
+ Frankreich, Norwegen, Schweden                       17         20     22     25     25      25      25
 
- Großbritannien                                      10         13     20     23     24      25      25
+ Großbritannien                                       10         13     20     23     24      25      25
 
- Italien, Spanien                                    12         13     20     22     22      22      22
+ Italien, Spanien                                     12         13     20     22     22      22      22
 
- Polen, Tschechien, Slowakei, Slowenien              12         15     18     20     20      22      22
+ Polen, Tschechien, Slowakei, Slowenien               12         15     18     20     20      22      22
 
- Sowjetunion und ihre Nachfolger                     12         15     15     15     20      20      20
+ Sowjetunion und ihre Nachfolger                      12         15     15     15     20      20      20
 
- USA, Kanada                                         9          10     12     13     14      15      15
-
- Australien                                          15         15     20     20     20      20      20
-
- Neuseeland                                          10         10     15     15     15      20      20
-
- Japan                                               12         13     14     15     18      18      18
+ USA, Kanada                                          9          10     12     13     14      15      15
 
 
-                                                                                                      22 / 210
+                                                                                                       22 / 210
  Urlaubstage im Jahr                              1963    1970    1980        1990   2000   2010   2020
+
+ Australien                                       15      15      20          20     20     20     20
+
+ Neuseeland                                       10      10      15          15     15     20     20
+
+ Japan                                            12      13      14          15     18     18     18
 
  Südkorea, geschätzt                              10      10      12          13     14     15     15
 
@@ -1281,27 +1285,28 @@ So weit kommt man damit auf der Straße.
 
    •     Gerechnet wird immer mit den Kilometern am Tag aus P80, für zwei Klettertage die Hälfte
          davon.
-   •     Fester Partner. Im Wochenplan kann man jemanden eintragen, etwa samstags Klettergarten mit
-         Hans. Er kommt jede Woche mit, bis er absagt oder einer von beiden etwas anderes vorhat.
-         Dazu muss er einmal Ja gesagt haben.
-   •     Größere Touren fragt man extra an (P84). Spielen oder überspringen kann man jede (P36).
 
 
 
 
                                                                                                    23 / 210
-Freie Tage gehören einem selbst. In jedem Beruf darf man an freien Tagen machen, was man will, also
+    •      Fester Partner. Im Wochenplan kann man jemanden eintragen, etwa samstags Klettergarten mit
+           Hans. Er kommt jede Woche mit, bis er absagt oder einer von beiden etwas anderes vorhat.
+           Dazu muss er einmal Ja gesagt haben.
+    •      Größere Touren fragt man extra an (P84). Spielen oder überspringen kann man jede (P36).
+
+Freie Tage gehören einem selbst. In jedem Beruf darf man an freien Tagen machen, was man will, also
 auch auf Tour gehen. Man muss nur rechtzeitig wieder bei der Arbeit sein. Wer am Montag noch am
 Berg hängt, bekommt für jeden verpassten Arbeitstag keinen Lohn und etwas Ärger.
 
- Unangekündigte Fehltage in 12 Monaten             Was passiert
+ Unangekündigte Fehltage in 12 Monaten              Was passiert
 
- 1 bis 2                                           Kein Lohn für den Tag, ein Spruch vom Chef
+ 1 bis 2                                            Kein Lohn für den Tag, ein Spruch vom Chef
 
- 3 bis 9                                           Kein Lohn, dazu eine Verwarnung
+ 3 bis 9                                            Kein Lohn, dazu eine Verwarnung
 
- Ab 10                                             Kündigung. Eine neue Stelle findet man nach einem
-                                                   Monat
+ Ab 10                                              Kündigung. Eine neue Stelle findet man nach einem
+                                                    Monat
 
 Wer verletzt ist, gerettet wurde oder jemandem in Not geholfen hat, gilt als entschuldigt. Dann fehlt nur
 der Lohn. Arzt und Anwalt haben keinen Chef, bei ihnen fehlt immer nur der Lohn.
@@ -1315,15 +1320,15 @@ zuhause etwa 40 bis 160 M. Wie viel Kredit man bekommt, hängt an Lohn, Ruhm und
 
 Wohnen und Essen verändern, wie gut man sich zuhause erholt (§ 61.4.9, § 61.4.10).
 
- Wohnen                Im Monat      Erholung
+ Wohnen                 Im Monat      Erholung
 
- Camping               20 M          10 % schlechter
+ Camping                20 M          10 % schlechter
 
- Kleine Wohnung        60 M          Normal
+ Kleine Wohnung         60 M          Normal
 
- Große Wohnung         120 M         5 % besser
+ Große Wohnung          120 M         5 % besser
 
- Haus                  250 M         10 % besser
+ Haus                   250 M         10 % besser
 
 Essen gibt es sparsam, normal oder gut, das macht noch einmal 5 % nach unten oder oben aus. Camping
 geht nur ohne festen Vollzeitberuf, also als Student, Teilzeitkraft, Saisonarbeiter, Bergführer oder Profi.
@@ -1336,31 +1341,31 @@ Lifestyle (P137) ist der dritte Posten neben Miete und Essen, also alles von Kle
 Kneipe und Kino. Gewechselt wird zum nächsten Monat. Unterwegs fallen Essen und Lifestyle weg,
 Miete und Auto laufen weiter.
 
- Lifestyle    Im Monat        Verfassung am Arbeitstag     Am freien Tag       Neue Bekannte im Jahr
+ Lifestyle       Im Monat      Verfassung am Arbeitstag    Am freien Tag       Neue Bekannte im Jahr
 
- Sparsam      60 M            0                            +2                  Keine
-
- Normal       200 M           +1                           +3                  1
-
- Gut          400 M           +2                           +4                  3
-
-
+ Sparsam         60 M          0                           +2                  Keine
 
 
                                                                                                      24 / 210
-Für neue Bekannte gelten dieselben Grenzen wie im Klettergarten (P87). Die anderen Kletterer wählen
+ Lifestyle    Im Monat           Verfassung am Arbeitstag       Am freien Tag   Neue Bekannte im Jahr
+
+ Normal       200 M              +1                             +3              1
+
+ Gut          400 M              +2                             +4              3
+
+Für neue Bekannte gelten dieselben Grenzen wie im Klettergarten (P87). Die anderen Kletterer wählen
 nach Charakter und danach, wofür sie sparen. Ein Hilfsarbeiter behält mit allem auf Normal 260 M im
 Monat übrig und kann sich alle zwei Jahre eine kleine Expedition selbst bezahlen.
 
 Kaufen statt mieten (P137). Jede Wohnung kostet 20 Jahresmieten.
 
- Wohnung                  Miete    Kaufpreis     Instandhaltung im Monat
+ Wohnung                  Miete        Kaufpreis     Instandhaltung im Monat
 
- Kleine Wohnung           60 M     14.400 M      10 M
+ Kleine Wohnung           60 M         14.400 M      10 M
 
- Große Wohnung            120 M    28.800 M      25 M
+ Große Wohnung            120 M        28.800 M      25 M
 
- Haus                     250 M    60.000 M      50 M
+ Haus                     250 M        60.000 M      50 M
 
     •   Verkaufen geht jederzeit für 95 % vom Preis. Ein offener Kredit geht davon ab.
     •   Mit Kindern braucht man mehr Platz, mit einem oder zwei die große Wohnung, ab drei ein
@@ -1369,19 +1374,19 @@ Kaufen statt mieten (P137). Jede Wohnung kostet 20 Jahresmieten.
 Lohn als Bergführer (P89). Er hängt am Lebenswerk (P86). Das sinkt nie, also rutscht auch der Lohn nie
 wieder ab.
 
- Lebenswerk       Stufe           Am Tag       Im Jahr höchstens
+ Lebenswerk       Stufe               Am Tag       Im Jahr höchstens
 
- Unter 300        Neu             50 M         9.000 M
+ Unter 300        Neu                 50 M         9.000 M
 
- Ab 300           Etabliert       65 M         11.700 M
+ Ab 300           Etabliert           65 M         11.700 M
 
- Ab 1.000         Gut             80 M         14.400 M
+ Ab 1.000         Gut                 80 M         14.400 M
 
- Ab 2.000         Sehr gut        100 M        18.000 M
+ Ab 2.000         Sehr gut            100 M        18.000 M
 
- Ab 3.000         Top             125 M        22.500 M
+ Ab 3.000         Top                 125 M        22.500 M
 
- Ab 6.000         Elite           150 M        27.000 M
+ Ab 6.000         Elite               150 M        27.000 M
 
 Wer Bergführer werden kann (alter Stand). Ab 21 Jahren mit mindestens 5 in Orientierung,
 Risikoeinschätzung und Führung und mindestens 4 in Fels, Eis, Überleben und Ausdauer.
@@ -1397,15 +1402,13 @@ Tour (P36). Man stellt das einmal für alle Führungen ein und kann es bei jeder
 
     •   Kunden gehören zur selben einfachen Sorte wie die Freizeitgruppen am Berg, 1 bis 3 je Tour. Für
         die Tour bekommen sie einen Namen. Danach werden sie nicht weiter gespeichert und gehören
-        zu keinem Bekanntenkreis. Nur der Name steht noch im Eintrag der Tour in der Chronik. Bei
-        dem, was die Tour verlangt, liegt ihr Können ein bis zwei Punkte unter der schwersten Stelle.
-        Sonst gelten die Grenzen aus P91.
 
 
-
-
-                                                                                                  25 / 210
-    •     Ziele liegen höchstens 250 km vom Wohnort. Die Grenze setzt der Kunde, denn er macht das als
+                                                                                                   25 / 210
+          zu keinem Bekanntenkreis. Nur der Name steht noch im Eintrag der Tour in der Chronik. Bei
+          dem, was die Tour verlangt, liegt ihr Können ein bis zwei Punkte unter der schwersten Stelle.
+          Sonst gelten die Grenzen aus P91.
+    •     Ziele liegen höchstens 250 km vom Wohnort. Die Grenze setzt der Kunde, denn er macht das als
           Hobby. Fast alle wollen auf leichte Wege bis Stufe 4. Wie oft etwas Schwereres kommt, steht in
           der Tabelle.
     •     Menge. Eine Führung dauert im Schnitt zwei Tage. Von Dezember bis April ist die Hälfte der Tage
@@ -1454,16 +1457,14 @@ Monatslohn sein. Raten für den Besitz-Teil zählen dabei nicht mit.
 
  3 Jahre                                 8%        4.800 M                    9.600 M
 
- 5 Jahre                                 10 %      7.100 M                    14.100 M
-
-
-
 
                                                                                                    26 / 210
- Laufzeit                                Zinsen     Mit 600 M Lohn             Mit 1.200 M Lohn
-                                                    höchstens                  höchstens
+ Laufzeit                                Zinsen     Mit 600 M Lohn               Mit 1.200 M Lohn
+                                                    höchstens                    höchstens
 
- 25 Jahre, nur mit eigener Wohnung       5%         25.700 M                   51.300 M
+ 5 Jahre                                 10 %       7.100 M                      14.100 M
+
+ 25 Jahre, nur mit eigener Wohnung       5%         25.700 M                     51.300 M
  oder Haus als Sicherheit
 
 Was als Monatslohn zählt. Alle Einnahmen der letzten 12 Monate, geteilt durch 12, also Arbeit, Saison,
@@ -1472,26 +1473,26 @@ Anteil nach seinem Ruhm dazu, weil er mit seinem Namen immer etwas verdienen kö
 Vorschuss zählt erst, wenn das Buch abgegeben ist. Nicht mit zählen geliehenes Geld, der Verkauf von
 Auto oder Wohnung und Expeditionsgeld von Geldgebern.
 
- Ruhm                                      Promi-Anteil im Monat         So viel mehr Kredit auf 5 Jahre
+ Ruhm                                      Promi-Anteil im Monat           So viel mehr Kredit auf 5 Jahre
 
- Unter 300                                 Nichts                        Nichts
+ Unter 300                                 Nichts                          Nichts
 
- Ab 300, im ganzen Land bekannt            400 M                         4.700 M
+ Ab 300, im ganzen Land bekannt            400 M                           4.700 M
 
- Ab 2.000, weltweit bekannt                3.000 M                       35.300 M
+ Ab 2.000, weltweit bekannt                3.000 M                         35.300 M
 
- Ab 5.000, Legende                         4.500 M                       52.900 M
+ Ab 5.000, Legende                         4.500 M                         52.900 M
 
 Die Beträge sind Startwerte. Sie liegen bei dem, was Werbung und Vorträge auch ohne neue Tour
 einbringen, oder darunter (P162). Mit Ruhm 300 sind das rund 420 M im Monat.
 
 Was als Besitz zählt. Immer minus das, was darauf noch offen ist.
 
- Besitz                     Zählt mit                       Längste Laufzeit
+ Besitz                     Zählt mit                         Längste Laufzeit
 
- Wohnung oder Haus          80 % vom Kaufpreis              25 Jahre
+ Wohnung oder Haus          80 % vom Kaufpreis                25 Jahre
 
- Auto oder Motorrad         Die Hälfte vom Kaufpreis        5 Jahre
+ Auto oder Motorrad         Die Hälfte vom Kaufpreis          5 Jahre
 
     •     Beispiele. Ein Hilfsarbeiter mit 600 M Lohn bekommt auf 5 Jahre 7.100 M, mit abbezahltem
           kleinem Auto 9.100 M und mit abbezahlter kleiner Wohnung 18.600 M. Eine Legende ganz ohne
@@ -1511,9 +1512,7 @@ Wo der Spieler startet (P81). Er beginnt in Bayern, in Kalifornien oder in einer
 übrigen Länder gibt es nur für die anderen Kletterer. Herkunft gibt keine Bonuspunkte.
 
 
-
-
-                                                                                                    27 / 210
+                                                                                                      27 / 210
  Start                       Wohnort zur Wahl                     Kindheit
 
  Bayern                      Berchtesgaden, Garmisch,             Eigene Fassung
@@ -10077,9 +10076,9 @@ Die Zahlen sind Startwerte.
                          bekommt, schläft auf dem Boden und erholt sich
                          nur wie im Zelt, also 40 statt 60 Energie
 
- Preis                   5 M je Person und Nacht, in den Alpen mit
-                         Alpenverein die Hälfte. Essen kostet extra wie
-                         überall. Biwakschachteln sind umsonst
+ Preis                   6 M je Person und Nacht, in den Alpen mit
+                         Alpenverein 3 M. Essen kostet extra wie überall.
+                         Biwakschachteln sind umsonst
 
  Im Winter               Meistens zu. Offen bleibt ein kleiner Raum mit 10
                          Plätzen
