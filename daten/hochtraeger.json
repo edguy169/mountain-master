@@ -1,5 +1,5 @@
 {
- "stand": "v207, P163 bis P165, Startwerte",
+ "stand": "v210, P163 bis P165, Startwerte",
  "hinweis": "Punkte und Profile aus dem alten Stand. Neu sind die Mindestkraft, die Regel fuer Fixseile und das Fuehren eines Trupps. Gipfel nie.",
  "stufen": {
   "einfach": {
@@ -202,6 +202,9 @@
    "9": 82,
    "10": 94
   },
-  "unter_5": "nie"
+  "unter_5": "nie",
+  "ablauf": "Ereignis von selbst unterwegs, kein Anklicken; Spieler als Leiter wird gefragt, andere Leiter nehmen immer auf",
+  "danach": "Beruf Bergführer, fester Bestand, darf zum Gipfel",
+  "alter_code": "support_scouting.py im alten Stand, Logik übernehmbar, Auswahl und Auslöser ändern"
  }
 }
