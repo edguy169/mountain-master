@@ -52,15 +52,28 @@ def grenze(p,ziel,neuland=False,halb=False,rivale=False,zuschauer=False):
     if zuschauer and 'stolz' in e:x*=f['stolz']
     return min(W['deckel'],x)
 
-def grenze_rettung(p,naehe,ziel):
-    """Wie viel nimmt p in Kauf, um jemandem zu helfen. Das eigene Ziel zieht etwas ab."""
-    m=1.
-    for n,f in W['helfen'].items():
-        if n in p.eig and not(n=='treu' and naehe not in('freund','eng')):m*=f
-    lo,hi=W['helfen_spanne'];x=W['rettung'][naehe]*min(hi,max(lo,m))
-    for n in('waghalsig','vorsichtig'):
-        if n in p.eig:x*=W['grenze'][n]
-    return min(W['deckel'],x-W['rettung_abzug_ziel'][ziel]*W['rettung_abzug_naehe'][naehe])
+def grenze_rettung(p,naehe,ziel,aussicht='gut'):
+    """Wie viel nimmt p in Kauf, um jemandem zu helfen. Team, Freunde und Familie lässt man nicht liegen,
+    solange es eine Aussicht gibt. Bei Fremden zählen Charakter und eigenes Ziel stärker."""
+    nah=naehe in('team','freund','eng');m=1.
+    for n,f in W['helfen_nahe_menschen' if nah else 'helfen'].items():
+        if n in p.eig:m*=f
+    if not nah:
+        lo,hi=W['helfen_spanne'];m=min(hi,max(lo,m))
+        for n in('waghalsig','vorsichtig'):
+            if n in p.eig:m*=W['grenze'][n]
+    elif p.eig&{'aufopfernd','treu'}:return 100
+    x=W['rettung'][naehe]*m-W['rettung_abzug_ziel'][ziel]*W['rettung_abzug_naehe'][naehe]
+    return min(100,x-(W['rettung_geringe_aussicht'][naehe] if aussicht=='gering' else 0))
+
+def helfen(p,naehe,ziel,formen,aussicht='gut',gruppe=()):
+    """formen: Liste (Name, Möglichkeit), die wirksamste zuerst, nur was wirklich geht. aussicht: gut, gering, keine.
+    Er macht das Wirksamste, was er sich traut. Rufen oder funken kostet nichts und geht immer."""
+    if aussicht=='keine':return 'bleibt bei ihm oder verabschiedet sich' if naehe in('freund','eng') else 'ruft Hilfe'
+    gr=grenze_rettung(p,naehe,ziel,aussicht)
+    for n,m in formen:
+        if gefahr(p,m,gruppe)<=gr:return n
+    return 'ruft Hilfe'
 
 def verboten(p,m,schock=False):                        # das macht kein anderer Kletterer freiwillig
     if m.art in p.macht_nie: return True

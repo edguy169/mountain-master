@@ -7,22 +7,22 @@
   "traum": 70
  },
  "rettung": {
-  "fremder": 40,
-  "bekannter": 50,
-  "team": 55,
-  "freund": 60,
-  "eng": 70
+  "fremder": 50,
+  "bekannter": 60,
+  "team": 85,
+  "freund": 90,
+  "eng": 100
  },
  "rettung_abzug_ziel": {
   "training": 0,
   "normal": 0,
-  "gross": 10,
-  "traum": 20
+  "gross": 5,
+  "traum": 10
  },
  "rettung_abzug_naehe": {
   "fremder": 1,
   "bekannter": 1,
-  "team": 0.5,
+  "team": 0,
   "freund": 0,
   "eng": 0
  },
@@ -168,7 +168,6 @@
   "aufopfernd": 1.35,
   "teamspieler": 1.2,
   "mitfuehlend": 1.2,
-  "treu": 1.2,
   "egoistisch": 0.65,
   "gefuehlskalt": 0.65
  },
@@ -313,5 +312,16 @@
    "wind_schnee": 0.1,
    "sturm": 0.2
   }
+ },
+ "rettung_geringe_aussicht": {
+  "fremder": 15,
+  "bekannter": 15,
+  "team": 10,
+  "freund": 10,
+  "eng": 0
+ },
+ "helfen_nahe_menschen": {
+  "egoistisch": 0.8,
+  "gefuehlskalt": 0.8
  }
 }

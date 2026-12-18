@@ -71,17 +71,19 @@ def lauf(art,ver,fk,n=4,N=5000):
     print('  %-10s %d Leute, Vertrauen %d, Führung %d: uneinig %d %%, gegen die Mehrheit gewinnt der Führer %d %%, von den uneinigen: trennt sich %d %%, jemand widerspricht laut %d %%'%(art,n,ver,fk,100*un/N,100*gew/max(1,geg),100*c['trennt sich']/un,100*c['jemand widerspricht']/un))
 for a in(('ohne',70,5,4),('freunde',70,5,2),('freunde',70,5,4),('freunde',50,5,4),('freunde',30,5,4),('expedition',60,8,4),('expedition',50,5,4),('expedition',30,3,4),('expedition',60,8,8)):lauf(*a)
 
-print('\nWer hilft? Anteil von 100 Leuten')
-for t,ch in(('Alpen, Helfen ist harmlos',dict(chance=.0006)),('Alpen, Steinschlag',dict(chance=.006)),('8.300 m, müde',dict(chance=.004,rueckweg=1.1))):
-    for z in('normal','traum'):
-        o=[]
-        for nah in('fremder','bekannter','team','freund','eng'):
-            j=0
-            for _ in range(4000):
-                p=zufall(r,hoehenkrank=1 if '8.300' in t else 0);p.energie=r.randint(25,45) if '8.300' in t else r.randint(50,90)
-                j+=gefahr(p,M('helfen',2,**ch),())<=grenze_rettung(p,nah,z)
-            o.append('%s %d'%(nah,j/40))
-        print('  %-28s Ziel %-7s'%(t,z),', '.join(o))
+print('\nWer hilft? Von 100 zufälligen Leuten, Ziel ist der Lebenstraum')
+# Lage des Helfers: Reserve für seinen eigenen Rückweg, wenn er so hilft (runterbringen, versorgen)
+for t,en,hk,(rb,rv),cb,au in (('Alpen, harmlos',(50,90),(0,),(2,2),.0006,'gut'),('Alpen, Steinschlag',(50,90),(0,),(2,2),.006,'gut'),
+  ('8.300 m, Helfer fit, er kann noch gehen',(50,75),(0,1),(1.3,1.6),.003,'gut'),('8.300 m, Helfer müde, er kann noch gehen',(25,45),(0,1),(1.05,1.3),.004,'gut'),
+  ('8.300 m, Helfer müde, er kann kaum gehen',(25,45),(1,),(.95,1.2),.008,'gering'),('8.300 m, Helfer selbst am Ende',(10,20),(1,2),(.7,.95),.02,'gering'),
+  ('8.300 m, nichts mehr zu machen',(25,45),(1,),(.5,1),.02,'keine')):
+    print('  '+t)
+    for nah in('fremder','bekannter','team','freund','eng'):
+        c=Counter()
+        for _ in range(4000):
+            p=zufall(r,hoehenkrank=r.choice(hk));p.energie=r.randint(*en);p.verfassung=r.randint(40,90)
+            c[helfen(p,nah,'traum',[('bringt ihn runter',M('a',3,cb,rueckweg=rb)),('versorgt ihn',M('b',.5,cb/3,rueckweg=rv))],au)]+=1
+        print('     %-10s'%nah,', '.join('%s %d'%(k,round(v/40)) for k,v in c.most_common()))
 print('\nWeg wiederfinden in einer Stunde:',{(o,w):round(100*findet_weg(o,0,1,w)) for o in(3,5,8) for w in('gut','schnee','sturm')})
 print('Vermissten finden in 4 Stunden:',{(o,k):round(100*findet_vermissten(o,o,k,4,'gut')) for o in(3,5,8) for k in(0,1)})
 
