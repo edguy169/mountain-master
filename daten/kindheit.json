@@ -314,5 +314,18 @@
   "Französische Alpen": 5,
   "Rockies": 4,
   "Kalifornien": 3
+ },
+ "mentor_bremst": {
+  "rechnung": "P170, normale Tour 40 mal Charakter, mit dem Können des Spielers",
+  "abraten_ab_abstand_unter": 10,
+  "verbieten_ueber_grenze_bis_alter": 18,
+  "immer_verboten": [
+   "Sturm vorhergesagt",
+   "Stelle 3 oder mehr Punkte zu schwer",
+   "Reserve für den Rückweg unter 0,9"
+  ],
+  "ab_18": "nur abraten",
+  "nennt_grund": true,
+  "gilt_nur_fuer": "den Plan, nicht unterwegs"
  }
 }
