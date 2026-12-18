@@ -51,8 +51,10 @@
   "kann_sterben_ab": 15,
   "beziehungsregeln": "normal (P94, P130)",
   "zusagen": "normal, je nach Charakter, Erfahrung, Zeit",
-  "lernt_bis_18": "nur was er mitmacht",
-  "ab_18": "normaler NPC mit Beruf, Training, Zielen; Beziehung und gemeinsame Erfahrung bleiben"
+  "ab_18": "normaler NPC mit Beruf, Training, Zielen; Beziehung und gemeinsame Erfahrung bleiben",
+  "uebt_mindestens": "normal",
+  "punkte_mit_18": "21 bis 31 je nach Talent, mehr wenn man mehr zusammen macht",
+  "beruf_geld_ausruestung_mit_18": "wie neuer NPC mit 18"
  },
  "mentor_2": {
   "alter": 16,
