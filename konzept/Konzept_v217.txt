@@ -1,4 +1,4 @@
-Mountain Master Konzept v216
+Mountain Master Konzept v217
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -8405,11 +8405,11 @@ kennt, weil mehr Seil da ist oder weil man zu mehreren jemanden tragen kann.
     •   Beide müssen wollen. Es lohnt sich ab 5 Punkten weniger Gefahr. Vertrauen zum anderen
         Führer zählt wie oben. Gesellige und Teamspieler brauchen 5 weniger, Unabhängige 5 mehr.
     •   Nein heißt es, wenn die anderen unter 80 % des eigenen Tempos gehen, wenn ihr Schwächster
-        an der schwersten Stelle 2 oder mehr Punkte zu schlecht ist, wenn das Vertrauen unter 30 liegt
-        (Misstrauische 40) oder wenn beide dieselbe Erstbesteigung wollen.
+        an der schwersten Stelle 2 oder mehr Punkte zu schlecht ist, oder wenn das Vertrauen unter 30
+        liegt (Misstrauische 40). Wollen beide dieselbe Erstbesteigung, heißt es vorläufig immer Nein.
+        Wie das an Person und Ziel hängt, kommt mit den Entscheidungen fürs Leben (9.5).
     •   Braucht eine Gruppe Hilfe, weil sie allein nicht mehr heil wegkommt, zählt das alles nicht. Dann
-        gilt nur, wie viel die andere fürs Helfen in Kauf nimmt.
-
+        gilt nur, wie viel die andere fürs Helfen in Kauf nimmt. Das gilt auch unter Konkurrenten.
 
 
 
@@ -11765,6 +11765,13 @@ Ganz offen
  9.4     Entscheidungen       Klettern ohne Genehmigung und was es kostet,       L41
          fürs Leben           erwischt zu werden
 
+ 9.5     Entscheidungen       Nachtrag zum Zusammenschließen am Berg,            P170
+         fürs Leben           sobald Ziele und Persönlichkeit stehen. Ob man
+                              sich mit einem Konkurrenten zusammentut, hängt
+                              stark an der Person, an seinem Ziel und am
+                              Verhältnis zueinander. Bis dahin heißt es bei
+                              derselben Erstbesteigung immer Nein
+
  10      Technik              Programmiersprache und Oberfläche wählen           A12
 
 Bei den Entscheidungen fürs Leben stehen die Fragen und Anlässe schon, nur die Rechnung fehlt. Sie
@@ -11806,17 +11813,19 @@ Fertige Themen
  9       Expeditionsmodus                        Besprochen (P78, P119, P120), dazu der Kalender in
                                                  Tagen (P77). Die Zahlen sind Startwerte
 
- 10      Weltmodus                               Fertig besprochen, die Zahlen sind Startwerte.
-                                                 Codierbar. Wochenplan (P77), Urlaub (P79),
-                                                 Einladungen (P84), Wochenendtouren (P85),
-                                                 Kennenlernen (P87), Arbeit (P79, P89, P90) und
-                                                 Touren vorbereiten (P92). Training stand schon
-                                                 (P56, P62). Wer Touren organisiert, steht in P133,
-                                                 die Erholung zuhause in P134
+
 
 
                                                                                                   210 / 215
  Nr.       Thema                                     Stand
+
+ 10        Weltmodus                                 Fertig besprochen, die Zahlen sind Startwerte.
+                                                     Codierbar. Wochenplan (P77), Urlaub (P79),
+                                                     Einladungen (P84), Wochenendtouren (P85),
+                                                     Kennenlernen (P87), Arbeit (P79, P89, P90) und
+                                                     Touren vorbereiten (P92). Training stand schon
+                                                     (P56, P62). Wer Touren organisiert, steht in P133,
+                                                     die Erholung zuhause in P134
 
  11        Fremde Touren im Hintergrund              Besprochen (P91, P93, P115 bis P117, P122). In der
                                                      Nähe genau, weit weg nur das Ergebnis je Etappe,
@@ -11859,17 +11868,15 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
        ☑
          unter „Regeln hinter den Ereignissen“
           A11 Sprache. Entschieden, das Spiel ist auf Englisch wie bisher (P40)
-       ☐ A12 Technik. Programmiersprache und Oberfläche wählen. Sie muss das Zeitbudget aus P117
-         schaffen. Geplant ist der Verkauf als Download über itch.io
-       ☐ A13 Bausteine. Die 20 Bausteine stehen in Kapitel 4. Noch testen, ob sich damit alle alten
-         Abschnitte abbilden lassen
-       ☐ A14 Bergseite. Je Route festhalten, in welcher Wand sie liegt, damit Lawinen und Steinschlag die
-         Richtigen treffen. Im alten Stand haben das nur 98 Routen
-
-
 
                                                                                                     211 / 215
-☐ A15 Echte Vergleichszahlen. Gipfel- und Todesquoten je Jahrzehnt sammeln. Für Nepal gibt es
+☐ A12 Technik. Programmiersprache und Oberfläche wählen. Sie muss das Zeitbudget aus P117
+  schaffen. Geplant ist der Verkauf als Download über itch.io
+☐ A13 Bausteine. Die 20 Bausteine stehen in Kapitel 4. Noch testen, ob sich damit alle alten
+  Abschnitte abbilden lassen
+☐ A14 Bergseite. Je Route festhalten, in welcher Wand sie liegt, damit Lawinen und Steinschlag die
+  Richtigen treffen. Im alten Stand haben das nur 98 Routen
+☐ A15 Echte Vergleichszahlen. Gipfel- und Todesquoten je Jahrzehnt sammeln. Für Nepal gibt es
   die Himalayan Database mit Expeditionen seit 1905. K2 und Nanga Parbat fehlen dort, für
   Karakorum, Alpen und Patagonien braucht es andere Quellen
 ☐ A16 Eigenschaften. Die Tabelle steht in Kapitel 2. Für den Alltag am Berg stehen die Stärken in
@@ -11910,17 +11917,15 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   stand der Große Turm auf 6, also wie ohne Seile
 ☐ A32 Zeiten eichen. Die Formel (P96) passt auf Papier bei neun Routen und sieben echten Zeiten.
   Im Spiel noch einmal prüfen, vor allem die Ausrüstung von 1963
-☐ A33 Tod im Team beobachten. Stirbt ein enger Freund direkt daneben, kostet das in der Probe
-  38 Verfassung (P54), und das wirkt eher wenig. Beim Thema Entscheidungen am Berg prüfen, ob
-  danach noch jemand zum Gipfel weitergeht. Die Gründe zum Umkehren können sich addieren
-☐ A34 Lerntempo eichen. Viele Karrieren durchlaufen lassen und mit den 90 vorgefertigten
-  Kletterern vergleichen. Dort haben zwölf eine 8 oder mehr in Höhe, und der jüngste davon ist 27
-
-
 
 
                                                                                              212 / 215
-    ☐ A35 Everest ohne Flasche eichen. Wer bei Ausdauer oder Höhe unter 8 liegt und trotzdem bis
+    ☐ A33 Tod im Team beobachten. Stirbt ein enger Freund direkt daneben, kostet das in der Probe
+      38 Verfassung (P54), und das wirkt eher wenig. Beim Thema Entscheidungen am Berg prüfen, ob
+      danach noch jemand zum Gipfel weitergeht. Die Gründe zum Umkehren können sich addieren
+    ☐ A34 Lerntempo eichen. Viele Karrieren durchlaufen lassen und mit den 90 vorgefertigten
+      Kletterern vergleichen. Dort haben zwölf eine 8 oder mehr in Höhe, und der jüngste davon ist 27
+    ☐ A35 Everest ohne Flasche eichen. Wer bei Ausdauer oder Höhe unter 8 liegt und trotzdem bis
       ganz oben will, soll mindestens in der Hälfte der Fälle sterben, falls er überhaupt so hoch
       kommt. Mit 8 und 8 hat man eine echte Chance, mit 9 und 9 eine sehr gute. Sturm, Lawinen und
       Stürze kommen dazu. Einer Lawine ist es egal, ob man 4 und 4 oder 10 und 10 hat
@@ -11964,14 +11969,12 @@ Das Spiel hat fünf Hauptseiten, dazu kommt die Ansicht am Berg.
  Zuhause     Datum, Geld, Gesundheit, Arbeit und Training,
              Termine, Einladungen und persönliche Nachrichten
 
- Welt        Regionen, Berge und Routen, Jahreszeit,
-             Genehmigungen, News, wer wo unterwegs ist
 
-
-
-
-                                                                                             213 / 215
+                                                                                              213 / 215
  Seite          Was dort steht
+
+ Welt           Regionen, Berge und Routen, Jahreszeit,
+                Genehmigungen, News, wer wo unterwegs ist
 
  Kletterer      Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
                 Beziehungen
@@ -12018,13 +12021,13 @@ Regeln fürs Programmieren
  Anschauen verändert nichts (§ 70)                   Eine geöffnete Seite darf keine Zeit kosten und
                                                      nichts auswürfeln
 
- Nichts entsteht umsonst (§ 68)                      Essen, Sauerstoff und Zeit verschwinden nicht und
-                                                     tauchen nicht auf
-
 
 
                                                                                                        214 / 215
  Regel                                              Warum
+
+ Nichts entsteht umsonst (§ 68)                     Essen, Sauerstoff und Zeit verschwinden nicht und
+                                                    tauchen nicht auf
 
  Laden ergibt genau denselben Stand (§ 74)          Sonst würfelt man durch Laden neu
 
