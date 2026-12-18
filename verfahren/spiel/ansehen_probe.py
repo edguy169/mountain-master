@@ -31,3 +31,7 @@ if __name__=='__main__':
     k2=hoechster_punkt(w(5,2,2,1,5*2),(8371-5000)/(8611-5000),.8);ev=hoechster_punkt(w(4,3,1,0,5*2),(8573-5150)/(8848-5150),.86)
     print('Höchster Punkt: Wiessner %d, Norton %d'%(k2,ev))
     assert k2==1750 and ev==750 and hoechster_punkt(900,.05,None)==0 and hoechster_punkt(900,.7,.8)==0 and hoechster_punkt(900,.5,.4)==27
+    # Winter und ohne Sauerstoff, nur Achttausender: voller Wert wie in den Beispielen von P127, ohne Preis
+    wi=hoechster_punkt(100*MAL[11]*2*1.1,.95,.8);os_=hoechster_punkt(100*MAL[9]*2*1.05,.95,.925)
+    print('K2 im Winter %d, Everest ohne Sauerstoff %d'%(wi,os_))
+    assert round(wi)==550 and 255<os_<270
