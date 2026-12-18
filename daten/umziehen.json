@@ -1,0 +1,18 @@
+{
+  "quelle": "P205, Startwerte",
+  "wohnung": {
+    "camping": {"fest": 0, "je_100_km": 0, "hoechstens": 0, "packtage": 0},
+    "klein": {"fest": 200, "je_100_km": 40, "hoechstens": 1000, "packtage": 1},
+    "gross": {"fest": 400, "je_100_km": 80, "hoechstens": 2000, "packtage": 2},
+    "haus": {"fest": 600, "je_100_km": 120, "hoechstens": 3000, "packtage": 3}
+  },
+  "hinweis": "Fest und Kilometer mal Lebenskosten des alten Landes (P160), der Höchstbetrag nicht. Über See gilt immer der Höchstbetrag. Fahrt nach P73 für jeden. Der erste Auszug kostet nichts.",
+  "fahrzeug_ueber_see": {"auto": 600, "motorrad": 200},
+  "vorlauf_monate": {"inland": 1, "ausland": 3},
+  "monate_ohne_lohn": {"inland": 0, "ausland": 1},
+  "anerkennung_monate_ausland": {"Lehrer": 12, "Arzt": 12, "Anwalt": 12},
+  "stelle_bleibt_bis_km": 50,
+  "hausberge_bekannt_nach_monaten": 12,
+  "sowjetunion_und_osteuropa_ab": 1990,
+  "china": "nie"
+}
