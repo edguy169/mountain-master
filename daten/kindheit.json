@@ -43,7 +43,6 @@
   "noetig": "Fels oder Eis mindestens 5",
   "einladung_ab": 18
  },
- "ferientouren_ab": 15,
  "beispiele": {
   "wenig": {
    "training_tage_im_monat": 3,
@@ -71,5 +70,40 @@
    "aussergewoehnlich": 7
   },
   "darueber_mal": 0.1
- }
+ },
+ "eigene_touren": {
+  "ab_alter": 15,
+  "umkreis_km": 250,
+  "zwei_klettertage_bis_km": 125,
+  "schulfrei_monate": [
+   7,
+   8
+  ],
+  "kosten": 0,
+  "allein_erlaubt": true
+ },
+ "feste_touren": [
+  {
+   "alter": 9,
+   "was": "erstes Mal am Seil"
+  },
+  {
+   "alter": 13,
+   "was": "erste Eistour"
+  },
+  {
+   "alter": 14,
+   "was": "zwei Tage mit Übernachtung"
+  },
+  {
+   "alter": 16,
+   "was": "Treffen mit einem der Besten"
+  },
+  {
+   "alter": 17,
+   "was": "große Tour weit weg",
+   "nur_mit": "mentor_2"
+  }
+ ],
+ "einladungen_ab": 18
 }
