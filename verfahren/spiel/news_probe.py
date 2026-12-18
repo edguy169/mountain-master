@@ -4,9 +4,9 @@ def kommt_rein(wo,wert=0,ansehen_toter=0,eigenes_ziel=False,bekannter=False,reko
     """Wiederholungen ohne Rekord sind keine News, außer bei Bekannten oder eigenen Zielen."""
     return eigenes_ziel or bekannter or (rekord and wert>=GRENZE[wo]) or (ansehen_toter>0 and ansehen_toter>=TOTE[wo])
 def seite(liste):
-    """liste aus dict(name,wo,wert,...). Zuerst eigene Ziele, dann Bekannte, dann der Wert, höchstens fünf."""
+    """liste aus dict(name,wo,wert,...). Zuerst eigene Ziele, dann Bekannte, dann der Wert. Eine Obergrenze gibt es nicht."""
     gut=[e for e in liste if kommt_rein(**{k:v for k,v in e.items() if k!='name'})]
-    return [e['name'] for e in sorted(gut,key=lambda e:(not e.get('eigenes_ziel',False),not e.get('bekannter',False),-max(e.get('wert',0),e.get('ansehen_toter',0))))[:5]]
+    return [e['name'] for e in sorted(gut,key=lambda e:(not e.get('eigenes_ziel',False),not e.get('bekannter',False),-max(e.get('wert',0),e.get('ansehen_toter',0))))]
 F=[dict(name='Neue Route an der Watzmann-Ostwand durch Österreicher',wo='land',wert=150),
    dict(name='Neue Route im Wetterstein, Stufe 6, regionaler Berg',wo='region',wert=30),
    dict(name='Dieselbe Route in Patagonien',wo='welt',wert=30),
@@ -19,4 +19,4 @@ F=[dict(name='Neue Route an der Watzmann-Ostwand durch Österreicher',wo='land',
    dict(name='Dein Seilpartner mit Ansehen 50 stirbt',wo='region',ansehen_toter=50,bekannter=True)]
 if __name__=='__main__':
     for e in F:print('%-58s %s'%(e['name'],'ja' if kommt_rein(**{k:v for k,v in e.items() if k!='name'}) else 'nein'))
-    print(seite(F));assert len(seite(F))==5 and seite(F)[0].startswith('Dein Seilpartner')
+    print(seite(F));assert seite(F)[0].startswith('Dein Seilpartner')
