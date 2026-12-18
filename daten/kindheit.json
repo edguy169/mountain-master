@@ -46,10 +46,11 @@
   "vertrauen": 85,
   "sympathie": 85,
   "charakter": "ab 11 vorhanden, passend zu den bisherigen Entscheidungen, unpassende Eigenschaft ändert sich bis 18 mit, danach fest, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
-  "ziele": "wie Spieler",
-  "hoert_auf": "nie, solange der Spieler klettert",
+  "ziele": "als Kind wie Spieler, ab 18 eigene Entscheidungen (P145)",
+  "hoert_auf": "klettert weiter und bleibt im Spiel, solange der Spieler klettert",
   "kann_sterben_ab": 15,
-  "beziehungsregeln": "normal (P94, P130)"
+  "beziehungsregeln": "normal (P94, P130)",
+  "zusagen": "normal, je nach Charakter, Erfahrung, Zeit"
  },
  "mentor_2": {
   "alter": 16,
