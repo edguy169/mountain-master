@@ -24,11 +24,23 @@ def reserve(p):
     r=K['reserve'][next((n for n in('waghalsig','vorsichtig') if n in p.eig),'normal')]
     return r*(K['stur_rechnet_mit_reserve_mal'] if 'stur' in p.eig else 1)
 
-def leiter_waehlt(leiter,stand,wege,ziel,zufall,halb=True):
+STUFE=['training','normal','gross','traum']
+def route_wechseln(gipfel,route):
+    """Das Ziel hat zwei Teile, Gipfel und Route, jeder mit eigenem Gewicht (P183). Gibt gern, notfalls oder nie."""
+    if gipfel==route=='training':return 'gern'
+    d=STUFE.index(gipfel)-STUFE.index(route);return 'gern' if d>=2 else 'notfalls' if d==1 else 'nie'
+def wichtiger(gipfel,route):return max(gipfel,route,key=STUFE.index)
+
+def leiter_waehlt(leiter,stand,wege,ziel,zufall,halb=True,route=None):
     """wege: vom ehrgeizigsten zum kleinsten Ausweg. Er nimmt den ersten, der sich ausgeht und unter seiner Grenze liegt.
+    ziel ist das Gewicht des Gipfels, route das der Route. Ohne route zählt nur ziel.
     zufall: eine Zahl aus der Normalverteilung, einmal je Krise gezogen. Gibt (Ausweg oder None, Gründe)."""
-    irr=math.exp(zufall*zwischen(K['irrtum_fuehrung'],leiter.k['fuehrung']));f=irr*(1+reserve(leiter));gr=E.grenze(leiter,ziel,halb=halb);nein=[]
+    irr=math.exp(zufall*zwischen(K['irrtum_fuehrung'],leiter.k['fuehrung']));f=irr*(1+reserve(leiter));nein=[]
+    w_=route_wechseln(ziel,route) if route else 'gern';gz=wichtiger(ziel,route) if route else ziel
+    if w_=='notfalls':wege=[x for x in wege if not x.andere_route]+[x for x in wege if x.andere_route]
     for w in wege:
+        gr=E.grenze(leiter,ziel if w.andere_route else gz,halb=halb)
+        if w.andere_route and w_=='nie':nein.append((w.name,'dann ist es nicht mehr sein Ziel'));continue
         if w.andere_route and 'starr' in leiter.eig:nein.append((w.name,'zu starr'));continue
         if w.tage*f>stand.tage+w.bringt_tage:nein.append((w.name,'Zeit'));continue
         if w.leute>stand.leute or w.traeger>stand.traeger:nein.append((w.name,'Leute'));continue

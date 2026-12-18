@@ -140,10 +140,11 @@ def darf_mitbenutzen(gefragt,frager,sympathie,bietet=(),rivalen=False,not_=False
 def wer_zuerst(teams):
     """teams: (Name, übrige Tage, wartet seit Tagen). Wer am wenigsten Zeit hat, geht zuerst, die anderen je einen Tag später."""
     return [n for n,_,_ in sorted(teams,key=lambda t:(t[1],-t[2]))]
-STUFE=['training','normal','gross','traum']
-def erste_verloren(p,ziel,nur_erste):
-    """Ein anderes Team war zuerst oben. Gibt das neue Gewicht des Ziels."""
-    runter=(1 if nur_erste else 0)+(1 if nur_erste and p.eig&{'ehrgeizig','wetteifernd'} else 0);return STUFE[max(0,STUFE.index(ziel)-runter)]
+STUFE=KR.STUFE
+def erste_verloren(p,gipfel,route,verloren,nur_erste):
+    """Ein anderes Team war zuerst oben. verloren: 'gipfel' oder 'route', je nachdem, was davon noch nie geschafft war. Gibt (Gipfel, Route) neu."""
+    n=(2 if p.eig&{'ehrgeizig','wetteifernd'} else 1) if nur_erste else 0;f=lambda z:STUFE[max(0,STUFE.index(z)-n)]
+    return (f(gipfel),route) if verloren=='gipfel' else (gipfel,f(route))
 
 # ---------- Schluss (P181)
 def zweites_ziel(leiter,stand,tage_noetig,kosten,genehmigt,leute):
@@ -197,3 +198,17 @@ def aufgaben_verteilen(gruppe):
     for a,k in(('Route','orientierung'),('Wetter','risiko'),('Packen','ueberleben')):
         p=max(frei or gruppe,key=lambda p:p.k[k]);R[a]=[p.name];frei=[x for x in frei if x is not p]
     return R
+
+# ---------- Plan ändern, ohne das Ziel zu wechseln (P183)
+def aenderungen(gipfel,route,hat_andere_route=True):
+    """In welcher Reihenfolge ein Plan geändert wird, der so nicht geht."""
+    w=KR.route_wechseln(gipfel,route);r=['andere Route zum selben Gipfel'] if hat_andere_route and w!='nie' else []
+    gleich=['früher los','mehr Reserve','mehr Leute oder stärkere Partner'];t=['anderer Gipfel'] if gipfel==route=='training' else []
+    return gleich+r+t+['verschieben']
+
+# ---------- Rückmarsch (P184)
+def rueckmarsch(gehtage,rest_kg,verletzt_getragen=0,verletzt_geht=0,tage_bis_bestellt=0,funk=False):
+    """Gibt (Träger, Wartetage auf die Träger samt Packen, Gehtage). tage_bis_bestellt: so viele Tage zu früh ist man fertig."""
+    T=Z['rueckmarsch'];tr=math.ceil(rest_kg/T['kg_je_traeger'])+T['traeger_fuer_verletzten']*verletzt_getragen
+    bote=(0 if funk else gehtage/2)+gehtage*T['traeger_leer_tempo_mal'];warten=max(T['packen_tage'],min(tage_bis_bestellt,bote)) if tr else T['packen_tage']
+    m=T['tempo_mal']*(T['verletzter_getragen_tempo_mal'] if verletzt_getragen else T['verletzter_geht_tempo_mal'] if verletzt_geht else 1);return tr,math.ceil(warten),math.ceil(gehtage*m)
