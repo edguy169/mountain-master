@@ -1,5 +1,5 @@
 {
- "stand": "v199, P161, Startwerte",
+ "stand": "v301, P161 und P209, Startwerte",
  "organisatoren": {
   "mit_verein": "einer je Verein, aus dem Land des Vereins",
   "freie_je_land": {
@@ -40,6 +40,139 @@
    "im_kader": "ja, zusätzlich zu den Kletterern",
    "leiten_nur": "Expeditionen ihres Staates",
    "ab_1990": "China unverändert; die zwei der Sowjetunion werden frei, Russland hat danach immer 1 freien"
+  },
+  "vorgefertigt": [
+   {
+    "name": "Edward Hilliard",
+    "land": "Neuseeland",
+    "stelle": "frei, zusätzlich",
+    "klettert": true
+   },
+   {
+    "name": "Eric Shelton",
+    "land": "Großbritannien",
+    "stelle": "klein, Sauberer Stil",
+    "klettert": true
+   },
+   {
+    "name": "Mike Barnes",
+    "land": "Großbritannien",
+    "stelle": "klein, Talente",
+    "klettert": true
+   },
+   {
+    "name": "Martin Warden",
+    "land": "Großbritannien",
+    "stelle": "groß, Höhe und Große Wände",
+    "klettert": true
+   },
+   {
+    "name": "Arne Nesset",
+    "land": "Norwegen",
+    "stelle": "frei, zusätzlich",
+    "klettert": true
+   },
+   {
+    "name": "Markus Eisenring",
+    "land": "Schweiz",
+    "stelle": "frei",
+    "klettert": true
+   },
+   {
+    "name": "Guido Magnani",
+    "land": "Frankreich",
+    "stelle": "groß, Neues und Große Wände",
+    "klettert": true
+   },
+   {
+    "name": "André Constantin",
+    "land": "Frankreich",
+    "stelle": "klein, Neues",
+    "klettert": true
+   },
+   {
+    "name": "Antonio Gobetti",
+    "land": "Italien",
+    "stelle": "klein, Neues",
+    "klettert": true
+   },
+   {
+    "name": "Friedrich Morawitz",
+    "land": "Österreich",
+    "stelle": "klein, Höhe",
+    "klettert": true
+   },
+   {
+    "name": "Nicholas Clifford",
+    "land": "USA",
+    "stelle": "groß, Höhe und Neues",
+    "klettert": true
+   },
+   {
+    "name": "Paul Petersen",
+    "land": "USA",
+    "stelle": "klein, Neues",
+    "klettert": true
+   },
+   {
+    "name": "Glenn Exley",
+    "land": "USA",
+    "stelle": "frei",
+    "klettert": true
+   },
+   {
+    "name": "Witali Balakow",
+    "land": "Sowjetunion",
+    "stelle": "Staat",
+    "klettert": true
+   },
+   {
+    "name": "Kirill Kusnezow",
+    "land": "Sowjetunion",
+    "stelle": "Staat",
+    "klettert": true
+   },
+   {
+    "name": "Shi Changlin",
+    "land": "China",
+    "stelle": "Staat",
+    "klettert": true
+   },
+   {
+    "name": "Tsering Norbu",
+    "land": "Indien",
+    "stelle": "frei",
+    "klettert": true
+   },
+   {
+    "name": "Maurice Hertaud",
+    "land": "Frankreich",
+    "stelle": "frei",
+    "klettert": false
+   },
+   {
+    "name": "Jean Franquet",
+    "land": "Frankreich",
+    "stelle": "klein, Höhe",
+    "klettert": false
+   },
+   {
+    "name": "Toshiro Imamura",
+    "land": "Japan",
+    "stelle": "groß, Höhe und Neues",
+    "klettert": false
+   },
+   {
+    "name": "Karl Hellerkamm",
+    "land": "Deutschland",
+    "stelle": "groß, eigenes Institut",
+    "klettert": false
+   }
+  ],
+  "zusaetzlich_frei_1963": {
+   "Neuseeland": "Edward Hilliard",
+   "Norwegen": "Arne Nesset",
+   "nachfolger": "keiner"
   }
  },
  "gaeste": {

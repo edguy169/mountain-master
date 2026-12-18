@@ -1,0 +1,3216 @@
+{
+ "quelle": "P209, Startwerte. Aufbau wie die 90 aus dem alten Stand. Gesichter kommen mit 6.3",
+ "regeln": {
+  "klettert_nicht": "Nur wer NO_CLIMBING hat, bleibt immer im Basislager. Die anderen Organisatoren dürfen selbst mitgehen",
+  "zusaetzlich_frei": [
+   "Edward Hilliard",
+   "Arne Nesset"
+  ],
+  "geburtstag": "Nur das Jahr ist überlegt, der Tag ist gewürfelt"
+ },
+ "figuren": [
+  {
+   "id": 91,
+   "character_id": "AUTHNPC_091_ALVIN_STEELE",
+   "name": "Alvin Steele",
+   "birth_date": "1926-09-25",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_VALLEY",
+   "home_subregion_name": "Yosemite Valley",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ALPINE_ALL_ROUNDER",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 5,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 6,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "OPTIMISTIC",
+    "SOCIABLE",
+    "RESILIENT",
+    "PATIENT"
+   ],
+   "physical_trait_ids": [
+    "HEAT_TOLERANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [
+    "WEST_COAST_USA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 92,
+   "character_id": "AUTHNPC_092_STEVE_ROWLAND",
+   "name": "Steve Rowland",
+   "birth_date": "1941-03-26",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_VALLEY",
+   "home_subregion_name": "Yosemite Valley",
+   "home_class": "COMMON",
+   "job_id": "GENERAL_WORKER",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 4,
+    "endurance": 7,
+    "strength": 7,
+    "altitude": 3,
+    "survival": 6,
+    "navigation": 7,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "UNDISCIPLINED",
+    "SOCIABLE",
+    "INDEPENDENT",
+    "CONFIDENT",
+    "ROCK_CLIMBER"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "SPEED"
+   ],
+   "region_interest_ids": [
+    "WEST_COAST_USA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_WINTER"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 93,
+   "character_id": "AUTHNPC_093_JAMES_MCCALLUM",
+   "name": "James McCallum",
+   "birth_date": "1933-05-18",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__BLACK_HILLS__NORTHWESTERN_BLACK_HILLS",
+   "home_subregion_name": "Northwestern Black Hills",
+   "home_class": "COMMON",
+   "job_id": "LAWYER",
+   "starting_qualifications": [
+    "LAW"
+   ],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 5,
+    "endurance": 6,
+    "strength": 7,
+    "altitude": 4,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "COMPETITIVE",
+    "AMBITIOUS",
+    "DECISIVE",
+    "CONFIDENT",
+    "ROCK_CLIMBER"
+   ],
+   "physical_trait_ids": [
+    "INJURY_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 94,
+   "character_id": "AUTHNPC_094_BARRETT_CORWIN",
+   "name": "Barrett Corwin",
+   "birth_date": "1936-04-13",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE",
+   "home_subregion_name": "Teton Range",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ICE_MIXED",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ALPINE_ALL_ROUNDER",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 7,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 6,
+    "survival": 7,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "RESILIENT",
+    "TEAM_PLAYER",
+    "OPTIMISTIC"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "FIRST_ASCENTS",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 95,
+   "character_id": "AUTHNPC_095_JACOB_BREITNER",
+   "name": "Jacob Breitner",
+   "birth_date": "1935-02-01",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE",
+   "home_subregion_name": "Teton Range",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ICE_MIXED",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ICE_MIXED",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 5,
+    "endurance": 6,
+    "strength": 5,
+    "altitude": 5,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 4,
+    "mental": 5,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "SOCIABLE",
+    "LOYAL",
+    "ADVENTUROUS",
+    "EASYGOING"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "FIRST_ASCENTS",
+    "HIGH_ALTITUDE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 96,
+   "character_id": "AUTHNPC_096_GILBERT_ROWE",
+   "name": "Gilbert Rowe",
+   "birth_date": "1934-11-11",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__SIERRA_NEVADA__HIGH_SIERRA",
+   "home_subregion_name": "High Sierra",
+   "home_class": "COMMON",
+   "job_id": "DOCTOR",
+   "starting_qualifications": [
+    "MEDICINE"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 5,
+    "endurance": 5,
+    "strength": 4,
+    "altitude": 6,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 6,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "RESPONSIBLE",
+    "EMPATHETIC",
+    "TEAM_PLAYER",
+    "EASYGOING"
+   ],
+   "physical_trait_ids": [
+    "STRONG_STOMACH"
+   ],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "HIGH_ALTITUDE",
+    "NEW_ROUTES"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 97,
+   "character_id": "AUTHNPC_097_WILLIAM_BUCKNER",
+   "name": "William Buckner",
+   "birth_date": "1936-02-16",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE",
+   "home_subregion_name": "Teton Range",
+   "home_class": "COMMON",
+   "job_id": "TEACHER",
+   "starting_qualifications": [
+    "TEACHING"
+   ],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "SURVIVAL_EXPLORER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "SURVIVAL_EXPLORER",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 5,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 5,
+    "survival": 7,
+    "navigation": 7,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "RESERVED",
+    "DISCIPLINED",
+    "HUMBLE"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES"
+   ],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "NEW_ROUTES",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 98,
+   "character_id": "AUTHNPC_098_RICHARD_PARNELL",
+   "name": "Richard Parnell",
+   "birth_date": "1927-03-01",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE",
+   "home_subregion_name": "Teton Range",
+   "home_class": "COMMON",
+   "job_id": "TEACHER",
+   "starting_qualifications": [
+    "TEACHING"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ALL_ROUNDER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ALPINE_ALL_ROUNDER",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 4,
+    "endurance": 5,
+    "strength": 5,
+    "altitude": 5,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 5,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "RESPONSIBLE",
+    "TEAM_PLAYER",
+    "PATIENT",
+    "HUMBLE"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "HIGH_ALTITUDE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 99,
+   "character_id": "AUTHNPC_099_RONALD_PERRIN",
+   "name": "Ronald Perrin",
+   "birth_date": "1939-09-17",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__WIND_RIVER_RANGE",
+   "home_subregion_name": "Wind River Range",
+   "home_class": "COMMON",
+   "job_id": "SKI_WORK",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ICE_MIXED",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ICE_MIXED",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 5,
+    "endurance": 4,
+    "strength": 5,
+    "altitude": 4,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 7,
+    "mental": 5,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "CAUTIOUS",
+    "DISCIPLINED",
+    "PATIENT",
+    "ADAPTABLE"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "WINTER",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 100,
+   "character_id": "AUTHNPC_100_HANS_GRASSER",
+   "name": "Hans Grasser",
+   "birth_date": "1932-11-24",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "CANADIAN",
+   "land_1963": "Kanada",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__CANADIAN_ROCKIES",
+   "home_subregion_name": "Canadian Rockies",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "SURVIVAL_EXPLORER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "SURVIVAL_EXPLORER",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 6,
+    "endurance": 8,
+    "strength": 6,
+    "altitude": 5,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "OPTIMISTIC",
+    "RESPONSIBLE",
+    "SOCIABLE",
+    "DECISIVE"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT",
+    "DEEP_RESERVES"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "FIRST_ASCENTS",
+    "WINTER"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 101,
+   "character_id": "AUTHNPC_101_IGNAZIO_PIVETTI",
+   "name": "Ignazio Pivetti",
+   "birth_date": "1935-05-28",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "ITALIAN",
+   "land_1963": "Italien",
+   "home_subregion_id": "SUB_EUROPE__ALPS__DOLOMITES",
+   "home_subregion_name": "Dolomites",
+   "home_class": "COMMON",
+   "job_id": "FORESTRY",
+   "starting_qualifications": [],
+   "skill_budget_id": "WORLD_CLASS",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 9,
+    "ice_climbing": 6,
+    "endurance": 8,
+    "strength": 8,
+    "altitude": 4,
+    "survival": 8,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 8,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 80,
+   "personality_trait_ids": [
+    "FEARLESS",
+    "RESILIENT",
+    "SOCIABLE",
+    "LOYAL",
+    "HUMBLE"
+   ],
+   "physical_trait_ids": [
+    "INJURY_RESISTANT",
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "WINTER"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 102,
+   "character_id": "AUTHNPC_102_GIORGIO_REDOLFI",
+   "name": "Giorgio Redolfi",
+   "birth_date": "1935-01-27",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "ITALIAN",
+   "land_1963": "Italien",
+   "home_subregion_id": "SUB_EUROPE__ALPS__BERNINA_RANGE",
+   "home_subregion_name": "Bernina Range",
+   "home_class": "RARE",
+   "job_id": "FACTORY_INDUSTRIAL",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 6,
+    "endurance": 6,
+    "strength": 7,
+    "altitude": 5,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "AMBITIOUS",
+    "STUBBORN",
+    "LOYAL",
+    "RESILIENT"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "WINTER"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 103,
+   "character_id": "AUTHNPC_103_LIVIO_LACETTI",
+   "name": "Livio Lacetti",
+   "birth_date": "1925-10-18",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "ITALIAN",
+   "land_1963": "Italien",
+   "home_subregion_id": "SUB_EUROPE__ALPS__DOLOMITES",
+   "home_subregion_name": "Dolomites",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 5,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 7,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "CONFIDENT",
+    "PROUD",
+    "SOCIABLE",
+    "LOYAL",
+    "RESILIENT"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 104,
+   "character_id": "AUTHNPC_104_RENZO_LORANDI",
+   "name": "Renzo Lorandi",
+   "birth_date": "1928-10-03",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "ITALIAN",
+   "land_1963": "Italien",
+   "home_subregion_id": "SUB_EUROPE__ALPS__DOLOMITES",
+   "home_subregion_name": "Dolomites",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 3,
+    "endurance": 5,
+    "strength": 6,
+    "altitude": 3,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 5,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "TEAM_PLAYER",
+    "EASYGOING",
+    "LOYAL",
+    "ROCK_CLIMBER"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 105,
+   "character_id": "AUTHNPC_105_MILO_NALESSO",
+   "name": "Milo Nalesso",
+   "birth_date": "1925-04-12",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "ITALIAN",
+   "land_1963": "Italien",
+   "home_subregion_id": "SUB_EUROPE__ALPS__BRENTA_DOLOMITES",
+   "home_subregion_name": "Brenta Dolomites",
+   "home_class": "COMMON",
+   "job_id": "TRADESPERSON",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 3,
+    "endurance": 5,
+    "strength": 6,
+    "altitude": 3,
+    "survival": 5,
+    "navigation": 4,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "RECKLESS",
+    "RESILIENT",
+    "STUBBORN",
+    "HUMBLE",
+    "ROCK_CLIMBER"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 106,
+   "character_id": "AUTHNPC_106_CAMILLO_PELLERIN",
+   "name": "Camillo Pellerin",
+   "birth_date": "1924-12-10",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "ITALIAN",
+   "land_1963": "Italien",
+   "home_subregion_id": "SUB_EUROPE__ALPS__PENNINE_ALPS",
+   "home_subregion_name": "Pennine Alps",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 6,
+    "ice_climbing": 7,
+    "endurance": 6,
+    "strength": 6,
+    "altitude": 8,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "DISCIPLINED",
+    "INDEPENDENT",
+    "RESILIENT",
+    "DECISIVE"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_BIG_WALL"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 107,
+   "character_id": "AUTHNPC_107_ERNST_FASSLER",
+   "name": "Ernst Fässler",
+   "birth_date": "1932-09-03",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SWISS",
+   "land_1963": "Schweiz",
+   "home_subregion_id": "SUB_EUROPE__ALPS__RATIKON",
+   "home_subregion_name": "Rätikon",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 6,
+    "endurance": 8,
+    "strength": 6,
+    "altitude": 8,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "HUMBLE",
+    "DISCIPLINED",
+    "RESILIENT",
+    "TEAM_PLAYER"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES",
+    "ALTITUDE_APPETITE"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "NEW_ROUTES"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 108,
+   "character_id": "AUTHNPC_108_ALWIN_SCHELKER",
+   "name": "Alwin Schelker",
+   "birth_date": "1934-03-02",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SWISS",
+   "land_1963": "Schweiz",
+   "home_subregion_id": "SUB_EUROPE__ALPS__URI_ALPS",
+   "home_subregion_name": "Uri Alps",
+   "home_class": "COMMON",
+   "job_id": "TRADESPERSON",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 6,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 7,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "FEARLESS",
+    "AMBITIOUS",
+    "IMPATIENT",
+    "CONFIDENT"
+   ],
+   "physical_trait_ids": [
+    "FAST_RECOVERY"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "HIGH_ALTITUDE",
+    "BIG_WALL"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 109,
+   "character_id": "AUTHNPC_109_HUGO_WENGER",
+   "name": "Hugo Wenger",
+   "birth_date": "1938-09-06",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SWISS",
+   "land_1963": "Schweiz",
+   "home_subregion_id": "SUB_EUROPE__ALPS__BERNESE_ALPS",
+   "home_subregion_name": "Bernese Alps",
+   "home_class": "COMMON",
+   "job_id": "TEACHER",
+   "starting_qualifications": [
+    "TEACHING"
+   ],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ALL_ROUNDER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ALPINE_ALL_ROUNDER",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 7,
+    "endurance": 6,
+    "strength": 6,
+    "altitude": 7,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "TEAM_PLAYER",
+    "ADVENTUROUS",
+    "ADAPTABLE",
+    "OPTIMISTIC"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "ALPINE_STYLE",
+    "HIGH_ALTITUDE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 110,
+   "character_id": "AUTHNPC_110_MAX_NIEDERER",
+   "name": "Max Niederer",
+   "birth_date": "1927-05-24",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SWISS",
+   "land_1963": "Schweiz",
+   "home_subregion_id": "SUB_EUROPE__ALPS__URI_ALPS",
+   "home_subregion_name": "Uri Alps",
+   "home_class": "COMMON",
+   "job_id": "TRADESPERSON",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 6,
+    "endurance": 6,
+    "strength": 7,
+    "altitude": 4,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 7,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "PATIENT",
+    "DISCIPLINED",
+    "CAUTIOUS",
+    "HUMBLE",
+    "ROCK_CLIMBER"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 111,
+   "character_id": "AUTHNPC_111_FRITZ_LUSCHER",
+   "name": "Fritz Lüscher",
+   "birth_date": "1921-04-19",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SWISS",
+   "land_1963": "Schweiz",
+   "home_subregion_id": "SUB_EUROPE__ALPS__BERNESE_ALPS",
+   "home_subregion_name": "Bernese Alps",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 4,
+    "endurance": 6,
+    "strength": 5,
+    "altitude": 7,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 5,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "DISCIPLINED",
+    "RESILIENT",
+    "TEAM_PLAYER",
+    "LOYAL"
+   ],
+   "physical_trait_ids": [
+    "FRAGILE"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO",
+    "NO_BIG_WALL"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 112,
+   "character_id": "AUTHNPC_112_TOM_PATTERSON",
+   "name": "Tom Patterson",
+   "birth_date": "1932-06-13",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__GRAMPIAN_MOUNTAINS__LOCHABER_BEN_NEVIS",
+   "home_subregion_name": "Lochaber / Ben Nevis",
+   "home_class": "COMMON",
+   "job_id": "DOCTOR",
+   "starting_qualifications": [
+    "MEDICINE"
+   ],
+   "skill_budget_id": "WORLD_CLASS",
+   "skill_distribution_profile_id": "ENDURANCE_SPEED",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ENDURANCE_SPEED",
+   "skills": {
+    "rock_climbing": 6,
+    "ice_climbing": 8,
+    "endurance": 9,
+    "strength": 5,
+    "altitude": 7,
+    "survival": 8,
+    "navigation": 7,
+    "risk_assessment": 5,
+    "mental": 8,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 80,
+   "personality_trait_ids": [
+    "SOCIABLE",
+    "INDEPENDENT",
+    "RECKLESS",
+    "OPTIMISTIC",
+    "UNDISCIPLINED",
+    "ADVENTUROUS"
+   ],
+   "physical_trait_ids": [
+    "FAST_RECOVERY",
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "SPEED",
+    "WINTER",
+    "NEW_ROUTES",
+    "SOLO"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 113,
+   "character_id": "AUTHNPC_113_HAMISH_MACINROY",
+   "name": "Hamish MacInroy",
+   "birth_date": "1930-07-25",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__GRAMPIAN_MOUNTAINS__GLENCOE_ETIVE",
+   "home_subregion_name": "Glencoe / Etive",
+   "home_class": "COMMON",
+   "job_id": "ENGINEER",
+   "starting_qualifications": [
+    "ENGINEERING"
+   ],
+   "skill_budget_id": "WORLD_CLASS",
+   "skill_distribution_profile_id": "ICE_MIXED",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ICE_MIXED",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 8,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 6,
+    "survival": 8,
+    "navigation": 8,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 80,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "SELF_SACRIFICING",
+    "ADAPTABLE",
+    "STUBBORN",
+    "CALM_UNDER_PRESSURE"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "WINTER",
+    "NEW_ROUTES",
+    "FIRST_ASCENTS"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 114,
+   "character_id": "AUTHNPC_114_JAMES_MARCHBANK",
+   "name": "James Marchbank",
+   "birth_date": "1929-02-03",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__GRAMPIAN_MOUNTAINS__LOCHABER_BEN_NEVIS",
+   "home_subregion_name": "Lochaber / Ben Nevis",
+   "home_class": "COMMON",
+   "job_id": "ENGINEER",
+   "starting_qualifications": [
+    "ENGINEERING"
+   ],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ICE_MIXED",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ICE_MIXED",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 9,
+    "endurance": 6,
+    "strength": 6,
+    "altitude": 3,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "DISCIPLINED",
+    "CONFIDENT",
+    "PATIENT",
+    "RESPONSIBLE"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "WINTER",
+    "NEW_ROUTES",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 115,
+   "character_id": "AUTHNPC_115_PETE_CRESWELL",
+   "name": "Pete Creswell",
+   "birth_date": "1942-01-25",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__ERYRI_SNOWDONIA__SNOWDON_MASSIF",
+   "home_subregion_name": "Snowdon Massif",
+   "home_class": "COMMON",
+   "job_id": "GENERAL_WORKER",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 2,
+    "endurance": 5,
+    "strength": 7,
+    "altitude": 2,
+    "survival": 4,
+    "navigation": 4,
+    "risk_assessment": 5,
+    "mental": 7,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "COMPETITIVE",
+    "AMBITIOUS",
+    "CONFIDENT",
+    "IMPATIENT",
+    "ROCK_PURIST"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [
+    "NO_WINTER"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 116,
+   "character_id": "AUTHNPC_116_DENNIS_DAWSON",
+   "name": "Dennis Dawson",
+   "birth_date": "1927-08-16",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__LAKE_DISTRICT__SCAFELL_MASSIF",
+   "home_subregion_name": "Scafell Massif",
+   "home_class": "COMMON",
+   "job_id": "FACTORY_INDUSTRIAL",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 7,
+    "endurance": 8,
+    "strength": 6,
+    "altitude": 8,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "DISCIPLINED",
+    "RESILIENT",
+    "RESERVED",
+    "DECISIVE"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 117,
+   "character_id": "AUTHNPC_117_LUC_BERARDIER",
+   "name": "Luc Berardier",
+   "birth_date": "1930-05-03",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "FRENCH",
+   "land_1963": "Frankreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+   "home_subregion_name": "Mont Blanc Massif",
+   "home_class": "COMMON",
+   "job_id": "TRADESPERSON",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 6,
+    "endurance": 6,
+    "strength": 8,
+    "altitude": 6,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "FEARLESS",
+    "SOCIABLE",
+    "LOYAL",
+    "RESILIENT",
+    "OPTIMISTIC"
+   ],
+   "physical_trait_ids": [
+    "INJURY_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 118,
+   "character_id": "AUTHNPC_118_GEORGES_LIVADAS",
+   "name": "Georges Livadas",
+   "birth_date": "1923-12-14",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "FRENCH",
+   "land_1963": "Frankreich",
+   "home_subregion_id": "SUB_EUROPE__PROVENCE_LIMESTONE__VERDON_GORGE",
+   "home_subregion_name": "Verdon Gorge",
+   "home_class": "RARE",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 3,
+    "endurance": 7,
+    "strength": 7,
+    "altitude": 2,
+    "survival": 7,
+    "navigation": 5,
+    "risk_assessment": 7,
+    "mental": 7,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "SOCIABLE",
+    "OPTIMISTIC",
+    "CONFIDENT",
+    "STUBBORN",
+    "ROCK_CLIMBER"
+   ],
+   "physical_trait_ids": [
+    "HEAT_TOLERANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_WINTER"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 119,
+   "character_id": "AUTHNPC_119_WERNER_PHILIPPI",
+   "name": "Werner Philippi",
+   "birth_date": "1936-10-11",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AUSTRIAN",
+   "land_1963": "Österreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__ENNSTAL_ALPS",
+   "home_subregion_name": "Ennstal Alps",
+   "home_class": "COMMON",
+   "job_id": "TEACHER",
+   "starting_qualifications": [
+    "TEACHING"
+   ],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "EXCEPTIONAL",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 9,
+    "ice_climbing": 6,
+    "endurance": 6,
+    "strength": 6,
+    "altitude": 4,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 5,
+    "mental": 8,
+    "leadership": 3
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "RECKLESS",
+    "AMBITIOUS",
+    "DECISIVE",
+    "RESERVED"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "SPEED",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 120,
+   "character_id": "AUTHNPC_120_JOSEF_LERCHER",
+   "name": "Josef Lercher",
+   "birth_date": "1930-07-27",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AUSTRIAN",
+   "land_1963": "Österreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__ENNSTAL_ALPS",
+   "home_subregion_name": "Ennstal Alps",
+   "home_class": "COMMON",
+   "job_id": "FACTORY_INDUSTRIAL",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 6,
+    "ice_climbing": 7,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 7,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "HUMBLE",
+    "TEAM_PLAYER",
+    "RESILIENT",
+    "OPTIMISTIC"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "WINTER",
+    "FIRST_ASCENTS"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 121,
+   "character_id": "AUTHNPC_121_GUNTER_HAUSLER",
+   "name": "Günter Häusler",
+   "birth_date": "1928-06-11",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "GERMAN",
+   "land_1963": "Deutschland",
+   "home_subregion_id": "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS",
+   "home_subregion_name": "Wetterstein Mountains",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 6,
+    "ice_climbing": 6,
+    "endurance": 6,
+    "strength": 5,
+    "altitude": 7,
+    "survival": 6,
+    "navigation": 7,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "ADVENTUROUS",
+    "RESPONSIBLE",
+    "ADAPTABLE"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "HIGH_ALTITUDE",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 122,
+   "character_id": "AUTHNPC_122_GERHARD_LENZ",
+   "name": "Gerhard Lenz",
+   "birth_date": "1929-05-04",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "GERMAN",
+   "land_1963": "Deutschland",
+   "home_subregion_id": "SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS",
+   "home_subregion_name": "Berchtesgaden Alps",
+   "home_class": "COMMON",
+   "job_id": "TRADESPERSON",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 4,
+    "endurance": 5,
+    "strength": 4,
+    "altitude": 7,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 5,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "STUBBORN",
+    "AMBITIOUS",
+    "DECISIVE",
+    "RESILIENT"
+   ],
+   "physical_trait_ids": [
+    "ALTITUDE_APPETITE"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 123,
+   "character_id": "AUTHNPC_123_ALBERTO_RABASA",
+   "name": "Alberto Rabasa",
+   "birth_date": "1933-12-19",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SPANISH",
+   "land_1963": "Spanien",
+   "home_subregion_id": "SUB_EUROPE__PYRENEES__PYRENEES",
+   "home_subregion_name": "Pyrenees",
+   "home_class": "COMMON",
+   "job_id": "TRADESPERSON",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "EXCEPTIONAL",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 9,
+    "ice_climbing": 4,
+    "endurance": 6,
+    "strength": 8,
+    "altitude": 3,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 7,
+    "leadership": 5
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "FEARLESS",
+    "AMBITIOUS",
+    "SOCIABLE",
+    "OPTIMISTIC",
+    "LOYAL"
+   ],
+   "physical_trait_ids": [
+    "INJURY_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 124,
+   "character_id": "AUTHNPC_124_ERNESTO_NAVALES",
+   "name": "Ernesto Navales",
+   "birth_date": "1934-12-12",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SPANISH",
+   "land_1963": "Spanien",
+   "home_subregion_id": "SUB_EUROPE__PYRENEES__PYRENEES",
+   "home_subregion_name": "Pyrenees",
+   "home_class": "COMMON",
+   "job_id": "TRADESPERSON",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 5,
+    "endurance": 7,
+    "strength": 8,
+    "altitude": 3,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "RESERVED",
+    "LOYAL",
+    "RESILIENT",
+    "HUMBLE"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 125,
+   "character_id": "AUTHNPC_125_MURRAY_GILROY",
+   "name": "Murray Gilroy",
+   "birth_date": "1937-04-02",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "NEW_ZEALANDER",
+   "land_1963": "Neuseeland",
+   "home_subregion_id": "SUB_OCEANIA__SOUTHERN_ALPS__NEW_ZEALAND_SOUTHERN_ALPS",
+   "home_subregion_name": "New Zealand Southern Alps",
+   "home_class": "COMMON",
+   "job_id": "DOCTOR",
+   "starting_qualifications": [
+    "MEDICINE"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ICE_MIXED",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ICE_MIXED",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 6,
+    "endurance": 6,
+    "strength": 4,
+    "altitude": 6,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 5,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "TEAM_PLAYER",
+    "EASYGOING",
+    "OPTIMISTIC"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "NEW_ROUTES",
+    "HIGH_ALTITUDE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 126,
+   "character_id": "AUTHNPC_126_DONALD_COWAN",
+   "name": "Donald Cowan",
+   "birth_date": "1935-11-25",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "NEW_ZEALANDER",
+   "land_1963": "Neuseeland",
+   "home_subregion_id": "SUB_OCEANIA__SOUTHERN_ALPS__SOUTH_ISLAND",
+   "home_subregion_name": "South Island",
+   "home_class": "COMMON",
+   "job_id": "ENGINEER",
+   "starting_qualifications": [
+    "ENGINEERING"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ICE_MIXED",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ICE_MIXED",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 7,
+    "endurance": 5,
+    "strength": 5,
+    "altitude": 4,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 5,
+    "leadership": 4
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "INDEPENDENT",
+    "ADVENTUROUS",
+    "RESILIENT"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "ALPINE_STYLE",
+    "FIRST_ASCENTS"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 127,
+   "character_id": "AUTHNPC_127_ANATOLI_OWSJANNIKOW",
+   "name": "Anatoli Owsjannikow",
+   "birth_date": "1927-08-17",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "RUSSIAN",
+   "land_1963": "Sowjetunion",
+   "home_subregion_id": "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS",
+   "home_subregion_name": "Greater Caucasus",
+   "home_class": "COMMON",
+   "job_id": "PROFESSIONAL_CLIMBER",
+   "starting_qualifications": [],
+   "skill_budget_id": "WORLD_CLASS",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 7,
+    "endurance": 9,
+    "strength": 7,
+    "altitude": 8,
+    "survival": 7,
+    "navigation": 6,
+    "risk_assessment": 7,
+    "mental": 7,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 80,
+   "personality_trait_ids": [
+    "DISCIPLINED",
+    "RESPONSIBLE",
+    "DECISIVE",
+    "RESILIENT"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "NEW_ROUTES",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 128,
+   "character_id": "AUTHNPC_128_WLADIMIR_MONACHOW",
+   "name": "Wladimir Monachow",
+   "birth_date": "1926-09-06",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "RUSSIAN",
+   "land_1963": "Sowjetunion",
+   "home_subregion_id": "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS",
+   "home_subregion_name": "Greater Caucasus",
+   "home_class": "COMMON",
+   "job_id": "PROFESSIONAL_CLIMBER",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "BIG_WALL",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 8,
+    "ice_climbing": 7,
+    "endurance": 5,
+    "strength": 6,
+    "altitude": 5,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "DISCIPLINED",
+    "PATIENT",
+    "TEAM_PLAYER",
+    "COMPETITIVE"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "BIG_WALL",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 129,
+   "character_id": "AUTHNPC_129_DONDRUP_DORJE",
+   "name": "Dondrup Dorje",
+   "birth_date": "1933-09-18",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "CHINESE",
+   "land_1963": "China",
+   "home_subregion_id": "SUB_ASIA__HIMALAYA__LABUCHE_LAPCHE_KANG_GROUP",
+   "home_subregion_name": "Labuche / Lapche Kang Group",
+   "home_class": "RARE",
+   "job_id": "PROFESSIONAL_CLIMBER",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 6,
+    "endurance": 8,
+    "strength": 6,
+    "altitude": 8,
+    "survival": 7,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 7,
+    "leadership": 3
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "HUMBLE",
+    "TEAM_PLAYER",
+    "RESILIENT",
+    "LOYAL"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES",
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "SIEGE_STYLE",
+    "FIRST_ASCENTS"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Kletterer",
+   "stelle_1963": null
+  },
+  {
+   "id": 130,
+   "character_id": "AUTHNPC_130_EDWARD_HILLIARD",
+   "name": "Edward Hilliard",
+   "birth_date": "1919-05-12",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "NEW_ZEALANDER",
+   "land_1963": "Neuseeland",
+   "home_subregion_id": "SUB_OCEANIA__SOUTHERN_ALPS__NEW_ZEALAND_SOUTHERN_ALPS",
+   "home_subregion_name": "New Zealand Southern Alps",
+   "home_class": "COMMON",
+   "job_id": "FORESTRY",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 6,
+    "endurance": 5,
+    "strength": 5,
+    "altitude": 2,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 8,
+    "mental": 7,
+    "leadership": 9
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "DECISIVE",
+    "HUMBLE",
+    "ADVENTUROUS",
+    "RESPONSIBLE"
+   ],
+   "physical_trait_ids": [
+    "SLOW_RECOVERY"
+   ],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "HIGH_PRESTIGE",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "frei, zusätzlich",
+    "land": "Neuseeland"
+   }
+  },
+  {
+   "id": 131,
+   "character_id": "AUTHNPC_131_ERIC_SHELTON",
+   "name": "Eric Shelton",
+   "birth_date": "1907-01-11",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__LAKE_DISTRICT__SCAFELL_MASSIF",
+   "home_subregion_name": "Scafell Massif",
+   "home_class": "COMMON",
+   "job_id": "FORESTRY",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "SURVIVAL_EXPLORER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "SURVIVAL_EXPLORER",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 4,
+    "endurance": 6,
+    "strength": 3,
+    "altitude": 5,
+    "survival": 8,
+    "navigation": 9,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "INDEPENDENT",
+    "EASYGOING",
+    "ADAPTABLE"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES"
+   ],
+   "positive_preference_ids": [
+    "ALPINE_STYLE",
+    "FIRST_ASCENTS",
+    "NEW_ROUTES"
+   ],
+   "region_interest_ids": [
+    "PATAGONIA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_BIG_WALL"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "klein, Sauberer Stil",
+    "land": "Großbritannien"
+   }
+  },
+  {
+   "id": 132,
+   "character_id": "AUTHNPC_132_MIKE_BARNES",
+   "name": "Mike Barnes",
+   "birth_date": "1922-12-02",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__LAKE_DISTRICT__SCAFELL_MASSIF",
+   "home_subregion_name": "Scafell Massif",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 5,
+    "endurance": 5,
+    "strength": 4,
+    "altitude": 6,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 5,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "DISCIPLINED",
+    "OPTIMISTIC",
+    "RESPONSIBLE"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "klein, Talente",
+    "land": "Großbritannien"
+   }
+  },
+  {
+   "id": 133,
+   "character_id": "AUTHNPC_133_MARTIN_WARDEN",
+   "name": "Martin Warden",
+   "birth_date": "1925-09-21",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "BRITISH",
+   "land_1963": "Großbritannien",
+   "home_subregion_id": "SUB_EUROPE__ERYRI_SNOWDONIA__SNOWDON_MASSIF",
+   "home_subregion_name": "Snowdon Massif",
+   "home_class": "COMMON",
+   "job_id": "DOCTOR",
+   "starting_qualifications": [
+    "MEDICINE"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 4,
+    "endurance": 5,
+    "strength": 4,
+    "altitude": 5,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 5,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "RESPONSIBLE",
+    "DISCIPLINED",
+    "STUBBORN",
+    "RESERVED"
+   ],
+   "physical_trait_ids": [
+    "LIGHT_SLEEPER"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "NEW_ROUTES"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "groß, Höhe und Große Wände",
+    "land": "Großbritannien"
+   }
+  },
+  {
+   "id": 134,
+   "character_id": "AUTHNPC_134_ARNE_NESSET",
+   "name": "Arne Nesset",
+   "birth_date": "1912-01-13",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "NORWEGIAN",
+   "land_1963": "Norwegen",
+   "home_subregion_id": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__JOTUNHEIMEN",
+   "home_subregion_name": "Jotunheimen",
+   "home_class": "COMMON",
+   "job_id": "TEACHER",
+   "starting_qualifications": [
+    "TEACHING"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ALPINE_ALL_ROUNDER",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 3,
+    "endurance": 4,
+    "strength": 4,
+    "altitude": 5,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 6,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "EASYGOING",
+    "OPTIMISTIC",
+    "INDEPENDENT"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "NEW_ROUTES",
+    "BIG_WALL"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "frei, zusätzlich",
+    "land": "Norwegen"
+   }
+  },
+  {
+   "id": 135,
+   "character_id": "AUTHNPC_135_MARKUS_EISENRING",
+   "name": "Markus Eisenring",
+   "birth_date": "1932-04-08",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "SWISS",
+   "land_1963": "Schweiz",
+   "home_subregion_id": "SUB_EUROPE__ALPS__URI_ALPS",
+   "home_subregion_name": "Uri Alps",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 4,
+    "endurance": 5,
+    "strength": 4,
+    "altitude": 5,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 5,
+    "mental": 5,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "ADVENTUROUS",
+    "RECKLESS",
+    "OPTIMISTIC",
+    "DECISIVE"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "HIGH_ALTITUDE",
+    "NEW_ROUTES"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "frei",
+    "land": "Schweiz"
+   }
+  },
+  {
+   "id": 136,
+   "character_id": "AUTHNPC_136_GUIDO_MAGNANI",
+   "name": "Guido Magnani",
+   "birth_date": "1917-03-21",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "FRENCH",
+   "land_1963": "Frankreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+   "home_subregion_name": "Mont Blanc Massif",
+   "home_class": "COMMON",
+   "job_id": "ENGINEER",
+   "starting_qualifications": [
+    "ENGINEERING"
+   ],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ALL_ROUNDER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ROCK_BIG_WALL",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 5,
+    "endurance": 5,
+    "strength": 6,
+    "altitude": 6,
+    "survival": 6,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 7,
+    "leadership": 8
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "CONFIDENT",
+    "TEAM_PLAYER",
+    "RESILIENT"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "NEW_ROUTES",
+    "BIG_WALL"
+   ],
+   "region_interest_ids": [
+    "PATAGONIA"
+   ],
+   "hard_aversions_or_constraints": [],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "groß, Neues und Große Wände",
+    "land": "Frankreich"
+   }
+  },
+  {
+   "id": 137,
+   "character_id": "AUTHNPC_137_ANDRE_CONSTANTIN",
+   "name": "André Constantin",
+   "birth_date": "1919-05-01",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "FRENCH",
+   "land_1963": "Frankreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+   "home_subregion_name": "Mont Blanc Massif",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "ALL_ROUNDER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "ALPINE_ALL_ROUNDER",
+   "skills": {
+    "rock_climbing": 7,
+    "ice_climbing": 6,
+    "endurance": 5,
+    "strength": 5,
+    "altitude": 5,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 8,
+    "mental": 6,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "PATIENT",
+    "RESPONSIBLE",
+    "HUMBLE",
+    "DISCIPLINED"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "klein, Neues",
+    "land": "Frankreich"
+   }
+  },
+  {
+   "id": 138,
+   "character_id": "AUTHNPC_138_ANTONIO_GOBETTI",
+   "name": "Antonio Gobetti",
+   "birth_date": "1914-03-20",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "ITALIAN",
+   "land_1963": "Italien",
+   "home_subregion_id": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+   "home_subregion_name": "Mont Blanc Massif",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 6,
+    "endurance": 6,
+    "strength": 5,
+    "altitude": 5,
+    "survival": 6,
+    "navigation": 8,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 8
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "RESPONSIBLE",
+    "SOCIABLE",
+    "DISCIPLINED"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "FIRST_ASCENTS",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [
+    "ALPS"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "klein, Neues",
+    "land": "Italien"
+   }
+  },
+  {
+   "id": 139,
+   "character_id": "AUTHNPC_139_FRIEDRICH_MORAWITZ",
+   "name": "Friedrich Morawitz",
+   "birth_date": "1922-09-12",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AUSTRIAN",
+   "land_1963": "Österreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__GLOCKNER_GROUP",
+   "home_subregion_name": "Glockner Group",
+   "home_class": "COMMON",
+   "job_id": "TEACHER",
+   "starting_qualifications": [
+    "TEACHING"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 4,
+    "endurance": 5,
+    "strength": 4,
+    "altitude": 5,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 5,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "RESPONSIBLE",
+    "PATIENT",
+    "DISCIPLINED"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "klein, Höhe",
+    "land": "Österreich"
+   }
+  },
+  {
+   "id": 140,
+   "character_id": "AUTHNPC_140_NICHOLAS_CLIFFORD",
+   "name": "Nicholas Clifford",
+   "birth_date": "1930-01-15",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__SIERRA_NEVADA__HIGH_SIERRA",
+   "home_subregion_name": "High Sierra",
+   "home_class": "COMMON",
+   "job_id": "LAWYER",
+   "starting_qualifications": [
+    "LAW"
+   ],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 3,
+    "endurance": 5,
+    "strength": 4,
+    "altitude": 6,
+    "survival": 5,
+    "navigation": 5,
+    "risk_assessment": 6,
+    "mental": 5,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "OPTIMISTIC",
+    "SOCIABLE",
+    "HUMBLE",
+    "PATIENT"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "FIRST_ASCENTS",
+    "HIGH_ALTITUDE",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO",
+    "NO_BIG_WALL"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "groß, Höhe und Neues",
+    "land": "USA"
+   }
+  },
+  {
+   "id": 141,
+   "character_id": "AUTHNPC_141_PAUL_PETERSEN",
+   "name": "Paul Petersen",
+   "birth_date": "1908-12-07",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__WIND_RIVER_RANGE",
+   "home_subregion_name": "Wind River Range",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "SURVIVAL_EXPLORER",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 3,
+    "endurance": 4,
+    "strength": 3,
+    "altitude": 2,
+    "survival": 7,
+    "navigation": 7,
+    "risk_assessment": 5,
+    "mental": 6,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "STUBBORN",
+    "CONFIDENT",
+    "CAUTIOUS"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES"
+   ],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "WINTER",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "klein, Neues",
+    "land": "USA"
+   }
+  },
+  {
+   "id": 142,
+   "character_id": "AUTHNPC_142_GLENN_EXLEY",
+   "name": "Glenn Exley",
+   "birth_date": "1911-01-14",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "AMERICAN",
+   "land_1963": "USA",
+   "home_subregion_id": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE",
+   "home_subregion_name": "Teton Range",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "ROCK_CLIMBER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "ALPINE_ALL_ROUNDER",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 3,
+    "endurance": 3,
+    "strength": 4,
+    "altitude": 3,
+    "survival": 5,
+    "navigation": 6,
+    "risk_assessment": 7,
+    "mental": 5,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "SOCIABLE",
+    "PATIENT",
+    "RESPONSIBLE",
+    "OPTIMISTIC"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "NEW_ROUTES",
+    "ALPINE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [
+    "NO_WINTER"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "frei",
+    "land": "USA"
+   }
+  },
+  {
+   "id": 143,
+   "character_id": "AUTHNPC_143_WITALI_BALAKOW",
+   "name": "Witali Balakow",
+   "birth_date": "1906-04-21",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "RUSSIAN",
+   "land_1963": "Sowjetunion",
+   "home_subregion_id": "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS",
+   "home_subregion_name": "Greater Caucasus",
+   "home_class": "COMMON",
+   "job_id": "PROFESSIONAL_CLIMBER",
+   "starting_qualifications": [],
+   "skill_budget_id": "WORLD_CLASS",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 6,
+    "ice_climbing": 7,
+    "endurance": 6,
+    "strength": 6,
+    "altitude": 5,
+    "survival": 8,
+    "navigation": 7,
+    "risk_assessment": 8,
+    "mental": 7,
+    "leadership": 9
+   },
+   "skill_budget_weighted_cost": 80,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "DISCIPLINED",
+    "CONTROLLING",
+    "RESILIENT",
+    "CAUTIOUS"
+   ],
+   "physical_trait_ids": [
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "NEW_ROUTES",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "Staat",
+    "land": "Sowjetunion"
+   }
+  },
+  {
+   "id": 144,
+   "character_id": "AUTHNPC_144_KIRILL_KUSNEZOW",
+   "name": "Kirill Kusnezow",
+   "birth_date": "1917-03-22",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "RUSSIAN",
+   "land_1963": "Sowjetunion",
+   "home_subregion_id": "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS",
+   "home_subregion_name": "Greater Caucasus",
+   "home_class": "COMMON",
+   "job_id": "PROFESSIONAL_CLIMBER",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 7,
+    "endurance": 5,
+    "strength": 5,
+    "altitude": 6,
+    "survival": 7,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 8
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "DECISIVE",
+    "AMBITIOUS",
+    "CONTROLLING",
+    "DISCIPLINED"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "Staat",
+    "land": "Sowjetunion"
+   }
+  },
+  {
+   "id": 145,
+   "character_id": "AUTHNPC_145_SHI_CHANGLIN",
+   "name": "Shi Changlin",
+   "birth_date": "1929-06-01",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "CHINESE",
+   "land_1963": "China",
+   "home_subregion_id": "SUB_ASIA__HENGDUAN_MOUNTAINS__DAXUE_MOUNTAINS",
+   "home_subregion_name": "Daxue Mountains",
+   "home_class": "COMMON",
+   "job_id": "PROFESSIONAL_CLIMBER",
+   "starting_qualifications": [],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 5,
+    "ice_climbing": 5,
+    "endurance": 7,
+    "strength": 5,
+    "altitude": 7,
+    "survival": 6,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 8
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "DISCIPLINED",
+    "RESPONSIBLE",
+    "DECISIVE"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "SIEGE_STYLE",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_FREE_SOLO"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "Staat",
+    "land": "China"
+   }
+  },
+  {
+   "id": 146,
+   "character_id": "AUTHNPC_146_TSERING_NORBU",
+   "name": "Tsering Norbu",
+   "birth_date": "1914-02-18",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "INDIAN",
+   "land_1963": "Indien",
+   "home_subregion_id": "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_HIMAL",
+   "home_subregion_name": "Kangchenjunga Himal",
+   "home_class": "COMMON",
+   "job_id": "MOUNTAIN_GUIDE",
+   "starting_qualifications": [],
+   "skill_budget_id": "WORLD_CLASS",
+   "skill_distribution_profile_id": "HIGH_ALTITUDE",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "HIGH_ALTITUDE",
+   "skills": {
+    "rock_climbing": 6,
+    "ice_climbing": 8,
+    "endurance": 7,
+    "strength": 6,
+    "altitude": 8,
+    "survival": 8,
+    "navigation": 6,
+    "risk_assessment": 7,
+    "mental": 8,
+    "leadership": 6
+   },
+   "skill_budget_weighted_cost": 80,
+   "personality_trait_ids": [
+    "AMBITIOUS",
+    "LOYAL",
+    "PROUD",
+    "RESILIENT",
+    "SOCIABLE"
+   ],
+   "physical_trait_ids": [
+    "DEEP_RESERVES",
+    "COLD_RESISTANT"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "HIGH_PRESTIGE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_BIG_WALL"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "frei",
+    "land": "Indien"
+   }
+  },
+  {
+   "id": 147,
+   "character_id": "AUTHNPC_147_MAURICE_HERTAUD",
+   "name": "Maurice Hertaud",
+   "birth_date": "1919-11-15",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "FRENCH",
+   "land_1963": "Frankreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+   "home_subregion_name": "Mont Blanc Massif",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 3,
+    "endurance": 3,
+    "strength": 2,
+    "altitude": 4,
+    "survival": 5,
+    "navigation": 6,
+    "risk_assessment": 7,
+    "mental": 7,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "AMBITIOUS",
+    "PROUD",
+    "RESILIENT",
+    "CONFIDENT"
+   ],
+   "physical_trait_ids": [
+    "COLD_SENSITIVE"
+   ],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "HIGH_FAME"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_CLIMBING"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "frei",
+    "land": "Frankreich"
+   }
+  },
+  {
+   "id": 148,
+   "character_id": "AUTHNPC_148_JEAN_FRANQUET",
+   "name": "Jean Franquet",
+   "birth_date": "1914-06-21",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "FRENCH",
+   "land_1963": "Frankreich",
+   "home_subregion_id": "SUB_EUROPE__ALPS__ECRINS_MASSIF",
+   "home_subregion_name": "Écrins Massif",
+   "home_class": "COMMON",
+   "job_id": "TEACHER",
+   "starting_qualifications": [
+    "TEACHING"
+   ],
+   "skill_budget_id": "ELITE",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "ELITE",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 4,
+    "ice_climbing": 4,
+    "endurance": 3,
+    "strength": 3,
+    "altitude": 4,
+    "survival": 7,
+    "navigation": 7,
+    "risk_assessment": 8,
+    "mental": 7,
+    "leadership": 9
+   },
+   "skill_budget_weighted_cost": 65,
+   "personality_trait_ids": [
+    "NATURAL_LEADER",
+    "TEAM_PLAYER",
+    "RESPONSIBLE",
+    "OPTIMISTIC",
+    "PATIENT"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_CLIMBING"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "klein, Höhe",
+    "land": "Frankreich"
+   }
+  },
+  {
+   "id": 149,
+   "character_id": "AUTHNPC_149_TOSHIRO_IMAMURA",
+   "name": "Toshiro Imamura",
+   "birth_date": "1914-05-24",
+   "birth_date_precision": "YEAR_AUTHORED",
+   "entry_year": 1963,
+   "modern_origin_id": "JAPANESE",
+   "land_1963": "Japan",
+   "home_subregion_id": "SUB_ASIA__JAPANESE_ALPS__HIDA_MOUNTAINS",
+   "home_subregion_name": "Hida Mountains",
+   "home_class": "COMMON",
+   "job_id": "OFFICE_ADMIN",
+   "starting_qualifications": [],
+   "skill_budget_id": "EXPERT",
+   "skill_distribution_profile_id": "EXPEDITION_LEADER",
+   "talent_level_id": "GOOD",
+   "talent_template_id": "EXPEDITION_LEADER",
+   "skills": {
+    "rock_climbing": 3,
+    "ice_climbing": 4,
+    "endurance": 4,
+    "strength": 3,
+    "altitude": 5,
+    "survival": 5,
+    "navigation": 6,
+    "risk_assessment": 6,
+    "mental": 6,
+    "leadership": 7
+   },
+   "skill_budget_weighted_cost": 50,
+   "personality_trait_ids": [
+    "DISCIPLINED",
+    "PATIENT",
+    "RESPONSIBLE",
+    "HUMBLE"
+   ],
+   "physical_trait_ids": [],
+   "positive_preference_ids": [
+    "HIGH_ALTITUDE",
+    "FIRST_ASCENTS",
+    "SIEGE_STYLE"
+   ],
+   "region_interest_ids": [
+    "HIMALAYA"
+   ],
+   "hard_aversions_or_constraints": [
+    "NO_CLIMBING"
+   ],
+   "representation_gender_id": "MAN",
+   "rolle": "Organisator",
+   "stelle_1963": {
+    "art": "groß, Höhe und Neues",
+    "land": "Japan"
+   }
+  }
+ ]
+}

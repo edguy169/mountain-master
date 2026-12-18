@@ -1,5 +1,5 @@
 {
- "quelle": "P203, aus dem alten Stand (L20)",
+ "quelle": "P203 aus dem alten Stand (L20), P209 für die 59 neuen Figuren",
  "werte": "[Vertrauen, Sympathie]",
  "paare": [
   {
@@ -430,6 +430,1420 @@
     56,
     59
    ]
+  },
+  {
+   "a": "Livio Lacetti",
+   "b": "Renzo Lorandi",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Beide aus Cortina, Cima Scotoni 1952"
+  },
+  {
+   "a": "Ignazio Pivetti",
+   "b": "Giorgio Redolfi",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Torre Trieste 1959"
+  },
+  {
+   "a": "Ignazio Pivetti",
+   "b": "Rémi Desforges",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Frêneypfeiler 1961"
+  },
+  {
+   "a": "Milo Nalesso",
+   "b": "Armando Astori",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Crozzon di Brenta 1959"
+  },
+  {
+   "a": "Antonio Gobetti",
+   "b": "Vittorio Bernaschi",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Grand Pilier d'Angle 1957"
+  },
+  {
+   "a": "Antonio Gobetti",
+   "b": "Carlo Moreschi",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Gasherbrum IV 1958"
+  },
+  {
+   "a": "Antonio Gobetti",
+   "b": "Renato Caselli",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Gasherbrum IV 1958"
+  },
+  {
+   "a": "Antonio Gobetti",
+   "b": "Camillo Pellerin",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Paine Grande 1957"
+  },
+  {
+   "a": "Ernst Fässler",
+   "b": "Alwin Schelker",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Ernst Fässler",
+   "b": "Konrad Dürnberger",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Alwin Schelker",
+   "b": "Konrad Dürnberger",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Alwin Schelker",
+   "b": "Hugo Wenger",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Westliche Zinne 1959"
+  },
+  {
+   "a": "Hugo Wenger",
+   "b": "Michel Vaudrin",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Dhaulagiri 1960, zu zweit oben"
+  },
+  {
+   "a": "Markus Eisenring",
+   "b": "Ernst Fässler",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Dhaulagiri 1960, sein Stellvertreter"
+  },
+  {
+   "a": "Markus Eisenring",
+   "b": "Alwin Schelker",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Markus Eisenring",
+   "b": "Hugo Wenger",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Markus Eisenring",
+   "b": "Konrad Dürnberger",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Markus Eisenring",
+   "b": "Michel Vaudrin",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Markus Eisenring",
+   "b": "Norman Dyer",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Dhaulagiri 1960"
+  },
+  {
+   "a": "Max Niederer",
+   "b": "Toni Hieber",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Kirchlispitzen 1957"
+  },
+  {
+   "a": "Tom Patterson",
+   "b": "Mike Barnes",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Rakaposhi 1958"
+  },
+  {
+   "a": "Tom Patterson",
+   "b": "George Browning",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Muztagh Tower 1956"
+  },
+  {
+   "a": "Tom Patterson",
+   "b": "Hamish MacInroy",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Ben Nevis 1957"
+  },
+  {
+   "a": "Tom Patterson",
+   "b": "James Marchbank",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Schottland"
+  },
+  {
+   "a": "Hamish MacInroy",
+   "b": "Christopher Bonner",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Zusammen im Dru 1958"
+  },
+  {
+   "a": "Hamish MacInroy",
+   "b": "Donald Whittam",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Zusammen im Dru 1958"
+  },
+  {
+   "a": "Hamish MacInroy",
+   "b": "Ian Clowes",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Glencoe"
+  },
+  {
+   "a": "James Marchbank",
+   "b": "Dougal Heston",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Edinburgh, er hat ihn mit ausgebildet"
+  },
+  {
+   "a": "Pete Creswell",
+   "b": "George Browning",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Beide klettern in Nordwales"
+  },
+  {
+   "a": "Dennis Dawson",
+   "b": "Christopher Bonner",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Nuptse 1961"
+  },
+  {
+   "a": "Martin Warden",
+   "b": "Barry Benton",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Ama Dablam 1961"
+  },
+  {
+   "a": "Martin Warden",
+   "b": "Murray Gilroy",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Ama Dablam 1961"
+  },
+  {
+   "a": "Murray Gilroy",
+   "b": "Barry Benton",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Ama Dablam 1961"
+  },
+  {
+   "a": "Martin Warden",
+   "b": "Edward Hilliard",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Everest 1951 und 1953"
+  },
+  {
+   "a": "Martin Warden",
+   "b": "Eric Shelton",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Everest 1951"
+  },
+  {
+   "a": "Edward Hilliard",
+   "b": "Eric Shelton",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Everest 1951 und Cho Oyu 1952"
+  },
+  {
+   "a": "Edward Hilliard",
+   "b": "Tsering Norbu",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Everest 1953"
+  },
+  {
+   "a": "Edward Hilliard",
+   "b": "Murray Gilroy",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Himalaya 1961"
+  },
+  {
+   "a": "Edward Hilliard",
+   "b": "Barry Benton",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Himalaya 1961"
+  },
+  {
+   "a": "Luc Berardier",
+   "b": "Robert Paradis",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Aconcagua 1954"
+  },
+  {
+   "a": "Luc Berardier",
+   "b": "Guido Magnani",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Dru-Westwand 1952"
+  },
+  {
+   "a": "Guido Magnani",
+   "b": "Lucien Terral",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Fitz Roy 1952, Makalu 1955, Peru 1962"
+  },
+  {
+   "a": "Guido Magnani",
+   "b": "Robert Paradis",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Muztagh Tower 1956"
+  },
+  {
+   "a": "Guido Magnani",
+   "b": "André Constantin",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Muztagh Tower 1956"
+  },
+  {
+   "a": "André Constantin",
+   "b": "Robert Paradis",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Muztagh Tower 1956"
+  },
+  {
+   "a": "Guido Magnani",
+   "b": "Frederick Beckett",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Kaskadenkette 1962"
+  },
+  {
+   "a": "Jean Franquet",
+   "b": "Lucien Terral",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Makalu 1955"
+  },
+  {
+   "a": "Jean Franquet",
+   "b": "Guido Magnani",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Makalu 1955"
+  },
+  {
+   "a": "Jean Franquet",
+   "b": "Robert Paradis",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Jannu 1959"
+  },
+  {
+   "a": "Jean Franquet",
+   "b": "Rémi Desforges",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Jannu 1959"
+  },
+  {
+   "a": "Jean Franquet",
+   "b": "André Constantin",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Beide bilden in Chamonix Bergführer aus"
+  },
+  {
+   "a": "Maurice Hertaud",
+   "b": "Lucien Terral",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Annapurna 1950"
+  },
+  {
+   "a": "Friedrich Morawitz",
+   "b": "Josef Lercher",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Gasherbrum II 1956"
+  },
+  {
+   "a": "Alvin Steele",
+   "b": "William Unseld",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "El Capitan 1953, Makalu 1954"
+  },
+  {
+   "a": "Alvin Steele",
+   "b": "Steve Rowland",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Beide aus Berkeley"
+  },
+  {
+   "a": "Steve Rowland",
+   "b": "Charles Prentice",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Middle Cathedral Rock 1959"
+  },
+  {
+   "a": "Steve Rowland",
+   "b": "Robert Kamper",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Middle Cathedral Rock 1959"
+  },
+  {
+   "a": "Steve Rowland",
+   "b": "Yves Chardon",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Middle Cathedral Rock 1962"
+  },
+  {
+   "a": "Steve Rowland",
+   "b": "Frank Sutherland",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Yosemite"
+  },
+  {
+   "a": "Steve Rowland",
+   "b": "Layton Kerr",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Yosemite"
+  },
+  {
+   "a": "Steve Rowland",
+   "b": "Roy Robson",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Yosemite"
+  },
+  {
+   "a": "Steve Rowland",
+   "b": "Warren Hardwick",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Yosemite"
+  },
+  {
+   "a": "Barrett Corwin",
+   "b": "Jacob Breitner",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Denali 1959, beide Führer in den Tetons"
+  },
+  {
+   "a": "Barrett Corwin",
+   "b": "William Buckner",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Denali 1959"
+  },
+  {
+   "a": "Jacob Breitner",
+   "b": "William Buckner",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Denali 1959"
+  },
+  {
+   "a": "Barrett Corwin",
+   "b": "William Unseld",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Führer in den Tetons, Everest-Mannschaft"
+  },
+  {
+   "a": "Jacob Breitner",
+   "b": "William Unseld",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Führer in den Tetons, Everest-Mannschaft"
+  },
+  {
+   "a": "Richard Parnell",
+   "b": "William Unseld",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Führer in den Tetons, Everest-Mannschaft"
+  },
+  {
+   "a": "Barrett Corwin",
+   "b": "Norman Dyer",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Everest-Mannschaft für 1963"
+  },
+  {
+   "a": "Jacob Breitner",
+   "b": "Norman Dyer",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Everest-Mannschaft für 1963"
+  },
+  {
+   "a": "Gilbert Rowe",
+   "b": "Norman Dyer",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Everest-Mannschaft für 1963"
+  },
+  {
+   "a": "Richard Parnell",
+   "b": "Norman Dyer",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Everest-Mannschaft für 1963"
+  },
+  {
+   "a": "Glenn Exley",
+   "b": "Paul Petersen",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Gründeten zusammen eine Bergschule"
+  },
+  {
+   "a": "Glenn Exley",
+   "b": "Richard Parnell",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Seine Bergschule"
+  },
+  {
+   "a": "Glenn Exley",
+   "b": "William Unseld",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Seine Bergschule"
+  },
+  {
+   "a": "Glenn Exley",
+   "b": "Barrett Corwin",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Seine Bergschule"
+  },
+  {
+   "a": "Glenn Exley",
+   "b": "Jacob Breitner",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Seine Bergschule"
+  },
+  {
+   "a": "Paul Petersen",
+   "b": "Richard Parnell",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Bergschule in den Tetons"
+  },
+  {
+   "a": "Nicholas Clifford",
+   "b": "Gilbert Rowe",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Gasherbrum I 1958"
+  },
+  {
+   "a": "Nicholas Clifford",
+   "b": "Peter Schaefer",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Gasherbrum I 1958"
+  },
+  {
+   "a": "Nicholas Clifford",
+   "b": "William Unseld",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Masherbrum 1960"
+  },
+  {
+   "a": "Nicholas Clifford",
+   "b": "Thomas Hornby",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Masherbrum 1960"
+  },
+  {
+   "a": "Gilbert Rowe",
+   "b": "Peter Schaefer",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Gasherbrum I 1958"
+  },
+  {
+   "a": "Alberto Rabasa",
+   "b": "Ernesto Navales",
+   "was": "Beste Freunde und feste Seilschaft",
+   "a_zu_b": [
+    80,
+    80
+   ],
+   "b_zu_a": [
+    80,
+    80
+   ],
+   "woher": "Riglos 1961, Picu Urriellu 1962"
+  },
+  {
+   "a": "Anatoli Owsjannikow",
+   "b": "George Browning",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Pamir 1962"
+  },
+  {
+   "a": "Witali Balakow",
+   "b": "Mikheil Kheradze",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Sowjetische Mannschaft"
+  },
+  {
+   "a": "Witali Balakow",
+   "b": "Kirill Kusnezow",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Sowjetische Mannschaft"
+  },
+  {
+   "a": "Witali Balakow",
+   "b": "Anatoli Owsjannikow",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Sowjetische Mannschaft"
+  },
+  {
+   "a": "Kirill Kusnezow",
+   "b": "Anatoli Owsjannikow",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Sowjetische Mannschaft"
+  },
+  {
+   "a": "Wladimir Monachow",
+   "b": "Mikheil Kheradze",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Uschba"
+  },
+  {
+   "a": "Kirill Kusnezow",
+   "b": "Shi Changlin",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Muztagh Ata 1956"
+  },
+  {
+   "a": "Kirill Kusnezow",
+   "b": "Xu Zhen",
+   "was": "Bekannte",
+   "a_zu_b": [
+    56,
+    59
+   ],
+   "b_zu_a": [
+    56,
+    59
+   ],
+   "woher": "Muztagh Ata 1956"
+  },
+  {
+   "a": "Shi Changlin",
+   "b": "Xu Zhen",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Muztagh Ata 1956, Everest 1960"
+  },
+  {
+   "a": "Shi Changlin",
+   "b": "Wang Fusheng",
+   "was": "Freunde",
+   "a_zu_b": [
+    65,
+    66
+   ],
+   "b_zu_a": [
+    65,
+    66
+   ],
+   "woher": "Everest 1960"
+  },
+  {
+   "a": "Shi Changlin",
+   "b": "Dondrup Dorje",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Everest 1960"
+  },
+  {
+   "a": "Dondrup Dorje",
+   "b": "Wang Fusheng",
+   "was": "Enge Freunde",
+   "a_zu_b": [
+    72,
+    70
+   ],
+   "b_zu_a": [
+    72,
+    70
+   ],
+   "woher": "Everest 1960, zusammen oben"
+  },
+  {
+   "a": "Dondrup Dorje",
+   "b": "Xu Zhen",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Everest 1960"
+  },
+  {
+   "a": "Tsering Norbu",
+   "b": "Tashi Gyalbu",
+   "was": "Onkel und Neffe",
+   "a_zu_b": [
+    75,
+    75
+   ],
+   "b_zu_a": [
+    75,
+    75
+   ],
+   "woher": "Familie"
+  },
+  {
+   "a": "Tsering Norbu",
+   "b": "Sonam Tenzin",
+   "was": "Gute Bekannte",
+   "a_zu_b": [
+    60,
+    63
+   ],
+   "b_zu_a": [
+    60,
+    63
+   ],
+   "woher": "Bergsteigerschule in Darjeeling"
+  },
+  {
+   "a": "Vittorio Bernaschi",
+   "b": "Livio Lacetti",
+   "was": "Zerstritten",
+   "a_zu_b": [
+    25,
+    20
+   ],
+   "b_zu_a": [
+    40,
+    40
+   ],
+   "woher": "K2 1954, das Biwak unter dem Gipfel"
+  },
+  {
+   "a": "Maurice Hertaud",
+   "b": "Étienne Roubier",
+   "was": "Bekannte, aber verstimmt",
+   "a_zu_b": [
+    60,
+    55
+   ],
+   "b_zu_a": [
+    50,
+    45
+   ],
+   "woher": "Annapurna 1950"
   }
  ],
  "verwandte": {
