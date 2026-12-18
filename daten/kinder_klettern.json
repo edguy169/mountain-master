@@ -28,28 +28,29 @@
     }
   ],
   "keine_unfaelle_bis": 15,
-  "passt": [
-    "Abenteuerlustig",
-    "Furchtlos",
-    "Ehrgeizig",
-    "Wetteifernd",
-    "Widerstandsfähig",
-    "Unabhängig"
-  ],
-  "passt_nicht": [
-    "Ängstlich",
-    "Neigt zu Panik",
-    "Leicht entmutigt",
-    "Ohne Ehrgeiz"
-  ],
   "chance_mit_18": {
-    "grund": 0.02,
+    "nie_mitgenommen": 0.02,
     "je_stufe": 0.08,
-    "je_stufe_und_passender_eigenschaft": 0.03,
-    "passende_hoechstens": 2,
-    "je_stufe_und_unpassender_eigenschaft": -0.05,
-    "gezwungen_je_tour": -0.1,
-    "mindestens": 0
+    "je_stufe_abenteuerlustig": 0.2,
+    "je_stufe_bonus": 0.02,
+    "bonus": [
+      "Furchtlos",
+      "Ehrgeizig",
+      "Wetteifernd",
+      "Widerstandsfähig",
+      "Unabhängig"
+    ],
+    "bonus_hoechstens": 2,
+    "je_stufe_abzug": -0.03,
+    "abzug": [
+      "Leicht entmutigt",
+      "Ohne Ehrgeiz"
+    ],
+    "nie": [
+      "Ängstlich",
+      "Neigt zu Panik"
+    ],
+    "gezwungen_je_tour": -0.1
   },
   "niedriges_talent": "klettert höchstens als Hobby und wird keine feste Kletterfigur",
   "gezwungen_sympathie": -5,
