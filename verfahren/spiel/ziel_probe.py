@@ -10,3 +10,8 @@ for n,g,r in F:
         x,nein=leiter_waehlt(Person('L',fuehrung=10),Stand(t,9,9),W(),g,0,route=r);print('      noch',t,'Tage:',x.name if x else 'Schluss, später wiederkommen')
 a=Person('a',('ehrgeizig',));print('Erstbesteigung weg:',erste_verloren(a,'traum','normal','gipfel',True),'Erstbegehung der Route weg:',erste_verloren(a,'normal','gross','route',True))
 for n,k in(('Everest 1963, Rest 1.500 kg',dict(gehtage=22,rest_kg=1500)),('5 Tage zu früh fertig',dict(gehtage=22,rest_kg=1500,tage_bis_bestellt=5)),('30 Tage zu früh, ohne Funk',dict(gehtage=22,rest_kg=1500,tage_bis_bestellt=30)),('ein Verletzter muss getragen werden',dict(gehtage=22,rest_kg=1500,verletzt_getragen=1)),('zu viert, 60 kg, Nanga Parbat',dict(gehtage=2,rest_kg=60))):print('%-38s Träger %d, warten und packen %d Tage, gehen %d Tage'%((n,)+rueckmarsch(**k)))
+print('\nK2 geht nicht mehr, 24 Tage übrig, gut angepasst, Geld 3.000')
+S=Stand(24,6,6,0,3000)
+M=lambda bp='gross',ge=True:[('K2 über eine andere Route','normal',20,44,True,0),('Broad Peak',bp,12,40,ge,1000),('kleiner Gipfel beim Basislager','training',4,22,True,0)]
+for n,a in (('will schon lange auf den Broad Peak',dict(m=M())),('Broad Peak ist ihm nur normal wichtig',dict(m=M('normal'))),('keine Genehmigung für den Broad Peak',dict(m=M('gross',False))),('völlig fertig',dict(m=M(),v=30)),('vorsichtig, ohne Genehmigung',dict(m=M('gross',False),e=('vorsichtig',))),('abenteuerlustig und waghalsig, ohne Genehmigung',dict(m=M('gross',False),e=('waghalsig',)))):
+    print('  %-50s'%n,was_jetzt(Person('p',a.get('e',())),S,a['m'],a.get('v',70)))

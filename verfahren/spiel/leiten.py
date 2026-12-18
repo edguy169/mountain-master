@@ -202,7 +202,7 @@ def aufgaben_verteilen(gruppe):
 # ---------- Plan ändern, ohne das Ziel zu wechseln (P183)
 def aenderungen(gipfel,route,hat_andere_route=True):
     """In welcher Reihenfolge ein Plan geändert wird, der so nicht geht."""
-    w=KR.route_wechseln(gipfel,route);r=['andere Route zum selben Gipfel'] if hat_andere_route and w!='nie' else []
+    w=KR.route_wechseln(gipfel,route);r=['andere Route zum selben Gipfel'] if hat_andere_route else []
     gleich=['früher los','mehr Reserve','mehr Leute oder stärkere Partner'];t=['anderer Gipfel'] if gipfel==route=='training' else []
     return gleich+r+t+['verschieben']
 
@@ -212,3 +212,17 @@ def rueckmarsch(gehtage,rest_kg,verletzt_getragen=0,verletzt_geht=0,tage_bis_bes
     T=Z['rueckmarsch'];tr=math.ceil(rest_kg/T['kg_je_traeger'])+T['traeger_fuer_verletzten']*verletzt_getragen
     bote=(0 if funk else gehtage/2)+gehtage*T['traeger_leer_tempo_mal'];warten=max(T['packen_tage'],min(tage_bis_bestellt,bote)) if tr else T['packen_tage']
     m=T['tempo_mal']*(T['verletzter_getragen_tempo_mal'] if verletzt_getragen else T['verletzter_geht_tempo_mal'] if verletzt_geht else 1);return tr,math.ceil(warten),math.ceil(gehtage*m)
+
+def was_jetzt(p,stand,moeglich,verfassung=70,will_heim=False):
+    """Das eigene Ziel geht nicht mehr, aber man ist schon da (P183). moeglich: Liste (Name, wie wichtig es ihm ist, Tage, Gefahr, Genehmigung, Geld),
+    also andere Route, anderer Berg in der Nähe, ein Ziel eines Freundes. Er nimmt das Wichtigste, das sich ausgeht. Gibt (Name, warum der Rest nicht)."""
+    T=Z['was_jetzt'];nein=[]
+    if will_heim or verfassung<T['verfassung_unter_will_heim']:return 'heim',[('alles','er will nach Hause')]
+    for n,z,tage,gef,erlaubt,geld in sorted(moeglich,key=lambda m:(-STUFE.index(m[1]),m[2])):
+        if not erlaubt:nein.append((n,'keine Genehmigung'))
+        elif tage*(1+KR.reserve(p))>stand.tage:nein.append((n,'zu wenig Tage'))
+        elif geld>stand.geld:nein.append((n,'zu wenig Geld'))
+        elif gef>E.grenze(p,z):nein.append((n,'das ist es ihm nicht wert'))
+        elif z=='training' and verfassung<T['nur_so_zum_spass_ab_verfassung']:nein.append((n,'keine Lust mehr'))
+        else:return n,nein
+    return 'heim',nein
