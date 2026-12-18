@@ -1,25 +1,113 @@
 {
- "stand": "v208, P166, Startwerte nach echten Teamzahlen, Jahre und Zwischenwerte geschätzt",
+ "stand": "v209, P166, geschätzte Startwerte, Teamzahl mit Absicht rund ein Viertel der echten",
  "hergerichtet": [
-  {"ab": 1995, "normalwege": ["Everest Süd", "Everest Nord"], "saison": "Frühjahr"},
-  {"ab": 1995, "normalwege": ["Cho Oyu von Tibet"], "saison": "Herbst"},
-  {"ab": 2010, "normalwege": ["Lhotse"], "saison": "Frühjahr"},
-  {"ab": 2010, "normalwege": ["Manaslu", "Ama Dablam"], "saison": "Herbst"},
-  {"ab": 2015, "normalwege": ["K2", "Broad Peak", "übrige 8.000er in Nepal"], "saison": "übliche Saison"}
+  {
+   "ab": 1995,
+   "normalwege": [
+    "Everest Süd",
+    "Everest Nord"
+   ],
+   "saison": "Frühjahr"
+  },
+  {
+   "ab": 1995,
+   "normalwege": [
+    "Cho Oyu von Tibet"
+   ],
+   "saison": "Herbst"
+  },
+  {
+   "ab": 2010,
+   "normalwege": [
+    "Lhotse"
+   ],
+   "saison": "Frühjahr"
+  },
+  {
+   "ab": 2010,
+   "normalwege": [
+    "Manaslu",
+    "Ama Dablam"
+   ],
+   "saison": "Herbst"
+  },
+  {
+   "ab": 2015,
+   "normalwege": [
+    "K2",
+    "Broad Peak",
+    "übrige 8.000er in Nepal"
+   ],
+   "saison": "übliche Saison"
+  }
  ],
  "everest": {
-  "1995": {"teams_sued": 5, "teams_nord": 5, "kunden_je_team": 8, "fuehrer_ausland": 3, "fuehrer_nepal": 7},
-  "2000": {"teams_sued": 10, "teams_nord": 10, "kunden_je_team": 8, "fuehrer_ausland": 2, "fuehrer_nepal": 8},
-  "2010": {"teams_sued": 25, "teams_nord": 15, "kunden_je_team": 10, "fuehrer_ausland": 1, "fuehrer_nepal": 12},
-  "2020": {"teams_sued": 45, "teams_nord": 10, "kunden_je_team": 10, "fuehrer_ausland": 1, "fuehrer_nepal": 15}
+  "1995": {
+   "teams_sued": 2,
+   "teams_nord": 2,
+   "kunden_je_team": 8,
+   "fuehrer_ausland": 3,
+   "fuehrer_nepal": 7
+  },
+  "2000": {
+   "teams_sued": 3,
+   "teams_nord": 3,
+   "kunden_je_team": 8,
+   "fuehrer_ausland": 2,
+   "fuehrer_nepal": 8
+  },
+  "2010": {
+   "teams_sued": 7,
+   "teams_nord": 3,
+   "kunden_je_team": 10,
+   "fuehrer_ausland": 1,
+   "fuehrer_nepal": 12
+  },
+  "2020": {
+   "teams_sued": 12,
+   "teams_nord": 3,
+   "kunden_je_team": 10,
+   "fuehrer_ausland": 1,
+   "fuehrer_nepal": 15
+  }
  },
- "teams_2020_andere": {"Manaslu": 30, "Ama Dablam": 30, "Lhotse": 15, "übrige 8.000er": 5},
+ "teams_2020_andere": {
+  "Manaslu": 6,
+  "Ama Dablam": 6,
+  "Lhotse": 4,
+  "übrige 8.000er": [
+   1,
+   2
+  ]
+ },
  "leiter": {
   "echte_je_team_hoechstens": 1,
-  "westen": {"beruf": "Bergführer", "lebenswerk_ab": 3000, "hoehe_ab": 7},
-  "nepal": {"beruf": "Bergführer", "hoehe_ab": 7},
-  "vorrang": {"bis_2009": "westen", "ab_2010": "nepal"}
+  "westen": {
+   "beruf": "Bergführer",
+   "lebenswerk_ab": 3000,
+   "hoehe_ab": 7
+  },
+  "nepal": {
+   "beruf": "Bergführer",
+   "hoehe_ab": 7
+  },
+  "vorrang": {
+   "bis_2009": "westen",
+   "ab_2010": "nepal"
+  }
  },
- "angebot_spieler": {"bedingung": "wie westen, Beruf egal, aber Bedingungen für Bergführer erfüllt", "wann": "jeden Januar", "everest_ab": 1995, "herbst_ab": 2010, "lohn": "Tageslohn nach P89, rund 60 Tage", "firma_zahlt": ["Reise", "Genehmigung", "Ausrüstung am Berg"]},
- "gebuehr_seile": 0
+ "angebot_spieler": {
+  "bedingung": "wie westen, Beruf egal, aber Bedingungen für Bergführer erfüllt",
+  "wann": "jeden Januar",
+  "everest_ab": 1995,
+  "herbst_ab": 2010,
+  "lohn": "Tageslohn nach P89, rund 60 Tage",
+  "firma_zahlt": [
+   "Reise",
+   "Genehmigung",
+   "Ausrüstung am Berg"
+  ]
+ },
+ "gebuehr_seile": 0,
+ "rechnung": "ein Team ist eine Gruppe, ein Wurf je Etappe, Einzelne nur bei einem Unfall erzeugen"
 }
