@@ -46,11 +46,10 @@
   "vertrauen": 85,
   "sympathie": 85,
   "charakter": "ab 11 vorhanden, passend zu den bisherigen Entscheidungen, unpassende Eigenschaft ändert sich bis 18 mit, danach fest, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
-  "streit_wuerfeln": false,
-  "rivale_moeglich": false,
   "ziele": "wie Spieler",
   "hoert_auf": "nie, solange der Spieler klettert",
-  "kann_sterben_ab": 15
+  "kann_sterben_ab": 15,
+  "beziehungsregeln": "normal (P94, P130)"
  },
  "mentor_2": {
   "alter": 16,
