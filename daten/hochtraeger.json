@@ -1,12 +1,191 @@
 {
- "stand": "v205, P163, Startwerte",
+ "stand": "v206, P163 und P164, Startwerte",
  "hinweis": "Punkte und Profile aus dem alten Stand. Neu sind die Mindestkraft, die Regel fuer Fixseile und das Fuehren eines Trupps. Gipfel nie.",
  "stufen": {
-  "einfach": {"m_am_tag": 14, "familie_m": 2000, "punkte_prozent": {"20": 65, "30": 30, "40": 5}, "hoehe_mindestens": 3, "kraft_mindestens": 3, "profile_prozent": {"hoehe": 50, "ausdauer": 30, "ueberleben": 15, "allrounder": 5}},
-  "solide": {"m_am_tag": 21, "familie_m": 3000, "punkte_prozent": {"20": 5, "30": 60, "40": 30, "50": 5}, "hoehe_mindestens": 4, "kraft_mindestens": 4, "profile_prozent": {"hoehe": 55, "ausdauer": 25, "ueberleben": 10, "eis": 5, "allrounder": 5}},
-  "sehr_gut": {"m_am_tag": 29, "familie_m": 4500, "punkte_prozent": {"40": 15, "50": 60, "65": 24, "80": 1}, "hoehe_mindestens": 5, "kraft_mindestens": 5, "profile_prozent": {"hoehe": 60, "ausdauer": 15, "ueberleben": 10, "eis": 5, "allrounder": 5, "leitung": 5}},
-  "spitze": {"m_am_tag": 43, "familie_m": 7000, "punkte_prozent": {"50": 10, "65": 65, "80": 24, "100": 1}, "hoehe_mindestens": 6, "kraft_mindestens": 6, "profile_prozent": {"hoehe": 65, "ausdauer": 10, "ueberleben": 5, "eis": 5, "allrounder": 5, "leitung": 10}}
+  "einfach": {
+   "m_am_tag": 14,
+   "familie_m": 2000,
+   "punkte_prozent": {
+    "20": 65,
+    "30": 30,
+    "40": 5
+   },
+   "hoehe_mindestens": 3,
+   "kraft_mindestens": 3,
+   "profile_prozent": {
+    "hoehe": 50,
+    "ausdauer": 30,
+    "ueberleben": 15,
+    "allrounder": 5
+   }
+  },
+  "solide": {
+   "m_am_tag": 21,
+   "familie_m": 3000,
+   "punkte_prozent": {
+    "20": 5,
+    "30": 60,
+    "40": 30,
+    "50": 5
+   },
+   "hoehe_mindestens": 4,
+   "kraft_mindestens": 4,
+   "profile_prozent": {
+    "hoehe": 55,
+    "ausdauer": 25,
+    "ueberleben": 10,
+    "eis": 5,
+    "allrounder": 5
+   }
+  },
+  "sehr_gut": {
+   "m_am_tag": 29,
+   "familie_m": 4500,
+   "punkte_prozent": {
+    "40": 15,
+    "50": 60,
+    "65": 24,
+    "80": 1
+   },
+   "hoehe_mindestens": 5,
+   "kraft_mindestens": 5,
+   "profile_prozent": {
+    "hoehe": 60,
+    "ausdauer": 15,
+    "ueberleben": 10,
+    "eis": 5,
+    "allrounder": 5,
+    "leitung": 5
+   }
+  },
+  "spitze": {
+   "m_am_tag": 43,
+   "familie_m": 7000,
+   "punkte_prozent": {
+    "50": 10,
+    "65": 65,
+    "80": 24,
+    "100": 1
+   },
+   "hoehe_mindestens": 6,
+   "kraft_mindestens": 6,
+   "profile_prozent": {
+    "hoehe": 65,
+    "ausdauer": 10,
+    "ueberleben": 5,
+    "eis": 5,
+    "allrounder": 5,
+    "leitung": 10
+   }
+  }
  },
  "fixseil_legen": "Koennen nach allen Abzuegen mindestens 1 Punkt ueber der Stelle, gilt auch fuer Kletterer",
- "trupp_fuehren_ab_fuehrung": 5
+ "trupp_fuehren_ab_fuehrung": 5,
+ "gespeichert": "nein, nur fuer eine Expedition; kein Lernen; fester Bestand nur nach Befoerderung durch das Ereignis",
+ "je_saison": {
+  "Himalaya": {
+   "1963": {
+    "sehr_gut": 60,
+    "spitze": 15
+   },
+   "1970": {
+    "sehr_gut": 70,
+    "spitze": 20
+   },
+   "1980": {
+    "sehr_gut": 120,
+    "spitze": 30
+   },
+   "1990": {
+    "sehr_gut": 170,
+    "spitze": 50
+   },
+   "2000": {
+    "sehr_gut": 250,
+    "spitze": 80
+   },
+   "2020": {
+    "sehr_gut": 500,
+    "spitze": 200
+   }
+  },
+  "Karakorum": {
+   "1963": {
+    "sehr_gut": 15,
+    "spitze": 0
+   },
+   "1970": {
+    "sehr_gut": 15,
+    "spitze": 0
+   },
+   "1980": {
+    "sehr_gut": 30,
+    "spitze": 5
+   },
+   "1990": {
+    "sehr_gut": 40,
+    "spitze": 10
+   },
+   "2000": {
+    "sehr_gut": 50,
+    "spitze": 10
+   },
+   "2020": {
+    "sehr_gut": 80,
+    "spitze": 20
+   }
+  },
+  "China": {
+   "1963": {
+    "sehr_gut": 0,
+    "spitze": 0
+   },
+   "1970": {
+    "sehr_gut": 10,
+    "spitze": 0
+   },
+   "1980": {
+    "sehr_gut": 15,
+    "spitze": 0
+   },
+   "1990": {
+    "sehr_gut": 20,
+    "spitze": 5
+   },
+   "2000": {
+    "sehr_gut": 30,
+    "spitze": 10
+   },
+   "2020": {
+    "sehr_gut": 60,
+    "spitze": 15
+   }
+  },
+  "Suedamerika": {
+   "1963": {
+    "sehr_gut": 0,
+    "spitze": 0
+   },
+   "1970": {
+    "sehr_gut": 0,
+    "spitze": 0
+   },
+   "1980": {
+    "sehr_gut": 10,
+    "spitze": 0
+   },
+   "1990": {
+    "sehr_gut": 15,
+    "spitze": 0
+   },
+   "2000": {
+    "sehr_gut": 20,
+    "spitze": 0
+   },
+   "2020": {
+    "sehr_gut": 30,
+    "spitze": 0
+   }
+  }
+ }
 }
