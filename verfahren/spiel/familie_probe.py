@@ -48,7 +48,7 @@ if __name__=='__main__':
     for jahr,alter,soll in((1988,30,66),(2023,30,30),(2023,45,60)):
         v=sum(stand(plan(jahr-alter,r.random()<.5,r),alter)[0]=='verheiratet' for _ in range(N))/N*100
         print('Vergleich',jahr,alter,'echt',soll,'Spiel',round(v))
-    for name,e in(('ehrgeizige Kletterin',True),('andere Kletterin',False),('Frau, die nicht klettert',None)):
+    for name,e in(('ehrgeizige Kletterin',True),('andere Kletterin',False)):
         for jahr in(1963,2000):
             z={30:0,35:0,45:0}
             for _ in range(N):
