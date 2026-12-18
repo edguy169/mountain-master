@@ -245,7 +245,8 @@
     "Vorstieg",
     "Nacht draußen",
     "Weg im Nebel",
-    "Verletzten versorgen"
+    "Verletzten versorgen",
+    "Route unterwegs ändern"
    ],
    "big_wall_dazu": [
     "Nacht in der Wand",
@@ -385,6 +386,24 @@
   "ohne_seil": {
    "vor_18": "Ansehen sofort wie sonst, nur Eltern und Mentor erfahren es nicht",
    "ab_18": "Mentor weiß es"
+  }
+ },
+ "erste_neue_route": {
+  "alter": 18,
+  "wann": "Planung im Frühling, Tour im Sommer",
+  "ablehnen_erlaubt": true,
+  "freund_kann_mit": true,
+  "zaehlt_als": "normale Erstbegehung",
+  "regeln": "normal",
+  "name": "Spieler",
+  "mit_mentor_2": {
+   "schwierigkeit": "Können des Spielers",
+   "einzelne_stellen_darueber": 1,
+   "die_steigt": "mentor_2"
+  },
+  "mit_mentor_1": {
+   "hoechstens_schwierigkeit": 4,
+   "berg": "kaum bekannt, in der Gegend"
   }
  }
 }
