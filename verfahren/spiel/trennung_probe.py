@@ -37,3 +37,9 @@ if __name__=='__main__':
     for n,v in(('nur zusammen',None),('Ehe 1963',1963),('Ehe 2000',2000)):
         Q[n]=[round(100*sum((leben(r,e,w,v) or 99)<=5 for e in L)/len(L)) for w in(3,4,5,6)];print(n,'nach 5 Jahren weg bei 3, 4, 5, 6 Monaten: ',Q[n])
     assert Q['nur zusammen'][0]<=3 and Q['Ehe 1963'][2]<Q['nur zusammen'][2] and punkt({'treu'},1963,True)==15
+    # Umziehen (P266)
+    U=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','partner.json')))['umziehen']
+    q=lambda e,l=0:sum(x in e for x in U['plus'])-sum(x in e for x in U['minus'])+l
+    def kommt_mit(e,wohin,lage=0,zelt=False):return zelt or U['braucht'][wohin] is None or q(e,lage)>=U['braucht'][wohin]
+    for w in U['braucht']:print('zieht mit,',w,[round(100*sum(kommt_mit(e,w,l) for e in L)/len(L)) for l in(0,1,-1)],'normal, liebt einen sehr, mit Schulkind')
+    assert all(kommt_mit(e,'Ausland, andere Sprache',zelt=True) for e in L)

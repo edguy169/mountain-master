@@ -1,5 +1,5 @@
 {
- "stand": "v368, P255 bis P265, Startwerte",
+ "stand": "v369, P255 bis P266, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -323,5 +323,41 @@
   "erstes_mal": "immer nur eine Aussprache",
   "gewarnt_bis_ueber_punkt": 10,
   "entschuldigung": "einmal je Aussprache (P119)"
+ },
+ "umziehen": {
+  "quelle": "P266",
+  "plus": [
+   "abenteuerlustig",
+   "unabhängig",
+   "anpassungsfähig",
+   "furchtlos",
+   "aufopfernd"
+  ],
+  "minus": [
+   "starr",
+   "gesellig",
+   "ängstlich",
+   "vorsichtig",
+   "egoistisch"
+  ],
+  "plus_lage": [
+   "Sympathie ab 80"
+  ],
+  "minus_lage": [
+   "Kind zwischen 6 und 18",
+   "häuslich und wohnt im Eigenen"
+  ],
+  "braucht": {
+   "bis 50 km": null,
+   "selbes Land": -1,
+   "Ausland, gleiche Sprache": 0,
+   "Ausland, andere Sprache": 1
+  },
+  "lebt_mit_im_zelt": "kommt immer und überall mit",
+  "nein": [
+   "bleiben, nach einem Jahr wieder fragen",
+   "allein ziehen, zählt als Wegsein (P255)",
+   "Trennung (P202)"
+  ]
  }
 }
