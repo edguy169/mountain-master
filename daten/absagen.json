@@ -1,5 +1,5 @@
 {
- "stand": "v344, P247, Startwerte",
+ "stand": "v345, P247, Startwerte",
  "pruefen": "an jeder Frist aus P92 einmal, dazwischen nur, wenn etwas passiert",
  "fristen": {
   "genehmigung": {
@@ -40,7 +40,7 @@
  "nie": [
   "keine Genehmigung",
   "Geld reicht nicht",
-  "Leiter schwer verletzt und kein Ersatz",
+  "Leiter schafft den Anmarsch nicht und es gibt keinen Ersatz",
   "Plan passt nicht mehr in die Saison"
  ],
  "geldgeber": {
@@ -56,8 +56,17 @@
    "am_berg": "normale Regeln, umkehren darf er"
   }
  },
- "nicht_bestaetigt": [
-  "Genehmigung verfällt beim Verschieben",
-  "verletzter Leiter darf vom Basislager aus leiten"
- ]
+ "umbuchen": {
+  "preis_anteil_der_gebuehr": 0.5,
+  "spaeter_jahre": 1,
+  "hoechstens_je_genehmigung": 1,
+  "nur_wenn": [
+   "Platz am Berg frei",
+   "Land gibt noch Genehmigungen"
+  ]
+ },
+ "fit_genug": {
+  "klettern": "für die Route",
+  "leiten, funk, beobachten, arzt": "Anmarsch und Basislager"
+ }
 }
