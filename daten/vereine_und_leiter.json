@@ -1,5 +1,5 @@
 {
- "quelle": "P275 bis P279",
+ "quelle": "P275 bis P279, P287",
  "bilanz": {
   "quelle": "P275",
   "letzte_touren": 3,
@@ -61,7 +61,15 @@
   "lebensinhalt": 1,
   "braucht": 1,
   "partner": "P255, ist er dadurch zu lange weg, sagt er ab",
-  "hoechstens_gefragt": 3
+  "hoechstens_gefragt": 3,
+  "spieler": {
+   "quelle": "P287",
+   "halbrente_noetig": false,
+   "geprueft": "bei jeder freien Stelle im eigenen Land wie jeder andere Kandidat, auch wenn er noch aktiv ist",
+   "punkte_fuer_den_typ": "zählen nicht, er entscheidet selbst",
+   "partner": "sagt ihre Meinung (P255), verbietet nichts",
+   "nein": "kostet nichts"
+  }
  },
  "grosse_leiter": {
   "quelle": "P278",
@@ -106,5 +114,6 @@
  "verein_nach_fehlschlag": {
   "noch_einmal": "solange das Ziel noch zu haben ist, der Organisator daran glaubt und das Geld in 3 Jahren reicht, höchstens 3 Mal hintereinander",
   "danach": "nächstes Ziel nach P250"
- }
+ },
+ "spieler_halbrente": "Diesen Status gibt es für den Spieler nicht, nur ganz aufhören"
 }

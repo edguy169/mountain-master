@@ -7,6 +7,9 @@ def bilanz(touren):return sum(touren[-D['bilanz']['letzte_touren']:])
 def urteil(b):return 'bleibt' if b>=V['bleibt_ab'] else 'nur wenn es einen Besseren gibt' if b>=V['nur_wenn_es_einen_besseren_gibt_ab'] else 'muss gehen'
 def will(e):
     return not any(x in e for x in K['nie']) and 2*any(x in e for x in K['plus_2'])+sum(x in e for x in K['plus'])-sum(x in e for x in K['minus'])+K['lebensinhalt']*(B.bedeutung(e)=='lebensinhalt')>=K['braucht']
+def gefragt(k):
+    """k: spieler, halbrente, fuehrung, alter. Kommt er als Kandidat infrage?"""
+    G=K['gefragt_wird'];return k['fuehrung']>=G['fuehrung_ab'] and k['alter']<=G['alter_hoechstens'] and (k['spieler'] or k['halbrente'])
 def tour(r,gross,f):
     """Angenommen: große Touren schaffen ihre Vorgabe je nach Führung zu 20 bis 40 %, kleine zu 50 bis 70 %. Bei jeder siebten großen stirbt jemand."""
     p=(.2 if gross else .5)+.05*(f-5);x=r.random();b=Q['vorgabe_geschafft'] if x<p else Q['anderer_gipfel_oder_nur_ein_teil'] if x<p+.2 else Q['ohne_gipfel']
@@ -50,3 +53,4 @@ if __name__=='__main__':
     assert urteil(bilanz([-1]))=='bleibt' and urteil(bilanz([-1,-1]))!='bleibt' and urteil(bilanz([-1-4]))=='muss gehen' and bilanz([3,-1,-1,-1])==-3
     Z=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','ziele.json')))['ziele'];O=[z for z in Z if z['nr'] in D['grosse_leiter']['ziele']]
     assert len(O)==6 and all(z['traum']=='Ja, als Organisator' and z['zaehlt'].startswith('als Leiter') for z in O)
+    assert gefragt(dict(spieler=True,halbrente=False,fuehrung=8,alter=34)) and not gefragt(dict(spieler=False,halbrente=False,fuehrung=8,alter=34)) and not gefragt(dict(spieler=True,halbrente=False,fuehrung=4,alter=50))
