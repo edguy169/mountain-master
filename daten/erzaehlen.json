@@ -1,5 +1,5 @@
 {
- "stand": "v334, P238 bis P240, Startwerte",
+ "stand": "v335, P238 bis P240, Startwerte",
  "wer_erzaehlt_was": {
   "sympathie_ab": 50,
   "enge_freunde_ab": 68,
@@ -45,8 +45,7 @@
  "folge": {
   "gelogen": "egoistisch gehandelt",
   "am_berg": "Wort gebrochen",
-  "am_berg_jemand_fast_tot": "Schlecht geführt, jemand fast tot",
-  "gipfel_behauptet": "Ansehen und Ruhm der Tour weg, Gipfel gilt als nicht bestiegen"
+  "am_berg_jemand_fast_tot": "Schlecht geführt, jemand fast tot"
  },
  "trickst": {
   "_": "P240, gebaut wie Hält er sich daran? (P177). Er macht es, wenn Versuchung größer ist als Anstand plus Schwere",
@@ -75,14 +74,12 @@
    "plan verheimlichen": -20,
    "falsches erzählen": 0,
    "gegen die absprache": 4,
-   "gipfel behaupten": 8,
    "opfer beschuldigen": 14
   }
  },
  "spieler": {
   "gegen_die_eigene_art_kostet_verfassung": 10,
   "plan_nur_geheim_bis": "Genehmigung erteilt",
-  "gipfel_behaupten_nur": "letzte Etappe, niemand anders oben oder in Sicht, alle Partner machen mit",
   "beschuldigen_nur": "Leute, die auf der Tour dabei waren, und nur zu etwas, das dort passiert ist"
  }
 }
