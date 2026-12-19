@@ -1,0 +1,85 @@
+"""Wissen nebenbei und die schnelle Rechnung für alle weit weg (P221, P222).
+Genau: Feld für Feld mit festen Würfeln (Kletterer, Feld, Tour). Schnell: ein Prozentwert je Linie aus der Chronik.
+Aufruf: python3 wissen_lernen.py   vergleicht beides am fertigen Massiv Yosemite."""
+import json,gzip,struct,os,time
+import numpy as np
+HIER=os.path.dirname(os.path.abspath(__file__));W=json.load(open(os.path.join(HIER,'../../daten/wissen_lernen.json'),encoding='utf8'))
+def zwischen(tab,x):
+    k=sorted((float(a),b) for a,b in tab.items() if a!='_');return float(np.interp(x,[a for a,_ in k],[b for _,b in k]))
+
+class Sicht:
+    """Einmal beim Bauen: was man von jeder Route aus sieht. Fünf Punkte je Route stehen für ihre Abschnitte."""
+    PUNKTE=(0,.25,.5,.75,1)
+    def __init__(s,ordner,stufe=2):
+        D=ordner+'/';M=json.load(open(D+'massiv.json'));st=M['pyramide']['stufen'][stufe];res=st['res'];H=np.zeros((st['ny']+600,st['nx']+600),'f4')
+        for f in os.listdir(D+'gelaende'):
+            if f.startswith('%d_'%stufe) and f.endswith('.mmk'):
+                X,Y=map(int,f[:-4].split('_')[1:]);b=gzip.open(D+'gelaende/'+f).read();n,_,z0,dz=struct.unpack('<HHff',b[4:16])
+                e=np.frombuffer(b,'<u2',n*n,16).reshape(n,n).astype('u4');e[:,0]=np.cumsum(e[:,0]);z=z0+np.cumsum(e,1)%65536*dz;H[Y*512:Y*512+n,X*512:X*512+n]=z[:H.shape[0]-Y*512,:H.shape[1]-X*512]
+        F=json.load(open(D+'felder.json'));roh=open(D+'felder.bin','rb').read();N=F['n'];sp={c['name']:np.frombuffer(roh,'<'+c['typ'],N,c['von']) for c in F['spalten']}
+        R=json.load(open(D+'routen.json'));ZF=s.felder=np.unique(np.concatenate([r['felder'] for r in R]));s.namen=[r['name'] for r in R]
+        a=np.radians(sp['richtung'][ZF]*2.);fl=sp['richtung'][ZF]==255;b=np.radians(sp['steil'][ZF].astype(float))
+        nor=np.c_[np.sin(a)*np.sin(b),-np.cos(a)*np.sin(b),np.cos(b)];nor[fl]=(0,0,1);T=np.c_[sp['x'],sp['y'],sp['z']][ZF].astype(float)+nor*8
+        s.zahl=np.zeros((len(R),len(ZF)),int)                      # von wie vielen Abschnitten der Route man das Feld sieht
+        for k,r in enumerate(R):
+            l=np.array(r['linie'])
+            for q in s.PUNKTE:
+                p=l[int(q*(len(l)-1))]+[0,0,2];d=T-p;e=np.linalg.norm(d,axis=1);i=np.nonzero((-(d*nor).sum(1)>.05*e)&(e<W['sicht_hoechstens_m']))[0]
+                if not len(i):continue
+                t=np.linspace(0,1,260)[None];x,y,z=(p[c]+d[i,c][:,None]*t for c in range(3));dd=e[i][:,None]*t
+                g=H[np.clip((y/res).round().astype(int),0,H.shape[0]-1),np.clip((x/res).round().astype(int),0,H.shape[1]-1)]
+                s.zahl[k,i[~((g>z+6)&(dd>50)&(dd<e[i][:,None]-50)).any(1)]]+=1
+        s.sieht=s.zahl>0;nb=np.fromfile(D+'nachbarn.bin',np.dtype([('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')]));s.neben=np.zeros_like(s.sieht)
+        for k,r in enumerate(R):                                   # auf der Route oder direkt daneben
+            m=np.zeros(N,bool);m[r['felder']]=True;w=m.copy();w[nb['b'][m[nb['a']]]]=True;w[nb['a'][m[nb['b']]]]=True;s.neben[k]=w[ZF]
+        pos=-np.ones(N,int);pos[ZF]=np.arange(len(ZF));s.linien=[np.unique(pos[r['felder']]) for r in R];s.stein=sp['gefahr_stein'][ZF]>=2
+        o=np.random.default_rng(5).uniform(0,.1,len(ZF));s.foto_rang=np.argsort(np.argsort(-(s.sieht.mean(0)+o)))/len(ZF)      # gut sichtbare Felder sind zuerst auf Fotos
+    def foto(s,anteil):return s.foto_rang<anteil
+
+class Vorrat:
+    """Zahlen je Route und Linie, einmal beim Bauen gespeichert. Danach braucht das Spiel für andere keine Felder mehr."""
+    def __init__(s,si,foto_anteil):
+        P=si.foto(foto_anteil);n=len(si.linien);s.offen=np.zeros(n);s.daneben=np.zeros((n,n));s.sichtbar=np.zeros((n,n))
+        for j,l in enumerate(si.linien):
+            u=l[~P[l]];s.offen[j]=len(u)/len(l)
+            if len(u):s.daneben[:,j]=si.neben[:,u].mean(1);s.sichtbar[:,j]=(si.sieht[:,u]&~si.neben[:,u]).mean(1)
+    def unbekannt(s,linie,chronik,art,freie_sicht=None,zuhause=False,erzaehlt=()):
+        """chronik: {Route: wie oft}. freie_sicht: {Route: wie viele dieser Touren gute Sicht hatten}. erzaehlt: [(Anteil, den er erzählt, sein Unbekannt)]"""
+        a=W['nebenbei_schwierigkeit'][art];g=s.offen[linie]
+        for o,n in chronik.items():g*=1-s.daneben[o,linie]-s.sichtbar[o,linie]*(1-(1-a)**(n if freie_sicht is None else freie_sicht[o]))
+        if zuhause:g*=1-W['vorbereitung_zuhause']['sucher' if art=='sucher' else 'alle']
+        for an,fremd in erzaehlt:g*=1-an*(1-fremd)
+        return g
+def gefahr_chance(risiko,fernglas=False,nah=False):return W['nebenbei_gefahr']['nah_bis_300_m' if nah else 'mit_fernglas' if fernglas else 'ohne_fernglas']*zwischen(W['risikoeinschaetzung'],risiko)
+def spanne(stufe,orientierung):return W['spanne_schwierigkeit'][str(stufe)]*zwischen(W['orientierung_spanne_mal'],orientierung)
+def zuschauen(tage):return [b for a,b in sorted((int(k),v) for k,v in W['zuschauen_tage'].items() if k!='_') if tage>=a][-1]
+def genau(si,foto_anteil,chronik_liste,art,wurf):
+    """Feld für Feld. wurf muss aus (Kletterer, Feld, Tour) kommen, dann ergibt dieselbe Chronik immer dieselben Felder."""
+    w=si.foto(foto_anteil).copy();a=W['nebenbei_schwierigkeit'][art]
+    for k in chronik_liste:w|=si.neben[k]|(si.sieht[k]&(wurf.random(len(w))<a))
+    return w
+
+if __name__=='__main__':
+    t=time.time();si=Sicht(os.path.join(HIER,'../../massive/massiv_09_yosemite'));print('Sicht für %d Routen beim Bauen %.1f s'%(len(si.linien),time.time()-t))
+    r=np.random.default_rng(5);nR=len(si.linien)
+    for fa,nm in((.8,'Fotos wie Alpen 1963, 80 %'),(.4,'wie Himalaya 1963, 40 %'),(.2,'wie überall sonst 1963, 20 %')):
+        V=Vorrat(si,fa);X={k:[] for k in W['nebenbei_schwierigkeit'] if k!='_'}
+        for i in range(4500):
+            art=list(X)[i%3];geh=r.integers(0,nR,r.integers(0,9));ch=dict(zip(*map(list,np.unique(geh,return_counts=True))));gr=r.choice([.05,.15,.15,.15,.3]);w=genau(si,fa,geh,art,np.random.default_rng(i))
+            for j in r.integers(0,nR,6):
+                if j not in geh:X[art].append((1-w[si.linien[j]].mean(),V.unbekannt(j,ch,art),gr))
+        for art,x in X.items():
+            x=np.array(x);g,s=(x[:,0]<=x[:,2]+1e-9).mean(),(x[:,1]<=x[:,2]+1e-9).mean();print('%-30s %-16s traut sich genau %.1f %%, schnell %.1f %%, unbekannt %.1f und %.1f %%'%(nm,art,100*g,100*s,100*x[:,0].mean(),100*x[:,1].mean()));assert abs(g-s)<=.05*g
+    # Gefahren: wie viele Steinschlagstellen auf der Linie er nach seinen Touren kennt
+    st=np.nonzero(si.stein)[0];print('Steinschlagfelder auf Routen',len(st))
+    for ri in(3,5,8):
+        a=gefahr_chance(ri);G=[];S=[]
+        for i in range(1500):
+            geh=r.integers(0,nR,r.integers(0,9));k=si.zahl[geh][:,st].sum(0) if len(geh) else np.zeros(len(st),int);G.append((r.random((len(st),)+(max(1,k.max()),))<a)[np.arange(len(st))[:,None],np.arange(max(1,k.max()))[None]][:, :].__and__(np.arange(max(1,k.max()))[None]<k[:,None]).any(1).mean());S.append((1-(1-a)**k).mean())
+        print('Risikoeinschätzung',ri,'Chance je Abschnitt %.0f %%, erkannt genau %.1f %%, schnell %.1f %%'%(100*a,100*np.mean(G),100*np.mean(S)));assert abs(np.mean(G)-np.mean(S))<=.05*np.mean(G)
+    # Beispiel: eine Linie und der beste Ort, um sie zu sehen
+    V=Vorrat(si,.4);j=int(np.argmax([V.offen[j]*V.sichtbar[:,j].max() for j in range(nR)]));o=int(V.sichtbar[:,j].argmax());print('Beispiel',si.namen[j],'gesehen von',si.namen[o],'sichtbar %.0f %%'%(100*V.sichtbar[o,j]))
+    for art in X:print('  ',art,[round(100*V.unbekannt(j,{o:n},art)) for n in range(5)],'nur zuhause',round(100*V.unbekannt(j,{},art,zuhause=True)))
+    t=time.time();n=0
+    for _ in range(20000):V.unbekannt(int(r.integers(nR)),{1:2,5:1,9:3,20:1},'sucher');n+=1
+    print('Eine Linie kostet %.1f Millionstel Sekunden'%((time.time()-t)/n*1e6));print('Spanne Foto bei Orientierung 1, 5, 10',[round(spanne(1,x),2) for x in(1,5,10)],'Zuschauen nach 0, 2, 14 Tagen',[zuschauen(x) for x in(0,2,14)])

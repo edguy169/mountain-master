@@ -1,11 +1,11 @@
 {
  "stand": "v316, P219 und P220, Startwerte",
  "ideen": {
-  "_hinweis": "Linien, die er vor jeder Planung von sich aus vorschlägt. Sehen kann jeder gleich viel (P104), die Stufe sagt nur, wie viel ihm auffällt. Beim Spieler zählt statt der Vorliebe, ob schon eine neue Route in der Chronik steht",
+  "_hinweis": "Eine Linie kommt auf die Merkliste, sobald er genug über sie weiß (P222). So viele holt ein anderer Kletterer beim Planen hervor. Was der Spieler nebenbei lernt, steht in wissen_lernen.json",
   "je_planung": {
    "sucher": 3,
    "mag_neue_routen": 1,
-   "andere": 0
+   "andere": 1
   },
   "merkliste_hoechstens": 10,
   "schaut_fotos_durch": [
@@ -13,6 +13,11 @@
   ],
   "erkundungstour": [
    "sucher"
+  ],
+  "andere_nur_fuer": [
+   "großes Projekt",
+   "Prestige",
+   "Herausforderung"
   ]
  },
  "gefallen": {
