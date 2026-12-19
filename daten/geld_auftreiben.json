@@ -1,0 +1,45 @@
+{
+ "stand": "v347, P249 bis P251, Startwerte",
+ "wer_fragt": {
+  "foerderer": "er selbst meldet sich, wenn ein Platz frei ist",
+  "firma": "sie meldet sich",
+  "verein": "plant selbst, der Organisator fragt Leute",
+  "staat": "schickt seinen Kader",
+  "stiftung": "man stellt einen Antrag bis 31.1. oder 30.9.",
+  "medien": {
+   "vor der Tour": "man bietet an, ab Ruhm 2000 fragen sie selbst",
+   "nach der Tour": "Interviews und Werbung melden sich, Buch und Vorträge macht man selbst"
+  },
+  "bank": "man fragt"
+ },
+ "reihenfolge": [
+  "Erspartes und Beitrag von Förderer oder Firma",
+  "Stiftung",
+  "im Team teilen bis zu den Selbstkosten",
+  "Buch, Film oder Exklusivrechte",
+  "Gast, höchstens zwei",
+  "den Rest teilen",
+  "Kredit (P220)",
+  "kleiner, verschieben oder absagen (P247)"
+ ],
+ "verein_vorgabe": {
+  "wann": "im Januar, wenn kein Projekt läuft",
+  "prestige": "Bergwert mal Rekord (P127)",
+  "rekord": {
+   "unbestiegen": 5,
+   "neue Linie": 3,
+   "erste Wiederholung": 2,
+   "schon oft gemacht": 1
+  },
+  "bezahlbar_in_jahren": 3,
+  "gewaehlt_unter_den_besten": 5,
+  "gleich_viel_wert": "Vorgabe bleibt offen, der Organisator sucht sich den Berg aus",
+  "organisator_bestimmt": [
+   "Route",
+   "Stil",
+   "Leute",
+   "Termin"
+  ],
+  "organisator_haelt_es_fuer_unmoeglich": "Verein nimmt das nächste Ziel"
+ }
+}
