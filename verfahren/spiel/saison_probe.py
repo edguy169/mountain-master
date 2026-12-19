@@ -24,3 +24,11 @@ if __name__=='__main__':
         z,l=jahresziel(s,o,c);print('%-48s %d Schritte | %s%s'%(n,s,z,' | fehlt: '+', '.join(l) if l else ''));assert z==soll
     for n,t,v in(('Profi, ganzer Sommer frei (120 Tage)',120,0),('Profi, 60 Tage davon Expedition',120,60),('Angestellter, 23 Tage Urlaub',23,0)):print('%-40s rund %d schwere Touren'%(n,jahr_fuellen(t,v)))
     assert 20<=jahr_fuellen(120,0)<=28
+    # Besser werden (P55, P56). Stunden im Fels von 8 auf 9 für ein Elite-Talent im Hauptfeld, je nachdem, wie schwer er klettert
+    from jugend_probe import passung
+    def stunden(kann,schwere,noetig,talent=1.46,feld=1.18,je_stunde=.8):
+        p=passung(schwere-kann)
+        return None if p==0 else noetig/(je_stunde*p*talent*feld*(1-.045*max(0,kann-4)))
+    for s in(5,6,7,8,9):
+        h=stunden(8,s,700);print('Fels 8 auf 9 mit Stellen der Schwere',s,'|','lernt nichts' if h is None else 'rund %d Stunden, also %d Touren mit je 8 Stunden'%(h,h/8))
+    assert stunden(8,5,700) is None and 600<stunden(8,9,700)<640 and stunden(8,6,700)>6000
