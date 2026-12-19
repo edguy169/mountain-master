@@ -1,4 +1,4 @@
-Mountain Master Konzept v339
+Mountain Master Konzept v340
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -11926,16 +11926,16 @@ schnellsten Weg, also eingeladen, gegen Selbstkosten, als Pro oder als Gast (P14
     •   Der Spieler sieht bei jedem Ziel alle Wege mit Kosten, Dauer und dem, was ihm fehlt. Seine Figur
         sagt, welchen sie nehmen würde. Er darf jeden nehmen, auch mit zu wenig Führung.
 
- Hilfsarbeiter, Everest 1963, normales Leben            Kosten         So lange spart er, mit
-                                                                       Lohnausfall
+ Hilfsarbeiter, Everest 1963, normales Leben             Kosten            So lange spart er, mit
+                                                                           Lohnausfall
 
- Belagerung allein zahlen                               127.000 M      53 Jahre
+ Belagerung allein zahlen                                127.000 M         53 Jahre
 
- Belagerung durch zwölf geteilt                         10.600 M       4 bis 5 Jahre
+ Belagerung durch zwölf geteilt                          10.600 M          4 bis 5 Jahre
 
- Als Gast                                               13.700 M       6 Jahre
+ Als Gast                                                13.700 M          6 Jahre
 
- Gegen Selbstkosten mitgehen                            3.700 M        Knapp 2 Jahre
+ Gegen Selbstkosten mitgehen                             3.700 M           Knapp 2 Jahre
 
 Eine Belagerung organisieren also fast nur Staaten, Vereine, große Leiter und Reiche. Die Probe liegt in
 verfahren/spiel/organisieren_probe.py.
@@ -11957,8 +11957,10 @@ Jede Art hat dabei ihre eigene Logik.
 
  Art                Wie das Team entsteht
 
- Alpinstil          So wenige und so leicht wie möglich, meist zu zweit.
-                    Keine Reserve, keine Helfer, die nachrücken
+ Alpinstil          So leicht wie möglich, zu zweit bis zu viert. Zuerst
+                    die Freunde, die gut genug sind und Lust haben.
+                    Wer keine hat, sucht sich einen Partner. Keine
+                    Reserve, keine Helfer, die nachrücken
 
  Selbstständig      Eine normale Expedition. Zuerst die Leute, mit
                     denen er gehen will, und die machen alles selbst
@@ -11966,7 +11968,7 @@ Jede Art hat dabei ihre eigene Logik.
 
 
 
-                                                                                                   213 / 305
+                                                                                                    213 / 305
  Art                Wie das Team entsteht
 
  Unterstützt        Genau wie selbstständig, nur mit etwas Hilfe von
@@ -11980,48 +11982,54 @@ Jede Art hat dabei ihre eigene Logik.
                     Leiter die Leute dafür, mit Reserve und Posten im
                     Basislager
 
-   1. Stil wählen. Er nimmt den Stil, den er am liebsten mag (P150), wenn er ihn für möglich hält,
-      organisieren kann und in 3 Jahren schafft (P241). Geht das nicht, nimmt er den nächsten, den er
-      mag. Wer keinen besonders mag, nimmt den, mit dem der Berg oder ein gleich hoher zuletzt
-      geschafft wurde.
-   2. Bedarf ausrechnen. Der Planer (P98) sucht das kleinste Team in diesem Stil, mit dem der Plan
-      höchstens ein Zehntel länger dauert als mit der besten Größe. In den Alpen und im Alpinstil
-      braucht man zwei.
-   3. Reserve dazu, nur bei der Belagerung. Er nimmt noch einmal halb so viele Kletterer mit, wie er
-      bräuchte, Vorsichtige drei Viertel, Waghalsige ein Viertel. Leute werden krank, verletzen sich,
-      sind ausgelaugt oder fahren heim, und am Ende müssen trotzdem noch genug für mehrere
-      Gipfelversuche da sein.
-   4. Posten im Basislager, nur bei der Belagerung. Drei Leute kommen zu den Kletterern dazu, einer
-      am Funk, einer als Beobachter und ein Arzt. Sie zählen auf der Genehmigung mit.
-   5. Plätze füllen. Zuerst sucht er die Fähigkeiten, die fehlen, also jemanden für die schwerste Stelle,
-      bei der Belagerung auch die drei fürs Basislager. Danach fragt er, wen er erreicht und gern
-      dabeihätte (P84).
+Ob zwei, drei oder vier im Alpinstil besser sind, hängt an der Route. In steilem Fels und Eis ist man zu
+zweit oder als zwei Zweierseilschaften schneller, zu dritt an einem Seil dauert es 1,3-mal so lang. Auf
+dem Gletscher und in tiefem Schnee sind drei oder vier besser, denn sie halten einen Spaltensturz
+sicherer und wechseln sich beim Spuren ab. Sind es mehr Freunde, als die Route gut verträgt, darf er sie
+trotzdem mitnehmen und weiß, dass es länger dauert.
 
- Was man 1963 braucht         Kletterer   Dazu Reserve         Hochträger           Dauer
+    1. Stil wählen. Er nimmt den Stil, den er am liebsten mag (P150), wenn er ihn für möglich hält,
+       organisieren kann und in 3 Jahren schafft (P241). Geht das nicht, nimmt er den nächsten, den er
+       mag. Wer keinen besonders mag, nimmt den, mit dem der Berg oder ein gleich hoher zuletzt
+       geschafft wurde.
+    2. Bedarf ausrechnen. Der Planer (P98) sucht das kleinste Team in diesem Stil, mit dem der Plan
+       höchstens ein Zehntel länger dauert als mit der besten Größe. In den Alpen und im Alpinstil
+       reichen zwei, es dürfen aber auch drei oder vier sein.
+    3. Reserve dazu, nur bei der Belagerung. Er nimmt noch einmal halb so viele Kletterer mit, wie er
+       bräuchte, Vorsichtige drei Viertel, Waghalsige ein Viertel. Leute werden krank, verletzen sich,
+       sind ausgelaugt oder fahren heim, und am Ende müssen trotzdem noch genug für mehrere
+       Gipfelversuche da sein.
+    4. Posten im Basislager, nur bei der Belagerung. Drei Leute kommen zu den Kletterern dazu, einer
+       am Funk, einer als Beobachter und ein Arzt. Sie zählen auf der Genehmigung mit.
+    5. Plätze füllen. Zuerst sucht er die Fähigkeiten, die fehlen, also jemanden für die schwerste Stelle,
+       bei der Belagerung auch die drei fürs Basislager. Danach fragt er, wen er erreicht und gern
+       dabeihätte (P84).
 
- 7.000er, selbstständig       6           Keine                Keine                18 Tage, mit vier
-                                                                                    Leuten 23
+ Was man 1963 braucht         Kletterer    Dazu Reserve         Hochträger           Dauer
 
- 7.000er, unterstützt         2           Keine                4, zu viert nur 2    18 Tage
+ 7.000er, selbstständig       6            Keine                Keine                18 Tage, mit vier
+                                                                                     Leuten 23
 
- Everest, selbstständig       6           Keine                Keine                61 Tage
+ 7.000er, unterstützt         2            Keine                4, zu viert nur 2    18 Tage
 
- Everest, unterstützt         4           Keine                12, zu acht nur 8    48 Tage
+ Everest, selbstständig       6            Keine                Keine                61 Tage
 
- Everest, Belagerung          8           4, dazu 3 im         20                   41 Tage
-                                          Basislager
+ Everest, unterstützt         4            Keine                12, zu acht nur 8    48 Tage
 
-Mit 8 Kletterern wäre eine Belagerung am Everest zwar schnell genug, aber jeder Ausfall täte weh. Mit
+ Everest, Belagerung          8            4, dazu 3 im         20                   41 Tage
+                                           Basislager
+
+
+
+
+                                                                                                   214 / 305
+Mit 8 Kletterern wäre eine Belagerung am Everest zwar schnell genug, aber jeder Ausfall täte weh. Mit
 Reserve sind es 12, bei Waghalsigen 10 und bei Vorsichtigen 14, dazu immer die drei im Basislager,
 zusammen also meist 15. In echt waren es 10 (1953), 11 (K2 1954), 19 (1963) und 11 (1978). Mehr als
 rund 30 Leute zusammen machen den Everest nicht schneller, sie sind nur noch Reserve. Die Probe liegt
 in verfahren/spiel/teamgroesse_probe.py.
 
-
-
-
-                                                                                                  214 / 305
-Die Belagerung deckt alles ab. Vorbild sind die großen 8.000er Expeditionen der alten Zeit mit
+Die Belagerung deckt alles ab. Vorbild sind die großen 8.000er Expeditionen der alten Zeit mit
 tonnenweise Material und oft 15 Leuten oder mehr. Solange eine Gruppe über dem Basislager ist, sind
 Funk und Beobachter immer besetzt. Wer das nicht zusammenbekommt, geht unterstützt.
 
@@ -12036,13 +12044,13 @@ Funk und Beobachter immer besetzt. Wer das nicht zusammenbekommt, geht unterstü
 
  Arzt           Wer am besten behandelt (P120)        Versorgt Kranke, auch die Hochträger
 
-    •   Sie müssen nicht gut klettern. Es passen ein Organisator, ein Gast oder ein Freund. Sie müssen
+   •    Sie müssen nicht gut klettern. Es passen ein Organisator, ein Gast oder ein Freund. Sie müssen
         nur den Anmarsch und das Basislager schaffen.
-    •   Fällt einer aus, springt ein Kletterer ein, der gerade ausruht.
-    •   Geld. Jeder kostet rund 3.700 M (P149), zusammen also rund 11.000 M. Das Beispiel mit
+   •    Fällt einer aus, springt ein Kletterer ein, der gerade ausruht.
+   •    Geld. Jeder kostet rund 3.700 M (P149), zusammen also rund 11.000 M. Das Beispiel mit
         127.000 M rechnet nur die 12 Kletterer. Mit Basislager sind es rund 138.000 M.
-    •   Bei kleineren Arten macht das, wer gerade unten ausruht. Sind alle oben, macht es keiner.
-    •   In echt saß Ardito Desio 1954 am K2 im Basislager und leitete von dort. Dabei waren 11
+   •    Bei kleineren Arten macht das, wer gerade unten ausruht. Sind alle oben, macht es keiner.
+   •    In echt saß Ardito Desio 1954 am K2 im Basislager und leitete von dort. Dabei waren 11
         Kletterer, ein Arzt, ein Kameramann und 4 Forscher, mit ihm 18.
 
  Wer darf zusätzlich mit?                               Wann
@@ -12060,23 +12068,22 @@ Funk und Beobachter immer besetzt. Wer das nicht zusammenbekommt, geht unterstü
  Wen ein Geldgeber verlangt, etwa ein                   Immer
  Kameramann
 
-    •   Wer wenige kennt, bekommt das Team nicht voll. Dann versucht er der Reihe nach, einen Pro
+   •    Wer wenige kennt, bekommt das Team nicht voll. Dann versucht er der Reihe nach, einen Pro
         zu bezahlen, einen Stil kleiner zu gehen, es mit weniger Leuten länger zu machen oder ein Jahr
         zu verschieben. Länger geht nur, wenn Saison und Urlaub reichen.
-    •   Der Spieler sieht, wie viele er braucht, was jeder weitere Mann bringt und was er kostet. Er darf
+   •    Der Spieler sieht, wie viele er braucht, was jeder weitere Mann bringt und was er kostet. Er darf
         mehr oder weniger mitnehmen.
 
-Geplant wird über Jahre (P217). Der Kalender läuft einfach weiter und endet nicht im Dezember. Je
-größer das Ziel, desto früher steht es drin.
-
- Ziel                            So weit im Voraus              Was feststeht
-
- Lebenstraum                     Offen                          Noch kein Termin, nur die Richtung
 
 
 
                                                                                                       215 / 305
- Ziel                                So weit im Voraus               Was feststeht
+Geplant wird über Jahre (P217). Der Kalender läuft einfach weiter und endet nicht im Dezember. Je
+größer das Ziel, desto früher steht es drin.
+
+ Ziel                                So weit im Voraus               Was feststeht
+
+ Lebenstraum                         Offen                           Noch kein Termin, nur die Richtung
 
  Großes Projekt                      Bis zu 3 Jahre                  Berg, Jahr und Jahreszeit
 
@@ -12127,14 +12134,12 @@ bringt fast nichts, was drei leichter ist, gar nichts.
 
  Klettert an Stellen mit 5                    Lernt gar nichts
 
-    •   Wer gut ist, braucht große Ziele zum Üben. Wer im Fels 8 kann und 9 will, dem reicht der
+
+                                                                                                      216 / 305
+    •   Wer gut ist, braucht große Ziele zum Üben. Wer im Fels 8 kann und 9 will, dem reicht der
         Klettergarten nicht. Hat er kein Geld für den Himalaya, sucht er sich die Herausforderung
         zuhause, also schwere neue Routen, Nordwände im Winter, allein oder frei. Dieselbe Eiger-
-
-
-
-                                                                                                    216 / 305
-        Nordwand ist für den einen der Lebenstraum und für den anderen die Vorbereitung auf den
+        Nordwand ist für den einen der Lebenstraum und für den anderen die Vorbereitung auf den
         Nanga Parbat. Ansehen gibt es auch für die Vorbereitung.
     •   Freie Zeit füllt er mit dem, was er mag. Wartet er auf Geld oder eine Genehmigung, nimmt er
         sich ein anderes Ziel aus seiner Liste vor (P216). Wer neue Routen mag, macht neue Routen, wer
@@ -12181,7 +12186,6 @@ Welche Route er nimmt (P219). Zuerst fällt weg, was nicht geht, also falsche Ja
 Genehmigung, zu schwer oder zu teuer. Bei einem großen Projekt bleibt außerdem nur übrig, was ihn
 seinem Lebenstraum näher bringt (P217). Aus dem Rest nimmt er die Route, die ihm am besten gefällt.
 Gewürfelt wird hier nicht. Alle Punkte, die passen, werden malgenommen.
-
 
 
 
