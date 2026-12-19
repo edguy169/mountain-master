@@ -1,4 +1,4 @@
-Mountain Master Konzept v384
+Mountain Master Konzept v385
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P284. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P286. Bei der Ansicht (P24) steht
 der Berg in 3D (P106), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
 übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -3380,8 +3380,8 @@ Lust hat. Verboten ist nichts davon, es sind nur Neigungen.
           man noch ab Verfassung 60.
       •   Vorsorgen kann man zuhause. Wer gleich eine zweite Genehmigung beantragt, hat vor Ort
           mehr Auswahl. Ab 1980 kann man sie auch vor Ort umschreiben lassen (P185).
-      •   Wie wichtig jemandem was ist, kommt aus seinen Zielen fürs Leben. Bis World DE steht, sind
-          diese Regeln vorläufig (9.5).
+      •   Wie wichtig jemandem was ist, kommt aus seinen eigenen Zielen (P216). In welcher
+          Reihenfolge er sucht, steht bei P286.
       •   Ein kleiner Umweg ist keine neue Route. Erst ab 30 % neuen Feldern zählt es als Wechsel, wie
           bei neuen Linien (P136).
       •   Wer abbricht, gibt nicht auf. Das Ziel bleibt, und er plant es für später neu.
@@ -4569,8 +4569,8 @@ Andere Expeditionen am selben Berg (P180)
                                     gilt dasselbe für die Route. Danach rechnet er neu,
                                     ob es das noch wert ist, oder sucht eine neue Route
 
- Zusammen weitergehen               Steht bei P170. Wie es unter Konkurrenten läuft,
-                                    kommt mit 9.5
+ Zusammen weitergehen               Steht bei P170. Wollen beide die Ersten sein, gilt
+                                    P285
 
 Erlaubt wird es, wenn die Summe nicht unter null liegt. Grundwert ist 5, dazu kommt 1 je 2 Punkte
 Sympathie über 50.
@@ -5965,7 +5965,7 @@ mit Anlass, Auswahl und einem Beispielsatz.
 
  News         Ein Verein gibt sein neues Ziel bekannt
 
-Eingetragen sind bisher die Ereignisse zu P230 bis P284. Die älteren Regeln kommen noch dazu (A49).
+Eingetragen sind bisher die Ereignisse zu P230 bis P286. Die älteren Regeln kommen noch dazu (A49).
 Erst danach steht fest, wie viele Sätze es insgesamt braucht (A10).
 
 Regeln hinter den Ereignissen
@@ -14362,24 +14362,107 @@ kennt, weil mehr Seil da ist oder weil man zu mehreren jemanden tragen kann.
         Führer zählt wie oben. Gesellige und Teamspieler brauchen 5 weniger, Unabhängige 5 mehr.
     •   Nein heißt es, wenn die anderen unter 80 % des eigenen Tempos gehen, wenn ihr Schwächster
         an der schwersten Stelle 2 oder mehr Punkte zu schlecht ist, oder wenn das Vertrauen unter 30
-        liegt (Misstrauische 40). Wollen beide dieselbe Erstbesteigung, heißt es vorläufig immer Nein.
-        Wie das an Person und Ziel hängt, kommt mit den Entscheidungen fürs Leben (9.5).
+        liegt (Misstrauische 40). Wollen beide die Ersten sein, gilt P285.
     •   Braucht eine Gruppe Hilfe, weil sie allein nicht mehr heil wegkommt, zählt das alles nicht. Dann
         gilt nur, wie viel die andere fürs Helfen in Kauf nimmt. Das gilt auch unter Konkurrenten.
 
- Wie     Was es heißt
+ Wie         Was es heißt
 
- Lose    Gleicher Weg, man teilt Spur, Seile und Wissen. Jede
-         Gruppe behält ihren Führer und kann jederzeit
-         gehen
+ Lose        Gleicher Weg, man teilt Spur, Seile und Wissen. Jede
+             Gruppe behält ihren Führer und kann jederzeit
+             gehen
 
- Fest    Nur wenn man zusammen am Seil geht oder
-         jemanden rettet. Dann führt, wer von den
-         bisherigen Führern das größere Gewicht hat
+ Fest        Nur wenn man zusammen am Seil geht oder
+             jemanden rettet. Dann führt, wer von den
+             bisherigen Führern das größere Gewicht hat
 
 Es endet am nächsten Lager, in der Hütte, im Tal oder wenn sich jemand weigert. Wer zusammen oben
 steht, teilt sich den Gipfel. Geld und Genehmigung bleiben getrennt. Namenlosen Gruppen kann man
 sich nur lose anschließen, helfen kann man ihnen immer.
+
+Konkurrenten am selben Berg (P285, Startwerte). Wer auf denselben Gipfel will, ist noch kein
+Konkurrent. Es kommt darauf an, ob der eine dem anderen etwas wegnimmt, und das hängt am Ziel
+(P216).
+
+ Sein Ziel                              Nimmt ihm der andere etwas    Zusammen gehen?
+                                        weg?
+
+ Einfach auf den Gipfel oder            Nein                          Ganz normal nach P170
+ durch die Wand
+
+ Als Erster hinauf oder eine neue       Ja, aber man kann es sich     Nach den Punkten unten
+ Route                                  teilen
+
+
+
+                                                                                                  256 / 338
+ Sein Ziel                            Nimmt ihm der andere etwas     Zusammen gehen?
+                                      weg?
+
+ Allein oder schneller als alle       Zusammen wäre das Ziel weg     Nein, außer in Not
+
+ Als Erster seines Landes             Nur jemand aus demselben       Mit Landsleuten nach den
+                                      Land                           Punkten unten, sonst ganz
+                                                                     normal
+
+Wollen beide die Ersten sein, rechnet jeder Führer für sich. Beide müssen auf 0 oder mehr kommen.
+Grundwert ist 5, dazu kommt 1 je 2 Punkte Sympathie über 50, darunter wird abgezogen. Die Gründe für
+ein Nein aus P170, etwa zu langsam, gelten weiter.
+
+ Was zählt                                             Punkte
+
+ Wie wichtig es ihm ist, als normale Tour, großes      -5, -12 oder -20
+ Projekt oder Lebenstraum
+
+ Allein ist es ihm zu schwer oder zu gefährlich        20
+
+ Der andere ist schneller oder schon vor ihm           15
+
+ Er selbst liegt deutlich vorne                        -10
+
+ Der andere ist sein Rivale                            -15
+
+ Teamspieler                                           10
+
+ Gesellig, bescheiden                                  Je 5
+
+ Ehrgeizig, stolz, unabhängig, misstrauisch            Je -5
+
+ Wetteifernd                                           -10
+
+ Egoistisch                                            -15
+
+
+
+ So oft sagen beide Ja                                Großes Projekt      Lebenstraum
+
+ Fremde, beide schaffen es auch allein                1%                  Keiner
+
+ Freunde (70), beide schaffen es auch allein          38 %                4%
+
+ Fremde, allein ist es beiden zu schwer               81 %                67 %
+
+ Freunde (70), allein ist es beiden zu schwer         98 %                94 %
+
+ Rivalen, allein ist es beiden zu schwer              4%                  1%
+
+Man tut sich also zusammen, wenn man sich braucht. Vorbild ist die Eiger-Nordwand 1938, wo sich zwei
+Seilschaften in der Wand zusammengetan haben. Oben teilen sich alle die Erstbesteigung. Seile, Spur
+und Lager teilt man mit einem Konkurrenten sonst nur nach P180.
+
+Wenn das Ziel vor Ort nicht mehr geht (P286). Was dann noch infrage kommt, regelt P183. Was ihm
+stattdessen wichtig ist, kommt aus seinen eigenen Zielen (P216). Er sucht in dieser Reihenfolge.
+
+
+                                                                                                 257 / 338
+    1. Dasselbe Ziel anders, also später los, mit mehr Leuten oder über eine andere Route.
+    2. Ein anderes seiner eigenen Ziele in der Nähe. Dafür braucht er genug Tage und Geld und eine
+       Genehmigung, oder er geht heimlich (P281).
+    3. Das Ziel eines Freundes, wenn der ihn mitnimmt.
+    4. Heimfahren. Das macht er sofort, wenn seine Verfassung unter 40 liegt.
+
+Die Werte stehen in daten/am_selben_berg.json, die Probe liegt in
+verfahren/spiel/am_selben_berg_probe.py.
 
 Helfen und suchen
 
@@ -14394,121 +14477,119 @@ Gewürfelt wird hier nichts. Es kommt auf die Lage an.
     3. Was traut er sich? Er macht das, was am meisten hilft und unter seiner Grenze für diesen
        Menschen liegt. Die Gefahr rechnet er wie immer, also auch, ob er selbst noch herunterkommt.
 
+ Wer in Not ist                Grenze     Beim großen          Beim                  Bei geringer Aussicht
+                                          Projekt              Lebenstraum
 
-                                                                                                     256 / 338
- Wer in Not ist               Grenze    Beim großen          Beim                 Bei geringer Aussicht
-                                        Projekt              Lebenstraum
+ Fremder                       50         5 weniger            10 weniger            15 weniger
 
- Fremder                      50        5 weniger            10 weniger           15 weniger
+ Bekannter                     60         5 weniger            10 weniger            15 weniger
 
- Bekannter                    60        5 weniger            10 weniger           15 weniger
+ Aus dem eigenen Team          85         Gleich               Gleich                10 weniger
 
- Aus dem eigenen Team         85        Gleich               Gleich               10 weniger
+ Freund                        90         Gleich               Gleich                10 weniger
 
- Freund                       90        Gleich               Gleich               10 weniger
+ Enger Freund oder Familie     100        Gleich               Gleich                Gleich
 
- Enger Freund oder Familie    100       Gleich               Gleich               Gleich
+    •   Team, Freunde und Familie lässt man nicht liegen, solange es eine Aussicht gibt, auch nicht für
+        den Lebenstraum. Treue und Aufopfernde gehen für sie bis 100. Nur egoistisch und gefühlskalt
+        senken die Grenze, je 0,8-mal.
+    •   Bei Fremden und Bekannten zählt der Charakter stärker. Aufopfernd nimmt 1,35-mal so viel in
+        Kauf, Teamspieler und mitfühlend je 1,2-mal, egoistisch und gefühlskalt je 0,65-mal. Zusammen
+        nie unter der Hälfte und nie über dem Anderthalbfachen. Waghalsig und vorsichtig zählen hier
+        auch.
+    •   Gibt es keine Aussicht mehr, gibt es zwei Möglichkeiten, dableiben, bis er tot ist, oder gehen.
+        Team, Freunde und Familie bleiben, wenn die Gefahr dabei unter der Hälfte ihrer Grenze liegt,
+        alle anderen gehen. Es hängt also daran, ob sie danach selbst noch herunterkommen. Gehen ist
+        dann nicht zurückgelassen, nur können andere das anders sehen (P130). Ist der Spieler dabei,
+        entscheidet er selbst. Weit weg zählt nur das Ergebnis.
+    •   Wie geholfen wird, steht bei der Rettung. Wer Aussicht sieht und trotzdem nichts tut, hat ihn
+        zurückgelassen.
+    •   Vermisste suchen. In 4 Stunden findet man jemanden mit 8 % plus 4,5 je Punkt Orientierung, 2,5
+        je Punkt Überleben, 12 wenn man den Ort kennt, und 5,5 je Stunde. Wind nimmt 5 weg,
+        Schneefall 10 und Sturm 20. Danach wird neu entschieden, ob man weitersucht.
 
-   •   Team, Freunde und Familie lässt man nicht liegen, solange es eine Aussicht gibt, auch nicht für
-       den Lebenstraum. Treue und Aufopfernde gehen für sie bis 100. Nur egoistisch und gefühlskalt
-       senken die Grenze, je 0,8-mal.
-   •   Bei Fremden und Bekannten zählt der Charakter stärker. Aufopfernd nimmt 1,35-mal so viel in
-       Kauf, Teamspieler und mitfühlend je 1,2-mal, egoistisch und gefühlskalt je 0,65-mal. Zusammen
-       nie unter der Hälfte und nie über dem Anderthalbfachen. Waghalsig und vorsichtig zählen hier
-       auch.
-   •   Gibt es keine Aussicht mehr, gibt es zwei Möglichkeiten, dableiben, bis er tot ist, oder gehen.
-       Team, Freunde und Familie bleiben, wenn die Gefahr dabei unter der Hälfte ihrer Grenze liegt,
-       alle anderen gehen. Es hängt also daran, ob sie danach selbst noch herunterkommen. Gehen ist
-       dann nicht zurückgelassen, nur können andere das anders sehen (P130). Ist der Spieler dabei,
-       entscheidet er selbst. Weit weg zählt nur das Ergebnis.
-   •   Wie geholfen wird, steht bei der Rettung. Wer Aussicht sieht und trotzdem nichts tut, hat ihn
-       zurückgelassen.
-   •   Vermisste suchen. In 4 Stunden findet man jemanden mit 8 % plus 4,5 je Punkt Orientierung, 2,5
-       je Punkt Überleben, 12 wenn man den Ort kennt, und 5,5 je Stunde. Wind nimmt 5 weg,
-       Schneefall 10 und Sturm 20. Danach wird neu entschieden, ob man weitersucht.
-   •   Den Weg wiederfinden. In einer Stunde mit 18 % plus 6,5 je Punkt Orientierung. Wind nimmt 8
-       weg, Schneefall und Nebel 20, Sturm 30 und die Nacht 12.
+
+                                                                                                     258 / 338
+   •     Den Weg wiederfinden. In einer Stunde mit 18 % plus 6,5 je Punkt Orientierung. Wind nimmt 8
+         weg, Schneefall und Nebel 20, Sturm 30 und die Nacht 12.
 
 Essen und Flasche
 
-   •   Essen strecken. Reichen die Vorräte nicht bis einen Tag nach dem geplanten Ende, gibt es halbe
-       Rationen. Was Hunger macht, steht schon fest.
-   •   Flasche. Jeder legt vor der Tour fest, ob er sie nie, nur im Notfall, am Gipfeltag oder ab einem
-       bestimmten Lager nimmt. Gegen den eigenen Plan nimmt er sie nur bei Schritt 4.
-   •   Gerät kaputt. Je Tag im Einsatz 2 % bis 1979, danach 1 %. Flicken klappt mit 10 % je Punkt
-       Überleben.
+   •     Essen strecken. Reichen die Vorräte nicht bis einen Tag nach dem geplanten Ende, gibt es halbe
+         Rationen. Was Hunger macht, steht schon fest.
+   •     Flasche. Jeder legt vor der Tour fest, ob er sie nie, nur im Notfall, am Gipfeltag oder ab einem
+         bestimmten Lager nimmt. Gegen den eigenen Plan nimmt er sie nur bei Schritt 4.
+   •     Gerät kaputt. Je Tag im Einsatz 2 % bis 1979, danach 1 %. Flicken klappt mit 10 % je Punkt
+         Überleben.
 
 Was der Spieler davon merkt
 
 Er sieht keine Punkte. Er hört von seinem Kletterer und den anderen, was sie wollen und was ihnen
 Sorgen macht, und wählt dann.
 
-   •   Er führt. Seine Wahl ist der Plan. Wer nicht mitwill, sagt es oder weigert sich, und er kann
-       nachgeben, darauf bestehen oder teilen.
-   •   Er führt nicht. Er sagt, was er will, und seine Stimme zählt wie jede andere. Danach geht er mit
-       oder weigert sich.
-
-
-
-                                                                                                  257 / 338
-   •     Er darf alles, auch das, was kein anderer freiwillig macht. Die anderen müssen dabei nicht
+   •     Er führt. Seine Wahl ist der Plan. Wer nicht mitwill, sagt es oder weigert sich, und er kann
+         nachgeben, darauf bestehen oder teilen.
+   •     Er führt nicht. Er sagt, was er will, und seine Stimme zählt wie jede andere. Danach geht er mit
+         oder weigert sich.
+   •     Er darf alles, auch das, was kein anderer freiwillig macht. Die anderen müssen dabei nicht
          mitmachen.
 
 Proben
 
- Lage                                                Ohne              Vorsichtig     Waghalsig
-                                                     besondere
-                                                     Eigenschaft
+ Lage                                                 Ohne              Vorsichtig     Waghalsig
+                                                      besondere
+                                                      Eigenschaft
 
- Hausberg, Gewitter zieht auf                        Wartet            Wartet         Geht
+ Hausberg, Gewitter zieht auf                         Wartet            Wartet         Geht
 
- Lawinenhang nach Neuschnee, erkannt                 Umweg             Umweg          Umweg
+ Lawinenhang nach Neuschnee, erkannt                  Umweg             Umweg          Umweg
 
- Derselbe Hang, nicht erkannt                        Geht              Geht           Geht
+ Derselbe Hang, nicht erkannt                         Geht              Geht           Geht
 
- Eiger, Steinschlag am Nachmittag                    Schnell durch     Wartet bis     Schnell durch
-                                                                       zum Morgen
+ Eiger, Steinschlag am Nachmittag                     Schnell durch     Wartet bis     Schnell durch
+                                                                        zum Morgen
 
- Eiger, Schneesturm kommt, Partner verletzt          Kehrt um          Kehrt um       Kehrt um, nur mit
-                                                                                      viel Ehrgeiz dazu
-                                                                                      geht er weiter
+ Eiger, Schneesturm kommt, Partner verletzt           Kehrt um          Kehrt um       Kehrt um, nur mit
+                                                                                       viel Ehrgeiz dazu
+                                                                                       geht er weiter
 
- Grad 6, genau so gut wie die Stelle, ohne Seil      Mit Seil          Mit Seil       Ohne Seil
+ Grad 6, genau so gut wie die Stelle, ohne Seil       Mit Seil          Mit Seil       Ohne Seil
  oder mit
 
- Stelle 2 Punkte zu schwer, Haken dabei              Haken             Haken          Probiert es frei
+ Stelle 2 Punkte zu schwer, Haken dabei               Haken             Haken          Probiert es frei
 
- Erschöpft im Dunkeln, zwei Stunden vor dem          Biwakiert         Biwakiert      Biwakiert
+ Erschöpft im Dunkeln, zwei Stunden vor dem           Biwakiert         Biwakiert      Biwakiert
  Lager
 
- Everest auf 8.500 m um 15 Uhr                       Kehrt knapp       Kehrt um       Geht
-                                                     um
+ Everest auf 8.500 m um 15 Uhr                        Kehrt knapp       Kehrt um       Geht
+                                                      um
 
-   •     Everest auf 8.500 m. Von 100 zufälligen Leuten gehen um 11 und um 13 Uhr fast alle weiter, um
-         15 Uhr noch 54 und um 15 Uhr bei Schnee und Wind einer. In der alten Fassung gingen um 15
-         Uhr noch 80.
-   •     Gruppen zu viert sind bei schlechtem Wetter in rund 30 % der Fälle uneinig. Ein guter
-         Expeditionsführer setzt sich gegen die Mehrheit zu 83 % durch, unter Freunden sind es rund 30
-         %.
-   •     Vertrauen zählt. Von den uneinigen Gruppen trennen sich unter Freunden mit Vertrauen 70 nur
-         7 %, mit Vertrauen 30 sind es 18 %.
-   •     Helfen. In den Alpen hilft praktisch jeder, auch Fremden. Auf 8.300 m bringt man jemanden aus
-         dem Team oder einen Freund, der noch gehen kann, fast immer runter, auch müde (94 und 99
-         von 100). Einem Fremden geben dort die meisten Flasche oder Medizin, runter bringt ihn von
-         den Fitten jeder Vierte und von den Müden kaum einer. Wer selbst am Ende ist, kann meistens
-         nur noch Hilfe rufen.
-   •     Tempo. Eine Gruppenentscheidung zu viert dauert 0,04 Tausendstelsekunden, das bremst also
-         auch bei 1.000 Kletterern nicht.
+
+
+                                                                                                    259 / 338
+    •   Everest auf 8.500 m. Von 100 zufälligen Leuten gehen um 11 und um 13 Uhr fast alle weiter, um
+        15 Uhr noch 54 und um 15 Uhr bei Schnee und Wind einer. In der alten Fassung gingen um 15
+        Uhr noch 80.
+    •   Gruppen zu viert sind bei schlechtem Wetter in rund 30 % der Fälle uneinig. Ein guter
+        Expeditionsführer setzt sich gegen die Mehrheit zu 83 % durch, unter Freunden sind es rund 30
+        %.
+    •   Vertrauen zählt. Von den uneinigen Gruppen trennen sich unter Freunden mit Vertrauen 70 nur
+        7 %, mit Vertrauen 30 sind es 18 %.
+    •   Helfen. In den Alpen hilft praktisch jeder, auch Fremden. Auf 8.300 m bringt man jemanden aus
+        dem Team oder einen Freund, der noch gehen kann, fast immer runter, auch müde (94 und 99
+        von 100). Einem Fremden geben dort die meisten Flasche oder Medizin, runter bringt ihn von
+        den Fitten jeder Vierte und von den Müden kaum einer. Wer selbst am Ende ist, kann meistens
+        nur noch Hilfe rufen.
+    •   Tempo. Eine Gruppenentscheidung zu viert dauert 0,04 Tausendstelsekunden, das bremst also
+        auch bei 1.000 Kletterern nicht.
 
 Teams mit eigenem Kopf
-   •     Man kann einem Team freie Hand geben (§ 61.6.6). Es entscheidet dann selbst über Route und
-         Gipfeltag.
-
-                                                                                                      258 / 338
-      •   Manche nehmen sie sich. Wer dem Leiter nicht traut oder sich betrogen fühlt, geht auf eigene
-          Faust.
-      •   Zwei Expeditionen können sich zusammentun, etwa für das Spuren oder die Seile (§ 61.6.5).
-          Wie das am Berg abläuft, steht bei P170. Geld, Genehmigung und Chronik bleiben getrennt.
+    •   Man kann einem Team freie Hand geben (§ 61.6.6). Es entscheidet dann selbst über Route und
+        Gipfeltag.
+    •   Manche nehmen sie sich. Wer dem Leiter nicht traut oder sich betrogen fühlt, geht auf eigene
+        Faust.
+    •   Zwei Expeditionen können sich zusammentun, etwa für das Spuren oder die Seile (§ 61.6.5).
+        Wie das am Berg abläuft, steht bei P170. Geld, Genehmigung und Chronik bleiben getrennt.
 
 Nach der Tour
 Wie viele Routen man auf einer Reise macht, ist offen. Wer genug Wochen in einer Region geplant hat,
@@ -14523,16 +14604,20 @@ Hochträger tragen Lasten, bauen Lager auf und arbeiten an Seilen. Zum Gipfel ge
 Es gibt aber ein seltenes Ereignis, durch das einer ein richtiger Kletterer wird (P18, § 61.6.3b). Tenzing
 Norgay ist das Vorbild dafür.
 
-      •   Das Ereignis betrifft immer einen Hochträger, der wirklich dabei ist. Infrage kommen nur zwei
-          Sorten (P165), nämlich Legenden mit 100 Punkten, also einer von 100 Spitzenleuten, und
-          außergewöhnliche Talente mit schon mindestens 50 Punkten, auch einer von 100.
-      •   Ob es dem Leiter auffällt, hängt an seiner Führung, siehe Tabelle.
-      •   Es passiert von selbst unterwegs, niemand muss Hochträger einzeln prüfen oder anklicken.
-          Leitet der Spieler, wird er gefragt, ob er ihn ins Team nimmt. Andere Leiter erleben es genauso
-          und nehmen ihn immer auf.
-      •   Er behält Namen, Herkunft, Können, Charakter und die gemeinsame Geschichte. Die Beziehung
-          startet gut, und er darf ab dann mit auf den Gipfel.
-      •   Danach ist er ein normaler Kletterer der Spielwelt und kann eigene Touren planen. Sein Beruf ist
+    •   Das Ereignis betrifft immer einen Hochträger, der wirklich dabei ist. Infrage kommen nur zwei
+        Sorten (P165), nämlich Legenden mit 100 Punkten, also einer von 100 Spitzenleuten, und
+        außergewöhnliche Talente mit schon mindestens 50 Punkten, auch einer von 100.
+    •   Ob es dem Leiter auffällt, hängt an seiner Führung, siehe Tabelle.
+    •   Es passiert von selbst unterwegs, niemand muss Hochträger einzeln prüfen oder anklicken.
+        Leitet der Spieler, wird er gefragt, ob er ihn ins Team nimmt. Andere Leiter erleben es genauso
+        und nehmen ihn immer auf.
+    •   Er behält Namen, Herkunft, Können, Charakter und die gemeinsame Geschichte. Die Beziehung
+        startet gut, und er darf ab dann mit auf den Gipfel.
+
+
+
+                                                                                                     260 / 338
+      •   Danach ist er ein normaler Kletterer der Spielwelt und kann eigene Touren planen. Sein Beruf ist
           ab dann Bergführer.
 
  Führung des Leiters         Erkennt so jemanden        Passiert bei einer großen Expedition
@@ -14555,68 +14640,62 @@ Gerechnet ist das mit 6 Sehr guten und 2 Spitzenleuten. Auf der ganzen Welt sind
 der gesamten Spielzeit. Die übrigen nepalesischen Bergsteiger kommen ab 1970 ganz normal über den
 Nachwuchs.
 
-
-
-
-                                                                                                     259 / 338
-Firmen am Everest
+Firmen am Everest
 Ab 1995 bringen Firmen jedes Jahr Touristen auf den Everest und später auf andere hohe Berge (P166,
 geschätzte Startwerte). Diese Normalwege haben dann in ihrer Saison fertige Seile und eine Spur bis
 oben.
 
- Ab        Normalweg                                              Saison
+ Ab        Normalweg                                                   Saison
 
- 1995      Everest von Süden und Norden                           Frühjahr
+ 1995      Everest von Süden und Norden                                Frühjahr
 
- 1995      Cho Oyu von Tibet                                      Herbst
+ 1995      Cho Oyu von Tibet                                           Herbst
 
- 2010      Lhotse                                                 Frühjahr
+ 2010      Lhotse                                                      Frühjahr
 
- 2010      Manaslu, Ama Dablam                                    Herbst
+ 2010      Manaslu, Ama Dablam                                         Herbst
 
- 2015      K2, Broad Peak und die übrigen 8.000er in Nepal        Ihre übliche Saison
+ 2015      K2, Broad Peak und die übrigen 8.000er in Nepal             Ihre übliche Saison
 
 
 
- Firmen am Everest                     1995    2000    2010   2020
+ Firmen am Everest                      1995    2000    2010       2020
 
- Teams im Süden                        2       3       7      12
+ Teams im Süden                         2       3       7          12
 
- Teams im Norden                       2       3       3      3
+ Teams im Norden                        2       3       3          3
 
- Kunden je Team                        8       8       10     10
+ Kunden je Team                         8       8       10         10
 
- Ausländische Führer je Team           3       2       1      1
+ Ausländische Führer je Team            3       2       1          1
 
- Nepalesische Führer je Team           7       8       12     15
+ Nepalesische Führer je Team            7       8       12         15
 
 Am Manaslu und an der Ama Dablam sind es 2020 je 6 Teams, am Lhotse 4 und an den übrigen 8.000ern
 1 bis 2. In echt sind es rund viermal so viele. Es sind mit Absicht weniger, damit möglichst jedes Team
-einen echten Leiter hat und das Spiel schnell bleibt. Man merkt trotzdem, dass daraus ein Geschäft
+
+                                                                                                   261 / 338
+einen echten Leiter hat und das Spiel schnell bleibt. Man merkt trotzdem, dass daraus ein Geschäft
 geworden ist.
 
-      •   Seile und Spur darf jeder benutzen, sie sind mit der Genehmigung bezahlt. Dafür zählt der
-          Aufstieg wie an fremden Fixseilen. Außerhalb der Saison und auf allen anderen Routen ist der
-          Berg wie immer.
-      •   Kunden sind namenlos, und man kann sich dort nicht einkaufen. Wichtig ist nur, wie viele es
-          sind, denn an Engstellen gibt es Stau (P116).
-      •   Leiter. Jedes Team hat höchstens einen echten Bergführer als Leiter, alle anderen Führer
-          bleiben namenlos. Wer am selben Berg ist, kann ihn treffen und kennenlernen. Solange er dort
-          arbeitet, hat er keine Zeit für eigene Touren.
-      •   Aus dem Westen kommen nur die Besten infrage, also Bergführer ab der Stufe Top (Lebenswerk
-          ab 3.000, P89) mit Höhe ab 7.
-      •   Aus Nepal kommen Bergführer mit Höhe ab 7. Bis 2009 werden die Teams zuerst mit Leuten aus
-          dem Westen besetzt, ab 2010 zuerst mit Nepalesen. Reichen die Leute nicht, bleibt der Leiter
-          namenlos.
-      •   Angebote an den Spieler. Wer dieselben Bedingungen erfüllt wie die Leute aus dem Westen
-          und Bergführer sein könnte, bekommt jeden Januar ein Angebot für das Frühjahr am Everest, ab
-          2010 auch eines für den Herbst. Er leitet dann das Team. Die Firma zahlt Reise, Genehmigung
-
-
-
-                                                                                                260 / 338
-         und Ausrüstung am Berg, dazu den normalen Tageslohn. Bei rund 60 Tagen sind das 7.500 M, als
-         Elite 9.000 M. Ablehnen schadet nicht.
+    •   Seile und Spur darf jeder benutzen, sie sind mit der Genehmigung bezahlt. Dafür zählt der
+        Aufstieg wie an fremden Fixseilen. Außerhalb der Saison und auf allen anderen Routen ist der
+        Berg wie immer.
+    •   Kunden sind namenlos, und man kann sich dort nicht einkaufen. Wichtig ist nur, wie viele es
+        sind, denn an Engstellen gibt es Stau (P116).
+    •   Leiter. Jedes Team hat höchstens einen echten Bergführer als Leiter, alle anderen Führer
+        bleiben namenlos. Wer am selben Berg ist, kann ihn treffen und kennenlernen. Solange er dort
+        arbeitet, hat er keine Zeit für eigene Touren.
+    •   Aus dem Westen kommen nur die Besten infrage, also Bergführer ab der Stufe Top (Lebenswerk
+        ab 3.000, P89) mit Höhe ab 7.
+    •   Aus Nepal kommen Bergführer mit Höhe ab 7. Bis 2009 werden die Teams zuerst mit Leuten aus
+        dem Westen besetzt, ab 2010 zuerst mit Nepalesen. Reichen die Leute nicht, bleibt der Leiter
+        namenlos.
+    •   Angebote an den Spieler. Wer dieselben Bedingungen erfüllt wie die Leute aus dem Westen
+        und Bergführer sein könnte, bekommt jeden Januar ein Angebot für das Frühjahr am Everest, ab
+        2010 auch eines für den Herbst. Er leitet dann das Team. Die Firma zahlt Reise, Genehmigung
+        und Ausrüstung am Berg, dazu den normalen Tageslohn. Bei rund 60 Tagen sind das 7.500 M, als
+        Elite 9.000 M. Ablehnen schadet nicht.
 
 Ein Firmenteam wird wie eine einzige Gruppe gerechnet, mit einem Wurf je Etappe (P117). Erst wenn
 jemandem etwas passiert, erfindet das Spiel diesen einen Menschen.
@@ -14625,30 +14704,33 @@ Was eine Expedition kostet
 Drei Beispiele für 1963, gerechnet mit den Preisen aus diesem Konzept ab Europa. Lasten und Vorräte
 sind geschätzt.
 
- Posten                           Zwei Leute,          Vier Leute, 7.000er     Belagerung am Everest,
-                                  Alpen, 2 Wochen      im Hindukusch, mit      12 Kletterer und 20
-                                                       dem Bus                 Hochträger
+ Posten                           Zwei Leute,         Vier Leute, 7.000er     Belagerung am Everest,
+                                  Alpen, 2 Wochen     im Hindukusch, mit      12 Kletterer und 20
+                                                      dem Bus                 Hochträger
 
- Reise und Fracht                 180 M mit der        5.500 M                 44.000 M
+ Reise und Fracht                 180 M mit der       5.500 M                 44.000 M
                                   Bahn
 
- Träger und Hochträger            Keine                2.000 M                 52.000 M
+ Träger und Hochträger            Keine               2.000 M                 52.000 M
 
- Ausrüstung für die Hochträger    Keine                Keine                   4.000 M
+ Ausrüstung für die Hochträger    Keine               Keine                   4.000 M
  (P140)
 
- Essen, Material, Medizin,        100 M                4.000 M                 23.000 M
+ Essen, Material, Medizin,        100 M               4.000 M                 23.000 M
  Sauerstoff
 
- Genehmigung                      Keine                2.000 M                 4.000 M
+ Genehmigung                      Keine               2.000 M                 4.000 M
 
- Absicherung                      100 M im Jahr        Gibt es nicht (P151)    Gibt es nicht (P151)
+ Absicherung                      100 M im Jahr       Gibt es nicht (P151)    Gibt es nicht (P151)
 
- Zusammen rund                    400 M                13.500 M                127.000 M
+ Zusammen rund                    400 M               13.500 M                127.000 M
 
- Je Kletterer rund                200 M                3.400 M                 10.600 M
+ Je Kletterer rund                200 M               3.400 M                 10.600 M
 
-Die kleine Expedition kostet einen Hilfsarbeiter knapp sechs Monatslöhne, dazu kommen rund fünf
+
+
+                                                                                                 262 / 338
+Die kleine Expedition kostet einen Hilfsarbeiter knapp sechs Monatslöhne, dazu kommen rund fünf
 Monate ohne Lohn. Das ist hart, aber machbar. Die Belagerung geht nur mit Geldgebern. Sie kostet 1980
 rund 93.000 M, 2000 rund 111.000 M und 2020 rund 211.000 M. Erst werden die Flüge billiger, ab 2000
 die Genehmigungen teurer.
@@ -14656,53 +14738,55 @@ die Genehmigungen teurer.
 Geldprobe (P162). So oft kann sich jemand aus München einen 7.000er in Nepal zu viert leisten, wenn
 er alles selbst zahlt, normal lebt und im Jahr 700 M für Wochenenden, Alpen und Ausrüstung ausgibt.
 
- Beruf                            1963, rund 3.600 M je Kopf            1980, rund 2.900 M je Kopf
+ Beruf                                   1963, rund 3.600 M je Kopf              1980, rund 2.900 M je Kopf
 
- Teilzeit, halbe Stelle           Nie, sparsam alle 4 bis 5 Jahre       Nie, sparsam alle 3 Jahre
+ Teilzeit, halbe Stelle                  Nie, sparsam alle 4 bis 5 Jahre         Nie, sparsam alle 3 Jahre
 
- Hilfsarbeiter, Skigebiet         Alle 2 Jahre                          Alle 1 bis 2 Jahre
+ Hilfsarbeiter, Skigebiet                Alle 2 Jahre                            Alle 1 bis 2 Jahre
 
- Bau oder Wald                    Gut jedes Jahr                        Gut jedes Jahr
+ Bau oder Wald                           Gut jedes Jahr                          Gut jedes Jahr
 
- Bergführer am Anfang             Alle 1 bis 2 Jahre                    Jedes Jahr
+ Bergführer am Anfang                    Alle 1 bis 2 Jahre                      Jedes Jahr
 
- Ingenieur, guter Bergführer      Jedes Jahr                            2 im Jahr
+ Ingenieur, guter Bergführer             Jedes Jahr                              2 im Jahr
 
- Arzt, Anwalt                     1 bis 2 im Jahr                       2 bis 3 im Jahr
+ Arzt, Anwalt                            1 bis 2 im Jahr                         2 bis 3 im Jahr
 
-
-                                                                                                    261 / 338
-In armen Ländern schafft das 1963 nur, wer sparsam lebt, und zwar nach zwei bis vier Jahren Sparen. Die
+In armen Ländern schafft das 1963 nur, wer sparsam lebt, und zwar nach zwei bis vier Jahren Sparen. Die
 Rechnung liegt in verfahren/spiel/geld_probe.py.
 
 Wer Touren organisiert
 Jede Tour hat einen, der sie organisiert (P133). Davon gibt es drei Arten, und alle laufen nebeneinander.
 
- Wer                   Wie er plant                                Wie er an Leute kommt
+ Wer                      Wie er plant                                     Wie er an Leute kommt
 
- Einzelne Kletterer    Wann sie wollen, meist kleine Touren        Sie fragen, wen sie erreichen (P84)
+ Einzelne Kletterer       Wann sie wollen, meist kleine Touren             Sie fragen, wen sie erreichen (P84)
 
- Organisationen,       Beim Verein plant der Organisator           Der Leiter sucht sich seine Leute, beim
- also Vereine und      (P147). Der Staat gibt das Ziel vor         Staat nur aus dem Kader
+ Organisationen,          Beim Verein plant der Organisator                Der Leiter sucht sich seine Leute, beim
+ also Vereine und         (P147). Der Staat gibt das Ziel vor              Staat nur aus dem Kader
  Staaten
 
- Große Leiter          Alle paar Jahre ein großes Ziel, oft        Sie laden bekannte Kletterer ein, auch
-                       mehrmals derselbe Berg                      Fremde
+ Große Leiter             Alle paar Jahre ein großes Ziel, oft             Sie laden bekannte Kletterer ein, auch
+                          mehrmals derselbe Berg                           Fremde
 
-    •   Organisationen haben keine Mitglieder. Man tritt nicht ein, man wird gefragt. Nur in der
-        Sowjetunion und in China gibt es einen festen Kader (P83).
-    •   Geplant wird überall gleich. Es plant immer eine Person, und alle planen mit derselben Logik
-        (siehe Wie die anderen entscheiden). Wer für einen Verein plant, hat nur dessen Geld und
-        Schwerpunkt dazu.
-    •   Der große Leiter ist eine normale Person mit dem Lebensziel, große Expeditionen zu leiten.
-        Vorbild ist Karl Herrligkoffer. Er muss nicht gut klettern können und leitet oft vom Basislager aus.
-        Wichtig sind Führung, Bekannte und Geld.
-    •   Der Alpenverein in der Tabelle zur Absicherung ist nur ein Abo für Rettung und billigere Hütten.
-        Man lernt dort niemanden kennen, und er organisiert nichts.
+    •    Organisationen haben keine Mitglieder. Man tritt nicht ein, man wird gefragt. Nur in der
+         Sowjetunion und in China gibt es einen festen Kader (P83).
+    •    Geplant wird überall gleich. Es plant immer eine Person, und alle planen mit derselben Logik
+         (siehe Wie die anderen entscheiden). Wer für einen Verein plant, hat nur dessen Geld und
+         Schwerpunkt dazu.
+    •    Der große Leiter ist eine normale Person mit dem Lebensziel, große Expeditionen zu leiten.
+         Vorbild ist Karl Herrligkoffer. Er muss nicht gut klettern können und leitet oft vom Basislager aus.
+         Wichtig sind Führung, Bekannte und Geld.
+    •    Der Alpenverein in der Tabelle zur Absicherung ist nur ein Abo für Rettung und billigere Hütten.
+         Man lernt dort niemanden kennen, und er organisiert nichts.
 
 So läuft es ab, bei allen drei Arten gleich.
 
-    1. Leiter bestimmen. Einzelne und große Leiter führen selbst. Beim Verein ist es der Organisator
+
+
+
+                                                                                                             263 / 338
+    1. Leiter bestimmen. Einzelne und große Leiter führen selbst. Beim Verein ist es der Organisator
        (P147), beim Staat einer seiner beiden (P161).
     2. Der Leiter legt Ziel, Stil und Zeitraum fest. Im Auftrag eines Vereins bleibt er in dessen Rahmen
        (P147), beim Staat steht das Ziel schon fest.
@@ -14721,107 +14805,106 @@ Beim Spielstart schon geplant (P230). Große Expeditionen werden Monate vorher b
 bezahlt. Am 1. Januar 1963 fängt deshalb nicht alles bei null an. 20 echte Unternehmungen aus dem Jahr
 1963 sind schon unterwegs oder fertig geplant. Wie sie ausgehen, ist offen.
 
+ Berg                    Team                Von unseren Figuren        Leute           Am Berg ab
+                                             dabei
+
+ Torre Central del       Großbritannien      Donald Whittam,            7               Schon da,
+ Paine                                       Christopher Bonner, Ian                    Lager 1 steht,
+                                             Clowes                                     300 m Fixseil
+                                                                                        hängen
+
+ Torre Central und       Italien             Armando Astori             6               Gerade
+ Torre Sur del Paine                                                                    angekommen
+
+ Cerro Piergiorgio       Argentinien         Keine                      6 (geschätzt)   Schon da
+
+ Everest über            USA                 Norman Dyer als Leiter,    20 und 37       März
+ Südsattel und                               James Whitmore, Tashi      Hochträger
+ Westgrat, dazu                              Gyalbu, Barry Benton,
+ Lhotse und Nuptse                           Luther Jensen, Thomas
+                                             Hornby, William Unseld,
+                                             Jacob Breitner, Barrett
+                                             Corwin, Gilbert Rowe,
+                                             Richard Parnell
+
+ Taboche                 Neuseeland und      Edward Hilliard als        8 (geschätzt)   April
+                         USA                 Leiter, Murray Gilroy,
+                                             Thomas Forster
+
+ Dhaulagiri II           Österreich          Keine                      8               April
+                                                                                        (geschätzt)
+
+ Shishapangma, nur       China               Xu Zhen als Leiter,        8 (geschätzt)   April
+ Erkundung                                   Wang Fusheng                               (geschätzt)
 
 
 
-                                                                                                     262 / 338
-Berg                  Team             Von unseren Figuren       Leute           Am Berg ab
-                                       dabei
 
-Torre Central del     Großbritannien   Donald Whittam,           7               Schon da,
-Paine                                  Christopher Bonner, Ian                   Lager 1 steht,
-                                       Clowes                                    300 m Fixseil
-                                                                                 hängen
+                                                                                                   264 / 338
+Berg                      Team                Von unseren Figuren       Leute           Am Berg ab
+                                              dabei
 
-Torre Central und     Italien          Armando Astori            6               Gerade
-Torre Sur del Paine                                                              angekommen
-
-Cerro Piergiorgio     Argentinien      Keine                     6 (geschätzt)   Schon da
-
-Everest über          USA              Norman Dyer als Leiter,   20 und 37       März
-Südsattel und                          James Whitmore, Tashi     Hochträger
-Westgrat, dazu                         Gyalbu, Barry Benton,
-Lhotse und Nuptse                      Luther Jensen, Thomas
-                                       Hornby, William Unseld,
-                                       Jacob Breitner, Barrett
-                                       Corwin, Gilbert Rowe,
-                                       Richard Parnell
-
-Taboche               Neuseeland und   Edward Hilliard als       8 (geschätzt)   April
-                      USA              Leiter, Murray Gilroy,
-                                       Thomas Forster
-
-Dhaulagiri II         Österreich       Keine                     8               April
-                                                                                 (geschätzt)
-
-Shishapangma, nur     China            Xu Zhen als Leiter,       8 (geschätzt)   April
-Erkundung                              Wang Fusheng                              (geschätzt)
-
-Denali, Wickersham    Kanada           Hans Grasser als Leiter   7 (geschätzt)   Mai (geschätzt)
+Denali, Wickersham        Kanada              Hans Grasser als Leiter   7 (geschätzt)   Mai (geschätzt)
 Wall
 
-Denali, Wickersham    USA              Keine                     7               Juni
+Denali, Wickersham        USA                 Keine                     7               Juni
 Wall
 
-Mount Foraker,        USA              Keine                     10              Juni (geschätzt)
+Mount Foraker,            USA                 Keine                     10              Juni (geschätzt)
 Südostgrat
 
-Nanga Parbat,         Deutschland      Karl Hellerkamm als       4 (geschätzt)   Juni
-Rupalflanke, nur                       Leiter
+Nanga Parbat,             Deutschland         Karl Hellerkamm als       4 (geschätzt)   Juni
+Rupalflanke, nur                              Leiter
 Erkundung
 
-Yerupajá              USA              Keine                     5 (geschätzt)   Juni (geschätzt)
+Yerupajá                  USA                 Keine                     5 (geschätzt)   Juni (geschätzt)
 
-Siula Grande,         Spanien          Keine                     5               Juli
+Siula Grande,             Spanien             Keine                     5               Juli
 Ostwand
 
-Baltoro Kangri        Japan            Keine                     8               Juli
+Baltoro Kangri            Japan               Keine                     8               Juli
+
+Engels Peak,              Sowjetunion         Keine                     6               Juli (geschätzt)
+Südostgrat
+
+Noshaq                    Österreich          Keine                     8 (geschätzt)   August
+                                                                                        (geschätzt)
+
+Baba Tangi                Italien             Keine                     5 (geschätzt)   August
+                                                                                        (geschätzt)
+
+Koh-i-Kishmi Khan         Polen               Keine                     10              September
+                                                                                        (geschätzt)
+
+Saipal                    Japan               Keine                     5               September
+                                                                                        (geschätzt)
+
+Ngadi Chuli               Japan               Keine                     8 (geschätzt)   September
+                                                                                        (geschätzt)
+
+  •      Geld und Genehmigung sind erledigt. Die Ersparnisse der Figuren und das Geld der Vereine zum
+         Start bleiben, wie sie sind. Der Platz am Berg zählt als belegt (P185). In Nepal bekommt also im
+         Frühjahr 1963 niemand sonst den Everest. Nur beim Baltoro Kangri läuft der Antrag noch, er
+         kommt im Februar durch.
+  •      Wer mitgeht. Die genannten Figuren stehen fest. Den Rest holt das Spiel mit der normalen
+         Teamsuche aus den Kletterern desselben Landes (P84). Findet es zu wenige, fährt das Team
+         kleiner.
+  •      Der Kalender ist voll. Von der Abreise bis zur Rückkehr plant niemand aus dem Team etwas
+         anderes. Beide Tage rechnet das Spiel mit den normalen Regeln für Anreise und Dauer aus.
+  •      Ab dem 1. Januar gelten alle normalen Regeln. Wetter, Krankheit, Streit, Umkehren und
+         Absagen sind möglich. Die Amerikaner können am Everest scheitern, und an den Paine-Türmen
+         können die Italiener vor den Briten oben sein.
 
 
-
-
-                                                                                            263 / 338
- Berg                      Team                Von unseren Figuren        Leute           Am Berg ab
-                                               dabei
-
- Engels Peak,              Sowjetunion         Keine                      6               Juli (geschätzt)
- Südostgrat
-
- Noshaq                    Österreich          Keine                      8 (geschätzt)   August
-                                                                                          (geschätzt)
-
- Baba Tangi                Italien             Keine                      5 (geschätzt)   August
-                                                                                          (geschätzt)
-
- Koh-i-Kishmi Khan         Polen               Keine                      10              September
-                                                                                          (geschätzt)
-
- Saipal                    Japan               Keine                      5               September
-                                                                                          (geschätzt)
-
- Ngadi Chuli               Japan               Keine                      8 (geschätzt)   September
-                                                                                          (geschätzt)
-
-    •     Geld und Genehmigung sind erledigt. Die Ersparnisse der Figuren und das Geld der Vereine zum
-          Start bleiben, wie sie sind. Der Platz am Berg zählt als belegt (P185). In Nepal bekommt also im
-          Frühjahr 1963 niemand sonst den Everest. Nur beim Baltoro Kangri läuft der Antrag noch, er
-          kommt im Februar durch.
-    •     Wer mitgeht. Die genannten Figuren stehen fest. Den Rest holt das Spiel mit der normalen
-          Teamsuche aus den Kletterern desselben Landes (P84). Findet es zu wenige, fährt das Team
-          kleiner.
-    •     Der Kalender ist voll. Von der Abreise bis zur Rückkehr plant niemand aus dem Team etwas
-          anderes. Beide Tage rechnet das Spiel mit den normalen Regeln für Anreise und Dauer aus.
-    •     Ab dem 1. Januar gelten alle normalen Regeln. Wetter, Krankheit, Streit, Umkehren und
-          Absagen sind möglich. Die Amerikaner können am Everest scheitern, und an den Paine-Türmen
-          können die Italiener vor den Briten oben sein.
-    •     Zwei Erkundungen bereiten etwas Großes vor. China will 1964 auf den Shishapangma, dieses
-          Ziel steht beim Staat schon fest (P83). Hellerkamm will 1964 oder 1965 durch die Rupalflanke.
-          Beides gehört zum Budget des großen Ziels (P231), die Erkundung 1963 ist schon bezahlt. Wie
-          viel sie dabei über den Berg lernen, regelt P221.
-    •     In den News stehen sie nach denselben Hürden wie alle anderen (P194).
-    •     Nicht dabei sind kleine Touren. Zweier- und Dreierteams legt das Spiel nicht fest, auch nicht die
-          großen Wintertouren in den Alpen. Dafür braucht niemand Monate an Vorbereitung. Auch
-          Berge, die nicht auf unserer Karte sind, fehlen hier.
+                                                                                                  265 / 338
+    •    Zwei Erkundungen bereiten etwas Großes vor. China will 1964 auf den Shishapangma, dieses
+         Ziel steht beim Staat schon fest (P83). Hellerkamm will 1964 oder 1965 durch die Rupalflanke.
+         Beides gehört zum Budget des großen Ziels (P231), die Erkundung 1963 ist schon bezahlt. Wie
+         viel sie dabei über den Berg lernen, regelt P221.
+    •    In den News stehen sie nach denselben Hürden wie alle anderen (P194).
+    •    Nicht dabei sind kleine Touren. Zweier- und Dreierteams legt das Spiel nicht fest, auch nicht die
+         großen Wintertouren in den Alpen. Dafür braucht niemand Monate an Vorbereitung. Auch
+         Berge, die nicht auf unserer Karte sind, fehlen hier.
 
 Die ganze Liste steht in expeditionen_zum_start.json. Die Probe dazu findet keinen doppelt verplanten
 Kletterer, keinen doppelt vergebenen Platz und in jedem Land genug Leute.
@@ -14832,140 +14915,138 @@ Expedition fließen, entweder in eine bestimmte oder in alle eines Jahres. Geld 
 passiert ist, ist privat. Geld für etwas, das erst kommt, gehört der Expedition. Ausnahmen sind das Fixum
 (P148) und die Medienverträge weiter unten.
 
-
-                                                                                                    264 / 338
-Fixum und Expeditionsbeitrag (P148). Jeder Vertrag mit einem Förderer oder einer Firma hat zwei
+Fixum und Expeditionsbeitrag (P148). Jeder Vertrag mit einem Förderer oder einer Firma hat zwei
 Zahlen. Das Fixum kommt jeden Monat und ist privat. Der Expeditionsbeitrag gilt für ein Jahr und geht in
 den Expeditionstopf. Eine der beiden Zahlen darf null sein, ein Star kann beides bekommen. Stiftungen
 zahlen nur einen Beitrag, der Staat seinem Kader ein Fixum.
 
- Geldgeber          Was er will                                            Was er gibt
+ Geldgeber         Was er will                                            Was er gibt
 
- Verein oder        Ziele in seinem Schwerpunkt, etwa Höhe oder            Bezahlt die Touren, die sein
- andere             Neues                                                  Organisator plant
+ Verein oder       Ziele in seinem Schwerpunkt, etwa Höhe oder            Bezahlt die Touren, die sein
+ andere            Neues                                                  Organisator plant
  Organisation
 
- Staat              Nationales Ansehen und 8.000er                         Plant eigene Touren, der
-                                                                           Kader geht mit
+ Staat             Nationales Ansehen und 8.000er                         Plant eigene Touren, der
+                                                                          Kader geht mit
 
- Privater           Einzelne Leute mit gutem Namen in der Szene,           Fixum, Expeditionsbeitrag
- Förderer           meist ein bis drei, gern junge, oder einen großen      oder beides
-                    Leiter (P133)
+ Privater          Einzelne Leute mit gutem Namen in der Szene,           Fixum, Expeditionsbeitrag
+ Förderer          meist ein bis drei, gern junge, oder einen großen      oder beides
+                   Leiter (P133)
 
- Stiftung           Touren, die in ihre Richtlinien passen, egal von       Einen Zuschuss zu einer Tour
-                    wem
+ Stiftung          Touren, die in ihre Richtlinien passen, egal von       Einen Zuschuss zu einer Tour
+                   wem
 
- Firma              Externe Firmen wollen Promis, Firmen aus der           Fixum, Expeditionsbeitrag
-                    Szene gute Kletterer, die zu ihr passen (P157)         oder beides
+ Firma             Externe Firmen wollen Promis, Firmen aus der           Fixum, Expeditionsbeitrag
+                   Szene gute Kletterer, die zu ihr passen (P157)         oder beides
 
- Medien             Ein berühmtes Gesicht und eine gute Geschichte         Einen von drei Verträgen,
-                                                                           siehe unten
+ Medien            Ein berühmtes Gesicht und eine gute Geschichte         Einen von drei Verträgen,
+                                                                          siehe unten
 
-    •     Dich fördern und dein Projekt fördern sind zwei Entscheidungen (§ 61.7.6). Dein Sponsor kann
-          dich mögen und deine Idee trotzdem ablehnen.
-    •     Vereine haben einen Leiter. Er ist Organisator, plant die Touren und bleibt, bis er aufhört oder
-          ausgetauscht wird (P147, P276).
-    •     Kletterer im Staatskader gehen nur auf Touren ihres Staates und können keine eigenen planen.
-    •     Es gibt kein Vereinsspiel mit Mitgliederpflege und Vereinsheim. Es geht nur um Geld, Ziele und
+    •    Dich fördern und dein Projekt fördern sind zwei Entscheidungen (§ 61.7.6). Dein Sponsor kann
+         dich mögen und deine Idee trotzdem ablehnen.
+    •    Vereine haben einen Leiter. Er ist Organisator, plant die Touren und bleibt, bis er aufhört oder
+         ausgetauscht wird (P147, P276).
+    •    Kletterer im Staatskader gehen nur auf Touren ihres Staates und können keine eigenen planen.
+
+
+
+                                                                                                     266 / 338
+    •     Es gibt kein Vereinsspiel mit Mitgliederpflege und Vereinsheim. Es geht nur um Geld, Ziele und
           Leute.
 
 Womit ein Profi Geld verdient (P142)
 
- Art                  Hängt an           Privat                    Nur für die Expedition
+ Art                  Hängt an            Privat                   Nur für die Expedition
 
- Buch                 Ruhm               Verkauf, Vorschuss        Vorschuss für eine kommende Tour, je
-                                         für eine fertige Tour     nach Vertrag
+ Buch                 Ruhm                Verkauf, Vorschuss       Vorschuss für eine kommende Tour, je
+                                          für eine fertige Tour    nach Vertrag
 
- Vorträge             Ruhm               Alles
+ Vorträge             Ruhm                Alles
 
- Presse               Ruhm               Interviews und Artikel    Exklusivrechte vor der Tour, je nach
-                                         danach                    Vertrag
+ Presse               Ruhm                Interviews und Artikel   Exklusivrechte vor der Tour, je nach
+                                          danach                   Vertrag
 
- Film und             Ruhm               Honorar danach            Geld für eine Tour mit Kamera, je nach
+ Film und             Ruhm                Honorar danach           Geld für eine Tour mit Kamera, je nach
  Fernsehen                                                         Vertrag
 
- Werbung              Ruhm               Alles
+ Werbung              Ruhm                Alles
 
+ Firma                Ansehen in der      Fixum                    Expeditionsbeitrag, ein Ausrüster auch
+                      Szene                                        kostenlose Ausrüstung
 
-
-
-                                                                                                      265 / 338
- Art                 Hängt an            Privat                    Nur für die Expedition
-
- Firma               Ansehen in der      Fixum                     Expeditionsbeitrag, ein Ausrüster auch
-                     Szene                                         kostenlose Ausrüstung
-
- Privater            Ansehen             Fixum                     Expeditionsbeitrag
+ Privater             Ansehen             Fixum                    Expeditionsbeitrag
  Förderer
 
- Verein und Staat Ansehen und            Fixum nur im              Bezahlt die Tour, wenn man mitgeht
-                  Land                   Staatskader               (P149)
+ Verein und Staat Ansehen und             Fixum nur im             Bezahlt die Tour, wenn man mitgeht
+                  Land                    Staatskader              (P149)
 
- Für eine Tour       Der Leiter          1.000 bis 10.000 M        Fährt frei mit
- bezahlt werden      braucht einen       (P149)
+ Für eine Tour        Der Leiter          1.000 bis 10.000 M       Fährt frei mit
+ bezahlt werden       braucht einen       (P149)
 
- Führen              Lebenswerk          Alles
-                     (P89)
+ Führen               Lebenswerk          Alles
+                      (P89)
 
 Regeln für den Expeditionstopf
 
-    •    Erlaubt sind Reise, Fracht, Träger, Genehmigung, Essen, Material, Ausrüstung und Versicherung.
-         Nicht erlaubt sind Miete, Auto, Kreditraten und Lebensunterhalt.
-    •    Privates Geld darf man immer dazulegen, umgekehrt geht es nie. Mehrere Geldgeber zahlen in
-         denselben Topf.
-    •    Bleibt etwas übrig, geht es zurück. Ein Jahresbudget gilt bis Jahresende auch für die nächste
-         Tour.
-    •    Wird die Tour abgesagt, geht zurück, was noch da ist, und der Geldgeber ist sauer.
-    •    Ausrüstung aus dem Topf darf man behalten, aber nicht verkaufen.
+    •     Erlaubt sind Reise, Fracht, Träger, Genehmigung, Essen, Material, Ausrüstung und Versicherung.
+          Nicht erlaubt sind Miete, Auto, Kreditraten und Lebensunterhalt.
+    •     Privates Geld darf man immer dazulegen, umgekehrt geht es nie. Mehrere Geldgeber zahlen in
+          denselben Topf.
+    •     Bleibt etwas übrig, geht es zurück. Ein Jahresbudget gilt bis Jahresende auch für die nächste
+          Tour.
+    •     Wird die Tour abgesagt, geht zurück, was noch da ist, und der Geldgeber ist sauer.
+    •     Ausrüstung aus dem Topf darf man behalten, aber nicht verkaufen.
 
 Verträge mit Verlag, Presse und Film. Wie frei das Geld ist, hängt davon ab, wie gut sich die letzten
 Bücher verkauft haben.
 
- Vertrag            Was mit dem Vorschuss ist                 Wer ihn bekommt
+ Vertrag             Was mit dem Vorschuss ist                 Wer ihn bekommt
 
- Frei               Alles gehört sofort dir                   Nach einem zweiten Erfolg oder gleich nach
-                                                              einem Riesenerfolg
+ Frei                Alles gehört sofort dir                   Nach einem zweiten Erfolg oder gleich nach
+                                                               einem Riesenerfolg
 
- Erst die Tour,     Zuerst zahlt er die Expedition, was       Nach dem ersten Erfolg
- Rest für dich      übrig bleibt, gehört dir
 
- Nur für die        Der Rest geht zurück                      Neulinge und wer nach einem Flop
+
+                                                                                                    267 / 338
+ Vertrag              Was mit dem Vorschuss ist               Wer ihn bekommt
+
+ Erst die Tour,       Zuerst zahlt er die Expedition, was     Nach dem ersten Erfolg
+ Rest für dich        übrig bleibt, gehört dir
+
+ Nur für die          Der Rest geht zurück                    Neulinge und wer nach einem Flop
  Tour                                                         zurückkommt
 
-    •    Im Vertrag stehen das Ziel und eine einzige Frist, nämlich das fertige Buch in drei Jahren. Der Stil
-         steht nicht drin. Wer den Berg klein und billig macht, behält also mehr. Ein anderes Buch zählt
-         nur, wenn der Verlag zustimmt.
-    •    Der Vorschuss ist die Hälfte von dem, was der Verlag erwartet. Er rechnet dabei mit einem
-         Erfolg am Ziel (P143). Den Rest gibt es in den zwölf Monaten nach dem Erscheinen.
-    •    Der Gipfel ist dem Verlag egal, er will ein Buch, das sich verkauft. Wie viel es einbringt,
-         entscheidet vor allem die Geschichte (P143).
-    •    Ist das Geld weg, bevor die Tour bezahlt ist, verbietet das Spiel nichts. Es zeigt, wie viel für die
-         Tour noch fehlt. Man kann sie billiger planen, andere Geldgeber suchen, einen Kredit nehmen,
-         etwas verkaufen oder einmal um ein Jahr Aufschub bitten.
-
-
-                                                                                                      266 / 338
-   •   Wer nicht liefert, zahlt alles zurück. Geht das nicht, wird es eine normale Schuld. Danach gilt
-       dasselbe wie nach einem Flop.
-   •   Andere Kletterer stecken genauso in solchen Verträgen. Offene Verträge zählen bei ihren
-       Entscheidungen mit. Stirbt jemand, endet der Vertrag. Was im Expeditionstopf noch da ist, geht
-       zurück, von der Familie holt der Verlag nichts. Ein Partner von der Tour kann das Buch
-       übernehmen.
+   •    Im Vertrag stehen das Ziel und eine einzige Frist, nämlich das fertige Buch in drei Jahren. Der Stil
+        steht nicht drin. Wer den Berg klein und billig macht, behält also mehr. Ein anderes Buch zählt
+        nur, wenn der Verlag zustimmt.
+   •    Der Vorschuss ist die Hälfte von dem, was der Verlag erwartet. Er rechnet dabei mit einem
+        Erfolg am Ziel (P143). Den Rest gibt es in den zwölf Monaten nach dem Erscheinen.
+   •    Der Gipfel ist dem Verlag egal, er will ein Buch, das sich verkauft. Wie viel es einbringt,
+        entscheidet vor allem die Geschichte (P143).
+   •    Ist das Geld weg, bevor die Tour bezahlt ist, verbietet das Spiel nichts. Es zeigt, wie viel für die
+        Tour noch fehlt. Man kann sie billiger planen, andere Geldgeber suchen, einen Kredit nehmen,
+        etwas verkaufen oder einmal um ein Jahr Aufschub bitten.
+   •    Wer nicht liefert, zahlt alles zurück. Geht das nicht, wird es eine normale Schuld. Danach gilt
+        dasselbe wie nach einem Flop.
+   •    Andere Kletterer stecken genauso in solchen Verträgen. Offene Verträge zählen bei ihren
+        Entscheidungen mit. Stirbt jemand, endet der Vertrag. Was im Expeditionstopf noch da ist, geht
+        zurück, von der Familie holt der Verlag nichts. Ein Partner von der Tour kann das Buch
+        übernehmen.
 
 Wann ein Buch ein Erfolg ist. Gerechnet wird in Vielfachen vom Vorschuss. Beim normalen Vorschuss
 von 50 % ist das Doppelte genau das, was der Verlag erwartet hat. Wer 70 % bekommt, muss für
 denselben Erfolg also mehr verkaufen.
 
- Das Buch bringt                    Heißt          Was es für den nächsten Vertrag bedeutet
+ Das Buch bringt                      Heißt            Was es für den nächsten Vertrag bedeutet
 
- Weniger als den Vorschuss          Flop           Vor der Tour zählt nur noch der Name
+ Weniger als den Vorschuss            Flop             Vor der Tour zählt nur noch der Name
 
- Das 1- bis 2-Fache                 Trägt sich     Alles bleibt, wie es ist
+ Das 1- bis 2-Fache                   Trägt sich       Alles bleibt, wie es ist
 
- Ab dem 2-Fachen                    Erfolg         Eine Vertragsstufe besser
+ Ab dem 2-Fachen                      Erfolg           Eine Vertragsstufe besser
 
- Ab dem 3-Fachen                    Riesenerfolg   Sofort der freie Vertrag, und der Vorschuss ist 70
-                                                   statt 50 % vom erwarteten Wert
+ Ab dem 3-Fachen                      Riesenerfolg     Sofort der freie Vertrag, und der Vorschuss ist 70
+                                                       statt 50 % vom erwarteten Wert
 
 Nach einem Flop darf man den Vorschuss behalten und weiter Bücher schreiben. Vor der nächsten Tour
 rechnen Verlage, Zeitungen und Sender aber nur noch mit dem Namen und nicht mehr mit der
@@ -14979,40 +15060,40 @@ schauen nur auf Ruhm und Geschichte. Förderer, Vereine, Staaten und Firmen aus 
 dass der Berg bestiegen wird, und schauen auf Ansehen und Ziel. Ein Flop ist ihnen egal. Die beiden
 laufen nebeneinander, man kann also mit einem Förderer zurückkommen.
 
-Was es einbringt (P143). Wert der Tour = 10 M mal Ruhm plus 20 M mal Geschichte. Die Zahlen sind
+
+                                                                                                     268 / 338
+Was es einbringt (P143). Wert der Tour = 10 M mal Ruhm plus 20 M mal Geschichte. Die Zahlen sind
 Startwerte.
 
- Was passiert ist                                      Punkte für die Geschichte
+ Was passiert ist                                        Punkte für die Geschichte
 
- Rekord, etwa eine Erstbesteigung                      Wie beim Ruhm, Berg mal Rekord
+ Rekord, etwa eine Erstbesteigung                        Wie beim Ruhm, Berg mal Rekord
 
- Drama, also Unglück, Rettung oder knappes             Berg mal 2, kommt obendrauf
+ Drama, also Unglück, Rettung oder knappes               Berg mal 2, kommt obendrauf
  Überleben
 
- Gipfel ohne Rekord                                    Berg mal 0,5
+ Gipfel ohne Rekord                                      Berg mal 0,5
 
- Nichts davon, etwa vier Wochen im Zelt gewartet       0
-
-
+ Nichts davon, etwa vier Wochen im Zelt gewartet         0
 
 
-                                                                                                 267 / 338
- Art                           Anteil am Wert der Tour     Im ganzen Land          Weltstar, Ruhm
-                                                           bekannt, Ruhm 440,      3.000, Geschichte
-                                                           Geschichte 400          2.700
 
- Buch                          Ganz                        12.400 M                84.000 M
+ Art                           Anteil am Wert der Tour       Im ganzen Land          Weltstar, Ruhm
+                                                             bekannt, Ruhm 440,      3.000, Geschichte
+                                                             Geschichte 400          2.700
 
- Vortrag, ein Abend            Ein Sechzigstel             210 M                   1.400 M
+ Buch                          Ganz                          12.400 M                84.000 M
 
- Interviews und Artikel        Ein Fünfzehntel             830 M                   5.600 M
+ Vortrag, ein Abend            Ein Sechzigstel               210 M                   1.400 M
+
+ Interviews und Artikel        Ein Fünfzehntel               830 M                   5.600 M
  danach
 
- Exklusivrechte                Ein Drittel                 4.100 M                 28.000 M
+ Exklusivrechte                Ein Drittel                   4.100 M                 28.000 M
 
- Film, ab Ruhm 2.000           Zwei Drittel                Keiner                  56.000 M
+ Film, ab Ruhm 2.000           Zwei Drittel                  Keiner                  56.000 M
 
- Werbung im Jahr, ab Ruhm      Nur der Name, 10 M mal      4.400 M                 30.000 M
+ Werbung im Jahr, ab Ruhm      Nur der Name, 10 M mal        4.400 M                 30.000 M
  300                           Ruhm
 
     •   Beispiele für ein Buch. Ein Unbekannter mit Ruhm 50 und einer großen Erstbesteigung (400
@@ -15036,7 +15117,12 @@ Arbeit zählt so viel wie beim Training. Bis zum fertigen Buch hat man drei Jahr
 
  Hilfsarbeiter, nur 5 Abende                             11 Monate
 
- Arzt, 5 Abende und ein Tag am Wochenende                11 Monate
+
+
+                                                                                                   269 / 338
+ Wer schreibt                                          So lange dauert es
+
+ Arzt, 5 Abende und ein Tag am Wochenende              11 Monate
 
 Wer schreibt, trainiert in der Zeit nicht, einen freien Tag darf man aber aufteilen (P77). Das
 Geschriebene bleibt stehen, man kann also jederzeit aufhören und später weitermachen. Der Spieler
@@ -15048,11 +15134,7 @@ mit 15 fertigen Schreibtagen heim.
 Lesungen gehören zum Vertrag. In den ersten sechs Monaten nach dem Erscheinen muss man Lesungen
 halten. Je höher der Vorschuss war, desto mehr verlangt der Verlag.
 
-
-
-
-                                                                                                   268 / 338
- Vorschuss         Lesungen
+ Vorschuss         Lesungen
 
  Bis 2.500 M       1
 
@@ -15092,24 +15174,21 @@ Wer mit Ruhm 440 eine Erstbesteigung mit 400 Punkten plant, bekommt 6.200 M Vors
 erwartete 12.400 M. Klappt die Tour, bringt auch ein schlecht verkauftes Buch noch 8.700 M. Ein Flop
 kommt also fast immer von einer Tour ohne Geschichte.
 
-Filme (P144) laufen wie Bücher, mit denselben Verträgen, demselben Vorschuss und derselben Gefahr
+
+
+                                                                                                270 / 338
+Filme (P144) laufen wie Bücher, mit denselben Verträgen, demselben Vorschuss und derselben Gefahr
 zu floppen. Dazu braucht man aber Bilder vom Berg. Vorbild ist der Everest 1978, dort kam der
 Kameramann bis 7.000 m, sein Helfer bis zum Südsattel, und oben filmte Messner selbst mit einer
 kleinen Kamera.
 
-                 Kameramann                                            Man filmt selbst
+                   Kameramann                                                 Man filmt selbst
 
- Wer trägt       Er selbst, bis zum letzten Lager auch Hochträger      Wer filmt
+ Wer trägt         Er selbst, bis zum letzten Lager auch Hochträger           Wer filmt
 
- Kamera          Groß, 5 kg                                            Klein, 1 kg, ab 1970
+ Kamera            Groß, 5 kg                                                 Klein, 1 kg, ab 1970
 
- Wie weit        So weit, wie sein Können und seine Höhe reichen       Bis ganz oben
-
-
-
-
-                                                                                                269 / 338
-                   Kameramann                                                 Man filmt selbst
+ Wie weit          So weit, wie sein Können und seine Höhe reichen            Bis ganz oben
 
  Wer bezahlt       Der Sender zahlt Lohn und Kamera, Essen und                Der Sender stellt die Kamera
                    Lagerplatz kommen aus dem Topf
@@ -15133,11 +15212,11 @@ Kameramann ist ein Beruf wie Arzt, rund 3 von 100 Kletterern haben ihn. Auch der
 lernen. Es gibt keine eigene Fähigkeit dafür, man kann es oder nicht. Der Expeditionsleiter sucht ihn aus,
 in dieser Reihenfolge.
 
-    1.    Ist schon einer im Team, macht der es.
-    2.    Der Leiter fragt jemanden, den er kennt, mit einer normalen Einladung (P84).
-    3.    Der Sender schlägt bis zu drei freie Leute vor, der Leiter nimmt einen.
-    4.    Findet oder will er keinen, filmt man selbst. Vor 1970 gibt es ohne Kameramann keinen
-          Filmvertrag.
+    1.   Ist schon einer im Team, macht der es.
+    2.   Der Leiter fragt jemanden, den er kennt, mit einer normalen Einladung (P84).
+    3.   Der Sender schlägt bis zu drei freie Leute vor, der Leiter nimmt einen.
+    4.   Findet oder will er keinen, filmt man selbst. Vor 1970 gibt es ohne Kameramann keinen
+         Filmvertrag.
 
 Für ihn gelten dieselben Regeln wie für alle im Team, auch bei Vertrauen, Sympathie, Verletzung und
 Umkehr. Allein bleibt allein, solange er nur filmt. Legt er ein Seil oder eine Spur oder hilft er, zählt die
@@ -15151,30 +15230,28 @@ Startwerte.
 
 Wer fragt wen? (P249)
 
- Geldgeber                          Wer fragt?                         Wann?
-
- Förderer und Firma                 Sie melden sich                    Wenn ein Platz frei ist und man gut
-                                                                       genug ist und passt
-
- Verein                             Er plant selbst, sein              Wenn im Januar das Geld für eine
-                                    Organisator fragt Leute            Tour reicht
-
- Staat                              Er schickt seinen Kader            Nach seinem Plan (P83)
-
- Stiftung                           Man stellt einen Antrag            Bis 31. Januar oder 30. September
 
 
 
+                                                                                                        271 / 338
+ Geldgeber                         Wer fragt?                        Wann?
 
-                                                                                                        270 / 338
- Geldgeber                        Wer fragt?                        Wann?
+ Förderer und Firma                Sie melden sich                   Wenn ein Platz frei ist und man gut
+                                                                     genug ist und passt
 
- Verlag, Film und Zeitung         Man bietet seine Tour an, ab      Vor der Tour
-                                  Ruhm 2.000 fragen sie selbst
+ Verein                            Er plant selbst, sein             Wenn im Januar das Geld für eine
+                                   Organisator fragt Leute           Tour reicht
 
- Interviews und Werbung           Sie melden sich                   Nach der Tour, je nach Ruhm
+ Staat                             Er schickt seinen Kader           Nach seinem Plan (P83)
 
- Bank                             Man fragt                         Wenn sonst nichts mehr hilft (P220)
+ Stiftung                          Man stellt einen Antrag           Bis 31. Januar oder 30. September
+
+ Verlag, Film und Zeitung          Man bietet seine Tour an, ab      Vor der Tour
+                                   Ruhm 2.000 fragen sie selbst
+
+ Interviews und Werbung            Sie melden sich                   Nach der Tour, je nach Ruhm
+
+ Bank                              Man fragt                         Wenn sonst nichts mehr hilft (P220)
 
 Um Geld kann man einen Verein nicht bitten. Ist seine Genehmigung öffentlich, darf man aber fragen,
 ob man mitkommen kann (P235).
@@ -15184,16 +15261,16 @@ keins läuft. Er will Prestige, also den höchsten Wert aus Berg mal Rekord (P12
 zu seinem Schwerpunkt passt, erlaubt ist und was er in 3 Jahren bezahlen kann. Gewürfelt wird unter
 den fünf besten Zielen, wie beim Lebenstraum (P229).
 
- Vorgabe                                            Wann
+ Vorgabe                                             Wann
 
- Dieser Berg                                        Er ist noch unbestiegen, oder der Verein will einfach
-                                                    hinauf
+ Dieser Berg                                         Er ist noch unbestiegen, oder der Verein will einfach
+                                                     hinauf
 
- Dieser Berg mit neuer Linie                        Er ist schon bestiegen, und der Schwerpunkt ist
-                                                    Neues, Große Wände oder Alpen
+ Dieser Berg mit neuer Linie                         Er ist schon bestiegen, und der Schwerpunkt ist
+                                                     Neues, Große Wände oder Alpen
 
- Ein Berg dieser Art, etwa ein 8.000er mit neuer    Mehrere Berge bringen gleich viel. Welcher es wird,
- Linie                                              entscheidet der Organisator
+ Ein Berg dieser Art, etwa ein 8.000er mit neuer     Mehrere Berge bringen gleich viel. Welcher es wird,
+ Linie                                               entscheidet der Organisator
 
 Den Rest bestimmt der Organisator mit seiner eigenen Decision Engine, also Route, Stil, Termin und
 Leute. Sein Charakter zählt dabei mit. Hält er die Vorgabe für unmöglich (P195), nimmt der Verein das
@@ -15206,12 +15283,14 @@ verfahren/spiel/verein_probe.py.
 In welcher Reihenfolge man Geld auftreibt (P251, Startwerte). Das gilt für eigene Projekte. Er hört auf,
 sobald es reicht.
 
-    1.   Was schon da ist. Erspartes und der Beitrag von Förderer oder Firma, wenn die Tour dazu passt.
-    2.   Stiftung. Sie will nichts zurück.
-    3.   Im Team teilen, höchstens bis zu den Selbstkosten (P149).
-    4.   Buch, Film oder Exklusivrechte. Erst jetzt, denn dafür gibt man die Rechte an der Geschichte
-         her, und gute Leute sagen dann eher ab.
-    5.   Gast, höchstens zwei, nur bei Touren mit Basislager (P149).
+    1.    Was schon da ist. Erspartes und der Beitrag von Förderer oder Firma, wenn die Tour dazu passt.
+    2.    Stiftung. Sie will nichts zurück.
+    3.    Im Team teilen, höchstens bis zu den Selbstkosten (P149).
+    4.    Buch, Film oder Exklusivrechte. Erst jetzt, denn dafür gibt man die Rechte an der Geschichte
+          her, und gute Leute sagen dann eher ab.
+
+                                                                                                    272 / 338
+    5.   Gast, höchstens zwei, nur bei Touren mit Basislager (P149).
     6.   Den Rest teilen, wenn es für alle noch bezahlbar ist.
     7.   Kredit, so viel er sich traut (P220).
     8.   Es reicht nicht. Er macht es kleiner, verschiebt oder sagt ab (P247).
@@ -15219,21 +15298,17 @@ sobald es reicht.
 Wer nimmt welches Geld an? (P253, Startwerte) Es kommt darauf an, ob der Geldgeber etwas dafür
 will.
 
+ Geldgeber                         Was er will                                   Wer annimmt
 
+ Förderer und Stiftung             Nur helfen bei dem, was man ohnehin           Jeder
+                                   macht
 
+ Firma                             Vorträge, Fotos und Werbung, 10 Tage          Fast jeder, siehe unten
+                                   im Jahr bei einer Firma aus der Szene,
+                                   20 bei einer externen
 
-                                                                                                   271 / 338
- Geldgeber                        Was er will                                 Wer annimmt
-
- Förderer und Stiftung            Nur helfen bei dem, was man ohnehin         Jeder
-                                  macht
-
- Firma                            Vorträge, Fotos und Werbung, 10 Tage        Fast jeder, siehe unten
-                                  im Jahr bei einer Firma aus der Szene,
-                                  20 bei einer externen
-
- Verlag, Film und Zeitung         Ein Buch, Bilder oder Interviews, dazu      Wie bei der Firma
-                                  Auftritte (P254)
+ Verlag, Film und Zeitung          Ein Buch, Bilder oder Interviews, dazu        Wie bei der Firma
+                                   Auftritte (P254)
 
 Auf so etwas haben Unabhängige, Verschlossene und Leute ohne Ehrgeiz keine Lust. Wer eine dieser
 Eigenschaften hat, unterschreibt nur, wenn das Geld für sein großes Ziel sonst nicht reicht. Wer zwei
@@ -15270,16 +15345,16 @@ Schwerpunkte. Jeder hat einen, große Vereine zwei. So suchen sich nicht alle di
 
  Frauen, ab 1980       Kletterinnen und Teams nur aus Frauen
 
-Stiftung. Sie hat ein Jahresbudget von rund 50.000 M und fördert Touren, die in ihre Richtlinien passen
+
+                                                                                                      273 / 338
+Stiftung. Sie hat ein Jahresbudget von rund 50.000 M und fördert Touren, die in ihre Richtlinien passen
 (P252). Ansehen braucht man nicht, nur einen fertigen Plan mit Ziel, Leiter und Kosten.
 
-    •    Zwei Termine im Jahr, am 31. Januar und am 30. September, je mit dem halben Budget.
-    •    Wie viel es gibt, hängt davon ab, wie viele fragen. Das halbe Budget geteilt durch alle
-         beantragten Kosten ergibt den Anteil, mindestens 10 und höchstens 30 %, nie mehr als 5.000 M
-         je Tour.
-
-                                                                                                    272 / 338
-    •     Reicht es selbst mit 10 % nicht für alle, geht es nach dem Ansehen des Leiters.
+    •     Zwei Termine im Jahr, am 31. Januar und am 30. September, je mit dem halben Budget.
+    •     Wie viel es gibt, hängt davon ab, wie viele fragen. Das halbe Budget geteilt durch alle
+          beantragten Kosten ergibt den Anteil, mindestens 10 und höchstens 30 %, nie mehr als 5.000 M
+          je Tour.
+    •     Reicht es selbst mit 10 % nicht für alle, geht es nach dem Ansehen des Leiters.
 
 Wen eine Stiftung fördert (P252, Startwerte). Jede Tour darf nur eine Stiftung fragen, und mindestens
 einer im Team muss aus ihrem Land kommen. Das Ziel darf überall liegen. Deutsche können also auch
@@ -15326,16 +15401,14 @@ Privater Förderer. Er hat seine Leute und kein Projekt.
 
  Groß        40.000 M             8.000 M                  5
 
-    •     Wen er nimmt. Ist ein Platz frei, sucht er den mit dem höchsten Ansehen, der zu seinem
-          Schwerpunkt passt. Nötig ist Ansehen 300, beim Schwerpunkt Talente 100. Bewerben kann man
-          sich nicht (P249).
-    •     Nur ein Förderer je Person. Andere Geldgeber darf man nebenher haben. Wer schon von zwei
-          Firmen ein Fixum bekommt, kriegt vom Förderer nur noch den Beitrag (P157).
 
-
-
-                                                                                                        273 / 338
-    •   Wie er das Geld aufteilt (P148, Startwerte). Talente bekommen alles als Fixum, weil sie davon
+                                                                                                        274 / 338
+    •   Wen er nimmt. Ist ein Platz frei, sucht er den mit dem höchsten Ansehen, der zu seinem
+        Schwerpunkt passt. Nötig ist Ansehen 300, beim Schwerpunkt Talente 100. Bewerben kann man
+        sich nicht (P249).
+    •   Nur ein Förderer je Person. Andere Geldgeber darf man nebenher haben. Wer schon von zwei
+        Firmen ein Fixum bekommt, kriegt vom Förderer nur noch den Beitrag (P157).
+    •   Wie er das Geld aufteilt (P148, Startwerte). Talente bekommen alles als Fixum, weil sie davon
         leben müssen. Stars ab Ansehen 3.700 bekommen je die Hälfte als Fixum und als Beitrag. Alle
         anderen bekommen nur den Beitrag. Er gilt für alle Touren des Jahres, die zum Schwerpunkt
         passen.
@@ -15380,17 +15453,16 @@ kannte jemanden, der nicht klettert, im Basislager bleibt und trotzdem zur Exped
 
 Wer Organisator wird
 
-    •   Zum Start 1963 hat jeder Verein schon einen. Vorgefertigte Organisatoren gehören fest zu
-        ihrem Verein. Herrligkoffer heißt im Spiel Karl Hellerkamm, war schon unter den ersten 90
-        Figuren und leitet zum Start einen der beiden großen deutschen Vereine. Für ihn gilt dasselbe
-        wie für alle anderen, er kann also auch ausgetauscht werden (P276). Welche anderen Vereine
-        zum Start einen vorgefertigten haben, steht in P209, der Rest wird gewürfelt.
 
 
 
-
-                                                                                                    274 / 338
-    •     Wird die Stelle frei, holt sich der Verein den Besten, den er im eigenen Land findet. Zuerst zählt,
+                                                                                                    275 / 338
+    •     Zum Start 1963 hat jeder Verein schon einen. Vorgefertigte Organisatoren gehören fest zu
+          ihrem Verein. Herrligkoffer heißt im Spiel Karl Hellerkamm, war schon unter den ersten 90
+          Figuren und leitet zum Start einen der beiden großen deutschen Vereine. Für ihn gilt dasselbe
+          wie für alle anderen, er kann also auch ausgetauscht werden (P276). Welche anderen Vereine
+          zum Start einen vorgefertigten haben, steht in P209, der Rest wird gewürfelt.
+    •     Wird die Stelle frei, holt sich der Verein den Besten, den er im eigenen Land findet. Zuerst zählt,
           ob er zum Schwerpunkt passt. Das sagen seine Vorlieben, sein Talent, sein Profil und die Chronik
           (P150). Unter denen, die passen, zählen Führung, wie gut jemand bisher geleitet hat und sein
           Ansehen. Ein Verein mit Schwerpunkt Höhe nimmt also eher den Himalaya-Kenner mit Führung
@@ -15438,21 +15510,22 @@ Tour.
 
  -1 oder besser            Er bleibt
 
+
+                                                                                                      276 / 338
+ Bilanz                    Was der Verein macht
+
  -2 bis -4                 Er geht nur, wenn ein Besserer zusagt
 
  -5 oder schlechter        Er muss gehen, auch wenn noch kein Nachfolger da
                            ist
 
-
-
-                                                                                                      275 / 338
-   •      Besser ist, wer zum Schwerpunkt passt, mindestens so viel Führung und eine bessere Bilanz hat.
+    •     Besser ist, wer zum Schwerpunkt passt, mindestens so viel Führung und eine bessere Bilanz hat.
           Gesucht wird wie bei einer freien Stelle (P147), gefragt werden höchstens drei.
-   •      Ein einziger Fehlschlag ohne Tote kostet niemanden die Stelle.
-   •      Es gibt keine Ausnahmen, auch nicht für Karl Hellerkamm. Muss er gehen, kann er als großer
+    •     Ein einziger Fehlschlag ohne Tote kostet niemanden die Stelle.
+    •     Es gibt keine Ausnahmen, auch nicht für Karl Hellerkamm. Muss er gehen, kann er als großer
           Leiter allein weitermachen (P278).
-   •      Wer geht, ist danach frei und kann von einem anderen Verein gefragt werden.
-   •      Klappt das Ziel nicht, versucht es der Verein bis zu dreimal hintereinander. Dafür muss es noch
+    •     Wer geht, ist danach frei und kann von einem anderen Verein gefragt werden.
+    •     Klappt das Ziel nicht, versucht es der Verein bis zu dreimal hintereinander. Dafür muss es noch
           zu haben sein, der Organisator muss es für möglich halten (P195), und das Geld muss in drei
           Jahren reichen. Danach kommt das nächste Ziel nach P250.
 
@@ -15480,7 +15553,7 @@ Kletterer zusagen, von den geborenen Anführern 90 %.
 
 Große Leiter (P278, Startwerte). Ein großer Leiter plant ohne Verein und sammelt sein Geld selbst.
 
-   •      So wird man einer. Infrage kommen Kletterer in Halbrente, die einen neuen Traum suchen
+    •     So wird man einer. Infrage kommen Kletterer in Halbrente, die einen neuen Traum suchen
           (P213), und Organisatoren ohne Verein. Wer nach P277 der Typ dafür ist, kann dann eines der
           sechs Ziele für Organisatoren finden (P216), zum Beispiel seinen Berg bezwingen, egal wie oft er
           hinmuss. Für eine Belagerung braucht er Führung ab 7, für eine kleine Expedition ab 4 (P241).
@@ -15488,19 +15561,17 @@ Große Leiter (P278, Startwerte). Ein großer Leiter plant ohne Verein und samme
           auf den Gipfel, es ist egal, wer oben steht. War ein anderer der Leiter, zählt es für ihn nicht. Nur
           bei zwei der sechs Ziele geht es nicht um einen Gipfel, dort zählen die Zahl seiner Expeditionen
           und das Ansehen seines Vereins.
-   •      Jeden Januar prüft er der Reihe nach, ob gerade schon etwas läuft, ob ein erlaubtes Ziel zu
+    •     Jeden Januar prüft er der Reihe nach, ob gerade schon etwas läuft, ob ein erlaubtes Ziel zu
           seinem Traum passt, ob er es in drei Jahren bezahlen kann (P251) und ob er noch daran glaubt
           (P195).
-   •      Nach einem Fehlschlag kommen Sture immer wieder, Ungeduldige versuchen dasselbe Ziel
-          zweimal, alle anderen dreimal.
-   •      Die Bilanz zählt beim Geld. Von -2 bis -4 geben Förderer, Firmen und Verlage nur die Hälfte. Ab -
-          5 geben sie nichts mehr, dann bleiben ihm eine Stiftung und eigenes Geld.
 
+                                                                                                       277 / 338
+    •   Nach einem Fehlschlag kommen Sture immer wieder, Ungeduldige versuchen dasselbe Ziel
+        zweimal, alle anderen dreimal.
+    •   Die Bilanz zählt beim Geld. Von -2 bis -4 geben Förderer, Firmen und Verlage nur die Hälfte. Ab -
+        5 geben sie nichts mehr, dann bleiben ihm eine Stiftung und eigenes Geld.
 
-
-
-                                                                                                      276 / 338
-Staat (P279, Startwerte). Von den beiden Organisatoren leitet der mit der besseren Bilanz, bei gleicher
+Staat (P279, Startwerte). Von den beiden Organisatoren leitet der mit der besseren Bilanz, bei gleicher
 Bilanz der mit mehr Führung. Bei -5 oder schlechter ersetzt ihn der Staat sofort durch einen neuen mit
 Führung 8 oder 9. China nimmt wie bisher den höchsten unbestiegenen Berg im eigenen Land und
 danach den Everest von Norden. Die Sowjetunion sucht sich ihre Ziele im Ausland ab 1982 wie ein
@@ -15549,14 +15620,11 @@ Südwestwand.
 
 Was eine Firma aus der Szene zahlt
 
- Wer                 Ab Ansehen      Fixum im Jahr       Expeditionsbeitrag im Jahr
 
- Neuling             300             Keins               2.000 M
-
-
-
-                                                                                                   277 / 338
+                                                                                                   278 / 338
  Wer                   Ab Ansehen      Fixum im Jahr        Expeditionsbeitrag im Jahr
+
+ Neuling               300             Keins                2.000 M
 
  Guter Kletterer       1.200           2.000 M              4.000 M
 
@@ -15608,12 +15676,12 @@ selbst.
 
  Neuseeland, Argentinien, Slowenien        0                 je 1                0              0
 
- Südkorea                                  0                 1                   0              0
 
 
-
-                                                                                                       278 / 338
+                                                                                                       279 / 338
  Land 1963                              Große Vereine     Kleine Vereine      Stiftungen     Förderer
+
+ Südkorea                               0                 1                   0              0
 
  Zusammen                               13                24                  8              20
 
@@ -15665,12 +15733,13 @@ Wände, Neues oder Sauberen Stil.
  Argentinien,       Keine                       Je Große Wände     Keine             Keine
  Slowenien
 
-Warum fast niemand die Alpen fördert. Eine Alpentour kostet in Europa nur rund 200 M je Kletterer,
+
+
+
+                                                                                                  280 / 338
+Warum fast niemand die Alpen fördert. Eine Alpentour kostet in Europa nur rund 200 M je Kletterer,
 dafür braucht man keinen Verein. Aus Japan sind es 1963 mit Flug rund 4.400 M, aus Neuseeland rund
-
-
-                                                                                                  279 / 338
-7.000 M. Ein kleiner Verein schafft damit zwei bis drei Leute im Jahr, der große in Japan bis zu 13, wenn
+7.000 M. Ein kleiner Verein schafft damit zwei bis drei Leute im Jahr, der große in Japan bis zu 13, wenn
 er nicht gerade für den Himalaya spart. Beide Länder waren auch in echt in den Alpen stark.
 
 Nachwuchsexpeditionen (P156). Ein Verein mit dem Schwerpunkt Talente macht einmal im Jahr eine
@@ -15719,54 +15788,55 @@ Andere Kletterer können Rekorde holen und brechen. Altersrekorde stehen in der 
 keinen Zuschlag. Der höchste Punkt an einem Berg oder einer Route, die noch keiner geschafft hat, ist
 ein eigener Rekord (P190).
 
-Hall of Fame und Berghistorie (P211). Wer auf einen Berg oder eine Route klickt, sieht, wer sie wann als
+
+
+
+                                                                                                   281 / 338
+Hall of Fame und Berghistorie (P211). Wer auf einen Berg oder eine Route klickt, sieht, wer sie wann als
 Erster gemacht hat. Ob man auf den Namen klicken kann, hängt davon ab, wer es ist.
 
+ Wer                           Am Berg und an der Route          Profil zum Anklicken
 
+ Aktive Figur                  Name und Jahr                     Ja
 
-                                                                                                   280 / 338
- Wer                          Am Berg und an der Route         Profil zum Anklicken
+ Hall of Fame, lebt noch       Name und Jahr                     Ja, mit Alter, Karriere und Erfolgen
 
- Aktive Figur                 Name und Jahr                    Ja
+ Hall of Fame, tot             Name und Jahr                     Ja, mit Lebensdaten, Todesursache
+                                                                 und Erfolgen
 
- Hall of Fame, lebt noch      Name und Jahr                    Ja, mit Alter, Karriere und Erfolgen
+ Alle anderen                  Name und Jahr                     Nein, nur Text
 
- Hall of Fame, tot            Name und Jahr                    Ja, mit Lebensdaten, Todesursache
-                                                               und Erfolgen
-
- Alle anderen                 Name und Jahr                    Nein, nur Text
-
-   •   Zum Start stehen 55 in der Hall of Fame, die nicht mehr klettern. 22 davon leben noch und
-       können Mentor sein, 33 sind tot. Dazu kommen acht Figuren, die 1963 noch klettern oder
-       organisieren (P212). Hinein kam, wer als Erster auf einem Achttausender stand, eine der großen
-       Wände oder Routen seiner Zeit eröffnet oder ein Gebirge über Jahre geprägt hat.
-   •   1.625 alte Routen haben einen Eintrag. Bei 34 alten Wegen steht nur, dass sie seit jeher
-       begangen werden. An 452 Routen stehen überlegte Namen, an den übrigen hat das Spiel welche
-       gewürfelt, die zu Land und Zeit passen.
-   •   Jahre. Wo das echte Jahr nicht sicher ist, steht ein ungefähres, zum Beispiel um 1910.
-   •   Die Daten stehen in routen.json und personen_geschichte.json.
+    •   Zum Start stehen 55 in der Hall of Fame, die nicht mehr klettern. 22 davon leben noch und
+        können Mentor sein, 33 sind tot. Dazu kommen acht Figuren, die 1963 noch klettern oder
+        organisieren (P212). Hinein kam, wer als Erster auf einem Achttausender stand, eine der großen
+        Wände oder Routen seiner Zeit eröffnet oder ein Gebirge über Jahre geprägt hat.
+    •   1.625 alte Routen haben einen Eintrag. Bei 34 alten Wegen steht nur, dass sie seit jeher
+        begangen werden. An 452 Routen stehen überlegte Namen, an den übrigen hat das Spiel welche
+        gewürfelt, die zu Land und Zeit passen.
+    •   Jahre. Wo das echte Jahr nicht sicher ist, steht ein ungefähres, zum Beispiel um 1910.
+    •   Die Daten stehen in routen.json und personen_geschichte.json.
 
 Wie man in die Hall of Fame kommt (P212). Die Fachzeitung, in der man die News liest, ehrt jemanden
 für sein herausragendes Lebenswerk. Gemessen wird nur am Lebenswerk (P86), nicht am Ruhm.
 
-   •   Kandidat ab 2.000. Damit ist jeder Kandidat, der bei der Erstbesteigung eines Achttausenders
-       oben war. Das schwächste Lebenswerk unter ihnen ist 2.828.
-   •   Wann es so weit ist. Geehrt wird, wer genug Lebenswerk hat und gestorben ist, offiziell
-       aufgehört hat oder mindestens 45 ist und noch klettert. Als aufgehört zählt auch die Halbrente
-       (P213). Das gilt genauso für den Preis für die Lebensleistung. Wer erst nur den Preis bekommt,
-       kann später noch in die Hall of Fame kommen, und wer drin ist, bleibt drin.
-   •   Wer 1963 schon drin ist, bleibt drin. 14 der 55 haben 2.000 oder mehr. Die anderen zählten in
-       ihrer Zeit zu den Größten, nach heutigen Regeln waren ihre Routen aber leichter und bringen
-       weniger Punkte.
-   •   Aktive. 32 der 139 vorgefertigten Aktiven und Organisatoren haben Anfang 1963 schon 2.000
-       oder mehr. Acht davon erfüllen auch die zweite Bedingung und sind von Anfang an drin, nämlich
-       Tsering Norbu, Maurice Hertaud, Jean Franquet, Toshiro Imamura, Guido Magnani, Karl
-       Hellerkamm, Renato Caselli und Heinrich Hager. Mit den 55 sind es also 63. Louise Borel und
-       Witali Balakow haben den Preis für die Lebensleistung. Edward Hilliard ist erst 43 und kommt
-       1964 dazu.
-   •   Eine Stufe darunter ab 1.000. Dafür gibt es von der Fachzeitung einen Preis für die
-       Lebensleistung, aber keinen Platz in der Hall of Fame. Wer nur normale schwere Touren ohne
-       Rekord macht, kommt auf höchstens rund 650.
+    •   Kandidat ab 2.000. Damit ist jeder Kandidat, der bei der Erstbesteigung eines Achttausenders
+        oben war. Das schwächste Lebenswerk unter ihnen ist 2.828.
+    •   Wann es so weit ist. Geehrt wird, wer genug Lebenswerk hat und gestorben ist, offiziell
+        aufgehört hat oder mindestens 45 ist und noch klettert. Als aufgehört zählt auch die Halbrente
+        (P213). Das gilt genauso für den Preis für die Lebensleistung. Wer erst nur den Preis bekommt,
+        kann später noch in die Hall of Fame kommen, und wer drin ist, bleibt drin.
+    •   Wer 1963 schon drin ist, bleibt drin. 14 der 55 haben 2.000 oder mehr. Die anderen zählten in
+        ihrer Zeit zu den Größten, nach heutigen Regeln waren ihre Routen aber leichter und bringen
+        weniger Punkte.
+    •   Aktive. 32 der 139 vorgefertigten Aktiven und Organisatoren haben Anfang 1963 schon 2.000
+        oder mehr. Acht davon erfüllen auch die zweite Bedingung und sind von Anfang an drin, nämlich
+        Tsering Norbu, Maurice Hertaud, Jean Franquet, Toshiro Imamura, Guido Magnani, Karl
+        Hellerkamm, Renato Caselli und Heinrich Hager. Mit den 55 sind es also 63. Louise Borel und
+        Witali Balakow haben den Preis für die Lebensleistung. Edward Hilliard ist erst 43 und kommt
+        1964 dazu.
+    •   Eine Stufe darunter ab 1.000. Dafür gibt es von der Fachzeitung einen Preis für die
+        Lebensleistung, aber keinen Platz in der Hall of Fame. Wer nur normale schwere Touren ohne
+        Rekord macht, kommt auf höchstens rund 650.
 
 Womit die Leute 1963 anfangen (P212). Für alle 194 bekannten Leute im Spiel, also 139 Vorgefertigte
 und die 55 aus der Hall of Fame, sind Lebenswerk, Ansehen und Ruhm ausgerechnet. Es zählt alles, was
@@ -15775,8 +15845,7 @@ Punkte, das Leiten einer Expedition und die erste Frau.
 
 
 
-
-                                                                                                 281 / 338
+                                                                                                   282 / 338
  Wer                                      Lebenswerk       Ansehen Anfang        Ruhm Anfang 1963
                                                            1963
 
@@ -15831,7 +15900,7 @@ Namen, und was nach einem Menschen heißt, trägt seinen Namen aus dem Spiel.
 Was eine Leistung wert ist
 Jede Leistung bekommt einen Wert (P33).
 
-                                                                                                 282 / 338
+                                                                                                 283 / 338
 Wert = Berg mal Route mal Rekorde mal Rang, dazu große Preise (P127)
 
 Der Aufbau ist entschieden, und nach oben gibt es keine Grenze. Einen Rekord gibt es nur für die Ersten
@@ -15890,7 +15959,7 @@ Wer an fremden Fixseilen hochgeht, bekommt eine Stufe weniger.
  5                  0,5
 
 
-                                                                                                  283 / 338
+                                                                                                  284 / 338
  Stufe der Tour      Mal
 
  6                   1
@@ -15949,7 +16018,7 @@ Sie zählt mal 1,5 obendrauf, zusammen also mal 4,5.
 
 
 
-                                                                                                    284 / 338
+                                                                                                    285 / 338
      •   Was zählt. Die Linie geht vom Wandfuß bis zum Gipfel und weicht nie mehr als ein Zehntel der
          Wandhöhe von der senkrechten Linie unter dem Gipfel ab. An der Eiger-Nordwand sind das
          rund 180 m. Das Spiel rechnet es aus den Feldern der Route aus.
@@ -16005,7 +16074,7 @@ Tabelle oben noch dazu.
  6        Allein ohne Seil   Wie allein, dazu ohne Seil und ganz frei                Mal 1,5    Ja
 
 
-                                                                                                     285 / 338
+                                                                                                     286 / 338
     •     Es zählt, was wirklich passiert ist, nicht der Plan. Tragen die zwei Hochträger einer Alpinstil-Tour
           über das Basislager hinaus, zählt sie als unterstützt.
     •     Ränge kann man überspringen. War schon jemand allein oben, gibt es für den ersten Aufstieg
@@ -16059,7 +16128,7 @@ Frei oder mit Haken sind zwei verschiedene Leistungen (P47). Die Zahlen sind ein
 
 
 
-                                                                                                          286 / 338
+                                                                                                          287 / 338
         weltweit um 0,05, höchstens bis mal 2. Auf dem Berg ist er immer um 0,25 höher als auf der
         Route, und es zählt nur der höhere von beiden. In Sachsen gilt die 2 von Anfang an.
     •   Wer dieselbe Route erst mit Haken und später frei schafft, bekommt den höheren Wert und
@@ -16119,7 +16188,7 @@ Alle Beispiele hier und weiter unten rechnen ohne den Zuschlag für die Art, au�
  die Polish Line 1986                                              mal 1,25
 
 
-                                                                                                      287 / 338
+                                                                                                      288 / 338
  Beispiel                                                 Stufe    Rechnung                        Wert
 
  K2 als letzter Achttausender im Winter, mit              11       100 mal 10 mal 2 mal 1,1        17.200
@@ -16174,7 +16243,7 @@ und das Gipfelteam geführt hat.
          2.400 Ansehen und nach 1970 rund 3.000. Das reicht, damit ihm im eigenen Land jeder zuhört
 
 
-                                                                                                     288 / 338
+                                                                                                     289 / 338
         (P84). An die Weltspitze ab 3.000 kommt er erst nach dem dritten Erfolg. Buhl bekommt allein
         für 1953 schon 8.000, die Hälfte davon aus dem Preis (P212). Mit 50 % wären alle drei
         Expeditionen für Herrligkoffer zusammen 8.300 wert und damit mehr als Buhls Gipfel. Die
@@ -16230,7 +16299,7 @@ bekommt einen Teil von dem, was die Erstbegehung wert wäre, aber nie etwas von 
 
 
 
-                                                                                                289 / 338
+                                                                                                290 / 338
 Auch im Winter und ohne Sauerstoff. An Achttausendern gibt es denselben Rekord noch einmal für den
 Winter und für ohne Sauerstoff, solange es so noch niemand bis oben geschafft hat, auch wenn der Berg
 sonst schon bestiegen ist. Es gilt dieselbe Tabelle, gerechnet vom Wert der ersten Besteigung unter
@@ -16284,7 +16353,7 @@ genauso verteilt wie der Wert. Mehrere Preise auf einer Tour zählen zusammen.
 
 
 
-                                                                                                      290 / 338
+                                                                                                      291 / 338
    •      Weltgrenze heißt, niemand auf der Welt hat in diesem Stil je eine höhere oder gleich hohe Stufe
           geschafft. Die Stile sind allein, allein im Winter und frei. Beim Stil frei zählt der Wert der
           schwersten Stelle. Es geht erst ab 8 los und nur an Bergen unter 7.000 m.
@@ -16340,7 +16409,7 @@ Wer dieselbe Liste später besser schafft, bekommt nur, was über dem alten Wert
  Seven Summits                                            165          823
 
 
-                                                                                                    291 / 338
+                                                                                                    292 / 338
  Sammelziel                                               Danach       Als Erster, mit Preis
 
  Schneeleopard, die fünf Siebentausender der              165          825
@@ -16398,7 +16467,7 @@ Verhältnis zueinander ist so entschieden, spätere Änderungen an den Zahlen m�
  Dani Arnold             3.800                  Alle sechs großen Nordwände allein in Rekordzeit
 
 
-                                                                                                       292 / 338
+                                                                                                       293 / 338
 Ansehen in der Szene und Ruhm
 Das sind zwei getrennte Werte (P34), so stand es auch im alten Plan (Phase 13). Viele der besten
 Kletterer kennt außerhalb der Szene niemand.
@@ -16451,7 +16520,7 @@ Ansehen steigt und sinkt (P86). Nach oben gibt es keine Grenze.
 
 
 
-                                                                                                   293 / 338
+                                                                                                   294 / 338
  Ohne neue Tour           Am Anfang     Nach 1 Jahr     Nach 5 Jahren    Nach 10          Grundlage
                                                                          Jahren
 
@@ -16508,7 +16577,7 @@ Summe der Bergwerte für den Berg.
 
 
 
-                                                                                                  294 / 338
+                                                                                                  295 / 338
         gibt Interviews, hält Vorträge und schreibt ein Buch, das normal läuft, das sind rund 2.380 Ruhm
         und damit weltweite Bekanntheit. Der andere bekommt 40 %, geht nach Hause und hat 108.
     •   Beispiel schwere Wand. Die Eiger-Nordwand ohne Rekord bringt in der Szene 300 und draußen
@@ -16565,7 +16634,7 @@ Großer Ruhm verändert die Welt. Die Stufen sind Startwerte.
               einem benannt
 
 
-                                                                                                  295 / 338
+                                                                                                  296 / 338
 Ruhm sinkt wie Ansehen (P88). Es gelten dieselben Regeln wie in P86, also Lebenswerk, Grundlage bei
 der Hälfte und 10 % Rückgang im Jahr. Gerechnet wird mit dem Ruhm jeder Tour.
 
@@ -16623,7 +16692,7 @@ Was reinkommt (P194). Je weiter weg, desto höher ist die Hürde. Was den eigene
 passiert, die man kennt, kommt immer rein. Eine Wiederholung ohne Rekord ist sonst keine News.
 
 
-                                                                                                   296 / 338
+                                                                                                   297 / 338
  Wo                                     Rekord, neue Route oder          Wer stirbt, aufhört oder
                                         Expedition ab Wert               zurückkommt, ab Ansehen
 
@@ -16681,7 +16750,7 @@ Nachrichten
         von einem alten Bekannten vielleicht erst Monate später über andere oder gar nicht.
 
 
-                                                                                                    297 / 338
+                                                                                                    298 / 338
     •    Kein Pflichtklicken (P52). Sich nach einem Unfall zu melden oder Rat zu geben wäre immer
          richtig und kostet nichts, also ist es keine Entscheidung. Die Ausnahme ist ein Toter auf der
          eigenen Tour. Dann gibt es einmal eine Szene, zum Beispiel Beerdigung oder die nächste
@@ -16734,7 +16803,7 @@ Großes riskiert.
 
 
 
-                                                                                                  298 / 338
+                                                                                                  299 / 338
     •   Wie es dazu kommt. Der Traum ist erfüllt, er glaubt selbst nicht mehr daran, oder er ist ihm das
         Risiko nicht mehr wert. War nur ein anderer schneller, gilt P280. Dann sucht er einen neuen, der
         ihn reizt, den er für möglich hält und der ihm das Risiko wert ist. Findet er einen, macht er
@@ -16786,7 +16855,7 @@ Die Welt seit 1963
         Sperrungen haben ihre echten Jahre (P75).
 
 
-                                                                                                    299 / 338
+                                                                                                    300 / 338
     •   Auch der Glaube ändert sich. 1963 halten die meisten den Everest ohne Sauerstoff für
         unmöglich. An niedrigeren 8.000ern wie dem Nanga Parbat ist es schon gelungen. Wer es
         schafft, verändert, was andere sich trauen (§ 59.1).
@@ -16845,7 +16914,7 @@ Was man schon besitzt, wird dadurch nicht besser.
  in M
 
 
-                                                                                                         300 / 338
+                                                                                                         301 / 338
  In Stufen                        1963        1970     1980      1990      2000       2010      2020
 
  Hubschrauber zum Berg, je        1.000       950      850       750       650        600       550
@@ -16896,7 +16965,7 @@ Achttausender, schätzt jeder selbst nach Können und Risiko ein (P170).
 
 
 
-                                                                                                  301 / 338
+                                                                                                  302 / 338
  Block              Was man 1963         Wie weit man denken kann             1963 heißt das
                     denkt
 
@@ -16949,7 +17018,7 @@ Drei Hürden hintereinander. Wer etwas Geblocktes versucht, muss alle drei nehme
 
 
 
-                                                                                                    302 / 338
+                                                                                                    303 / 338
 Das ist kein Drehbuch. Stirbt einer von ihnen oder macht er etwas anderes, kann ein gewürfelter
 Visionär der Erste sein, der Spieler oder vorerst niemand. Jerzy Kuczera (Vorbild Kukuczka) ist nicht
 visionär, denn er kam erst nach dem Durchbruch. Er mag aber Winter, das fehlte im alten Stand.
@@ -17004,7 +17073,7 @@ Gebremst wird deshalb durch drei Dinge.
                                                                       hirngeschädigt
 
 
-                                                                                                     303 / 338
+                                                                                                     304 / 338
  Bremse                  Wie sie wirkt                             Beispiel 1963
 
  Lohnendere Ziele        Die Besten nehmen zuerst, was mehr        211 unbestiegene Gipfel und fast
@@ -17058,7 +17127,7 @@ immer dieselbe Zeit, es geht also keine verloren und es gibt keine geschenkt (§
 
 
 
-                                                                                                 304 / 338
+                                                                                                 305 / 338
 4. Berge und Routen
 Die Bergdatenbank hat 868 Einträge, davon waren 211 im Jahr 1963 unbestiegen. Die Routendatenbank
 hat 3.401 Einträge, davon gab es 1.691 im Jahr 1963 noch nicht.
@@ -17115,7 +17184,7 @@ freien Gipfel warten in den anderen Regionen. Das passt gut zum Aufstieg einer K
 
 
 
-                                                                                                      305 / 338
+                                                                                                      306 / 338
 Berge aus Feldern
 Gebaut werden nicht einzelne Routen, sondern ganze Massive (P20). Das Gelände besteht aus Feldern,
 und eine Route ist ein Weg durch diese Felder. So gibt es auch Routen, die in echt nie jemand geklettert
@@ -17170,7 +17239,7 @@ Feste Lager gibt es nicht mehr (P23). Das Gelände liefert nur Plätze, an denen
 Lager steht dort erst, wenn es jemand geplant und gebaut hat.
 
 
-                                                                                                      306 / 338
+                                                                                                      307 / 338
  Platz                                                    Was dort geht
 
  Gut, also flach, groß und kaum Gefahr von oben           Lager mit mehreren Zelten
@@ -17225,7 +17294,7 @@ Die Zahlen sind Startwerte.
 
 
 
-                                                                                                    307 / 338
+                                                                                                    308 / 338
       •   Neue Hütten stehen ab ihrem echten Baujahr da, abgerissene verschwinden in ihrem echten
           Jahr.
       •   Umgebaut und abgerissen wird erst, wenn niemand mehr drin ist. Das passiert nach der
@@ -17281,7 +17350,7 @@ wie beim Klettern mit Haken. Sie bleiben stecken und helfen allen danach.
           hinweg, in einer Rinne hängt man mitten im Steinschlag.
 
 
-                                                                                                       308 / 338
+                                                                                                       309 / 338
     •    Bänder sind 1963 die besten Plätze, deshalb plant man von Band zu Band. Mit dem Portaledge
          geht es später fast überall in der Wand.
     •    In der Ansicht zeigt das Umschalten auf Lagerplätze, was mit der eigenen Ausrüstung geht.
@@ -17339,7 +17408,7 @@ null Grad gehen 3 cm ab, bei Regen 6 cm.
 
 
 
-                                                                                                    309 / 338
+                                                                                                    310 / 338
  Schnee auf dem Lager            Finden                                                Freilegen zu zweit
 
  150 cm bis 5 Meter              Nur wer den Platz kennt, kann suchen. Je Stunde       1 Stunde je Meter
@@ -17395,7 +17464,7 @@ Versprechen.
 
 
 
-                                                                                                   310 / 338
+                                                                                                   311 / 338
 Was Teams tun, wenn sie gehen. Kommen sie wieder, legt ein Leiter mit Risikoeinschätzung ab 5 die
 Zelte flach, sobald er länger als eine Woche weg ist oder Sturm angesagt ist. Am Ende der Tour nehmen
 sie von oben nach unten mit, was sie noch tragen können. Der Rest bleibt liegen.
@@ -17449,7 +17518,7 @@ eine Wand geteilt ist, macht sie deshalb weder schwerer noch leichter.
          (P114).
 
 
-                                                                                                     311 / 338
+                                                                                                     312 / 338
    •   Keine Felder in Feldern. Ein Feld, das ganz von einem einzigen anderen umschlossen ist, hat für
        eine Route keinen Sinn und gehört zum Feld drumherum. Erlaubt sind nur zwei Ausnahmen,
        echte Lagerplätze und Bänder in einer Wand und Wasser.
@@ -17503,7 +17572,7 @@ zu welcher Klasse es gehört.
  Wetterzonen                        187
 
 
-                                                                                                  312 / 338
+                                                                                                  313 / 338
  Was                                  Wie viele Klassen (Vorschlag)
 
  Höhenstufen von rund 300 m           Bis zu 15
@@ -17557,7 +17626,7 @@ Spalten und Fels bleiben, wie sie sind.
 Was ein Team vorfindet, zählt bei seinem Ergebnis mit.
 
 
-                                                                                                      313 / 338
+                                                                                                      314 / 338
  Am Berg liegt                  Wirkung
 
  Alte Spur                      Schneller, und weniger Gefahr durch Spalten und
@@ -17614,7 +17683,7 @@ sind daraus abgeleitet.
 
 
 
-                                                                                                    314 / 338
+                                                                                                    315 / 338
  Was passiert           Folge                                      Wie lange es bleibt
 
  Regen auf Fels         Nass, die Stelle wird bis zu 1,4 Punkte    Nach einem Schauer bei klarem Wetter
@@ -17670,7 +17739,7 @@ Boden.
 
 
 
-                                                                                                        315 / 338
+                                                                                                        316 / 338
  Baustein            Vor allem gefragt          Typische Gefahr              Was einen Sturz hält
 
  Firnhang            Ausdauer, Eis              Lawine, Abrutschen           Pickel, im harten Firn fast
@@ -17727,7 +17796,7 @@ ausbricht (Vorschlag).
  Yosemite, Montblanc,       Reibung             Risse, sehr gut                             sehr glatt
 
 
-                                                                                                        316 / 338
+                                                                                                        317 / 338
  Gestein                 Griffe                Sichern             Festigkeit          Bei Nässe
 
  Fitz Roy
@@ -17784,7 +17853,7 @@ Umrechnung (Vorschlag).
  XII                    10        Auf keiner Route, nur in unkletterbaren Bereichen
 
 
-                                                                                                   317 / 338
+                                                                                                   318 / 338
     •    Vereister oder nasser Fels, schlechte Haken und Müdigkeit kommen im Spiel dazu und stecken
          nicht im Wert.
     •    Wo es keine Route gibt, rechnet das Spiel. Bis 45 Grad ist Fels 1 bis 2, bis 60 Grad 3, bis 75 Grad
@@ -17841,7 +17910,7 @@ der Eiger-Nordwand, der Rest ist geschätzt.
 
 
 
-                                                                                                     318 / 338
+                                                                                                     319 / 338
  Mixed-Grad       Fels     Eis
 
  Bis M3           3        4
@@ -17898,7 +17967,7 @@ ohne jede Grenze für Versuche.
 
 
 
-                                                                                                     319 / 338
+                                                                                                     320 / 338
  Können und Wert          Chance je         Oben an           Oben mit zehn           Tot in zehn Tagen
                           Versuch           einem Tag         Tagen in der Wand
 
@@ -17955,7 +18024,7 @@ an sicheren Plätzen.
  Wert 9 in der Schusslinie, Können 9              16                16 %                           40 %
 
 
-                                                                                                    320 / 338
+                                                                                                    321 / 338
     •   Die Tageszeit verschiebt die Stufe. Dieselbe Rinne kann um 4 Uhr ruhig und um 14 Uhr eine
         Schusslinie sein.
     •   Andere Kletterer meiden solche Bereiche, wenn sie die Gefahr erkennen. Wer schlecht
@@ -18010,7 +18079,7 @@ sieht eine schwere Wand ohne Steine anders aus als eine leichte mit Steinen.
 
 
 
-                                                                                                  321 / 338
+                                                                                                  322 / 338
  Was                     Darstellung
 
  Wie gefährlich          Je dichter das Muster, desto gefährlicher, in drei
@@ -18065,7 +18134,7 @@ sieht aber nur, was sein Kletterer weiß oder glaubt. Je kräftiger die Farbe, d
 
 
 
-                                                                                                     322 / 338
+                                                                                                     323 / 338
    •      Gefahr zählt getrennt. Man kann ein Feld genau kennen und den Serac darüber trotzdem nicht
           bemerkt haben (P104). Woher das Wissen kommt und wie daraus eine Route wird, steht in
           P168.
@@ -18120,7 +18189,7 @@ ganze Everest-Gegend als Region.
 
 
 
-                                                                                                    323 / 338
+                                                                                                    324 / 338
  Frage                                              Ergebnis
 
  Findet die Suche den Weg auf den Everest?          Ja, ohne Vorgabe. Der leichteste Weg führt durch
@@ -18172,7 +18241,7 @@ Berggruppe darf fehlen.
 
 
 
-                                                                                                  324 / 338
+                                                                                                  325 / 338
 So entstehen die Routen
 Eine Route wird so gebaut, wie sie in echt ist (P3). Ob sie 1963 schon jemand kannte, entscheidet nur,
 was die Kletterer darüber wissen.
@@ -18228,7 +18297,7 @@ Fertig ist eine Route, wenn diese Fragen mit Ja beantwortet sind.
     •   Wurde sie einmal im Spiel gegangen, hoch und wieder runter?
 
 
-                                                                                                       325 / 338
+                                                                                                       326 / 338
 Eine niedrige Erfolgsquote in der Geschichte ist nur ein Grund, noch einmal hinzuschauen. Sie macht die
 Route nicht automatisch schwerer.
 
@@ -18283,7 +18352,7 @@ recherchiert. An den übrigen 17 Bergen sucht das Spiel selbst Linien. Erst dana
 Routen dort recherchiert, verglichen und eingebaut. Bis dahin sind diese Berge nur ein vorläufiger Stand,
 denn ohne die echten Routen ist ein Berg nicht realistisch genug.
 
-                                                                                                   326 / 338
+                                                                                                   327 / 338
       •   Gefunden gilt eine echte Route, wenn weniger als 30 % der Felder anders sind, also nach
           derselben Regel wie im Spiel.
       •   Den Normalweg muss die Suche an fast jedem Berg finden, dazu logische Grate, Rinnen und
@@ -18340,7 +18409,7 @@ Stand der Übernahme
 
 
 
-                                                                                                    327 / 338
+                                                                                                    328 / 338
  Teil                 Thema                                                   Stand
 
  19                   Recherche und Quellen                                   Fertig
@@ -18395,7 +18464,7 @@ Mit Vorschlag
 
 
 
-                                                                                                    328 / 338
+                                                                                                    329 / 338
 Nr.   Was fehlt                                 Vorschlag
 
 L2    Prestige. Von 868 Bergen gelten 443       Entschieden, Berg mal Route mal Rekorde (P33),
@@ -18452,7 +18521,7 @@ L17   Warum jemand mitkommt                     Entschieden, gehört zur Entsche
                                                 Welt (P30)
 
 
-                                                                                                329 / 338
+                                                                                                330 / 338
  Nr.     Was fehlt                                 Vorschlag
 
  L18     Wie viel Geldgeber zahlen. Im alten       Entschieden (P142 bis P149, P153 bis P157)
@@ -18507,48 +18576,38 @@ Ganz offen
 
 
 
-                                                                                                   330 / 338
- Nr.     Thema                  Was zu tun ist                                         Gehört dazu
+                                                                                                   331 / 338
+ Nr.     Thema                Was zu tun ist                                         Gehört dazu
 
- 9.5     Entscheidungen fürs    Nachtrag zum Zusammenschließen am Berg, sobald         P170
-         Leben                  Ziele und Persönlichkeit stehen. Ob man sich mit
-                                einem Konkurrenten zusammentut, hängt stark an
-                                der Person, an seinem Ziel und am Verhältnis
-                                zueinander. Bis dahin heißt es bei derselben
-                                Erstbesteigung immer Nein. Dazu, was jemand
-                                macht, wenn sein Ziel nicht mehr geht, also Route
-                                oder Berg wechseln oder heimfahren (P183). Das
-                                hängt an seinen eigenen Zielen
+ 9.6     Entscheidungen       Decision Engine im World Mode, Teil Planerstellung.    P170, P182, P195
+         fürs Leben           Zwei Vorgaben stehen fest. Erstens kann man Teil
+                              einer Expedition sein und trotzdem unabhängig mit
+                              eigenem Ziel, wie Messner und Habeler 1978 bei
+                              Nairz. Zweitens hat am Berg jeder eine Stimme,
+                              wenn sich Freunde selbst zusammengetan haben.
+                              Im Auftrag von Verein, Staat oder Geldgeber oder
+                              mit einem großen Leiter wie Hellerkamm hat der
+                              Leiter das letzte Wort
 
- 9.6     Entscheidungen fürs    Decision Engine im World Mode, Teil Planerstellung.    P170, P182,
-         Leben                  Zwei Vorgaben stehen fest. Erstens kann man Teil       P195
-                                einer Expedition sein und trotzdem unabhängig mit
-                                eigenem Ziel, wie Messner und Habeler 1978 bei
-                                Nairz. Zweitens hat am Berg jeder eine Stimme,
-                                wenn sich Freunde selbst zusammengetan haben.
-                                Im Auftrag von Verein, Staat oder Geldgeber oder
-                                mit einem großen Leiter wie Hellerkamm hat der
-                                Leiter das letzte Wort
+ 9.7     Entscheidungen       Karrierephasen. Was aufgehört und Halbrente heißt,     P147, P152,
+         fürs Leben           steht (P213). Offen ist die Rechnung, also wie stark   P196, P211, L24
+                              Alter, Verletzungen, das erste Kind und schlimme
+                              Erlebnisse daran drehen, was sich jemand noch
+                              zutraut und was ihm das Risiko wert ist. Sie kommt
+                              mit dem Lebenstraum (9.2). Dazu, was die Hall of
+                              Fame und der Preis für die Lebensleistung bringen
+                              (P212). Die 22 Lebenden, die 1963 schon drin sind,
+                              brauchen noch Charakter und Werte, damit sie
+                              Mentor sein können (P211)
 
- 9.7     Entscheidungen fürs    Karrierephasen. Was aufgehört und Halbrente heißt,     P147, P152,
-         Leben                  steht (P213). Offen ist die Rechnung, also wie stark   P196, P211,
-                                Alter, Verletzungen, das erste Kind und schlimme       L24
-                                Erlebnisse daran drehen, was sich jemand noch
-                                zutraut und was ihm das Risiko wert ist. Sie kommt
-                                mit dem Lebenstraum (9.2). Dazu, was die Hall of
-                                Fame und der Preis für die Lebensleistung bringen
-                                (P212). Die 22 Lebenden, die 1963 schon drin sind,
-                                brauchen noch Charakter und Werte, damit sie
-                                Mentor sein können (P211)
+ 9.8     Entscheidungen       Eigenschaften anbinden. Großer Punkt, kommt nach       P15, P145, P170,
+         fürs Leben           9.2 bis 9.7. Für alle 50 Eigenschaften vom Charakter   P213
+                              festlegen, welche Entscheidungen sie wie stark
+                              verschieben, auch beim Lebenstraum, beim
+                              Aufhören und in der Halbrente (P213). Am Berg
+                              steht das schon (P170)
 
- 9.8     Entscheidungen fürs    Eigenschaften anbinden. Großer Punkt, kommt nach       P15, P145,
-         Leben                  9.2 bis 9.7. Für alle 50 Eigenschaften vom Charakter   P170, P213
-                                festlegen, welche Entscheidungen sie wie stark
-                                verschieben, auch beim Lebenstraum, beim
-                                Aufhören und in der Halbrente (P213). Am Berg
-                                steht das schon (P170)
-
- 10      Technik                Programmiersprache und Oberfläche wählen               A12
+ 10      Technik              Programmiersprache und Oberfläche wählen               A12
 
 Bei den Entscheidungen fürs Leben stehen die Fragen und Anlässe schon, nur die Rechnung fehlt. Sie
 kommen trotzdem erst nach dem Privatleben, weil Partner und Kinder dort mitzählen.
@@ -18557,89 +18616,92 @@ Danach, wenn das Konzept fertig ist, kommen der Prototyp (P135), die Datenarbeit
 Liste dafür steht weiter unten (A1 bis A51). Der Bau der Berge in 3D läuft nebenher in einem eigenen
 Chat.
 
+Fertige Themen
+
+ Nr.     Thema                                   Stand
+
+ 1       Beziehungen                             Fertig besprochen (P48 bis P53, P130), die Zahlen
+                                                 sind Startwerte. Codierbar
+
+ 2       Verfassung                              Fertig besprochen (P54, P129), die Zahlen sind
+                                                 Startwerte. Codierbar
+
+ 3       Lernen                                  Besprochen (P55 bis P57), die Zahlen sind
+                                                 Startwerte. Codierbar
+
+
+                                                                                                  332 / 338
+Nr.    Thema                                   Stand
+
+4      Große Expedition, Lager und Lasten      Fertig besprochen (P66 bis P69, P98 bis P100), die
+                                               Zahlen sind Startwerte
+
+5      Körper, also Höhe, Kälte, Medizin und   Besprochen (P60 bis P65, P120 und P121), die
+       Form                                    Zahlen sind Startwerte
+
+6      Klettern mit Haken                      Besprochen (P47, P70, P71, P123 bis P126), auch
+                                               Klettern ohne Seil. Die Zeiten stehen (P96). Die
+                                               Zahlen sind Startwerte
+
+7      Lawinen, Spalten und Bergung            Besprochen (P72, P101 bis P104, P111 bis P114), die
+                                               Zahlen sind Startwerte
+
+8      Welt und Reisen                         Fertig besprochen (P73 bis P76, P131, P132), die
+                                               Zahlen sind Startwerte. Codierbar
+
+9      Expeditionsmodus                        Besprochen (P78, P119, P120), dazu der Kalender in
+                                               Tagen (P77). Die Zahlen sind Startwerte
+
+10     Weltmodus                               Fertig besprochen, die Zahlen sind Startwerte.
+                                               Codierbar. Wochenplan (P77), Urlaub (P79),
+                                               Einladungen (P84), Wochenendtouren (P85),
+                                               Kennenlernen (P87), Arbeit (P79, P89, P90) und
+                                               Touren vorbereiten (P92). Training stand schon
+                                               (P56, P62). Wer Touren organisiert, steht in P133,
+                                               die Erholung zuhause in P134
+
+11     Fremde Touren im Hintergrund            Besprochen (P91, P93, P115 bis P117, P122). In der
+                                               Nähe genau, weit weg nur das Ergebnis je Etappe,
+                                               mit gemeinsamer Uhr je Berg. Verlassene Lager
+                                               stehen in P118. Was eine Etappe ist, steht in P167.
+                                               Codierbar
+
+9.2a   Saisonplanung                           Fertig besprochen (P216 bis P231), die Zahlen sind
+                                               Startwerte. Codierbar. Ziele und Lebenstraum
+                                               (P216, P229), Planung über Jahre (P217), Job und
+                                               Beruf (P218, P228), Route aussuchen (P219), Kredit
+                                               (P220), Wissen über den Berg (P221 bis P224),
+                                               mehrere Versuche (P225), Erkunden (P231),
+                                               Weiterziehen (P226), besseres Angebot (P227) und
+                                               Expeditionen, die beim Start schon geplant sind
+                                               (P230)
+
+9.2b   Touren und Expeditionen organisieren    Fertig besprochen (P149, P232 bis P248), die Zahlen
+                                               sind Startwerte
+
+9.2c   Geld auftreiben                         Fertig besprochen (P218, P220, P228, P249 bis
+                                               P254), die Zahlen sind Startwerte
 
 
 
-                                                                                                331 / 338
-Fertige Themen
 
- Nr.    Thema                                   Stand
+                                                                                               333 / 338
+ Nr.       Thema                                     Stand
 
- 1      Beziehungen                             Fertig besprochen (P48 bis P53, P130), die Zahlen
-                                                sind Startwerte. Codierbar
+ 9.2d      Privatleben                               Fertig besprochen (P255 bis P272), die Zahlen sind
+                                                     Startwerte
 
- 2      Verfassung                              Fertig besprochen (P54, P129), die Zahlen sind
-                                                Startwerte. Codierbar
+ 9.2e      Mentor                                    Fertig besprochen (P273), die Zahlen sind Startwerte
 
- 3      Lernen                                  Besprochen (P55 bis P57), die Zahlen sind
-                                                Startwerte. Codierbar
+ 9.3       Vereine, Staaten und große Leiter         Fertig besprochen (P275 bis P279), die Zahlen sind
+                                                     Startwerte. Offen ist nur, ob der Spieler in Halbrente
+                                                     selbst Organisator werden kann
 
- 4      Große Expedition, Lager und Lasten      Fertig besprochen (P66 bis P69, P98 bis P100), die
-                                                Zahlen sind Startwerte
+ 9.4       Klettern ohne Genehmigung                 Fertig besprochen (P281 bis P284), die Zahlen sind
+                                                     Startwerte
 
- 5      Körper, also Höhe, Kälte, Medizin und   Besprochen (P60 bis P65, P120 und P121), die
-        Form                                    Zahlen sind Startwerte
-
- 6      Klettern mit Haken                      Besprochen (P47, P70, P71, P123 bis P126), auch
-                                                Klettern ohne Seil. Die Zeiten stehen (P96). Die
-                                                Zahlen sind Startwerte
-
- 7      Lawinen, Spalten und Bergung            Besprochen (P72, P101 bis P104, P111 bis P114), die
-                                                Zahlen sind Startwerte
-
- 8      Welt und Reisen                         Fertig besprochen (P73 bis P76, P131, P132), die
-                                                Zahlen sind Startwerte. Codierbar
-
- 9      Expeditionsmodus                        Besprochen (P78, P119, P120), dazu der Kalender in
-                                                Tagen (P77). Die Zahlen sind Startwerte
-
- 10     Weltmodus                               Fertig besprochen, die Zahlen sind Startwerte.
-                                                Codierbar. Wochenplan (P77), Urlaub (P79),
-                                                Einladungen (P84), Wochenendtouren (P85),
-                                                Kennenlernen (P87), Arbeit (P79, P89, P90) und
-                                                Touren vorbereiten (P92). Training stand schon
-                                                (P56, P62). Wer Touren organisiert, steht in P133,
-                                                die Erholung zuhause in P134
-
- 11     Fremde Touren im Hintergrund            Besprochen (P91, P93, P115 bis P117, P122). In der
-                                                Nähe genau, weit weg nur das Ergebnis je Etappe,
-                                                mit gemeinsamer Uhr je Berg. Verlassene Lager
-                                                stehen in P118. Was eine Etappe ist, steht in P167.
-                                                Codierbar
-
-
-
-
-                                                                                                 332 / 338
- Nr.       Thema                                    Stand
-
- 9.2a      Saisonplanung                            Fertig besprochen (P216 bis P231), die Zahlen sind
-                                                    Startwerte. Codierbar. Ziele und Lebenstraum
-                                                    (P216, P229), Planung über Jahre (P217), Job und
-                                                    Beruf (P218, P228), Route aussuchen (P219), Kredit
-                                                    (P220), Wissen über den Berg (P221 bis P224),
-                                                    mehrere Versuche (P225), Erkunden (P231),
-                                                    Weiterziehen (P226), besseres Angebot (P227) und
-                                                    Expeditionen, die beim Start schon geplant sind
-                                                    (P230)
-
- 9.2b      Touren und Expeditionen organisieren     Fertig besprochen (P149, P232 bis P248), die Zahlen
-                                                    sind Startwerte
-
- 9.2c      Geld auftreiben                          Fertig besprochen (P218, P220, P228, P249 bis
-                                                    P254), die Zahlen sind Startwerte
-
- 9.2d      Privatleben                              Fertig besprochen (P255 bis P272), die Zahlen sind
-                                                    Startwerte
-
- 9.2e      Mentor                                   Fertig besprochen (P273), die Zahlen sind Startwerte
-
- 9.3       Vereine, Staaten und große Leiter        Fertig besprochen (P275 bis P279), die Zahlen sind
-                                                    Startwerte. Offen ist nur, ob der Spieler in Halbrente
-                                                    selbst Organisator werden kann
-
- 9.4       Klettern ohne Genehmigung                Fertig besprochen (P281 bis P284), die Zahlen sind
-                                                    Startwerte
+ 9.5       Zusammenschließen am Berg, und            Fertig besprochen (P285 und P286), die Zahlen sind
+           wenn das Ziel nicht mehr geht             Startwerte
 
 Die Liste darunter ist Datenarbeit beim Bauen oder Eichen nach dem Bauen. Zum Eichen gehören A1,
 A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
@@ -18662,24 +18724,24 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
          nach 1980 noch etwas übrig ist. Dabei auch zählen, in wie vielen Welten der Everest ohne
          Sauerstoff oder Grad VIII im Gebirge schon vor 1970 fällt. Das darf vorkommen, muss aber
          selten sein
+       ☐ A6 Geld. Auf dem Papier geprüft (P162). Im fertigen Spiel nachsehen, ob die anderen Kletterer
+         wirklich so oft fahren
+       ☐ A7 Geldgeber. Budgets und Bedingungen eichen. Die Startwerte stehen in P142 bis P149 und
+         P153 bis P157
+       ☐ A8 Kletterer ergänzen. Die 59 wichtigsten sind dazugekommen (P209). Unter den 149 sind aber
+         immer noch 41 Amerikaner, nur ein Nepalese und kein Pakistaner
+       ☐ A9 Namen prüfen. Vor einer Veröffentlichung klären, ob die erfundenen Namen zu nah an
+         echten Personen sind und ob der Schalter für echte Routennamen bleiben kann (P211)
+       ☐ A10 Ereignisse. Erst auszählen, welche Lagen wie oft vorkommen, und danach die Anzahl Sätze
+         je Lage festlegen. Die 731 alten Ereignisse sind geprüft, die fehlenden Regeln stehen in Kapitel 3
+
+       ☑
+         unter „Regeln hinter den Ereignissen“
+          A11 Sprache. Entschieden, das Spiel ist auf Englisch wie bisher (P40)
 
 
-                                                                                                    333 / 338
-☐ A6 Geld. Auf dem Papier geprüft (P162). Im fertigen Spiel nachsehen, ob die anderen Kletterer
-  wirklich so oft fahren
-☐ A7 Geldgeber. Budgets und Bedingungen eichen. Die Startwerte stehen in P142 bis P149 und
-  P153 bis P157
-☐ A8 Kletterer ergänzen. Die 59 wichtigsten sind dazugekommen (P209). Unter den 149 sind aber
-  immer noch 41 Amerikaner, nur ein Nepalese und kein Pakistaner
-☐ A9 Namen prüfen. Vor einer Veröffentlichung klären, ob die erfundenen Namen zu nah an
-  echten Personen sind und ob der Schalter für echte Routennamen bleiben kann (P211)
-☐ A10 Ereignisse. Erst auszählen, welche Lagen wie oft vorkommen, und danach die Anzahl Sätze
-  je Lage festlegen. Die 731 alten Ereignisse sind geprüft, die fehlenden Regeln stehen in Kapitel 3
-
-☑
-  unter „Regeln hinter den Ereignissen“
-   A11 Sprache. Entschieden, das Spiel ist auf Englisch wie bisher (P40)
-☐ A12 Technik. Programmiersprache und Oberfläche wählen. Sie muss das Zeitbudget aus P117
+                                                                                                     334 / 338
+☐ A12 Technik. Programmiersprache und Oberfläche wählen. Sie muss das Zeitbudget aus P117
   schaffen. Geplant ist der Verkauf als Download über itch.io
 ☐ A13 Bausteine. Die 20 Bausteine stehen in Kapitel 4. Noch testen, ob sich damit alle alten
   Abschnitte abbilden lassen
@@ -18712,12 +18774,7 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   die Jahre belegen und jedes Gebirge einer Zeile zuordnen
 ☐ A26 Traglast der Träger, erledigt. Am Everest 1963 waren es im Schnitt 28 kg, im Spiel sind es 30
   kg (P66)
-
-
-
-
-                                                                                             334 / 338
-☐ A27 Absicherung eichen. Zählen, wie oft jemand gerettet wird, und prüfen, ob Preise und Grenze
+☐ A27 Absicherung eichen. Zählen, wie oft jemand gerettet wird, und prüfen, ob Preise und Grenze
   der Versicherung dazu passen (P151). Ab welchem Jahr es so einen Schutz wirklich gab, ist noch
   nicht belegt
 ☐ A28 Bergwerte. Alle 999 Ziele aus der Massivliste neu in die fünf Stufen einordnen und jedem
@@ -18731,7 +18788,10 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   stand der Große Turm auf 6, also wie ohne Seile
 ☐ A32 Zeiten eichen. Die Formel (P96) passt auf Papier bei neun Routen und sieben echten Zeiten.
   Im Spiel noch einmal prüfen, vor allem die Ausrüstung von 1963
-☐ A33 Tod im Team beobachten. Stirbt ein enger Freund direkt daneben, kostet das in der Probe
+
+
+                                                                                             335 / 338
+☐ A33 Tod im Team beobachten. Stirbt ein enger Freund direkt daneben, kostet das in der Probe
   38 Verfassung (P54), und das wirkt eher wenig. Beim Thema Entscheidungen am Berg prüfen, ob
   danach noch jemand zum Gipfel weitergeht. Die Gründe zum Umkehren können sich addieren
 ☐ A34 Lerntempo eichen. Viele Karrieren durchlaufen lassen und mit den 149 vorgefertigten
@@ -18765,28 +18825,28 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
   Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
 ☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
   Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
+☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
+  rechnen, Reihenfolge und Abstände müssen bleiben (P127). Die Berge für alle Sammelziele sind
+  seit P214 in der Massivliste.
+☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
+  Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
+  2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
+  2000 von selbst 930 bis 1.060 (P153)
+☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
+  Dorf sind. Bis dahin gelten die Schätzungen aus P192.
+☐ A48 Startwerte. Was im Konzept noch Vorschlag oder Testwert heißt, gilt ab jetzt als Startwert.
+  Es wird so gebaut und beim Testen eingestellt, zum Beispiel wie schnell eine Spur im Schnee
+  verweht.
+☐ A49 Ereignisliste. Die Regeln P1 bis P229 durchgehen und alle Ereignisse in
+  daten/ereignisliste.json eintragen, so wie es ab P230 schon gemacht ist (P258). Vor A10.
 
-                                                                                         335 / 338
-    ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
-      rechnen, Reihenfolge und Abstände müssen bleiben (P127). Die Berge für alle Sammelziele sind
-      seit P214 in der Massivliste.
-    ☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
-      Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
-      2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
-      2000 von selbst 930 bis 1.060 (P153)
-    ☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
-      Dorf sind. Bis dahin gelten die Schätzungen aus P192.
-    ☐ A48 Startwerte. Was im Konzept noch Vorschlag oder Testwert heißt, gilt ab jetzt als Startwert.
-      Es wird so gebaut und beim Testen eingestellt, zum Beispiel wie schnell eine Spur im Schnee
-      verweht.
-    ☐ A49 Ereignisliste. Die Regeln P1 bis P229 durchgehen und alle Ereignisse in
-      daten/ereignisliste.json eintragen, so wie es ab P230 schon gemacht ist (P258). Vor A10.
-    ☐ A50 Tote bis 1962. Für die bekannten Berge und Wände eintragen, wie viele Leute dort bis Ende
-      1962 gestorben sind, zum Beispiel Eiger-Nordwand und Nanga Parbat. Davon hängt ab, wie
-      gefährlich ein Berg für den Partner klingt (P257).
-    ☐ A51 Mentoren und Frauenexpeditionen zählen. Wenn die Welt 20 Jahre läuft, nachzählen, wie
-      viele Mentorenpaare (P273) und Expeditionen nur mit Frauen (P274) wirklich entstehen. Die
-      Proben rechnen mit geschätzten Bekanntschaften.
+                                                                                          336 / 338
+     ☐ A50 Tote bis 1962. Für die bekannten Berge und Wände eintragen, wie viele Leute dort bis Ende
+       1962 gestorben sind, zum Beispiel Eiger-Nordwand und Nanga Parbat. Davon hängt ab, wie
+       gefährlich ein Berg für den Partner klingt (P257).
+     ☐ A51 Mentoren und Frauenexpeditionen zählen. Wenn die Welt 20 Jahre läuft, nachzählen, wie
+       viele Mentorenpaare (P273) und Expeditionen nur mit Frauen (P274) wirklich entstehen. Die
+       Proben rechnen mit geschätzten Bekanntschaften.
 
 
 7. Oberfläche und Arbeitsregeln
@@ -18794,46 +18854,46 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 Oberfläche
 Das Spiel hat fünf Hauptseiten, dazu kommt die Ansicht am Berg.
 
- Seite         Was dort steht
+ Seite          Was dort steht
 
- Zuhause       Datum, Geld, Gesundheit, Arbeit und Training,
-               Termine, Einladungen und persönliche Nachrichten
+ Zuhause        Datum, Geld, Gesundheit, Arbeit und Training,
+                Termine, Einladungen und persönliche Nachrichten
 
- Welt          Regionen, Berge und Routen, Jahreszeit,
-               Genehmigungen, News, wer wo unterwegs ist
+ Welt           Regionen, Berge und Routen, Jahreszeit,
+                Genehmigungen, News, wer wo unterwegs ist
 
- Kletterer     Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
-               Beziehungen
+ Kletterer      Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
+                Beziehungen
 
- Planung       Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten,
-               Packliste
+ Planung        Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten,
+                Packliste
 
- Archiv        Rekorde, Chronik, Routen und vergangene Touren
+ Archiv         Rekorde, Chronik, Routen und vergangene Touren
 
- Am Berg       Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
-               Teams, die aktuelle Szene
+ Am Berg        Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
+                Teams, die aktuelle Szene
 
-   •      Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-   •      Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-   •      Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-
-
-
-                                                                                                336 / 338
-    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
-         erfährt man nicht einfach so.
-    •    Man sieht, wo Geld und Zeit geblieben sind.
-    •    Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
+    •     Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+    •     Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+    •     Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+    •     Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+          erfährt man nicht einfach so.
+    •     Man sieht, wo Geld und Zeit geblieben sind.
+    •     Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
 Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
-    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
-         zur Elite. Danach kann man alles noch ändern.
-    •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
-    •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
+    •     Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+          zur Elite. Danach kann man alles noch ändern.
+    •     Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
+    •     Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
 
-Recherche und Quellen
+
+
+
+                                                                                                   337 / 338
+Recherche und Quellen
     •    Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
          steht als Schätzung in den Daten.
     •    Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
@@ -18870,11 +18930,7 @@ Regeln fürs Programmieren
  Lange heißt nicht kaputt (§ 75.1)                  Eine harte Tour darf dauern, solange sich etwas
                                                     bewegt
 
-
-
-
-                                                                                                      337 / 338
-Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
+Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
 Teile des Spiels müssen sich auf dieselbe beziehen.
 
 Eine Lehre kommt dazu. Das alte Regelwerk war am Ende über 450.000 Zeichen lang, und das Spiel war
@@ -18884,5 +18940,5 @@ jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
 
 
 
-                                                                                                   338 / 338
+                                                                                                      338 / 338
 
