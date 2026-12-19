@@ -1,7 +1,7 @@
 {
  "stand": "v381, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P274",
+ "fertig_fuer": "P230 bis P279",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1280,6 +1280,57 @@
     "aufgeben"
    ],
    "beispiel": "Die eine heiratet, die andere hat kein Geld. Dann eben nächstes Jahr"
+  },
+  {
+   "nr": 100,
+   "regel": [
+    "P276"
+   ],
+   "wo": "News",
+   "wann": "Ein Verein trennt sich von seinem Organisator",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Drei Expeditionen, null Gipfel. Der Verein dankt für die schönen Dias"
+  },
+  {
+   "nr": 101,
+   "regel": [
+    "P277"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Freund in Halbrente soll Organisator werden und erzählt davon",
+   "auswahl": [
+    "Zuraten",
+    "abraten",
+    "raushalten"
+   ],
+   "beispiel": "Die wollen mich. Mit Schreibtisch! Ich hab denen gesagt, ich denk drüber nach"
+  },
+  {
+   "nr": 102,
+   "regel": [
+    "P276",
+    "P277"
+   ],
+   "wo": "News",
+   "wann": "Ein Verein hat einen neuen Organisator",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Früher hat er jedes Formular gehasst. Jetzt schreibt er sie selbst"
+  },
+  {
+   "nr": 103,
+   "regel": [
+    "P278"
+   ],
+   "wo": "News",
+   "wann": "Ein großer Leiter versucht denselben Berg schon wieder",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Das vierte Mal. Der Berg grüßt ihn inzwischen mit Namen"
   }
  ]
 }

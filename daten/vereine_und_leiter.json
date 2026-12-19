@@ -1,0 +1,109 @@
+{
+ "quelle": "P275 bis P279",
+ "bilanz": {
+  "quelle": "P275",
+  "letzte_touren": 3,
+  "punkte": {
+   "vorgabe_geschafft": 3,
+   "anderer_gipfel_oder_nur_ein_teil": 1,
+   "ohne_gipfel": -1,
+   "toter_ohne_schuld": -1,
+   "toter_schlecht_gefuehrt": -4,
+   "ohne_guten_grund_abgesagt": -2
+  }
+ },
+ "verein_tauscht_aus": {
+  "quelle": "P276",
+  "geprueft": "im Januar nach jeder Tour",
+  "bleibt_ab": -1,
+  "nur_wenn_es_einen_besseren_gibt_ab": -4,
+  "sonst": "muss gehen",
+  "besserer": "passt zum Schwerpunkt, Führung mindestens gleich, bessere Bilanz, sagt zu",
+  "danach": "frei wie die anderen freien Organisatoren, ab 60 hört er auf",
+  "ausnahme": "keine"
+ },
+ "kletterer_wird_organisator": {
+  "quelle": "P277",
+  "gefragt_wird": {
+   "stand": [
+    "Halbrente",
+    "ganz aufgehört"
+   ],
+   "fuehrung_ab": 5,
+   "alter_hoechstens": 65,
+   "eigenes_land": true
+  },
+  "plus_2": [
+   "geborener anführer"
+  ],
+  "plus": [
+   "diszipliniert",
+   "verantwortungsbewusst",
+   "entschlossen",
+   "kontrollierend",
+   "teamspieler",
+   "visionär",
+   "ehrgeizig"
+  ],
+  "minus": [
+   "undiszipliniert",
+   "verantwortungslos",
+   "unentschlossen",
+   "verschlossen",
+   "unabhängig",
+   "konfliktscheu",
+   "unsicher",
+   "ohne ehrgeiz"
+  ],
+  "nie": [
+   "neigt zu panik"
+  ],
+  "lebensinhalt": 1,
+  "braucht": 1,
+  "partner": "P255, ist er dadurch zu lange weg, sagt er ab",
+  "hoechstens_gefragt": 3
+ },
+ "grosse_leiter": {
+  "quelle": "P278",
+  "wird_man": "Kletterer in Halbrente auf Traumsuche (P213) und Organisatoren ohne Verein, wenn sie nach P277 der Typ dafür sind und eines der sechs Organisatoren-Ziele finden (P216)",
+  "ziele": [
+   160,
+   161,
+   162,
+   163,
+   164,
+   165
+  ],
+  "braucht": [
+   "Führung ab 7 für Belagerungen, ab 4 für kleine Expeditionen (P241)",
+   "genug Punkte wie bei P277"
+  ],
+  "januar": [
+   "läuft gerade etwas?",
+   "passt ein Ziel zum Traum, ist es erlaubt und in 3 Jahren bezahlbar (P250, P251)?",
+   "glaubt er noch daran (P195)?"
+  ],
+  "nach_fehlschlag": {
+   "stur": "immer wieder",
+   "ungeduldig": 2,
+   "sonst": 3
+  },
+  "bilanz_bei_geldgebern": {
+   "ab -1": "wie immer",
+   "-2 bis -4": "Förderer, Firma und Verlag halbieren",
+   "ab -5 und schlechter": "nur noch Stiftung und eigenes Geld"
+  }
+ },
+ "staat": {
+  "quelle": "P279",
+  "es_leitet": "der mit der besseren Bilanz, bei gleich viel der mit mehr Führung",
+  "muss_gehen_ab": -5,
+  "ersatz": "sofort, Führung 8 bis 9",
+  "ziel_sowjetunion_ab_1982": "wie beim Verein mit Schwerpunkt Höhe und Neues (P250)",
+  "ziel_china": "höchster unbestiegener Berg in China, danach der Everest von Norden"
+ },
+ "verein_nach_fehlschlag": {
+  "noch_einmal": "solange das Ziel noch zu haben ist, der Organisator daran glaubt und das Geld in 3 Jahren reicht, höchstens 3 Mal hintereinander",
+  "danach": "nächstes Ziel nach P250"
+ }
+}
