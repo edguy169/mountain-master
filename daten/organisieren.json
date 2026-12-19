@@ -1,5 +1,5 @@
 {
- "stand": "v336, P241 und P242, Startwerte",
+ "stand": "v337, P241 bis P243, Startwerte",
  "grenze_jahre": 3,
  "fuehrung_noetig": {
   "tour ohne Expedition": 0,
@@ -35,5 +35,63 @@
    "hoehe": 7410,
    "jahr": 1957
   }
+ },
+ "team": {
+  "_": "P243. So viele, wie man braucht: kleinstes Team im gewählten Stil, dessen Plan höchstens ein Zehntel länger dauert als mit der besten Größe",
+  "laenger_hoechstens": 1.1,
+  "grenzen": {
+   "allein": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "alpinstil": [
+    2,
+    4,
+    0,
+    2
+   ],
+   "selbstständig": [
+    1,
+    6,
+    0,
+    0
+   ],
+   "unterstützt": [
+    2,
+    8,
+    1,
+    12
+   ],
+   "belagerung": [
+    8,
+    20,
+    13,
+    40
+   ]
+  },
+  "reserve_je_5_kletterer": {
+   "waghalsig": 0,
+   "sonst": 1,
+   "vorsichtig": 2
+  },
+  "reserve_ab_stil": [
+   "unterstützt",
+   "belagerung"
+  ],
+  "extra_nur": [
+   "wer mehr zahlt, als er kostet (Gast, eigenes Team)",
+   "ein Freund ab Sympathie 68, bei Geselligen und Treuen zwei",
+   "wen ein Geldgeber verlangt"
+  ],
+  "stil_ohne_vorliebe": "der Stil, mit dem der Berg oder ein gleich hoher zuletzt geschafft wurde",
+  "nicht_voll": [
+   "einen Pro bezahlen",
+   "einen Stil kleiner",
+   "mit weniger Leuten länger, wenn Saison und Urlaub reichen",
+   "ein Jahr verschieben"
+  ],
+  "alpinstil_und_alpen_braucht": 2
  }
 }
