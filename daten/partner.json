@@ -1,5 +1,5 @@
 {
- "stand": "v359, P255 bis P259, Startwerte",
+ "stand": "v360, P255 bis P261, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -158,5 +158,100 @@
    "dann": "Wort gebrochen (P130) und der Ärger"
   },
   "haus": "gehört es beiden, müssen beide unterschreiben. Liegt es über seiner Stufe, sagt er Nein"
+ },
+ "zusammenziehen": {
+  "mindestens": {
+   "monate_zusammen": 6
+  },
+  "eigener_kopf_plus": [
+   "unabhängig",
+   "abenteuerlustig",
+   "feminist",
+   "furchtlos",
+   "waghalsig",
+   "selbstsicher",
+   "undiszipliniert"
+  ],
+  "eigener_kopf_minus": [
+   "starr",
+   "vorsichtig",
+   "ängstlich",
+   "unsicher",
+   "verantwortungsbewusst",
+   "diszipliniert"
+  ],
+  "plus_sympathie_ab_80": 1,
+  "latte": {
+   "1963": 2,
+   "1970": 1,
+   "1980": 0,
+   "1990": -1,
+   "2000": -2
+  },
+  "spaeter_um_jahre": {
+   "10": [
+    "Italien",
+    "Spanien",
+    "Polen",
+    "Südamerika",
+    "Japan",
+    "Südkorea",
+    "Indien",
+    "Nepal",
+    "Pakistan"
+   ]
+  },
+  "verheiratet": "immer",
+  "nein": "keine Folge, nach einem Jahr noch einmal fragen"
+ },
+ "heirat": {
+  "will_selbst_nach_jahren": {
+   "1960": 2,
+   "1980": 3,
+   "2000": 5,
+   "2020": 6
+  },
+  "sagt_ja_ab_anteil": 0.5,
+  "sympathie_ab": 75,
+  "mal": {
+   "ungeduldig": 0.5,
+   "waghalsig": 0.5,
+   "vorsichtig": 1.5,
+   "misstrauisch": 1.5,
+   "unabhängig": 2
+  },
+  "fragt_plus": [
+   "entschlossen",
+   "selbstsicher",
+   "unabhängig",
+   "feminist",
+   "ungeduldig",
+   "streitlustig"
+  ],
+  "fragt_minus": [
+   "unsicher",
+   "verschlossen",
+   "ängstlich",
+   "konfliktscheu",
+   "unentschlossen",
+   "starr"
+  ],
+  "latte_frau": {
+   "1963": 2,
+   "1990": 1,
+   "2020": 0
+  },
+  "latte_mann": -2,
+  "sonst": "macht Andeutungen",
+  "braucht_keine_hochzeit": "eigener Kopf 2 oder mehr, ab 2000 schon 1",
+  "hinhalten_je_jahr": [
+   5,
+   10,
+   15
+  ],
+  "hinhalten_mal": {
+   "geduldig": 0.5,
+   "ungeduldig": 2
+  }
  }
 }

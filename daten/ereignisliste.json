@@ -1,7 +1,7 @@
 {
- "stand": "v359, P258",
+ "stand": "v360, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P259",
+ "fertig_fuer": "P230 bis P261",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -602,6 +602,101 @@
     "lassen"
    ],
    "beispiel": "Sie dreht den Stift in der Hand und unterschreibt nicht"
+  },
+  {
+   "nr": 48,
+   "regel": [
+    "P260"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man fragt, ob er zusammenziehen will, oder er fragt",
+   "auswahl": [
+    "Ja",
+    "Nein",
+    "erst heiraten"
+   ],
+   "beispiel": "Und was sagt meine Mutter dazu?"
+  },
+  {
+   "nr": 49,
+   "regel": [
+    "P260"
+   ],
+   "wo": "Unterwegs",
+   "wann": "Bis 1973 in der Bundesrepublik, Polizei auf dem Campingplatz, und man ist nicht verheiratet",
+   "auswahl": [
+    "Verheiratet stellen",
+    "zugeben",
+    "zweites Zelt zeigen"
+   ],
+   "beispiel": "Und die Dame ist Ihre Frau?"
+  },
+  {
+   "nr": 50,
+   "regel": [
+    "P261"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Partner macht Andeutungen",
+   "auswahl": [
+    "Darauf eingehen",
+    "überhören"
+   ],
+   "beispiel": "Die Hanna heiratet jetzt auch"
+  },
+  {
+   "nr": 51,
+   "regel": [
+    "P261"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Partner macht einen Antrag",
+   "auswahl": [
+    "Ja",
+    "Nein",
+    "noch warten"
+   ],
+   "beispiel": "Also gut, dann frage eben ich"
+  },
+  {
+   "nr": 52,
+   "regel": [
+    "P261"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man macht selbst einen Antrag, zuhause oder am Berg",
+   "auswahl": [
+    "Fragen",
+    "lassen"
+   ],
+   "beispiel": "Auf dem Gipfel, mit klammen Fingern"
+  },
+  {
+   "nr": 53,
+   "regel": [
+    "P261"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man hält ihn wieder ein Jahr hin",
+   "auswahl": [
+    "Termin versprechen",
+    "ehrlich sein",
+    "ausweichen"
+   ],
+   "beispiel": "Nach dem K2, hast du gesagt. Das war vor zwei Jahren"
+  },
+  {
+   "nr": 54,
+   "regel": [
+    "P261"
+   ],
+   "wo": "Zuhause",
+   "wann": "Hochzeit",
+   "auswahl": [
+    "Groß feiern",
+    "klein feiern"
+   ],
+   "beispiel": "Dein Seilpartner hält die Rede und vergisst die Hälfte"
   }
  ]
 }

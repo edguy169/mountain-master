@@ -36,3 +36,9 @@ if __name__=='__main__':
     r=random.Random(2);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(8000)];g.update(alt)
     def geldstufe(e,liebt=0,traum=0,kinder=0):return M['ruhig_bis']+sum(x in e for x in M['plus'])-sum(x in e for x in M['minus'])+liebt+traum-kinder
     for n,a in(('Normale Tour',(0,0,0)),('Lebenstraum',(0,1,0)),('Lebenstraum, liebt ihn sehr',(1,1,0)),('Dasselbe mit Kindern',(1,1,1))):print('%-30s'%n,'bis Stufe 1 bis 5 in %:',[round(100*sum(geldstufe(e,*a)>=k for e in L)/len(L)) for k in range(1,6)])
+    # Zusammenziehen und Heirat (P260, P261): nichts davon wird gewürfelt, nur die Latte sinkt mit den Jahren
+    D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','partner.json')));Z=D['zusammenziehen'];H=D['heirat']
+    punkte=lambda e,a,b:sum(x in e for x in a)-sum(x in e for x in b)
+    latte=lambda t,jahr:[v for k,v in sorted(t.items()) if int(k)<=jahr][-1]
+    for j in(1963,1970,1980,1990,2000):print(j,'zieht ohne Trauschein zusammen: %d %%, wenn er einen sehr liebt %d %%'%tuple(round(100*sum(punkte(e,Z['eigener_kopf_plus'],Z['eigener_kopf_minus'])+s>=latte(Z['latte'],j) for e in L)/len(L)) for s in(0,1)))
+    for j in(1963,1990,2020):print(j,'Frau macht den Antrag selbst: %d %%'%round(100*sum(punkte(e,H['fragt_plus'],H['fragt_minus'])>=latte(H['latte_frau'],j) for e in L)/len(L)))
