@@ -1,5 +1,5 @@
 {
- "stand": "v348, P249 bis P252, Startwerte",
+ "stand": "v349, P249 bis P252, Startwerte",
  "wer_fragt": {
   "foerderer": "er selbst meldet sich, wenn ein Platz frei ist",
   "firma": "sie meldet sich",
@@ -74,10 +74,9 @@
     "Team",
     "Kosten"
    ],
-   "zu_schwer_punkte_ueber_dem_besten": 3,
-   "fuehrung_reicht_nicht": "P241",
    "verein_oder_staat_bezahlt_schon": true,
-   "abgesagt_ohne_grund_in_jahren": 2
+   "abgesagt_ohne_grund_in_jahren": 2,
+   "zu_weit_ab_schritten": 6
   },
   "talente": {
    "unter_jahren": 25,
@@ -86,6 +85,7 @@
   "egal": [
    "Ansehen",
    "früher gescheitert"
-  ]
+  ],
+  "woher_sie_es_weiss": "Nur Öffentliches: Chronik des Teams, Höhe des Bergs und die Stufe der bekannten Wege dort. Bei neuer Linie zählt der leichteste bekannte Weg und ein Schritt für das, was noch niemand geschafft hat"
  }
 }
