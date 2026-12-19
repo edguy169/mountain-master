@@ -1,0 +1,20 @@
+{
+ "stand": "v333, P238 und P239, Startwerte",
+ "wer_erzaehlt_was": {
+  "sympathie_ab": 50, "enge_freunde_ab": 68, "nur_enge_freunde": ["egoistisch", "wetteifernd"],
+  "darunter": "nur tödliche Gefahren",
+  "hat_dort_selbst_etwas_erstes_vor": "nur tödliche Gefahren, alles andere nur im Tausch",
+  "warnt_nicht": "gefühlskalt und hat dort selbst etwas vor",
+  "tausch": ["er darf mit (P234, P235)", "Wissen über ein eigenes Ziel von ihm"]
+ },
+ "spanne": {"erzaehlt": "eine Stufe schlechter als beim Erzähler", "neu": "was zu beiden passt", "engste_vom_hoerensagen": 1, "passt_nichts_zusammen": {"glaubt_ihm_ab_vertrauen": 50, "sonst": "bleibt bei der eigenen"}},
+ "luegen": {"punkte_schwerer": 2, "wer": ["egoistisch", "wetteifernd"], "und": "hat dort selbst ein großes Projekt oder den Lebenstraum, Sympathie unter 50", "nie": ["treu", "verantwortungsbewusst"], "erkannt_ab_abweichung": 2, "nur_wenn_er_selbst_dort_war": true},
+ "tricks": {
+  "am_berg_und_gipfel_behaupten": {"wer": ["egoistisch", "wetteifernd"], "ziel": ["gross", "traum"], "sympathie_unter": 50, "nur_mit_rivale_am_platz": true, "nie": ["treu", "verantwortungsbewusst"]},
+  "opfer_beschuldigen": {"wer_beides": ["egoistisch", "gefühlskalt"]}
+ },
+ "vorwurf_wirkt_nur": "wenn er auch dann schlimm ist, wenn man ihn glaubt",
+ "zum_ueberleben": "Flaschen, Essen und Zelt anderer zu benutzen ist nie ein Vorwurf",
+ "auspacken": {"sofort": ["treu", "verantwortungsbewusst", "mitfühlend"], "spaeter_sympathie_unter": 30, "spaeter_ab_alter": 60, "geprueft": "jedes Jahr am 1. Januar"},
+ "folge": {"gelogen": "egoistisch gehandelt", "am_berg": "Wort gebrochen", "am_berg_jemand_fast_tot": "Schlecht geführt, jemand fast tot", "gipfel_behauptet": "Ansehen und Ruhm der Tour weg, Gipfel gilt als nicht bestiegen"}
+}
