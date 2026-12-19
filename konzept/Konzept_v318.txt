@@ -1,4 +1,4 @@
-Mountain Master Konzept v317
+Mountain Master Konzept v318
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -5210,8 +5210,8 @@ kann ein Plan falsch sein.
        dieselbe Suche mit ihrem eigenen Wissen und Können.
    •   Fotos und Berichte sind etwas wert. Man kann sie kaufen, tauschen oder verschweigen. Eine
        Erkundung lohnt sich auch ohne Gipfel.
-   •   Mit den Jahrzehnten gibt es mehr Bilder. Wie viele Felder man von zuhause aus kennt, steht bei
-       den Werten nach Jahr (P80).
+   •   Mit den Jahrzehnten gibt es mehr Bilder. Von wie vielen Feldern es welche zu kaufen gibt, steht
+       bei den Werten nach Jahr (P80).
 
 Was man über einen Berg weiß (P168)
 
@@ -5220,40 +5220,37 @@ Wissen liegt in drei Schichten übereinander. Es zählt immer das Beste, was man
 
 
                                                                                                   93 / 284
- Schicht                           Was drin ist                                      Wie sicher
+ Schicht                           Was drin ist                                    Wie sicher
 
- Die Szene, für alle gleich        Alle bis dahin gekletterten Routen                Ziemlich sicher
+ Die Szene, für alle gleich        Alle bis dahin gekletterten Routen              Ziemlich sicher
 
- Die Szene, für alle gleich        Was man auf Fotos sieht (Anteil je Gegend und     Unsicher
-                                   Jahr, P80)
+ Die Szene, für alle gleich        Alles andere                                    Grau
 
- Die Szene, für alle gleich        Der Rest, vor allem versteckte Seiten             Grau
+ Eigenes Wissen                    Selbst geklettert oder direkt daneben           Bekannt
 
- Eigenes Wissen                    Selbst geklettert oder direkt daneben             Bekannt
+ Eigenes Wissen                    Mit dem Fernglas angeschaut                     Ziemlich sicher
 
- Eigenes Wissen                    Mit dem Fernglas angeschaut                       Ziemlich sicher
+ Eigenes Wissen                    Gekaufte Bilder und Bilder von Freunden         Unsicher
+                                   (P221)
 
- Eigenes Wissen                    Eigene oder gekaufte Bilder                       Unsicher
-
- Erzählt bekommen                  Was ein anderer weiß                              Eine Stufe
-                                                                                     schlechter als bei
-                                                                                     ihm
+ Erzählt bekommen                  Was ein anderer weiß                            Eine Stufe schlechter
+                                                                                   als bei ihm
 
 Jedes Feld hat zwei Sorten Wissen, nämlich wie schwer es ist und wie gefährlich. Lagerplätze merkt man
 sich genauso.
 
- Stufe                 Wie schwer                   Wie gefährlich
+ Stufe                 Wie schwer                     Wie gefährlich
 
- Grau                  Nie gesehen                  Nie gesehen
+ Grau                  Nie gesehen                    Nie gesehen
 
- Unsicher              Vom Foto, etwa „4 bis 7“     Vom Foto oder der Karte, etwa „steiler Hang,
-                                                    darüber ein Serac, da könnte etwas kommen“
+ Unsicher              Vom Foto, etwa „4 bis 7“       Vom Foto oder der Karte, etwa „steiler Hang,
+                                                      darüber ein Serac, da könnte etwas kommen“
 
- Ziemlich sicher       Mit dem Fernglas, etwa       Selbst gesehen, also Lawinenkegel, Steinrinne,
-                       „5 bis 6“                    Abbruchkante (P104)
+ Ziemlich sicher       Mit dem Fernglas, etwa         Selbst gesehen, also Lawinenkegel, Steinrinne,
+                       „5 bis 6“                      Abbruchkante (P104)
 
- Bekannt               Selbst geklettert            Lange genug beobachtet, etwa „kommt alle drei
-                                                    Tage, meistens nachmittags“
+ Bekannt               Selbst geklettert              Lange genug beobachtet, etwa „kommt alle drei
+                                                      Tage, meistens nachmittags“
 
     •    Wie oft etwas kommt, lernt man nur durch Zuschauen. Wer den Hang vom Basislager oder
          einem anderen Platz aus sehen kann, zählt mit, was dort wirklich abgeht. Nach zwei Tagen hat
@@ -5274,10 +5271,12 @@ So wird daraus eine Route. Der Kletterer sucht eine Linie durch alles, was nicht
 dabei vor allem um die Schwierigkeit, am hohen Berg vor allem um Gefahr, Lagerplätze und Steilheit.
 Wie viel Gefahr er in Kauf nimmt, hängt an seinem Charakter.
 
+    1. Geht die Linie ganz durch, ist das ein Plan.
 
-                                                                                                     94 / 284
-    1. Geht die Linie ganz durch, ist das ein Plan.
-    2. Bleibt eine Lücke, sagt er, wo sie ist. Man kann sie sich anschauen, jemanden fragen oder
+
+
+                                                                                                       94 / 284
+    2. Bleibt eine Lücke, sagt er, wo sie ist. Man kann sie sich anschauen, jemanden fragen oder
        einfach losgehen und vor Ort sehen.
     3. Auch ein gescheiterter Versuch hilft, denn bis zum Umkehrpunkt ist danach alles bekannt. So
        wird ein Berg von selbst zum Vorhaben über Jahre.
@@ -5293,52 +5292,54 @@ Welcher das ist, kommt aus seinen Entscheidungen fürs Leben (P145).
 Wann man was lernt (P221, Startwerte). Vieles bekommt man nebenbei mit, ohne dass man etwas
 anklickt. Schwierigkeit und Gefahr lernt man immer getrennt.
 
- Von selbst              Wann                      Schwierigkeit                Gefahr
+ Von selbst              Wann                   Schwierigkeit                   Gefahr
 
- Zeitung, Fernsehen,     Jedes Jahr am 1.          Unsicher                     Unsicher
- Doku                    Januar, der Anteil der
-                         Felder aus P80
-
- Auf der Route und       Sofort                    Bekannt                      Bis 300 m alle Stellen, mal
+ Auf der Route und       Sofort                 Bekannt                         Bis 300 m alle Stellen, mal
  direkt daneben                                                                 Risikoeinschätzung
 
- Im Vorbeigehen bis 5 Nach jedem Abschnitt         Sucher zwei Drittel der      Für alle ein Drittel der
- km                   einer Tour, bei freier       sichtbaren Felder, wer       sichtbaren Stellen, mal
-                      Sicht                        neue Routen mag ein          Risikoeinschätzung
-                                                   Drittel, alle anderen
-                                                   nichts
+ Im Vorbeigehen bis      Nach jedem             Sucher zwei Drittel der         Für alle ein Drittel der
+ 5 km                    Abschnitt einer        sichtbaren Felder, wer neue     sichtbaren Stellen, mal
+                         Tour, bei freier       Routen mag ein Drittel, alle    Risikoeinschätzung
+                         Sicht                  anderen nichts
 
- Jemand erzählt          Beim Gespräch             Eine Stufe schlechter als    Eine Stufe schlechter als
- davon                                             bei ihm                      bei ihm
+ Jemand erzählt          Beim Gespräch          Eine Stufe schlechter als bei   Eine Stufe schlechter als bei
+ davon                                          ihm                             ihm
 
- Ein anderer schafft     Ein halbes Jahr           Ziemlich sicher              Ziemlich sicher
+ Ein anderer schafft     Ein halbes Jahr        Ziemlich sicher                 Ziemlich sicher
  eine Route              danach
 
 
 
- Nur wenn man es       Was es kostet       Schwierigkeit             Gefahr
+ Nur wenn man es       Was es kostet        Schwierigkeit                       Gefahr
  macht
 
- Bild kaufen und       10 M                Alles, was man vom        Dasselbe, unsicher
- studieren             (geschätzt) und     Ort der Aufnahme
-                       einen freien        sieht, unsicher
+ Bild kaufen und       10 M je              Was darauf zu sehen ist,            Dasselbe, unsicher
+ anschauen             Bergseite            unsicher. 1963 in den Alpen 80 %
+                       (geschätzt)          der Felder, im Himalaya 40 %
+                       und ein freier       (P80)
                        Abend
 
- Mit dem Fernglas      Einen Tag im        Alles, was man von        Zwei Drittel der Stellen, mal
- hinschauen            Basislager (P78)    dort sieht, ziemlich      Risikoeinschätzung, ziemlich sicher
-                                           sicher
+ Bilder von einem      Nur ein freier       Alles, was man von seiner Route     Dasselbe, unsicher
+ Freund                Abend                aus sieht, unsicher. Auch Seiten,
+ anschauen                                  von denen es nichts zu kaufen
+                                            gibt
+
+ Mit dem Fernglas      Einen Tag im         Alles, was man von dort sieht,      Zwei Drittel der Stellen, mal
+ hinschauen            Basislager           ziemlich sicher                     Risikoeinschätzung,
+                       (P78)                                                    ziemlich sicher
 
 
 
 
-                                                                                                      95 / 284
- Nur wenn man es       Was es kostet      Schwierigkeit            Gefahr
+                                                                                                           95 / 284
+ Nur wenn man es      Was es kostet     Schwierigkeit                        Gefahr
  macht
 
- Vom Lager aus         Tage               Nichts                   Wie oft etwas kommt. Am Anfang
- zuschauen                                                         liegt man bis zu 2 Stufen daneben,
-                                                                   nach 2 Tagen 1, nach 14 Tagen
-                                                                   stimmt es
+ Vom Lager aus        Tage              Nichts                               Wie oft etwas kommt. Am
+ zuschauen                                                                   Anfang liegt man bis zu 2
+                                                                             Stufen daneben, nach 2
+                                                                             Tagen 1, nach 14 Tagen
+                                                                             stimmt es
 
     •   Gewürfelt wird bei der Schwierigkeit einmal je Feld und Tour. Bei der Gefahr gilt P104, also
         einmal je Stelle, Ort und Tag. Bei Nacht und Sturm gibt es aus der Ferne nichts.
@@ -5349,8 +5350,8 @@ anklickt. Schwierigkeit und Gefahr lernt man immer getrennt.
     •   Sucher mit Fernglas im Rucksack schauen unterwegs von selbst durch. Ihre zwei Drittel sind
         dann ziemlich sicher statt unsicher.
     •   Welche Stufe man hat, steht bei P219. Wer bewusst hinschaut, sieht auf jeder Stufe gleich viel.
-    •   Bilder gibt es von jeder Route, die schon jemand gemacht hat. So kommt man auch an Seiten,
-        die in keiner Zeitung waren.
+    •   Bilder bekommt man nie von selbst, man muss sie kaufen oder einen Freund fragen, der dort
+        war. Ein Freund gibt sie nicht her, wenn er dort selbst noch etwas vorhat (P168).
 
 Der kurze Weg für alle weit weg (P222). Feld für Feld rechnet das Spiel nur bei der Figur des Spielers
 und bei denen, die mit ihm unterwegs sind. Für alle anderen gibt es je Linie nur eine Zahl, nämlich wie
@@ -5359,34 +5360,39 @@ viel Prozent ihnen noch unbekannt sind.
     1. Beim Bauen eines Bergs sucht der Planer einmal alle sinnvollen neuen Linien und speichert sie
        mit Schwierigkeit und Gefahr. Dazu kommt für jede Route in der Gegend, wie viel man von dort
        aus von jeder Linie sieht und wie viel direkt daneben liegt.
-    2. Im Spiel fängt die Zahl bei dem an, was nicht auf Fotos ist. Für jede Route, die er gemacht hat,
-       wird sie mit dem malgenommen, was danach noch unbekannt bleibt. Das ist 1 minus der Teil
-       direkt daneben minus der sichtbare Teil mal (1 minus (1 minus Stufe) hoch Zahl der Touren mit
-       freier Sicht). Die Stufe ist zwei Drittel, ein Drittel oder 0.
-    3. Vorbereitung zuhause. Ein Jahr mit Bildern, Büchern und Herumfragen nimmt noch einmal ein
-       Drittel vom Unbekannten weg, beim Sucher zwei Drittel. Das geht nur einmal je Linie. Sucher
-       machen es jedes Jahr für die drei Linien, die ihnen am besten gefallen (P219), alle anderen nur
-       für ihr großes Projekt oder ihren Lebenstraum.
+    2. Im Spiel kauft er sich beim Planen das Bild und zahlt dafür so viel wie der Spieler. Die Zahl fängt
+       bei dem an, was darauf nicht zu sehen ist. Für jede Route, die er gemacht hat, wird sie mit dem
+       malgenommen, was danach noch unbekannt bleibt. Das ist 1 minus der Teil direkt daneben
+       minus der sichtbare Teil mal (1 minus (1 minus Stufe) hoch Zahl der Touren mit freier Sicht). Die
+       Stufe ist zwei Drittel, ein Drittel oder 0.
+    3. Freunde fragen. War ein Freund auf einer Route, von der man die Linie sieht, bekommt er
+       dessen Bilder. Dann ist alles bekannt, was man von dort sieht. Sucher fragen jedes Jahr für die
+       drei Linien, die ihnen am besten gefallen (P219), alle anderen nur für ihr großes Projekt oder
+       ihren Lebenstraum.
     4. Er traut sich, wenn höchstens 5, 15 oder 30 % unbekannt sind. Dann kommt die Linie auf seine
        Merkliste (P219). Sonst muss er vorher erkunden.
     5. Gefahren laufen genauso als eigene Zahl mit, mit der Chance je Abschnitt von oben. Was er
        nicht bemerkt hat, fehlt in seiner Schätzung, und er hält die Linie für sicherer, als sie ist.
 
- Beispiel, 1963 im            Nur Fotos   1 Tour     2 Touren     3 Touren     4 Touren     Nur zuhause
- Himalaya, von                                                                              vorbereitet
- gegenüber sieht man
- die ganze Linie
+ Beispiel, 1963 im Himalaya, von           Nur            1 Tour     2 Touren     3 Touren     4 Touren
+ gegenüber sieht man die ganze Linie       gekauftes
+                                           Bild
 
- Sucher                       60 %        20 %       7%           2%           1%           20 %
+ Sucher                                    60 %           20 %       7%           2%           1%
 
- Mag neue Routen              60 %        40 %       27 %         18 %         12 %         40 %
-
- Alle anderen                 60 %        60 %       60 %         60 %         60 %         40 %
+ Mag neue Routen                           60 %           40 %       27 %         18 %         12 %
 
 
-                                                                                                   96 / 284
-    •    Gespeichert wird nur, was sowieso in der Chronik steht, dazu je Tour ein Haken für freie Sicht,
-         ob er sich zuhause vorbereitet hat und wer ihm etwas erzählt hat.
+
+                                                                                                      96 / 284
+ Beispiel, 1963 im Himalaya, von            Nur             1 Tour    2 Touren      3 Touren     4 Touren
+ gegenüber sieht man die ganze Linie        gekauftes
+                                            Bild
+
+ Alle anderen                               60 %            60 %      60 %          60 %         60 %
+
+    •    Gespeichert wird nur, was sowieso in der Chronik steht, dazu je Tour ein Haken für freie Sicht
+         und wer ihm Bilder gegeben oder etwas erzählt hat.
     •    Kommt jemand zum Spieler dazu, rechnet das Spiel seine Chronik einmal genau nach. Die
          Würfel hängen fest an Kletterer, Feld und Tour, deshalb kommt immer dasselbe heraus.
     •    Erzählt ihm jemand etwas, fällt der Teil weg, den der andere kennt und hergibt. Wie viel er
@@ -5395,24 +5401,24 @@ viel Prozent ihnen noch unbekannt sind.
 Geprüft am fertigen Yosemite-Tal mit 71 Routen und 4.500 ausgedachten Kletterern, einmal genau und
 einmal kurz.
 
- So viele trauen sich an eine Linie                      Genau      Kurz
+ So viele trauen sich an eine Linie                       Genau       Kurz
 
- Fotos wie in den Alpen 1963, Sucher                     67,8 %     68,1 %
+ Bilder wie in den Alpen 1963, Sucher                     67,5 %      67,6 %
 
- Fotos wie in den Alpen 1963, alle anderen               65,2 %     65,2 %
+ Bilder wie in den Alpen 1963, alle anderen               66,6 %      66,6 %
 
- Fotos wie im Himalaya 1963, Sucher                      36,3 %     35,8 %
+ Bilder wie im Himalaya 1963, Sucher                      39,8 %      40,0 %
 
- Fotos wie im Himalaya 1963, mag neue Routen             28,5 %     28,3 %
+ Bilder wie im Himalaya 1963, mag neue Routen             32,4 %      32,6 %
 
- Fotos wie im Himalaya 1963, alle anderen                23,3 %     23,4 %
+ Bilder wie im Himalaya 1963, alle anderen                28,9 %      29,0 %
 
- Fotos wie überall sonst 1963, mag neue Routen           16,3 %     15,5 %
+ Bilder wie überall sonst 1963, Sucher                    32,4 %      32,0 %
 
 Das Programm liegt in verfahren/spiel/wissen_lernen.py, die Werte in daten/wissen_lernen.json. Der
-Vergleich gehört zum Gleichheitstest (P122) und läuft an jedem neuen Massiv mit. Die letzte Zeile liegt
-mit 4,9 % Unterschied knapp unter der Grenze von 5 %. Wie viele neue Linien ein Berg hergibt, zeigt erst
-die Probe am El Capitan und Half Dome (P136).
+Vergleich gehört zum Gleichheitstest (P122) und läuft an jedem neuen Massiv mit. Der größte
+Unterschied ist die letzte Zeile mit gut 1 %, erlaubt sind 5 %. Wie viele neue Linien ein Berg hergibt, zeigt
+erst die Probe am El Capitan und Half Dome (P136).
 
 Jeder entscheidet auf seiner eigenen Karte (P179)
 
@@ -5433,34 +5439,35 @@ Berg rechnet niemand.
  In der Gruppe           Jeder hat seine eigene Karte. Deshalb sind sie sich
                          oft nicht einig, auch wenn keiner spinnt
 
-    •    Was sich ändert, hat ein Datum. Zu Lagern, Seilen, Schnee und Leuten merkt sich jeder den
-         letzten Stand, den er kennt. Wer nichts gehört hat, plant weiter mit einem Lager, das längst weg
-         ist. Neues kommt durch Funk, einen Boten, das Fernglas oder wenn er selbst hinkommt.
-    •    Erzählt ist eine Stufe schlechter als selbst gesehen (P168). Älteres überschreibt nie Neueres.
-         Kennt nur einer aus der Gruppe einen Umweg, erklärt er ihn den anderen. Dann schätzt jeder
-         ihn selbst ein, aber unsicherer als der, der ihn kennt, und die Gruppe entscheidet wie in P170.
 
-                                                                                                    97 / 284
-    •    Er kann sich irren. Vom Foto liegt die Schwierigkeit bis zu 1,5 und die Gefahr bis zu 2 daneben,
-         mit dem Fernglas 0,5 und 1. Sein Irrtum an einer Stelle bleibt gleich, bis er mehr weiß.
-    •    Zu viel Grau. Ist auf der anderen Route mehr unbekannt, als er hinnimmt (5, 15 oder 30 %),
-         muss er sie erst erkunden. Das kostet 3 Tage mehr (P171).
-    •    Wo gerade etwas abging, kommt es ihm gefährlicher vor. Nach einer Lawine 2 Stufen fünf Tage
-         lang, nach Steinschlag 2 Stufen zwei Wochen lang, nach einem Serac 3 und bei einer Spalte 2 für
-         immer. Das gilt nur für die, die davon wissen.
 
- Was man über Vermisste weiß               So oft findet man sie in vier Stunden bei gutem
-                                           Wetter
+                                                                                                        97 / 284
+    •   Was sich ändert, hat ein Datum. Zu Lagern, Seilen, Schnee und Leuten merkt sich jeder den
+        letzten Stand, den er kennt. Wer nichts gehört hat, plant weiter mit einem Lager, das längst weg
+        ist. Neues kommt durch Funk, einen Boten, das Fernglas oder wenn er selbst hinkommt.
+    •   Erzählt ist eine Stufe schlechter als selbst gesehen (P168). Älteres überschreibt nie Neueres.
+        Kennt nur einer aus der Gruppe einen Umweg, erklärt er ihn den anderen. Dann schätzt jeder
+        ihn selbst ein, aber unsicherer als der, der ihn kennt, und die Gruppe entscheidet wie in P170.
+    •   Er kann sich irren. Vom Foto liegt die Schwierigkeit bis zu 1,5 und die Gefahr bis zu 2 daneben,
+        mit dem Fernglas 0,5 und 1. Sein Irrtum an einer Stelle bleibt gleich, bis er mehr weiß.
+    •   Zu viel Grau. Ist auf der anderen Route mehr unbekannt, als er hinnimmt (5, 15 oder 30 %),
+        muss er sie erst erkunden. Das kostet 3 Tage mehr (P171).
+    •   Wo gerade etwas abging, kommt es ihm gefährlicher vor. Nach einer Lawine 2 Stufen fünf Tage
+        lang, nach Steinschlag 2 Stufen zwei Wochen lang, nach einem Serac 3 und bei einer Spalte 2 für
+        immer. Das gilt nur für die, die davon wissen.
 
- Heute noch gesehen                        84 %
+ Was man über Vermisste weiß              So oft findet man sie in vier Stunden bei gutem
+                                          Wetter
 
- Plan und letzte Meldung bekannt           80 %
+ Heute noch gesehen                       84 %
 
- Nur die Richtung, seit einem Tag          34 %
+ Plan und letzte Meldung bekannt          80 %
 
- Nur die Richtung, seit drei Tagen         4%
+ Nur die Richtung, seit einem Tag         34 %
 
- Gar nichts                                3%
+ Nur die Richtung, seit drei Tagen        4%
+
+ Gar nichts                               3%
 
 Deshalb lohnt es sich, vor dem Losgehen zu sagen, wohin man will.
 
@@ -5477,25 +5484,23 @@ Gespielt wird in Szenen, so wie bei der Probetour auf Papier am Mittellegigrat. 
 laufen im Hintergrund Stelle für Stelle durch, und eine Szene kommt nur, wenn es einen Grund gibt (P1,
 P167). Feste Haltepunkte gibt es nicht.
 
-    •    In einer Szene sieht man kurz die Lage, wählt aus ein paar Möglichkeiten und liest, was daraus
-         geworden ist.
-    •    Gerechnet wird in Minuten, angezeigt werden volle Stunden, etwa „gegen 6 Uhr“ (P38). Nur bei
-         einer Tour auf Zeit läuft die Uhr sichtbar mit.
-    •    Die Tageszeit verändert die Lage, zum Beispiel durch Steinschlag am Nachmittag oder
-         Dunkelheit im Abstieg.
-    •    Sind mehrere Stellen hintereinander gleich schwer, wird nur einmal gefragt. Die nächste Frage
-         kommt erst, wenn es schwerer wird oder etwas schiefgeht.
+    •   In einer Szene sieht man kurz die Lage, wählt aus ein paar Möglichkeiten und liest, was daraus
+        geworden ist.
+    •   Gerechnet wird in Minuten, angezeigt werden volle Stunden, etwa „gegen 6 Uhr“ (P38). Nur bei
+        einer Tour auf Zeit läuft die Uhr sichtbar mit.
+    •   Die Tageszeit verändert die Lage, zum Beispiel durch Steinschlag am Nachmittag oder
+        Dunkelheit im Abstieg.
+    •   Sind mehrere Stellen hintereinander gleich schwer, wird nur einmal gefragt. Die nächste Frage
+        kommt erst, wenn es schwerer wird oder etwas schiefgeht.
 
-Wann eine Szene kommt (P167).
+
+                                                                                                  98 / 284
+Wann eine Szene kommt (P167).
 
  Grund                                            Beispiel
 
  Es passiert etwas                                Ein Stein kommt, man rutscht ab, das Wetter kippt,
                                                   der Partner will umkehren
-
-
-                                                                                                   98 / 284
- Grund                                            Beispiel
 
  Es gibt wirklich etwas zu entscheiden            Seil oder nicht, schwere Stelle oder Umweg, jetzt
                                                   durch die Rinne oder auf die Kälte warten
@@ -5544,15 +5549,12 @@ und wie es läuft.
 Bei jeder Tour wählt der Spieler, wie er sie spielen will (P36). Das geht bei der Trainingsrunde genauso
 wie am 8.000er, er entscheidet das selbst.
 
- Einstellung                                   Was passiert
-
- Selbst spielen                                Der Spieler trifft alle Entscheidungen
-
-
 
 
                                                                                                        99 / 284
  Einstellung                                   Was passiert
+
+ Selbst spielen                                Der Spieler trifft alle Entscheidungen
 
  Frag mich, wenn es gefährlich wird            Der Kletterer macht allein und hält an, sobald er
                                                eine Gefahr bemerkt
@@ -5602,11 +5604,12 @@ daraus (P39, ersetzt die Anzahl aus P17). Ein Ereignis ist einfach eine Lage, di
     •   Nur was im Spiel wirklich so ist, steht im Text. Was keine Regel hat, kann auch nicht passieren.
     •   Man liest nur, was der Kletterer bemerkt. Wer Risiken schlecht einschätzt, bekommt den
         Hinweis auf die Lawine nicht.
-    •   Nur das Auffällige. Höchstens vier Sätze je Szene, das Wichtigste zuerst. Alles Normale bleibt
-        weg.
+
 
                                                                                                       100 / 284
-   •    Ganze Sätze, keine Lückentexte. Häufige Lagen bekommen viele Varianten, seltene kommen
+   •    Nur das Auffällige. Höchstens vier Sätze je Szene, das Wichtigste zuerst. Alles Normale bleibt
+        weg.
+   •    Ganze Sätze, keine Lückentexte. Häufige Lagen bekommen viele Varianten, seltene kommen
         mit einer aus. Kein Satz kommt kurz hintereinander zweimal. Im Spiel sind alle Texte auf Englisch
         (P40), die deutschen Sätze hier sind nur Beispiele.
    •    Die Auswahl kommt auch aus den Regeln. Angeboten wird, was in dieser Lage geht, mit
@@ -11337,20 +11340,20 @@ Unterschied ist, wie viel man nebenbei über die Felder lernt (P221).
 
  Wer                  Elite, die 139       Gewürfelte    Was er macht
 
- Sucher, mag neue     37, also 27 %        8%            Hält auf jeder Tour die Augen offen, schaut
- Routen und ist                                          Fotos durch und macht auch mal eine Tour nur
- abenteuerlustig                                         zum Erkunden
+ Sucher, mag neue     37, also 27 %        8%            Hält auf jeder Tour die Augen offen, fragt
+ Routen und ist                                          Freunde nach Bildern und macht auch mal eine
+ abenteuerlustig                                         Tour nur zum Erkunden
  oder visionär
 
  Mag neue             69, also 50 %        23 %          Merkt sich, was er nebenbei sieht, sucht aber
  Routen, sonst                                           nicht extra danach
  nichts davon
 
- Alle anderen         33, also 24 %        69 %          Nur für das große Projekt, fürs Prestige oder
-                                                         als Herausforderung, weil ihm die alten Routen
-                                                         zu leicht geworden sind
+ Alle anderen         33, also 24 %        69 %          Nur für das große Projekt, fürs Prestige oder als
+                                                         Herausforderung, weil ihm die alten Routen zu
+                                                         leicht geworden sind
 
-    •   Woher Ideen kommen. Er hat die Linie auf einer Tour gesehen, auf einem Foto entdeckt oder
+    •   Woher Ideen kommen. Er hat die Linie auf einer Tour gesehen, auf einem Bild entdeckt oder
         erzählt bekommen. Oder jemand ist dort umgekehrt, er selbst oder ein anderer. Den genauen
         Weg sucht dann derselbe Planer wie immer, mit dem, was er über den Berg weiß (P136).
     •   Merkliste. Sobald er genug über eine Linie weiß, um sich zu trauen (P222), kommt sie auf seine
@@ -13775,8 +13778,8 @@ dazwischen gleichmäßig, jedes Jahr am 1. Januar.
 
  Namenlose Gruppen am Berg, mal           1        1,15     1,35     1,6      1,85     2,05      2,2
 
- Felder, die man von Fotos kennt,         80 %     85 %     90 %     95 %     98 %     100 %     100 %
- Alpen und USA
+ Felder, von denen es Bilder zu kaufen    80 %     85 %     90 %     95 %     98 %     100 %     100 %
+ gibt, Alpen und USA (P221)
 
 
 
