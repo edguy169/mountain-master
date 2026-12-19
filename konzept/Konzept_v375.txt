@@ -1,4 +1,4 @@
-Mountain Master Konzept v374
+Mountain Master Konzept v375
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -10723,6 +10723,12 @@ Was Kletterpaare anders macht. Das gilt auch, wenn der Partner des Spielers klet
         Falsches (P239). Auch der Spieler kann das bei einem Partner, der klettert, nicht.
     •   Sie sind füreinander die erste Wahl. Sucht einer Leute für eine Tour, fragt er zuerst den
         anderen, wenn der gut genug ist und das Ziel ihn reizt.
+    •   Eine Haushaltskasse, aber getrennte Expeditionskassen. Wohnen sie zusammen, gehen beide
+        Löhne aufs gemeinsame Konto (P201). Geld von Förderern, Sponsoren und anderen Geldgebern
+        gehört dagegen immer nur zu der Expedition, für die es gezahlt wurde (P142). Damit darf der
+        andere nicht seine eigene Tour bezahlen. Fahren beide auf dieselbe Expedition, hat die einen
+        Topf wie jede andere auch. Privates Geld dürfen sie immer dazulegen, dann gelten die Regeln
+        fürs gemeinsame Geld (P259).
     •   Nach einer Trennung behält jeder, was er weiß. Ab dann gelten wieder die normalen Regeln.
 
 Die Probe liegt in verfahren/spiel/kletterpaar_probe.py.
@@ -10755,17 +10761,20 @@ Welt wird also nicht voller.
                                      normal gewürfelt. Klettern beide, entscheidet der
                                      Zufall, von wem
 
- Charakter                           Normal gewürfelt
 
-    •   Wen es kennt. Die Eltern natürlich. Freunde der Eltern sind von Anfang an Bekannte, mit
-        normalen Startwerten.
-    •   Auf dem Schirm der Szene. Ab welchem Ansehen Fremde zuhören, steht bei den Einladungen
-        (P84). Dort zählt für das Kind das Lebenswerk des berühmteren Elternteils, bis es 25 ist. Ab
-        1.000 kennt es im eigenen Land jeder, ab 3.000 jeder auf der Welt. Vor allem wird es dadurch
 
 
                                                                                                    191 / 329
-        schon zu Touren eingeladen, und zwar von Leuten, die sonst noch nie von ihm gehört hätten.
+ Was                                 Woher es kommt
+
+ Charakter                           Normal gewürfelt
+
+   •    Wen es kennt. Die Eltern natürlich. Freunde der Eltern sind von Anfang an Bekannte, mit
+        normalen Startwerten.
+   •    Auf dem Schirm der Szene. Ab welchem Ansehen Fremde zuhören, steht bei den Einladungen
+        (P84). Dort zählt für das Kind das Lebenswerk des berühmteren Elternteils, bis es 25 ist. Ab
+        1.000 kennt es im eigenen Land jeder, ab 3.000 jeder auf der Welt. Vor allem wird es dadurch
+        schon zu Touren eingeladen, und zwar von Leuten, die sonst noch nie von ihm gehört hätten.
         Eine eigene Regel braucht es dafür nicht, denn eingeladen wird immer nur, wen man kennt oder
         von wem man gehört hat. Danach zählt nur noch, was es selbst geschafft hat.
    •    In den News steht einmal, dass es anfängt, mit denselben Hürden wie sonst bei Personen
@@ -10810,19 +10819,19 @@ alle aus echten Touren vor 1963. Davon sind 22 nur Bekannte. Die anderen sind di
 
  Roy Robson und Thomas Forster                   Enge Freunde               72 und 70
 
- George Browning und Donald Whittam              Enge Freunde,              Browning 72 und 70,
-                                                 Whittam ist aber           Whittam 64 und 54
-                                                 verärgert
 
- Roy Robson und Charles Prentice                 Freunde                    65 und 66
-
- Charles Prentice und Thomas Forster             Freunde                    65 und 66
-
- Yvette Vaudrin und Louise Borel                 Freunde                    65 und 66
-
-
-                                                                                                  192 / 329
+                                                                                                 192 / 329
  Paar                                               Was sie sind                 Vertrauen und Sympathie
+
+ George Browning und Donald Whittam                 Enge Freunde,                Browning 72 und 70,
+                                                    Whittam ist aber             Whittam 64 und 54
+                                                    verärgert
+
+ Roy Robson und Charles Prentice                    Freunde                      65 und 66
+
+ Charles Prentice und Thomas Forster                Freunde                      65 und 66
+
+ Yvette Vaudrin und Louise Borel                    Freunde                      65 und 66
 
  Roy Robson und Warren Hardwick                     Freunde und Rivalen          Robson 62 und 57,
                                                                                  Hardwick 62 und 60
@@ -10866,7 +10875,10 @@ Kletterpartner und eine kleine Truppe.
 
 So sucht das Spiel Partner und Truppe aus.
 
-   1. In Frage kommt, wer höchstens 250 km entfernt wohnt, höchstens 15 Jahre älter oder jünger ist
+
+
+                                                                                                       193 / 329
+   1. In Frage kommt, wer höchstens 250 km entfernt wohnt, höchstens 15 Jahre älter oder jünger ist
       und dessen beste Fähigkeit höchstens zwei Punkte über oder unter der eigenen liegt.
    2. Wer am besten passt, wird Partner, immer gegenseitig. Jedes passende Paar von Eigenschaften
       (P94) bringt einen Punkt, derselbe Schwerpunkt auch, ein Gegensatz kostet zwei.
@@ -10876,18 +10888,17 @@ So sucht das Spiel Partner und Truppe aus.
    5. Unabhängige und Verschlossene haben nur zu 75 % einen Partner, alle anderen zu 95 %, wenn
       sich einer findet.
 
-                                                                                                      193 / 329
-Bekannte kommen auch aus dem Ausland. Man hat sie in der Hütte, im Basislager oder auf Tour
+Bekannte kommen auch aus dem Ausland. Man hat sie in der Hütte, im Basislager oder auf Tour
 getroffen. Alter und Können sind dabei egal.
 
- Woher                                                   Anteil
+ Woher                                                 Anteil
 
- Aus der Gegend, bis 250 km                              50 %
+ Aus der Gegend, bis 250 km                            50 %
 
- Von Touren, bis 2.000 km entfernt, egal welches         40 %
+ Von Touren, bis 2.000 km entfernt, egal welches       40 %
  Land
 
- Von weit weg, aus der ganzen Welt                       10 %
+ Von weit weg, aus der ganzen Welt                     10 %
 
 Nur der Ostblock bleibt 1963 unter sich, also die Sowjetunion, Polen, die Tschechoslowakei und die DDR.
 China kennt nur eigene Leute (P83).
@@ -10921,19 +10932,16 @@ Kennenlernen beim Spieler (P198). Ab 18 gibt es einen Schalter, für wen man off
 niemanden, Frauen, Männer oder beide. Man kann ihn jederzeit ändern. Steht er auf niemanden,
 kommt nie etwas.
 
- Schritt           Was passiert
-
- Begegnung         In einer Woche zuhause trifft man mit 2,5 %
-                   jemanden von außerhalb der Szene, etwa über
-                   Arbeit, Freunde oder beim Tanzen. Wer das ganze
-                   Jahr zuhause ist, trifft so rund eine Person im Jahr.
-                   Man entscheidet, ob man sie wiedersehen will
-
-
 
 
                                                                                                 194 / 329
  Schritt              Was passiert
+
+ Begegnung            In einer Woche zuhause trifft man mit 2,5 %
+                      jemanden von außerhalb der Szene, etwa über
+                      Arbeit, Freunde oder beim Tanzen. Wer das ganze
+                      Jahr zuhause ist, trifft so rund eine Person im Jahr.
+                      Man entscheidet, ob man sie wiedersehen will
 
  Treffen              Jedes kostet einen freien Tag. Man sucht aus, was
                       man macht, zum Beispiel Kino, Bergtour oder
@@ -10954,13 +10962,13 @@ kommt nie etwas.
 
 
 
- Wie gut es passt           Etwas, das dem anderen gefällt           Egal    Etwas, das er nicht mag
+ Wie gut es passt          Etwas, das dem anderen gefällt             Egal    Etwas, das er nicht mag
 
- Charaktere passen          86 %                                     56 %    25 %
+ Charaktere passen         86 %                                       56 %    25 %
 
- Weder noch                 64 %                                     32 %    9%
+ Weder noch                64 %                                       32 %    9%
 
- Gegensatz                  33 %                                     9%      1%
+ Gegensatz                 33 %                                       9%      1%
 
 Die Tabelle zeigt, wie oft aus einer Begegnung ein Paar wird. Alle Zahlen sind Startwerte.
 
@@ -10978,43 +10986,43 @@ Die Tabelle zeigt, wie oft aus einer Begegnung ein Paar wird. Alle Zahlen sind S
            Jahr.
     •      Auf wen ein NPC steht, wird einmal ausgewürfelt. Fast immer ist es das andere Geschlecht, bei
            4 % das eigene oder beide. Es wird nirgends angezeigt.
-    •      Werden sie ein Paar, gilt sein ausgewürfelter Lebenslauf aus P196 nicht mehr. Der Partner lernt
-           auf Touren und im Klettergarten nach denselben Regeln wie alle (P55, P56) und kann auf jede
-           Tour mit, die er sich zutraut (P170). Will er nicht, bleibt er zuhause. Bei jemandem, der nicht
-           klettert, wiegen ängstlich und vorsichtig viel schwerer als bei einem Bergsteiger. Wer beides ist,
-           hat schon mit gewöhnlichen Touren des anderen ein Problem.
 
 
 
+                                                                                                        195 / 329
+    •     Werden sie ein Paar, gilt sein ausgewürfelter Lebenslauf aus P196 nicht mehr. Der Partner lernt
+          auf Touren und im Klettergarten nach denselben Regeln wie alle (P55, P56) und kann auf jede
+          Tour mit, die er sich zutraut (P170). Will er nicht, bleibt er zuhause. Bei jemandem, der nicht
+          klettert, wiegen ängstlich und vorsichtig viel schwerer als bei einem Bergsteiger. Wer beides ist,
+          hat schon mit gewöhnlichen Touren des anderen ein Problem.
 
-                                                                                                       195 / 329
-Eigenschaften und Berufe von außerhalb (P198, Startwerte). Sportliche werden wie Kletterer gewürfelt.
+Eigenschaften und Berufe von außerhalb (P198, Startwerte). Sportliche werden wie Kletterer gewürfelt.
 Bei allen anderen kommen abenteuerlustig, waghalsig, furchtlos und wetteifernd halb so oft vor,
 vorsichtig, ängstlich, gesellig und ohne Ehrgeiz doppelt so oft. Abenteuerlustig sind dann rund 4 von 100
 statt 9, ängstlich rund 21 statt 10. Visionär, Felskletterer und nur Fels gibt es von außerhalb nie. Die
 eigenen Kinder werden wie Kletterer gewürfelt, denn sie wachsen mit einem auf.
 
- Von 100 Frauen von außerhalb          1963    2020
+ Von 100 Frauen von außerhalb            1963     2020
 
- Büro                                  34      34
+ Büro                                    34       34
 
- Hilfsarbeit und Fabrik                34      16
+ Hilfsarbeit und Fabrik                  34       16
 
- Teilzeit                              10      15
+ Teilzeit                                10       15
 
- Handwerk                              10      8
+ Handwerk                                10       8
 
- Lehrerin                              9       14
+ Lehrerin                                9        14
 
- Ärztin                                1       5
+ Ärztin                                  1        5
 
- Ingenieurin                           0       4
+ Ingenieurin                             0        4
 
- Anwältin                              0       2
+ Anwältin                                0        2
 
- Kamerafrau                            1       1
+ Kamerafrau                              1        1
 
- Reich                                 1       1
+ Reich                                   1        1
 
 Männer von außerhalb bekommen die Tabelle der Kletterer (P159) ohne Bergführer und Saisonarbeit.
 Neue Berufe gibt es dafür nicht. Zwischen 1963 und 2020 ändern sich die Zahlen gleichmäßig, wie bei
@@ -11025,18 +11033,24 @@ Dinge, nämlich wie lange man weg sein kann, wie viel Geld für die Tour bleibt,
 der Partner zu einem hält. Alles andere gibt es höchstens als Satz in der Chronik, zum Beispiel
 Geburtstage oder die Einschulung.
 
- Gibt es                                               Gibt es nicht
+ Gibt es                                                  Gibt es nicht
 
- Ein paar Haken und Einstellungen, die von allein      Kochen, Putzen, Windeln, Möbel
+ Ein paar Haken und Einstellungen, die von allein         Kochen, Putzen, Windeln, Möbel
  weiterlaufen
 
- Ab und zu ein Ereignis mit zwei oder drei             Verabredungen planen oder jeden Tag mit dem
- Antworten                                             Partner reden müssen
+ Ab und zu ein Ereignis mit zwei oder drei                Verabredungen planen oder jeden Tag mit dem
+ Antworten                                                Partner reden müssen
 
- Den Kindern das Klettern beibringen, wenn man         Schulnoten und Erziehung
+ Den Kindern das Klettern beibringen, wenn man            Schulnoten und Erziehung
  will (P200)
 
-                                                       Balken für Laune oder Liebe
+
+
+
+                                                                                                     196 / 329
+ Gibt es                                                 Gibt es nicht
+
+                                                         Balken für Laune oder Liebe
 
 Jede neue Regel fürs Privatleben muss eines der vier Dinge ändern, sonst kommt sie nicht ins Spiel.
 
@@ -11044,9 +11058,7 @@ Zusammenziehen, Heirat und Kinder (P201). Der Spieler entscheidet alles selbst, 
 ungefragt. Der Partner kann aber von sich aus davon anfangen. Ab wann er das tut und wie sehr es ihn
 ärgert, wenn man ihn hinhält, steht bei P261 und P263.
 
-
-                                                                                                  196 / 329
-    •     Zusammenziehen und heiraten kann man jederzeit, wenn beide wollen. Wann der Partner das
+    •     Zusammenziehen und heiraten kann man jederzeit, wenn beide wollen. Wann der Partner das
           will, steht bei P260 und P261.
     •     Ein Konto. Wohnt man zusammen, geht auch der Lohn des Partners aufs gemeinsame Konto.
           Was der Partner davon hält, wenn man alles für eine Genehmigung am K2 ausgibt, regelt die
@@ -11090,18 +11102,16 @@ Kindern braucht, steht beim Wohnen (P137).
 
 Was der Partner mitmacht, hängt davon ab, wer er ist (P255, Startwerte). Er hat dieselben
 Eigenschaften wie ein Kletterer (P198), nur bedeuten sie zuhause etwas anderes. Daraus ergeben sich
-drei eigene Grenzen, nämlich wie lange man weg sein darf, wie gefährlich es sein darf und wie viel
+
+                                                                                                    197 / 329
+drei eigene Grenzen, nämlich wie lange man weg sein darf, wie gefährlich es sein darf und wie viel
 gemeinsames Geld in den Berg fließt. Bis zur Grenze ist alles gut. Darüber gibt es Ärger, und der wird
 umso größer, je weiter man darüber ist. Die Gefahr steht bei P257, das Geld bei P259.
 
 Wie lange man weg sein darf. Normal sind 3 Monate im Jahr. Gezählt werden die letzten zwölf Monate,
 aber nur die Zeit ohne den Partner.
 
-
-
-
-                                                                                                    197 / 329
- Wer er ist                                 Seine Grenze
+ Wer er ist                                 Seine Grenze
 
  Unabhängig                                 Mal 2
 
@@ -11117,22 +11127,22 @@ aber nur die Zeit ohne den Partner.
 
  Kind unter 6 Jahren zuhause                Mal 0,5
 
-   •    Darüber kostet der erste Monat 5 Sympathie, der zweite 10, der dritte 15 und so weiter.
-   •    Zuhause kommt jeden Monat 1 zurück, bis höchstens 80.
-   •    Unter 45 denkt ein normaler Partner ans Gehen. Wann er wirklich geht, steht bei P265.
-   •    Der Spieler sieht keine Zahlen. Er merkt es an dem, was der Partner sagt, und beim Planen
+    •   Darüber kostet der erste Monat 5 Sympathie, der zweite 10, der dritte 15 und so weiter.
+    •   Zuhause kommt jeden Monat 1 zurück, bis höchstens 80.
+    •   Unter 45 denkt ein normaler Partner ans Gehen. Wann er wirklich geht, steht bei P265.
+    •   Der Spieler sieht keine Zahlen. Er merkt es an dem, was der Partner sagt, und beim Planen
         warnt ihn seine Figur.
 
- So lange hält es, wenn man jedes Jahr gleich lange       3 Monate   5 Monate     6 Monate
+ So lange hält es, wenn man jedes Jahr gleich lange       3 Monate    5 Monate      6 Monate
  weg ist
 
- Unabhängig                                               Immer      Immer        Immer
+ Unabhängig                                               Immer       Immer         Immer
 
- Keine passende Eigenschaft                               Immer      5 Jahre      2 Jahre
+ Keine passende Eigenschaft                               Immer       5 Jahre       2 Jahre
 
- Gesellig                                                 Immer      2 Jahre      1 Jahr
+ Gesellig                                                 Immer       2 Jahre       1 Jahr
 
- Gesellig und ängstlich                                   6 Jahre    1 Jahr       1 Jahr
+ Gesellig und ängstlich                                   6 Jahre     1 Jahr        1 Jahr
 
 Der Partner will mitkommen (P256, Startwerte). Ist man länger als vier Wochen weg, fragt mancher, ob
 er mitkann. Er weiß selbst, was er kann (P170). Wer nur ein bisschen wandert und klettert, erwartet bei
@@ -11151,15 +11161,11 @@ der Annapurna im Winter keinen Platz im Gipfelteam, freut sich aber über einen 
  Ängstlich            Nie
 
 
-
- Posten im Basislager (P243)         Passt, wenn der Partner
-
- Arzt                                Arzt oder Ärztin ist. Dann braucht man keinen
-                                     anderen und hat den besten, den es gibt (P120)
-
-
-                                                                                                198 / 329
+                                                                                                   198 / 329
  Posten im Basislager (P243)            Passt, wenn der Partner
+
+ Arzt                                   Arzt oder Ärztin ist. Dann braucht man keinen
+                                        anderen und hat den besten, den es gibt (P120)
 
  Funk                                   Gut führen kann
 
@@ -11208,15 +11214,15 @@ Kletterpaare gibt es außerdem schon. Eines steht zum Start fest, Michel und Yve
 entstehen, wenn aus zwei befreundeten Kletterern ein Paar wird (P196). Die gehen zusammen auf Tour
 wie andere feste Partner auch.
 
-Wie gefährlich es sein darf (P257, Startwerte). Wer nicht klettert, weiß nicht, wie gefährlich eine Tour
-wirklich ist. Er weiß nur, was man über den Berg so hört und was man ihm erzählt. Ein Partner, der
-klettert, weiß dagegen alles (P196).
-
 
 
 
                                                                                                     199 / 329
- So klingt die Tour       Wann
+Wie gefährlich es sein darf (P257, Startwerte). Wer nicht klettert, weiß nicht, wie gefährlich eine Tour
+wirklich ist. Er weiß nur, was man über den Berg so hört und was man ihm erzählt. Ein Partner, der
+klettert, weiß dagegen alles (P196).
+
+ So klingt die Tour       Wann
 
  1 Normal                 Alles andere
 
@@ -11255,25 +11261,24 @@ Liegt die Tour darüber, kostet eine Stufe 5 Sympathie, zwei 15 und drei 30, ein
  Nichts                   Erst mal keine Folge. Er fragt nach, sobald er es von
                           anderen hört, dann gilt die richtige Stufe
 
-     •    Auffliegen tut es, wenn man schwer verletzt heimkommt, jemand aus dem Team stirbt oder es
+    •     Auffliegen tut es, wenn man schwer verletzt heimkommt, jemand aus dem Team stirbt oder es
           in den News steht. Dann zählt es wie ein gebrochenes Wort (P130), und der Ärger für die
           richtige Stufe kommt dazu.
-     •    Beispiel. Fährt jemand jedes Jahr drei Monate zu einem Achttausender, kostet das bei einem
+    •     Beispiel. Fährt jemand jedes Jahr drei Monate zu einem Achttausender, kostet das bei einem
           Partner ohne passende Eigenschaft jedes Mal 5 Punkte. Die holt er in den neun Monaten
           zuhause wieder auf.
 
 Wie viel gemeinsames Geld in den Berg darf (P259, Startwerte). Das gilt, sobald man ein gemeinsames
 Konto hat (P201). Jeder Partner macht bis zu seiner eigenen Stufe mit.
 
- Stufe     Was man für den Berg macht
+
+
+
+                                                                                                   200 / 329
+ Stufe     Was man für den Berg macht
 
  1         Höchstens das halbe Ersparte in zwölf Monaten
            nehmen
-
-
-
-                                                                                               200 / 329
- Stufe     Was man für den Berg macht
 
  2         Das ganze Ersparte nehmen
 
@@ -11324,13 +11329,13 @@ eigenen Kopf.
 
  Er liebt einen sehr (Sympathie ab 80)
 
-Die Latte sinkt mit den Jahren. In den 60ern muss man dafür ein kleiner Revoluzzer sein, in den 80ern
-reicht es, normal zu sein.
-
 
 
                                                                                                      201 / 329
- Ab        So viele Punkte braucht er        Sagen Ja       Sagen Ja, wenn sie einen sehr lieben
+Die Latte sinkt mit den Jahren. In den 60ern muss man dafür ein kleiner Revoluzzer sein, in den 80ern
+reicht es, normal zu sein.
+
+ Ab        So viele Punkte braucht er        Sagen Ja       Sagen Ja, wenn sie einen sehr lieben
 
  1963      2                                 5%             24 %
 
@@ -11382,14 +11387,13 @@ unentschlossen und starr kosten je einen.
 
 Wer nicht selbst fragt, macht Andeutungen.
 
-      •   Hinhalten. Will er heiraten und man weicht aus, kostet das erste Jahr 5 Sympathie, das zweite
-          10, das dritte 15. Bei Geduldigen ist es die Hälfte, bei Ungeduldigen das Doppelte.
-
 
 
 
                                                                                                     202 / 329
-     •   Manche brauchen keine Hochzeit. Wer mindestens zwei Punkte eigenen Kopf hat (P260), ab
+     •   Hinhalten. Will er heiraten und man weicht aus, kostet das erste Jahr 5 Sympathie, das zweite
+         10, das dritte 15. Bei Geduldigen ist es die Hälfte, bei Ungeduldigen das Doppelte.
+     •   Manche brauchen keine Hochzeit. Wer mindestens zwei Punkte eigenen Kopf hat (P260), ab
          2000 schon einen, fragt nie und ist nicht böse, wenn man es auch nicht tut. Fragt man ihn, sagt
          er trotzdem Ja.
      •   Der Spieler entscheidet selbst und kann auch am Berg fragen.
@@ -11440,13 +11444,15 @@ fließt und wie viel in den Berg. Das gilt, sobald man zusammenwohnt.
 
  Ab minus 2       Will was haben           70 %                                     10 %
 
-Was zählt als Leben? Miete oder Rate fürs Eigene, Food & Lifestyle für alle (P137), das Auto und was
-man fürs Haus zurücklegt. Etwas Eigenes zählt immer mindestens so viel wie die Miete dafür, auch wenn
-es abbezahlt ist.
+
 
 
                                                                                                      203 / 329
-Wofür es ausgegeben wird, ist nicht egal. Da gibt es zwei Sorten.
+Was zählt als Leben? Miete oder Rate fürs Eigene, Food & Lifestyle für alle (P137), das Auto und was
+man fürs Haus zurücklegt. Etwas Eigenes zählt immer mindestens so viel wie die Miete dafür, auch wenn
+es abbezahlt ist.
+
+Wofür es ausgegeben wird, ist nicht egal. Da gibt es zwei Sorten.
 
                                 Häuslich                            Lebt lieber
 
@@ -11494,15 +11500,15 @@ Haus oder Everest? Sobald die Anzahlung da ist, also 20 % vom Preis (P138), sagt
 kaufen möchte, und zwar das Größte, das die Bank mitmacht. Ab dann ist dieses Geld fürs Haus gedacht.
 Nimmt man es für den Berg, ist das Stufe 3 beim gemeinsamen Geld (P259).
 
-Wann sich der Partner trennt (P265, Startwerte). 50 ist neutral wie bei einem Fremden, ein Paar wird
-man mit 68, und zuhause geht es von allein bis 80. Der Punkt, ab dem ein normaler Partner ans Gehen
-denkt, liegt bei 45. Charakter, Ehe und Kinder verschieben ihn.
-
 
 
 
                                                                                                      204 / 329
- Geht früher, je 5 höher                            Hält länger aus, je 5 tiefer
+Wann sich der Partner trennt (P265, Startwerte). 50 ist neutral wie bei einem Fremden, ein Paar wird
+man mit 68, und zuhause geht es von allein bis 80. Der Punkt, ab dem ein normaler Partner ans Gehen
+denkt, liegt bei 45. Charakter, Ehe und Kinder verschieben ihn.
+
+ Geht früher, je 5 höher                            Hält länger aus, je 5 tiefer
 
  Unabhängig, ungeduldig, stolz, egoistisch,         Geduldig, aufopfernd, verantwortungsbewusst,
  selbstsicher, streitlustig                         konfliktscheu, unsicher, ängstlich
@@ -11553,14 +11559,14 @@ nur weit darunter geht er auch so.
 
  3 Monate                       Fast nie                                  Fast nie       Fast nie
 
- 4 Monate                       24 %                                      11 %           22 %
-
- 5 Monate                       65 %                                      36 %           55 %
-
 
 
                                                                                                        205 / 329
  Jedes Jahr unterwegs        Nur zusammen, nach 5 Jahren weg              Ehe 1963      Ehe ab 2000
+
+ 4 Monate                    24 %                                         11 %          22 %
+
+ 5 Monate                    65 %                                         36 %          55 %
 
  6 Monate                    86 %                                         83 %          86 %
 
@@ -11611,9 +11617,6 @@ Trennung (P202). Wann sich der Partner trennt, steht bei P265. Danach gilt immer
     •    Kinder bleiben bei dem, der in den letzten zwölf Monaten mehr zuhause war. Der andere zahlt
          140 M im Monat je Kind, bis es 18 ist, angepasst an das, was das Leben im Land kostet.
     •    Kontakt. Man kann die Kinder weiter sehen und mit auf Touren nehmen (P200).
-
-
-
 
                                                                                                         206 / 329
 Den eigenen Kindern das Klettern beibringen (P200). Das sind dieselben Stufen wie in der eigenen
