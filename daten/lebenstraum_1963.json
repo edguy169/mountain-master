@@ -1,5 +1,5 @@
 {
- "stand": "v327, P229",
+ "stand": "v383, P229 und P280",
  "hinweis": "Lebenstraum der 139 Vorgefertigten am 1.1.1963. System: gewürfelt unter den fünf, die am besten passen. Von Hand: was das Spiel nicht wissen kann",
  "leute": [
   {
@@ -140,10 +140,10 @@
    "woher": "System",
    "zur_wahl": [
     25,
-    24,
     86,
     76,
-    33
+    33,
+    28
    ]
   },
   {
@@ -238,23 +238,23 @@
    "zur_wahl": [
     34,
     25,
-    24,
     28,
-    69
+    69,
+    30
    ]
   },
   {
    "name": "Toni Hieber",
-   "nr": 24,
-   "ziel": "Als Erster auf einem Achttausender",
+   "nr": 33,
+   "ziel": "Eine neue Route an einem Achttausender",
    "berg": null,
    "woher": "System",
    "zur_wahl": [
     30,
-    24,
     33,
     25,
-    76
+    76,
+    26
    ]
   },
   {
@@ -367,16 +367,16 @@
   },
   {
    "name": "Roy Robson",
-   "nr": 24,
-   "ziel": "Als Erster auf einem Achttausender",
+   "nr": 86,
+   "ziel": "Eine Wand hinauf, die andere wieder hinunter",
    "berg": null,
    "woher": "System",
    "zur_wahl": [
     25,
     49,
     28,
-    24,
-    86
+    86,
+    31
    ]
   },
   {
@@ -409,16 +409,16 @@
   },
   {
    "name": "Warren Hardwick",
-   "nr": 24,
-   "ziel": "Als Erster auf einem Achttausender",
+   "nr": 31,
+   "ziel": "Ein ganzes unbekanntes Gebiet erkunden",
    "berg": null,
    "woher": "System",
    "zur_wahl": [
     37,
     159,
     133,
-    24,
-    31
+    31,
+    4
    ]
   },
   {
@@ -442,9 +442,9 @@
    "zur_wahl": [
     28,
     25,
-    24,
     69,
-    26
+    26,
+    31
    ]
   },
   {
@@ -694,7 +694,7 @@
     4,
     1,
     19,
-    24
+    84
    ]
   },
   {
@@ -733,7 +733,7 @@
     1,
     2,
     26,
-    24
+    107
    ]
   },
   {
@@ -758,10 +758,10 @@
    "woher": "Von Hand",
    "zur_wahl": [
     28,
-    24,
     26,
     4,
-    2
+    2,
+    1
    ]
   },
   {
@@ -799,11 +799,11 @@
    "berg": null,
    "woher": "Von Hand",
    "zur_wahl": [
-    24,
     4,
     1,
     2,
-    107
+    107,
+    84
    ]
   },
   {
@@ -830,8 +830,8 @@
     2,
     4,
     19,
-    24,
-    28
+    28,
+    26
    ]
   },
   {
@@ -983,8 +983,8 @@
     28,
     25,
     86,
-    24,
-    76
+    76,
+    48
    ]
   },
   {
@@ -1026,7 +1026,7 @@
     31,
     28,
     49,
-    24
+    33
    ]
   },
   {
@@ -1162,8 +1162,8 @@
     33,
     28,
     26,
-    24,
-    3
+    3,
+    1
    ]
   },
   {
@@ -1177,7 +1177,7 @@
     4,
     28,
     2,
-    24
+    26
    ]
   },
   {
@@ -1188,10 +1188,10 @@
    "woher": "System",
    "zur_wahl": [
     28,
-    24,
     48,
     26,
-    33
+    33,
+    37
    ]
   },
   {
@@ -1229,11 +1229,11 @@
    "berg": null,
    "woher": "System",
    "zur_wahl": [
-    24,
     26,
     28,
     168,
-    66
+    66,
+    25
    ]
   },
   {
@@ -1386,8 +1386,8 @@
     2,
     4,
     1,
-    24,
-    31
+    31,
+    28
    ]
   },
   {
@@ -1516,9 +1516,9 @@
    "zur_wahl": [
     26,
     28,
-    24,
     3,
-    4
+    4,
+    2
    ]
   },
   {
@@ -1530,9 +1530,9 @@
    "zur_wahl": [
     2,
     4,
-    24,
     1,
-    3
+    3,
+    26
    ]
   },
   {
@@ -1570,10 +1570,10 @@
    "woher": "System",
    "zur_wahl": [
     33,
-    24,
     1,
     4,
-    2
+    2,
+    39
    ]
   },
   {
@@ -1670,7 +1670,7 @@
     164,
     163,
     26,
-    24
+    161
    ]
   },
   {
@@ -1683,8 +1683,8 @@
     2,
     4,
     28,
-    24,
-    31
+    31,
+    26
    ]
   },
   {
@@ -1709,10 +1709,10 @@
    "woher": "System",
    "zur_wahl": [
     33,
-    24,
     31,
     26,
-    28
+    28,
+    4
    ]
   },
   {
@@ -1767,8 +1767,8 @@
     163,
     164,
     160,
-    24,
-    2
+    2,
+    1
    ]
   },
   {
@@ -1880,7 +1880,7 @@
     120,
     2,
     4,
-    24
+    160
    ]
   },
   {

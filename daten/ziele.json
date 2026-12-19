@@ -3751,6 +3751,29 @@
   "fremde_gegend": 0.5,
   "sowjetunion_und_china": "nur Ziele, zu denen sie 1963 dürfen",
   "nichts_gefunden": "die größten seiner großen Projekte",
-  "_": "Gewürfelt wird nur unter den fünf, die am besten passen"
- }
+  "_": "Gewürfelt wird nur unter den fünf, die am besten passen",
+  "nur_wo_es_geht": "Für jedes Ziel als Erster muss es einen Berg geben, der frei ist und auf den er darf. Als Erster auf einem Achttausender geht 1963 deshalb nur für Chinesen"
+ },
+ "ein_anderer_war_schneller": {
+  "quelle": "P280",
+  "grundsatz": "Der Traum bleibt, nur das als Erster fällt weg",
+  "betrifft": {
+   "bestimmter_berg_oder_route": "Ziel, bei dem jemand der Erste sein will und der Berg oder die Route feststeht",
+   "offenes_ziel": "Geht es nur ums Erster sein, egal wo, bleibt der Traum ganz und er nimmt den nächsten freien Berg",
+   "alle_anderen": "nichts ändert sich"
+  },
+  "schritte_weniger": 1,
+  "verfassung": -5,
+  "danach": {
+   "3": "bleibt der Lebenstraum",
+   "1 bis 2": "großes Projekt, dazu sucht er einen neuen Traum",
+   "0": "normale Tour, er sucht einen neuen Traum"
+  },
+  "wie_er_weitermacht": {
+   "leicht entmutigt": "lässt es und sucht sich etwas Neues",
+   "wetteifernd oder ehrgeizig": "dasselbe Ziel über eine neue Route oder im Winter, wenn er es für möglich hält (P195) und es dort noch niemand geschafft hat, der Schritt kommt dann wieder dazu",
+   "sonst": "dasselbe Ziel"
+  }
+ },
+ "land_gesperrt": "Der Traum wartet, bis es wieder aufmacht. Bis dahin plant er große Projekte woanders"
 }
