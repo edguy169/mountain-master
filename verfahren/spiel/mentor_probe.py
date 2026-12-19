@@ -4,8 +4,8 @@ import eigenschaften_probe as P
 D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','mentor.json')))
 def will(e,talent='normal',halbrente=False):
     return not any(x in e for x in D['nie']) and 2*sum(x in e for x in D['plus_2'])+sum(x in e for x in D['plus'])-sum(x in e for x in D['minus'])+D['talent_des_schuelers'].get(talent,0)+D['halbrente']*halbrente>=D['braucht_punkte']
-def passt(besser,aelter,sympathie,schueler,halbrente=False):
-    m=D['muss_passen'];return besser>=m['punkte_besser_im_schwerpunkt_des_schuelers'] and aelter>=m['jahre_aelter'] and sympathie>=m['sympathie_ab'] and schueler<m['schueler_hoechstens']['halbrente' if halbrente else 'aktiv']
+def passt(besser,aelter,schueler,halbrente=False):
+    m=D['muss_passen'];return besser>=m['punkte_besser_im_schwerpunkt_des_schuelers'] and aelter>=m['jahre_aelter'] and schueler<m['schueler_hoechstens']['halbrente' if halbrente else 'aktiv']
 def leiter_sagt_ja(vertrauen,platz,kann_aufgabe,kontrollierend=False):
     f=D['fuersprache'];return platz and kann_aufgabe and vertrauen>=(f['kontrollierend_ab'] if kontrollierend else f['leiter_vertraut_ihm_ab'])
 def zahlt(e,fehlt,erspartes,eigener_traum=0):

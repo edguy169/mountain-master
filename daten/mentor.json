@@ -1,15 +1,14 @@
 {
  "quelle": "P273, Startwerte",
  "muss_passen": {
-  "punkte_besser_im_schwerpunkt_des_schuelers": 2,
+  "punkte_besser_im_schwerpunkt_des_schuelers": 1,
   "jahre_aelter": 8,
-  "sympathie_ab": 58,
   "schueler_hoechstens": {
    "aktiv": 1,
    "halbrente": 2
   }
  },
- "wann": "nach einer gemeinsamen Tour, er bietet es an oder wird gefragt",
+ "wann": "nach einer gelungenen Probetour oder einer anderen gemeinsamen Tour",
  "braucht_punkte": 2,
  "plus": [
   "geduldig",
@@ -44,13 +43,17 @@
   "chronik": "steht beim Schüler"
  },
  "fuersprache": {
-  "wann": "er ist Teilnehmer, und ein Platz ist frei oder wird frei",
+  "wann": [
+   "er ist selbst dabei und ein Platz ist frei oder wird frei",
+   "er ist nicht dabei, kennt aber den Leiter, und der sucht noch Leute"
+  ],
   "leiter_vertraut_ihm_ab": 60,
   "kontrollierend_ab": 75,
   "aufgabe": "eine am Berg, die zu seinem Können passt, kein Posten nur fürs Basislager",
   "gipfelplatz": "nicht versprochen",
   "faellt_zurueck": 0.5,
-  "kader": false
+  "kader": false,
+  "npc": "von allein, sobald ein Platz passt"
  },
  "bezahlt_fuer_ihn": {
   "was": "was dem Schüler an den Selbstkosten fehlt (P149)",
@@ -63,7 +66,7 @@
   "mit_partner": "P259"
  },
  "ende": {
-  "schueler_fehlen_weniger_als_punkte": 1,
+  "schueler_fehlen_weniger_als_punkte": 0.5,
   "dann": "Freunde",
   "stolz_oder_wetteifernd": "jeder verlorene Platz oder Rekord zählt für die Rivalität voll (P130)"
  },
@@ -78,5 +81,17 @@
   "aufopfernd",
   "mitfühlend",
   "geborener anführer"
- ]
+ ],
+ "suchen": {
+  "wer": "unter 30, Klettern ist sehr wichtig oder Lebensinhalt (P267), noch kein Mentor",
+  "wie_oft": "einmal im Jahr",
+  "wen": "einen der Besten, die er erreicht, auch über einen gemeinsamen Bekannten (P84)",
+  "npc": "von allein",
+  "spieler": "fragt, wann er will"
+ },
+ "probetour": {
+  "sagt_ja": "wer genug Punkte als Mentor hat",
+  "schwerste_stelle_ueber_koennen": 1,
+  "durchgefallen": "er muss wegen einem umkehren oder einen herausholen (P188)"
+ }
 }

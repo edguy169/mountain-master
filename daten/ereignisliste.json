@@ -1,5 +1,5 @@
 {
- "stand": "v376, P258",
+ "stand": "v380, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
  "fertig_fuer": "P230 bis P273",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
@@ -1164,6 +1164,44 @@
     "Weiter"
    ],
    "beispiel": "Ab heute gehst du vor. Ich bin alt genug für den Nachstieg"
+  },
+  {
+   "nr": 91,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man sucht einen Mentor und fragt einen der Besten nach einer Probetour",
+   "auswahl": [
+    "Fragen",
+    "lassen"
+   ],
+   "beispiel": "Samstag, fünf Uhr, am Einstieg. Wenn du pünktlich bist, reden wir weiter"
+  },
+  {
+   "nr": 92,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Nach einer Tour",
+   "wann": "Man ist bei der Probetour durchgefallen",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Komm wieder, wenn du nicht mehr zitterst"
+  },
+  {
+   "nr": 93,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Mentor in Halbrente hat einen bei einem befreundeten Leiter empfohlen",
+   "auswahl": [
+    "Zusagen",
+    "absagen"
+   ],
+   "beispiel": "Ich fahr nicht mehr mit. Aber der Hans fährt, und der schuldet mir was"
   }
  ]
 }
