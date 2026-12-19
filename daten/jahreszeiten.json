@@ -1,0 +1,64 @@
+{
+ "stand": "v343, P246, Startwerte",
+ "jahreszeiten": {
+  "norden": {
+   "fruehjahr": [
+    3,
+    4,
+    5
+   ],
+   "sommer": [
+    6,
+    7,
+    8
+   ],
+   "herbst": [
+    9,
+    10,
+    11
+   ],
+   "winter": [
+    12,
+    1,
+    2
+   ]
+  },
+  "sueden": {
+   "fruehjahr": [
+    9,
+    10,
+    11
+   ],
+   "sommer": [
+    12,
+    1,
+    2
+   ],
+   "herbst": [
+    3,
+    4,
+    5
+   ],
+   "winter": [
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "tropen_bis_breite": 23.5,
+ "tropen": "Trockenzeit und Regenzeit aus dem Klima (P244), keine Winterbegehung",
+ "winterbegehung": {
+  "zaehlt": "der Tag, an dem man oben steht",
+  "norden": [
+   "12-21",
+   "03-20"
+  ],
+  "sueden": [
+   "06-21",
+   "09-22"
+  ],
+  "tropen": null
+ },
+ "genehmigung": "nimmt die Jahreszeiten, der Winter in Nepal fängt also am 1. Dezember an"
+}
