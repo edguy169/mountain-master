@@ -16,5 +16,17 @@
   "mindestens_tage_abstand": 7,
   "quelle": "P119"
  },
- "andere": "einmal im Jahr zusammengerechnet"
+ "andere": "einmal im Jahr zusammengerechnet",
+ "freund_mitbringen": {
+  "wo": "kleine Touren mit freiem Platz",
+  "freund_muss": [
+   "Zeit haben",
+   "sich die Tour zutrauen (P170)"
+  ],
+  "gesellig": "fragt für jeden Freund",
+  "verschlossen": "fragt nie",
+  "sonst": "fragt nur für einen engen Freund",
+  "entscheidet": "wer die Tour plant",
+  "nein_kostet": 0
+ }
 }
