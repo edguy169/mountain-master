@@ -85,7 +85,7 @@
   }
  },
  "kletterpaar": {
-  "quelle": "P196, v356, Startwerte",
+  "quelle": "P196, v357, Startwerte",
   "wann": "im Alter, das bei einem von beiden für zusammen ausgewürfelt ist",
   "chance": 0.2,
   "passt_wenn": [
@@ -98,6 +98,11 @@
   ],
   "mehrere": "die höchste Sympathie",
   "danach": "beide haben denselben Lebenslauf. Heirat und Trennung von dem, bei dem es so weit war, Kinder nach dem Plan der Frau",
-  "stirbt_einer": "der andere ist allein und bekommt mit danach_neu_zusammen eine neue Chance"
+  "stirbt_einer": "der andere ist allein und bekommt mit danach_neu_zusammen eine neue Chance",
+  "miteinander": {
+   "wissen": "gemeinsam, so genau wie selbst gesehen (P238 gilt nicht), abgeglichen beim Wiedersehen oder über Funk",
+   "tricks": "keine gegeneinander (P239), auch nicht vom Spieler",
+   "teamsuche": "der andere wird zuerst gefragt, wenn er gut genug ist und das Ziel ihn reizt"
+  }
  }
 }
