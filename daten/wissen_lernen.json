@@ -51,11 +51,12 @@
  },
  "bild": {
   "preis_m": 10,
+  "post_tage": 7,
   "abende": 1,
   "stufe": 1,
-  "kaufen": "ein Bild je Bergseite, zeigt davon die Felder, von denen es Bilder zu kaufen gibt (Anteil je Gegend und Jahr, P80)",
-  "freund": "umsonst, zeigt alles, was man von einer Route sieht, die der Freund gemacht hat, auch was es nicht zu kaufen gibt. Nicht, wenn er dort selbst noch etwas vorhat (P168)",
-  "_": "Preis geschätzt, kein Beleg gefunden. Von selbst bekommt niemand Bilder. Wer weit weg ist, kauft sich beim Planen das Bild und zahlt dasselbe"
+  "kaufen": "ein Bild zeigt eine ganze Bergseite, so wie man sie vom besten Platz sieht. Von wie vielen Bergseiten es eins gibt, steht in P80, gut sichtbare zuerst",
+  "freund": "umsonst, zeigt alles, was man von seiner Route sieht",
+  "_": "Preis und Postweg geschätzt. Wer weit weg ist, kauft beim Planen ein Bild je Bergseite, über die die Linie führt"
  },
  "grau_hoechstens": {
   "vorsichtig": 0.05,
@@ -65,5 +66,14 @@
  "freunde_fragen": {
   "sucher": "jedes Jahr für die drei Linien, die ihm am besten gefallen",
   "alle": "nur für das große Projekt oder den Lebenstraum"
+ },
+ "nach_bildern_fragen": {
+  "sympathie_ab": 50,
+  "enge_freunde_ab": 68,
+  "nur_enge_freunde": [
+   "wetteifernd",
+   "egoistisch"
+  ],
+  "_": "wer dort selbst etwas vorhat, sagt immer nein. Wer gefragt wird, weiß danach, dass der andere dort etwas vorhat"
  }
 }

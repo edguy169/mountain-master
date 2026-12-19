@@ -33,8 +33,17 @@ class Sicht:
         for k,r in enumerate(R):                                   # auf der Route oder direkt daneben
             m=np.zeros(N,bool);m[r['felder']]=True;w=m.copy();w[nb['b'][m[nb['a']]]]=True;w[nb['a'][m[nb['b']]]]=True;s.neben[k]=w[ZF]
         pos=-np.ones(N,int);pos[ZF]=np.arange(len(ZF));s.linien=[np.unique(pos[r['felder']]) for r in R];s.stein=sp['gefahr_stein'][ZF]>=2
-        o=np.random.default_rng(5).uniform(0,.1,len(ZF));s.foto_rang=np.argsort(np.argsort(-(s.sieht.mean(0)+o)))/len(ZF)      # gut sichtbare Felder sind zuerst auf Fotos
-    def foto(s,anteil):return s.foto_rang<anteil
+        # Bergseite = nächster Gipfel und Himmelsrichtung (Nord, Ost, Süd, West). Ein Bild zeigt die ganze Seite, so weit man sie vom besten Platz sieht
+        G=np.array([(o['x'],o['y']) for o in json.load(open(D+'orte.json')) if o['art']=='gipfel']);xy=np.c_[sp['x'],sp['y']][ZF]
+        s.seite=np.argmin(((xy[:,None]-G[None])**2).sum(2),1)*4+(((sp['richtung'][ZF].astype(int)*2+45)%360)//90).astype(int);s.bilder={}
+        for q in np.unique(s.seite):
+            m=s.seite==q;k=int(s.sieht[:,m].sum(1).argmax());s.bilder[int(q)]=(s.sieht[:,m].mean(),s.sieht[k]&m)
+        s.reihe=sorted(s.bilder,key=lambda q:-s.bilder[q][0])           # gut sichtbare Seiten gibt es zuerst zu kaufen
+    def gibt_bild(s,anteil):return s.reihe[:int(round(anteil*len(s.reihe)))]
+    def foto(s,anteil):
+        w=np.zeros(len(s.felder),bool)
+        for q in s.gibt_bild(anteil):w|=s.bilder[q][1]
+        return w
 
 class Vorrat:
     """Zahlen je Route und Linie, einmal beim Bauen gespeichert. Danach braucht das Spiel für andere keine Felder mehr."""
@@ -52,6 +61,12 @@ class Vorrat:
         for an,fremd in erzaehlt:g*=1-an*(1-fremd)
         return g
 def gefahr_chance(risiko,fernglas=False,nah=False):return W['nebenbei_gefahr']['nah_bis_300_m' if nah else 'mit_fernglas' if fernglas else 'ohne_fernglas']*zwischen(W['risikoeinschaetzung'],risiko)
+def gibt_bilder_her(sympathie,eigenschaften=(),will_selbst=False):
+    """Antwort auf die Frage nach Bildern (P223)"""
+    F=W['nach_bildern_fragen']
+    if will_selbst:return False
+    return sympathie>=F['enge_freunde_ab' if set(F['nur_enge_freunde'])&set(eigenschaften) else 'sympathie_ab']
+def weiss_von_tour(sympathie,zusammen=False,in_news=False):return zusammen or in_news or sympathie>=W['nach_bildern_fragen']['enge_freunde_ab']
 def spanne(stufe,orientierung):return W['spanne_schwierigkeit'][str(stufe)]*zwischen(W['orientierung_spanne_mal'],orientierung)
 def zuschauen(tage):return [b for a,b in sorted((int(k),v) for k,v in W['zuschauen_tage'].items() if k!='_') if tage>=a][-1]
 def genau(si,foto_anteil,chronik_liste,art,wurf,freunde=()):
@@ -72,6 +87,10 @@ if __name__=='__main__':
                 if j not in geh and j not in fr:X[art].append((1-w[si.linien[j]].mean(),V.unbekannt(j,ch,art,freunde=fr),gr))
         for art,x in X.items():
             x=np.array(x);g,s=(x[:,0]<=x[:,2]+1e-9).mean(),(x[:,1]<=x[:,2]+1e-9).mean();print('%-30s %-16s traut sich genau %.1f %%, schnell %.1f %%, unbekannt %.1f und %.1f %%'%(nm,art,100*g,100*s,100*x[:,0].mean(),100*x[:,1].mean()));assert abs(g-s)<=.05*g
+    for fa in(.8,.4,.2):
+        g=si.gibt_bild(fa);P=si.foto(fa);m=np.isin(si.seite,g);print('Bilder gibt es von %d von %d Bergseiten, ein Bild zeigt im Schnitt %.0f %% der Seite'%(len(g),len(si.reihe),100*np.mean([si.bilder[q][1].sum()/(si.seite==q).sum() for q in g])))
+    print('Seiten je Linie im Schnitt %.1f'%np.mean([len(np.unique(si.seite[l])) for l in si.linien]))
+    assert gibt_bilder_her(50) and not gibt_bilder_her(49) and not gibt_bilder_her(60,('egoistisch',)) and gibt_bilder_her(68,('wetteifernd',)) and not gibt_bilder_her(90,will_selbst=True) and weiss_von_tour(68) and not weiss_von_tour(60)
     # Gefahren: wie viele Steinschlagstellen auf der Linie er nach seinen Touren kennt
     st=np.nonzero(si.stein)[0];print('Steinschlagfelder auf Routen',len(st))
     for ri in(3,5,8):
