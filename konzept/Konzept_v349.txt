@@ -1,4 +1,4 @@
-Mountain Master Konzept v348
+Mountain Master Konzept v349
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -13800,23 +13800,23 @@ Schwerpunkte. Jeder hat einen, große Vereine zwei. So suchen sich nicht alle di
 
 
                                                                                                    246 / 311
- Schwerpunkt           Was dazu passt
+ Schwerpunkt            Was dazu passt
 
- Talente               Leute unter 25 Jahren
+ Talente                Leute unter 25 Jahren
 
- Alpen                 Ziel in den Alpen, gibt es nur bei Vereinen in Japan
-                       und Neuseeland (P155)
+ Alpen                  Ziel in den Alpen, gibt es nur bei Vereinen in Japan
+                        und Neuseeland (P155)
 
- Höhe                  Gipfel ab 7.000 m
+ Höhe                   Gipfel ab 7.000 m
 
- Große Wände           Felswand ab 600 m Höhe
+ Große Wände            Felswand ab 600 m Höhe
 
- Neues                 Unbestiegener Berg, neue Route oder etwas, das
-                       dort noch keiner geschafft hat
+ Neues                  Unbestiegener Berg, neue Route oder etwas, das
+                        dort noch keiner geschafft hat
 
- Sauberer Stil         Alpinstil, allein, frei oder ohne Sauerstoff
+ Sauberer Stil          Alpinstil, allein, frei oder ohne Sauerstoff
 
- Frauen, ab 1980       Kletterinnen und Teams nur aus Frauen
+ Frauen, ab 1980        Kletterinnen und Teams nur aus Frauen
 
 Stiftung. Sie hat ein Jahresbudget von rund 50.000 M und fördert Touren, die in ihre Richtlinien passen
 (P252). Ansehen braucht man nicht, nur einen fertigen Plan mit Ziel, Leiter und Kosten.
@@ -13832,32 +13832,34 @@ einer im Team muss aus ihrem Land kommen. Das Ziel darf überall liegen. Deutsch
 die österreichische fragen, wenn ein Österreicher mitkommt. So bekommt niemand Geld von drei
 Stiftungen, und auch Leute aus Ländern ohne Stiftung kommen an eine heran.
 
- Fokus              Stiftungen in                    Ja, wenn
+ Fokus              Stiftungen in                     Ja, wenn
 
- Neues              USA, Österreich,                 Unbestiegener Berg, neue Route oder etwas, das
-                    Großbritannien                   dort noch keiner geschafft hat
+ Neues              USA, Österreich,                  Unbestiegener Berg, neue Route oder etwas, das
+                    Großbritannien                    dort noch keiner geschafft hat
 
- Höhe               Japan, Schweiz                   Gipfel ab 7.000 m
+ Höhe               Japan, Schweiz                    Gipfel ab 7.000 m
 
- Talente            Deutschland, Frankreich          Mindestens das halbe Team ist unter 25
+ Talente            Deutschland, Frankreich           Mindestens das halbe Team ist unter 25
 
- Große Wände        Italien                          Felswand ab 600 m Höhe
+ Große Wände        Italien                           Felswand ab 600 m Höhe
 
 Nein sagt sie nur aus einem dieser Gründe.
 
     •    Es passt nicht zum Fokus, oder niemand im Team kommt aus dem Land.
     •    Der Plan ist nicht fertig, es fehlen also Berg, Route, Termin, Team oder Kosten.
-    •    Sie traut es dem Team nicht zu. Die schwerste Stelle ist 3 oder mehr Punkte schwerer, als der
-         Beste im Team kann, oder dem Leiter fehlt die nötige Führung (P241).
+    •    Sie traut es dem Team nicht zu. Wie schwer die Route wirklich ist und was das Team kann, weiß
+         sie nicht, und das Team sagt es ihr auch nicht. Sie sieht nur, was öffentlich ist, also die bisherigen
+         Touren in der Chronik, die Höhe des Bergs und wie schwer die bekannten Wege dort sind.
+         Daraus zählt sie die Schritte wie beim Lebenstraum (P216). Ab 6 Schritten über dem, was der
+         Beste im Team schon geschafft hat, sagt sie Nein. Wer nur die Alpen kennt, bekommt also Geld
+         für einen 7.000er, aber nicht für eine neue Linie am Everest.
     •    Ein Verein oder der Staat bezahlt die Tour schon.
-    •    Der Leiter hat in den letzten zwei Jahren eine geförderte Tour ohne guten Grund abgesagt
-         (P84).
 
+                                                                                                       247 / 311
+    •     Der Leiter hat in den letzten zwei Jahren eine geförderte Tour ohne guten Grund abgesagt
+          (P84).
 
-
-
-                                                                                                  247 / 311
-Ansehen ist egal, außer das Geld reicht nicht für alle. Gescheitert zu sein ist kein Grund für ein Nein. Eine
+Ansehen ist egal, außer das Geld reicht nicht für alle. Gescheitert zu sein ist kein Grund für ein Nein. Eine
 kleine 7.000er-Expedition für 13.500 M bekommt je nach Andrang 1.350 bis 4.050 M. Beim Everest sind
 die höchstens 5.000 M fast nichts. Die Figuren fragen die Stiftung, die am besten passt. Die Probe liegt in
 verfahren/spiel/stiftung_probe.py.
@@ -13905,14 +13907,14 @@ Verein und Staat
           Nein sagen darf man immer.
     •     Im Kader ist es der Job. Das gibt es nur in der Sowjetunion und in China, also nur für die
           anderen Kletterer.
-    •     Große Leiter sammeln ihr Geld bei Stiftungen, Förderern, Verlagen und Firmen. Wer zu einem
-          Verein gehört, nimmt zuerst dessen Geld.
-
 
 
 
                                                                                                       248 / 311
-Jeder Verein hat einen Organisator (P147). Das ist eine eigene Art von Leuten. Sie wollen selbst nicht
+    •   Große Leiter sammeln ihr Geld bei Stiftungen, Förderern, Verlagen und Firmen. Wer zu einem
+        Verein gehört, nimmt zuerst dessen Geld.
+
+Jeder Verein hat einen Organisator (P147). Das ist eine eigene Art von Leuten. Sie wollen selbst nicht
 auf den Gipfel, sondern planen und leiten Expeditionen. Vorbild ist Karl Herrligkoffer. Schon der alte Plan
 kannte jemanden, der nicht klettert, im Basislager bleibt und trotzdem zur Expedition gehört.
 
@@ -13960,13 +13962,14 @@ Ausrüstung. Sonst läuft alles wie bei einem privaten Förderer. Alle Firmen ha
 
  Wen sie sucht       Ab Ruhm 2.000       Ab Ansehen 300. Passt, wer die            Ab Ansehen 300,
                                          Alpen, den Himalaya, Winter oder          sonst wie der
-                                         große Höhe mag oder Talent oder           Schwerpunkt Große
-                                         Profil Eis oder Höhe hat. Wer nur Fels    Wände (P150)
-                                         klettert, passt nicht
 
 
                                                                                                     249 / 311
                     Extern               Szene alpin                              Szene Big Wall
+
+                                         große Höhe mag oder Talent oder          Schwerpunkt Große
+                                         Profil Eis oder Höhe hat. Wer nur Fels   Wände (P150)
+                                         klettert, passt nicht
 
  Welche Touren      Alle                 Alles mit Schnee oder Eis, in den        Felswände ab 600 m,
  zählen                                  Alpen wie im Himalaya                    egal wo
@@ -14016,43 +14019,43 @@ und die Hälfte als Expeditionsbeitrag. Mit Ruhm 3.000 sind das je 15.000 M.
         sagen und zu einer anderen Firma gehen.
     •   Der Beitrag gilt nur für passende Touren. Für einen Schneeberg im Himalaya zahlt eine Firma für
         Big Wall nichts, für eine große Felswand dort schon.
-    •   Alles zusammen geht. Man darf eine externe Firma, eine aus der Szene und einen Förderer
-        gleichzeitig haben. Die beiden Firmen zahlen dann beide ihr Fixum. Ein drittes Fixum gibt es
-        nicht, der Förderer zahlt dann alles als Expeditionsbeitrag.
-
 
                                                                                                    250 / 311
-Wie viele es wo gibt (P154, Startwerte). Für einen großen Verein sollte ein Land rund 40 Kletterer
+    •     Alles zusammen geht. Man darf eine externe Firma, eine aus der Szene und einen Förderer
+          gleichzeitig haben. Die beiden Firmen zahlen dann beide ihr Fixum. Ein drittes Fixum gibt es
+          nicht, der Förderer zahlt dann alles als Expeditionsbeitrag.
+
+Wie viele es wo gibt (P154, Startwerte). Für einen großen Verein sollte ein Land rund 40 Kletterer
 haben, für einen kleinen reichen 8 bis 10. Kleine Länder ohne Verein fahren bei anderen mit oder zahlen
 selbst.
 
- Land 1963                             Große Vereine      Kleine Vereine      Stiftungen     Förderer
+ Land 1963                               Große Vereine       Kleine Vereine      Stiftungen     Förderer
 
- USA                                   2                  2                   1              4
+ USA                                     2                   2                   1              4
 
- Deutschland                           2, davon eins      2                   1              2
-                                       das Institut von
-                                       Karl Hellerkamm
+ Deutschland                             2, davon eins       2                   1              2
+                                         das Institut von
+                                         Karl Hellerkamm
 
- Japan                                 2                  3                   1              2
+ Japan                                   2                   3                   1              2
 
- Österreich                            1                  3                   1              2
+ Österreich                              1                   3                   1              2
 
- Schweiz, Großbritannien,              je 1               je 2                je 1           je 2
+ Schweiz, Großbritannien,                je 1                je 2                je 1           je 2
  Frankreich, Italien
 
- Kanada                                1                  1                   0              1
+ Kanada                                  1                   1                   0              1
 
- Indien                                1                  0                   0              0
+ Indien                                  1                   0                   0              0
 
- Spanien                               0                  1                   0              1
+ Spanien                                 0                   1                   0              1
 
- Neuseeland, Argentinien,              0                  je 1                0              0
+ Neuseeland, Argentinien,                0                   je 1                0              0
  Slowenien
 
- Südkorea                              0                  1                   0              0
+ Südkorea                                0                   1                   0              0
 
- Zusammen                              13                 24                  8              20
+ Zusammen                                13                  24                  8              20
 
 Indien ist eine Ausnahme, dort reichen 25 Leute, weil viele davon stark sind und der Himalaya vor der
 Tür liegt. Polen und die Tschechoslowakei haben bis 1989 stattdessen ihr Ministerium (P153), die
@@ -14062,24 +14065,24 @@ Wer welchen Schwerpunkt hat (P155, Startwerte). Zwischen zwei Vereinen steht ein
 Faustregel sucht ein Drittel der Förderer Talente, der Rest will Prestige und hat deshalb Höhe, Große
 Wände, Neues oder Sauberen Stil.
 
- Land               Große Vereine               Kleine Vereine     Stiftung          Förderer
+ Land                 Große Vereine                Kleine Vereine     Stiftung          Förderer
 
- USA                Höhe und Neues; Große       Große Wände;       Neues             Talente, Höhe,
-                    Wände und Sauberer Stil     Neues                                Große Wände,
-                                                                                     Sauberer Stil
+ USA                  Höhe und Neues; Große        Große Wände;       Neues             Talente, Höhe,
+                      Wände und Sauberer Stil      Neues                                Große Wände,
+                                                                                        Sauberer Stil
 
- Deutschland        Hellerkamm mit Höhe         Neues; Talente     Talente           Talente, Höhe
-                    und Neues; Höhe und
-                    Neues
-
- Japan              Höhe und Neues; Alpen       Alpen; Alpen;      Höhe              Talente, Höhe
-                    und Höhe                    Neues
+ Deutschland          Hellerkamm mit Höhe          Neues; Talente     Talente           Talente, Höhe
+                      und Neues; Höhe und
+                      Neues
 
 
 
 
-                                                                                                    251 / 311
+                                                                                                       251 / 311
  Land                  Große Vereine              Kleine Vereine     Stiftung          Förderer
+
+ Japan                 Höhe und Neues; Alpen      Alpen; Alpen;      Höhe              Talente, Höhe
+                       und Höhe                   Neues
 
  Österreich            Höhe und Sauberer Stil     Höhe; Neues;       Neues             Talente,
                                                   Neues                                Sauberer Stil
@@ -14129,14 +14132,13 @@ Was später dazukommt
 
     •      Ab 1980 gibt es in den USA, Deutschland, Japan und Großbritannien je einen kleinen Förderer
            für Frauen.
-    •      Ab 1990 gibt es in Polen, Tschechien und der Slowakei je einen kleinen Verein für Höhe und
-           einen kleinen Förderer für Talente, weil die Ministerien dann weg sind.
-
 
 
 
                                                                                                    252 / 311
-    •   Ab 1990 wird in Frankreich aus dem kleinen Verein für Neues einer für Talente, ab 2010 in
+    •   Ab 1990 gibt es in Polen, Tschechien und der Slowakei je einen kleinen Verein für Höhe und
+        einen kleinen Förderer für Talente, weil die Ministerien dann weg sind.
+    •   Ab 1990 wird in Frankreich aus dem kleinen Verein für Neues einer für Talente, ab 2010 in
         Österreich und der Schweiz je einer davon. Solche Förderprogramme gab es dort in echt erst
         später, das Jahr für die Schweiz ist geschätzt.
 
@@ -14186,12 +14188,12 @@ Erster gemacht hat. Ob man auf den Namen klicken kann, hängt davon ab, wer es i
         begangen werden. An 452 Routen stehen überlegte Namen, an den übrigen hat das Spiel welche
         gewürfelt, die zu Land und Zeit passen.
     •   Jahre. Wo das echte Jahr nicht sicher ist, steht ein ungefähres, zum Beispiel um 1910.
-    •   Die Daten stehen in routen.json und personen_geschichte.json.
-
 
 
                                                                                                    253 / 311
-Wie man in die Hall of Fame kommt (P212). Die Fachzeitung, in der man die News liest, ehrt jemanden
+   •   Die Daten stehen in routen.json und personen_geschichte.json.
+
+Wie man in die Hall of Fame kommt (P212). Die Fachzeitung, in der man die News liest, ehrt jemanden
 für sein herausragendes Lebenswerk. Gemessen wird nur am Lebenswerk (P86), nicht am Ruhm.
 
    •   Kandidat ab 2.000. Damit ist jeder Kandidat, der bei der Erstbesteigung eines Achttausenders
@@ -14242,8 +14244,6 @@ Punkte, das Leiten einer Expedition und die erste Frau.
    •   Jahr für Jahr. Gerechnet wird vom ersten Erfolg an nach den normalen Regeln, also mit dem
        Rückgang aus P86 und P88. Alte Erfolge sind deshalb beim Lebenswerk voll da, beim Ansehen
        nur noch zum Teil.
-
-
 
                                                                                               254 / 311
     •   Übliche Touren. Was jemand sonst noch geklettert ist, steht in keinem Buch. Dafür bekommt
