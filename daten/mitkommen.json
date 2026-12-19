@@ -1,5 +1,5 @@
 {
- "stand": "v331, P149 neu, P232 bis P237, Startwerte",
+ "stand": "v332, P149 neu, P232 bis P237, Startwerte",
  "arten": {
   "geteilt": "Gesamtkosten durch alle Kletterer",
   "eingeladen": "nichts",
@@ -96,14 +96,16 @@
    "verletzt",
    "zu schwach"
   ],
+  "schwierig": [
+   "stur",
+   "stolz",
+   "egoistisch"
+  ],
+  "vertrauen_ab": 50,
   "sieht_es_ein": {
-   "vertrauen_ab": 50,
-   "nie": [
-    "stur",
-    "stolz",
-    "egoistisch",
-    "Gipfel ist sein Lebenstraum"
-   ]
+   "schwer oder kann nicht mehr gehen": "jeder",
+   "mittel": "alle, außer schwierig und Lebenstraum zugleich",
+   "leicht oder nur zu schwach": "wer dem Leiter vertraut, nicht schwierig ist und für den es nicht der Lebenstraum ist"
   },
   "mit_grund_aber_uneinsichtig_mal": 0.5,
   "ohne_grund_mal": 1

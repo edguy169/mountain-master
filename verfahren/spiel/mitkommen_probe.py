@@ -49,7 +49,14 @@ def gruppe(gelaende,lagerplaetze,vorrat,fit):
     g=M['gipfelgruppe']['gelaende'][gelaende]
     if gelaende.startswith('steil oder') and fit!=3:g=2     # zu dritt nur, wenn sonst einer allein übrig bleibt
     return min(x for x in(g,lagerplaetze,vorrat,fit) if x is not None)
+def sieht_ein(schwere,vertrauen,charakter=(),traum=False):
+    """P234: schwere 1 leicht oder nur zu schwach, 2 mittel, 3 schwer oder kann nicht mehr gehen"""
+    V=M['versprechen_brechen'];x=any(c in V['schwierig'] for c in charakter)
+    if schwere>=3:return True
+    if schwere==2:return not(x and traum)
+    return vertrauen>=V['vertrauen_ab'] and not x and not traum
 if __name__=='__main__':
+    assert sieht_ein(3,10,('stolz',),True) and not sieht_ein(2,80,('stur',),True) and sieht_ein(2,30,('stur',)) and not sieht_ein(1,80,(),True) and sieht_ein(1,60)
     for wo,a,echt in(('Everest 1953, kleiner Platz, unbekannter Grat',('steil oder unbekannt, ohne Fixseil',2,4,4),2),
         ('Dhaulagiri 1960, ohne Flaschen',('Grat und Firn',6,8,8),6),
         ('Shishapangma 1964, leichter Schnee, riesiges Team',('leichter Schnee',None,None,10),10),
