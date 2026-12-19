@@ -1,5 +1,5 @@
 {
- "stand": "v347, P249 bis P251, Startwerte",
+ "stand": "v348, P249 bis P252, Startwerte",
  "wer_fragt": {
   "foerderer": "er selbst meldet sich, wenn ein Platz frei ist",
   "firma": "sie meldet sich",
@@ -41,5 +41,51 @@
    "Termin"
   ],
   "organisator_haelt_es_fuer_unmoeglich": "Verein nimmt das nächste Ziel"
+ },
+ "stiftungen": {
+  "laender": {
+   "USA": "Neues",
+   "Österreich": "Neues",
+   "Großbritannien": "Neues",
+   "Japan": "Höhe",
+   "Schweiz": "Höhe",
+   "Deutschland": "Talente",
+   "Frankreich": "Talente",
+   "Italien": "Große Wände"
+  },
+  "budget_im_jahr": 50000,
+  "termine": [
+   "01-31",
+   "09-30"
+  ],
+  "anteil": [
+   0.1,
+   0.3
+  ],
+  "hoechstens": 5000,
+  "je_tour": 1,
+  "jemand_im_team_aus_dem_land": true,
+  "nein": {
+   "fokus passt nicht": true,
+   "plan nicht fertig": [
+    "Berg",
+    "Route",
+    "Termin",
+    "Team",
+    "Kosten"
+   ],
+   "zu_schwer_punkte_ueber_dem_besten": 3,
+   "fuehrung_reicht_nicht": "P241",
+   "verein_oder_staat_bezahlt_schon": true,
+   "abgesagt_ohne_grund_in_jahren": 2
+  },
+  "talente": {
+   "unter_jahren": 25,
+   "anteil_im_team": 0.5
+  },
+  "egal": [
+   "Ansehen",
+   "früher gescheitert"
+  ]
  }
 }
