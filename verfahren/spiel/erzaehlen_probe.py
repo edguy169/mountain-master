@@ -1,5 +1,6 @@
 """Probe zu P238 und P239: Wie viel bringt es, herumzufragen, und wer lügt?"""
 import json, os, random
+from tricks_probe import macht
 D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','erzaehlen.json')))
 HALB={1:1.5,2:.5,3:0.}                  # halbe Spanne je Wissensstufe (wissen_lernen.json)
 def neu(eigene,seine,vertrauen=60):
@@ -9,9 +10,10 @@ def neu(eigene,seine,vertrauen=60):
     if a>b:return seine if vertrauen>=50 else eigene
     if b-a<1:m=(a+b)/2;a,b=m-.5,m+.5    # vom Hörensagen nie enger als ziemlich sicher
     return a,b
-def antwort(sympathie,charakter=(),selbst_vor=False):
+def antwort(sympathie,charakter=(),selbst_vor=False,ziel='gross'):
+    """Wer lügt, entscheidet tricks_probe.macht (P240)"""
     if selbst_vor:
-        if sympathie<50 and any(c in charakter for c in('egoistisch','wetteifernd')) and not any(c in charakter for c in('treu','verantwortungsbewusst')):return 'lügt'
+        if macht('falsches erzählen',charakter,sympathie,ziel):return 'lügt'
         return 'nichts' if 'gefühlskalt' in charakter else 'nur tödliche Gefahren, Rest im Tausch'
     return 'alles' if sympathie>=(68 if any(c in charakter for c in('egoistisch','wetteifernd')) else 50) else 'nur tödliche Gefahren'
 if __name__=='__main__':
@@ -26,4 +28,4 @@ if __name__=='__main__':
                 for _ in range(n):s=neu(s,sp(w,st))
                 b+=s[1]-s[0];t+=s[0]-.01<=w<=s[1]+.01
             print('%-18s %d gefragt: Spanne %.1f, stimmt in %d %%'%(nm,n,b/20000,100*t/20000))
-    for a in((80,(),True),(30,('egoistisch',),True),(30,('egoistisch','treu'),True),(55,('wetteifernd',),False),(70,('wetteifernd',),False),(20,(),False)):print(a,antwort(*a))
+    for a in((80,(),True),(30,('egoistisch','ehrgeizig'),True,'traum'),(30,('egoistisch','treu'),True,'traum'),(55,('wetteifernd',),False),(70,('wetteifernd',),False),(20,(),False)):print(a,antwort(*a))
