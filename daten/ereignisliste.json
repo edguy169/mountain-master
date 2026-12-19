@@ -1,7 +1,7 @@
 {
- "stand": "v373, P258",
+ "stand": "v374, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P271",
+ "fertig_fuer": "P230 bis P272",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1033,6 +1033,46 @@
     "Weiter"
    ],
    "beispiel": "Der Max hat im Büro gekündigt. Wegen dem Buch. Der Max!"
+  },
+  {
+   "nr": 81,
+   "regel": [
+    "P196"
+   ],
+   "wo": "Gegend",
+   "wann": "Ein Freund trennt sich",
+   "auswahl": [
+    "Anrufen",
+    "mit ihm losgehen",
+    "lassen"
+   ],
+   "beispiel": "Sie ist weg. Hast du am Wochenende was vor?"
+  },
+  {
+   "nr": 82,
+   "regel": [
+    "P196"
+   ],
+   "wo": "Gegend",
+   "wann": "Ein Kletterpaar trennt sich, und beide sind Freunde von einem",
+   "auswahl": [
+    "Zu ihm halten",
+    "zu ihr halten",
+    "raushalten"
+   ],
+   "beispiel": "Im Juli wollten wir zu viert in die Dolomiten. Jetzt ruft jeder einzeln an"
+  },
+  {
+   "nr": 83,
+   "regel": [
+    "P272"
+   ],
+   "wo": "Gegend",
+   "wann": "Ein Freund sagt eine Expedition ab, weil das Geld mit den Kindern nicht reicht",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Maria arbeitet gerade nicht, und der Kleine braucht Schuhe. Nächstes Jahr vielleicht"
   }
  ]
 }

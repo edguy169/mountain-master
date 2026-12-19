@@ -1,108 +1,130 @@
 {
- "quelle": "P196, Startwerte. Geeicht an deutschen Daten (Erstheiratsalter, Familienstand mit 30 und 45)",
- "es_zaehlt": "das Jahr, in dem die Person 25 wird, dazwischen wird gemittelt",
- "jahre": [
-  1960,
-  1980,
-  2000,
-  2020
- ],
- "heirat_alter_mann": [
-  26,
-  27,
-  31,
-  33
- ],
- "heirat_alter_frau": [
-  24,
-  24,
-  28,
-  31
- ],
- "streuung_jahre": 5,
- "heiratet_nie": [
-  0.1,
-  0.14,
-  0.22,
-  0.28
- ],
- "nie_verheiratet_aber_fest_zusammen": [
-  0.2,
-  0.4,
-  0.5,
-  0.5
- ],
- "zusammen_jahre_vor_heirat": [
-  2,
-  3,
-  5,
-  6
- ],
- "kinder_anteil": [
-  0.88,
-  0.82,
-  0.78,
-  0.75
- ],
- "erstes_kind_jahre_nach_heirat": 2,
- "anzahl_kinder": {
-  "1": 0.28,
-  "2": 0.45,
-  "3": 0.19,
-  "4": 0.08
- },
- "abstand_kinder_jahre": 3,
- "mutter_hoechstens": 43,
- "trennung": [
-  0.18,
-  0.3,
-  0.35,
-  0.35
- ],
- "trennung_nach_jahren": 13,
- "trennung_streuung": 6,
- "danach_neu_zusammen": 0.5,
- "partner_klettert_wenn_enger_freund_frei": 0.2,
- "kind_klettert": {
-  "quelle": "P197, Startwerte",
-  "chance_mit_18": 0.02,
-  "ersetzt_neuen_aus_demselben_land": true,
-  "schwerpunkt_wie_eltern": 0.75,
-  "lebenswerk_der_eltern_zaehlt_bis_alter": 25
- },
- "kletterinnen": {
-  "quelle": "P196, Startwerte",
-  "erstes_kind_spaet_ab": 35,
-  "ehrgeizig_oder_wetteifernd": {
-   "keine": 0.5,
-   "spaet": 0.4,
-   "normal": 0.1
-  },
-  "sonst": {
-   "keine": 0.25,
-   "spaet": 0.35,
-   "normal": 0.4
-  }
- },
- "kletterpaar": {
-  "quelle": "P196, v357, Startwerte",
-  "wann": "im Alter, das bei einem von beiden für zusammen ausgewürfelt ist",
-  "chance": 0.2,
-  "passt_wenn": [
-   "Sympathie ab 68 auf beiden Seiten",
-   "beide allein",
-   "stehen aufeinander (P198)",
-   "höchstens 10 Jahre Unterschied",
-   "nicht verwandt",
-   "keine gegensätzlichen Charaktere (P94)"
+  "quelle": "P196, Startwerte. Geeicht an deutschen Daten (Erstheiratsalter, Familienstand mit 30 und 45)",
+  "es_zaehlt": "das Jahr, in dem die Person 25 wird, dazwischen wird gemittelt",
+  "jahre": [
+    1960,
+    1980,
+    2000,
+    2020
   ],
-  "mehrere": "die höchste Sympathie",
-  "danach": "beide haben denselben Lebenslauf. Heirat und Trennung von dem, bei dem es so weit war, Kinder nach dem Plan der Frau",
-  "stirbt_einer": "der andere ist allein und bekommt mit danach_neu_zusammen eine neue Chance",
-  "miteinander": {
-   "wissen": "gemeinsam, so genau wie selbst gesehen (P238 gilt nicht), abgeglichen beim Wiedersehen oder über Funk",
-   "tricks": "keine gegeneinander (P239), auch nicht vom Spieler",
-   "teamsuche": "der andere wird zuerst gefragt, wenn er gut genug ist und das Ziel ihn reizt"
+  "heirat_alter_mann": [
+    26,
+    27,
+    31,
+    33
+  ],
+  "heirat_alter_frau": [
+    24,
+    24,
+    28,
+    31
+  ],
+  "streuung_jahre": 5,
+  "heiratet_nie": [
+    0.1,
+    0.14,
+    0.22,
+    0.28
+  ],
+  "nie_verheiratet_aber_fest_zusammen": [
+    0.2,
+    0.4,
+    0.5,
+    0.5
+  ],
+  "zusammen_jahre_vor_heirat": [
+    2,
+    3,
+    5,
+    6
+  ],
+  "kinder_anteil": [
+    0.88,
+    0.82,
+    0.78,
+    0.75
+  ],
+  "erstes_kind_jahre_nach_heirat": 2,
+  "anzahl_kinder": {
+    "1": 0.28,
+    "2": 0.45,
+    "3": 0.19,
+    "4": 0.08
+  },
+  "abstand_kinder_jahre": 3,
+  "mutter_hoechstens": 43,
+  "trennung": [
+    0.15,
+    0.33,
+    0.37,
+    0.35
+  ],
+  "trennung_nach_jahren": 13,
+  "trennung_streuung": 6,
+  "danach_neu_zusammen": 0.5,
+  "partner_klettert_wenn_enger_freund_frei": 0.2,
+  "kind_klettert": {
+    "quelle": "P197, Startwerte",
+    "chance_mit_18": 0.02,
+    "ersetzt_neuen_aus_demselben_land": true,
+    "schwerpunkt_wie_eltern": 0.75,
+    "lebenswerk_der_eltern_zaehlt_bis_alter": 25
+  },
+  "kletterinnen": {
+    "quelle": "P196, Startwerte",
+    "erstes_kind_spaet_ab": 35,
+    "ehrgeizig_oder_wetteifernd": {
+      "keine": 0.5,
+      "spaet": 0.4,
+      "normal": 0.1
+    },
+    "sonst": {
+      "keine": 0.25,
+      "spaet": 0.35,
+      "normal": 0.4
+    }
+  },
+  "kletterpaar": {
+    "quelle": "P196, v357, Startwerte",
+    "wann": "im Alter, das bei einem von beiden für zusammen ausgewürfelt ist",
+    "chance": 0.2,
+    "passt_wenn": [
+      "Sympathie ab 68 auf beiden Seiten",
+      "beide allein",
+      "stehen aufeinander (P198)",
+      "höchstens 10 Jahre Unterschied",
+      "nicht verwandt",
+      "keine gegensätzlichen Charaktere (P94)"
+    ],
+    "mehrere": "die höchste Sympathie",
+    "danach": "beide haben denselben Lebenslauf. Heirat und Trennung von dem, bei dem es so weit war, Kinder nach dem Plan der Frau",
+    "stirbt_einer": "der andere ist allein und bekommt mit danach_neu_zusammen eine neue Chance",
+    "miteinander": {
+      "wissen": "gemeinsam, so genau wie selbst gesehen (P238 gilt nicht), abgeglichen beim Wiedersehen oder über Funk",
+      "tricks": "keine gegeneinander (P239), auch nicht vom Spieler",
+      "teamsuche": "der andere wird zuerst gefragt, wenn er gut genug ist und das Ziel ihn reizt"
+    },
+    "trennung": "nicht gewürfelt, sondern nach P265 mit ihren echten Werten, einmal im Jahr und nach jeder gemeinsamen Tour geprüft"
+  },
+  "trennung_mal": {
+    "hobby": 0.8,
+    "sehr_wichtig": 1,
+    "lebensinhalt": 1.5,
+    "quelle": "P267"
+  },
+  "lohn_partner": {
+    "quelle": "P272",
+    "beruf": "einmal gewürfelt, Frauen nach P198, Männer nach P159 ohne Bergführer und Saisonarbeit",
+    "ohne_kinder": 1,
+    "kind_im_ersten_jahr": 0,
+    "mutter_arbeitet_wieder": {
+      "1963": 0.3,
+      "2020": 0.7
+    },
+    "dazwischen": "gleichmäßig",
+    "dann_lohn_mal": 0.5,
+    "voller_lohn_wenn_juengstes_kind_ab": 14,
+    "mutter_klettert": "ihr eigener Beruf",
+    "nach_trennung": "fällt weg, Unterhalt nach P202"
   }
- }
 }
