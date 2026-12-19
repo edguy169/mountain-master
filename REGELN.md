@@ -2,7 +2,7 @@
 
 Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
 
-Maßgeblich ist `konzept/Konzept_v323.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
+Maßgeblich ist `konzept/Konzept_v324.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
 
 ## 1. Ein Massiv
 - Gebaut wird massivweise, nicht bergweise. "Bauen als" in der Liste sagt, was zusammengehört.

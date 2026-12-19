@@ -1,4 +1,4 @@
-Mountain Master Konzept v323
+Mountain Master Konzept v324
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -11511,8 +11511,27 @@ arbeitet sich nach oben. Bis zum Umkehrpunkt ist danach alles bekannt (P168).
    •     Großer Berg. Hier zählt nur die Strecke bis zum nächsten Lager. Ist sie bekannt genug und
          kommt dort selten genug etwas, geht man hoch und baut das Lager. Das muss man sowieso,
          und von dort sieht man weiter (P171).
-   •     Anreise. Ist an der Wunschlinie zuhause noch zu viel unbekannt, fährt er trotzdem, wenn es am
-         selben Berg eine Route gibt, die er gut genug kennt. Dann hat er einen Plan B.
+   •     Anreise. Ist an der Wunschlinie zuhause noch zu viel unbekannt, zählen Charakter, Geld und wo
+         er gerade ist (siehe Tabelle). Einen Plan B hat, wer am selben Berg eine Route gut genug kennt.
+
+ Fährt er hin, obwohl er zu wenig weiß?              Regel
+
+ Mit Plan B                                          Ja, mit den normalen Regeln fürs Geld
+
+ Ohne Plan B, abenteuerlustig                        Ja, wenn es höchstens so viel seines Ersparten
+                                                     kostet, normale Tour 10 %, großes Projekt 40 %,
+                                                     Lebenstraum 80 %
+
+ Ohne Plan B, die meisten                            Dasselbe eine Stufe vorsichtiger, also normale Tour
+                                                     und großes Projekt 10 %, Lebenstraum 40 %
+
+ Ohne Plan B, vorsichtig                             Nicht extra, nur wenn er sowieso in der Gegend ist
+
+ Schon in der Gegend                                 Es zählt nur, was es zusätzlich kostet, also meistens
+                                                     fast nichts. Dann schaut fast jeder mal, was geht
+
+Die Anteile vom Ersparten sind dieselben wie beim Nachschub am Berg. Einen Kredit nimmt ohne Plan B
+keiner auf. Vor Ort entscheidet jeder wie sonst auch, ob er einsteigt.
 
 Nach jedem Versuch entscheidet er neu. Eine feste Zahl von Versuchen gibt es nicht. Er versucht es noch
 einmal, wenn alles davon stimmt.
@@ -11523,42 +11542,43 @@ einmal, wenn alles davon stimmt.
                                 Versuch und den Heimweg, und das Essen reicht
                                 auch
 
- Will er noch?                  Seine Verfassung liegt mindestens bei 40, bei einer
-                                Tour nur zum Training bei 60 (P183)
-
- Macht der Körper mit?          Die Obergrenze seiner Energie liegt mindestens bei
-                                70, und er ist höchstens leicht verletzt, wie beim
-                                zweiten Gipfelversuch
-
- Geht es überhaupt?             Die Stelle ist höchstens 2 Punkte zu schwer (P170),
-                                oder er kennt einen Umweg oder hat Haken dabei
-
-   •     Jeder Versuch kostet Verfassung (P54). Der Abzug für ein Ziel, das nicht geklappt hat, zählt bei
-         jedem Versuch, dazu kommen gefährliche Stellen, Schreck und Sturm. Ruhetage bringen etwas
-         zurück. Wer leicht entmutigt ist, verliert mehr, Widerstandsfähige weniger. Deshalb ergibt sich
-         von selbst, wer früher genug hat.
-   •     Wenn es für diesmal vorbei ist, bleibt das Ziel auf der Merkliste. Zuhause kommt die Verfassung
-         zurück, und bei der nächsten Planung muss es sich wieder gegen seine anderen Ziele
-         durchsetzen (P219). War die Stelle zu schwer, übt er vorher genau das (P217).
-
 
 
                                                                                                       205 / 287
-    •    Andere schlafen nicht. Wer von dem Versuch hört, weiß, dass es bis dorthin geht, und kann
+ Frage                         Ja, wenn
+
+ Will er noch?                 Seine Verfassung liegt mindestens bei 40, bei einer
+                               Tour nur zum Training bei 60 (P183)
+
+ Macht der Körper mit?         Die Obergrenze seiner Energie liegt mindestens bei
+                               70, und er ist höchstens leicht verletzt, wie beim
+                               zweiten Gipfelversuch
+
+ Geht es überhaupt?            Die Stelle ist höchstens 2 Punkte zu schwer (P170),
+                               oder er kennt einen Umweg oder hat Haken dabei
+
+    •    Jeder Versuch kostet Verfassung (P54). Der Abzug für ein Ziel, das nicht geklappt hat, zählt bei
+         jedem Versuch, dazu kommen gefährliche Stellen, Schreck und Sturm. Ruhetage bringen etwas
+         zurück. Wer leicht entmutigt ist, verliert mehr, Widerstandsfähige weniger. Deshalb ergibt sich
+         von selbst, wer früher genug hat.
+    •    Wenn es für diesmal vorbei ist, bleibt das Ziel auf der Merkliste. Zuhause kommt die Verfassung
+         zurück, und bei der nächsten Planung muss es sich wieder gegen seine anderen Ziele
+         durchsetzen (P219). War die Stelle zu schwer, übt er vorher genau das (P217).
+    •    Andere schlafen nicht. Wer von dem Versuch hört, weiß, dass es bis dorthin geht, und kann
          einem die Linie wegschnappen.
     •    Der Spieler entscheidet selbst, seine Figur sagt nur ihre Meinung.
 
- So viele Versuche werden es in der Probe, großes      Ausgeruht, Verfassung 95             Schon müde,
- Projekt                                                                                    Verfassung 65
+ So viele Versuche werden es in der Probe, großes      Ausgeruht, Verfassung 95         Schon müde,
+ Projekt                                                                                Verfassung 65
 
- 3 Wochen Urlaub, alle                                 2, dann ist die Zeit um              2, dann ist die
-                                                                                            Zeit um
+ 3 Wochen Urlaub, alle                                 2, dann ist die Zeit um          2, dann ist die
+                                                                                        Zeit um
 
- 60 Tage Expedition, leicht entmutigt                  4, dann will er nicht mehr           2
+ 60 Tage Expedition, leicht entmutigt                  4, dann will er nicht mehr       2
 
- 60 Tage Expedition, normal                            6, dann will er nicht mehr           3
+ 60 Tage Expedition, normal                            6, dann will er nicht mehr       3
 
- 60 Tage Expedition, widerstandsfähig                  7, dann ist die Zeit um              4
+ 60 Tage Expedition, widerstandsfähig                  7, dann ist die Zeit um          4
 
 Gerechnet ist mit 4 Tagen je Versuch, 4 Ruhetagen, 8 gefährlichen Stellen und jedes zweite Mal einem
 Beinahe-Absturz. Das Programm liegt in verfahren/spiel/versuche_probe.py.
@@ -11575,121 +11595,122 @@ kleines Programm gebaut und geprüft. Viele Werte stammen aus dem alten Stand, a
     6.   Wer macht mit? Jeder geht mit, murrt, widerspricht oder weigert sich.
     7.   Teilen oder zusammenschließen, wenn es nötig ist oder etwas bringt.
 
-Alle Lagen am Berg
-
- Lage            Wann sie kommt           Was man tun kann                       Welches Können bei der
-                                                                                 Stimme zählt
-
- Neue Stelle     Es wird schwerer,        Wer vorsteigt, ohne Seil,              Fels oder Eis 60 %,
-                 und er ist weniger als   gleichzeitig am Seil oder              Risikoeinschätzung 40 %
-                 3 Punkte besser          gesichert, Tempo, Haken,
-                                          Umweg, umkehren
-
- Gescheitert     Nach jedem               Noch einmal, ein anderer steigt        Wie oben
-                 Fehlversuch              vor, rasten, Haken, Umweg,
-                                          umkehren
 
 
 
+                                                                                                  206 / 287
+Alle Lagen am Berg
 
-                                                                                                      206 / 287
- Lage             Wann sie kommt           Was man tun kann                   Welches Können bei der
-                                                                              Stimme zählt
+ Lage             Wann sie kommt           Was man tun kann                  Welches Können bei der
+                                                                             Stimme zählt
 
- Gefahr           Jemand erkennt sie       Schnell durch, warten, Umweg,      Risikoeinschätzung 70 %,
- voraus, also                              umkehren                           Überleben 30 %
+ Neue Stelle      Es wird schwerer,        Wer vorsteigt, ohne Seil,         Fels oder Eis 60 %,
+                  und er ist weniger als   gleichzeitig am Seil oder         Risikoeinschätzung 40 %
+                  3 Punkte besser          gesichert, Tempo, Haken,
+                                           Umweg, umkehren
+
+ Gescheitert      Nach jedem               Noch einmal, ein anderer steigt   Wie oben
+                  Fehlversuch              vor, rasten, Haken, Umweg,
+                                           umkehren
+
+ Gefahr           Jemand erkennt sie       Schnell durch, warten, Umweg,     Risikoeinschätzung 70 %,
+ voraus, also                              umkehren                          Überleben 30 %
  Stein,
  Lawine,
  Serac, Spalte,
  Wechte,
  altes Seil
 
- Wetter oder      Es kippt, oder es wird   Weiter, warten, biwakieren,        Risikoeinschätzung und
- Dunkelheit       dunkel, bevor man        umkehren                           Überleben je 50 %
+ Wetter oder      Es kippt, oder es wird   Weiter, warten, biwakieren,       Risikoeinschätzung und
+ Dunkelheit       dunkel, bevor man        umkehren                          Überleben je 50 %
                   am Platz ist
 
- Körper           Energie unter 45 und     Pause, essen, Medizin, Flasche,    Überleben 50 %, Höhe 30
-                  unter 25, Kälte,         biwakieren, runter                 %, Risikoeinschätzung 20
-                  Höhenkrankheit oder                                         %
+ Körper           Energie unter 45 und     Pause, essen, Medizin, Flasche,   Überleben 50 %, Höhe 30
+                  unter 25, Kälte,         biwakieren, runter                %, Risikoeinschätzung 20
+                  Höhenkrankheit oder                                        %
                   Hunger eine Stufe
                   schlimmer
 
- Ausrüstung       Sofort                   Flicken, ohne weiter, umkehren     Überleben 70 %,
- kaputt oder                                                                  Risikoeinschätzung 30 %
+ Ausrüstung       Sofort                   Flicken, ohne weiter, umkehren    Überleben 70 %,
+ kaputt oder                                                                 Risikoeinschätzung 30 %
  weg
 
- Verirrt          Jemand merkt es          Weg suchen, warten, auf der        Orientierung 70 %,
-                                           eigenen Spur zurück                Risikoeinschätzung 30 %
+ Verirrt          Jemand merkt es          Weg suchen, warten, auf der       Orientierung 70 %,
+                                           eigenen Spur zurück               Risikoeinschätzung 30 %
 
- Jemand in        Man sieht, hört oder     Begleiten, tragen, Hilfe holen,    Überleben 50 %,
- Not oder         funkt es                 suchen, weitergehen                Risikoeinschätzung 30 %,
- vermisst                                                                     Nerven 20 %
+ Jemand in        Man sieht, hört oder     Begleiten, tragen, Hilfe holen,   Überleben 50 %,
+ Not oder         funkt es                 suchen, weitergehen               Risikoeinschätzung 30 %,
+ vermisst                                                                    Nerven 20 %
 
- Uneinig          Die Wünsche gehen        Nachgeben, darauf bestehen,        Wie bei der Lage, um die
-                  auseinander              teilen                             es geht
+ Uneinig          Die Wünsche gehen        Nachgeben, darauf bestehen,       Wie bei der Lage, um die
+                  auseinander              teilen                            es geht
 
- Andere           Gleicher Weg, in         Zusammenschließen,                 Wie bei der Lage, um die
- Gruppe in        Rufweite oder im         vorbeilassen, überholen, allein    es geht
+ Andere           Gleicher Weg, in         Zusammenschließen,                Wie bei der Lage, um die
+ Gruppe in        Rufweite oder im         vorbeilassen, überholen, allein   es geht
  der Nähe         selben Lager             weiter
 
- Gipfel           Oben                     Gleich runter, kurz bleiben, bis   Risikoeinschätzung 50 %,
-                                           zu einer Stunde bleiben            Überleben 30 %,
-                                                                              Ausdauer 20 %
 
- Abstieg          Vor jeder schweren       Abklettern, abseilen, leichterer   Wie beim Gipfel
-                  Stelle                   Weg, biwakieren
+
+
+                                                                                                 207 / 287
+ Lage              Wann sie kommt           Was man tun kann                    Welches Können bei der
+                                                                                Stimme zählt
+
+ Gipfel            Oben                     Gleich runter, kurz bleiben, bis    Risikoeinschätzung 50 %,
+                                            zu einer Stunde bleiben             Überleben 30 %,
+                                                                                Ausdauer 20 %
+
+ Abstieg           Vor jeder schweren       Abklettern, abseilen, leichterer    Wie beim Gipfel
+                   Stelle                   Weg, biwakieren
 
 Für jede Möglichkeit rechnet das Spiel mit den normalen Regeln voraus, aber nur mit dem, was
 derjenige weiß (P168). Heraus kommen Dauer, Wetter bis dahin, Reserve für den Rückweg und die
 Chance, dass es ihn auf diesem Stück schwer erwischt. Der Umweg ist die nächstbeste Linie, die er
 kennt, und höchstens dreimal so lang.
 
-
-
-
-                                                                                                  207 / 287
-Wie gefährlich kommt es ihm vor?
+Wie gefährlich kommt es ihm vor?
 
 Alles wird zusammengezählt, von 0 bis 100.
 
- Was er sieht und merkt                                  Punkte
+ Was er sieht und merkt                                    Punkte
 
- Am Berg sein                                            8
+ Am Berg sein                                              8
 
- Chance auf diesem Stück, schwer verletzt zu werden      Ab 0,05 % sind es 10, ab 0,3 % 25, ab 1 % 45
- oder zu sterben. Sturz, Stein, Lawine, Serac und        und ab 5 % 70
+ Chance auf diesem Stück, schwer verletzt zu werden        Ab 0,05 % sind es 10, ab 0,3 % 25, ab 1 % 45
+ oder zu sterben. Sturz, Stein, Lawine, Serac und          und ab 5 % 70
  Spalte zusammen
 
- Stelle zu schwer                                        5,5 je fehlendem Punkt
+ Stelle zu schwer                                          5,5 je fehlendem Punkt
 
- Jeder Fehlversuch an derselben Stelle                   12
+ Jeder Fehlversuch an derselben Stelle                     12
 
- Wind, Schneefall, beides, Sturm                         7, 9, 16, 20
+ Wind, Schneefall, beides, Sturm                           7, 9, 16, 20
 
- Reserve für den Rückweg. So lange hält er noch          Ab 1,5 nichts, ab 1,25 sind es 10, ab 1 sind es
- durch, geteilt durch so lange braucht er noch           25, darunter 40
+ Reserve für den Rückweg. So lange hält er noch            Ab 1,5 nichts, ab 1,25 sind es 10, ab 1 sind es
+ durch, geteilt durch so lange braucht er noch             25, darunter 40
 
- Er kommt in die Nacht                                   15
+ Er kommt in die Nacht                                     15
 
- Eigene Verletzung leicht, mittel, schwer                4, 12, 24
+ Eigene Verletzung leicht, mittel, schwer                  4, 12, 24
 
- Kälte und Erfrierung leicht, mittel, schwer             8, 20, 36
+ Kälte und Erfrierung leicht, mittel, schwer               8, 20, 36
 
- Höhenkrank leicht, mittel, schwer                       8, 16, 25
+ Höhenkrank leicht, mittel, schwer                         8, 16, 25
 
- Dem Schlechtesten in der Gruppe geht es leicht,         3, 6, 11
+ Dem Schlechtesten in der Gruppe geht es leicht,           3, 6, 11
  mittel, sehr schlecht
 
- Vorräte reichen keinen Tag mehr, Weg noch weit          6 und 5
+ Vorräte reichen keinen Tag mehr, Weg noch weit            6 und 5
 
-    •   Wer fertig ist, dem kommt alles schlimmer vor. Energie unter 70, 45, 25 und 10 macht 4, 7, 16
-        und 26 % mehr. Verfassung unter 65, 40 und 20 macht 2, 5 und 11 % mehr. Eine Verletzung
-        macht leicht 4, mittel 10 und schwer 30 % mehr.
-    •   Optimisten sehen Wetter, Nacht und Rückweg 15 % milder, Pessimisten 15 % schlimmer.
-    •   Eine erkannte Gefahr zählt voll, eine nicht erkannte gar nicht. Erkennt sie einer in der Gruppe,
-        wissen es alle.
+   •      Wer fertig ist, dem kommt alles schlimmer vor. Energie unter 70, 45, 25 und 10 macht 4, 7, 16
+          und 26 % mehr. Verfassung unter 65, 40 und 20 macht 2, 5 und 11 % mehr. Eine Verletzung
+          macht leicht 4, mittel 10 und schwer 30 % mehr.
+   •      Optimisten sehen Wetter, Nacht und Rückweg 15 % milder, Pessimisten 15 % schlimmer.
+   •      Eine erkannte Gefahr zählt voll, eine nicht erkannte gar nicht. Erkennt sie einer in der Gruppe,
+          wissen es alle.
 
-Wie viel nimmt er dafür in Kauf?
+                                                                                                      208 / 287
+Wie viel nimmt er dafür in Kauf?
 
  Ziel                                           Punkte
 
@@ -11703,21 +11724,19 @@ Wie viel nimmt er dafür in Kauf?
 
 
 
+ Eigenschaft                   Mal                Wann
 
-                                                                                                    208 / 287
- Eigenschaft                   Mal                 Wann
+ Waghalsig, vorsichtig         1,4 oder 0,77      Immer
 
- Waghalsig, vorsichtig         1,4 oder 0,77       Immer
+ Ehrgeizig, ohne Ehrgeiz       1,28 oder 0,78     Ab einem großen Projekt
 
- Ehrgeizig, ohne Ehrgeiz       1,28 oder 0,78      Ab einem großen Projekt
+ Abenteuerlustig               1,3                Bei neuen Routen und Erstbesteigungen
 
- Abenteuerlustig               1,3                 Bei neuen Routen und Erstbesteigungen
+ Stur                          1,25               Wenn mehr als die Hälfte geschafft ist
 
- Stur                          1,25                Wenn mehr als die Hälfte geschafft ist
+ Wetteifernd                   1,2                Wenn ein Rivale oder ein Rekord im Spiel ist
 
- Wetteifernd                   1,2                 Wenn ein Rivale oder ein Rekord im Spiel ist
-
- Stolz                         1,1                 Wenn andere zusehen
+ Stolz                         1,1                Wenn andere zusehen
 
 Bei 95 ist Schluss.
 
@@ -11746,23 +11765,22 @@ Was die Gruppe macht
 
 Jede Stimme hat ein Gewicht.
 
- Was zählt                                              Höchstens
-
- Können in genau dieser Lage, siehe oben                42
-
- Führung                                                22
-
- Was er über die Lage weiß (P168)                       13
-
- Wie sehr ihm die anderen vertrauen                     10
-
- Er führt die Gruppe im Auftrag einer Expedition        20
-
- Er führt, weil die Freunde ihn dazu gemacht haben      7
 
 
-                                                                                                  209 / 287
+                                                                                                 209 / 287
  Was zählt                                                 Höchstens
+
+ Können in genau dieser Lage, siehe oben                   42
+
+ Führung                                                   22
+
+ Was er über die Lage weiß (P168)                          13
+
+ Wie sehr ihm die anderen vertrauen                        10
+
+ Er führt die Gruppe im Auftrag einer Expedition           20
+
+ Er führt, weil die Freunde ihn dazu gemacht haben         7
 
  Passende Rolle, etwa Kletterchef an der schweren          6
  Stelle oder Arzt beim Kranken
@@ -11806,62 +11824,66 @@ Gefahr und zählt dazu, wie sehr er den anderen folgt.
 
  Bis -10           Geht mit und murrt
 
+
+                                                                                                     210 / 287
+ Ergebnis          Was er tut
+
  Bis -20           Widerspricht laut, geht aber mit. Konfliktscheue
                    murren nur
 
  Darunter          Weigert sich
 
-   •       Andersherum, wenn die Gruppe umkehrt und einer weiter will. Er geht meistens mit zurück.
+    •      Andersherum, wenn die Gruppe umkehrt und einer weiter will. Er geht meistens mit zurück.
            Allein weiter geht nur, wer auch allein mindestens 10 Punkte unter seiner Grenze liegt, und die
            Punkte aus der Tabelle oben halten ihn zusätzlich. Teamspieler und Treue lassen die Gruppe nie
            stehen.
-
-
-
-                                                                                                     210 / 287
-    •   Hinterher zählen die Werte, die es schon gibt, also recht behalten, alle in Gefahr gebracht,
-        egoistisch gehandelt oder zurückgelassen.
+    •      Hinterher zählen die Werte, die es schon gibt, also recht behalten, alle in Gefahr gebracht,
+           egoistisch gehandelt oder zurückgelassen.
 
 Aufteilen
 
 Eine Gruppe ist alles, was zusammen unterwegs ist. Sie kann aus mehreren Seilschaften bestehen.
 
- Gelände                    So viele an einem Seil
+ Gelände                        So viele an einem Seil
 
- Fels und steiles Eis       2 bis 3, zu dritt dauert es 1,3-mal so lang
+ Fels und steiles Eis           2 bis 3, zu dritt dauert es 1,3-mal so lang
 
- Grat und Firn              2 bis 4
+ Grat und Firn                  2 bis 4
 
- Gletscher                  3 bis 6
+ Gletscher                      3 bis 6
 
 Jede Seilschaft braucht einen, der die schwerste bekannte Stelle vorsteigen kann. Danach gehen die
 zusammen, die sich mögen. Innerhalb der Gruppe darf man jederzeit neu mischen.
 
- Warum man sich teilt                                Wer geht wohin
+ Warum man sich teilt                                    Wer geht wohin
 
- Jemand weigert sich                                 Er und wer zu ihm hält gehen zurück, der Rest
-                                                     entscheidet neu
+ Jemand weigert sich                                     Er und wer zu ihm hält gehen zurück, der Rest
+                                                         entscheidet neu
 
- Jemand ist verletzt oder krank                      Einer oder zwei bringen ihn runter. Wer ihm
-                                                     nahesteht, meldet sich zuerst, dann die
-                                                     Teamspieler, sonst bestimmt der Führer
+ Jemand ist verletzt oder krank                          Einer oder zwei bringen ihn runter. Wer ihm
+                                                         nahesteht, meldet sich zuerst, dann die
+                                                         Teamspieler, sonst bestimmt der Führer
 
- Für alle zusammen wird die Zeit knapp, für die      Die Langsamen kehren um oder warten an einem
- Schnelleren nicht                                   sicheren Platz
+ Für alle zusammen wird die Zeit knapp, für die          Die Langsamen kehren um oder warten an einem
+ Schnelleren nicht                                       sicheren Platz
 
- Hilfe holen oder jemanden suchen                    Die Schnellsten holen Hilfe, gesucht wird in Trupps
-                                                     ab zwei Leuten
+ Hilfe holen oder jemanden suchen                        Die Schnellsten holen Hilfe, gesucht wird in Trupps
+                                                         ab zwei Leuten
 
- Weg verloren oder Stelle unbekannt                  Eine Seilschaft sieht höchstens eine Stunde nach,
-                                                     der Rest wartet
+ Weg verloren oder Stelle unbekannt                      Eine Seilschaft sieht höchstens eine Stunde nach,
+                                                         der Rest wartet
 
- Steinschlag, Engstelle oder Arbeit                  Seilschaften gehen mit Abstand, spuren vor oder
-                                                     legen Seile
+ Steinschlag, Engstelle oder Arbeit                      Seilschaften gehen mit Abstand, spuren vor oder
+                                                         legen Seile
 
 Geteilt wird nur, wenn alles stimmt.
 
-    •   Jeder Teil hat jemanden, der auf seinem Weg vorsteigen kann.
-    •   Ein Verletzter oder Kranker ist nie allein, außer in Hütte oder Lager. Wer ihn trotzdem stehen
+    •      Jeder Teil hat jemanden, der auf seinem Weg vorsteigen kann.
+
+
+
+                                                                                                         211 / 287
+    •   Ein Verletzter oder Kranker ist nie allein, außer in Hütte oder Lager. Wer ihn trotzdem stehen
         lässt, hat ihn zurückgelassen.
     •   Allein geht nur, wer dabei mindestens 10 Punkte unter seiner Grenze liegt.
     •   Jeder Teil bekommt, was er für seinen Weg braucht. Reicht etwas nicht, bekommt es zuerst, wer
@@ -11871,11 +11893,7 @@ Geteilt wird nur, wenn alles stimmt.
 
 Weigert sich jemand und darf nicht geteilt werden, kehren alle um.
 
-
-
-
-                                                                                                     211 / 287
-Zusammenschließen mit anderen Gruppen
+Zusammenschließen mit anderen Gruppen
 
 Gefragt wird, wenn zwei Gruppen denselben Weg vor sich haben und sich sehen, rufen, funken oder im
 selben Lager sind. Beide Führer rechnen ihre Gefahr einmal allein und einmal zusammen. Zusammen
@@ -11918,21 +11936,16 @@ Gewürfelt wird hier nichts. Es kommt auf die Lage an.
     3. Was traut er sich? Er macht das, was am meisten hilft und unter seiner Grenze für diesen
        Menschen liegt. Die Gefahr rechnet er wie immer, also auch, ob er selbst noch herunterkommt.
 
- Wer in Not ist                Grenze     Beim großen          Beim                  Bei geringer Aussicht
-                                          Projekt              Lebenstraum
-
- Fremder                       50         5 weniger            10 weniger            15 weniger
-
- Bekannter                     60         5 weniger            10 weniger            15 weniger
-
- Aus dem eigenen Team          85         Gleich               Gleich                10 weniger
-
-
-
 
                                                                                                      212 / 287
  Wer in Not ist               Grenze    Beim großen          Beim                 Bei geringer Aussicht
                                         Projekt              Lebenstraum
+
+ Fremder                      50        5 weniger            10 weniger           15 weniger
+
+ Bekannter                    60        5 weniger            10 weniger           15 weniger
+
+ Aus dem eigenen Team         85        Gleich               Gleich               10 weniger
 
  Freund                       90        Gleich               Gleich               10 weniger
 
@@ -11976,42 +11989,42 @@ Sorgen macht, und wählt dann.
        nachgeben, darauf bestehen oder teilen.
    •   Er führt nicht. Er sagt, was er will, und seine Stimme zählt wie jede andere. Danach geht er mit
        oder weigert sich.
-   •   Er darf alles, auch das, was kein anderer freiwillig macht. Die anderen müssen dabei nicht
-       mitmachen.
-
 
 
 
                                                                                                   213 / 287
-Proben
+   •     Er darf alles, auch das, was kein anderer freiwillig macht. Die anderen müssen dabei nicht
+         mitmachen.
 
- Lage                                               Ohne            Vorsichtig     Waghalsig
-                                                    besondere
-                                                    Eigenschaft
+Proben
 
- Hausberg, Gewitter zieht auf                       Wartet          Wartet         Geht
+ Lage                                                Ohne              Vorsichtig     Waghalsig
+                                                     besondere
+                                                     Eigenschaft
 
- Lawinenhang nach Neuschnee, erkannt                Umweg           Umweg          Umweg
+ Hausberg, Gewitter zieht auf                        Wartet            Wartet         Geht
 
- Derselbe Hang, nicht erkannt                       Geht            Geht           Geht
+ Lawinenhang nach Neuschnee, erkannt                 Umweg             Umweg          Umweg
 
- Eiger, Steinschlag am Nachmittag                   Schnell durch   Wartet bis     Schnell durch
-                                                                    zum Morgen
+ Derselbe Hang, nicht erkannt                        Geht              Geht           Geht
 
- Eiger, Schneesturm kommt, Partner verletzt         Kehrt um        Kehrt um       Kehrt um, nur mit
-                                                                                   viel Ehrgeiz dazu
-                                                                                   geht er weiter
+ Eiger, Steinschlag am Nachmittag                    Schnell durch     Wartet bis     Schnell durch
+                                                                       zum Morgen
 
- Grad 6, genau so gut wie die Stelle, ohne Seil     Mit Seil        Mit Seil       Ohne Seil
+ Eiger, Schneesturm kommt, Partner verletzt          Kehrt um          Kehrt um       Kehrt um, nur mit
+                                                                                      viel Ehrgeiz dazu
+                                                                                      geht er weiter
+
+ Grad 6, genau so gut wie die Stelle, ohne Seil      Mit Seil          Mit Seil       Ohne Seil
  oder mit
 
- Stelle 2 Punkte zu schwer, Haken dabei             Haken           Haken          Probiert es frei
+ Stelle 2 Punkte zu schwer, Haken dabei              Haken             Haken          Probiert es frei
 
- Erschöpft im Dunkeln, zwei Stunden vor dem         Biwakiert       Biwakiert      Biwakiert
+ Erschöpft im Dunkeln, zwei Stunden vor dem          Biwakiert         Biwakiert      Biwakiert
  Lager
 
- Everest auf 8.500 m um 15 Uhr                      Kehrt knapp     Kehrt um       Geht
-                                                    um
+ Everest auf 8.500 m um 15 Uhr                       Kehrt knapp       Kehrt um       Geht
+                                                     um
 
    •     Everest auf 8.500 m. Von 100 zufälligen Leuten gehen um 11 und um 13 Uhr fast alle weiter, um
          15 Uhr noch 54 und um 15 Uhr bei Schnee und Wind einer. In der alten Fassung gingen um 15
@@ -12032,12 +12045,11 @@ Sorgen macht, und wählt dann.
 Teams mit eigenem Kopf
    •     Man kann einem Team freie Hand geben (§ 61.6.6). Es entscheidet dann selbst über Route und
          Gipfeltag.
-   •     Manche nehmen sie sich. Wer dem Leiter nicht traut oder sich betrogen fühlt, geht auf eigene
-         Faust.
 
-
-                                                                                                214 / 287
-      •   Zwei Expeditionen können sich zusammentun, etwa für das Spuren oder die Seile (§ 61.6.5).
+                                                                                                      214 / 287
+      •   Manche nehmen sie sich. Wer dem Leiter nicht traut oder sich betrogen fühlt, geht auf eigene
+          Faust.
+      •   Zwei Expeditionen können sich zusammentun, etwa für das Spuren oder die Seile (§ 61.6.5).
           Wie das am Berg abläuft, steht bei P170. Geld, Genehmigung und Chronik bleiben getrennt.
 
 Nach der Tour
