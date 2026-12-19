@@ -28,7 +28,14 @@ def faehrt_hin(kosten,erspartes,ziel,charakter=(),plan_b=False,in_der_gegend=Fal
     if 'vorsichtig' in charakter and not in_der_gegend:return False
     if 'abenteuerlustig' not in charakter:i-=1
     return kosten<=A[S[max(0,i)]]*erspartes
+def budget(expedition,erkundung,genug_gewusst):
+    """P231: Gibt (Budget für das ganze Ziel, extra erkunden ja oder nein)"""
+    if genug_gewusst or erkundung>V['erkunden']['hoechstens_anteil_expedition']*expedition:return expedition,False
+    return expedition+erkundung,True
 if __name__=='__main__':
+    for wer,exp,erk,jahr in(('Institut, große Expedition',127000,10000,60000),('Staat, große Expedition',127000,10000,150000),('Vier Freunde, kleine Expedition',14000,10000,None)):
+        b,e=budget(exp,erk,False);print('%-32s Budget %d, %s'%(wer,b,'erst erkunden' if e else 'gleich hin')+('' if not jahr or not e else ', spart %.1f Monate länger'%(12*erk/jahr)))
+    assert budget(127000,10000,True)==(127000,False) and budget(14000,10000,False)==(14000,False)
     assert faehrt_hin(20000,50000,'gross',('abenteuerlustig',)) and not faehrt_hin(20000,50000,'gross') and not faehrt_hin(20000,5000,'traum',('abenteuerlustig',))
     assert faehrt_hin(300,5000,'gross',in_der_gegend=True) and not faehrt_hin(300,5000,'gross',('vorsichtig',)) and faehrt_hin(300,5000,'gross',('vorsichtig',),in_der_gegend=True)
     for z in('gross','traum'):print('20.000 M ohne Plan B,',z,'nötiges Erspartes: abenteuerlustig',round(20000/V['ohne_plan_b']['anteil_erspartes'][z]),'sonst',round(20000/V['ohne_plan_b']['anteil_erspartes'][{'gross':'normal','traum':'gross'}[z]]))

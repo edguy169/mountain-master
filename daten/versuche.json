@@ -27,5 +27,19 @@
   "vorsichtig_faehrt_nicht_extra": true,
   "kredit": false,
   "_": "Anteile wie beim Nachschub (P177). Wer schon in der Gegend ist, rechnet nur, was es zusätzlich kostet"
+ },
+ "erkunden": {
+  "hoechstens_anteil_expedition": 0.5,
+  "gilt_fuer": [
+   "Kletterer",
+   "große Leiter",
+   "Vereine",
+   "Staat"
+  ],
+  "zuerst": [
+   "Bilder besorgen",
+   "Freunde fragen"
+  ],
+  "_": "P231. Die Erkundung ist eine Vorbereitungstour, ihre Kosten zählen zum Budget des großen Ziels. Teurer als die halbe Expedition: gleich richtig hinfahren, der erste Versuch ist die Erkundung"
  }
 }
