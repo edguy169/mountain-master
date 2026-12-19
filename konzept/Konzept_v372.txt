@@ -1,4 +1,4 @@
-Mountain Master Konzept v371
+Mountain Master Konzept v372
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -13330,55 +13330,58 @@ Charakter.
 
 
 
-                                          Hobby                    Sehr wichtig            Lebensinhalt
+                                          Hobby                      Sehr wichtig            Lebensinhalt
 
- Punkte                                   Unter 0                  0 und 1                 Ab 2
+ Punkte                                   Unter 0                    0 und 1                 Ab 2
 
- Anteil der gewürfelten Kletterer         30 %                     59 %                    11 %
+ Anteil der gewürfelten Kletterer         30 %                       59 %                    11 %
 
- Bergtage im Jahr                         Rund 15                  Rund 40                 Rund 100
+ Bergtage im Jahr                         Rund 15                    Rund 40                 Rund 100
 
- Freier Beruf, also Saison, Bergführer,   8%                       27 %                    47 %
+ Freier Beruf, also Saison, Bergführer,   8%                         27 %                    47 %
  Teilzeit oder Kameramann
 
- Einfache Arbeit                          46 %                     50 %                    50 %
+ Einfache Arbeit                          46 %                       50 %                    50 %
 
- Studiert                                 47 %                     23 %                    3%
+ Studiert                                 47 %                       23 %                    3%
 
- Zeit fürs Klettern                       Urlaub und               Für große Ziele auch    So oft es geht
-                                          Wochenende               unbezahlt frei
+ Zeit fürs Klettern                       Urlaub und                 Für große Ziele auch    So oft es geht
+                                          Wochenende                 unbezahlt frei
 
- Wechselt den Beruf für den Traum         Nie                      Nur wenn es sonst       Sofort
-                                                                   nicht geht (P228)
+ Wechselt den Beruf für den Traum         Nie                        Nur wenn es sonst       Sofort
+                                                                     nicht geht (P228)
 
- Kann Profi werden                        Nie, er gibt seinen Ja                           Ja
-                                          Beruf nicht auf
+ Kann Profi werden                        Ja, aber das               Ja                      Ja
+                                          schafft so gut wie
+                                          keiner
 
 Große Talente gehen nicht verloren. Wer Elite oder außergewöhnlich ist, für den ist Klettern nie nur ein
 Hobby, er hat immer mindestens 0 Punkte. Wer so gut ist, merkt es früh, hat Erfolg und wird gefragt.
 Deshalb zählt auch das Talent mit. Für 36 % von ihnen ist Klettern der Lebensinhalt.
 
- Wert im Hauptfeld mit 30 Jahren          Hobby              Sehr wichtig         Lebensinhalt
+ Wert im Hauptfeld mit 30 Jahren          Hobby                Sehr wichtig         Lebensinhalt
 
- Niedrig                                  5,7                6,6                  7,4
+ Niedrig                                  5,7                  6,6                  7,4
 
- Normal                                   6,1                7,0                  7,9
+ Normal                                   6,1                  7,0                  7,9
 
- Gut                                      6,2                7,2                  8,0
+ Gut                                      6,2                  7,2                  8,0
 
- Elite                                    Gibt es nicht      7,4                  8,6
+ Elite                                    Gibt es nicht        7,4                  8,6
 
- Außergewöhnlich                          Gibt es nicht      7,6                  9,2
-
-
+ Außergewöhnlich                          Gibt es nicht        7,6                  9,2
 
 
-                                                                                                      238 / 327
+
+                                                                                                        238 / 327
 Wer mit normalem Talent fürs Klettern lebt, ist mit 30 also besser als ein Ausnahmetalent, das es nicht
 tut. Erst mit 40 hat ihn das Talent überholt.
 
 Die Anteile der Berufe bleiben wie bei P159, es ist nur kein reiner Zufall mehr, wer welchen bekommt.
-Ausnahmen gibt es weiter. Die Vorgefertigten behalten ihren Beruf.
+Ausnahmen gibt es weiter. Die Vorgefertigten behalten ihren Beruf. Profi wird jeder, der davon leben
+kann (P142), auch ein Hobbykletterer. Mit 15 Bergtagen im Jahr kommt er durch Leistung aber nicht
+dahin. Er muss schon etwas Spektakuläres überleben, denn ein knappes Drama an einem bekannten
+Berg macht auch ihn berühmt.
 
 Wo und wovon jemand lebt (P268, Startwerte). Einmal im Jahr fragt sich jeder, ob es so noch passt. Das
 ist eine nüchterne Rechnung. Wer fürs Klettern lebt, zieht nicht auf den Campingplatz, weil er keine
@@ -13425,8 +13428,6 @@ jeder. Es geht um die Grenze aus P170, und zwar bei jeder Tour.
  aufopfernd, vorsichtig, ängstlich                   verantwortungslos, ehrgeizig, furchtlos
 
  Klettern ist ein Hobby                              Klettern ist der Lebensinhalt
-
-
 
 
                                                                                                      239 / 327
@@ -13481,15 +13482,13 @@ Die Proben liegen in verfahren/spiel/bedeutung_probe.py und talent_und_bedeutung
 Die Lebensträume der 139 Vorgefertigten (P229). Das System hat sie selbst ausgesucht, nach den
 Regeln aus P216. Von Hand gesetzt ist nur, was das Spiel nicht wissen kann.
 
- Von Hand                                             Lebenstraum
-
- Karl Hellerkamm                                      Den Nanga Parbat bezwingen, egal wie oft er
 
 
 
                                                                                                       240 / 327
  Von Hand                                           Lebenstraum
 
+ Karl Hellerkamm                                    Den Nanga Parbat bezwingen, egal wie oft er
                                                     hinmuss
 
  James Whitmore, Barry Benton, Luther Jensen,       Der Everest
@@ -13539,7 +13538,6 @@ Alle Lagen am Berg
                   und er ist weniger als   gleichzeitig am Seil oder          Risikoeinschätzung 40 %
                   3 Punkte besser          gesichert, Tempo, Haken,
                                            Umweg, umkehren
-
 
 
 
