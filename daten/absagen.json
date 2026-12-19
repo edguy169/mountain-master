@@ -1,0 +1,63 @@
+{
+ "stand": "v344, P247, Startwerte",
+ "pruefen": "an jeder Frist aus P92 einmal, dazwischen nur, wenn etwas passiert",
+ "fristen": {
+  "genehmigung": {
+   "muss_stehen": "ein Plan, wie Geld und Leute zusammenkommen",
+   "weg": "Gebühr"
+  },
+  "leute_fragen": {
+   "muss_stehen": "Genehmigung",
+   "weg": "Vertrauen"
+  },
+  "material_und_fluege": {
+   "muss_stehen": "ganzes Geld und genug Leute",
+   "weg": "Reise, Fracht und Träger"
+  },
+  "abreise": {
+   "muss_stehen": "alle gesund genug",
+   "weg": "alles"
+  }
+ },
+ "erst": [
+  "Ersatz suchen",
+  "kleiner machen",
+  "ein Jahr verschieben",
+  "absagen"
+ ],
+ "verlust": "eigenes Geld, das wirklich weg wäre, ohne Ausrüstung, in Monatslöhnen",
+ "stufen": {
+  "1": 1,
+  "2": 12
+ },
+ "punkte": {
+  "stur": 1,
+  "ungeduldig": 1,
+  "lebenstraum": 1,
+  "vorsichtig": -1
+ },
+ "faehrt_trotzdem_ab": 2,
+ "nie": [
+  "keine Genehmigung",
+  "Geld reicht nicht",
+  "Leiter schwer verletzt und kein Ersatz",
+  "Plan passt nicht mehr in die Saison"
+ ],
+ "geldgeber": {
+  "verein, ministerium, foerderer": {
+   "guter Grund": "nichts",
+   "sonst": "zählt als schlechte Tour des Leiters"
+  },
+  "staat mit kader": {
+   "entscheidet": "der Staat, nie der Leiter",
+   "leiter faellt aus": "der zweite Organisator übernimmt",
+   "kletterer faellt aus": "der Nächste aus dem Kader",
+   "leiter weigert sich": "raus aus dem Kader, Karriereende (P187)",
+   "am_berg": "normale Regeln, umkehren darf er"
+  }
+ },
+ "nicht_bestaetigt": [
+  "Genehmigung verfällt beim Verschieben",
+  "verletzter Leiter darf vom Basislager aus leiten"
+ ]
+}
