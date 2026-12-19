@@ -34,6 +34,6 @@ def umschreiben(g,b,platz_frei,preis_alt,preis_neu,funk,anmarsch_tage,route=None
     if not platz_frei:return False,0,0,'schon vergeben'
     return True,u['amt_tage']+(u['funk_tage'] if funk else anmarsch_tage),max(0,preis_neu-preis_alt),''
 def einzelner_berg(name,jahr):
-    """Vier Berge haben eigene Regeln, obwohl ihr Land sonst keine Genehmigung verlangt. Gibt die Regel oder None."""
+    """Berge mit eigenen Regeln (P185), auch die Trekkingberge in Nepal (P226). Geht immer vor der Regel des Landes. Gibt die Regel oder None."""
     r=next((r for r in D['einzelne_berge'] if name in r['berge'] and r['von']<=jahr<=r['bis']),None)
-    return r and dict(vorlauf_monate=r['vorlauf_monate'],preis_je_person=r['preis_je_person'],mit_fuehrer=jahr>=r.get('fuehrer_pflicht_ab',99999))
+    return r and dict(vorlauf_monate=r['vorlauf_monate'],preis_je_person=r['preis_je_person'],preis_je_team=r.get('preis_je_team',0),vorlauf_tage=r.get('vorlauf_tage',0),mit_fuehrer=jahr>=r.get('fuehrer_pflicht_ab',99999))

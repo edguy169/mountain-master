@@ -25,4 +25,5 @@ assert G.noetig('Indien',1975,'einheimisch')=='keine' and G.noetig('Indien',1965
 assert G.noetig('Indonesien',1971,'westen')=='gebiet' and G.noetig('Indonesien',1975,'westen')=='zu' and G.noetig('Indonesien',1975,'einheimisch')=='keine'
 assert G.einzelner_berg('Denali',1970) is None and G.einzelner_berg('Denali',1985)['preis_je_person']==0 and G.einzelner_berg('Denali',1996)['vorlauf_monate']==2
 assert not G.einzelner_berg('Kilimandscharo',1980)['mit_fuehrer'] and G.einzelner_berg('Kilimandscharo',1991)['mit_fuehrer']
+assert G.einzelner_berg('Mera Peak',1977) is None and G.einzelner_berg('Mera Peak',1978)['vorlauf_tage']==3
 print('alles in Ordnung,',len(G.D['laender']),'Zeilen')

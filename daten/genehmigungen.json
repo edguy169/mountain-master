@@ -841,6 +841,36 @@
    "vorlauf_monate": 0,
    "preis_je_person": 100,
    "fuehrer_pflicht_ab": 1991
+  },
+  {
+   "berge": [
+    "Imja Tse",
+    "Lobuche East",
+    "Mera Peak",
+    "Hiunchuli",
+    "Paldor"
+   ],
+   "von": 1978,
+   "bis": 9999,
+   "vorlauf_monate": 0,
+   "vorlauf_tage": 3,
+   "preis_je_team": 100,
+   "preis_je_person": 0,
+   "hoechstens_leute": 12,
+   "hinweis": "Trekkingberge in Nepal, brauchen keine Expeditionsgenehmigung. Preis und Tage geschätzt"
+  },
+  {
+   "berge": [
+    "Cholatse"
+   ],
+   "von": 2002,
+   "bis": 9999,
+   "vorlauf_monate": 0,
+   "vorlauf_tage": 3,
+   "preis_je_team": 100,
+   "preis_je_person": 0,
+   "hoechstens_leute": 12,
+   "hinweis": "Trekkingberg seit 2002"
   }
  ]
 }
