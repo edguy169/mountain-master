@@ -1,0 +1,2796 @@
+{
+ "stand": "v312, P216, Startwerte",
+ "schritte": {
+  "je_stufe": 1,
+  "je_1000_m": 1,
+  "je_erstes_mal": 1,
+  "noch_niemand": 1,
+  "gilt_als_unmoeglich": 3
+ },
+ "groesse": {
+  "training": "0, mindestens 2 Stufen oder 1000 m unter dem Besten",
+  "normal": "0",
+  "grosses_projekt": "1 bis 2",
+  "lebenstraum": "ab 3"
+ },
+ "traum": {
+  "von": 3,
+  "bis": 5,
+  "bis_ehrgeizig": 6,
+  "bis_ohne_ehrgeiz": 3,
+  "bergwert_mindestens": 50,
+  "oder_hoehe_ab": 6000
+ },
+ "faktor": {
+  "mag": 2,
+  "charakter": 1.4
+ },
+ "ziele": [
+  {
+   "nr": 1,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Einmal auf den Everest",
+   "traum": "Ja",
+   "geschafft": "Er steht oben",
+   "mag": [
+    "berühmte Ziele",
+    "große Höhe",
+    "Himalaya"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "wetteifernd",
+    "stolz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 2,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Einmal auf den K2",
+   "traum": "Ja",
+   "geschafft": "Er steht oben",
+   "mag": [
+    "angesehene Ziele",
+    "große Höhe",
+    "Himalaya"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "stur",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 3,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Einmal auf einen Achttausender, egal welchen",
+   "traum": "Ja",
+   "geschafft": "Er steht auf einem der 14",
+   "mag": [
+    "große Höhe",
+    "Himalaya"
+   ],
+   "charakter": [
+    "optimistisch",
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 4,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Auf einen bestimmten Achttausender, zum Beispiel den Nanga Parbat",
+   "traum": "Ja",
+   "geschafft": "Er steht auf genau diesem",
+   "mag": [
+    "große Höhe",
+    "Himalaya",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stur",
+    "ehrgeizig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 5,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Einmal über 7.000 m",
+   "traum": "Ja",
+   "geschafft": "Er steht auf einem Siebentausender",
+   "mag": [
+    "große Höhe",
+    "Himalaya"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "vorsichtig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 6,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Einmal über 6.000 m",
+   "traum": "Ja",
+   "geschafft": "Er steht auf einem Sechstausender",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "vorsichtig",
+    "bescheiden"
+   ],
+   "hinweis": "Meist nur für Leute, die nie groß weg waren"
+  },
+  {
+   "nr": 7,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Auf den Berg, den man von zuhause sieht",
+   "traum": "Ja",
+   "geschafft": "Er steht auf dem höchsten oder wertvollsten Berg seiner Heimat",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "bescheiden",
+    "ohne Ehrgeiz",
+    "treu"
+   ],
+   "hinweis": "Kindheitstraum, gibt es oft schon mit 6 (P186)"
+  },
+  {
+   "nr": 8,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Aufs Matterhorn",
+   "traum": "Ja",
+   "geschafft": "Er steht oben, Route egal",
+   "mag": [
+    "berühmte Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "stolz",
+    "ohne Ehrgeiz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 9,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Auf den Mont Blanc",
+   "traum": "Ja",
+   "geschafft": "Er steht oben",
+   "mag": [
+    "berühmte Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "gesellig",
+    "ohne Ehrgeiz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 10,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Auf den Cerro Torre oder Fitz Roy",
+   "traum": "Ja",
+   "geschafft": "Er steht oben",
+   "mag": [
+    "angesehene Ziele",
+    "Patagonien"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "stur"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 11,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Auf den höchsten Berg eines anderen Kontinents",
+   "traum": "Ja",
+   "geschafft": "Er steht auf einem der sieben",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "gesellig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 12,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Auf den höchsten Berg des eigenen Landes",
+   "traum": "Nein",
+   "geschafft": "Er steht oben",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "stolz",
+    "bescheiden"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 13,
+   "gruppe": "Berühmte Gipfel",
+   "ziel": "Auf einen Gipfel, den kaum einer kennt",
+   "traum": "Nein",
+   "geschafft": "Berg mit Wert 5 oder 10, außerhalb der Heimat",
+   "mag": [
+    "Erstbesteigungen"
+   ],
+   "charakter": [
+    "verschlossen",
+    "bescheiden",
+    "unabhängig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 14,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Die Eiger-Nordwand",
+   "traum": "Ja",
+   "geschafft": "Durchstiegen",
+   "mag": [
+    "angesehene Ziele",
+    "berühmte Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "furchtlos",
+    "wetteifernd"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 15,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Die Matterhorn-Nordwand",
+   "traum": "Ja",
+   "geschafft": "Durchstiegen",
+   "mag": [
+    "angesehene Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "ruhig unter Druck"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 16,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Der Walkerpfeiler an den Grandes Jorasses",
+   "traum": "Ja",
+   "geschafft": "Durchstiegen",
+   "mag": [
+    "angesehene Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "ruhig unter Druck"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 17,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "El Capitan",
+   "traum": "Ja",
+   "geschafft": "Über irgendeine Route durch die Wand",
+   "mag": [
+    "Bigwall",
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "felskletterer",
+    "nur Fels",
+    "geduldig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 18,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Eine Route, die ein großes Vorbild eröffnet hat",
+   "traum": "Ja",
+   "geschafft": "Dieselbe Route wiederholt",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "treu",
+    "bescheiden"
+   ],
+   "hinweis": "Vorbild ist jemand aus der Hall of Fame"
+  },
+  {
+   "nr": 19,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Eine große Wand an einem Achttausender",
+   "traum": "Ja",
+   "geschafft": "Gipfel über eine Wand statt über den Normalweg",
+   "mag": [
+    "große Höhe",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "waghalsig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 20,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Die schwerste Wand der Heimat",
+   "traum": "Nein",
+   "geschafft": "Schwerste Route im eigenen Gebirge geklettert",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stur",
+    "stolz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 21,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Die erste große Nordwand",
+   "traum": "Nein",
+   "geschafft": "Eine Nordwand ab Stufe 6",
+   "mag": [
+    "Alpen",
+    "Winter"
+   ],
+   "charakter": [
+    "entschlossen",
+    "optimistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 22,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Die erste Bigwall mit Nacht in der Wand",
+   "traum": "Nein",
+   "geschafft": "Route mit mindestens einem Biwak in der Wand",
+   "mag": [
+    "Bigwall"
+   ],
+   "charakter": [
+    "felskletterer",
+    "geduldig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 23,
+   "gruppe": "Berühmte Wände und Routen",
+   "ziel": "Ein langer, schöner Grat",
+   "traum": "Nein",
+   "geschafft": "Gratroute ab 1.000 m Länge",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "gelassen",
+    "ohne Ehrgeiz",
+    "gesellig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 24,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Als Erster auf einem Achttausender",
+   "traum": "Ja",
+   "geschafft": "Erstbesteigung, er war oben",
+   "mag": [
+    "Erstbesteigungen",
+    "große Höhe"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "wetteifernd",
+    "abenteuerlustig"
+   ],
+   "hinweis": "1963 nur noch Shishapangma"
+  },
+  {
+   "nr": 25,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Als Erster auf einem berühmten Gipfel",
+   "traum": "Ja",
+   "geschafft": "Erstbesteigung ab Wert 50",
+   "mag": [
+    "Erstbesteigungen",
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "selbstsicher"
+   ],
+   "hinweis": "Etwa Cerro Torre oder der höchste offene Berg"
+  },
+  {
+   "nr": 26,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Auf den höchsten Berg, der noch frei ist",
+   "traum": "Ja",
+   "geschafft": "Erstbesteigung des höchsten unbestiegenen Bergs",
+   "mag": [
+    "Erstbesteigungen",
+    "große Höhe"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "abenteuerlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 27,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Als Erster auf irgendeinem Gipfel",
+   "traum": "Ja",
+   "geschafft": "Eine Erstbesteigung",
+   "mag": [
+    "Erstbesteigungen"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "optimistisch"
+   ],
+   "hinweis": "Für kleine Leute groß, für große Training"
+  },
+  {
+   "nr": 28,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Einen Siebentausender als Erster",
+   "traum": "Ja",
+   "geschafft": "Erstbesteigung ab 7.000 m",
+   "mag": [
+    "Erstbesteigungen",
+    "Himalaya"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "selbstsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 29,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Zehn Erstbesteigungen",
+   "traum": "Ja",
+   "geschafft": "Zehn eigene",
+   "mag": [
+    "Erstbesteigungen"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 30,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Mehr Erstbesteigungen als jeder andere",
+   "traum": "Ja",
+   "geschafft": "Platz 1 in der Chronik",
+   "mag": [
+    "Erstbesteigungen"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "ehrgeizig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 31,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Ein ganzes unbekanntes Gebiet erkunden",
+   "traum": "Ja",
+   "geschafft": "Mindestens fünf Erstbesteigungen in derselben Gegend",
+   "mag": [
+    "Erstbesteigungen",
+    "Himalaya",
+    "Patagonien"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "unabhängig",
+    "visionär"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 32,
+   "gruppe": "Erstbesteigungen",
+   "ziel": "Auf einen Gipfel, der einem weggeschnappt wurde, trotzdem",
+   "traum": "Nein",
+   "geschafft": "Derselbe Berg, ohne Rekord",
+   "mag": [
+    "Erstbesteigungen"
+   ],
+   "charakter": [
+    "stur",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 33,
+   "gruppe": "Neue Routen",
+   "ziel": "Eine neue Route an einem Achttausender",
+   "traum": "Ja",
+   "geschafft": "Erstbegehung an einem der 14",
+   "mag": [
+    "neue Routen",
+    "große Höhe"
+   ],
+   "charakter": [
+    "visionär",
+    "ehrgeizig",
+    "abenteuerlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 34,
+   "gruppe": "Neue Routen",
+   "ziel": "Eine neue Route durch die Eiger-Nordwand",
+   "traum": "Ja",
+   "geschafft": "Erstbegehung dort",
+   "mag": [
+    "neue Routen",
+    "berühmte Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "stur"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 35,
+   "gruppe": "Neue Routen",
+   "ziel": "Eine neue Route an einem weltberühmten Berg",
+   "traum": "Ja",
+   "geschafft": "Erstbegehung ab Wert 100",
+   "mag": [
+    "neue Routen",
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "stolz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 36,
+   "gruppe": "Neue Routen",
+   "ziel": "Eine neue Route am El Capitan",
+   "traum": "Ja",
+   "geschafft": "Erstbegehung dort",
+   "mag": [
+    "neue Routen",
+    "Bigwall",
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "felskletterer",
+    "visionär"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 37,
+   "gruppe": "Neue Routen",
+   "ziel": "Die direkte Linie durch eine große Wand",
+   "traum": "Ja",
+   "geschafft": "Direttissima ab Wert 50 (P193)",
+   "mag": [
+    "neue Routen",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stur",
+    "visionär",
+    "kontrollierend"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 38,
+   "gruppe": "Neue Routen",
+   "ziel": "Mehr neue Routen in den Alpen als jeder vor ihm",
+   "traum": "Ja",
+   "geschafft": "Platz 1 in der Chronik für das Gebirge",
+   "mag": [
+    "neue Routen",
+    "Alpen"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "ehrgeizig"
+   ],
+   "hinweis": "Geht für jedes Gebirge"
+  },
+  {
+   "nr": 39,
+   "gruppe": "Neue Routen",
+   "ziel": "100 neue Routen",
+   "traum": "Ja",
+   "geschafft": "100 eigene Erstbegehungen",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "abenteuerlustig",
+    "widerstandsfähig"
+   ],
+   "hinweis": "Auch 25 oder 50, je nachdem was er schon hat"
+  },
+  {
+   "nr": 40,
+   "gruppe": "Neue Routen",
+   "ziel": "Neue Routen auf jedem Kontinent",
+   "traum": "Ja",
+   "geschafft": "Je eine auf sechs Kontinenten",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "unabhängig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 41,
+   "gruppe": "Neue Routen",
+   "ziel": "Eine Route mit dem eigenen Namen",
+   "traum": "Ja",
+   "geschafft": "Erstbegehung, die nach ihm heißt",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "stolz",
+    "egoistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 42,
+   "gruppe": "Neue Routen",
+   "ziel": "Die erste eigene neue Route",
+   "traum": "Nein",
+   "geschafft": "Eine Erstbegehung",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "optimistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 43,
+   "gruppe": "Neue Routen",
+   "ziel": "Zehn neue Routen in der Heimat",
+   "traum": "Nein",
+   "geschafft": "Zehn in der Heimatregion",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "bescheiden",
+    "treu"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 44,
+   "gruppe": "Neue Routen",
+   "ziel": "Eine neue Route, die keiner wiederholt",
+   "traum": "Nein",
+   "geschafft": "Zehn Jahre ohne Wiederholung",
+   "mag": [
+    "neue Routen",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stolz",
+    "waghalsig"
+   ],
+   "hinweis": "Er merkt es erst später"
+  },
+  {
+   "nr": 45,
+   "gruppe": "Neue Routen",
+   "ziel": "Eine Linie, an der andere gescheitert sind",
+   "traum": "Nein",
+   "geschafft": "Route, an der schon mehrere umgekehrt sind",
+   "mag": [
+    "neue Routen",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "stur",
+    "selbstsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 46,
+   "gruppe": "Neue Routen",
+   "ziel": "Jedes Jahr eine neue Route",
+   "traum": "Nein",
+   "geschafft": "Zehn Jahre hintereinander",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "gelassen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 47,
+   "gruppe": "Stil und Idee",
+   "ziel": "Ohne Sauerstoff auf den Everest",
+   "traum": "Ja",
+   "geschafft": "Oben ohne Flasche",
+   "mag": [
+    "große Höhe",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "visionär",
+    "ehrgeizig",
+    "stur"
+   ],
+   "hinweis": "Erst wenn er daran glaubt"
+  },
+  {
+   "nr": 48,
+   "gruppe": "Stil und Idee",
+   "ziel": "Einen Achttausender ohne Sauerstoff",
+   "traum": "Ja",
+   "geschafft": "Oben ohne Flasche",
+   "mag": [
+    "große Höhe",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "visionär",
+    "bescheiden"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 49,
+   "gruppe": "Stil und Idee",
+   "ziel": "Einen Achttausender im Alpinstil",
+   "traum": "Ja",
+   "geschafft": "Ohne Lager und Fixseile",
+   "mag": [
+    "Alpinstil",
+    "große Höhe"
+   ],
+   "charakter": [
+    "unabhängig",
+    "visionär",
+    "entschlossen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 50,
+   "gruppe": "Stil und Idee",
+   "ziel": "Einen Achttausender allein",
+   "traum": "Ja",
+   "geschafft": "Allein vom Basislager bis oben",
+   "mag": [
+    "allein",
+    "große Höhe"
+   ],
+   "charakter": [
+    "unabhängig",
+    "verschlossen",
+    "furchtlos"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 51,
+   "gruppe": "Stil und Idee",
+   "ziel": "Eine der sechs großen Nordwände allein",
+   "traum": "Ja",
+   "geschafft": "Allein durchstiegen",
+   "mag": [
+    "allein",
+    "Alpen"
+   ],
+   "charakter": [
+    "unabhängig",
+    "furchtlos",
+    "egoistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 52,
+   "gruppe": "Stil und Idee",
+   "ziel": "Eine große Wand ohne Seil",
+   "traum": "Ja",
+   "geschafft": "Frei allein, ab 300 m und Wert 8",
+   "mag": [
+    "frei allein"
+   ],
+   "charakter": [
+    "furchtlos",
+    "waghalsig",
+    "ruhig unter Druck"
+   ],
+   "hinweis": "Erst wenn er daran glaubt"
+  },
+  {
+   "nr": 53,
+   "gruppe": "Stil und Idee",
+   "ziel": "El Capitan frei klettern",
+   "traum": "Ja",
+   "geschafft": "Alle Stellen frei",
+   "mag": [
+    "Bigwall",
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "visionär",
+    "felskletterer"
+   ],
+   "hinweis": "Erst wenn er daran glaubt"
+  },
+  {
+   "nr": 54,
+   "gruppe": "Stil und Idee",
+   "ziel": "Zeigen, dass es ohne Haken geht",
+   "traum": "Ja",
+   "geschafft": "Eine Route ab Wert 50 frei, die vorher Haken brauchte",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "visionär",
+    "stolz",
+    "streitlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 55,
+   "gruppe": "Stil und Idee",
+   "ziel": "Nie wieder Sauerstoff nehmen",
+   "traum": "Nein",
+   "geschafft": "Zehn Jahre durchgehalten, mit mindestens drei Achttausender-Versuchen",
+   "mag": [
+    "Alpinstil",
+    "große Höhe"
+   ],
+   "charakter": [
+    "starr",
+    "visionär",
+    "stolz"
+   ],
+   "hinweis": "Vorsatz"
+  },
+  {
+   "nr": 56,
+   "gruppe": "Stil und Idee",
+   "ziel": "Nie einen Bohrhaken setzen",
+   "traum": "Nein",
+   "geschafft": "Zehn Jahre durchgehalten",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "starr",
+    "visionär",
+    "stolz"
+   ],
+   "hinweis": "Vorsatz"
+  },
+  {
+   "nr": 57,
+   "gruppe": "Stil und Idee",
+   "ziel": "Nur noch zu zweit und leicht",
+   "traum": "Nein",
+   "geschafft": "Fünf große Touren ohne fremde Hilfe",
+   "mag": [
+    "Alpinstil"
+   ],
+   "charakter": [
+    "unabhängig",
+    "misstrauisch",
+    "verschlossen"
+   ],
+   "hinweis": "Vorsatz"
+  },
+  {
+   "nr": 58,
+   "gruppe": "Stil und Idee",
+   "ziel": "Die erste Tour allein",
+   "traum": "Nein",
+   "geschafft": "Eine Tour ab Stufe 5 allein",
+   "mag": [
+    "allein"
+   ],
+   "charakter": [
+    "unabhängig",
+    "verschlossen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 59,
+   "gruppe": "Stil und Idee",
+   "ziel": "Eine Route frei schaffen, die er nur mit Haken konnte",
+   "traum": "Nein",
+   "geschafft": "Dieselbe Route frei",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stur",
+    "felskletterer",
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 60,
+   "gruppe": "Stil und Idee",
+   "ziel": "Einen Grad schwerer als je zuvor",
+   "traum": "Nein",
+   "geschafft": "Neue schwerste Stelle",
+   "mag": [
+    "Bigwall"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "felskletterer",
+    "nur Fels"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 61,
+   "gruppe": "Stil und Idee",
+   "ziel": "Als Erster auf der Welt einen neuen Grad",
+   "traum": "Ja",
+   "geschafft": "Schwerste freie Stelle der Welt",
+   "mag": [
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "nur Fels",
+    "wetteifernd",
+    "ehrgeizig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 62,
+   "gruppe": "Stil und Idee",
+   "ziel": "El Capitan ohne Seil",
+   "traum": "Ja",
+   "geschafft": "Frei allein durch die ganze Wand",
+   "mag": [
+    "frei allein",
+    "Bigwall",
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "furchtlos",
+    "ruhig unter Druck",
+    "nur Fels"
+   ],
+   "hinweis": "Erst wenn er daran glaubt, in echt 2017"
+  },
+  {
+   "nr": 63,
+   "gruppe": "Stil und Idee",
+   "ziel": "Als Erster ohne Seil durch eine berühmte Wand",
+   "traum": "Ja",
+   "geschafft": "Erste Begehung frei allein, ab Wert 50",
+   "mag": [
+    "frei allein",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "furchtlos",
+    "wetteifernd",
+    "selbstsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 64,
+   "gruppe": "Stil und Idee",
+   "ziel": "Die Hausroute ohne Seil",
+   "traum": "Nein",
+   "geschafft": "Eine Route, die er gut kennt, frei allein",
+   "mag": [
+    "frei allein"
+   ],
+   "charakter": [
+    "selbstsicher",
+    "ruhig unter Druck",
+    "waghalsig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 65,
+   "gruppe": "Stil und Idee",
+   "ziel": "Zehn große Touren allein",
+   "traum": "Ja",
+   "geschafft": "Zehn ab Stufe 6 allein",
+   "mag": [
+    "allein"
+   ],
+   "charakter": [
+    "verschlossen",
+    "unabhängig",
+    "misstrauisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 66,
+   "gruppe": "Stil und Idee",
+   "ziel": "Ein neuer Weg auf einen großen Berg, ganz allein",
+   "traum": "Ja",
+   "geschafft": "Erstbegehung ab Wert 50 allein",
+   "mag": [
+    "allein",
+    "neue Routen"
+   ],
+   "charakter": [
+    "unabhängig",
+    "visionär",
+    "egoistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 67,
+   "gruppe": "Winter",
+   "ziel": "Die Eiger-Nordwand im Winter",
+   "traum": "Ja",
+   "geschafft": "Im Winter durchstiegen",
+   "mag": [
+    "Winter",
+    "Alpen",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "widerstandsfähig",
+    "stur"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 68,
+   "gruppe": "Winter",
+   "ziel": "Einen Achttausender im Winter",
+   "traum": "Ja",
+   "geschafft": "Im Winter oben",
+   "mag": [
+    "Winter",
+    "große Höhe"
+   ],
+   "charakter": [
+    "widerstandsfähig",
+    "geduldig",
+    "diszipliniert"
+   ],
+   "hinweis": "Erst wenn er daran glaubt"
+  },
+  {
+   "nr": 69,
+   "gruppe": "Winter",
+   "ziel": "Als Erster im Winter auf einem berühmten Berg",
+   "traum": "Ja",
+   "geschafft": "Erste Winterbesteigung ab Wert 50",
+   "mag": [
+    "Winter",
+    "Erstbesteigungen"
+   ],
+   "charakter": [
+    "widerstandsfähig",
+    "ehrgeizig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 70,
+   "gruppe": "Winter",
+   "ziel": "Eine große Wand der Heimat im Winter",
+   "traum": "Nein",
+   "geschafft": "Im Winter durchstiegen",
+   "mag": [
+    "Winter"
+   ],
+   "charakter": [
+    "widerstandsfähig",
+    "stur"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 71,
+   "gruppe": "Winter",
+   "ziel": "Jeden Winter eine schwere Tour",
+   "traum": "Nein",
+   "geschafft": "Fünf Winter hintereinander",
+   "mag": [
+    "Winter"
+   ],
+   "charakter": [
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 72,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Die Eiger-Nordwand so schnell wie keiner",
+   "traum": "Ja",
+   "geschafft": "Schnellste Zeit",
+   "mag": [
+    "Tempo",
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "ungeduldig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 73,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Den Rekord an einem berühmten Berg",
+   "traum": "Ja",
+   "geschafft": "Schnellste Zeit ab Wert 50",
+   "mag": [
+    "Tempo"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "ungeduldig",
+    "selbstsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 74,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Zwei große Wände an einem Tag",
+   "traum": "Ja",
+   "geschafft": "Zwei Wände ab Wert 50 in 24 Stunden",
+   "mag": [
+    "Tempo",
+    "Alpen"
+   ],
+   "charakter": [
+    "ungeduldig",
+    "ehrgeizig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 75,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Zwei Achttausender auf einer Reise",
+   "traum": "Ja",
+   "geschafft": "Zwei Gipfel in einer Saison",
+   "mag": [
+    "große Höhe",
+    "Tempo"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "selbstsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 76,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Einen Achttausender überschreiten",
+   "traum": "Ja",
+   "geschafft": "Auf einer Seite hinauf, auf der anderen hinunter",
+   "mag": [
+    "große Höhe",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "visionär",
+    "entschlossen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 77,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Einen ganzen Gebirgskamm in einem Zug",
+   "traum": "Ja",
+   "geschafft": "Überschreitung von mindestens fünf Gipfeln",
+   "mag": [
+    "Tempo"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 78,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Die Hausroute schneller als letztes Mal",
+   "traum": "Nein",
+   "geschafft": "Eigene Bestzeit",
+   "mag": [
+    "Tempo"
+   ],
+   "charakter": [
+    "ungeduldig",
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 79,
+   "gruppe": "Tempo und Überschreitungen",
+   "ziel": "Schneller als der Rivale",
+   "traum": "Nein",
+   "geschafft": "Bessere Zeit auf derselben Route",
+   "mag": [
+    "Tempo"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "streitlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 80,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Everest und Lhotse in einem Zug",
+   "traum": "Ja",
+   "geschafft": "Beide Gipfel, ohne dazwischen ins Basislager abzusteigen",
+   "mag": [
+    "große Höhe",
+    "Alpinstil",
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "visionär",
+    "entschlossen"
+   ],
+   "hinweis": "Das letzte Projekt von Ueli Steck"
+  },
+  {
+   "nr": 81,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Als Erster zwei Achttausender verbinden",
+   "traum": "Ja",
+   "geschafft": "Erste Überschreitung von einem zum anderen",
+   "mag": [
+    "große Höhe",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "visionär",
+    "ehrgeizig",
+    "wetteifernd"
+   ],
+   "hinweis": "In echt 1984, Gasherbrum I und II"
+  },
+  {
+   "nr": 82,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Das ganze Hufeisen, Nuptse, Lhotse und Everest",
+   "traum": "Ja",
+   "geschafft": "Alle drei Gipfel am Stück",
+   "mag": [
+    "große Höhe",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "visionär",
+    "waghalsig",
+    "widerstandsfähig"
+   ],
+   "hinweis": "In echt wohl bis heute offen"
+  },
+  {
+   "nr": 83,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Drei Achttausender am Stück",
+   "traum": "Ja",
+   "geschafft": "Alle drei ohne Pause im Basislager",
+   "mag": [
+    "große Höhe",
+    "Tempo"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 84,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Alle Gipfel eines Achttausenders",
+   "traum": "Ja",
+   "geschafft": "Jeden Nebengipfel in einer Überschreitung",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "stur"
+   ],
+   "hinweis": "Etwa Broad Peak oder Kangchenjunga"
+  },
+  {
+   "nr": 85,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Einen Achttausender über den längsten Grat",
+   "traum": "Ja",
+   "geschafft": "Gipfel über den längsten Grat des Bergs",
+   "mag": [
+    "große Höhe",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "geduldig",
+    "widerstandsfähig",
+    "stur"
+   ],
+   "hinweis": "Etwa der Mazenograt am Nanga Parbat"
+  },
+  {
+   "nr": 86,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Eine Wand hinauf, die andere wieder hinunter",
+   "traum": "Ja",
+   "geschafft": "Zwei verschiedene Wände ab Wert 50 am selben Berg",
+   "mag": [
+    "angesehene Ziele",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "entschlossen",
+    "waghalsig",
+    "visionär"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 87,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Die drei großen Nordwände in einem Zug",
+   "traum": "Ja",
+   "geschafft": "Alle drei ohne Ruhetag dazwischen",
+   "mag": [
+    "Tempo",
+    "Alpen",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "ehrgeizig",
+    "ungeduldig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 88,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Alle 82 Viertausender in einem Sommer",
+   "traum": "Ja",
+   "geschafft": "Alle 82 in höchstens 100 Tagen",
+   "mag": [
+    "Tempo",
+    "Alpen"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 89,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Alle Gipfel der Fitz-Roy-Kette",
+   "traum": "Ja",
+   "geschafft": "Die ganze Kette am Stück",
+   "mag": [
+    "Patagonien",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "visionär",
+    "furchtlos"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 90,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Alle Gipfel der Cerro-Torre-Kette",
+   "traum": "Ja",
+   "geschafft": "Die ganze Kette am Stück",
+   "mag": [
+    "Patagonien",
+    "Alpinstil"
+   ],
+   "charakter": [
+    "visionär",
+    "stur"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 91,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "El Capitan und Half Dome an einem Tag",
+   "traum": "Ja",
+   "geschafft": "Beide in 24 Stunden",
+   "mag": [
+    "Tempo",
+    "Bigwall",
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "felskletterer",
+    "ungeduldig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 92,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Der ganze Peutereygrat auf den Mont Blanc",
+   "traum": "Ja",
+   "geschafft": "Am Stück bis zum Gipfel",
+   "mag": [
+    "Alpen",
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "geduldig",
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 93,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Der große Kamm im Kaukasus",
+   "traum": "Ja",
+   "geschafft": "Mindestens fünf Gipfel am Stück",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "widerstandsfähig",
+    "diszipliniert"
+   ],
+   "hinweis": "Etwa die Besengi-Mauer"
+  },
+  {
+   "nr": 94,
+   "gruppe": "Verbindungen für ganz Motivierte",
+   "ziel": "Alle Gipfel der Heimat an einem Tag",
+   "traum": "Nein",
+   "geschafft": "Mindestens fünf Gipfel in 24 Stunden",
+   "mag": [
+    "Tempo",
+    "Alpen"
+   ],
+   "charakter": [
+    "ungeduldig",
+    "wetteifernd"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 95,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Alle 14 Achttausender",
+   "traum": "Ja",
+   "geschafft": "Alle 14",
+   "mag": [
+    "große Höhe",
+    "Himalaya",
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "wetteifernd",
+    "diszipliniert"
+   ],
+   "hinweis": "Erst wenn er daran glaubt, meistens ab dem vierten oder fünften"
+  },
+  {
+   "nr": 96,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Die Seven Summits",
+   "traum": "Ja",
+   "geschafft": "Alle sieben",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "diszipliniert"
+   ],
+   "hinweis": "Erst ab den 1980ern eine bekannte Liste"
+  },
+  {
+   "nr": 97,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Der Schneeleopard",
+   "traum": "Ja",
+   "geschafft": "Alle fünf Siebentausender der Sowjetunion",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "widerstandsfähig"
+   ],
+   "hinweis": "Nur wer dort hindarf"
+  },
+  {
+   "nr": 98,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Alle 82 Viertausender der Alpen",
+   "traum": "Ja",
+   "geschafft": "Alle 82",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "geduldig",
+    "gelassen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 99,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Die drei großen Nordwände",
+   "traum": "Ja",
+   "geschafft": "Eiger, Matterhorn, Grandes Jorasses",
+   "mag": [
+    "angesehene Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 100,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Die sechs großen Nordwände",
+   "traum": "Ja",
+   "geschafft": "Alle sechs",
+   "mag": [
+    "angesehene Ziele",
+    "Alpen"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 101,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Alle sechs Nordwände allein oder im Winter",
+   "traum": "Ja",
+   "geschafft": "Alle sechs in diesem Stil",
+   "mag": [
+    "allein",
+    "Winter",
+    "Alpen"
+   ],
+   "charakter": [
+    "furchtlos",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 102,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Alle Gipfel des Heimatgebirges",
+   "traum": "Nein",
+   "geschafft": "Alle Ziele der Region",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "bescheiden",
+    "geduldig",
+    "treu"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 103,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Auf jedem Kontinent ein Gipfel",
+   "traum": "Ja",
+   "geschafft": "Sechs Kontinente",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "gesellig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 104,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "100 verschiedene Gipfel",
+   "traum": "Nein",
+   "geschafft": "100 in der Chronik",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "gelassen",
+    "ohne Ehrgeiz",
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 105,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Jedes Jahr ein neues Gebirge",
+   "traum": "Nein",
+   "geschafft": "Fünf Jahre hintereinander",
+   "mag": [
+    "Himalaya",
+    "Patagonien"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "unabhängig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 106,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Jeden Monat am Berg",
+   "traum": "Nein",
+   "geschafft": "Ein Jahr lang",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "ohne Ehrgeiz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 107,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Öfter auf dem Everest als jeder andere",
+   "traum": "Ja",
+   "geschafft": "Platz 1 in der Chronik",
+   "mag": [
+    "große Höhe",
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "diszipliniert"
+   ],
+   "hinweis": "Erst spät, wenn viele hinaufgehen"
+  },
+  {
+   "nr": 108,
+   "gruppe": "Sammlungen und Mengen",
+   "ziel": "Die meisten Achttausender seines Landes",
+   "traum": "Ja",
+   "geschafft": "Platz 1 unter seinen Landsleuten",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "stolz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 109,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Der Beste der Welt",
+   "traum": "Ja",
+   "geschafft": "Höchstes Ansehen von allen",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "wetteifernd",
+    "egoistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 110,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Der Beste im eigenen Land",
+   "traum": "Ja",
+   "geschafft": "Höchstes Ansehen im Land",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "stolz"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 111,
+   "gruppe": "Besser werden als andere",
+   "ziel": "In die Hall of Fame",
+   "traum": "Ja",
+   "geschafft": "Aufgenommen (P212)",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stolz",
+    "ehrgeizig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 112,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Besser als der Rivale",
+   "traum": "Nein",
+   "geschafft": "Mehr Ansehen als er",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "streitlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 113,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Schaffen, woran der Rivale gescheitert ist",
+   "traum": "Nein",
+   "geschafft": "Dieselbe Route",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "stur"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 114,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Besser als der Vater oder der Mentor",
+   "traum": "Ja",
+   "geschafft": "Höheres Lebenswerk als er",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "unsicher",
+    "stolz"
+   ],
+   "hinweis": "Nur mit kletterndem Elternteil oder Mentor"
+  },
+  {
+   "nr": 115,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Es den Zweiflern zeigen",
+   "traum": "Nein",
+   "geschafft": "Ein Ziel, das ihm jemand ausgeredet hat",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stur",
+    "unsicher",
+    "streitlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 116,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Dahin zurück, wo er gescheitert ist",
+   "traum": "Nein",
+   "geschafft": "Derselbe Berg oder dieselbe Route",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "stur",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 117,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Weltweit berühmt werden",
+   "traum": "Ja",
+   "geschafft": "2.000 Ruhm",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "stolz",
+    "egoistisch",
+    "gesellig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 118,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Als erste Frau auf einen berühmten Gipfel",
+   "traum": "Ja",
+   "geschafft": "Erste Frau dort (P191)",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "feminist"
+   ],
+   "hinweis": "Nur Frauen"
+  },
+  {
+   "nr": 119,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Eine Expedition nur mit Frauen",
+   "traum": "Ja",
+   "geschafft": "Gipfel ab 7.000 m mit reinem Frauenteam",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "feminist",
+    "geborener Anführer"
+   ],
+   "hinweis": "Nur Frauen"
+  },
+  {
+   "nr": 120,
+   "gruppe": "Besser werden als andere",
+   "ziel": "Als Erster aus dem eigenen Land auf den Everest",
+   "traum": "Ja",
+   "geschafft": "Erster Landsmann oben",
+   "mag": [
+    "berühmte Ziele",
+    "große Höhe"
+   ],
+   "charakter": [
+    "stolz",
+    "ehrgeizig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 121,
+   "gruppe": "Menschen",
+   "ziel": "Mit dem besten Freund auf den Traumberg",
+   "traum": "Ja",
+   "geschafft": "Beide oben, Berg ab Wert 50",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "treu",
+    "gesellig",
+    "teamspieler"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 122,
+   "gruppe": "Menschen",
+   "ziel": "Mit dem eigenen Kind auf einen großen Berg",
+   "traum": "Ja",
+   "geschafft": "Beide oben, Berg ab Wert 25",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "treu",
+    "mitfühlend"
+   ],
+   "hinweis": "Nur mit Kind"
+  },
+  {
+   "nr": 123,
+   "gruppe": "Menschen",
+   "ziel": "Den toten Partner ehren und zu Ende bringen, was er wollte",
+   "traum": "Ja",
+   "geschafft": "Sein Ziel geschafft",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "treu",
+    "mitfühlend",
+    "stur"
+   ],
+   "hinweis": "Nur nach einem Todesfall"
+  },
+  {
+   "nr": 124,
+   "gruppe": "Menschen",
+   "ziel": "Mit der Frau oder dem Mann auf einen Viertausender",
+   "traum": "Nein",
+   "geschafft": "Beide oben",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "treu",
+    "gesellig"
+   ],
+   "hinweis": "Nur mit Partner"
+  },
+  {
+   "nr": 125,
+   "gruppe": "Menschen",
+   "ziel": "Immer mit derselben Seilschaft",
+   "traum": "Nein",
+   "geschafft": "Zehn große Touren zusammen",
+   "mag": [
+    "Belagerung"
+   ],
+   "charakter": [
+    "treu",
+    "teamspieler",
+    "misstrauisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 126,
+   "gruppe": "Menschen",
+   "ziel": "Alle wieder heil heimbringen",
+   "traum": "Nein",
+   "geschafft": "Zehn geleitete Touren ohne Toten",
+   "mag": [
+    "Belagerung"
+   ],
+   "charakter": [
+    "verantwortungsbewusst",
+    "vorsichtig",
+    "aufopfernd"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 127,
+   "gruppe": "Menschen",
+   "ziel": "Das ganze Team auf den Gipfel",
+   "traum": "Nein",
+   "geschafft": "Auf einer Expedition waren alle oben",
+   "mag": [
+    "Belagerung",
+    "große Höhe"
+   ],
+   "charakter": [
+    "teamspieler",
+    "geborener Anführer",
+    "kontrollierend"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 128,
+   "gruppe": "Menschen",
+   "ziel": "Einen Jungen groß machen",
+   "traum": "Nein",
+   "geschafft": "Sein Schützling erreicht 1.000 Ansehen",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "geborener Anführer",
+    "mitfühlend",
+    "geduldig"
+   ],
+   "hinweis": "Mentor, kommt mit 9.2"
+  },
+  {
+   "nr": 129,
+   "gruppe": "Menschen",
+   "ziel": "Einmal mit einem der Großen klettern",
+   "traum": "Nein",
+   "geschafft": "Tour mit jemandem ab 3.000 Ansehen",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "unsicher",
+    "bescheiden",
+    "vertrauensvoll"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 130,
+   "gruppe": "Menschen",
+   "ziel": "Auf eine große Expedition eingeladen werden",
+   "traum": "Nein",
+   "geschafft": "Teilnahme an einer Expedition ab 7.000 m",
+   "mag": [
+    "Belagerung",
+    "große Höhe"
+   ],
+   "charakter": [
+    "teamspieler",
+    "unsicher",
+    "konfliktscheu",
+    "unentschlossen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 131,
+   "gruppe": "Menschen",
+   "ziel": "Frauen in die Expeditionen holen",
+   "traum": "Nein",
+   "geschafft": "Drei Expeditionen mit Frauen im Team geleitet",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "feminist",
+    "streitlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 132,
+   "gruppe": "Menschen",
+   "ziel": "Einen Vermissten heimholen",
+   "traum": "Nein",
+   "geschafft": "Gefunden und hinuntergebracht",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "aufopfernd",
+    "treu",
+    "abgebrüht"
+   ],
+   "hinweis": "Nur nach einem Todesfall"
+  },
+  {
+   "nr": 133,
+   "gruppe": "Leben",
+   "ziel": "Vom Klettern leben",
+   "traum": "Ja",
+   "geschafft": "Drei Jahre ohne anderen Beruf",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "unabhängig",
+    "ehrgeizig",
+    "verantwortungslos"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 134,
+   "gruppe": "Leben",
+   "ziel": "Bergführer werden",
+   "traum": "Nein",
+   "geschafft": "Prüfung bestanden",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "verantwortungsbewusst",
+    "gesellig",
+    "geduldig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 135,
+   "gruppe": "Leben",
+   "ziel": "Ein Buch schreiben, das alle lesen",
+   "traum": "Nein",
+   "geschafft": "Bestseller",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "stolz",
+    "gesellig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 136,
+   "gruppe": "Leben",
+   "ziel": "Dorthin ziehen, wo die Berge sind",
+   "traum": "Nein",
+   "geschafft": "Umgezogen in ein großes Klettergebiet (P205)",
+   "mag": [
+    "Alpen",
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "unabhängig",
+    "undiszipliniert",
+    "entschlossen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 137,
+   "gruppe": "Leben",
+   "ziel": "Einen Sommer lang nur klettern",
+   "traum": "Nein",
+   "geschafft": "Drei Monate am Stück am Berg",
+   "mag": [
+    "Westküste der USA"
+   ],
+   "charakter": [
+    "undiszipliniert",
+    "verantwortungslos",
+    "gelassen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 138,
+   "gruppe": "Leben",
+   "ziel": "Einmal nach Nepal",
+   "traum": "Nein",
+   "geschafft": "Dort gewesen, Gipfel egal",
+   "mag": [
+    "Himalaya"
+   ],
+   "charakter": [
+    "optimistisch",
+    "gesellig",
+    "vertrauensvoll"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 139,
+   "gruppe": "Leben",
+   "ziel": "Einmal nach Patagonien",
+   "traum": "Nein",
+   "geschafft": "Dort gewesen, Gipfel egal",
+   "mag": [
+    "Patagonien"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "optimistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 140,
+   "gruppe": "Leben",
+   "ziel": "Einmal ins Yosemite",
+   "traum": "Nein",
+   "geschafft": "Dort geklettert",
+   "mag": [
+    "Westküste der USA",
+    "Bigwall"
+   ],
+   "charakter": [
+    "felskletterer",
+    "nur Fels"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 141,
+   "gruppe": "Leben",
+   "ziel": "Einfach schöne Touren mit Freunden",
+   "traum": "Nein",
+   "geschafft": "Zehn Touren im Jahr, alle kommen heil heim",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "ohne Ehrgeiz",
+    "gesellig",
+    "gelassen",
+    "anpassungsfähig"
+   ],
+   "hinweis": "Wer keinen Ehrgeiz hat, dem reicht das"
+  },
+  {
+   "nr": 142,
+   "gruppe": "Leben",
+   "ziel": "Gesund alt werden und trotzdem noch klettern",
+   "traum": "Nein",
+   "geschafft": "Mit 60 noch aktiv",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "vorsichtig",
+    "bescheiden",
+    "ängstlich"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 143,
+   "gruppe": "Leben",
+   "ziel": "Nach der Verletzung wieder so gut wie vorher",
+   "traum": "Nein",
+   "geschafft": "Wieder auf altem Stand",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "widerstandsfähig",
+    "stur"
+   ],
+   "hinweis": "Nur nach schwerer Verletzung"
+  },
+  {
+   "nr": 144,
+   "gruppe": "Leben",
+   "ziel": "Die eigene Angst besiegen",
+   "traum": "Nein",
+   "geschafft": "Eine ausgesetzte Route ab eigenem Können",
+   "mag": [
+    "Bigwall"
+   ],
+   "charakter": [
+    "ängstlich",
+    "neigt zu Panik",
+    "unsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 145,
+   "gruppe": "Leben",
+   "ziel": "Nach einem Unglück wieder an denselben Berg",
+   "traum": "Nein",
+   "geschafft": "Derselbe Berg",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "furchtlos",
+    "abgebrüht",
+    "gefühlskalt"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 146,
+   "gruppe": "Leben",
+   "ziel": "Ohne Führer und ohne Hilfe auf einen Viertausender",
+   "traum": "Nein",
+   "geschafft": "Selbst geführt oben",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "unabhängig",
+    "selbstsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 147,
+   "gruppe": "Leben",
+   "ziel": "Endlich ein Gipfel nach vielen Rückschlägen",
+   "traum": "Nein",
+   "geschafft": "Irgendein Gipfel nach drei gescheiterten Touren",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "leicht entmutigt",
+    "pessimistisch"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 148,
+   "gruppe": "Leben",
+   "ziel": "Jede Tour so planen, dass nichts schiefgehen kann",
+   "traum": "Nein",
+   "geschafft": "Zehn Touren ohne Verletzung und ohne Notbiwak",
+   "mag": [
+    "Belagerung"
+   ],
+   "charakter": [
+    "pessimistisch",
+    "vorsichtig",
+    "starr",
+    "ängstlich"
+   ],
+   "hinweis": "Vorsatz"
+  },
+  {
+   "nr": 149,
+   "gruppe": "Leben",
+   "ziel": "Dort gehen, wo die anderen gehen",
+   "traum": "Nein",
+   "geschafft": "Fünf bekannte Normalwege mit anderen",
+   "mag": [
+    "Belagerung",
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "konfliktscheu",
+    "unentschlossen",
+    "unsicher"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 150,
+   "gruppe": "Leben",
+   "ziel": "Überall zurechtkommen",
+   "traum": "Nein",
+   "geschafft": "Auf Fels, Eis, Grat und in der Höhe je eine Tour ab eigenem Können",
+   "mag": [
+    "neue Routen"
+   ],
+   "charakter": [
+    "anpassungsfähig",
+    "gelassen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 151,
+   "gruppe": "Leben",
+   "ziel": "Nehmen, was kommt",
+   "traum": "Nein",
+   "geschafft": "Fünf spontane Touren im Jahr",
+   "mag": [
+    "Alpinstil"
+   ],
+   "charakter": [
+    "anpassungsfähig",
+    "undiszipliniert",
+    "verantwortungslos"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 152,
+   "gruppe": "Leben",
+   "ziel": "Einmal im Leben etwas zu Ende bringen",
+   "traum": "Nein",
+   "geschafft": "Ein großes Projekt geschafft",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "leicht entmutigt",
+    "undiszipliniert",
+    "unentschlossen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 153,
+   "gruppe": "Leben",
+   "ziel": "Ruhig bleiben, wenn es ernst wird",
+   "traum": "Nein",
+   "geschafft": "Einen Notfall ohne Panik überstanden",
+   "mag": [
+    "Alpen"
+   ],
+   "charakter": [
+    "neigt zu Panik",
+    "leicht entmutigt",
+    "ängstlich"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 154,
+   "gruppe": "Leben",
+   "ziel": "Immer denselben Berg, bis er jede Route kennt",
+   "traum": "Nein",
+   "geschafft": "Alle Routen an einem Berg",
+   "mag": [
+    "Alpen",
+    "Bigwall"
+   ],
+   "charakter": [
+    "starr",
+    "pessimistisch",
+    "treu"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 155,
+   "gruppe": "Leben",
+   "ziel": "Gipfel zuerst, Freunde später",
+   "traum": "Nein",
+   "geschafft": "Drei große Gipfel in einem Jahr",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "gefühlskalt",
+    "egoistisch",
+    "abgebrüht"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 156,
+   "gruppe": "Leben",
+   "ziel": "Nur noch mit Leuten, denen er ganz vertraut",
+   "traum": "Nein",
+   "geschafft": "Fünf große Touren nur mit Leuten ab 80 Vertrauen",
+   "mag": [
+    "Alpinstil"
+   ],
+   "charakter": [
+    "misstrauisch",
+    "verschlossen",
+    "konfliktscheu"
+   ],
+   "hinweis": "Vorsatz"
+  },
+  {
+   "nr": 157,
+   "gruppe": "Leben",
+   "ziel": "Jemandem das Leben retten",
+   "traum": "Nein",
+   "geschafft": "Eine Rettung geschafft",
+   "mag": [
+    "große Höhe"
+   ],
+   "charakter": [
+    "aufopfernd",
+    "mitfühlend",
+    "ruhig unter Druck"
+   ],
+   "hinweis": "Kommt meist erst nach einem Unglück"
+  },
+  {
+   "nr": 158,
+   "gruppe": "Leben",
+   "ziel": "Mit Leuten aus aller Welt klettern",
+   "traum": "Nein",
+   "geschafft": "Touren mit Partnern aus fünf Ländern",
+   "mag": [
+    "Himalaya"
+   ],
+   "charakter": [
+    "vertrauensvoll",
+    "gesellig",
+    "anpassungsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 159,
+   "gruppe": "Leben",
+   "ziel": "Die gefährlichste Wand, an die sich keiner traut",
+   "traum": "Ja",
+   "geschafft": "Route, vor der alle umkehren, ab Wert 50",
+   "mag": [
+    "angesehene Ziele",
+    "neue Routen"
+   ],
+   "charakter": [
+    "waghalsig",
+    "furchtlos",
+    "gefühlskalt"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 160,
+   "gruppe": "Organisieren und führen",
+   "ziel": "Den Everest mit dem eigenen Team schaffen",
+   "traum": "Ja, als Organisator",
+   "geschafft": "Expedition geleitet, jemand war oben",
+   "mag": [
+    "Belagerung",
+    "berühmte Ziele",
+    "große Höhe"
+   ],
+   "charakter": [
+    "geborener Anführer",
+    "kontrollierend"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 161,
+   "gruppe": "Organisieren und führen",
+   "ziel": "Seinen Berg bezwingen, egal wie oft er hinmuss",
+   "traum": "Ja, als Organisator",
+   "geschafft": "Sein Schicksalsberg, jemand war oben",
+   "mag": [
+    "Belagerung",
+    "große Höhe"
+   ],
+   "charakter": [
+    "stur",
+    "kontrollierend"
+   ],
+   "hinweis": "Wie Hellerkamm am Nanga Parbat"
+  },
+  {
+   "nr": 162,
+   "gruppe": "Organisieren und führen",
+   "ziel": "Eine große neue Route organisieren",
+   "traum": "Ja, als Organisator",
+   "geschafft": "Erstbegehung ab 7.000 m unter seiner Leitung",
+   "mag": [
+    "Belagerung",
+    "neue Routen"
+   ],
+   "charakter": [
+    "geborener Anführer",
+    "visionär"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 163,
+   "gruppe": "Organisieren und führen",
+   "ziel": "Mehr Achttausender-Expeditionen als jeder andere",
+   "traum": "Ja, als Organisator",
+   "geschafft": "Platz 1 in der Chronik",
+   "mag": [
+    "Belagerung",
+    "große Höhe"
+   ],
+   "charakter": [
+    "wetteifernd",
+    "diszipliniert"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 164,
+   "gruppe": "Organisieren und führen",
+   "ziel": "Das eigene Land auf einen Achttausender bringen",
+   "traum": "Ja, als Organisator",
+   "geschafft": "Erster Landsmann auf einem Achttausender, unter seiner Leitung",
+   "mag": [
+    "Belagerung",
+    "große Höhe"
+   ],
+   "charakter": [
+    "stolz",
+    "verantwortungsbewusst"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 165,
+   "gruppe": "Organisieren und führen",
+   "ziel": "Den Verein zum besten des Landes machen",
+   "traum": "Ja, als Organisator",
+   "geschafft": "Höchstes Ansehen unter den Vereinen",
+   "mag": [
+    "angesehene Ziele"
+   ],
+   "charakter": [
+    "kontrollierend",
+    "wetteifernd"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 166,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Zu Fuß zum Südpol",
+   "traum": "Ja",
+   "geschafft": "Geschafft",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 167,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Durch die Antarktis von Küste zu Küste",
+   "traum": "Ja",
+   "geschafft": "Geschafft",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "ehrgeizig",
+    "unabhängig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 168,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Über das Eis von Grönland",
+   "traum": "Ja",
+   "geschafft": "Geschafft",
+   "mag": [
+    "Winter"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "widerstandsfähig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 169,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Durch eine große Wüste",
+   "traum": "Ja",
+   "geschafft": "Sahara, Ténéré, Gobi oder Taklamakan",
+   "mag": [
+    "Tempo"
+   ],
+   "charakter": [
+    "abenteuerlustig",
+    "verschlossen"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 170,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Auf den Spuren eines alten Entdeckers",
+   "traum": "Ja",
+   "geschafft": "Eine der nachgestellten Fahrten",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "treu",
+    "visionär",
+    "geduldig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 171,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Zu beiden Polen",
+   "traum": "Ja",
+   "geschafft": "Südpol und Nordpol",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "ehrgeizig",
+    "wetteifernd"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 172,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Alle 23 Abenteuer",
+   "traum": "Ja",
+   "geschafft": "Alle",
+   "mag": [
+    "berühmte Ziele"
+   ],
+   "charakter": [
+    "diszipliniert",
+    "abenteuerlustig"
+   ],
+   "hinweis": ""
+  },
+  {
+   "nr": 173,
+   "gruppe": "Abenteuer, vor allem in Halbrente",
+   "ziel": "Noch leichte neue Routen in den Alpen",
+   "traum": "Nein",
+   "geschafft": "Fünf in Halbrente",
+   "mag": [
+    "neue Routen",
+    "Alpen"
+   ],
+   "charakter": [
+    "gelassen",
+    "bescheiden"
+   ],
+   "hinweis": "Nur Halbrente"
+  }
+ ]
+}
