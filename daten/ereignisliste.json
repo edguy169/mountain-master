@@ -1,0 +1,566 @@
+{
+ "stand": "v358, P258",
+ "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
+ "fertig_fuer": "P230 bis P257",
+ "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
+ "ereignisse": [
+  {
+   "nr": 1,
+   "regel": [
+    "P92",
+    "P247"
+   ],
+   "wo": "Planung",
+   "wann": "Zwei Wochen vor einer Frist fehlt noch etwas",
+   "auswahl": [
+    "Ersatz suchen",
+    "kleiner machen",
+    "umbuchen",
+    "absagen",
+    "trotzdem fahren"
+   ],
+   "beispiel": "Dir fehlen noch zwei Leute, und das Schiff geht in zwei Wochen"
+  },
+  {
+   "nr": 2,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Planung",
+   "wann": "Genehmigung kommt oder wird abgelehnt",
+   "auswahl": [],
+   "beispiel": "Post aus Kathmandu, der Stempel ist da"
+  },
+  {
+   "nr": 3,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Planung",
+   "wann": "Ein zugesagtes Teammitglied fällt aus",
+   "auswahl": [
+    "Ersatz suchen",
+    "ohne ihn fahren"
+   ],
+   "beispiel": "Anton hat sich das Knie verdreht"
+  },
+  {
+   "nr": 4,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Planung",
+   "wann": "Der Leiter fällt aus",
+   "auswahl": [
+    "Stellvertreter übernimmt",
+    "von unten leiten",
+    "verschieben"
+   ],
+   "beispiel": "Er leitet jetzt eben vom Funkgerät aus"
+  },
+  {
+   "nr": 5,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Staat",
+   "wann": "Der Staat ersetzt den Leiter oder jemanden aus dem Kader",
+   "auswahl": [],
+   "beispiel": "Moskau schickt einen anderen"
+  },
+  {
+   "nr": 6,
+   "regel": [
+    "P245"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Ausrüstung einlagern oder heimschicken",
+   "auswahl": [
+    "Einlagern",
+    "heimschicken",
+    "verkaufen"
+   ],
+   "beispiel": "Wohin mit den Zelten?"
+  },
+  {
+   "nr": 7,
+   "regel": [
+    "P245"
+   ],
+   "wo": "Zuhause",
+   "wann": "Lagermiete kann nicht bezahlt werden",
+   "auswahl": [
+    "Zahlen",
+    "verfallen lassen"
+   ],
+   "beispiel": "Der Vermieter in Kathmandu schreibt schon zum dritten Mal"
+  },
+  {
+   "nr": 8,
+   "regel": [
+    "P244",
+    "P246"
+   ],
+   "wo": "Planung",
+   "wann": "Gipfeltag fällt in schlechte Zeit oder knapp neben den Winter",
+   "auswahl": [
+    "Verschieben",
+    "so lassen"
+   ],
+   "beispiel": "Am 13. Dezember zählt es noch nicht als Winter"
+  },
+  {
+   "nr": 9,
+   "regel": [
+    "P149",
+    "P233"
+   ],
+   "wo": "Planung",
+   "wann": "Einladung mit Preis und Platz im Team",
+   "auswahl": [
+    "Annehmen",
+    "ablehnen",
+    "verhandeln"
+   ],
+   "beispiel": "Er bietet dir einen Platz an, aber nicht am Gipfel"
+  },
+  {
+   "nr": 10,
+   "regel": [
+    "P235"
+   ],
+   "wo": "Planung",
+   "wann": "Fremder fragt, ob er mitkommen kann",
+   "auswahl": [
+    "Mitnehmen",
+    "ablehnen",
+    "gegen Geld"
+   ],
+   "beispiel": "Du kennst ihn nicht, aber er hat Geld"
+  },
+  {
+   "nr": 11,
+   "regel": [
+    "P236"
+   ],
+   "wo": "Am Berg",
+   "wann": "Gipfelteam wird bestimmt",
+   "auswahl": [
+    "Vorschlagen",
+    "hinnehmen",
+    "streiten"
+   ],
+   "beispiel": "Dein Name fällt nicht"
+  },
+  {
+   "nr": 12,
+   "regel": [
+    "P234"
+   ],
+   "wo": "Am Berg",
+   "wann": "Versprechen auf den Gipfelplatz wird gebrochen",
+   "auswahl": [
+    "Einsehen",
+    "streiten",
+    "auf eigene Faust gehen"
+   ],
+   "beispiel": "Du hast es mir versprochen"
+  },
+  {
+   "nr": 13,
+   "regel": [
+    "P243"
+   ],
+   "wo": "Basislager",
+   "wann": "Posten fällt aus",
+   "auswahl": [
+    "Jemanden einteilen",
+    "unbesetzt lassen"
+   ],
+   "beispiel": "Am Funk sitzt keiner"
+  },
+  {
+   "nr": 14,
+   "regel": [
+    "P243"
+   ],
+   "wo": "Basislager",
+   "wann": "Beobachter sieht eine Gefahr",
+   "auswahl": [
+    "Warnung weitergeben"
+   ],
+   "beispiel": "Über euch hängt eine Wolke, die mir nicht gefällt"
+  },
+  {
+   "nr": 15,
+   "regel": [
+    "P238"
+   ],
+   "wo": "Überall",
+   "wann": "Jemand erzählt, was er über einen Berg weiß",
+   "auswahl": [
+    "Glauben",
+    "nachfragen"
+   ],
+   "beispiel": "Oben links ist der Fels besser, hat er gesagt"
+  },
+  {
+   "nr": 16,
+   "regel": [
+    "P239",
+    "P240"
+   ],
+   "wo": "Überall",
+   "wann": "Man merkt, dass man angelogen wurde",
+   "auswahl": [
+    "Zur Rede stellen",
+    "schweigen",
+    "weitererzählen"
+   ],
+   "beispiel": "Den Riss, von dem er sprach, gibt es nicht"
+  },
+  {
+   "nr": 17,
+   "regel": [
+    "P240"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Jemand schiebt einem die Schuld zu",
+   "auswahl": [
+    "Widersprechen",
+    "schweigen",
+    "öffentlich machen"
+   ],
+   "beispiel": "In der Zeitung steht, es sei deine Schuld gewesen"
+  },
+  {
+   "nr": 18,
+   "regel": [
+    "P240"
+   ],
+   "wo": "Überall",
+   "wann": "Unfairer Trick ist gerade möglich",
+   "auswahl": [
+    "Machen",
+    "lassen"
+   ],
+   "beispiel": "Er weiß nichts von deinem Plan"
+  },
+  {
+   "nr": 19,
+   "regel": [
+    "P242"
+   ],
+   "wo": "News",
+   "wann": "Jemand schafft einen 8.000er im Alpinstil",
+   "auswahl": [],
+   "beispiel": "Keiner hat geglaubt, dass das geht"
+  },
+  {
+   "nr": 20,
+   "regel": [
+    "P248"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Schlimmes Erlebnis, jemand stellt seinen Traum in Frage",
+   "auswahl": [
+    "Weitermachen",
+    "kleiner",
+    "Halbrente"
+   ],
+   "beispiel": "Ist es das noch wert?"
+  },
+  {
+   "nr": 21,
+   "regel": [
+    "P249"
+   ],
+   "wo": "Zuhause",
+   "wann": "Förderer meldet sich",
+   "auswahl": [
+    "Annehmen",
+    "ablehnen"
+   ],
+   "beispiel": "Ein Fabrikant aus Augsburg will dich unterstützen"
+  },
+  {
+   "nr": 22,
+   "regel": [
+    "P249",
+    "P253"
+   ],
+   "wo": "Zuhause",
+   "wann": "Firma macht ein Angebot",
+   "auswahl": [
+    "Annehmen",
+    "ablehnen"
+   ],
+   "beispiel": "Sie wollen dein Gesicht auf ihrem Katalog"
+  },
+  {
+   "nr": 23,
+   "regel": [
+    "P253"
+   ],
+   "wo": "Zuhause",
+   "wann": "Auftritt für die Firma steht an",
+   "auswahl": [
+    "Hingehen",
+    "sausen lassen"
+   ],
+   "beispiel": "Morgen Fotos, in einer Halle mit falschem Schnee"
+  },
+  {
+   "nr": 24,
+   "regel": [
+    "P253"
+   ],
+   "wo": "Zuhause",
+   "wann": "Vertrag läuft aus oder wird gekündigt",
+   "auswahl": [
+    "Verlängern",
+    "wechseln"
+   ],
+   "beispiel": "Sie suchen jetzt jemand Jüngeres"
+  },
+  {
+   "nr": 25,
+   "regel": [
+    "P250"
+   ],
+   "wo": "News",
+   "wann": "Verein gibt sein neues Ziel bekannt",
+   "auswahl": [],
+   "beispiel": "Die Japaner wollen eine neue Linie am Eiger"
+  },
+  {
+   "nr": 26,
+   "regel": [
+    "P250"
+   ],
+   "wo": "Zuhause",
+   "wann": "Organisator eines Vereins lädt ein",
+   "auswahl": [
+    "Annehmen",
+    "ablehnen",
+    "verhandeln"
+   ],
+   "beispiel": "Wir brauchen jemanden für das Eis"
+  },
+  {
+   "nr": 27,
+   "regel": [
+    "P252"
+   ],
+   "wo": "Zuhause",
+   "wann": "Stiftung sagt Ja oder Nein",
+   "auswahl": [],
+   "beispiel": "Leider passt Ihr Vorhaben nicht zu unseren Richtlinien"
+  },
+  {
+   "nr": 28,
+   "regel": [
+    "P251"
+   ],
+   "wo": "Zuhause",
+   "wann": "Bank sagt Ja oder Nein",
+   "auswahl": [
+    "Unterschreiben",
+    "lassen"
+   ],
+   "beispiel": "Und was ist Ihr Beruf, sagten Sie?"
+  },
+  {
+   "nr": 29,
+   "regel": [
+    "P254"
+   ],
+   "wo": "Zuhause",
+   "wann": "Verlag bietet einen Vertrag",
+   "auswahl": [
+    "Annehmen",
+    "ablehnen"
+   ],
+   "beispiel": "Dreihundert Seiten in drei Jahren"
+  },
+  {
+   "nr": 30,
+   "regel": [
+    "P254"
+   ],
+   "wo": "Zuhause",
+   "wann": "Buch ist fertig und erscheint",
+   "auswahl": [],
+   "beispiel": "Es riecht noch nach Druckerschwärze"
+  },
+  {
+   "nr": 31,
+   "regel": [
+    "P254"
+   ],
+   "wo": "Zuhause",
+   "wann": "Frist für das Buch wird knapp",
+   "auswahl": [
+    "Wochenplan ändern",
+    "um Aufschub bitten"
+   ],
+   "beispiel": "Der Verlag fragt, ob es das Buch überhaupt gibt"
+  },
+  {
+   "nr": 32,
+   "regel": [
+    "P254"
+   ],
+   "wo": "Zuhause",
+   "wann": "Lesung",
+   "auswahl": [
+    "Halten",
+    "sausen lassen"
+   ],
+   "beispiel": "Elf Leute, und einer schläft"
+  },
+  {
+   "nr": 33,
+   "regel": [
+    "P254"
+   ],
+   "wo": "Zuhause",
+   "wann": "Buch wird Flop, Erfolg oder Bestseller",
+   "auswahl": [],
+   "beispiel": "Es liegt jetzt sogar am Bahnhof"
+  },
+  {
+   "nr": 34,
+   "regel": [
+    "P255"
+   ],
+   "wo": "Zuhause",
+   "wann": "Partner stört, wie lange man weg ist",
+   "auswahl": [
+    "Zuhören",
+    "kürzer fahren",
+    "so lassen"
+   ],
+   "beispiel": "Du warst dieses Jahr mehr in Nepal als hier"
+  },
+  {
+   "nr": 35,
+   "regel": [
+    "P255"
+   ],
+   "wo": "Zuhause",
+   "wann": "Heimkommen nach langer Zeit",
+   "auswahl": [],
+   "beispiel": "Die Wohnung riecht fremd"
+  },
+  {
+   "nr": 36,
+   "regel": [
+    "P256"
+   ],
+   "wo": "Zuhause",
+   "wann": "Partner will mitkommen",
+   "auswahl": [
+    "Auf den Berg",
+    "ins Basislager",
+    "andere Reise versprechen",
+    "Nein"
+   ],
+   "beispiel": "Und ich? Ich sitze hier und gieße Blumen?"
+  },
+  {
+   "nr": 37,
+   "regel": [
+    "P256"
+   ],
+   "wo": "Planung",
+   "wann": "Man fragt den Leiter, ob der Partner mitkann",
+   "auswahl": [],
+   "beispiel": "Er zeigt dir den Vogel"
+  },
+  {
+   "nr": 38,
+   "regel": [
+    "P256"
+   ],
+   "wo": "Basislager",
+   "wann": "Partner auf seinem Posten",
+   "auswahl": [],
+   "beispiel": "Sie hat heute drei Husten und einen Zeh behandelt"
+  },
+  {
+   "nr": 39,
+   "regel": [
+    "P256"
+   ],
+   "wo": "Zuhause",
+   "wann": "Versprochene gemeinsame Reise steht an oder ist vorbei",
+   "auswahl": [
+    "Fahren",
+    "verschieben",
+    "brechen"
+   ],
+   "beispiel": "Du hast gesagt, im Sommer"
+  },
+  {
+   "nr": 40,
+   "regel": [
+    "P257"
+   ],
+   "wo": "Zuhause",
+   "wann": "Partner erfährt vom nächsten Ziel",
+   "auswahl": [
+    "Wahrheit",
+    "herunterspielen",
+    "nichts sagen"
+   ],
+   "beispiel": "Wie gefährlich ist das?"
+  },
+  {
+   "nr": 41,
+   "regel": [
+    "P257"
+   ],
+   "wo": "Zuhause",
+   "wann": "Heruntergespielte Gefahr fliegt auf",
+   "auswahl": [
+    "Zugeben",
+    "abstreiten"
+   ],
+   "beispiel": "Halb so wild, hast du gesagt"
+  },
+  {
+   "nr": 42,
+   "regel": [
+    "P257"
+   ],
+   "wo": "Unterwegs",
+   "wann": "Brief oder Anruf vom Partner, der Angst hat",
+   "auswahl": [
+    "Beruhigen",
+    "umkehren"
+   ],
+   "beispiel": "Komm einfach heim"
+  },
+  {
+   "nr": 43,
+   "regel": [
+    "P196"
+   ],
+   "wo": "News",
+   "wann": "Zwei Kletterer werden ein Paar, heiraten oder trennen sich",
+   "auswahl": [],
+   "beispiel": "Jetzt hängen die beiden auch noch zusammen am Seil"
+  },
+  {
+   "nr": 44,
+   "regel": [
+    "P230"
+   ],
+   "wo": "News",
+   "wann": "Nachricht von einer der Expeditionen aus dem Jahr 1963",
+   "auswahl": [],
+   "beispiel": "Vom Südsattel fehlt seit gestern jede Meldung"
+  }
+ ]
+}

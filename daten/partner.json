@@ -1,5 +1,5 @@
 {
- "stand": "v355, P255 und P256, Startwerte",
+ "stand": "v358, P255 bis P257, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -56,5 +56,59 @@
    "nur": "Partner des Leiters, kein Kind unter 6",
    "wird": "richtige Figur nach P198, bleibt in der Welt"
   }
+ },
+ "gefahr": {
+  "stufen": [
+   "normal",
+   "groß",
+   "gefährlich",
+   "wahnsinn"
+  ],
+  "gross_wenn": [
+   "ab 6000 m",
+   "länger als vier Wochen weg",
+   "große Wand, mehrere Tage"
+  ],
+  "gefaehrlich_wenn": [
+   "ab 8000 m",
+   "Berg oder Wand mit mindestens 10 Toten in der Chronik",
+   "groß und im Winter",
+   "groß und allein"
+  ],
+  "wahnsinn_wenn": [
+   "gefährlich und im Winter",
+   "gefährlich und allein",
+   "ohne Seil in einer Wand"
+  ],
+  "ruhig_bis": 2,
+  "plus": [
+   "abenteuerlustig",
+   "waghalsig",
+   "furchtlos"
+  ],
+  "minus": [
+   "ängstlich",
+   "vorsichtig"
+  ],
+  "minus_kind_unter_6": 1,
+  "darueber_sympathie": [
+   5,
+   15,
+   30
+  ],
+  "herunterspielen": {
+   "stufen_weniger": 1,
+   "geht_nicht": [
+    "Bergwert 100",
+    "Vertrauen unter 50",
+    "Partner klettert"
+   ]
+  },
+  "fliegt_auf": [
+   "schwer verletzt",
+   "Toter im Team",
+   "steht in den News"
+  ],
+  "dann": "Wort gebrochen (P130) und der Ärger für die echte Stufe"
  }
 }
