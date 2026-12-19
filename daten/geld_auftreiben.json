@@ -1,5 +1,5 @@
 {
- "stand": "v351, P249 bis P254, Startwerte",
+ "stand": "v352, P249 bis P254, Startwerte",
  "wer_fragt": {
   "foerderer": "er selbst meldet sich, wenn ein Platz frei ist",
   "firma": "sie meldet sich",
@@ -147,6 +147,9 @@
    "darunter": "nur die Reise"
   },
   "nicht_gemacht": "nächster Vertrag eine Stufe schlechter, Verletzung entschuldigt",
-  "film": "dieselben Auftritte, Vorführungen statt Lesungen, kein Schreiben"
+  "film": "dieselben Auftritte, Vorführungen statt Lesungen, kein Schreiben",
+  "unterwegs": {
+   "basislager und schiff, freier Tag": 0.5
+  }
  }
 }
