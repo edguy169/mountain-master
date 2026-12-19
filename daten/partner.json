@@ -1,5 +1,5 @@
 {
- "stand": "v354, P255 und P256, Startwerte",
+ "stand": "v355, P255 und P256, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -39,8 +39,22 @@
   },
   "kein_aerger_wenn": [
    "Genehmigung ist voll",
+   "der Leiter sagt Nein",
    "sie schafft den Anmarsch nicht",
    "niemand kann auf die Kinder aufpassen"
-  ]
+  ],
+  "wen_mitbringen": {
+   "leiter oder freunde ohne chef": "jeden, der den Anmarsch schafft",
+   "teilnehmer": [
+    "klettert gut genug für das Team",
+    "Arzt oder Kameramann und der Posten ist frei",
+    "zahlender Gast"
+   ]
+  },
+  "npc": {
+   "chance_je_expedition_mit_basislager": 0.02,
+   "nur": "Partner des Leiters, kein Kind unter 6",
+   "wird": "richtige Figur nach P198, bleibt in der Welt"
+  }
  }
 }
