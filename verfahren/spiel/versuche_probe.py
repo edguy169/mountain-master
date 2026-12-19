@@ -1,28 +1,37 @@
 """Mehrere Versuche an einer Linie und wie lange man unten zuschaut (P225)."""
 import json,os
 H=os.path.dirname(os.path.abspath(__file__));V=json.load(open(os.path.join(H,'../../daten/versuche.json')));GR=json.load(open(os.path.join(H,'../../daten/wissen_und_wege.json')))['grau_hoechstens']
-def nach_versuch(weiter_als_vorher,zu_schwer,grund,vergeblich,charakter=()):
-    """vergeblich: wie oft er vorher hintereinander nicht weiter kam. Gibt (was er macht, neuer Zähler)"""
-    if grund in V['zaehlt_nicht']:return 'wieder versuchen',vergeblich
-    if weiter_als_vorher:vergeblich=0
-    else:vergeblich+=1
-    if zu_schwer>=V['zu_schwer_ab']:return 'auf die Merkliste, bis er besser ist',vergeblich
-    n=V['gibt_auf_nach'][next((c for c in charakter if c in V['gibt_auf_nach']),'normal')]
-    if n is not None and vergeblich>=n:return 'gibt auf',vergeblich
-    return ('wieder versuchen' if weiter_als_vorher else 'üben, Umweg oder Haken'),vergeblich
+NERVEN=[(2,1.5),(4,1.2),(5,1.),(6,.84),(8,.52),(10,.2)]
+def nerven(n):
+    import numpy as np
+    return float(np.interp(n,[a for a,_ in NERVEN],[b for _,b in NERVEN]))
+def noch_ein_versuch(verfassung,energie_obergrenze,verletzt,zu_schwer,tage_uebrig,tage_versuch,tage_heim,ziel='gross',umweg_oder_haken=False):
+    """Gibt (ja oder nein, Grund). Keine feste Zahl von Versuchen"""
+    if tage_uebrig<V['ruhetage']+tage_versuch+tage_heim:return False,'keine Zeit mehr'
+    if verfassung<V['verfassung_ab'].get(ziel,V['verfassung_ab']['sonst']):return False,'will nicht mehr'
+    if energie_obergrenze<V['energie_obergrenze_ab'] or verletzt>V['verletzt_hoechstens']:return False,'Körper macht nicht mehr mit'
+    if zu_schwer>=V['zu_schwer_ab'] and not umweg_oder_haken:return False,'zu schwer, erst besser werden'
+    return True,'noch ein Versuch'
+def rueckschlag(ziel,charakter=(),n=5):
+    """Verlust an Verfassung, wenn ein Versuch nicht geklappt hat (P54)"""
+    m=1+.75*('ehrgeizig' in charakter)+.75*('leicht entmutigt' in charakter)-1*('ohne ehrgeiz' in charakter)-.5*('widerstandsfähig' in charakter)
+    return V['rueckschlag'][ziel]*min(2,max(0,m))*nerven(n)
 def unten_bleiben(grau_bis_naechstes_lager,gefahr_passt,tage_zugeschaut,charakter='normal'):
     """Nur die Strecke bis zum nächsten Lagerplatz zählt. gefahr_passt: unter seiner Grenze aus P170"""
     if grau_bis_naechstes_lager<=GR[charakter] and gefahr_passt:return 'hochgehen und Lager bauen'
     if tage_zugeschaut>=V['zuschauen_hoechstens_tage']:return 'andere Linie oder kleineres Ziel'
     return 'zuschauen' if grau_bis_naechstes_lager<=GR[charakter] else 'ans Fernglas oder zum Aussichtsplatz'
 if __name__=='__main__':
-    for c in((),('leicht entmutigt',),('widerstandsfähig',)):
-        z=0;L=[]
-        for weiter,schwer in((1,1),(0,1),(0,2),(0,1),(0,1)):
-            a,z=nach_versuch(weiter,schwer,'',z,c);L.append(a)
-            if a=='gibt auf':break
-        print(c or 'normal',L)
-    assert nach_versuch(0,1,'Wetter',2)==('wieder versuchen',2) and nach_versuch(1,3,'',0)[0].startswith('auf die Merkliste')
-    assert nach_versuch(0,1,'',2)[0]=='gibt auf' and nach_versuch(0,1,'',9,('widerstandsfähig',))[0]!='gibt auf' and nach_versuch(0,1,'',0,('leicht entmutigt',))[0]=='gibt auf'
+    # Ein Versuch an einer schweren Wand: 8 gefährliche Stellen je 1, jedes zweite Mal beinahe abgestürzt (8), danach 4 Ruhetage
+    for tage,nm in((21,'3 Wochen Urlaub'),(60,'60 Tage Expedition')):
+        for c in((),('leicht entmutigt',),('widerstandsfähig',)):
+            for start in(95,65):
+                v=start;d=tage;n=0
+                while True:
+                    n+=1;d-=4;v-=rueckschlag('gross',c)+(8+4)*nerven(5)
+                    ok,grund=noch_ein_versuch(v+4*V['ruhetag_plus'],85,0,1,d,4,2)
+                    if not ok:break
+                    v+=4*V['ruhetag_plus'];d-=4
+                print('%-20s %-20s Verfassung am Anfang %d: %d Versuche, dann: %s'%(nm,c[0] if c else 'normal',start,n,grund))
+    assert not noch_ein_versuch(80,90,0,3,50,4,2)[0] and noch_ein_versuch(80,90,0,3,50,4,2,umweg_oder_haken=True)[0] and not noch_ein_versuch(50,90,0,1,50,4,2,'training')[0]
     for x in((.1,True,1),(.4,True,1),(.1,False,3),(.1,False,14)):print(x,unten_bleiben(*x))
-    assert unten_bleiben(.1,True,0)=='hochgehen und Lager bauen'

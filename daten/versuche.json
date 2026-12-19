@@ -1,15 +1,20 @@
 {
- "_hinweis": "Mehrere Versuche (P225). Startwerte. Programm verfahren/spiel/versuche_probe.py",
- "zu_schwer_ab": 3,
- "gibt_auf_nach": {
-  "leicht entmutigt": 1,
-  "normal": 3,
-  "widerstandsfähig": null
+ "_hinweis": "Mehrere Versuche (P225). Keine feste Zahl, es zählen Verfassung, Körper und die Tage im Plan. Programm verfahren/spiel/versuche_probe.py",
+ "verfassung_ab": {
+  "training": 60,
+  "sonst": 40
  },
+ "energie_obergrenze_ab": 70,
+ "verletzt_hoechstens": 1,
+ "ruhetage": 4,
+ "zu_schwer_ab": 3,
  "zuschauen_hoechstens_tage": 14,
- "zaehlt_nicht": [
-  "Wetter",
-  "Verletzung",
-  "Partner"
- ]
+ "rueckschlag": {
+  "training": 0,
+  "normal": 1.5,
+  "gross": 5,
+  "traum": 10,
+  "_": "Ziel nicht geschafft, zählt je Versuch, mal Charakter und Nerven (P54)"
+ },
+ "ruhetag_plus": 1.7
 }
