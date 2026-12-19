@@ -1,7 +1,7 @@
 {
  "stand": "v381, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P284",
+ "fertig_fuer": "P230 bis P286",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1448,6 +1448,47 @@
     "nicht zahlen"
    ],
    "beispiel": "Sehr geehrter Herr, wir haben Ihr Buch gelesen"
+  },
+  {
+   "nr": 113,
+   "regel": [
+    "P285"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine andere Gruppe will auch als Erste hinauf",
+   "auswahl": [
+    "Zusammen gehen",
+    "getrennt weiter",
+    "vorlassen"
+   ],
+   "beispiel": "Da ist schon eine Spur. Und sie ist nicht von uns"
+  },
+  {
+   "nr": 114,
+   "regel": [
+    "P285"
+   ],
+   "wo": "News",
+   "wann": "Zwei Gruppen teilen sich eine Erstbesteigung",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Unten wollten sie sich noch überholen. Oben war nur Platz für ein Foto"
+  },
+  {
+   "nr": 115,
+   "regel": [
+    "P286"
+   ],
+   "wo": "Basislager",
+   "wann": "Das Ziel geht nicht mehr, und jeder überlegt, was er jetzt macht",
+   "auswahl": [
+    "Andere Route",
+    "ein anderes eigenes Ziel in der Nähe",
+    "beim Freund mitgehen",
+    "heimfahren"
+   ],
+   "beispiel": "Wir haben noch zwölf Tage und sehr viele Linsen"
   }
  ]
 }
