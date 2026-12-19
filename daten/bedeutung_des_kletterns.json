@@ -1,5 +1,5 @@
 {
- "stand": "v372, P267 bis P270, Startwerte",
+ "stand": "v373, P267 bis P271, Startwerte",
  "bedeutung": {
   "quelle": "P267",
   "plus": [
@@ -24,28 +24,110 @@
   "sehr_wichtig_ab": 0,
   "sonst": "hobby",
   "berufe": {
-   "tabelle": "P159, die Anteile bleiben gleich",
-   "frei_bis_fest": [
-    [
-     "Saisonarbeit",
-     "Bergführer",
-     "Teilzeit",
-     "Kameramann"
-    ],
-    [
-     "Hilfsarbeit",
-     "Handwerk",
-     "Büro"
-    ],
-    [
-     "Lehrer",
-     "Ingenieur",
-     "Arzt",
-     "Anwalt"
-    ]
+   "quelle": "P159 je Gruppe",
+   "je_100": {
+    "1963": {
+     "hobby": {
+      "Büro": 31,
+      "Handwerk": 17,
+      "Hilfsarbeit": 13,
+      "Lehrer": 15,
+      "Bergführer": 0,
+      "Ingenieur": 12,
+      "Saisonarbeit": 0,
+      "Teilzeit": 0,
+      "Arzt": 7,
+      "Anwalt": 4,
+      "Kameramann": 0,
+      "Reich": 1
+     },
+     "sehr_wichtig": {
+      "Büro": 16,
+      "Handwerk": 16,
+      "Hilfsarbeit": 16,
+      "Lehrer": 13,
+      "Bergführer": 12,
+      "Ingenieur": 9,
+      "Saisonarbeit": 5,
+      "Teilzeit": 4,
+      "Arzt": 3,
+      "Anwalt": 1,
+      "Kameramann": 4,
+      "Reich": 1
+     },
+     "lebensinhalt": {
+      "Büro": 0,
+      "Handwerk": 6,
+      "Hilfsarbeit": 16,
+      "Lehrer": 0,
+      "Bergführer": 27,
+      "Ingenieur": 0,
+      "Saisonarbeit": 30,
+      "Teilzeit": 15,
+      "Arzt": 0,
+      "Anwalt": 0,
+      "Kameramann": 5,
+      "Reich": 1
+     }
+    },
+    "2020": {
+     "hobby": {
+      "Büro": 28,
+      "Handwerk": 14,
+      "Hilfsarbeit": 8,
+      "Lehrer": 13,
+      "Bergführer": 0,
+      "Ingenieur": 19,
+      "Saisonarbeit": 0,
+      "Teilzeit": 0,
+      "Arzt": 10,
+      "Anwalt": 7,
+      "Kameramann": 0,
+      "Reich": 1
+     },
+     "sehr_wichtig": {
+      "Büro": 15,
+      "Handwerk": 14,
+      "Hilfsarbeit": 8,
+      "Lehrer": 10,
+      "Bergführer": 18,
+      "Ingenieur": 12,
+      "Saisonarbeit": 5,
+      "Teilzeit": 8,
+      "Arzt": 3,
+      "Anwalt": 2,
+      "Kameramann": 4,
+      "Reich": 1
+     },
+     "lebensinhalt": {
+      "Büro": 0,
+      "Handwerk": 6,
+      "Hilfsarbeit": 9,
+      "Lehrer": 0,
+      "Bergführer": 30,
+      "Ingenieur": 0,
+      "Saisonarbeit": 26,
+      "Teilzeit": 22,
+      "Arzt": 0,
+      "Anwalt": 0,
+      "Kameramann": 6,
+      "Reich": 1
+     }
+    }
+   },
+   "dazwischen": "gleichmäßig",
+   "studiert": [
+    "Lehrer",
+    "Ingenieur",
+    "Arzt",
+    "Anwalt"
    ],
-   "zufall": 8,
-   "reich": "nach Zufall",
+   "studiert_mal": {
+    "ehrgeizig": 2.5,
+    "diszipliniert": 2.5,
+    "ohne ehrgeiz": 0.4,
+    "undiszipliniert": 0.4
+   },
    "vorgefertigte": "behalten ihren Beruf"
   },
   "wechselt_beruf_fuer_den_traum": {
@@ -124,5 +206,32 @@
   "dann_familie_mal": 0.5,
   "halbrente_erst": "wenn andere Arbeit oder Erspartes die Familie ernährt",
   "kosten": "Familie, Wohnung und Raten (P202, P264)"
+ },
+ "profi_werden": {
+  "quelle": "P271",
+  "muss_reichen_fuer": {
+   "lebensinhalt": "sparsames Leben",
+   "sehr_wichtig": "normales Leben mit Familie",
+   "hobby": "so viel wie sein Lohn"
+  },
+  "jahre_hintereinander": {
+   "lebensinhalt": 1,
+   "sehr_wichtig": 2,
+   "hobby": 2
+  },
+  "ein_jahr_mehr": [
+   "vorsichtig",
+   "ängstlich",
+   "verantwortungsbewusst"
+  ],
+  "ein_jahr_weniger": [
+   "waghalsig",
+   "selbstsicher",
+   "ungeduldig"
+  ],
+  "mindestens_jahre": 1,
+  "zaehlt": "privates Geld aus Büchern, Vorträgen, Presse, Film, Werbung und Fixum (P142), Expeditionsgeld nie",
+  "vorschuss": "nur in dem Jahr, in dem das Buch fertig ist",
+  "zurueck_in_den_job_wenn_geld_reicht_unter_monaten": 6
  }
 }

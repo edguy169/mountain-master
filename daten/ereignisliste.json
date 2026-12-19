@@ -1,7 +1,7 @@
 {
- "stand": "v371, P258",
+ "stand": "v373, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P270",
+ "fertig_fuer": "P230 bis P271",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -995,6 +995,44 @@
     "Weiter"
    ],
    "beispiel": "Miete? Wofür? Ich hab doch einen Schlafsack"
+  },
+  {
+   "nr": 78,
+   "regel": [
+    "P271"
+   ],
+   "wo": "Zuhause",
+   "wann": "Das Klettergeld reicht zum ersten Mal lange genug zum Leben",
+   "auswahl": [
+    "Kündigen",
+    "Job behalten"
+   ],
+   "beispiel": "Der Chef hat gefragt, ob ich mir das gut überlegt habe. Hab ich nicht"
+  },
+  {
+   "nr": 79,
+   "regel": [
+    "P271"
+   ],
+   "wo": "Zuhause",
+   "wann": "Als Profi reicht das Geld kein halbes Jahr mehr",
+   "auswahl": [
+    "Arbeit suchen",
+    "weitermachen"
+   ],
+   "beispiel": "In der Fabrik suchen sie noch Leute. Keiner hat mich erkannt"
+  },
+  {
+   "nr": 80,
+   "regel": [
+    "P271"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Bekannter kündigt und wird Profi",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Der Max hat im Büro gekündigt. Wegen dem Buch. Der Max!"
   }
  ]
 }
