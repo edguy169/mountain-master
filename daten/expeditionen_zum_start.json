@@ -1,0 +1,34 @@
+{
+ "stand": "v328, P230",
+ "hinweis": "Expeditionen ab fünf Kletterern, die am 1. Januar 1963 in echt schon unterwegs oder fest geplant waren, dazu Erkundungen für etwas Großes. Nur Berge aus der Massivliste. Nur Spielnamen. Zahlen mit geschaetzt sind nicht belegt.",
+ "regel": {
+  "bezahlt": "Geld ist da oder ausgegeben, Startersparnisse und Vereinsgeld bleiben wie sie sind",
+  "genehmigt": "wo es eine braucht; der Platz zählt nach P185 als belegt",
+  "besetzt": "genannte Figuren stehen fest, der Rest nach der normalen Teamsuche aus den Kletterern desselben Landes; reichen sie nicht, fährt das Team kleiner",
+  "kalender": "Abreise und Rückkehr nach den normalen Regeln, in der Zeit plant niemand aus dem Team etwas anderes",
+  "ausgang": "offen, ab 1. Januar gelten alle normalen Regeln",
+  "nicht_drin": ["Zweier- und Dreierteams, auch die großen Wintertouren in den Alpen", "Berge, die nicht auf der Karte sind", "alles, was erst 1963 beantragt wurde, außer Baltoro Kangri"]
+ },
+ "expeditionen": [
+  {"ziele": ["Torre Central del Paine"], "land": "Chile", "team": "Großbritannien", "leiter": null, "figuren": ["Donald Whittam", "Christopher Bonner", "Ian Clowes"], "kletterer": 7, "ab": "1962-12", "stand": "am_berg", "fortschritt": "Lager 1 steht, Fixseil über 300 m bis zur Scharte zwischen den Türmen", "geschaetzt": []},
+  {"ziele": ["Torre Central del Paine", "Torre Sur del Paine"], "land": "Chile", "team": "Italien", "leiter": null, "figuren": ["Armando Astori"], "kletterer": 6, "ab": "1962-12", "stand": "am_berg", "fortschritt": "gerade angekommen", "geschaetzt": []},
+  {"ziele": ["Cerro Piergiorgio"], "land": "Argentinien", "team": "Argentinien", "leiter": null, "figuren": [], "kletterer": 6, "ab": "1962-12", "stand": "am_berg", "fortschritt": "Basislager steht", "geschaetzt": ["kletterer", "fortschritt"]},
+  {"ziele": ["Mount Everest", "Lhotse", "Nuptse"], "land": "Nepal", "team": "USA", "leiter": "Norman Dyer", "figuren": ["Norman Dyer", "James Whitmore", "Tashi Gyalbu", "Barry Benton", "Luther Jensen", "Thomas Hornby", "William Unseld", "Jacob Breitner", "Barrett Corwin", "Gilbert Rowe", "Richard Parnell"], "kletterer": 20, "hochtraeger": 37, "ab": "1963-03", "stand": "bezahlt", "zwei_routen": "Südsattel und Westgrat", "saison": "fruehjahr", "geschaetzt": []},
+  {"ziele": ["Taboche"], "land": "Nepal", "team": "Neuseeland und USA", "leiter": "Edward Hilliard", "figuren": ["Edward Hilliard", "Murray Gilroy", "Thomas Forster"], "kletterer": 8, "ab": "1963-04", "stand": "bezahlt", "saison": "fruehjahr", "geschaetzt": ["kletterer"]},
+  {"ziele": ["Dhaulagiri II"], "land": "Nepal", "team": "Österreich", "leiter": null, "figuren": [], "kletterer": 8, "ab": "1963-04", "stand": "bezahlt", "saison": "fruehjahr", "geschaetzt": ["ab"]},
+  {"ziele": ["Shishapangma"], "land": "China", "team": "China", "leiter": "Xu Zhen", "figuren": ["Xu Zhen", "Wang Fusheng"], "kletterer": 8, "ab": "1963-04", "stand": "erkundung", "danach": "Gipfelversuch im Frühjahr 1964, das Ziel steht beim Staat schon fest (P83)", "geschaetzt": ["kletterer", "ab"]},
+  {"ziele": ["Denali North Peak"], "land": "USA", "team": "Kanada", "leiter": "Hans Grasser", "figuren": ["Hans Grasser"], "kletterer": 7, "ab": "1963-05", "stand": "bezahlt", "route": "Wickersham Wall", "geschaetzt": ["kletterer", "ab"]},
+  {"ziele": ["Nanga Parbat"], "land": "Pakistan", "team": "Deutschland", "leiter": "Karl Hellerkamm", "figuren": ["Karl Hellerkamm"], "kletterer": 4, "ab": "1963-06", "stand": "erkundung", "route": "Rupalflanke", "danach": "Gipfelversuch 1964 oder 1965", "geschaetzt": ["kletterer"]},
+  {"ziele": ["Mount Foraker"], "land": "USA", "team": "USA", "leiter": null, "figuren": [], "kletterer": 10, "ab": "1963-06", "stand": "bezahlt", "route": "Südostgrat", "geschaetzt": ["ab"]},
+  {"ziele": ["Denali North Peak", "Denali"], "land": "USA", "team": "USA", "leiter": null, "figuren": [], "kletterer": 7, "ab": "1963-06", "stand": "bezahlt", "route": "Wickersham Wall", "geschaetzt": []},
+  {"ziele": ["Yerupajá"], "land": "Peru", "team": "USA", "leiter": null, "figuren": [], "kletterer": 5, "ab": "1963-06", "stand": "bezahlt", "geschaetzt": ["kletterer", "ab"]},
+  {"ziele": ["Siula Grande"], "land": "Peru", "team": "Spanien", "leiter": null, "figuren": [], "kletterer": 5, "ab": "1963-07", "stand": "bezahlt", "route": "Ostwand", "geschaetzt": []},
+  {"ziele": ["Baltoro Kangri"], "land": "Pakistan", "team": "Japan", "leiter": null, "figuren": [], "kletterer": 8, "ab": "1963-07", "stand": "antrag_laeuft", "genehmigt_am": "1963-02-01", "geschaetzt": []},
+  {"ziele": ["Engels Peak"], "land": "Sowjetunion", "team": "Sowjetunion", "leiter": null, "figuren": [], "kletterer": 6, "ab": "1963-07", "stand": "bezahlt", "route": "Südostgrat", "geschaetzt": ["ab"]},
+  {"ziele": ["Noshaq"], "land": "Afghanistan", "team": "Österreich", "leiter": null, "figuren": [], "kletterer": 8, "ab": "1963-08", "stand": "bezahlt", "geschaetzt": ["kletterer", "ab"]},
+  {"ziele": ["Baba Tangi"], "land": "Afghanistan", "team": "Italien", "leiter": null, "figuren": [], "kletterer": 5, "ab": "1963-08", "stand": "bezahlt", "geschaetzt": ["kletterer", "ab"]},
+  {"ziele": ["Koh-i-Kishmi Khan"], "land": "Afghanistan", "team": "Polen", "leiter": null, "figuren": [], "kletterer": 10, "ab": "1963-09", "stand": "bezahlt", "geschaetzt": ["ab"]},
+  {"ziele": ["Saipal"], "land": "Nepal", "team": "Japan", "leiter": null, "figuren": [], "kletterer": 5, "ab": "1963-09", "stand": "bezahlt", "saison": "herbst", "geschaetzt": ["ab"]},
+  {"ziele": ["Ngadi Chuli"], "land": "Nepal", "team": "Japan", "leiter": null, "figuren": [], "kletterer": 8, "ab": "1963-09", "stand": "bezahlt", "saison": "herbst", "geschaetzt": ["kletterer", "ab"]}
+ ]
+}
