@@ -1,7 +1,7 @@
 {
  "stand": "v381, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P280",
+ "fertig_fuer": "P230 bis P284",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1371,6 +1371,83 @@
     "Weiter"
    ],
    "beispiel": "Bis auf Weiteres geschlossen. Wie lange das ist, weiß auch der Beamte nicht"
+  },
+  {
+   "nr": 107,
+   "regel": [
+    "P281"
+   ],
+   "wo": "Planung",
+   "wann": "Der Wunschberg ist nicht erlaubt, aber es ginge auch so",
+   "auswahl": [
+    "Ohne Genehmigung hin",
+    "etwas anderes planen"
+   ],
+   "beispiel": "Das Amt sagt Nein. Der Berg hat dazu nichts gesagt"
+  },
+  {
+   "nr": 108,
+   "regel": [
+    "P281"
+   ],
+   "wo": "Basislager",
+   "wann": "Ein Partner schlägt vor, heimlich auf den Nachbarberg zu gehen",
+   "auswahl": [
+    "Mitgehen",
+    "Nein sagen",
+    "abraten"
+   ],
+   "beispiel": "Nur zum Anpassen. Das sieht doch keiner"
+  },
+  {
+   "nr": 109,
+   "regel": [
+    "P282"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man wird ohne Genehmigung erwischt",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Er ist drei Tage zu Fuß gegangen, nur um nach einem Zettel zu fragen"
+  },
+  {
+   "nr": 110,
+   "regel": [
+    "P283"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man war ohne Genehmigung oben, und jetzt fragt jemand",
+   "auswahl": [
+    "Erzählen",
+    "schweigen"
+   ],
+   "beispiel": "Und, wie war dein Wanderurlaub?"
+  },
+  {
+   "nr": 111,
+   "regel": [
+    "P283"
+   ],
+   "wo": "News",
+   "wann": "Ein anderer gibt einen Gipfel ohne Genehmigung zu",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Nach zehn Jahren packt er aus. Das Amt packt auch etwas aus, nämlich die Akte"
+  },
+  {
+   "nr": 112,
+   "regel": [
+    "P284"
+   ],
+   "wo": "Post",
+   "wann": "Das Amt schickt Geldstrafe und Sperre",
+   "auswahl": [
+    "Zahlen",
+    "nicht zahlen"
+   ],
+   "beispiel": "Sehr geehrter Herr, wir haben Ihr Buch gelesen"
   }
  ]
 }
