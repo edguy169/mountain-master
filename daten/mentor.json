@@ -12,13 +12,12 @@
  "wann": "nach einer gemeinsamen Tour, er bietet es an oder wird gefragt",
  "braucht_punkte": 2,
  "plus": [
-  "mitfühlend",
   "geduldig",
-  "aufopfernd",
   "teamspieler",
   "gesellig",
   "verantwortungsbewusst",
-  "geborener anführer"
+  "treu",
+  "vertrauensvoll"
  ],
  "minus": [
   "wetteifernd",
@@ -74,5 +73,10 @@
   "verantwortungslos",
   "misstrauisch",
   "neigt zu panik"
+ ],
+ "plus_2": [
+  "aufopfernd",
+  "mitfühlend",
+  "geborener anführer"
  ]
 }
