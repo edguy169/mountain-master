@@ -3,13 +3,13 @@ import json,os,random
 import eigenschaften_probe as P
 D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','mentor.json')))
 def will(e,talent='normal',halbrente=False):
-    return sum(x in e for x in D['plus'])-sum(x in e for x in D['minus'])+D['talent_des_schuelers'].get(talent,0)+D['halbrente']*halbrente>=D['braucht_punkte']
+    return not any(x in e for x in D['nie']) and sum(x in e for x in D['plus'])-sum(x in e for x in D['minus'])+D['talent_des_schuelers'].get(talent,0)+D['halbrente']*halbrente>=D['braucht_punkte']
 def passt(besser,aelter,sympathie,schueler,halbrente=False):
     m=D['muss_passen'];return besser>=m['punkte_besser_im_schwerpunkt_des_schuelers'] and aelter>=m['jahre_aelter'] and sympathie>=m['sympathie_ab'] and schueler<m['schueler_hoechstens']['halbrente' if halbrente else 'aktiv']
 def leiter_sagt_ja(vertrauen,platz,kann_aufgabe,kontrollierend=False):
     f=D['fuersprache'];return platz and kann_aufgabe and vertrauen>=(f['kontrollierend_ab'] if kontrollierend else f['leiter_vertraut_ihm_ab'])
 def zahlt(e,fehlt,erspartes,eigener_traum=0):
-    b=D['bezahlt_fuer_ihn'];return any(x in e for x in b['wer']) and not any(x in e for x in b['nie']) and fehlt<=b['hoechstens_anteil_erspartes']*erspartes and erspartes-fehlt>=eigener_traum
+    b=D['bezahlt_fuer_ihn'];return any(x in e for x in b['wer']) and fehlt<=b['hoechstens_anteil_erspartes']*erspartes and erspartes-fehlt>=eigener_traum
 if __name__=='__main__':
     r=random.Random(4);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(8000)];n=len(L)
     for h in(False,True):

@@ -21,11 +21,9 @@
   "geborener anführer"
  ],
  "minus": [
-  "egoistisch",
   "wetteifernd",
   "ungeduldig",
   "verschlossen",
-  "gefühlskalt",
   "unabhängig",
   "verantwortungslos"
  ],
@@ -60,10 +58,6 @@
    "aufopfernd",
    "mitfühlend"
   ],
-  "nie": [
-   "egoistisch",
-   "gefühlskalt"
-  ],
   "hoechstens_anteil_erspartes": 0.5,
   "nicht_wenn": "er das Geld für den eigenen Lebenstraum braucht",
   "mit_partner": "P259"
@@ -72,5 +66,9 @@
   "schueler_fehlen_weniger_als_punkte": 1,
   "dann": "Freunde",
   "stolz_oder_wetteifernd": "jeder verlorene Platz oder Rekord zählt für die Rivalität voll (P130)"
- }
+ },
+ "nie": [
+  "egoistisch",
+  "gefühlskalt"
+ ]
 }
