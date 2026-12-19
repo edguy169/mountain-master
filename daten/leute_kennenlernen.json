@@ -27,13 +27,7 @@
   ],
   "wer": "jeder, der laut seinem Plan zur selben Zeit dort ist",
   "ansprechen": false,
-  "sympathie": {
-   "passt": 1,
-   "weder_noch": 0,
-   "gegensatz": -1
-  },
   "vertrauen": 0,
-  "hoechstens_einmal_in_tagen": 7,
   "quelle": "Paare aus P94",
   "passt_gleich": [
    "geduldig",
@@ -98,6 +92,19 @@
   ],
   "gegensatz_gleich": [
    "wetteifernd"
-  ]
+  ],
+  "zaehlt": "Abende am selben Ort, auch über Jahre zusammengezählt, nur mit Leuten, die nicht im eigenen Team sind",
+  "abende_je_punkt": {
+   "passt_mehrfach": 1,
+   "passt_einfach": 2,
+   "weder_noch": 3,
+   "gegensatz": 3
+  },
+  "grenze_sympathie": {
+   "passt_mehrfach": 70,
+   "passt_einfach": 70,
+   "weder_noch": 55,
+   "gegensatz": 40
+  }
  }
 }
