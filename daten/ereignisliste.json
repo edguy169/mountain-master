@@ -1,7 +1,7 @@
 {
  "stand": "v381, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P287",
+ "fertig_fuer": "P230 bis P288",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1502,6 +1502,21 @@
     "ablehnen"
    ],
    "beispiel": "Sie wären unser Mann. Das Geld hätten wir, nur noch niemanden, der es ausgibt"
+  },
+  {
+   "nr": 117,
+   "regel": [
+    "P288"
+   ],
+   "wo": "Post",
+   "wann": "Ein anderer hat den Berg in dieser Saison schon bekommen",
+   "auswahl": [
+    "Nächster freier Termin",
+    "beim anderen anfragen",
+    "anderes Ziel",
+    "ohne Genehmigung"
+   ],
+   "beispiel": "Ihr Berg ist leider schon weg. Also nicht weg, aber vergeben"
   }
  ]
 }

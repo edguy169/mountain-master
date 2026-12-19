@@ -37,3 +37,9 @@ def einzelner_berg(name,jahr):
     """Berge mit eigenen Regeln (P185), auch die Trekkingberge in Nepal (P226). Geht immer vor der Regel des Landes. Gibt die Regel oder None."""
     r=next((r for r in D['einzelne_berge'] if name in r['berge'] and r['von']<=jahr<=r['bis']),None)
     return r and dict(vorlauf_monate=r['vorlauf_monate'],preis_je_person=r['preis_je_person'],preis_je_team=r.get('preis_je_team',0),vorlauf_tage=r.get('vorlauf_tage',0),mit_fuehrer=jahr>=r.get('fuehrer_pflicht_ab',99999))
+def wer_bekommt_platz(antraege):
+    """Zwei wollen denselben Platz (P288). antraege: je name, monat (fortlaufend), wer (staat, verein, privat), ansehen. Gibt den Namen des Siegers."""
+    R=D['zwei_wollen_denselben_platz']['selber_monat']
+    return min(antraege,key=lambda a:(a['monat'],R.index(a['wer']) if a['wer']=='privat' else 0,-a['ansehen']))['name']
+def darf_beantragen(monate_vorher,vorlauf,haelt_schon=0):
+    P=D['zwei_wollen_denselben_platz'];return vorlauf<=monate_vorher<=12*P['fruehestens_jahre_vorher'] and haelt_schon<P['plaetze_je_leiter_und_berg']

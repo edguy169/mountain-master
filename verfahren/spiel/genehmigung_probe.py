@@ -26,4 +26,7 @@ assert G.noetig('Indonesien',1971,'westen')=='gebiet' and G.noetig('Indonesien',
 assert G.einzelner_berg('Denali',1970) is None and G.einzelner_berg('Denali',1985)['preis_je_person']==0 and G.einzelner_berg('Denali',1996)['vorlauf_monate']==2
 assert not G.einzelner_berg('Kilimandscharo',1980)['mit_fuehrer'] and G.einzelner_berg('Kilimandscharo',1991)['mit_fuehrer']
 assert G.einzelner_berg('Mera Peak',1977) is None and G.einzelner_berg('Mera Peak',1978)['vorlauf_tage']==3
+a=lambda n,m,w,x:dict(name=n,monat=m,wer=w,ansehen=x)
+assert G.wer_bekommt_platz([a('A',5,'privat',9000),a('B',4,'privat',100)])=='B' and G.wer_bekommt_platz([a('A',5,'privat',9000),a('V',5,'verein',500)])=='V' and G.wer_bekommt_platz([a('A',5,'privat',900),a('C',5,'privat',1200)])=='C' and G.wer_bekommt_platz([a('S',5,'staat',100),a('V',5,'verein',500)])=='V'
+assert G.darf_beantragen(36,12) and not G.darf_beantragen(37,12) and not G.darf_beantragen(11,12) and not G.darf_beantragen(20,12,1)
 print('alles in Ordnung,',len(G.D['laender']),'Zeilen')
