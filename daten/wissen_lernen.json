@@ -56,7 +56,8 @@
   "stufe": 1,
   "kaufen": "ein Bild zeigt eine ganze Bergseite, so wie man sie vom besten Platz sieht. Von wie vielen Bergseiten es eins gibt, steht in P80, gut sichtbare zuerst",
   "freund": "umsonst, zeigt alles, was man von seiner Route sieht",
-  "_": "Preis und Postweg geschätzt. Wer weit weg ist, kauft beim Planen ein Bild je Bergseite, über die die Linie führt"
+  "_": "Preis und Postweg geschätzt. Wer weit weg ist, kauft beim Planen ein Bild je Bergseite, über die die Linie führt",
+  "gefahr_erkennen": 0.6667
  },
  "grau_hoechstens": {
   "vorsichtig": 0.05,
@@ -75,5 +76,12 @@
    "egoistisch"
   ],
   "_": "wer dort selbst etwas vorhat, sagt immer nein. Wer gefragt wird, weiß danach, dass der andere dort etwas vorhat"
+ },
+ "risiko_spanne_mal": {
+  "3": 1.25,
+  "5": 1.0,
+  "8": 0.75,
+  "10": 0.5,
+  "_": "macht spanne_gefahr enger oder weiter, gilt nur dafür, wie oft etwas kommt"
  }
 }

@@ -68,6 +68,10 @@ def gibt_bilder_her(sympathie,eigenschaften=(),will_selbst=False):
     return sympathie>=F['enge_freunde_ab' if set(F['nur_enge_freunde'])&set(eigenschaften) else 'sympathie_ab']
 def weiss_von_tour(sympathie,zusammen=False,in_news=False):return zusammen or in_news or sympathie>=W['nach_bildern_fragen']['enge_freunde_ab']
 def spanne(stufe,orientierung):return W['spanne_schwierigkeit'][str(stufe)]*zwischen(W['orientierung_spanne_mal'],orientierung)
+def spanne_gefahr(stufe,risiko):return W['spanne_gefahr'][str(stufe)]*zwischen(W['risiko_spanne_mal'],risiko)
+def vom_bild(orientierung,risiko):
+    """Was man aus einem Bild lernt: Spanne der Schwierigkeit, Anteil der erkannten Gefahrenstellen, Spanne bei der Häufigkeit (P221)"""
+    return spanne(1,orientierung),W['bild']['gefahr_erkennen']*zwischen(W['risikoeinschaetzung'],risiko),spanne_gefahr(1,risiko)
 def zuschauen(tage):return [b for a,b in sorted((int(k),v) for k,v in W['zuschauen_tage'].items() if k!='_') if tage>=a][-1]
 def genau(si,foto_anteil,chronik_liste,art,wurf,freunde=()):
     """Feld für Feld. wurf muss aus (Kletterer, Feld, Tour) kommen, dann ergibt dieselbe Chronik immer dieselben Felder."""
@@ -104,3 +108,4 @@ if __name__=='__main__':
     t=time.time();n=0
     for _ in range(20000):V.unbekannt(int(r.integers(nR)),{1:2,5:1,9:3,20:1},'sucher');n+=1
     print('Eine Linie kostet %.1f Millionstel Sekunden'%((time.time()-t)/n*1e6));print('Spanne Foto bei Orientierung 1, 5, 10',[round(spanne(1,x),2) for x in(1,5,10)],'Zuschauen nach 0, 2, 14 Tagen',[zuschauen(x) for x in(0,2,14)])
+    for x in(3,5,8,10):print('Bild bei Können',x,'Schwierigkeit bis zu %.1f daneben, %.0f %% der Gefahrenstellen, Häufigkeit bis zu %.1f Stufen daneben'%(vom_bild(x,x)[0],100*vom_bild(x,x)[1],vom_bild(x,x)[2]))
