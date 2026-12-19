@@ -1,0 +1,46 @@
+{
+ "stand": "v354, P255 und P256, Startwerte",
+ "wegsein": {
+  "monate_im_jahr": 3,
+  "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
+  "mal": {
+   "unabhängig": 2,
+   "verschlossen": 1.5,
+   "geduldig": 1.25,
+   "treu": 1.25,
+   "gesellig": 0.6,
+   "ängstlich": 0.6,
+   "ungeduldig": 0.8
+  },
+  "mal_sympathie_ab_80": 1.25,
+  "mal_kind_unter_6": 0.5,
+  "darueber_je_monat": "der erste Monat 5, der zweite 10, der dritte 15 und so weiter",
+  "zuhause_je_monat": 1,
+  "zuhause_bis": 80,
+  "ende_unter": 45
+ },
+ "mitkommen": {
+  "frage_ab_wochen_weg": 4,
+  "ja": 6,
+  "nein": -5,
+  "zu_schwer_fuer_ihn": "er fragt gar nicht nach dem Gipfel, sondern nach einem Posten",
+  "versprochen": "Wort gehalten oder gebrochen (P130)",
+  "wer": {
+   "abenteuerlustig": "fast immer",
+   "klettert selbst": "wenn ihn das Ziel reizt",
+   "gesellig": "Basislager",
+   "ängstlich": "nie"
+  },
+  "posten": {
+   "arzt": "Ärztin oder Arzt, wie Überleben 9 (P120)",
+   "funk": "beste Führung",
+   "beobachter": "beste Risikoeinschätzung",
+   "kamera": "Kamerafrau oder Kameramann (P144)"
+  },
+  "kein_aerger_wenn": [
+   "Genehmigung ist voll",
+   "sie schafft den Anmarsch nicht",
+   "niemand kann auf die Kinder aufpassen"
+  ]
+ }
+}
