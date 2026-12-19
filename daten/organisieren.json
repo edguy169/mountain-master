@@ -1,5 +1,5 @@
 {
- "stand": "v338, P241 bis P243, Startwerte",
+ "stand": "v339, P241 bis P243, Startwerte",
  "grenze_jahre": 3,
  "fuehrung_noetig": {
   "tour ohne Expedition": 0,
@@ -72,7 +72,6 @@
    ]
   },
   "reserve_ab_stil": [
-   "unterstützt",
    "belagerung"
   ],
   "extra_nur": [
@@ -114,6 +113,30 @@
     11,
     20
    ]
+  },
+  "posten_im_basislager": {
+   "gilt_fuer": [
+    "belagerung"
+   ],
+   "zusaetzlich_zu_den_kletterern": true,
+   "posten": {
+    "funk": "Leiter, wenn er nicht klettert, sonst die beste Führung unter denen, die unten bleiben",
+    "beobachter": "beste Risikoeinschätzung",
+    "arzt": "P120"
+   },
+   "besetzt_solange": "eine Gruppe über dem Basislager ist",
+   "ersatz": "ein Kletterer, der gerade ausruht",
+   "kosten_je_kopf": "Selbstkosten (P149)",
+   "kleinere_stile": "wer gerade unten ausruht, sonst keiner"
+  },
+  "echt_mit_basislager": {
+   "K2 1954": "11 Kletterer, Arzt, Kameramann, 4 Forscher und der Leiter am Funk im Basislager, zusammen 18"
+  },
+  "logik": {
+   "alpinstil": "so wenige und so leicht wie möglich, meist zwei, keine Reserve",
+   "selbstständig": "zuerst die Leute, sie machen alles selbst",
+   "unterstützt": "wie selbstständig, zuerst die Leute (auch ohne Chef, P182), dann so viele Hochträger wie noch fehlen, mehr Freunde bis zur Grenze willkommen",
+   "belagerung": "zuerst der Plan, dann die Leute dafür, mit Reserve und Posten im Basislager"
   }
  }
 }
