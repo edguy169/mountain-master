@@ -1,0 +1,93 @@
+{
+ "stand": "v330, P149 neu, P232 bis P236, Startwerte",
+ "arten": {
+  "geteilt": "Gesamtkosten durch alle Kletterer",
+  "eingeladen": "nichts",
+  "selbstkosten": [
+   "Reise und eigene Fracht",
+   "Essen",
+   "eigenes Verbrauchsmaterial",
+   "Aufpreis der Genehmigung je Person"
+  ],
+  "gast": {
+   "zahlt": "Selbstkosten plus X",
+   "x_hoechstens_m": 10000,
+   "x": "was in der Kasse fehlt",
+   "hoechstens_gaeste": 2,
+   "nur_mit_basislager": true
+  },
+  "pro": "bekommt Geld, siehe pro"
+ },
+ "eigene_ausruestung": "zahlt immer jeder selbst",
+ "pro": {
+  "lohn_mal": {
+   "traum": 0,
+   "gross": 0,
+   "normal": 1,
+   "keine": 2
+  },
+  "gefahr_punkte": {
+   "keine": 25,
+   "normal": 40,
+   "gross": 55,
+   "traum": 70
+  },
+  "stufe_kostet_monatsloehne": 12,
+  "hoechste_verkaufte_stufe": "gross",
+  "verkauft_stufen": {
+   "vorsichtig": 0,
+   "verantwortungsbewusst mit Partner oder Kindern": 0,
+   "sonst": 1,
+   "waghalsig": 2,
+   "verantwortungslos": 2
+  },
+  "nur_wenn": "Schulden oder er spart für ein eigenes großes Projekt oder den Lebenstraum",
+  "bluff": "verlangt, als hätte er eine Stufe weniger Lust"
+ },
+ "wie_hoch": [
+  "nur Basislager",
+  "bis Lager X",
+  "Gipfelteam",
+  "offen"
+ ],
+ "grund_erzaehlen_ab_sympathie": 68,
+ "gegenangebote_je_seite": 1,
+ "eigenes_team": {
+  "punkte": [
+   "Geld oder Hilfe",
+   "Hilfe bis zu welchem Lager",
+   "was sie mitbenutzen",
+   "wer zuerst zum Gipfel darf"
+  ],
+  "freund_ab_sympathie": 50,
+  "ohne_absprache": "der Leiter entscheidet (P236)"
+ },
+ "genehmigungen_oeffentlich": {
+  "erteilt": true,
+  "beantragt_oder_geplant": false,
+  "leiter_anschreiben_ohne_ansehen": true,
+  "nicht": [
+   "Sowjetunion und China nach P83"
+  ]
+ },
+ "gipfelteam": {
+  "entscheidet": "Leiter",
+  "fit": {
+   "energie_obergrenze_ab": 70,
+   "verletzt_hoechstens": "leicht",
+   "stelle_zu_schwer_hoechstens": 2
+  },
+  "reihenfolge": [
+   "wem ein Platz versprochen ist",
+   "der Leiter selbst, wenn er klettert und der Gipfel für ihn großes Projekt oder Lebenstraum ist",
+   "der Rest nach seiner Art"
+  ],
+  "art": {
+   "normal": "die Besten",
+   "egoistisch oder verantwortungslos": "nach Sympathie unter denen, die es schaffen können",
+   "Staat, Verein und wer nicht klettert": "die Besten"
+  },
+  "die_besten": "Mittel aus Höhe, Ausdauer und der Fähigkeit für die schwerste bekannte Stelle, mal Obergrenze der Energie durch 100",
+  "mindestens_ein_vorsteiger": true
+ }
+}
