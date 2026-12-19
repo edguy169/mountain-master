@@ -1,5 +1,5 @@
 {
- "stand": "v337, P241 bis P243, Startwerte",
+ "stand": "v338, P241 bis P243, Startwerte",
  "grenze_jahre": 3,
  "fuehrung_noetig": {
   "tour ohne Expedition": 0,
@@ -71,11 +71,6 @@
     40
    ]
   },
-  "reserve_je_5_kletterer": {
-   "waghalsig": 0,
-   "sonst": 1,
-   "vorsichtig": 2
-  },
   "reserve_ab_stil": [
    "unterstützt",
    "belagerung"
@@ -92,6 +87,33 @@
    "mit weniger Leuten länger, wenn Saison und Urlaub reichen",
    "ein Jahr verschieben"
   ],
-  "alpinstil_und_alpen_braucht": 2
+  "alpinstil_und_alpen_braucht": 2,
+  "reserve_anteil": {
+   "waghalsig": 0.25,
+   "sonst": 0.5,
+   "vorsichtig": 0.75
+  },
+  "belagerung_fuellt_auf_bis": {
+   "kletterer": 20,
+   "wer": "zahlt mindestens seine Selbstkosten und ist gut genug"
+  },
+  "echt": {
+   "Everest 1953": [
+    10,
+    28
+   ],
+   "K2 1954": [
+    11,
+    10
+   ],
+   "Everest 1963": [
+    19,
+    37
+   ],
+   "Everest 1978": [
+    11,
+    20
+   ]
+  }
  }
 }

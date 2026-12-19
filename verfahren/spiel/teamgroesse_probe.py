@@ -9,9 +9,11 @@ def bedarf(tage,stil):
     g=min(M)[0]*T['laenger_hoechstens'];t,_,k,h=min((m for m in M if m[0]<=g),key=lambda m:(m[1],m[0]));return k,h,t
 def reserve(k,stil,charakter=()):
     if stil not in T['reserve_ab_stil']:return 0
-    r=next((T['reserve_je_5_kletterer'][c] for c in charakter if c in T['reserve_je_5_kletterer']),1);return k//5*r
+    r=next((T['reserve_anteil'][c] for c in charakter if c in T['reserve_anteil']),T['reserve_anteil']['sonst']);return int(k*r)
 if __name__=='__main__':
     for n,t in(('Everest 1963',EVEREST),('7.000er',SIEBEN)):
         for s in('selbstständig','unterstützt','belagerung'):
             if n[0]=='7' and s=='belagerung':continue
             k,h,d=bedarf(t,s);print('%-13s %-14s braucht %2d Kletterer und %2d Hochträger, %d Tage, Reserve %d'%(n,s,k,h,d,reserve(k,s)))
+    k,h,d=bedarf(EVEREST,'belagerung');print('Belagerung insgesamt, waghalsig, normal, vorsichtig:',[k+reserve(k,'belagerung',c) for c in(('waghalsig',),(),('vorsichtig',))],'in echt',{n:v[0] for n,v in T['echt'].items()})
+    assert [k+reserve(k,'belagerung',c) for c in(('waghalsig',),(),('vorsichtig',))]==[10,12,14]
