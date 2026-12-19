@@ -1,5 +1,5 @@
 {
- "stand": "v369, P255 bis P266, Startwerte",
+ "stand": "v370, P255 bis P266, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -358,6 +358,7 @@
    "bleiben, nach einem Jahr wieder fragen",
    "allein ziehen, zählt als Wegsein (P255)",
    "Trennung (P202)"
-  ]
+  ],
+  "job_im_zelt": "Teilzeit oder Saisonarbeit, am neuen Ort neu suchen (P137, P205)"
  }
 }
