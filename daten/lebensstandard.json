@@ -5,22 +5,19 @@
    "m": 100,
    "erholung": -0.05,
    "verfassung_arbeitstag": 0,
-   "verfassung_frei": 2,
-   "bekannte_im_jahr": 0
+   "verfassung_frei": 2
   },
   "normal": {
    "m": 280,
    "erholung": 0,
    "verfassung_arbeitstag": 1,
-   "verfassung_frei": 3,
-   "bekannte_im_jahr": 1
+   "verfassung_frei": 3
   },
   "gut": {
    "m": 560,
    "erholung": 0.05,
    "verfassung_arbeitstag": 2,
-   "verfassung_frei": 4,
-   "bekannte_im_jahr": 3
+   "verfassung_frei": 4
   }
  },
  "kind_anteil": 0.5,

@@ -1,5 +1,5 @@
 {
- "stand": "v362, P258",
+ "stand": "v363, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
  "fertig_fuer": "P230 bis P264",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
@@ -802,6 +802,33 @@
     "lassen"
    ],
    "beispiel": "Im Zelt. Das ganze Jahr. Gut, aber ich kriege die trockene Seite"
+  },
+  {
+   "nr": 63,
+   "regel": [
+    "P87"
+   ],
+   "wo": "Campingplatz oder Hütte",
+   "wann": "Man trifft jemanden, den man dort noch nicht kannte",
+   "auswahl": [
+    "Ansprechen",
+    "für sich bleiben"
+   ],
+   "beispiel": "Ist der Platz am Feuer noch frei?"
+  },
+  {
+   "nr": 64,
+   "regel": [
+    "P87"
+   ],
+   "wo": "Campingplatz oder Hütte",
+   "wann": "Man trifft jemanden zum wiederholten Mal",
+   "auswahl": [
+    "Reden",
+    "zusammen losgehen",
+    "grüßen"
+   ],
+   "beispiel": "Du schon wieder. Langsam könnten wir auch zusammen gehen"
   }
  ]
 }

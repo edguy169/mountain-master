@@ -1,0 +1,20 @@
+{
+ "quelle": "P87",
+ "gemeinsame_tour": "jeder, der dabei war",
+ "huette_basislager_campingplatz": {
+  "wer": "wer laut seinem Plan gerade dort ist",
+  "hoechstens_am_abend": 2
+ },
+ "klettergarten": {
+  "chance_je_tag": 0.05,
+  "umkreis_km": 250,
+  "koennen_abstand_hoechstens": 2
+ },
+ "wiedersehen_reden": {
+  "vertrauen": 1,
+  "sympathie": 1,
+  "mindestens_tage_abstand": 7,
+  "quelle": "P119"
+ },
+ "andere": "einmal im Jahr zusammengerechnet"
+}
