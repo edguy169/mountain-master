@@ -48,3 +48,5 @@ if __name__=='__main__':
     print('Warum:',{k:'%d %%'%(100*v/sum(G.values())) for k,v in G.most_common()});print('Wer kommt:',{k:'%d %%'%(100*v/sum(N.values())) for k,v in N.most_common()},'| Kletterer werden Organisator, im Jahr %.1f'%(N['Kletterer']/60/40))
     r=random.Random(4);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(8000)];print('So viele Kletterer würden es machen: %d %%, mit geborener Anführer %d %%'%(100*sum(map(will,L))/8000,100*sum(will(e) for e in L if 'geborener anführer' in e)/sum('geborener anführer' in e for e in L)))
     assert urteil(bilanz([-1]))=='bleibt' and urteil(bilanz([-1,-1]))!='bleibt' and urteil(bilanz([-1-4]))=='muss gehen' and bilanz([3,-1,-1,-1])==-3
+    Z=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','ziele.json')))['ziele'];O=[z for z in Z if z['nr'] in D['grosse_leiter']['ziele']]
+    assert len(O)==6 and all(z['traum']=='Ja, als Organisator' and z['zaehlt'].startswith('als Leiter') for z in O)
