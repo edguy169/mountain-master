@@ -1,0 +1,39 @@
+{
+ "stand": "v336, P241 und P242, Startwerte",
+ "grenze_jahre": 3,
+ "fuehrung_noetig": {
+  "tour ohne Expedition": 0,
+  "kleine Expedition": 4,
+  "Belagerung": 7
+ },
+ "traut_sich": {
+  "selbstsicher": -1,
+  "geborener anführer": -1,
+  "unsicher": 1
+ },
+ "je_fehlender_schritt_jahre": 1,
+ "ansehen_je_jahr": "Schnitt der letzten drei Jahre",
+ "beides_geht": {
+  "selbst": [
+   "geborener anführer",
+   "unabhängig",
+   "kontrollierend",
+   "hat dort eine eigene neue Route im Kopf"
+  ],
+  "mit": [
+   "teamspieler",
+   "gesellig",
+   "unsicher",
+   "Führung reicht nur knapp oder gar nicht"
+  ],
+  "gleichstand": "was schneller geht"
+ },
+ "alpinstil_block": {
+  "denkbar_bis_hoeher_als_hoechster": 350,
+  "hoechster_1963": {
+   "berg": "Skil Brum",
+   "hoehe": 7410,
+   "jahr": 1957
+  }
+ }
+}
