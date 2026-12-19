@@ -21,7 +21,17 @@ def unten_bleiben(grau_bis_naechstes_lager,gefahr_passt,tage_zugeschaut,charakte
     if grau_bis_naechstes_lager<=GR[charakter] and gefahr_passt:return 'hochgehen und Lager bauen'
     if tage_zugeschaut>=V['zuschauen_hoechstens_tage']:return 'andere Linie oder kleineres Ziel'
     return 'zuschauen' if grau_bis_naechstes_lager<=GR[charakter] else 'ans Fernglas oder zum Aussichtsplatz'
+def faehrt_hin(kosten,erspartes,ziel,charakter=(),plan_b=False,in_der_gegend=False):
+    """Wunschlinie, an der noch zu viel unbekannt ist. kosten: nur, was es zusätzlich kostet"""
+    if plan_b:return True                             # dann gelten die normalen Regeln fürs Geld
+    A=V['ohne_plan_b']['anteil_erspartes'];S=['normal','gross','traum'];i=S.index(ziel)
+    if 'vorsichtig' in charakter and not in_der_gegend:return False
+    if 'abenteuerlustig' not in charakter:i-=1
+    return kosten<=A[S[max(0,i)]]*erspartes
 if __name__=='__main__':
+    assert faehrt_hin(20000,50000,'gross',('abenteuerlustig',)) and not faehrt_hin(20000,50000,'gross') and not faehrt_hin(20000,5000,'traum',('abenteuerlustig',))
+    assert faehrt_hin(300,5000,'gross',in_der_gegend=True) and not faehrt_hin(300,5000,'gross',('vorsichtig',)) and faehrt_hin(300,5000,'gross',('vorsichtig',),in_der_gegend=True)
+    for z in('gross','traum'):print('20.000 M ohne Plan B,',z,'nötiges Erspartes: abenteuerlustig',round(20000/V['ohne_plan_b']['anteil_erspartes'][z]),'sonst',round(20000/V['ohne_plan_b']['anteil_erspartes'][{'gross':'normal','traum':'gross'}[z]]))
     # Ein Versuch an einer schweren Wand: 8 gefährliche Stellen je 1, jedes zweite Mal beinahe abgestürzt (8), danach 4 Ruhetage
     for tage,nm in((21,'3 Wochen Urlaub'),(60,'60 Tage Expedition')):
         for c in((),('leicht entmutigt',),('widerstandsfähig',)):

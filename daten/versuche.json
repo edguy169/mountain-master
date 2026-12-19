@@ -16,5 +16,16 @@
   "traum": 10,
   "_": "Ziel nicht geschafft, zählt je Versuch, mal Charakter und Nerven (P54)"
  },
- "ruhetag_plus": 1.7
+ "ruhetag_plus": 1.7,
+ "ohne_plan_b": {
+  "anteil_erspartes": {
+   "normal": 0.1,
+   "gross": 0.4,
+   "traum": 0.8
+  },
+  "eine_stufe_weniger": "alle außer abenteuerlustig",
+  "vorsichtig_faehrt_nicht_extra": true,
+  "kredit": false,
+  "_": "Anteile wie beim Nachschub (P177). Wer schon in der Gegend ist, rechnet nur, was es zusätzlich kostet"
+ }
 }
