@@ -1,5 +1,5 @@
 {
- "stand": "v349, P249 bis P252, Startwerte",
+ "stand": "v350, P249 bis P253, Startwerte",
  "wer_fragt": {
   "foerderer": "er selbst meldet sich, wenn ein Platz frei ist",
   "firma": "sie meldet sich",
@@ -87,5 +87,9 @@
    "früher gescheitert"
   ],
   "woher_sie_es_weiss": "Nur Öffentliches: Chronik des Teams, Höhe des Bergs und die Stufe der bekannten Wege dort. Bei neuer Linie zählt der leichteste bekannte Weg und ein Schritt für das, was noch niemand geschafft hat"
+ },
+ "angebote": {
+  "foerderer_und_firma": "jeder nimmt an",
+  "mehrere_gleicher_art": "das mit mehr Geld im Jahr, bei gleich viel das längere"
  }
 }
