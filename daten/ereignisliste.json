@@ -1,7 +1,7 @@
 {
- "stand": "v360, P258",
+ "stand": "v361, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P261",
+ "fertig_fuer": "P230 bis P263",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -697,6 +697,57 @@
     "klein feiern"
    ],
    "beispiel": "Dein Seilpartner hält die Rede und vergisst die Hälfte"
+  },
+  {
+   "nr": 55,
+   "regel": [
+    "P263"
+   ],
+   "wo": "Zuhause",
+   "wann": "Zwei Jahre nach der Hochzeit, ohne Haken für ein Kind",
+   "auswahl": [
+    "Haken setzen",
+    "noch nicht"
+   ],
+   "beispiel": "Deine Schwester hat jetzt schon zwei"
+  },
+  {
+   "nr": 56,
+   "regel": [
+    "P263"
+   ],
+   "wo": "Zuhause",
+   "wann": "Es hat geklappt",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Ich war heute beim Arzt. Setz dich mal hin"
+  },
+  {
+   "nr": 57,
+   "regel": [
+    "P263"
+   ],
+   "wo": "Zuhause",
+   "wann": "Das Kind ist da",
+   "auswahl": [
+    "Namen geben"
+   ],
+   "beispiel": "Es schreit lauter als der Sturm am Nanga Parbat"
+  },
+  {
+   "nr": 58,
+   "regel": [
+    "P263"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die Pause der Mutter ist vorbei",
+   "auswahl": [
+    "Sie bleibt zuhause",
+    "sie arbeitet wieder",
+    "der Vater bleibt zuhause"
+   ],
+   "beispiel": "Das Büro hat angerufen, sie hätten wieder was frei"
   }
  ]
 }

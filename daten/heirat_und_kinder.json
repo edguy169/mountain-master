@@ -27,13 +27,7 @@
     "bis_monate_nach_geburt": 12,
     "leichtes_zuhause_ab_monate_nach_geburt": 3
   },
-  "decision_engine": [
-    "wann der Partner Heirat oder Kinder will",
-    "wann Hinhalten ärgert",
-    "wer zuhause bleibt",
-    "Ärger über ausgegebenes Geld",
-    "wie viel der Vater zuhause sein soll"
-  ],
+  "decision_engine": [],
   "kosten": {
     "quelle": "P202",
     "kind_anteil": 0.5,
@@ -50,6 +44,8 @@
     ],
     "kinder_bei": "wer in den letzten 12 Monaten mehr zuhause war",
     "unterhalt_je_kind": 140,
-    "unterhalt_mal_lebenskosten_des_landes": true
-  }
+    "unterhalt_mal_lebenskosten_des_landes": true,
+    "gilt_auch_ohne_trauschein": true
+  },
+  "geregelt_in": "partner.json (P255 bis P263)"
 }

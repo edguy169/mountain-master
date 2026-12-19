@@ -1,5 +1,5 @@
 {
- "stand": "v360, P255 bis P261, Startwerte",
+ "stand": "v361, P255 bis P263, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -112,7 +112,7 @@
   "dann": "Wort gebrochen (P130) und der Ärger für die echte Stufe"
  },
  "geld": {
-  "gilt_ab": "gemeinsames Konto (P201)",
+  "gilt_ab": "Zusammenziehen, mit oder ohne Trauschein (P201)",
   "stufen": [
    "höchstens das halbe Ersparte in zwölf Monaten",
    "das ganze Ersparte",
@@ -253,5 +253,29 @@
    "geduldig": 0.5,
    "ungeduldig": 2
   }
+ },
+ "grundregel": {
+  "quelle": "P262",
+  "gespielt_wird_nur_was_aendert": [
+   "wie lange man weg sein kann",
+   "wie viel Geld für die Tour bleibt",
+   "wer mitkommt",
+   "ob der Partner zu einem hält"
+  ]
+ },
+ "kinder": {
+  "quelle": "P263",
+  "haken": "Wir wollen ein Kind",
+  "partner_ja_ab_sympathie": 75,
+  "braucht": "zusammenwohnen",
+  "chance": "heirat_und_kinder.json",
+  "partner_spricht_es_an_jahre_nach_hochzeit": 2,
+  "hinhalten_sympathie": 0,
+  "danach_zuhause": "Mutter",
+  "umstellen_nach_pause": [
+   "Mutter arbeitet wieder",
+   "Vater bleibt zuhause"
+  ],
+  "wer_zuhause_bleibt": "kein Lohn"
  }
 }
