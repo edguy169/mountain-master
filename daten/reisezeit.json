@@ -1,0 +1,1139 @@
+{
+ "stand": "v341, P244, Startwerte",
+ "regel": "Wetterfenster in Tagen mal Wärme (1,05 minus Kälte), bester Monat gleich 100. Gut ist ein Monat ab 80",
+ "gut_ab": 80,
+ "hitze": "Monate mit Tagen über 35 Grad fallen weg (P65), das prüft das Spiel erst mit dem echten Wetter",
+ "offen": [
+  "Yosemite und andere Felsgebiete sind in echt im Frühjahr und Herbst am besten, beim Bau prüfen",
+  "Neue Massive der Massivliste brauchen noch ein Klima"
+ ],
+ "klima": {
+  "ANTARCTIC_COAST": {
+   "prozent_je_monat": [
+    100,
+    93,
+    73,
+    43,
+    22,
+    15,
+    15,
+    15,
+    22,
+    42,
+    70,
+    90
+   ],
+   "gute_monate": [
+    1,
+    2,
+    12
+   ],
+   "zonen": [
+    "ANTARCTIC_PENINSULA",
+    "QUEEN_MAUD_LAND",
+    "SOUTH_GEORGIA_ANTARCTIC_TRANSIT"
+   ]
+  },
+  "ANTARCTIC_INTERIOR": {
+   "prozent_je_monat": [
+    100,
+    83,
+    58,
+    34,
+    33,
+    32,
+    32,
+    32,
+    33,
+    41,
+    65,
+    90
+   ],
+   "gute_monate": [
+    1,
+    2,
+    12
+   ],
+   "zonen": [
+    "ANTARCTIC_INTERIOR_TRANSIT",
+    "ELLSWORTH_MOUNTAINS",
+    "SOUTH_POLE",
+    "TRANSANTARCTIC_MOUNTAINS"
+   ]
+  },
+  "ARCTIC_MARITIME": {
+   "prozent_je_monat": [
+    9,
+    9,
+    14,
+    27,
+    57,
+    89,
+    100,
+    90,
+    61,
+    30,
+    14,
+    9
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "ARCTIC_OCEAN",
+    "BAFFIN_ISLAND",
+    "ELLESMERE_ISLAND",
+    "GREENLAND",
+    "NORTH_POLE"
+   ]
+  },
+  "CALIFORNIA_MEDITERRANEAN_ALPINE": {
+   "prozent_je_monat": [
+    12,
+    15,
+    24,
+    39,
+    59,
+    83,
+    100,
+    95,
+    73,
+    46,
+    25,
+    14
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "CALIFORNIA_SIERRA_NEVADA",
+    "SAN_JACINTO_MOUNTAINS",
+    "YOSEMITE_VALLEY"
+   ]
+  },
+  "CENTRAL_ASIA_SUMMER_WET": {
+   "prozent_je_monat": [
+    13,
+    16,
+    34,
+    57,
+    75,
+    88,
+    93,
+    100,
+    98,
+    73,
+    41,
+    17
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "zonen": [
+    "CENTRAL_TIEN_SHAN",
+    "KONGUR_SHAN",
+    "TRANS_ALAY_RANGE",
+    "WESTERN_KOKSHAAL_TOO"
+   ]
+  },
+  "CENTRAL_ASIA_WESTERLY": {
+   "prozent_je_monat": [
+    6,
+    7,
+    15,
+    28,
+    47,
+    75,
+    99,
+    100,
+    73,
+    41,
+    19,
+    8
+   ],
+   "gute_monate": [
+    7,
+    8
+   ],
+   "zonen": [
+    "ACADEMY_OF_SCIENCES_RANGE",
+    "ALA_ARCHA_KYRGYZ_ALA_TOO",
+    "PAMIR_ALAI",
+    "SHAKHDARA_RANGE",
+    "YAZGULEM_RANGE"
+   ]
+  },
+  "DESERT_HOT": {
+   "prozent_je_monat": [
+    59,
+    65,
+    75,
+    84,
+    92,
+    98,
+    100,
+    99,
+    94,
+    83,
+    72,
+    63
+   ],
+   "gute_monate": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "zonen": [
+    "HOGGAR",
+    "SAHARA_TRANSIT",
+    "TENERE",
+    "TIBESTI",
+    "WADI_RUM"
+   ]
+  },
+  "EAST_ASIA_MONSOON_MOUNTAIN": {
+   "prozent_je_monat": [
+    35,
+    44,
+    62,
+    82,
+    91,
+    93,
+    96,
+    100,
+    98,
+    92,
+    70,
+    46
+   ],
+   "gute_monate": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "zonen": [
+    "EAST_CHINA_MOUNTAINS",
+    "HENGDUAN_EAST_TIBET"
+   ]
+  },
+  "EQUATORIAL_AFRICA_BIMODAL": {
+   "prozent_je_monat": [
+    98,
+    89,
+    65,
+    55,
+    62,
+    84,
+    100,
+    98,
+    80,
+    64,
+    68,
+    89
+   ],
+   "gute_monate": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    12
+   ],
+   "zonen": [
+    "KILIMANJARO_MASSIF",
+    "KILIMANJARO_MERU",
+    "MOUNT_KENYA",
+    "MOUNT_KENYA_MASSIF",
+    "NDOTO_MOUNTAINS",
+    "NEW_GUINEA_HIGHLANDS",
+    "RWENZORI"
+   ]
+  },
+  "GREENLAND_ICECAP": {
+   "prozent_je_monat": [
+    18,
+    18,
+    19,
+    27,
+    52,
+    84,
+    100,
+    84,
+    52,
+    27,
+    17,
+    18
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "GREENLAND_ICE_SHEET"
+   ]
+  },
+  "HIMALAYA_MONSOON_CENTRAL": {
+   "prozent_je_monat": [
+    42,
+    51,
+    69,
+    88,
+    95,
+    74,
+    58,
+    61,
+    82,
+    100,
+    81,
+    53
+   ],
+   "gute_monate": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "zonen": [
+    "ANNAPURNA_HIMAL",
+    "DHAULAGIRI_HIMAL",
+    "GANESH_HIMAL",
+    "JUGAL_HIMAL",
+    "KHUMBU_MAHALANGUR_HIMAL",
+    "LANGTANG_HIMAL",
+    "MANASLU_HIMAL",
+    "ROLWALING_HIMAL",
+    "SRINGI_HIMAL"
+   ]
+  },
+  "HIMALAYA_MONSOON_EAST": {
+   "prozent_je_monat": [
+    56,
+    63,
+    80,
+    97,
+    100,
+    83,
+    67,
+    70,
+    84,
+    95,
+    88,
+    65
+   ],
+   "gute_monate": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "zonen": [
+    "BHUTAN_HIMALAYA",
+    "JANAK_HIMAL",
+    "KANGCHENJUNGA_HIMAL"
+   ]
+  },
+  "HIMALAYA_WEST_BIMODAL": {
+   "prozent_je_monat": [
+    16,
+    19,
+    31,
+    56,
+    87,
+    97,
+    87,
+    85,
+    100,
+    91,
+    50,
+    23
+   ],
+   "gute_monate": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "zonen": [
+    "CENTRAL_HINDU_KUSH",
+    "GARHWAL_HIMALAYA",
+    "GURANS_HIMAL",
+    "HIGH_HINDU_KUSH",
+    "HIMACHAL_HIMALAYA",
+    "KASHMIR_HIMALAYA",
+    "KISHTWAR_HIMALAYA",
+    "KUMAON_HIMALAYA",
+    "WESTERN_HIMALAYA"
+   ]
+  },
+  "JAPAN_WINTER_MONSOON": {
+   "prozent_je_monat": [
+    22,
+    28,
+    49,
+    77,
+    95,
+    99,
+    100,
+    94,
+    78,
+    64,
+    45,
+    28
+   ],
+   "gute_monate": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "JAPAN"
+   ]
+  },
+  "KARAKORAM_WESTERLY_HIGH": {
+   "prozent_je_monat": [
+    6,
+    7,
+    13,
+    27,
+    53,
+    85,
+    100,
+    95,
+    71,
+    39,
+    16,
+    7
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "BALTORO_CENTRAL_KARAKORAM",
+    "BALTORO_MUZTAGH",
+    "BATURA_MUZTAGH",
+    "HISPAR_MUZTAGH",
+    "KARAKORAM",
+    "MASHERBRUM_MOUNTAINS",
+    "PANMAH_MUZTAGH",
+    "RAKAPOSHI_HARAMOSH_MOUNTAINS",
+    "SALTORO_MOUNTAINS",
+    "SIACHEN_MUZTAGH",
+    "SPANTIK_SOSBUN_MOUNTAINS",
+    "TRANGO_GROUP"
+   ]
+  },
+  "N_ALPINE_SOUTH_TRANSITION": {
+   "prozent_je_monat": [
+    17,
+    22,
+    29,
+    38,
+    57,
+    83,
+    100,
+    92,
+    63,
+    39,
+    29,
+    19
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "ADAMELLO_PRESANELLA_ALPS",
+    "BERNINA_RANGE",
+    "BREGAGLIA_RANGE",
+    "BRENTA_DOLOMITES",
+    "DOLOMITES",
+    "JULIAN_ALPS",
+    "ORTLER_ALPS",
+    "SILVRETTA"
+   ]
+  },
+  "N_ALPINE_SUMMER_WET": {
+   "prozent_je_monat": [
+    17,
+    24,
+    44,
+    66,
+    82,
+    94,
+    97,
+    100,
+    94,
+    73,
+    41,
+    21
+   ],
+   "gute_monate": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "zonen": [
+    "BERCHTESGADEN_ALPS",
+    "BERNESE_ALPS",
+    "DACHSTEIN_MOUNTAINS",
+    "EASTERN_ALPS_GLOCKNER_GROUP",
+    "ECRINS_MASSIF",
+    "ENNSTAL_ALPS",
+    "GRAIAN_ALPS",
+    "GREATER_CAUCASUS",
+    "HOHE_TAUERN",
+    "KAISER_MOUNTAINS",
+    "KARWENDEL",
+    "LECHTAL_ALPS",
+    "MONT_BLANC_MASSIF",
+    "OTZTAL_ALPS",
+    "PENNINE_ALPS_VALAIS_ALPS",
+    "PYRENEES",
+    "RATIKON",
+    "RIESERFERNER_GROUP",
+    "SIM_ALPINE",
+    "STUBAI_ALPS",
+    "TOTES_GEBIRGE",
+    "URI_ALPS",
+    "WETTERSTEIN_MOUNTAINS",
+    "ZILLERTAL_ALPS"
+   ]
+  },
+  "N_AMERICA_INTERIOR_ALPINE": {
+   "prozent_je_monat": [
+    17,
+    22,
+    36,
+    54,
+    71,
+    85,
+    98,
+    100,
+    90,
+    68,
+    41,
+    22
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "zonen": [
+    "BLACK_CANYON_GUNNISON",
+    "CANADIAN_ROCKIES",
+    "COLORADO_PLATEAU",
+    "MACKENZIE_MOUNTAINS",
+    "ROCKY_MOUNTAINS"
+   ]
+  },
+  "N_COLD_DESERT_CONTINENTAL": {
+   "prozent_je_monat": [
+    12,
+    17,
+    36,
+    62,
+    83,
+    97,
+    100,
+    100,
+    87,
+    60,
+    34,
+    17
+   ],
+   "gute_monate": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "zonen": [
+    "GOBI",
+    "TAKLAMAKAN"
+   ]
+  },
+  "N_CONTINENTAL_SUMMER_WET": {
+   "prozent_je_monat": [
+    18,
+    26,
+    44,
+    69,
+    83,
+    92,
+    93,
+    100,
+    100,
+    79,
+    47,
+    22
+   ],
+   "gute_monate": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "zonen": [
+    "ALTAI",
+    "HIGH_TATRAS",
+    "NORTHERN_FRANCONIAN_JURA",
+    "PIRIN",
+    "RILA",
+    "SAXON_SWITZERLAND",
+    "SOUTHERN_CARPATHIANS"
+   ]
+  },
+  "N_CONTINENTAL_WINTER_SPRING_WET": {
+   "prozent_je_monat": [
+    6,
+    8,
+    15,
+    27,
+    48,
+    78,
+    100,
+    98,
+    71,
+    39,
+    20,
+    8
+   ],
+   "gute_monate": [
+    7,
+    8
+   ],
+   "zonen": [
+    "SMITH_ROCK"
+   ]
+  },
+  "N_MARITIME_WESTERLY": {
+   "prozent_je_monat": [
+    22,
+    27,
+    37,
+    53,
+    71,
+    89,
+    100,
+    93,
+    71,
+    48,
+    33,
+    23
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "CANTABRIAN_MOUNTAINS",
+    "EUROPEAN_GLACIERS",
+    "GLOBAL_MULTI_CLIMATE",
+    "ICELAND",
+    "LAKE_DISTRICT",
+    "ORKNEY",
+    "PICOS_DE_EUROPA",
+    "SCANDINAVIAN_MOUNTAINS",
+    "SCOTTISH_HIGHLANDS",
+    "SNOWDONIA"
+   ]
+  },
+  "N_MEDITERRANEAN_MOUNTAIN": {
+   "prozent_je_monat": [
+    17,
+    22,
+    32,
+    46,
+    61,
+    83,
+    100,
+    94,
+    70,
+    45,
+    28,
+    19
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "APENNINES",
+    "CORSICA",
+    "HIGH_ATLAS",
+    "IBERIA_SIERRA_NEVADA",
+    "METEORA",
+    "OLYMPUS_MASSIF",
+    "VERDON_GORGE"
+   ]
+  },
+  "N_PACIFIC_CONTINENTAL": {
+   "prozent_je_monat": [
+    10,
+    13,
+    28,
+    53,
+    75,
+    94,
+    100,
+    99,
+    85,
+    58,
+    33,
+    14
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "zonen": [
+    "ALASKA_RANGE"
+   ]
+  },
+  "N_PACIFIC_MARITIME": {
+   "prozent_je_monat": [
+    11,
+    14,
+    25,
+    44,
+    65,
+    86,
+    100,
+    91,
+    65,
+    38,
+    22,
+    13
+   ],
+   "gute_monate": [
+    6,
+    7,
+    8
+   ],
+   "zonen": [
+    "ALASKA_YUKON",
+    "CASCADE_RANGE",
+    "COAST_MOUNTAINS",
+    "NORTH_CASCADES",
+    "OLYMPIC_MOUNTAINS",
+    "SAINT_ELIAS_MOUNTAINS",
+    "SELKIRK_MOUNTAINS",
+    "SQUAMISH_SEA_TO_SKY",
+    "WRANGELL_MOUNTAINS"
+   ]
+  },
+  "N_SOUTHWEST_DESERT_BIMODAL": {
+   "prozent_je_monat": [
+    46,
+    55,
+    69,
+    86,
+    100,
+    99,
+    82,
+    75,
+    79,
+    80,
+    68,
+    53
+   ],
+   "gute_monate": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "zonen": [
+    "CASTLE_VALLEY",
+    "FISHER_TOWERS",
+    "GRAND_CANYON",
+    "ZION_CANYON"
+   ]
+  },
+  "S_DESERT_HOT": {
+   "prozent_je_monat": [
+    99,
+    100,
+    96,
+    87,
+    75,
+    64,
+    59,
+    62,
+    73,
+    84,
+    93,
+    98
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "zonen": [
+    "DAMARALAND"
+   ]
+  },
+  "S_MARITIME_WESTERLY_ALPINE": {
+   "prozent_je_monat": [
+    98,
+    100,
+    90,
+    74,
+    57,
+    41,
+    35,
+    38,
+    52,
+    69,
+    83,
+    94
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "zonen": [
+    "NEW_ZEALAND_SOUTHERN_ALPS",
+    "TASMANIA"
+   ]
+  },
+  "S_MEDITERRANEAN_MOUNTAIN": {
+   "prozent_je_monat": [
+    100,
+    100,
+    87,
+    64,
+    38,
+    22,
+    17,
+    19,
+    32,
+    55,
+    77,
+    93
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "zonen": [
+    "CAPE_PENINSULA"
+   ]
+  },
+  "S_PATAGONIA_WESTERLY": {
+   "prozent_je_monat": [
+    97,
+    100,
+    89,
+    69,
+    53,
+    39,
+    32,
+    34,
+    47,
+    64,
+    81,
+    93
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "zonen": [
+    "CHALTEN_MASSIF",
+    "CORDILLERA_DARWIN",
+    "NORTHERN_PATAGONIAN_ICEFIELD",
+    "SOUTHERN_PATAGONIAN_ICEFIELD",
+    "TORRES_DEL_PAINE"
+   ]
+  },
+  "S_SUBTROPICAL_ANDES_WINTER_WET": {
+   "prozent_je_monat": [
+    96,
+    100,
+    89,
+    67,
+    39,
+    23,
+    18,
+    21,
+    35,
+    58,
+    81,
+    92
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "zonen": [
+    "PRINCIPAL_CORDILLERA"
+   ]
+  },
+  "S_SUBTROPICAL_INTERIOR_SUMMER_RAIN": {
+   "prozent_je_monat": [
+    71,
+    78,
+    90,
+    100,
+    100,
+    91,
+    86,
+    90,
+    96,
+    96,
+    88,
+    75
+   ],
+   "gute_monate": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "zonen": [
+    "DRAKENSBERG",
+    "SOUTHERN_AFRICA",
+    "WARRUMBUNGLES"
+   ]
+  },
+  "S_SUBTROPICAL_MARITIME": {
+   "prozent_je_monat": [
+    100,
+    98,
+    92,
+    87,
+    82,
+    75,
+    71,
+    72,
+    79,
+    88,
+    94,
+    98
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "zonen": [
+    "BLUE_MOUNTAINS",
+    "LORD_HOWE_ISLAND"
+   ]
+  },
+  "S_TEMPERATE_ALPINE_YEARROUND": {
+   "prozent_je_monat": [
+    99,
+    100,
+    88,
+    70,
+    50,
+    35,
+    28,
+    32,
+    45,
+    63,
+    82,
+    95
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "zonen": [
+    "AUSTRALIAN_ALPS"
+   ]
+  },
+  "S_TROPICAL_ANDEAN_SUMMER_WET": {
+   "prozent_je_monat": [
+    50,
+    54,
+    65,
+    81,
+    94,
+    100,
+    97,
+    98,
+    94,
+    82,
+    66,
+    55
+   ],
+   "gute_monate": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "zonen": [
+    "CENTRAL_VOLCANIC_ZONE",
+    "CORDILLERA_BLANCA",
+    "CORDILLERA_HUAYHUASH",
+    "CORDILLERA_OCCIDENTAL",
+    "CORDILLERA_REAL"
+   ]
+  },
+  "TIBET_HIGH_PLATEAU": {
+   "prozent_je_monat": [
+    16,
+    21,
+    41,
+    66,
+    90,
+    100,
+    99,
+    99,
+    96,
+    80,
+    49,
+    24
+   ],
+   "gute_monate": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "zonen": [
+    "TIBET_HIMALAYA"
+   ]
+  },
+  "TROPICAL_ANDEAN_NORTH": {
+   "prozent_je_monat": [
+    92,
+    88,
+    80,
+    77,
+    81,
+    93,
+    100,
+    100,
+    91,
+    78,
+    74,
+    84
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12
+   ],
+   "zonen": [
+    "AMAZON_BASIN",
+    "COLOMBIAN_ANDES",
+    "ECUADORIAN_ANDES",
+    "GUIANA_HIGHLANDS"
+   ]
+  },
+  "TROPICAL_WET_DRY": {
+   "prozent_je_monat": [
+    100,
+    93,
+    81,
+    65,
+    51,
+    42,
+    39,
+    43,
+    47,
+    54,
+    73,
+    91
+   ],
+   "gute_monate": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "zonen": [
+    "CENTRAL_AFRICA",
+    "COSTA_RICA",
+    "ETHIOPIAN_HIGHLANDS",
+    "GUATEMALAN_HIGHLANDS",
+    "MEXICO_SIERRA_NEVADA",
+    "MULANJE_MASSIF",
+    "SIERRA_MADRE_ORIENTAL",
+    "THAR_DESERT",
+    "TRANS_MEXICAN_VOLCANIC_BELT",
+    "VIRUNGA"
+   ]
+  }
+ }
+}
