@@ -1,5 +1,5 @@
 {
- "stand": "v358, P255 bis P257, Startwerte",
+ "stand": "v359, P255 bis P259, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -110,5 +110,53 @@
    "steht in den News"
   ],
   "dann": "Wort gebrochen (P130) und der Ärger für die echte Stufe"
+ },
+ "geld": {
+  "gilt_ab": "gemeinsames Konto (P201)",
+  "stufen": [
+   "höchstens das halbe Ersparte in zwölf Monaten",
+   "das ganze Ersparte",
+   "länger als sechs Monate alle sparsam",
+   "Kredit ohne Haus",
+   "Kredit auf Wohnung oder Haus"
+  ],
+  "ruhig_bis": 2,
+  "plus": [
+   "aufopfernd",
+   "vertrauensvoll",
+   "optimistisch",
+   "abenteuerlustig",
+   "waghalsig"
+  ],
+  "minus": [
+   "egoistisch",
+   "vorsichtig",
+   "ängstlich",
+   "misstrauisch",
+   "pessimistisch",
+   "verantwortungsbewusst"
+  ],
+  "plus_lage": [
+   "Sympathie ab 80",
+   "Lebenstraum"
+  ],
+  "minus_lage": [
+   "Kinder zuhause"
+  ],
+  "darueber_sympathie": [
+   5,
+   15,
+   30
+  ],
+  "heimlich": {
+   "geht": [
+    1,
+    2,
+    4
+   ],
+   "faellt_auf": "am nächsten Monatsende",
+   "dann": "Wort gebrochen (P130) und der Ärger"
+  },
+  "haus": "gehört es beiden, müssen beide unterschreiben. Liegt es über seiner Stufe, sagt er Nein"
  }
 }

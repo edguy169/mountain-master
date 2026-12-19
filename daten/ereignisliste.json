@@ -1,7 +1,7 @@
 {
- "stand": "v358, P258",
+ "stand": "v359, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P257",
+ "fertig_fuer": "P230 bis P259",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -561,6 +561,47 @@
    "wann": "Nachricht von einer der Expeditionen aus dem Jahr 1963",
    "auswahl": [],
    "beispiel": "Vom Südsattel fehlt seit gestern jede Meldung"
+  },
+  {
+   "nr": 45,
+   "regel": [
+    "P259"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man will mehr Geld für den Berg, als der Partner mitmacht",
+   "auswahl": [
+    "Überreden",
+    "weniger nehmen",
+    "heimlich nehmen",
+    "lassen"
+   ],
+   "beispiel": "Das war für das Dach gedacht"
+  },
+  {
+   "nr": 46,
+   "regel": [
+    "P259"
+   ],
+   "wo": "Zuhause",
+   "wann": "Heimlich genommenes Geld fällt auf",
+   "auswahl": [
+    "Zugeben",
+    "abstreiten"
+   ],
+   "beispiel": "Warum sind auf dem Konto noch 40 Mark?"
+  },
+  {
+   "nr": 47,
+   "regel": [
+    "P259"
+   ],
+   "wo": "Zuhause",
+   "wann": "Kredit auf das gemeinsame Haus, der Partner muss unterschreiben",
+   "auswahl": [
+    "Bitten",
+    "lassen"
+   ],
+   "beispiel": "Sie dreht den Stift in der Hand und unterschreibt nicht"
   }
  ]
 }

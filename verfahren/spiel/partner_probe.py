@@ -27,3 +27,12 @@ if __name__=='__main__':
     T={'Alpen im Sommer':stufe(4000),'Erster 7.000er':stufe(7100,8),'Everest':stufe(8849,12),'Eiger-Nordwand':stufe(3967,1,True,25),'Große Wand im Winter':stufe(3900,1,True,0,True),'K2 im Winter':stufe(8611,12,False,0,True),'Ohne Seil':stufe(500,ohne_seil=True)}
     for n,s in T.items():print('%-22s %-11s'%(n,G['stufen'][s-1]),{k:-aerger(s,e,c) for k,e,c in(('normal',(),0),('abenteuerlustig',('abenteuerlustig',),0),('ängstlich und vorsichtig',('ängstlich','vorsichtig'),0),('normal mit Kind',(),1))})
     assert list(T.values())==[1,2,3,3,3,4,4] and aerger(1,('ängstlich','vorsichtig'))==5
+    # Geld (P259): Wie viele Partner von außerhalb machen bis zu welcher Stufe mit?
+    import random,copy
+    import eigenschaften_probe as P
+    M=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','partner.json')))['geld'];g=P.D['grundgewicht']['Charakter'];alt=copy.deepcopy(g)
+    for e in('Abenteuerlustig','Waghalsig','Furchtlos','Wetteifernd'):g[e]*=.5
+    for e in('Vorsichtig','Ängstlich','Gesellig','Ohne Ehrgeiz'):g[e]*=2
+    r=random.Random(2);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(8000)];g.update(alt)
+    def geldstufe(e,liebt=0,traum=0,kinder=0):return M['ruhig_bis']+sum(x in e for x in M['plus'])-sum(x in e for x in M['minus'])+liebt+traum-kinder
+    for n,a in(('Normale Tour',(0,0,0)),('Lebenstraum',(0,1,0)),('Lebenstraum, liebt ihn sehr',(1,1,0)),('Dasselbe mit Kindern',(1,1,1))):print('%-30s'%n,'bis Stufe 1 bis 5 in %:',[round(100*sum(geldstufe(e,*a)>=k for e in L)/len(L)) for k in range(1,6)])
