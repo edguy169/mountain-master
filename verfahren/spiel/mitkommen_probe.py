@@ -44,7 +44,18 @@ def gipfelteam(leiter,leute,plaetze,schwer):
         e=[p for p in T if not p['versprochen'] and p['name']!=leiter['name']]
         if v and e:T[T.index(e[-1])]=max(v,key=gut)
     return [p['name'] for p in T]
+def gruppe(gelaende,lagerplaetze,vorrat,fit):
+    """P237: Größe der ersten Gipfelgruppe. vorrat: so viele, dass der Plan höchstens ein Zehntel länger dauert (gipfelgruppe.py)"""
+    g=M['gipfelgruppe']['gelaende'][gelaende]
+    if gelaende.startswith('steil oder') and fit!=3:g=2     # zu dritt nur, wenn sonst einer allein übrig bleibt
+    return min(x for x in(g,lagerplaetze,vorrat,fit) if x is not None)
 if __name__=='__main__':
+    for wo,a,echt in(('Everest 1953, kleiner Platz, unbekannter Grat',('steil oder unbekannt, ohne Fixseil',2,4,4),2),
+        ('Dhaulagiri 1960, ohne Flaschen',('Grat und Firn',6,8,8),6),
+        ('Shishapangma 1964, leichter Schnee, riesiges Team',('leichter Schnee',None,None,10),10),
+        ('Everest-Südwestwand 1975, erste Gruppe',('steil oder unbekannt, ohne Fixseil',4,6,10),2),
+        ('Everest-Südwestwand 1975, zweite Gruppe, Seile liegen',('steil mit Fixseil',4,6,8),4)):
+        r=gruppe(*a);print('%-58s Regel %s, in echt %s'%(wo,r,echt));assert r==echt
     K=lambda n,h,a,t,e=90,v=0,vs=False,s=50:dict(name=n,hoehe=h,ausdauer=a,technik=t,energie=e,verletzt=v,versprochen=vs,sympathie=s)
     R=[K('Leiter',6,6,6,s=100),K('Star',9,9,9,s=30),K('Guter',8,8,7,s=45),K('Freund',6,7,5,s=80),K('Kranker',9,9,9,e=60),K('Versprochen',6,6,6,vs=True)]
     for nm,L_ in(('klettert, ist sein Traum',dict(klettert=True,ziel='traum',art='normal')),('plant nur',dict(klettert=False,ziel='gross',art='normal')),('egoistisch',dict(klettert=True,ziel='traum',art='egoistisch'))):

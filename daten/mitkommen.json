@@ -1,5 +1,5 @@
 {
- "stand": "v330, P149 neu, P232 bis P236, Startwerte",
+ "stand": "v331, P149 neu, P232 bis P237, Startwerte",
  "arten": {
   "geteilt": "Gesamtkosten durch alle Kletterer",
   "eingeladen": "nichts",
@@ -89,5 +89,37 @@
   },
   "die_besten": "Mittel aus Höhe, Ausdauer und der Fähigkeit für die schwerste bekannte Stelle, mal Obergrenze der Energie durch 100",
   "mindestens_ein_vorsteiger": true
+ },
+ "versprechen_brechen": {
+  "guter_grund": [
+   "krank",
+   "verletzt",
+   "zu schwach"
+  ],
+  "sieht_es_ein": {
+   "vertrauen_ab": 50,
+   "nie": [
+    "stur",
+    "stolz",
+    "egoistisch",
+    "Gipfel ist sein Lebenstraum"
+   ]
+  },
+  "mit_grund_aber_uneinsichtig_mal": 0.5,
+  "ohne_grund_mal": 1
+ },
+ "gipfelgruppe": {
+  "regel": "So viele, wie das Engste zulässt. Wer nicht hineinpasst, geht in der nächsten Gruppe",
+  "gelaende": {
+   "steil oder unbekannt, ohne Fixseil": 3,
+   "steil mit Fixseil": 4,
+   "Grat und Firn": 8,
+   "leichter Schnee": null
+  },
+  "steil_normal": 2,
+  "laenger_als_mit_zweien_hoechstens": 1.1,
+  "helfer_ab_8_leuten": 2,
+  "lager": "Schlafplätze im letzten Lager",
+  "alpinstil": "alle zusammen"
  }
 }
