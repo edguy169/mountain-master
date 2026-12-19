@@ -1,7 +1,7 @@
 {
- "stand": "v380, P258",
+ "stand": "v381, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P273",
+ "fertig_fuer": "P230 bis P274",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1202,6 +1202,84 @@
     "absagen"
    ],
    "beispiel": "Ich fahr nicht mehr mit. Aber der Hans fährt, und der schuldet mir was"
+  },
+  {
+   "nr": 94,
+   "regel": [
+    "P274"
+   ],
+   "wo": "Einladung",
+   "wann": "Man spielt eine Frau, und der Leiter lehnt sie ab",
+   "auswahl": [
+    "Hinnehmen",
+    "ihm die Meinung sagen",
+    "eine eigene Expedition planen"
+   ],
+   "beispiel": "Nichts gegen Sie, aber im Hochlager? Wie stellen Sie sich das vor?"
+  },
+  {
+   "nr": 95,
+   "regel": [
+    "P274"
+   ],
+   "wo": "Einladung",
+   "wann": "Dem Leiter fehlt nur ein Punkt, er bietet ihr das Basislager an",
+   "auswahl": [
+    "Annehmen",
+    "ablehnen"
+   ],
+   "beispiel": "Jemand muss ja auf die Funkgeräte aufpassen"
+  },
+  {
+   "nr": 96,
+   "regel": [
+    "P274"
+   ],
+   "wo": "Einladung",
+   "wann": "Man leitet selbst, und eine Kletterin will mit",
+   "auswahl": [
+    "Ja",
+    "Nein"
+   ],
+   "beispiel": "Ich trage genauso viel wie der Franz. Und ich jammere weniger"
+  },
+  {
+   "nr": 97,
+   "regel": [
+    "P274"
+   ],
+   "wo": "Expedition",
+   "wann": "Ein Feminist im Team redet dem Leiter zu, oder man tut es selbst",
+   "auswahl": [
+    "Zureden",
+    "raushalten"
+   ],
+   "beispiel": "Sie ist besser als die Hälfte von uns, und das weißt du"
+  },
+  {
+   "nr": 98,
+   "regel": [
+    "P274"
+   ],
+   "wo": "News",
+   "wann": "Eine Expedition nur mit Frauen bricht auf",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Fünf Frauen und ein Siebentausender. Am Stammtisch wird schon gewettet"
+  },
+  {
+   "nr": 99,
+   "regel": [
+    "P274"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die eigene Frauenexpedition findet nicht genug Leute",
+   "auswahl": [
+    "Nächstes Jahr noch einmal",
+    "aufgeben"
+   ],
+   "beispiel": "Die eine heiratet, die andere hat kein Geld. Dann eben nächstes Jahr"
   }
  ]
 }
