@@ -1,5 +1,5 @@
 {
- "stand": "v312, P216, Startwerte",
+ "stand": "v327, P216 und P229, Startwerte",
  "schritte": {
   "je_stufe": 1,
   "je_1000_m": 1,
@@ -42,7 +42,18 @@
     "wetteifernd",
     "stolz"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 2,
@@ -60,7 +71,18 @@
     "stur",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8611,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 3,
@@ -76,7 +98,18 @@
     "optimistisch",
     "diszipliniert"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8035,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 4,
@@ -93,7 +126,18 @@
     "stur",
     "ehrgeizig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 5,
@@ -109,7 +153,18 @@
     "abenteuerlustig",
     "vorsichtig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 6,
+    "hoehe": 7100,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 6,
@@ -124,7 +179,18 @@
     "vorsichtig",
     "bescheiden"
    ],
-   "hinweis": "Meist nur für Leute, die nie groß weg waren"
+   "hinweis": "Meist nur für Leute, die nie groß weg waren",
+   "schwere": {
+    "stufe": 5,
+    "hoehe": 6100,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 7,
@@ -140,7 +206,16 @@
     "ohne Ehrgeiz",
     "treu"
    ],
-   "hinweis": "Kindheitstraum, gibt es oft schon mit 6 (P186)"
+   "hinweis": "Kindheitstraum, gibt es oft schon mit 6 (P186)",
+   "schwere": {
+    "stufe": 4,
+    "hoehe": 3500,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 8,
@@ -156,7 +231,16 @@
     "stolz",
     "ohne Ehrgeiz"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 5,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 9,
@@ -172,7 +256,16 @@
     "gesellig",
     "ohne Ehrgeiz"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 4,
+    "hoehe": 4808,
+    "koennen": "Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 10,
@@ -188,7 +281,18 @@
     "abenteuerlustig",
     "stur"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 3405,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "patagonien"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 11,
@@ -203,7 +307,18 @@
     "abenteuerlustig",
     "gesellig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 5,
+    "hoehe": 6961,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "kontinent"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 12,
@@ -252,7 +367,16 @@
     "furchtlos",
     "wetteifernd"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 3967,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 15,
@@ -268,7 +392,16 @@
     "ehrgeizig",
     "ruhig unter Druck"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 16,
@@ -284,7 +417,16 @@
     "ehrgeizig",
     "ruhig unter Druck"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4208,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 17,
@@ -301,7 +443,18 @@
     "nur Fels",
     "geduldig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 2307,
+    "koennen": "Fels",
+    "erstes_mal": [
+     "bigwall"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "USA"
   },
   {
    "nr": 18,
@@ -316,7 +469,16 @@
     "treu",
     "bescheiden"
    ],
-   "hinweis": "Vorbild ist jemand aus der Hall of Fame"
+   "hinweis": "Vorbild ist jemand aus der Hall of Fame",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4000,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 19,
@@ -332,7 +494,18 @@
     "ehrgeizig",
     "waghalsig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 20,
@@ -411,7 +584,18 @@
     "wetteifernd",
     "abenteuerlustig"
    ],
-   "hinweis": "1963 nur noch Shishapangma"
+   "hinweis": "1963 nur noch Shishapangma",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8027,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 25,
@@ -427,7 +611,18 @@
     "ehrgeizig",
     "selbstsicher"
    ],
-   "hinweis": "Etwa Cerro Torre oder der höchste offene Berg"
+   "hinweis": "Etwa Cerro Torre oder der höchste offene Berg",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 3128,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "patagonien"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 26,
@@ -443,7 +638,18 @@
     "wetteifernd",
     "abenteuerlustig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 7570,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 27,
@@ -458,7 +664,16 @@
     "abenteuerlustig",
     "optimistisch"
    ],
-   "hinweis": "Für kleine Leute groß, für große Training"
+   "hinweis": "Für kleine Leute groß, für große Training",
+   "schwere": {
+    "stufe": 5,
+    "hoehe": 5500,
+    "koennen": "Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 28,
@@ -474,7 +689,18 @@
     "abenteuerlustig",
     "selbstsicher"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 7300,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 29,
@@ -489,7 +715,16 @@
     "abenteuerlustig",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 6,
+    "hoehe": 6000,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 30,
@@ -504,7 +739,18 @@
     "wetteifernd",
     "ehrgeizig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 6500,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 31,
@@ -522,7 +768,18 @@
     "unabhängig",
     "visionär"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 6,
+    "hoehe": 6000,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "kontinent"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 32,
@@ -554,7 +811,18 @@
     "ehrgeizig",
     "abenteuerlustig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 34,
@@ -571,7 +839,16 @@
     "ehrgeizig",
     "stur"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 3967,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 35,
@@ -587,7 +864,16 @@
     "ehrgeizig",
     "stolz"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 36,
@@ -604,7 +890,18 @@
     "felskletterer",
     "visionär"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 2307,
+    "koennen": "Fels",
+    "erstes_mal": [
+     "bigwall"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "USA"
   },
   {
    "nr": 37,
@@ -621,7 +918,16 @@
     "visionär",
     "kontrollierend"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 4208,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 38,
@@ -637,7 +943,16 @@
     "wetteifernd",
     "ehrgeizig"
    ],
-   "hinweis": "Geht für jedes Gebirge"
+   "hinweis": "Geht für jedes Gebirge",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4000,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 39,
@@ -653,7 +968,16 @@
     "abenteuerlustig",
     "widerstandsfähig"
    ],
-   "hinweis": "Auch 25 oder 50, je nachdem was er schon hat"
+   "hinweis": "Auch 25 oder 50, je nachdem was er schon hat",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4000,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 40,
@@ -668,7 +992,18 @@
     "abenteuerlustig",
     "unabhängig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 5000,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "kontinent"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 41,
@@ -683,7 +1018,16 @@
     "stolz",
     "egoistisch"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 3500,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 42,
@@ -778,7 +1122,19 @@
     "ehrgeizig",
     "stur"
    ],
-   "hinweis": "Erst wenn er daran glaubt"
+   "hinweis": "Erst wenn er daran glaubt",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya",
+     "ohne O2"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 48,
@@ -794,7 +1150,19 @@
     "visionär",
     "bescheiden"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya",
+     "ohne O2"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 49,
@@ -811,7 +1179,18 @@
     "visionär",
     "entschlossen"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8047,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 50,
@@ -828,7 +1207,19 @@
     "verschlossen",
     "furchtlos"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya",
+     "allein"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 51,
@@ -845,7 +1236,18 @@
     "furchtlos",
     "egoistisch"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4208,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "allein"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 52,
@@ -861,7 +1263,18 @@
     "waghalsig",
     "ruhig unter Druck"
    ],
-   "hinweis": "Erst wenn er daran glaubt"
+   "hinweis": "Erst wenn er daran glaubt",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 2500,
+    "koennen": "Fels",
+    "erstes_mal": [
+     "ohne Seil"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": null
   },
   {
    "nr": 53,
@@ -877,7 +1290,18 @@
     "visionär",
     "felskletterer"
    ],
-   "hinweis": "Erst wenn er daran glaubt"
+   "hinweis": "Erst wenn er daran glaubt",
+   "schwere": {
+    "stufe": 10,
+    "hoehe": 2307,
+    "koennen": "Fels",
+    "erstes_mal": [
+     "bigwall"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "USA"
   },
   {
    "nr": 54,
@@ -893,7 +1317,16 @@
     "stolz",
     "streitlustig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 3000,
+    "koennen": "Fels",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 55,
@@ -1005,7 +1438,16 @@
     "wetteifernd",
     "ehrgeizig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 10,
+    "hoehe": 1000,
+    "koennen": "Fels",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 62,
@@ -1023,7 +1465,19 @@
     "ruhig unter Druck",
     "nur Fels"
    ],
-   "hinweis": "Erst wenn er daran glaubt, in echt 2017"
+   "hinweis": "Erst wenn er daran glaubt, in echt 2017",
+   "schwere": {
+    "stufe": 10,
+    "hoehe": 2307,
+    "koennen": "Fels",
+    "erstes_mal": [
+     "bigwall",
+     "ohne Seil"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "USA"
   },
   {
    "nr": 63,
@@ -1040,7 +1494,18 @@
     "wetteifernd",
     "selbstsicher"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 3000,
+    "koennen": "Fels",
+    "erstes_mal": [
+     "ohne Seil"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 64,
@@ -1072,7 +1537,18 @@
     "unabhängig",
     "misstrauisch"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 3500,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "allein"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 66,
@@ -1089,7 +1565,18 @@
     "visionär",
     "egoistisch"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4200,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "allein"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 67,
@@ -1106,7 +1593,18 @@
     "widerstandsfähig",
     "stur"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 3967,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "winter"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 68,
@@ -1123,7 +1621,19 @@
     "geduldig",
     "diszipliniert"
    ],
-   "hinweis": "Erst wenn er daran glaubt"
+   "hinweis": "Erst wenn er daran glaubt",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya",
+     "winter"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 69,
@@ -1139,7 +1649,18 @@
     "widerstandsfähig",
     "ehrgeizig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4208,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "winter"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 70,
@@ -1184,7 +1705,18 @@
     "wetteifernd",
     "ungeduldig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 3967,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "tempo"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 73,
@@ -1200,7 +1732,18 @@
     "ungeduldig",
     "selbstsicher"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "tempo"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 74,
@@ -1216,7 +1759,18 @@
     "ungeduldig",
     "ehrgeizig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4208,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "tempo"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 75,
@@ -1232,7 +1786,18 @@
     "ehrgeizig",
     "selbstsicher"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8035,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 76,
@@ -1248,7 +1813,18 @@
     "visionär",
     "entschlossen"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8047,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 77,
@@ -1263,7 +1839,16 @@
     "diszipliniert",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 4800,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 78,
@@ -1311,7 +1896,18 @@
     "visionär",
     "entschlossen"
    ],
-   "hinweis": "Das letzte Projekt von Ueli Steck"
+   "hinweis": "Das letzte Projekt von Ueli Steck",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 81,
@@ -1328,7 +1924,18 @@
     "ehrgeizig",
     "wetteifernd"
    ],
-   "hinweis": "In echt 1984, Gasherbrum I und II"
+   "hinweis": "In echt 1984, Gasherbrum I und II",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8035,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 82,
@@ -1345,7 +1952,18 @@
     "waghalsig",
     "widerstandsfähig"
    ],
-   "hinweis": "In echt wohl bis heute offen"
+   "hinweis": "In echt wohl bis heute offen",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 83,
@@ -1361,7 +1979,18 @@
     "ehrgeizig",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8047,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 84,
@@ -1376,7 +2005,18 @@
     "diszipliniert",
     "stur"
    ],
-   "hinweis": "Etwa Broad Peak oder Kangchenjunga"
+   "hinweis": "Etwa Broad Peak oder Kangchenjunga",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8047,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 85,
@@ -1393,7 +2033,18 @@
     "widerstandsfähig",
     "stur"
    ],
-   "hinweis": "Etwa der Mazenograt am Nanga Parbat"
+   "hinweis": "Etwa der Mazenograt am Nanga Parbat",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 86,
@@ -1410,7 +2061,18 @@
     "waghalsig",
     "visionär"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 7000,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 87,
@@ -1428,7 +2090,18 @@
     "ehrgeizig",
     "ungeduldig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "tempo"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 88,
@@ -1444,7 +2117,18 @@
     "diszipliniert",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 4808,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "tempo"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 89,
@@ -1460,7 +2144,18 @@
     "visionär",
     "furchtlos"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 3405,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "patagonien"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": null
   },
   {
    "nr": 90,
@@ -1476,7 +2171,18 @@
     "visionär",
     "stur"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 3128,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "patagonien"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": null
   },
   {
    "nr": 91,
@@ -1493,7 +2199,18 @@
     "felskletterer",
     "ungeduldig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 2694,
+    "koennen": "Fels",
+    "erstes_mal": [
+     "tempo"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "USA"
   },
   {
    "nr": 92,
@@ -1509,7 +2226,16 @@
     "geduldig",
     "diszipliniert"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 4808,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 93,
@@ -1524,7 +2250,18 @@
     "widerstandsfähig",
     "diszipliniert"
    ],
-   "hinweis": "Etwa die Besengi-Mauer"
+   "hinweis": "Etwa die Besengi-Mauer",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 5200,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "kontinent"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 94,
@@ -1558,7 +2295,18 @@
     "wetteifernd",
     "diszipliniert"
    ],
-   "hinweis": "Erst wenn er daran glaubt, meistens ab dem vierten oder fünften"
+   "hinweis": "Erst wenn er daran glaubt, meistens ab dem vierten oder fünften",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 96,
@@ -1573,7 +2321,19 @@
     "abenteuerlustig",
     "diszipliniert"
    ],
-   "hinweis": "Erst ab den 1980ern eine bekannte Liste"
+   "hinweis": "Erst ab den 1980ern eine bekannte Liste",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya",
+     "kontinent"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": null
   },
   {
    "nr": 97,
@@ -1588,7 +2348,18 @@
     "diszipliniert",
     "widerstandsfähig"
    ],
-   "hinweis": "Nur wer dort hindarf"
+   "hinweis": "Nur wer dort hindarf",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 7495,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 98,
@@ -1604,7 +2375,16 @@
     "geduldig",
     "gelassen"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 6,
+    "hoehe": 4808,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 99,
@@ -1620,7 +2400,16 @@
     "ehrgeizig",
     "diszipliniert"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 100,
@@ -1636,7 +2425,16 @@
     "ehrgeizig",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 101,
@@ -1653,7 +2451,18 @@
     "furchtlos",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [
+     "allein"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": true
+   },
+   "gegend": "Alpen"
   },
   {
    "nr": 102,
@@ -1684,7 +2493,18 @@
     "abenteuerlustig",
     "gesellig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 6,
+    "hoehe": 6961,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "kontinent"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 104,
@@ -1747,7 +2567,18 @@
     "wetteifernd",
     "diszipliniert"
    ],
-   "hinweis": "Erst spät, wenn viele hinaufgehen"
+   "hinweis": "Erst spät, wenn viele hinaufgehen",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 108,
@@ -1762,7 +2593,18 @@
     "wetteifernd",
     "stolz"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8126,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 109,
@@ -1778,7 +2620,10 @@
     "wetteifernd",
     "egoistisch"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 110,
@@ -1793,7 +2638,10 @@
     "wetteifernd",
     "stolz"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 111,
@@ -1808,7 +2656,10 @@
     "stolz",
     "ehrgeizig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 112,
@@ -1901,7 +2752,10 @@
     "egoistisch",
     "gesellig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 118,
@@ -1916,7 +2770,16 @@
     "ehrgeizig",
     "feminist"
    ],
-   "hinweis": "Nur Frauen"
+   "hinweis": "Nur Frauen",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4478,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 119,
@@ -1931,7 +2794,18 @@
     "feminist",
     "geborener Anführer"
    ],
-   "hinweis": "Nur Frauen"
+   "hinweis": "Nur Frauen",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 7000,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 120,
@@ -1947,7 +2821,18 @@
     "stolz",
     "ehrgeizig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 7,
+    "hoehe": 8849,
+    "koennen": "Eis",
+    "erstes_mal": [
+     "himalaya"
+    ],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": "Himalaya"
   },
   {
    "nr": 121,
@@ -1963,7 +2848,16 @@
     "gesellig",
     "teamspieler"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 8,
+    "hoehe": 4208,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": false,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 122,
@@ -2155,7 +3049,10 @@
     "ehrgeizig",
     "verantwortungslos"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 134,
@@ -2571,7 +3468,16 @@
     "furchtlos",
     "gefühlskalt"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "stufe": 9,
+    "hoehe": 4500,
+    "koennen": "Fels und Eis",
+    "erstes_mal": [],
+    "noch_niemand": true,
+    "gilt_als_unmoeglich": false
+   },
+   "gegend": null
   },
   {
    "nr": 160,
@@ -2588,7 +3494,10 @@
     "geborener Anführer",
     "kontrollierend"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 161,
@@ -2604,7 +3513,10 @@
     "stur",
     "kontrollierend"
    ],
-   "hinweis": "Wie Hellerkamm am Nanga Parbat"
+   "hinweis": "Wie Hellerkamm am Nanga Parbat",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 162,
@@ -2620,7 +3532,10 @@
     "geborener Anführer",
     "visionär"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 163,
@@ -2636,7 +3551,10 @@
     "wetteifernd",
     "diszipliniert"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 164,
@@ -2652,7 +3570,10 @@
     "stolz",
     "verantwortungsbewusst"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 165,
@@ -2667,7 +3588,10 @@
     "kontrollierend",
     "wetteifernd"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 166,
@@ -2682,7 +3606,10 @@
     "abenteuerlustig",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 4
+   }
   },
   {
    "nr": 167,
@@ -2698,7 +3625,10 @@
     "ehrgeizig",
     "unabhängig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 5
+   }
   },
   {
    "nr": 168,
@@ -2713,7 +3643,10 @@
     "abenteuerlustig",
     "widerstandsfähig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 169,
@@ -2728,7 +3661,10 @@
     "abenteuerlustig",
     "verschlossen"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 170,
@@ -2744,7 +3680,10 @@
     "visionär",
     "geduldig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 171,
@@ -2759,7 +3698,10 @@
     "ehrgeizig",
     "wetteifernd"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 5
+   }
   },
   {
    "nr": 172,
@@ -2774,7 +3716,10 @@
     "diszipliniert",
     "abenteuerlustig"
    ],
-   "hinweis": ""
+   "hinweis": "",
+   "schwere": {
+    "schritte": 5
+   }
   },
   {
    "nr": 173,
@@ -2792,5 +3737,14 @@
    ],
    "hinweis": "Nur Halbrente"
   }
- ]
+ ],
+ "wahl": {
+  "beste": 5,
+  "vorliebe_mindestens": 1,
+  "unmoegliches_nur": "visionär",
+  "fremde_gegend": 0.5,
+  "sowjetunion_und_china": "nur Ziele, zu denen sie 1963 dürfen",
+  "nichts_gefunden": "die größten seiner großen Projekte",
+  "_": "Gewürfelt wird nur unter den fünf, die am besten passen"
+ }
 }
