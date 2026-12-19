@@ -26,7 +26,6 @@
   "sucher_mit_fernglas": 2,
   "direkt_neben_der_route": 3,
   "bild": 1,
-  "zuhause": 1,
   "bewusst_mit_fernglas": 2
  },
  "spanne_schwierigkeit": {
@@ -51,20 +50,20 @@
   "_": "ab so vielen Tagen liegt er bei der Häufigkeit höchstens so viele Stufen daneben"
  },
  "bild": {
-  "abende": 1,
   "preis_m": 10,
-  "_": "Preis geschätzt, kein Beleg gefunden. Zeigt alles, was man vom Ort der Aufnahme sieht. Es gibt eins von jeder Route, die schon jemand gemacht hat"
- },
- "vorbereitung_zuhause": {
-  "dauer_jahre": 1,
-  "hoechstens_je_wand": 1,
-  "sucher": 0.6667,
-  "alle": 0.3333,
-  "_": "nur für das große Projekt oder den Lebenstraum, Sucher jedes Jahr für die drei Linien, die ihnen am besten gefallen"
+  "abende": 1,
+  "stufe": 1,
+  "kaufen": "ein Bild je Bergseite, zeigt davon die Felder, von denen es Bilder zu kaufen gibt (Anteil je Gegend und Jahr, P80)",
+  "freund": "umsonst, zeigt alles, was man von einer Route sieht, die der Freund gemacht hat, auch was es nicht zu kaufen gibt. Nicht, wenn er dort selbst noch etwas vorhat (P168)",
+  "_": "Preis geschätzt, kein Beleg gefunden. Von selbst bekommt niemand Bilder. Wer weit weg ist, kauft sich beim Planen das Bild und zahlt dasselbe"
  },
  "grau_hoechstens": {
   "vorsichtig": 0.05,
   "normal": 0.15,
   "abenteuerlustig": 0.3
+ },
+ "freunde_fragen": {
+  "sucher": "jedes Jahr für die drei Linien, die ihm am besten gefallen",
+  "alle": "nur für das große Projekt oder den Lebenstraum"
  }
 }

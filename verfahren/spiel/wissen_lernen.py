@@ -43,20 +43,22 @@ class Vorrat:
         for j,l in enumerate(si.linien):
             u=l[~P[l]];s.offen[j]=len(u)/len(l)
             if len(u):s.daneben[:,j]=si.neben[:,u].mean(1);s.sichtbar[:,j]=(si.sieht[:,u]&~si.neben[:,u]).mean(1)
-    def unbekannt(s,linie,chronik,art,freie_sicht=None,zuhause=False,erzaehlt=()):
-        """chronik: {Route: wie oft}. freie_sicht: {Route: wie viele dieser Touren gute Sicht hatten}. erzaehlt: [(Anteil, den er erzählt, sein Unbekannt)]"""
-        a=W['nebenbei_schwierigkeit'][art];g=s.offen[linie]
-        for o,n in chronik.items():g*=1-s.daneben[o,linie]-s.sichtbar[o,linie]*(1-(1-a)**(n if freie_sicht is None else freie_sicht[o]))
-        if zuhause:g*=1-W['vorbereitung_zuhause']['sucher' if art=='sucher' else 'alle']
+    def unbekannt(s,linie,chronik,art,freie_sicht=None,bild=True,freunde=(),erzaehlt=()):
+        """chronik: {Route: wie oft}. freie_sicht: {Route: wie viele dieser Touren gute Sicht hatten}. bild: hat sich das gekaufte Bild besorgt. freunde: Routen, von denen ihm Freunde Bilder geben. erzaehlt: [(Anteil, den er erzählt, sein Unbekannt)]"""
+        a=W['nebenbei_schwierigkeit'][art];g=s.offen[linie] if bild else 1.
+        for o,n in chronik.items():
+            if o not in freunde:g*=1-s.daneben[o,linie]-s.sichtbar[o,linie]*(1-(1-a)**(n if freie_sicht is None else freie_sicht[o]))
+        for o in set(freunde):g*=1-s.daneben[o,linie]-s.sichtbar[o,linie]
         for an,fremd in erzaehlt:g*=1-an*(1-fremd)
         return g
 def gefahr_chance(risiko,fernglas=False,nah=False):return W['nebenbei_gefahr']['nah_bis_300_m' if nah else 'mit_fernglas' if fernglas else 'ohne_fernglas']*zwischen(W['risikoeinschaetzung'],risiko)
 def spanne(stufe,orientierung):return W['spanne_schwierigkeit'][str(stufe)]*zwischen(W['orientierung_spanne_mal'],orientierung)
 def zuschauen(tage):return [b for a,b in sorted((int(k),v) for k,v in W['zuschauen_tage'].items() if k!='_') if tage>=a][-1]
-def genau(si,foto_anteil,chronik_liste,art,wurf):
+def genau(si,foto_anteil,chronik_liste,art,wurf,freunde=()):
     """Feld für Feld. wurf muss aus (Kletterer, Feld, Tour) kommen, dann ergibt dieselbe Chronik immer dieselben Felder."""
     w=si.foto(foto_anteil).copy();a=W['nebenbei_schwierigkeit'][art]
     for k in chronik_liste:w|=si.neben[k]|(si.sieht[k]&(wurf.random(len(w))<a))
+    for k in freunde:w|=si.neben[k]|si.sieht[k]
     return w
 
 if __name__=='__main__':
@@ -65,9 +67,9 @@ if __name__=='__main__':
     for fa,nm in((.8,'Fotos wie Alpen 1963, 80 %'),(.4,'wie Himalaya 1963, 40 %'),(.2,'wie überall sonst 1963, 20 %')):
         V=Vorrat(si,fa);X={k:[] for k in W['nebenbei_schwierigkeit'] if k!='_'}
         for i in range(4500):
-            art=list(X)[i%3];geh=r.integers(0,nR,r.integers(0,9));ch=dict(zip(*map(list,np.unique(geh,return_counts=True))));gr=r.choice([.05,.15,.15,.15,.3]);w=genau(si,fa,geh,art,np.random.default_rng(i))
+            art=list(X)[i%3];geh=r.integers(0,nR,r.integers(0,9));ch=dict(zip(*map(list,np.unique(geh,return_counts=True))));gr=r.choice([.05,.15,.15,.15,.3]);fr=list(r.integers(0,nR,r.choice([0,0,0,1,2])));w=genau(si,fa,geh,art,np.random.default_rng(i),fr)
             for j in r.integers(0,nR,6):
-                if j not in geh:X[art].append((1-w[si.linien[j]].mean(),V.unbekannt(j,ch,art),gr))
+                if j not in geh and j not in fr:X[art].append((1-w[si.linien[j]].mean(),V.unbekannt(j,ch,art,freunde=fr),gr))
         for art,x in X.items():
             x=np.array(x);g,s=(x[:,0]<=x[:,2]+1e-9).mean(),(x[:,1]<=x[:,2]+1e-9).mean();print('%-30s %-16s traut sich genau %.1f %%, schnell %.1f %%, unbekannt %.1f und %.1f %%'%(nm,art,100*g,100*s,100*x[:,0].mean(),100*x[:,1].mean()));assert abs(g-s)<=.05*g
     # Gefahren: wie viele Steinschlagstellen auf der Linie er nach seinen Touren kennt
@@ -79,7 +81,7 @@ if __name__=='__main__':
         print('Risikoeinschätzung',ri,'Chance je Abschnitt %.0f %%, erkannt genau %.1f %%, schnell %.1f %%'%(100*a,100*np.mean(G),100*np.mean(S)));assert abs(np.mean(G)-np.mean(S))<=.05*np.mean(G)
     # Beispiel: eine Linie und der beste Ort, um sie zu sehen
     V=Vorrat(si,.4);j=int(np.argmax([V.offen[j]*V.sichtbar[:,j].max() for j in range(nR)]));o=int(V.sichtbar[:,j].argmax());print('Beispiel',si.namen[j],'gesehen von',si.namen[o],'sichtbar %.0f %%'%(100*V.sichtbar[o,j]))
-    for art in X:print('  ',art,[round(100*V.unbekannt(j,{o:n},art)) for n in range(5)],'nur zuhause',round(100*V.unbekannt(j,{},art,zuhause=True)))
+    for art in X:print('  ',art,[round(100*V.unbekannt(j,{o:n},art)) for n in range(5)])
     t=time.time();n=0
     for _ in range(20000):V.unbekannt(int(r.integers(nR)),{1:2,5:1,9:3,20:1},'sucher');n+=1
     print('Eine Linie kostet %.1f Millionstel Sekunden'%((time.time()-t)/n*1e6));print('Spanne Foto bei Orientierung 1, 5, 10',[round(spanne(1,x),2) for x in(1,5,10)],'Zuschauen nach 0, 2, 14 Tagen',[zuschauen(x) for x in(0,2,14)])
