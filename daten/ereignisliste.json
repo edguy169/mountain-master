@@ -1,7 +1,7 @@
 {
- "stand": "v367, P258",
+ "stand": "v368, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P264",
+ "fertig_fuer": "P230 bis P265",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -840,6 +840,71 @@
     "Nein"
    ],
    "beispiel": "Kann der Toni noch mit? Der ist gut, nur reden tut er nicht viel"
+  },
+  {
+   "nr": 66,
+   "regel": [
+    "P265"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Partner rutscht zum ersten Mal unter seinen Punkt, Aussprache",
+   "auswahl": [
+    "Entschuldigen",
+    "versprechen, diesmal zuhause zu bleiben",
+    "nichts ändern"
+   ],
+   "beispiel": "Wenn du im Frühjahr wieder fährst, bin ich weg"
+  },
+  {
+   "nr": 67,
+   "regel": [
+    "P265"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Partner trennt sich",
+   "auswahl": [
+    "Gehen lassen",
+    "noch einmal reden"
+   ],
+   "beispiel": "Der Schlüssel liegt auf dem Tisch. Grüß den Nanga Parbat von mir"
+  },
+  {
+   "nr": 68,
+   "regel": [
+    "P265"
+   ],
+   "wo": "Expedition",
+   "wann": "Er trennt sich, während man auf Expedition ist, und man erfährt es per Brief",
+   "auswahl": [
+    "Weitermachen",
+    "heimfahren"
+   ],
+   "beispiel": "Der Brief war vier Wochen unterwegs"
+  },
+  {
+   "nr": 69,
+   "regel": [
+    "P265"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man will sich selbst trennen",
+   "auswahl": [
+    "Trennen",
+    "lassen"
+   ],
+   "beispiel": "Das wird ein langer Abend"
+  },
+  {
+   "nr": 70,
+   "regel": [
+    "P265"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach einer Krise ist wieder alles gut",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Na gut. Dann pack halt deinen Rucksack"
   }
  ]
 }

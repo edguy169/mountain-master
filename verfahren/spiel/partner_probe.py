@@ -10,7 +10,7 @@ def jahre(weg,eig=(),start=80,kind=False,hoechstens=30):
     for j in range(1,hoechstens+1):
         d=max(0,weg-grenze(eig,s,kind));ganz=int(d);minus=sum(5*(i+1) for i in range(ganz))+(d-ganz)*5*(ganz+1)
         s=min(W['zuhause_bis'],s+(12-weg)*W['zuhause_je_monat'])-minus
-        if s<W['ende_unter']:return j
+        if s<45:return j
     return None
 if __name__=='__main__':
     P={'Keine passende Eigenschaft':(),'Unabhängig':('unabhängig',),'Gesellig':('gesellig',),'Gesellig und ängstlich':('gesellig','ängstlich')}

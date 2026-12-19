@@ -1,5 +1,5 @@
 {
- "stand": "v362, P255 bis P264, Startwerte",
+ "stand": "v368, P255 bis P265, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -17,7 +17,7 @@
   "darueber_je_monat": "der erste Monat 5, der zweite 10, der dritte 15 und so weiter",
   "zuhause_je_monat": 1,
   "zuhause_bis": 80,
-  "ende_unter": 45
+  "ende_unter": "siehe trennung"
  },
  "mitkommen": {
   "frage_ab_wochen_weg": 4,
@@ -278,5 +278,50 @@
   ],
   "wer_zuhause_bleibt": "kein Lohn"
  },
- "lebensstandard": "lebensstandard.json"
+ "lebensstandard": "lebensstandard.json",
+ "trennung": {
+  "quelle": "P265",
+  "punkt": 45,
+  "frueher_je_5": [
+   "unabhängig",
+   "ungeduldig",
+   "stolz",
+   "egoistisch",
+   "selbstsicher",
+   "streitlustig"
+  ],
+  "spaeter_je_5": [
+   "geduldig",
+   "aufopfernd",
+   "verantwortungsbewusst",
+   "konfliktscheu",
+   "unsicher",
+   "ängstlich"
+  ],
+  "spaeter_10": [
+   "treu"
+  ],
+  "ehe_tiefer": {
+   "1963": 15,
+   "1980": 10,
+   "2000": 5
+  },
+  "dazwischen": "gleichmäßig",
+  "kinder_unter_18_tiefer": 5,
+  "anlass": [
+   "zu lange weg (P255)",
+   "zu gefährlich (P257)",
+   "zu viel Geld (P259)",
+   "hingehalten (P261)",
+   "zu wenig Leben (P264)",
+   "Lüge fliegt auf (P130)"
+  ],
+  "chance_je_punkt_bei_anlass": 0.05,
+  "hoechstens": 0.9,
+  "ohne_anlass_ab_mehr_als": 10,
+  "ohne_anlass_je_punkt_im_monat": 0.01,
+  "erstes_mal": "immer nur eine Aussprache",
+  "gewarnt_bis_ueber_punkt": 10,
+  "entschuldigung": "einmal je Aussprache (P119)"
+ }
 }
