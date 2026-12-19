@@ -72,6 +72,14 @@ def spanne_gefahr(stufe,risiko):return W['spanne_gefahr'][str(stufe)]*zwischen(W
 def vom_bild(orientierung,risiko):
     """Was man aus einem Bild lernt: Spanne der Schwierigkeit, Anteil der erkannten Gefahrenstellen, Spanne bei der Häufigkeit (P221)"""
     return spanne(1,orientierung),W['bild']['gefahr_erkennen']*zwischen(W['risikoeinschaetzung'],risiko),spanne_gefahr(1,risiko)
+def sieht_griffe(form,haken,woher):
+    """woher: bild, fernglas oder daneben"""
+    G=W['griffe'];return woher=='daneben' or(form in G['formen'] and 0<haken<=G['sichtbar_bis_haken'][woher])
+def schaetzt_schwere(wert,steil,form,haken,woher):
+    """Mitte der Schätzung. Leichtes und Sichtbares: um den wahren Wert herum. Schweres ohne sichtbaren Riss: nur nach Steilheit und Form (P224)"""
+    G=W['griffe']
+    if wert<G['ab_wert'] or sieht_griffe(form,haken,woher):return float(wert)
+    return min(10.,zwischen(G['nach_steilheit'],steil)+G['ohne_sichtbaren_riss'].get(form,G['ohne_sichtbaren_riss']['sonst']))
 def zuschauen(tage):return [b for a,b in sorted((int(k),v) for k,v in W['zuschauen_tage'].items() if k!='_') if tage>=a][-1]
 def genau(si,foto_anteil,chronik_liste,art,wurf,freunde=()):
     """Feld für Feld. wurf muss aus (Kletterer, Feld, Tour) kommen, dann ergibt dieselbe Chronik immer dieselben Felder."""
@@ -109,3 +117,11 @@ if __name__=='__main__':
     for _ in range(20000):V.unbekannt(int(r.integers(nR)),{1:2,5:1,9:3,20:1},'sucher');n+=1
     print('Eine Linie kostet %.1f Millionstel Sekunden'%((time.time()-t)/n*1e6));print('Spanne Foto bei Orientierung 1, 5, 10',[round(spanne(1,x),2) for x in(1,5,10)],'Zuschauen nach 0, 2, 14 Tagen',[zuschauen(x) for x in(0,2,14)])
     for x in(3,5,8,10):print('Bild bei Können',x,'Schwierigkeit bis zu %.1f daneben, %.0f %% der Gefahrenstellen, Häufigkeit bis zu %.1f Stufen daneben'%(vom_bild(x,x)[0],100*vom_bild(x,x)[1],vom_bild(x,x)[2]))
+    # Griffe und Risse an den schweren Feldern der echten Routen
+    O=os.path.join(HIER,'../../massive/massiv_09_yosemite/');F=json.load(open(O+'felder.json'));roh=open(O+'felder.bin','rb').read();c={x['name']:np.frombuffer(roh,'<'+x['typ'],F['n'],x['von']) for x in F['spalten']};fo=F['verzeichnis']['baustein']
+    k=[i for i in si.felder if c['art'][i]==2 and c['fels'][i]>=6]
+    for lo,hi in((6,7),(8,10)):
+        q=[i for i in k if lo<=c['fels'][i]<=hi]
+        for wo in('bild','fernglas'):
+            v=np.array([sieht_griffe(fo[c['baustein'][i]],int(c['haken'][i]),wo) for i in q]);e=np.array([int(c['fels'][i])-schaetzt_schwere(int(c['fels'][i]),float(c['steil'][i]),fo[c['baustein'][i]],int(c['haken'][i]),wo) for i in q])[~v]
+            print('Wert %d bis %d, %-8s Risslinie zu sehen an %.0f %% der Stellen. Beim Rest im Schnitt %.1f zu leicht, 80 %% zwischen %.1f und %.1f'%(lo,hi,wo,100*v.mean(),e.mean(),*np.percentile(e,[10,90])))

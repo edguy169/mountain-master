@@ -83,5 +83,32 @@
   "8": 0.75,
   "10": 0.5,
   "_": "macht spanne_gefahr enger oder weiter, gilt nur dafür, wie oft etwas kommt"
+ },
+ "griffe": {
+  "_": "P224. Ab Wert 6 hängt fast alles an Griffen und Rissen. sichtbar: Form im Feld und höchstens dieser Hakenwert (1 gute Risse, 2 dünne Risse). Sichtbares schätzt man wie in spanne_schwierigkeit, den Rest nur nach Steilheit und Form",
+  "ab_wert": 6,
+  "formen": [
+   "Riss",
+   "Kamin",
+   "Verschneidung",
+   "Dach und Überhang"
+  ],
+  "sichtbar_bis_haken": {
+   "bild": 1,
+   "fernglas": 2,
+   "daneben": 4
+  },
+  "nach_steilheit": {
+   "30": 1,
+   "45": 2,
+   "60": 3,
+   "75": 5,
+   "88": 7,
+   "90": 8
+  },
+  "ohne_sichtbaren_riss": {
+   "Platte": 2,
+   "sonst": 1
+  }
  }
 }
