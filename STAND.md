@@ -13,6 +13,8 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 
 Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
 
+Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im Yosemite-Tal fehlen sie noch, sie werden beim nächsten freigegebenen Schritt mit nachgetragen. Das ist keine neue Freigabe.
+
 ## Was schon da ist
 
 - Festgelegt sind `REGELN.md`, `FORMAT.md` (Datenformat), `verfahren/BAUPLAN.md` (Verfahren) und `recherche/FORMAT_RECHERCHE.md` (Recherche und Umrechnung der Grade).
