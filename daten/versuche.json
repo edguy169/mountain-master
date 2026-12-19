@@ -1,0 +1,15 @@
+{
+ "_hinweis": "Mehrere Versuche (P225). Startwerte. Programm verfahren/spiel/versuche_probe.py",
+ "zu_schwer_ab": 3,
+ "gibt_auf_nach": {
+  "leicht entmutigt": 1,
+  "normal": 3,
+  "widerstandsfähig": null
+ },
+ "zuschauen_hoechstens_tage": 14,
+ "zaehlt_nicht": [
+  "Wetter",
+  "Verletzung",
+  "Partner"
+ ]
+}
