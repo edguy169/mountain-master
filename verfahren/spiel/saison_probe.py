@@ -32,3 +32,13 @@ if __name__=='__main__':
     for s in(5,6,7,8,9):
         h=stunden(8,s,700);print('Fels 8 auf 9 mit Stellen der Schwere',s,'|','lernt nichts' if h is None else 'rund %d Stunden, also %d Touren mit je 8 Stunden'%(h,h/8))
     assert stunden(8,5,700) is None and 600<stunden(8,9,700)<640 and stunden(8,6,700)>6000
+    # Der Job (P218). Lohn, der auf einer Tour verloren geht. Monate 1 bis 12, 21,7 Arbeitstage im Monat
+    def verlust(beruf,lohn,ab,monate,urlaub=0):
+        if beruf in('Lehrer','Student'):                      # zurück erst am 1. September, außer die Tour liegt ganz in den Ferien
+            if ab in(7,8) and ab+monate<=9:return 0
+            zurueck=9 if ab<9 and ab+monate<=9 else 21
+            return round(lohn*(zurueck-ab))
+        return round(max(0,monate*21.7-urlaub)*lohn/21.7)
+    for n,ab,m in(('Alpen im Juli, drei Wochen',7,.7),('Karakorum, Juni bis August',6,3),('Nepal, März bis Mai',3,3),('Nepal, September bis November',9,3)):
+        print('%-32s Hilfsarbeiter %5d M | Lehrer %5d M'%(n,verlust('Hilfsarbeiter',600,ab,m,17),verlust('Lehrer',900,ab,m)))
+    assert verlust('Lehrer',900,6,3)==2700 and verlust('Lehrer',900,3,3)==5400 and verlust('Lehrer',900,9,3)==10800
