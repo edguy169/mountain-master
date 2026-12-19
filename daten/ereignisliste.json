@@ -1,7 +1,7 @@
 {
- "stand": "v361, P258",
+ "stand": "v362, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P263",
+ "fertig_fuer": "P230 bis P264",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -748,6 +748,60 @@
     "der Vater bleibt zuhause"
    ],
    "beispiel": "Das Büro hat angerufen, sie hätten wieder was frei"
+  },
+  {
+   "nr": 59,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein halbes Jahr fließt ihm zu wenig ins gemeinsame Leben",
+   "auswahl": [
+    "Mehr gönnen",
+    "noch bis zur Tour durchhalten",
+    "abwinken"
+   ],
+   "beispiel": "Du verdienst wie ein Arzt, und wir wohnen wie die Studenten"
+  },
+  {
+   "nr": 60,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man verdient auf einmal deutlich mehr",
+   "auswahl": [
+    "Besser leben",
+    "alles sparen"
+   ],
+   "beispiel": "Dann könnten wir ja endlich aus dem Loch raus"
+  },
+  {
+   "nr": 61,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die Anzahlung fürs Eigene ist da, und der Partner ist häuslich",
+   "auswahl": [
+    "Kaufen",
+    "noch warten",
+    "erst der Berg"
+   ],
+   "beispiel": "Haus oder Everest? Das fragst du mich jetzt nicht im Ernst"
+  },
+  {
+   "nr": 62,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man will mit dem Partner auf den Campingplatz ziehen",
+   "auswahl": [
+    "Fragen",
+    "lassen"
+   ],
+   "beispiel": "Im Zelt. Das ganze Jahr. Gut, aber ich kriege die trockene Seite"
   }
  ]
 }

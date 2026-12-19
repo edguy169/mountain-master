@@ -8,7 +8,7 @@ def ueberlandbus(km):return round(km*1.3*.10),km*1.3/250
 def bleiben(land,monate,jahr=1963):
     """Zimmer, Essen und Leben im Monat, alles sparsam, mal Lebenskosten"""
     i=max(k for k,j in enumerate(LL['jahre']) if j<=jahr);st=LL['laender'].get(land,['arm']*6)[i]
-    return monate*(W['zimmer_m_im_monat']+W['essen_sparsam']+W['lifestyle_sparsam'])*LL['stufen'][st]['leben']
+    return monate*(W['zimmer_m_im_monat']+W['food_und_lifestyle_sparsam'])*LL['stufen'][st]['leben']
 def heim_oder_weiter(zeit_tage,geld,verfassung,muss_heim,kosten_weiter,tage_weiter):
     if muss_heim:return 'heim'
     if verfassung<W['geht_heim_bei_verfassung_unter']:return 'heim'

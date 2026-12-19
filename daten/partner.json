@@ -1,5 +1,5 @@
 {
- "stand": "v361, P255 bis P263, Startwerte",
+ "stand": "v362, P255 bis P264, Startwerte",
  "wegsein": {
   "monate_im_jahr": 3,
   "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
@@ -116,7 +116,7 @@
   "stufen": [
    "höchstens das halbe Ersparte in zwölf Monaten",
    "das ganze Ersparte",
-   "länger als sechs Monate alle sparsam",
+   "das Geld nehmen, das fürs Haus gedacht war (P264)",
    "Kredit ohne Haus",
    "Kredit auf Wohnung oder Haus"
   ],
@@ -277,5 +277,6 @@
    "Vater bleibt zuhause"
   ],
   "wer_zuhause_bleibt": "kein Lohn"
- }
+ },
+ "lebensstandard": "lebensstandard.json"
 }

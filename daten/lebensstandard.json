@@ -1,0 +1,93 @@
+{
+ "quelle": "P137 und P264, Startwerte",
+ "food_und_lifestyle": {
+  "sparsam": {
+   "m": 100,
+   "erholung": -0.05,
+   "verfassung_arbeitstag": 0,
+   "verfassung_frei": 2,
+   "bekannte_im_jahr": 0
+  },
+  "normal": {
+   "m": 280,
+   "erholung": 0,
+   "verfassung_arbeitstag": 1,
+   "verfassung_frei": 3,
+   "bekannte_im_jahr": 1
+  },
+  "gut": {
+   "m": 560,
+   "erholung": 0.05,
+   "verfassung_arbeitstag": 2,
+   "verfassung_frei": 4,
+   "bekannte_im_jahr": 3
+  }
+ },
+ "kind_anteil": 0.5,
+ "mit_schulden": "sparsam, laufender Kredit zählt nicht",
+ "wohnen": {
+  "Camping": {
+   "miete": 20
+  },
+  "Kleine Wohnung": {
+   "miete": 60,
+   "instandhaltung": 10
+  },
+  "Große Wohnung": {
+   "miete": 120,
+   "instandhaltung": 25
+  },
+  "Haus": {
+   "miete": 250,
+   "instandhaltung": 50
+  }
+ },
+ "plus": [
+  "bescheiden",
+  "abenteuerlustig",
+  "unabhängig",
+  "undiszipliniert",
+  "aufopfernd",
+  "ohne ehrgeiz"
+ ],
+ "minus": [
+  "stolz",
+  "egoistisch",
+  "ängstlich",
+  "vorsichtig",
+  "verantwortungsbewusst",
+  "starr"
+ ],
+ "plus_lage": [
+  "Sympathie ab 80",
+  "häuslich und wohnt im Eigenen"
+ ],
+ "anteil_ins_leben_nach_punkten": {
+  "2": 0,
+  "1": 0.25,
+  "0": 0.4,
+  "-1": 0.55,
+  "-2": 0.7
+ },
+ "zelt_ab_punkten": 2,
+ "lebt_lieber": [
+  "unabhängig",
+  "abenteuerlustig",
+  "undiszipliniert",
+  "gesellig"
+ ],
+ "sonst": "häuslich",
+ "haeuslich_kleine_wohnung_hoechstens": "normal",
+ "eigenes_zaehlt_mindestens": "Miete dafür",
+ "fuers_haus_sparen_zaehlt": true,
+ "lohn": "normaler Lohn ohne Ausfall durch Touren, Saisonarbeit aufs Jahr verteilt",
+ "haus_und_gut": "immer zufrieden",
+ "frei_monate": 6,
+ "je_prozentpunkte": 0.15,
+ "sympathie_je_halbjahr": 5,
+ "kaufwunsch": {
+  "ab_anzahlung": 0.2,
+  "was": "das Größte, das die Bank mitmacht (P138)",
+  "geld_dann_fuer_berg": "Stufe 3 beim gemeinsamen Geld (P259)"
+ }
+}
