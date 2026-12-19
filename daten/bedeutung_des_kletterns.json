@@ -1,0 +1,130 @@
+{
+ "stand": "v371, P267 bis P270, Startwerte",
+ "bedeutung": {
+  "quelle": "P267",
+  "plus": [
+   "ehrgeizig",
+   "entschlossen",
+   "abenteuerlustig",
+   "unabhängig",
+   "wetteifernd",
+   "visionär",
+   "undiszipliniert"
+  ],
+  "minus": [
+   "ohne ehrgeiz",
+   "verantwortungsbewusst",
+   "vorsichtig",
+   "gesellig",
+   "leicht entmutigt",
+   "unentschlossen",
+   "ängstlich"
+  ],
+  "lebensinhalt_ab": 2,
+  "sehr_wichtig_ab": 0,
+  "sonst": "hobby",
+  "berufe": {
+   "tabelle": "P159, die Anteile bleiben gleich",
+   "frei_bis_fest": [
+    [
+     "Saisonarbeit",
+     "Bergführer",
+     "Teilzeit",
+     "Kameramann"
+    ],
+    [
+     "Hilfsarbeit",
+     "Handwerk",
+     "Büro"
+    ],
+    [
+     "Lehrer",
+     "Ingenieur",
+     "Arzt",
+     "Anwalt"
+    ]
+   ],
+   "zufall": 8,
+   "reich": "nach Zufall",
+   "vorgefertigte": "behalten ihren Beruf"
+  },
+  "wechselt_beruf_fuer_den_traum": {
+   "lebensinhalt": "sofort",
+   "sehr_wichtig": "nur wenn es sonst nicht geht (P228)",
+   "hobby": "nie"
+  },
+  "wird_profi": {
+   "hobby": false
+  },
+  "talent": {
+   "elite": 1,
+   "aussergewoehnlich": 2
+  },
+  "nie_hobby": [
+   "elite",
+   "aussergewoehnlich"
+  ],
+  "bergtage_im_jahr": {
+   "hobby": 15,
+   "sehr_wichtig": 40,
+   "lebensinhalt": 100,
+   "quelle": "P55"
+  }
+ },
+ "wo_und_wovon": {
+  "quelle": "P268",
+  "wann": "einmal im Jahr",
+  "lebensinhalt": "die meisten Klettertage, solange Leben und nächste Tour bezahlt sind",
+  "sehr_wichtig": "behält Beruf und Wohnung, zieht näher an die Berge, wenn es dort dieselbe Arbeit gibt",
+  "hobby": "zieht wegen der Berge nicht um",
+  "ort": "wo die meisten Ziele von seiner Liste im Umkreis von 250 km liegen (P216) und es Arbeit gibt (P158)",
+  "frueh_wieder_umziehen_jahre": 3,
+  "aus_dem_zelt_wenn_geld_reicht_und": [
+   "ehrgeizig",
+   "wetteifernd",
+   "stolz",
+   "diszipliniert"
+  ],
+  "aus_dem_zelt_immer": [
+   "Kind",
+   "Partner will nicht (P264)"
+  ]
+ },
+ "familie_und_risiko": {
+  "quelle": "P269",
+  "plus": [
+   "verantwortungsbewusst",
+   "treu",
+   "mitfühlend",
+   "aufopfernd",
+   "vorsichtig",
+   "ängstlich"
+  ],
+  "minus": [
+   "egoistisch",
+   "waghalsig",
+   "gefühlskalt",
+   "verantwortungslos",
+   "ehrgeizig",
+   "furchtlos"
+  ],
+  "hobby": 1,
+  "lebensinhalt": -1,
+  "weniger_gefahr_mit_kindern": {
+   "0": 0.1,
+   "1": 0.2,
+   "2": 0.3
+  },
+  "unter_0": 0,
+  "nur_partner": 0.5,
+  "wirkt_auf": "Grenze aus entscheiden_am_berg.json (P170)",
+  "geburt": "löst die Frage nach dem Traum aus (P213)"
+ },
+ "profi_muss_verdienen": {
+  "quelle": "P270",
+  "reicht_nicht_monate": 12,
+  "dann_familie_mal": 0.5,
+  "halbrente_erst": "wenn andere Arbeit oder Erspartes die Familie ernährt",
+  "kosten": "Familie, Wohnung und Raten (P202, P264)"
+ }
+}

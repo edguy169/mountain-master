@@ -1,7 +1,7 @@
 {
- "stand": "v369, P258",
+ "stand": "v371, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P266",
+ "fertig_fuer": "P230 bis P270",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -931,6 +931,70 @@
     "Los"
    ],
    "beispiel": "Zelt, Seil, Topf. Fertig. Wohin?"
+  },
+  {
+   "nr": 73,
+   "regel": [
+    "P269"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Kind wird geboren, und der eigene Lebenstraum ist gefährlich",
+   "auswahl": [
+    "Weitermachen",
+    "ungefährlicheren Traum suchen",
+    "Halbrente"
+   ],
+   "beispiel": "So klein. Und im Frühjahr wollte ich in die Rupalwand"
+  },
+  {
+   "nr": 74,
+   "regel": [
+    "P269"
+   ],
+   "wo": "News",
+   "wann": "Ein anderer Kletterer geht nach der Geburt seines Kindes in Halbrente",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Für meine Tochter bin ich lieber ein alter Bergführer als ein toter Held"
+  },
+  {
+   "nr": 75,
+   "regel": [
+    "P270"
+   ],
+   "wo": "Zuhause",
+   "wann": "Das Geld reicht kein Jahr mehr für Familie und Kredit",
+   "auswahl": [
+    "Neue große Tour planen",
+    "Arbeit als Bergführer suchen",
+    "sparsam leben"
+   ],
+   "beispiel": "Die Bank hat geschrieben. Und der Verlag auch"
+  },
+  {
+   "nr": 76,
+   "regel": [
+    "P268"
+   ],
+   "wo": "Gegend",
+   "wann": "Ein Bekannter zieht fürs Klettern um oder auf den Campingplatz",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Hab die Wohnung gekündigt. Wenn du mich suchst, ich bin in Chamonix"
+  },
+  {
+   "nr": 77,
+   "regel": [
+    "P268"
+   ],
+   "wo": "Zuhause",
+   "wann": "Mit dem ersten Sponsorengeld zieht ein Bekannter aus dem Zelt in eine Wohnung, oder eben nicht",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Miete? Wofür? Ich hab doch einen Schlafsack"
   }
  ]
 }
