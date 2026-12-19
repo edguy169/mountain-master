@@ -1,7 +1,7 @@
 {
- "stand": "v374, P258",
+ "stand": "v376, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P272",
+ "fertig_fuer": "P230 bis P273",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1073,6 +1073,97 @@
     "Weiter"
    ],
    "beispiel": "Maria arbeitet gerade nicht, und der Kleine braucht Schuhe. Nächstes Jahr vielleicht"
+  },
+  {
+   "nr": 84,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Nach einer Tour",
+   "wann": "Ein viel besserer Kletterer war beeindruckt und bietet an, der Mentor zu werden",
+   "auswahl": [
+    "Ja",
+    "Nein"
+   ],
+   "beispiel": "Du hast Talent und keine Ahnung. Das zweite kriegen wir hin"
+  },
+  {
+   "nr": 85,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Nach einer Tour",
+   "wann": "Man fragt jemanden, ob er der Mentor wird",
+   "auswahl": [
+    "Fragen",
+    "lassen"
+   ],
+   "beispiel": "Ich? Ich kann nicht mal meinem Hund was beibringen"
+  },
+  {
+   "nr": 86,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Nach einer Tour",
+   "wann": "Ein junger Kletterer fragt einen selbst",
+   "auswahl": [
+    "Ja",
+    "Nein"
+   ],
+   "beispiel": "Darf ich wieder mit? Ich trag auch das Seil"
+  },
+  {
+   "nr": 87,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Expedition",
+   "wann": "Ein Platz wird frei, und der Mentor legt ein Wort für einen ein",
+   "auswahl": [
+    "Zusagen",
+    "absagen"
+   ],
+   "beispiel": "Ich hab dem Chef gesagt, du kannst spuren. Blamier mich nicht"
+  },
+  {
+   "nr": 88,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Expedition",
+   "wann": "Ein Platz ist frei, und man hat selbst einen Schützling, der passt",
+   "auswahl": [
+    "Vorschlagen",
+    "lassen"
+   ],
+   "beispiel": "Der Junge ist gut. Gib ihm das Lager zwei"
+  },
+  {
+   "nr": 89,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Vor der Expedition",
+   "wann": "Dem Schützling fehlt Geld für die Selbstkosten",
+   "auswahl": [
+    "Bezahlen",
+    "einen Teil zahlen",
+    "lassen"
+   ],
+   "beispiel": "Mir hat damals auch einer den Flug gezahlt"
+  },
+  {
+   "nr": 90,
+   "regel": [
+    "P273"
+   ],
+   "wo": "Nach einer Tour",
+   "wann": "Der Schützling ist so gut wie der Mentor",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Ab heute gehst du vor. Ich bin alt genug für den Nachstieg"
   }
  ]
 }

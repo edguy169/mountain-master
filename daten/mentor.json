@@ -1,0 +1,76 @@
+{
+ "quelle": "P273, Startwerte",
+ "muss_passen": {
+  "punkte_besser_im_schwerpunkt_des_schuelers": 2,
+  "jahre_aelter": 8,
+  "sympathie_ab": 58,
+  "schueler_hoechstens": {
+   "aktiv": 1,
+   "halbrente": 2
+  }
+ },
+ "wann": "nach einer gemeinsamen Tour, er bietet es an oder wird gefragt",
+ "braucht_punkte": 2,
+ "plus": [
+  "mitfühlend",
+  "geduldig",
+  "aufopfernd",
+  "teamspieler",
+  "gesellig",
+  "verantwortungsbewusst",
+  "geborener anführer"
+ ],
+ "minus": [
+  "egoistisch",
+  "wetteifernd",
+  "ungeduldig",
+  "verschlossen",
+  "gefühlskalt",
+  "unabhängig",
+  "verantwortungslos"
+ ],
+ "talent_des_schuelers": {
+  "elite": 1,
+  "aussergewoehnlich": 2
+ },
+ "halbrente": 1,
+ "schueler": [
+  "eingeladen auf Touren des Mentors (P149)",
+  "lernt seine Bekannten kennen (P87)",
+  "erfährt alles über Berge und Routen, ehrlich und ganz (P238)",
+  "kein Lernbonus"
+ ],
+ "mentor": {
+  "erfolg_des_schuelers_verfassung": "wie ein eigenes geschafftes Ziel, halb",
+  "fuehrung": "lernt wie bei jeder geführten Tour (P55)",
+  "chronik": "steht beim Schüler"
+ },
+ "fuersprache": {
+  "wann": "er ist Teilnehmer, und ein Platz ist frei oder wird frei",
+  "leiter_vertraut_ihm_ab": 60,
+  "kontrollierend_ab": 75,
+  "aufgabe": "eine am Berg, die zu seinem Können passt, kein Posten nur fürs Basislager",
+  "gipfelplatz": "nicht versprochen",
+  "faellt_zurueck": 0.5,
+  "kader": false
+ },
+ "bezahlt_fuer_ihn": {
+  "was": "was dem Schüler an den Selbstkosten fehlt (P149)",
+  "wer": [
+   "aufopfernd",
+   "mitfühlend"
+  ],
+  "nie": [
+   "egoistisch",
+   "gefühlskalt"
+  ],
+  "hoechstens_anteil_erspartes": 0.5,
+  "nicht_wenn": "er das Geld für den eigenen Lebenstraum braucht",
+  "mit_partner": "P259"
+ },
+ "ende": {
+  "schueler_fehlen_weniger_als_punkte": 1,
+  "dann": "Freunde",
+  "stolz_oder_wetteifernd": "jeder verlorene Platz oder Rekord zählt für die Rivalität voll (P130)"
+ }
+}
