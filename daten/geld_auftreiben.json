@@ -1,5 +1,5 @@
 {
- "stand": "v352, P249 bis P254, Startwerte",
+ "stand": "v353, P249 bis P254, Startwerte",
  "wer_fragt": {
   "foerderer": "er selbst meldet sich, wenn ein Platz frei ist",
   "firma": "sie meldet sich",
@@ -150,6 +150,7 @@
   "film": "dieselben Auftritte, Vorführungen statt Lesungen, kein Schreiben",
   "unterwegs": {
    "basislager und schiff, freier Tag": 0.5
-  }
+  },
+  "freier_tag_aufteilen": "auf zwei Sachen, beide zählen halb (P77)"
  }
 }
