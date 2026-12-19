@@ -1,5 +1,5 @@
 {
- "stand": "v364, P258",
+ "stand": "v366, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
  "fertig_fuer": "P230 bis P264",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
@@ -811,10 +811,9 @@
    "wo": "Campingplatz oder Hütte",
    "wann": "Man trifft jemanden, den man dort noch nicht kannte",
    "auswahl": [
-    "Ansprechen",
-    "für sich bleiben"
+    "Weiter"
    ],
-   "beispiel": "Ist der Platz am Feuer noch frei?"
+   "beispiel": "Am Nebentisch sitzt der Toni aus Innsbruck und erzählt von der Fleischbank"
   },
   {
    "nr": 64,
@@ -824,9 +823,8 @@
    "wo": "Campingplatz oder Hütte",
    "wann": "Man trifft jemanden zum wiederholten Mal",
    "auswahl": [
-    "Reden",
-    "zusammen losgehen",
-    "grüßen"
+    "Zusammen losgehen",
+    "ein andermal"
    ],
    "beispiel": "Du schon wieder. Langsam könnten wir auch zusammen gehen"
   },

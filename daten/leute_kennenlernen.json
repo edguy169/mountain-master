@@ -1,20 +1,10 @@
 {
  "quelle": "P87",
  "gemeinsame_tour": "jeder, der dabei war",
- "huette_basislager_campingplatz": {
-  "wer": "jeder, der laut seinem Plan zur selben Zeit dort ist",
-  "grenze": null
- },
  "klettergarten": {
   "chance_je_tag": 0.05,
   "umkreis_km": 250,
   "koennen_abstand_hoechstens": 2
- },
- "wiedersehen_reden": {
-  "vertrauen": 1,
-  "sympathie": 1,
-  "mindestens_tage_abstand": 7,
-  "quelle": "P119"
  },
  "andere": "einmal im Jahr zusammengerechnet",
  "freund_mitbringen": {
@@ -28,5 +18,86 @@
   "sonst": "fragt nur für einen engen Freund",
   "entscheidet": "wer die Tour plant",
   "nein_kostet": 0
+ },
+ "gleichzeitig_dort": {
+  "wo": [
+   "Basislager",
+   "Hütte",
+   "Campingplatz"
+  ],
+  "wer": "jeder, der laut seinem Plan zur selben Zeit dort ist",
+  "ansprechen": false,
+  "sympathie": {
+   "passt": 1,
+   "weder_noch": 0,
+   "gegensatz": -1
+  },
+  "vertrauen": 0,
+  "hoechstens_einmal_in_tagen": 7,
+  "quelle": "Paare aus P94",
+  "passt_gleich": [
+   "geduldig",
+   "gesellig",
+   "vorsichtig",
+   "waghalsig",
+   "teamspieler",
+   "verantwortungsbewusst",
+   "treu"
+  ],
+  "passt_paar": [
+   [
+    "unabhängig",
+    "gelassen"
+   ],
+   [
+    "aufopfernd",
+    "teamspieler"
+   ]
+  ],
+  "gegensatz": [
+   [
+    "unabhängig",
+    "kontrollierend"
+   ],
+   [
+    "vorsichtig",
+    "waghalsig"
+   ],
+   [
+    "teamspieler",
+    "egoistisch"
+   ],
+   [
+    "verantwortungsbewusst",
+    "verantwortungslos"
+   ],
+   [
+    "mitfühlend",
+    "gefühlskalt"
+   ],
+   [
+    "diszipliniert",
+    "undiszipliniert"
+   ],
+   [
+    "anpassungsfähig",
+    "starr"
+   ],
+   [
+    "geduldig",
+    "ungeduldig"
+   ],
+   [
+    "entschlossen",
+    "unentschlossen"
+   ],
+   [
+    "gesellig",
+    "verschlossen"
+   ]
+  ],
+  "gegensatz_gleich": [
+   "wetteifernd"
+  ]
  }
 }
