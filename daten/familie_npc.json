@@ -104,7 +104,13 @@
       "tricks": "keine gegeneinander (P239), auch nicht vom Spieler",
       "teamsuche": "der andere wird zuerst gefragt, wenn er gut genug ist und das Ziel ihn reizt"
     },
-    "trennung": "nicht gewürfelt, sondern nach P265 mit ihren echten Werten, einmal im Jahr und nach jeder gemeinsamen Tour geprüft"
+    "trennung": "nicht gewürfelt, sondern nach P265 mit ihren echten Werten, einmal im Jahr und nach jeder gemeinsamen Tour geprüft",
+    "geld": {
+      "haushalt": "gemeinsames Konto, sobald sie zusammenwohnen (P201)",
+      "expedition": "nie gemeinsam, jeder Topf gehört zu einer Expedition (P142)",
+      "gemeinsame_expedition": "ein Topf für die Expedition, nicht für das Paar",
+      "privates_dazulegen": "aus dem gemeinsamen Konto, nach P259"
+    }
   },
   "trennung_mal": {
     "hobby": 0.8,
