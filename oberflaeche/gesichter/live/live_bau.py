@@ -4,13 +4,14 @@ sys.argv=['x'];exec(open('/home/claude/kopf_js/export.py').read().split('L=[')[0
 from gesichter import form,G,NAMEN
 from wuerfel import HAUT,TON,KL
 Dk=json.loads(gzip.open('kopf.bin.gz').read()[4:4+int.from_bytes(gzip.open('kopf.bin.gz').read()[:4],'little')]);RN=list(Dk['regler']);RI={n:i for i,n in enumerate(RN)}
+AUSWAHL=json.load(open('/home/claude/mountain-master/daten/gesichter_auswahl.json'))['gesichter']  # 30 je Herkunft und Geschlecht, ausgesucht nach Verschiedenheit
 TY=[('European','europa'),('South Asian','suedasien'),('East Asian','ostasien'),('Central Asian','zentralasien'),('Andean','anden'),('African','afrika'),('Mixed','gemischt')];GE={}
 for n,t in TY:
     for fr in(0,1):
         L=[]
-        for z in range(30):
-            f=mk('female' if fr else 'male',G['typen'][t]['kopf'],alt=0,mager=random.Random(z).uniform(0,.35))
-            for k,v in form(1000+z*37+fr*5000,bool(fr)).items():f[k]=f.get(k,0)+v
+        for q in AUSWAHL[f'{t}{fr}']:
+            f=mk('female' if fr else 'male',G['typen'][t]['kopf'],alt=0,mager=q['mager'])
+            for k,v in form(q['seed'],bool(fr)).items():f[k]=f.get(k,0)+v
             for k,v in ((f'eyes/{l}-eye-height{q}-incr',(.6 if fr else .38)) for l in 'lr' for q in(2,3)):f[k]=v
             L.append([x for k,v in f.items() if abs(v)>.01 and k in RI for x in(RI[k],round(v,2))])
         GE[f'{t}{fr}']=L
