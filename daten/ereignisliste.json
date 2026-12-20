@@ -1,7 +1,7 @@
 {
  "stand": "v402",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P305",
+ "fertig_fuer": "P230 bis P306",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1837,6 +1837,16 @@
     "Weiter"
    ],
    "beispiel": "In der Hütte klang das alles ganz anders"
+  },
+  {
+   "nr": 142,
+   "regel": [
+    "P306"
+   ],
+   "wo": "Unterwegs",
+   "wann": "Reise mit Partner oder Familie ist vorbei",
+   "auswahl": [],
+   "beispiel": "Drei Tage Regen am Gardasee, und ihr habt trotzdem gelacht"
   }
  ]
 }

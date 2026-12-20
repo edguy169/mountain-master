@@ -19,7 +19,7 @@ def karte(t,s,k,haupt=False,tag=''):
     kn=''.join(f'<button type="button" style="height: 44px; padding: 0 18px; border-radius: 4px; font-family: inherit; font-size: 16px; font-weight: 600; {"background: #2C4756; border: 1px solid #2C4756; color: #F6F3EA" if i==0 and haupt else "background: rgba(255,255,255,0.28); border: 1.5px solid #5A5547; color: #2B2A25"}">{x}</button>' for i,x in enumerate(k))
     return f'<div style="display: flex; flex-direction: column; gap: 6px; flex: {"1.25" if haupt else "1"} 1 0; min-width: 0"><div style="min-height: 22px; font-size: 14px; font-weight: 600; color: #8A4B12">{tag}</div><h3 style="margin: 0; {BC}; font-size: 25px; line-height: 1.12; font-weight: 600; color: #23221E">{t}</h3><p style="margin: 0; font-size: 16px; line-height: 1.4; color: #45423A">{s}</p><div style="display: flex; gap: 10px; margin-top: auto; padding-top: 10px">{kn}</div></div>'
 TR='<div style="width: 1px; align-self: stretch; background: #B9AE97"></div>'
-W=[('Mo 11.','Arbeit','Kraft'),('Di 12.','Arbeit','Ausdauer'),('Mi 13.','Arbeit','frei'),('Do 14.','Arbeit','Kraft'),('Fr 15.','Arbeit','frei'),('Sa 16.','Hans fragt',''),('So 17.','Ausdauer','Anna')]
+W=[('Mo 11.','Arbeit','Kraft'),('Di 12.','Arbeit','Ausdauer'),('Mi 13.','Arbeit','frei'),('Do 14.','Arbeit','Kraft'),('Fr 15.','Arbeit','frei'),('Sa 16.','Hans fragt',''),('So 17.','Ausdauer','frei')]
 def tag(i,d,a,b):
     heute=i==3;weg=i<3
     k=lambda t,h,art:f'<div style="height: {h}px; border-radius: 3px; display: grid; place-items: center; font-size: 15px; {art}">{t}</div>'
@@ -61,9 +61,9 @@ root=f'''<div style="width: 1600px; height: 900px; box-sizing: border-box; displ
 <div style="flex: none; display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(0, 1fr); gap: 18px">
 <section style="{KASTEN}; gap: 10px">{kopf('Diese Woche',weiter('Wochenplan ändern'))}
 <div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px">{''.join(tag(i,*w) for i,w in enumerate(W))}</div>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 36px; row-gap: 6px; padding-top: 4px">{termin('22. März','Vortrag im Alpenverein')}{termin('14. April','Ostern bei den Eltern')}{termin('1. April','Lohn')}{termin('10. Aug.','Zermatt, zwei Wochen',stand('Urlaub fehlt','w'))}</div></section>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 36px; row-gap: 6px; padding-top: 4px">{termin('1. April','Lohn')}{termin('1. Nov.','Genehmigung für den Noshaq')}{termin('10. Aug.','Zermatt, zwei Wochen',stand('Urlaub fehlt','w'))}{termin('1. Dez.','Team für den Noshaq')}</div></section>
 <section style="{KASTEN}; gap: 6px">{kopf('Post',weiter('Alle Briefe'))}
-{brief('Hans','Samstag, Klettergarten?','heute',True,'hans')}{brief('Mutter','Kommst du an Ostern?','heute',True)}{brief('Werner','Eine Karte aus Chamonix','9. März',False,'werner')}</section>
+{brief('Hans','Samstag, Klettergarten?','heute',True,'hans')}{brief('Sepp','Im Mai auf den Watzmann?','heute',True)}{brief('Werner','Deine Bilder vom Eiger','9. März',False,'werner')}</section>
 </div>
 <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px">
 <section style="{KASTEN}; gap: 10px">{kopf('Arbeit und Geld',weiter('Öffnen'))}<div style="display: flex; flex-direction: column; gap: 5px">{zeile('Lohn als Schreiner','700 M')}{zeile('Miete, kleine Wohnung','60 M')}{zeile('Essen und Leben, normal','280 M')}<div style="border-top: 1px solid #47535B; padding-top: 6px; margin-top: 2px">{zeile('Bleibt im Monat','360 M',GR)}</div>{zeile('Urlaub übrig','17 Tage')}</div></section>
