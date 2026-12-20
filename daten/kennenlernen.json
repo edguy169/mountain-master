@@ -93,7 +93,7 @@
  },
  "was_machst_du_da_oben": {
   "quelle": "P307, Startwerte",
-  "wann": "bei Sympathie 68, bevor man ein Paar wird, und nur wenn die höchste Stufe (P257) der letzten zwei Jahre über dem liegt, was er vom Charakter her mitmacht",
+  "wann": "bei Sympathie 68, bevor man ein Paar wird, und nur wenn die Stufe, für die man bekannt ist (partner.json bekannt_als), über dem liegt, was er vom Charakter her mitmacht",
   "ohne_frage_weiss_es": [
    "Kletterer",
    "wen das ganze Land kennt, Ruhm ab 1000"
@@ -105,6 +105,7 @@
    "ausweichen": "er weiß nichts, es zählt nur sein Charakter"
   },
   "unter_68": "weitere Treffen, die sechs zählen von vorn",
-  "unter_45": "es wird nichts daraus"
+  "unter_45": "es wird nichts daraus",
+  "satz": "die Antwort nennt das, was die Stufe ausmacht, also Achttausender, Winter, allein, ohne Seil, große Wand oder lange weg"
  }
 }

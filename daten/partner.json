@@ -78,7 +78,7 @@
   "wahnsinn_wenn": [
    "gefährlich und im Winter",
    "gefährlich und allein",
-   "ohne Seil in einer Wand"
+   "ohne Seil in einer Wand ab 300 m"
   ],
   "ruhig_bis": 2,
   "plus": [
@@ -112,8 +112,7 @@
   "dann": "Wort gebrochen (P130) und der Ärger für die echte Stufe",
   "vertrauen": {
    "quelle": "P307, Startwerte",
-   "kennengelernt": "ruhig mindestens bis zur höchsten Stufe, die man in den zwei Jahren vor dem Zusammenkommen geschafft hat",
-   "kennengelernt_jahre": 2,
+   "kennengelernt": "ruhig mindestens bis zu der Stufe, für die man bekannt ist, höchstens bis zur Grenze nach Charakter",
    "je_touren": 3,
    "dann_mehr": 1,
    "zaehlt_wenn": [
@@ -133,9 +132,19 @@
     "normal": 3,
     "je passende Eigenschaft": "eine mehr, höchstens 4",
     "ängstlich, vorsichtig": "je eine weniger"
+   },
+   "bekannt_als": {
+    "touren_mindestens": 3,
+    "in_jahren": 2,
+    "oder": "eine Tour ab Schwere 7, die kennt jeder (P305)"
    }
   },
-  "dieselbe_stufe_hoechstens_einmal_in_monaten": 12
+  "dieselbe_stufe_hoechstens_einmal_in_monaten": 12,
+  "ohne_seil": {
+   "gilt_ab_fels": 4,
+   "gross_ab_m": 300,
+   "darunter": "eine Stufe mehr als dieselbe Tour mit Seil, höchstens 4"
+  }
  },
  "geld": {
   "gilt_ab": "Zusammenziehen, mit oder ohne Trauschein (P201)",
