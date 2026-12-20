@@ -88,8 +88,11 @@
   "geld_dann_fuer_berg": "Stufe 3 beim gemeinsamen Geld (P259)"
  },
  "food_und_lifestyle_unterwegs": {
-  "bis_tage": 3,
-  "bis_tage_heisst": "läuft normal weiter, Essen auf der Tour ist darin enthalten",
-  "laenger": "der eigene Teil fällt für jeden Tag unterwegs weg, ein Dreißigstel des Monats, dafür kostet das Essen 2 M am Tag"
+  "essen_auf_tour": "immer aus dem Rucksack, vorher gekauft",
+  "essen_m_je_person_und_tag": 2,
+  "abzug_je_volle_woche_am_stueck": 0.25,
+  "abzug_hoechstens_je_monat": 1,
+  "zaehlt_im_monat": "in dem die Woche endet",
+  "gilt_fuer": "nur den eigenen Teil, Familie, Miete und Auto laufen weiter"
  }
 }
