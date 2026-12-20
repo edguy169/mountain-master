@@ -1,0 +1,10 @@
+{
+ "_hinweis": "Versorgen am Berg (P326). Alle Zahlen sind Startwerte. Wer behandelt, zählt mit seinem Überleben, ein Arzt wie 9 (P120).",
+ "verbinden": {"ab_ueberleben": 2, "minuten": 30, "medizin": 1, "entzuendung_ohne": 0.10, "entzuendung_mit": 0.02},
+ "schienen": {"ab_ueberleben": 3, "minuten": 60, "medizin": 0, "koerperteile": ["Bein", "Knie", "Handgelenk", "Schulter"], "stufe_leichter_fuer": ["gehen", "klettern"]},
+ "waerme": {"wo": ["Zelt", "Schlafsack"], "regel": "Erholung von der Kälte nach P63"},
+ "hoehenmedizin": {"medizin": 1, "wirkt_stunden": 12, "wirkung": "Ödem wird nicht schlimmer, wie mit Flasche; heilt nur durch Abstieg", "hirnoedem_ab_jahr": 1976, "lungenoedem_ab_jahr": 1990, "geben_kann": "jeder"},
+ "versorgt_haelt_laenger_durch": {"spalten_besser": 1, "tabelle": "P178", "versorgt_heisst": "verbunden oder geschient und warm"},
+ "news": [{"jahr": 1976, "monat": 1, "was": "Kortison gegen das Hirnödem"}, {"jahr": 1989, "monat": 11, "was": "Mittel gegen das Lungenödem, zu haben ab 1990"}],
+ "nicht_im_spiel": ["Überdrucksack", "Tabletten zum Vorbeugen"]
+}
