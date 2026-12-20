@@ -13,7 +13,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Cholatse (6440 m), 6, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHOLATSE.json`
 - [x] Nuptse (7861 m), 5, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_NUPTSE.json`
 - [x] Pumori (7161 m), 5, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_PUMORI.json`
-- [ ] Chamlang (7319 m), 3, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHAMLANG.json`
+- [x] Chamlang (7319 m), 3, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHAMLANG.json`
 - [ ] Kangchungtse (7678 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_KANGCHUNGTSE.json`
 - [ ] Baruntse (7129 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_BARUNTSE.json`
 - [ ] Lingtren (6713 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LINGTREN.json`
