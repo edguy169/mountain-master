@@ -125,5 +125,32 @@
     "tot": "Hall of Fame und alle, die im Spiel ein Profil hatten, behalten die ganze Seite mit den Werten aus ihrer besten Zeit, dazu Todesart, Ort und Jahr. Alle anderen Toten sind nur ein Name"
    }
   }
+ },
+ "expedition": {
+  "im_menue": "nur auf Tour mit Basislager, an der Stelle von Home",
+  "bereiche": [
+   "What now? höchstens drei",
+   "Berg mit Route, Lagern, Vorräten je Lager und wer wo ist",
+   "Team mit Ort, Zustand und Aufgabe für morgen",
+   "Wetter 5 Tage, so gut wie die Quelle",
+   "Vorräte",
+   "Plan"
+  ],
+  "lager": {
+   "steht": "rotes Zelt",
+   "geplant": "gestrichelt"
+  },
+  "weg": {
+   "begangen": "durchgezogen",
+   "noch_nicht": "gestrichelt"
+  },
+  "aufgabe_aendern": [
+   "On the mountain",
+   "At base camp",
+   "Do this on every quiet day"
+  ],
+  "nur_mitglied": "statt Change steht bei einem selbst Ask, bei den anderen nichts, denn der Leiter entscheidet",
+  "ohne_funk": "Ort und Zustand sind der letzte bekannte Stand mit Datum",
+  "anmarsch": "dieselbe Seite, statt der Lager die Etappen"
  }
 }
