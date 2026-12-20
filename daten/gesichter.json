@@ -1,0 +1,32 @@
+{
+ "quelle": "P310, Startwerte. Gesichter der Kletterer. Gerechnet wird in verfahren/spiel/gesichter.py, gezeichnet in oberflaeche/gesichter/",
+ "wer": "alle mit Profil, auch Organisatoren und Partner. Namenlose haben kein Bild",
+ "fest_ab_geburt": "Kopfform, Nase, Kinn, Augen, Ohren, schiefe Stellen, Haarfarbe, Hautton, Brille, wie früh grau und kahl. Alles aus einer Zahl, die jeder beim Entstehen bekommt",
+ "stil_ab": {"1960": "Holzschnitt", "1970": "Plakat", "1980": "Heftdruck", "1990": "Fotokopie", "2000": "Flächen", "2010": "Zwei Farben"},
+ "neues_bild": "am 1. Januar 1970, 1980, 1990, 2000 und 2010 für alle Lebenden, dazu einmal beim Entstehen. Nach 2010 alle zehn Jahre nur noch älter, der Stil bleibt",
+ "tote": "behalten ihr letztes Bild. Wer vor 1963 gestorben ist, hat einen Holzschnitt",
+ "alte_bilder": "bleiben im Reiter History",
+ "spieler": {"beim_erstellen": 8, "neu_wuerfeln": true},
+ "miene": {
+  "laechelt": ["SOCIABLE", "OPTIMISTIC", "EMPATHETIC", "TRUSTING", "EASYGOING"],
+  "grimmig": ["CONFRONTATIONAL", "CALLOUS", "STUBBORN", "SELFISH", "COMPETITIVE"],
+  "skeptisch": ["SUSPICIOUS", "PESSIMISTIC", "CONTROLLING", "RESERVED"],
+  "sonst": "ruhig",
+  "passt_nicht": 0.33
+ },
+ "zustand": "müde, verletzt und vereist stehen als Wort neben dem Bild und nicht im Bild",
+ "grau_ab_jahre": [35, 60], "weiss_nach_jahren": 22, "kahl_anteil_maenner": 0.4, "kahl_ab_jahre": [28, 55], "brille_anteil": 0.08,
+ "bart_arten": {"stoppeln": 45, "vollbart": 38, "schnauz": 17},
+ "schnauz_arten": {"schmal": 45, "normal": 45, "fett": 10},
+ "bart_anteil": {"1960": 0.22, "1970": 0.60, "1980": 0.50, "1990": 0.35, "2000": 0.40, "2010": 0.60},
+ "haar_laenge": {"1960": [0.26, 0.46], "1970": [0.46, 0.72], "1980": [0.34, 0.60], "1990": [0.26, 0.50], "2000": [0.16, 0.36], "2010": [0.20, 0.46]},
+ "auf_dem_kopf": {
+  "1960": {"nichts": 0.55, "muetze": 0.22, "hut": 0.13, "stirn": 0.10},
+  "1970": {"nichts": 0.60, "muetze": 0.15, "stirnband": 0.20, "stirn": 0.05},
+  "1980": {"nichts": 0.45, "muetze": 0.10, "stirnband": 0.30, "stirn": 0.15},
+  "1990": {"nichts": 0.60, "muetze": 0.30, "stirnband": 0.10},
+  "2000": {"nichts": 0.60, "muetze": 0.40},
+  "2010": {"nichts": 0.60, "muetze": 0.40}
+ },
+ "vorrat": "129 Vorgefertigte und die toten Legenden sind für jedes Spiel gleich und werden vorher gezeichnet. Die Gewürfelten entstehen aus ihrer Zahl. Ob das Spiel sie selbst zeichnet oder aus einem Vorrat nimmt, klärt Thema 10"
+}
