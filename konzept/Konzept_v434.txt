@@ -1,4 +1,4 @@
-Mountain Master Konzept v433
+Mountain Master Konzept v434
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -20777,7 +20777,9 @@ Was für den Bau noch festgelegt ist (P325, aus der zweiten Prüfung, Startwerte
        hat schon gepackt (P182), man ändert nur. Am Berg öffnet sich dieselbe Seite über die
        Rucksäcke.
    •   Neuer Kletterer im Prototyp. Start, Beruf und Startgeld fallen weg. Es bleiben Heimat,
-       Aussehen, Talent mit Können wie bei Direkt losspielen (P186) und Charakter.
+       Aussehen, Talent mit Können wie bei Direkt losspielen (P186) und Charakter. Gezeichnet sind
+       diese vier Schritte und die übrigen Seiten des Prototyps, also Start, Single climb mit Ort und Zeit,
+       Team und Packliste sowie der Bericht (oberflaeche/prototype_*.png).
    •   Gesichter. Herkunft heißt die 7 Aussehen, also 7 mal 2 mal 30 Gesichter zur Wahl. Bis zur
        Auswahl gelten die 30 aus live_bau.py. Frisuren stehen mit den Jahrzehnten, in denen es sie
        gibt, in gesichter.json, Spieler wählen daraus, alle anderen würfeln daraus. Alles mit einer Regel
@@ -20786,12 +20788,12 @@ Was für den Bau noch festgelegt ist (P325, aus der zweiten Prüfung, Startwerte
        immer vor dem Würfel. Beim Jahreswechsel 1970, 1980 usw. steht in der Geschichte eine Zeile
        mit dem neuen Bild. Gezeichnete Köpfe liegen in einer Datei neben dem Spielstand, die man
        löschen darf.
-   •   Speichern. Mit endgültigem Tod wird nach jeder Entscheidung, nach jedem Tag und beim
-       Beenden gespeichert. Der Würfel wird mit seinem Stand gespeichert.
 
 
-                                                                                                  372 / 374
-   •     Würfel. Ein eigener kleiner Würfel, der in Python und C# gleich rechnet. Die Proben werden
+                                                                                                   372 / 374
+   •     Speichern. Mit endgültigem Tod wird nach jeder Entscheidung, nach jedem Tag und beim
+         Beenden gespeichert. Der Würfel wird mit seinem Stand gespeichert.
+   •     Würfel. Ein eigener kleiner Würfel, der in Python und C# gleich rechnet. Die Proben werden
          darauf umgestellt.
    •     3D-Ansicht. Lager und Depots sind ein Schild wie Camp IV im Entwurf, ein Fixseil eine dünne
          gelbe Linie, eine Spur eine dünne graue. Ein Klick auf ein Feld zeigt Gelände, frei, mit Haken,
@@ -20839,13 +20841,12 @@ Regeln fürs Programmieren
  Kein Berg bekommt eigenen Programmcode (§          Fehlt etwas, wird es für alle Berge gebaut
  67)
 
- Fertig heißt, im Spiel benutzbar (§ 72)            Ein grüner Test allein reicht nicht
-
-
 
 
                                                                                                       373 / 374
  Regel                                              Warum
+
+ Fertig heißt, im Spiel benutzbar (§ 72)            Ein grüner Test allein reicht nicht
 
  Ein Test gilt nur für den Stand, der getestet      Nach einer Änderung zählt das alte Ergebnis nicht
  wurde (§ 75.2)                                     mehr
