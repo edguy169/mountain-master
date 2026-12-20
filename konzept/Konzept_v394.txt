@@ -1,4 +1,4 @@
-Mountain Master Konzept v393
+Mountain Master Konzept v394
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,9 +6,10 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P303. Bei der Ansicht (P24) steht
-der Berg in 3D (P106, P303), der Rest der Oberfläche ist noch offen. Was aus dem alten Regelwerk schon
-übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P304. Bei der Ansicht (P24) steht
+der Berg in 3D (P106, P303), die übrigen Seiten werden gerade gezeichnet (P304). Was aus dem alten
+Regelwerk schon übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln
+in Kapitel 7.
 
 
 1. Spielidee
@@ -45,8 +46,6 @@ Ablauf einer Karriere
     4.   Anreisen und den Anmarsch gehen
     5.   Den Berg versuchen, umkehren oder auf den Gipfel kommen und wieder absteigen
     6.   Verletzungen auskurieren, Folgen tragen, nächstes Projekt wählen
-
-
 
 
                                                                                                     1 / 354
@@ -6084,7 +6083,7 @@ mit Anlass, Auswahl und einem Beispielsatz.
 
 
                                                                                                         109 / 354
-Eingetragen sind bisher die Ereignisse zu P230 bis P303. Die älteren Regeln kommen noch dazu (A49).
+Eingetragen sind bisher die Ereignisse zu P230 bis P304. Die älteren Regeln kommen noch dazu (A49).
 Erst danach steht fest, wie viele Sätze es insgesamt braucht (A10).
 
 Regeln hinter den Ereignissen
@@ -19411,8 +19410,9 @@ Angefangen
 
  Nr.     Thema       Was zu tun ist                                         Gehört dazu
 
- 6.2     Ansicht     Der Rest der Oberfläche, die fünf Hauptseiten
-                     stehen schon
+ 6.2     Ansicht     Der Rest der Oberfläche. Seitenliste, Stil, Zuhause
+                     und Welt stehen (P304), es fehlen Kletterer,
+                     Planung, Archiv, Expedition und Am Berg
 
  6.3     Ansicht     Gesichter der Kletterer                                L42
 
@@ -19436,12 +19436,10 @@ Chat.
 
 Fertige Themen
 
- Nr.     Thema                                     Stand
+ Nr.     Thema                                      Stand
 
- 1       Beziehungen                               Fertig besprochen (P48 bis P53, P130), die Zahlen
-                                                   sind Startwerte. Codierbar
-
-
+ 1       Beziehungen                                Fertig besprochen (P48 bis P53, P130), die Zahlen
+                                                    sind Startwerte. Codierbar
 
 
                                                                                                    347 / 354
@@ -19658,73 +19656,114 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 
 
                                                                                             351 / 354
-    ☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
-      oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
-      Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
-    ☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
-      Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
-    ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
-      rechnen, Reihenfolge und Abstände müssen bleiben (P127). Die Berge für alle Sammelziele sind
-      seit P214 in der Massivliste.
-    ☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
-      Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
-      2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
-      2000 von selbst 930 bis 1.060 (P153)
-    ☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
-      Dorf sind. Bis dahin gelten die Schätzungen aus P192.
-    ☐ A48 Startwerte. Was im Konzept noch Vorschlag oder Testwert heißt, gilt ab jetzt als Startwert.
-      Es wird so gebaut und beim Testen eingestellt, zum Beispiel wie schnell eine Spur im Schnee
-      verweht.
-    ☐ A49 Ereignisliste. Die Regeln P1 bis P229 durchgehen und alle Ereignisse in
-      daten/ereignisliste.json eintragen, so wie es ab P230 schon gemacht ist (P258). Vor A10.
-    ☐ A50 Tote bis 1962. Für die bekannten Berge und Wände eintragen, wie viele Leute dort bis Ende
-      1962 gestorben sind, zum Beispiel Eiger-Nordwand und Nanga Parbat. Davon hängt ab, wie
-      gefährlich ein Berg für den Partner klingt (P257).
-    ☐ A51 Mentoren und Frauenexpeditionen zählen. Wenn die Welt 20 Jahre läuft, nachzählen, wie
-      viele Mentorenpaare (P273) und Expeditionen nur mit Frauen (P274) wirklich entstehen. Die
-      Proben rechnen mit geschätzten Bekanntschaften.
+     ☐ A43 Welt ohne Spieler eichen. Wetter über mehrere Jahre durchlaufen lassen und zählen, wie
+       oft Wechten und Lawinen kommen. Dazu prüfen, ob ferne Kletterer mit 40 ähnlich viel
+       Überleben haben wie ein Spieler mit denselben Touren, und wie oft sie sich gegenseitig retten
+     ☐ A44 Stürze eichen. Seit P124 sind Stürze 1963 viel gefährlicher. Prüfen, ob an den
+       Vergleichsrouten (A1) und an einer ganzen Karriere die Zahl der Toten noch passt
+     ☐ A45 Prestige eichen. Wenn die Berge gebaut sind, die acht echten Kletterer noch einmal
+       rechnen, Reihenfolge und Abstände müssen bleiben (P127). Die Berge für alle Sammelziele sind
+       seit P214 in der Massivliste.
+     ☐ A46 Zahl der Leute. Wenn die Welt läuft, messen, wie schnell sie mit 1.000 Leuten rechnet. Die
+       Grenze sind 2 Sekunden je Spielwoche (P117). Läuft es gut, kommen mehr Neue dazu, gern bis
+       2.000. Läuft es zu langsam, wird der Nachwuchs gebremst. Grob überschlagen sind es im Jahr
+       2000 von selbst 930 bis 1.060 (P153)
+     ☐ A47 Erstes Dorf. Für jedes der 108 Basislager eintragen, wie viele Gehtage es bis zum ersten
+       Dorf sind. Bis dahin gelten die Schätzungen aus P192.
+     ☐ A48 Startwerte. Was im Konzept noch Vorschlag oder Testwert heißt, gilt ab jetzt als Startwert.
+       Es wird so gebaut und beim Testen eingestellt, zum Beispiel wie schnell eine Spur im Schnee
+       verweht.
+     ☐ A49 Ereignisliste. Die Regeln P1 bis P229 durchgehen und alle Ereignisse in
+       daten/ereignisliste.json eintragen, so wie es ab P230 schon gemacht ist (P258). Vor A10.
+     ☐ A50 Tote bis 1962. Für die bekannten Berge und Wände eintragen, wie viele Leute dort bis Ende
+       1962 gestorben sind, zum Beispiel Eiger-Nordwand und Nanga Parbat. Davon hängt ab, wie
+       gefährlich ein Berg für den Partner klingt (P257).
+     ☐ A51 Mentoren und Frauenexpeditionen zählen. Wenn die Welt 20 Jahre läuft, nachzählen, wie
+       viele Mentorenpaare (P273) und Expeditionen nur mit Frauen (P274) wirklich entstehen. Die
+       Proben rechnen mit geschätzten Bekanntschaften.
 
 
 7. Oberfläche und Arbeitsregeln
 
 Oberfläche
-Das Spiel hat fünf Hauptseiten, dazu kommt die Ansicht am Berg.
+Das Spiel hat fünf Hauptseiten (P304, Startwerte). Dazu kommen zwei Seiten, die es nur auf Tour gibt,
+nämlich Expedition vom ersten Tag des Anmarschs bis zum Rückmarsch und die Ansicht am Berg.
 
- Seite       Was dort steht
+ Seite          Was dort steht
 
- Zuhause     Datum, Geld, Gesundheit, Arbeit und Training,
-             Termine, Einladungen und persönliche Nachrichten
+ Zuhause        „Was jetzt?“, Post mit Einladungen, Kalender mit
+                Wochenplan, Arbeit und Training, Geld und Kredit,
+                Gesundheit, Partner und Kinder, Wohnung und
+                Ausrüstung
 
- Welt        Regionen, Berge und Routen, Jahreszeit,
-             Genehmigungen, News, wer wo unterwegs ist
+ Welt           Karte, Berge und Routen mit 3D-Ansicht und
+                Bildern, Jahreszeit, Genehmigungen, News, wer wo
+                unterwegs ist
 
- Kletterer   Fähigkeiten, Eigenschaften, Verletzungen, Ansehen,
-             Beziehungen
-
- Planung     Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten,
-             Packliste
-
- Archiv      Rekorde, Chronik, Routen und vergangene Touren
-
- Am Berg     Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
-             Teams, die aktuelle Szene
+ Kletterer      Man selbst mit Fähigkeiten, Eigenschaften,
+                Verletzungen, Ansehen und Ruhm, dazu alle, die
+                man kennt, auch Mentor und Schützling
 
 
-                                                                                              352 / 354
-    •    Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •    Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-    •    Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
-         erfährt man nicht einfach so.
-    •    Man sieht, wo Geld und Zeit geblieben sind.
-    •    Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
+
+
+                                                                                                 352 / 354
+ Seite            Was dort steht
+
+ Planung          Lebenstraum, Merkliste und laufende Planung mit
+                  Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten
+                  und Packliste. Verein und Stiftung, wenn man dort
+                  eine Rolle hat
+
+ Archiv           Eigene Chronik, Rekorde, Erstbesteigungen, Hall of
+                  Fame, Routen, Bücher und Filme
+
+ Expedition       Basislager, Gruppen und Aufträge, Lager und
+                  Vorräte, Wetter, Funk
+
+ Am Berg          Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
+                  Teams, die aktuelle Szene
+
+Aufbau. Links steht das Menü, oben auf jeder Seite dieselbe Leiste mit Datum, Ort, Wetter, Geld und
+Zustand. Rechts in der Leiste spult man vor, um einen Tag, eine Woche oder bis etwas passiert.
+
+Was jetzt? Der Papierstreifen oben auf Zuhause zeigt höchstens drei Dinge, und man erledigt sie gleich
+dort. Zuerst kommt, wessen Frist am frühesten abläuft, dann, was für den nächsten Termin noch fehlt,
+dann, was nachlässt, also Form oder Ausrüstung. Steht nichts an, bleibt er leer und sagt das.
+
+Weltkarte. Eine flache Karte auf Papier mit Punkten. Die Zahl im Punkt sagt, wie viele Berge dort liegen,
+grün heißt guter Monat (P244). Punkte, die sich überdecken würden, werden zu einem, beim
+Heranzoomen trennen sie sich. Eine Fahne zeigt eine Expedition, von der man weiß. Man kann suchen
+und nach eigenen Zielen, Jahreszeit und Freunden filtern.
+
+Stil. Dunkler Schiefer als Grund, altes Papier für das, was man tun oder lesen soll, dazu Büroklammer,
+Handschrift und für die News eine Zeitungsseite. Grün heißt gut, orange Achtung und rot Gefahr, immer
+mit einem Zeichen und einem Wort dazu. Auf einer Seite stehen höchstens sechs Bereiche. Die
+Zeichnung eines Bergs rechnet das Spiel aus seinen Höhendaten, jeder Berg hat also seine eigene.
+
+Sprache. Alles ist auf Englisch (P40). Die Texte stehen getrennt vom Programm, so ist später auch eine
+deutsche Fassung möglich.
+
+Die Entwürfe liegen im Ordner oberflaeche, die Farben und Schriften in daten/oberflaeche.json.
+Gezeichnet sind bisher Zuhause und Welt.
+
+    •     Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+    •     Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+    •     Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+    •     Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+          erfährt man nicht einfach so.
+    •     Man sieht, wo Geld und Zeit geblieben sind.
+    •     Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
 Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
-    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
-         zur Elite. Danach kann man alles noch ändern.
-    •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
+    •     Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+          zur Elite. Danach kann man alles noch ändern.
+
+
+                                                                                                   353 / 354
+    •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
     •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
 
 Recherche und Quellen
@@ -19761,11 +19800,6 @@ Regeln fürs Programmieren
  Ein Test gilt nur für den Stand, der getestet      Nach einer Änderung zählt das alte Ergebnis nicht
  wurde (§ 75.2)                                     mehr
 
-
-
-                                                                                                      353 / 354
- Regel                                              Warum
-
  Lange heißt nicht kaputt (§ 75.1)                  Eine harte Tour darf dauern, solange sich etwas
                                                     bewegt
 
@@ -19779,5 +19813,5 @@ jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
 
 
 
-                                                                                                   354 / 354
+                                                                                                      354 / 354
 
