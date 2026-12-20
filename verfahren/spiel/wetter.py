@@ -35,6 +35,15 @@ def verlauf(zone,hoehe,start,tage,saat=1):
             while P[i][1]<=d+s/3:i+=1
             R.append((start+timedelta(days=d),s,schritt(zone,hoehe,start+timedelta(days=d),s,P[i],random.Random(f'{saat}|{zone}|{d}|{s}'))))
     return R
+def sonne(breite,tag,stunde):
+    """Wie hoch die Sonne steht, in Grad (P303). Die Uhr geht nach der Sonne, um 12 steht sie am höchsten."""
+    n=tag.timetuple().tm_yday;d=math.radians(-23.44*math.cos(2*math.pi*(n+10)/365));b=math.radians(breite)
+    return math.degrees(math.asin(math.sin(b)*math.sin(d)+math.cos(b)*math.cos(d)*math.cos(math.radians(15*(stunde-12)))))
+def dunkel(breite,tag,stunde):return sonne(breite,tag,stunde)<-W['licht']['dunkel_wenn_sonne_unter_horizont_grad']
+def hell(breite,tag):
+    """Von wann bis wann man ohne Lampe etwas sieht. (0,24) heißt immer, None heißt nie."""
+    h=[m/60 for m in range(1440) if not dunkel(breite,tag,m/60)]
+    return (h[0],h[-1]+1/60) if h else None
 def guter_tag(drei):return all(x['schnee_cm']+x['regen_mm']==0 and not x['nebel'] and x['wind']<60 for x in drei)
 if __name__=='__main__':
     import sys
@@ -50,4 +59,9 @@ if __name__=='__main__':
                 elif k:L.append(k);k=0
             w=lambda a:sum(x[a] for x in X)/len(X);E[n,mo]=(w('grad'),sum(g)/len(g));print('%-20s %-5d %6.0f %8.0f %7.0f %7.0f%% %8.1f %6.0f cm %7.0f%%'%(n,mo,w('grad'),w('gefuehlt'),w('wind'),100*sum(g)/len(g),sum(L)/max(1,len(L)),sum(x['schnee_cm'] for x in X)/J,100*sum(any(x['gewitter'] for x in t) for t in T)/len(T)))
     assert -30<E['Everest, Gipfel',5][0]<-22 and E['Everest, Gipfel',5][1]>2*E['Everest, Gipfel',7][1]*.9 and E['K2, Gipfel',7][1]>E['K2, Gipfel',1][1] and E['Cerro Torre, Gipfel',1][1]<.45
-    assert verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)==verlauf('BERNESE_ALPS',3967,date(1963,1,1),9);print('ok')
+    assert verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)==verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)
+    uhr=lambda x:'%d:%02d'%divmod(round(60*x),60)
+    for n,b in(('Everest',28),('K2',36),('Eiger',46.6),('Denali',63),('Cerro Torre',-49.3)):
+        print('%-12s'%n,*('%s %s bis %s'%(k,*map(uhr,hell(b,date(1963,m,21)))) for k,m in(('Januar',1),('Mai',5),('Juli',7),('Dezember',12))),sep='  ')
+    assert hell(63,date(1963,6,21))==(0,24) and abs(sonne(0,date(1963,3,21),12)-90)<1.5 and 8.5<hell(46.6,date(1963,12,21))[1]-hell(46.6,date(1963,12,21))[0]<10
+    print('ok')

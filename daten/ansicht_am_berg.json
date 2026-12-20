@@ -1,0 +1,51 @@
+{
+ "quelle": "P303, Startwerte. Was man während einer Tour sieht",
+ "aufteilung": {
+  "berg_links_anteil": 0.6,
+  "text_rechts_anteil": 0.4,
+  "oben": [
+   "Ort",
+   "Uhrzeit in vollen Stunden",
+   "Höhe auf 50 m",
+   "Wetter in Worten"
+  ],
+  "unter_dem_text": "jeder aus der Gruppe mit Zustand in Worten"
+ },
+ "punkt": {
+  "sekunden_je_stelle": 1,
+  "sekunden_hoechstens_bis_zur_naechsten_szene": 4,
+  "klick_ueberspringt": true
+ },
+ "linie": {
+  "geschafft": "durchgezogen",
+  "vor_einem": "gestrichelt",
+  "farbe_nur_auf": "eigene Linie"
+ },
+ "andere_felder_farbig_nur": [
+  "beim Planen",
+  "beim Umplanen"
+ ],
+ "kamera": {
+  "zeigt": "sich selbst und das Stück bis zum nächsten Platz",
+  "dreht_mit": true,
+  "frei_drehen": true,
+  "zurueck_mit_einem_klick": true
+ },
+ "sicht_m": {
+  "nebel_schneefall_sturm": {
+   "halb": 50,
+   "weg": 300
+  },
+  "nacht_lampe": 50
+ },
+ "andere_sieht_man_bis_m": {
+  "mit_fernglas": 5000,
+  "ohne_fernglas": 1000,
+  "nacht_nebel_schneefall_sturm": 300
+ },
+ "verirrt": {
+  "nicht_bemerkt": "Punkt läuft auf der geplanten Linie weiter",
+  "bemerkt": "Fragezeichen an der letzten sicheren Stelle",
+  "gefunden": "Punkt an der echten Stelle, der Irrweg wird nachgezeichnet"
+ }
+}

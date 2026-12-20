@@ -74,6 +74,7 @@
   "mal": "Niederschlagswert"
  },
  "nebel_chance_bei_schlechtem_wetter_ohne_niederschlag": 0.4,
+ "licht": {"quelle": "P303. Gerechnet aus Breite, Datum und Uhrzeit", "uhrzeit": "Sonnenzeit des Orts, um 12 Uhr steht die Sonne am höchsten", "dunkel_wenn_sonne_unter_horizont_grad": 6},
  "zonen": {
   "ACADEMY_OF_SCIENCES_RANGE": {
    "name": "Academy of Sciences Range",
