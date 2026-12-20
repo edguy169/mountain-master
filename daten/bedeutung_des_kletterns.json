@@ -1,5 +1,5 @@
 {
- "stand": "v373, P267 bis P271, Startwerte",
+ "stand": "v373, P267 bis P271, Startwerte, P320, P321",
  "bedeutung": {
   "quelle": "P267",
   "plus": [
@@ -59,10 +59,10 @@
       "Büro": 0,
       "Handwerk": 6,
       "Hilfsarbeit": 16,
-      "Lehrer": 0,
+      "Lehrer": 6,
       "Bergführer": 27,
       "Ingenieur": 0,
-      "Saisonarbeit": 30,
+      "Saisonarbeit": 24,
       "Teilzeit": 15,
       "Arzt": 0,
       "Anwalt": 0,
@@ -103,10 +103,10 @@
       "Büro": 0,
       "Handwerk": 6,
       "Hilfsarbeit": 9,
-      "Lehrer": 0,
+      "Lehrer": 6,
       "Bergführer": 30,
       "Ingenieur": 0,
-      "Saisonarbeit": 26,
+      "Saisonarbeit": 20,
       "Teilzeit": 22,
       "Arzt": 0,
       "Anwalt": 0,
@@ -131,7 +131,7 @@
    "vorgefertigte": "behalten ihren Beruf"
   },
   "wechselt_beruf_fuer_den_traum": {
-   "lebensinhalt": "sofort",
+   "lebensinhalt": "sobald der Beruf eine geplante Tour verbaut oder er vom Klettern leben kann (P321)",
    "sehr_wichtig": "nur wenn es sonst nicht geht (P228)",
    "hobby": "nie, nur Bergführer nach P320"
   },
@@ -162,7 +162,7 @@
  "wo_und_wovon": {
   "quelle": "P268",
   "wann": "einmal im Jahr",
-  "lebensinhalt": "die meisten Klettertage, solange Leben und nächste Tour bezahlt sind",
+  "lebensinhalt": "die meisten Klettertage, solange das Leben bezahlt ist und er spart, was seine Touren der nächsten 3 Jahre kosten (P217, P321)",
   "sehr_wichtig": "behält Beruf und Wohnung, zieht näher an die Berge, wenn es dort dieselbe Arbeit gibt",
   "hobby": "zieht wegen der Berge nicht um",
   "ort": "wo die meisten Ziele von seiner Liste im Umkreis von 250 km liegen (P216) und es Arbeit gibt (P158)",
@@ -176,7 +176,9 @@
   "aus_dem_zelt_immer": [
    "Kind",
    "Partner will nicht (P264)"
-  ]
+  ],
+  "ins_zelt_ab_punkte": 3,
+  "ins_zelt": "nur echte Aussteiger, ab 3 Punkten bei P267 (P321), alle anderen in eine kleine Wohnung"
  },
  "familie_und_risiko": {
   "quelle": "P269",

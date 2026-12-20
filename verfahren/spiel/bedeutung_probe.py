@@ -34,7 +34,7 @@ if __name__=='__main__':
         for k in('hobby','sehr_wichtig','lebensinhalt'):m=[a for a,b in zip(j,s) if b==k];print('   %-13s studiert %d %%'%(k,100*sum(a in st for a in m)/len(m)))
         h=lambda f:round(100*sum(a in st for a,b,e in zip(j,s,L) if b=='hobby' and f(e))/max(1,sum(b=='hobby' and f(e) for b,e in zip(s,L))))
         print('   Hobby studiert: ehrgeizig %d %%, ohne Ehrgeiz %d %%'%(h(lambda e:'ehrgeizig' in e),h(lambda e:'ohne ehrgeiz' in e)))
-        assert not any(b=='hobby' and a=='Bergführer' or b=='lebensinhalt' and a in st for a,b in zip(j,s))
+        assert not any(b=='hobby' and a=='Bergführer' or b=='lebensinhalt' and a in st and a!='Lehrer' for a,b in zip(j,s))
     li=[e for e,b in zip(L,s) if b=='lebensinhalt'];print('Lebensinhalt, mietet mit genug Geld: %d %%'%(100*sum(map(gibt_zelt_auf,li))/len(li)))
     q=lambda need,**k:round(100*sum(grenze(e,'traum',weniger(e,t,**k))>=need for e,t in zip(L,K))/n)
     for need in(40,50,60,65):print('Traum mit Gefahr',need,'allein, Partner, Kinder, Kinder und Geld knapp in %:',q(need),q(need,partner=True),q(need,kinder=True),q(need,kinder=True,geld_knapp=True))
