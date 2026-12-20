@@ -4,7 +4,7 @@ N=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','.
 SPERR=set(N['gesperrt'])
 def anteile(land,heimat,jahr):
     """Wie oft welche Liste. jahr ist das Jahr, in dem jemand mit 18 anfängt"""
-    H=N['heimat'][land];A={k:float(v) for k,v in (H.get(heimat) or next(iter(H.values()))).items()};T=N['mit_der_zeit'].get(land)
+    H=N['heimat'][land];A={k:float(v) for k,v in H[heimat].items()};T=N['mit_der_zeit'].get(land)
     if T:
         J=sorted(map(int,T));a=max([j for j in J if j<=jahr] or J[:1]);b=min([j for j in J if j>=jahr] or J[-1:]);w=(jahr-a)/(b-a) if b>a else 0
         Z={k:T[str(a)].get(k,0)*(1-w)+T[str(b)].get(k,0)*w for k in {*T[str(a)],*T[str(b)]}};rest=1-sum(Z.values())/100;A={k:v*rest for k,v in A.items()}
@@ -37,14 +37,16 @@ if __name__=='__main__':
     for spiel in range(3):
         r=random.Random(spiel);V=set();G=[];z=spiel*100000
         def neu(jahr,alter):
-            global z;z+=1;j=str(min([1963,1970,1980,1990,2000,2010,2020],key=lambda q:abs(q-jahr)));P=D['anteile_prozent'];l=r.choices(list(P),[P[k][j] for k in P])[0];o=[x for x in O if x['herkunft']==l];o=r.choices(o,[9 if x['wie_oft']=='häufig' else 1 for x in o])[0]['gegend'];f=r.random()<.1;k=kultur(z,l,o,jahr-alter);n=name(z,k,f,jahr-alter,l,V);V.add(n);G.append((l,o,k,n,jahr))
+            global z;z+=1;j=str(min([1963,1970,1980,1990,2000,2010,2020],key=lambda q:abs(q-jahr)));P=D['anteile_prozent'];l=r.choices(list(P),[P[k][j] for k in P])[0];o=[x for x in O if x['herkunft']==l];S=[h for h in N['heimat'][l] if not h.startswith('SUB_')];o=r.choice(S) if r.random()<(.1 if l in('NEPALESE','PAKISTANI') else .6) else r.choices(o,[9 if x['wie_oft']=='häufig' else 1 for x in o])[0]['gegend'];f=r.random()<.1;k=kultur(z,l,o,jahr-alter);n=name(z,k,f,jahr-alter,l,V);V.add(n);G.append((l,o,k,n,jahr))
         for _ in range(620):neu(1963,r.randint(18,45))
         for j in range(1964,2021):
             for _ in range(42):neu(j,18)
         assert len({g[3] for g in G})==len(G)
     def zeig(l,teil,jahr,n=8,alter=25):
-        o=next(x['gegend'] for x in O if x['herkunft']==l and teil in x['gegend']);A=anteile(l,o,max(1963,jahr-alter+18));print(l,teil,jahr,{k:round(v) for k,v in sorted(A.items(),key=lambda q:-q[1])});print('   ',', '.join(name(i+7000,kultur(i+7000,l,o,jahr-alter),i%6==5,jahr-alter,l) for i in range(n)))
-    for q in(('ITALIAN','OETZTAL',1963),('ITALIAN','OETZTAL',2010),('ITALIAN','ALPS__DOLOMITES',1963),('ITALIAN','MONT_BLANC',1963),('SWISS','BERNESE',1963),('SWISS','MONT_BLANC',1963),('AUSTRIAN','',1963),('GERMAN','WETTER',1963),('GERMAN','SAXON',1963),('SPANISH','PYRENEES',1975),('SOUTH_AFRICAN','CAPE',1963),('SOUTH_AFRICAN','CAPE',2015),('KENYAN','MOUNT_KENYA',1963),('NEPALESE','KHUMBU',1963),('INDIAN','KANGCHENJUNGA_HIMAL',1963),('CHINESE','MAHALANGUR',1975),('PERUVIAN','',1980),('KYRGYZ','',1975),('POLISH','',1980),('AMERICAN','YOSEMITE_VALLEY',2015)):zeig(*q)
+        o=teil if teil in N['heimat'][l] else next(x['gegend'] for x in O if x['herkunft']==l and teil in x['gegend']);A=anteile(l,o,max(1963,jahr-alter+18));print(l,teil,jahr,{k:round(v) for k,v in sorted(A.items(),key=lambda q:-q[1])});print('   ',', '.join(name(i+7000,kultur(i+7000,l,o,jahr-alter),i%6==5,jahr-alter,l) for i in range(n)))
+    for q in(('ITALIAN','Bozen',1963),('ITALIAN','Mailand',1963),('SOUTH_KOREAN','Seoul',1975),('SPANISH','Bilbao',1975),('INDIAN','Darjeeling',1963),('ITALIAN','OETZTAL',1963),('ITALIAN','OETZTAL',2010),('ITALIAN','ALPS__DOLOMITES',1963),('ITALIAN','MONT_BLANC',1963),('SWISS','BERNESE',1963),('SWISS','MONT_BLANC',1963),('AUSTRIAN','',1963),('GERMAN','WETTER',1963),('GERMAN','SAXON',1963),('SPANISH','PYRENEES',1975),('SOUTH_AFRICAN','CAPE',1963),('SOUTH_AFRICAN','CAPE',2015),('KENYAN','MOUNT_KENYA',1963),('NEPALESE','KHUMBU',1963),('INDIAN','KANGCHENJUNGA_HIMAL',1963),('CHINESE','MAHALANGUR',1975),('PERUVIAN','',1980),('KYRGYZ','',1975),('POLISH','',1980),('AMERICAN','YOSEMITE_VALLEY',2015)):zeig(*q)
     e=Counter(k for i in range(4000) for k in [kultur(i,'ITALIAN','SUB_EUROPE__ALPS__OETZTAL_ALPS',1940)]);assert .82<e['SUEDTIROL']/4000<.88
     assert echt('Reinhold Messner') and not any(echt(g[3]) for g in G) and set(N['typ'])==set(N['listen'])
+    import re
+    assert len(N['heimat'])==35 and all(any(not h.startswith('SUB_') for h in v) for v in N['heimat'].values())
     print('ok')

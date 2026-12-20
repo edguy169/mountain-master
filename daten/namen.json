@@ -37,7 +37,8 @@
   "XHOSA_ZULU": "afrika",
   "KAP": "gemischt",
   "AFRIKAANS": "europa",
-  "ANDEN": "anden"
+  "ANDEN": "anden",
+  "KOREANISCH": "ostasien"
  },
  "haarfarbe": {
   "DEUTSCH": {
@@ -293,6 +294,21 @@
    },
    "SUB_NORTH_AMERICA__COLORADO_PLATEAU__FISHER_TOWERS": {
     "ENGLISCH": 100
+   },
+   "Denver": {
+    "ENGLISCH": 100
+   },
+   "Seattle": {
+    "ENGLISCH": 100
+   },
+   "San Francisco": {
+    "ENGLISCH": 100
+   },
+   "Los Angeles": {
+    "ENGLISCH": 100
+   },
+   "New York": {
+    "ENGLISCH": 100
    }
   },
   "ARGENTINIAN": {
@@ -305,6 +321,14 @@
     "ITALIENISCH": 15
    },
    "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CHALTEN_MASSIF": {
+    "SPANISCH": 70,
+    "ITALIENISCH": 30
+   },
+   "Buenos Aires": {
+    "SPANISCH": 60,
+    "ITALIENISCH": 40
+   },
+   "Mendoza": {
     "SPANISCH": 70,
     "ITALIENISCH": 30
    }
@@ -329,6 +353,12 @@
     "ENGLISCH": 100
    },
    "SUB_OCEANIA__LORD_HOWE_ISLAND_GROUP__LORD_HOWE_ISLAND": {
+    "ENGLISCH": 100
+   },
+   "Sydney": {
+    "ENGLISCH": 100
+   },
+   "Melbourne": {
     "ENGLISCH": 100
    }
   },
@@ -380,6 +410,18 @@
    },
    "SUB_EUROPE__ALPS__KARWENDEL": {
     "OESTERREICH": 100
+   },
+   "Wien": {
+    "OESTERREICH": 100
+   },
+   "Innsbruck": {
+    "OESTERREICH": 100
+   },
+   "Salzburg": {
+    "OESTERREICH": 100
+   },
+   "Graz": {
+    "OESTERREICH": 100
    }
   },
   "BOLIVIAN": {
@@ -387,6 +429,9 @@
     "SPANISCH": 100
    },
    "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_OCCIDENTAL": {
+    "SPANISCH": 100
+   },
+   "La Paz": {
     "SPANISCH": 100
    }
   },
@@ -416,6 +461,18 @@
     "ENGLISCH": 100
    },
    "SUB_EUROPE__SCOTTISH_ISLANDS_SEA_CLIFFS__ORKNEY": {
+    "ENGLISCH": 100
+   },
+   "London": {
+    "ENGLISCH": 100
+   },
+   "Manchester": {
+    "ENGLISCH": 100
+   },
+   "Sheffield": {
+    "ENGLISCH": 100
+   },
+   "Glasgow": {
     "ENGLISCH": 100
    }
   },
@@ -463,6 +520,18 @@
    "SUB_NORTH_AMERICA__COAST_MOUNTAINS__SQUAMISH_SEA_TO_SKY": {
     "ENGLISCH": 98,
     "FRANZOESISCH": 2
+   },
+   "Vancouver": {
+    "ENGLISCH": 97,
+    "FRANZOESISCH": 3
+   },
+   "Calgary": {
+    "ENGLISCH": 97,
+    "FRANZOESISCH": 3
+   },
+   "Toronto": {
+    "ENGLISCH": 97,
+    "FRANZOESISCH": 3
    }
   },
   "CHILEAN": {
@@ -479,6 +548,9 @@
     "SPANISCH": 100
    },
    "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CORDILLERA_DARWIN": {
+    "SPANISCH": 100
+   },
+   "Santiago": {
     "SPANISCH": 100
    }
   },
@@ -530,20 +602,38 @@
    "SUB_ASIA__HIMALAYA__BHUTAN_HIMALAYA": {
     "TIBETISCH": 80,
     "CHINESISCH": 20
+   },
+   "Peking": {
+    "CHINESISCH": 100
+   },
+   "Chengdu": {
+    "CHINESISCH": 100
    }
   },
   "COLOMBIAN": {
    "SUB_SOUTH_AMERICA__ANDES__COLOMBIAN_ANDES": {
+    "SPANISCH": 100
+   },
+   "Bogotá": {
     "SPANISCH": 100
    }
   },
   "CZECH": {
    "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS": {
     "TSCHECHISCH": 100
+   },
+   "Prag": {
+    "TSCHECHISCH": 100
+   },
+   "Brünn": {
+    "TSCHECHISCH": 100
    }
   },
   "ECUADORIAN": {
    "SUB_SOUTH_AMERICA__ANDES__ECUADORIAN_ANDES": {
+    "SPANISCH": 100
+   },
+   "Quito": {
     "SPANISCH": 100
    }
   },
@@ -562,10 +652,22 @@
    },
    "SUB_EUROPE__PROVENCE_LIMESTONE__VERDON_GORGE": {
     "FRANZOESISCH": 100
+   },
+   "Paris": {
+    "FRANZOESISCH": 100
+   },
+   "Grenoble": {
+    "FRANZOESISCH": 100
+   },
+   "Lyon": {
+    "FRANZOESISCH": 100
    }
   },
   "GEORGIAN": {
    "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS": {
+    "GEORGISCH": 100
+   },
+   "Tiflis": {
     "GEORGISCH": 100
    }
   },
@@ -583,6 +685,22 @@
     "DEUTSCH": 100
    },
    "SUB_EUROPE__FRANCONIAN_JURA__NORTHERN_FRANCONIAN_JURA": {
+    "DEUTSCH": 100
+   },
+   "München": {
+    "BAYERN": 80,
+    "DEUTSCH": 20
+   },
+   "Stuttgart": {
+    "DEUTSCH": 100
+   },
+   "Köln": {
+    "DEUTSCH": 100
+   },
+   "Berlin": {
+    "DEUTSCH": 100
+   },
+   "Dresden": {
     "DEUTSCH": 100
    }
   },
@@ -616,6 +734,14 @@
     "SHERPA": 50,
     "NEPALI": 30,
     "INDISCH": 20
+   },
+   "Delhi": {
+    "INDISCH": 100
+   },
+   "Darjeeling": {
+    "SHERPA": 55,
+    "NEPALI": 30,
+    "INDISCH": 15
    }
   },
   "ITALIAN": {
@@ -667,6 +793,20 @@
    "SUB_EUROPE__ALPS__RIESERFERNER_GROUP": {
     "SUEDTIROL": 85,
     "ITALIENISCH": 15
+   },
+   "Mailand": {
+    "ITALIENISCH": 100
+   },
+   "Turin": {
+    "ITALIENISCH": 100
+   },
+   "Lecco": {
+    "ITALIENISCH": 100
+   },
+   "Bozen": {
+    "ITALIENISCH": 55,
+    "SUEDTIROL": 41,
+    "LADINISCH": 4
    }
   },
   "JAPANESE": {
@@ -687,6 +827,15 @@
    },
    "SUB_ASIA__JAPANESE_ALPS__AKAISHI_MOUNTAINS": {
     "JAPANISCH": 100
+   },
+   "Tokio": {
+    "JAPANISCH": 100
+   },
+   "Osaka": {
+    "JAPANISCH": 100
+   },
+   "Nagoya": {
+    "JAPANISCH": 100
    }
   },
   "KAZAKH": {
@@ -695,6 +844,9 @@
    },
    "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI": {
     "KASACHISCH": 100
+   },
+   "Alma-Ata": {
+    "KASACHISCH": 100
    }
   },
   "KENYAN": {
@@ -702,6 +854,9 @@
     "KENIANISCH": 100
    },
    "SUB_AFRICA__NDOTO_MOUNTAINS__NDOTO_MOUNTAINS": {
+    "KENIANISCH": 100
+   },
+   "Nairobi": {
     "KENIANISCH": 100
    }
   },
@@ -719,6 +874,9 @@
     "KIRGISISCH": 100
    },
    "SUB_ASIA__TIEN_SHAN__WESTERN_KOKSHAAL_TOO": {
+    "KIRGISISCH": 100
+   },
+   "Frunse": {
     "KIRGISISCH": 100
    }
   },
@@ -778,6 +936,10 @@
    "SUB_ASIA__HIMALAYA__ROLWALING_HIMAL": {
     "SHERPA": 60,
     "NEPALI": 40
+   },
+   "Kathmandu": {
+    "NEPALI": 75,
+    "SHERPA": 25
    }
   },
   "NEW_ZEALANDER": {
@@ -785,6 +947,12 @@
     "ENGLISCH": 100
    },
    "SUB_OCEANIA__SOUTHERN_ALPS__SOUTH_ISLAND": {
+    "ENGLISCH": 100
+   },
+   "Christchurch": {
+    "ENGLISCH": 100
+   },
+   "Wellington": {
     "ENGLISCH": 100
    }
   },
@@ -805,6 +973,12 @@
     "SKANDINAVISCH_NO": 100
    },
    "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__JOSTEDALSBREEN": {
+    "SKANDINAVISCH_NO": 100
+   },
+   "Oslo": {
+    "SKANDINAVISCH_NO": 100
+   },
+   "Bergen": {
     "SKANDINAVISCH_NO": 100
    }
   },
@@ -835,6 +1009,12 @@
    },
    "SUB_ASIA__KARAKORAM__TRANGO_GROUP": {
     "PAKISTANISCH": 100
+   },
+   "Lahore": {
+    "PAKISTANISCH": 100
+   },
+   "Rawalpindi": {
+    "PAKISTANISCH": 100
    }
   },
   "PERUVIAN": {
@@ -843,10 +1023,22 @@
    },
    "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_HUAYHUASH": {
     "SPANISCH": 100
+   },
+   "Lima": {
+    "SPANISCH": 100
+   },
+   "Huaraz": {
+    "SPANISCH": 100
    }
   },
   "POLISH": {
    "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS": {
+    "POLNISCH": 100
+   },
+   "Krakau": {
+    "POLNISCH": 100
+   },
+   "Warschau": {
     "POLNISCH": 100
    }
   },
@@ -856,15 +1048,30 @@
    },
    "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI": {
     "RUSSISCH": 100
+   },
+   "Moskau": {
+    "RUSSISCH": 100
+   },
+   "Leningrad": {
+    "RUSSISCH": 100
    }
   },
   "SLOVAK": {
    "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS": {
     "SLOWAKISCH": 100
+   },
+   "Bratislava": {
+    "SLOWAKISCH": 100
+   },
+   "Poprad": {
+    "SLOWAKISCH": 100
    }
   },
   "SLOVENIAN": {
    "SUB_EUROPE__ALPS__JULIAN_ALPS": {
+    "SLOWENISCH": 100
+   },
+   "Ljubljana": {
     "SLOWENISCH": 100
    }
   },
@@ -876,6 +1083,14 @@
    "SUB_AFRICA__DRAKENSBERG__DRAKENSBERG": {
     "ENGLISCH": 85,
     "AFRIKAANS": 15
+   },
+   "Kapstadt": {
+    "AFRIKAANS": 65,
+    "ENGLISCH": 35
+   },
+   "Johannesburg": {
+    "ENGLISCH": 60,
+    "AFRIKAANS": 40
    }
   },
   "SPANISH": {
@@ -889,10 +1104,24 @@
    },
    "SUB_EUROPE__BAETIC_MOUNTAINS__SIERRA_NEVADA": {
     "SPANISCH": 100
+   },
+   "Madrid": {
+    "SPANISCH": 100
+   },
+   "Barcelona": {
+    "KATALANISCH": 70,
+    "SPANISCH": 30
+   },
+   "Bilbao": {
+    "BASKISCH": 65,
+    "SPANISCH": 35
    }
   },
   "SWEDISH": {
    "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__KEBNEKAISE_MASSIF": {
+    "SKANDINAVISCH_SE": 100
+   },
+   "Stockholm": {
     "SKANDINAVISCH_SE": 100
    }
   },
@@ -936,6 +1165,28 @@
     "SCHWEIZ": 90,
     "ITALIENISCH": 8,
     "FRANZOESISCH": 2
+   },
+   "Zürich": {
+    "SCHWEIZ": 94,
+    "ITALIENISCH": 4,
+    "FRANZOESISCH": 2
+   },
+   "Bern": {
+    "SCHWEIZ": 90,
+    "FRANZOESISCH": 10
+   },
+   "Genf": {
+    "FRANZOESISCH": 78,
+    "SCHWEIZ": 15,
+    "ITALIENISCH": 7
+   }
+  },
+  "SOUTH_KOREAN": {
+   "Seoul": {
+    "KOREANISCH": 100
+   },
+   "Daegu": {
+    "KOREANISCH": 100
    }
   }
  },
@@ -1496,6 +1747,11 @@
    "m": ["José", "Antonio", "Manuel", "Francisco", "Juan", "Carlos", "Miguel", "Luis", "Jesús", "Javier", "Rafael", "Ramón", "Pedro", "Fernando", "Jorge", "Ricardo", "Roberto", "Alberto", "Eduardo", "Enrique", "Julio", "Mario", "Sergio", "Víctor", "Andrés", "Ángel", "Emilio", "Salvador", "Joaquín", "Santiago", "Alejandro", "Daniel", "Diego", "Pablo", "Nicolás", "Martín", "Marcelo", "Héctor", "Guillermo", "Arturo", "Ernesto", "Raúl", "Óscar", "Gonzalo", "Ignacio", "Felipe", "César", "Rubén", "Alfredo", "Armando", "Horacio", "Rodolfo", "Gustavo", "Mauricio", "Federico", "Vicente", "Lorenzo", "Tomás", "Mateo", "Adrián"],
    "w": ["María", "Carmen", "Ana", "Isabel", "Rosa", "Teresa", "Pilar", "Dolores", "Mercedes", "Josefa", "Francisca", "Antonia", "Elena", "Lucía", "Beatriz", "Cristina", "Patricia", "Laura", "Silvia", "Marta", "Rosa María", "Ana María", "María Teresa", "María Elena", "Gabriela", "Claudia", "Adriana", "Verónica", "Carolina", "Alejandra", "Daniela", "Paula", "Andrea", "Natalia", "Mónica", "Susana", "Alicia", "Inés", "Graciela", "Raquel", "Sofía", "Victoria", "Julia", "Cecilia", "Marcela", "Liliana", "Gloria", "Leticia", "Irene", "Esther", "Lorena", "Mariela", "Rosario", "Amparo", "Blanca", "Eva", "Sara", "Catalina", "Valeria"],
    "n": ["Quispe", "Mamani", "Huamán", "Condori", "Choque", "Flores", "Apaza", "Ccori", "Huanca", "Yupanqui", "Chávez", "Rojas", "Vargas", "Morales", "Callañaupa", "Poma", "Chuquimia", "Ticona", "Cusi", "Illanes", "Guaranga", "Chimborazo", "Sinchi", "Maldonado", "Villarroel", "Colque", "Copa", "Limachi", "Ayala", "Torres", "Macedo", "Henostroza", "Olaza", "Caldua"]
+  },
+  "KOREANISCH": {
+   "m": ["Young-ho", "Sang-don", "Young-seok", "Jung-hwan", "Chang-ho", "Jae-hyun", "Sung-min", "Dong-hyun", "Kwang-su", "Yong-jin", "Ki-tae", "Hyun-woo", "Min-su", "Tae-young", "Byung-chul", "Jong-il", "Seung-ho", "In-sik", "Myung-jun", "Hong-gil"],
+   "w": ["Eun-sun", "Mi-young", "Young-mi", "Soon-ja", "Hye-jin", "Ji-young", "Eun-young", "Su-jin", "Min-jung", "Yoon-hee", "Kyung-ok", "Hyun-jung"],
+   "n": ["Kim", "Lee", "Park", "Choi", "Jung", "Kang", "Cho", "Yoon", "Jang", "Lim", "Han", "Oh", "Seo", "Shin", "Kwon", "Hwang", "Ahn", "Song", "Yoo", "Hong", "Ko", "Moon", "Yang", "Bae", "Baek", "Heo", "Nam", "Noh"]
   }
  },
  "gesperrt": ["0061d2070255", "01956bcd4018", "02b761c9c289", "02d816530da3", "035821eb4620", "03891d650c5b", "0469401e5997", "04a8d700baa1", "05a96fc2fe69", "08428db2d6f9", "0a6acc972168", "0af04227d12f", "0cc1f122a176", "0e114396c5f3", "0eca48ffde09", "0edf38bc310e", "0f2a4520a8ac", "0f323f63c4f6", "10eb722a6655", "128bc994104a", "129fed27036d", "12bdafa7ebc8", "175fae45a555", "176c1a82ccd9", "17e433be83bc", "1cf2e587b624", "1f0b37be8495", "1fe68ce0c97a", "20ff8fd7d636", "22d1adc09d5f", "22ea9e30b868", "23548a12a8ee", "25626ebb4a15", "259fac0156f2", "2835b28a1f69", "299026d95889", "2a1d07b92fbd", "2aec8fe88daa", "2c64266811e9", "2f27f1585a60", "2f5e4446c4a7", "32612304a3a6", "32a6f30f8fa8", "33b8739907f6", "3457a82f0447", "34e1731c673e", "360b14017714", "368e79fd6226", "379d05f114ea", "3818fa6d5930", "3a94d8410530", "3aadaacf8f0e", "3fe4bc3a3806", "42d4f20a3ea7", "42e975632903", "448539af6717", "4550297cec8e", "462a07f8735f", "4661292cbae2", "47adfcde87fd", "47cec6c17053", "483f1452078b", "4900fb7df723", "490ec6b1ce7f", "49ae0c0bdafb", "4a477278d863", "4b011cc6dbd7", "4b43d1f8653f", "4dfa633bde9d", "4e34cc30c619", "4e656c32c669", "4e6b1c5c2ee1", "4e7071b6bd87", "4fa9527e57c2", "50670a01c3cf", "50724edf7a8a", "518a5e8e5c1a", "519370e7a6e4", "51cdcd251a53", "52d6c2ad47fa", "5302acdb6111", "5387c2f2f79d", "548a37e86ccb", "55bc3bad0578", "560a157f6c74", "58e797c737b1", "58ec785cc47b", "59c5bccc3f84", "5aaf06be9253", "5b122ea10d96", "5c11ffbe7078", "5c56554a4c6f", "62eb973eee65", "6473510950ca", "64e589d5e1ae", "652b06bf12c6", "6c2d8e627ca1", "6d5bb2e467c9", "6e9a38279065", "6ec6499dca41", "71ef75074c32", "72cf8797585c", "73695d475320", "75e25ff8bd23", "7847f5006235", "78d586577708", "78efa3ce289f", "7abb9cc31ecd", "7abca31e168a", "7b35b401256f", "7b74f28fac36", "7bd0adbaa19b", "7bfa4be93b1b", "7cfc09cd0f1d", "7f4e20737840", "7fbd032c8119", "82559ef5b72f", "8397b31777e0", "83fe7560125a", "85fad0a9e0a4", "8a9773d3f9ec", "8c141d8c4045", "8d16568d641d", "8d3b037396e2", "8fc3ab6e08e6", "912bde5715f6", "9241f584451b", "925e83850715", "93da60db9792", "95816cc7a26d", "971251385111", "971f9e8ffe66", "9825e9743030", "98a08b4f12af", "9967dbe3e685", "9a43d732ed45", "9a53e12efc3a", "9af0fde3cc1f", "9d8b6a11913f", "9e648c695525", "9f07ce9b2e1a", "9f9f73e7c34c", "a0f31f67ccdb", "a11c93cfa793", "a165e704d0a4", "a5f939d7339d", "a62cfafc2257", "a7f1a21230e6", "a80ac8093c9e", "a8287c9b13ba", "a9c5cb2eaac1", "aa1b504259d8", "abc05460ea9f", "abf1d8e595a2", "ac2ece934273", "ac77590ef018", "ac979080408c", "acb4911d442b", "ad92ebf366aa", "ae1bc3027c34", "b02d4881ca54", "b08cce4dd81e", "b27b19d64df2", "b486f9a7d94f", "b5d78302b155", "b63bf9f1b0b9", "b669bd366a43", "b81fca0b8a56", "b996e7e36639", "badf21ee128a", "bbfb7aa134a7", "bdc1b7f505e7", "be51b1f61988", "bf1aa65e2069", "bf514eaea626", "c4f136546b68", "c52b85d54d41", "c594e528a75e", "c5b3440764a0", "c6633a471b10", "cf68204d2597", "d061b7ec7a69", "d108c27d8d9e", "d445dd70182b", "d6829a4976ba", "d6d8929782b6", "d707de79632b", "d735af8a5d28", "d7ab9dd69ba0", "d80de04b0c9b", "d82777825861", "d8307c1de9fa", "d8ce83580637", "dd1120d757bf", "ddc60be187bd", "dfc0e5c86b6f", "e011ee7dfd2d", "e19f139d9d6c", "e2470dd4723a", "e2e78a2842b5", "e32824f7633e", "e460b40703fc", "e4650ee503a7", "e6b31bf7ddbb", "e72adb5c55ca", "e82893b1c701", "eb0066c18c66", "eb1ae841bb72", "ede6360826e1", "ef4960f633cb", "efae4945eb28", "f1212dcdc9e7", "f185ab658ee0", "f1a54b737e23", "f2b1ddb76592", "f47e766a06b9", "f8b5248c5f4d", "f9f24b4b88e1", "fa5bab6b3cd0", "fab96824f0da", "fc68ede8184a", "fca3af0d31f4", "fe8e1a0353e2", "feddd4d5d17e"]
