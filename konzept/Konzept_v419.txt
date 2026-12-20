@@ -1,4 +1,4 @@
-Mountain Master Konzept v418
+Mountain Master Konzept v419
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P310. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P311. Bei der Ansicht (P24) steht
 der Berg in 3D (P106, P303), die übrigen Seiten sind gezeichnet (P304). Was aus dem alten Regelwerk
 schon übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -10061,13 +10061,13 @@ Wohin die Punkte gehen, bestimmt ein Profil. Meist passt es zum Schwerpunkt des 
 
 
                                                                                                            179 / 363
- Profil                             Mehr Gewicht                                    Weniger Gewicht
+ Profil                            Mehr Gewicht                                      Weniger Gewicht
 
- Überleben und Entdecken            Überleben 2, Orientierung 2,                    Fels 1
-                                    Risikoeinschätzung 1
+ Überleben und Entdecken           Überleben 2, Orientierung 2,                      Fels 1
+                                   Risikoeinschätzung 1
 
- Expeditionsleitung                 Führung 2, Risikoeinschätzung 1, Nerven 1,      Kraft 1
-                                    Orientierung 1
+ Expeditionsleitung                Führung 2, Risikoeinschätzung 1, Nerven 1,        Kraft 1
+                                   Orientierung 1
 
     •     So wird gerechnet. Jede Fähigkeit hat das Gewicht 10, dazu kommt der Wert aus der Tabelle.
           Gesucht ist die Verteilung, bei der die Punkte genau aufgehen und die Summe aus Gewicht mal
@@ -10082,27 +10082,29 @@ Nachname, Haarfarbe und Aussehen. So passt immer alles zusammen. Die Grundlage k
 alten Stand. Neu sind eigene Listen für Südtiroler, Ladiner, Bayern, Österreicher, Schweizer, Basken,
 Katalanen, Buren, Kapstädter, Xhosa und Zulu, Andenvölker und Tibeter.
 
- Heimat                          So heißen die Leute dort 1963
+ Heimat                        So heißen die Leute dort 1963
 
- Ötztaler Alpen, Italien         85 % Südtiroler, 15 % Italiener
+ Ötztaler Alpen, Italien       85 % Südtiroler, 15 % Italiener
 
- Dolomiten                       52 % Italiener, 30 % Südtiroler, 18 % Ladiner
+ Dolomiten                     52 % Italiener, 30 % Südtiroler, 18 % Ladiner
 
- Berner Alpen                    75 % Deutschschweizer, 20 % Westschweizer, 5 %
-                                 Tessiner
+ Berner Alpen                  75 % Deutschschweizer, 20 % Westschweizer, 5 %
+                               Tessiner
 
- Khumbu                          70 % Sherpas, 30 % Nepali
+ Khumbu                        70 % Sherpas, 30 % Nepali
 
- Kenia                           Halb Kenianer, halb Briten, ab 2000 nur noch 5 %
-                                 Briten
+ Kenia                         Halb Kenianer, halb Briten, ab 2000 nur noch 5 %
+                               Briten
 
- Kapstadt                        57 % Buren, 31 % Briten, 9 % Kapstädter mit
-                                 gemischten Vorfahren, 3 % Xhosa und Zulu. 2020
-                                 sind die letzten beiden zusammen 38 %
+ Kapstadt                      57 % Buren, 31 % Briten, 9 % Kapstädter mit
+                               gemischten Vorfahren, 3 % Xhosa und Zulu. 2020
+                               sind die letzten beiden zusammen 38 %
 
     •     Vornamen richten sich nach dem Geburtsjahr. Einen Alois gibt es nach 1965 nicht mehr neu,
           einen Lukas erst ab 1975.
-    •     Kinder und Geschwister erben Nachname und Liste.
+    •     Städte haben eigene Anteile. In Mailand sind alle Italiener, in Bozen 55 % Italiener, 41 %
+          Südtiroler und 4 % Ladiner, in Darjeeling gut die Hälfte Sherpas. Kinder und Geschwister erben
+          Nachname und Liste.
     •     Kein Name kommt unter Lebenden zweimal vor. Namen echter Bergsteiger sind gesperrt.
 
 Alle Listen und Anteile stehen in daten/namen.json, das Programm in verfahren/spiel/namen.py.
@@ -10111,14 +10113,13 @@ Geprüft sind drei ganze Spiele bis 2020 mit je rund 3.000 Leuten.
 Feste Figuren und Hobbyleute (P91). Wer am Berg etwas Wichtiges macht, ist immer eine feste Figur.
 Alle anderen erfindet das Spiel erst, wenn man ihnen begegnet.
 
-                           Feste Figur                 Hobbyleute
 
- Wer                       Vorgefertigte, erzeugte     Freizeitgruppen am Berg und Kunden von
 
 
                                                                                                    180 / 363
                        Feste Figur                  Hobbyleute
 
+ Wer                   Vorgefertigte, erzeugte      Freizeitgruppen am Berg und Kunden von
                        und Nachwuchs                Bergführern
 
  Können                1 bis 10                     Meist 1 bis 4, höchstens zweimal eine 5 oder
@@ -10156,25 +10157,24 @@ Am Berg sind alle gleich (P93). Spieler, feste Figuren und Hobbyleute laufen mit
 Unterschied liegt nur davor und danach. Feste Figuren haben ein Leben mit Arbeit, Training und Plänen,
 Hobbyleute gibt es nur für diese eine Tour.
 
-                            Feste Figur                                    Hobbyleute
+                            Feste Figur                                  Hobbyleute
 
- Wann gerechnet wird        Am selben Massiv wie der Spieler genau,        Nur am selben Massiv wie
-                            überall sonst nur das Ergebnis                 der Spieler
+ Wann gerechnet wird        Am selben Massiv wie der Spieler genau,      Nur am selben Massiv wie
+                            überall sonst nur das Ergebnis               der Spieler
 
- Warum sie dort sind        Eigener Plan                                   Andrang der Region
+ Warum sie dort sind        Eigener Plan                                 Andrang der Region
 
 Weit weg zählt nur das Ergebnis. Ist ein Konkurrent am K2 und der Spieler in Bayern, muss niemand
 wissen, ob er gerade im Zelt liegt. Geplant wird seine Tour beim Start, gewürfelt wird sie Etappe für
 Etappe, immer erst wenn der Tag da ist (P116).
 
- Wird gerechnet                                           Wird nicht gerechnet
-
- Je Etappe geschafft, umgekehrt, ungeplantes Biwak,       Einzelne Felder, solange nichts passiert (P122)
 
 
-                                                                                                    181 / 363
+
+                                                                                                   181 / 363
  Wird gerechnet                                           Wird nicht gerechnet
 
+ Je Etappe geschafft, umgekehrt, ungeplantes Biwak,       Einzelne Felder, solange nichts passiert (P122)
  Notlage überstanden, anderen geholfen, jede
  Verletzung und Krankheit mit Art und Schwere oder
  tot, mit Datum
@@ -10227,8 +10227,7 @@ nur ein Team am Berg, gibt es nichts abzustimmen.
 Wer überhaupt helfen kann, hängt am Notfall.
 
 
-
-                                                                                                   182 / 363
+                                                                                                    182 / 363
  Notfall                                      Wer rechtzeitig kommt
 
  In der Lawine verschüttet                    Nur wer direkt dabei ist, es geht um Minuten
@@ -20154,19 +20153,66 @@ aussehen, denn dann sieht man, dass es Puppen sind.
           steht beim Entstehen fest, genauso, ab wann jemand grau oder kahl wird. Bart, Frisur und
           Mütze wechseln von Bild zu Bild. Den dicken Schnauzer hat nur jeder zehnte, der überhaupt
           einen Schnauzer trägt.
-      •   Die Miene kommt vom Charakter. Gesellige, Optimistische, Mitfühlende, Vertrauensvolle und
-          Gelassene lächeln, Streitlustige, Gefühlskalte, Sture, Egoistische und Wetteifernde schauen
-          grimmig, Misstrauische, Pessimistische, Kontrollierende und Verschlossene skeptisch. Was
-          überwiegt, gilt, sonst schaut er ruhig. Bei jedem Dritten passt die Miene nicht, sonst könnte man
-          den Charakter am Bild ablesen.
-      •   Der Zustand steht nicht im Bild. Müde, verletzt oder vereist steht als Wort daneben.
-      •   Die eigene Figur. Beim Erstellen stehen acht Gesichter zur Wahl, man kann auch neu würfeln.
+      •   Die Miene sucht sich niemand aus, auch der Spieler nicht. Normal kommt sie vom Charakter.
+          Gesellige, Optimistische, Mitfühlende, Vertrauensvolle und Gelassene lächeln, Streitlustige,
+          Gefühlskalte, Sture, Egoistische und Wetteifernde schauen grimmig, Misstrauische,
+          Pessimistische, Kontrollierende und Verschlossene skeptisch. Was überwiegt, gilt, sonst schaut
+          er ruhig. Bei jedem Dritten passt die Miene nicht, sonst könnte man den Charakter am Bild
+          ablesen.
+      •   Wie es jemandem gerade geht, ist wichtiger als der Charakter. Mit Energie unter 30, schwer
+          verletzt oder mit Verfassung unter 40 schaut er müde und niedergeschlagen. Eine Woche lang
+          nach einem geschafften großen Projekt oder Lebenstraum lächelt er. Bei anderen sieht man den
+          letzten bekannten Stand (P176). Verletzt und vereist stehen nur als Wort neben dem Bild, das
+          würde man auf so kleinen Bildern nicht erkennen.
+      •   Die eigene Figur. Man baut sie beim Erstellen selbst zusammen, siehe „Neuer Kletterer“. Danach
+          ändert man Frisur und Bart jederzeit im eigenen Profil. Zum neuen Jahrzehnt wird man nur älter
+          und behält den Rest.
       •   Wer woher aussieht, hängt an der Namensliste, siehe „Namen“ in Kapitel 3.
       •   Offen ist, ob das Spiel die Bilder der gewürfelten Leute selbst zeichnet oder aus einem Vorrat
-          nimmt. Das klärt Thema 10. Kapuzen und Helme fehlen noch.
+          nimmt. Vorgesehen ist, dass es sie selbst zeichnet, das klärt Thema 10. Kapuzen und Helme
+          fehlen noch.
+          Nimmt es fertige Bilder aus einem Vorrat, gibt es nur die Miene vom Charakter.
 
 Die Werte stehen in daten/gesichter.json, das Programm in verfahren/spiel/gesichter.py, der Zeichner in
 oberflaeche/gesichter. Der Grundkörper stammt von MakeHuman und ist frei, auch für verkaufte Spiele.
+
+
+
+
+                                                                                                   361 / 363
+Neuer Kletterer (P311, Startwerte). Fünf Schritte, nämlich Start, Heimat, Aussehen, Talent und
+Charakter. Das Aussehen ist ein Baukasten zum Durchklicken. Links steht groß das Bild, rechts hat jede
+Zeile einen Pfeil zurück und einen vor, und das Bild ändert sich sofort.
+
+ Zeile                                           Auswahl
+
+ Mann oder Frau, Vorname, Nachname               Selbst schreiben oder mit dem Würfel einen aus der
+                                                 Heimat nehmen, so oft man will. Der Würfel nimmt
+                                                 nie einen Namen, den schon jemand trägt
+
+ Herkunft                                        Schlägt das Aussehen der Heimat vor, man darf aber
+                                                 jedes nehmen
+
+ Gesicht                                         30 fertige je Herkunft, für Männer und Frauen
+                                                 getrennt. Sie sind vorher ausgesucht
+
+ Frisur, Haarfarbe                               Alle, die es in dem Jahrzehnt gibt. Grau und weiß
+                                                 kommen erst mit dem Alter
+
+ Bart                                            Glatt, Stoppeln, schmaler, normaler oder dicker
+                                                 Schnauzer, Vollbart. Bei Frauen fehlt die Zeile
+
+ Brille, auf dem Kopf                            Mit oder ohne. Nichts, Mütze, Hut, Stirnband oder
+                                                 Gletscherbrille
+
+    •    Zufall. Ein Knopf würfelt das ganze Aussehen auf einmal.
+    •    Keine Regler für Nase, Kinn oder Augen. Auf so kleinen Bildern sieht man das kaum, und das
+         Ergebnis wird schnell komisch.
+    •    Kindheit. Man sieht sich auch dort beim Erstellen als Erwachsenen. Ob es Kinderbilder gibt, zeigt
+         ein Versuch in Thema 10.
+    •    Damit es sofort geht, setzt das Spiel den Kopf selbst aus den Teilen zusammen, so wie es den
+         Berg in 3D zeigt. Das wird in Thema 10 als Erstes ausprobiert. Klappt es nicht, gibt es fertige
+         Bilder mit weniger Auswahl.
 
 Sprache. Alles ist auf Englisch (P40). Die Texte stehen getrennt vom Programm, so ist später auch eine
 deutsche Fassung möglich.
@@ -20176,19 +20222,19 @@ Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Rou
 mit einer kleinen und einer großen Tour, die Expedition und Am Berg, einmal normal und einmal im
 Notfall. Berg und Felder darauf sind El Capitan aus der fertigen 3D-Ansicht.
 
-      •   Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-      •   Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-      •   Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-
-
-
-                                                                                                    361 / 363
-    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+    •    Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+    •    Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+    •    Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
          erfährt man nicht einfach so.
     •    Man sieht, wo Geld und Zeit geblieben sind.
     •    Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
-Vorlagen und freies Spiel
+
+
+
+                                                                                                     362 / 363
+Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
     •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
@@ -20233,11 +20279,7 @@ Regeln fürs Programmieren
  Lange heißt nicht kaputt (§ 75.1)                  Eine harte Tour darf dauern, solange sich etwas
                                                     bewegt
 
-
-
-
-                                                                                                      362 / 363
-Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
+Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
 Teile des Spiels müssen sich auf dieselbe beziehen.
 
 Eine Lehre kommt dazu. Das alte Regelwerk war am Ende über 450.000 Zeichen lang, und das Spiel war
@@ -20245,7 +20287,5 @@ trotzdem nicht rund. Deshalb bleibt dieses Konzept kurz, Regeln werden ersetzt s
 jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
 
 
-
-
-                                                                                                   363 / 363
+                                                                                                      363 / 363
 
