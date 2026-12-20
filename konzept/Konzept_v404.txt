@@ -1,4 +1,4 @@
-Mountain Master Konzept v403
+Mountain Master Konzept v404
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -11417,18 +11417,18 @@ Geburtstage oder die Einschulung.
 
 
                                                                                                      203 / 358
- Gibt es                                                Gibt es nicht
+ Gibt es                                               Gibt es nicht
 
- Ein paar Haken und Einstellungen, die von allein       Kochen, Putzen, Windeln, Möbel
+ Ein paar Haken und Einstellungen, die von allein      Kochen, Putzen, Windeln, Möbel
  weiterlaufen
 
- Ab und zu ein Ereignis mit zwei oder drei              Verabredungen planen oder jeden Tag mit dem
- Antworten                                              Partner reden müssen
+ Ab und zu ein Ereignis mit zwei oder drei             Verabredungen planen oder jeden Tag mit dem
+ Antworten                                             Partner reden müssen
 
- Den Kindern das Klettern beibringen, wenn man          Schulnoten und Erziehung
+ Den Kindern das Klettern beibringen, wenn man         Schulnoten und Erziehung
  will (P200)
 
-                                                        Balken für Laune oder Liebe
+                                                       Balken für Laune oder Liebe
 
 Jede neue Regel fürs Privatleben muss eines der vier Dinge ändern, sonst kommt sie nicht ins Spiel.
 
@@ -11437,17 +11437,20 @@ zuhause ist, ist auch für ihn da, und das zählt schon (P255). Man kann aber mi
 Familie wegfahren. Geplant wird das wie eine Tour. Es kostet Geld und Urlaubstage, die einem dann für
 den Berg fehlen.
 
- So lange                         Sympathie
+ So lange                       Sympathie
 
- Wochenende, ab 2 Tagen           +1
+ Wochenende, ab 2 Tagen         +1
 
- Ab einer Woche                   +3
+ Ab einer Woche                 +3
 
- Ab zwei Wochen                   +5
+ Ab zwei Wochen                 +5
 
 In zwölf Monaten sind es höchstens 6, und über 80 geht es damit nicht. Es kostet 20 M je Person und
 Tag mit Bett und Essen, für Kinder die Hälfte, dazu die Fahrt (P73). Zwei Wochen zu zweit sind also 560
-M und 10 Urlaubstage. Trainiert wird dabei nicht. Kommt der Partner auf eine normale Tour mit, die er
+M und 10 Urlaubstage. Man erholt sich auch selbst. Jeder Tag zählt wie ein freier Tag auf der Stufe Gut
+(P137), also Verfassung +4 und 5 % bessere Erholung, egal wie man zuhause lebt. Zwei Wochen bringen
+56 Verfassung, zwei normale Arbeitswochen nur 22. Bei Trauer zählt es für Gesellige wie auf Tour mit
+einem Freund (P54). Trainiert wird im Urlaub nicht. Kommt der Partner auf eine normale Tour mit, die er
 sich zutraut, zählt das genauso. Wer ihm eine andere Reise versprochen hat (P256), muss dafür
 mindestens eine Woche mit ihm wegfahren.
 
@@ -11459,21 +11462,19 @@ Zusammenziehen, Heirat und Kinder (P201). Der Spieler entscheidet alles selbst, 
 ungefragt. Der Partner kann aber von sich aus davon anfangen. Ab wann er das tut und wie sehr es ihn
 ärgert, wenn man ihn hinhält, steht bei P261 und P263.
 
-    •     Zusammenziehen und heiraten kann man jederzeit, wenn beide wollen. Wann der Partner das
-          will, steht bei P260 und P261.
-    •     Ein Konto. Wohnt man zusammen, geht auch der Lohn des Partners aufs gemeinsame Konto.
-          Was der Partner davon hält, wenn man alles für eine Genehmigung am K2 ausgibt, regelt die
-          Decision Engine, ebenso ob jemand zuhause bleibt.
-    •     Kinder gibt es nur, wenn beide wollen. Dann klappt es je Monat mit einer Chance, die am Alter
-          der Mutter hängt. Die Schwangerschaft dauert neun Monate.
-
- Alter der Mutter       Chance je Monat (Startwerte)        Dauert im Schnitt
-
- Bis 30                 20 %                                5 Monate
+    •   Zusammenziehen und heiraten kann man jederzeit, wenn beide wollen. Wann der Partner das
+        will, steht bei P260 und P261.
+    •   Ein Konto. Wohnt man zusammen, geht auch der Lohn des Partners aufs gemeinsame Konto.
+        Was der Partner davon hält, wenn man alles für eine Genehmigung am K2 ausgibt, regelt die
+        Decision Engine, ebenso ob jemand zuhause bleibt.
+    •   Kinder gibt es nur, wenn beide wollen. Dann klappt es je Monat mit einer Chance, die am Alter
+        der Mutter hängt. Die Schwangerschaft dauert neun Monate.
 
 
                                                                                                   204 / 358
  Alter der Mutter       Chance je Monat (Startwerte)           Dauert im Schnitt
+
+ Bis 30                 20 %                                   5 Monate
 
  31 bis 35              15 %                                   7 Monate
 
@@ -11526,20 +11527,20 @@ aber nur die Zeit ohne den Partner.
 
  Gesellig oder ängstlich                      Je mal 0,6
 
- Mag einen sehr (Sympathie ab 80)             Mal 1,25
-
 
 
                                                                                                      205 / 358
  Wer er ist                                Seine Grenze
 
+ Mag einen sehr (Sympathie ab 80)          Mal 1,25
+
  Kind unter 6 Jahren zuhause               Mal 0,5
 
-    •   Darüber kostet der erste Monat 5 Sympathie, der zweite 10, der dritte 15 und so weiter.
-    •   Zuhause kommt jeden Monat 1 zurück, bis höchstens 80. Angebrochene Monate zählen überall
+   •    Darüber kostet der erste Monat 5 Sympathie, der zweite 10, der dritte 15 und so weiter.
+   •    Zuhause kommt jeden Monat 1 zurück, bis höchstens 80. Angebrochene Monate zählen überall
         anteilig. Dass Sympathie unter 50 von selbst steigt (P130), gilt beim Partner nicht.
-    •   Unter 45 denkt ein normaler Partner ans Gehen. Wann er wirklich geht, steht bei P265.
-    •   Der Spieler sieht keine Zahlen. Er merkt es an dem, was der Partner sagt, und beim Planen
+   •    Unter 45 denkt ein normaler Partner ans Gehen. Wann er wirklich geht, steht bei P265.
+   •    Der Spieler sieht keine Zahlen. Er merkt es an dem, was der Partner sagt, und beim Planen
         warnt ihn seine Figur.
 
  So lange hält es, wenn man jedes Jahr gleich lange     3 Monate     5 Monate     6 Monate
@@ -11583,13 +11584,18 @@ der Annapurna im Winter keinen Platz im Gipfelteam, freut sich aber über einen 
 
  Kamera                              Kameramann oder Kamerafrau ist (P144)
 
- Hilft mit                           Nichts davon kann. Das geht nur, wenn man selbst
-                                     der Chef ist, und kostet die Selbstkosten (P149)
 
 
 
                                                                                                 206 / 358
- Antwort                                            Folge
+ Posten im Basislager (P243)            Passt, wenn der Partner
+
+ Hilft mit                              Nichts davon kann. Das geht nur, wenn man selbst
+                                        der Chef ist, und kostet die Selbstkosten (P149)
+
+
+
+ Antwort                                            Folge
 
  Ja, auf den Berg oder ins Basislager               Sympathie +6, und das Wegsein zählt nicht
 
@@ -11636,15 +11642,14 @@ klettert, weiß dagegen alles (P196).
  2 Groß                  Ab 6.000 m, länger als vier Wochen weg oder eine
                          Wand, die mehrere Tage dauert
 
- 3 Gefährlich            Ab 8.000 m, ein Berg oder eine Wand mit
-                         mindestens 10 Toten, oder eine große Tour im
-                         Winter oder allein
-
-
 
 
                                                                                                     207 / 358
  So klingt die Tour        Wann
+
+ 3 Gefährlich              Ab 8.000 m, ein Berg oder eine Wand mit
+                           mindestens 10 Toten, oder eine große Tour im
+                           Winter oder allein
 
  4 Wahnsinn                Gefährlich und dazu noch im Winter oder allein,
                            oder ohne Seil in einer Wand
@@ -11693,14 +11698,13 @@ immer fest.
           wieder von vorn.
     •     Man kann es verspielen. Fliegt eine Lüge auf, kommt man schwer verletzt heim oder stirbt
           jemand aus dem Team, gilt wieder nur sein Charakter.
-    •     An Wahnsinn gewöhnt sich niemand. Beides geht höchstens bis Stufe 3. Stufe 4 macht nur mit,
-          wer vom Charakter her so ist.
 
 
+                                                                                                     208 / 358
+     •   An Wahnsinn gewöhnt sich niemand. Beides geht höchstens bis Stufe 3. Stufe 4 macht nur mit,
+         wer vom Charakter her so ist.
 
-
-                                                                                                    208 / 358
-Ein Kind unter 6 Jahren zieht weiter eine Stufe ab. Wie lange man weg sein darf (P255), ändert sich
+Ein Kind unter 6 Jahren zieht weiter eine Stufe ab. Wie lange man weg sein darf (P255), ändert sich
 dadurch nicht. Allein zuhause sitzen wird mit den Jahren nicht leichter. Gerechnet in
 verfahren/spiel/partner_gefahr.py.
 
@@ -11750,14 +11754,15 @@ Normal ist Stufe 2.
 
  Dasselbe mit Kindern                                    3%
 
-Zusammenziehen ohne Trauschein (P260, Startwerte). Verheiratete wohnen immer zusammen. Vorher
-kann man nach sechs Monaten als Paar fragen. Ob er Ja sagt, wird nicht gewürfelt, es hängt an seinem
-eigenen Kopf. Wie viele Punkte er braucht, springt in dem Jahr, das in der Tabelle steht.
 
 
 
                                                                                                      209 / 358
- Je ein Punkt dazu                                         Je ein Punkt weg
+Zusammenziehen ohne Trauschein (P260, Startwerte). Verheiratete wohnen immer zusammen. Vorher
+kann man nach sechs Monaten als Paar fragen. Ob er Ja sagt, wird nicht gewürfelt, es hängt an seinem
+eigenen Kopf. Wie viele Punkte er braucht, springt in dem Jahr, das in der Tabelle steht.
+
+ Je ein Punkt dazu                                         Je ein Punkt weg
 
  Unabhängig, abenteuerlustig, feministisch,                Starr, vorsichtig, ängstlich, unsicher,
  furchtlos, waghalsig, selbstsicher, undiszipliniert       verantwortungsbewusst, diszipliniert
@@ -11807,29 +11812,29 @@ anderen Kletterern (P196). Dazu braucht es Sympathie ab 75.
 
  Unabhängig                             Doppelt so lange
 
-Wer fragt? Auch das wird nicht gewürfelt. Entschlossen, selbstsicher, unabhängig, feministisch,
-ungeduldig und streitlustig bringen je einen Punkt, unsicher, verschlossen, ängstlich, konfliktscheu,
-unentschlossen und starr kosten je einen.
-
 
 
 
                                                                                                      210 / 358
- Der Partner ist     Braucht 1963                  Braucht 1990                Braucht 2020
+Wer fragt? Auch das wird nicht gewürfelt. Entschlossen, selbstsicher, unabhängig, feministisch,
+ungeduldig und streitlustig bringen je einen Punkt, unsicher, verschlossen, ängstlich, konfliktscheu,
+unentschlossen und starr kosten je einen.
 
- Eine Frau           2 Punkte, das sind 6 %        1 Punkt, das sind 28 %      0 Punkte, das sind 66 %
+ Der Partner ist     Braucht 1963                    Braucht 1990                Braucht 2020
 
- Ein Mann            Fragt fast immer selbst       Ebenso                      Ebenso
+ Eine Frau           2 Punkte, das sind 6 %          1 Punkt, das sind 28 %      0 Punkte, das sind 66 %
+
+ Ein Mann            Fragt fast immer selbst         Ebenso                      Ebenso
 
 Wer nicht selbst fragt, macht Andeutungen. Auch diese Punkte springen im genannten Jahr, die Jahre bis
 zur Hochzeit ändern sich dagegen gleichmäßig.
 
-   •   Hinhalten. Will er heiraten und man weicht aus, kostet das erste Jahr 5 Sympathie, das zweite
-       10, das dritte 15. Bei Geduldigen ist es die Hälfte, bei Ungeduldigen das Doppelte.
-   •   Manche brauchen keine Hochzeit. Wer mindestens zwei Punkte eigenen Kopf hat (P260), ab
-       2000 schon einen, fragt nie und ist nicht böse, wenn man es auch nicht tut. Fragt man ihn, sagt
-       er trotzdem Ja.
-   •   Der Spieler entscheidet selbst und kann auch am Berg fragen.
+    •   Hinhalten. Will er heiraten und man weicht aus, kostet das erste Jahr 5 Sympathie, das zweite
+        10, das dritte 15. Bei Geduldigen ist es die Hälfte, bei Ungeduldigen das Doppelte.
+    •   Manche brauchen keine Hochzeit. Wer mindestens zwei Punkte eigenen Kopf hat (P260), ab
+        2000 schon einen, fragt nie und ist nicht böse, wenn man es auch nicht tut. Fragt man ihn, sagt
+        er trotzdem Ja.
+    •   Der Spieler entscheidet selbst und kann auch am Berg fragen.
 
 Mit oder ohne Trauschein ist beim Geld gleich. Sobald man zusammenwohnt, gibt es ein gemeinsames
 Konto, und es gelten dieselben Regeln fürs Ausgeben (P259), für den Kredit aufs Haus und für die
@@ -11838,26 +11843,26 @@ Trennung (P202).
 Kinder (P263, Startwerte). Man setzt den Haken „Wir wollen ein Kind“, den Rest macht die Chance je
 Monat (P201).
 
-   •   Der Partner macht mit, wenn man zusammenwohnt und die Sympathie mindestens 75 ist, wie
-       beim Heiraten.
-   •   Ob der Partner eins will, wird einmal gewürfelt, 1960 wollen es 88 %, 2020 sind es 75 %. Will er
-       eins und man selbst nicht, spricht er es zwei Jahre nach der Hochzeit einmal an. Mehr passiert
-       nicht, es kostet keine Sympathie.
-   •   Danach bleibt erst einmal die Mutter zuhause, so wie es damals war, und ihr Lohn fällt weg. Ist
-       ihre Pause vorbei (P201), kann man umstellen. Dann arbeitet sie wieder, oder der Vater bleibt
-       zuhause und sein Lohn fällt weg.
-   •   Was ein Kind sonst ändert, steht schon fest, nämlich die Kosten (P202), die Wohnung (P137),
-       das Wegsein (P255), das Mitkommen (P256), die Gefahr (P257) und das Geld für den Berg
-       (P259).
+    •   Der Partner macht mit, wenn man zusammenwohnt und die Sympathie mindestens 75 ist, wie
+        beim Heiraten.
+    •   Ob der Partner eins will, wird einmal gewürfelt, 1960 wollen es 88 %, 2020 sind es 75 %. Will er
+        eins und man selbst nicht, spricht er es zwei Jahre nach der Hochzeit einmal an. Mehr passiert
+        nicht, es kostet keine Sympathie.
+    •   Danach bleibt erst einmal die Mutter zuhause, so wie es damals war, und ihr Lohn fällt weg. Ist
+        ihre Pause vorbei (P201), kann man umstellen. Dann arbeitet sie wieder, oder der Vater bleibt
+        zuhause und sein Lohn fällt weg.
+    •   Was ein Kind sonst ändert, steht schon fest, nämlich die Kosten (P202), die Wohnung (P137),
+        das Wegsein (P255), das Mitkommen (P256), die Gefahr (P257) und das Geld für den Berg
+        (P259).
 
 Welchen Lebensstandard der Partner erwartet (P264, Startwerte). Niemand erwartet von einem
 Hilfsarbeiter ein Haus. Es geht darum, wie viel von dem, was beide verdienen, ins gemeinsame Leben
 fließt und wie viel in den Berg. Das gilt, sobald man zusammenwohnt.
 
- Je ein Punkt dazu                                     Je ein Punkt weg
+ Je ein Punkt dazu                                       Je ein Punkt weg
 
- Bescheiden, abenteuerlustig, unabhängig,              Stolz, egoistisch, ängstlich, vorsichtig,
- undiszipliniert, aufopfernd, ohne Ehrgeiz             verantwortungsbewusst, starr
+ Bescheiden, abenteuerlustig, unabhängig,                Stolz, egoistisch, ängstlich, vorsichtig,
+ undiszipliniert, aufopfernd, ohne Ehrgeiz               verantwortungsbewusst, starr
 
  Sympathie ab 80
 
@@ -11866,7 +11871,7 @@ fließt und wie viel in den Berg. Das gilt, sobald man zusammenwohnt.
 
 
 
-                                                                                                   211 / 358
+                                                                                                     211 / 358
  Punkte           Typ                         So viel vom Einkommen soll ins        Anteil ohne die Lage
                                               Leben fließen
 
