@@ -48,12 +48,12 @@ root=f'''<div style="width: 1600px; height: 900px; box-sizing: border-box; displ
 </header>
 <main style="flex: 1; min-height: 0; padding: 22px 28px 26px; display: flex; flex-direction: column; gap: 18px">
 <section aria-label="Was jetzt?" style="position: relative; flex: none; filter: drop-shadow(0 5px 9px rgba(0,0,0,0.45))">
-<div style="background: #E0D7C3 url(/_blob/{B['papier']}); clip-path: polygon({kante}); display: flex; gap: 26px; padding: 24px 0 24px 78px; height: 246px; box-sizing: border-box; overflow: hidden">
+<div style="background: #E0D7C3 url(/_blob/{B['papier']}); clip-path: polygon({kante}); display: flex; gap: 26px; padding: 20px 0 20px 78px; height: 206px; box-sizing: border-box; overflow: hidden">
 <div style="width: 118px; flex: none"><h1 style="margin: 0; {BC}; font-size: 36px; line-height: 1; font-weight: 700; color: #23221E">Was jetzt?</h1></div>
 {karte('Hans will am Samstag in den Klettergarten','Er bringt das Seil mit und holt dich um 7 Uhr ab.',['Zusagen','Absagen'],True,'Antwort bis morgen')}{TR}
 {karte('Dein Eis rostet ein','Du warst seit Januar nicht mehr im Eis. Noch liegt genug Schnee.',['Tour planen'])}{TR}
 {karte('Urlaub für Zermatt fehlt','Im August geht es los, eingetragen ist noch nichts.',['Urlaub eintragen'])}
-<div style="position: relative; width: 318px; flex: none; margin-left: -10px"><img alt="Zeichnung vom Matterhorn" src="/_blob/{B['berg']}" style="position: absolute; left: -44px; top: -38px; width: 440px; height: 213px; mix-blend-mode: multiply; opacity: 0.86"><div style="position: absolute; right: 34px; bottom: -8px; text-align: right; font-family: 'Kalam', cursive; font-size: 19px; line-height: 1.2; color: #3B372E; transform: rotate(-2deg)">Hörnligrat<br>im August!</div></div>
+<div style="position: relative; width: 318px; flex: none; margin-left: -10px"><img alt="Zeichnung vom Matterhorn" src="/_blob/{B['berg']}" style="position: absolute; left: -44px; top: -38px; width: 440px; height: 213px; mix-blend-mode: multiply; opacity: 0.86"><div style="position: absolute; left: 6px; bottom: -4px; text-align: left; font-family: 'Kalam', cursive; font-size: 19px; line-height: 1.2; color: #3B372E; transform: rotate(-2deg)">Hörnligrat<br>im August!</div></div>
 </div>
 <svg aria-hidden="true" width="34" height="84" viewBox="0 0 34 84" fill="none" style="position: absolute; left: 24px; top: -12px; transform: rotate(-7deg)"><path d="M10 26v36a8 8 0 0 0 16 0V16a11 11 0 0 0-22 0v48" stroke="#77726a" stroke-width="3.4" stroke-linecap="round"/><path d="M10 26v36a8 8 0 0 0 16 0V16a11 11 0 0 0-22 0v48" stroke="#c9c6bf" stroke-width="1.3" stroke-linecap="round"/></svg>
 </section>
