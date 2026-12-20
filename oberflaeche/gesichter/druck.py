@@ -57,7 +57,7 @@ def zeit(p,jahr,S=1024,seed=0,farbe='blau'):
     elif jahr<1990:
         hg=verlauf(S,(58,120,190),(238,150,150));o=cmyk(saett(mische(x**.80,al,hg),1.45),11,5,6,seed=seed)
     elif jahr<2000:   # Kletterheft: harte Fotokopie, zwei Farben leicht verrutscht
-        t=g(L**.72,1.3);ko=(korn(S,2,seed)-.5)*.42+(korn(S,5,seed+1)-.5)*.16+(korn(S,60,seed+2)-.5)*.10;sw=g(np.clip((t+ko-.40)*9+.5,0,1),.7);f2=g(np.clip((np.roll(np.roll(t,14,1),9,0)+ko*.6-.70)*6+.5,0,1),1.0);A=g(al,1.0);A2=np.roll(np.roll(A,14,1),9,0)
+        t=g(L**.72,1.3);ko=(korn(S,2,seed)-.5)*.42+(korn(S,5,seed+1)-.5)*.16+(korn(S,60,seed+2)-.5)*.10;sw=g(np.clip((t+ko-.40)*9+.5,0,1),.7);f2=g(np.clip((np.roll(np.roll(t,14,1),9,0)+ko*.6-.70)*6+.5,0,1),1.0);A=g(al,1.0);A2=np.roll(np.roll(A,14,1),9,0);A2[:9]=0;A2[:,:14]=A[:,:14]
         pap=np.array([236,232,220])/255;lila=np.array([104,74,150])/255;tk=np.array([60,168,158])/255;ti=np.array([28,24,34])/255
         hg=np.ones((S,S,3))*tk;st=((korn(S,2,seed+7)+korn(S,24,seed+8)*.5)>1.16)[...,None];hg=np.where(st,pap*.6+tk*.4,hg);o=hg*(1-A2[...,None])+(lila*(1-f2[...,None])+pap*f2[...,None])*A2[...,None];m=(A*(1-sw))[...,None];o=o*(1-m)+ti*m
     elif jahr<2010:   # klare flache Flächen ohne Raster
