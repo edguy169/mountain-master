@@ -12,7 +12,9 @@ class Z:            # Spalten mit Namen, fehlende Spalten sind 0
     def __init__(s,F,n):s.F={k:np.array(v) for k,v in F.items()};s.n=n
     def __getattr__(s,k):
         if k in('F','n'):raise AttributeError(k)
-        return s.F.get(k,np.zeros(s.n))
+        v=s.F.get(k)      # nicht bei jedem Zugriff ein neues Feld aus Nullen anlegen, bei 750.000 Feldern dauert die Pruefung sonst Stunden
+        if v is None:v=s.F[k]=np.zeros(s.n)
+        return v
 def grundwert(steil):   # Konzept "Wie schwer ein Feld ist": von, bis je Steilheit
     return np.select([steil<=45,steil<=60,steil<=75,steil<=90],[1,3,4,6],8),np.select([steil<=45,steil<=60,steil<=75,steil<=90],[2,3,5,7],8)
 def regeln(D,f):
@@ -81,7 +83,7 @@ def gehfelder(D,f,ort):
     """Felder einer Route, die in einem Abschnitt ab Fels 3 liegen (felder_von bis felder_bis) und trotzdem Gehgelaende oder Wanderweg sind. Ausnahme: ein eingetragener Ort (Band, Lagerplatz) oder ein belegter Lagerplatz."""
     m=np.zeros(D.n,bool)
     for r in D.routen:
-        k=np.array(r['felder'])
+        k=np.array(r['felder'],dtype=np.int64)
         for a in r['abschnitte']:
             if a.get('fels',0)>=3 and a.get('felder_bis',-1)>=a.get('felder_von',0):m[k[a['felder_von']:a['felder_bis']+1]]=True
     return m&(f.art!=2)&~ort&(f.h_lager!=1)
@@ -90,7 +92,7 @@ def abseilstellen(D,f):
     (waagerecht nicht weiter auseinander als die Abseilstelle hoch ist, mindestens 20 m Spielraum). Gibt die Fehler als Texte zurueck."""
     T=[]
     for r in D.routen:
-        k=np.array(r['felder'])
+        k=np.array(r['felder'],dtype=np.int64)
         for a in r['abschnitte']:
             if not a.get('abseilen'):continue
             q=k[a['felder_von']:a['felder_bis']+1] if a.get('felder_bis',-1)>=a.get('felder_von',0) else k[:0]
@@ -102,16 +104,21 @@ def abseilstellen(D,f):
             if h<=0 or w>max(20.,h):T.append('Route %s, %s von %s bis %s m: Anfang und Ende liegen nicht übereinander (%d m hoch, %d m auseinander)'%(r['name'],a['name'],a.get('von'),a.get('bis'),h,w))
     return T
 def wandname(D,k):      # wand im Feld zaehlt die Wandnetze, nicht die Ansichten (El Capitan hat ein Netz und zwei Ansichten)
-    kurz=D.kopf['wandnetze'][k];return next((x['name'] for x in D.kopf['waende'] if x['wand']==kurz),kurz)
+    if not hasattr(D,'_wn'):D._wn={}
+    kurz=D.kopf['wandnetze'][k]
+    if not D._wn:
+        for x in D.kopf['waende']:D._wn.setdefault(x['wand'],x['name'])
+    return D._wn.get(kurz,kurz)
 def mindestwert(D,f,k,m):
     """So schwer muss der leichteste freie Weg durch Wand k mindestens sein (Konzept, Damit die Berge nicht zu leicht werden).
     Erst die Konfig (leichteste_frei, genauer Name der Wand), dann die leichteste recherchierte Route in der Wand, sonst geschaetzt aus der mittleren Steilheit."""
-    name=wandname(D,k);kf=os.path.join(os.path.dirname(os.path.abspath(__file__)),'konfig','massiv_%02d.json'%D.kopf['nr'])
-    if os.path.exists(kf):
-        for n,v in json.load(open(kf,encoding='utf8')).get('leichteste_frei',{}).items():
-            if name==n:return int(v),'Konfig'
+    name=wandname(D,k)
+    if not hasattr(D,'_lf'):
+        kf=os.path.join(os.path.dirname(os.path.abspath(__file__)),'konfig','massiv_%02d.json'%D.kopf['nr']);D._lf=json.load(open(kf,encoding='utf8')).get('leichteste_frei',{}) if os.path.exists(kf) else {}
+    for n,v in D._lf.items():
+        if name==n:return int(v),'Konfig'
     W=np.maximum(f.fels,f.eis);oben=float(f.zmax[m].max());oben-=.12*(oben-float(f.zmin[m].min()))      # nur Routen, die oben ankommen, und keine Versuche: alles andere ist kein Weg durch die Wand (gefunden am 17.12.2026 mit den Routen im Tal)
-    r=[int(W[q].max()) for q in (np.array(x['felder']) for x in D.routen if x.get('art')!='ATTEMPT') if len(q) and (f.wand[q]==k+1).mean()>.5 and f.zmax[q[f.wand[q]==k+1]].max()>oben]
+    r=[int(W[q].max()) for q in (np.array(x['felder'],dtype=np.int64) for x in D.routen if x.get('art')!='ATTEMPT') if len(q) and (f.wand[q]==k+1).mean()>.5 and f.zmax[q[f.wand[q]==k+1]].max()>oben]
     if r:return min(r),'leichteste echte Route'
     st=np.average(f.steil[m],weights=np.maximum(f.flaeche[m],1));return (8 if st>=80 else 7 if st>=75 else 6 if st>=70 else 5),'geschätzt aus %d Grad'%st
 def durchstiege(D,f,nur=None):
@@ -154,7 +161,7 @@ def pruefen(nr,aus=True):
     if ab:T.append('FEHLER %6d  Abseilstelle ohne steiles Feld oder Anfang und Ende nicht übereinander'%len(ab));T+=['             '+x for x in ab]
     # Routen
     for r in D.routen:
-        k=np.array(r['felder']);z=f.z[k];ab=float(np.max(np.maximum.accumulate(z)-z)) if len(k) else 0
+        k=np.array(r['felder'],dtype=np.int64);z=f.z[k];ab=float(np.max(np.maximum.accumulate(z)-z)) if len(k) else 0
         if ab>150:T.append('HINWEIS        Route %s geht zwischendurch %d m bergab'%(r['name'],ab))
     T=['Widersprüche im Massiv %d, %d Felder geprüft, %d Regeln'%(nr,D.n,len(regeln(D,f))),'Felder mit mindestens einem Fehler: %d'%alle.sum()]+T+['WIDERSPRUCHSFREI: '+('ja' if fe==0 else 'nein')]
     open(D.O+'widerspruch.txt','w',encoding='utf8').write('\n'.join(T)+'\n')
@@ -181,7 +188,7 @@ def selbsttest(nr):
         F={k_:np.array(v) for k_,v in D.F.items()};F['art'][kand[0]]=1;F['fels'][kand[0]]=0;n+=1
         if regeln(D,Z(F,D.n))[q][2][kand[0]]:ok+=1
         else:sch.append('Gehfeld in einem schweren Abschnitt')
-    kand=[np.array(x['felder'])[a['felder_von']:a['felder_bis']+1] for x in D.routen for a in x['abschnitte'] if a.get('abseilen') and a.get('felder_bis',-1)>=a.get('felder_von',0)]
+    kand=[np.array(x['felder'],dtype=np.int64)[a['felder_von']:a['felder_bis']+1] for x in D.routen for a in x['abschnitte'] if a.get('abseilen') and a.get('felder_bis',-1)>=a.get('felder_von',0)]
     if kand:      # eine Abseilstelle flach machen
         F={k_:np.array(v) for k_,v in D.F.items()};F['steil'][kand[0]]=30;n+=1
         if len(abseilstellen(D,Z(F,D.n)))>len(abseilstellen(D,Z(D.F,D.n))):ok+=1

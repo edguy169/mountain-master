@@ -113,3 +113,56 @@ int zusammenhang(int h,int w,int32_t*lab){
 void spanne(long n,const int*lab,const float*a,const float*b,double*lo,double*hi){
     for(long i=0;i<n;i++){int l=lab[i];if(l<0)continue;if(a[i]<lo[l])lo[l]=a[i];if(b[i]>hi[l])hi[l]=b[i];}
 }
+
+/* Lawinen (P101), Eisschlag (P102) und abbrechende Wechten (P114): Teilchen laufen je Zone bergab, Schwung und Bremsen nach Perla
+   (wie referenz/rechnung/gelaende.py fall). Gitter C Meter. Zone i hat die Zellen zc[zs[i]..zs[i+1]).
+   N    (nl mal h mal w, darf 0 sein) zaehlt je Stufe, wie viele verschiedene Zonen eine Zelle treffen
+   RI   Bitmaske der Himmelsrichtungen der Zonen (zbit je Zone), darf 0 sein
+   S    (darf 0 sein) Summe zgew je Zone mal Anteil der Teilchen, die durch die Zelle laufen (nur Stufe 0)
+   zwand je Zone 1, wenn ein Teilchen der Stufe wl ueber eine Zelle mit wand laeuft */
+void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,int np_,int nl,const float*MU,const float*MD,
+            uint16_t*N,const uint8_t*zbit,uint8_t*RI,const float*zgew,float*S,const uint8_t*wand,uint8_t*zwand,int wl,uint32_t saat){
+  long n=(long)h*w; int32_t*st=N?(int32_t*)calloc((size_t)nl*n,sizeof(int32_t)):0;
+  const int di[8]={-1,-1,-1,0,0,1,1,1},dj[8]={-1,0,1,-1,1,-1,0,1}; const float ln[8]={1.414f,1,1.414f,1,1,1.414f,1,1.414f};
+  uint32_t s=saat?saat:1; if(nl>4) nl=4;
+  for(int zi=0;zi<nz;zi++){ long a=zs[zi],b=zs[zi+1]; if(b<=a) continue;
+    if(N) for(long q=a;q<b;q++){ long c=zc[q]; for(int L=0;L<nl;L++) if(st[L*n+c]!=zi+1){ st[L*n+c]=zi+1; if(N[L*n+c]<65535) N[L*n+c]++; } if(RI&&zbit) RI[c]|=zbit[zi]; }
+    for(int p=0;p<np_;p++){ long cur=zc[a+zufall(&s)%(uint32_t)(b-a)]; float v2[4]={25,25,25,25}; int al[4]={1,1,1,1},prev=-1;
+      for(int it=0;it<500;it++){ int any=0; for(int L=0;L<nl;L++) any|=al[L]; if(!any) break;
+        int i=cur/w,j=cur%w; if(i<2||j<2||i>h-3||j>w-3) break;
+        float pr[8],sum=0; for(int d=0;d<8;d++){ long t=(long)(i+di[d])*w+(j+dj[d]); float g=(z[cur]-z[t])/(ln[d]*C);
+          float bon=0; if(prev>=0){int e=abs(d-prev); if(e>2)e=2; bon=.18f*(1.f-e/2.f);} float q=g+bon; q=q>0?q*q*q:0; pr[d]=q+1e-12f; sum+=pr[d]; }
+        float u=(zufall(&s)>>8)*(1.f/16777216.f)*sum,acc=0; int d=0; for(;d<7;d++){acc+=pr[d]; if(acc>u) break;}
+        long t=(long)(i+di[d])*w+(j+dj[d]); float l=ln[d]*C,dz=z[cur]-z[t];
+        for(int L=0;L<nl;L++){ v2[L]=(v2[L]+2*9.81f*(dz-MU[L]*l))*expf(-2*l/MD[L]); if(!(v2[L]>4.f)) al[L]=0; }
+        cur=t; prev=d;
+        for(int L=0;L<nl;L++) if(al[L]){ if(N&&st[L*n+cur]!=zi+1){ st[L*n+cur]=zi+1; if(N[L*n+cur]<65535) N[L*n+cur]++; } }
+        if(al[0]&&S&&zgew) S[cur]+=zgew[zi]/np_;
+        if(RI&&zbit&&al[nl>2?2:nl-1]) RI[cur]|=zbit[zi];
+        if(wand&&zwand&&al[wl<nl?wl:nl-1]&&wand[cur]) zwand[zi]=1; }
+    } }
+  if(st) free(st);
+}
+
+/* Schartenhoehe aller Gipfel eines Rasters (P215). o: Zellen von oben nach unten sortiert. prom: Hoehe ueber der Scharte zum
+   naechsten hoeheren Gipfel (0 fuer Zellen, die kein Gipfel sind), eltern: dessen Zelle (-1 beim hoechsten). */
+static int pfind(int*el,int a){while(el[a]!=a){el[a]=el[el[a]];a=el[a];}return a;}
+void prominenz(int h,int w,const float*z,const int*o,float*prom,int*eltern){
+    long n=(long)h*w;int*el=(int*)malloc(n*sizeof(int)),*gip=(int*)malloc(n*sizeof(int));
+    for(long i=0;i<n;i++){el[i]=-1;prom[i]=0;eltern[i]=-1;}
+    for(long k=0;k<n;k++){
+        int i=o[k],r=i/w,c=i%w;el[i]=i;gip[i]=i;
+        for(int d=0;d<8;d++){
+            int rr=r+(d==0||d==4||d==5?-1:(d==1||d==6||d==7?1:0)),cc=c+(d==2||d==4||d==6?-1:(d==3||d==5||d==7?1:0));
+            if(rr<0||cc<0||rr>=h||cc>=w)continue;
+            int j=rr*w+cc;if(el[j]<0)continue;
+            int a=pfind(el,i),b=pfind(el,j);if(a==b)continue;
+            int ga=gip[a],gb=gip[b];
+            if(z[ga]<z[gb]){int t=a;a=b;b=t;t=ga;ga=gb;gb=t;}
+            float p=z[gb]-z[i];
+            if(gb!=i&&p>prom[gb]){prom[gb]=p;eltern[gb]=ga;}
+            el[b]=a;
+        }
+    }
+    free(el);free(gip);
+}

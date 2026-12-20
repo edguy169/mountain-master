@@ -47,3 +47,13 @@ Stand 17.12.2026 nach allen Nacharbeiten. Die Prüfungen stehen in `pruefung.txt
 - Lawinen sind nicht gerechnet (überall 0). Gletscher, Spalten, Seracs und Wechten gibt es hier nicht.
 - Kletterausrüstung gab es 1963 im Tal nicht zu kaufen, und eine eigene Rettungsgruppe gab es nicht. Beides steht deshalb nicht als Ort im Modell.
 - Ansicht. Die Muster für Spalten und Wechten fehlen noch (hier ohne Daten, sie kommen mit dem Everest). Was ein Grat verdeckt, zeigt die Umschaltung „Wissen“ noch nicht. Bei weit entfernten selbst gefundenen Wänden kann grobes Gelände vor dem Netz stehen, aus der Nähe nicht.
+
+## Nachtrag Nebengipfel und Randlinie (21.12.2026, mit Schritt 4)
+
+Geändert sind nur `orte.json` (15 neue Gipfel), `massiv.json` (Eintrag `stueck`) und die neuen Dateien `rand.json` und `rand.bin`. Felder, Routen und Gelände sind unverändert.
+
+- **Nebengipfel (P215).** 15 Stück, 12 mit Namen aus OpenStreetMap (Clouds Rest, Mount Starr King, Boundary Hill, Eagle Peak, Sentinel Dome, North Dome, Higher und Lower Cathedral Spire, Lower Cathedral Rock, Ahwiyah Point, K-P Pinnacle, The Pinnacles), 3 nach der Höhe benannt (Punkt 2.735, Punkt 2.157, Punkt 2.049). Sie stehen auch in `daten/massivliste.json` bei Nr. 9. Jeder gehört zum nächstgelegenen Ziel.
+- **Schartenhöhe am Rand.** Führt der Weg zum nächsthöheren Gipfel aus dem gebauten Gelände hinaus, zählt nur die Höhe über der Stelle, an der er den Rand erreicht. Das ist nie zu viel, kann aber zu wenig sein. Gipfel näher als 300 m am Rand sind nicht aufgenommen. Half Dome und El Capitan sind schon Ziele und stehen nicht doppelt drin.
+- **Routen an Nebengipfeln.** Keine. Sie kommen mit der Recherche oder aus der Liniensuche (P136).
+- **Randlinie (P312).** Das Tal wurde vor der Regel für Stücke als Rechteck gebaut (161 km²). Die Randlinie ist der Rand dieses Rechtecks, 267 Punkte mit Höhe. Die Regel „Grenze im Tal“ passt hier nicht, weil das Tal selbst das Ziel ist: nach ihr gerechnet bliebe nur das Gelände um den Half Dome (20 km²). In der Kartenliste ist das Stück auf 87 km² geschätzt. **Zu entscheiden:** ob das Rechteck so bleibt oder das Stück 5.1 beim Bau von 5.2 neu geschnitten wird.
+- **Randfelder.** 621 Felder am Rand des Rechtecks, alle mit Nachbarstück 5.2 (noch nicht gebaut, deshalb ohne Nachbarfeld).
