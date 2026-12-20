@@ -6,7 +6,7 @@ from mhk import kopf
 B=lambda v:np.stack([v[...,0],-v[...,2],v[...,1]],-1)   # MakeHuman (y oben, z vorn) nach Blender (z oben, -y vorn)
 def stoff(name,grau,rau=.6,bump=None,staerke=.3,sss=0):
     m=bpy.data.materials.new(name);m.use_nodes=True;n=m.node_tree;b=next(x for x in n.nodes if x.type=='BSDF_PRINCIPLED')
-    b.inputs['Base Color'].default_value=(grau,grau,grau,1);b.inputs['Roughness'].default_value=rau
+    b.inputs['Base Color'].default_value=(*grau,1) if isinstance(grau,tuple) else (grau,grau,grau,1);b.inputs['Roughness'].default_value=rau
     if sss:b.inputs['Subsurface Weight'].default_value=sss;b.inputs['Subsurface Radius'].default_value=(.04,.04,.04);b.inputs['Subsurface Scale'].default_value=1
     if bump:
         tc=n.nodes.new('ShaderNodeTexCoord');last=None
@@ -47,7 +47,7 @@ def streu(v,n,f,maske,zahl,rnd):
     if A.sum()<=0:return np.zeros((0,3)),np.zeros((0,3))
     i=rnd.choice(len(T),zahl,p=A/A.sum());u=rnd.random((zahl,2));s=u.sum(1)>1;u[s]=1-u[s];w=np.stack([1-u.sum(1),u[:,0],u[:,1]],1)[...,None]
     p=(v[T[i]]*w).sum(1);no=(n[T[i]]*w).sum(1);return p,no/np.linalg.norm(no,axis=1,keepdims=True)
-def wachse(p,n,kamm,laenge,schwere,bvh,rnd,k=7,wirr=.12,ab=.015,steh=.35):
+def wachse(p,n,kamm,laenge,schwere,bvh,rnd,k=7,wirr=.12,ab=.015,steh=.6):
     L=(laenge*(1+.25*rnd.standard_normal(len(p)))).reshape(-1,1)/(k-1);W=rnd.standard_normal(p.shape)*wirr;P=[p-n*.01];x=p.copy()
     z=np.floor(p*8).astype(int);h=(z@np.array([73856093,19349663,83492791]))%4096;S=rnd.standard_normal((4096,3))*wirr*1.8;W=W*.45+S[h]
     d=n*steh+kamm(p);d/=np.linalg.norm(d,axis=1,keepdims=True);hub=ab*(.4+1.6*rnd.random(len(p)))
@@ -94,7 +94,7 @@ def person(p,raus,gr=900,samples=48):
     V,F=kopf(p['form']);V=B(V);aug=[V[np.unique(np.concatenate([np.array(x) for x in F[f'helper-{k}-eye']]))] for k in'lr'];ac=[a.mean(0) for a in aug];am=(ac[0]+ac[1])/2;hz=am[2]
     koerper=[f for f in F['body'] if V[f][:,2].mean()>hz-2.6 and abs(V[f][:,0]).max()<3.2];haut=stoff('haut',p.get('haut',.42),.5,[('n',3,.25*p.get('falten',.5)),('n',14,.28*p.get('falten',.5)),('n',60,.10)],sss=.12)
     K=netz('kopf',V,koerper,haut);v,n,f=fest(K);bvh=BVHTree.FromPolygons([Vector(a) for a in v],f)
-    weiss=stoff('weiss',.55,.2);schwarz=stoff('iris',p.get('iris',.06),.1)
+    weiss=stoff('weiss',.55,.2);schwarz=stoff('iris',p.get('iris',.06),.1);stoff('lippe',.3)
     for c,a in zip(ac,aug):
         r=(a.max(0)-a.min(0))[0]/2;bpy.ops.mesh.primitive_uv_sphere_add(radius=r*.985,location=c,segments=48,ring_count=32);o=bpy.context.object;bpy.ops.object.shade_smooth();o.data.materials.append(weiss);o.data.materials.append(schwarz)
         bl=np.array([math.sin(p.get('blick',0)),-math.cos(p.get('blick',0)),-.06]);bl/=np.linalg.norm(bl)
@@ -106,11 +106,12 @@ def person(p,raus,gr=900,samples=48):
     def skalp(c):
         w=np.arctan2(abs(c[:,0]),-(c[:,1]-mitte))   # 0 vorn, pi hinten
         grenze=np.interp(w,[0,.45,.8,1.15,1.35,1.75,2.1,math.pi],[hz+.68+an,hz+.70+an*1.6,hz+.62+an*1.4,hz+.30,hz-.02,hz+.18,hz-.35,hz-.55]);return 1/(1+np.exp(-(c[:,2]-grenze)*40))
-    sch=p.get('scheitel',.25)
+    sch0=p.get('scheitel',.25)
     def kamm(x):
+        sch=sch0+.05*np.sin(x[:,1]*31)+.04*np.sin(x[:,1]*77+1)
         if p.get('zurueck'):
             d=np.stack([.15*x[:,0],1.0+0*x[:,0],np.where(x[:,1]>mitte,-.9,.05)],1);return d/np.linalg.norm(d,axis=1,keepdims=True)
-        r=x-np.array([sch,mitte-.1,oben+.1]);s_=np.sign(x[:,0]-sch);d=np.stack([s_*.8,np.where(x[:,1]<mitte,p.get('nachvorn',-.2),.5),-.35*np.ones(len(x))],1);return d/np.linalg.norm(d,axis=1,keepdims=True)
+        s_=np.sign(x[:,0]-sch);d=np.stack([s_*.8,np.where(x[:,1]<mitte,p.get('nachvorn',-.2),.5),-.35*np.ones(len(x))],1);return d/np.linalg.norm(d,axis=1,keepdims=True)
     muetze=p.get('kopfbedeckung')
     if p.get('haar',0)>0:
         N=p.get('dichte',42000);q,no=streu(v,n,f,(lambda c:skalp(c)*(c[:,2]<hz+.42)) if muetze in('muetze','hut') else skalp,N if not muetze else N//2,rnd);haare('haare',wachse(q,no,kamm,p['haar']*np.interp(q[:,2],[hz-.2,hz+.45,hz+.95],[p.get('seiten',.35),p.get('seiten',.35)*.5+.45,1])*(.8+.4*rnd.random(len(q))),p.get('schwere',.18),bvh,rnd,wirr=p.get('wirr',.12)),.0030,haarm)
