@@ -1,4 +1,4 @@
-Mountain Master Konzept v400
+Mountain Master Konzept v401
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -19460,9 +19460,8 @@ Angefangen
 
  6.2     Ansicht     Der Rest der Oberfläche. Seitenliste, Stil, Zuhause,
                      Welt, die Seite eines Bergs, das Malen einer Route,
-                     Kletterer und Planung stehen (P304), es fehlen der
-                     Plan für eine große Expedition, Archiv, Expedition
-                     und Am Berg
+                     Kletterer und Planung stehen (P304), es fehlen
+                     Archiv, Expedition und Am Berg
 
  6.3     Ansicht     Gesichter der Kletterer                                L42
 
@@ -19489,6 +19488,7 @@ Fertige Themen
  Nr.     Thema                                     Stand
 
  1       Beziehungen                               Fertig besprochen (P48 bis P53, P130), die Zahlen
+
 
                                                                                                    348 / 356
 Nr.    Thema                                   Stand
@@ -19827,6 +19827,13 @@ eine Genehmigung, steht nicht da. Daneben stehen alle Kosten, die wirklich anfal
 Mitkletterer etwas nicht, erscheint sein Wunsch, und man stimmt zu oder bleibt beim Plan. Sind sich alle
 einig, gibt es diesen Kasten nicht.
 
+Große Touren haben dieselbe Seite. Es kommen nur die Zeilen dazu, die man dann wirklich braucht,
+nämlich Stil, Genehmigung, Träger und Geld. Bei den Nächten stehen die Lager. Wo es eine Frist gibt
+(P92), steht sie in der Zeile neben dem Knopf. Man muss nichts auf einmal erledigen. Der Plan bleibt
+über Monate offen, und zwei Wochen vor jeder Frist hält das Spiel an und sagt, was fehlt. Bei den
+Kosten steht zuerst, was die Tour für alle kostet, darunter der eigene Anteil mit dem Lohn, der einem
+entgeht, und wie viel man bis zur Abreise voraussichtlich gespart hat.
+
 Nichts doppelt. Keine Zeile wiederholt, was schon daneben steht oder was man sowieso weiß. Eine
 kleine Zeile unter einer anderen gibt es nur, wenn man sie zum Entscheiden braucht.
 
@@ -19840,7 +19847,8 @@ deutsche Fassung möglich.
 
 Die Entwürfe liegen im Ordner oberflaeche, die Farben und Schriften in daten/oberflaeche.json.
 Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Route, Kletterer und
-Planung mit einer einzelnen Tour. Berg und Felder darauf sind El Capitan aus der fertigen 3D-Ansicht.
+Planung mit einer kleinen und einer großen Tour. Berg und Felder darauf sind El Capitan aus der fertigen
+3D-Ansicht.
 
     •   Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
     •   Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
@@ -19853,18 +19861,19 @@ Planung mit einer einzelnen Tour. Berg und Felder darauf sind El Capitan aus der
 Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
-    •   Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
-        zur Elite. Danach kann man alles noch ändern.
-    •   Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
-    •   Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
 
-Recherche und Quellen
-    •   Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
-        steht als Schätzung in den Daten.
 
 
                                                                                                    355 / 356
-    •    Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
+    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+         zur Elite. Danach kann man alles noch ändern.
+    •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
+    •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
+
+Recherche und Quellen
+    •    Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
+         steht als Schätzung in den Daten.
+    •    Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
     •    Ein berühmter Name macht aus einer Variante noch keine Route.
 
 Regeln fürs Programmieren
