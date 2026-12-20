@@ -1,0 +1,26 @@
+"""Was man über andere weiß (P305). Die Würfel hängen fest an Paar und Fähigkeit, gespeichert werden nur die gemeinsamen Touren."""
+import json,os,random
+K=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/kennen.json'),encoding='utf8'))
+def spanne(wert,touren,paar='',charakter=(),jahre=0):
+    """(von, bis) für eine Fähigkeit. touren: gemeinsame Touren, auf denen sie vorkam."""
+    b=K['spanne_nach_touren'][str(min(3,touren))]
+    if touren and jahre>K['nach_jahren_ohne_tour_wieder_spanne_1']:b=max(b,1)
+    r=random.Random(f'{paar}');k=r.randrange(4);m=0 if k==0 else 1 if k==3 else r.randrange(2)   # die engere Spanne liegt immer in der weiten
+    lo=wert-(k if b==3 else m if b==1 else 0)
+    if not touren:lo+=K['stolz_verschiebt']*('stolz' in charakter)+K['bescheiden_verschiebt']*('bescheiden' in charakter)
+    return max(1,min(10-b,lo)),max(1,min(10-b,lo))+b
+def schaetzung(*a,**k):return sum(spanne(*a,**k))/2
+if __name__=='__main__':
+    r=random.Random(5);N=40000;print('Touren  Spanne trifft  mittlerer Fehler')
+    for t in(0,1,3):
+        X=[(w,spanne(w,t,i)) for i in range(N) for w in[r.randint(2,9)]];print('%-7d %11.0f%% %17.2f'%(t,100*sum(a<=w<=b for w,(a,b) in X)/N,sum(abs(w-(a+b)/2) for w,(a,b) in X)/N))
+    for c in('stolz','bescheiden'):
+        X=[(w,spanne(w,0,i,(c,))) for i in range(N) for w in[r.randint(3,8)]];print('%-10s trifft %.0f %%, im Schnitt %+.1f'%(c,100*sum(a<=w<=b for w,(a,b) in X)/N,sum((a+b)/2-w for w,(a,b) in X)/N))
+    # Ein Leiter braucht vier Leute mit Fels 6 und hat 15 Bewerber
+    for name,t in(('nur Fremde',0),('alle einmal dabei',1),('alle gut bekannt',3)):
+        zu=ges=0
+        for q in range(4000):
+            B=[min(9,max(3,round(r.gauss(5.8,1.2)))) for _ in range(15)];S=sorted(range(15),key=lambda i:-schaetzung(B[i],t,f'{q}|{i}'))[:4];zu+=sum(B[i]<6 for i in S);ges+=sum(B[i] for i in S)
+        print('%-18s im Schnitt Fels %.1f, zu schwach %.0f %%'%(name,ges/16000,100*zu/16000))
+    assert all(spanne(w,1,p)[0]>=spanne(w,0,p)[0] and spanne(w,1,p)[1]<=spanne(w,0,p)[1] for w in range(1,11) for p in range(300)) and spanne(6,3)==(6,6) and spanne(6,9,jahre=6)[1]-spanne(6,9,jahre=6)[0]==1
+    print('ok')

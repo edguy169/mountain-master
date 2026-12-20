@@ -1,7 +1,7 @@
 {
- "stand": "v394",
+ "stand": "v397",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P304",
+ "fertig_fuer": "P230 bis P305",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1825,6 +1825,18 @@
     "umkehren"
    ],
    "beispiel": "Der Nebel reißt auf. Ihr steht zwei Rinnen zu weit links"
+  },
+  {
+   "nr": 141,
+   "regel": [
+    "P305"
+   ],
+   "wo": "Nach einer Tour",
+   "wann": "Man merkt auf der ersten gemeinsamen Tour, dass jemand deutlich besser oder schlechter ist, als man dachte",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "In der Hütte klang das alles ganz anders"
   }
  ]
 }

@@ -1,0 +1,13 @@
+{
+ "quelle": "P305, Startwerte. Was man über das Können und den Charakter anderer weiß",
+ "spanne_nach_touren": {"0": 3, "1": 1, "2": 1, "3": 0},
+ "zaehlt": "Touren, auf denen die Fähigkeit vorkam, so wie in der Lerntabelle P56",
+ "stolz_verschiebt": 1,
+ "bescheiden_verschiebt": -1,
+ "verschiebung_nur_ohne_gemeinsame_tour": true,
+ "nach_jahren_ohne_tour_wieder_spanne_1": 5,
+ "eigenschaften_je_tour": 2,
+ "alle_eigenschaften_ab_touren": 3,
+ "zum_start_1963": {"partner": 3, "truppe": 1, "bekannte": 0, "mentor": 3},
+ "andere_rechnen_mit": "Mitte der Spanne, nur beim Einladen und Rollen vergeben. Am Berg zählt das echte Können"
+}
