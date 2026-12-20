@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mountain Master Seiten groß</title><meta name="claude:search" content="Große Ansicht der Entwürfe für die Oberfläche von Mountain Master. Man wechselt oben zwischen Home, World, Mountain und New route, vergrößert mit Klick oder Mausrad und verschiebt das Bild mit der Maus.">
+<style>
+html,body{margin:0;height:100%;background:#14181b;color:#F3F1EA;font-family:system-ui,sans-serif;overflow:hidden}
+body{display:flex;flex-direction:column}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:8px 12px;align-items:center;border-bottom:1px solid #3A444B}
+button{height:44px;padding:0 16px;border-radius:4px;border:1px solid #55626B;background:#2C343A;color:#F3F1EA;font:500 16px system-ui,sans-serif;cursor:pointer}
+button[aria-pressed=true]{background:#E6DCC6;color:#1D2327;border-color:#E6DCC6}
+button:focus-visible{outline:3px solid #8FD0E8;outline-offset:2px}
+#r{margin-left:auto;display:flex;gap:8px;align-items:center}
+#z{min-width:56px;text-align:center}
+#f{flex:1;min-height:0;overflow:auto;cursor:grab;touch-action:pan-x pan-y}
+#f.zieht{cursor:grabbing}
+img{display:block;margin:0 auto;max-width:none;user-select:none}
+</style></head><body>
+<nav aria-label="Seiten"><button data-b="1_Home.jpg" aria-pressed="true">Home</button><button data-b="2_World.jpg" aria-pressed="false">World</button><button data-b="3_Mountain.jpg" aria-pressed="false">Mountain</button><button data-b="4_New_route.jpg" aria-pressed="false">New route</button>
+<span id="r"><button id="m" aria-label="Kleiner">−</button><span id="z"></span><button id="p" aria-label="Größer">+</button><button id="a">Ganz zeigen</button></span></nav>
+<div id="f" tabindex="0"><img id="b" src="1_Home.jpg" alt="Entwurf der Seite Home" draggable="false"></div>
+<script>
+const f=document.getElementById('f'),b=document.getElementById('b'),B=3200,H=1800;let s=0,ganz=true;
+const passt=()=>Math.min(f.clientWidth/B,f.clientHeight/H);
+function setze(n,x=f.clientWidth/2,y=f.clientHeight/2){const alt=s||n;n=Math.min(1.5,Math.max(passt(),n));const px=(f.scrollLeft+x)/alt,py=(f.scrollTop+y)/alt;s=n;b.style.width=B*s+'px';f.scrollLeft=px*s-x;f.scrollTop=py*s-y;document.getElementById('z').textContent=Math.round(s*200)+' %'}
+function alles(){ganz=true;setze(passt())}
+function gross(n,x,y){ganz=false;setze(n,x,y)}
+document.getElementById('p').onclick=()=>gross(s*1.3);document.getElementById('m').onclick=()=>gross(s/1.3);document.getElementById('a').onclick=alles;
+f.addEventListener('wheel',e=>{e.preventDefault();const r=f.getBoundingClientRect();gross(s*Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+let d=null;f.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;d=[e.clientX,e.clientY,f.scrollLeft,f.scrollTop,false];f.setPointerCapture(e.pointerId)});
+f.addEventListener('pointermove',e=>{if(!d)return;if(Math.hypot(e.clientX-d[0],e.clientY-d[1])>4)d[4]=true;if(d[4]){f.classList.add('zieht');f.scrollLeft=d[2]-(e.clientX-d[0]);f.scrollTop=d[3]-(e.clientY-d[1])}});
+f.addEventListener('pointerup',e=>{if(!d)return;const zog=d[4];d=null;f.classList.remove('zieht');if(!zog){const r=f.getBoundingClientRect();ganz?gross(.5>s*1.3?.5:s*1.8,e.clientX-r.left,e.clientY-r.top):alles()}});
+for(const k of document.querySelectorAll('[data-b]'))k.onclick=()=>{document.querySelectorAll('[data-b]').forEach(x=>x.setAttribute('aria-pressed',x===k));b.src=k.dataset.b;b.alt='Entwurf der Seite '+k.textContent;alles()};
+new ResizeObserver(()=>{if(ganz)alles();else setze(s)}).observe(f);
+</script></body></html>
