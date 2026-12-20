@@ -1,4 +1,4 @@
-Mountain Master Konzept v408
+Mountain Master Konzept v409
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -19870,8 +19870,8 @@ nämlich Expedition vom ersten Tag des Anmarschs bis zum Rückmarsch und die Ans
  Kletterer      Man selbst mit Fähigkeiten, Eigenschaften,
                 Verletzungen, Ansehen und Ruhm, dazu alle, die
                 man kennt, auch Mentor und Schützling. Die Liste
-                aller Kletterer mit Lebenswerk und Hall of Fame und
-                die eigenen Touren
+                aller Kletterer mit Lebenswerk und Hall of Fame,
+                dazu bei jedem seine Geschichte
 
  Planung        Lebenstraum, Merkliste und laufende Planung mit
                 Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten
@@ -19937,9 +19937,14 @@ Ein Archiv gibt es nicht. Alles steht da, wo man es sucht.
         Lebenswerk (P86). Am Anfang ist sie nach Lebenswerk sortiert, ein Klick auf eine Spalte sortiert
         um. Filtern kann man nach aktiv, aufgehört, tot, Hall of Fame, Bekannten und Land. Die eigene
         Zeile steht immer unten dabei.
-    •   Eigene Touren. Jede Tour mit Datum, Partner und Ausgang, auch wenn man umgekehrt ist. Jede
-        lässt sich noch einmal nachlesen. Auf die eigene Seite kommt man auch über das Bild unten
-        links.
+    •   Geschichte im Profil. Jeder Kletterer mit Profil hat neben dem Profil einen Reiter Geschichte,
+        man selbst auch. Darin stehen nach Jahren alle Touren mit Partnern und Ausgang, auch Umkehr,
+        Rettung und Tod. Dazwischen steht, was im Leben wichtig war, also Beruf, Mentor, Paar und
+        Kinder, schwere Verletzungen, Ehrungen und das Aufhören. Man kann nur die Touren oder nur
+        das Leben zeigen. Touren, bei denen man selbst dabei war, lassen sich noch einmal nachlesen.
+        Bei anderen steht nur, was man von ihnen weiß (P305), bei engen Freunden alles (P223). Bei
+        Toten gibt es nur noch die Geschichte, mit Lebensdaten und Todesursache (P211). Auf die
+        eigene Seite kommt man auch über das Bild unten links.
 
 Planung, die Übersicht. Oben stehen der Lebenstraum und was dafür noch fehlt, also Können,
 Erfahrung, Partner und Geld, dazu die Suche nach einem Schritt dazwischen (P216). Darunter zeigt ein
@@ -19964,17 +19969,17 @@ entgeht, und wie viel man bis zur Abreise voraussichtlich gespart hat.
 Nichts doppelt. Keine Zeile wiederholt, was schon daneben steht oder was man sowieso weiß. Eine
 kleine Zeile unter einer anderen gibt es nur, wenn man sie zum Entscheiden braucht.
 
-Keine Sackgasse. Fragt jemand etwas oder fehlt etwas, ist der Knopf dazu direkt daneben. Was im Spiel
+
+
+
+                                                                                                   357 / 359
+Keine Sackgasse. Fragt jemand etwas oder fehlt etwas, ist der Knopf dazu direkt daneben. Was im Spiel
 nichts bewirkt, steht gar nicht erst da, also keine Einladung der Mutter zu Ostern (P262). Unter Post
 stehen nur Einladungen, Antworten und Angebote.
 
 Wenn jemand fragt. Ein Klick auf Antworten legt ein Blatt Papier über die Seite, mit der Frage und
 höchstens drei Antworten in eigenen Worten. Weiß die eigene Figur etwas, das dabei hilft, steht es als
-
-
-
-                                                                                                   357 / 359
-handschriftlicher Gedanke darüber. So sehen alle Ereignisse mit Auswahl aus. Das Beispiel ist Anna, die
+handschriftlicher Gedanke darüber. So sehen alle Ereignisse mit Auswahl aus. Das Beispiel ist Anna, die
 wissen will, was man im August macht (P257).
 
 Stil. Dunkler Schiefer als Grund, altes Papier für das, was man tun oder lesen soll, dazu Büroklammer,
@@ -20018,15 +20023,15 @@ Regeln fürs Programmieren
  Jede Sache wird nur an einer Stelle berechnet      Sonst zeigt die Planung etwas anderes an als der
                                                     Berg
 
+
+                                                                                                   358 / 359
+ Regel                                              Warum
+
  Eine Aktion klappt ganz oder gar nicht (§ 68.1)    Sonst ist das Geld weg und die Flasche nie
                                                     angekommen
 
  Anschauen verändert nichts (§ 70)                  Eine geöffnete Seite darf keine Zeit kosten und
                                                     nichts auswürfeln
-
-
-                                                                                                      358 / 359
- Regel                                              Warum
 
  Nichts entsteht umsonst (§ 68)                     Essen, Sauerstoff und Zeit verschwinden nicht und
                                                     tauchen nicht auf
@@ -20057,5 +20062,5 @@ jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
 
 
 
-                                                                                                   359 / 359
+                                                                                                      359 / 359
 
