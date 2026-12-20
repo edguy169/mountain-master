@@ -1,4 +1,4 @@
-Mountain Master Konzept v391
+Mountain Master Konzept v392
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -1716,14 +1716,14 @@ Berg hängt, bekommt für jeden verpassten Arbeitstag keinen Lohn und etwas Ärg
 Wer verletzt ist, gerettet wurde oder jemandem in Not geholfen hat, gilt als entschuldigt. Dann fehlt nur
 der Lohn. Arzt und Anwalt haben keinen Chef, bei ihnen fehlt immer nur der Lohn.
 
-Büro und Handwerk brauchen eine Lehre, und wer eine hat, kann nicht mehr studieren (P300). Lehrer
-und Ingenieur brauchen drei Jahre Studium, Arzt und Anwalt fünf, Kameramann ein Jahr Ausbildung
-nach denselben Regeln. Ein Studium braucht 11 Tage im Monat und bringt kein Geld. Nebenher geht
-einfache Arbeit in Teilzeit. Wer für eine Tour Studientage ausfallen lässt, fliegt nicht raus, kann aber erst
-nach den nächsten Sommerferien weitermachen und wird entsprechend später fertig (P218). Auf
-Lehramt lernt man in diesen Tagen halb so viel Führung wie im Beruf Lehrer, die anderen Fächer bringen
-fürs Klettern nichts (alter Stand, § 61.4.6). Wohnen kostet 20 bis 250 M im Monat, Food & Lifestyle 100
-bis 560 M. Wie viel Kredit man bekommt, hängt an Lohn, Ruhm und Besitz (P138).
+Büro und Handwerk brauchen eine Lehre, und studieren kann nur, wer Abitur hat (P300). Lehrer und
+Ingenieur brauchen drei Jahre Studium, Arzt und Anwalt fünf, Kameramann ein Jahr Ausbildung nach
+denselben Regeln. Ein Studium braucht 11 Tage im Monat und bringt kein Geld. Nebenher geht einfache
+Arbeit in Teilzeit. Wer für eine Tour Studientage ausfallen lässt, fliegt nicht raus, kann aber erst nach den
+nächsten Sommerferien weitermachen und wird entsprechend später fertig (P218). Auf Lehramt lernt
+man in diesen Tagen halb so viel Führung wie im Beruf Lehrer, die anderen Fächer bringen fürs Klettern
+nichts (alter Stand, § 61.4.6). Wohnen kostet 20 bis 250 M im Monat, Food & Lifestyle 100 bis 560 M.
+Wie viel Kredit man bekommt, hängt an Lohn, Ruhm und Besitz (P138).
 
 Wohnen und Essen verändern, wie gut man sich zuhause erholt (§ 61.4.9, § 61.4.10).
 
@@ -2822,7 +2822,8 @@ Was sonst noch gilt (P188)
    •    Ausrüstung. Der Mentor leiht einem alles, was man braucht. Nach der Tour mit 14 schenkt er
         einem sein altes Seil und ein paar Haken.
    •    Schule oder Lehre mit 15. Mit einer Lehre hat man mit 18 gleich einen Beruf, kann aber nie
-        studieren. Mit der Schule darf man studieren (P300). Wie viel Startgeld man hat, wählt man frei.
+        studieren, weil das Abitur fehlt. Nach der Schule kann man studieren oder dann noch eine Lehre
+        machen (P300). Wie viel Startgeld man hat, wählt man frei.
    •    Chronik. Routen vor 18 zählen normal für Chronik und Ansehen, auch die ohne Seil.
         Erstbegehungen gibt es erst ab 1963, denn bis dahin ist die Welt fest.
    •    Bekannte mit 18 sind die Mentoren, der Freund und alle, die man im Klettergarten getroffen
@@ -2831,13 +2832,13 @@ Was sonst noch gilt (P188)
 
 Alpin oder Big Wall. Nur die Touren unterscheiden sich.
 
- Wann                 Alpin                                      Big Wall
+ Wann                 Alpin                                     Big Wall
 
- Mit dem Mentor       Leichte Grate und Gletscher, Eis in den    Risse, Haken und Trittleitern, Eis in
-                      Bergen der Gegend                          der High Sierra
+ Mit dem Mentor       Leichte Grate und Gletscher, Eis in den   Risse, Haken und Trittleitern, Eis in
+                      Bergen der Gegend                         der High Sierra
 
- Eigene Touren        Gratüberschreitungen und erste             Lange Wände, auch über mehrere
-                      Nordwände                                  Tage
+ Eigene Touren        Gratüberschreitungen und erste            Lange Wände, auch über mehrere
+                      Nordwände                                 Tage
 
 Wie gut man mit 18 ist, entscheidet nur, was man bis dahin gemacht hat. Talent gibt keinen Startwert.
 Es wirkt in der Kindheit genauso wie später, man lernt also schneller und kann am Ende höher kommen
@@ -2856,12 +2857,14 @@ Planung und Anreise
         Leute eingeladen (§ 61.6.9).
    •    Auf- und Abstieg werden getrennt geplant. Empfohlen wird immer der sicherste bekannte
         Rückweg (§ 66.3 bis 66.6).
-   •    Genehmigungen hängen von Land und Jahrzehnt ab. Nepal verlangt 1963 zwölf Monate Vorlauf,
-        erlaubt nur Frühjahr und Herbst und vergibt einen Platz je Saison.
 
 
-                                                                                                    51 / 352
-    •     Einzelne Berge können ganz gesperrt sein, zum Beispiel der Machapuchare (§ 61.5.12). Alle 20
+
+
+                                                                                                   51 / 352
+    •     Genehmigungen hängen von Land und Jahrzehnt ab. Nepal verlangt 1963 zwölf Monate Vorlauf,
+          erlaubt nur Frühjahr und Herbst und vergibt einen Platz je Saison.
+    •     Einzelne Berge können ganz gesperrt sein, zum Beispiel der Machapuchare (§ 61.5.12). Alle 20
           stehen mit ihren Jahren in daten/genehmigungen.json.
     •     Fliegen ist 1963 teuer und schnell. Mit Bus, Bahn oder Schiff ist man viel billiger, aber viel länger
           unterwegs (P73).
@@ -2909,13 +2912,13 @@ und mit dem Schiff kommen 30 % Umweg dazu. Preis und Tempo hängen nur am Verkeh
           4. Ab 1970 ist es ein Tag weniger, aber nie unter 1, ab 2000 überall 1 Tag.
     •     Über Land geht es nur auf derselben Landmasse. Inseln wie England, Korsika oder die Lofoten
           erreicht man mit der Fähre, das kostet 1 Tag und 30 M.
-    •     Von Juni 1967 bis Juni 1975 ist der Suezkanal zu. Schiffe von Europa nach Asien fahren um
-          Afrika herum und brauchen doppelt so lange.
 
 
 
                                                                                                          52 / 352
-    •   Gerechnet wird in halben Reisetagen. Ein angefangener halber Tag zählt als halber. Der
+    •   Von Juni 1967 bis Juni 1975 ist der Suezkanal zu. Schiffe von Europa nach Asien fahren um
+        Afrika herum und brauchen doppelt so lange.
+    •   Gerechnet wird in halben Reisetagen. Ein angefangener halber Tag zählt als halber. Der
         Freitagabend und der Sonntagabend sind je einer davon (P85).
     •   Straßen, Bahnlinien und Fahrpläne gibt es nicht einzeln. Zu sehen ist höchstens eine flache
         Weltkarte mit Punkten, kein Globus.
@@ -2966,8 +2969,6 @@ Wer selbst fahren will, braucht ein eigenes Fahrzeug.
 Ohne Rückreise planen und weiterziehen (P226). Beim Planen wählt man, ob man danach heimfährt
 oder nicht. Ohne Rückreise lebt man nach der Tour einfach dort und plant von da aus weiter. Das ist wie
 umziehen, nur dass die Sachen zuhause bleiben.
-
-
 
 
                                                                                                   53 / 352
@@ -14009,36 +14010,37 @@ Staatskader hat keiner einen Beruf.
     •    Fehlt die Zeit, wird er Bergführer, wenn er gut genug ist. Sonst nimmt er Saisonarbeit, wenn es
          sie gibt, oder Teilzeit.
     •    Fehlt das Geld, sucht er sich etwas, das besser zahlt, meistens Saisonarbeit oder Bau. Ein
-         Studium lohnt sich nur für Junge, und nur, wer keine Lehre hat, kann es machen (P300).
+         Studium lohnt sich nur für Junge, und nur mit Abitur geht es (P300).
     •    Mit Partner oder Kindern entscheidet er das nicht allein. Es zählt, ob das Geld noch zum Leben
          reicht (P264) und ob der Partner mit umzieht (P266).
 
 Lehre oder Studium (P300, Startwerte). Für Büro und Handwerk braucht man eine Lehre, für manche
-anderen Berufe ein Studium. Beides zusammen geht nicht. Wer eine Lehre macht, kann nicht mehr
-studieren.
+anderen Berufe ein Studium. Studieren darf nur, wer Abitur hat, also bis 18 in der Schule war. Wer mit
+15 eine Lehre anfängt, hat keins.
 
  Weg                 Dauer                          Was es bringt
 
  Lehre mit 15        Bis 18                         Mit 18 fertig im Büro oder Handwerk, 700 M im
-                                                    Monat. Studieren geht nicht mehr
+                                                    Monat. Studieren geht nicht, weil das Abitur fehlt
 
 
 
-                                                                                                 250 / 352
+                                                                                                   250 / 352
  Weg                  Dauer                           Was es bringt
 
- Schule bis 18        Bis 18                          Man darf studieren. Ohne Studium bleiben die
-                                                      Berufe, für die man nichts braucht
+ Schule bis 18        Bis 18                          Abitur. Man kann studieren, eine Lehre machen
+                                                      oder gleich einen Beruf nehmen, für den man nichts
+                                                      braucht
 
- Lehre ab 18          3 Jahre, 5 Tage in der          Dasselbe wie mit 15, nur später
-                      Woche, 200 M im Monat
+ Lehre ab 18          3 Jahre, 5 Tage in der          Derselbe Beruf und Lohn wie mit 15, nur später. Mit
+                      Woche, 200 M im Monat           Abitur kann man danach immer noch studieren
 
     •   Freinehmen geht in der Lehre nur im Urlaub. Wer länger fehlt, verliert das Jahr.
-    •   Ohne Kindheit sucht man sich den Beruf beim Erstellen aus. Die Lehre hat man dann schon
-        hinter sich.
-    •   Die anderen im Büro und im Handwerk haben alle eine Lehre, sie studieren also auch später
-        nicht mehr. Wer umsteigen will, macht keine Lehre mehr, er nimmt Bau oder Saisonarbeit, weil
-        es dort sofort mehr gibt.
+    •   Ohne Kindheit sucht man sich den Beruf beim Erstellen aus. Wer Büro oder Handwerk nimmt,
+        hat die Lehre mit 15 gemacht und kein Abitur. Alle anderen haben es.
+    •   Die anderen im Büro und im Handwerk haben alle mit 15 ihre Lehre angefangen, sie studieren
+        also auch später nicht. Wer umsteigen will, macht keine Lehre mehr, er nimmt Bau oder
+        Saisonarbeit, weil es dort sofort mehr gibt.
 
 Was jemandem das Klettern bedeutet (P267, Startwerte). Für manche ist es ein Hobby, wenn auch ein
 wichtiges, für andere der ganze Lebensinhalt. Das zeigt sich lange bevor jemand gut ist, denn der eine
@@ -14076,7 +14078,6 @@ Charakter.
 Große Talente gehen nicht verloren. Wer Elite oder außergewöhnlich ist, für den ist Klettern nie nur ein
 Hobby, er hat immer mindestens 0 Punkte. Wer so gut ist, merkt es früh, hat Erfolg und wird gefragt.
 Deshalb zählt auch das Talent mit. Für 36 % von ihnen ist Klettern der Lebensinhalt.
-
 
 
 
