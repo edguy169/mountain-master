@@ -1,4 +1,4 @@
-Mountain Master Konzept v434
+Mountain Master Konzept v435
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -20633,8 +20633,12 @@ sind.
                                                                                                    369 / 374
          Hause, ab Tag 4 hat man Stoppeln, ab Tag 14 einen kurzen Bart und ab Tag 40 einen Vollbart.
          Wer schon mehr Bart hat, behält ihn, und ein Schnauzer bleibt, bis ringsum der kurze Bart
-         gewachsen ist. Wieder zu Hause gilt sofort das gewählte Aussehen. Der Bart ist nur fürs Auge
-         und bewirkt nichts.
+         gewachsen ist. Wieder zu Hause gilt sofort das gewählte Aussehen. Auch die Haare wachsen
+         unterwegs bei allen, rund 1 cm im Monat, und werden wirrer. Wieder zu Hause gilt die gewählte
+         Frisur. Bart und Haare sind nur fürs Auge und bewirken nichts.
+    •    Frisuren (P311, P325). Jede Frisur gibt es nur in bestimmten Jahrzehnten, die Liste steht in
+         gesichter.json. Spieler wählen daraus, alle anderen würfeln mit gleichem Gewicht. Lange Haare
+         gibt es für Männer in jedem Jahrzehnt. Zopf und Dutt brauchen im Zeichner ein eigenes Teil.
     •    Wer woher aussieht, hängt an der Namensliste, siehe „Namen“ in Kapitel 3.
     •    Selbst gezeichnet (P313). Die Bilder der gewürfelten Leute zeichnet das Spiel selbst. Helme trägt
          1963 jeder fünfundzwanzigste auf seinem Bild, ab 2010 jeder siebte. Eine Kapuze haben immer
@@ -20680,13 +20684,10 @@ Zeile einen Pfeil zurück und einen vor, und das Bild ändert sich sofort.
 Sprache. Alles ist auf Englisch (P40). Die Texte stehen getrennt vom Programm, so ist später auch eine
 deutsche Fassung möglich.
 
-Die Entwürfe liegen im Ordner oberflaeche, die Farben und Schriften in daten/oberflaeche.json.
-Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Route, Kletterer, Planung
-
-
-
                                                                                                      370 / 374
-mit einer kleinen und einer großen Tour, die Expedition und Am Berg, einmal normal und einmal im
+Die Entwürfe liegen im Ordner oberflaeche, die Farben und Schriften in daten/oberflaeche.json.
+Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Route, Kletterer, Planung
+mit einer kleinen und einer großen Tour, die Expedition und Am Berg, einmal normal und einmal im
 Notfall. Berg und Felder darauf sind El Capitan aus der fertigen 3D-Ansicht.
 
     •   Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
@@ -20733,12 +20734,14 @@ leichter ab.
 Übertragen. Die Programme in verfahren/spiel werden nach C# übertragen. Jedes hat eine Probe, und
 die muss in C# dasselbe ergeben.
 
-Nichts extra installieren. .NET steckt im Spiel mit drin. Eine Grafikkarte wird vorausgesetzt, wie sie
+
+
+                                                                                                   371 / 374
+Nichts extra installieren. .NET steckt im Spiel mit drin. Eine Grafikkarte wird vorausgesetzt, wie sie
 praktisch jeder Windows-Rechner der letzten zehn Jahre hat (WebGL 2). Eine Fassung ohne gibt es nicht
 (P324).
 
-                                                                                                   371 / 374
-Spielstände laufen nach einem Update weiter, wenn es irgendwie geht. Jeder Spielstand merkt sich
+Spielstände laufen nach einem Update weiter, wenn es irgendwie geht. Jeder Spielstand merkt sich
 seine Version und wird beim Laden Schritt für Schritt auf die neue gebracht, vorher legt das Spiel eine
 Sicherung an. Geht es einmal nicht, sagt das Spiel das vor dem Update. Gespeichert wird nur, was später
 wirklich jemand ausliest.
@@ -20784,14 +20787,14 @@ Was für den Bau noch festgelegt ist (P325, aus der zweiten Prüfung, Startwerte
        Auswahl gelten die 30 aus live_bau.py. Frisuren stehen mit den Jahrzehnten, in denen es sie
        gibt, in gesichter.json, Spieler wählen daraus, alle anderen würfeln daraus. Alles mit einer Regel
        (grau, kahl, Bart, Miene, Helm nach Jahr, Kind) rechnet der Kern, der Zeichner macht nur Form,
-       Licht und Druck. Die Miene wird einmal beim Entstehen festgelegt. Die Wahl des Spielers geht
-       immer vor dem Würfel. Beim Jahreswechsel 1970, 1980 usw. steht in der Geschichte eine Zeile
-       mit dem neuen Bild. Gezeichnete Köpfe liegen in einer Datei neben dem Spielstand, die man
-       löschen darf.
 
 
                                                                                                    372 / 374
-   •     Speichern. Mit endgültigem Tod wird nach jeder Entscheidung, nach jedem Tag und beim
+         Licht und Druck. Die Miene wird einmal beim Entstehen festgelegt. Die Wahl des Spielers geht
+         immer vor dem Würfel. Beim Jahreswechsel 1970, 1980 usw. steht in der Geschichte eine Zeile
+         mit dem neuen Bild. Gezeichnete Köpfe liegen in einer Datei neben dem Spielstand, die man
+         löschen darf.
+   •     Speichern. Mit endgültigem Tod wird nach jeder Entscheidung, nach jedem Tag und beim
          Beenden gespeichert. Der Würfel wird mit seinem Stand gespeichert.
    •     Würfel. Ein eigener kleiner Würfel, der in Python und C# gleich rechnet. Die Proben werden
          darauf umgestellt.
@@ -20835,16 +20838,17 @@ Regeln fürs Programmieren
 
  Laden ergibt genau denselben Stand (§ 74)          Sonst würfelt man durch Laden neu
 
- Genau gerechnet wird nur, wo es jemanden           Sonst wird das Spiel langsam
- betrifft (§ 63.1)
-
- Kein Berg bekommt eigenen Programmcode (§          Fehlt etwas, wird es für alle Berge gebaut
- 67)
 
 
 
                                                                                                       373 / 374
  Regel                                              Warum
+
+ Genau gerechnet wird nur, wo es jemanden           Sonst wird das Spiel langsam
+ betrifft (§ 63.1)
+
+ Kein Berg bekommt eigenen Programmcode (§          Fehlt etwas, wird es für alle Berge gebaut
+ 67)
 
  Fertig heißt, im Spiel benutzbar (§ 72)            Ein grüner Test allein reicht nicht
 
