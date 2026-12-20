@@ -133,7 +133,15 @@
   "wechselt_beruf_fuer_den_traum": {
    "lebensinhalt": "sofort",
    "sehr_wichtig": "nur wenn es sonst nicht geht (P228)",
-   "hobby": "nie"
+   "hobby": "nie, nur Bergführer nach P320"
+  },
+  "bergfuehrer_werden": {
+   "quelle": "P320, Startwerte, einmal im Jahr mit P268",
+   "darf": "ab 21 und gut genug (P89)",
+   "lebensinhalt": "sobald er darf, Führungstage zählen als Klettertage, außer er lebt schon als Profi",
+   "sehr_wichtig_und_hobby": "wenn der Bergführerlohn im Jahr (höchster seiner Stufe, P89) mindestens so hoch ist wie der jetzige",
+   "mit_familie": "nicht allein (P264)",
+   "eichen": "Anteil 2020 soll ungefähr zur Berufstabelle von P267 passen"
   },
   "wird_profi": "jeder, der davon leben kann (P142, P159), kein Verbot für Hobbykletterer",
   "talent": {
