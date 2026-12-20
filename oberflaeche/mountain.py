@@ -40,7 +40,7 @@ berg=f'''{MA}
 <button type="button" style="{ZK}; height: 48px; margin-top: 10px; background: #35505F; border: 1px solid #7FA0B0; color: #F3F1EA; font-weight: 600">Plan the Nose</button></section>
 <section aria-label="New route" style="position: relative; flex: 1; filter: drop-shadow(0 4px 7px rgba(0,0,0,0.4))"><div style="height: 100%; box-sizing: border-box; padding: 18px 22px; background: #E0D7C3 url(/_blob/{B['papier']}) right bottom; color: #23221E; display: flex; flex-direction: column; gap: 7px">
 <h2 style="margin: 0; {BC}; font-size: 27px; line-height: 1.1; font-weight: 700">New route</h2>
-<p style="margin: 0; line-height: 1.4; color: #45423A">Draw your own line field by field, or let Jack look for one. He only knows what you know.</p>
+<p style="margin: 0; line-height: 1.4; color: #45423A">Draw your own line field by field, or let Jack look for one.</p>
 <div style="display: flex; gap: 10px; padding-top: 4px">{bt('Draw a line',True)}{bt('Let Jack suggest',False)}</div>
 <div style="margin-top: auto; border-top: 1px solid #B9AE97; padding-top: 9px; display: flex; align-items: center; gap: 12px"><div style="flex: 1"><div style="font-family: 'Kalam', cursive; font-size: 19px; line-height: 1.25">Left of the Salvard Wall</div><div style="font-size: 15px; color: #45423A">Your line, half done.</div></div><button type="button" style="height: 44px; padding: 0 14px; border-radius: 4px; background: rgba(255,255,255,0.28); border: 1.5px solid #5A5547; color: #2B2A25; font-family: inherit; font-size: 16px; font-weight: 600">Continue</button></div></div></section>
 </div></div></main>'''
