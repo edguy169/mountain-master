@@ -1,6 +1,7 @@
 """P310: Wie sieht jemand aus? Aus einer Zahl entsteht ein Gesicht, das ein Leben lang dasselbe bleibt, nur älter wird.
 Das Programm liefert nur Angaben. Gezeichnet wird in oberflaeche/gesichter/."""
 import json,os,random
+from namen import N as NAMEN
 G=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','gesichter.json'),encoding='utf8'))
 KOPF=['oval','round','square','rectangular','triangular','invertedtriangular','diamond']
 # Regler mit zwei Richtungen: (Ordner, Name, minus, plus, wie stark)
@@ -20,20 +21,14 @@ def form(zahl,frau=False):
         for l in'lr':F[f'{o}/{l}-{n}-{b if x>0 else a}']=max(0,abs(x)+r.uniform(-.06,.06))
     for n in r.sample(SCHIEF,3):F[f'asym/asym-{n}-{r.choice("lr")}']=r.uniform(.25,.6)
     return F
-def typ(zahl,land,anfang):
-    """Woher jemand aussieht. Einmal beim Entstehen gewürfelt"""
-    T=G['typ_je_land'].get(land)
-    if not T:return 'europa'
-    J=sorted(map(int,T));a=max([j for j in J if j<=anfang] or J[:1]);b=min([j for j in J if j>=anfang] or J[-1:]);w=(anfang-a)/(b-a) if b>a else 0
-    A={k:T[str(a)].get(k,0)*(1-w)+T[str(b)].get(k,0)*w for k in {*T[str(a)],*T[str(b)]}};k=sorted(A);return random.Random(zahl*6151+3).choices(k,[A[x] for x in k])[0]
 def miene(zahl,eigenschaften,jz):
     r=random.Random(zahl*31+int(jz));M=G['miene'];z={m:sum(e in M[m] for e in eigenschaften) for m in('laechelt','grimmig','skeptisch')};b=max(z.values());best=[m for m in z if z[m]==b]
     m=best[0] if b and len(best)==1 else M['sonst']
     return r.choice([x for x in('laechelt','grimmig','skeptisch','ruhig') if x!=m]) if r.random()<M['passt_nicht'] else m
-def aussehen(zahl,geboren,jahr,land='GERMAN',frau=False,eigenschaften=()):
+def aussehen(zahl,geboren,jahr,liste='DEUTSCH',frau=False,eigenschaften=()):
     """Alles, was der Zeichner braucht. jahr ist das Jahr, in dem das Bild entsteht"""
-    jz=jahrzehnt(jahr);f=random.Random(zahl*104729+5);r=random.Random(zahl*13+int(jz)*101);alter=jahr-geboren;ty=typ(zahl,land,max(1963,geboren+18));Y=G['typen'][ty];dunkles=ty!='europa'
-    grau=f.uniform(*G['grau_ab_jahre']);haar0=.012 if dunkles else f.choices([.02,.05,.10,.20,.34],[25,32,22,14,7])[0];weiss=max(0,min(1,(alter-grau)/G['weiss_nach_jahren']))
+    jz=jahrzehnt(jahr);f=random.Random(zahl*104729+5);r=random.Random(zahl*13+int(jz)*101);alter=jahr-geboren;ty=NAMEN['typ'][liste];Y=G['typen'][ty];dunkles=ty!='europa'
+    grau=f.uniform(*G['grau_ab_jahre']);hf=None if dunkles else f.choices(*zip(*NAMEN['haarfarbe'][liste].items()))[0];haar0=.012 if dunkles else G['haartoene'][hf];weiss=max(0,min(1,(alter-grau)/G['weiss_nach_jahren']))
     kahl=0
     if not frau and f.random()<G['kahl_anteil_maenner']:kahl=max(0,min(1,(alter-f.uniform(*G['kahl_ab_jahre']))/25))
     else:f.random()
@@ -41,7 +36,7 @@ def aussehen(zahl,geboren,jahr,land='GERMAN',frau=False,eigenschaften=()):
     if brille and kopf=='stirn':kopf='nichts'
     lo,hi=G['haar_laenge'][jz];bart=not frau and alter>=18 and r.random()<G['bart_anteil'][jz]*(.5 if ty in('ostasien','zentralasien','anden') else 1);wahl=lambda q:r.choices(*zip(*q.items()))[0];art=wahl(G['bart_arten']) if bart else None
     if art=='schnauz':art='schnauz_'+f.choices(*zip(*G['schnauz_arten'].items()))[0]
-    return dict(zahl=zahl,jahrzehnt=jz,stil=G['stil_ab'][jz],alter=alter,frau=frau,typ=ty,herkunft=Y['kopf'],haut=Y['haut'],kraus=Y.get('haar')=='kraus',form=form(zahl,frau),haarton=round(haar0+(.62-haar0)*weiss,3),haar=round(r.uniform(lo,hi)*(1.5 if frau else 1),2),zurueck=frau and r.random()<.6,scheitel=f.choice([-1,1])*f.uniform(.15,.4),kahl=round(kahl,2),bart=art,brille=brille,kopf=kopf,miene=miene(zahl,eigenschaften,jz),
+    return dict(zahl=zahl,jahrzehnt=jz,stil=G['stil_ab'][jz],alter=alter,frau=frau,typ=ty,herkunft=Y['kopf'],haut=Y['haut'],kraus=Y.get('haar')=='kraus',form=form(zahl,frau),rot=hf=='RED',haarton=round(haar0+(.62-haar0)*weiss,3),haar=round(r.uniform(lo,hi)*(1.5 if frau else 1),2),zurueck=frau and r.random()<.6,scheitel=f.choice([-1,1])*f.uniform(.15,.4),kahl=round(kahl,2),bart=art,brille=brille,kopf=kopf,miene=miene(zahl,eigenschaften,jz),
         dreh=r.choice([-1,1])*r.uniform(8,32),kipp=r.uniform(-4,4),kragen=r.choice(['roll','jacke','jacke']))
 if __name__=='__main__':
     a=[aussehen(5,1940,j) for j in(1963,1970,1985,1999,2008,2015,2031)]
@@ -55,6 +50,6 @@ if __name__=='__main__':
     b=Counter(x['bart'] for x in L);assert b['schnauz_fett']<.02*len(L)
     from itertools import chain
     K={v['kuerzel'] for v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','kuerzel.json'),encoding='utf8'))['eigenschaften'].values()};assert all(e in K for m in('laechelt','grimmig','skeptisch') for e in G['miene'][m])
-    for l,j in(('KENYAN',1963),('KENYAN',2005),('SOUTH_AFRICAN',1963),('SOUTH_AFRICAN',2020),('NEPALESE',1980),('GERMAN',1990)):print(l,j,dict(Counter(typ(i,l,j) for i in range(4000)).most_common()))
-    L_={x for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','herkunft.json'),encoding='utf8'))['anteile_prozent']};assert set(G['typ_je_land'])<=L_ and all(abs(sum(v.values())-100)<.1 for t in G['typ_je_land'].values() for v in t.values()) and all(k in G['typen'] for t in G['typ_je_land'].values() for v in t.values() for k in v)
+    assert all(aussehen(1,1940,1963,k)['typ'] in G['typen'] for k in NAMEN['listen'])
+    print('Haarfarben Schweden',Counter(aussehen(i,1940,1963,'SKANDINAVISCH_SE')['haarton'] for i in range(1000)).most_common(4))
     print('ok')

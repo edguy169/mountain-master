@@ -1,0 +1,1502 @@
+{
+ "quelle": "P310, Startwerte. Namenslisten und Anteile je Heimat aus dem alten Stand, dazu neue Listen für Südtirol, Ladiner, Bayern, Österreich, Schweiz, Basken, Katalanen, Buren, Kap, Xhosa und Zulu, Anden, Tibet. Gerechnet wird in verfahren/spiel/namen.py",
+ "regeln": ["Die Heimat bestimmt die Liste, die Liste bestimmt Vorname, Nachname, Aussehen und Haarfarbe. So passt immer alles zusammen", "Hat ein Nachname zwei Formen, ist die zweite für Frauen", "Kinder und Geschwister erben Nachname und Liste", "Kein Name zweimal unter Lebenden und keiner von echten Bergsteigern (gesperrt, nur als Prüfzahl)"],
+ "typ": {
+  "DEUTSCH": "europa",
+  "BAYERN": "europa",
+  "OESTERREICH": "europa",
+  "SUEDTIROL": "europa",
+  "LADINISCH": "europa",
+  "SCHWEIZ": "europa",
+  "FRANZOESISCH": "europa",
+  "ITALIENISCH": "europa",
+  "ENGLISCH": "europa",
+  "SPANISCH": "europa",
+  "PORTUGIESISCH": "europa",
+  "BASKISCH": "europa",
+  "KATALANISCH": "europa",
+  "SKANDINAVISCH_NO": "europa",
+  "SKANDINAVISCH_SE": "europa",
+  "POLNISCH": "europa",
+  "TSCHECHISCH": "europa",
+  "SLOWAKISCH": "europa",
+  "SLOWENISCH": "europa",
+  "RUSSISCH": "europa",
+  "KASACHISCH": "zentralasien",
+  "GEORGISCH": "europa",
+  "KIRGISISCH": "zentralasien",
+  "CHINESISCH": "ostasien",
+  "JAPANISCH": "ostasien",
+  "INDISCH": "suedasien",
+  "PAKISTANISCH": "suedasien",
+  "NEPALI": "suedasien",
+  "SHERPA": "ostasien",
+  "ARABISCH": "gemischt",
+  "TIBETISCH": "ostasien",
+  "KENIANISCH": "afrika",
+  "XHOSA_ZULU": "afrika",
+  "KAP": "gemischt",
+  "AFRIKAANS": "europa",
+  "ANDEN": "anden"
+ },
+ "haarfarbe": {
+  "DEUTSCH": {
+   "BLACK": 3,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "BAYERN": {
+   "BLACK": 3,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "OESTERREICH": {
+   "BLACK": 3,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "SUEDTIROL": {
+   "BLACK": 3,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "LADINISCH": {
+   "BLACK": 15,
+   "DARK_BROWN": 42,
+   "BROWN": 30,
+   "LIGHT_BROWN": 8,
+   "BLOND": 3,
+   "RED": 2
+  },
+  "SCHWEIZ": {
+   "BLACK": 3,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "FRANZOESISCH": {
+   "BLACK": 5,
+   "DARK_BROWN": 32,
+   "BROWN": 32,
+   "LIGHT_BROWN": 16,
+   "BLOND": 10,
+   "RED": 5
+  },
+  "ITALIENISCH": {
+   "BLACK": 15,
+   "DARK_BROWN": 42,
+   "BROWN": 30,
+   "LIGHT_BROWN": 8,
+   "BLOND": 3,
+   "RED": 2
+  },
+  "ENGLISCH": {
+   "BLACK": 5,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 18,
+   "BLOND": 15,
+   "RED": 7
+  },
+  "SPANISCH": {
+   "BLACK": 25,
+   "DARK_BROWN": 40,
+   "BROWN": 25,
+   "LIGHT_BROWN": 7,
+   "BLOND": 2,
+   "RED": 1
+  },
+  "PORTUGIESISCH": {
+   "BLACK": 25,
+   "DARK_BROWN": 40,
+   "BROWN": 25,
+   "LIGHT_BROWN": 7,
+   "BLOND": 2,
+   "RED": 1
+  },
+  "BASKISCH": {
+   "BLACK": 25,
+   "DARK_BROWN": 40,
+   "BROWN": 25,
+   "LIGHT_BROWN": 7,
+   "BLOND": 2,
+   "RED": 1
+  },
+  "KATALANISCH": {
+   "BLACK": 25,
+   "DARK_BROWN": 40,
+   "BROWN": 25,
+   "LIGHT_BROWN": 7,
+   "BLOND": 2,
+   "RED": 1
+  },
+  "SKANDINAVISCH_NO": {
+   "BLACK": 1,
+   "DARK_BROWN": 10,
+   "BROWN": 20,
+   "LIGHT_BROWN": 24,
+   "BLOND": 42,
+   "RED": 3
+  },
+  "SKANDINAVISCH_SE": {
+   "BLACK": 1,
+   "DARK_BROWN": 10,
+   "BROWN": 20,
+   "LIGHT_BROWN": 24,
+   "BLOND": 42,
+   "RED": 3
+  },
+  "POLNISCH": {
+   "BLACK": 4,
+   "DARK_BROWN": 24,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "TSCHECHISCH": {
+   "BLACK": 4,
+   "DARK_BROWN": 24,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "SLOWAKISCH": {
+   "BLACK": 4,
+   "DARK_BROWN": 24,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "SLOWENISCH": {
+   "BLACK": 4,
+   "DARK_BROWN": 24,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  },
+  "RUSSISCH": {
+   "BLACK": 5,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 19,
+   "BLOND": 18,
+   "RED": 3
+  },
+  "GEORGISCH": {
+   "BLACK": 25,
+   "DARK_BROWN": 40,
+   "BROWN": 25,
+   "LIGHT_BROWN": 7,
+   "BLOND": 2,
+   "RED": 1
+  },
+  "AFRIKAANS": {
+   "BLACK": 3,
+   "DARK_BROWN": 25,
+   "BROWN": 30,
+   "LIGHT_BROWN": 20,
+   "BLOND": 19,
+   "RED": 3
+  }
+ },
+ "heimat": {
+  "AMERICAN": {
+   "SUB_NORTH_AMERICA__SIERRA_NEVADA__HIGH_SIERRA": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_VALLEY": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_TUOLUMNE": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__FRONT_RANGE": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__CASCADE_RANGE__NORTH_CASCADES": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__CASCADE_RANGE__CENTRAL_WASHINGTON_CASCADES": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__CASCADE_RANGE__OREGON_CASCADES": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__CASCADE_RANGE__SOUTHERN_WASHINGTON_CASCADES": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__CASCADE_RANGE__CALIFORNIA_CASCADES": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__WIND_RIVER_RANGE": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__SAWATCH_RANGE": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__OLYMPIC_MOUNTAINS__OLYMPIC_MOUNTAINS": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__BLACK_HILLS__NORTHWESTERN_BLACK_HILLS": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__ALASKA_RANGE__ALASKA_RANGE": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__SAINT_ELIAS_MOUNTAINS__SAINT_ELIAS_MOUNTAINS": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__WRANGELL_MOUNTAINS__WRANGELL_MOUNTAINS": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__COLORADO_PLATEAU__GRAND_CANYON": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__COLORADO_PLATEAU__NAVAJO_VOLCANIC_FIELD": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__COLORADO_PLATEAU__ZION_CANYON": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__BLACK_CANYON_OF_THE_GUNNISON__BLACK_CANYON_OF_THE_GUNNISON": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__SMITH_ROCK__SMITH_ROCK_STATE_PARK": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__PENINSULAR_RANGES__SAN_JACINTO_MOUNTAINS": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__COLORADO_PLATEAU__CASTLE_VALLEY": {
+    "ENGLISCH": 100
+   },
+   "SUB_NORTH_AMERICA__COLORADO_PLATEAU__FISHER_TOWERS": {
+    "ENGLISCH": 100
+   }
+  },
+  "ARGENTINIAN": {
+   "SUB_SOUTH_AMERICA__ANDES__PRINCIPAL_CORDILLERA": {
+    "SPANISCH": 60,
+    "ITALIENISCH": 40
+   },
+   "SUB_SOUTH_AMERICA__ANDES__CENTRAL_VOLCANIC_ZONE": {
+    "SPANISCH": 85,
+    "ITALIENISCH": 15
+   },
+   "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CHALTEN_MASSIF": {
+    "SPANISCH": 70,
+    "ITALIENISCH": 30
+   }
+  },
+  "AUSTRALIAN": {
+   "SUB_OCEANIA__AUSTRALIAN_ALPS__VICTORIAN_ALPS": {
+    "ENGLISCH": 100
+   },
+   "SUB_OCEANIA__AUSTRALIAN_ALPS__SNOWY_MOUNTAINS": {
+    "ENGLISCH": 100
+   },
+   "SUB_OCEANIA__BLUE_MOUNTAINS__MOUNT_PIDDINGTON": {
+    "ENGLISCH": 100
+   },
+   "SUB_OCEANIA__TASMANIAN_SEA_CLIFFS__TASMAN_PENINSULA": {
+    "ENGLISCH": 100
+   },
+   "SUB_OCEANIA__WARRUMBUNGLE_RANGE__WARRUMBUNGLES": {
+    "ENGLISCH": 100
+   },
+   "SUB_OCEANIA__EASTERN_ARTHUR_RANGE__EASTERN_ARTHUR_RANGE": {
+    "ENGLISCH": 100
+   },
+   "SUB_OCEANIA__LORD_HOWE_ISLAND_GROUP__LORD_HOWE_ISLAND": {
+    "ENGLISCH": 100
+   }
+  },
+  "AUSTRIAN": {
+   "SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__HOHE_TAUERN": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__KAISER_MOUNTAINS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__DACHSTEIN_MOUNTAINS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__TOTES_GEBIRGE": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__OETZTAL_ALPS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__ENNSTAL_ALPS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__ZILLERTAL_ALPS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__LECHTAL_ALPS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__STUBAI_ALPS": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__GLOCKNER_GROUP": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__SILVRETTA": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__RIESERFERNER_GROUP": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__RATIKON": {
+    "OESTERREICH": 100
+   },
+   "SUB_EUROPE__ALPS__KARWENDEL": {
+    "OESTERREICH": 100
+   }
+  },
+  "BOLIVIAN": {
+   "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_REAL": {
+    "SPANISCH": 100
+   },
+   "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_OCCIDENTAL": {
+    "SPANISCH": 100
+   }
+  },
+  "BRITISH": {
+   "SUB_EUROPE__GRAMPIAN_MOUNTAINS__LOCHABER_BEN_NEVIS": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__ERYRI_SNOWDONIA__GLYDERAU": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__LAKE_DISTRICT__SCAFELL_MASSIF": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__ERYRI_SNOWDONIA__SNOWDON_MASSIF": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__GRAMPIAN_MOUNTAINS__GLENCOE_ETIVE": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__CAIRNGORMS__CENTRAL_CAIRNGORMS": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__LAKE_DISTRICT__PILLAR_ENNERDALE": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__CUILLIN__BLACK_CUILLIN": {
+    "ENGLISCH": 100
+   },
+   "SUB_EUROPE__SCOTTISH_ISLANDS_SEA_CLIFFS__ORKNEY": {
+    "ENGLISCH": 100
+   }
+  },
+  "CANADIAN": {
+   "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__CANADIAN_ROCKIES": {
+    "ENGLISCH": 97,
+    "FRANZOESISCH": 3
+   },
+   "SUB_NORTH_AMERICA__COLUMBIA_MOUNTAINS__SELKIRK_MOUNTAINS": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   },
+   "SUB_NORTH_AMERICA__CASCADE_RANGE__NORTH_CASCADES": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   },
+   "SUB_NORTH_AMERICA__COLUMBIA_MOUNTAINS__BUGABOOS": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   },
+   "SUB_NORTH_AMERICA__COAST_MOUNTAINS__WADDINGTON_RANGE": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   },
+   "SUB_NORTH_AMERICA__SAINT_ELIAS_MOUNTAINS__SAINT_ELIAS_MOUNTAINS": {
+    "ENGLISCH": 95,
+    "FRANZOESISCH": 5
+   },
+   "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   },
+   "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND_AUYUITTUQ": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   },
+   "SUB_NORTH_AMERICA__MACKENZIE_MOUNTAINS__MACKENZIE_MOUNTAINS": {
+    "ENGLISCH": 96,
+    "FRANZOESISCH": 4
+   },
+   "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__ELLESMERE_ISLAND": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   },
+   "SUB_NORTH_AMERICA__COAST_MOUNTAINS__SQUAMISH_SEA_TO_SKY": {
+    "ENGLISCH": 98,
+    "FRANZOESISCH": 2
+   }
+  },
+  "CHILEAN": {
+   "SUB_SOUTH_AMERICA__ANDES__PRINCIPAL_CORDILLERA": {
+    "SPANISCH": 100
+   },
+   "SUB_SOUTH_AMERICA__ANDES__CENTRAL_VOLCANIC_ZONE": {
+    "SPANISCH": 100
+   },
+   "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_OCCIDENTAL": {
+    "SPANISCH": 100
+   },
+   "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__TORRES_DEL_PAINE": {
+    "SPANISCH": 100
+   },
+   "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CORDILLERA_DARWIN": {
+    "SPANISCH": 100
+   }
+  },
+  "CHINESE": {
+   "SUB_ASIA__HENGDUAN_MOUNTAINS__DAXUE_MOUNTAINS": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__HENGDUAN_MOUNTAINS__MEILI_SNOW_MOUNTAINS": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__HENGDUAN_MOUNTAINS__QIONGLAI_MOUNTAINS": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__HENGDUAN_MOUNTAINS__YULONG_SNOW_MOUNTAINS": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__HUANGSHAN__HUANGSHAN_MASSIF": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__PAMIR__KONGUR_SHAN": {
+    "CHINESISCH": 100
+   },
+   "SUB_ASIA__TRANSHIMALAYA__GANGDISE_KAILASH_RANGE": {
+    "TIBETISCH": 80,
+    "CHINESISCH": 20
+   },
+   "SUB_ASIA__HIMALAYA__NAMCHA_BARWA_HIMAL": {
+    "TIBETISCH": 80,
+    "CHINESISCH": 20
+   },
+   "SUB_ASIA__HIMALAYA__NALAKANKAR_HIMAL": {
+    "TIBETISCH": 80,
+    "CHINESISCH": 20
+   },
+   "SUB_ASIA__HIMALAYA__LABUCHE_LAPCHE_KANG_GROUP": {
+    "TIBETISCH": 80,
+    "CHINESISCH": 20
+   },
+   "SUB_ASIA__HIMALAYA__MAHALANGUR_HIMAL": {
+    "TIBETISCH": 80,
+    "CHINESISCH": 20
+   },
+   "SUB_ASIA__HIMALAYA__BHUTAN_HIMALAYA": {
+    "TIBETISCH": 80,
+    "CHINESISCH": 20
+   }
+  },
+  "COLOMBIAN": {
+   "SUB_SOUTH_AMERICA__ANDES__COLOMBIAN_ANDES": {
+    "SPANISCH": 100
+   }
+  },
+  "CZECH": {
+   "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS": {
+    "TSCHECHISCH": 100
+   }
+  },
+  "ECUADORIAN": {
+   "SUB_SOUTH_AMERICA__ANDES__ECUADORIAN_ANDES": {
+    "SPANISCH": 100
+   }
+  },
+  "FRENCH": {
+   "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF": {
+    "FRANZOESISCH": 100
+   },
+   "SUB_EUROPE__PYRENEES__PYRENEES": {
+    "FRANZOESISCH": 100
+   },
+   "SUB_EUROPE__ALPS__ECRINS_MASSIF": {
+    "FRANZOESISCH": 100
+   },
+   "SUB_EUROPE__MONTE_CINTO_MASSIF__CORSICA": {
+    "FRANZOESISCH": 100
+   },
+   "SUB_EUROPE__PROVENCE_LIMESTONE__VERDON_GORGE": {
+    "FRANZOESISCH": 100
+   }
+  },
+  "GEORGIAN": {
+   "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS": {
+    "GEORGISCH": 100
+   }
+  },
+  "GERMAN": {
+   "SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS": {
+    "BAYERN": 100
+   },
+   "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS": {
+    "BAYERN": 100
+   },
+   "SUB_EUROPE__ALPS__KARWENDEL": {
+    "BAYERN": 100
+   },
+   "SUB_EUROPE__ELBE_SANDSTONE_MOUNTAINS__SAXON_SWITZERLAND": {
+    "DEUTSCH": 100
+   },
+   "SUB_EUROPE__FRANCONIAN_JURA__NORTHERN_FRANCONIAN_JURA": {
+    "DEUTSCH": 100
+   }
+  },
+  "INDIAN": {
+   "SUB_ASIA__HIMALAYA__GARHWAL_HIMALAYA": {
+    "INDISCH": 100
+   },
+   "SUB_ASIA__HIMALAYA__HIMACHAL_HIMALAYA": {
+    "INDISCH": 100
+   },
+   "SUB_ASIA__HIMALAYA__KASHMIR_HIMALAYA": {
+    "INDISCH": 100
+   },
+   "SUB_ASIA__HIMALAYA__KUMAON_HIMALAYA": {
+    "INDISCH": 100
+   },
+   "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_HIMAL": {
+    "SHERPA": 55,
+    "NEPALI": 20,
+    "INDISCH": 25
+   },
+   "SUB_ASIA__HIMALAYA__KISHTWAR_HIMALAYA": {
+    "INDISCH": 100
+   },
+   "SUB_ASIA__HIMALAYA__JANAK_HIMAL": {
+    "SHERPA": 50,
+    "NEPALI": 30,
+    "INDISCH": 20
+   },
+   "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_JANAK_HIMAL": {
+    "SHERPA": 50,
+    "NEPALI": 30,
+    "INDISCH": 20
+   }
+  },
+  "ITALIAN": {
+   "SUB_EUROPE__ALPS__DOLOMITES": {
+    "ITALIENISCH": 52,
+    "SUEDTIROL": 30,
+    "LADINISCH": 18
+   },
+   "SUB_EUROPE__ALPS__BRENTA_DOLOMITES": {
+    "ITALIENISCH": 98,
+    "SUEDTIROL": 2
+   },
+   "SUB_EUROPE__ALPS__ORTLER_ALPS": {
+    "ITALIENISCH": 55,
+    "SUEDTIROL": 45
+   },
+   "SUB_EUROPE__ALPS__ADAMELLO_PRESANELLA_ALPS": {
+    "ITALIENISCH": 98,
+    "SUEDTIROL": 2
+   },
+   "SUB_EUROPE__ALPS__GRAIAN_ALPS": {
+    "ITALIENISCH": 100
+   },
+   "SUB_EUROPE__ALPS__PENNINE_ALPS": {
+    "ITALIENISCH": 100
+   },
+   "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF": {
+    "ITALIENISCH": 100
+   },
+   "SUB_EUROPE__APENNINES__APENNINES": {
+    "ITALIENISCH": 100
+   },
+   "SUB_EUROPE__ALPS__ZILLERTAL_ALPS": {
+    "SUEDTIROL": 80,
+    "ITALIENISCH": 20
+   },
+   "SUB_EUROPE__ALPS__OETZTAL_ALPS": {
+    "SUEDTIROL": 85,
+    "ITALIENISCH": 15
+   },
+   "SUB_EUROPE__ALPS__BERNINA_RANGE": {
+    "ITALIENISCH": 95,
+    "SUEDTIROL": 5
+   },
+   "SUB_EUROPE__ALPS__BREGAGLIA_RANGE": {
+    "ITALIENISCH": 95,
+    "SUEDTIROL": 5
+   },
+   "SUB_EUROPE__ALPS__RIESERFERNER_GROUP": {
+    "SUEDTIROL": 85,
+    "ITALIENISCH": 15
+   }
+  },
+  "JAPANESE": {
+   "SUB_ASIA__JAPANESE_ALPS__HIDA_MOUNTAINS": {
+    "JAPANISCH": 100
+   },
+   "SUB_ASIA__JAPANESE_VOLCANOES__MOUNT_FUJI": {
+    "JAPANISCH": 100
+   },
+   "SUB_ASIA__ECHIGO_MOUNTAINS__TANIGAWA_RANGE": {
+    "JAPANISCH": 100
+   },
+   "SUB_ASIA__JAPANESE_ALPS__TATEYAMA_HIDA_MOUNTAINS": {
+    "JAPANISCH": 100
+   },
+   "SUB_ASIA__YATSUGATAKE_MOUNTAINS__YATSUGATAKE_MASSIF": {
+    "JAPANISCH": 100
+   },
+   "SUB_ASIA__JAPANESE_ALPS__AKAISHI_MOUNTAINS": {
+    "JAPANISCH": 100
+   }
+  },
+  "KAZAKH": {
+   "SUB_ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN": {
+    "KASACHISCH": 100
+   },
+   "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI": {
+    "KASACHISCH": 100
+   }
+  },
+  "KENYAN": {
+   "SUB_AFRICA__MOUNT_KENYA_MASSIF__MOUNT_KENYA": {
+    "KENIANISCH": 100
+   },
+   "SUB_AFRICA__NDOTO_MOUNTAINS__NDOTO_MOUNTAINS": {
+    "KENIANISCH": 100
+   }
+  },
+  "KYRGYZ": {
+   "SUB_ASIA__TIEN_SHAN__ALA_ARCHA_KYRGYZ_ALA_TOO": {
+    "KIRGISISCH": 100
+   },
+   "SUB_ASIA__PAMIR_ALAI__PAMIR_ALAI": {
+    "KIRGISISCH": 100
+   },
+   "SUB_ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN": {
+    "KIRGISISCH": 100
+   },
+   "SUB_ASIA__PAMIR__TRANS_ALAY_RANGE": {
+    "KIRGISISCH": 100
+   },
+   "SUB_ASIA__TIEN_SHAN__WESTERN_KOKSHAAL_TOO": {
+    "KIRGISISCH": 100
+   }
+  },
+  "NEPALESE": {
+   "SUB_ASIA__HIMALAYA__ANNAPURNA_HIMAL": {
+    "NEPALI": 95,
+    "SHERPA": 5
+   },
+   "SUB_ASIA__HIMALAYA__DHAULAGIRI_HIMAL": {
+    "NEPALI": 97,
+    "SHERPA": 3
+   },
+   "SUB_ASIA__HIMALAYA__KHUMBU_MAHALANGUR_HIMAL": {
+    "SHERPA": 70,
+    "NEPALI": 30
+   },
+   "SUB_ASIA__HIMALAYA__LANGTANG_HIMAL": {
+    "NEPALI": 95,
+    "SHERPA": 5
+   },
+   "SUB_ASIA__HIMALAYA__MANASLU_HIMAL": {
+    "NEPALI": 95,
+    "SHERPA": 5
+   },
+   "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_HIMAL": {
+    "NEPALI": 80,
+    "SHERPA": 20
+   },
+   "SUB_ASIA__HIMALAYA__MAHALANGUR_HIMAL": {
+    "NEPALI": 55,
+    "SHERPA": 45
+   },
+   "SUB_ASIA__HIMALAYA__JUGAL_HIMAL": {
+    "NEPALI": 90,
+    "SHERPA": 10
+   },
+   "SUB_ASIA__HIMALAYA__GANESH_HIMAL": {
+    "NEPALI": 95,
+    "SHERPA": 5
+   },
+   "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_JANAK_HIMAL": {
+    "NEPALI": 80,
+    "SHERPA": 20
+   },
+   "SUB_ASIA__HIMALAYA__SRINGI_HIMAL": {
+    "NEPALI": 95,
+    "SHERPA": 5
+   },
+   "SUB_ASIA__HIMALAYA__GURANS_HIMAL": {
+    "NEPALI": 98,
+    "SHERPA": 2
+   },
+   "SUB_ASIA__HIMALAYA__JANAK_HIMAL": {
+    "NEPALI": 75,
+    "SHERPA": 25
+   },
+   "SUB_ASIA__HIMALAYA__ROLWALING_HIMAL": {
+    "SHERPA": 60,
+    "NEPALI": 40
+   }
+  },
+  "NEW_ZEALANDER": {
+   "SUB_OCEANIA__SOUTHERN_ALPS__NEW_ZEALAND_SOUTHERN_ALPS": {
+    "ENGLISCH": 100
+   },
+   "SUB_OCEANIA__SOUTHERN_ALPS__SOUTH_ISLAND": {
+    "ENGLISCH": 100
+   }
+  },
+  "NORWEGIAN": {
+   "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__JOTUNHEIMEN": {
+    "SKANDINAVISCH_NO": 100
+   },
+   "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__ROMSDAL_ALPS": {
+    "SKANDINAVISCH_NO": 100
+   },
+   "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__LOFOTEN": {
+    "SKANDINAVISCH_NO": 100
+   },
+   "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__LYNGEN_ALPS": {
+    "SKANDINAVISCH_NO": 100
+   },
+   "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__NORDLAND_MOUNTAINS": {
+    "SKANDINAVISCH_NO": 100
+   },
+   "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__JOSTEDALSBREEN": {
+    "SKANDINAVISCH_NO": 100
+   }
+  },
+  "PAKISTANI": {
+   "SUB_ASIA__HIMALAYA__WESTERN_HIMALAYA": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__KARAKORAM__RAKAPOSHI_HARAMOSH_MOUNTAINS": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__KARAKORAM__BATURA_MUZTAGH": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__HINDU_KUSH__HIGH_HINDU_KUSH": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__KARAKORAM__HISPAR_MUZTAGH": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__KARAKORAM__SPANTIK_SOSBUN_MOUNTAINS": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__KARAKORAM__MASHERBRUM_MOUNTAINS": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__KARAKORAM__BALTORO_MUZTAGH": {
+    "PAKISTANISCH": 100
+   },
+   "SUB_ASIA__KARAKORAM__TRANGO_GROUP": {
+    "PAKISTANISCH": 100
+   }
+  },
+  "PERUVIAN": {
+   "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_BLANCA": {
+    "SPANISCH": 100
+   },
+   "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_HUAYHUASH": {
+    "SPANISCH": 100
+   }
+  },
+  "POLISH": {
+   "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS": {
+    "POLNISCH": 100
+   }
+  },
+  "RUSSIAN": {
+   "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS": {
+    "RUSSISCH": 100
+   },
+   "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI": {
+    "RUSSISCH": 100
+   }
+  },
+  "SLOVAK": {
+   "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS": {
+    "SLOWAKISCH": 100
+   }
+  },
+  "SLOVENIAN": {
+   "SUB_EUROPE__ALPS__JULIAN_ALPS": {
+    "SLOWENISCH": 100
+   }
+  },
+  "SOUTH_AFRICAN": {
+   "SUB_AFRICA__CAPE_FOLD_MOUNTAINS__CAPE_PENINSULA": {
+    "AFRIKAANS": 65,
+    "ENGLISCH": 35
+   },
+   "SUB_AFRICA__DRAKENSBERG__DRAKENSBERG": {
+    "ENGLISCH": 85,
+    "AFRIKAANS": 15
+   }
+  },
+  "SPANISH": {
+   "SUB_EUROPE__PYRENEES__PYRENEES": {
+    "KATALANISCH": 50,
+    "BASKISCH": 30,
+    "SPANISCH": 20
+   },
+   "SUB_EUROPE__CANTABRIAN_MOUNTAINS__PICOS_DE_EUROPA": {
+    "SPANISCH": 100
+   },
+   "SUB_EUROPE__BAETIC_MOUNTAINS__SIERRA_NEVADA": {
+    "SPANISCH": 100
+   }
+  },
+  "SWEDISH": {
+   "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__KEBNEKAISE_MASSIF": {
+    "SKANDINAVISCH_SE": 100
+   }
+  },
+  "SWISS": {
+   "SUB_EUROPE__ALPS__BERNESE_ALPS": {
+    "SCHWEIZ": 75,
+    "FRANZOESISCH": 20,
+    "ITALIENISCH": 5
+   },
+   "SUB_EUROPE__ALPS__BERNINA_RANGE": {
+    "SCHWEIZ": 65,
+    "ITALIENISCH": 30,
+    "FRANZOESISCH": 5
+   },
+   "SUB_EUROPE__ALPS__BREGAGLIA_RANGE": {
+    "ITALIENISCH": 60,
+    "SCHWEIZ": 35,
+    "FRANZOESISCH": 5
+   },
+   "SUB_EUROPE__ALPS__PENNINE_ALPS": {
+    "SCHWEIZ": 50,
+    "FRANZOESISCH": 45,
+    "ITALIENISCH": 5
+   },
+   "SUB_EUROPE__ALPS__SILVRETTA": {
+    "SCHWEIZ": 90,
+    "ITALIENISCH": 8,
+    "FRANZOESISCH": 2
+   },
+   "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF": {
+    "FRANZOESISCH": 70,
+    "SCHWEIZ": 25,
+    "ITALIENISCH": 5
+   },
+   "SUB_EUROPE__ALPS__URI_ALPS": {
+    "SCHWEIZ": 85,
+    "FRANZOESISCH": 10,
+    "ITALIENISCH": 5
+   },
+   "SUB_EUROPE__ALPS__RATIKON": {
+    "SCHWEIZ": 90,
+    "ITALIENISCH": 8,
+    "FRANZOESISCH": 2
+   }
+  }
+ },
+ "mit_der_zeit": {
+  "KENYAN": {
+   "1963": {
+    "ENGLISCH": 50
+   },
+   "1980": {
+    "ENGLISCH": 15
+   },
+   "2000": {
+    "ENGLISCH": 5
+   }
+  },
+  "SOUTH_AFRICAN": {
+   "1963": {
+    "KAP": 9,
+    "XHOSA_ZULU": 3
+   },
+   "1990": {
+    "KAP": 13,
+    "XHOSA_ZULU": 9
+   },
+   "2020": {
+    "KAP": 16,
+    "XHOSA_ZULU": 22
+   }
+  },
+  "KAZAKH": {
+   "1963": {
+    "RUSSISCH": 55
+   },
+   "2000": {
+    "RUSSISCH": 30
+   }
+  },
+  "KYRGYZ": {
+   "1963": {
+    "RUSSISCH": 50
+   },
+   "2000": {
+    "RUSSISCH": 15
+   }
+  },
+  "PERUVIAN": {
+   "1963": {
+    "ANDEN": 75
+   }
+  },
+  "BOLIVIAN": {
+   "1963": {
+    "ANDEN": 80
+   }
+  },
+  "ECUADORIAN": {
+   "1963": {
+    "ANDEN": 65
+   }
+  },
+  "COLOMBIAN": {
+   "1963": {
+    "ANDEN": 35
+   }
+  },
+  "CHILEAN": {
+   "1963": {
+    "ANDEN": 20
+   }
+  },
+  "ARGENTINIAN": {
+   "1963": {
+    "ANDEN": 8
+   }
+  },
+  "AMERICAN": {
+   "1963": {
+    "JAPANISCH": 1,
+    "CHINESISCH": 1
+   },
+   "2020": {
+    "JAPANISCH": 3,
+    "CHINESISCH": 7,
+    "SPANISCH": 8
+   }
+  },
+  "CANADIAN": {
+   "1963": {
+    "JAPANISCH": 1
+   },
+   "2020": {
+    "CHINESISCH": 8,
+    "INDISCH": 3
+   }
+  },
+  "BRITISH": {
+   "1963": {
+    "INDISCH": 1
+   },
+   "2020": {
+    "INDISCH": 3,
+    "PAKISTANISCH": 2
+   }
+  },
+  "FRENCH": {
+   "1963": {
+    "ARABISCH": 1
+   },
+   "2020": {
+    "ARABISCH": 6
+   }
+  }
+ },
+ "vorname_englisch": ["AMERICAN", "BRITISH", "CANADIAN"],
+ "vornamen_zeit": {
+  "Uwe": {
+   "von": 1945
+  },
+  "Jürgen": {
+   "von": 1945
+  },
+  "Bernd": {
+   "von": 1945
+  },
+  "Rainer": {
+   "von": 1945
+  },
+  "Dietmar": {
+   "von": 1945
+  },
+  "Manfred": {
+   "von": 1945
+  },
+  "Wolfgang": {
+   "von": 1945
+  },
+  "Michael": {
+   "von": 1945
+  },
+  "Christian": {
+   "von": 1945
+  },
+  "Andreas": {
+   "von": 1945
+  },
+  "Thomas": {
+   "von": 1945
+  },
+  "Stefan": {
+   "von": 1945
+  },
+  "Roger": {
+   "von": 1945
+  },
+  "Marcel": {
+   "von": 1945
+  },
+  "Kevin": {
+   "von": 1945
+  },
+  "Gary": {
+   "von": 1945
+  },
+  "Keith": {
+   "von": 1945
+  },
+  "Alan": {
+   "von": 1945
+  },
+  "Massimo": {
+   "von": 1945
+  },
+  "Fabio": {
+   "von": 1945
+  },
+  "Claudio": {
+   "von": 1945
+  },
+  "Maurizio": {
+   "von": 1945
+  },
+  "Daniele": {
+   "von": 1960
+  },
+  "Claudia": {
+   "von": 1945
+  },
+  "Andrea": {
+   "von": 1945
+  },
+  "Petra": {
+   "von": 1945
+  },
+  "Sabine": {
+   "von": 1945
+  },
+  "Monika": {
+   "von": 1945
+  },
+  "Sandra": {
+   "von": 1945
+  },
+  "Silvia": {
+   "von": 1945
+  },
+  "Markus": {
+   "von": 1960
+  },
+  "Matthias": {
+   "von": 1960
+  },
+  "Alexander": {
+   "von": 1960
+  },
+  "Florian": {
+   "von": 1960
+  },
+  "Tobias": {
+   "von": 1960
+  },
+  "Simon": {
+   "von": 1960
+  },
+  "Adrian": {
+   "von": 1960
+  },
+  "Reto": {
+   "von": 1960
+  },
+  "Davide": {
+   "von": 1960
+  },
+  "Simone": {
+   "von": 1960
+  },
+  "Nicole": {
+   "von": 1960
+  },
+  "Martina": {
+   "von": 1960
+  },
+  "Christoph": {
+   "von": 1960
+  },
+  "Norbert": {
+   "von": 1960
+  },
+  "Julia": {
+   "von": 1975
+  },
+  "Lisa": {
+   "von": 1975
+  },
+  "Riaan": {
+   "von": 1960
+  },
+  "Deon": {
+   "von": 1960
+  },
+  "Morne": {
+   "von": 1960
+  },
+  "Oriol": {
+   "von": 1960
+  },
+  "Ander": {
+   "von": 1960
+  },
+  "Unai": {
+   "von": 1960
+  },
+  "Lukas": {
+   "von": 1975
+  },
+  "David": {
+   "von": 1975
+  },
+  "Laia": {
+   "von": 1975
+  },
+  "Leire": {
+   "von": 1975
+  },
+  "Ruan": {
+   "von": 1975
+  },
+  "Federico": {
+   "von": 1975
+  },
+  "Riccardo": {
+   "von": 1975
+  },
+  "Matteo": {
+   "von": 1975
+  },
+  "Edoardo": {
+   "von": 1975
+  },
+  "Tommaso": {
+   "von": 1975
+  },
+  "Adolf": {
+   "bis": 1965
+  },
+  "Otto": {
+   "bis": 1965
+  },
+  "Friedrich": {
+   "bis": 1965
+  },
+  "Wilhelm": {
+   "bis": 1965
+  },
+  "Heinrich": {
+   "bis": 1965
+  },
+  "Alois": {
+   "bis": 1965
+  },
+  "Siegfried": {
+   "bis": 1965
+  },
+  "Horst": {
+   "bis": 1965
+  },
+  "Heinz": {
+   "bis": 1965
+  },
+  "Kreszenz": {
+   "bis": 1965
+  },
+  "Notburga": {
+   "bis": 1965
+  },
+  "Filomena": {
+   "bis": 1965
+  },
+  "Walburga": {
+   "bis": 1965
+  },
+  "Hedwig": {
+   "bis": 1965
+  },
+  "Gertrud": {
+   "bis": 1965
+  },
+  "Hildegard": {
+   "bis": 1965
+  },
+  "Leopold": {
+   "bis": 1965
+  },
+  "Leopoldine": {
+   "bis": 1965
+  },
+  "Gottfried": {
+   "bis": 1965
+  },
+  "Emil": {
+   "bis": 1965
+  },
+  "Aldo": {
+   "bis": 1965
+  },
+  "Gino": {
+   "bis": 1965
+  },
+  "Ugo": {
+   "bis": 1965
+  },
+  "Cesare": {
+   "bis": 1965
+  },
+  "Gaetano": {
+   "bis": 1965
+  },
+  "Elio": {
+   "bis": 1965
+  }
+ },
+ "listen": {
+  "DEUTSCH": {
+   "m": ["Hans", "Peter", "Klaus", "Wolfgang", "Manfred", "Günter", "Jürgen", "Dieter", "Helmut", "Heinz", "Werner", "Karl", "Franz", "Josef", "Georg", "Walter", "Friedrich", "Ernst", "Otto", "Rudolf", "Kurt", "Gerhard", "Herbert", "Horst", "Uwe", "Rainer", "Bernd", "Dietmar", "Joachim", "Martin", "Thomas", "Michael", "Andreas", "Stefan", "Christian", "Alexander", "Matthias", "Markus", "Johannes", "Heinrich", "Ludwig", "Albert", "Anton", "Max", "Paul", "Robert", "Richard", "Wilhelm", "Hermann", "Erich", "Konrad", "Alois", "Johann", "Bernhard", "Christoph", "Ulrich", "Siegfried", "Reinhold", "Armin"],
+   "w": ["Anna", "Maria", "Elisabeth", "Ursula", "Karin", "Renate", "Monika", "Ingrid", "Helga", "Gisela", "Brigitte", "Christa", "Hannelore", "Barbara", "Erika", "Jutta", "Heike", "Marion", "Angelika", "Sigrid", "Heidi", "Marianne", "Gertrud", "Hildegard", "Ilse", "Irmgard", "Edith", "Elfriede", "Gerda", "Inge", "Margarete", "Martha", "Frieda", "Emma", "Luise", "Christine", "Claudia", "Andrea", "Birgit", "Gabriele", "Martina", "Petra", "Sabine", "Susanne", "Ute", "Anneliese", "Eva", "Katharina", "Johanna", "Helene", "Lieselotte", "Margit", "Roswitha", "Elke", "Anke", "Veronika", "Cornelia", "Ruth", "Irene"],
+   "n": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hofmann", "Hartmann", "Lange", "Schmitt", "Werner", "Schmitz", "Krause", "Meier", "Lehmann", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang", "Scholz", "Möller", "Weiß", "Jung", "Hahn", "Schubert", "Vogel", "Friedrich", "Keller", "Günther", "Frank", "Berger", "Winkler", "Roth", "Beck", "Lorenz", "Baumann", "Frei", "Graf", "Ziegler", "Bader", "Schmid"]
+  },
+  "BAYERN": {
+   "m": ["Hans", "Josef", "Georg", "Franz", "Ludwig", "Anton", "Max", "Alois", "Johann", "Sebastian", "Martin", "Michael", "Xaver", "Korbinian", "Peter", "Karl", "Otto", "Rudolf", "Walter", "Herbert", "Werner", "Helmut", "Toni", "Sepp", "Andreas", "Thomas", "Stefan", "Markus", "Christian", "Matthias", "Florian", "Tobias", "Lukas", "Simon"],
+   "w": ["Anna", "Maria", "Elisabeth", "Margarethe", "Rosa", "Theresia", "Johanna", "Barbara", "Katharina", "Christine", "Monika", "Brigitte", "Gertrud", "Hildegard", "Hedwig", "Martha", "Paula", "Helga", "Ingrid", "Gerda", "Renate", "Christa", "Andrea", "Sabine", "Petra", "Claudia", "Martina", "Eva", "Julia", "Lisa", "Walburga", "Kreszenz", "Magdalena", "Franziska", "Veronika"],
+   "n": ["Huber", "Maier", "Bauer", "Wagner", "Mayer", "Schmid", "Bichler", "Hofmann", "Lechner", "Fischer", "Berger", "Wimmer", "Brandl", "Reiter", "Eder", "Maurer", "Kraus", "Stadler", "Rieder", "Aigner", "Brandner", "Angerer", "Grassl", "Wurm", "Ostler", "Neuner", "Buchwieser", "Reindl", "Zeller", "Hartl", "Schwaiger", "Niedermaier", "Kirchmair", "Resch", "Obermeier", "Haslinger", "Pfnür", "Kastner", "Landthaler"]
+  },
+  "OESTERREICH": {
+   "m": ["Hans", "Josef", "Franz", "Karl", "Johann", "Anton", "Alois", "Hermann", "Fritz", "Kurt", "Walter", "Erich", "Ernst", "Leopold", "Rudolf", "Herbert", "Helmut", "Adolf", "Sepp", "Toni", "Peter", "Michael", "Wolfgang", "Gerhard", "Manfred", "Robert", "Andreas", "Thomas", "Stefan", "Markus", "Christian", "Martin", "Florian", "David", "Lukas", "Albert", "Edi", "Heinrich"],
+   "w": ["Anna", "Maria", "Elisabeth", "Margarethe", "Rosa", "Theresia", "Johanna", "Barbara", "Katharina", "Christine", "Monika", "Brigitte", "Gertrud", "Hildegard", "Hedwig", "Martha", "Paula", "Helga", "Ingrid", "Gerda", "Renate", "Christa", "Andrea", "Sabine", "Petra", "Claudia", "Martina", "Eva", "Julia", "Lisa", "Leopoldine", "Magdalena", "Franziska", "Veronika"],
+   "n": ["Gruber", "Huber", "Bauer", "Wagner", "Müller", "Pichler", "Steiner", "Moser", "Mayer", "Hofer", "Leitner", "Berger", "Fuchs", "Eder", "Fischer", "Schmid", "Winkler", "Weber", "Schwarz", "Maier", "Schneider", "Reiter", "Mayr", "Schmidt", "Wimmer", "Egger", "Brunner", "Lang", "Baumgartner", "Auer", "Binder", "Lechner", "Wolf", "Wallner", "Aigner", "Ebner", "Koller", "Lehner", "Haas", "Schuster", "Heilinger", "Kogler", "Haider", "Stadler", "Rainer", "Knoll", "Larcher", "Nairz", "Spiss", "Falkner", "Haller"]
+  },
+  "SUEDTIROL": {
+   "m": ["Alois", "Josef", "Johann", "Anton", "Franz", "Hans", "Luis", "Sepp", "Peter", "Georg", "Andreas", "Jakob", "Heinrich", "Karl", "Konrad", "Hermann", "Walter", "Erich", "Siegfried", "Günther", "Otto", "Paul", "Martin", "Michael", "Robert", "Albert", "Norbert", "Richard", "Oswald", "Florian", "Stefan", "Markus", "Christoph", "Thomas", "Simon", "Hubert", "Adolf", "Matthias"],
+   "w": ["Maria", "Anna", "Rosa", "Theresia", "Barbara", "Elisabeth", "Katharina", "Filomena", "Notburga", "Agnes", "Johanna", "Martha", "Paula", "Christine", "Margareth", "Hedwig", "Waltraud", "Monika", "Brigitte", "Erika", "Helga", "Sonja", "Petra", "Martina", "Sabine", "Julia", "Evi"],
+   "n": ["Hofer", "Mair", "Pichler", "Gruber", "Kofler", "Gasser", "Egger", "Thaler", "Plattner", "Pircher", "Innerhofer", "Ladurner", "Oberhofer", "Unterholzner", "Rainer", "Stecher", "Tappeiner", "Reinstadler", "Niederkofler", "Ploner", "Kostner", "Holzer", "Wieser", "Moser", "Steger", "Lanz", "Auer", "Kaserer", "Platzer", "Gamper", "Schwienbacher", "Laimer", "Prossliner", "Spitaler", "Tschurtschenthaler", "Rieder", "Zöschg", "Tribus", "Waldner", "Frei", "Nössing", "Santer", "Villgrater", "Obexer", "Feichter"]
+  },
+  "LADINISCH": {
+   "m": ["Giovanni", "Giuseppe", "Luigi", "Angelo", "Franz", "Josef", "Batista", "Tita", "Vigil", "Iaco", "Ujöp", "Tone", "Carlo", "Albino", "Bruno", "Ivo", "Diego", "Alex", "Adam"],
+   "w": ["Maria", "Anna", "Rosa", "Catarina", "Emma", "Nives", "Elsa", "Milena", "Dora", "Genoveffa", "Iolanda", "Stefania"],
+   "n": ["Kostner", "Demetz", "Senoner", "Perathoner", "Runggaldier", "Insam", "Moroder", "Pitscheider", "Costa", "Irsara", "Pescosta", "Dapoz", "Rubatscher", "Crazzolara", "Valentini", "Pescollderungg", "Alverà", "Dimai", "Menardi", "Ghedina", "Lacedel", "Zardini", "Pompanin", "Constantini", "Dibona"]
+  },
+  "SCHWEIZ": {
+   "m": ["Hans", "Peter", "Walter", "Werner", "Ernst", "Fritz", "Max", "Paul", "Otto", "Karl", "Josef", "Alfred", "Emil", "Kurt", "Heinz", "Rudolf", "Jakob", "Ueli", "Ruedi", "Kaspar", "Beat", "Bruno", "Urs", "Markus", "Christian", "Martin", "Thomas", "Daniel", "Andreas", "Reto", "Roger", "Marcel", "Stefan", "Simon", "Adrian", "Michael", "Hermann", "Gottfried", "Arnold"],
+   "w": ["Anna", "Maria", "Elisabeth", "Verena", "Ruth", "Margrit", "Heidi", "Rosmarie", "Ursula", "Hanna", "Martha", "Emma", "Erika", "Silvia", "Barbara", "Regula", "Brigitte", "Monika", "Christine", "Susanne", "Nicole", "Sandra", "Andrea", "Simone", "Vreni"],
+   "n": ["Müller", "Meier", "Schmid", "Keller", "Weber", "Huber", "Schneider", "Meyer", "Steiner", "Fischer", "Gerber", "Brunner", "Baumann", "Frei", "Zimmermann", "Moser", "Widmer", "Wyss", "Graf", "Roth", "Baumgartner", "Suter", "Bühler", "Ammann", "Egli", "Kaufmann", "Hofer", "Bachmann", "Zurbriggen", "Supersaxo", "Burgener", "Lauener", "Inäbnit", "Bohren", "Gertsch", "Almer", "Abegglen", "Schild", "Zumstein", "Imboden", "Furrer", "Biner", "Julen", "Zürcher", "Wenger", "Stauffer", "Hess", "Arnold", "Gisler"]
+  },
+  "FRANZOESISCH": {
+   "m": ["Jean", "Pierre", "Michel", "Philippe", "Alain", "Bernard", "Jacques", "André", "Claude", "Gérard", "Christian", "Daniel", "François", "Henri", "Louis", "Marcel", "Maurice", "René", "Robert", "Roger", "Paul", "Raymond", "Georges", "Yves", "Serge", "Guy", "Patrick", "Dominique", "Laurent", "Marc", "Pascal", "Didier", "Bruno", "Thierry", "Éric", "Olivier", "Nicolas", "Julien", "Antoine", "Vincent", "Stéphane", "Alexandre", "Charles", "Émile", "Luc", "Mathias", "Benoît", "Arnaud", "Guillaume", "Jean-Pierre", "Jean-Claude", "Jean-Paul", "Jean-Luc"],
+   "w": ["Marie", "Jeanne", "Jacqueline", "Monique", "Françoise", "Nicole", "Catherine", "Christine", "Anne", "Madeleine", "Suzanne", "Simone", "Denise", "Yvette", "Colette", "Michèle", "Chantal", "Brigitte", "Martine", "Sylvie", "Danielle", "Dominique", "Isabelle", "Nathalie", "Véronique", "Patricia", "Valérie", "Sophie", "Sandrine", "Caroline", "Claire", "Hélène", "Élisabeth", "Geneviève", "Josette", "Odette", "Mireille", "Annie", "Bernadette", "Agnès", "Céline", "Florence", "Julie", "Laure", "Pauline", "Émilie", "Amélie", "Marguerite", "Lucie", "Mathilde", "Charlotte", "Louise", "Juliette", "Alice", "Élise"],
+   "n": ["Martin", "Bernard", "Thomas", "Petit", "Robert", "Richard", "Durand", "Dubois", "Moreau", "Laurent", "Simon", "Michel", "Lefebvre", "Leroy", "Roux", "David", "Bertrand", "Morel", "Fournier", "Girard", "Bonnet", "Dupont", "Lambert", "Fontaine", "Rousseau", "Vincent", "Muller", "Lefèvre", "Faure", "André", "Mercier", "Blanc", "Guérin", "Boyer", "Garnier", "Chevalier", "François", "Legrand", "Gauthier", "Garcia", "Perrin", "Robin", "Clément", "Morin", "Nicolas", "Henry", "Roussel", "Mathieu", "Gautier", "Masson", "Marchand", "Duval", "Denis", "Dumont", "Marie", "Lemaire", "Noël", "Meyer", "Dufour", "Meunier", "Brun", "Blanchard", "Giraud", "Joly", "Rivière", "Lucas", "Brunet", "Gaillard", "Barbier", "Arnaud", "Martinez", "Gérard", "Roche", "Renard", "Schmitt", "Roy", "Leroux", "Colin", "Vidal", "Caron"]
+  },
+  "ITALIENISCH": {
+   "m": ["Giovanni", "Giuseppe", "Antonio", "Mario", "Luigi", "Francesco", "Angelo", "Vincenzo", "Pietro", "Carlo", "Bruno", "Franco", "Renato", "Roberto", "Giorgio", "Sergio", "Aldo", "Enzo", "Paolo", "Luciano", "Giulio", "Alberto", "Silvio", "Vittorio", "Cesare", "Dino", "Gino", "Emilio", "Lorenzo", "Marco", "Stefano", "Andrea", "Alessandro", "Massimo", "Fabio", "Claudio", "Maurizio", "Daniele", "Michele", "Salvatore", "Domenico", "Raffaele", "Gaetano", "Nicola", "Matteo", "Federico", "Riccardo", "Davide", "Simone", "Giacomo", "Filippo", "Tommaso", "Edoardo", "Leonardo", "Piero", "Ugo", "Elio", "Attilio", "Armando", "Corrado"],
+   "w": ["Maria", "Anna", "Giuseppina", "Rosa", "Angela", "Lucia", "Teresa", "Giovanna", "Paola", "Carla", "Franca", "Adriana", "Renata", "Graziella", "Gabriella", "Daniela", "Patrizia", "Marina", "Laura", "Silvia", "Claudia", "Antonella", "Rita", "Lidia", "Elena", "Caterina", "Francesca", "Alessandra", "Stefania", "Barbara", "Monica", "Cristina", "Roberta", "Sabrina", "Simona", "Valeria", "Federica", "Chiara", "Elisa", "Sara", "Martina", "Giulia", "Alessia", "Beatrice", "Camilla", "Eleonora", "Luisa", "Margherita", "Bianca", "Vittoria", "Emilia", "Adele", "Ilaria", "Rosanna", "Mirella", "Donatella", "Ornella", "Fiorella", "Concetta", "Carmela"],
+   "n": ["Rossi", "Russo", "Ferrari", "Esposito", "Bianchi", "Romano", "Colombo", "Ricci", "Marino", "Greco", "Bruno", "Gallo", "Conti", "De Luca", "Costa", "Giordano", "Mancini", "Rizzo", "Lombardi", "Moretti", "Barbieri", "Fontana", "Santoro", "Mariani", "Rinaldi", "Caruso", "Ferrara", "Galli", "Martini", "Leone", "Longo", "Gentile", "Martinelli", "Vitale", "Lombardo", "Serra", "Coppola", "De Santis", "D’Angelo", "Marchetti", "Parisi", "Villa", "Conte", "Ferraro", "Ferri", "Fabbri", "Bianco", "Marini", "Grasso", "Valentini", "Messina", "Sala", "De Angelis", "Gatti", "Pellegrini", "Palumbo", "Sanna", "Farina", "Riva", "Monti", "Cattaneo", "Bernardi", "Rota", "Pini", "Negri", "Bellini", "Morelli", "Donati", "Neri", "Mazza", "Giusti", "Rossetti", "Berti", "Benedetti", "Piras", "Puglisi", "Basile", "Pace", "Orlando"]
+  },
+  "ENGLISCH": {
+   "m": ["James", "John", "Robert", "William", "David", "Michael", "Richard", "Thomas", "Charles", "George", "Joseph", "Edward", "Frank", "Henry", "Walter", "Arthur", "Albert", "Harry", "Harold", "Raymond", "Donald", "Ronald", "Kenneth", "Paul", "Peter", "Jack", "Alan", "Brian", "Bruce", "Colin", "Douglas", "Eric", "Frederick", "Geoffrey", "Gordon", "Graham", "Ian", "Keith", "Malcolm", "Martin", "Neil", "Norman", "Patrick", "Philip", "Roger", "Roy", "Stephen", "Steven", "Stuart", "Terry", "Victor", "Anthony", "Christopher", "Daniel", "Dennis", "Jeffrey", "Kevin", "Mark", "Timothy", "Andrew", "Jonathan", "Matthew", "Nicholas", "Simon", "Adrian", "Alexander", "Benjamin", "Samuel", "Scott", "Gary", "Larry", "Jerry", "Lawrence", "Russell", "Glenn", "Craig", "Trevor", "Warren", "Wayne", "Robin", "Hugh", "Derek"],
+   "w": ["Mary", "Elizabeth", "Margaret", "Patricia", "Barbara", "Linda", "Susan", "Nancy", "Carol", "Sandra", "Sharon", "Judith", "Kathleen", "Dorothy", "Betty", "Helen", "Janet", "Ruth", "Joan", "Joyce", "Donna", "Carolyn", "Shirley", "Karen", "Pamela", "Brenda", "Diane", "Deborah", "Christine", "Anne", "Jane", "Jean", "Jennifer", "Catherine", "Katherine", "Wendy", "Sheila", "Gillian", "Pauline", "Maureen", "Rosemary", "Sylvia", "Valerie", "Alison", "Angela", "Heather", "Frances", "Diana", "Elaine", "Lorraine", "Jacqueline", "Denise", "Beverley", "Julie", "Laura", "Michelle", "Cynthia", "Teresa", "Rebecca", "Sarah", "Rachel", "Victoria", "Emma", "Claire", "Charlotte", "Nicola", "Amanda", "Louise", "Caroline", "Julia", "Anna", "Kate", "Lucy", "Joanna"],
+   "n": ["Smith", "Jones", "Williams", "Brown", "Taylor", "Davies", "Wilson", "Evans", "Thomas", "Johnson", "Roberts", "Robinson", "Thompson", "Wright", "Walker", "White", "Edwards", "Hughes", "Green", "Hall", "Lewis", "Harris", "Clarke", "Jackson", "Wood", "Turner", "Martin", "Cooper", "Hill", "Ward", "Morris", "Moore", "Clark", "Lee", "King", "Baker", "Harrison", "Morgan", "Allen", "James", "Scott", "Phillips", "Watson", "Davis", "Parker", "Price", "Bennett", "Young", "Griffiths", "Mitchell", "Kelly", "Cook", "Carter", "Richardson", "Bailey", "Collins", "Bell", "Shaw", "Murphy", "Miller", "Cox", "Richards", "Marshall", "Anderson", "Simpson", "Ellis", "Adams", "Wilkinson", "Foster", "Chapman", "Powell", "Webb", "Rogers", "Gray", "Mason", "Hunt", "Campbell", "Matthews", "Owen", "Palmer", "Holmes", "Mills", "Barnes", "Knight", "Lloyd", "Butler", "Russell", "Barker", "Fisher", "Stevens", "Jenkins", "Murray", "Dixon", "Harvey", "Pearson", "Graham", "Hamilton", "Reid", "Stewart", "McDonald", "McKenzie", "Fraser", "Grant", "Sullivan", "Walsh", "O’Brien", "Ryan", "Kennedy"]
+  },
+  "SPANISCH": {
+   "m": ["José", "Antonio", "Manuel", "Francisco", "Juan", "Carlos", "Miguel", "Luis", "Jesús", "Javier", "Rafael", "Ramón", "Pedro", "Fernando", "Jorge", "Ricardo", "Roberto", "Alberto", "Eduardo", "Enrique", "Julio", "Mario", "Sergio", "Víctor", "Andrés", "Ángel", "Emilio", "Salvador", "Joaquín", "Santiago", "Alejandro", "Daniel", "Diego", "Pablo", "Nicolás", "Martín", "Marcelo", "Héctor", "Guillermo", "Arturo", "Ernesto", "Raúl", "Óscar", "Gonzalo", "Ignacio", "Felipe", "César", "Rubén", "Alfredo", "Armando", "Horacio", "Rodolfo", "Gustavo", "Mauricio", "Federico", "Vicente", "Lorenzo", "Tomás", "Mateo", "Adrián"],
+   "w": ["María", "Carmen", "Ana", "Isabel", "Rosa", "Teresa", "Pilar", "Dolores", "Mercedes", "Josefa", "Francisca", "Antonia", "Elena", "Lucía", "Beatriz", "Cristina", "Patricia", "Laura", "Silvia", "Marta", "Rosa María", "Ana María", "María Teresa", "María Elena", "Gabriela", "Claudia", "Adriana", "Verónica", "Carolina", "Alejandra", "Daniela", "Paula", "Andrea", "Natalia", "Mónica", "Susana", "Alicia", "Inés", "Graciela", "Raquel", "Sofía", "Victoria", "Julia", "Cecilia", "Marcela", "Liliana", "Gloria", "Leticia", "Irene", "Esther", "Lorena", "Mariela", "Rosario", "Amparo", "Blanca", "Eva", "Sara", "Catalina", "Valeria"],
+   "n": ["García", "Rodríguez", "González", "Fernández", "López", "Martínez", "Sánchez", "Pérez", "Gómez", "Martín", "Jiménez", "Ruiz", "Hernández", "Díaz", "Moreno", "Muñoz", "Álvarez", "Romero", "Alonso", "Gutiérrez", "Navarro", "Torres", "Domínguez", "Vázquez", "Ramos", "Gil", "Ramírez", "Serrano", "Blanco", "Molina", "Morales", "Suárez", "Ortega", "Delgado", "Castro", "Ortiz", "Rubio", "Marín", "Sanz", "Núñez", "Iglesias", "Medina", "Garrido", "Cortés", "Castillo", "Santos", "Lozano", "Guerrero", "Cano", "Prieto", "Méndez", "Cruz", "Calvo", "Gallego", "Vidal", "León", "Márquez", "Peña", "Cabrera", "Flores", "Rojas", "Vargas", "Silva", "Herrera", "Mendoza", "Aguilar", "Vega", "Campos", "Fuentes", "Carrasco", "Reyes", "Acosta", "Valdez", "Paredes", "Salazar", "Espinoza", "Quiroga", "Araya", "Sepúlveda", "Contreras", "Bustamante", "Figueroa", "Godoy", "Peralta", "Benítez", "Ferreyra", "Pereyra", "Ibarra", "Villalba", "Roldán", "Sosa", "Duarte", "Ayala", "Correa", "Aguirre", "Escobar", "Bravo"]
+  },
+  "PORTUGIESISCH": {
+   "m": ["João", "José", "António", "Manuel", "Carlos", "Paulo", "Francisco", "Luís", "Pedro", "Joaquim", "Fernando", "Rui", "Miguel", "Jorge", "Alberto", "Roberto", "Eduardo", "Sérgio", "Mário", "Henrique"],
+   "w": ["Maria", "Ana", "Helena", "Teresa", "Isabel", "Rosa", "Margarida", "Luísa", "Cristina", "Paula", "Beatriz", "Cecília", "Lourdes", "Conceição", "Fátima", "Joana", "Marta", "Sofia", "Laura", "Regina"],
+   "n": ["Silva", "Santos", "Oliveira", "Souza", "Pereira", "Costa", "Rodrigues", "Almeida", "Ferreira", "Gomes", "Carvalho", "Ribeiro", "Martins", "Rocha", "Alves", "Mendes", "Barbosa", "Cardoso", "Teixeira", "Correia"]
+  },
+  "BASKISCH": {
+   "m": ["Iñaki", "Joseba", "Andoni", "Koldo", "Kepa", "Mikel", "Jon", "Xabier", "Juan", "José", "Ángel", "Félix", "Javier", "Luis", "Martín", "Alberto", "Patxi", "Gorka", "Unai", "Ander"],
+   "w": ["María", "Edurne", "Miren", "Itziar", "Arantxa", "Begoña", "Ainhoa", "Maite", "Nekane", "Amaia", "Leire", "Carmen"],
+   "n": ["Etxeberria", "Agirre", "Goikoetxea", "Zabala", "Arrieta", "Mendizabal", "Ibarra", "Garmendia", "Otxoa", "Urrutia", "Elorza", "Lasa", "Aranburu", "Olabarria", "Iriarte", "Azkue", "Larrañaga", "Bilbao", "Uriarte", "Zubizarreta"]
+  },
+  "KATALANISCH": {
+   "m": ["Jordi", "Josep", "Joan", "Antoni", "Francesc", "Lluís", "Pere", "Ramon", "Jaume", "Miquel", "Enric", "Albert", "Manel", "Salvador", "Carles", "Xavier", "Oriol", "Marc", "Pau", "Sergi"],
+   "w": ["Maria", "Montserrat", "Núria", "Mercè", "Carme", "Rosa", "Anna", "Marta", "Laia", "Elisenda", "Teresa", "Eulàlia"],
+   "n": ["Vila", "Puig", "Serra", "Roca", "Soler", "Ferrer", "Pujol", "Bosch", "Vidal", "Casals", "Riera", "Font", "Camps", "Torrent", "Batlle", "Mas", "Casanovas", "Estrada", "Rovira", "Planas", "Sala", "Bonet", "Segarra", "Balaguer"]
+  },
+  "SKANDINAVISCH_NO": {
+   "m": ["Lars", "Sven", "Nils", "Erik", "Karl", "Gunnar", "Arne", "Per", "Hans", "Bo", "Bengt", "Stig", "Rolf", "Leif", "Kjell", "Jan", "Björn", "Anders", "Mats", "Ulf", "Göran", "Lennart", "Åke", "Torsten", "Olof", "Rune", "Knut", "Harald", "Einar", "Olav", "Odd", "Roar", "Vidar", "Terje", "Arvid", "Finn", "Ivar", "Pål", "Geir", "Tor", "Ole", "Johan", "Magnus", "Fredrik", "Henrik", "Christian", "Martin", "Thomas", "Mikael", "Stefan", "Per-Olof", "Hans-Erik", "Niels", "Jørgen", "Søren"],
+   "w": ["Anna", "Ingrid", "Karin", "Kerstin", "Ulla", "Inger", "Birgitta", "Eva", "Anita", "Monica", "Margareta", "Barbro", "Siv", "Gun", "Britta", "Berit", "Elsa", "Astrid", "Sonja", "Greta", "Solveig", "Liv", "Ragnhild", "Sigrid", "Gerd", "Else", "Anne", "Kari", "Marit", "Bente", "Heidi", "Elin", "Tone", "Hilde", "Wenche", "Åse", "Randi", "Turid", "Kirsten", "Marianne", "Elisabeth", "Kristina", "Lena", "Maria", "Annika", "Helena", "Camilla", "Cecilia", "Johanna", "Frida", "Sofia", "Malin", "Linnea", "Mette", "Hanne"],
+   "n": ["Lindberg", "Lindström", "Lindqvist", "Lindgren", "Berg", "Bergström", "Lundberg", "Lundgren", "Holm", "Dahl", "Ekström", "Nyberg", "Sandberg", "Sjöberg", "Söderberg", "Forsberg", "Engström", "Ahlberg", "Nordin", "Henriksen", "Hansen", "Johansen", "Olsen", "Larsen", "Andersen", "Pedersen", "Nilsen", "Kristiansen", "Jensen", "Karlsen", "Johnsen", "Pettersen", "Eriksen", "Haugen", "Hagen", "Johannessen", "Andreassen", "Jacobsen", "Jørgensen", "Gundersen", "Kristoffersen", "Lie", "Solberg", "Strand", "Lunde", "Moen", "Bakke", "Haugland", "Eide", "Rønning", "Aasen"]
+  },
+  "SKANDINAVISCH_SE": {
+   "m": ["Lars", "Sven", "Nils", "Erik", "Karl", "Gunnar", "Arne", "Per", "Hans", "Bo", "Bengt", "Stig", "Rolf", "Leif", "Kjell", "Jan", "Björn", "Anders", "Mats", "Ulf", "Göran", "Lennart", "Åke", "Torsten", "Olof", "Rune", "Knut", "Harald", "Einar", "Olav", "Odd", "Roar", "Vidar", "Terje", "Arvid", "Finn", "Ivar", "Pål", "Geir", "Tor", "Ole", "Johan", "Magnus", "Fredrik", "Henrik", "Christian", "Martin", "Thomas", "Mikael", "Stefan", "Per-Olof", "Hans-Erik", "Niels", "Jørgen", "Søren"],
+   "w": ["Anna", "Ingrid", "Karin", "Kerstin", "Ulla", "Inger", "Birgitta", "Eva", "Anita", "Monica", "Margareta", "Barbro", "Siv", "Gun", "Britta", "Berit", "Elsa", "Astrid", "Sonja", "Greta", "Solveig", "Liv", "Ragnhild", "Sigrid", "Gerd", "Else", "Anne", "Kari", "Marit", "Bente", "Heidi", "Elin", "Tone", "Hilde", "Wenche", "Åse", "Randi", "Turid", "Kirsten", "Marianne", "Elisabeth", "Kristina", "Lena", "Maria", "Annika", "Helena", "Camilla", "Cecilia", "Johanna", "Frida", "Sofia", "Malin", "Linnea", "Mette", "Hanne"],
+   "n": ["Andersson", "Johansson", "Karlsson", "Nilsson", "Eriksson", "Larsson", "Olsson", "Persson", "Svensson", "Gustafsson", "Pettersson", "Jonsson", "Jansson", "Hansson", "Bengtsson", "Jönsson", "Lindberg", "Jakobsson", "Magnusson", "Olofsson", "Lindström", "Lindqvist", "Lindgren", "Berg", "Bergström", "Lundberg", "Lundgren", "Holm", "Dahl", "Ekström", "Nyberg", "Sandberg", "Sjöberg", "Söderberg", "Forsberg", "Engström", "Ahlberg", "Nordin", "Haugen", "Hagen", "Lie", "Solberg", "Strand", "Lunde", "Moen", "Bakke", "Haugland", "Eide", "Rønning"]
+  },
+  "POLNISCH": {
+   "m": ["Jan", "Piotr", "Andrzej", "Krzysztof", "Marek", "Jerzy", "Stanisław", "Tadeusz", "Zbigniew", "Wojciech", "Józef", "Roman", "Ryszard", "Kazimierz", "Władysław", "Marian", "Henryk", "Bogdan", "Leszek", "Jacek"],
+   "w": ["Anna", "Maria", "Zofia", "Krystyna", "Barbara", "Teresa", "Janina", "Danuta", "Jadwiga", "Helena", "Irena", "Halina", "Elżbieta", "Ewa", "Grażyna", "Alicja", "Małgorzata", "Urszula", "Bożena"],
+   "n": ["Nowak", [ "Kowalski", "Kowalska" ], [ "Wiśniewski", "Wiśniewska" ], "Wójcik", "Kowalczyk", [ "Kamiński", "Kamińska" ], [ "Lewandowski", "Lewandowska" ], [ "Zieliński", "Zielińska" ], [ "Szymański", "Szymańska" ], "Woźniak", [ "Dąbrowski", "Dąbrowska" ], [ "Kozłowski", "Kozłowska" ], [ "Jankowski", "Jankowska" ], "Mazur", [ "Wojciechowski", "Wojciechowska" ], [ "Kwiatkowski", "Kwiatkowska" ], "Krawczyk", "Kaczmarek", [ "Piotrowski", "Piotrowska" ], [ "Grabowski", "Grabowska" ], [ "Pawłowski", "Pawłowska" ], [ "Michalski", "Michalska" ], "Król", "Wieczorek", [ "Jabłoński", "Jabłońska" ]]
+  },
+  "TSCHECHISCH": {
+   "m": ["Jan", "Jiří", "Josef", "Petr", "Pavel", "Václav", "Karel", "František", "Jaroslav", "Miroslav", "Zdeněk", "Milan", "Ladislav", "Vladimír", "Bohumil", "Oldřich", "Stanislav", "Rudolf", "Antonín", "Vlastimil"],
+   "w": ["Marie", "Jana", "Eva", "Hana", "Věra", "Anna", "Alena", "Jiřina", "Jaroslava", "Ludmila", "Helena", "Božena", "Zdeňka", "Květoslava", "Milada", "Vlasta", "Dagmar", "Marcela", "Jitka", "Ivana"],
+   "n": [[ "Novák", "Nováková" ], [ "Svoboda", "Svobodová" ], [ "Novotný", "Novotná" ], [ "Dvořák", "Dvořáková" ], [ "Černý", "Černá" ], [ "Procházka", "Procházková" ], [ "Kučera", "Kučerová" ], [ "Veselý", "Veselá" ], [ "Horák", "Horáková" ], [ "Němec", "Němcová" ], [ "Marek", "Marková" ], [ "Pokorný", "Pokorná" ], [ "Pospíšil", "Pospíšilová" ], [ "Hájek", "Hájková" ], [ "Jelínek", "Jelínková" ], [ "Král", "Králová" ], [ "Růžička", "Růžičková" ], [ "Beneš", "Benešová" ], [ "Fiala", "Fialová" ], [ "Sedláček", "Sedláčková" ], [ "Doležal", "Doležalová" ], [ "Zeman", "Zemanová" ], [ "Kolář", "Kolářová" ], [ "Navrátil", "Navrátilová" ], [ "Čermák", "Čermáková" ]]
+  },
+  "SLOWAKISCH": {
+   "m": ["Ján", "Jozef", "Peter", "Pavol", "Milan", "Miroslav", "Štefan", "Ladislav", "František", "Martin", "Vladimír", "Dušan", "Ivan", "Rudolf", "Karol", "Marián", "Juraj", "Ľubomír", "Stanislav", "Anton"],
+   "w": ["Mária", "Anna", "Eva", "Helena", "Jana", "Zuzana", "Alena", "Marta", "Katarína", "Emília", "Božena", "Viera", "Margita", "Irena", "Oľga", "Ľudmila", "Daniela", "Silvia", "Gabriela", "Iveta"],
+   "n": [[ "Horváth", "Horváthová" ], [ "Kováč", "Kováčová" ], [ "Varga", "Vargová" ], [ "Tóth", "Tóthová" ], [ "Nagy", "Nagyová" ], [ "Baláž", "Balážová" ], [ "Szabó", "Szabóová" ], [ "Molnár", "Molnárová" ], [ "Balog", "Balogová" ], [ "Lukáč", "Lukáčová" ], [ "Novák", "Nováková" ], [ "Polák", "Poláková" ], [ "Kollár", "Kollárová" ], [ "Hudák", "Hudáková" ], [ "Šimko", "Šimková" ], [ "Kováčik", "Kováčiková" ], [ "Bartoš", "Bartošová" ], [ "Urban", "Urbanová" ], [ "Král", "Králová" ], [ "Mihálik", "Miháliková" ], [ "Hruška", "Hrušková" ], [ "Švec", "Švecová" ], [ "Jankovič", "Jankovičová" ], [ "Benko", "Benková" ], [ "Černák", "Černáková" ]]
+  },
+  "SLOWENISCH": {
+   "m": ["Janez", "Jože", "Franc", "Anton", "Ivan", "Milan", "Marjan", "Jožef", "Andrej", "Bojan", "Branko", "Drago", "Marko", "Matjaž", "Miha", "Peter", "Tomaž", "Tone", "Vinko"],
+   "w": ["Marija", "Ana", "Jožefa", "Frančiška", "Ivana", "Majda", "Marjana", "Milena", "Nada", "Olga", "Sonja", "Tatjana", "Dragica", "Mojca", "Nataša", "Andreja", "Barbara", "Helena", "Katarina", "Vesna"],
+   "n": ["Novak", "Horvat", "Kovačič", "Krajnc", "Zupančič", "Kovač", "Potočnik", "Mlakar", "Vidmar", "Kos", "Golob", "Turk", "Božič", "Kralj", "Korošec", "Bizjak", "Zupan", "Hribar", "Kotnik", "Kavčič", "Rozman", "Oblak", "Žagar", "Košir", "Kastelic"]
+  },
+  "RUSSISCH": {
+   "m": ["Aleksandr", "Aleksei", "Anatoly", "Andrei", "Arkady", "Boris", "Dmitri", "Evgeny", "Fyodor", "Gennady", "Georgy", "Grigory", "Igor", "Ivan", "Konstantin", "Leonid", "Mikhail", "Nikolai", "Oleg", "Pavel", "Pyotr", "Sergei", "Stanislav", "Valentin", "Valery", "Vasily", "Viktor", "Vladimir", "Vyacheslav", "Yuri", "Lev", "Roman", "Semyon", "Vitaly", "Yevgeny"],
+   "w": ["Anna", "Galina", "Irina", "Larisa", "Ludmila", "Maria", "Marina", "Natalia", "Nina", "Olga", "Raisa", "Svetlana", "Tamara", "Tatiana", "Valentina", "Vera", "Zinaida", "Ekaterina", "Elena", "Nadezhda", "Alexandra", "Alla", "Margarita", "Yelena", "Lyubov", "Klavdia", "Antonina", "Lidia", "Yulia", "Polina", "Varvara", "Daria", "Ksenia", "Oksana", "Inna", "Yevgenia"],
+   "n": [[ "Ivanov", "Ivanova" ], [ "Smirnov", "Smirnova" ], [ "Kuznetsov", "Kuznetsova" ], [ "Popov", "Popova" ], [ "Sokolov", "Sokolova" ], [ "Lebedev", "Lebedeva" ], [ "Kozlov", "Kozlova" ], [ "Novikov", "Novikova" ], [ "Morozov", "Morozova" ], [ "Petrov", "Petrova" ], [ "Volkov", "Volkova" ], [ "Solovyov", "Solovyova" ], [ "Vasilyev", "Vasilyeva" ], [ "Zaitsev", "Zaitseva" ], [ "Pavlov", "Pavlova" ], [ "Semyonov", "Semyonova" ], [ "Golubev", "Golubeva" ], [ "Vinogradov", "Vinogradova" ], [ "Bogdanov", "Bogdanova" ], [ "Vorobyov", "Vorobyova" ], [ "Fedorov", "Fedorova" ], [ "Mikhailov", "Mikhailova" ], [ "Belyaev", "Belyaeva" ], [ "Tarasov", "Tarasova" ], [ "Belov", "Belova" ], [ "Komarov", "Komarova" ], [ "Orlov", "Orlova" ], [ "Kiselev", "Kiseleva" ], [ "Makarov", "Makarova" ], [ "Andreev", "Andreeva" ], [ "Kovalev", "Kovaleva" ], [ "Ilyin", "Ilyina" ], [ "Gusev", "Guseva" ], [ "Titov", "Titova" ], [ "Kuzmin", "Kuzmina" ], [ "Kudryavtsev", "Kudryavtseva" ], [ "Baranov", "Baranova" ], [ "Kulikov", "Kulikova" ], [ "Alekseev", "Alekseeva" ], [ "Stepanov", "Stepanova" ], [ "Yakovlev", "Yakovleva" ], [ "Sorokin", "Sorokina" ], [ "Sergeev", "Sergeeva" ], [ "Romanov", "Romanova" ], [ "Zakharov", "Zakharova" ], [ "Borisov", "Borisova" ], [ "Korolev", "Koroleva" ], [ "Gerasimov", "Gerasimova" ], [ "Ponomarev", "Ponomareva" ], [ "Grigoryev", "Grigoryeva" ]]
+  },
+  "KASACHISCH": {
+   "m": ["Abai", "Askar", "Bolat", "Kanat", "Marat", "Murat", "Serik", "Talgat", "Yerlan", "Nurlan", "Bakyt", "Kairat", "Saken", "Zhanibek", "Aman"],
+   "w": ["Aigul", "Aiman", "Gulnara", "Saule", "Raushan", "Zhanar", "Gulmira", "Karlygash", "Saltanat", "Zhanna", "Dinara", "Asem", "Bayan", "Sholpan", "Leila"],
+   "n": [[ "Akhmetov", "Akhmetova" ], [ "Sadykov", "Sadykova" ], [ "Tulegenov", "Tulegenova" ], [ "Nurgaliyev", "Nurgaliyeva" ], [ "Iskakov", "Iskakova" ], [ "Zhaksybekov", "Zhaksybekova" ], [ "Suleimenov", "Suleimenova" ], [ "Beketov", "Beketova" ], [ "Omarov", "Omarova" ], [ "Kenzhebayev", "Kenzhebayeva" ], [ "Zhumabayev", "Zhumabayeva" ], [ "Ibragimov", "Ibragimova" ], "Musin", [ "Seitov", "Seitova" ], [ "Kassenov", "Kassenova" ], [ "Abishev", "Abisheva" ], [ "Alimov", "Alimova" ], [ "Zhakupov", "Zhakupova" ], [ "Nurpeisov", "Nurpeisova" ], [ "Rakhimov", "Rakhimova" ]]
+  },
+  "GEORGISCH": {
+   "m": ["Giorgi", "Levan", "Zurab", "Vakhtang", "Tengiz", "Temur", "Otar", "Revaz", "Nodar", "Givi", "Avtandil", "Merab", "Irakli", "Shota", "Badri"],
+   "w": ["Nino", "Tamar", "Nana", "Maia", "Manana", "Eka", "Lali", "Lia", "Ketevan", "Rusudan", "Medea", "Nato", "Tsiala", "Marine", "Elene"],
+   "n": ["Beridze", "Kapanadze", "Gelashvili", "Maisuradze", "Giorgadze", "Tsiklauri", "Japaridze", "Kiknadze", "Chikovani", "Machavariani", "Tsereteli", "Kvaratskhelia", "Dolidze", "Abashidze", "Mchedlishvili", "Gogoladze", "Khutsishvili", "Lomidze", "Gabunia", "Metreveli"]
+  },
+  "KIRGISISCH": {
+   "m": ["Askar", "Bakyt", "Kubat", "Marat", "Nurbek", "Omurbek", "Taalay", "Ulan", "Azamat", "Ruslan", "Bekbolot", "Tilek", "Erkin", "Sultan", "Bektur"],
+   "w": ["Aigul", "Ainura", "Bermet", "Cholpon", "Gulnara", "Jyldyz", "Meerim", "Nargiza", "Saltanat", "Asel", "Baktygul", "Elmira", "Gulzat", "Nazira", "Roza"],
+   "n": [[ "Sadykov", "Sadykova" ], [ "Isakov", "Isakova" ], [ "Osmonov", "Osmonova" ], [ "Abdullayev", "Abdullayeva" ], [ "Mamytov", "Mamytova" ], [ "Toktogulov", "Toktogulova" ], [ "Akmatov", "Akmatova" ], [ "Asanov", "Asanova" ], [ "Bekov", "Bekova" ], [ "Imanaliev", "Imanalieva" ], [ "Japarov", "Japarova" ], [ "Kasymov", "Kasymova" ], [ "Omuraliev", "Omuralieva" ], [ "Ryskulov", "Ryskulova" ], [ "Tursunov", "Tursunova" ], [ "Usenov", "Usenova" ], [ "Zhumaliev", "Zhumalieva" ], [ "Abdyldaev", "Abdyldaeva" ], [ "Kadyrov", "Kadyrova" ], [ "Musabaev", "Musabaeva" ]]
+  },
+  "CHINESISCH": {
+   "m": ["Wei", "Jun", "Ming", "Jian", "Jianhua", "Jianguo", "Guoqiang", "Zhiming", "Yong", "Qiang", "Lei", "Hao", "Tao", "Bin", "Peng", "Gang", "Hong", "Feng", "Cheng", "Xiaoming", "Guangming", "Zhen", "Dong", "Bo", "Lin", "Kai", "Zhiyong", "Jianjun", "Weidong", "Guoliang", "Guohua", "Shiming", "Yiming", "Chengguo", "Dehua"],
+   "w": ["Mei", "Li", "Fang", "Hong", "Yan", "Ying", "Lan", "Hua", "Jing", "Xia", "Min", "Ling", "Juan", "Ping", "Xiuying", "Guiying", "Yulan", "Shulan", "Chunhua", "Lihua", "Xiaohong", "Hongmei", "Jianping", "Xiulan", "Xiuzhen", "Fengying", "Yumei", "Xue", "Qian", "Hui", "Na", "Ting", "Xiaomei", "Shuqin", "Aihua"],
+   "n": ["Wang", "Li", "Zhang", "Liu", "Chen", "Yang", "Huang", "Zhao", "Wu", "Zhou", "Xu", "Sun", "Ma", "Zhu", "Hu", "Guo", "He", "Gao", "Lin", "Luo", "Zheng", "Liang", "Xie", "Song", "Tang", "Han", "Feng", "Yu", "Dong", "Xiao", "Cheng", "Cao", "Yuan", "Deng", "Fu", "Shen", "Zeng", "Peng", "Lu", "Su", "Pan", "Jiang", "Cai", "Jia", "Ding", "Wei", "Xue", "Ye", "Yan"]
+  },
+  "JAPANISCH": {
+   "m": ["Hiroshi", "Takashi", "Akira", "Kenji", "Kazuo", "Yoshio", "Masao", "Isao", "Shigeru", "Osamu", "Susumu", "Takeshi", "Koji", "Makoto", "Satoshi", "Tetsuo", "Noboru", "Minoru", "Hideo", "Yoshiaki", "Toshio", "Teruo", "Kiyoshi", "Tadashi", "Hideki", "Masahiro", "Yoshihiro", "Mitsuo", "Ichiro", "Jiro", "Saburo", "Toru", "Shoji", "Shinji", "Ryo", "Naoki"],
+   "w": ["Yoko", "Keiko", "Sachiko", "Kazuko", "Yoshiko", "Akiko", "Hiroko", "Junko", "Kyoko", "Reiko", "Michiko", "Noriko", "Tomoko", "Yuko", "Naoko", "Kumiko", "Mariko", "Masako", "Chieko", "Emiko", "Fumiko", "Haruko", "Hideko", "Kiyoko", "Setsuko", "Sumiko", "Takako", "Toshiko", "Yukiko", "Midori", "Mayumi", "Megumi", "Kaori", "Miki", "Rie", "Aya"],
+   "n": ["Sato", "Suzuki", "Takahashi", "Tanaka", "Watanabe", "Ito", "Yamamoto", "Nakamura", "Kobayashi", "Kato", "Yoshida", "Yamada", "Sasaki", "Yamaguchi", "Matsumoto", "Inoue", "Kimura", "Hayashi", "Shimizu", "Yamazaki", "Mori", "Abe", "Ikeda", "Hashimoto", "Yamashita", "Ishikawa", "Nakajima", "Maeda", "Fujita", "Ogawa", "Goto", "Okada", "Hasegawa", "Murakami", "Kondo", "Ishii", "Saito", "Sakamoto", "Endo", "Aoki", "Fujii", "Nishimura", "Fukuda", "Ota", "Miura", "Fujiwara", "Okamoto", "Matsuda", "Nakagawa", "Nakano"]
+  },
+  "INDISCH": {
+   "m": ["Raj", "Rajesh", "Ramesh", "Suresh", "Mahesh", "Dinesh", "Vijay", "Ajay", "Sanjay", "Sunil", "Anil", "Ashok", "Arun", "Ravi", "Prakash", "Vinod", "Manoj", "Deepak", "Mukesh", "Naresh", "Subhash", "Satish", "Harish", "Devendra", "Narendra", "Rajendra", "Surendra", "Gopal", "Krishna", "Mohan", "Shyam", "Anand", "Amit", "Arvind", "Vikram", "Rakesh", "Pankaj", "Pradeep", "Prem", "Kiran"],
+   "w": ["Asha", "Usha", "Lata", "Sita", "Gita", "Radha", "Kamala", "Shanti", "Savita", "Sunita", "Anita", "Meena", "Rekha", "Geeta", "Neeta", "Seema", "Leela", "Pushpa", "Saroj", "Sushila", "Nirmala", "Vimala", "Indira", "Maya", "Lakshmi", "Parvati", "Kiran", "Rani", "Renu", "Shobha", "Aarti", "Anjali", "Poonam", "Kavita", "Manju", "Madhu", "Suman", "Sudha", "Jyoti", "Padma"],
+   "n": ["Sharma", "Verma", "Gupta", "Singh", "Kumar", "Patel", "Shah", "Mehta", "Joshi", "Mishra", "Tiwari", "Yadav", "Chauhan", "Thakur", "Kapoor", "Malhotra", "Khanna", "Bhat", "Reddy", "Rao", "Nair", "Menon", "Iyer", "Pillai", "Das", "Bose", "Banerjee", "Chatterjee", "Mukherjee", "Sen", "Ghosh", "Dutta", "Roy", "Sinha", "Saxena", "Tripathi", "Pandey", "Agarwal", "Kulkarni", "Deshmukh", "Patil", "Jadhav", "Pawar", "Naik", "Shetty", "Hegde", "Gowda", "Subramanian", "Krishnan", "Raman", "Narayanan", "Bhatt", "Bhandari", "Rawat", "Bisht", "Negi", "Rana", "Soni", "Jain", "Prasad"]
+  },
+  "PAKISTANISCH": {
+   "m": ["Muhammad", "Ahmed", "Ali", "Hassan", "Hussain", "Imran", "Tariq", "Khalid", "Javed", "Rashid", "Farooq", "Asif", "Arif", "Nadeem", "Naveed", "Shahid", "Saeed", "Salim", "Akhtar", "Bashir", "Anwar", "Iqbal", "Yousuf", "Hamid", "Majid", "Riaz", "Sohail", "Faisal", "Kamran", "Nasir", "Zafar", "Waheed", "Mansoor", "Masood", "Tanvir", "Shafiq", "Aftab", "Irfan", "Azhar", "Pervez"],
+   "w": ["Ayesha", "Fatima", "Zainab", "Maryam", "Shazia", "Nasreen", "Yasmin", "Parveen", "Farzana", "Saima", "Naila", "Rubina", "Samina", "Shaheen", "Salma", "Rukhsana", "Bushra", "Tahira", "Naheed", "Shabana", "Saira", "Nadia", "Uzma", "Asma", "Hina", "Farah", "Nargis", "Riffat", "Munira", "Khadija", "Humaira", "Rabia", "Saeeda", "Kaneez", "Abida", "Najma", "Fouzia", "Shagufta", "Shahnaz", "Nusrat"],
+   "n": ["Khan", "Ahmed", "Ali", "Hussain", "Shah", "Malik", "Chaudhry", "Sheikh", "Siddiqui", "Qureshi", "Mirza", "Syed", "Hashmi", "Abbasi", "Farooqi", "Butt", "Dar", "Awan", "Janjua", "Rajput", "Mughal", "Bhatti", "Cheema", "Gill", "Bajwa", "Sandhu", "Virk", "Tiwana", "Khokhar", "Gondal", "Warraich", "Afridi", "Khattak", "Yousafzai", "Orakzai", "Bangash", "Durrani", "Baloch", "Bugti", "Mengal", "Leghari", "Memon", "Soomro", "Junejo", "Talpur", "Bhutto", "Chishti", "Naqvi", "Bokhari", "Akhtar", "Raza", "Jafri", "Rizvi", "Kazmi", "Zaidi"]
+  },
+  "NEPALI": {
+   "m": ["Ram", "Krishna", "Hari", "Gopal", "Bishnu", "Shyam", "Ramesh", "Suresh", "Mahesh", "Dinesh", "Rajendra", "Narendra", "Prakash", "Prem", "Kedar", "Madan", "Mohan", "Tek", "Bahadur", "Chandra", "Surya", "Dev", "Deepak", "Binod", "Bharat", "Bimal", "Birendra", "Govinda", "Ganesh", "Harka", "Hem", "Indra", "Jagat", "Kaji", "Keshav", "Kumar", "Lal", "Lok", "Mani", "Narayan", "Padam", "Purna", "Raj", "Shiva", "Surendra", "Tara", "Tika", "Yadav", "Arjun", "Bal"],
+   "w": ["Maya", "Sita", "Gita", "Laxmi", "Parvati", "Tara", "Kamala", "Shanti", "Radha", "Sarita", "Sabitri", "Durga", "Saraswati", "Bimala", "Indira", "Ganga", "Bhagwati", "Mina", "Nirmala", "Sushila", "Urmila", "Chandra", "Manju", "Pabitra", "Radhika", "Rama", "Sharda", "Tulsi", "Kanchan", "Kalpana", "Goma", "Hira", "Jamuna", "Kunti", "Muna", "Purna", "Rupa", "Sanu", "Shobha", "Sushma", "Asha", "Anjana", "Bina", "Deepa", "Gauri", "Indu", "Lila", "Mira", "Nanda", "Rekha"],
+   "n": ["Shrestha", "Gurung", "Tamang", "Rai", "Limbu", "Thapa", "Karki", "Basnet", "Bhandari", "Adhikari", "Poudel", "Sharma", "Acharya", "Khadka", "Koirala", "Gautam", "Ghimire", "Dahal", "Bhattarai", "Pandey", "Regmi", "Joshi", "Aryal", "Neupane", "Subedi", "Kafle", "Rijal", "Lamichhane", "Baral", "KC", "Rana", "Shah", "Malla", "Pradhan", "Tuladhar", "Maharjan", "Manandhar", "Bajracharya", "Dangol", "Lama", "Magar", "Pun", "Ghale", "Sherchan", "Rokaya", "Bohara", "Chand", "Rawal", "Bista", "Saud", "Khatri", "Oli", "Raut", "Yadav", "Chaudhary", "Mahato", "Mandal", "Sah", "Jha", "Mishra", "Tiwari", "Yogi", "Panta", "Bhatta", "Kandel", "Upreti", "Dhakal", "Wagle", "Sapkota"]
+  },
+  "SHERPA": {
+   "m": ["Dawa", "Mingma", "Lhakpa", "Phurba", "Pasang", "Pemba", "Nyima", "Tenzing", "Nawang", "Dorje", "Lobsang", "Sonam", "Kami", "Kipa", "Jangbu", "Nuru", "Gyurme", "Gyalzen", "Gyaltsen", "Ang Dorje", "Ang Nima", "Ang Tsering", "Dawa Tenzing", "Dawa Nuru", "Mingma Dorje", "Mingma Tenzing", "Lhakpa Dorje", "Lhakpa Nuru", "Phurba Tashi", "Pasang Dorje", "Pasang Tenzing", "Pasang Nuru", "Pemba Dorje", "Pemba Tenzing", "Nyima Dorje", "Nyima Tenzing", "Nawang Tenzing", "Nawang Dorje", "Tenzing Gyatso", "Sonam Gyatso", "Kami Tenzing", "Kipa Tenzing", "Jangbu Shering", "Appa", "Ang Tshering", "Tashi", "Tharkay"],
+   "w": ["Dawa", "Mingma", "Lhakpa", "Phurba", "Pasang", "Pemba", "Nyima", "Dolma", "Lhamo", "Yangji", "Yangjee", "Diki", "Kipa", "Phuti", "Jangmu", "Chhoki", "Puti", "Sonam", "Tashi", "Ang Dawa", "Ang Lhamo", "Ang Dolma", "Dawa Dolma", "Dawa Yangji", "Mingma Dolma", "Mingma Lhamo", "Lhakpa Dolma", "Lhakpa Yangji", "Phurba Dolma", "Pasang Dolma", "Pasang Lhamo", "Pemba Dolma", "Pemba Yangji", "Nyima Dolma", "Nyima Lhamo", "Sonam Dolma", "Tashi Dolma", "Diki Dolma", "Kipa Dolma", "Phuti Lhamo", "Yangji Shering", "Chhoki Dolma", "Ang Chhoki", "Lhakpa Diki", "Pasang Diki", "Pemba Diki", "Dawa Phuti", "Mingma Phuti", "Nyima Phuti"],
+   "n": ["Sherpa", "Lama"]
+  },
+  "ARABISCH": {
+   "m": ["Ahmad", "Mohammed", "Ali", "Hassan", "Hussein", "Karim", "Omar", "Yusuf", "Ibrahim", "Khalid", "Farid", "Jamal", "Rashid", "Hamid", "Nabil", "Samir", "Tariq", "Said", "Adel", "Mustafa"],
+   "w": ["Fatima", "Aisha", "Maryam", "Leila", "Nadia", "Samira", "Zahra", "Salma", "Farida", "Amina", "Yasmin", "Rania", "Huda", "Soraya", "Naima", "Amal", "Djamila", "Zohra", "Lamia", "Mouna"],
+   "n": ["Rahman", "Karim", "Hussein", "Haddad", "Mansour", "Khalil", "Farah", "Saeed", "Nasser", "Saleh", "Hamdan", "Rahimi", "Ahmadi", "Azizi", "Qasemi", "Hosseini", "Najjar", "Idrissi", "Benali", "El Amrani"]
+  },
+  "TIBETISCH": {
+   "m": ["Tenzin", "Lobsang", "Tsering", "Dorje", "Tashi", "Norbu", "Gonpo", "Sonam", "Pasang", "Lhakpa", "Wangchuk", "Phuntsok", "Jampa", "Ngawang", "Karma", "Nyima", "Dawa", "Kalsang", "Rinchen", "Samdrub"],
+   "w": ["Pema", "Dolma", "Tsering", "Lhamo", "Yangchen", "Drolma", "Dekyi", "Choedon", "Tashi", "Diki", "Lhakpa", "Kalsang"],
+   "n": [""]
+  },
+  "KENIANISCH": {
+   "m": ["James", "John", "Joseph", "Peter", "David", "Daniel", "Samuel", "George", "Paul", "Michael", "Charles", "Francis", "Patrick", "Stephen", "Simon", "Moses", "Joshua", "Isaac", "Jacob", "Benjamin", "Kamau", "Kimani", "Mwangi", "Njoroge", "Kariuki", "Maina", "Karanja", "Njenga", "Githinji", "Mwai", "Mutua", "Musyoka", "Muli", "Mutisya", "Wambua", "Nzau", "Otieno", "Ochieng", "Odhiambo", "Onyango", "Ouma", "Okoth", "Wekesa", "Wanjala", "Wafula", "Barasa", "Kiprono", "Kiplagat", "Kiptoo", "Kibet", "Cheruiyot", "Rotich", "Korir", "Koech", "Kipkoech", "Kipkemoi", "Lemayian", "Lekuta", "Said", "Hassan"],
+   "w": ["Mary", "Margaret", "Elizabeth", "Grace", "Jane", "Esther", "Ruth", "Agnes", "Catherine", "Lucy", "Rose", "Alice", "Anne", "Sarah", "Susan", "Joyce", "Florence", "Beatrice", "Pauline", "Rebecca", "Wanjiku", "Nyambura", "Njeri", "Wairimu", "Wambui", "Muthoni", "Wangari", "Wanjiru", "Naliaka", "Nekesa", "Nafula", "Akinyi", "Atieno", "Adhiambo", "Anyango", "Achieng", "Awino", "Chebet", "Jepkemoi", "Jelagat", "Cherono", "Chepkirui", "Chepngeno", "Naserian", "Mumbi", "Njoki", "Waithera", "Wangui", "Mwikali", "Syombua", "Ndanu", "Mueni", "Kaluki", "Mbithe", "Nzisa", "Zawadi", "Amina", "Fatuma", "Halima", "Khadija"],
+   "n": ["Kamau", "Mwangi", "Njoroge", "Kariuki", "Maina", "Karanja", "Njenga", "Kimani", "Githinji", "Mwai", "Wanjohi", "Gachanja", "Macharia", "Kinyanjui", "Mbugua", "Muriuki", "Mutua", "Musyoka", "Muli", "Mutisya", "Wambua", "Nzau", "Kyalo", "Kioko", "Muema", "Ndolo", "Otieno", "Ochieng", "Odhiambo", "Onyango", "Ouma", "Okoth", "Owino", "Omondi", "Oduor", "Opiyo", "Wekesa", "Wanjala", "Wafula", "Barasa", "Simiyu", "Wasike", "Khaemba", "Kiplagat", "Kiptoo", "Kibet", "Kiprono", "Cheruiyot", "Rotich", "Korir", "Koech", "Kipkoech", "Tanui", "Rono", "Langat", "Kosgei", "Bett", "Biwott", "Chepkwony", "Sang", "Hassan", "Mohamed", "Ali", "Abdalla", "Said", "Juma", "Salim", "Noor", "Farah", "Osman", "Aden", "Warsame", "Abdullahi", "Jama", "Abdi", "Yusuf"]
+  },
+  "XHOSA_ZULU": {
+   "m": ["Sipho", "Thabo", "Themba", "Mandla", "Sibusiso", "Bongani", "Vusi", "Lungile", "Mzwandile", "Siyabonga", "Zolani", "Andile", "Lwazi", "Sizwe", "Jabulani", "Simphiwe", "Joseph", "Samuel", "Daniel", "Elias"],
+   "w": ["Nomsa", "Thandi", "Zanele", "Nokuthula", "Lindiwe", "Nomvula", "Ayanda", "Busisiwe", "Noluthando", "Grace", "Esther", "Miriam"],
+   "n": ["Dlamini", "Nkosi", "Ndlovu", "Khumalo", "Mokoena", "Sithole", "Mahlangu", "Mthembu", "Zulu", "Radebe", "Ngcobo", "Cele", "Mbatha", "Gumede", "Mkhize", "Ntuli", "Mabaso", "Nxumalo", "Ngubane", "Buthelezi", "Sibeko", "Qwabe", "Madikane", "Mngxitama"]
+  },
+  "KAP": {
+   "m": ["John", "Peter", "Edward", "David", "William", "Abdullah", "Ismail", "Neville", "Trevor", "Cecil", "Basil", "Clive", "Allan", "Keith", "Ashley", "Ricardo", "Yusuf", "Reginald", "Vernon", "Andrew"],
+   "w": ["Mary", "Fatima", "Shireen", "Rosemary", "Veronica", "Cheryl", "Denise", "Charmaine", "Yasmin", "Beverley", "Gail", "Ruth"],
+   "n": ["Adams", "Davids", "Jacobs", "Petersen", "Williams", "Hendricks", "Fortuin", "September", "January", "Arendse", "Isaacs", "Abrahams", "Solomons", "Cupido", "Samuels", "Booysen", "Daniels", "Salie", "Pietersen", "Carelse", "Jaftha"]
+  },
+  "AFRIKAANS": {
+   "m": ["Johannes", "Pieter", "Jan", "Hendrik", "Jacobus", "Gerhardus", "Willem", "Andries", "Petrus", "Daniel", "Francois", "Christiaan", "Cornelis", "Stephanus", "Marthinus", "Nicolaas", "Koos", "Danie", "Hennie", "Frikkie", "Dirk", "Schalk", "Riaan", "Deon", "Morne", "Ruan"],
+   "w": ["Johanna", "Maria", "Anna", "Susanna", "Elizabeth", "Hester", "Magdalena", "Cornelia", "Aletta", "Petronella", "Marietjie", "Elsabe", "Annelie", "Riana", "Karin", "Marike"],
+   "n": ["Botha", "Pretorius", "Venter", "Kruger", "Nel", "Fourie", "Coetzee", "du Plessis", "van der Merwe", "van Wyk", "Steyn", "Swanepoel", "Viljoen", "Joubert", "du Toit", "le Roux", "Erasmus", "de Villiers", "Marais", "van Niekerk", "Naudé", "Malan", "Cronjé", "van Zyl", "Lombard", "Louw", "Vermeulen", "Bosman", "Snyman", "Visser", "Mostert", "Potgieter"]
+  },
+  "ANDEN": {
+   "m": ["José", "Antonio", "Manuel", "Francisco", "Juan", "Carlos", "Miguel", "Luis", "Jesús", "Javier", "Rafael", "Ramón", "Pedro", "Fernando", "Jorge", "Ricardo", "Roberto", "Alberto", "Eduardo", "Enrique", "Julio", "Mario", "Sergio", "Víctor", "Andrés", "Ángel", "Emilio", "Salvador", "Joaquín", "Santiago", "Alejandro", "Daniel", "Diego", "Pablo", "Nicolás", "Martín", "Marcelo", "Héctor", "Guillermo", "Arturo", "Ernesto", "Raúl", "Óscar", "Gonzalo", "Ignacio", "Felipe", "César", "Rubén", "Alfredo", "Armando", "Horacio", "Rodolfo", "Gustavo", "Mauricio", "Federico", "Vicente", "Lorenzo", "Tomás", "Mateo", "Adrián"],
+   "w": ["María", "Carmen", "Ana", "Isabel", "Rosa", "Teresa", "Pilar", "Dolores", "Mercedes", "Josefa", "Francisca", "Antonia", "Elena", "Lucía", "Beatriz", "Cristina", "Patricia", "Laura", "Silvia", "Marta", "Rosa María", "Ana María", "María Teresa", "María Elena", "Gabriela", "Claudia", "Adriana", "Verónica", "Carolina", "Alejandra", "Daniela", "Paula", "Andrea", "Natalia", "Mónica", "Susana", "Alicia", "Inés", "Graciela", "Raquel", "Sofía", "Victoria", "Julia", "Cecilia", "Marcela", "Liliana", "Gloria", "Leticia", "Irene", "Esther", "Lorena", "Mariela", "Rosario", "Amparo", "Blanca", "Eva", "Sara", "Catalina", "Valeria"],
+   "n": ["Quispe", "Mamani", "Huamán", "Condori", "Choque", "Flores", "Apaza", "Ccori", "Huanca", "Yupanqui", "Chávez", "Rojas", "Vargas", "Morales", "Callañaupa", "Poma", "Chuquimia", "Ticona", "Cusi", "Illanes", "Guaranga", "Chimborazo", "Sinchi", "Maldonado", "Villarroel", "Colque", "Copa", "Limachi", "Ayala", "Torres", "Macedo", "Henostroza", "Olaza", "Caldua"]
+  }
+ },
+ "gesperrt": ["0061d2070255", "01956bcd4018", "02b761c9c289", "02d816530da3", "035821eb4620", "03891d650c5b", "0469401e5997", "04a8d700baa1", "05a96fc2fe69", "08428db2d6f9", "0a6acc972168", "0af04227d12f", "0cc1f122a176", "0e114396c5f3", "0eca48ffde09", "0edf38bc310e", "0f2a4520a8ac", "0f323f63c4f6", "10eb722a6655", "128bc994104a", "129fed27036d", "12bdafa7ebc8", "175fae45a555", "176c1a82ccd9", "17e433be83bc", "1cf2e587b624", "1f0b37be8495", "1fe68ce0c97a", "20ff8fd7d636", "22d1adc09d5f", "22ea9e30b868", "23548a12a8ee", "25626ebb4a15", "259fac0156f2", "2835b28a1f69", "299026d95889", "2a1d07b92fbd", "2aec8fe88daa", "2c64266811e9", "2f27f1585a60", "2f5e4446c4a7", "32612304a3a6", "32a6f30f8fa8", "33b8739907f6", "3457a82f0447", "34e1731c673e", "360b14017714", "368e79fd6226", "379d05f114ea", "3818fa6d5930", "3a94d8410530", "3aadaacf8f0e", "3fe4bc3a3806", "42d4f20a3ea7", "42e975632903", "448539af6717", "4550297cec8e", "462a07f8735f", "4661292cbae2", "47adfcde87fd", "47cec6c17053", "483f1452078b", "4900fb7df723", "490ec6b1ce7f", "49ae0c0bdafb", "4a477278d863", "4b011cc6dbd7", "4b43d1f8653f", "4dfa633bde9d", "4e34cc30c619", "4e656c32c669", "4e6b1c5c2ee1", "4e7071b6bd87", "4fa9527e57c2", "50670a01c3cf", "50724edf7a8a", "518a5e8e5c1a", "519370e7a6e4", "51cdcd251a53", "52d6c2ad47fa", "5302acdb6111", "5387c2f2f79d", "548a37e86ccb", "55bc3bad0578", "560a157f6c74", "58e797c737b1", "58ec785cc47b", "59c5bccc3f84", "5aaf06be9253", "5b122ea10d96", "5c11ffbe7078", "5c56554a4c6f", "62eb973eee65", "6473510950ca", "64e589d5e1ae", "652b06bf12c6", "6c2d8e627ca1", "6d5bb2e467c9", "6e9a38279065", "6ec6499dca41", "71ef75074c32", "72cf8797585c", "73695d475320", "75e25ff8bd23", "7847f5006235", "78d586577708", "78efa3ce289f", "7abb9cc31ecd", "7abca31e168a", "7b35b401256f", "7b74f28fac36", "7bd0adbaa19b", "7bfa4be93b1b", "7cfc09cd0f1d", "7f4e20737840", "7fbd032c8119", "82559ef5b72f", "8397b31777e0", "83fe7560125a", "85fad0a9e0a4", "8a9773d3f9ec", "8c141d8c4045", "8d16568d641d", "8d3b037396e2", "8fc3ab6e08e6", "912bde5715f6", "9241f584451b", "925e83850715", "93da60db9792", "95816cc7a26d", "971251385111", "971f9e8ffe66", "9825e9743030", "98a08b4f12af", "9967dbe3e685", "9a43d732ed45", "9a53e12efc3a", "9af0fde3cc1f", "9d8b6a11913f", "9e648c695525", "9f07ce9b2e1a", "9f9f73e7c34c", "a0f31f67ccdb", "a11c93cfa793", "a165e704d0a4", "a5f939d7339d", "a62cfafc2257", "a7f1a21230e6", "a80ac8093c9e", "a8287c9b13ba", "a9c5cb2eaac1", "aa1b504259d8", "abc05460ea9f", "abf1d8e595a2", "ac2ece934273", "ac77590ef018", "ac979080408c", "acb4911d442b", "ad92ebf366aa", "ae1bc3027c34", "b02d4881ca54", "b08cce4dd81e", "b27b19d64df2", "b486f9a7d94f", "b5d78302b155", "b63bf9f1b0b9", "b669bd366a43", "b81fca0b8a56", "b996e7e36639", "badf21ee128a", "bbfb7aa134a7", "bdc1b7f505e7", "be51b1f61988", "bf1aa65e2069", "bf514eaea626", "c4f136546b68", "c52b85d54d41", "c594e528a75e", "c5b3440764a0", "c6633a471b10", "cf68204d2597", "d061b7ec7a69", "d108c27d8d9e", "d445dd70182b", "d6829a4976ba", "d6d8929782b6", "d707de79632b", "d735af8a5d28", "d7ab9dd69ba0", "d80de04b0c9b", "d82777825861", "d8307c1de9fa", "d8ce83580637", "dd1120d757bf", "ddc60be187bd", "dfc0e5c86b6f", "e011ee7dfd2d", "e19f139d9d6c", "e2470dd4723a", "e2e78a2842b5", "e32824f7633e", "e460b40703fc", "e4650ee503a7", "e6b31bf7ddbb", "e72adb5c55ca", "e82893b1c701", "eb0066c18c66", "eb1ae841bb72", "ede6360826e1", "ef4960f633cb", "efae4945eb28", "f1212dcdc9e7", "f185ab658ee0", "f1a54b737e23", "f2b1ddb76592", "f47e766a06b9", "f8b5248c5f4d", "f9f24b4b88e1", "fa5bab6b3cd0", "fab96824f0da", "fc68ede8184a", "fca3af0d31f4", "fe8e1a0353e2", "feddd4d5d17e"]
+}
