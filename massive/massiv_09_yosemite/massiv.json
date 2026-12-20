@@ -2620,5 +2620,15 @@
   "Höhen: U.S. Geological Survey, 3D Elevation Program",
   "Bild: enthält veränderte Copernicus-Sentinel-Daten",
   "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
- ]
+ ],
+ "stueck": {
+  "nr": "5.1",
+  "gebiet": null,
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 161.2,
+  "flaeche_im_gebauten_km2": 161.2,
+  "einheiten": 1,
+  "nebengipfel": 15
+ }
 }
