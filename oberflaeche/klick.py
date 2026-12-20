@@ -25,6 +25,7 @@ with sync_playwright() as p:
             if x<212:z=next((m for k,m in MENU if t.startswith(k)),None)
             else:
                 z=next((m for k,m in Z[n].items() if t.startswith(k)),None)
+                if n=='Basecamp' and y>680:z=None
                 if n=='Planning' and t=='Open':z=['Trip','Expedition'][offen];offen+=1
             L.append([x,y,w,h,t,z])
         if n not in('Question','Tomorrow'):L.append([16,825,180,62,'Toni Berger','Climbers'])
