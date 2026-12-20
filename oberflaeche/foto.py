@@ -6,6 +6,7 @@ N={'logo':'logo.png','berg':'matterhorn.png','papier':'papier.jpg','schiefer':'s
 h=open(f'project/{sys.argv[1]}.dc.html',encoding='utf8').read()
 h=h.replace('/_blob/WELTBILD','bild/welt.png')
 if os.path.exists('weltbild.txt'):h=h.replace(open('weltbild.txt').read().strip(),'x').replace('/_blob/x','bild/welt.png')
+h=h.replace('/_blob/EIGERBILD','bild/eiger.png')
 h=h.replace('/_blob/BILDROUTE','bild/elcap_route.jpg').replace('/_blob/BILDMALEN','bild/elcap_malen.jpg')
 h=h.replace('/_blob/BERGBILD','bild/berg3d.jpg')
 if os.path.exists('bergbild.txt'):h=h.replace('/_blob/'+open('bergbild.txt').read().strip(),'bild/berg3d.jpg')
