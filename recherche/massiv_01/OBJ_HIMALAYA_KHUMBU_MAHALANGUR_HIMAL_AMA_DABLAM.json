@@ -1,0 +1,1907 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM",
+ "name": "Ama Dablam",
+ "hoehe": 6812,
+ "lat": 27.86111,
+ "lon": 86.86139,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ama Dablam",
+   "lat": 27.86111,
+   "lon": 86.86139,
+   "z": 6812,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Südseite",
+   "lat": 27.85333,
+   "lon": 86.82944,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+  },
+  {
+   "art": "lager",
+   "name": "Lager I",
+   "lat": 27.855,
+   "lon": 86.85278,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II",
+   "lat": 27.8575,
+   "lon": 86.85667,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+  },
+  {
+   "art": "lager",
+   "name": "Lager III",
+   "lat": 27.86194,
+   "lon": 86.85833,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+  },
+  {
+   "art": "markant",
+   "name": "Yellow Tower",
+   "lat": 27.85806,
+   "lon": 86.85389,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+  }
+ ],
+ "bemerkung_orte": "Alle Orte geschätzt. Wikipedia nennt Lager I (über 5800 m), Lager II (über 6000 m) und Lager III am Südwestgrat ohne Höhe, die 6400 m für Lager III und die Höhe des Yellow Tower (5850 m) und des Basislagers (4600 m) sind aus dem Altbestand geschätzt. Baujahr gibt es für Lagerplätze nicht. Wikipedia nennt keine Gesteinsart.",
+ "bemerkung_fehlend": "Nordgrat im alpinen Stil 1996 (Huber, Berger, Badegruber, Dirnböck) ist eine Variante und nicht eigens eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_AMA_DABLAM_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Südwestgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Mike Gill, Barry Bishop, Mike Ward, Wally Romanes",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager",
+     "lat": 27.85194,
+     "lon": 86.83306,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Base camp to southwest-ridge foot, oberes Ende",
+     "lat": 27.85611,
+     "lon": 86.845,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower southwest ridge rock towers, oberes Ende",
+     "lat": 27.85417,
+     "lon": 86.85361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yellow Tower and technical ridge, oberes Ende",
+     "lat": 27.8575,
+     "lon": 86.85667,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grey Tower to Mushroom Ridge, oberes Ende",
+     "lat": 27.86194,
+     "lon": 86.85833,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dablam serac / upper ice slope, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86194,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Final summit snow ridge, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Base camp to southwest-ridge foot",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower southwest ridge rock towers",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Yellow Tower and technical ridge",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Grey Tower to Mushroom Ridge",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Dablam serac / upper ice slope",
+     "von_z": 6400,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Final summit snow ridge",
+     "von_z": 6600,
+     "bis_z": 6812,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: Erstbesteigung am 13. März 1961 über den Südwestgrat durch Gill (Neuseeland), Bishop (USA), Ward (Großbritannien) und Romanes (Neuseeland). Die Besteigung war Teil der großen Silver-Hut-Expedition mit Trägern, deshalb rang 2 (Annahme, die Seite sagt nichts zur Art). Ob Haken zum Hochziehen nötig waren, steht dort nicht (frei offen). Zweite Begehung 1979 (Martin Boysen und Team). Das Lager III liegt am Südwestgrat unterhalb des Hängegletschers, Lager I über 5800 m, Lager II über 6000 m (Wikipedia). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_AMA_DABLAM_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Raymond Renaud, Yvan Estienne (französische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": 27.88083,
+     "lon": 86.8775,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North-ridge moraine to base col, oberes Ende",
+     "lat": 27.8775,
+     "lon": 86.87167,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Initial spur / rock triangle, oberes Ende",
+     "lat": 27.87,
+     "lon": 86.86667,
+     "z": 5880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corniced lower north ridge, oberes Ende",
+     "lat": 27.865,
+     "lon": 86.86361,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Double-cornice ridge and steep ice, oberes Ende",
+     "lat": 27.86222,
+     "lon": 86.86361,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper north-ridge shoulder, oberes Ende",
+     "lat": 27.86028,
+     "lon": 86.86056,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Final north ridge, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "North-ridge moraine to base col",
+     "von_z": 5000,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Initial spur / rock triangle",
+     "von_z": 5270,
+     "bis_z": 5880,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Corniced lower north ridge",
+     "von_z": 5880,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Double-cornice ridge and steep ice",
+     "von_z": 6200,
+     "bis_z": 6370,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Upper north-ridge shoulder",
+     "von_z": 6370,
+     "bis_z": 6550,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Final north ridge",
+     "von_z": 6550,
+     "bis_z": 6812,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: Nordgrat 1979 durch eine große französische Expedition unter Renaud und Estienne, 1996 im alpinen Stil durch Huber, Berger, Badegruber und Dirnböck. daten/routen.json nennt dagegen das Jahr 1985, ich nehme das Jahr der geöffneten Seite. Ob 1979 die Gipfelleute den Nordgrat im Ganzen gingen, sagt die Seite nicht, daher nur wahrscheinlich. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_AMA_DABLAM_NORTH_RIDGE_VIA_NORTHEAST_SPUR",
+   "name": "Nordgrat über den Nordostsporn",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "Tim McCartney-Snape, Lincoln Hall, Andrew Henderson (Australier)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": 27.88083,
+     "lon": 86.8775,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North-side Base Camp to northeast-spur foot, oberes Ende",
+     "lat": 27.87778,
+     "lon": 86.87333,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower northeast spur, oberes Ende",
+     "lat": 27.86917,
+     "lon": 86.86833,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rock-and-ice spur, oberes Ende",
+     "lat": 27.86611,
+     "lon": 86.86333,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivouac ridge to north-ridge junction, oberes Ende",
+     "lat": 27.86306,
+     "lon": 86.85861,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North-ridge upper crest, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86194,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Final north ridge, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "North-side Base Camp to northeast-spur foot",
+     "von_z": 5000,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower northeast spur",
+     "von_z": 5200,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Rock-and-ice spur",
+     "von_z": 5650,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Bivouac ridge to north-ridge junction",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "North-ridge upper crest",
+     "von_z": 6400,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Final north ridge",
+     "von_z": 6600,
+     "bis_z": 6812,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: 1981 Nordostsporn zum Nordgrat durch die drei Australier. daten/routen.json nennt dagegen 2001, ich nehme das Jahr der geöffneten Seite. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_AMA_DABLAM_WEST_FACE_JAPANESE_ROUTE",
+   "name": "Westwand (Japanische Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Masayuki Ariake, Naoe Sakashita",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 27.86861,
+     "lon": 86.825,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West-face approach, oberes Ende",
+     "lat": 27.86389,
+     "lon": 86.83972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower west-face snow system, oberes Ende",
+     "lat": 27.86722,
+     "lon": 86.84722,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central west-face mixed line, oberes Ende",
+     "lat": 27.86389,
+     "lon": 86.85583,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper west-face rock and ice, oberes Ende",
+     "lat": 27.86333,
+     "lon": 86.85833,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dablam serac-zone passage, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86194,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper summit slopes, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "West-face approach",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower west-face snow system",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Central west-face mixed line",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Upper west-face rock and ice",
+     "von_z": 6100,
+     "bis_z": 6350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Dablam serac-zone passage",
+     "von_z": 6350,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Upper summit slopes",
+     "von_z": 6600,
+     "bis_z": 6812,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: Westwand 1985 durch Ariake und Sakashita (Japan). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_AMA_DABLAM_NORTHEAST_FACE",
+   "name": "Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Michael Kennedy, Carlos Buhler (Winterbegehung)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": 27.88083,
+     "lon": 86.8775,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North-side Base Camp to lower northeast-face snow ramps, oberes Ende",
+     "lat": 27.87944,
+     "lon": 86.86861,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower rockband ice gash, oberes Ende",
+     "lat": 27.87056,
+     "lon": 86.86694,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central snow-fluting crest, oberes Ende",
+     "lat": 27.865,
+     "lon": 86.86361,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper rockband thin-ice traverse, oberes Ende",
+     "lat": 27.86194,
+     "lon": 86.85833,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serac barrier passage, oberes Ende",
+     "lat": 27.86028,
+     "lon": 86.86056,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North-ridge finish, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "North-side Base Camp to lower northeast-face snow ramps",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower rockband ice gash",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Central snow-fluting crest",
+     "von_z": 5750,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Upper rockband thin-ice traverse",
+     "von_z": 6200,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Serac barrier passage",
+     "von_z": 6400,
+     "bis_z": 6550,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "North-ridge finish",
+     "von_z": 6550,
+     "bis_z": 6812,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: Nordostwand 1985 als Winterbegehung durch Kennedy und Buhler (USA). Ob das auch die Erstbegehung der Wand im Sommer war, steht auf der Seite nicht. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_AMA_DABLAM_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Jules Cartwright, Rich Cross",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Pangboche",
+     "lat": 27.87278,
+     "lon": 86.81833,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pangboche / Tsuro glacier approach, oberes Ende",
+     "lat": 27.87111,
+     "lon": 86.83861,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower northwest ridge, oberes Ende",
+     "lat": 27.86306,
+     "lon": 86.85,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme ridge, oberes Ende",
+     "lat": 27.86417,
+     "lon": 86.855,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper ridge to serac barrier, oberes Ende",
+     "lat": 27.86194,
+     "lon": 86.8575,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serac traverse and hidden ice couloir, oberes Ende",
+     "lat": 27.86028,
+     "lon": 86.86056,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neve runnels to north-ridge finish, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pangboche / Tsuro glacier approach",
+     "von_z": 4000,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower northwest ridge",
+     "von_z": 4900,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Gendarme ridge",
+     "von_z": 5500,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Upper ridge to serac barrier",
+     "von_z": 6000,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Serac traverse and hidden ice couloir",
+     "von_z": 6300,
+     "bis_z": 6550,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 7,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Neve runnels to north-ridge finish",
+     "von_z": 6550,
+     "bis_z": 6812,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: Nordwestgrat 2001 durch Cartwright und Cross (Großbritannien). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_AMA_DABLAM_STANE_BELAK_MEMORIAL_ROUTE",
+   "name": "Nordwestwand (Stane Belak Memorial)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Vanja Furlan, Tomaž Humar",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 27.86861,
+     "lon": 86.825,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northwest-face approach, oberes Ende",
+     "lat": 27.86528,
+     "lon": 86.84167,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower face to serac bivouac, oberes Ende",
+     "lat": 27.86861,
+     "lon": 86.84722,
+     "z": 5630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Three-hundred-meter rock barrier, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.85444,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central northwest face, oberes Ende",
+     "lat": 27.8625,
+     "lon": 86.85694,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper face to north-ridge vicinity, oberes Ende",
+     "lat": 27.86139,
+     "lon": 86.85889,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direct upper finish, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Northwest-face approach",
+     "von_z": 4600,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower face to serac bivouac",
+     "von_z": 5400,
+     "bis_z": 5630,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Three-hundred-meter rock barrier",
+     "von_z": 5630,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Central northwest face",
+     "von_z": 5950,
+     "bis_z": 6250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Upper face to north-ridge vicinity",
+     "von_z": 6250,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Direct upper finish",
+     "von_z": 6500,
+     "bis_z": 6812,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: Nordwestwand 1996 durch Furlan und Humar (Slowenien), die Route brachte ihnen den Piolet d'Or. Der Name Stane Belak steht in der Seite nicht, die Gleichsetzung stammt aus daten/routen.json. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_AMA_DABLAM_SOUTH_FACE_LOWE_ROUTE",
+   "name": "Südwand (Lowe-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Jeff Lowe (allein, 30. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager",
+     "lat": 27.85194,
+     "lon": 86.83306,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Base camp / advanced-base approach to south face, oberes Ende",
+     "lat": 27.85111,
+     "lon": 86.85694,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower south-face snow and ice, oberes Ende",
+     "lat": 27.85556,
+     "lon": 86.85556,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central Lowe face, oberes Ende",
+     "lat": 27.85861,
+     "lon": 86.8625,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steep upper south face, oberes Ende",
+     "lat": 27.86194,
+     "lon": 86.85833,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest-ridge junction, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86194,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normal-route summit finish, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Base camp / advanced-base approach to south face",
+     "von_z": 4600,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower south-face snow and ice",
+     "von_z": 5400,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Central Lowe face",
+     "von_z": 5750,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Steep upper south face",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Southwest-ridge junction",
+     "von_z": 6400,
+     "bis_z": 6600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Normal-route summit finish",
+     "von_z": 6600,
+     "bis_z": 6812,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Wikipedia: Südwand am 30. April 1979 als Alleinbegehung von Jeff Lowe. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_AMA_DABLAM_EAST_RIDGE",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "Alain Hubert, André Georges",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Ostseite",
+     "lat": 27.86944,
+     "lon": 86.89139,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 27.85778,
+     "lon": 86.88361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": 27.86139,
+     "lon": 86.86417,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ama Dablam",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Gletscher",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Ostgrat im Fels",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 6300,
+     "bis_z": 6812,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: Ostgrat 1983 durch Alain Hubert (Belgien) und André Georges (Schweiz). Verlauf, Höhen und Werte sind geschätzt, nichts davon steht in der Seite. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_AMA_DABLAM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf die Ama Dablam (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Mike Gill, Barry Bishop, Mike Ward, Wally Romanes",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager",
+     "lat": 27.85194,
+     "lon": 86.83306,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Base camp to southwest-ridge foot, oberes Ende",
+     "lat": 27.85611,
+     "lon": 86.845,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower southwest ridge rock towers, oberes Ende",
+     "lat": 27.85417,
+     "lon": 86.85361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yellow Tower and technical ridge, oberes Ende",
+     "lat": 27.8575,
+     "lon": 86.85667,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grey Tower to Mushroom Ridge, oberes Ende",
+     "lat": 27.86194,
+     "lon": 86.85833,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dablam serac / upper ice slope, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86194,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Final summit snow ridge, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Base camp to southwest-ridge foot",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower southwest ridge rock towers",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Yellow Tower and technical ridge",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Grey Tower to Mushroom Ridge",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Dablam serac / upper ice slope",
+     "von_z": 6400,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Final summit snow ridge",
+     "von_z": 6600,
+     "bis_z": 6812,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_AMA_DABLAM_SOUTHWEST_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_AMA_DABLAM_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AMA_DABLAM_ABSTIEG",
+   "name": "Üblicher Abstieg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Mike Gill, Barry Bishop, Mike Ward, Wally Romanes",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager",
+     "lat": 27.85194,
+     "lon": 86.83306,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Base camp to southwest-ridge foot, oberes Ende",
+     "lat": 27.85611,
+     "lon": 86.845,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower southwest ridge rock towers, oberes Ende",
+     "lat": 27.85417,
+     "lon": 86.85361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yellow Tower and technical ridge, oberes Ende",
+     "lat": 27.8575,
+     "lon": 86.85667,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grey Tower to Mushroom Ridge, oberes Ende",
+     "lat": 27.86194,
+     "lon": 86.85833,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dablam serac / upper ice slope, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86194,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Final summit snow ridge, oberes Ende",
+     "lat": 27.86167,
+     "lon": 86.86083,
+     "z": 6812,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Base camp to southwest-ridge foot",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Lower southwest ridge rock towers",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Yellow Tower and technical ridge",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Grey Tower to Mushroom Ridge",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Dablam serac / upper ice slope",
+     "von_z": 6400,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    },
+    {
+     "name": "Final summit snow ridge",
+     "von_z": 6600,
+     "bis_z": 6812,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ama_Dablam"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ama_Dablam"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_AMA_DABLAM_SOUTHWEST_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 6812 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_AMA_DABLAM_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
