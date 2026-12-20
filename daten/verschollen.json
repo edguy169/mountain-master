@@ -18,15 +18,6 @@
    "Lawine",
    "Spalte"
   ],
-  "findet_ihn_je_gruppe": {
-   "auf seinem Feld": 0.5,
-   "auf einem Feld daneben": 0.2
-  },
-  "nicht_bei": [
-   "Neuschnee",
-   "Nacht",
-   "Nebel"
-  ],
   "gruppen_weit_weg_auf_derselben_route": {
    "liegt auf der Route": 0.5,
    "liegt daneben": 0.005
@@ -36,7 +27,18 @@
    40,
    90
   ],
-  "gilt_fuer": "Spieler und alle anderen Gruppen gleich (P122)"
+  "gilt_fuer": "Spieler und alle anderen Gruppen gleich (P122)",
+  "in_der_naehe": {
+   "gemessen": "von der Linie, die jemand wirklich geht, bis zu der Stelle, wo er liegt, und nur wenn kein Gelände dazwischen ist",
+   "gute_sicht_m": {
+    "20": 0.5,
+    "100": 0.2
+   },
+   "nacht_nebel_sturm_m": {
+    "5": 0.2
+   },
+   "neuschnee": "zugedeckt, 0"
+  }
  },
  "dann_klaert_sich": {
   "ursache": 1.0,
