@@ -1,4 +1,4 @@
-Mountain Master Konzept v395
+Mountain Master Konzept v396
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -19411,9 +19411,9 @@ Angefangen
  Nr.     Thema       Was zu tun ist                                         Gehört dazu
 
  6.2     Ansicht     Der Rest der Oberfläche. Seitenliste, Stil, Zuhause,
-                     Welt und die Seite eines Bergs stehen (P304), es
-                     fehlen Kletterer, Planung, Archiv, Expedition und Am
-                     Berg
+                     Welt, die Seite eines Bergs und das Malen einer
+                     Route stehen (P304), es fehlen Kletterer, Planung,
+                     Archiv, Expedition und Am Berg
 
  6.3     Ansicht     Gesichter der Kletterer                                L42
 
@@ -19437,9 +19437,9 @@ Chat.
 
 Fertige Themen
 
- Nr.     Thema                                     Stand
+ Nr.     Thema                                      Stand
 
- 1       Beziehungen                               Fertig besprochen (P48 bis P53, P130), die Zahlen
+ 1       Beziehungen                                Fertig besprochen (P48 bis P53, P130), die Zahlen
 
 
                                                                                                    347 / 355
@@ -19708,21 +19708,21 @@ nämlich Expedition vom ersten Tag des Anmarschs bis zum Rückmarsch und die Ans
 
 
                                                                                                  352 / 355
- Seite           Was dort steht
+ Seite          Was dort steht
 
- Planung         Lebenstraum, Merkliste und laufende Planung mit
-                 Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten
-                 und Packliste. Verein und Stiftung, wenn man dort
-                 eine Rolle hat
+ Planung        Lebenstraum, Merkliste und laufende Planung mit
+                Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten
+                und Packliste. Verein und Stiftung, wenn man dort
+                eine Rolle hat
 
- Archiv          Eigene Chronik, Rekorde, Erstbesteigungen, Hall of
-                 Fame, Routen, Bücher und Filme
+ Archiv         Eigene Chronik, Rekorde, Erstbesteigungen, Hall of
+                Fame, Routen, Bücher und Filme
 
- Expedition      Basislager, Gruppen und Aufträge, Lager und
-                 Vorräte, Wetter, Funk
+ Expedition     Basislager, Gruppen und Aufträge, Lager und
+                Vorräte, Wetter, Funk
 
- Am Berg         Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
-                 Teams, die aktuelle Szene
+ Am Berg        Wo man ist, Gelände, Wetter, Uhrzeit, Zustand des
+                Teams, die aktuelle Szene
 
 Aufbau. Links steht das Menü, oben auf jeder Seite dieselbe Leiste mit Datum, Ort, Wetter, Geld und
 Zustand. Rechts in der Leiste spult man vor, um einen Tag, eine Woche oder bis etwas passiert.
@@ -19736,11 +19736,11 @@ grün heißt guter Monat (P244). Punkte, die sich überdecken würden, werden zu
 Heranzoomen trennen sie sich. Eine Fahne zeigt eine Expedition, von der man weiß. Man kann suchen
 und nach eigenen Zielen, Jahreszeit und Freunden filtern.
 
-Seite eines Bergs. Man öffnet sie von der Weltkarte aus. Links steht der Berg in 3D mit den Routen
-dieser Seite, rechts die Liste der bekannten Routen. Gezählt und gezeigt werden nur Routen, die es bis
-zu diesem Tag gibt, am Matterhorn sind das 1963 fünf. Neben jeder steht, was die eigene Figur sich
-zutraut, also „schaffst du“, „schwer für dich“ oder „noch zu schwer“. Unter der Liste plant man die
-gewählte Route.
+Seite eines Bergs. Man öffnet sie von der Weltkarte aus. Links steht der Berg in 3D mit der gewählten
+Route, nur ihre Felder haben Farbe und Muster (P106). Rechts steht die Liste der bekannten Routen.
+Gezählt und gezeigt werden nur Routen, die es bis zu diesem Tag gibt, am Matterhorn sind das 1963
+fünf. Neben jeder steht, was die eigene Figur sich zutraut, also „schaffst du“, „schwer für dich“ oder
+„noch zu schwer“. Unter der Liste plant man die gewählte Route.
 
 Neue Route. Der Knopf dafür steht direkt unter den bekannten Routen und im Kasten des Gebiets unter
 der Weltkarte. Man malt die Linie selbst (P108) oder lässt sich zwei oder drei vorschlagen (P136).
@@ -19748,22 +19748,31 @@ Angefangene Linien und die von der eigenen Merkliste (P219) stehen daneben, und 
 weiter. Ob eine Linie unbekannte Stellen hat, steht in Worten dabei. Neben dem Berg steht auch der
 Knopf, um Bilder zu besorgen (P223).
 
+Beim Malen ist der ganze Berg voller Felder, am Berg oder in der Wand von vorn, und man schaltet
+zwischen Schwierigkeit, Gefahr und Schlafplätzen um. Die Felder, die man als Nächstes antippen kann,
+sind mit einem Ring markiert. Rechts stehen die Werte des letzten Felds, darunter die ganze Linie mit
+Höhenmetern, schwerster Stelle, schlimmster Gefahr und Schlafplätzen. Ganz unten sagt die Figur ihre
+Meinung, und sie kann die Linie zu Ende suchen. Planen geht erst, wenn die Linie oben ankommt, vorher
+ist der Knopf grau und sagt das.
+
 Stil. Dunkler Schiefer als Grund, altes Papier für das, was man tun oder lesen soll, dazu Büroklammer,
 Handschrift und für die News eine Zeitungsseite. Grün heißt gut, orange Achtung und rot Gefahr, immer
 mit einem Zeichen und einem Wort dazu. Auf einer Seite stehen höchstens sechs Bereiche. Die
 Zeichnung eines Bergs rechnet das Spiel aus seinen Höhendaten, jeder Berg hat also seine eigene.
 
-Sprache. Alles ist auf Englisch (P40). Die Texte stehen getrennt vom Programm, so ist später auch eine
+
+
+                                                                                                   353 / 355
+Sprache. Alles ist auf Englisch (P40). Die Texte stehen getrennt vom Programm, so ist später auch eine
 deutsche Fassung möglich.
 
 Die Entwürfe liegen im Ordner oberflaeche, die Farben und Schriften in daten/oberflaeche.json.
-Gezeichnet sind bisher Zuhause, Welt und die Seite eines Bergs.
+Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs und das Malen einer Route. Berg und Felder
+darauf sind El Capitan aus der fertigen 3D-Ansicht.
 
-    •     Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •     Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-
-                                                                                                   353 / 355
-    •    Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+    •    Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+    •    Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+    •    Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
     •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
          erfährt man nicht einfach so.
     •    Man sieht, wo Geld und Zeit geblieben sind.
@@ -19803,6 +19812,12 @@ Regeln fürs Programmieren
  Genau gerechnet wird nur, wo es jemanden           Sonst wird das Spiel langsam
  betrifft (§ 63.1)
 
+
+
+
+                                                                                                      354 / 355
+ Regel                                              Warum
+
  Kein Berg bekommt eigenen Programmcode (§          Fehlt etwas, wird es für alle Berge gebaut
  67)
 
@@ -19814,10 +19829,7 @@ Regeln fürs Programmieren
  Lange heißt nicht kaputt (§ 75.1)                  Eine harte Tour darf dauern, solange sich etwas
                                                     bewegt
 
-
-
-                                                                                                      354 / 355
-Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
+Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
 Teile des Spiels müssen sich auf dieselbe beziehen.
 
 Eine Lehre kommt dazu. Das alte Regelwerk war am Ende über 450.000 Zeichen lang, und das Spiel war
