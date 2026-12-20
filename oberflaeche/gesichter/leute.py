@@ -1,5 +1,6 @@
 from belichte import *
 m='macrodetails/'
+AUGEN=dict(europa={**{f'eyes/{l}-eye-{n}':v for l in'lr' for n,v in {'epicanthus-in':.9,'eyefold-concave':.9,'corner2-down':.45,'height1-incr':.25,'push1-in':.2}.items()},'nose/nose-scale-depth-incr':.35,'nose/nose-greek-incr':.4,'nose/nose-width1-decr':.35,'head/head-scale-depth-incr':.3},asien={**{f'eyes/{l}-eye-{n}':v for l in'lr' for n,v in {'eyefold-convex':.6,'eyefold-down':.35,'corner2-up':.35,'epicanthus-out':.12}.items()},'nose/nose-scale-depth-decr':.35,'nose/nose-greek-decr':.3,'nose/nose-width2-incr':.3,'cheek/l-cheek-bones-incr':.35,'cheek/r-cheek-bones-incr':.35})
 KANTIG={'eyebrows/eyebrows-trans-forward':.55,'eyebrows/eyebrows-trans-down':.45,'chin/chin-width-incr':.30,'chin/chin-bones-incr':.40,'chin/chin-prominent-incr':.30,'chin/chin-height-incr':.15,'nose/nose-scale-vert-incr':.15,'nose/nose-scale-depth-incr':.25,'nose/nose-width2-incr':.2,'mouth/mouth-upperlip-volume-decr':.45,'mouth/mouth-lowerlip-volume-decr':.40,'mouth/mouth-scale-horiz-incr':.25,'neck/neck-scale-horiz-incr':.35,'eyes/l-eye-scale-decr':.15,'eyes/r-eye-scale-decr':.15}
 def mk(ges='male',rasse='caucasian',alt=0,mager=.15,**z):
     w={f'{m}{rasse}-{ges}-young':1-alt,f'{m}{rasse}-{ges}-old':alt}
@@ -9,16 +10,17 @@ def mk(ges='male',rasse='caucasian',alt=0,mager=.15,**z):
         for a,g in(('young',1-alt),('old',alt)):
             for q in('minweight','averageweight'):
                 k=f'{m}universal-{ges}-{a}-averagemuscle-{q}';w[f'{m}universal-{ges}-{a}-maxmuscle-{q}']=w[k]*.55;w[k]*=.45
-        w.update({k:v for k,v in KANTIG.items()})
+        w.update({k:v*(.45 if rasse=='asian' and ('brow' in k or 'nose' in k or 'bones' in k) else 1) for k,v in KANTIG.items()})
+    for k,v in AUGEN['asien' if rasse=='asian' else 'europa'].items():w[k]=w.get(k,0)+v
     for k,v in z.items():
         k=k.replace('__','/').replace('_','-');w[k]=w.get(k,0)+v
     return w
 E_='expression/units/caucasian/'
 MIENE=dict(
  ruhig={'mouth-corner-puller':.18,'eyebrows-left-up':.1},
- laechelt={'mouth-corner-puller':.75,'eye-left-slit':.25,'eye-right-slit':.25,'nose-left-elevation':.1},
+ laechelt={'mouth-corner-puller':.75,'eye-left-slit':.08,'eye-right-slit':.08,'nose-left-elevation':.1},
  lacht={'mouth-corner-puller':1.0,'mouth-open':.14,'mouth-upward-retraction':.45,'eye-left-slit':.5,'eye-right-slit':.5,'eyebrows-left-extern-up':.3,'eyebrows-right-extern-up':.3},
- grimmig={'eyebrows-left-down':.7,'eyebrows-right-down':.7,'mouth-compression':.5,'eye-left-slit':.35,'eye-right-slit':.35,'mouth-depression':.25},
+ grimmig={'eyebrows-left-down':.7,'eyebrows-right-down':.7,'mouth-compression':.5,'eye-left-slit':.15,'eye-right-slit':.15,'mouth-depression':.25},
  muede={'eye-left-closure':.28,'eye-right-closure':.32,'eyebrows-left-inner-up':.5,'eyebrows-right-inner-up':.5,'mouth-depression':.35},
  skeptisch={'eyebrows-left-up':.8,'eyebrows-right-down':.4,'mouth-corner-puller':.3,'mouth-compression':.2})
 def mit(p,miene,f=1.0):

@@ -3,6 +3,7 @@ import numpy as np,bpy
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 from mhk import kopf
+ECKE=7129   # Mundwinkel
 B=lambda v:np.stack([v[...,0],-v[...,2],v[...,1]],-1)   # MakeHuman (y oben, z vorn) nach Blender (z oben, -y vorn)
 def stoff(name,grau,rau=.6,bump=None,staerke=.3,sss=0):
     m=bpy.data.materials.new(name);m.use_nodes=True;n=m.node_tree;b=next(x for x in n.nodes if x.type=='BSDF_PRINCIPLED')
@@ -95,17 +96,20 @@ def person(p,raus,gr=900,samples=48):
     V,F=kopf(p['form']);V=B(V);aug=[V[np.unique(np.concatenate([np.array(x) for x in F[f'helper-{k}-eye']]))] for k in'lr'];ac=[a.mean(0) for a in aug];am=(ac[0]+ac[1])/2;hz=am[2]
     koerper=[f for f in F['body'] if V[f][:,2].mean()>hz-2.6 and abs(V[f][:,0]).max()<3.2];haut=stoff('haut',p.get('haut',.42),.5,[('n',3,.09*p.get('falten',.5)),('n',16,.10*p.get('falten',.5)),('n',70,.06)],sss=.12)
     K=netz('kopf',V,koerper,haut);kc=np.array([x.co for x in K.data.vertices]);mu=V[np.unique(np.concatenate([np.array(x) for x in F['helper-upper-teeth']]))];mz=mu[:,2].min()+.05
-    xa,dz=abs(kc[:,0]),kc[:,2]-hz;vo=kc[:,1]<am[1]+.05;weich=lambda d:np.clip(1.5-d,0,1)
-    lip=weich(np.hypot(kc[:,0]/.27,(kc[:,2]-mz)/.105))*vo;aug_=weich(np.hypot((xa-abs(ac[0][0]))/.22,dz/.13)*1.0)*vo;bk=weich(np.hypot((xa-.48)/.24,(dz+.38)/.20))*vo
+    xa,dz=abs(kc[:,0]),kc[:,2]-hz;vo=kc[:,1]<am[1]+.05;weich=lambda d:np.clip(1.5-d,0,1);nasenfuss,rot_oben,spalt,rot_unten=[V[k_][2] for k_ in(343,455,523,491)];ecke=V[ECKE];mbr=abs(ecke[0])
+    lz=spalt+(ecke[2]-spalt)*np.clip(xa/mbr,0,1)**2;lh=np.where(kc[:,2]>lz,rot_oben-spalt,spalt-rot_unten);lip=np.clip(2.4-2*np.hypot(kc[:,0]/mbr,(kc[:,2]-lz)/(lh*.92)),0,1)*vo;aug_=weich(np.hypot((xa-abs(ac[0][0]))/.22,dz/.13)*1.0)*vo;bk=weich(np.hypot((xa-.48)/.24,(dz+.38)/.20))*vo
     hf=np.array(p['haut'] if isinstance(p.get('haut',.42),tuple) else (p.get('haut',.42),)*3);lf=hf*(np.array([.82,.42,.40]) if p.get('frau') else np.array([.80,.62,.58])) if isinstance(p.get('haut'),tuple) else hf*(.50 if p.get('frau') else .72)
     C=hf[None]*(1-(.16 if p.get('frau') else .14)*aug_[:,None])*(1-(.16 if p.get('frau') else .05)*bk[:,None]*np.array([0.2,1,1]));C=C*(1-lip[:,None])+lf*lip[:,None]*1.0
     at=K.data.color_attributes.new('ton','FLOAT_COLOR','POINT');at.data.foreach_set('color',np.concatenate([C,np.ones((len(C),1))],1).astype('f').ravel());nt=haut.node_tree;an_=nt.nodes.new('ShaderNodeAttribute');an_.attribute_name='ton';nt.links.new(an_.outputs['Color'],next(x for x in nt.nodes if x.type=='BSDF_PRINCIPLED').inputs['Base Color'])
     v,n,f=fest(K);bvh=BVHTree.FromPolygons([Vector(a) for a in v],f)
-    # Nasenansatz und Mundspalt am fertigen Kopf suchen
-    zz=np.linspace(hz-.25,hz-1.25,160);yy=np.array([(lambda h:h.y if h else 9)(bvh.ray_cast(Vector((0,-6,z)),Vector((0,1,0)))[0]) for z in zz]);nt_=int(np.argmin(yy[:75]));su=nt_+int(np.argmax(yy[nt_:nt_+40]));ol=su+int(np.argmin(yy[su:su+28]));sp=ol+int(np.argmax(yy[ol:ol+18]));nb=nt_+int(np.argmax(yy[nt_:su+1]>yy[nt_]+.85*(yy[su]-yy[nt_])));nasenfuss,mundspalt,lippe_o=zz[nb],zz[sp],zz[ol];print('##Mund',round(hz-nasenfuss,3),round(hz-lippe_o,3),round(hz-mundspalt,3),flush=True)
     weiss=stoff('weiss',.62,.35);iris=stoff('iris',p.get('iris',.10),.4);rand=stoff('irisrand',.015,.4);pup=stoff('pupille',.002,.3);hell=bpy.data.materials.new('hell');hell.use_nodes=True;hb=next(x for x in hell.node_tree.nodes if x.type=='BSDF_PRINCIPLED');hb.inputs['Emission Color'].default_value=(1,1,1,1);hb.inputs['Emission Strength'].default_value=1.2
     for l_ in 'lr':
-        for k_ in ('12' if p.get('frau') else ''):netz('wimper'+l_+k_,V,F[f'helper-{l_}-eyelashes-{k_}'],rand,1)
+        fr=p.get('frau')
+        for k_ in ('12' if fr else '2'):   # Männer nur ein dunkler Lidrand, Frauen Wimpern
+            i_=np.unique(np.concatenate([np.array(x) for x in F[f'helper-{l_}-eyelashes-{k_}']]));V3=V.copy();ku=.25 if fr and k_=='2' else .72 if k_=='2' else .80
+            for q in i_:
+                h=bvh.find_nearest(Vector(V[q]))[0];V3[q]=V[q]*(1-ku)+np.array(h)*ku+np.array([0,-.004,0])
+            netz('wimper'+l_+k_,V3,F[f'helper-{l_}-eyelashes-{k_}'],rand,1)
     netz('zahno',V,F['helper-upper-teeth'],stoff('zahn',.75,.3),1);netz('zahnu',V,F['helper-lower-teeth'],bpy.data.materials['zahn'],1)
     w0=math.radians(p.get('dreh',20));kam=np.array([math.sin(w0),-math.cos(w0),0])
     for c,a in zip(ac,aug):
@@ -138,11 +142,15 @@ def person(p,raus,gr=900,samples=48):
         x=abs(c[:,0]);m=hz+.165+p.get('braue',0)+.05*np.sin(np.clip((x-.1)/.42,0,1)*2.4)*1;return ((x>.10)&(x<.54)&(abs(c[:,2]-m)<.032*(1.25-np.clip((x-.1)/.5,0,1)*.8))&(c[:,1]<am[1])).astype(float)
     q,no=streu(v,n,f,brau,p.get('brauen',420 if p.get('frau') else 900),rnd);haare('brauen',wachse(q,no,lambda x:np.stack([np.sign(x[:,0]),0*x[:,0],.25*np.ones(len(x))],1),.085*np.ones(len(q)),.02,bvh,rnd,k=4,wirr=.1,ab=.006),.0030,haarm)
     if p.get('bart',0)>0:
-        mund=hz-.78
+        art=p.get('bartart')
         def bartm(c):
-            x=abs(c[:,0]);hoch=np.interp(x,[0,.14,.25,.45,.62,.75],[hz-.60,hz-.60,hz-.62,hz-.50,hz-.25,hz+.02]);tief=hz-1.45
-            m=1/(1+np.exp(-(hoch-c[:,2])*28))*(c[:,2]>tief)*(c[:,1]<mitte+.05);lip=((x/.25)**2+((c[:,2]-mund)/.085)**2<1)&(c[:,1]<am[1]);m=m*~lip if not p.get('bartart') else (c[:,1]<am[1])*1.0;return m*(1 if not p.get('bartart') else ((x<dict(schnauz=.3,fett=.30,normal=.25,schmal=.22)[p['bartart']])&(c[:,2]>lippe_o+.01-x*.15)&(c[:,2]<(nasenfuss+.01 if p['bartart']!='schmal' else lippe_o+.065)-x*.22)&(c[:,1]<am[1])))
-        q,no=streu(v,n,f,bartm,p.get('bartdichte',26000),rnd);ba=lambda x:np.stack([np.sign(x[:,0])*.3,-.1+0*x[:,0],-1+0*x[:,0]],1)
+            x=abs(c[:,0]);w_=np.clip(x/mbr,0,1.4);rand_=rot_oben+(ecke[2]-rot_oben)*w_**1.6;vorn_=c[:,1]<am[1]
+            if art:   # nur auf der Oberlippe, zwischen Nase und Rot
+                br=dict(schnauz=1.05,fett=1.12,normal=.92,schmal=.85)[art]*mbr;o_=rand_+.032 if art=='schmal' else nasenfuss-.012-.30*x
+                return ((x<br)&(c[:,2]>rand_+.004)&(c[:,2]<np.maximum(o_,rand_+.022))&vorn_)*1.0
+            hoch=np.interp(x,[0,.14,.25,.45,.62,.75],[nasenfuss-.02,nasenfuss-.02,nasenfuss-.06,hz-.50,hz-.25,hz+.02]);tief=hz-1.45
+            m=1/(1+np.exp(-(hoch-c[:,2])*28))*(c[:,2]>tief)*(c[:,1]<mitte+.05);mi=np.where(c[:,2]>spalt,rot_oben-spalt,spalt-rot_unten)+.012;lip=((x/(mbr*1.02))**2+((c[:,2]-spalt)/mi)**2<1)&vorn_;return m*~lip
+        q,no=streu(v,n,f,bartm,p.get('bartdichte',26000),rnd);ba=lambda x:np.stack([np.sign(x[:,0])*(.3 if not art else .55 if art=='fett' else 1.1),-.1+0*x[:,0],-1+0*x[:,0]],1)
         haare('bart',wachse(q,no,ba,p['bart']*(.6+.8*rnd.random(len(q))),.2,bvh,rnd,k=5,wirr=.10,ab=.010),.0032 if p['bart']>.06 else .0026,stoff('bart',p.get('bartton',p.get('haarton',.03)),.5))
     # Kleidung
     woll=stoff('wolle',p.get('pulli',.12),.95,[('w',6,.9),('n',30,.5)])

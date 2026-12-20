@@ -14,7 +14,7 @@ def bau(a):
     if b=='stoppeln':p.update(bart=.028,bartdichte=15000)
     elif b=='vollbart':p.update(bart=r.uniform(.08,.22))
     elif b:
-        t=b.split('_')[1];p.update(bartart=t,bart=dict(schmal=.030,normal=.055,fett=.11)[t],bartdichte=dict(schmal=2600,normal=5000,fett=9000)[t])
+        t=b.split('_')[1];p.update(bartart=t,bart=dict(schmal=.030,normal=.050,fett=.10)[t],bartdichte=dict(schmal=2600,normal=5000,fett=9000)[t])
     if a['kopf'] in('muetze','hut','stirnband'):p.update(kopfbedeckung=a['kopf'],hutton=r.choice(KL[a['jahrzehnt']]))
     if a['brille']:p['brille']='duenn'
     if a['kopf']=='stirn':p['brille']='stirn'
