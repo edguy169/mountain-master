@@ -2,7 +2,7 @@
 
 Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
 
-Maßgeblich ist `konzept/Konzept_v435.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
+Maßgeblich ist `konzept/Konzept_v436.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
 
 ## 1. Gebiete und Stücke (P312)
 - Was gebaut wird, steht in `daten/karten.json`. Ein **Gebiet** ist alles, was zusammenhängt (Ziele bis 30 km Luftlinie auseinander). Gebaut wird **Stück für Stück**, jedes mit höchstens so viel Gelände wie 40 mal 40 km. Die alte Nummer aus der Massivliste steht dabei (`massivliste`).
