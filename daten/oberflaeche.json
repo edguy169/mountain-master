@@ -99,8 +99,31 @@
    "eigene_zeile": "steht immer unten dabei",
    "legacy": "Lebenswerk (P86), auf Hunderter gerundet, unter 1000 auf Zehner"
   },
-  "eigene_touren": "auf der eigenen Seite, jede Tour lässt sich nachlesen",
   "news": "ältere Ausgaben in der Zeitung auf World",
-  "buecher_und_filme": "Home, Arbeit und Geld"
+  "buecher_und_filme": "Home, Arbeit und Geld",
+  "geschichte_im_profil": {
+   "bei": "jedem Kletterer mit Profil und bei einem selbst, Reiter History neben Profile",
+   "touren": "alle aus der Chronik, mit Partnern und Ausgang, auch Umkehr, Rettung und Tod",
+   "leben": [
+    "Lehre, Studium und neuer Beruf",
+    "Mentor und Schützling",
+    "Paar, Heirat, Kinder, Trennung",
+    "schwere Verletzung und Krankheit",
+    "Preis und Hall of Fame",
+    "Halbrente und Rente",
+    "Tod"
+   ],
+   "filter": [
+    "Everything",
+    "Climbs",
+    "Life"
+   ],
+   "nachlesen": "nur bei Touren, bei denen man selbst dabei war",
+   "bei_anderen_sieht_man": {
+    "Touren": "was man nach P305 kennt, bei engen Freunden ab Sympathie 68 alle",
+    "Leben": "bei Bekannten, oder wenn es in den News stand",
+    "tot": "nur History, dazu Lebensdaten und Todesursache"
+   }
+  }
  }
 }
