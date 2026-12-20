@@ -1,4 +1,4 @@
-Mountain Master Konzept v405
+Mountain Master Konzept v406
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -11709,6 +11709,27 @@ immer fest.
          sind Alex Honnold und seine Frau. Sie lernte ihn 2015 kennen, als er dafür schon bekannt war,
          hatte 2017 am El Capitan Angst um ihn und hat ihn 2020 geheiratet.
 
+Woher er es weiß. Wer selbst klettert, weiß es sowieso, und wen das ganze Land kennt (Ruhm ab
+1.000), der muss auch nichts erzählen. Alle anderen fragen genau einmal, und zwar kurz bevor man ein
+Paar wird (P198). Hat man in den letzten zwei Jahren nichts gemacht, was über ihren Charakter geht,
+kommt die Frage nicht.
+
+ „Was machst du da oben eigentlich?“             Folge
+
+ Die Wahrheit                                    Kostet einmal 5, 15 oder 30 Sympathie, wie bei
+                                                 einer Tour über seiner Grenze. Danach weiß er, auf
+                                                 wen er sich einlässt
+
+ Herunterspielen                                 Klingt eine Stufe harmloser, und nur das weiß er
+                                                 dann. Fällt es auf, ist es ein gebrochenes Wort
+                                                 (P130)
+
+ Ausweichen                                      Er weiß nichts, es zählt nur sein Charakter
+
+Reicht die Sympathie danach nicht mehr für ein Paar, trifft man sich weiter, und die sechs Treffen zählen
+von vorn. Unter 45 wird nichts daraus. Ein Ängstlicher, dem man vom Klettern ohne Seil erzählt, geht
+also gleich, ein Normaler braucht noch ein paar Treffen.
+
 Ein Kind unter 6 Jahren zieht weiter eine Stufe ab. Wie lange man weg sein darf (P255), ändert sich
 dadurch nicht. Allein zuhause sitzen wird mit den Jahren nicht leichter. Gerechnet in
 verfahren/spiel/partner_gefahr.py.
@@ -11732,7 +11753,11 @@ Konto hat (P201). Jeder Partner macht bis zu seiner eigenen Stufe mit.
 
 Normal ist Stufe 2.
 
- Je eine Stufe mehr                                      Je eine Stufe weniger
+
+
+
+                                                                                                    209 / 358
+ Je eine Stufe mehr                                      Je eine Stufe weniger
 
  Aufopfernd, vertrauensvoll, optimistisch,               Egoistisch, vorsichtig, ängstlich, misstrauisch,
  abenteuerlustig, waghalsig                              pessimistisch, verantwortungsbewusst
@@ -11741,12 +11766,12 @@ Normal ist Stufe 2.
 
  Es geht um den Lebenstraum
 
-     •   Darüber kostet eine Stufe 5 Sympathie, zwei 15 und drei 30.
-     •   Heimlich kann man ans Ersparte gehen oder einen normalen Kredit nehmen. Es fällt am
-         nächsten Monatsende auf und zählt dann zusätzlich wie ein gebrochenes Wort (P130).
-     •   Das Haus geht nie heimlich. Gehört es beiden, müssen beide unterschreiben. Liegt Stufe 5 über
-         seiner Grenze, sagt er Nein, und es gibt den Kredit nicht.
-     •   Geld vom Geldgeber zählt nicht mit, das gehört der Expedition (P142).
+      •   Darüber kostet eine Stufe 5 Sympathie, zwei 15 und drei 30.
+      •   Heimlich kann man ans Ersparte gehen oder einen normalen Kredit nehmen. Es fällt am
+          nächsten Monatsende auf und zählt dann zusätzlich wie ein gebrochenes Wort (P130).
+      •   Das Haus geht nie heimlich. Gehört es beiden, müssen beide unterschreiben. Liegt Stufe 5 über
+          seiner Grenze, sagt er Nein, und es gibt den Kredit nicht.
+      •   Geld vom Geldgeber zählt nicht mit, das gehört der Expedition (P142).
 
  So viele Partner von außerhalb lassen einen das
  Haus beleihen
@@ -11754,11 +11779,6 @@ Normal ist Stufe 2.
  Normale Tour                                             0%
 
  Lebenstraum                                              3%
-
-
-                                                                                                      209 / 358
- So viele Partner von außerhalb lassen einen das
- Haus beleihen
 
  Lebenstraum, und er liebt einen sehr                     19 %
 
@@ -11791,28 +11811,29 @@ reicht es, normal zu sein.
  2000      Minus 2                           98 %         Alle
 
       •   Andere Länder. In Italien, Spanien, Polen, Südamerika und Asien ist alles zehn Jahre später dran.
-      •   Getrennte Wohnungen, getrennte Konten. Solange man nicht zusammenwohnt, gibt es auch
-          keinen Streit ums Geld (P259).
-      •   Ein Nein kostet nichts. Nach einem Jahr kann man noch einmal fragen.
+
+
+                                                                                                      210 / 358
+    •   Getrennte Wohnungen, getrennte Konten. Solange man nicht zusammenwohnt, gibt es auch
+        keinen Streit ums Geld (P259).
+    •   Ein Nein kostet nichts. Nach einem Jahr kann man noch einmal fragen.
 
 Heiraten (P261, Startwerte). Wie lange Paare warten, kommt aus denselben Zahlen wie bei den
 anderen Kletterern (P196). Dazu braucht es Sympathie ab 75.
 
- Jahr      Sagt frühestens Ja nach       Will es selbst nach
+ Jahr    Sagt frühestens Ja nach        Will es selbst nach
 
- 1960      1 Jahr                        2 Jahren
+ 1960    1 Jahr                         2 Jahren
 
- 1980      1,5 Jahren                    3 Jahren
+ 1980    1,5 Jahren                     3 Jahren
 
- 2000      2,5 Jahren                    5 Jahren
+ 2000    2,5 Jahren                     5 Jahren
 
- 2020      3 Jahren                      6 Jahren
-
-
+ 2020    3 Jahren                       6 Jahren
 
 
-                                                                                                    210 / 358
- Wer er ist                           Wie lange er braucht
+
+ Wer er ist                           Wie lange er braucht
 
  Ungeduldig oder waghalsig            Die halbe Zeit
 
@@ -11824,11 +11845,11 @@ Wer fragt? Auch das wird nicht gewürfelt. Entschlossen, selbstsicher, unabhäng
 ungeduldig und streitlustig bringen je einen Punkt, unsicher, verschlossen, ängstlich, konfliktscheu,
 unentschlossen und starr kosten je einen.
 
- Der Partner ist     Braucht 1963                      Braucht 1990             Braucht 2020
+ Der Partner ist      Braucht 1963                     Braucht 1990             Braucht 2020
 
- Eine Frau           2 Punkte, das sind 6 %            1 Punkt, das sind 28 %   0 Punkte, das sind 66 %
+ Eine Frau            2 Punkte, das sind 6 %           1 Punkt, das sind 28 %   0 Punkte, das sind 66 %
 
- Ein Mann            Fragt fast immer selbst           Ebenso                   Ebenso
+ Ein Mann             Fragt fast immer selbst          Ebenso                   Ebenso
 
 Wer nicht selbst fragt, macht Andeutungen. Auch diese Punkte springen im genannten Jahr, die Jahre bis
 zur Hochzeit ändern sich dagegen gleichmäßig.
@@ -11847,27 +11868,27 @@ Trennung (P202).
 Kinder (P263, Startwerte). Man setzt den Haken „Wir wollen ein Kind“, den Rest macht die Chance je
 Monat (P201).
 
-    •   Der Partner macht mit, wenn man zusammenwohnt und die Sympathie mindestens 75 ist, wie
-        beim Heiraten.
-    •   Ob der Partner eins will, wird einmal gewürfelt, 1960 wollen es 88 %, 2020 sind es 75 %. Will er
-        eins und man selbst nicht, spricht er es zwei Jahre nach der Hochzeit einmal an. Mehr passiert
-        nicht, es kostet keine Sympathie.
-    •   Danach bleibt erst einmal die Mutter zuhause, so wie es damals war, und ihr Lohn fällt weg. Ist
-        ihre Pause vorbei (P201), kann man umstellen. Dann arbeitet sie wieder, oder der Vater bleibt
-        zuhause und sein Lohn fällt weg.
-    •   Was ein Kind sonst ändert, steht schon fest, nämlich die Kosten (P202), die Wohnung (P137),
-        das Wegsein (P255), das Mitkommen (P256), die Gefahr (P257) und das Geld für den Berg
-        (P259).
+
+
+
+                                                                                                    211 / 358
+     •   Der Partner macht mit, wenn man zusammenwohnt und die Sympathie mindestens 75 ist, wie
+         beim Heiraten.
+     •   Ob der Partner eins will, wird einmal gewürfelt, 1960 wollen es 88 %, 2020 sind es 75 %. Will er
+         eins und man selbst nicht, spricht er es zwei Jahre nach der Hochzeit einmal an. Mehr passiert
+         nicht, es kostet keine Sympathie.
+     •   Danach bleibt erst einmal die Mutter zuhause, so wie es damals war, und ihr Lohn fällt weg. Ist
+         ihre Pause vorbei (P201), kann man umstellen. Dann arbeitet sie wieder, oder der Vater bleibt
+         zuhause und sein Lohn fällt weg.
+     •   Was ein Kind sonst ändert, steht schon fest, nämlich die Kosten (P202), die Wohnung (P137),
+         das Wegsein (P255), das Mitkommen (P256), die Gefahr (P257) und das Geld für den Berg
+         (P259).
 
 Welchen Lebensstandard der Partner erwartet (P264, Startwerte). Niemand erwartet von einem
 Hilfsarbeiter ein Haus. Es geht darum, wie viel von dem, was beide verdienen, ins gemeinsame Leben
 fließt und wie viel in den Berg. Das gilt, sobald man zusammenwohnt.
 
-
-
-
-                                                                                                    211 / 358
- Je ein Punkt dazu                                         Je ein Punkt weg
+ Je ein Punkt dazu                                         Je ein Punkt weg
 
  Bescheiden, abenteuerlustig, unabhängig,                  Stolz, egoistisch, ängstlich, vorsichtig,
  undiszipliniert, aufopfernd, ohne Ehrgeiz                 verantwortungsbewusst, starr
@@ -11906,23 +11927,23 @@ Wofür es ausgegeben wird, ist nicht egal. Da gibt es zwei Sorten.
  Eigene Wohnung oder               Ein Punkt dazu                     Zählt nur wie die Miete
  eigenes Haus
 
- Food & Lifestyle auf Gut in       Zählt nur wie Normal, er hätte     Zählt voll
- der kleinen Wohnung               lieber mehr Platz
-
-     •   Das erste halbe Jahr sagt keiner etwas. Danach kostet es jedes halbe Jahr 5 Sympathie für jede
-         vollen 15 Prozentpunkte, die fehlen.
-     •   Es zählt der normale Lohn, auch wenn man gerade unbezahlt auf Tour ist. Sonst würden die
-         Ansprüche sinken, nur weil man nichts verdient. Saisonarbeit wird aufs Jahr verteilt.
-     •   Wer mehr verdient, von dem wird auch mehr erwartet. Leben alle auf Gut im Haus, ist immer
-         alles gut, egal wie viel man verdient.
-     •   Das Zelt. Mit ins Zelt zieht nur, wer mindestens 2 Punkte hat, und nur nach den Regeln fürs
-         Camping.
-
-
-
 
                                                                                                        212 / 358
- Zu zweit, 1963                               Fließt      Normal         Anspruchsvoll      Will was haben
+                                Häuslich                                Lebt lieber
+
+ Food & Lifestyle auf Gut in    Zählt nur wie Normal, er hätte          Zählt voll
+ der kleinen Wohnung            lieber mehr Platz
+
+   •   Das erste halbe Jahr sagt keiner etwas. Danach kostet es jedes halbe Jahr 5 Sympathie für jede
+       vollen 15 Prozentpunkte, die fehlen.
+   •   Es zählt der normale Lohn, auch wenn man gerade unbezahlt auf Tour ist. Sonst würden die
+       Ansprüche sinken, nur weil man nichts verdient. Saisonarbeit wird aufs Jahr verteilt.
+   •   Wer mehr verdient, von dem wird auch mehr erwartet. Leben alle auf Gut im Haus, ist immer
+       alles gut, egal wie viel man verdient.
+   •   Das Zelt. Mit ins Zelt zieht nur, wer mindestens 2 Punkte hat, und nur nach den Regeln fürs
+       Camping.
+
+ Zu zweit, 1963                               Fließt      Normal         Anspruchsvoll      Will was haben
                                               ins
                                               Leben
 
@@ -11960,26 +11981,24 @@ denkt, liegt bei 45. Charakter, Ehe und Kinder verschieben ihn.
 
 
 
- Lage                                                       Punkt
 
- Nur zusammen, auch mit gemeinsamer Wohnung                 Bleibt
+                                                                                                        213 / 358
+ Lage                                                    Punkt
 
- Verheiratet 1963                                           15 tiefer
+ Nur zusammen, auch mit gemeinsamer Wohnung              Bleibt
 
- Verheiratet 1980                                           10 tiefer
+ Verheiratet 1963                                        15 tiefer
 
- Verheiratet ab 2000                                        5 tiefer, dazwischen ändert es sich gleichmäßig
+ Verheiratet 1980                                        10 tiefer
 
- Kinder unter 18                                            Noch einmal 5 tiefer
+ Verheiratet ab 2000                                     5 tiefer, dazwischen ändert es sich gleichmäßig
+
+ Kinder unter 18                                         Noch einmal 5 tiefer
 
 Wie wahrscheinlich ist es? Je weiter er darunter ist, desto eher geht er. Meist braucht es einen Anlass,
 nur weit darunter geht er auch so.
 
-
-
-
-                                                                                                        213 / 358
- Unter dem Punkt         Bei jedem Anlass                Ohne Anlass
+ Unter dem Punkt         Bei jedem Anlass                Ohne Anlass
 
  2                       10 %                            Nie
 
@@ -12002,51 +12021,48 @@ nur weit darunter geht er auch so.
           Mal auch wieder eine Aussprache.
       •   Der Spieler kann sich jederzeit selbst trennen. Die Folgen sind dieselben (P202).
 
- Jedes Jahr unterwegs           Nur zusammen, nach 5 Jahren weg            Ehe 1963      Ehe ab 2000
+ Jedes Jahr unterwegs           Nur zusammen, nach 5 Jahren weg          Ehe 1963    Ehe ab 2000
 
- 3 Monate                       Fast nie                                   Fast nie      Fast nie
+ 3 Monate                       Fast nie                                 Fast nie    Fast nie
 
- 4 Monate                       24 %                                       11 %          22 %
+ 4 Monate                       24 %                                     11 %        22 %
 
- 5 Monate                       65 %                                       36 %          55 %
+ 5 Monate                       65 %                                     36 %        55 %
 
- 6 Monate                       86 %                                       83 %          86 %
+ 6 Monate                       86 %                                     83 %        86 %
 
 Die Probe dazu liegt in verfahren/spiel/trennung_probe.py.
 
 Zieht der Partner mit um? (P266, Startwerte) Was ein Umzug kostet und wie lange vorher man ihn
 beschließt, steht bei P205.
 
- Je ein Punkt dazu                                  Je ein Punkt weg
 
- Abenteuerlustig, unabhängig, anpassungsfähig,      Starr, gesellig, ängstlich, vorsichtig, egoistisch
+
+
+                                                                                                   214 / 358
+ Je ein Punkt dazu                                   Je ein Punkt weg
+
+ Abenteuerlustig, unabhängig, anpassungsfähig,       Starr, gesellig, ängstlich, vorsichtig, egoistisch
  furchtlos, aufopfernd
 
- Sympathie ab 80                                    Ein Kind ab 6 Jahren
+ Sympathie ab 80                                     Ein Kind ab 6 Jahren
 
-                                                    Häuslich und wohnt im Eigenen (P264)
-
-
-
- Wohin                                                   So viele           Sagen Ja     Sagen Ja, wenn
-                                                         Punkte                          sie einen sehr
-                                                         braucht er                      lieben
-
- Bis 50 km, er behält seine Stelle                       Keine              Alle         Alle
+                                                     Häuslich und wohnt im Eigenen (P264)
 
 
 
-                                                                                                         214 / 358
- Wohin                                                   So viele        Sagen Ja     Sagen Ja, wenn
-                                                         Punkte                       sie einen sehr
-                                                         braucht er                   lieben
+ Wohin                                                    So viele          Sagen Ja      Sagen Ja, wenn
+                                                          Punkte                          sie einen sehr
+                                                          braucht er                      lieben
 
- Weiter weg im selben Land                               Minus 1         89 %         99 %
+ Bis 50 km, er behält seine Stelle                        Keine             Alle          Alle
 
- Ins Ausland mit gleicher Sprache, etwa München          0               57 %         89 %
+ Weiter weg im selben Land                                Minus 1           89 %          99 %
+
+ Ins Ausland mit gleicher Sprache, etwa München           0                 57 %          89 %
  nach Innsbruck
 
- Ins Ausland mit anderer Sprache, etwa München           1               19 %         57 %
+ Ins Ausland mit anderer Sprache, etwa München            1                 19 %          57 %
  nach Chamonix
 
       •   Aussteiger. Wer zusammen auf dem Campingplatz lebt, kommt überall mit, egal wie weit. Dafür
@@ -12079,6 +12095,10 @@ geht. Die Stufen kommen der Reihe nach, und man kann jede später nachholen.
 
  12        Wand mit mehreren Seillängen          2
 
+
+                                                                                                          215 / 358
+ Ab        Was ihr zusammen macht                Kinder je Erwachsenem
+
  13        Eistour                               2
 
  15        Hohe Tour                             2
@@ -12089,13 +12109,9 @@ geht. Die Stufen kommen der Reihe nach, und man kann jede später nachholen.
       •   Jede Tour kostet freie Tage. Wer ständig auf Expedition ist, verpasst sie.
       •   Talent und Charakter sind von Geburt an ausgewürfelt, man sieht sie aber nicht. Man merkt auf
           den Touren, ob das Kind Spaß hat und wie gut es ist.
-
-
-
-                                                                                                   215 / 358
-    •   Zwingen bringt nichts. Das Kind sagt, wenn es nicht will. Wer es trotzdem mitnimmt, verliert 5
-        Sympathie, und es klettert später eher nicht.
-    •   Unfälle gibt es auf diesen Touren nicht, solange das Kind unter 15 ist.
+      •   Zwingen bringt nichts. Das Kind sagt, wenn es nicht will. Wer es trotzdem mitnimmt, verliert 5
+          Sympathie, und es klettert später eher nicht.
+      •   Unfälle gibt es auf diesen Touren nicht, solange das Kind unter 15 ist.
 
 Mit 18 entscheidet es selbst. Wird es Kletterer, ist es ein ganz normaler NPC, oder man spielt es selbst
 (P199). Mit niedrigem Talent klettert es höchstens als Hobby.
@@ -12135,50 +12151,48 @@ Einladungen. Die Kindheit benutzt dieselbe Mechanik.
 
  Jemand ist in Not                    Retten                          Zurücklassen
 
- Ziel der Tour                        Zusammen geschafft              Durch eigene Fehler gescheitert,
-                                                                      am Wetter ist keiner schuld
-
- Der Leiter entscheidet               Er verhindert ein Unglück       Er führt jemanden in eine
-                                                                      Verletzung oder den Tod
-
- Weiter oder umkehren                 Man behält recht                Man bringt alle in Gefahr
-
- Klettern am selben Seil              Es läuft gut zusammen
-
- Streit ums Tempo                     Man einigt sich                 Einer rennt davon
-
-
-
 
                                                                                                     216 / 358
- Am Berg                            Wird besser                        Wird schlechter
+ Am Berg                            Wird besser                       Wird schlechter
 
- Fehler, etwa Steine losgetreten    Man gibt es zu                     Man redet sich heraus
+ Ziel der Tour                      Zusammen geschafft                Durch eigene Fehler gescheitert,
+                                                                      am Wetter ist keiner schuld
+
+ Der Leiter entscheidet             Er verhindert ein Unglück         Er führt jemanden in eine
+                                                                      Verletzung oder den Tod
+
+ Weiter oder umkehren               Man behält recht                  Man bringt alle in Gefahr
+
+ Klettern am selben Seil            Es läuft gut zusammen
+
+ Streit ums Tempo                   Man einigt sich                   Einer rennt davon
+
+ Fehler, etwa Steine losgetreten    Man gibt es zu                    Man redet sich heraus
  oder Ausrüstung verloren
 
 
 
- Im Camp                               Wird besser                       Wird schlechter
+ Im Camp                              Wird besser                       Wird schlechter
 
- Wer kommt ins Gipfelteam?             Faire Auswahl bringt etwas        Unfaire Auswahl, dazu Rivalität
-                                       Vertrauen
+ Wer kommt ins Gipfelteam?            Faire Auswahl bringt etwas        Unfaire Auswahl, dazu Rivalität
+                                      Vertrauen
 
- Versprechen                           Gehalten                          Gebrochen
+ Versprechen                          Gehalten                          Gebrochen
 
- Aufgabe bekommen                      Der Leiter traut sie einem zu
+ Aufgabe bekommen                     Der Leiter traut sie einem zu
 
- Aufgabe erledigt                      Gut gemacht                       Verpatzt, oder der Leiter redet
-                                                                         rein
+ Aufgabe erledigt                     Gut gemacht                       Verpatzt, oder der Leiter redet
+                                                                        rein
 
- Arbeit und Vorräte                                                      Sich drücken, zu viel nehmen
+ Arbeit und Vorräte                                                     Sich drücken, zu viel nehmen
 
- Streit über den Plan                  Entschuldigung                    Es kracht
+ Streit über den Plan                 Entschuldigung                    Es kracht
 
- Tage im Sturm im selben Zelt          Man passt zusammen                Man geht sich auf die Nerven
+ Tage im Sturm im selben Zelt         Man passt zusammen                Man geht sich auf die Nerven
 
- Jemand ist krank                      Man pflegt ihn                    Man lässt ihn liegen
+ Jemand ist krank                     Man pflegt ihn                    Man lässt ihn liegen
 
- Der Leiter entdeckt einen             Der mag ihn danach
+ Der Leiter entdeckt einen            Der mag ihn danach
  Hochträger
 
 Mit wem ändert es sich? Entscheidend ist nicht, was wirklich war, sondern was jemand glaubt (P49). Für
@@ -12195,20 +12209,19 @@ jeden zählen drei Fragen.
    • Persönlich reagieren nur der Betroffene, wer auf der Tour dabei war, und enge Freunde und
       Familie. Alle anderen merken es am Ruf als Partner.
 
-Was jemand glaubt (P130). Das Spiel kennt die Wahrheit, also ob der Zurückgelassene noch eine Chance
+
+                                                                                                  217 / 358
+Was jemand glaubt (P130). Das Spiel kennt die Wahrheit, also ob der Zurückgelassene noch eine Chance
 hatte, ob der Leiter wirklich falsch entschieden hat und ob die Auswahl unfair war. Die Leute wissen es
 nicht unbedingt.
 
-   •   Wer dabei war, erkennt die Wahrheit so gut, wie er Gefahren erkennt. Mit Risikoeinschätzung 3
-       ist das die Hälfte der Fälle, mit 5 zwei Drittel, mit 8 fast neun Zehntel und ab 10 immer.
-   •   Erkennt er sie nicht, entscheidet sein Vertrauen zu dem, um den es geht. Ab 50 hält er ihn für
-       unschuldig, darunter für schuldig.
-   •   Wer nicht dabei war, übernimmt das Urteil dessen, der es ihm erzählt. Hört er zwei Fassungen,
-       glaubt er dem, dem er mehr vertraut. Das gilt auch, wenn die zweite erst später kommt.
-
-
-                                                                                                   217 / 358
-   •     Was es ändert. Wer ihn für schuldig hält, bekommt die Werte aus der Tabelle. Wer ihn für
+   •     Wer dabei war, erkennt die Wahrheit so gut, wie er Gefahren erkennt. Mit Risikoeinschätzung 3
+         ist das die Hälfte der Fälle, mit 5 zwei Drittel, mit 8 fast neun Zehntel und ab 10 immer.
+   •     Erkennt er sie nicht, entscheidet sein Vertrauen zu dem, um den es geht. Ab 50 hält er ihn für
+         unschuldig, darunter für schuldig.
+   •     Wer nicht dabei war, übernimmt das Urteil dessen, der es ihm erzählt. Hört er zwei Fassungen,
+         glaubt er dem, dem er mehr vertraut. Das gilt auch, wenn die zweite erst später kommt.
+   •     Was es ändert. Wer ihn für schuldig hält, bekommt die Werte aus der Tabelle. Wer ihn für
          unschuldig hält, bekommt nichts davon. Für Dabeigewesene und Freunde gelten weiter die 55
          und 30 %.
 
@@ -12250,22 +12263,19 @@ Wie es herauskommt (P239)
    •     Wer dabei war, erkennt es nach P130.
    •     Mitwisser reden. Treue, Verantwortungsbewusste und Mitfühlende sagen es gleich nach der
          Rückkehr. Alle anderen schweigen, bis die Sympathie zum Täter unter 30 fällt oder sie 60
-         werden. Das prüft das Spiel jedes Jahr am 1. Januar. Bei einer Tour ohne Genehmigung sagen es
-         nur die gleich, die nicht dabei waren. Wer mit oben war, entscheidet nach P283.
-   •     In den News steht es nach denselben Hürden wie sonst (P194).
-
- Was herauskommt                          Folge, mit den Werten aus der Tabelle der
-                                          Beziehungen
-
- Falsches erzählt                         Wie egoistisch gehandelt
-
- Gegen die Absprache gehandelt            Wie Wort gebrochen
-
 
 
                                                                                                    218 / 358
- Was herauskommt                         Folge, mit den Werten aus der Tabelle der
+         werden. Das prüft das Spiel jedes Jahr am 1. Januar. Bei einer Tour ohne Genehmigung sagen es
+         nur die gleich, die nicht dabei waren. Wer mit oben war, entscheidet nach P283.
+   •     In den News steht es nach denselben Hürden wie sonst (P194).
+
+ Was herauskommt                         Folge, mit den Werten aus der Tabelle der
                                          Beziehungen
+
+ Falsches erzählt                        Wie egoistisch gehandelt
+
+ Gegen die Absprache gehandelt           Wie Wort gebrochen
 
  Dabei ist jemand fast gestorben         Wie schlecht geführt, jemand fast tot
 
@@ -12275,55 +12285,53 @@ Wie es herauskommt (P239)
 Wer trickst (P240, Startwerte). Gerechnet wird wie bei „Hält er sich daran?“ (P177). Er macht es, wenn
 die Versuchung größer ist als sein Anstand und die Schwere des Tricks zusammen. Gewürfelt wird nicht.
 
- Anstand                                       Punkte            Versuchung                        Punkte
+ Anstand                                       Punkte            Versuchung                      Punkte
 
- Immer                                         36                Es geht um ein großes Projekt     12
+ Immer                                         36                Es geht um ein großes Projekt   12
 
- Sympathie zum Betroffenen                     1 je 5 über       Es geht um den Lebenstraum        20
+ Sympathie zum Betroffenen                     1 je 5 über       Es geht um den Lebenstraum      20
                                                oder unter
                                                50
 
- Treu, verantwortungsbewusst,                  Je 10             Ein anderer will dasselbe         6
+ Treu, verantwortungsbewusst,                  Je 10             Ein anderer will dasselbe       6
  mitfühlend, Teamspieler
 
- Diszipliniert, bescheiden                     Je 5              Wetteifernd                       8
+ Diszipliniert, bescheiden                     Je 5              Wetteifernd                     8
 
- Egoistisch                                    -8                Ehrgeizig                         6
+ Egoistisch                                    -8                Ehrgeizig                       6
 
- Gefühlskalt, verantwortungslos                Je -10            Stolz                             4
+ Gefühlskalt, verantwortungslos                Je -10            Stolz                           4
 
 
 
- Trick                                   Schwere        So viele würden es           Beim Lebenstraum
+ Trick                                   Schwere        So viele würden es          Beim Lebenstraum
                                                         beim großen Projekt
                                                         machen
 
- Plan verheimlichen                      -20            66 %                         93 %
+ Plan verheimlichen                      -20            66 %                        93 %
 
- Falsches über einen Berg erzählen       0              3%                           15 %
+ Falsches über einen Berg erzählen       0              3%                          15 %
 
- Gegen die Absprache handeln             4              Unter 1 %                    5%
+ Gegen die Absprache handeln             4              Unter 1 %                   5%
 
- Dem Opfer die Schuld geben              14             Keiner                       Unter 1 %
+ Dem Opfer die Schuld geben              14             Keiner                      Unter 1 %
 
 Die Prozente gelten für gewürfelte Kletterer gegenüber jemandem, den sie nicht besonders mögen
 (Sympathie 40). Gegenüber einem Freund (60) sind es beim Lebenstraum noch 5 %, die Falsches
 erzählen. Die Probe liegt in verfahren/spiel/tricks_probe.py.
 
-Wann der Spieler was anklicken kann (P240). Es gibt keinen Knopf, der immer da ist. Die Auswahl
+
+
+
+                                                                                                     219 / 358
+Wann der Spieler was anklicken kann (P240). Es gibt keinen Knopf, der immer da ist. Die Auswahl
 kommt nur in der passenden Lage.
 
- Lage                        Was er auswählen kann                             Über wen oder was
+ Lage                       Was er auswählen kann                         Über wen oder was
 
- Jemand fragt ihn nach       Alles sagen, nur Gefahren, nichts,                Nur Berge und Linien, über
- einem Berg                  tauschen oder etwas Falsches. Beim                die er etwas weiß
-                             Falschen wählt er schwerer oder leichter
-
-
-
-                                                                                                       219 / 358
- Lage                       Was er auswählen kann                         Über wen oder was
-
+ Jemand fragt ihn nach      Alles sagen, nur Gefahren, nichts,            Nur Berge und Linien, über
+ einem Berg                 tauschen oder etwas Falsches. Beim            die er etwas weiß
+                            Falschen wählt er schwerer oder leichter
                             und gefährlicher oder harmloser
 
  Jemand fragt, was er       Die Wahrheit, ausweichen oder ein             Sein eigener Plan. Geht nur,
@@ -12368,15 +12376,14 @@ Ohne Genehmigung klettern (P281, Startwerte). Verboten wird es niemandem. Daran 
 wer den Berg unbedingt will und ihn auf erlaubtem Weg nicht bekommt.
 
    •    Gesperrt. Das Land oder der Berg ist zu (P75).
-   •    Kein Platz oder kein Geld. In den nächsten drei Jahren bekommt er keinen Termin oder kann die
-        Gebühr nicht zahlen.
-   •    Schon da. Er ist am Nachbarberg und will den hier noch mitnehmen, als zweites Ziel oder zum
-        Anpassen an die Höhe. So machten es Kukuczka und Kurtyka 1982 am Broad Peak.
-
-
 
                                                                                                     220 / 358
-Gerechnet wird wie bei den Tricks (P240). Er macht es, wenn die Versuchung größer ist als seine Vorsicht
+    •    Kein Platz oder kein Geld. In den nächsten drei Jahren bekommt er keinen Termin oder kann die
+         Gebühr nicht zahlen.
+    •    Schon da. Er ist am Nachbarberg und will den hier noch mitnehmen, als zweites Ziel oder zum
+         Anpassen an die Höhe. So machten es Kukuczka und Kurtyka 1982 am Broad Peak.
+
+Gerechnet wird wie bei den Tricks (P240). Er macht es, wenn die Versuchung größer ist als seine Vorsicht
 und die Schwere zusammen. Gewürfelt wird nicht.
 
  Vorsicht                                     Punkte       Versuchung                              Punkte
@@ -12427,15 +12434,17 @@ Berg ab Wert 25. Passen zwei Zeilen, gilt die mit der höheren Chance.
 
  Dazu mit Trägern oder Hochträgern            15 %
 
- Höchstens                                    70 %
+
+
+                                                                                                       221 / 358
+ Was zählt                                        Chance
+
+ Höchstens                                        70 %
 
 Erzählen oder schweigen (P283, Startwerte). In echt kam es oft erst heraus, weil jemand davon
 erzählte. Auch dann griff das Amt nicht jedes Mal durch.
 
-
-
-                                                                                                       221 / 358
- Er                                Ansehen und Ruhm          Das Amt bestraft ihn
+ Er                                Ansehen und Ruhm          Das Amt bestraft ihn
 
  Erzählt es, kleiner Berg oder     Ganz normal               Zu 25 %
  gesperrte Grenze
@@ -12479,9 +12488,14 @@ Die Strafe (P284, Startwerte).
       •   Der Gipfel zählt trotzdem und steht in der Chronik, sobald es bekannt ist. War er der Erste, wird
           die Chronik berichtigt. Wer bis dahin als Erster galt, behält sein Ansehen und seinen Ruhm, so
           wie beim höchsten Punkt (P190).
-      •   Vorbilder. Ama Dablam 1961 (Geldstrafe für Hillary), Everest über Tibet 1962 (nicht erwischt),
-          Gurla Mandhata 1955 (zwei Monate Haft), Taweche in den 1970ern (600 Dollar und vier bis
-          sieben Jahre Einreiseverbot).
+
+
+
+
+                                                                                                       222 / 358
+    •      Vorbilder. Ama Dablam 1961 (Geldstrafe für Hillary), Everest über Tibet 1962 (nicht erwischt),
+           Gurla Mandhata 1955 (zwei Monate Haft), Taweche in den 1970ern (600 Dollar und vier bis
+           sieben Jahre Einreiseverbot).
 
 Die Werte stehen in daten/ohne_genehmigung.json, die Probe liegt in
 verfahren/spiel/ohne_genehmigung_probe.py.
@@ -12489,24 +12503,22 @@ verfahren/spiel/ohne_genehmigung_probe.py.
 Ruf als Partner (P130). Er entsteht aus dem, was jemand getan hat, und der Spieler sieht ihn in Worten.
 Er bestimmt, mit wie viel Vertrauen ein Fremder anfängt. Ohne Ruf sind das 50.
 
+ Ruf                         Wie man ihn bekommt                                  Vertrauen am Anfang
 
-                                                                                                       222 / 358
- Ruf                          Wie man ihn bekommt                                Vertrauen am Anfang
+ Zuverlässig                 10 gute Touren mit anderen und 5 Jahre lang          60
+                             kein gebrochenes Wort
 
- Zuverlässig                  10 gute Touren mit anderen und 5 Jahre lang        60
-                              kein gebrochenes Wort
+ Guter Leiter                5 geleitete Touren, niemand durch eigene Schuld      60
+                             schwer verletzt oder tot
 
- Guter Leiter                 5 geleitete Touren, niemand durch eigene Schuld    60
-                              schwer verletzt oder tot
+ Egoistisch                  Dreimal egoistisch gehandelt oder das Wort           40
+                             gebrochen
 
- Egoistisch                   Dreimal egoistisch gehandelt oder das Wort         40
-                              gebrochen
+ Rücksichtslos               Zweimal alle in Gefahr gebracht oder schlecht        35
+                             geführt
 
- Rücksichtslos                Zweimal alle in Gefahr gebracht oder schlecht      35
-                              geführt
-
- Lässt Leute zurück           Einmal jemanden zurückgelassen, der noch eine      25
-                              Chance hatte
+ Lässt Leute zurück          Einmal jemanden zurückgelassen, der noch eine        25
+                             Chance hatte
 
     •      Es zählt, was die Leute glauben. Ein Anlass zählt, wenn mindestens die Hälfte derer, die dabei
            waren und leben, ihn so sieht.
@@ -12534,15 +12546,13 @@ zahlt immer jeder selbst.
 
  Geteilt             Die Gesamtkosten geteilt durch alle Kletterer      Freunde und kleine Touren
 
- Eingeladen          Nichts                                             Ein Mentor nimmt seinen
-                                                                        Schützling mit, oder der Leiter
-                                                                        will jemanden unbedingt
-
-
-
 
                                                                                                     223 / 358
  Art               Was er zahlt oder bekommt                           Üblich bei
+
+ Eingeladen        Nichts                                              Ein Mentor nimmt seinen
+                                                                       Schützling mit, oder der Leiter
+                                                                       will jemanden unbedingt
 
  Selbstkosten      Nur, was er extra kostet, also Reise, Fracht,       Den meisten auf großen
                    Essen, Verbrauchsmaterial und den Aufpreis der      Expeditionen
@@ -12589,8 +12599,6 @@ jeden.
 Warum jemand mitfährt (P232). Der Grund und das Geld sind zwei verschiedene Sachen. Der Grund
 kommt aus seinen eigenen Zielen (P216), das Geld ist nur die Abmachung mit dem Leiter. Auf derselben
 Expedition können also Leute mit ganz verschiedenen Gründen sein.
-
-
 
 
                                                                                                     224 / 358
