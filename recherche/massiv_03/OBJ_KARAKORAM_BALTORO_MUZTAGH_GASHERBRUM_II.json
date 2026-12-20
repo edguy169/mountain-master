@@ -1,0 +1,2109 @@
+{
+ "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II",
+ "name": "Gasherbrum II",
+ "hoehe": 8035,
+ "lat": 35.7575,
+ "lon": 76.65278,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gasherbrum II",
+   "lat": 35.7575,
+   "lon": 76.65278,
+   "z": 8035,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager (Lage und Höhe geschätzt)",
+   "lat": 35.7425,
+   "lon": 76.71944,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+  },
+  {
+   "art": "lager",
+   "name": "Lager ABC (Höhe nach Wikipedia, Lage geschätzt)",
+   "lat": 35.74778,
+   "lon": 76.69944,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt kein Basislager mit Lage oder Höhe, nur das Lager ABC auf 5800 m sowie Lager I, III, IV. Gestein nicht genannt.",
+ "bemerkung_fehlend": "Winterbesteigung 2. Februar 2011 (Richards, Urubko, Moro), Skiabfahrten 1984, 2006, 2021, 2023 und Schnellbesteigungen (Boukreev 1997 und andere) nennt die Seite ohne eigene Route.",
+ "routen": [
+  {
+   "id": "ROUTE_GASHERBRUM_II_SOUTHWEST_RIDGE_AUSTRIAN_NORMAL_ROUTE",
+   "name": "Südwestgrat (österreichische Normalroute, Erstbesteigung 1956)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Fritz Moravec, Josef Larch, Hans Willenpart (7. Juli)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.74472,
+     "lon": 76.70194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.73417,
+     "lon": 76.67583,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73611,
+     "lon": 76.67083,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.74556,
+     "lon": 76.67639,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.74861,
+     "lon": 76.66444,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.75417,
+     "lon": 76.65444,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Wikipedia: Camp I wurde bei der Rückkehr von einer Lawine verschüttet, Aufbruch aus Camp III am 6. Juli, Gipfel 11:30 Uhr am 7. Juli. rang 1 ist eine Annahme (Expedition mit Hochlagern). 24. Juli 1982 Messner, Sabir, Sher Khan über denselben Grat, nicht einzeln eingetragen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_II_FRENCH_SPUR",
+   "name": "Französischer Sporn (Expedition 1975)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Französische Expedition unter Jean-Pierre Fresafond",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.75444,
+     "lon": 76.69861,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.7525,
+     "lon": 76.69583,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.74194,
+     "lon": 76.67778,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.76417,
+     "lon": 76.67,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.74861,
+     "lon": 76.66444,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75417,
+     "lon": 76.65444,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Wikipedia: 1975 erreichte unter anderem eine französische Expedition den Gipfel, die Route ist nicht genannt, die Zuordnung zum Namen French Spur ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_II_NORTHWEST_FACE",
+   "name": "Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.71556,
+     "lon": 76.73139,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.725,
+     "lon": 76.72111,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73833,
+     "lon": 76.70583,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.73833,
+     "lon": 76.68667,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.7475,
+     "lon": 76.67333,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75306,
+     "lon": 76.67083,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1975 im Altbestand ist nicht bestätigt. Wikipedia nennt 2007 die Nordwand von chinesischer Seite (Unterkircher, Bernasconi), ob das dieselbe Wand ist, bleibt offen. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_II_SOUTHWEST_SPUR_CARSOLIO",
+   "name": "Südwestsporn (Carsolio)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.73278,
+     "lon": 76.6575,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.73639,
+     "lon": 76.65556,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73667,
+     "lon": 76.66333,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.7425,
+     "lon": 76.66111,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.74694,
+     "lon": 76.65889,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75333,
+     "lon": 76.65194,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1995 im Altbestand ist nicht bestätigt. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_II_WEST_SPUR_LANG_ROUTE",
+   "name": "Westsporn (Lang)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.71111,
+     "lon": 76.6625,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.71667,
+     "lon": 76.65972,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73,
+     "lon": 76.66889,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.74083,
+     "lon": 76.67167,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.74861,
+     "lon": 76.66306,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75333,
+     "lon": 76.65194,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1990 im Altbestand ist nicht bestätigt. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_II_SOUTHWEST_FACE_HONEYMOON",
+   "name": "Südwestwand, Honeymoon",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.73556,
+     "lon": 76.64861,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.73556,
+     "lon": 76.64861,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73944,
+     "lon": 76.65444,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.74361,
+     "lon": 76.65639,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.74889,
+     "lon": 76.65306,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75333,
+     "lon": 76.65194,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 2019 im Altbestand ist nicht bestätigt. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_II_GASHERBRUM_II_III_TRAVERSE",
+   "name": "Überschreitung Gasherbrum II bis III",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.74472,
+     "lon": 76.70194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.73417,
+     "lon": 76.67583,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73611,
+     "lon": 76.67083,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.74556,
+     "lon": 76.67639,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.74861,
+     "lon": 76.66444,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.75417,
+     "lon": 76.65444,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Nur der Name ist belegt, ohne Jahr. Wikipedia nennt sie nicht. vor_1963 false ist eine Annahme. Die Überschreitung führt zum Nachbarberg Gasherbrum III, die Wegpunkte laufen nur zum Gipfel von Gasherbrum II. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_II_EAST_FACE_HISTORIC_NEW_ROUTE_PROJECT",
+   "name": "Ostwand (altes Projekt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.75444,
+     "lon": 76.69861,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.76361,
+     "lon": 76.69361,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.76806,
+     "lon": 76.67194,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.76417,
+     "lon": 76.67,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.76056,
+     "lon": 76.66194,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75417,
+     "lon": 76.65444,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Nur der Name ist belegt, ohne Jahr. Wikipedia nennt kein Projekt an der Ostwand. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_GASHERBRUM_II_NORTH_FACE_2007",
+   "name": "Nordwand von chinesischer Seite (2007)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": "Karl Unterkircher, Daniele Bernasconi (20. Juli, Alpinstil), Michele Compagnoni kehrte etwa 150 m unter dem Gipfel um",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Chinesische Seite",
+     "lat": 35.71556,
+     "lon": 76.74139,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.71861,
+     "lon": 76.73111,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.74,
+     "lon": 76.70694,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.74222,
+     "lon": 76.69556,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.7475,
+     "lon": 76.67333,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75306,
+     "lon": 76.67083,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Fehlt in daten/routen.json. Ein deutsch-schweizerisches Team scheiterte ein Jahr davor an der Nordwand (Lawine). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_GASHERBRUM_II_WEST_FACE_2018",
+   "name": "Westwand (2018)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Felix Berg, Adam Bielecki (16. Juli)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.71028,
+     "lon": 76.66806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.71389,
+     "lon": 76.66694,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73,
+     "lon": 76.66889,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.74083,
+     "lon": 76.67167,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.74472,
+     "lon": 76.66861,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.75333,
+     "lon": 76.65194,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia schreibt wohl die Erstbegehung der echten Westwand, also nicht gesichert. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_GASHERBRUM_II_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Südwestgrat (österreichische Normalroute, Erstbesteigung 1956)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Fritz Moravec, Josef Larch, Hans Willenpart (7. Juli)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.74472,
+     "lon": 76.70194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.73417,
+     "lon": 76.67583,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73611,
+     "lon": 76.67083,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.74556,
+     "lon": 76.67639,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.74861,
+     "lon": 76.66444,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.75417,
+     "lon": 76.65444,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_GASHERBRUM_II_SOUTHWEST_RIDGE_AUSTRIAN_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_GASHERBRUM_II_SOUTHWEST_RIDGE_AUSTRIAN_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GASHERBRUM_II_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Südwestgrat (österreichische Normalroute, Erstbesteigung 1956)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Fritz Moravec, Josef Larch, Hans Willenpart (7. Juli)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.74472,
+     "lon": 76.70194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.73417,
+     "lon": 76.67583,
+     "z": 5506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.73611,
+     "lon": 76.67083,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.74556,
+     "lon": 76.67639,
+     "z": 6518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.74861,
+     "lon": 76.66444,
+     "z": 7023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.75417,
+     "lon": 76.65444,
+     "z": 7529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.7575,
+     "lon": 76.6525,
+     "z": 8035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5506,
+     "bis_z": 6012,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 6012,
+     "bis_z": 6518,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6518,
+     "bis_z": 7023,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 7023,
+     "bis_z": 7529,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7529,
+     "bis_z": 8035,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gasherbrum_II"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_GASHERBRUM_II_SOUTHWEST_RIDGE_AUSTRIAN_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 8035 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_GASHERBRUM_II_SOUTHWEST_RIDGE_AUSTRIAN_NORMAL_ROUTE"
+  }
+ ]
+}
