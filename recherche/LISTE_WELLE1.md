@@ -63,12 +63,12 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 3.1 Mont Blanc (62 Ziele, 292 Einträge)
 
-- [ ] Grandes Jorasses (4208 m), 33, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES.json`
-- [ ] Mont Blanc (4806 m), 28, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC.json`
-- [ ] Aiguille Verte (4122 m), 19, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_VERTE.json`
-- [ ] Grand Capucin (3838 m), 19, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN.json`
-- [ ] Aiguille du Dru (3754 m), 18, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU.json`
-- [ ] Aiguille du Midi (3842 m), 17, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI.json`
+- [x] Grandes Jorasses (4208 m), 33, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES.json`
+- [x] Mont Blanc (4806 m), 28, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC.json`
+- [x] Aiguille Verte (4122 m), 19, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_VERTE.json`
+- [x] Grand Capucin (3838 m), 19, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN.json`
+- [x] Aiguille du Dru (3754 m), 18, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU.json`
+- [x] Aiguille du Midi (3842 m), 17, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI.json`
 - [ ] Grand Combin (4309 m), 8, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN.json`
 - [ ] Aiguille du Plan (3673 m), 8, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PLAN.json`
 - [ ] Aiguille des Grands Charmoz (3445 m), 8, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GRANDS_CHARMOZ.json`
