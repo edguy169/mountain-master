@@ -89,34 +89,27 @@ Vier Aufträge. Erstens Form der Felder, zweitens Grat, Wasser, Schlitz und die 
 
 ## Stücke der Welle 1
 
-Nummer und Name aus `daten/karten.json` (304 Gebiete, 352 Stücke, P312). In Klammern die Nummer aus der alten Massivliste, so heißen auch die Ordner und Konfigs (`massiv_09`).
+Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Klammern die Nummer aus der alten Massivliste, so heißen auch die Ordner und Konfigs (`massiv_09`).
 
 | Stück | Name | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
 |---|---|---|---|---|---|
 | 1.1 (1) | Khumbu mit Everest | offen | | | |
-| 1.2 (2) | Cho Oyu | offen | | | |
+| 1.2 (2, 190) | Rolwaling Himal, Cho Oyu | offen | | | |
 | 2.1 (3, 167) | Baltoro mit K2, Broad Peak | offen | | | |
-| 2.2 (3, 4, 167) | Baltoro mit K2, Nameless Tower | offen | | | |
-| 2.3 (3) | Baltoro mit K2, K2 | offen | | | |
-| 3.1 (5) | Mont Blanc | offen | | | |
+| 2.2 (3, 4, 167) | Baltoro mit K2, K2 | offen | | | |
+| 3.1 (5, 7) | Mont Blanc | offen | | | |
 | 3.2 (6) | Eiger, Mönch und Jungfrau | offen | | | |
 | 3.3 (6) | Berner Alpen, Blüemlisalphorn | offen | | | |
-| 3.4 (6) | Berner Alpen, Wildhorn | offen | | | |
-| 3.5 (7) | Walliser Alpen, Breithorn | offen | | | |
-| 3.6 (7) | Walliser Alpen, Matterhorn | offen | | | |
-| 3.7 (7) | Walliser Alpen, Grand Combin | offen | | | |
-| 4.1 (8) | Dolomiten, Tre Cime di Lavaredo | offen | | | |
-| 4.2 (8) | Dolomiten, Marmolada | offen | | | |
-| 4.3 (8) | Dolomiten, Cimon della Pala | offen | | | |
+| 3.4 (7) | Walliser Alpen, Matterhorn | offen | | | |
+| 3.5 (7) | Walliser Alpen, Weissmies | offen | | | |
+| 4.1 (8) | Dolomiten, Marmolada | offen | | | |
+| 4.2 (8) | Dolomiten, Tre Cime di Lavaredo | offen | | | |
 | 5.1 (9) | Yosemite-Tal | fertig am 17.12.2026, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 69.056 | 12, 44, 15 (71 Einträge, davon 62 aus der Liste und 9 leichteste Wege und Abstiege) | Die Lage der neuen Linien ist geschätzt, siehe `offen.md`. Nebengipfel und Nachbarfelder am Rand fehlen noch |
 | 6.1 (10) | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
-| 7.1 (11) | Annapurna I | offen | | | |
-| 7.2 (11) | Annapurna II | offen | | | |
+| 7.1 (11) | Annapurna | offen | | | |
 | 8.1 (12) | Dhaulagiri | offen | | | |
 | 9.1 (13) | Nanga Parbat | offen | | | |
 | 10.1 (14) | Alaska Range, Denali | offen | | | |
-| 10.2 (14) | Alaska Range, Mount Foraker | offen | | | |
-| 11.1 (14) | Alaska Range, Mount Hayes | offen | | | |
-| 11.2 (14) | Alaska Range, Mount Deborah | offen | | | |
+| 11.1 (14) | Alaska Range, Mount Deborah | offen | | | |
 | 12.1 (14) | Alaska Range, Mount Russell | offen | | | |
 | 13.1 (15) | Torres del Paine | offen | | | |

@@ -44,7 +44,7 @@ for i,a in enumerate(A,1):
         P=s['ziele'];gr=s['grenzen'] or [round(min(z['p'][0] for z in P)-.01,3),round(min(z['p'][1] for z in P)-.015,3),round(max(z['p'][0] for z in P)+.01,3),round(max(z['p'][1] for z in P)+.015,3)]
         ss.append(dict(nr=s['nr'],name=nm,art=s['art'],welle=min(z['w'] for z in P),massivliste=sorted({z['nr'] for z in P}),km2=s['km2'],grenzen=gr,ziele=[z['id'] for z in sorted(P,key=lambda z:-(z['h'] or 0))],nachbarn=sorted(nb,key=lambda b:b['stueck']),stand='gebaut' if any(z['nr']==9 for z in P) else 'offen'))
     out.append(dict(nr=i,name=a['name'],welle=a['w'],stuecke=ss))
-json.dump(dict(stand='v420, P312',regel='Ziele bis 30 km Luftlinie gehören zu einem Gebiet. Ein Stück hat höchstens so viel Gelände wie 40 mal 40 km. Grenzen im Tal, beim Bauen genau gezogen. km2 und grenzen sind geschätzt.',gebiete=out),open(P_+'karten.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(stand='v421, P312',regel='Ziele bis 30 km Luftlinie gehören zu einem Gebiet. Ein Stück hat höchstens so viel Gelände wie 40 mal 40 km. Grenzen im Tal, beim Bauen genau gezogen. km2 und grenzen sind geschätzt.',gebiete=out),open(P_+'karten.json','w'),ensure_ascii=False,indent=1)
 S=[s for a in out for s in a['stuecke']]
 print(len(out),'Gebiete',len(S),'Stücke',sum(s['art']=='Massiv' for s in S),'Bergstücke',sum(len(s['ziele']) for s in S),'Ziele')
 print('mit nur einem Stück',sum(len(a['stuecke'])==1 for a in out),'| >500 km2',sum((s['km2'] or 0)>500 for s in S),'| <=150',sum((s['km2'] or 999)<=150 for s in S if s['art']=='Massiv'),'| km2',sum(s['km2'] or 0 for s in S))

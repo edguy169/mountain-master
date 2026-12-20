@@ -12,13 +12,13 @@ def mal(ax,n,titel,namen):
     ax.contour(x,y,W>0,[.5],colors='#1F2A30',linewidths=1.4)
     g=np.zeros(W.shape);g[:-1]+=(W[:-1]!=W[1:])&(W[:-1]>0)&(W[1:]>0);g[:,:-1]+=(W[:,:-1]!=W[:,1:])&(W[:,:-1]>0)&(W[:,1:]>0);ax.contour(x,y,g>0,[.5],colors='white',linewidths=.8)
     for t in T:
-        s=N[Z[t['ziele'][0]]['id']];q=W==t['key']+1;yy,xx=np.nonzero(q);ax.text(x[int(np.median(xx))]+{'3.2':-.12,'3.5':.07}.get(s['nr'],0),y[int(np.median(yy))]+.02,s['nr'],ha='center',va='bottom',fontsize=19,weight='bold',color='white',path_effects=[pe.withStroke(linewidth=4,foreground='#1F2A30')])
+        s=N[Z[t['ziele'][0]]['id']];q=W==t['key']+1;yy,xx=np.nonzero(q);ax.text(x[int(np.median(xx))]+{'3.2':-.12}.get(s['nr'],0),y[int(np.median(yy))]+.02,s['nr'],ha='center',va='bottom',fontsize=19,weight='bold',color='white',path_effects=[pe.withStroke(linewidth=4,foreground='#1F2A30')])
     for i in v:
         z=Z[i];ax.plot(z['p'][1],z['p'][0],'^',ms=4,color='white',mec='#1F2A30',mew=.7)
         if z['name'] in namen:ax.annotate(namen[z['name']],(z['p'][1],z['p'][0]),xytext=(4,-11),textcoords='offset points',fontsize=10,color='white',path_effects=[pe.withStroke(linewidth=2.6,foreground='#1F2A30')])
     ax.set_title(titel,fontsize=16,loc='left',weight='bold');ax.set_xticks([]);ax.set_yticks([])
     [sp.set_visible(False) for sp in ax.spines.values()]
 f,a=plt.subplots(2,1,figsize=(14,17.5),gridspec_kw=dict(height_ratios=[1,.8]))
-mal(a[0],2,'Gebiet 3, Westalpen vom Mont Blanc bis Uri (8 Stücke)',{k:k for k in('Mont Blanc','Matterhorn','Eiger','Grand Combin','Weisshorn','Wildhorn','Titlis','Finsteraarhorn','Dom','Weissmies','Bietschhorn')}|{'Dufourspitze (Monte Rosa)':'Monte Rosa'})
-mal(a[1],1,'Gebiet 2, Baltoro, Saltoro und Siachen (7 Stücke)',{k:k for k in('K2','Broad Peak','Gasherbrum I','Masherbrum','Great Trango Tower','K7','K12','Saltoro Kangri','Rimo I','Chogolisa I','Teram Kangri I')})
-plt.tight_layout();plt.savefig('Kartenliste_Beispiele_v1.jpg',dpi=95,pil_kwargs=dict(quality=88))
+mal(a[0],2,'Gebiet 3, Westalpen vom Mont Blanc bis Uri (6 Stücke)',{k:k for k in('Mont Blanc','Matterhorn','Eiger','Grand Combin','Weisshorn','Wildhorn','Titlis','Finsteraarhorn','Dom','Weissmies','Bietschhorn')}|{'Dufourspitze (Monte Rosa)':'Monte Rosa'})
+mal(a[1],1,'Gebiet 2, Baltoro, Saltoro und Siachen (5 Stücke)',{k:k for k in('K2','Broad Peak','Gasherbrum I','Masherbrum','Great Trango Tower','K7','K12','Saltoro Kangri','Rimo I','Chogolisa I','Teram Kangri I')})
+plt.tight_layout();plt.savefig('Kartenliste_Beispiele_v2.jpg',dpi=95,pil_kwargs=dict(quality=88))

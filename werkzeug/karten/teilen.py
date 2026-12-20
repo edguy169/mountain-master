@@ -27,8 +27,8 @@ C=collections.defaultdict(list)
 for i in range(len(Z)):C[u.f(i)].append(i)
 NET=sorted(C.values(),key=lambda v:(min(Z[i]['w'] for i in v),min(Z[i]['nr'] for i in v)))
 RES=250.
-EIGER='Eiger,Mönch,Jungfrau,Trugberg,Gletscherhorn,Ebnefluh,Lauterbrunner Breithorn,Gross Fiescherhorn,Hinteres Fiescherhorn,Grünhorn,Aletschhorn,Schreckhorn,Agassizhorn,Lauteraarhorn,Finsteraarhorn,Gross Wannenhorn,Gspaltenhorn,Wetterhorn,Mittelhorn,Rosenhorn'.split(',')
-FEST=[(lambda z:z['nr']==9,1),(lambda z:z['nr']==1,0),(lambda z:z['nr']==6 and z['name'] in EIGER,0)]
+EIGER='Eiger,Mönch,Jungfrau,Trugberg,Gletscherhorn,Ebnefluh,Lauterbrunner Breithorn,Gross Fiescherhorn,Hinteres Fiescherhorn,Grünhorn,Aletschhorn,Schreckhorn,Agassizhorn,Lauteraarhorn,Finsteraarhorn,Gross Wannenhorn,Gspaltenhorn,Wetterhorn,Mittelhorn,Rosenhorn,Äbeni Flue / Ebnefluh,Bietschhorn,Oberaarhorn,Nesthorn'.split(',')
+FEST=[(lambda z:z['nr']==9,1),(lambda z:z['nr']==1,1),(lambda z:z['nr']==6 and z['name'] in EIGER,1)]
 def raster(la0,lo0,la1,lo1):
     """Hoehen im Netz von 250 m (flach gerechnet um die Mitte)"""
     lm=(la0+la1)/2;cx=111200*math.cos(math.radians(lm));cy=111200
@@ -85,7 +85,8 @@ def netz(v,nr):
     ys,xs=np.nonzero(W);la=W[ys,xs]-1
     G={k:[k] for k in range(n)};gr=list(range(n))
     def ver(a,b):a_,b_=box[a],box[b];return(min(a_[0],b_[0]),max(a_[1],b_[1]),min(a_[2],b_[2]),max(a_[3],b_[3]))
-    LIM=30
+    fk=np.bincount(la,minlength=n)*RES*RES/1e6
+    def fl_(a):return sum(fk[t] for t in G[a])
     # schon gebaut oder fest geplant, bleibt zusammen (Yosemite zusätzlich ohne Zuwachs, es steht schon)
     zu=set()
     for F_,fest in FEST:
@@ -106,7 +107,7 @@ def netz(v,nr):
         for (a,b),h in sorted(W_.items(),key=lambda t:t[1]):
             if h>=1e8:continue
             bx=ver(a,b)
-            if bx[1]-bx[0]<=LIM and bx[3]-bx[2]<=LIM:
+            if fl_(a)+fl_(b)<=1600:
                 box[a]=bx;G[a]+=G.pop(b);gr=[a if t==b else t for t in gr];ok=True;break
         if not ok:
             # ein Rest unter 30 km2 ist kein eigenes Stueck
