@@ -1,5 +1,5 @@
 {
-"stand": "v425, P212, P315 und P317, Startwerte. Stichtag 1. Januar 1963",
+"stand": "v426, P212, P315, P317 und P318, Startwerte. Stichtag 1. Januar 1963",
 "hinweis": "Bergwerte, Stufen und Vermarktung sind vorläufig, bis A28 steht. Übliche Touren sind aus Alter und Können geschätzt",
 "bergwerte": {
 "Mount Everest": 100,
@@ -13,16 +13,16 @@
 "El Capitan": 100,
 "Denali": 100,
 "Kilimanjaro": 100,
-"Kangchenjunga": 100,
-"Lhotse": 100,
-"Makalu": 100,
-"Manaslu": 100,
-"Cho Oyu": 100,
-"Dhaulagiri I": 100,
-"Gasherbrum I": 100,
-"Gasherbrum II": 100,
+"Kangchenjunga": 50,
+"Lhotse": 50,
+"Makalu": 50,
+"Manaslu": 50,
+"Cho Oyu": 50,
+"Dhaulagiri I": 50,
+"Gasherbrum I": 50,
+"Gasherbrum II": 50,
 "Gasherbrum IV": 50,
-"Broad Peak": 100,
+"Broad Peak": 50,
 "Tre Cime di Lavaredo": 50,
 "Aiguille du Dru": 50,
 "Piz Badile": 50,
@@ -136,7 +136,7 @@
 "Washington Column": 25,
 "Leaning Tower": 25,
 "Devils Thumb": 25,
-"Shishapangma": 100
+"Shishapangma": 50
 },
 "ansehen_statt_bergwert": {
 "hauptgipfel_8000": 100,
@@ -321,8 +321,8 @@
 "gestorben": null,
 "lebenswerk": 33285,
 "ansehen": 22491,
-"ruhm_lebenswerk": 8362,
-"ruhm": 5707,
+"ruhm_lebenswerk": 8358,
+"ruhm": 5704,
 "touren": [
 {
 "jahr": 1953,
@@ -366,7 +366,7 @@
 "art": "Weitere Tour",
 "rolle": "Leiter, nicht oben",
 "ansehen": 26.2,
-"ruhm_basis": 12.5,
+"ruhm_basis": 6.2,
 "vermarktung": 0.3
 },
 {
@@ -375,7 +375,7 @@
 "art": "Weitere Tour",
 "rolle": "Teilnehmer oben",
 "ansehen": 21.0,
-"ruhm_basis": 20.0,
+"ruhm_basis": 10.0,
 "vermarktung": 0.3
 },
 {
@@ -786,8 +786,8 @@
 "gestorben": 1957,
 "lebenswerk": 12373,
 "ansehen": 8776,
-"ruhm_lebenswerk": 2564,
-"ruhm": 1810,
+"ruhm_lebenswerk": 2308,
+"ruhm": 1606,
 "touren": [
 {
 "jahr": 1953,
@@ -804,7 +804,7 @@
 "art": "Weitere Tour",
 "rolle": "Teilnehmer oben",
 "ansehen": 2880.0,
-"ruhm_basis": 600.0,
+"ruhm_basis": 400.0,
 "vermarktung": 1.35
 },
 {
@@ -966,8 +966,8 @@
 "gestorben": null,
 "lebenswerk": 10313,
 "ansehen": 8284,
-"ruhm_lebenswerk": 2261,
-"ruhm": 1747,
+"ruhm_lebenswerk": 1941,
+"ruhm": 1518,
 "touren": [
 {
 "jahr": 1955,
@@ -975,7 +975,7 @@
 "art": "Erstbesteigung",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 4400.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 1.6
 },
 {
@@ -1196,8 +1196,8 @@
 "gestorben": null,
 "lebenswerk": 8952,
 "ansehen": 6364,
-"ruhm_lebenswerk": 742,
-"ruhm": 494,
+"ruhm_lebenswerk": 622,
+"ruhm": 409,
 "touren": [
 {
 "jahr": 1955,
@@ -1205,7 +1205,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 4840.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.6
 },
 {
@@ -1882,8 +1882,8 @@
 "gestorben": 1958,
 "lebenswerk": 7641,
 "ansehen": 5576,
-"ruhm_lebenswerk": 138,
-"ruhm": 26,
+"ruhm_lebenswerk": 118,
+"ruhm": 23,
 "touren": [
 {
 "jahr": 1955,
@@ -1891,7 +1891,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 4400.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.1
 },
 {
@@ -2036,8 +2036,8 @@
 "gestorben": null,
 "lebenswerk": 7585,
 "ansehen": 5797,
-"ruhm_lebenswerk": 971,
-"ruhm": 744,
+"ruhm_lebenswerk": 671,
+"ruhm": 514,
 "touren": [
 {
 "jahr": 1957,
@@ -2045,7 +2045,7 @@
 "art": "Erstbesteigung",
 "rolle": "Leiter und oben",
 "ansehen": 7200.0,
-"ruhm_basis": 1500.0,
+"ruhm_basis": 1000.0,
 "vermarktung": 0.6
 },
 {
@@ -2186,8 +2186,8 @@
 "gestorben": null,
 "lebenswerk": 7450,
 "ansehen": 6283,
-"ruhm_lebenswerk": 806,
-"ruhm": 667,
+"ruhm_lebenswerk": 572,
+"ruhm": 472,
 "touren": [
 {
 "jahr": 1960,
@@ -2195,7 +2195,7 @@
 "art": "Erstbesteigung",
 "rolle": "Teilnehmer oben",
 "ansehen": 3320.0,
-"ruhm_basis": 600.0,
+"ruhm_basis": 400.0,
 "vermarktung": 0.6
 },
 {
@@ -2204,7 +2204,7 @@
 "art": "Erstbesteigung",
 "rolle": "Teilnehmer oben",
 "ansehen": 2880.0,
-"ruhm_basis": 600.0,
+"ruhm_basis": 400.0,
 "vermarktung": 0.6
 },
 {
@@ -2355,8 +2355,8 @@
 "gestorben": null,
 "lebenswerk": 7406,
 "ansehen": 5481,
-"ruhm_lebenswerk": 1650,
-"ruhm": 1220,
+"ruhm_lebenswerk": 1100,
+"ruhm": 813,
 "touren": [
 {
 "jahr": 1956,
@@ -2364,7 +2364,7 @@
 "art": "Erstbesteigung",
 "rolle": "Leiter und oben",
 "ansehen": 7200.0,
-"ruhm_basis": 1500.0,
+"ruhm_basis": 1000.0,
 "vermarktung": 1.1
 },
 {
@@ -2505,8 +2505,8 @@
 "gestorben": null,
 "lebenswerk": 7122,
 "ansehen": 6114,
-"ruhm_lebenswerk": 120,
-"ruhm": 61,
+"ruhm_lebenswerk": 80,
+"ruhm": 41,
 "touren": [
 {
 "jahr": 1960,
@@ -2514,7 +2514,7 @@
 "art": "Erstbesteigung",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 6640.0,
-"ruhm_basis": 1200.0,
+"ruhm_basis": 800.0,
 "vermarktung": 0.1
 },
 {
@@ -2639,8 +2639,8 @@
 "gestorben": null,
 "lebenswerk": 6805,
 "ansehen": 5197,
-"ruhm_lebenswerk": 749,
-"ruhm": 531,
+"ruhm_lebenswerk": 629,
+"ruhm": 445,
 "touren": [
 {
 "jahr": 1955,
@@ -2648,7 +2648,7 @@
 "art": "Erstbesteigung",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 4840.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.6
 },
 {
@@ -2824,8 +2824,8 @@
 "gestorben": null,
 "lebenswerk": 6434,
 "ansehen": 4430,
-"ruhm_lebenswerk": 1715,
-"ruhm": 1181,
+"ruhm_lebenswerk": 1165,
+"ruhm": 800,
 "touren": [
 {
 "jahr": 1954,
@@ -2833,7 +2833,7 @@
 "art": "Weitere Tour",
 "rolle": "Leiter und oben",
 "ansehen": 6250.0,
-"ruhm_basis": 1500.0,
+"ruhm_basis": 1000.0,
 "vermarktung": 1.1
 },
 {
@@ -2974,8 +2974,8 @@
 "gestorben": null,
 "lebenswerk": 6350,
 "ansehen": 4930,
-"ruhm_lebenswerk": 132,
-"ruhm": 35,
+"ruhm_lebenswerk": 92,
+"ruhm": 24,
 "touren": [
 {
 "jahr": 1957,
@@ -2983,7 +2983,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 5760.0,
-"ruhm_basis": 1200.0,
+"ruhm_basis": 800.0,
 "vermarktung": 0.1
 },
 {
@@ -3124,8 +3124,8 @@
 "gestorben": null,
 "lebenswerk": 6229,
 "ansehen": 4413,
-"ruhm_lebenswerk": 1385,
-"ruhm": 924,
+"ruhm_lebenswerk": 1110,
+"ruhm": 727,
 "touren": [
 {
 "jahr": 1955,
@@ -3133,7 +3133,7 @@
 "art": "Erstbesteigung",
 "rolle": "Leiter und oben",
 "ansehen": 5500,
-"ruhm_basis": 1000.0,
+"ruhm_basis": 750.0,
 "vermarktung": 1.1
 },
 {
@@ -3284,8 +3284,8 @@
 "gestorben": null,
 "lebenswerk": 6176,
 "ansehen": 4222,
-"ruhm_lebenswerk": 156,
-"ruhm": 22,
+"ruhm_lebenswerk": 107,
+"ruhm": 14,
 "touren": [
 {
 "jahr": 1954,
@@ -3293,7 +3293,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 5000.0,
-"ruhm_basis": 1200.0,
+"ruhm_basis": 800.0,
 "vermarktung": 0.1
 },
 {
@@ -3311,7 +3311,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 168.0,
-"ruhm_basis": 160.0,
+"ruhm_basis": 80.0,
 "vermarktung": 0.1
 },
 {
@@ -3329,7 +3329,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 84.0,
-"ruhm_basis": 40.0,
+"ruhm_basis": 20.0,
 "vermarktung": 0.1
 }
 ],
@@ -3444,8 +3444,8 @@
 "gestorben": null,
 "lebenswerk": 6139,
 "ansehen": 4341,
-"ruhm_lebenswerk": 120,
-"ruhm": 16,
+"ruhm_lebenswerk": 80,
+"ruhm": 11,
 "touren": [
 {
 "jahr": 1954,
@@ -3453,7 +3453,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 5000.0,
-"ruhm_basis": 1200.0,
+"ruhm_basis": 800.0,
 "vermarktung": 0.1
 },
 {
@@ -3789,8 +3789,8 @@
 "gestorben": null,
 "lebenswerk": 5683,
 "ansehen": 4231,
-"ruhm_lebenswerk": 80,
-"ruhm": 17,
+"ruhm_lebenswerk": 60,
+"ruhm": 13,
 "touren": [
 {
 "jahr": 1956,
@@ -3798,7 +3798,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 5200.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.1
 },
 {
@@ -3934,8 +3934,8 @@
 "gestorben": null,
 "lebenswerk": 5355,
 "ansehen": 3951,
-"ruhm_lebenswerk": 80,
-"ruhm": 17,
+"ruhm_lebenswerk": 60,
+"ruhm": 13,
 "touren": [
 {
 "jahr": 1956,
@@ -3943,7 +3943,7 @@
 "art": "Erstbesteigung",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 5200.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.1
 },
 {
@@ -4079,8 +4079,8 @@
 "gestorben": null,
 "lebenswerk": 5224,
 "ansehen": 4070,
-"ruhm_lebenswerk": 103,
-"ruhm": 30,
+"ruhm_lebenswerk": 83,
+"ruhm": 24,
 "touren": [
 {
 "jahr": 1958,
@@ -4088,7 +4088,7 @@
 "art": "Weitere Tour",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 4840.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.1
 },
 {
@@ -4234,8 +4234,8 @@
 "gestorben": null,
 "lebenswerk": 5132,
 "ansehen": 4025,
-"ruhm_lebenswerk": 87,
-"ruhm": 26,
+"ruhm_lebenswerk": 67,
+"ruhm": 20,
 "touren": [
 {
 "jahr": 1958,
@@ -4243,7 +4243,7 @@
 "art": "Erstbesteigung",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 4840.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.1
 },
 {
@@ -4389,8 +4389,8 @@
 "gestorben": null,
 "lebenswerk": 4936,
 "ansehen": 3607,
-"ruhm_lebenswerk": 81,
-"ruhm": 17,
+"ruhm_lebenswerk": 61,
+"ruhm": 13,
 "touren": [
 {
 "jahr": 1956,
@@ -4398,7 +4398,7 @@
 "art": "Erstbesteigung",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 4800.0,
-"ruhm_basis": 800.0,
+"ruhm_basis": 600.0,
 "vermarktung": 0.1
 },
 {
@@ -4534,8 +4534,8 @@
 "gestorben": null,
 "lebenswerk": 4885,
 "ansehen": 3768,
-"ruhm_lebenswerk": 946,
-"ruhm": 667,
+"ruhm_lebenswerk": 836,
+"ruhm": 588,
 "touren": [
 {
 "jahr": 1955,
@@ -4543,7 +4543,7 @@
 "art": "Erstbesteigung",
 "rolle": "Teilnehmer oben",
 "ansehen": 2200.0,
-"ruhm_basis": 400.0,
+"ruhm_basis": 300.0,
 "vermarktung": 1.1
 },
 {
@@ -4704,8 +4704,8 @@
 "gestorben": null,
 "lebenswerk": 4817,
 "ansehen": 3439,
-"ruhm_lebenswerk": 66,
-"ruhm": 14,
+"ruhm_lebenswerk": 65,
+"ruhm": 13,
 "touren": [
 {
 "jahr": 1953,
@@ -4731,7 +4731,7 @@
 "art": "Weitere Tour",
 "rolle": "Leiter, nicht oben",
 "ansehen": 26.2,
-"ruhm_basis": 12.5,
+"ruhm_basis": 6.2,
 "vermarktung": 0.1
 },
 {
@@ -4859,8 +4859,8 @@
 "gestorben": null,
 "lebenswerk": 4150,
 "ansehen": 3598,
-"ruhm_lebenswerk": 74,
-"ruhm": 37,
+"ruhm_lebenswerk": 54,
+"ruhm": 27,
 "touren": [
 {
 "jahr": 1960,
@@ -4868,7 +4868,7 @@
 "art": "Erstbesteigung",
 "rolle": "Teilnehmer oben",
 "ansehen": 3320.0,
-"ruhm_basis": 600.0,
+"ruhm_basis": 400.0,
 "vermarktung": 0.1
 },
 {
@@ -4977,8 +4977,8 @@
 "gestorben": null,
 "lebenswerk": 4039,
 "ansehen": 3558,
-"ruhm_lebenswerk": 63,
-"ruhm": 31,
+"ruhm_lebenswerk": 43,
+"ruhm": 20,
 "touren": [
 {
 "jahr": 1960,
@@ -4986,7 +4986,7 @@
 "art": "Erstbesteigung",
 "rolle": "Teilnehmer oben",
 "ansehen": 3320.0,
-"ruhm_basis": 600.0,
+"ruhm_basis": 400.0,
 "vermarktung": 0.1
 },
 {
@@ -5089,8 +5089,8 @@
 "gestorben": null,
 "lebenswerk": 4039,
 "ansehen": 3527,
-"ruhm_lebenswerk": 74,
-"ruhm": 37,
+"ruhm_lebenswerk": 54,
+"ruhm": 27,
 "touren": [
 {
 "jahr": 1960,
@@ -5098,7 +5098,7 @@
 "art": "Erstbesteigung",
 "rolle": "Teilnehmer oben",
 "ansehen": 3320.0,
-"ruhm_basis": 600.0,
+"ruhm_basis": 400.0,
 "vermarktung": 0.1
 },
 {
@@ -5303,8 +5303,8 @@
 "gestorben": null,
 "lebenswerk": 3446,
 "ansehen": 2643,
-"ruhm_lebenswerk": 61,
-"ruhm": 13,
+"ruhm_lebenswerk": 41,
+"ruhm": 0,
 "touren": [
 {
 "jahr": 1956,
@@ -5312,7 +5312,7 @@
 "art": "Erstbesteigung",
 "rolle": "Teilnehmer oben",
 "ansehen": 2880.0,
-"ruhm_basis": 600.0,
+"ruhm_basis": 400.0,
 "vermarktung": 0.1
 },
 {
@@ -5453,8 +5453,8 @@
 "gestorben": null,
 "lebenswerk": 3355,
 "ansehen": 2479,
-"ruhm_lebenswerk": 819,
-"ruhm": 619,
+"ruhm_lebenswerk": 812,
+"ruhm": 616,
 "touren": [
 {
 "jahr": 1953,
@@ -5480,8 +5480,8 @@
 "art": "Weitere Tour",
 "rolle": "Leiter, nicht oben",
 "ansehen": 26.2,
-"ruhm_basis": 12.5,
-"vermarktung": 1.6
+"ruhm_basis": 6.2,
+"vermarktung": 0.3
 },
 {
 "jahr": 1961,
@@ -5490,7 +5490,7 @@
 "rolle": "Leiter, nicht oben",
 "ansehen": 15.8,
 "ruhm_basis": 7.5,
-"vermarktung": 0.3
+"vermarktung": 1.6
 }
 ],
 "uebliche_touren": [
@@ -6286,8 +6286,8 @@
 "gestorben": null,
 "lebenswerk": 2683,
 "ansehen": 2250,
-"ruhm_lebenswerk": 49,
-"ruhm": 21,
+"ruhm_lebenswerk": 43,
+"ruhm": 19,
 "touren": [
 {
 "jahr": 1958,
@@ -6295,7 +6295,7 @@
 "art": "Erstbesteigung",
 "rolle": "Leiter, nicht oben",
 "ansehen": 1512.5,
-"ruhm_basis": 250.0,
+"ruhm_basis": 187.5,
 "vermarktung": 0.1
 },
 {
@@ -6861,8 +6861,8 @@
 "gestorben": null,
 "lebenswerk": 2223,
 "ansehen": 1896,
-"ruhm_lebenswerk": 433,
-"ruhm": 370,
+"ruhm_lebenswerk": 285,
+"ruhm": 141,
 "touren": [
 {
 "jahr": 1960,
@@ -6870,7 +6870,7 @@
 "art": "Erstbesteigung",
 "rolle": "Leiter, nicht oben",
 "ansehen": 2075.0,
-"ruhm_basis": 375.0,
+"ruhm_basis": 250.0,
 "vermarktung": 1.1
 },
 {
@@ -6879,7 +6879,7 @@
 "art": "Weitere Tour",
 "rolle": "Teilnehmer oben",
 "ansehen": 42.0,
-"ruhm_basis": 20.0,
+"ruhm_basis": 10.0,
 "vermarktung": 1.1
 }
 ],
@@ -7918,8 +7918,8 @@
 "gestorben": null,
 "lebenswerk": 2013,
 "ansehen": 1135,
-"ruhm_lebenswerk": 353,
-"ruhm": 186,
+"ruhm_lebenswerk": 352,
+"ruhm": 185,
 "touren": [
 {
 "jahr": 1935,
@@ -7963,7 +7963,7 @@
 "art": "Weitere Tour",
 "rolle": "Im Team, nicht oben",
 "ansehen": 10.0,
-"ruhm_basis": 5.0,
+"ruhm_basis": 2.5,
 "vermarktung": 0.3
 }
 ],
@@ -8078,8 +8078,8 @@
 "gestorben": null,
 "lebenswerk": 1980,
 "ansehen": 1361,
-"ruhm_lebenswerk": 715,
-"ruhm": 432,
+"ruhm_lebenswerk": 650,
+"ruhm": 382,
 "touren": [
 {
 "jahr": 1956,
@@ -8087,7 +8087,7 @@
 "art": "Weitere Tour",
 "rolle": "Leiter, nicht oben",
 "ansehen": 1500.0,
-"ruhm_basis": 250.0,
+"ruhm_basis": 187.5,
 "vermarktung": 1.1
 },
 {
@@ -10630,7 +10630,7 @@
 "gestorben": null,
 "lebenswerk": 1485,
 "ansehen": 1270,
-"ruhm_lebenswerk": 51,
+"ruhm_lebenswerk": 50,
 "ruhm": 10,
 "touren": [
 {
@@ -10666,7 +10666,7 @@
 "art": "Weitere Tour",
 "rolle": "Teilnehmer oben",
 "ansehen": 21.0,
-"ruhm_basis": 20.0,
+"ruhm_basis": 10.0,
 "vermarktung": 0.1
 },
 {
@@ -12212,7 +12212,7 @@
 "art": "Weitere Tour",
 "rolle": "Im Team, nicht oben",
 "ansehen": 10.0,
-"ruhm_basis": 5.0,
+"ruhm_basis": 2.5,
 "vermarktung": 0.1
 }
 ],
@@ -15462,8 +15462,8 @@
 "gestorben": null,
 "lebenswerk": 986,
 "ansehen": 784,
-"ruhm_lebenswerk": 97,
-"ruhm": 46,
+"ruhm_lebenswerk": 64,
+"ruhm": 31,
 "touren": [
 {
 "jahr": 1960,
@@ -15471,7 +15471,7 @@
 "art": "Erstbesteigung",
 "rolle": "Im Team, nicht oben",
 "ansehen": 830.0,
-"ruhm_basis": 150.0,
+"ruhm_basis": 100.0,
 "vermarktung": 0.6
 },
 {
@@ -15480,7 +15480,7 @@
 "art": "Höchster Punkt",
 "rolle": "Leiter, nicht oben",
 "ansehen": 37.5,
-"ruhm_basis": 12.5,
+"ruhm_basis": 6.2,
 "vermarktung": 0.6
 },
 {
@@ -16604,7 +16604,7 @@
 "gestorben": null,
 "lebenswerk": 922,
 "ansehen": 733,
-"ruhm_lebenswerk": 39,
+"ruhm_lebenswerk": 38,
 "ruhm": 0,
 "touren": [
 {
@@ -16649,7 +16649,7 @@
 "art": "Weitere Tour",
 "rolle": "Teilnehmer oben",
 "ansehen": 21.0,
-"ruhm_basis": 20.0,
+"ruhm_basis": 10.0,
 "vermarktung": 0.1
 }
 ],
@@ -18487,7 +18487,7 @@
 "gestorben": null,
 "lebenswerk": 804,
 "ansehen": 640,
-"ruhm_lebenswerk": 24,
+"ruhm_lebenswerk": 22,
 "ruhm": 0,
 "touren": [
 {
@@ -18496,7 +18496,7 @@
 "art": "Erstbesteigung",
 "rolle": "Im Team, nicht oben",
 "ansehen": 605.0,
-"ruhm_basis": 100.0,
+"ruhm_basis": 75.0,
 "vermarktung": 0.1
 },
 {
@@ -20770,8 +20770,8 @@
 "gestorben": 1959,
 "lebenswerk": 631,
 "ansehen": 445,
-"ruhm_lebenswerk": 130,
-"ruhm": 15,
+"ruhm_lebenswerk": 128,
+"ruhm": 14,
 "touren": [
 {
 "jahr": 1953,
@@ -20815,7 +20815,7 @@
 "art": "Weitere Tour",
 "rolle": "Teilnehmer oben",
 "ansehen": 25.0,
-"ruhm_basis": 20.0,
+"ruhm_basis": 10.0,
 "vermarktung": 0.3
 }
 ],
@@ -21037,7 +21037,7 @@
 "gestorben": null,
 "lebenswerk": 618,
 "ansehen": 519,
-"ruhm_lebenswerk": 21,
+"ruhm_lebenswerk": 13,
 "ruhm": 0,
 "touren": [
 {
@@ -21046,7 +21046,7 @@
 "art": "Erste Wiederholung",
 "rolle": "Chef im Gipfelteam",
 "ansehen": 168.0,
-"ruhm_basis": 160.0,
+"ruhm_basis": 80.0,
 "vermarktung": 0.1
 },
 {
@@ -22031,8 +22031,8 @@
 "gestorben": null,
 "lebenswerk": 562,
 "ansehen": 340,
-"ruhm_lebenswerk": 384,
-"ruhm": 212,
+"ruhm_lebenswerk": 383,
+"ruhm": 211,
 "touren": [
 {
 "jahr": 1930,
@@ -22103,7 +22103,7 @@
 "art": "Weitere Tour",
 "rolle": "Leiter, nicht oben",
 "ansehen": 13.1,
-"ruhm_basis": 12.5,
+"ruhm_basis": 6.2,
 "vermarktung": 0.3
 },
 {
@@ -26579,7 +26579,7 @@
 "art": "Weitere Tour",
 "rolle": "Im Team, nicht oben",
 "ansehen": 2.6,
-"ruhm_basis": 2.5,
+"ruhm_basis": 1.2,
 "vermarktung": 0.1
 }
 ],

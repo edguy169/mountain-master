@@ -5,9 +5,9 @@ W=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten')
 U=json.load(open(os.path.join(W,'ueberschreitungen_1963.json'),encoding='utf8'))
 SZENE=json.load(open(os.path.join(W,'startansehen_1963.json'),encoding='utf8'))['ansehen_statt_bergwert']
 def szene(b):
-    """b ist der Bergwert, '8000' steht für einen der 14 Hauptgipfel, '7000' für jeden Siebentausender ohne höheren Wert"""
-    return SZENE['hauptgipfel_8000'] if b=='8000' else SZENE['7000er'] if b=='7000' else SZENE[str(b)]
-rb=lambda b:{'8000':100,'7000':25}.get(b,b)
+    """b ist der Bergwert, '8000' steht für einen der 14 Hauptgipfel (draußen 50, bei Everest, K2, Nanga Parbat und Annapurna '8000b' mit 100), '8000n' für einen Nebengipfel ab 8.000 m, '7000' für jeden Siebentausender ohne höheren Wert"""
+    return SZENE['hauptgipfel_8000'] if b in('8000','8000b') else 70 if b=='8000n' else SZENE['7000er'] if b=='7000' else SZENE[str(b)]
+rb=lambda b:{'8000':50,'8000b':100,'8000n':25,'7000':25}.get(b,b)
 STUFE={5:.5,6:1,7:2,8:3,9:5,10:7,11:10,12:15,13:23}
 mal=lambda s:.2 if s<=4 else STUFE[s] if s<=13 else 23*1.5**(s-13)
 class Buch:
@@ -33,13 +33,13 @@ def ruhm(stuecke,zuschlag):
     r=[(rb(b),k) for b,_,k in stuecke]
     return sum(b*k for b,k in r)*zuschlag if zuschlag>=1.5 else sum(b*k for b,k in r if k>1)
 if __name__=='__main__':
-    b=Buch();L=['Lhotse','Lhotse Mitte','Lhotse Shar'];st=[('8000',7,1),(50,8,5),(50,7,5)]
+    b=Buch();L=['Lhotse','Lhotse Mitte','Lhotse Shar'];st=[('8000',7,1),('8000n',8,5),('8000n',7,5)]
     z=b.zuschlag(L);print('Lhotse mit Sauerstoff, als Erster',wert(st,z),'Ruhm',ruhm(st,z));assert z==2 and round(wert(st,z))==3900
-    o=[('8000',9,2),(50,9,10),(50,8,10)];print('Ohne Sauerstoff, dazu der Preis',wert(o,z,preise=1500));assert round(wert(o,z,preise=1500))==14700
+    o=[('8000',9,2),('8000n',9,10),('8000n',8,10)];print('Ohne Sauerstoff, dazu der Preis',wert(o,z,preise=1500));assert round(wert(o,z,preise=1500))==14700
     b.eintragen(L);assert b.zuschlag(L[::-1])==1.5                       # andere Richtung ist dieselbe Überschreitung
     assert b.zuschlag(['Lhotse','Lhotse Mitte'])==1.5                      # ein Teil davon ist nicht neu
     assert b.zuschlag(['Zacken']+L)==1.5 and b.zuschlag(['Nuptse']+L[:2])==2 # ein Zacken mehr reicht nicht, die Hälfte neu schon
     b.eintragen(L);assert b.zuschlag(L)==1.1
     e=Buch();assert e.zuschlag(['Everest'])==2;e.eintragen(['Everest']);assert e.zuschlag(['Everest'])==1.5 and e.zuschlag(['Nanga Parbat'])==2
     assert ist_eine(['Everest'],8849,True) and not ist_eine(['Eiger'],3967,True) and ist_eine(['Eiger','Mönch']) and not ist_eine(['Eiger','Mönch'],ins_basislager=True)
-    print('Everest über den Westgrat und hinunter zum Südsattel, 1963',wert([('8000',8,3)],2,1.05,U['preis_erster_achttausender_ueberhaupt']));print('ok')
+    print('Everest über den Westgrat und hinunter zum Südsattel, 1963',wert([('8000b',8,3)],2,1.05,U['preis_erster_achttausender_ueberhaupt']));print('ok')

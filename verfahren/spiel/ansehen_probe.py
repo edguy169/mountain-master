@@ -2,6 +2,12 @@
 Wert = Berg mal Stufe mal Rekorde mal Rang plus Preis (P127). Die Stufen sind geschätzt, bis die Berge gebaut sind."""
 MAL={5:.5,6:1,7:2,8:3,9:5,10:7,11:10,12:15,13:23}
 ANTEIL={'chef_von_beidem':1,'chef_gipfelteam':.8,'teilnehmer_oben':.4,'leiter_unten':.25,'team_unten':.10,'ohne_chef_oben':1}
+import json,os
+Z8=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','achttausender_zuschlag.json'),encoding='utf8'))
+def oben_zuschlag(bisher_oben,hauptgipfel_8000=True,eigener_rekord=1):
+    """P318. Zuschlag, solange erst wenige auf einem Achttausender waren. Er wird mit einem Rekord auf dem Berg oder der Route nicht malgenommen, es zählt der höhere"""
+    z=next((x['mal'] for x in Z8['stufen'] if bisher_oben<x['bisher_oben_unter']),1) if hauptgipfel_8000 else 1
+    return max(z,eigener_rekord)
 def summe(l):return sum(x*.95**i for i,x in enumerate(sorted(l,reverse=True)))
 def w(stelle,hoehe,gefahr,gescheitert,mal=1,preis=0,berg=100):return berg*MAL[stelle+hoehe+gefahr+gescheitert]*mal+preis
 N53=w(4,2,2,1,5*2,5000); N62=w(5,2,2,0,3*1.75); N70=w(6,2,2,1,3*1.5)          # Nanga Parbat
@@ -33,6 +39,8 @@ if __name__=='__main__':
     k2=hoechster_punkt(w(5,2,2,1,5*2),(8371-5000)/(8611-5000),.8);ev=hoechster_punkt(w(4,3,1,0,5*2),(8573-5150)/(8848-5150),.86)
     print('Höchster Punkt: Wiessner %d, Norton %d'%(k2,ev))
     assert k2==1750 and ev==750 and hoechster_punkt(900,.05,None)==0 and hoechster_punkt(900,.7,.8)==0 and hoechster_punkt(900,.5,.4)==27
+    for n,o,stufe in(('Everest 1963',9,7),('Everest mit 120 Leuten',120,6),('Everest heute',6000,6)):print(n,[round(100*MAL[stufe]*oben_zuschlag(o)*a) for a in(1,.8,.4)])
+    assert [oben_zuschlag(9),oben_zuschlag(49),oben_zuschlag(50),oben_zuschlag(199),oben_zuschlag(200),oben_zuschlag(9,False),oben_zuschlag(9,True,3),oben_zuschlag(0,True,5)]==[2,2,1.5,1.5,1,1,3,5]
     # Winter und ohne Sauerstoff, nur Achttausender: voller Wert wie in den Beispielen von P127, ohne Preis
     wi=hoechster_punkt(100*MAL[11]*2*1.1,.95,.8);os_=hoechster_punkt(100*MAL[9]*2*1.05,.95,.925)
     print('K2 im Winter %d, Everest ohne Sauerstoff %d'%(wi,os_))
