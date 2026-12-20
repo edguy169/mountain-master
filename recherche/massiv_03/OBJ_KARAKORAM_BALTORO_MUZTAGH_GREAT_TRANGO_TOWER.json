@@ -1,0 +1,982 @@
+{
+ "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GREAT_TRANGO_TOWER",
+ "name": "Great Trango Tower",
+ "hoehe": 6286,
+ "lat": 35.76667,
+ "lon": 76.18333,
+ "gestein": [
+  "Granit (Wikipedia)"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Great Trango Tower",
+   "lat": 35.76667,
+   "lon": 76.18333,
+   "z": 6286,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt kein Basislager. Das Gestein ist Granit. Die Höhe 4200 m des Zugangs ist geschätzt.",
+ "routen": [
+  {
+   "id": "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE",
+   "name": "Ostwand, Norwegische Route (1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Hans Christian Doseth, Finn Dæhli (beide starben beim Abstieg)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang (Lage und Höhe geschätzt)",
+     "lat": 35.78028,
+     "lon": 76.20306,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.78111,
+     "lon": 76.19833,
+     "z": 4498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2), oberes Ende",
+     "lat": 35.78083,
+     "lon": 76.19361,
+     "z": 4796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 35.77389,
+     "lon": 76.19361,
+     "z": 5094,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4), oberes Ende",
+     "lat": 35.77333,
+     "lon": 76.18944,
+     "z": 5392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.77278,
+     "lon": 76.18667,
+     "z": 5690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6), oberes Ende",
+     "lat": 35.7725,
+     "lon": 76.18111,
+     "z": 5988,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 7), oberes Ende",
+     "lat": 35.77722,
+     "lon": 76.18111,
+     "z": 6286,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4200,
+     "bis_z": 4498,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2)",
+     "von_z": 4498,
+     "bis_z": 4796,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 4796,
+     "bis_z": 5094,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4)",
+     "von_z": 5094,
+     "bis_z": 5392,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5392,
+     "bis_z": 5690,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6)",
+     "von_z": 5690,
+     "bis_z": 5988,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 7)",
+     "von_z": 5988,
+     "bis_z": 6286,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trango_Towers"
+   ],
+   "offen": "Wikipedia: Wiederholung Mai bis Juni 2008 durch Rolf Bae, Bjarte Bø, Sigurd Felde, Stein-Ivar Gravdal (27 Tage bis zum Gipfel, 3 Tage Abstieg). Schwierigkeit nicht angegeben. Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6286 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_THE_GRAND_VOYAGE",
+   "name": "The Grand Voyage (Ostgipfel, 1992)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Xaver Bongard, John Middendorf (18 Tage)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.10 A4+ WI3 (Wikipedia)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.78028,
+     "lon": 76.20306,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.78111,
+     "lon": 76.19833,
+     "z": 4498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2), oberes Ende",
+     "lat": 35.78083,
+     "lon": 76.19361,
+     "z": 4796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 35.77389,
+     "lon": 76.19361,
+     "z": 5094,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4), oberes Ende",
+     "lat": 35.77333,
+     "lon": 76.18944,
+     "z": 5392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.77278,
+     "lon": 76.18667,
+     "z": 5690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6), oberes Ende",
+     "lat": 35.7725,
+     "lon": 76.18111,
+     "z": 5988,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 7), oberes Ende",
+     "lat": 35.77722,
+     "lon": 76.18111,
+     "z": 6286,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4200,
+     "bis_z": 4498,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2)",
+     "von_z": 4498,
+     "bis_z": 4796,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 4796,
+     "bis_z": 5094,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4)",
+     "von_z": 5094,
+     "bis_z": 5392,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5392,
+     "bis_z": 5690,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6)",
+     "von_z": 5690,
+     "bis_z": 5988,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Eiswand (Abschnitt 7)",
+     "von_z": 5988,
+     "bis_z": 6286,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trango_Towers"
+   ],
+   "offen": "Wikipedia: Ostgipfel des Great Trango. A4+ ist hier nur als Fels 7 eingetragen (Werte geschätzt, die Hilfsregel würde 8 ergeben), Eis WI3 als 5 (Abschnitt Eisrinne). Werte der Abschnitte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6286 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_GREAT_TRANGO_SOUTH_FACE_1977",
+   "name": "Südwand (1977)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Galen Rowell, John Roskelley, Kim Schmitz, Jim Morrissey, Dennis Hennek",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.75278,
+     "lon": 76.18361,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.75861,
+     "lon": 76.18694,
+     "z": 4548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2), oberes Ende",
+     "lat": 35.76306,
+     "lon": 76.19,
+     "z": 4895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 35.76611,
+     "lon": 76.1925,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4), oberes Ende",
+     "lat": 35.77,
+     "lon": 76.18639,
+     "z": 5591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 35.7725,
+     "lon": 76.18278,
+     "z": 5938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.77722,
+     "lon": 76.18111,
+     "z": 6286,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4200,
+     "bis_z": 4548,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2)",
+     "von_z": 4548,
+     "bis_z": 4895,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 4895,
+     "bis_z": 5243,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4)",
+     "von_z": 5243,
+     "bis_z": 5591,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5591,
+     "bis_z": 5938,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5938,
+     "bis_z": 6286,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trango_Towers"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: Südwand des Great Trango, Schwierigkeit nicht angegeben. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6286 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_GREAT_TRANGO_TOWER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Ostwand, Norwegische Route (1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Hans Christian Doseth, Finn Dæhli (beide starben beim Abstieg)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang (Lage und Höhe geschätzt)",
+     "lat": 35.78028,
+     "lon": 76.20306,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.78111,
+     "lon": 76.19833,
+     "z": 4498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2), oberes Ende",
+     "lat": 35.78083,
+     "lon": 76.19361,
+     "z": 4796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 35.77389,
+     "lon": 76.19361,
+     "z": 5094,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4), oberes Ende",
+     "lat": 35.77333,
+     "lon": 76.18944,
+     "z": 5392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.77278,
+     "lon": 76.18667,
+     "z": 5690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6), oberes Ende",
+     "lat": 35.7725,
+     "lon": 76.18111,
+     "z": 5988,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 7), oberes Ende",
+     "lat": 35.77722,
+     "lon": 76.18111,
+     "z": 6286,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4200,
+     "bis_z": 4498,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2)",
+     "von_z": 4498,
+     "bis_z": 4796,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 4796,
+     "bis_z": 5094,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4)",
+     "von_z": 5094,
+     "bis_z": 5392,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5392,
+     "bis_z": 5690,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6)",
+     "von_z": 5690,
+     "bis_z": 5988,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 7)",
+     "von_z": 5988,
+     "bis_z": 6286,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trango_Towers"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6286 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GREAT_TRANGO_TOWER_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Ostwand, Norwegische Route (1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Hans Christian Doseth, Finn Dæhli (beide starben beim Abstieg)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang (Lage und Höhe geschätzt)",
+     "lat": 35.78028,
+     "lon": 76.20306,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.78111,
+     "lon": 76.19833,
+     "z": 4498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2), oberes Ende",
+     "lat": 35.78083,
+     "lon": 76.19361,
+     "z": 4796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 35.77389,
+     "lon": 76.19361,
+     "z": 5094,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4), oberes Ende",
+     "lat": 35.77333,
+     "lon": 76.18944,
+     "z": 5392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.77278,
+     "lon": 76.18667,
+     "z": 5690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6), oberes Ende",
+     "lat": 35.7725,
+     "lon": 76.18111,
+     "z": 5988,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 7), oberes Ende",
+     "lat": 35.77722,
+     "lon": 76.18111,
+     "z": 6286,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4200,
+     "bis_z": 4498,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 2)",
+     "von_z": 4498,
+     "bis_z": 4796,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 4796,
+     "bis_z": 5094,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4)",
+     "von_z": 5094,
+     "bis_z": 5392,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5392,
+     "bis_z": 5690,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 6)",
+     "von_z": 5690,
+     "bis_z": 5988,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 7)",
+     "von_z": 5988,
+     "bis_z": 6286,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Trango_Towers"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trango_Towers"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6286 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE"
+  }
+ ]
+}

@@ -1,0 +1,844 @@
+{
+ "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_SKYANG_KANGRI",
+ "name": "Skyang Kangri",
+ "hoehe": 7545,
+ "lat": 35.92667,
+ "lon": 76.56722,
+ "gestein": [
+  "Kalkstein der Shaksgam Formation (Gipfel, Nord und Nordostflanke), K2 Gneis (Süd und Westseite), schwarzer Schiefer der Baltoro Formation (untere Südostflanke), laut Wikipedia"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Skyang Kangri",
+   "lat": 35.92667,
+   "lon": 76.56722,
+   "z": 7545,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt kein Basislager, das Lager ist geschätzt.",
+ "routen": [
+  {
+   "id": "ROUTE_SKYANG_KANGRI_EAST_RIDGE_STAIRCASE_ROUTE",
+   "name": "Ostgrat (Erstbesteigung 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Yoshioki Fujioji, Hideki Nagata (11. August, japanische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.88028,
+     "lon": 76.55556,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.88611,
+     "lon": 76.55556,
+     "z": 5424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.905,
+     "lon": 76.55583,
+     "z": 5848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.91389,
+     "lon": 76.56083,
+     "z": 6272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.91639,
+     "lon": 76.56417,
+     "z": 6697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.92222,
+     "lon": 76.56222,
+     "z": 7121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.92583,
+     "lon": 76.56667,
+     "z": 7545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5424,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5424,
+     "bis_z": 5848,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5848,
+     "bis_z": 6272,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6272,
+     "bis_z": 6697,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6697,
+     "bis_z": 7121,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7121,
+     "bis_z": 7545,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Skyang_Kangri"
+   ],
+   "offen": "Wikipedia: Ostgrat ist die einfachste Route, Gletscher, Schnee und Eis. Versuche am Ostgrat 1909 (Herzog der Abruzzen) und 1975 (ein Toter, einer per Hubschrauber evakuiert). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7545 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_SKYANG_KANGRI_WEST_FACE",
+   "name": "Westwand (Versuch 1980)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Jeff Lowe, Michael Kennedy (etwa 7100 m, Lowe höhenkrank)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.84917,
+     "lon": 76.53694,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.86,
+     "lon": 76.55417,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.87083,
+     "lon": 76.56528,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.89694,
+     "lon": 76.55944,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.90028,
+     "lon": 76.55444,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.91639,
+     "lon": 76.56333,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6), oberes Ende",
+     "lat": 35.92639,
+     "lon": 76.57083,
+     "z": 7100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5350,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5700,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6050,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 6400,
+     "bis_z": 6750,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6)",
+     "von_z": 6750,
+     "bis_z": 7100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Skyang_Kangri"
+   ],
+   "offen": "Wikipedia: Westwand Versuch 1980, Umkehr bei etwa 7100 m. 2008 erreichte ein russisches Team die Wand auf etwa 7000 m und brach nach einem Schneesturm und Erkrankungen ab. Eine Besteigung der Westwand ist nicht belegt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7545 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_SKYANG_KANGRI_ATTEMPT_1909",
+   "name": "Ostgrat (Versuch 1909, Herzog der Abruzzen)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1909,
+   "erstbegeher": "Herzog der Abruzzen (K2 Expedition)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.89167,
+     "lon": 76.55833,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.90083,
+     "lon": 76.56389,
+     "z": 5375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.90667,
+     "lon": 76.56556,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.91611,
+     "lon": 76.55333,
+     "z": 6125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.93389,
+     "lon": 76.565,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5375,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5375,
+     "bis_z": 5750,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5750,
+     "bis_z": 6125,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6125,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Skyang_Kangri"
+   ],
+   "offen": "Fehlt in daten/routen.json. Die erreichte Höhe ist nicht genannt, 6500 m ist geschätzt. rang 1 ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7545 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_SKYANG_KANGRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Ostgrat (Erstbesteigung 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Yoshioki Fujioji, Hideki Nagata (11. August, japanische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.88028,
+     "lon": 76.55556,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.88611,
+     "lon": 76.55556,
+     "z": 5424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.905,
+     "lon": 76.55583,
+     "z": 5848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.91389,
+     "lon": 76.56083,
+     "z": 6272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.91639,
+     "lon": 76.56417,
+     "z": 6697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.92222,
+     "lon": 76.56222,
+     "z": 7121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.92583,
+     "lon": 76.56667,
+     "z": 7545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5424,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5424,
+     "bis_z": 5848,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5848,
+     "bis_z": 6272,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6272,
+     "bis_z": 6697,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6697,
+     "bis_z": 7121,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7121,
+     "bis_z": 7545,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Skyang_Kangri"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_SKYANG_KANGRI_EAST_RIDGE_STAIRCASE_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7545 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_SKYANG_KANGRI_EAST_RIDGE_STAIRCASE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SKYANG_KANGRI_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Ostgrat (Erstbesteigung 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Yoshioki Fujioji, Hideki Nagata (11. August, japanische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.88028,
+     "lon": 76.55556,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.88611,
+     "lon": 76.55556,
+     "z": 5424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.905,
+     "lon": 76.55583,
+     "z": 5848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.91389,
+     "lon": 76.56083,
+     "z": 6272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.91639,
+     "lon": 76.56417,
+     "z": 6697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.92222,
+     "lon": 76.56222,
+     "z": 7121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.92583,
+     "lon": 76.56667,
+     "z": 7545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5424,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5424,
+     "bis_z": 5848,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5848,
+     "bis_z": 6272,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6272,
+     "bis_z": 6697,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6697,
+     "bis_z": 7121,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7121,
+     "bis_z": 7545,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Skyang_Kangri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Skyang_Kangri"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_SKYANG_KANGRI_EAST_RIDGE_STAIRCASE_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7545 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_SKYANG_KANGRI_EAST_RIDGE_STAIRCASE_ROUTE"
+  }
+ ]
+}

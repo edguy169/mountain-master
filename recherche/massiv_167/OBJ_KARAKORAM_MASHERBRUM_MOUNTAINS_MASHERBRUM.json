@@ -1,0 +1,1665 @@
+{
+ "ziel": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM",
+ "name": "Masherbrum",
+ "hoehe": 7821,
+ "lat": 35.6425,
+ "lon": 76.31083,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Masherbrum",
+   "lat": 35.6425,
+   "lon": 76.31083,
+   "z": 7821,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+  },
+  {
+   "art": "ort",
+   "name": "Hushe Tal (Zugang, Lage und Höhe geschätzt)",
+   "lat": 35.47778,
+   "lon": 76.35639,
+   "z": 3200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia: Normalweg führt über das Hushe Tal, keine Basislager Angaben, kein Gestein. Das Basislager liegt hier auf geschätzten 3400 m (eingetragen in den Wegpunkten).",
+ "bemerkung_fehlend": "Drei weitere Besteigungen laut Himalayan Index ohne Jahre. 1911 Erkundung durch Fanny Bullock Workman und William Workman.",
+ "routen": [
+  {
+   "id": "ROUTE_MASHERBRUM_SOUTHEAST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Südostwand (Erstbesteigung 1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "George Irving Bell, Willi Unsoeld (Leitung Bell), zwei Tage später Nick Clinch und Jawed Akhter",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hushe Tal, Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.62083,
+     "lon": 76.36639,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.62556,
+     "lon": 76.36333,
+     "z": 4032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.63139,
+     "lon": 76.35806,
+     "z": 4663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.62917,
+     "lon": 76.3475,
+     "z": 5295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.64111,
+     "lon": 76.33722,
+     "z": 5926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.63944,
+     "lon": 76.32361,
+     "z": 6558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6), oberes Ende",
+     "lat": 35.64083,
+     "lon": 76.31278,
+     "z": 7189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7), oberes Ende",
+     "lat": 35.64306,
+     "lon": 76.3075,
+     "z": 7821,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4032,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4032,
+     "bis_z": 4663,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 4663,
+     "bis_z": 5295,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5295,
+     "bis_z": 5926,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5926,
+     "bis_z": 6558,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6)",
+     "von_z": 6558,
+     "bis_z": 7189,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7)",
+     "von_z": 7189,
+     "bis_z": 7821,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Wikipedia: amerikanisch pakistanische Expedition, Route Südostwand. rang 1 ist eine Annahme (Expedition mit Hochlagern). Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MASHERBRUM_NORTHWEST_RIDGE_NORTH_FACE_ROUTE",
+   "name": "Nordwestgrat, dann Querung der oberen Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.59278,
+     "lon": 76.38028,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.59806,
+     "lon": 76.37722,
+     "z": 4137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.61944,
+     "lon": 76.36111,
+     "z": 4874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.62917,
+     "lon": 76.34444,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.63167,
+     "lon": 76.33889,
+     "z": 6347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.635,
+     "lon": 76.325,
+     "z": 7084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.64306,
+     "lon": 76.3075,
+     "z": 7821,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4137,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4137,
+     "bis_z": 4874,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4874,
+     "bis_z": 5610,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 5610,
+     "bis_z": 6347,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6347,
+     "bis_z": 7084,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7084,
+     "bis_z": 7821,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Wikipedia: von Norden wurde der Berg nur über diese eine Route bestiegen, Jahr und Begeher nicht genannt. Das Jahr 1985 im Altbestand ist nicht bestätigt. vor_1963 false ist eine Annahme, ohne Quelle. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MASHERBRUM_NORTHWEST_FACE",
+   "name": "Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.58833,
+     "lon": 76.37694,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.59639,
+     "lon": 76.36889,
+     "z": 4137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.61444,
+     "lon": 76.35611,
+     "z": 4874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.625,
+     "lon": 76.34278,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.63167,
+     "lon": 76.33889,
+     "z": 6347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.635,
+     "lon": 76.325,
+     "z": 7084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.64306,
+     "lon": 76.3075,
+     "z": 7821,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4137,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4137,
+     "bis_z": 4874,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 4874,
+     "bis_z": 5610,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5610,
+     "bis_z": 6347,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 6347,
+     "bis_z": 7084,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7084,
+     "bis_z": 7821,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1985 im Altbestand ist nicht bestätigt. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ATTEMPT_MASHERBRUM_1938_056",
+   "name": "Versuch 1938 (Südseite, Waller)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1938,
+   "erstbegeher": "James Waller mit Dawa Thondup und J. O. M. Roberts, J. B. Harrison und R. A. Hodgkin erlitten schwere Erfrierungen",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.61639,
+     "lon": 76.3425,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.61833,
+     "lon": 76.33806,
+     "z": 4240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.62417,
+     "lon": 76.33444,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.62333,
+     "lon": 76.32722,
+     "z": 5920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 35.63556,
+     "lon": 76.31611,
+     "z": 6760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.6425,
+     "lon": 76.30917,
+     "z": 7600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4240,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4240,
+     "bis_z": 5080,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5080,
+     "bis_z": 5920,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 5920,
+     "bis_z": 6760,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6760,
+     "bis_z": 7600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Wikipedia: knapp unter dem Gipfel abgebrochen. Die Höhe 7600 m ist geschätzt. rang 4 ist eine Annahme (kleine Gruppe). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ATTEMPT_MASHERBRUM_1955_057",
+   "name": "Versuch 1955 (Neuseeländer, Südostseite)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "Neuseeländisches Team",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.62389,
+     "lon": 76.34028,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.62417,
+     "lon": 76.33444,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.62667,
+     "lon": 76.33056,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.64417,
+     "lon": 76.31861,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 35.64472,
+     "lon": 76.31111,
+     "z": 7000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4300,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5200,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 6100,
+     "bis_z": 7000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Wikipedia: etwa 7000 m. rang 1 ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MASHERBRUM_EAST_RIDGE_BRITISH_1989_OBJECTIVE",
+   "name": "Ostgrat (britisches Ziel)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.66806,
+     "lon": 76.35139,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.66611,
+     "lon": 76.34167,
+     "z": 4175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.65278,
+     "lon": 76.33056,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.64556,
+     "lon": 76.32056,
+     "z": 5725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.645,
+     "lon": 76.31361,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4175,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4175,
+     "bis_z": 4950,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4950,
+     "bis_z": 5725,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5725,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia nennt diesen Plan nicht. Die Höhe 6500 m der Wegpunkte ist geschätzt. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MASHERBRUM_ATTEMPT_1957",
+   "name": "Versuch 1957 (britisch, Whillans)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": "Britisches Team mit Don Whillans (Bob Downes starb an der Höhenkrankheit)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.65056,
+     "lon": 76.32944,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.64944,
+     "lon": 76.32472,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.64833,
+     "lon": 76.32333,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.64667,
+     "lon": 76.3225,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 35.64472,
+     "lon": 76.31806,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 35.63778,
+     "lon": 76.31361,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6), oberes Ende",
+     "lat": 35.6425,
+     "lon": 76.30917,
+     "z": 7600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4100,
+     "bis_z": 4800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4800,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 6200,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6)",
+     "von_z": 6900,
+     "bis_z": 7600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: höchster Punkt etwa 200 m unter dem Gipfel (daraus 7600 m geschätzt). Linie nicht genannt. rang 1 ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MASHERBRUM_ATTEMPT_1980",
+   "name": "Versuch 1980 (Alpinstil)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Christine de Colombel, David Belden (Alpinstil)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.61833,
+     "lon": 76.33806,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.62417,
+     "lon": 76.33444,
+     "z": 4175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.62361,
+     "lon": 76.33083,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.64389,
+     "lon": 76.32028,
+     "z": 5725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 35.645,
+     "lon": 76.31361,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4175,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4175,
+     "bis_z": 4950,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4950,
+     "bis_z": 5725,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 5725,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: Abbruch nach Lawinen am Lager und dreitägigem Rückzug, Höhe nicht genannt, 6500 m ist geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MASHERBRUM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Südostwand (Erstbesteigung 1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "George Irving Bell, Willi Unsoeld (Leitung Bell), zwei Tage später Nick Clinch und Jawed Akhter",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hushe Tal, Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.62083,
+     "lon": 76.36639,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.62556,
+     "lon": 76.36333,
+     "z": 4032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.63139,
+     "lon": 76.35806,
+     "z": 4663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.62917,
+     "lon": 76.3475,
+     "z": 5295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.64111,
+     "lon": 76.33722,
+     "z": 5926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.63944,
+     "lon": 76.32361,
+     "z": 6558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6), oberes Ende",
+     "lat": 35.64083,
+     "lon": 76.31278,
+     "z": 7189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7), oberes Ende",
+     "lat": 35.64306,
+     "lon": 76.3075,
+     "z": 7821,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4032,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4032,
+     "bis_z": 4663,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 4663,
+     "bis_z": 5295,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5295,
+     "bis_z": 5926,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5926,
+     "bis_z": 6558,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6)",
+     "von_z": 6558,
+     "bis_z": 7189,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7)",
+     "von_z": 7189,
+     "bis_z": 7821,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MASHERBRUM_SOUTHEAST_FACE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MASHERBRUM_SOUTHEAST_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MASHERBRUM_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Südostwand (Erstbesteigung 1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "George Irving Bell, Willi Unsoeld (Leitung Bell), zwei Tage später Nick Clinch und Jawed Akhter",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hushe Tal, Basislager (Lage und Höhe geschätzt)",
+     "lat": 35.62083,
+     "lon": 76.36639,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.62556,
+     "lon": 76.36333,
+     "z": 4032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.63139,
+     "lon": 76.35806,
+     "z": 4663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 35.62917,
+     "lon": 76.3475,
+     "z": 5295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 35.64111,
+     "lon": 76.33722,
+     "z": 5926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 35.63944,
+     "lon": 76.32361,
+     "z": 6558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6), oberes Ende",
+     "lat": 35.64083,
+     "lon": 76.31278,
+     "z": 7189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7), oberes Ende",
+     "lat": 35.64306,
+     "lon": 76.3075,
+     "z": 7821,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 3400,
+     "bis_z": 4032,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 4032,
+     "bis_z": 4663,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 4663,
+     "bis_z": 5295,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5295,
+     "bis_z": 5926,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5926,
+     "bis_z": 6558,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firnhang (Abschnitt 6)",
+     "von_z": 6558,
+     "bis_z": 7189,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7)",
+     "von_z": 7189,
+     "bis_z": 7821,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Masherbrum"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Masherbrum"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MASHERBRUM_SOUTHEAST_FACE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7821 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MASHERBRUM_SOUTHEAST_FACE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
