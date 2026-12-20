@@ -48,7 +48,12 @@ def bart_jetzt(bart,tage,frau=False,alter=30):
     if frau or alter<18:return bart
     neu=next((b for t,b in reversed(G['bart_unterwegs']['ab_tag']) if tage>=t),None);rang=lambda b:0 if b is None else 1 if b=='stoppeln' else 2 if b.startswith('schnauz') else 3 if b=='kurz' else 4
     return neu if rang(neu)>rang(bart) else bart
+def haar_jetzt(haar,wirr,tage):
+    """Haare nach so vielen Tagen seit dem Aufbruch von zu Hause (P314). Sie wachsen und werden wirrer"""
+    H=G['haar_unterwegs'];m=tage/30
+    return round(haar+min(H['hoechstens']['haar'],H['je_monat']['haar']*m),3),round(wirr+min(H['hoechstens']['wirr'],H['je_monat']['wirr']*m),3)
 if __name__=='__main__':
+    assert haar_jetzt(.4,.06,0)==(.4,.06) and haar_jetzt(.4,.06,60)==(.45,.12) and haar_jetzt(.04,.03,400)==(.19,.15)
     assert [bart_jetzt(None,t) for t in(0,3,4,13,14,39,40)]==[None,None,'stoppeln','stoppeln','kurz','kurz','vollbart']
     assert [bart_jetzt('schnauz_normal',5),bart_jetzt('schnauz_normal',14),bart_jetzt('vollbart',20),bart_jetzt(None,50,frau=True),bart_jetzt(None,50,alter=16)]==['schnauz_normal','kurz','vollbart',None,None]
     a=[aussehen(5,1940,j) for j in(1963,1970,1985,1999,2008,2015,2031)]
