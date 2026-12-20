@@ -70,7 +70,7 @@ terral=lebenslauf('Niemand',kopfpapier(None,'Lucien Terral','41, mountain guide 
 AM=[('1895','Nanga Parbat, first attempt','','never came back',0,0),('1893','Requin and Plan','','summit',0,0),('1892','Grépon, without a guide','','summit',0,0),('1888','Dychtau, first ascent','','summit',0,0),('1881','Grépon, first ascent','','summit',0,0),('1881','Aiguille Verte, Charpoua side','','summit',0,0),('1879','Matterhorn, Zmutt Ridge, new route','','summit',0,0)]
 MU=next(x for x in lade('hall_of_fame_tote.json')['leute'] if x['name']=='Albert Mumford')
 tinte=lambda h:h.replace('border: 1px solid #5E6C75; box-sizing: border-box; display: grid; place-items: center; flex: none; font-family: \'Barlow Condensed\', sans-serif; font-size: 44px; color: #D9DEE0','border: 2px solid #5B564A; box-sizing: border-box; display: grid; place-items: center; flex: none; font-family: \'Barlow Condensed\', sans-serif; font-size: 44px; color: #23221E')
-kopf_mu=tinte(kopfpapier(None,'Albert Mumford'+STERN.replace('#E6C87A','#8A6A12'),'1855 to 1895, merchant from Kent, Great Britain',[('Hall of Fame','one of the greatest of his time'),('Legacy',f"{round(ALLE['Albert Mumford']['lebenswerk'],-1):,}"),('Death','disappeared on Nanga Parbat, 1895')]))
+kopf_mu=tinte(kopfpapier(None,'Albert Mumford'+STERN.replace('#E6C87A','#8A6A12'),'1855 to 1895, merchant from Kent, Great Britain',[('Legacy',f"{round(ALLE['Albert Mumford']['lebenswerk'],-1):,}"),('Death','disappeared on Nanga Parbat, 1895')]))
 mumford=lebenslauf('Niemand',kopf_mu,AM,wahl)
 EN_={'Fels':'Rock','Eis':'Ice','Ausdauer':'Endurance','Kraft':'Strength','Höhe':'Altitude','Überleben':'Survival','Orientierung':'Navigation','Einschätzung':'Judgement','Nerven':'Nerves','Führung':'Leadership'}
 mum_p=seite3('Niemand',kopf_mu,
