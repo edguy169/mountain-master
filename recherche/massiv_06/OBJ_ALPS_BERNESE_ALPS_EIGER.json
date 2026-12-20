@@ -1,0 +1,1860 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+ "name": "Eiger",
+ "hoehe": 3967,
+ "lat": 46.57763,
+ "lon": 8.00548,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Kalkstein, im unteren und mittleren Teil der Nordwand Schrattenkalk mit Mergel und Tonschiefer",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "was": "ganzer Berg",
+   "gestein": "Kalkstein",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Eiger"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Eiger",
+   "lat": 46.57763,
+   "lon": 8.00548,
+   "z": 3967,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "art": "ort",
+   "name": "Kleine Scheidegg (Pass und Bahnhof)",
+   "lat": 46.5855,
+   "lon": 7.961,
+   "z": 2061,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "art": "ort",
+   "name": "Station Eigergletscher",
+   "lat": 46.575,
+   "lon": 7.974,
+   "z": 2320,
+   "genau": "geschätzt",
+   "baujahr": 1898,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "ort",
+   "name": "Station Rotstock (in der Westflanke)",
+   "lat": 46.5773,
+   "lon": 7.98189,
+   "z": 2530,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "ort",
+   "name": "Station Eigerwand (in der Nordwand)",
+   "lat": 46.58048,
+   "lon": 8.0005,
+   "z": 2865,
+   "genau": "geschätzt",
+   "baujahr": 1903,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "markant",
+   "name": "Stollenloch (Fenster des Bahntunnels in der Nordwand)",
+   "lat": 46.5802,
+   "lon": 8.0013,
+   "z": 2940,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "art": "ort",
+   "name": "Station Eismeer (im Berg unter der Südwand)",
+   "lat": 46.56059,
+   "lon": 8.01109,
+   "z": 3159,
+   "genau": "geschätzt",
+   "baujahr": 1905,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "ort",
+   "name": "Jungfraujoch (Bahnhof und Touristenhaus)",
+   "lat": 46.5472,
+   "lon": 7.98581,
+   "z": 3454,
+   "genau": "geschätzt",
+   "baujahr": 1912,
+   "lager": "CAMP_ALPS_JUNGFRAUJOCH_TOURIST_HOUSE",
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "huette",
+   "name": "Mittellegihütte",
+   "lat": 46.5856,
+   "lon": 8.02649,
+   "z": 3355,
+   "genau": "belegt",
+   "baujahr": 1924,
+   "lager": null,
+   "quelle": "https://summitpost.org/mittellegi-hut/275466"
+  },
+  {
+   "art": "huette",
+   "name": "Berglihütte SAC",
+   "lat": 46.56397,
+   "lon": 8.03116,
+   "z": 3299,
+   "genau": "geschätzt",
+   "baujahr": 1869,
+   "lager": "CAMP_ALPS_BERGLI",
+   "quelle": "https://de.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "art": "huette",
+   "name": "Mönchsjochhütte",
+   "lat": 46.55002,
+   "lon": 8.01166,
+   "z": 3657,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": "CAMP_ALPS_MOENCHSJOCH",
+   "quelle": "https://de.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "art": "huette",
+   "name": "Ostegghütte (Bergführerverein Grindelwald)",
+   "lat": 46.59062,
+   "lon": 8.04518,
+   "z": 2317,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/"
+  },
+  {
+   "art": "scharte",
+   "name": "Eigerjoch (Einstieg Südgrat)",
+   "lat": 46.5586,
+   "lon": 8.00859,
+   "z": 3560,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/eiger/150228"
+  },
+  {
+   "art": "markant",
+   "name": "Schwieriger Riss",
+   "lat": 46.5806,
+   "lon": 7.99962,
+   "z": 2720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Hinterstoisser-Quergang",
+   "lat": 46.5804,
+   "lon": 8.00011,
+   "z": 2800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "lager",
+   "name": "Schwalbennest (Biwakplatz)",
+   "lat": 46.5802,
+   "lon": 8.00087,
+   "z": 2900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Erstes Eisfeld",
+   "lat": 46.5802,
+   "lon": 8.00194,
+   "z": 3000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Zweites Eisfeld",
+   "lat": 46.58,
+   "lon": 8.0035,
+   "z": 3250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "lager",
+   "name": "Todesbiwak",
+   "lat": 46.5794,
+   "lon": 8.00417,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Rampe",
+   "lat": 46.5788,
+   "lon": 8.00437,
+   "z": 3620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Götterquergang",
+   "lat": 46.5786,
+   "lon": 8.00457,
+   "z": 3720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Spinne (Weisse Spinne, Eisfeld)",
+   "lat": 46.5784,
+   "lon": 8.0048,
+   "z": 3780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Ausstiegsrisse",
+   "lat": 46.578,
+   "lon": 8.00517,
+   "z": 3880,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Rote Fluh (helle, überhängende Wand)",
+   "lat": 46.5804,
+   "lon": 8.00242,
+   "z": 3050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+  },
+  {
+   "art": "markant",
+   "name": "Grosser Turm (Gendarm im Mittellegigrat)",
+   "lat": 46.58129,
+   "lon": 8.01572,
+   "z": 3692,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountains/route_link.pl/route_id/214/object_id/46"
+  }
+ ],
+ "bemerkung_orte": "Orte: Die Höhen der Stationen und Hütten sind aus Quellen (Wikipedia, SAC), die Lagen sind aus dem Höhengitter an die Höhe angepasst und geschätzt. Die Höhen der Stellen in der Nordwand (Riss bis Ausstiegsrisse, Rote Fluh, Stollenloch) nennt keine geöffnete Seite, sie sind geschätzt. Baujahre: Station Eigergletscher 1898, Station Eigerwand 1903, Station Eismeer 1905, Jungfraujoch 1912 (alle de.wikipedia Jungfraubahn). Das Baujahr von Station Rotstock und des Stollenlochs fehlt in den geöffneten Seiten. Mittellegihütte 1924 (SummitPost, Wikipedia), 2001 durch einen Neubau ersetzt (de.wikipedia), die alte Hütte steht heute im Museum bei der Station Eigergletscher. Berglihütte 1869, 1883 und 1903 neu gebaut (de.wikipedia). Die Mönchsjochhütte ist nach de.wikipedia seit 1979 in Betrieb, 1963 stand sie noch nicht (passt zu daten/lager_und_huetten.json). Die Ostegghütte wird im SAC-Portal ohne Baujahr genannt. Zustand 1963 für Bahn und Stationen: der Tunnel war seit 1912 bis zum Jungfraujoch fertig, die Stationen Eigerwand und Eismeer bestanden (de.wikipedia); ob die Station Eigerwand 1963 für Besucher offen war, steht nicht in den geöffneten Seiten.",
+ "routen": [
+  {
+   "id": "ROUTE_EIGER_WEST_FLANK",
+   "name": "Westflanke (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1858,
+   "erstbegeher": "Charles Barrington mit den Führern Christian Almer und Peter Bohren",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), AD G4 mit III- (SummitPost), bis II bei Schnee und Eis bis III (de.wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Station Eigergletscher",
+     "lat": 46.575,
+     "lon": 7.974,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippen",
+     "lat": 46.57673,
+     "lon": 7.98049,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefelder",
+     "lat": 46.57781,
+     "lon": 7.99266,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.57752,
+     "lon": 7.99888,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelfirn",
+     "lat": 46.57763,
+     "lon": 8.00426,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.57763,
+     "lon": 8.00548,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröllhänge ab Station Eigergletscher",
+     "von_z": 2320,
+     "bis_z": 2620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Felsrippen und Schutt der Westflanke",
+     "von_z": 2620,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/"
+    },
+    {
+     "name": "Firnfelder und Rinnen unter dem Westgrat",
+     "von_z": 3200,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Westgrat mit Eisenstiften in den schwierigeren Stellen",
+     "von_z": 3550,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 3900,
+     "bis_z": 3967,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/",
+    "https://www.summitpost.org/eiger/150228",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://en.wikipedia.org/wiki/Eiger",
+    "https://summitpost.org/eiger-west-flank/743270"
+   ],
+   "offen": "Jahr und Erstbegeher stimmen in vier Quellen überein (de und en Wikipedia, SummitPost, Alpinist). Grad AD in allen. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Höhe der Station Eigergletscher 2320 m nach SummitPost (Seite Lauper-Route Mönch) und dem Höhengitter (2317 m). Aufstiegszeit 6 Stunden (SummitPost) oder 6 bis 8 Stunden (SAC), Höhenunterschied 1650 m (SummitPost) oder 1660 m (SAC). Der Verlauf in der Mitte der Flanke ist nur grob beschrieben, die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg, siehe die beiden eigenen Einträge."
+  },
+  {
+   "id": "ROUTE_EIGER_SOUTH_RIDGE",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1876,
+   "erstbegeher": "George Edward Foster mit den Führern Hans Baumann und Ulrich Rubi",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), AD mit Fels bis III (SummitPost), keine Angabe bei de.wikipedia, D 5.3 (Alpinist)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Eigerjoch",
+     "lat": 46.5586,
+     "lon": 8.00859,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südgrat",
+     "lat": 46.56944,
+     "lon": 8.00683,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": 46.57706,
+     "lon": 8.00582,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.57763,
+     "lon": 8.00548,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Südgrat ab dem Eigerjoch",
+     "von_z": 3560,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Felsgrat bis III",
+     "von_z": 3700,
+     "bis_z": 3880,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 3880,
+     "bis_z": 3967,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/",
+    "https://www.summitpost.org/eiger/150228",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://alpinist.com/?p=52536",
+    "https://summitpost.org/eiger-west-flank/743270"
+   ],
+   "offen": "Jahr und Erstbegeher: 31. Juli 1876 in de.wikipedia, SummitPost und Alpinist, 1878 erste Begehung ohne Führer nach de.wikipedia. Grad: SAC AD, SummitPost AD mit III, Alpinist D mit 5.3 (entspricht etwa III). Der Zustieg vom Eigergletscher gilt nach SummitPost wegen Spalten und Eisschlag nicht mehr als gangbar, heute geht man von der Mönchsjochhütte (3657 m, SummitPost) zum Eigerjoch. Das Eigerjoch liegt nach dem Höhengitter bei etwa 3560 m, ein Quellenwert fehlt, deshalb Einstieg geschätzt. Der Weg von der Hütte zum Joch verliert etwas Höhe und ist nicht eingetragen, damit die Wegpunkte nach oben führen. SAC nennt 650 m Aufstieg und 360 m Abstieg für die Route, das passt nicht zu diesem Einstieg und ist offen. SAC-Zeit 5 bis 6 Stunden, SummitPost 7 bis 9 Stunden. Der Verlauf des Grats ist nicht beschrieben, Abschnitte nach Grad und Länge geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE",
+   "name": "Mittellegigrat (Nordostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1921,
+   "erstbegeher": "Yuko Maki, Fritz Amatter, Samuel Brawand, Fritz Steuri",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "D (SAC), D G5 mit IV und Fixseilen (SummitPost), Grade IV (Mountain Project), UIAA IV (SummitPost Foto)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mittellegihütte",
+     "lat": 46.5856,
+     "lon": 8.02649,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Turm",
+     "lat": 46.58129,
+     "lon": 8.01572,
+     "z": 3692,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke",
+     "lat": 46.58011,
+     "lon": 8.01205,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.57763,
+     "lon": 8.00548,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsgrat von der Hütte bis zum Grossen Turm",
+     "von_z": 3355,
+     "bis_z": 3692,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/route_link.pl/route_id/214/object_id/46"
+    },
+    {
+     "name": "Grosser Turm, steile Stufe in der Nordflanke mit Fixseilen",
+     "von_z": 3692,
+     "bis_z": 3780,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/route_link.pl/route_id/214/object_id/46"
+    },
+    {
+     "name": "Felsgrat und Firngrat zum Gipfel",
+     "von_z": 3780,
+     "bis_z": 3967,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/",
+    "https://www.summitpost.org/eiger/150228",
+    "https://www.summitpost.org/mountains/route_link.pl/route_id/214/object_id/46",
+    "https://summitpost.org/mittellegi-hut/275466",
+    "https://summitpost.org/first-ascent-of-the-eiger-s-mittellegi-ridge/172535",
+    "https://mountainproject.com/route/107299766/mittellegi-ridge-5b",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://en.wikipedia.org/wiki/Eiger",
+    "https://www.wikipedia.com/wiki/Timeline_of_climbing_the_Eiger",
+    "https://alpinist.com/?p=52536"
+   ],
+   "offen": "Datum der Erstbegehung widerspricht sich: 10. September 1921 (en.wikipedia, SummitPost, Mountain Project, Alpinist-Umfeld, Timeline), 18. Mai 1921 (de.wikipedia). Ich nehme 1921. Die Gruppe erstieg die steile Stufe nach SummitPost mit technischer Kletterei, mit Haken, Holzkeilen und einer Holzstange, deshalb frei_bis_1962 false. Die Fixseile heute wurden nach SummitPost später angebracht, die Erstbegeher kamen an einem Tag, deshalb Rang 4. Die Hütte (3355 m) hat die Koordinate laut SummitPost, das Höhengitter zeigt dort 3226 m wegen der steilen Gratkante. Die Höhe 3692 m für den Grossen Turm steht auf der SummitPost-Routenseite (nur als Suchauszug gelesen). Grad der Fixseilstufe: SummitPost IV. wert_eis 3 ist geschätzt für die Firnschneide am Ende, keine Quelle nennt die Steilheit. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "name": "Nordwand, Heckmair-Route (Originalroute 1938)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Anderl Heckmair, Ludwig Vörg, Heinrich Harrer, Fritz Kasparek",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "ED2 G14, V-, A0, 60 Grad (SummitPost); ED, 5.8-, 70 Grad Eis (Alpinist); AS, V (de.wikipedia); Schottisch VI,6 oder M5 geschätzt (UKClimbing)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg westlich des Ersten Pfeilers",
+     "lat": 46.5848,
+     "lon": 7.9986,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf Erster Pfeiler",
+     "lat": 46.5808,
+     "lon": 7.9995,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwieriger Riss oben",
+     "lat": 46.5806,
+     "lon": 7.99974,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hinterstoisser-Quergang",
+     "lat": 46.5804,
+     "lon": 8.00047,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Eisfeld oben",
+     "lat": 46.5806,
+     "lon": 8.003,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bügeleisen",
+     "lat": 46.5794,
+     "lon": 8.004,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Todesbiwak",
+     "lat": 46.579,
+     "lon": 8.00427,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe oben",
+     "lat": 46.5786,
+     "lon": 8.00447,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Götterquergang",
+     "lat": 46.5786,
+     "lon": 8.00465,
+     "z": 3740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spinne oben",
+     "lat": 46.5784,
+     "lon": 8.00499,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corti-Biwak",
+     "lat": 46.578,
+     "lon": 8.00525,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0055,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg und Erster Pfeiler",
+     "von_z": 2250,
+     "bis_z": 2700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Schwieriger Riss",
+     "von_z": 2700,
+     "bis_z": 2740,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Hinterstoisser-Quergang, 30 m breite Platte",
+     "von_z": 2740,
+     "bis_z": 2860,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Schwalbennest und Erstes Eisfeld mit Eisschlauch",
+     "von_z": 2860,
+     "bis_z": 3100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Zweites Eisfeld und Bügeleisen",
+     "von_z": 3100,
+     "bis_z": 3400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Todesbiwak und Drittes Eisfeld",
+     "von_z": 3400,
+     "bis_z": 3560,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Rampe mit Wasserfallkamin",
+     "von_z": 3560,
+     "bis_z": 3680,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Brüchiges Band und Götterquergang",
+     "von_z": 3680,
+     "bis_z": 3740,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Spinne",
+     "von_z": 3740,
+     "bis_z": 3830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 3830,
+     "bis_z": 3900,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Gipfeleisfeld",
+     "von_z": 3900,
+     "bis_z": 3967,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Eiger-Nordwand",
+    "https://www.summitpost.org/weisshorn/150228",
+    "https://alpinist.com/?p=52536",
+    "https://en.wikipedia.org/wiki/Eiger",
+    "https://en.wikipedia.org/wiki/Eiger_north_face",
+    "https://UKClimbing.com/articles/page.php?id=3652",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
+    "https://summitpost.org/eiger-north-face-successful-firsts/172514",
+    "https://de.wikipedia.org/wiki/Eiger"
+   ],
+   "offen": "Jahr und Erstbegeher gleich in vier Quellen (de und en Wikipedia, SummitPost-Liste, Alpinist), Datum 21. bis 24. Juli 1938. Grad: Quellen nennen V mit A0 (SummitPost, Alpinist 5.8-, de.wikipedia V), also zog man an Haken, deshalb frei_bis_1962 false, ohne dass eine Quelle das Jahr der ersten freien Begehung nennt. Rang 4: vier Männer in einem Zug, drei Biwaks, ohne Fixseile, das Quergangseil von 1936 wird in den Seiten nicht erwähnt. Eisneigung 60 bis 70 Grad (SummitPost, Alpinist), daher wert_eis 5. Die Länge der Wand, 1800 m, steht in mehreren Quellen (SummitPost, de.wikipedia 'über 1800 m'), der Einstieg bei 2250 m ist aus dem Höhengitter am Wandfuß abgelesen und nicht aus der Länge gerechnet. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Die Gefahrenarten (stein, lawine) sind aus der Lage der Stellen geschätzt, keine geöffnete Seite nennt sie. Der Gipfel wird nach de.wikipedia über den Mittellegigrat erreicht, das Gipfeleisfeld liegt knapp darunter. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTHEAST_FACE_LAUPER_ROUTE",
+   "name": "Nordostwand, Lauper-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Hans Lauper, Alfred Zürcher mit den Führern Josef Knubel und Alexander Graven",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ED G12, V, überwiegend IV+ und III, 50 bis 55 Grad (SummitPost); V mit Eisfeldern bis 55 Grad (de.wikipedia); TD, 5.7 (Alpinist); TD+ (UKClimbing); TD-, Fels IV, Eis bis 60 Grad (thecrag)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Station Eigergletscher",
+     "lat": 46.575,
+     "lon": 7.974,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 46.57602,
+     "lon": 8.00872,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisfelder",
+     "lat": 46.57816,
+     "lon": 8.01757,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfelder oben",
+     "lat": 46.57941,
+     "lon": 8.01401,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsschlüsselstelle",
+     "lat": 46.57878,
+     "lon": 8.01074,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.57763,
+     "lon": 8.00548,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Eigergletscher",
+     "von_z": 2320,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Felsrippen und Schrofen im unteren Teil",
+     "von_z": 2700,
+     "bis_z": 3050,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Eisfelder mit 50 bis 55 Grad",
+     "von_z": 3050,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Felsschlüsselstelle V",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Gipfelhang zum Nordostgrat",
+     "von_z": 3700,
+     "bis_z": 3967,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/eiger/150228",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://en.wikipedia.org/wiki/Eiger",
+    "https://alpinist.com/?p=52536",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
+    "https://www.wikipedia.com/wiki/Timeline_of_climbing_the_Eiger",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr und Erstbegeher: 20. August 1932 in de.wikipedia, SummitPost, Timeline und SAC-Artikel. Alpinist schreibt Zurcher, de.wikipedia Zürcher. Die Seilschaft war nach de.wikipedia an einem Tag oben, daher Rang 4. Kein Quellenhinweis auf Haken als Hilfe, die Grade sind freie Grade, daher frei_bis_1962 true (als Schätzung). 1894 stieg Claude A. MacDonald die Linie nach de.wikipedia im Abstieg. Grad widerspricht sich leicht (V, TD, TD+), Eis 50 bis 60 Grad, ich nehme wert_eis 4. Wandhöhe 1700 m (SummitPost) oder 1800 m (Alpinist). Die Höhen des Einstiegs (Station 2320 m, SummitPost Mönch-Lauper-Seite) sind belegt, die der Abschnitte geschätzt, weil keine Quelle Zwischenhöhen nennt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_HARLIN_DIRECT",
+   "name": "Nordwand, John-Harlin-Direttissima",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Dougal Haston, Siegfried Hupfauer, Jörg Lehne, Günther Strobel, Roland Votteler (Gipfelteam); John Harlin stürzte tödlich ab",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+ (Alpinist); frei 7a, M8 (BMC, Gripped); 5.11d bis 5.12R M8 (Alpinist)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M8",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.5842,
+     "lon": 7.9978,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der direkten Linie",
+     "lat": 46.5802,
+     "lon": 8.00007,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Todesbiwak",
+     "lat": 46.579,
+     "lon": 8.00337,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Spinne",
+     "lat": 46.5782,
+     "lon": 8.00389,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0047,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand mit der Linie der Heckmair-Route",
+     "von_z": 2250,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.plattformj.ch/artikel/142846/"
+    },
+    {
+     "name": "Mittlere Wand, direkte Linie über Todesbiwak und die Fliege",
+     "von_z": 2900,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/eiger-direttissima-free-climbed"
+    },
+    {
+     "name": "Wand unter der Spinne",
+     "von_z": 3500,
+     "bis_z": 3750,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/eiger-direttissima-free-climbed"
+    },
+    {
+     "name": "Ausstieg über die Heckmair-Route",
+     "von_z": 3750,
+     "bis_z": 3967,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.plattformj.ch/artikel/138938/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://thebmc.co.uk/eiger-direttissima-free-climbed",
+    "https://www.plattformj.ch/artikel/142846/",
+    "https://de.wikipedia.org/wiki/Eiger-Nordwand",
+    "https://summitpost.org/eiger-north-face-successful-firsts/172514",
+    "https://www.wikipedia.com/wiki/Timeline_of_climbing_the_Eiger",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
+    "https://gripped.com/?p=15069"
+   ],
+   "offen": "Datum: 23. Februar bis 25. März 1966 (SummitPost, SAC-Artikel), Gipfelteam am 25. März (plattformj). Anzahl der Beteiligten: 13 laut Alpinist. Harlin stürzte am 22. März nach einem Seilriss unterhalb der Spinne ab. Die Route wurde von zwei Teams mit festen Seilen in einer Belagerung begangen, daher kein Rang vor 1962. Der freie Grad (7a, M8) stammt von der ersten freien Begehung durch Jasper und Schäli im September 2010 (BMC, Gripped), Original war technisches Klettern, ich nehme den freien Wert. Der Verlauf ist nur grob bekannt, die Linie folgt unten der Heckmair-Route, dann direkt über Todesbiwak und Fliege nach oben. Höhen der Abschnitte sind geschätzt. Der Ausstieg der freien Begehung führt über die Heckmair-Route (plattformj), für 1966 nicht belegt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA",
+   "name": "Nordwand, Japaner-Direttissima",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Amano, Imai (Michiko Imai), Kato, Kato, Kubo, Negishi (japanisches Team)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, A2 bis A3 (BMC, Planetmountain); ED+, 5.9, A3 (Alpinist); frei 8a, M5, UIAA 10- (Planetmountain)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.5854,
+     "lon": 7.99963,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Roten Fluh",
+     "lat": 46.5804,
+     "lon": 8.00173,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oben Rote Fluh",
+     "lat": 46.58,
+     "lon": 8.00285,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Todesbiwak",
+     "lat": 46.5792,
+     "lon": 8.004,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Ausstieg",
+     "lat": 46.5784,
+     "lon": 8.00499,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0055,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand und Schwieriger Riss auf der Heckmair-Linie",
+     "von_z": 2250,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/the-hardest-route-on-the-eiger"
+    },
+    {
+     "name": "Rote Fluh, senkrecht bis überhängend, 200 m",
+     "von_z": 2900,
+     "bis_z": 3150,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/eiger-north-face-japanese-diretissima-freed-by-jasper-and-schali.html"
+    },
+    {
+     "name": "Zweites Eisfeld und Wand bis Todesbiwak",
+     "von_z": 3150,
+     "bis_z": 3500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/the-hardest-route-on-the-eiger"
+    },
+    {
+     "name": "Obere Wand zur Spinne und zu den Ausstiegsrissen",
+     "von_z": 3500,
+     "bis_z": 3830,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Ausstiegsrisse und Gipfeleisfeld",
+     "von_z": 3830,
+     "bis_z": 3967,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://services.thebmc.co.uk/the-hardest-route-on-the-eiger",
+    "https://www.planetmountain.com/en/news/climbing/eiger-north-face-japanese-diretissima-freed-by-jasper-and-schali.html",
+    "https://www.swissinfo.ch/eng/japanese-direttissima_what-ingredients-do-you-need-to-climb-a-mountain--60s-style-/45157418",
+    "https://alpinist.com/?p=52536",
+    "https://de.wikipedia.org/wiki/Eiger-Nordwand",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://summitpost.org/eiger-north-face-successful-firsts/172514"
+   ],
+   "offen": "Datum: 15. Juli bis 15. August 1969 (SAC-Artikel, Planetmountain, swissinfo). Team nach BMC: Amano, Imai, Kato, Kato, Kubo, Negishi, die Vornamen nennt keine geöffnete Seite außer bei Michiko Imai. Belagerung mit Fixseilen, rund 250 Bohrhaken und 2400 m Seil laut Planetmountain, daher kein Rang vor 1962. Freie Begehung 28. bis 31. August 2009 durch Jasper und Schäli, 8a, M5, UIAA 10- (Planetmountain), ich nehme die freien Werte (Fels 8, Eis 5 über M5). Der Beginn folgt der Heckmair-Route bis über den Schwierigen Riss, dann gerade durch die linke Seite der Roten Fluh zum Zweiten Eisfeld (BMC). Danach ist der Verlauf nicht beschrieben, der obere Teil ist geschätzt. Höhe der Roten Fluh ist geschätzt. Länge 1800 m (BMC, Planetmountain). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_GHILINI_PIOLA_DIRETTISSIMA",
+   "name": "Nordwand, Ghilini-Piola-Direttissima",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "René Ghilini, Michel Piola",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX-, 5.10b A3, 1400 m (Alpinist); frei 7c, 1300 m (thecrag, plattformj); 7c, 1400 m (thecrag)",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.5876,
+     "lon": 8.00354,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach dem Riss",
+     "lat": 46.5826,
+     "lon": 8.00389,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stollenloch",
+     "lat": 46.5816,
+     "lon": 8.0041,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 46.5796,
+     "lon": 8.00495,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.5782,
+     "lon": 8.0052,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0052,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Heckmair-Route bis zum Schwierigen Riss",
+     "von_z": 2250,
+     "bis_z": 2750,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Stollenloch und Aufstieg am Fuß der Roten Fluh",
+     "von_z": 2750,
+     "bis_z": 2950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Pfeiler rechts der Roten Fluh und rechts des Tschechenpfeilers",
+     "von_z": 2950,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/eiger-action-major-repeats-by-jasper-and-schli-maccleod-and-muskett"
+    },
+    {
+     "name": "Obere Pfeilerwand zum Westgrat",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/eiger-action-major-repeats-by-jasper-and-schli-maccleod-and-muskett"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 3850,
+     "bis_z": 3967,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://thebmc.co.uk/eiger-action-major-repeats-by-jasper-and-schli-maccleod-and-muskett",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
+    "https://www.plattformj.ch/artikel/138938/",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+   ],
+   "offen": "Jahr 1983 und Erstbegeher Ghilini und Piola in Alpinist, thecrag, SAC-Artikel (26. bis 30. Juli 1983) und de.wikipedia. Erste freie Begehung 2013 durch Schäli und Jasper (thecrag, plattformj). Länge 1300 m (plattformj), 1400 m (Alpinist, thecrag). Die Route beginnt auf der Heckmair-Route, geht am Stollenloch vorbei und rechts der Roten Fluh in den Pfeiler (Alpinist), der zum Westgrat führt (BMC). Höhen der Zwischenstellen sind geschätzt. wert_eis 3 geschätzt, weil keine Quelle das Eis nennt. thecrag warnt vor Steinschlag. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_PACIENCIA",
+   "name": "Nordwand, Paciencia",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Stephan Siegrist, Ueli Steck",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a, 5.13b, 900 m (Petzl, Alpinist); EX+ (Alpinist)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Seillängen",
+     "lat": 46.5816,
+     "lon": 8.00427,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Seillängen",
+     "lat": 46.5812,
+     "lon": 8.00435,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte unten",
+     "lat": 46.5798,
+     "lon": 8.0048,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselseillängen",
+     "lat": 46.5788,
+     "lon": 8.00502,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.5782,
+     "lon": 8.0052,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wandmitte auf Bändern",
+     "von_z": 2950,
+     "bis_z": 3000,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/DE/de/Sport/Neuigkeit/2020-10-16/Petzl-Athleten-im-Bann-der-Eiger-Nordwand"
+    },
+    {
+     "name": "Untere Platten und Risse",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/DE/de/Sport/Neuigkeit/2020-10-16/Petzl-Athleten-im-Bann-der-Eiger-Nordwand"
+    },
+    {
+     "name": "Steile Wand am Tschechenpfeiler",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/DE/de/Sport/Neuigkeit/2020-10-16/Petzl-Athleten-im-Bann-der-Eiger-Nordwand"
+    },
+    {
+     "name": "Obere Wand zum Westgrat",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/DE/de/Sport/Neuigkeit/2020-10-16/Petzl-Athleten-im-Bann-der-Eiger-Nordwand"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.petzl.com/DE/de/Sport/Neuigkeit/2020-10-16/Petzl-Athleten-im-Bann-der-Eiger-Nordwand",
+    "https://alpinist.com/?p=52536",
+    "https://www.ukclimbing.com/news/item.php?id=70002",
+    "https://kletterblock.de/de_DE/?p=9343"
+   ],
+   "offen": "Jahr widerspricht sich: Eröffnung 2003 (UKClimbing nennt Siegrist und Steck, 2003), Alpinist nennt 2008 (das Jahr der ersten freien Begehung nach kletterblock, August 2008). Ich nehme 2003. Länge 900 m, Grad 8a (Petzl), 5.13b (Alpinist). Beginn und Ende der Route nennt keine geöffnete Quelle, sie führt im Bereich des Tschechenpfeilers nach oben und kreuzt die Odyssee und La vida es silbar (UKClimbing). Die Anfangshöhe 2950 m und das Ende am Westgrat sind geschätzt (gerade so, dass 900 m herauskommen, das ist eine Schätzung und keine Messung). Die Linie ist Sportkletterei mit Bohrhaken, daher haken 4. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_ODYSSEE",
+   "name": "Nordwand, Odyssee",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "Robert Jasper, Roger Schäli, Simon Gietl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "X-, 8a+, 1400 m (de.wikipedia, plattformj, bergsteigen.com); 5.13c (Gripped)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.5848,
+     "lon": 8.00314,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Roten Fluh",
+     "lat": 46.581,
+     "lon": 8.004,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselseillänge",
+     "lat": 46.5794,
+     "lon": 8.00486,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.5782,
+     "lon": 8.0052,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandfuß und untere Pfeilerwand",
+     "von_z": 2400,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.plattformj.ch/artikel/138938/"
+    },
+    {
+     "name": "Rote Fluh und Tschechenpfeiler",
+     "von_z": 3000,
+     "bis_z": 3550,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.plattformj.ch/artikel/138938/"
+    },
+    {
+     "name": "Obere Pfeilerwand zum Westgrat",
+     "von_z": 3550,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.plattformj.ch/artikel/138938/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.plattformj.ch/artikel/138938/",
+    "https://www.ukclimbing.com/news/item.php?id=70002",
+    "https://gripped.com/?p=15069",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://www.bergsteigen.com/news/expeditionen/odyssee/"
+   ],
+   "offen": "Jahr 2015 und die drei Erstbegeher (de.wikipedia, plattformj, UKClimbing, Gripped). Grad X-/8a+ (de.wikipedia, plattformj), 5.13c (Gripped), 8a+ (UKClimbing). Länge 1400 m. Der Verlauf ist nur gesagt als 'sehr ernste hochalpine Bigwall-Route', sie kreuzt La vida es silbar und Paciencia (UKClimbing). Zustieg, Einstiegshöhe und Zwischenhöhen geschätzt. Ob die Route auf dem Westgrat oder auf dem Gipfel endet, steht in keiner geöffneten Quelle. haken 2 als Annahme, weil Wiederholer auch mobile Sicherungen legen (bergsteigen.com). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ATTEMPT_EIGER_1935_012",
+   "name": "Nordwand, Versuch Sedlmayr und Mehringer 1935",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1935,
+   "erstbegeher": "Max Sedlmayr, Karl Mehringer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den Quellen",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.5848,
+     "lon": 7.9986,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bügeleisen",
+     "lat": 46.5794,
+     "lon": 8.004,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Todesbiwak",
+     "lat": 46.5794,
+     "lon": 8.00417,
+     "z": 3500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand bis zum Bügeleisen",
+     "von_z": 2250,
+     "bis_z": 3400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    },
+    {
+     "name": "Bügeleisen bis Todesbiwak",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+   ],
+   "offen": "Versuch, kein Gipfelerfolg. Die beiden Münchner wurden nach einem Wettersturz zuletzt im Bereich des Bügeleisens gesehen, ein Monat später fand man einen von ihnen auf Höhe des Dritten Eisfelds, die Stelle heißt seitdem Todesbiwak (de.wikipedia). Das Jahr 1935 und die Namen stehen in de.wikipedia. Wie hoch sie kamen, ist nicht in Metern angegeben, die Höhen sind geschätzt. Die Wegpunkte folgen dem Aufstieg bis zum Todesbiwak. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  }
+ ]
+}
