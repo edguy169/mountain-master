@@ -6,11 +6,11 @@ def person(n,u,b=None,an=False,f='#B4BEC3'):
     return f'<button type="button" aria-pressed="{"true" if an else "false"}" style="display: flex; align-items: center; gap: 11px; min-height: 50px; padding: 4px 10px; border-radius: 4px; {"background: #35505F; border: 1px solid #7FA0B0" if an else "background: none; border: 1px solid transparent"}; font-family: inherit; text-align: left; color: #F3F1EA">{kreisbild(b,n,36)}<span style="min-width: 0"><span style="display: block; font-size: 16px; font-weight: 500">{n}</span>'+(f'<span style="display: block; font-size: 14px; color: {"#D3DEE3" if an else f}">{u}</span>' if u else '')+'</span></button>'
 def gruppe(t):return f'<div style="padding: 8px 10px 2px; font-size: 14px; color: #A9B4BB">{t}</div>'
 def liste(wer):
-    P=[('Toni Berger','','ich'),None,('Hans','asks about Saturday','hans'),None,('Anna','',None),('Sepp','mentor',None),('Werner','in Chamonix','werner'),('Lisl','injured until April',None),('Kurt','rival',None)]
+    P=[('Toni Berger','','ich'),None,('Hans','close friend|asks about Saturday','hans'),None,('Anna','girlfriend',None),('Sepp','mentor',None),('Werner','acquaintance|in Chamonix','werner'),('Lisl','friend|injured until April',None),('Kurt','rival',None)]
     k=['','Rope partner','People you know'];i=0;h=''
     for p in P:
         if p is None:i+=1;h+=gruppe(k[i]);continue
-        h+=person(*p,an=p[0].startswith(wer),f=OC if p[0] in('Hans','Lisl') else '#B4BEC3')
+        r,_,j=p[1].partition('|');an=p[0].startswith(wer);h+=person(p[0],r+(f'<span style="color: {OC if p[0]!="Werner" else "inherit"}">, {j}</span>' if j else ''),p[2],an=an)
     return f'<section aria-label="People" style="{KASTEN}; width: 290px; flex: none; padding: 12px 10px; gap: 3px"><label style="display: block; padding: 0 2px 6px"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)">Find a climber</span><input type="text" placeholder="Find a climber" style="width: 100%; height: 42px; box-sizing: border-box; padding: 0 12px; border-radius: 4px; border: 1px solid #55626B; background: #1D2327; font-family: inherit; font-size: 16px; color: #F3F1EA"></label>{h}<div style="margin-top: auto; padding: 8px 10px 0; border-top: 1px solid #47535B; font-size: 15px">{weiter("Everyone in the scene")}</div></section>'
 def balken(n,a,b=None,wort='',f=None):
     """a bis b: was man weiß. Gleich heißt sicher bekannt."""
