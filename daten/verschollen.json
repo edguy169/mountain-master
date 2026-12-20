@@ -5,25 +5,38 @@
   "die Suche ist vorbei, ohne ihn zu finden (P178)"
  ],
  "im_spiel": "Das Spiel weiß, was wirklich war. In Chronik, News und Profil steht nur, was die Leute wissen",
- "eintrag": "verschollen seit Jahr, am Berg, zuletzt gesehen wo und von wem",
+ "eintrag": "er gilt als tot, als Todesart steht verschwunden, Berg und Jahr, dazu wo man ihn zuletzt gesehen hat",
  "gipfel": "zählt nur bis dahin, wo man ihn zuletzt gesehen hat (P190)",
  "trauer": "wie bei einem Toten, sobald ihn alle aufgeben (P54, P178)",
  "spaeter_gefunden": {
-  "liegt_frei": {
-   "wer_das_feld_betritt_findet_ihn": 0.5,
-   "nicht_bei": [
-    "Neuschnee",
-    "Nacht",
-    "Nebel"
-   ]
+  "wo_er_liegt": "speichert das Spiel beim Tod. Bei Toten weit weg wird es nach der Ursache gewürfelt",
+  "weit_weg_liegt_auf_der_route": {
+   "erschöpft, erfroren oder krank": 0.9,
+   "abgestürzt": 0.2
   },
-  "unter_lawine_oder_in_spalte": {
-   "gibt_der_gletscher_frei_nach_jahren": [
-    40,
-    90
-   ],
-   "dann": "findet ihn irgendwer, steht in den News"
-  }
+  "begraben": [
+   "Lawine",
+   "Spalte"
+  ],
+  "findet_ihn_je_gruppe": {
+   "auf seinem Feld": 0.5,
+   "auf einem Feld daneben": 0.2
+  },
+  "nicht_bei": [
+   "Neuschnee",
+   "Nacht",
+   "Nebel"
+  ],
+  "gruppen_weit_weg_auf_derselben_route": {
+   "liegt auf der Route": 0.5,
+   "liegt daneben": 0.005
+  },
+  "begraben_heisst": "niemand findet ihn, bis ihn der Gletscher nach so vielen Jahren unten freigibt, danach gilt dieselbe Regel",
+  "gletscher_jahre": [
+   40,
+   90
+  ],
+  "gilt_fuer": "Spieler und alle anderen Gruppen gleich (P122)"
  },
  "dann_klaert_sich": {
   "ursache": 1.0,

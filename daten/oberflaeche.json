@@ -92,7 +92,6 @@
     "Climbing",
     "Retired",
     "Dead",
-    "Missing",
     "Hall of Fame",
     "People I know",
     "Land"
@@ -123,7 +122,7 @@
    "bei_anderen_sieht_man": {
     "Touren": "was man nach P305 kennt, bei engen Freunden ab Sympathie 68 alle",
     "Leben": "bei Bekannten, oder wenn es in den News stand",
-    "tot": "nur History, dazu Lebensdaten und Todesursache, wenn man sie weiß, sonst missing since"
+    "tot": "Hall of Fame und alle, die im Spiel ein Profil hatten, behalten die ganze Seite mit den Werten aus ihrer besten Zeit, dazu Todesart, Ort und Jahr. Alle anderen Toten sind nur ein Name"
    }
   }
  }
