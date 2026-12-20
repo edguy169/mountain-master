@@ -1,13 +1,38 @@
 {
  "quelle": "P305, Startwerte. Was man über das Können und den Charakter anderer weiß",
- "spanne_nach_touren": {"0": 3, "1": 1, "2": 1, "3": 0},
+ "spanne_nach_touren": {
+  "0": 3,
+  "1": 1,
+  "2": 1,
+  "3": 0
+ },
  "zaehlt": "Touren, auf denen die Fähigkeit vorkam, so wie in der Lerntabelle P56",
  "stolz_verschiebt": 1,
  "bescheiden_verschiebt": -1,
- "verschiebung_nur_ohne_gemeinsame_tour": true,
  "nach_jahren_ohne_tour_wieder_spanne_1": 5,
  "eigenschaften_je_tour": 2,
  "alle_eigenschaften_ab_touren": 3,
- "zum_start_1963": {"partner": 3, "truppe": 1, "bekannte": 0, "mentor": 3},
- "andere_rechnen_mit": "Mitte der Spanne, nur beim Einladen und Rollen vergeben. Am Berg zählt das echte Können"
+ "zum_start_1963": {
+  "partner": 3,
+  "truppe": 1,
+  "bekannte": 0,
+  "mentor": 3
+ },
+ "andere_rechnen_mit": "Mitte der Spanne, nur beim Einladen und Rollen vergeben. Am Berg zählt das echte Können",
+ "bekannte_taten": {
+  "welche": "ab Schwere 7 jede Tour, egal von wem und wo. Darunter nur, was nach P194 in den eigenen News steht oder vor dem Start gestanden hätte",
+  "zaehlt_wie_gemeinsame_tour_wenn": "ihre Schwere für die Fähigkeit (P56) höchstens 1 unter seinem Können liegt oder es in der Tabelle nicht schwerer geht",
+  "nerven_ohne_seil_plus": 1,
+  "vorliebe_ab_gleichen_taten": 3,
+  "eigenschaften_ab_ruhm_300": 2,
+  "ueberall_bekannt_ab_schwere": 7
+ },
+ "verschiebung_nur": "wenn es weder gemeinsame Tour noch bekannte Tat gibt",
+ "hoechste_schwere": {
+  "Ausdauer": 7.5,
+  "Kraft": 7,
+  "Höhe": 8,
+  "Überleben": 8,
+  "Führung": 8
+ }
 }
