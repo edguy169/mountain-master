@@ -1,4 +1,4 @@
-Mountain Master Konzept v398
+Mountain Master Konzept v399
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -1746,8 +1746,10 @@ schnell (P134).
 
 Food & Lifestyle (P137) ist neben der Miete der zweite Posten, also alles vom Essen über Kleidung und
 Heizung bis Kneipe und Kino. Essen und Lifestyle waren früher getrennt, die Summen sind gleich
-geblieben. Gewechselt wird zum nächsten Monat. Unterwegs fällt der eigene Teil weg, dafür zahlt man
-dort seine Vorräte. Miete und Auto laufen weiter.
+geblieben. Gewechselt wird zum nächsten Monat. Touren bis 3 Tage, also auch Wochenenden, sind
+darin enthalten und kosten beim Essen nichts extra. Wer länger weg ist, spart für jeden Tag unterwegs
+ein Dreißigstel seines eigenen Teils und zahlt dafür 2 M am Tag für Vorräte. Beim Planen stehen sie in
+den Kosten. Miete und Auto laufen weiter.
 
 
 
@@ -19457,9 +19459,10 @@ Angefangen
  Nr.     Thema       Was zu tun ist                                         Gehört dazu
 
  6.2     Ansicht     Der Rest der Oberfläche. Seitenliste, Stil, Zuhause,
-                     Welt, die Seite eines Bergs, das Malen einer Route
-                     und Kletterer stehen (P304), es fehlen Planung,
-                     Archiv, Expedition und Am Berg
+                     Welt, die Seite eines Bergs, das Malen einer Route,
+                     Kletterer und Planung stehen (P304), es fehlen der
+                     Plan für eine große Expedition, Archiv, Expedition
+                     und Am Berg
 
  6.3     Ansicht     Gesichter der Kletterer                                L42
 
@@ -19483,10 +19486,9 @@ Chat.
 
 Fertige Themen
 
- Nr.     Thema                                      Stand
+ Nr.     Thema                                     Stand
 
- 1       Beziehungen                                Fertig besprochen (P48 bis P53, P130), die Zahlen
-
+ 1       Beziehungen                               Fertig besprochen (P48 bis P53, P130), die Zahlen
 
                                                                                                    348 / 356
 Nr.    Thema                                   Stand
@@ -19812,7 +19814,21 @@ und Vorlieben und die besten Touren. Bei einem selbst kommt die Gesundheit dazu,
 sie von einem halten. Was man nicht genau weiß, steht als Spanne da (P305). Von hier aus lädt man
 jemanden ein oder fragt nach Bildern.
 
-Nichts doppelt. Keine Zeile wiederholt, was schon daneben steht oder was man sowieso weiß.
+Planung, die Übersicht. Oben stehen der Lebenstraum und was dafür noch fehlt, also Können,
+Erfahrung, Partner und Geld, dazu die Suche nach einem Schritt dazwischen (P216). Darunter zeigt ein
+Zeitstrahl die nächsten zwei Jahre. Festes ist ausgefüllt, Offenes und Ideen sind gestrichelt, der Traum
+hat kein Datum (P217). Unten stehen die geplanten Touren mit dem, was fehlt, die Merkliste und der
+Anfang für einen neuen Plan.
+
+Eine Tour planen. Eine Liste mit Ziel, Zeit, Leuten, Anreise, Nächten, Tour zum Anpassen, Ausrüstung
+und Urlaub. Die eigene Figur hat alles schon ausgefüllt (P182), man ändert nur, was einem nicht passt.
+Was fehlt, ist orange und hat einen Knopf, der es erledigt. Was bei dieser Tour keine Rolle spielt, etwa
+eine Genehmigung, steht nicht da. Daneben stehen alle Kosten, die wirklich anfallen. Passt einem
+Mitkletterer etwas nicht, erscheint sein Wunsch, und man stimmt zu oder bleibt beim Plan. Sind sich alle
+einig, gibt es diesen Kasten nicht.
+
+Nichts doppelt. Keine Zeile wiederholt, was schon daneben steht oder was man sowieso weiß. Eine
+kleine Zeile unter einer anderen gibt es nur, wenn man sie zum Entscheiden braucht.
 
 Stil. Dunkler Schiefer als Grund, altes Papier für das, was man tun oder lesen soll, dazu Büroklammer,
 Handschrift und für die News eine Zeitungsseite. Grün heißt gut, orange Achtung und rot Gefahr, immer
@@ -19823,29 +19839,32 @@ Sprache. Alles ist auf Englisch (P40). Die Texte stehen getrennt vom Programm, s
 deutsche Fassung möglich.
 
 Die Entwürfe liegen im Ordner oberflaeche, die Farben und Schriften in daten/oberflaeche.json.
-Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Route und Kletterer. Berg
-und Felder darauf sind El Capitan aus der fertigen 3D-Ansicht.
+Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Route, Kletterer und
+Planung mit einer einzelnen Tour. Berg und Felder darauf sind El Capitan aus der fertigen 3D-Ansicht.
 
-    •    Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •    Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-    •    Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
-         erfährt man nicht einfach so.
-    •    Man sieht, wo Geld und Zeit geblieben sind.
-    •    Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
+    •   Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+    •   Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+    •   Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+    •   Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+        erfährt man nicht einfach so.
+    •   Man sieht, wo Geld und Zeit geblieben sind.
+    •   Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
 Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
-    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
-         zur Elite. Danach kann man alles noch ändern.
-    •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
-    •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
+    •   Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+        zur Elite. Danach kann man alles noch ändern.
+    •   Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
+    •   Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
 
 Recherche und Quellen
-    •    Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
-         steht als Schätzung in den Daten.
-    •    Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
+    •   Erst Fakten, dann Schätzung (§ 64, § 65). Wo nichts zu finden ist, darf geschätzt werden, aber es
+        steht als Schätzung in den Daten.
+
+
+                                                                                                   355 / 356
+    •    Widersprechen sich Quellen, wird das notiert und nicht stillschweigend geglättet.
     •    Ein berühmter Name macht aus einer Variante noch keine Route.
 
 Regeln fürs Programmieren
@@ -19859,10 +19878,6 @@ Regeln fürs Programmieren
 
  Anschauen verändert nichts (§ 70)                  Eine geöffnete Seite darf keine Zeit kosten und
                                                     nichts auswürfeln
-
-
-                                                                                                      355 / 356
- Regel                                              Warum
 
  Nichts entsteht umsonst (§ 68)                     Essen, Sauerstoff und Zeit verschwinden nicht und
                                                     tauchen nicht auf
@@ -19893,5 +19908,5 @@ jeder Abschnitt wird spielbar gemacht, bevor der nächste dazukommt.
 
 
 
-                                                                                                   356 / 356
+                                                                                                      356 / 356
 
