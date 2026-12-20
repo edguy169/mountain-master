@@ -296,6 +296,7 @@
   }
  ],
  "bemerkung_orte": "Orte: Die Höhen der Stationen und Hütten sind aus Quellen (Wikipedia, SAC), die Lagen sind aus dem Höhengitter an die Höhe angepasst und geschätzt. Die Höhen der Stellen in der Nordwand (Riss bis Ausstiegsrisse, Rote Fluh, Stollenloch) nennt keine geöffnete Seite, sie sind geschätzt. Baujahre: Station Eigergletscher 1898, Station Eigerwand 1903, Station Eismeer 1905, Jungfraujoch 1912 (alle de.wikipedia Jungfraubahn). Das Baujahr von Station Rotstock und des Stollenlochs fehlt in den geöffneten Seiten. Mittellegihütte 1924 (SummitPost, Wikipedia), 2001 durch einen Neubau ersetzt (de.wikipedia), die alte Hütte steht heute im Museum bei der Station Eigergletscher. Berglihütte 1869, 1883 und 1903 neu gebaut (de.wikipedia). Die Mönchsjochhütte ist nach de.wikipedia seit 1979 in Betrieb, 1963 stand sie noch nicht (passt zu daten/lager_und_huetten.json). Die Ostegghütte wird im SAC-Portal ohne Baujahr genannt. Zustand 1963 für Bahn und Stationen: der Tunnel war seit 1912 bis zum Jungfraujoch fertig, die Stationen Eigerwand und Eismeer bestanden (de.wikipedia); ob die Station Eigerwand 1963 für Besucher offen war, steht nicht in den geöffneten Seiten.",
+ "bemerkung_fehlend": "Echte Routen, die ich in den geöffneten Seiten fand und nicht eingetragen habe, weil keine Lage beschrieben ist: Seven Pillars of Wisdom (Ballard 2009, 5.12b, 1055 m), Freakonomics (Pfeifhofer und Rogger 2009, 5.12a), Südwestgrat (1871 nach en.wikipedia und de.wikipedia, 1874 nach Alpinist). Die Nordwand hat nach Munter über 150 Routen (oocities-Seite, nur als Suchauszug gelesen), die Liste hier ist also nicht vollständig.",
  "routen": [
   {
    "id": "ROUTE_EIGER_WEST_FLANK",
@@ -2418,29 +2419,29 @@
    "wegpunkte": [
     {
      "name": "Einstieg am Wandfuß",
-     "lat": 46.583,
-     "lon": 7.9965,
+     "lat": 46.5888,
+     "lon": 8.0085,
      "z": 2250,
      "genau": "geschätzt"
     },
     {
      "name": "Mitte unten",
-     "lat": 46.5818,
-     "lon": 7.99736,
+     "lat": 46.5858,
+     "lon": 8.00893,
      "z": 2550,
      "genau": "geschätzt"
     },
     {
      "name": "Pfeilermitte",
-     "lat": 46.579,
-     "lon": 7.99814,
+     "lat": 46.5844,
+     "lon": 8.00932,
      "z": 2950,
      "genau": "geschätzt"
     },
     {
      "name": "Ende der Route",
-     "lat": 46.5788,
-     "lon": 7.9985,
+     "lat": 46.5836,
+     "lon": 8.0095,
      "z": 3150,
      "genau": "geschätzt"
     }
@@ -2502,7 +2503,7 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://de.wikipedia.org/wiki/Eiger-Nordwand"
    ],
-   "offen": "Jahr 1979 (13. bis 16. August nach SAC-Artikel), Namen Piola und Hopfgartner in Alpinist, BMC und SAC-Artikel. de.wikipedia gibt sich widersprüchlich ('zwei Schweizer' neben Piola und Hopfgartner), ich nehme die drei übereinstimmenden Quellen. Länge 900 m, endet nach BMC nur auf halber Höhe des Eigers (BMC, 'nur halb den Eiger hinauf'). Daraus die Endhöhe von etwa 3150 m (geschätzt). Grad 6a+/b entspricht UIAA VII. Der SAC-Artikel nennt sie die erste Sportkletterroute der Nordwand. Der Genferpfeiler liegt links in der Wand (Annahme, keine Quelle). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1979 (13. bis 16. August nach SAC-Artikel), Namen Piola und Hopfgartner in Alpinist, BMC und SAC-Artikel. de.wikipedia gibt sich widersprüchlich ('zwei Schweizer' neben Piola und Hopfgartner), ich nehme die drei übereinstimmenden Quellen. Länge 900 m, endet nach BMC nur auf halber Höhe des Eigers (BMC, 'nur halb den Eiger hinauf'). Daraus die Endhöhe von etwa 3150 m (geschätzt). Grad 6a+/b entspricht UIAA VII. Der SAC-Artikel nennt sie die erste Sportkletterroute der Nordwand. Der Genferpfeiler liegt nach BMC links der Sanction-Route und diese zwischen Nordecke und Genferpfeiler am rechten Wandrand, deshalb setze ich ihn rechts der Wandmitte (Annahme). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_DIRECT_WEST_RIDGE",
@@ -2844,6 +2845,2375 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
    "offen": "Jahr 1982 (13. August, SAC-Artikel), Namen Ochsner und Brunner (Alpinist, dort unter dem Namen 'Schlupfloch', ob das dieselbe Route ist, ist eine Gleichsetzung von mir). Länge 600 m, Grad TD+ 5.9. Wo die Route liegt, nennt keine geöffnete Seite, Lage und Höhen sind frei geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_IDEAL_DIRETTISSIMA",
+   "name": "Ideal-Direttissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Pavel Pochylý (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 1800 m (Alpinist)",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.5856,
+     "lon": 8.0,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Direktlinie",
+     "lat": 46.5804,
+     "lon": 8.00187,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.579,
+     "lon": 8.00371,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0055,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2250,
+     "bis_z": 2950,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Mittlere Wand, direkte Linie",
+     "von_z": 2950,
+     "bis_z": 3550,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3550,
+     "bis_z": 3967,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://de.wikipedia.org/wiki/Eiger-Nordwand",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1983, Winterbegehung 20. März bis 2. April 1983 (SAC-Artikel), Pochylý allein (Alpinist, de.wikipedia). Grad ED, 1800 m. Kein freier Grad bekannt, Zahlen sind geschätzt (wert_fels 8 als Schätzung für eine technische Direktlinie). Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_SPIT_VERDONESQUE_EDENTE",
+   "name": "Spit Verdonesque Édenté",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "Maillefer, Steiner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.11d A2, 300 m; frei 5.13b (Jasper und Jasper 1999) (Alpinist)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5848,
+     "lon": 8.001,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.584,
+     "lon": 8.00119,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.5832,
+     "lon": 8.00145,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.5824,
+     "lon": 8.00164,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2390,
+     "bis_z": 2510,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2510,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1983 (3. Juni und 9. bis 12. Juli, SAC-Artikel), Namen Maillefer und Steiner (Alpinist). Länge 300 m, frei erst 1999 durch Robert und Daniela Jasper (Alpinist: Jasper, Jasper). Wo die Route liegt, nennt keine geöffnete Seite, Einstieg bei 2300 m (Wandfuß nach Höhengitter) und alle weiteren Höhen sind geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_HIEBELER_MEMORIAL_ROUTE",
+   "name": "Toni-Hiebeler-Gedächtnisroute",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Lukeš, Pitelka, Šmíd",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 5.8- A3, 80 Grad, 1400 m (Alpinist)",
+   "grad_uiaa": "VI",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.585,
+     "lon": 8.0015,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsbänder",
+     "lat": 46.581,
+     "lon": 8.00279,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oben Felsbänder",
+     "lat": 46.5794,
+     "lon": 8.00415,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.5784,
+     "lon": 8.0045,
+     "z": 3750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Felsbänder mit technischen Längen und Eis",
+     "von_z": 2900,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 8,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3500,
+     "bis_z": 3750,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+   ],
+   "offen": "Jahr 1985 (10. bis 27. März, Winter, SAC-Artikel), Namen Lukeš, Pitelka, Šmíd (Alpinist), benannt nach Toni Hiebeler (SAC-Artikel). Grad 5.8- A3 und 80 Grad, 1400 m. Der Verlauf ist nicht beschrieben, A3 zählt 8. Lage links in der Wand angenommen (wie die anderen tschechischen Linien), Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_SLOVENIAN_ROUTE",
+   "name": "Slowenenroute (Fortuna)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Freser, Knez, Tič (slowenische Seilschaft)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 5.10d (Alpinist); 5.10c (UKClimbing)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5874,
+     "lon": 8.0162,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wandstufe",
+     "lat": 46.5846,
+     "lon": 8.017,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.5812,
+     "lon": 8.01425,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.014,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2600,
+     "bis_z": 3000,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Wandstufe mit Schlüsselstellen",
+     "von_z": 3000,
+     "bis_z": 3550,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3550,
+     "bis_z": 3967,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://www.ukclimbing.com/logbook/crag.php?id=2108"
+   ],
+   "offen": "Jahr 1985 (27. und 28. Juli, SAC-Artikel), Namen Freser, Knez, Tič, in Klammern 'Fortuna' (Alpinist). Grad ED 5.10d (Alpinist), 5.10c (UKClimbing). Die Lage rechts am Nordostpfeiler folgt der Reihenfolge in der UKClimbing-Liste und ist eine Annahme. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_EIGERSANCTION",
+   "name": "Eigersanction",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Daniel Anker, Michel Piola",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX-, 5.11d, 1000 m (Alpinist); Rotpunkt Schäli und Christen 2012 (BMC)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.589,
+     "lon": 8.0125,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.5872,
+     "lon": 8.01277,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.585,
+     "lon": 8.01316,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.5834,
+     "lon": 8.0135,
+     "z": 3200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2570,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/rare-repeats-of-hard-eiger-north-face-routes"
+    },
+    {
+     "name": "Steile Wand mit den Schlüsselstellen",
+     "von_z": 2570,
+     "bis_z": 2930,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/rare-repeats-of-hard-eiger-north-face-routes"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2930,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/rare-repeats-of-hard-eiger-north-face-routes"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://thebmc.co.uk/rare-repeats-of-hard-eiger-north-face-routes",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1988 (5. bis 7. August, SAC-Artikel), Anker und Piola (Alpinist). BMC: liegt an der steilen Wand rechts im Gesicht der Wand, zwischen Nordecke und Genferpfeiler, und folgt der Linie, die Clint Eastwood im Film 'The Eiger Sanction' versuchte. Länge 1000 m, 5.11d. BMC: schlecht abgesichert. Einstieg 2300 m und Ende geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_GELBER_ENGEL",
+   "name": "Gelber Engel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Coubal, Coubal",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.11-, 1400 m (Alpinist)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5866,
+     "lon": 8.004,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.5832,
+     "lon": 8.00451,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.5812,
+     "lon": 8.00523,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.58,
+     "lon": 8.0055,
+     "z": 3500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2660,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2660,
+     "bis_z": 3140,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3140,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1988 (6. bis 11. August, SAC-Artikel), Coubal und Coubal (Alpinist), Vornamen fehlen. Länge 1400 m, 5.11-. Verlauf und Lage sind nirgends beschrieben, Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_LOCHERSPIEL",
+   "name": "Löcherspiel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Daniel Anker, Gruber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 5.10+, 350 m (Alpinist)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5848,
+     "lon": 8.001,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.584,
+     "lon": 8.00122,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.5828,
+     "lon": 8.00152,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.582,
+     "lon": 8.00175,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2405,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2405,
+     "bis_z": 2545,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2545,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1988 (17. August, SAC-Artikel), Anker und Gruber (Alpinist). Länge 350 m, 5.10+. Wo die Route liegt, nennt keine geöffnete Seite, alle Höhen sind geschätzt. Bohrhaken wahrscheinlich, daher haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_METANOIA",
+   "name": "Métanoïa",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Jeff Lowe (allein, im Winter)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED4 (Alpinist); 7, A4, M6 (bergsteigen.com)",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg nahe dem Hinterstoisser-Quergang",
+     "lat": 46.581,
+     "lon": 8.001,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentralband",
+     "lat": 46.5794,
+     "lon": 8.0026,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.5786,
+     "lon": 8.00387,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0055,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang zur Wandmitte nahe dem Hinterstoisser-Quergang",
+     "von_z": 2750,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.plattformj.ch/artikel/151011/"
+    },
+    {
+     "name": "Steile Wand über dem Zentralband mit technischen Längen",
+     "von_z": 3200,
+     "bis_z": 3650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/metanoia/"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3650,
+     "bis_z": 3967,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/metanoia/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/news/neuigkeiten/metanoia/",
+    "https://www.plattformj.ch/artikel/151011/",
+    "https://alpinist.com/?p=52536",
+    "https://en.wikipedia.org/wiki/Eiger",
+    "https://en.wikipedia.org/wiki/Eiger_north_face",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1991: Lowe stieg im Februar 1991 allein in die verschneite Nordwand (bergsteigen.com), Winter, ohne Bohrhaken (en.wikipedia), 19. bis 22. Februar und 23. Februar bis 4. März (SAC-Artikel). Zweite Begehung 2016 durch Huber, Schäli, Siegrist (bergsteigen.com). Grad 7, A4, M6 (bergsteigen.com), ED4 (Alpinist). A4 zählt 8, M6 gibt Eis 6. Lowe wurde nicht vor 1962 durchgestiegen. plattformj erwähnt den Hinterstoisser-Quergang und das Zentralband als Teile der Route. Der Einstieg bei 2750 m (Nähe Hinterstoisser) ist geschätzt, die Höhen der Wandabschnitte sind geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_LE_CHANT_DU_CYGNE",
+   "name": "Le Chant du Cygne",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Daniel Anker, Michel Piola",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.11d, 900 m (Alpinist)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.589,
+     "lon": 8.0125,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.5872,
+     "lon": 8.01277,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.585,
+     "lon": 8.01316,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.5834,
+     "lon": 8.0135,
+     "z": 3200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2570,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2570,
+     "bis_z": 2930,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2930,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr: SAC-Artikel nennt 29. und 30. Juli 1991 und 17. und 18. Juli 1992, ich nehme das Ende 1992. Namen Anker und Piola (Alpinist). Länge 900 m, 5.11d. Lage und Höhen nicht beschrieben, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_YETI",
+   "name": "Yeti",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Faggiani, Forlini",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX-, 5.10a A1, 1000 m; frei 5.13a (Jasper und Eder 2006) (Alpinist)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5866,
+     "lon": 8.004,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.5838,
+     "lon": 8.00443,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.5818,
+     "lon": 8.005,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.5804,
+     "lon": 8.0055,
+     "z": 3300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2600,
+     "bis_z": 3000,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1998 (29. August, SAC-Artikel), Namen Faggiani und Forlini (Alpinist). Erste freie Begehung 2006 (Jasper und Eder, 5.13a). Ich nehme den freien Wert, wert_fels 8. Lage und Höhen nicht beschrieben, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_SYMPHONIE_DE_LIBERTE",
+   "name": "Symphonie de Liberté",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Robert Jasper, Daniela Jasper",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.13b, X- (Alpinist, de.wikipedia)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5848,
+     "lon": 8.001,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.5832,
+     "lon": 8.00145,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.5812,
+     "lon": 8.00205,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.5806,
+     "lon": 8.0025,
+     "z": 3000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2510,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2510,
+     "bis_z": 2790,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2790,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 1999 (28. und 29. August, SAC-Artikel). de.wikipedia nennt Robert und Daniela Jasper, Alpinist nennt Jasper, Jasper. Grad 5.13b (X-/8a nach de.wikipedia). Länge nicht angegeben, Lage und Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_LA_VIDA_ES_SILBAR",
+   "name": "La vida es silbar",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Daniel Anker, Stephan Siegrist",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.12d (Alpinist); 7c, 27 Seillängen, 900 m (thecrag)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Seillängen",
+     "lat": 46.5816,
+     "lon": 8.00427,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Seillängen",
+     "lat": 46.581,
+     "lon": 8.00443,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte unten",
+     "lat": 46.5798,
+     "lon": 8.00484,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "lat": 46.5788,
+     "lon": 8.00505,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.5782,
+     "lon": 8.0052,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Roten Fluh",
+     "von_z": 2950,
+     "bis_z": 3050,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/"
+    },
+    {
+     "name": "Untere Seillängen der Roten Fluh",
+     "von_z": 3050,
+     "bis_z": 3350,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/"
+    },
+    {
+     "name": "Rote Fluh, steilster Teil der Wand",
+     "von_z": 3350,
+     "bis_z": 3650,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/"
+    },
+    {
+     "name": "Obere Seillängen zum Westgrat",
+     "von_z": 3650,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
+    "https://alpinist.com/?p=52536",
+    "https://www.ukclimbing.com/news/item.php?id=70002",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr widerspricht sich: 1999 (UKClimbing), 2000 (de.wikipedia, SAC-Artikel: 25. und 26. August 2000, Arbeit seit 1998). Ich nehme 2000. Erste freie Begehung 2003 durch Siegrist und Steck (thecrag). Länge: 900 m, 27 Seillängen (thecrag), 1400 m (Alpinist). Die Route geht durch die Rote Fluh, thecrag: 'durch die Rote Fluh, den steilsten Teil der Wand'. Die Höhen sind geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_DEEP_BLUE_SEA",
+   "name": "Deep Blue Sea",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "erstbegeher": "Rathmayr, Ruhstaller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.12c, 300 m (Alpinist)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5848,
+     "lon": 8.001,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.584,
+     "lon": 8.00119,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.5832,
+     "lon": 8.00145,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.5824,
+     "lon": 8.00164,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2390,
+     "bis_z": 2510,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2510,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://www.bergsteigen.com/news/expeditionen/odyssee/"
+   ],
+   "offen": "Jahr 2001 (23. August, SAC-Artikel), Rathmayr und Ruhstaller (Alpinist). Länge 300 m, 5.12c. bergsteigen.com nennt sie eine der bekanntesten und kürzesten Routen am Eiger. Wo sie liegt, nennt keine geöffnete Seite, Höhen geschätzt. Sportkletterroute, haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_THE_YOUNG_SPIDER",
+   "name": "The Young Spider",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Stephan Siegrist, Ueli Steck",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.11d A2 WI6 M7, 1100 m (Alpinist)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 8,
+   "mixed": "M7",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5822,
+     "lon": 8.00471,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.5812,
+     "lon": 8.00525,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.5796,
+     "lon": 8.0055,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0055,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang",
+     "von_z": 2800,
+     "bis_z": 3150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Steile Wand und Eisfeld mit M7 und WI6",
+     "von_z": 3150,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 7,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3600,
+     "bis_z": 3967,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://www.thebmc.co.uk/hard-new-free-route-on-the-eiger"
+   ],
+   "offen": "Jahr 2001 (Juni bis Oktober, 15. Oktober 2001, SAC-Artikel), Siegrist und Steck (Alpinist, de.wikipedia). Grad 5.11d A2 WI6 M7 (Alpinist), 1100 m. WI6 zählt Eis 8, A2 ohne bekannten freien Grad 7, 5.11d gibt Fels 8. Beginn und Verlauf nicht beschrieben, Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_GRIFF_INS_LICHT",
+   "name": "Griff ins Licht",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": "Keller, Odermatt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.12d M5, 1800 m (Alpinist); F7c (UKClimbing)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5904,
+     "lon": 8.016,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Schlüsselbereiche",
+     "lat": 46.5846,
+     "lon": 8.017,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.5812,
+     "lon": 8.01425,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.014,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereiche",
+     "von_z": 3000,
+     "bis_z": 3550,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3550,
+     "bis_z": 3967,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://www.ukclimbing.com/logbook/crag.php?id=2108"
+   ],
+   "offen": "Jahr 2002 (12. bis 16. September, SAC-Artikel), Keller und Odermatt (Alpinist), Vornamen fehlen. Grad 5.12d M5, 1800 m. Die Lage nahe dem Nordostpfeiler folgt der UKClimbing-Liste und ist eine Annahme. Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_RUSSIAN_DIRETTISSIMA",
+   "name": "Russische Direttissima (Krasnojarsk)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Arkhipov, Dmitrienko, Malygin, Tsyganov",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX, 5.10- A5, 1800 m (Alpinist)",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 46.586,
+     "lon": 8.0005,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Direktlinie",
+     "lat": 46.5808,
+     "lon": 8.00237,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.579,
+     "lon": 8.00416,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0055,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2250,
+     "bis_z": 2950,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Mittlere Wand mit technischen Längen",
+     "von_z": 2950,
+     "bis_z": 3550,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3550,
+     "bis_z": 3967,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 2006, Winterbegehung 4. bis 17. Februar (SAC-Artikel), vier Namen (Alpinist), Vornamen fehlen. Grad 5.10- A5, A5 zählt 8. Der Verlauf ist nicht beschrieben, alle Zahlen sind geschätzt, wert_eis 5 ist Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "ROUTE_EIGER_NORTH_FACE_MAGIC_MUSHROOM",
+   "name": "Magic Mushroom",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": "Hainz, Roger Schäli",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX-, 5.13a, 600 m; Rotpunkt Siegrist, Theurillat, Weber 2009 (Alpinist); 7c+ (de.wikipedia)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 46.5848,
+     "lon": 8.001,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlüsselbereichs",
+     "lat": 46.5836,
+     "lon": 8.00139,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Route",
+     "lat": 46.5816,
+     "lon": 8.0019,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 46.5808,
+     "lon": 8.00229,
+     "z": 2900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2300,
+     "bis_z": 2480,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Schlüsselbereich",
+     "von_z": 2480,
+     "bis_z": 2720,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2720,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52536"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52536",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+   ],
+   "offen": "Jahr 2007 (1. bis 3. und 8. bis 10. Oktober, SAC-Artikel), Hainz und Schäli (Alpinist). Grad 5.13a (Alpinist), 7c+ (de.wikipedia), 600 m. Wo die Route liegt, nennt keine geöffnete Seite, Höhen geschätzt. haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "MM_NEU_EIGER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Eiger (Westflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1858,
+   "erstbegeher": "Charles Barrington mit den Führern Christian Almer und Peter Bohren",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), AD G4 mit III- (SummitPost), bis II bei Schnee und Eis bis III (de.wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Station Eigergletscher",
+     "lat": 46.575,
+     "lon": 7.974,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippen",
+     "lat": 46.57673,
+     "lon": 7.98049,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefelder",
+     "lat": 46.57781,
+     "lon": 7.99266,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.57752,
+     "lon": 7.99888,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelfirn",
+     "lat": 46.57763,
+     "lon": 8.00426,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.57763,
+     "lon": 8.00548,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröllhänge ab Station Eigergletscher",
+     "von_z": 2320,
+     "bis_z": 2620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Felsrippen und Schutt der Westflanke",
+     "von_z": 2620,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/"
+    },
+    {
+     "name": "Firnfelder und Rinnen unter dem Westgrat",
+     "von_z": 3200,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Westgrat mit Eisenstiften in den schwierigeren Stellen",
+     "von_z": 3550,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 3900,
+     "bis_z": 3967,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/",
+    "https://www.summitpost.org/eiger/150228",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://en.wikipedia.org/wiki/Eiger",
+    "https://summitpost.org/eiger-west-flank/743270"
+   ],
+   "offen": "Der leichteste Weg ist die Westflanke: SAC nennt sie die leichteste Route (Text) und Normalroute (Tabelle), AD, 6 bis 8 Stunden, 1660 m. Er ist dieselbe Linie wie ROUTE_EIGER_WEST_FLANK. SummitPost nennt zusätzlich, dass die Spursuche im unteren Teil besonders im Abstieg schwierig ist. Die Quelle, die ich für die Linie habe, ist grob, deshalb sind die Abschnitte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_EIGER_ABSTIEG",
+   "name": "Üblicher Abstieg über die Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 4 bis 5 Stunden, 1650 m Abstieg (SAC); 3 bis 4 Stunden (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Station Eigergletscher",
+     "lat": 46.575,
+     "lon": 7.974,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippen",
+     "lat": 46.57673,
+     "lon": 7.98049,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefelder",
+     "lat": 46.57781,
+     "lon": 7.99266,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.57752,
+     "lon": 7.99888,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelfirn",
+     "lat": 46.57763,
+     "lon": 8.00426,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.57763,
+     "lon": 8.00548,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröllhänge ab Station Eigergletscher",
+     "von_z": 2320,
+     "bis_z": 2620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Felsrippen und Schutt der Westflanke",
+     "von_z": 2620,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/"
+    },
+    {
+     "name": "Firnfelder und Rinnen unter dem Westgrat",
+     "von_z": 3200,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eiger/150228"
+    },
+    {
+     "name": "Westgrat mit Eisenstiften in den schwierigeren Stellen",
+     "von_z": 3550,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 3900,
+     "bis_z": 3967,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/",
+    "https://www.summitpost.org/eiger/150228",
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://en.wikipedia.org/wiki/Eiger",
+    "https://summitpost.org/eiger-west-flank/743270"
+   ],
+   "offen": "Die Westflanke ist nach SummitPost und en.wikipedia der übliche Abstieg der meisten Seilschaften, SAC nennt 4 bis 5 Stunden und 1650 m. Nach SummitPost steigen heute viele geführte Gruppen nach dem Mittellegigrat über den Südgrat ab und nur wenige durch die Westflanke (SummitPost West Flank). Die Gipfelhöhe und Höhen sind wie im Aufstieg angegeben, die Wegpunkte laufen wie bei den anderen Einträgen von unten nach oben. Abseilstellen nennt keine geöffnete Quelle, deshalb gibt es keinen Abseilabschnitt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_EIGER_ROTSTOCK_KLETTERSTEIG",
+   "name": "Rotstock-Klettersteig",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2000,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, PD, 260 m, etwa 3 Stunden (de.wikipedia, Alpinist)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "verlauf": "gelaende",
+   "wegpunkte": [
+    {
+     "name": "Station Rotstock",
+     "lat": 46.5773,
+     "lon": 7.98189,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Klettersteigs",
+     "lat": 46.57765,
+     "lon": 7.98169,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oben Klettersteig",
+     "lat": 46.578,
+     "lon": 7.98149,
+     "z": 2790,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisenweg an der Westflanke",
+     "von_z": 2530,
+     "bis_z": 2790,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://alpinist.com/?p=52536"
+   ],
+   "offen": "Seit 2000 begehbar (de.wikipedia), Alpinist nennt 1899 und 2000. Länge 260 m, 3 Stunden, PD. Die Höhe des Ausstiegs ist nicht angegeben, ich habe 2790 m aus 2530 m (Station Rotstock) und 260 m Länge gesetzt, das ist ein Rechenwert aus der Quelle und keine Messung. Die Linie ist nur ein Strich ab der Station, Lage geschätzt. Der Klettersteig ist kein Weg zum Gipfel. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "MM_NEU_EIGER_OSTEGG_MITTELLEGI",
+   "name": "Ostegg-Mittellegi (untere Nordostgrat-Überschreitung)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten, Ostegg bis Mittellegi etwa 8 Stunden (Mountain Project)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostegghütte",
+     "lat": 46.59062,
+     "lon": 8.04518,
+     "z": 2317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbeginn",
+     "lat": 46.58885,
+     "lon": 8.03887,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hick-Stelle",
+     "lat": 46.58758,
+     "lon": 8.03032,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittellegihütte",
+     "lat": 46.5856,
+     "lon": 8.02649,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Ostegghütte über Wegspuren und Fixseile",
+     "von_z": 2317,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111032802/ostegg-hut-to-mittellegi-hut-lower-northeast-ridge"
+    },
+    {
+     "name": "Gratkletterei über Türme und Scharten",
+     "von_z": 2700,
+     "bis_z": 3100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/route/eiger-mittellegi-integral"
+    },
+    {
+     "name": "Grat zur Mittellegihütte",
+     "von_z": 3100,
+     "bis_z": 3355,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/route/eiger-mittellegi-integral"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/111032802/ostegg-hut-to-mittellegi-hut-lower-northeast-ridge",
+    "https://fastestknowntime.com/route/eiger-mittellegi-integral",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/"
+   ],
+   "offen": "Die Seiten beschreiben die Route nur grob (Mountain Project: etwa 8 Stunden mit Fixseilen, Fastest Known Time: Hick-Abschnitt als Hauptschwierigkeit, beide aus Suchauszügen gelesen). Erstbegeher, Jahr und Grad fehlen, wert_fels 4 ist eine Annahme. Die Lage der Zwischenpunkte ist geschätzt, die Ostegghütte (2317 m) steht im SAC-Portal, die Hütte hat die Koordinate laut SummitPost. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+  },
+  {
+   "id": "MM_NEU_EIGER_NORTH_FACE_RENAISSANCE",
+   "name": "Nordwand, Renaissance",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "erstbegeher": "Silvan Schüpbach, Peter von Känel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c, 7a obligatorisch, 1220 m, 30 Seillängen (AAJ)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Stollenloch",
+     "lat": 46.5814,
+     "lon": 8.00391,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oben Rote Fluh",
+     "lat": 46.5798,
+     "lon": 8.00448,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 46.5788,
+     "lon": 8.00497,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke",
+     "lat": 46.5782,
+     "lon": 8.0052,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Eiger",
+     "lat": 46.5768,
+     "lon": 8.0052,
+     "z": 3967,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Stollenloch durch die rechte Seite der Roten Fluh",
+     "von_z": 2940,
+     "bis_z": 3300,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/renaissance-a-new-route-up-the-eiger-nordwand-in-traditional-style/"
+    },
+    {
+     "name": "Pfeiler rechts des Tschechenpfeilers",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/renaissance-a-new-route-up-the-eiger-nordwand-in-traditional-style/"
+    },
+    {
+     "name": "Obere Seillängen zur Westflanke",
+     "von_z": 3650,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/renaissance-a-new-route-up-the-eiger-nordwand-in-traditional-style/"
+    },
+    {
+     "name": "Westflanke zum Gipfel",
+     "von_z": 3850,
+     "bis_z": 3967,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/renaissance-a-new-route-up-the-eiger-nordwand-in-traditional-style/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/renaissance-a-new-route-up-the-eiger-nordwand-in-traditional-style/"
+   ],
+   "offen": "Die Route fehlt in daten/routen.json, ist aber echt und neu (19. bis 24. August 2023). Nur eine Quelle (AAJ 2024). Start am Stollenloch, durch die rechte Seite der Roten Fluh, rechts am Tschechenpfeiler vorbei, zwischen Ghilini-Piola und Gelber Engel, drei Längen gemeinsam mit Ghilini-Piola, Ende an der Westflanke (AAJ). Die Höhe des Stollenlochs steht dort nicht, nach AAJ erspart es etwa 400 m der Wand, ich setze 2940 m wie im Orte-Eintrag (geschätzt). Die Rote Fluh ist dort 300 m hoch (BMC nennt 200 m). Haken 2 als Annahme, der AAJ-Titel sagt 'in traditionellem Stil'. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
   }
  ]
 }
