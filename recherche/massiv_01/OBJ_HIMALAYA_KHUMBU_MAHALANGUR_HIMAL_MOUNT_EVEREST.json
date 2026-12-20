@@ -1,0 +1,2758 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+ "name": "Mount Everest",
+ "hoehe": 8849,
+ "lat": 27.98806,
+ "lon": 86.925,
+ "gestein": [
+  {
+   "was": "Gelbes Band und Gipfelaufbau",
+   "gestein": "Kalk, unter dem Gelben Band Gneis (Angabe aus dem Altbestand, nicht aus einer geöffneten Seite)",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Everest",
+   "lat": 27.98806,
+   "lon": 86.925,
+   "z": 8849,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Khumbu (Südseite)",
+   "lat": 28.00417,
+   "lon": 86.84833,
+   "z": 5364,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  },
+  {
+   "art": "scharte",
+   "name": "Südsattel",
+   "lat": 27.9725,
+   "lon": 86.93222,
+   "z": 7906,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  },
+  {
+   "art": "scharte",
+   "name": "Nordsattel",
+   "lat": 28.00361,
+   "lon": 86.91556,
+   "z": 7020,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  },
+  {
+   "art": "scharte",
+   "name": "Lho La",
+   "lat": 28.00583,
+   "lon": 86.82194,
+   "z": 6006,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  },
+  {
+   "art": "markant",
+   "name": "Südgipfel",
+   "lat": 27.98917,
+   "lon": 86.92556,
+   "z": 8749,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  },
+  {
+   "art": "lager",
+   "name": "Westlicher Cwm",
+   "lat": 27.98972,
+   "lon": 86.88333,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Basislager Tibet",
+   "lat": 28.01889,
+   "lon": 86.90417,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+  }
+ ],
+ "bemerkung_orte": "Alle Orte geschätzt, nur Gipfel und Südsattel haben eine Höhe aus den Beispielwerten des Formats, die Höhen von Basislager (5364 m) und Lho La nehme ich aus dem Formatbeispiel und dem Altbestand, Baujahr gibt es nicht (Lagerplätze). Koordinaten aus Copernicus 30 m an die Höhe angepasst. Gestein: keine geöffnete Quelle.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL",
+   "name": "Südostgrat über den Südsattel (Normalweg Nepal)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "Edmund Hillary, Tenzing Norgay (Expedition von John Hunt)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Westlicher Cwm (Fuß der Lhotse-Flanke)",
+     "lat": 28.00944,
+     "lon": 86.84361,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band, Beginn Genfer Sporn",
+     "lat": 27.97278,
+     "lon": 86.88889,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 27.97139,
+     "lon": 86.92972,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.98278,
+     "lon": 86.9275,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lhotse Face",
+     "von_z": 6400,
+     "bis_z": 7400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Yellow Band and Geneva Spur",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Col to Balcony",
+     "von_z": 7900,
+     "bis_z": 8400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Summit and Hillary Step line",
+     "von_z": 8400,
+     "bis_z": 8849,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia (Timeline of climbing Mount Everest) nennt Hillary und Tenzing am 29. Mai 1953 über den Südsattel mit offenem Sauerstoff. Die Expedition war eine Belagerung mit Lagerkette und Trägern, deshalb rang 1. Die Namen in daten/routen.json (Hilliard, Norbu) sind Spielnamen, im Feld erstbegeher stehen die echten. Grad ist nirgends in UIAA genannt, wert_fels 4 (Gelbes Band und Hillary Step) und wert_eis 5 (Lhotse-Flanke etwa 40 bis 50 Grad) sind Schätzungen. Die Abschnittsgrenzen folgen dem Altbestand. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL",
+   "name": "Nordgrat über den Nordsattel (Normalweg Tibet)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Wang Fuzhou, Qu Yinhua, Gonpo (chinesische Expedition)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager im Ostrongbuk",
+     "lat": 28.01528,
+     "lon": 86.90528,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel",
+     "lat": 28.01444,
+     "lon": 86.91139,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Nordgrat",
+     "lat": 28.00361,
+     "lon": 86.91556,
+     "z": 7020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Stufe",
+     "lat": 27.99472,
+     "lon": 86.92,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Stufe",
+     "lat": 27.99111,
+     "lon": 86.92361,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92472,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit snowfield, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Upper East Rongbuk Glacier / North Col approach",
+     "von_z": 6200,
+     "bis_z": 6400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "North Col headwall",
+     "von_z": 6400,
+     "bis_z": 7020,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "North Ridge camps",
+     "von_z": 7020,
+     "bis_z": 7900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Northeast Ridge First Step",
+     "von_z": 7900,
+     "bis_z": 8500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Second Step and Third Step",
+     "von_z": 8500,
+     "bis_z": 8700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit snowfield",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia nennt den Nordgrat 1960 durch Wang Fuzhou, Qu Yinhua und Gonpo, Fotobelege fehlten zunächst, spätere Untersuchungen sprechen für die Besteigung. Die Erfolgsmeldung ist darum nicht unumstritten. Die Mannschaft war groß (Belagerung, Rang 1). Ob an der zweiten Stufe Haken oder eine Menschenpyramide nötig waren, steht in den geöffneten Seiten nicht, frei bleibt offen. Namen in daten/routen.json (Wang Fusheng, Dondrup Dorje) weichen ab. wert_fels 6 für die zweite Stufe ist geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_WEST_RIDGE_HORNBEIN_COULOIR",
+   "name": "Westgrat und Hornbein-Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Tom Hornbein, Willi Unsoeld",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Westschulter, Fuß",
+     "lat": 28.00417,
+     "lon": 86.88194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westschulter",
+     "lat": 27.99333,
+     "lon": 86.89778,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs",
+     "lat": 27.99278,
+     "lon": 86.91306,
+     "z": 7800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gelbes Band",
+     "lat": 27.98889,
+     "lon": 86.92194,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "West Shoulder snow slopes",
+     "von_z": 6400,
+     "bis_z": 7300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Upper West Ridge traverse",
+     "von_z": 7300,
+     "bis_z": 7800,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Hornbein Couloir",
+     "von_z": 7800,
+     "bis_z": 8500,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Yellow Band exit and summit ridge",
+     "von_z": 8500,
+     "bis_z": 8849,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Wikipedia: am 22. Mai 1963 stiegen Hornbein und Unsoeld über das Couloir auf und über den Südsattel ab, die erste Überschreitung. Die Route gelang erst im Mai 1963, also nach dem Stichtag Ende 1962, deshalb rang und frei leer. Die Expedition war eine große amerikanische mit Lagerkette. Sauerstoff ist in der geöffneten Seite nicht erwähnt. Der Zugang führt vom Westlichen Cwm zur Westschulter, ich nehme den Einstieg bei 6400 m aus dem Altbestand. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_SOUTHWEST_FACE",
+   "name": "Südwestwand (Bonington-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Doug Scott, Dougal Haston (Gipfel), Nick Estcourt, Paul Braithwaite (Felsband)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.00944,
+     "lon": 86.84361,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Couloir",
+     "lat": 27.97361,
+     "lon": 86.8875,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Felsbandes",
+     "lat": 27.98306,
+     "lon": 86.91278,
+     "z": 7700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Felsbandes",
+     "lat": 27.98222,
+     "lon": 86.92722,
+     "z": 8300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southeast Ridge finish, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lower Southwest Face",
+     "von_z": 6400,
+     "bis_z": 7200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Central face gully",
+     "von_z": 7200,
+     "bis_z": 7700,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Rock Band ramp",
+     "von_z": 7700,
+     "bis_z": 8300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Upper face to South Summit",
+     "von_z": 8300,
+     "bis_z": 8750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Southeast Ridge finish",
+     "von_z": 8750,
+     "bis_z": 8849,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia: Bonington-Expedition, Gipfel am 24. September 1975 durch Doug Scott und Dougal Haston, das Felsband (Rock Band) durchstiegen Nick Estcourt und Paul Braithwaite am 20. September. Belagerung mit Fixseilen. wert_fels 6 für das Felsband ist geschätzt. Das Jahr 1975 ist vor 1963 nicht begehbar, deshalb rang null. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_WEST_RIDGE_DIRECT",
+   "name": "Westgrat direkt vom Lho La",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Andrej Štremfelj, Nejc Zaplotnik",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Lho La",
+     "lat": 28.00028,
+     "lon": 86.83611,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter, Fuß",
+     "lat": 28.0,
+     "lon": 86.82528,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 27.98306,
+     "lon": 86.86778,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "lat": 27.98,
+     "lon": 86.87111,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen",
+     "lat": 27.99417,
+     "lon": 86.9,
+     "z": 8100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98944,
+     "lon": 86.92333,
+     "z": 8600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge summit finish, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lho La approach",
+     "von_z": 5350,
+     "bis_z": 6050,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "West Shoulder access",
+     "von_z": 6050,
+     "bis_z": 7250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "West Shoulder ridge",
+     "von_z": 7250,
+     "bis_z": 7600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Upper West Ridge",
+     "von_z": 7600,
+     "bis_z": 8100,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Direct ridge rock steps",
+     "von_z": 8100,
+     "bis_z": 8600,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "West Ridge summit finish",
+     "von_z": 8600,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia: Štremfelj und Zaplotnik erreichten am 13. Mai 1979 den Gipfel über den ganzen Westgrat ab Lho La, der Sherpa Ang Phu starb beim Abstieg. Grad nicht genannt, wert_fels 6 geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_SOUTH_PILLAR_POLISH_SOUTH_PILLAR",
+   "name": "Südpfeiler (Polnische Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Andrzej Czok, Jerzy Kukuczka",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südpfeilers",
+     "lat": 28.00944,
+     "lon": 86.84361,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": 27.97222,
+     "lon": 86.88361,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 27.97889,
+     "lon": 86.92444,
+     "z": 8100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "South Pillar lower buttress",
+     "von_z": 6400,
+     "bis_z": 7300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Pillar upper buttress",
+     "von_z": 7300,
+     "bis_z": 8100,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Summit connection",
+     "von_z": 8100,
+     "bis_z": 8750,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Southeast Ridge finish",
+     "von_z": 8750,
+     "bis_z": 8849,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia: Czok und Kukuczka erreichten am 19. Mai 1980 den Gipfel über eine neue Route an der Südwand, den Namen Pfeiler nennt die Seite nicht, der Name stammt aus daten/routen.json. Grad nicht genannt, wert_fels 6 geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_JAPANESE_COULOIR_TO_HORNBEIN",
+   "name": "Japanisches Couloir zum Hornbein-Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Ozaki, Shigehiro (Japaner, Vornamen und Jahr nicht belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 28.01528,
+     "lon": 86.90528,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn Japanisches Couloir",
+     "lat": 27.99972,
+     "lon": 86.91139,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung Hornbein-Couloir",
+     "lat": 27.99417,
+     "lon": 86.92083,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band, Ausstieg",
+     "lat": 27.99111,
+     "lon": 86.92361,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92472,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit ridge, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "North Face lower slopes",
+     "von_z": 6200,
+     "bis_z": 7200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Japanese Couloir",
+     "von_z": 7200,
+     "bis_z": 8000,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Hornbein Couloir junction",
+     "von_z": 8000,
+     "bis_z": 8500,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Yellow Band exit",
+     "von_z": 8500,
+     "bis_z": 8700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit ridge",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia (Timeline) nennt für das Japanische Couloir nur Ozaki und Shigehiro als Erstbegeher der Nordwand ohne Jahr, der Name Hasegawa steht dort nicht, ich lasse die Erstbegeher deshalb offen eingetragen als Annahme und das Jahr 1980 als wahrscheinlich. Lage und Grad sind unbekannt, fast alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_NORTH_FACE_GREAT_NORTON_COULOIR",
+   "name": "Nordwand, Großes (Norton) Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Reinhold Messner (allein, nach Wikipedia über eine neue Route an der Nordseite)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 28.01528,
+     "lon": 86.90528,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn Großes Couloir",
+     "lat": 27.99917,
+     "lon": 86.91361,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Großes Couloir",
+     "lat": 27.99417,
+     "lon": 86.92083,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand",
+     "lat": 27.99111,
+     "lon": 86.92361,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92472,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit snowfield, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "North Face snowfields",
+     "von_z": 6200,
+     "bis_z": 7300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Great Couloir lower",
+     "von_z": 7300,
+     "bis_z": 8000,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Great Couloir upper",
+     "von_z": 8000,
+     "bis_z": 8500,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "North Face exit",
+     "von_z": 8500,
+     "bis_z": 8700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit snowfield",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia: Messner erreichte 1980 allein und ohne Sauerstoff den Gipfel über eine neue Route an der Nordseite, ohne den Namen Norton-Couloir zu nennen. Ob die Linie das Große Couloir ist, ist eine Annahme aus daten/routen.json. Alles Weitere geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_SOUTHWEST_PILLAR_RUSSIAN_BUTTRESS",
+   "name": "Südwestpfeiler (Russische Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Sowjetische Mannschaft (Wikipedia nennt elf Gipfelerfolge, Namen nicht in der geöffneten Seite)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südwestpfeilers",
+     "lat": 28.00944,
+     "lon": 86.84361,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": 27.97222,
+     "lon": 86.87333,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 27.97056,
+     "lon": 86.8875,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98889,
+     "lon": 86.92194,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper West/South summit connection, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Southwest Buttress lower",
+     "von_z": 6400,
+     "bis_z": 7200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Central buttress rock",
+     "von_z": 7200,
+     "bis_z": 7900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Upper Southwest Buttress",
+     "von_z": 7900,
+     "bis_z": 8500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Upper West/South summit connection",
+     "von_z": 8500,
+     "bis_z": 8849,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Jahr und Namen der Erstbegeher stehen so in daten/routen.json (Quelle dort die AAJ-Liste der Erstbegehungen 1963 bis 1987, die ich nicht öffnen konnte, die Seite ist gesperrt). Wikipedia nennt eine neue Route an der Südwestwand links des Central Gully mit elf Gipfelerfolgen, ohne Namen und ohne Jahr in der geöffneten Textstelle. Die Gleichsetzung mit der russischen Route und 1982 stammt aus daten/routen.json. Alles andere geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_KANGSHUNG_FACE_AMERICAN_BUTTRESS",
+   "name": "Kangshung-Wand, Amerikanischer Pfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Nur der Name der Route ist belegt, Erstbegeher nicht in einer geöffneten Seite",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Kangshung-Gletscher",
+     "lat": 27.99083,
+     "lon": 87.01028,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kangshung-Wand",
+     "lat": 27.98667,
+     "lon": 86.96083,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": 27.98472,
+     "lon": 86.95,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 27.97528,
+     "lon": 86.93639,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel-Südgipfel",
+     "lat": 27.98111,
+     "lon": 86.93056,
+     "z": 8200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit ridge, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kangshung Glacier",
+     "von_z": 5200,
+     "bis_z": 6100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Lower Kangshung Face",
+     "von_z": 6100,
+     "bis_z": 6900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "American Buttress",
+     "von_z": 6900,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Upper buttress rock",
+     "von_z": 7600,
+     "bis_z": 8200,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Col–South Summit connection",
+     "von_z": 8200,
+     "bis_z": 8750,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit ridge",
+     "von_z": 8750,
+     "bis_z": 8849,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Nur der Name ist belegt. Die Kangshung-Wand fehlt auf der geöffneten Wikipedia-Seite, Jahr 1983 und Name stammen aus daten/routen.json (AAJ-Liste, gesperrt). Erstbegeher unbekannt, fast alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_GREAT_COULOIR_DIRECT",
+   "name": "Großes Couloir direkt",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Nur der Name ist belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 28.01528,
+     "lon": 86.90528,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Couloirs",
+     "lat": 27.99972,
+     "lon": 86.91139,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Couloirs",
+     "lat": 27.99472,
+     "lon": 86.92,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand",
+     "lat": 27.99111,
+     "lon": 86.92361,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92472,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit snowfield, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Direct North Face entry",
+     "von_z": 6200,
+     "bis_z": 7200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Great Couloir direct lower",
+     "von_z": 7200,
+     "bis_z": 7900,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Great Couloir direct upper",
+     "von_z": 7900,
+     "bis_z": 8500,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "North Face exit",
+     "von_z": 8500,
+     "bis_z": 8700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit snowfield",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr 1984 aus daten/routen.json, nicht in der geöffneten Seite. Erstbegeher unbekannt, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_CANADIAN_VARIATION_HORNBEIN",
+   "name": "Kanadische Variante zum Hornbein-Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Nur der Name ist belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 28.01528,
+     "lon": 86.90528,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang",
+     "lat": 27.99861,
+     "lon": 86.91472,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn Hornbein-Couloir",
+     "lat": 27.99472,
+     "lon": 86.92,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band",
+     "lat": 27.99111,
+     "lon": 86.92361,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92472,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit ridge, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "North Face Canadian variation",
+     "von_z": 6200,
+     "bis_z": 7400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Diagonal upper-face traverse",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Hornbein Couloir",
+     "von_z": 7900,
+     "bis_z": 8500,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Yellow Band exit",
+     "von_z": 8500,
+     "bis_z": 8700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit ridge",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr 1986 aus daten/routen.json, nicht in der geöffneten Seite. Erstbegeher unbekannt, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_INTEGRAL_NORTHEAST_RIDGE",
+   "name": "Integraler Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Nur der Name ist belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Unterer Nordostgrat",
+     "lat": 28.04028,
+     "lon": 86.94667,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Türme des Nordostgrats",
+     "lat": 28.01444,
+     "lon": 86.94722,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Stufe",
+     "lat": 28.00139,
+     "lon": 86.92889,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite und dritte Stufe",
+     "lat": 27.99111,
+     "lon": 86.92361,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92472,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit snowfield, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lower Northeast Ridge",
+     "von_z": 6200,
+     "bis_z": 7000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Northeast Ridge towers",
+     "von_z": 7000,
+     "bis_z": 7900,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "First Step",
+     "von_z": 7900,
+     "bis_z": 8500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Second and Third Steps",
+     "von_z": 8500,
+     "bis_z": 8700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit snowfield",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr 1983 aus daten/routen.json, nicht in der geöffneten Seite. Erstbegeher unbekannt, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_NORTH_NORTHEAST_COULOIR",
+   "name": "Nordnordost-Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Nur der Name ist belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 28.01528,
+     "lon": 86.90528,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Couloirs",
+     "lat": 28.0,
+     "lon": 86.90639,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Couloir",
+     "lat": 27.99417,
+     "lon": 86.92083,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Nordostgrat",
+     "lat": 27.99111,
+     "lon": 86.92361,
+     "z": 8500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92472,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit snowfield, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "North-northeast face entry",
+     "von_z": 6200,
+     "bis_z": 7100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "North-Northeast Couloir",
+     "von_z": 7100,
+     "bis_z": 8000,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Upper couloir",
+     "von_z": 8000,
+     "bis_z": 8500,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Northeast Ridge exit",
+     "von_z": 8500,
+     "bis_z": 8700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit snowfield",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr 1984 aus daten/routen.json, nicht in der geöffneten Seite. Erstbegeher unbekannt, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_COMPLETE_NORTHEAST_RIDGE_FROM_RAPHU_LA_BONINGTON_1982",
+   "name": "Ganzer Nordostgrat vom Raphu La (nicht begangen)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Raphu La",
+     "lat": 28.04389,
+     "lon": 87.01194,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Raphu La approach, oberes Ende",
+     "lat": 28.03194,
+     "lon": 86.97833,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Rongbuk ridge entry, oberes Ende",
+     "lat": 28.03972,
+     "lon": 86.96472,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Long lower Northeast Ridge, oberes Ende",
+     "lat": 28.01,
+     "lon": 86.94778,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northeast Ridge pinnacles, oberes Ende",
+     "lat": 28.00139,
+     "lon": 86.93694,
+     "z": 8200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Three Steps sector, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92639,
+     "z": 8700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit snowfield, oberes Ende",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Raphu La approach",
+     "von_z": 5200,
+     "bis_z": 6100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "East Rongbuk ridge entry",
+     "von_z": 6100,
+     "bis_z": 6800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Long lower Northeast Ridge",
+     "von_z": 6800,
+     "bis_z": 7600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Northeast Ridge pinnacles",
+     "von_z": 7600,
+     "bis_z": 8200,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Three Steps sector",
+     "von_z": 8200,
+     "bis_z": 8700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Summit snowfield",
+     "von_z": 8700,
+     "bis_z": 8849,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Nur der Name ist belegt. Nach daten/routen.json ein nie vollendeter Plan (Bonington 1982), keine Begehung bekannt, deshalb jahr, erstbegeher und rang leer. Alle Werte sind Schätzung nach dem Altbestand und der Länge des Grats. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. Gipfelhöhe 8849 m nach daten/massivliste.json, das Höhenraster Copernicus 30 m gibt am Gipfelpunkt nur etwa 8719 m (Zellengröße und Gipfelspitze), die Wegpunkte folgen deshalb den gewollten Höhen und nicht dem Raster. "
+  },
+  {
+   "id": "ATTEMPT_MOUNT_EVEREST_1921_025",
+   "name": "Versuch 1921, Erkundung des Nordsattels",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1921,
+   "erstbegeher": "Britische Erkundung (Mallory, Bullock und andere, nach Wikipedia)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Ostrongbuk-Gletscher",
+     "lat": 28.01528,
+     "lon": 86.90528,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel",
+     "lat": 28.0,
+     "lon": 86.90528,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 27.99583,
+     "lon": 86.92139,
+     "z": 7900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostrongbuk-Gletscher zum Nordsattel",
+     "von_z": 6200,
+     "bis_z": 7000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Nordgrat unterhalb der Ersten Stufe",
+     "von_z": 7000,
+     "bis_z": 7900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Wikipedia nennt für 1921 eine Erkundungsexpedition unter Howard-Bury mit Raeburn, Mallory und Bullock, die Linie am Nordsattel ist aus daten/routen.json (Höchster Punkt Nordsattel-Hänge). Die Höhen sind aus dem Altbestand geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. "
+  },
+  {
+   "id": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE",
+   "name": "Versuche 1922 bis 1938 am Nordostgrat",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1922,
+   "erstbegeher": "Finch, Geoffrey Bruce (mit Sauerstoff 8321 m), Bruce und Strutt (8225 m)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Nordsattel",
+     "lat": 28.02194,
+     "lon": 86.90833,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Nordgrat",
+     "lat": 27.99417,
+     "lon": 86.92083,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1922",
+     "lat": 27.98528,
+     "lon": 86.92917,
+     "z": 8321,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordsattel und Nordgrat",
+     "von_z": 7000,
+     "bis_z": 8000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Nordgrat bis zum Höchstpunkt",
+     "von_z": 8000,
+     "bis_z": 8321,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Wikipedia: 1922 erreichten Bruce und Strutt 8225 m, Finch und Geoffrey Bruce mit Sauerstoff 8321 m. 1924 erreichte Norton ohne Sauerstoff 8573 m, 1938 erreichte Tilman etwa 8290 m. Ich trage den höchsten Punkt von 1922 ein (8321 m), die Höhen der Lager sind aus daten/routen.json (Höchstpunkt 8320 bis 8350 m) geschätzt. Der Versuch von 1924 (Norton) kam höher und ist in dieser Linie nicht einzeln eingetragen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. "
+  },
+  {
+   "id": "MM_NEU_MOUNT_EVEREST_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Everest (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "Edmund Hillary, Tenzing Norgay (Expedition von John Hunt)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Westlicher Cwm (Fuß der Lhotse-Flanke)",
+     "lat": 28.00944,
+     "lon": 86.84361,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band, Beginn Genfer Sporn",
+     "lat": 27.97278,
+     "lon": 86.88889,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 27.97139,
+     "lon": 86.92972,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.98278,
+     "lon": 86.9275,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lhotse Face",
+     "von_z": 6400,
+     "bis_z": 7400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Yellow Band and Geneva Spur",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Col to Balcony",
+     "von_z": 7900,
+     "bis_z": 8400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Summit and Hillary Step line",
+     "von_z": 8400,
+     "bis_z": 8849,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL, die Daten sind dort begründet. Der Abstieg 1963 ging für Hornbein und Unsoeld über den Südsattel (Wikipedia Timeline). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EVEREST_ABSTIEG",
+   "name": "Üblicher Abstieg über den Südsattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "Edmund Hillary, Tenzing Norgay (Expedition von John Hunt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den geöffneten Seiten",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Westlicher Cwm (Fuß der Lhotse-Flanke)",
+     "lat": 28.00944,
+     "lon": 86.84361,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band, Beginn Genfer Sporn",
+     "lat": 27.97278,
+     "lon": 86.88889,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 27.97139,
+     "lon": 86.92972,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.98278,
+     "lon": 86.9275,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Everest",
+     "lat": 27.98917,
+     "lon": 86.92556,
+     "z": 8849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lhotse Face",
+     "von_z": 6400,
+     "bis_z": 7400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "Yellow Band and Geneva Spur",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Col to Balcony",
+     "von_z": 7900,
+     "bis_z": 8400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    },
+    {
+     "name": "South Summit and Hillary Step line",
+     "von_z": 8400,
+     "bis_z": 8849,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_Mount_Everest"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL, die Daten sind dort begründet. Der Abstieg 1963 ging für Hornbein und Unsoeld über den Südsattel (Wikipedia Timeline). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen bekannten Orten, Höhe aus dem Raster angepasst). Steilheit, Griffe und Festigkeit sind aus der Art des Geländes geschätzt, alle_tage bleibt leer. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL"
+  }
+ ]
+}
