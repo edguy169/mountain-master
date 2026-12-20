@@ -127,8 +127,8 @@
    "name": "Rottalsattel und Südostgrat (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1811,
+   "erstbegeher": "Johann Rudolf Meyer, Hieronymus Meyer, Joseph Bortis, Alois Volken",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "AD- (SAC), ZS- (Führer 2013), ZS- (de.wikipedia), AD 55 Grad III (Lehmanns-Auszug)",
@@ -222,17 +222,21 @@
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
     "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
-    "https://www.lehmanns.ch/media/87211936"
+    "https://www.lehmanns.ch/media/87211936",
+    "https://EN.wikipedia.com/wiki/Jungfrau",
+    "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692"
    ],
-   "offen": "Erstbesteigung des Berges am 3. August 1811 durch Johann Rudolf und Hieronymus Meyer mit Joseph Bortis und Alois Volken (de.wikipedia, SAC-Archiv, Lehmanns). Sie kamen laut de.wikipedia vom Lötschental über die Südseite, ungefähr auf der heutigen Normalroute, das ist nicht sicher dieselbe Linie, deshalb ist jahr hier leer. rang 4 und frei true sind Annahmen für eine klassische Route. Grad: SAC AD- (4 bis 5 Stunden, 840 m), Führer ZS-, Lehmanns AD mit 55 Grad im Bergschrund und Stelle III. Der Start liegt auf dem Jungfraufirn, der Weg von der Mönchsjochhütte (3657 m) dorthin führt erst abwärts und ist nicht enthalten. Das Jungfraujoch (3454 m) ist der andere Ausgangspunkt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "Erstbesteigung des Berges am 3. August 1811 durch Johann Rudolf und Hieronymus Meyer mit Joseph Bortis und Alois Volken (de.wikipedia, SAC-Archiv, Lehmanns). Sie kamen laut de.wikipedia vom Lötschental über die Südseite, ungefähr auf der heutigen Normalroute, das ist nicht sicher dieselbe Linie, deshalb ist jahr hier leer. rang 4 und frei true sind Annahmen für eine klassische Route. Grad: SAC AD- (4 bis 5 Stunden, 840 m), Führer ZS-, Lehmanns AD mit 55 Grad im Bergschrund und Stelle III. Der Start liegt auf dem Jungfraufirn, der Weg von der Mönchsjochhütte (3657 m) dorthin führt erst abwärts und ist nicht enthalten. Das Jungfraujoch (3454 m) ist der andere Ausgangspunkt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. Jahr 1811 als wahrscheinlich eingetragen: de.wikipedia sagt, die Erstbesteigung lief ungefähr auf der heutigen Normalroute, en.wikipedia nennt für die zweite Besteigung am 3. September 1811 den Rottalsattel von Osten, wie heute üblich. SummitPost und en.wikipedia schreiben dagegen, die heutige Linie sei erst 1885 durch den Hotelier Fritz von Allmen und vier Männer aus Wengen gefunden worden. Beides steht hier, welche Linie 1811 genau lief, ist offen.",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_JUNGFRAU_INNERE_ROTTALGRAT",
    "name": "Innerer Rottalgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": "Melchior Anderegg (Angabe nur aus SummitPost)",
+   "jahr": 1885,
+   "erstbegeher": "Fritz von Allmen (Hotelier) mit vier Begleitern aus Wengen, Namen nicht belegt",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "AD (SAC), ZS (Führer), S (Führer 2010), ZS 6 bis 7 Stunden ab Rottalhütte (de.wikipedia)",
@@ -326,17 +330,21 @@
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
     "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
-    "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692"
+    "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1917_files/AJ%201917%20Vol%2031%20210-217%20Farrar%20Jungfrau.pdf",
+    "https://EN.wikipedia.com/wiki/Jungfrau"
    ],
-   "offen": "SummitPost schreibt die Erstbegehung Melchior Anderegg zu, ohne Jahr, ein Jahr steht in keiner geöffneten Seite. Grad: SAC AD (1400 m), Führer ZS und S, de.wikipedia ZS. wert_fels 3 ist eine Schätzung, kein UIAA-Wert genannt. Die Wegführung ist unbekannt. rang 4, frei true sind Annahmen. Die Höhe der Rottalhütte (2755 m) ist belegt (SAC, de.wikipedia), die Koordinate geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "SummitPost schreibt die Erstbegehung Melchior Anderegg zu, ohne Jahr, ein Jahr steht in keiner geöffneten Seite. Grad: SAC AD (1400 m), Führer ZS und S, de.wikipedia ZS. wert_fels 3 ist eine Schätzung, kein UIAA-Wert genannt. Die Wegführung ist unbekannt. rang 4, frei true sind Annahmen. Die Höhe der Rottalhütte (2755 m) ist belegt (SAC, de.wikipedia), die Koordinate geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. Neu: Das Alpine Journal 1917 schreibt, im Herbst 1885 folgte ein Hotelier aus Lauterbrunnen mit vier Führern dem inneren Grat bis zum Hochfirn, 1881 war Dübi mit Lauener und Fuchs nur zeitweise auf dem Grat. SummitPost und en.wikipedia nennen 1885 Fritz von Allmen mit vier Männern. Die SummitPost-Angabe, Melchior Anderegg sei zuerst über den inneren Rottalgrat gegangen, wird vom Alpine Journal nicht gestützt (dort steht für Anderegg nur 1864 der Rottalsattel). Das Jahr 1885 gilt für den inneren Grat als wahrscheinlich.",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_JUNGFRAU_NORTHEAST_RIDGE",
    "name": "Nordostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1911,
+   "erstbegeher": "Albert Weber, Hans Schlunegger",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "D (SAC), S+ IV-V- (Führer 2010 und 2013), D+ (Führer 2002)",
@@ -429,9 +437,13 @@
    "quellen": [
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
-    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)"
+    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
+    "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1903_files/AJ 1903 Vol 21 556-580 Expeditions.pdf"
    ],
-   "offen": "Jahr und Erstbegeher fehlen in allen geöffneten Seiten (altes Jahr nicht belegt). Grad: SAC D (880 m), Führer S+ mit IV-V- (de.wikipedia ebenfalls S+ mit IV, 8 bis 10 Stunden ab Jungfraujoch), Führer 2002 D+. wert_fels 5 für V- ist eine Schätzung. Die Wegführung ist unbekannt. rang 4 und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "Jahr und Erstbegeher fehlen in allen geöffneten Seiten (altes Jahr nicht belegt). Grad: SAC D (880 m), Führer S+ mit IV-V- (de.wikipedia ebenfalls S+ mit IV, 8 bis 10 Stunden ab Jungfraujoch), Führer 2002 D+. wert_fels 5 für V- ist eine Schätzung. Die Wegführung ist unbekannt. rang 4 und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. Neu: SummitPost nennt 1911 Albert Weber und Hans Schlunegger aus Wengen als Erstbegeher des langen Nordostgrates. Das Alpine Journal 1903 beschreibt aber schon einen Abstieg über den Nordostgrat vom Jungfraujoch, deshalb ist das Jahr nur wahrscheinlich und kann auch ein früherer Abstieg gemeint sein.",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_JUNGFRAU_NORTHWEST_ROTBRAETTGRAT",
@@ -533,9 +545,11 @@
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
     "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
-    "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
+    "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1917_files/AJ%201917%20Vol%2031%20210-217%20Farrar%20Jungfrau.pdf"
    ],
-   "offen": "Der Rotbrättgrat wurde nach dem Alpine Journal 1933 im Jahr 1926 durch Gertsch und Fuchs von Norden erreicht, das ist nicht die Erstbegehung des Grates, deshalb ist jahr leer. Grad: SAC D (1550 m), de.wikipedia S, 8 bis 12 Stunden ab Silberhornhütte (2663 m). wert_fels 4 ist eine Schätzung, kein UIAA-Wert genannt. rang 4, frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "Der Rotbrättgrat wurde nach dem Alpine Journal 1933 im Jahr 1926 durch Gertsch und Fuchs von Norden erreicht, das ist nicht die Erstbegehung des Grates, deshalb ist jahr leer. Grad: SAC D (1550 m), de.wikipedia S, 8 bis 12 Stunden ab Silberhornhütte (2663 m). wert_fels 4 ist eine Schätzung, kein UIAA-Wert genannt. rang 4, frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. vor_1963 offen. Das Alpine Journal 1933 nennt Versuche von Fellenberg am Rotbrättgrat 1863 (Name der Quelle als Rotbrettgrat), ein Erfolgsjahr der ganzen Route steht in drei Suchen nirgends.",
+   "vor_1963": null
   },
   {
    "id": "ROUTE_JUNGFRAU_GUGGI_ROUTE",
@@ -638,7 +652,9 @@
     "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
    ],
-   "offen": "en.wikipedia nennt 1865 als erste direkte Route von Lauterbrunnen über die Guggi (Young, George, Almer), SummitPost bestätigt die Guggi-Route mit Jahr 1865 als D. Der Führer 2010 gibt SS. Der genaue Verlauf steht in keiner geöffneten Seite, die Linie ist ein Platzhalter. Neigung und Gefahren sind geschätzt. rang 4 (Seilschaft mit Führer, keine Fixseile) und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "en.wikipedia nennt 1865 als erste direkte Route von Lauterbrunnen über die Guggi (Young, George, Almer), SummitPost bestätigt die Guggi-Route mit Jahr 1865 als D. Der Führer 2010 gibt SS. Der genaue Verlauf steht in keiner geöffneten Seite, die Linie ist ein Platzhalter. Neigung und Gefahren sind geschätzt. rang 4 (Seilschaft mit Führer, keine Fixseile) und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_JUNGFRAU_EAST_FACE_RUBI_ROUTE",
@@ -739,7 +755,8 @@
    "quellen": [
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
    ],
-   "offen": "Das SAC-Archiv führt nur den Namen im Führer 2010 ohne Grad, ohne Jahr und ohne Erstbegeher. Alles darüber hinaus ist Platzhalter aus dem Namen. Die Werte fels 4 und eis 4 sind reine Schätzung. Der Rang ist offen, weil nicht klar ist, ob sie vor 1963 begangen wurde. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "Das SAC-Archiv führt nur den Namen im Führer 2010 ohne Grad, ohne Jahr und ohne Erstbegeher. Alles darüber hinaus ist Platzhalter aus dem Namen. Die Werte fels 4 und eis 4 sind reine Schätzung. Der Rang ist offen, weil nicht klar ist, ob sie vor 1963 begangen wurde. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. vor_1963 offen. Das Wort Rubi deutet auf den Führer Adolf Rubi (er führte 1934 am Mönch), das ist aber nur ein Namensvergleich und kein Beleg. Drei Suchen nach Jahr und Erstbegeher fanden nichts. Nur der Name ist belegt.",
+   "vor_1963": null
   },
   {
    "id": "ROUTE_JUNGFRAU_NORTHWEST_FISCHER_RIB",
@@ -840,7 +857,8 @@
    "quellen": [
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
    ],
-   "offen": "Das SAC-Archiv führt nur den Namen im Führer 2010 ohne Grad, Jahr und Erstbegeher. Alles darüber hinaus ist Platzhalter. Der Rang ist offen, weil nicht klar ist, ob sie vor 1963 begangen wurde. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "Das SAC-Archiv führt nur den Namen im Führer 2010 ohne Grad, Jahr und Erstbegeher. Alles darüber hinaus ist Platzhalter. Der Rang ist offen, weil nicht klar ist, ob sie vor 1963 begangen wurde. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. vor_1963 offen. Drei Suchen nach Jahr und Erstbegeher fanden nichts. Nur der Name ist belegt.",
+   "vor_1963": null
   },
   {
    "id": "ROUTE_JUNGFRAU_ROTBRAETT_WEST_WALL_FAETZE_UND_BITZE_1990",
@@ -885,7 +903,7 @@
      "name": "Westwand",
      "von_z": 3400,
      "bis_z": 3550,
-     "baustein": "Fels",
+     "baustein": "Steile Wand",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
@@ -901,7 +919,7 @@
      "name": "Obere Westwand zum Grat",
      "von_z": 3550,
      "bis_z": 3700,
-     "baustein": "Fels",
+     "baustein": "Steile Wand",
      "fels": 5,
      "eis": 0,
      "steil_grad": 70,
@@ -919,7 +937,8 @@
     "https://kletterblock.de/en_GB/?p=6519",
     "https://www.plattformj.ch/artikel/175171/"
    ],
-   "offen": "kletterblock nennt vor Silberrücken nur eine andere Route im linken Wandteil; der Name und das Jahr 1990 stammen aus der alten Liste (Leibungut, Mauerhofer), die ich nicht bestätigen konnte. Grad, Länge und Linie sind unbekannt, die Werte (fels 6) sind reine Schätzung. Die Route endet am Rotbrättgrat, nicht am Gipfel. Das Wandstück und seine Höhen sind geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "kletterblock nennt vor Silberrücken nur eine andere Route im linken Wandteil; der Name und das Jahr 1990 stammen aus der alten Liste (Leibungut, Mauerhofer), die ich nicht bestätigen konnte. Grad, Länge und Linie sind unbekannt, die Werte (fels 6) sind reine Schätzung. Die Route endet am Rotbrättgrat, nicht am Gipfel. Das Wandstück und seine Höhen sind geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_JUNGFRAU_ROTBRAETT_WEST_WALL_SILBERRUECKEN_2018",
@@ -964,7 +983,7 @@
      "name": "Westwand, untere Seillängen",
      "von_z": 3400,
      "bis_z": 3550,
-     "baustein": "Fels",
+     "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
@@ -980,7 +999,7 @@
      "name": "Obere Seillängen mit der Schlüsselstelle 8a+ in der 6. Länge",
      "von_z": 3550,
      "bis_z": 3750,
-     "baustein": "Fels",
+     "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
      "steil_grad": 85,
@@ -1000,7 +1019,9 @@
     "https://www.bergsteigen.com/news/neuigkeiten/silberruecken-neutour-an-der-rotbraett-westwand-jungfrau/",
     "https://kletterblock.de/en_GB/?p=6519"
    ],
-   "offen": "Jahr: la Sportiva und plattformj nennen die Erschließung und erste Begehung 2018, die Rotpunktbegehung im Juni 2019 durch Roger Schäli mit Siegrist (plattformj), bergsteigen.com nennt Juni 2019 als erste Begehung und den Entschluss im Winter 2017. Ich nehme 2018 wie die alte Liste, 2019 ist der freie Durchstieg. Die Route entstand erst nach 1962, deshalb rang und frei leer. Grad 8a+ steht nach der Quelle für 350 m und 9 Seillängen, wert_fels 8 gilt für VIII bis X. Die Haken (haken 2) sind eine Annahme, keine Quelle beschreibt die Sicherung. Höhen von Wandfuß und Ende sind geschätzt (350 m Länge). Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "Jahr: la Sportiva und plattformj nennen die Erschließung und erste Begehung 2018, die Rotpunktbegehung im Juni 2019 durch Roger Schäli mit Siegrist (plattformj), bergsteigen.com nennt Juni 2019 als erste Begehung und den Entschluss im Winter 2017. Ich nehme 2018 wie die alte Liste, 2019 ist der freie Durchstieg. Die Route entstand erst nach 1962, deshalb rang und frei leer. Grad 8a+ steht nach der Quelle für 350 m und 9 Seillängen, wert_fels 8 gilt für VIII bis X. Die Haken (haken 2) sind eine Annahme, keine Quelle beschreibt die Sicherung. Höhen von Wandfuß und Ende sind geschätzt (350 m Länge). Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_JUNGFRAU_NORTH_FACE_LAUPER_SCHUMACHER",
@@ -1101,15 +1122,17 @@
    "quellen": [
     "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
    ],
-   "offen": "Fehlt in daten/routen.json, ist aber nach dem Alpine Journal 1933 echt (Lauper-Schumacher-Route 1926 an der Jungfrau-Nordwand). Ich habe nur den Titel und die Jahreszahl lesen können, nicht den Verlauf. Die Quelle nennt für Schumacher keinen Vornamen. Grad, Verlauf und Höhen unbekannt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+   "offen": "Fehlt in daten/routen.json, ist aber nach dem Alpine Journal 1933 echt (Lauper-Schumacher-Route 1926 an der Jungfrau-Nordwand). Ich habe nur den Titel und die Jahreszahl lesen können, nicht den Verlauf. Die Quelle nennt für Schumacher keinen Vornamen. Grad, Verlauf und Höhen unbekannt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_JUNGFRAU_LEICHTESTER_WEG",
    "name": "Leichtester Weg auf die Jungfrau (Rottalsattel und Südostgrat)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1811,
+   "erstbegeher": "Johann Rudolf Meyer, Hieronymus Meyer, Joseph Bortis, Alois Volken",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "AD- (SAC), ZS- (Führer 2013), ZS- (de.wikipedia), AD 55 Grad III (Lehmanns-Auszug)",
@@ -1206,15 +1229,18 @@
     "https://www.lehmanns.ch/media/87211936"
    ],
    "offen": "Der leichteste Weg ist der Normalweg, AD- (SAC), ZS- (Führer, de.wikipedia). Er ist dieselbe Linie wie ROUTE_JUNGFRAU_ROTTALSATTEL_AND_SOUTHEAST_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_JUNGFRAU_ROTTALSATTEL_AND_SOUTHEAST_RIDGE_NORMAL_ROUTE"
   },
   {
    "id": "MM_NEU_JUNGFRAU_ABSTIEG",
    "name": "Üblicher Abstieg über Südostgrat und Rottalsattel",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1811,
+   "erstbegeher": "Johann Rudolf Meyer, Hieronymus Meyer, Joseph Bortis, Alois Volken",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "AD- (SAC), ZS- (Führer 2013), ZS- (de.wikipedia), AD 55 Grad III (Lehmanns-Auszug)",
@@ -1311,7 +1337,10 @@
     "https://www.lehmanns.ch/media/87211936"
    ],
    "offen": "Üblicher Abstieg ist der Normalweg zurück zum Jungfraufirn und zur Mönchsjochhütte oder zum Jungfraujoch (SAC, de.wikipedia). Eine Abseilstelle nennt keine geöffnete Quelle. Wegpunkte laufen wie bei den anderen Einträgen von unten nach oben. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_JUNGFRAU_ROTTALSATTEL_AND_SOUTHEAST_RIDGE_NORMAL_ROUTE"
   }
  ]
 }

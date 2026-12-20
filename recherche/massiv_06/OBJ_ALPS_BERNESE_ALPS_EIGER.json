@@ -447,7 +447,8 @@
     "https://en.wikipedia.org/wiki/Eiger",
     "https://summitpost.org/eiger-west-flank/743270"
    ],
-   "offen": "Jahr und Erstbegeher stimmen in vier Quellen überein (de und en Wikipedia, SummitPost, Alpinist). Grad AD in allen. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Höhe der Station Eigergletscher 2320 m nach SummitPost (Seite Lauper-Route Mönch) und dem Höhengitter (2317 m). Aufstiegszeit 6 Stunden (SummitPost) oder 6 bis 8 Stunden (SAC), Höhenunterschied 1650 m (SummitPost) oder 1660 m (SAC). Der Verlauf in der Mitte der Flanke ist nur grob beschrieben, die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg, siehe die beiden eigenen Einträge."
+   "offen": "Jahr und Erstbegeher stimmen in vier Quellen überein (de und en Wikipedia, SummitPost, Alpinist). Grad AD in allen. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Höhe der Station Eigergletscher 2320 m nach SummitPost (Seite Lauper-Route Mönch) und dem Höhengitter (2317 m). Aufstiegszeit 6 Stunden (SummitPost) oder 6 bis 8 Stunden (SAC), Höhenunterschied 1650 m (SummitPost) oder 1660 m (SAC). Der Verlauf in der Mitte der Flanke ist nur grob beschrieben, die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg, siehe die beiden eigenen Einträge.",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_EIGER_SOUTH_RIDGE",
@@ -552,7 +553,8 @@
     "https://alpinist.com/?p=52536",
     "https://summitpost.org/eiger-west-flank/743270"
    ],
-   "offen": "Jahr und Erstbegeher: 31. Juli 1876 in de.wikipedia, SummitPost und Alpinist, 1878 erste Begehung ohne Führer nach de.wikipedia. Grad: SAC AD, SummitPost AD mit III, Alpinist D mit 5.3 (entspricht etwa III). Der Zustieg vom Eigergletscher gilt nach SummitPost wegen Spalten und Eisschlag nicht mehr als gangbar, heute geht man von der Mönchsjochhütte (3657 m, SummitPost) zum Eigerjoch. Das Eigerjoch liegt nach dem Höhengitter bei etwa 3560 m, ein Quellenwert fehlt, deshalb Einstieg geschätzt. Der Weg von der Hütte zum Joch verliert etwas Höhe und ist nicht eingetragen, damit die Wegpunkte nach oben führen. SAC nennt 650 m Aufstieg und 360 m Abstieg für die Route, das passt nicht zu diesem Einstieg und ist offen. SAC-Zeit 5 bis 6 Stunden, SummitPost 7 bis 9 Stunden. Der Verlauf des Grats ist nicht beschrieben, Abschnitte nach Grad und Länge geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr und Erstbegeher: 31. Juli 1876 in de.wikipedia, SummitPost und Alpinist, 1878 erste Begehung ohne Führer nach de.wikipedia. Grad: SAC AD, SummitPost AD mit III, Alpinist D mit 5.3 (entspricht etwa III). Der Zustieg vom Eigergletscher gilt nach SummitPost wegen Spalten und Eisschlag nicht mehr als gangbar, heute geht man von der Mönchsjochhütte (3657 m, SummitPost) zum Eigerjoch. Das Eigerjoch liegt nach dem Höhengitter bei etwa 3560 m, ein Quellenwert fehlt, deshalb Einstieg geschätzt. Der Weg von der Hütte zum Joch verliert etwas Höhe und ist nicht eingetragen, damit die Wegpunkte nach oben führen. SAC nennt 650 m Aufstieg und 360 m Abstieg für die Route, das passt nicht zu diesem Einstieg und ist offen. SAC-Zeit 5 bis 6 Stunden, SummitPost 7 bis 9 Stunden. Der Verlauf des Grats ist nicht beschrieben, Abschnitte nach Grad und Länge geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE",
@@ -662,7 +664,8 @@
     "https://www.wikipedia.com/wiki/Timeline_of_climbing_the_Eiger",
     "https://alpinist.com/?p=52536"
    ],
-   "offen": "Datum der Erstbegehung widerspricht sich: 10. September 1921 (en.wikipedia, SummitPost, Mountain Project, Alpinist-Umfeld, Timeline), 18. Mai 1921 (de.wikipedia). Ich nehme 1921. Die Gruppe erstieg die steile Stufe nach SummitPost mit technischer Kletterei, mit Haken, Holzkeilen und einer Holzstange, deshalb frei_bis_1962 false. Die Fixseile heute wurden nach SummitPost später angebracht, die Erstbegeher kamen an einem Tag, deshalb Rang 4. Die Hütte (3355 m) hat die Koordinate laut SummitPost, das Höhengitter zeigt dort 3226 m wegen der steilen Gratkante. Die Höhe 3692 m für den Grossen Turm steht auf der SummitPost-Routenseite (nur als Suchauszug gelesen). Grad der Fixseilstufe: SummitPost IV. wert_eis 3 ist geschätzt für die Firnschneide am Ende, keine Quelle nennt die Steilheit. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Datum der Erstbegehung widerspricht sich: 10. September 1921 (en.wikipedia, SummitPost, Mountain Project, Alpinist-Umfeld, Timeline), 18. Mai 1921 (de.wikipedia). Ich nehme 1921. Die Gruppe erstieg die steile Stufe nach SummitPost mit technischer Kletterei, mit Haken, Holzkeilen und einer Holzstange, deshalb frei_bis_1962 false. Die Fixseile heute wurden nach SummitPost später angebracht, die Erstbegeher kamen an einem Tag, deshalb Rang 4. Die Hütte (3355 m) hat die Koordinate laut SummitPost, das Höhengitter zeigt dort 3226 m wegen der steilen Gratkante. Die Höhe 3692 m für den Grossen Turm steht auf der SummitPost-Routenseite (nur als Suchauszug gelesen). Grad der Fixseilstufe: SummitPost IV. wert_eis 3 ist geschätzt für die Firnschneide am Ende, keine Quelle nennt die Steilheit. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
@@ -955,7 +958,8 @@
     "https://summitpost.org/eiger-north-face-successful-firsts/172514",
     "https://de.wikipedia.org/wiki/Eiger"
    ],
-   "offen": "Jahr und Erstbegeher gleich in vier Quellen (de und en Wikipedia, SummitPost-Liste, Alpinist), Datum 21. bis 24. Juli 1938. Grad: Quellen nennen V mit A0 (SummitPost, Alpinist 5.8-, de.wikipedia V), also zog man an Haken, deshalb frei_bis_1962 false, ohne dass eine Quelle das Jahr der ersten freien Begehung nennt. Rang 4: vier Männer in einem Zug, drei Biwaks, ohne Fixseile, das Quergangseil von 1936 wird in den Seiten nicht erwähnt. Eisneigung 60 bis 70 Grad (SummitPost, Alpinist), daher wert_eis 5. Die Länge der Wand, 1800 m, steht in mehreren Quellen (SummitPost, de.wikipedia 'über 1800 m'), der Einstieg bei 2250 m ist aus dem Höhengitter am Wandfuß abgelesen und nicht aus der Länge gerechnet. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Die Gefahrenarten (stein, lawine) sind aus der Lage der Stellen geschätzt, keine geöffnete Seite nennt sie. Der Gipfel wird nach de.wikipedia über den Mittellegigrat erreicht, das Gipfeleisfeld liegt knapp darunter. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr und Erstbegeher gleich in vier Quellen (de und en Wikipedia, SummitPost-Liste, Alpinist), Datum 21. bis 24. Juli 1938. Grad: Quellen nennen V mit A0 (SummitPost, Alpinist 5.8-, de.wikipedia V), also zog man an Haken, deshalb frei_bis_1962 false, ohne dass eine Quelle das Jahr der ersten freien Begehung nennt. Rang 4: vier Männer in einem Zug, drei Biwaks, ohne Fixseile, das Quergangseil von 1936 wird in den Seiten nicht erwähnt. Eisneigung 60 bis 70 Grad (SummitPost, Alpinist), daher wert_eis 5. Die Länge der Wand, 1800 m, steht in mehreren Quellen (SummitPost, de.wikipedia 'über 1800 m'), der Einstieg bei 2250 m ist aus dem Höhengitter am Wandfuß abgelesen und nicht aus der Länge gerechnet. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Die Gefahrenarten (stein, lawine) sind aus der Lage der Stellen geschätzt, keine geöffnete Seite nennt sie. Der Gipfel wird nach de.wikipedia über den Mittellegigrat erreicht, das Gipfeleisfeld liegt knapp darunter. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_EIGER_NORTHEAST_FACE_LAUPER_ROUTE",
@@ -1108,7 +1112,8 @@
     "https://www.wikipedia.com/wiki/Timeline_of_climbing_the_Eiger",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr und Erstbegeher: 20. August 1932 in de.wikipedia, SummitPost, Timeline und SAC-Artikel. Alpinist schreibt Zurcher, de.wikipedia Zürcher. Die Seilschaft war nach de.wikipedia an einem Tag oben, daher Rang 4. Kein Quellenhinweis auf Haken als Hilfe, die Grade sind freie Grade, daher frei_bis_1962 true (als Schätzung). 1894 stieg Claude A. MacDonald die Linie nach de.wikipedia im Abstieg. Grad widerspricht sich leicht (V, TD, TD+), Eis 50 bis 60 Grad, ich nehme wert_eis 4. Wandhöhe 1700 m (SummitPost) oder 1800 m (Alpinist). Die Höhen des Einstiegs (Station 2320 m, SummitPost Mönch-Lauper-Seite) sind belegt, die der Abschnitte geschätzt, weil keine Quelle Zwischenhöhen nennt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr und Erstbegeher: 20. August 1932 in de.wikipedia, SummitPost, Timeline und SAC-Artikel. Alpinist schreibt Zurcher, de.wikipedia Zürcher. Die Seilschaft war nach de.wikipedia an einem Tag oben, daher Rang 4. Kein Quellenhinweis auf Haken als Hilfe, die Grade sind freie Grade, daher frei_bis_1962 true (als Schätzung). 1894 stieg Claude A. MacDonald die Linie nach de.wikipedia im Abstieg. Grad widerspricht sich leicht (V, TD, TD+), Eis 50 bis 60 Grad, ich nehme wert_eis 4. Wandhöhe 1700 m (SummitPost) oder 1800 m (Alpinist). Die Höhen des Einstiegs (Station 2320 m, SummitPost Mönch-Lauper-Seite) sind belegt, die der Abschnitte geschätzt, weil keine Quelle Zwischenhöhen nennt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_HARLIN_DIRECT",
@@ -1185,7 +1190,7 @@
      "bis_z": 3500,
      "baustein": "Steile Wand",
      "fels": 7,
-     "eis": 5,
+     "eis": 7,
      "steil_grad": 80,
      "griffe": 3,
      "haken": 2,
@@ -1240,7 +1245,8 @@
     "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
     "https://gripped.com/?p=15069"
    ],
-   "offen": "Datum: 23. Februar bis 25. März 1966 (SummitPost, SAC-Artikel), Gipfelteam am 25. März (plattformj). Anzahl der Beteiligten: 13 laut Alpinist. Harlin stürzte am 22. März nach einem Seilriss unterhalb der Spinne ab. Die Route wurde von zwei Teams mit festen Seilen in einer Belagerung begangen, daher kein Rang vor 1962. Der freie Grad (7a, M8) stammt von der ersten freien Begehung durch Jasper und Schäli im September 2010 (BMC, Gripped), Original war technisches Klettern, ich nehme den freien Wert. Der Verlauf ist nur grob bekannt, die Linie folgt unten der Heckmair-Route, dann direkt über Todesbiwak und Fliege nach oben. Höhen der Abschnitte sind geschätzt. Der Ausstieg der freien Begehung führt über die Heckmair-Route (plattformj), für 1966 nicht belegt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Datum: 23. Februar bis 25. März 1966 (SummitPost, SAC-Artikel), Gipfelteam am 25. März (plattformj). Anzahl der Beteiligten: 13 laut Alpinist. Harlin stürzte am 22. März nach einem Seilriss unterhalb der Spinne ab. Die Route wurde von zwei Teams mit festen Seilen in einer Belagerung begangen, daher kein Rang vor 1962. Der freie Grad (7a, M8) stammt von der ersten freien Begehung durch Jasper und Schäli im September 2010 (BMC, Gripped), Original war technisches Klettern, ich nehme den freien Wert. Der Verlauf ist nur grob bekannt, die Linie folgt unten der Heckmair-Route, dann direkt über Todesbiwak und Fliege nach oben. Höhen der Abschnitte sind geschätzt. Der Ausstieg der freien Begehung führt über die Heckmair-Route (plattformj), für 1966 nicht belegt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Der Eiswert 7 der mittleren Wand folgt aus M8 (Mixed) der ersten freien Begehung, geschätzt für diesen Abschnitt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA",
@@ -1393,7 +1399,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://summitpost.org/eiger-north-face-successful-firsts/172514"
    ],
-   "offen": "Datum: 15. Juli bis 15. August 1969 (SAC-Artikel, Planetmountain, swissinfo). Team nach BMC: Amano, Imai, Kato, Kato, Kubo, Negishi, die Vornamen nennt keine geöffnete Seite außer bei Michiko Imai. Belagerung mit Fixseilen, rund 250 Bohrhaken und 2400 m Seil laut Planetmountain, daher kein Rang vor 1962. Freie Begehung 28. bis 31. August 2009 durch Jasper und Schäli, 8a, M5, UIAA 10- (Planetmountain), ich nehme die freien Werte (Fels 8, Eis 5 über M5). Der Beginn folgt der Heckmair-Route bis über den Schwierigen Riss, dann gerade durch die linke Seite der Roten Fluh zum Zweiten Eisfeld (BMC). Danach ist der Verlauf nicht beschrieben, der obere Teil ist geschätzt. Höhe der Roten Fluh ist geschätzt. Länge 1800 m (BMC, Planetmountain). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Datum: 15. Juli bis 15. August 1969 (SAC-Artikel, Planetmountain, swissinfo). Team nach BMC: Amano, Imai, Kato, Kato, Kubo, Negishi, die Vornamen nennt keine geöffnete Seite außer bei Michiko Imai. Belagerung mit Fixseilen, rund 250 Bohrhaken und 2400 m Seil laut Planetmountain, daher kein Rang vor 1962. Freie Begehung 28. bis 31. August 2009 durch Jasper und Schäli, 8a, M5, UIAA 10- (Planetmountain), ich nehme die freien Werte (Fels 8, Eis 5 über M5). Der Beginn folgt der Heckmair-Route bis über den Schwierigen Riss, dann gerade durch die linke Seite der Roten Fluh zum Zweiten Eisfeld (BMC). Danach ist der Verlauf nicht beschrieben, der obere Teil ist geschätzt. Höhe der Roten Fluh ist geschätzt. Länge 1800 m (BMC, Planetmountain). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_GHILINI_PIOLA_DIRETTISSIMA",
@@ -1545,7 +1552,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://de.wikipedia.org/wiki/Eiger-Nordwand"
    ],
-   "offen": "Jahr 1983 und Erstbegeher Ghilini und Piola in Alpinist, thecrag, SAC-Artikel (26. bis 30. Juli 1983) und de.wikipedia. Erste freie Begehung 2013 durch Schäli und Jasper (thecrag, plattformj). Länge 1300 m (plattformj), 1400 m (Alpinist, thecrag). Die Route beginnt auf der Heckmair-Route, geht am Stollenloch vorbei und rechts der Roten Fluh in den Pfeiler (Alpinist), der zum Westgrat führt (BMC). Höhen der Zwischenstellen sind geschätzt. wert_eis 3 geschätzt, weil keine Quelle das Eis nennt. thecrag warnt vor Steinschlag. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1983 und Erstbegeher Ghilini und Piola in Alpinist, thecrag, SAC-Artikel (26. bis 30. Juli 1983) und de.wikipedia. Erste freie Begehung 2013 durch Schäli und Jasper (thecrag, plattformj). Länge 1300 m (plattformj), 1400 m (Alpinist, thecrag). Die Route beginnt auf der Heckmair-Route, geht am Stollenloch vorbei und rechts der Roten Fluh in den Pfeiler (Alpinist), der zum Westgrat führt (BMC). Höhen der Zwischenstellen sind geschätzt. wert_eis 3 geschätzt, weil keine Quelle das Eis nennt. thecrag warnt vor Steinschlag. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_PACIENCIA",
@@ -1672,7 +1680,8 @@
     "https://www.ukclimbing.com/news/item.php?id=70002",
     "https://kletterblock.de/de_DE/?p=9343"
    ],
-   "offen": "Jahr widerspricht sich: Eröffnung 2003 (UKClimbing nennt Siegrist und Steck, 2003), Alpinist nennt 2008 (das Jahr der ersten freien Begehung nach kletterblock, August 2008). Ich nehme 2003. Länge 900 m, Grad 8a (Petzl), 5.13b (Alpinist). Beginn und Ende der Route nennt keine geöffnete Quelle, sie führt im Bereich des Tschechenpfeilers nach oben und kreuzt die Odyssee und La vida es silbar (UKClimbing). Die Anfangshöhe 2950 m und das Ende am Westgrat sind geschätzt (gerade so, dass 900 m herauskommen, das ist eine Schätzung und keine Messung). Die Linie ist Sportkletterei mit Bohrhaken, daher haken 4. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr widerspricht sich: Eröffnung 2003 (UKClimbing nennt Siegrist und Steck, 2003), Alpinist nennt 2008 (das Jahr der ersten freien Begehung nach kletterblock, August 2008). Ich nehme 2003. Länge 900 m, Grad 8a (Petzl), 5.13b (Alpinist). Beginn und Ende der Route nennt keine geöffnete Quelle, sie führt im Bereich des Tschechenpfeilers nach oben und kreuzt die Odyssee und La vida es silbar (UKClimbing). Die Anfangshöhe 2950 m und das Ende am Westgrat sind geschätzt (gerade so, dass 900 m herauskommen, das ist eine Schätzung und keine Messung). Die Linie ist Sportkletterei mit Bohrhaken, daher haken 4. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_ODYSSEE",
@@ -1777,7 +1786,8 @@
     "https://de.wikipedia.org/wiki/Eiger",
     "https://www.bergsteigen.com/news/expeditionen/odyssee/"
    ],
-   "offen": "Jahr 2015 und die drei Erstbegeher (de.wikipedia, plattformj, UKClimbing, Gripped). Grad X-/8a+ (de.wikipedia, plattformj), 5.13c (Gripped), 8a+ (UKClimbing). Länge 1400 m. Der Verlauf ist nur gesagt als 'sehr ernste hochalpine Bigwall-Route', sie kreuzt La vida es silbar und Paciencia (UKClimbing). Zustieg, Einstiegshöhe und Zwischenhöhen geschätzt. Ob die Route auf dem Westgrat oder auf dem Gipfel endet, steht in keiner geöffneten Quelle. haken 2 als Annahme, weil Wiederholer auch mobile Sicherungen legen (bergsteigen.com). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 2015 und die drei Erstbegeher (de.wikipedia, plattformj, UKClimbing, Gripped). Grad X-/8a+ (de.wikipedia, plattformj), 5.13c (Gripped), 8a+ (UKClimbing). Länge 1400 m. Der Verlauf ist nur gesagt als 'sehr ernste hochalpine Bigwall-Route', sie kreuzt La vida es silbar und Paciencia (UKClimbing). Zustieg, Einstiegshöhe und Zwischenhöhen geschätzt. Ob die Route auf dem Westgrat oder auf dem Gipfel endet, steht in keiner geöffneten Quelle. haken 2 als Annahme, weil Wiederholer auch mobile Sicherungen legen (bergsteigen.com). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ATTEMPT_EIGER_1935_012",
@@ -1855,7 +1865,8 @@
    "quellen": [
     "https://de.wikipedia.org/wiki/Eiger-Nordwand"
    ],
-   "offen": "Versuch, kein Gipfelerfolg. Die beiden Münchner wurden nach einem Wettersturz zuletzt im Bereich des Bügeleisens gesehen, ein Monat später fand man einen von ihnen auf Höhe des Dritten Eisfelds, die Stelle heißt seitdem Todesbiwak (de.wikipedia). Das Jahr 1935 und die Namen stehen in de.wikipedia. Wie hoch sie kamen, ist nicht in Metern angegeben, die Höhen sind geschätzt. Die Wegpunkte folgen dem Aufstieg bis zum Todesbiwak. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Versuch, kein Gipfelerfolg. Die beiden Münchner wurden nach einem Wettersturz zuletzt im Bereich des Bügeleisens gesehen, ein Monat später fand man einen von ihnen auf Höhe des Dritten Eisfelds, die Stelle heißt seitdem Todesbiwak (de.wikipedia). Das Jahr 1935 und die Namen stehen in de.wikipedia. Wie hoch sie kamen, ist nicht in Metern angegeben, die Höhen sind geschätzt. Die Wegpunkte folgen dem Aufstieg bis zum Todesbiwak. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": true
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_NORTH_PILLAR_POLISH_ROUTE",
@@ -1983,7 +1994,8 @@
     "https://de.wikipedia.org/wiki/Eiger-Nordwand",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1968 (28. bis 31. Juli) und die vier polnischen Namen stehen in Alpinist, Timeline und BMC. Grad: TD mit 5.7 und einer A1-Länge (Alpinist), TD/TD+ (BMC). Die einzige technische Länge zählt nach der Regel A1 gleich 6, der freie Wert von 5.7 liegt darunter, ich nehme 6 und gebe das hier an. de.wikipedia sagt, das polnische Team habe den Pfeiler zuerst über die Lauper-Route erreicht, BMC sagt, die Polnische Variante führe über leichteres Mischgelände rechts des Pfeilers zur ersten Terrasse und quere dann nach links. Ich folge BMC. Beginn bei 2600 m ist aus dem Höhengitter am Wandfuß, das Ende am Gipfel ist nach dem SAC-Artikel (Nordpfeiler) angenommen. Länge 1800 m (Alpinist). Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1968 (28. bis 31. Juli) und die vier polnischen Namen stehen in Alpinist, Timeline und BMC. Grad: TD mit 5.7 und einer A1-Länge (Alpinist), TD/TD+ (BMC). Die einzige technische Länge zählt nach der Regel A1 gleich 6, der freie Wert von 5.7 liegt darunter, ich nehme 6 und gebe das hier an. de.wikipedia sagt, das polnische Team habe den Pfeiler zuerst über die Lauper-Route erreicht, BMC sagt, die Polnische Variante führe über leichteres Mischgelände rechts des Pfeilers zur ersten Terrasse und quere dann nach links. Ich folge BMC. Beginn bei 2600 m ist aus dem Höhengitter am Wandfuß, das Ende am Gipfel ist nach dem SAC-Artikel (Nordpfeiler) angenommen. Länge 1800 m (Alpinist). Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_NORTH_PILLAR_MESSNER_ROUTE",
@@ -2087,7 +2099,8 @@
     "https://de.wikipedia.org/wiki/Eiger-Nordwand",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1968, 30. Juli bis 1. August (SAC-Artikel), Alpinist nennt Hiebeler, Maschke, Messner, Messner, de.wikipedia sagt, die Messners, Hiebeler und Maschke gingen vom Fuß her einen Tag nach den Polen. Der SAC-Artikel nennt nur Reinhold Messner. Grad TD (Alpinist), TD/TD+ (BMC). Keine Quelle gibt einzelne Längen oder Zwischenhöhen, Abschnitte sind aus dem Grad geschätzt, wert_fels 5 ist ein Schätzwert. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1968, 30. Juli bis 1. August (SAC-Artikel), Alpinist nennt Hiebeler, Maschke, Messner, Messner, de.wikipedia sagt, die Messners, Hiebeler und Maschke gingen vom Fuß her einen Tag nach den Polen. Der SAC-Artikel nennt nur Reinhold Messner. Grad TD (Alpinist), TD/TD+ (BMC). Keine Quelle gibt einzelne Längen oder Zwischenhöhen, Abschnitte sind aus dem Grad geschätzt, wert_fels 5 ist ein Schätzwert. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_DIRECT_NORTH_PILLAR",
@@ -2191,7 +2204,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://www.ukclimbing.com/logbook/crag.php?id=2108"
    ],
-   "offen": "Das SAC-Artikel führt '1970, Nordpfeiler direkt' ohne Namen (28. bis 31. Juli 1970). Ich setze die Schottenroute gleich, weil de.wikipedia 'Schotten-Route, 1970, schottisches Team (Nordpfeiler)' und Alpinist 'Scottish Pillar 1970' nennen. Das ist eine Gleichsetzung und kein Beleg. Alpinist: 5.10- A3 mit Variante 'Solitaire' 5.11c (Ballard 2009). A3 zählt nach der Regel 8, wenn kein freier Grad bekannt ist. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Das SAC-Artikel führt '1970, Nordpfeiler direkt' ohne Namen (28. bis 31. Juli 1970). Ich setze die Schottenroute gleich, weil de.wikipedia 'Schotten-Route, 1970, schottisches Team (Nordpfeiler)' und Alpinist 'Scottish Pillar 1970' nennen. Das ist eine Gleichsetzung und kein Beleg. Alpinist: 5.10- A3 mit Variante 'Solitaire' 5.11c (Ballard 2009). A3 zählt nach der Regel 8, wenn kein freier Grad bekannt ist. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_CZECH_PILLAR",
@@ -2295,7 +2309,8 @@
     "https://de.wikipedia.org/wiki/Eiger-Nordwand",
     "https://thebmc.co.uk/eiger-action-major-repeats-by-jasper-and-schli-maccleod-and-muskett"
    ],
-   "offen": "Jahr 1976 (4. bis 29. August nach SAC-Artikel, vier Tschechen, erste Route, die nicht auf dem Gipfel endet). Alpinist nennt Kysilková, Plachecký, Rybička, Šmíd mit Länge 1400 m und 5.10- A4. de.wikipedia nennt Jiří Šmíd und Team. A4 zählt nach der Regel 8. Die Route endet auf dem Westgrat unter dem Gipfel, die Höhe 3700 m ist geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1976 (4. bis 29. August nach SAC-Artikel, vier Tschechen, erste Route, die nicht auf dem Gipfel endet). Alpinist nennt Kysilková, Plachecký, Rybička, Šmíd mit Länge 1400 m und 5.10- A4. de.wikipedia nennt Jiří Šmíd und Team. A4 zählt nach der Regel 8. Die Route endet auf dem Westgrat unter dem Gipfel, die Höhe 3700 m ist geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_CZECH_ROUTE_2",
@@ -2399,7 +2414,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://de.wikipedia.org/wiki/Eiger-Nordwand"
    ],
-   "offen": "Jahr 1978: Winterbegehung 16. bis 26. Januar und 7. bis 27. Februar 1978 (SAC-Artikel). Namen laut BMC und Alpinist, die Jahreszahl stimmt in beiden. BMC nennt die Linie 'relativ direkt durch die Felswände links der Wand', mehr zum Verlauf fehlt. Grad: BMC V+, A3/A4, 80 Grad, Alpinist 5.10a A3, daher wert_eis 6 (80 Grad). Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1978: Winterbegehung 16. bis 26. Januar und 7. bis 27. Februar 1978 (SAC-Artikel). Namen laut BMC und Alpinist, die Jahreszahl stimmt in beiden. BMC nennt die Linie 'relativ direkt durch die Felswände links der Wand', mehr zum Verlauf fehlt. Grad: BMC V+, A3/A4, 80 Grad, Alpinist 5.10a A3, daher wert_eis 6 (80 Grad). Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_LES_PORTES_DU_CHAOS",
@@ -2503,7 +2519,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://de.wikipedia.org/wiki/Eiger-Nordwand"
    ],
-   "offen": "Jahr 1979 (13. bis 16. August nach SAC-Artikel), Namen Piola und Hopfgartner in Alpinist, BMC und SAC-Artikel. de.wikipedia gibt sich widersprüchlich ('zwei Schweizer' neben Piola und Hopfgartner), ich nehme die drei übereinstimmenden Quellen. Länge 900 m, endet nach BMC nur auf halber Höhe des Eigers (BMC, 'nur halb den Eiger hinauf'). Daraus die Endhöhe von etwa 3150 m (geschätzt). Grad 6a+/b entspricht UIAA VII. Der SAC-Artikel nennt sie die erste Sportkletterroute der Nordwand. Der Genferpfeiler liegt nach BMC links der Sanction-Route und diese zwischen Nordecke und Genferpfeiler am rechten Wandrand, deshalb setze ich ihn rechts der Wandmitte (Annahme). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1979 (13. bis 16. August nach SAC-Artikel), Namen Piola und Hopfgartner in Alpinist, BMC und SAC-Artikel. de.wikipedia gibt sich widersprüchlich ('zwei Schweizer' neben Piola und Hopfgartner), ich nehme die drei übereinstimmenden Quellen. Länge 900 m, endet nach BMC nur auf halber Höhe des Eigers (BMC, 'nur halb den Eiger hinauf'). Daraus die Endhöhe von etwa 3150 m (geschätzt). Grad 6a+/b entspricht UIAA VII. Der SAC-Artikel nennt sie die erste Sportkletterroute der Nordwand. Der Genferpfeiler liegt nach BMC links der Sanction-Route und diese zwischen Nordecke und Genferpfeiler am rechten Wandrand, deshalb setze ich ihn rechts der Wandmitte (Annahme). Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_DIRECT_WEST_RIDGE",
@@ -2582,7 +2599,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1980 (30. Juli, SAC-Artikel), Namen Piola und Sprüngli in Alpinist. Länge 350 m, Grad 5.12a (Alpinist). Der Einstieg ist nicht beschrieben: ich weiß nicht, wo die Route anfängt, deshalb sind Start (3400 m) und Ende (3850 m) frei geschätzt und nur aus der Länge und der Lage am Westgrat gedacht. Der Eintrag ist zu unsicher für eine feste Lage. Bohrhaken sind wahrscheinlich, deshalb haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1980 (30. Juli, SAC-Artikel), Namen Piola und Sprüngli in Alpinist. Länge 350 m, Grad 5.12a (Alpinist). Der Einstieg ist nicht beschrieben: ich weiß nicht, wo die Route anfängt, deshalb sind Start (3400 m) und Ende (3850 m) frei geschätzt und nur aus der Länge und der Lage am Westgrat gedacht. Der Eintrag ist zu unsicher für eine feste Lage. Bohrhaken sind wahrscheinlich, deshalb haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_NORTH_DIHEDRAL",
@@ -2686,7 +2704,8 @@
     "https://de.wikipedia.org/wiki/Eiger-Nordwand",
     "https://thebmc.co.uk/rare-repeats-of-hard-eiger-north-face-routes"
    ],
-   "offen": "Jahr 1981 (26. und 27. August nach SAC-Artikel), Namen Howald, Howald, Ruedi (Alpinist). de.wikipedia nennt als Nordverschneidung das Jahr 1985 und Daniel Anker (solo), das ist ein Widerspruch zum SAC-Artikel, vielleicht eine andere Linie oder eine Wiederholung. Ich nehme 1981 mit den drei Namen. Länge 1200 m, Grad 5.10c. BMC sagt, die Sanction-Route liege zwischen Nordecke und Genferpfeiler, am rechten Rand der Wand. Einstieg 2700 m ist nur aus der Lage am rechten Wandrand geschätzt. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1981 (26. und 27. August nach SAC-Artikel), Namen Howald, Howald, Ruedi (Alpinist). de.wikipedia nennt als Nordverschneidung das Jahr 1985 und Daniel Anker (solo), das ist ein Widerspruch zum SAC-Artikel, vielleicht eine andere Linie oder eine Wiederholung. Ich nehme 1981 mit den drei Namen. Länge 1200 m, Grad 5.10c. BMC sagt, die Sanction-Route liege zwischen Nordecke und Genferpfeiler, am rechten Rand der Wand. Einstieg 2700 m ist nur aus der Lage am rechten Wandrand geschätzt. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_KNEZ_ROUTE",
@@ -2765,7 +2784,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1982 (15. Juli, SAC-Artikel), Name nur 'Knez' (Alpinist), Vorname und Begleiter sind in den geöffneten Seiten nicht genannt. Länge 650 m, Grad TD 5.7. Wo die Route liegt, nennt keine geöffnete Seite, deshalb sind Lage und alle Höhen frei geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1982 (15. Juli, SAC-Artikel), Name nur 'Knez' (Alpinist), Vorname und Begleiter sind in den geöffneten Seiten nicht genannt. Länge 650 m, Grad TD 5.7. Wo die Route liegt, nennt keine geöffnete Seite, deshalb sind Lage und alle Höhen frei geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_OCHSNERBRUNNER_ROUTE",
@@ -2844,7 +2864,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1982 (13. August, SAC-Artikel), Namen Ochsner und Brunner (Alpinist, dort unter dem Namen 'Schlupfloch', ob das dieselbe Route ist, ist eine Gleichsetzung von mir). Länge 600 m, Grad TD+ 5.9. Wo die Route liegt, nennt keine geöffnete Seite, Lage und Höhen sind frei geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1982 (13. August, SAC-Artikel), Namen Ochsner und Brunner (Alpinist, dort unter dem Namen 'Schlupfloch', ob das dieselbe Route ist, ist eine Gleichsetzung von mir). Länge 600 m, Grad TD+ 5.9. Wo die Route liegt, nennt keine geöffnete Seite, Lage und Höhen sind frei geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_IDEAL_DIRETTISSIMA",
@@ -2913,7 +2934,7 @@
      "von_z": 2950,
      "bis_z": 3550,
      "baustein": "Steile Wand",
-     "fels": 7,
+     "fels": 8,
      "eis": 5,
      "steil_grad": 80,
      "griffe": 3,
@@ -2947,7 +2968,8 @@
     "https://de.wikipedia.org/wiki/Eiger-Nordwand",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1983, Winterbegehung 20. März bis 2. April 1983 (SAC-Artikel), Pochylý allein (Alpinist, de.wikipedia). Grad ED, 1800 m. Kein freier Grad bekannt, Zahlen sind geschätzt (wert_fels 8 als Schätzung für eine technische Direktlinie). Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1983, Winterbegehung 20. März bis 2. April 1983 (SAC-Artikel), Pochylý allein (Alpinist, de.wikipedia). Grad ED, 1800 m. Kein freier Grad bekannt, Zahlen sind geschätzt (wert_fels 8 als Schätzung für eine technische Direktlinie). Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_SPIT_VERDONESQUE_EDENTE",
@@ -3049,7 +3071,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1983 (3. Juni und 9. bis 12. Juli, SAC-Artikel), Namen Maillefer und Steiner (Alpinist). Länge 300 m, frei erst 1999 durch Robert und Daniela Jasper (Alpinist: Jasper, Jasper). Wo die Route liegt, nennt keine geöffnete Seite, Einstieg bei 2300 m (Wandfuß nach Höhengitter) und alle weiteren Höhen sind geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1983 (3. Juni und 9. bis 12. Juli, SAC-Artikel), Namen Maillefer und Steiner (Alpinist). Länge 300 m, frei erst 1999 durch Robert und Daniela Jasper (Alpinist: Jasper, Jasper). Wo die Route liegt, nennt keine geöffnete Seite, Einstieg bei 2300 m (Wandfuß nach Höhengitter) und alle weiteren Höhen sind geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_HIEBELER_MEMORIAL_ROUTE",
@@ -3152,7 +3175,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://de.wikipedia.org/wiki/Eiger-Nordwand"
    ],
-   "offen": "Jahr 1985 (10. bis 27. März, Winter, SAC-Artikel), Namen Lukeš, Pitelka, Šmíd (Alpinist), benannt nach Toni Hiebeler (SAC-Artikel). Grad 5.8- A3 und 80 Grad, 1400 m. Der Verlauf ist nicht beschrieben, A3 zählt 8. Lage links in der Wand angenommen (wie die anderen tschechischen Linien), Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1985 (10. bis 27. März, Winter, SAC-Artikel), Namen Lukeš, Pitelka, Šmíd (Alpinist), benannt nach Toni Hiebeler (SAC-Artikel). Grad 5.8- A3 und 80 Grad, 1400 m. Der Verlauf ist nicht beschrieben, A3 zählt 8. Lage links in der Wand angenommen (wie die anderen tschechischen Linien), Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_SLOVENIAN_ROUTE",
@@ -3255,7 +3279,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://www.ukclimbing.com/logbook/crag.php?id=2108"
    ],
-   "offen": "Jahr 1985 (27. und 28. Juli, SAC-Artikel), Namen Freser, Knez, Tič, in Klammern 'Fortuna' (Alpinist). Grad ED 5.10d (Alpinist), 5.10c (UKClimbing). Die Lage rechts am Nordostpfeiler folgt der Reihenfolge in der UKClimbing-Liste und ist eine Annahme. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1985 (27. und 28. Juli, SAC-Artikel), Namen Freser, Knez, Tič, in Klammern 'Fortuna' (Alpinist). Grad ED 5.10d (Alpinist), 5.10c (UKClimbing). Die Lage rechts am Nordostpfeiler folgt der Reihenfolge in der UKClimbing-Liste und ist eine Annahme. Die Lage der Linie in der Wand ist nur grob bekannt, deshalb sind Einstiegshöhe, Ende und Zwischenhöhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_EIGERSANCTION",
@@ -3358,7 +3383,8 @@
     "https://thebmc.co.uk/rare-repeats-of-hard-eiger-north-face-routes",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1988 (5. bis 7. August, SAC-Artikel), Anker und Piola (Alpinist). BMC: liegt an der steilen Wand rechts im Gesicht der Wand, zwischen Nordecke und Genferpfeiler, und folgt der Linie, die Clint Eastwood im Film 'The Eiger Sanction' versuchte. Länge 1000 m, 5.11d. BMC: schlecht abgesichert. Einstieg 2300 m und Ende geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1988 (5. bis 7. August, SAC-Artikel), Anker und Piola (Alpinist). BMC: liegt an der steilen Wand rechts im Gesicht der Wand, zwischen Nordecke und Genferpfeiler, und folgt der Linie, die Clint Eastwood im Film 'The Eiger Sanction' versuchte. Länge 1000 m, 5.11d. BMC: schlecht abgesichert. Einstieg 2300 m und Ende geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_GELBER_ENGEL",
@@ -3460,7 +3486,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1988 (6. bis 11. August, SAC-Artikel), Coubal und Coubal (Alpinist), Vornamen fehlen. Länge 1400 m, 5.11-. Verlauf und Lage sind nirgends beschrieben, Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1988 (6. bis 11. August, SAC-Artikel), Coubal und Coubal (Alpinist), Vornamen fehlen. Länge 1400 m, 5.11-. Verlauf und Lage sind nirgends beschrieben, Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_LOCHERSPIEL",
@@ -3562,7 +3589,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1988 (17. August, SAC-Artikel), Anker und Gruber (Alpinist). Länge 350 m, 5.10+. Wo die Route liegt, nennt keine geöffnete Seite, alle Höhen sind geschätzt. Bohrhaken wahrscheinlich, daher haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1988 (17. August, SAC-Artikel), Anker und Gruber (Alpinist). Länge 350 m, 5.10+. Wo die Route liegt, nennt keine geöffnete Seite, alle Höhen sind geschätzt. Bohrhaken wahrscheinlich, daher haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_METANOIA",
@@ -3668,7 +3696,8 @@
     "https://en.wikipedia.org/wiki/Eiger_north_face",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1991: Lowe stieg im Februar 1991 allein in die verschneite Nordwand (bergsteigen.com), Winter, ohne Bohrhaken (en.wikipedia), 19. bis 22. Februar und 23. Februar bis 4. März (SAC-Artikel). Zweite Begehung 2016 durch Huber, Schäli, Siegrist (bergsteigen.com). Grad 7, A4, M6 (bergsteigen.com), ED4 (Alpinist). A4 zählt 8, M6 gibt Eis 6. Lowe wurde nicht vor 1962 durchgestiegen. plattformj erwähnt den Hinterstoisser-Quergang und das Zentralband als Teile der Route. Der Einstieg bei 2750 m (Nähe Hinterstoisser) ist geschätzt, die Höhen der Wandabschnitte sind geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1991: Lowe stieg im Februar 1991 allein in die verschneite Nordwand (bergsteigen.com), Winter, ohne Bohrhaken (en.wikipedia), 19. bis 22. Februar und 23. Februar bis 4. März (SAC-Artikel). Zweite Begehung 2016 durch Huber, Schäli, Siegrist (bergsteigen.com). Grad 7, A4, M6 (bergsteigen.com), ED4 (Alpinist). A4 zählt 8, M6 gibt Eis 6. Lowe wurde nicht vor 1962 durchgestiegen. plattformj erwähnt den Hinterstoisser-Quergang und das Zentralband als Teile der Route. Der Einstieg bei 2750 m (Nähe Hinterstoisser) ist geschätzt, die Höhen der Wandabschnitte sind geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_LE_CHANT_DU_CYGNE",
@@ -3770,7 +3799,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr: SAC-Artikel nennt 29. und 30. Juli 1991 und 17. und 18. Juli 1992, ich nehme das Ende 1992. Namen Anker und Piola (Alpinist). Länge 900 m, 5.11d. Lage und Höhen nicht beschrieben, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr: SAC-Artikel nennt 29. und 30. Juli 1991 und 17. und 18. Juli 1992, ich nehme das Ende 1992. Namen Anker und Piola (Alpinist). Länge 900 m, 5.11d. Lage und Höhen nicht beschrieben, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_YETI",
@@ -3872,7 +3902,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1998 (29. August, SAC-Artikel), Namen Faggiani und Forlini (Alpinist). Erste freie Begehung 2006 (Jasper und Eder, 5.13a). Ich nehme den freien Wert, wert_fels 8. Lage und Höhen nicht beschrieben, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1998 (29. August, SAC-Artikel), Namen Faggiani und Forlini (Alpinist). Erste freie Begehung 2006 (Jasper und Eder, 5.13a). Ich nehme den freien Wert, wert_fels 8. Lage und Höhen nicht beschrieben, alles geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_SYMPHONIE_DE_LIBERTE",
@@ -3975,7 +4006,8 @@
     "https://de.wikipedia.org/wiki/Eiger",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 1999 (28. und 29. August, SAC-Artikel). de.wikipedia nennt Robert und Daniela Jasper, Alpinist nennt Jasper, Jasper. Grad 5.13b (X-/8a nach de.wikipedia). Länge nicht angegeben, Lage und Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 1999 (28. und 29. August, SAC-Artikel). de.wikipedia nennt Robert und Daniela Jasper, Alpinist nennt Jasper, Jasper. Grad 5.13b (X-/8a nach de.wikipedia). Länge nicht angegeben, Lage und Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_LA_VIDA_ES_SILBAR",
@@ -4103,7 +4135,8 @@
     "https://de.wikipedia.org/wiki/Eiger",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr widerspricht sich: 1999 (UKClimbing), 2000 (de.wikipedia, SAC-Artikel: 25. und 26. August 2000, Arbeit seit 1998). Ich nehme 2000. Erste freie Begehung 2003 durch Siegrist und Steck (thecrag). Länge: 900 m, 27 Seillängen (thecrag), 1400 m (Alpinist). Die Route geht durch die Rote Fluh, thecrag: 'durch die Rote Fluh, den steilsten Teil der Wand'. Die Höhen sind geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr widerspricht sich: 1999 (UKClimbing), 2000 (de.wikipedia, SAC-Artikel: 25. und 26. August 2000, Arbeit seit 1998). Ich nehme 2000. Erste freie Begehung 2003 durch Siegrist und Steck (thecrag). Länge: 900 m, 27 Seillängen (thecrag), 1400 m (Alpinist). Die Route geht durch die Rote Fluh, thecrag: 'durch die Rote Fluh, den steilsten Teil der Wand'. Die Höhen sind geschätzt. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_DEEP_BLUE_SEA",
@@ -4206,7 +4239,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://www.bergsteigen.com/news/expeditionen/odyssee/"
    ],
-   "offen": "Jahr 2001 (23. August, SAC-Artikel), Rathmayr und Ruhstaller (Alpinist). Länge 300 m, 5.12c. bergsteigen.com nennt sie eine der bekanntesten und kürzesten Routen am Eiger. Wo sie liegt, nennt keine geöffnete Seite, Höhen geschätzt. Sportkletterroute, haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 2001 (23. August, SAC-Artikel), Rathmayr und Ruhstaller (Alpinist). Länge 300 m, 5.12c. bergsteigen.com nennt sie eine der bekanntesten und kürzesten Routen am Eiger. Wo sie liegt, nennt keine geöffnete Seite, Höhen geschätzt. Sportkletterroute, haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_THE_YOUNG_SPIDER",
@@ -4275,7 +4309,7 @@
      "von_z": 3150,
      "bis_z": 3600,
      "baustein": "Steiles und dünnes Eis",
-     "fels": 7,
+     "fels": 8,
      "eis": 8,
      "steil_grad": 85,
      "griffe": 3,
@@ -4310,7 +4344,8 @@
     "https://de.wikipedia.org/wiki/Eiger",
     "https://www.thebmc.co.uk/hard-new-free-route-on-the-eiger"
    ],
-   "offen": "Jahr 2001 (Juni bis Oktober, 15. Oktober 2001, SAC-Artikel), Siegrist und Steck (Alpinist, de.wikipedia). Grad 5.11d A2 WI6 M7 (Alpinist), 1100 m. WI6 zählt Eis 8, A2 ohne bekannten freien Grad 7, 5.11d gibt Fels 8. Beginn und Verlauf nicht beschrieben, Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 2001 (Juni bis Oktober, 15. Oktober 2001, SAC-Artikel), Siegrist und Steck (Alpinist, de.wikipedia). Grad 5.11d A2 WI6 M7 (Alpinist), 1100 m. WI6 zählt Eis 8, A2 ohne bekannten freien Grad 7, 5.11d gibt Fels 8. Beginn und Verlauf nicht beschrieben, Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_GRIFF_INS_LICHT",
@@ -4413,7 +4448,8 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://www.ukclimbing.com/logbook/crag.php?id=2108"
    ],
-   "offen": "Jahr 2002 (12. bis 16. September, SAC-Artikel), Keller und Odermatt (Alpinist), Vornamen fehlen. Grad 5.12d M5, 1800 m. Die Lage nahe dem Nordostpfeiler folgt der UKClimbing-Liste und ist eine Annahme. Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 2002 (12. bis 16. September, SAC-Artikel), Keller und Odermatt (Alpinist), Vornamen fehlen. Grad 5.12d M5, 1800 m. Die Lage nahe dem Nordostpfeiler folgt der UKClimbing-Liste und ist eine Annahme. Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_RUSSIAN_DIRETTISSIMA",
@@ -4515,7 +4551,8 @@
     "https://alpinist.com/?p=52536",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 2006, Winterbegehung 4. bis 17. Februar (SAC-Artikel), vier Namen (Alpinist), Vornamen fehlen. Grad 5.10- A5, A5 zählt 8. Der Verlauf ist nicht beschrieben, alle Zahlen sind geschätzt, wert_eis 5 ist Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 2006, Winterbegehung 4. bis 17. Februar (SAC-Artikel), vier Namen (Alpinist), Vornamen fehlen. Grad 5.10- A5, A5 zählt 8. Der Verlauf ist nicht beschrieben, alle Zahlen sind geschätzt, wert_eis 5 ist Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "ROUTE_EIGER_NORTH_FACE_MAGIC_MUSHROOM",
@@ -4618,7 +4655,8 @@
     "https://de.wikipedia.org/wiki/Eiger",
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
    ],
-   "offen": "Jahr 2007 (1. bis 3. und 8. bis 10. Oktober, SAC-Artikel), Hainz und Schäli (Alpinist). Grad 5.13a (Alpinist), 7c+ (de.wikipedia), 600 m. Wo die Route liegt, nennt keine geöffnete Seite, Höhen geschätzt. haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Jahr 2007 (1. bis 3. und 8. bis 10. Oktober, SAC-Artikel), Hainz und Schäli (Alpinist). Grad 5.13a (Alpinist), 7c+ (de.wikipedia), 600 m. Wo die Route liegt, nennt keine geöffnete Seite, Höhen geschätzt. haken 4 als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "MM_NEU_EIGER_LEICHTESTER_WEG",
@@ -4770,7 +4808,8 @@
     "https://summitpost.org/eiger-west-flank/743270"
    ],
    "offen": "Der leichteste Weg ist die Westflanke: SAC nennt sie die leichteste Route (Text) und Normalroute (Tabelle), AD, 6 bis 8 Stunden, 1660 m. Er ist dieselbe Linie wie ROUTE_EIGER_WEST_FLANK. SummitPost nennt zusätzlich, dass die Spursuche im unteren Teil besonders im Abstieg schwierig ist. Die Quelle, die ich für die Linie habe, ist grob, deshalb sind die Abschnitte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_EIGER_ABSTIEG",
@@ -4922,7 +4961,8 @@
     "https://summitpost.org/eiger-west-flank/743270"
    ],
    "offen": "Die Westflanke ist nach SummitPost und en.wikipedia der übliche Abstieg der meisten Seilschaften, SAC nennt 4 bis 5 Stunden und 1650 m. Nach SummitPost steigen heute viele geführte Gruppen nach dem Mittellegigrat über den Südgrat ab und nur wenige durch die Westflanke (SummitPost West Flank). Die Gipfelhöhe und Höhen sind wie im Aufstieg angegeben, die Wegpunkte laufen wie bei den anderen Einträgen von unten nach oben. Abseilstellen nennt keine geöffnete Quelle, deshalb gibt es keinen Abseilabschnitt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_EIGER_ROTSTOCK_KLETTERSTEIG",
@@ -4986,7 +5026,8 @@
     "https://de.wikipedia.org/wiki/Eiger",
     "https://alpinist.com/?p=52536"
    ],
-   "offen": "Seit 2000 begehbar (de.wikipedia), Alpinist nennt 1899 und 2000. Länge 260 m, 3 Stunden, PD. Die Höhe des Ausstiegs ist nicht angegeben, ich habe 2790 m aus 2530 m (Station Rotstock) und 260 m Länge gesetzt, das ist ein Rechenwert aus der Quelle und keine Messung. Die Linie ist nur ein Strich ab der Station, Lage geschätzt. Der Klettersteig ist kein Weg zum Gipfel. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Seit 2000 begehbar (de.wikipedia), Alpinist nennt 1899 und 2000. Länge 260 m, 3 Stunden, PD. Die Höhe des Ausstiegs ist nicht angegeben, ich habe 2790 m aus 2530 m (Station Rotstock) und 260 m Länge gesetzt, das ist ein Rechenwert aus der Quelle und keine Messung. Die Linie ist nur ein Strich ab der Station, Lage geschätzt. Der Klettersteig ist kein Weg zum Gipfel. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   },
   {
    "id": "MM_NEU_EIGER_OSTEGG_MITTELLEGI",
@@ -5089,7 +5130,8 @@
     "https://fastestknowntime.com/route/eiger-mittellegi-integral",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/eiger-555/alpinism/"
    ],
-   "offen": "Die Seiten beschreiben die Route nur grob (Mountain Project: etwa 8 Stunden mit Fixseilen, Fastest Known Time: Hick-Abschnitt als Hauptschwierigkeit, beide aus Suchauszügen gelesen). Erstbegeher, Jahr und Grad fehlen, wert_fels 4 ist eine Annahme. Die Lage der Zwischenpunkte ist geschätzt, die Ostegghütte (2317 m) steht im SAC-Portal, die Hütte hat die Koordinate laut SummitPost. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Die Seiten beschreiben die Route nur grob (Mountain Project: etwa 8 Stunden mit Fixseilen, Fastest Known Time: Hick-Abschnitt als Hauptschwierigkeit, beide aus Suchauszügen gelesen). Erstbegeher, Jahr und Grad fehlen, wert_fels 4 ist eine Annahme. Die Lage der Zwischenpunkte ist geschätzt, die Ostegghütte (2317 m) steht im SAC-Portal, die Hütte hat die Koordinate laut SummitPost. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. vor_1963 true, weil der Mittellegigrat 1921 erstbegangen wurde (Timeline of climbing the Eiger), das Jahr dieses Abschnitts ist nicht getrennt belegt.",
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_EIGER_NORTH_FACE_RENAISSANCE",
@@ -5213,7 +5255,8 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/renaissance-a-new-route-up-the-eiger-nordwand-in-traditional-style/"
    ],
-   "offen": "Die Route fehlt in daten/routen.json, ist aber echt und neu (19. bis 24. August 2023). Nur eine Quelle (AAJ 2024). Start am Stollenloch, durch die rechte Seite der Roten Fluh, rechts am Tschechenpfeiler vorbei, zwischen Ghilini-Piola und Gelber Engel, drei Längen gemeinsam mit Ghilini-Piola, Ende an der Westflanke (AAJ). Die Höhe des Stollenlochs steht dort nicht, nach AAJ erspart es etwa 400 m der Wand, ich setze 2940 m wie im Orte-Eintrag (geschätzt). Die Rote Fluh ist dort 300 m hoch (BMC nennt 200 m). Haken 2 als Annahme, der AAJ-Titel sagt 'in traditionellem Stil'. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt."
+   "offen": "Die Route fehlt in daten/routen.json, ist aber echt und neu (19. bis 24. August 2023). Nur eine Quelle (AAJ 2024). Start am Stollenloch, durch die rechte Seite der Roten Fluh, rechts am Tschechenpfeiler vorbei, zwischen Ghilini-Piola und Gelber Engel, drei Längen gemeinsam mit Ghilini-Piola, Ende an der Westflanke (AAJ). Die Höhe des Stollenlochs steht dort nicht, nach AAJ erspart es etwa 400 m der Wand, ich setze 2940 m wie im Orte-Eintrag (geschätzt). Die Rote Fluh ist dort 300 m hoch (BMC nennt 200 m). Haken 2 als Annahme, der AAJ-Titel sagt 'in traditionellem Stil'. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false
   }
  ]
 }
