@@ -1,4 +1,4 @@
-Mountain Master Konzept v412
+Mountain Master Konzept v413
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -19617,8 +19617,8 @@ Angefangen
 
  6.2     Ansicht     Der Rest der Oberfläche. Seitenliste, Stil, Zuhause,
                      Welt, die Seite eines Bergs, das Malen einer Route,
-                     Kletterer und Planung stehen (P304), es fehlen
-                     Expedition und Am Berg
+                     Kletterer und Planung stehen (P304), dazu die
+                     Expedition, es fehlt Am Berg
 
  6.3     Ansicht     Gesichter der Kletterer                                L42
 
@@ -19991,13 +19991,33 @@ Ein Archiv gibt es nicht. Alles steht da, wo man es sucht.
         Werten aus seiner besten Zeit, Todesart, Ort und Jahr (P308). Alle anderen Toten sind nur ein
         Name. Auf die eigene Seite kommt man auch über das Bild unten links.
 
+Expedition. Die Seite gibt es nur unterwegs, sie steht dann im Menü an der Stelle von Zuhause. Alles
+Wichtige passt auf einen Blick.
+
+    •   Was jetzt? Wie zuhause höchstens drei Dinge, die man gleich dort erledigt, etwa gutes Wetter
+        nutzen, einen Kranken hinunterschicken oder ein Lager auffüllen.
+    •   Der Berg. Eine Zeichnung mit der Route und allen Lagern. Stehende Lager sind rot, geplante
+        gestrichelt, genauso der Weg, der schon begangen ist und der noch fehlt. Bei jedem Lager steht,
+        wie lange das Essen reicht und wer gerade dort ist. Ein Knopf zeigt den Berg in 3D.
+    •   Team. Wo jeder ist, wie es ihm geht und was er morgen macht. Leitet man selbst, ändert man
+        das mit einem Klick und sieht bei jeder Möglichkeit, was sie bringt (P119). Ein Haken gilt gleich
+        für alle ruhigen Tage. Wer nur Mitglied ist, kann den Leiter um eine andere Aufgabe bitten.
+        Ohne Funk steht der letzte bekannte Stand mit Datum da (P176).
+    •   Wetter, Vorräte und Plan. Die nächsten fünf Tage, so gut wie die Vorhersage ist, wie lange alles
+        reicht und die nächsten Termine bis zur Abreise.
+
+Auf dem Anmarsch ist es dieselbe Seite, nur mit den Etappen statt der Lager. Geht die eigene Gruppe
+los, wechselt das Spiel an den Berg.
+
 Planung, die Übersicht. Oben stehen der Lebenstraum und was dafür noch fehlt, also Können,
 Erfahrung, Partner und Geld, dazu die Suche nach einem Schritt dazwischen (P216). Darunter zeigt ein
 Zeitstrahl die nächsten zwei Jahre. Festes ist ausgefüllt, Offenes und Ideen sind gestrichelt, der Traum
 hat kein Datum (P217). Unten stehen die geplanten Touren mit dem, was fehlt, die Merkliste und der
 Anfang für einen neuen Plan.
 
-Eine Tour planen. Eine Liste mit Ziel, Zeit, Leuten, Anreise, Nächten, Tour zum Anpassen, Ausrüstung
+
+                                                                                                   358 / 360
+Eine Tour planen. Eine Liste mit Ziel, Zeit, Leuten, Anreise, Nächten, Tour zum Anpassen, Ausrüstung
 und Urlaub. Die eigene Figur hat alles schon ausgefüllt (P182), man ändert nur, was einem nicht passt.
 Was fehlt, ist orange und hat einen Knopf, der es erledigt. Was bei dieser Tour keine Rolle spielt, etwa
 eine Genehmigung, steht nicht da. Daneben stehen alle Kosten, die wirklich anfallen. Passt einem
@@ -20014,11 +20034,7 @@ entgeht, und wie viel man bis zur Abreise voraussichtlich gespart hat.
 Nichts doppelt. Keine Zeile wiederholt, was schon daneben steht oder was man sowieso weiß. Eine
 kleine Zeile unter einer anderen gibt es nur, wenn man sie zum Entscheiden braucht.
 
-
-
-
-                                                                                                   358 / 360
-Keine Sackgasse. Fragt jemand etwas oder fehlt etwas, ist der Knopf dazu direkt daneben. Was im Spiel
+Keine Sackgasse. Fragt jemand etwas oder fehlt etwas, ist der Knopf dazu direkt daneben. Was im Spiel
 nichts bewirkt, steht gar nicht erst da, also keine Einladung der Mutter zu Ostern (P262). Unter Post
 stehen nur Einladungen, Antworten und Angebote.
 
@@ -20040,18 +20056,22 @@ Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Rou
 Planung mit einer kleinen und einer großen Tour. Berg und Felder darauf sind El Capitan aus der fertigen
 3D-Ansicht.
 
-    •    Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •    Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-    •    Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
-         erfährt man nicht einfach so.
-    •    Man sieht, wo Geld und Zeit geblieben sind.
-    •    Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
+    •   Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+    •   Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+    •   Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+    •   Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+        erfährt man nicht einfach so.
+    •   Man sieht, wo Geld und Zeit geblieben sind.
+    •   Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
 
 Vorlagen und freies Spiel
 Vorlagen sparen Klicks und sind keine eigenen Regeln (§ 49).
 
-    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
+
+
+
+                                                                                                  359 / 360
+    •    Für Kletterer gibt es Typen wie Allrounder, Fels, Eis oder große Höhe, jeweils vom Amateur bis
          zur Elite. Danach kann man alles noch ändern.
     •    Für Expeditionen gibt es fertige Pakete für Team, Lager, Essen und Ausrüstung.
     •    Eine einzelne Tour ohne Karriere bleibt möglich, zum Ausprobieren und für zwischendurch.
@@ -20067,10 +20087,6 @@ Regeln fürs Programmieren
 
  Jede Sache wird nur an einer Stelle berechnet      Sonst zeigt die Planung etwas anderes an als der
                                                     Berg
-
-
-                                                                                                   359 / 360
- Regel                                              Warum
 
  Eine Aktion klappt ganz oder gar nicht (§ 68.1)    Sonst ist das Geld weg und die Flasche nie
                                                     angekommen
