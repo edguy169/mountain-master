@@ -10,8 +10,8 @@ def korn(S,f,seed=0):
     r=np.random.default_rng(seed).random((S//f+2,S//f+2));return g(zoom(r,f,order=1)[:S,:S],f*.4)
 PAP=np.array([224,215,195.]);TIN=np.array([35,33,28.])
 def faerbe(x,pap=PAP,tin=TIN):return Image.fromarray(np.clip(tin+(pap-tin)*x[...,None],0,255).astype('uint8'))
-def holzschnitt(p,S=1024,per=9.0,lo=.30,hi=.70,seed=0):
-    h,al=lies(p,S);t=kurve(h,al)**.8;t=g(t,1.6);y,x=np.mgrid[:S,:S];tief=g(t,14)
+def holzschnitt(p,S=1024,per=9.0,lo=.30,hi=.70,seed=0,ton=1):
+    h,al=lies(p,S);t=kurve(h,al)**.8;t=t*ton;t=g(t,1.6);y,x=np.mgrid[:S,:S];tief=g(t,14)
     ph=(y*np.cos(.35)+x*np.sin(.35)+tief*70+g(korn(S,64,seed),6)*26)*2*np.pi/per
     w=.5+.5*np.sin(ph);s=np.clip((t-lo)/(hi-lo),0,1);d=s-w*.96-.02;d=np.where(t<lo,-1,np.where(t>hi,1,d))
     d=d+(korn(S,3,seed+1)-.5)*.22;b=g((d>0).astype(float),.9);b=np.clip((b-.5)*5+.5,0,1);return b,al
@@ -30,9 +30,9 @@ def satz(n,raus):
         L.append(faerbe(hg*(1-al)+b*al))
     return L
 FARBE=dict(blau=(111,133,142),ocker=(196,150,84),rost=(176,102,76),moos=(132,140,104),sand=(205,192,163))
-def blatt(p,farbe,S=1024,per=9.5,seed=0):
+def blatt(p,farbe,S=1024,per=9.5,seed=0,ton=1):
     """Zwei Farben: Tinte und eine Farbe im Hintergrund. Ein dünner Rand hält helle Gesichter vom Grund weg"""
-    b,al=holzschnitt(p,S,per,seed=seed);A=g((al>.5).astype(float),1.5);rand=np.clip(g((al>.5).astype(float),4)*1.0-.0,0,1);kante=(A>.5)&(rand<.86);b=np.where(kante,np.minimum(b,.0),b)
+    b,al=holzschnitt(p,S,per,seed=seed,ton=ton);A=g((al>.5).astype(float),1.5);rand=np.clip(g((al>.5).astype(float),4)*1.0-.0,0,1);kante=(A>.5)&(rand<.86);b=np.where(kante,np.minimum(b,.0),b)
     hg=np.array(FARBE[farbe],float)*(1+(korn(S,3,seed+5)-.5)*.10+(korn(S,40,seed+6)-.5)*.10)[...,None];fig=TIN+(PAP-TIN)*b[...,None];x=hg*(1-A[...,None])+fig*A[...,None]
     return Image.fromarray(np.clip(x,0,255).astype('uint8'))
 def liesfarb(p,S=1024):
@@ -47,9 +47,9 @@ def cmyk(x,per,versatz=0,hart=6,papier=(.96,.94,.88),seed=0,stark=.95):
     for i,(c,w,t) in enumerate(zip(C,W,T)):
         dx,dy=[(1,0),(-.6,.8),(.3,-1),(0,0)][i];c=np.roll(np.roll(c,int(dx*versatz),1),int(dy*versatz),0);a=np.radians(w);u=(x0*np.cos(a)+y0*np.sin(a))*2*np.pi/per;v=(-x0*np.sin(a)+y0*np.cos(a))*2*np.pi/per;m=(np.sin(u)+np.sin(v))/4+.5;d=g(np.clip((g(c,1.2)*1.06-m)*hart+.5,0,1),.6)[...,None]*stark;o=o*(1-d+d*t)
     return o
-def zeit(p,jahr,S=1024,seed=0,farbe='blau'):
-    if jahr<1970:return blatt(p,farbe,seed=seed)
-    x,al=liesfarb(p,S);L=x@np.array([.3,.59,.11])
+def zeit(p,jahr,S=1024,seed=0,farbe='blau',ton=1):
+    if jahr<1970:return blatt(p,farbe,seed=seed,ton=ton)
+    x,al=liesfarb(p,S);x=x*(.5+.5*ton);L=x@np.array([.3,.59,.11])
     if jahr<1980:   # Plakat: wenige flache Farben, grobe Punkte in den Schatten
         pal=np.array([[46,26,20],[126,50,26],[206,98,38],[232,170,84],[243,223,178]])/255;t=g(L**.72,2.2)+(korn(S,3,seed)-.5)*.05;y0,x0=np.mgrid[:S,:S];a=np.pi/4;per=13;m=(np.sin((x0+y0)*.7071*2*np.pi/per)+np.sin((y0-x0)*.7071*2*np.pi/per))/4
         q=np.clip(t*4.6-.25+m*.75,0,4);f=pal[np.round(q).astype(int)];y,xx=np.mgrid[:S,:S];hg=np.where((((np.arctan2(y-S*.55,xx-S*.5)/np.pi*12)%2)<1)[...,None],np.array([214,120,44])/255,np.array([226,146,62])/255)

@@ -2,31 +2,351 @@
  "quelle": "P310, Startwerte. Gesichter der Kletterer. Gerechnet wird in verfahren/spiel/gesichter.py, gezeichnet in oberflaeche/gesichter/",
  "wer": "alle mit Profil, auch Organisatoren und Partner. Namenlose haben kein Bild",
  "fest_ab_geburt": "Kopfform, Nase, Kinn, Augen, Ohren, schiefe Stellen, Haarfarbe, Hautton, Brille, wie früh grau und kahl. Alles aus einer Zahl, die jeder beim Entstehen bekommt",
- "stil_ab": {"1960": "Holzschnitt", "1970": "Plakat", "1980": "Heftdruck", "1990": "Fotokopie", "2000": "Flächen", "2010": "Zwei Farben"},
+ "stil_ab": {
+  "1960": "Holzschnitt",
+  "1970": "Plakat",
+  "1980": "Heftdruck",
+  "1990": "Fotokopie",
+  "2000": "Flächen",
+  "2010": "Zwei Farben"
+ },
  "neues_bild": "am 1. Januar 1970, 1980, 1990, 2000 und 2010 für alle Lebenden, dazu einmal beim Entstehen. Nach 2010 alle zehn Jahre nur noch älter, der Stil bleibt",
  "tote": "behalten ihr letztes Bild. Wer vor 1963 gestorben ist, hat einen Holzschnitt",
  "alte_bilder": "bleiben im Reiter History",
- "spieler": {"beim_erstellen": 8, "neu_wuerfeln": true},
+ "spieler": {
+  "beim_erstellen": 8,
+  "neu_wuerfeln": true
+ },
  "miene": {
-  "laechelt": ["SOCIABLE", "OPTIMISTIC", "EMPATHETIC", "TRUSTING", "EASYGOING"],
-  "grimmig": ["CONFRONTATIONAL", "CALLOUS", "STUBBORN", "SELFISH", "COMPETITIVE"],
-  "skeptisch": ["SUSPICIOUS", "PESSIMISTIC", "CONTROLLING", "RESERVED"],
+  "laechelt": [
+   "SOCIABLE",
+   "OPTIMISTIC",
+   "EMPATHETIC",
+   "TRUSTING",
+   "EASYGOING"
+  ],
+  "grimmig": [
+   "CONFRONTATIONAL",
+   "CALLOUS",
+   "STUBBORN",
+   "SELFISH",
+   "COMPETITIVE"
+  ],
+  "skeptisch": [
+   "SUSPICIOUS",
+   "PESSIMISTIC",
+   "CONTROLLING",
+   "RESERVED"
+  ],
   "sonst": "ruhig",
   "passt_nicht": 0.33
  },
  "zustand": "müde, verletzt und vereist stehen als Wort neben dem Bild und nicht im Bild",
- "grau_ab_jahre": [35, 60], "weiss_nach_jahren": 22, "kahl_anteil_maenner": 0.4, "kahl_ab_jahre": [28, 55], "brille_anteil": 0.08,
- "bart_arten": {"stoppeln": 45, "vollbart": 38, "schnauz": 17},
- "schnauz_arten": {"schmal": 45, "normal": 45, "fett": 10},
- "bart_anteil": {"1960": 0.22, "1970": 0.60, "1980": 0.50, "1990": 0.35, "2000": 0.40, "2010": 0.60},
- "haar_laenge": {"1960": [0.26, 0.46], "1970": [0.46, 0.72], "1980": [0.34, 0.60], "1990": [0.26, 0.50], "2000": [0.16, 0.36], "2010": [0.20, 0.46]},
- "auf_dem_kopf": {
-  "1960": {"nichts": 0.55, "muetze": 0.22, "hut": 0.13, "stirn": 0.10},
-  "1970": {"nichts": 0.60, "muetze": 0.15, "stirnband": 0.20, "stirn": 0.05},
-  "1980": {"nichts": 0.45, "muetze": 0.10, "stirnband": 0.30, "stirn": 0.15},
-  "1990": {"nichts": 0.60, "muetze": 0.30, "stirnband": 0.10},
-  "2000": {"nichts": 0.60, "muetze": 0.40},
-  "2010": {"nichts": 0.60, "muetze": 0.40}
+ "grau_ab_jahre": [
+  35,
+  60
+ ],
+ "weiss_nach_jahren": 22,
+ "kahl_anteil_maenner": 0.4,
+ "kahl_ab_jahre": [
+  28,
+  55
+ ],
+ "brille_anteil": 0.08,
+ "bart_arten": {
+  "stoppeln": 45,
+  "vollbart": 38,
+  "schnauz": 17
  },
- "vorrat": "129 Vorgefertigte und die toten Legenden sind für jedes Spiel gleich und werden vorher gezeichnet. Die Gewürfelten entstehen aus ihrer Zahl. Ob das Spiel sie selbst zeichnet oder aus einem Vorrat nimmt, klärt Thema 10"
+ "schnauz_arten": {
+  "schmal": 45,
+  "normal": 45,
+  "fett": 10
+ },
+ "bart_anteil": {
+  "1960": 0.22,
+  "1970": 0.6,
+  "1980": 0.5,
+  "1990": 0.35,
+  "2000": 0.4,
+  "2010": 0.6
+ },
+ "haar_laenge": {
+  "1960": [
+   0.26,
+   0.46
+  ],
+  "1970": [
+   0.46,
+   0.72
+  ],
+  "1980": [
+   0.34,
+   0.6
+  ],
+  "1990": [
+   0.26,
+   0.5
+  ],
+  "2000": [
+   0.16,
+   0.36
+  ],
+  "2010": [
+   0.2,
+   0.46
+  ]
+ },
+ "auf_dem_kopf": {
+  "1960": {
+   "nichts": 0.55,
+   "muetze": 0.22,
+   "hut": 0.13,
+   "stirn": 0.1
+  },
+  "1970": {
+   "nichts": 0.6,
+   "muetze": 0.15,
+   "stirnband": 0.2,
+   "stirn": 0.05
+  },
+  "1980": {
+   "nichts": 0.45,
+   "muetze": 0.1,
+   "stirnband": 0.3,
+   "stirn": 0.15
+  },
+  "1990": {
+   "nichts": 0.6,
+   "muetze": 0.3,
+   "stirnband": 0.1
+  },
+  "2000": {
+   "nichts": 0.6,
+   "muetze": 0.4
+  },
+  "2010": {
+   "nichts": 0.6,
+   "muetze": 0.4
+  }
+ },
+ "vorrat": "129 Vorgefertigte und die toten Legenden sind für jedes Spiel gleich und werden vorher gezeichnet. Die Gewürfelten entstehen aus ihrer Zahl. Ob das Spiel sie selbst zeichnet oder aus einem Vorrat nimmt, klärt Thema 10",
+ "typen": {
+  "europa": {
+   "kopf": {
+    "caucasian": 1
+   },
+   "haut": "hell"
+  },
+  "afrika": {
+   "kopf": {
+    "african": 1
+   },
+   "haut": "dunkel",
+   "haar": "kraus"
+  },
+  "ostasien": {
+   "kopf": {
+    "asian": 1
+   },
+   "haut": "mittel"
+  },
+  "suedasien": {
+   "kopf": {
+    "caucasian": 0.75,
+    "african": 0.1,
+    "asian": 0.15
+   },
+   "haut": "braun"
+  },
+  "zentralasien": {
+   "kopf": {
+    "asian": 0.7,
+    "caucasian": 0.3
+   },
+   "haut": "mittel"
+  },
+  "anden": {
+   "kopf": {
+    "asian": 0.75,
+    "caucasian": 0.25
+   },
+   "haut": "braun"
+  },
+  "gemischt": {
+   "kopf": {
+    "african": 0.45,
+    "caucasian": 0.45,
+    "asian": 0.1
+   },
+   "haut": "braun",
+   "haar": "kraus"
+  }
+ },
+ "typ_je_land_hinweis": "Anteile in Prozent nach dem Jahr, in dem jemand als Kletterer anfängt, dazwischen gleichmäßig. Geschätzte Startwerte. Was nicht dasteht, ist europa. In Kenia waren 1963 rund die Hälfte der Bergsteiger Europäer, in Südafrika waren die großen Vereine bis in die 80er Weißen vorbehalten",
+ "typ_je_land": {
+  "KENYAN": {
+   "1963": {
+    "afrika": 50,
+    "europa": 50
+   },
+   "1980": {
+    "afrika": 85,
+    "europa": 15
+   },
+   "2000": {
+    "afrika": 95,
+    "europa": 5
+   }
+  },
+  "SOUTH_AFRICAN": {
+   "1963": {
+    "europa": 88,
+    "gemischt": 9,
+    "afrika": 3
+   },
+   "1990": {
+    "europa": 78,
+    "gemischt": 13,
+    "afrika": 9
+   },
+   "2020": {
+    "europa": 62,
+    "gemischt": 16,
+    "afrika": 22
+   }
+  },
+  "AMERICAN": {
+   "1963": {
+    "europa": 97,
+    "ostasien": 2,
+    "afrika": 1
+   },
+   "2020": {
+    "europa": 84,
+    "ostasien": 10,
+    "afrika": 3,
+    "gemischt": 3
+   }
+  },
+  "BRITISH": {
+   "1963": {
+    "europa": 99,
+    "suedasien": 1
+   },
+   "2020": {
+    "europa": 93,
+    "suedasien": 4,
+    "afrika": 2,
+    "gemischt": 1
+   }
+  },
+  "FRENCH": {
+   "1963": {
+    "europa": 99,
+    "gemischt": 1
+   },
+   "2020": {
+    "europa": 94,
+    "gemischt": 4,
+    "afrika": 2
+   }
+  },
+  "CANADIAN": {
+   "1963": {
+    "europa": 98,
+    "ostasien": 2
+   },
+   "2020": {
+    "europa": 86,
+    "ostasien": 11,
+    "suedasien": 3
+   }
+  },
+  "JAPANESE": {
+   "1963": {
+    "ostasien": 100
+   }
+  },
+  "CHINESE": {
+   "1963": {
+    "ostasien": 85,
+    "zentralasien": 15
+   }
+  },
+  "NEPALESE": {
+   "1963": {
+    "ostasien": 85,
+    "suedasien": 15
+   }
+  },
+  "INDIAN": {
+   "1963": {
+    "suedasien": 80,
+    "ostasien": 20
+   }
+  },
+  "PAKISTANI": {
+   "1963": {
+    "suedasien": 100
+   }
+  },
+  "KAZAKH": {
+   "1963": {
+    "zentralasien": 45,
+    "europa": 55
+   },
+   "2000": {
+    "zentralasien": 70,
+    "europa": 30
+   }
+  },
+  "KYRGYZ": {
+   "1963": {
+    "zentralasien": 50,
+    "europa": 50
+   },
+   "2000": {
+    "zentralasien": 85,
+    "europa": 15
+   }
+  },
+  "PERUVIAN": {
+   "1963": {
+    "anden": 75,
+    "europa": 25
+   }
+  },
+  "BOLIVIAN": {
+   "1963": {
+    "anden": 80,
+    "europa": 20
+   }
+  },
+  "ECUADORIAN": {
+   "1963": {
+    "anden": 65,
+    "europa": 35
+   }
+  },
+  "COLOMBIAN": {
+   "1963": {
+    "anden": 35,
+    "europa": 50,
+    "gemischt": 15
+   }
+  },
+  "CHILEAN": {
+   "1963": {
+    "europa": 75,
+    "anden": 25
+   }
+  },
+  "ARGENTINIAN": {
+   "1963": {
+    "europa": 90,
+    "anden": 10
+   }
+  }
+ }
 }

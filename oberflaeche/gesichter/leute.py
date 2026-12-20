@@ -1,17 +1,20 @@
 from belichte import *
 m='macrodetails/'
-AUGEN=dict(europa={**{f'eyes/{l}-eye-{n}':v for l in'lr' for n,v in {'epicanthus-in':.9,'eyefold-concave':.9,'corner2-down':.45,'height1-incr':.25,'push1-in':.2}.items()},'nose/nose-scale-depth-incr':.35,'nose/nose-greek-incr':.4,'nose/nose-width1-decr':.35,'head/head-scale-depth-incr':.3},asien={**{f'eyes/{l}-eye-{n}':v for l in'lr' for n,v in {'eyefold-convex':.6,'eyefold-down':.35,'corner2-up':.35,'epicanthus-out':.12}.items()},'nose/nose-scale-depth-decr':.35,'nose/nose-greek-decr':.3,'nose/nose-width2-incr':.3,'cheek/l-cheek-bones-incr':.35,'cheek/r-cheek-bones-incr':.35})
+AUGEN=dict(afrika={**{f'eyes/{l}-eye-{n}':v for l in'lr' for n,v in {'epicanthus-in':.7,'eyefold-concave':.8,'height1-incr':.2}.items()},'nose/nose-width2-incr':.2,'forehead/forehead-nubian-incr':.25},europa={**{f'eyes/{l}-eye-{n}':v for l in'lr' for n,v in {'epicanthus-in':.9,'eyefold-concave':.9,'corner2-down':.45,'height1-incr':.25,'push1-in':.2}.items()},'nose/nose-scale-depth-incr':.35,'nose/nose-greek-incr':.4,'nose/nose-width1-decr':.35,'head/head-scale-depth-incr':.3},asien={**{f'eyes/{l}-eye-{n}':v for l in'lr' for n,v in {'eyefold-convex':.6,'eyefold-down':.35,'corner2-up':.35,'epicanthus-out':.12}.items()},'nose/nose-scale-depth-decr':.35,'nose/nose-greek-decr':.3,'nose/nose-width2-incr':.3,'cheek/l-cheek-bones-incr':.35,'cheek/r-cheek-bones-incr':.35})
 KANTIG={'eyebrows/eyebrows-trans-forward':.55,'eyebrows/eyebrows-trans-down':.45,'chin/chin-width-incr':.30,'chin/chin-bones-incr':.40,'chin/chin-prominent-incr':.30,'chin/chin-height-incr':.15,'nose/nose-scale-vert-incr':.15,'nose/nose-scale-depth-incr':.25,'nose/nose-width2-incr':.2,'mouth/mouth-upperlip-volume-decr':.45,'mouth/mouth-lowerlip-volume-decr':.40,'mouth/mouth-scale-horiz-incr':.25,'neck/neck-scale-horiz-incr':.35,'eyes/l-eye-scale-decr':.15,'eyes/r-eye-scale-decr':.15}
 def mk(ges='male',rasse='caucasian',alt=0,mager=.15,**z):
-    w={f'{m}{rasse}-{ges}-young':1-alt,f'{m}{rasse}-{ges}-old':alt}
+    R_=rasse if isinstance(rasse,dict) else {rasse:1};w={}
+    for q,t in R_.items():w[f'{m}{q}-{ges}-young']=t*(1-alt);w[f'{m}{q}-{ges}-old']=t*alt
+    eu,af,as_=(R_.get(q,0) for q in('caucasian','african','asian'))
     for a,g in(('young',1-alt),('old',alt)):
         w[f'{m}universal-{ges}-{a}-averagemuscle-minweight']=g*mager;w[f'{m}universal-{ges}-{a}-averagemuscle-averageweight']=g*(1-mager)
     if ges=='male':
         for a,g in(('young',1-alt),('old',alt)):
             for q in('minweight','averageweight'):
                 k=f'{m}universal-{ges}-{a}-averagemuscle-{q}';w[f'{m}universal-{ges}-{a}-maxmuscle-{q}']=w[k]*.55;w[k]*=.45
-        w.update({k:v*(.45 if rasse=='asian' and ('brow' in k or 'nose' in k or 'bones' in k) else 1) for k,v in KANTIG.items()})
-    for k,v in AUGEN['asien' if rasse=='asian' else 'europa'].items():w[k]=w.get(k,0)+v
+        w.update({k:v*(1-(.55*as_ if 'brow' in k or 'nose' in k or 'bones' in k else 0)-(af if 'lip-volume' in k or 'nose' in k else 0)) for k,v in KANTIG.items()})
+    for n,t in(('europa',eu),('asien',as_),('afrika',af)):
+        for k,v in AUGEN[n].items():w[k]=w.get(k,0)+v*t
     for k,v in z.items():
         k=k.replace('__','/').replace('_','-');w[k]=w.get(k,0)+v
     return w
