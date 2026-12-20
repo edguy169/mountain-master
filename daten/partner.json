@@ -122,15 +122,20 @@
     "gesund heimgekommen",
     "niemand im Team gestorben"
    ],
-   "hoechstens_stufe": 3,
    "zurueck_auf_charakter_wenn": [
     "Lüge fliegt auf",
     "schwer verletzt",
     "Toter im Team"
    ],
    "kind_unter_6": "zieht danach noch eine Stufe ab",
-   "gilt_nicht_fuer": "wie lange man weg ist (P255)"
-  }
+   "gilt_nicht_fuer": "wie lange man weg ist (P255)",
+   "hoechstens": {
+    "normal": 3,
+    "je passende Eigenschaft": "eine mehr, höchstens 4",
+    "ängstlich, vorsichtig": "je eine weniger"
+   }
+  },
+  "dieselbe_stufe_hoechstens_einmal_in_monaten": 12
  },
  "geld": {
   "gilt_ab": "Zusammenziehen, mit oder ohne Trauschein (P201)",
