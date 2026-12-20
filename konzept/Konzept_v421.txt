@@ -1,4 +1,4 @@
-Mountain Master Konzept v420
+Mountain Master Konzept v421
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -18432,56 +18432,58 @@ Sauerstoffflaschen vom Südsattel heruntergeholt. Die Chancen selbst sind gesch�
 Gebaut werden zusammenhängende Regionen statt einzelner Berge (P25). Am Everest liegen viele Ziele
 rund um dasselbe Tal, und in den Alpen kann man von Berg zu Berg laufen.
 
-   •   Die Grenzen einer Region liegen in tiefen Tälern, nie auf einem Grat.
-   •   Felder im Tal sind groß, Felder in steilem Gelände klein, nämlich höchstens rund 100 Meter. Das
-       gilt an jedem Berg, am El Capitan genauso wie am Everest. Wann es feiner wird, steht gleich
-       darunter (P105).
-   •   Innerhalb eines Gebiets sind alle Wege möglich, also auch Anmarsch, Überschreitung und
-       Rettung zum Nachbarberg. Das gilt auch über mehrere Stücke hinweg.
+    •   Die Grenzen einer Region liegen in tiefen Tälern, nie auf einem Grat.
+    •   Felder im Tal sind groß, Felder in steilem Gelände klein, nämlich höchstens rund 100 Meter. Das
+        gilt an jedem Berg, am El Capitan genauso wie am Everest. Wann es feiner wird, steht gleich
+        darunter (P105).
+    •   Innerhalb eines Gebiets sind alle Wege möglich, also auch Anmarsch, Überschreitung und
+        Rettung zum Nachbarberg. Das gilt auch über mehrere Stücke hinweg.
 
 Gebiete und Stücke (P312). Auf eine Karte gehört, was sich erreichen und beeinflussen kann. Jeder feste
 Schnitt würde aber Nachbarn trennen. Deshalb gibt es Grenzen nur beim Bauen und Speichern und nie
 im Spiel.
 
-   •   Gebiet. Ziele, die höchstens 30 km Luftlinie auseinander liegen, gehören zusammen, auch über
-       mehrere Berge hinweg. Das sind im Gebirge zwei bis drei Tage zu Fuß, von weiter weg hilft kaum
-       jemand rechtzeitig. Das Gelände dazwischen wird mitgebaut.
-   •   Stück. Große Gebiete werden in Stücken gebaut, jedes mit höchstens so viel Gelände wie 40 mal
-       40 km. Geteilt wird im Tal, und zwar dort, wo die Berge weit auseinander liegen und der Abstieg
-       dazwischen groß ist.
-   •   Ohne Naht. Jedes Feld am Rand eines Stücks kennt sein Nachbarfeld im nächsten. Beim Bauen
-       wird ein Streifen von 2 km der Nachbarn mitgerechnet, damit Lawinen, Wind und Wandnetze
-       über die Grenze stimmen.
-   •   Laden. Das Spiel lädt das Stück, in dem der Spieler ist, und alle Nachbarn. Geht er weiter,
-       wandert das mit.
-   •   Rettung. Für sie zählt nur, wer von der Not erfährt und wie lange er braucht, egal in welchem
-       Stück er steht. Der Weg läuft über die Felder des ganzen Gebiets. Hubschrauber brauchen keine
-       durchgehende Karte, nur Flugzeit und einen Landeplatz (P151).
-   •   Alles, was auf der Karte liegt, gehört dazu. Nebengipfel und kleine Berge im Gelände sucht das
-       Programm beim Bauen selbst (P215). Auch ein Berg ohne große Nachbarn hat deshalb etwas um
-       sich herum.
-   •   Klettergärten sind eigene kleine Stücke. Lange Durchquerungen wie Südpol oder Sahara sind
-       keine Bergkarten.
+    •   Gebiet. Ziele, die höchstens 30 km Luftlinie auseinander liegen, gehören zusammen, auch über
+        mehrere Berge hinweg. Das sind im Gebirge zwei bis drei Tage zu Fuß, von weiter weg hilft kaum
+        jemand rechtzeitig. Das Gelände dazwischen wird mitgebaut.
+    •   Stück. Große Gebiete werden in Stücken gebaut, jedes mit höchstens so viel Gelände wie 40 mal
+        40 km. Geteilt wird im Tal, und zwar dort, wo die Berge weit auseinander liegen und der Abstieg
+        dazwischen groß ist.
+    •   Ohne Naht. Jedes Feld am Rand eines Stücks kennt sein Nachbarfeld im nächsten. Beim Bauen
+        wird ein Streifen von 2 km der Nachbarn mitgerechnet, damit Lawinen, Wind und Wandnetze
+        über die Grenze stimmen.
+    •   Laden. Das Spiel lädt das Stück, in dem der Spieler ist, und alle Nachbarn. Geht er weiter,
+        wandert das mit.
+    •   Rettung. Für sie zählt nur, wer von der Not erfährt und wie lange er braucht, egal in welchem
+        Stück er steht. Der Weg läuft über die Felder des ganzen Gebiets. Hubschrauber brauchen keine
+        durchgehende Karte, nur Flugzeit und einen Landeplatz (P151).
+    •   Alles, was auf der Karte liegt, gehört dazu. Nebengipfel und kleine Berge im Gelände sucht das
+        Programm beim Bauen selbst (P215). Auch ein Berg ohne große Nachbarn hat deshalb etwas um
+        sich herum.
+    •   Klettergärten sind eigene kleine Stücke. Lange Durchquerungen wie Südpol oder Sahara sind
+        keine Bergkarten.
 
-Daraus werden 304 Gebiete mit zusammen 352 Stücken, nämlich 323 Bergstücke und 29 Klettergärten.
-279 Gebiete bestehen aus einem einzigen Stück. Nur 42 Stücke sind größer als 500 km², 170 sind kleine
-Bergstücke bis 150 km². Die Flächen sind geschätzt. Die Liste mit allen Zielen, Nachbarn und Übergängen
-steht in daten/karten.json und in der Kartenliste. Bei 47 Zielen ist die Lage nur ungefähr bekannt, die
-meisten davon im Hindukusch, sie wird beim Bau des Stücks geklärt.
+Daraus werden 304 Gebiete mit zusammen 320 Stücken, nämlich 291 Bergstücke und 29 Klettergärten.
+295 Gebiete bestehen aus einem einzigen Stück, geteilt wird nur, was wirklich zu groß ist. 47 Stücke sind
+größer als 500 km², 166 sind kleine Bergstücke bis 150 km². Die Flächen sind geschätzt. Die Liste mit
+allen Zielen, Nachbarn und Übergängen steht in daten/karten.json und in der Kartenliste. Bei 47 Zielen
+ist die Lage nur ungefähr bekannt, die meisten davon im Hindukusch, sie wird beim Bau des Stücks
+geklärt.
 
 Wo ein neues Feld beginnt (P105). Ein Feld ist nur der Untergrund mit seinen Informationen. Wie fein
 eine Wand geteilt ist, macht sie deshalb weder schwerer noch leichter.
 
-   •   Neues Feld. Es beginnt nach oben und zur Seite, wenn sich etwas ändert, also Steilheit, Griffe,
-       Fels oder Eis, Gestein, ein Absatz oder eine Gefahr. Spätestens nach rund 100 Metern beginnt es
-       auf jeden Fall.
-   •   Tal und flacher Gletscher. Dort ändert sich wenig, ein Feld darf bis rund 300 Meter groß sein.
-   •   Kleinstes Feld. Rund 10 Meter. Nur an kleinen Wänden darf es kleiner sein, wenn der Fels dort
+    •   Neues Feld. Es beginnt nach oben und zur Seite, wenn sich etwas ändert, also Steilheit, Griffe,
+        Fels oder Eis, Gestein, ein Absatz oder eine Gefahr. Spätestens nach rund 100 Metern beginnt es
+        auf jeden Fall.
+    •   Tal und flacher Gletscher. Dort ändert sich wenig, ein Feld darf bis rund 300 Meter groß sein.
+
+
+
+                                                                                                  330 / 364
+   •   Kleinstes Feld. Rund 10 Meter. Nur an kleinen Wänden darf es kleiner sein, wenn der Fels dort
        auf kurzem Stück wechselt.
-
-
-                                                                                                330 / 364
-   •   Grate. Jeder Grat bekommt oben eigene schmale Felder, egal ob eine Wechte daran hängt
+   •   Grate. Jeder Grat bekommt oben eigene schmale Felder, egal ob eine Wechte daran hängt
        (P114).
    •   Keine Felder in Feldern. Ein Feld, das ganz von einem einzigen anderen umschlossen ist, hat für
        eine Route keinen Sinn und gehört zum Feld drumherum. Erlaubt sind nur zwei Ausnahmen,
@@ -18530,9 +18532,6 @@ erhöht die Lawinengefahr. Deshalb kann nach einem Sturm ein anderer Weg der bes
 Kein Feld speichert seinen Schnee selbst (P58). Das wären bei allen Bergen viele Millionen Werte, die
 sich ständig ändern. Gerechnet wird je Wetterzone in groben Klassen, und das Feld schaut nur nach, zu
 welcher Klasse es gehört.
-
-
-
 
                                                                                                   331 / 364
  Was                                 Wie viele Klassen (Vorschlag)
@@ -19359,8 +19358,9 @@ Wänden und feinen Höhendaten. Die meisten Berge liegen näher an der kleinen.
  Felder im ganzen Spiel              Rund 5 bis 38 Millionen
 
  Speicherplatz                       Offen. Die Everest-Probe brauchte 5 MB, das fertige
-                                     Yosemite-Tal 37 MB. Gemessen wird an den ersten
-                                     drei gebauten Gebieten (Thema 10)
+                                     Yosemite-Tal 37 MB. Wie viel es wird und wie das
+                                     Spiel heruntergeladen wird, klärt sich, wenn die
+                                     Karten da sind
 
  Gelände, Boden und Gefahren         Automatisch
 
@@ -19374,12 +19374,13 @@ Gliederung der Welt
 Es gibt eine einzige Gliederung, nämlich Region, Untergebiet, Berggruppe, Berg und Route (§ 14.1). Die
 Berggruppe darf fehlen.
 
-    •    Suchen und Filtern geht unabhängig davon nach Land, Schwierigkeit, Höhe, Art, Stand 1963 und
-         Ansehen (§ 14.3).
+
 
 
                                                                                                  346 / 364
-    •   Grenzen ändern sich, Berge nicht. Die Sächsische Schweiz gehört bis zur Stufe 1980 zur DDR und
+    •   Suchen und Filtern geht unabhängig davon nach Land, Schwierigkeit, Höhe, Art, Stand 1963 und
+        Ansehen (§ 14.3).
+    •   Grenzen ändern sich, Berge nicht. Die Sächsische Schweiz gehört bis zur Stufe 1980 zur DDR und
         ab 1990 zu Deutschland (§ 14.1A).
     •   Wetter, Anreise, Rettung und Genehmigungen haben eigene Einteilungen (§ 14.2).
     •   Alte Versuche stehen in der Geschichte, beenden aber keine Route. Jede Route geht bis zum
@@ -19431,11 +19432,10 @@ Bevor eine Route eingetragen wird, steht fest, was sie überhaupt ist.
 
 Fertig ist eine Route, wenn diese Fragen mit Ja beantwortet sind.
 
-    •   Endet sie am richtigen Gipfel, auch bei Vorgipfeln und Türmen?
-
 
                                                                                                   347 / 364
-   •     Stimmen Seite, Land und Genehmigung?
+   •     Endet sie am richtigen Gipfel, auch bei Vorgipfeln und Türmen?
+   •     Stimmen Seite, Land und Genehmigung?
    •     Liegt die schwerste Stelle dort, wo sie in echt liegt, und sind die leichten Teile wirklich leichter?
    •     Kommt man wieder herunter?
    •     Sind vergleichbare Stellen an anderen Bergen gleich bewertet?
@@ -19486,11 +19486,13 @@ Spieler. Angefangen wird am El Capitan und am Half Dome, danach kommen Eiger, M�
    •     Realistisch ist sie, wenn sie einer logischen Form folgt (Grat, Rinne, Pfeiler, Risssystem),
          Biwakplätze hat, wo man welche braucht, nicht leichter ist als die leichteste echte Route und
          nicht ohne Grund unter Seracs oder durch Steinschlag führt.
-   •     Der beste Beweis ist, wenn das Spiel dabei echte Routen findet, die es gibt, die wir aber nie
-         eingetragen haben. Am El Capitan sind das rund 45.
+
+
 
                                                                                                         348 / 364
-      •   Verschiedene Kletterer müssen verschiedene Linien finden, je nach Können, Wissen und
+      •   Der beste Beweis ist, wenn das Spiel dabei echte Routen findet, die es gibt, die wir aber nie
+          eingetragen haben. Am El Capitan sind das rund 45.
+      •   Verschiedene Kletterer müssen verschiedene Linien finden, je nach Können, Wissen und
           Charakter.
 
 Blindprobe (P136). Rund um Eiger, Mönch und Jungfrau werden zuerst nur die Routen dieser drei Berge
@@ -19542,121 +19544,122 @@ Stand der Übernahme
 
  13                    Ereignisse                                              Fertig
 
- 14                    Rettung                                                 Fertig
 
+                                                                                                     349 / 364
+Teil                 Thema                                                      Stand
 
-                                                                                                    349 / 364
- Teil                 Thema                                                      Stand
+14                   Rettung                                                    Fertig
 
- 15                   Vorlagen und freies Spiel                                  Fertig
+15                   Vorlagen und freies Spiel                                  Fertig
 
- 16                   Oberfläche                                                 Fertig
+16                   Oberfläche                                                 Fertig
 
- 17                   Start 1963 und Geschichte                                  Fertig
+17                   Start 1963 und Geschichte                                  Fertig
 
- 18                   Karriere, rund 60 % des ganzen Regelwerks                  Fertig
+18                   Karriere, rund 60 % des ganzen Regelwerks                  Fertig
 
- 19                   Recherche und Quellen                                      Fertig
+19                   Recherche und Quellen                                      Fertig
 
- 20 bis 22            Arbeitsregeln fürs Programmieren und Testen                Fertig
+20 bis 22            Arbeitsregeln fürs Programmieren und Testen                Fertig
 
- Eigene Dateien       Routenbau, Schwierigkeit von Abschnitten,                  Fertig
-                      gemeinsame Lager
+Eigene Dateien       Routenbau, Schwierigkeit von Abschnitten,                  Fertig
+                     gemeinsame Lager
 
 
 Bewusst weggelassen
- Alte Regel                                       Warum nicht                     Stattdessen
+Alte Regel                                       Warum nicht                     Stattdessen
 
- Eine halbe Woche hat 100 Zeiteinheiten zu        Niemand kann damit              Minuten im Hintergrund,
- je gut 50 Minuten (§ 3)                          rechnen                         volle Stunden in der
-                                                                                  Anzeige (P38)
+Eine halbe Woche hat 100 Zeiteinheiten zu        Niemand kann damit              Minuten im Hintergrund,
+je gut 50 Minuten (§ 3)                          rechnen                         volle Stunden in der
+                                                                                 Anzeige (P38)
 
- Genaue Lawinenphysik (§ 20)                      Viel Aufwand, den man           Grobe Stufen (P8)
-                                                  nicht merkt
+Genaue Lawinenphysik (§ 20)                      Viel Aufwand, den man           Grobe Stufen (P8)
+                                                 nicht merkt
 
- Planungssaisons ohne Sommer (§ 12.3)             Verwirrt nur                    Vier normale
-                                                                                  Jahreszeiten (P11)
+Planungssaisons ohne Sommer (§ 12.3)             Verwirrt nur                    Vier normale
+                                                                                 Jahreszeiten (P11)
 
- Der erste einfache Beruf gilt lebenslang (§      Ohne Nutzen fürs Spiel          Frei wechselbar (P14)
- 61.4.1)
+Der erste einfache Beruf gilt lebenslang (§      Ohne Nutzen fürs Spiel          Frei wechselbar (P14)
+61.4.1)
 
- Rettungsspezialist als Eigenschaft (§            Erfahrung ist keine             Zählt aus der Laufbahn
- 61.6.3a)                                         Eigenschaft                     (P15)
+Rettungsspezialist als Eigenschaft (§            Erfahrung ist keine             Zählt aus der Laufbahn
+61.6.3a)                                         Eigenschaft                     (P15)
 
- Überschreitungen nur dort, wo sie von            Die Felder zeigen selbst, ob    Wegsuche über die
- Hand eingetragen sind (§ 39)                     es einen Weg gibt               Felder (P20)
+Überschreitungen nur dort, wo sie von            Die Felder zeigen selbst, ob    Wegsuche über die
+Hand eingetragen sind (§ 39)                     es einen Weg gibt               Felder (P20)
 
- Gemeinsame Abschnitte von Hand                   Dasselbe Feld ist dieselbe      Felder (P20)
- verknüpfen (§ 35, § 36)                          Stelle
+Gemeinsame Abschnitte von Hand                   Dasselbe Feld ist dieselbe      Felder (P20)
+verknüpfen (§ 35, § 36)                          Stelle
 
- Ausrüstung in drei Güteklassen und mit           Zu viele Zahlen für             Jahrzehnt und drei
- Zustand in Prozent (§ 28.1)                      denselben Effekt                Zustände (P10)
+Ausrüstung in drei Güteklassen und mit           Zu viele Zahlen für             Jahrzehnt und drei
+Zustand in Prozent (§ 28.1)                      denselben Effekt                Zustände (P10)
 
- Ansehen als Zahl von 0 bis 100 (alter Code)      Schneidet die größten           Wert ohne Obergrenze
-                                                  Leistungen oben ab              (P33)
+Ansehen als Zahl von 0 bis 100 (alter Code)      Schneidet die größten           Wert ohne Obergrenze
+                                                 Leistungen oben ab              (P33)
 
 
-6. Lücken
+
+
+                                                                                                      350 / 364
+6. Lücken
 Am meisten fehlte beim Wettrennen um Erstbesteigungen, also beim Kern des Spiels. Im alten Plan
 standen dazu Ziele und Regeln (Phasen 12 bis 17), aber keine Zahlen.
 
+Mit Vorschlag
+ Nr.    Was fehlt                                 Vorschlag
 
-                                                                                                       350 / 364
-Mit Vorschlag
-Nr.   Was fehlt                                 Vorschlag
+ L1     Chronik und Rekorde                       Entschieden (P32)
 
-L1    Chronik und Rekorde                       Entschieden (P32)
+ L2     Prestige. Von 868 Bergen gelten 443       Entschieden, Berg mal Route mal Rekorde (P33),
+        als „ikonisch“ oder „legendär“, das ist   dazu der Rang der Expedition (P126), große Preise
+        wertlos                                   und Sammelziele (P127). Die Zahlen sind ein
+                                                  Vorschlag
 
-L2    Prestige. Von 868 Bergen gelten 443       Entschieden, Berg mal Route mal Rekorde (P33),
-      als „ikonisch“ oder „legendär“, das ist   dazu der Rang der Expedition (P126), große Preise
-      wertlos                                   und Sammelziele (P127). Die Zahlen sind ein
-                                                Vorschlag
+ L3     Wirkung von Ruf                           Aus dem alten Plan übernommen (P34)
 
-L3    Wirkung von Ruf                           Aus dem alten Plan übernommen (P34)
+ L4     Wie Konkurrenten ihre Ziele wählen        Entschieden, gehört zu den Entscheidungen fürs
+                                                  Leben (P30)
 
-L4    Wie Konkurrenten ihre Ziele wählen        Entschieden, gehört zu den Entscheidungen fürs
-                                                Leben (P30)
+ L5     Wie eine neue Route entsteht              Gelöst durch die Felder (P20). Jeder Weg ist
+                                                  möglich, ab 30 % neuen Feldern ist es eine neue
+                                                  Route
 
-L5    Wie eine neue Route entsteht              Gelöst durch die Felder (P20). Jeder Weg ist
-                                                möglich, ab 30 % neuen Feldern ist es eine neue
-                                                Route
+ L6     Einladungen. Im Testjahr kam keine        Gelöst durch die Kindheit (P35). Die ersten
+        einzige                                   Einladungen kommen von Leuten, die man dort
+                                                  kennengelernt hat
 
-L6    Einladungen. Im Testjahr kam keine        Gelöst durch die Kindheit (P35). Die ersten
-      einzige                                   Einladungen kommen von Leuten, die man dort
-                                                kennengelernt hat
+ L7     Nachrichten. Im Testjahr gab es keine     News und persönliche Nachrichten sind getrennt,
+                                                  steht in Kapitel 3
 
-L7    Nachrichten. Im Testjahr gab es keine     News und persönliche Nachrichten sind getrennt,
-                                                steht in Kapitel 3
+ L8     Wie viel man pro Tour entscheidet         Entschieden, keine feste Zahl, es hängt von der
+                                                  Route ab
 
-L8    Wie viel man pro Tour entscheidet         Entschieden, keine feste Zahl, es hängt von der
-                                                Route ab
+ L9     Karriereende                              Entschieden, steht in Kapitel 3
 
-L9    Karriereende                              Entschieden, steht in Kapitel 3
+ L10    Kindheit und Jugend                       Entschieden, Kindheit ab etwa 4 Jahren als Tutorial
+                                                  (P35, P186, P188)
 
-L10   Kindheit und Jugend                       Entschieden, Kindheit ab etwa 4 Jahren als Tutorial
-                                                (P35, P186, P188)
+ L11    Startregionen                             Erledigt. Zum Testen reicht ein Berg, im fertigen
+                                                  Spiel sind alle drin (Kapitel 4)
 
-L11   Startregionen                             Erledigt. Zum Testen reicht ein Berg, im fertigen
-                                                Spiel sind alle drin (Kapitel 4)
+ L12    Speichern und Tod                         Entschieden mit zwei Modi (P22)
 
-L12   Speichern und Tod                         Entschieden mit zwei Modi (P22)
+ L13    Startmonat. Der Plan sagt Januar 1963,    Entschieden, Januar 1963
+        das alte Spiel begann im März
 
-L13   Startmonat. Der Plan sagt Januar 1963,    Entschieden, Januar 1963
-      das alte Spiel begann im März
-
-L14   Reihenfolge beim Bauen                    Entschieden (P135). Erst der Prototyp mit allem am
-                                                Berg, auch großen Expeditionen, dann Kalender,
-                                                andere Kletterer und Chronik, zuletzt Alltag und
-                                                Geld
-
-L15   Absicherung für die Rettung. Im alten     Entschieden mit Alpenverein und Versicherung (P28,
-      Plan zahlt der Spieler alles selbst       P151)
+ L14    Reihenfolge beim Bauen                    Entschieden (P135). Erst der Prototyp mit allem am
+                                                  Berg, auch großen Expeditionen, dann Kalender,
+                                                  andere Kletterer und Chronik, zuletzt Alltag und
+                                                  Geld
 
 
 
 
-                                                                                                351 / 364
+                                                                                                  351 / 364
  Nr.     Was fehlt                                 Vorschlag
+
+ L15     Absicherung für die Rettung. Im alten     Entschieden mit Alpenverein und Versicherung (P28,
+         Plan zahlt der Spieler alles selbst       P151)
 
  L16     Ausrüstung kaufen. Im alten Plan hat      Entschieden, die 13 Teile werden einzeln gekauft
          ein Teil keinen Preis. Man kauft nur      (P31)
@@ -19706,13 +19709,12 @@ Ganz offen
 
  10      Technik     Programmiersprache und Oberfläche wählen               A12
 
-Die Entscheidungen fürs Leben (9) sind fertig besprochen.
-
-
 
 
                                                                                                    352 / 364
-Prüfung ab Konzept v390. Drei Prüfläufe sind fertig, mit zusammen 177 Funden, 14 davon hätten das
+Die Entscheidungen fürs Leben (9) sind fertig besprochen.
+
+Prüfung ab Konzept v390. Drei Prüfläufe sind fertig, mit zusammen 177 Funden, 14 davon hätten das
 Programmieren aufgehalten. Sie sind mit v391 nachgeprüft und eingearbeitet. Einer prüft die
 Entscheidungen am Berg (P170), einer die Entscheidungen fürs Leben und einer das ganze übrige
 Konzept. Ansicht (6) und Technik (10) sind noch nicht fertig und werden später geprüft. Gesucht werden
