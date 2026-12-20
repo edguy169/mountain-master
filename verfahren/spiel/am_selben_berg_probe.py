@@ -10,11 +10,11 @@ def konkurrent(ziel,gleiches_land=False):
 def zusammen(z1,z2,p1,p2,gleiches_land=False):
     """p1 und p2 sind die Punkte der beiden Führer"""
     if {'allein','schneller'}&{z1,z2}:return 'nein'
-    if konkurrent(z1,gleiches_land) and konkurrent(z2,gleiches_land):return 'ja, geteilt' if min(p1,p2)>=D['ja_ab'] else 'nein'
+    if konkurrent(z1,gleiches_land) or konkurrent(z2,gleiches_land):return 'ja, geteilt' if min(p1,p2)>=D['ja_ab'] else 'nein'
     return 'normal nach P170'
 if __name__=='__main__':
     r=random.Random(5);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(12000)]
-    S=('allein zu gefährlich oder zu schwer',);F=('der andere ist vor ihm oder schneller',)
+    S=('allein zu gefährlich oder zu schwer',);F=('der andere braucht bis oben höchstens 80 % seiner Zeit',)
     for n,w in (('nicht wichtig','nicht wichtig'),('normal','normal'),('großes Projekt','gross'),('Lebenstraum','traum')):
         z=[]
         for t,s,a,b in (('Fremde',50,(),()),('Freunde (70)',70,(),()),('Fremde, allein zu schwer',50,S,S),('einer schneller, einem zu schwer',50,F,S),('Rivalen',50,('rivale',),('rivale',)),('Rivalen, allein zu schwer',50,S+('rivale',),S+('rivale',)),('Freunde, allein zu schwer',70,S,S)):

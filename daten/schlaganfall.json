@@ -4,11 +4,9 @@
  "ab_m": 4300,
  "chance_je_tag_bei_ab_m": 0.005,
  "verdoppelt_je_m": 1000,
- "formel": "0.005 * 2 ** ((hoehe - 4300) / 1000), darunter 0",
- "hilft_nicht": [
-  "Fähigkeit Höhe",
-  "Anpassung an die Höhe"
- ],
+ "formel": "0.005 * 2 ** ((hoehe - 4300) / 1000), darunter die normale Chance aus P65",
+ "hilft_nicht": ["Fähigkeit Höhe", "Anpassung an die Höhe"],
  "wirkung_am_berg": "Wie ein schweres Hirnödem",
- "bleibt": "Für immer"
+ "bleibt": "Er verträgt für immer keine Höhe mehr. Bei einem von drei bleibt dazu die Spalte Mittel der Gehirnerschütterung",
+ "wie_schwer": "wie sehr schwer verletzt, 10 Tage Krankenhaus, 180 Tage Pause"
 }

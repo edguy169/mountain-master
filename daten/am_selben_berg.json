@@ -10,9 +10,9 @@
  },
  "lage": {
   "allein zu gefährlich oder zu schwer": 20,
-  "der andere ist vor ihm oder schneller": 15,
-  "er selbst ist deutlich vorne": -10,
-  "rivale": -15
+  "rivale": -15,
+  "der andere braucht bis oben höchstens 80 % seiner Zeit": 15,
+  "er selbst braucht höchstens 80 % der Zeit des anderen": -10
  },
  "eigenschaften": {
   "gesellig": 5,
@@ -34,12 +34,9 @@
  },
  "ziel_geht_nicht_mehr": {
   "quelle": "P286",
-  "reihenfolge": [
-   "dasselbe Ziel anders (P183)",
-   "ein anderes seiner eigenen Ziele in der Nähe, mit Tagen, Geld und Genehmigung oder heimlich (P281)",
-   "das Ziel eines Freundes, wenn er mitdarf",
-   "heimfahren"
-  ],
-  "sofort_heim_unter_verfassung": 40
- }
+  "reihenfolge": ["dasselbe Ziel anders (P183)", "ein anderes seiner eigenen Ziele in der Nähe, mit Tagen, Geld und Genehmigung oder heimlich (P281)", "das Ziel eines Freundes, wenn er mitdarf", "ein kleiner Gipfel zum Spaß, ab Verfassung 60", "heimfahren"],
+  "sofort_heim_unter_verfassung": 40,
+  "mehrere": "Wer dasselbe will, geht zusammen. Wer übrig bleibt, geht nur allein, wenn er es nach P170 darf, sonst nimmt er den nächsten Punkt"
+ },
+ "engstelle": "Zuerst geht, wer zuerst da ist. Unter 80 % des Tempos der hinteren Gruppe lässt man vorbei, Konkurrenten nie"
 }

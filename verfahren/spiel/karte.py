@@ -129,12 +129,12 @@ def findet(p,w,felder,ort,std,wetter='gut'):
     n=int(W['suche_felder_je_stunde']*W['suche_sicht'][wetter]*std);w.abgesucht|=set(f[:n])
     return E.findet_vermissten(p.k['orientierung'],p.k['ueberleben'],ort,std,wetter)*min(1,n/len(f)),f[:n]
 
-def unterwegs(p,w,hier,gipfel,lager,linie,chance,wetter='gut',tag=0,tageslicht=8,feld='eis'):
+def unterwegs(p,w,hier,gipfel,lager,linie,chance,wetter='gut',tag=0,tageslicht=8,feld='eis',flasche=None):
     """Die Möglichkeiten am Berg für entscheiden.wunsch, aus der eigenen Karte: weiter wie geplant, Umweg, zurück.
     chance(feld): wie wahrscheinlich dort etwas kommt, aus Sicht von p."""
     sch,gef=w.schaetzt(p,tag);R=[]
     def m(art,l,ziel):
-        t=stunden(w.b,l,sch);c=1-np.prod([1-chance(gef[f]) for f in l]);R.append((E.Moeglichkeit(art,t,chance=float(c),summe=float(p.k[feld]-sch[l].max()),wetter=wetter,rueckweg=tageslicht/max(.5,t*(1.6 if ziel else 1)),zum_ziel=ziel),l))
+        t=stunden(w.b,l,sch);c=1-np.prod([1-chance(gef[f]) for f in l]);R.append((E.Moeglichkeit(art,t,chance=float(c),summe=float(p.k[feld]-sch[l].max()),wetter=wetter,rueckweg=E.stunden_bis_leer(p,flasche)/max(.5,t*(1.6 if ziel else 1)),nacht=t>tageslicht,zum_ziel=ziel),l))
     if linie is not None and len(linie)>1:m('weiter',np.asarray(linie),True)
     for r in wege(p,w,hier,gipfel,feld,meiden=list(w.warnung) if w.warnung and hier not in w.warnung else (),wieviele=1,tag=tag):
         if r['geht']:m('umweg',r['felder'],True)

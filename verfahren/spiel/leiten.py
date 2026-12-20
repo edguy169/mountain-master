@@ -68,7 +68,7 @@ def seile_pruefen(tage_seit,sturm=False,lawine=False,neuschnee_cm=0,vorjahr=Fals
 def weigerung(hochtraeger,leiter,moegl,andere_wege=(),geld=True):
     """Der Leiter versucht es der Reihe nach: anderer Weg, mehr Lohn, lassen. moegl: geplante Möglichkeit (P170)."""
     def geht(m,mehr=0):
-        a=[E.grenze(p,'normal')-E.gefahr(p,m)+E.zuschlag(p,[leiter],leiter,True)+mehr for p in hochtraeger];return sum(x>=Z['hochtraeger_weigern_unter'] for x in a)>=len(a)/2
+        a=[E.grenze(p,'normal')-E.gefahr(p,m)+E.zuschlag(p,[leiter],leiter,True)+mehr for p in hochtraeger];return sum(x<Z['hochtraeger_weigern_unter'] for x in a)<len(a)/2     # ab der Hälfte bleiben alle unten, ein Einzelner bleibt allein unten
     if geht(moegl):return 'gehen',moegl
     for m in andere_wege:
         if geht(m):return 'gehen den anderen Weg',m
@@ -88,7 +88,7 @@ def gipfelstart(p,vorhersage,tage_hin,tage_uebrig,tage_rest):
     T=Z['gipfelstart'];luft=tage_uebrig-tage_rest
     if luft<0:return 'zu spät'
     n=next((T['fenster'][x] for x in('waghalsig','vorsichtig') if x in p.eig),T['fenster']['normal'])+('geduldig' in p.eig)*T['geduldig']+('ungeduldig' in p.eig)*T['ungeduldig'];n=max(1,n)
-    if luft<T['eng_ab_reserve_tage']:n=1                # es wird eng, jetzt reicht der Gipfeltag
+    if luft<=T['eng_ab_reserve_tage']:n=1                # es wird eng, jetzt reicht der Gipfeltag
     tage=[tage_hin-(1 if n>=2 else 0)+i for i in range(n)]  # ab 2 Tagen zählt der Tag davor mit, ab 3 auch der Abstieg
     v=[vorhersage[d] if d<len(vorhersage) else '?' for d in tage]
     if all(x in('gut','?') for x in v) and v.count('?')<len(v):return 'los'
@@ -107,7 +107,8 @@ def zweiter_versuch(leiter,stand,tage_rest,flaschen,leute,frisch=False):
 def freie_hand(leiter,fuehrer):return leiter.v(fuehrer)>=schwelle(leiter,Z['freie_hand'],'vertrauen_ab') and fuehrer.k['risiko']>=Z['freie_hand']['risiko_ab']
 def haelt_absprache(p,leiter,ziel,stunden_bis_gipfel,rivale=False):
     """Hält er sich an Umkehrzeit und Nachfragen? Bricht er sie, entscheidet danach immer noch P170, ob er sich das traut."""
-    T=Z['absprache'];b=T['grund']+(p.v(leiter)-50)/T['vertrauen_je']+plus(p,{n:T[n] for n in('diszipliniert','undiszipliniert','verantwortungsbewusst','verantwortungslos','unabhaengig','stur','egoistisch','treu')})
+    if leiter and 'treu' in p.eig and p.naehe.get(leiter.name) in('freund','eng'):return True      # P297
+    T=Z['absprache'];b=T['grund']+((p.v(leiter)-50)/T['vertrauen_je'] if leiter else 0)+plus(p,{n:T[n] for n in('diszipliniert','undiszipliniert','verantwortungsbewusst','verantwortungslos','unabhaengig','stur','egoistisch','treu')})
     z=T['ziel'][ziel]+(T['noch_1_stunde'] if stunden_bis_gipfel<=1 else T['noch_2_stunden'] if stunden_bis_gipfel<=2 else 0)+T['ehrgeizig']*('ehrgeizig' in p.eig)+T['rivale']*rivale
     return b>=z
 def alleingang(p,ziel,allein,leiter,krank=0,enttaeuscht=False,vorne=None):
@@ -142,8 +143,8 @@ def wer_zuerst(teams):
     return [n for n,_,_ in sorted(teams,key=lambda t:(t[1],-t[2]))]
 STUFE=KR.STUFE
 def erste_verloren(p,gipfel,route,verloren,nur_erste):
-    """Ein anderes Team war zuerst oben. verloren: 'gipfel' oder 'route', je nachdem, was davon noch nie geschafft war. Gibt (Gipfel, Route) neu."""
-    n=(2 if p.eig&{'ehrgeizig','wetteifernd'} else 1) if nur_erste else 0;f=lambda z:STUFE[max(0,STUFE.index(z)-n)]
+    """Ein anderes Team war zuerst oben. verloren: 'gipfel' oder 'route', je nachdem, was davon noch nie geschafft war. Gibt (Gipfel, Route) neu. Es gilt P280, also ein Schritt weniger für alle."""
+    n=1 if nur_erste else 0;f=lambda z:STUFE[max(0,STUFE.index(z)-n)]
     return (f(gipfel),route) if verloren=='gipfel' else (gipfel,f(route))
 
 # ---------- Schluss (P181)
@@ -189,7 +190,7 @@ def plan_einigen(gruppe,plaene,planer,grenzen):
         for i,m in enumerate(r):m.stunden=i
         return r
     plaene={n:ordnen(l) for n,l in plaene.items()}
-    e=E.gruppe_entscheidet(gruppe,plaene,grenzen,'planen',fuehrer=planer,art='freunde');ab=[p.name for p in gruppe if e['haltung'][p.name] in('weigert sich',)]
+    e=E.gruppe_entscheidet(gruppe,plaene,grenzen,'planen',fuehrer=planer,art='freunde',letztes_wort=False);ab=[p.name for p in gruppe if e['haltung'][p.name] in('weigert sich',)]
     return e['plan'],[p.name for p in gruppe if p.name not in ab],ab
 def aufgaben_verteilen(gruppe):
     """Route, Wetter und Packen, jeder was er am besten kann. Zu zweit macht man alles zusammen."""
@@ -215,10 +216,10 @@ def rueckmarsch(gehtage,rest_kg,verletzt_getragen=0,verletzt_geht=0,tage_bis_bes
 
 def was_jetzt(p,stand,moeglich,verfassung=70,will_heim=False):
     """Das eigene Ziel geht nicht mehr, aber man ist schon da (P183). moeglich: Liste (Name, wie wichtig es ihm ist, Tage, Gefahr, Genehmigung, Geld),
-    also andere Route, anderer Berg in der Nähe, ein Ziel eines Freundes. Er nimmt das Wichtigste, das sich ausgeht. Gibt (Name, warum der Rest nicht)."""
+    dazu optional als siebtes der Schritt aus P286: 1 dasselbe Ziel anders, 2 eigenes Ziel in der Nähe, 3 Ziel eines Freundes oder nur zum Spaß. Erst zählt der Schritt, darin das Wichtigste, das sich ausgeht. Gibt (Name, warum der Rest nicht)."""
     T=Z['was_jetzt'];nein=[]
     if will_heim or verfassung<T['verfassung_unter_will_heim']:return 'heim',[('alles','er will nach Hause')]
-    for n,z,tage,gef,erlaubt,geld in sorted(moeglich,key=lambda m:(-STUFE.index(m[1]),m[2])):
+    for n,z,tage,gef,erlaubt,geld in (m[:6] for m in sorted(moeglich,key=lambda m:(m[6] if len(m)>6 else 1,-STUFE.index(m[1]),m[2]))):
         if not erlaubt:nein.append((n,'keine Genehmigung'))
         elif tage*(1+KR.reserve(p))>stand.tage:nein.append((n,'zu wenig Tage'))
         elif geld>stand.geld:nein.append((n,'zu wenig Geld'))

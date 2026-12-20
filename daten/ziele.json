@@ -32,24 +32,14 @@
    "ziel": "Einmal auf den Everest",
    "traum": "Ja",
    "geschafft": "Er steht oben",
-   "mag": [
-    "berühmte Ziele",
-    "große Höhe",
-    "Himalaya"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "wetteifernd",
-    "stolz"
-   ],
+   "mag": ["berühmte Ziele", "große Höhe", "Himalaya"],
+   "charakter": ["ehrgeizig", "wetteifernd", "stolz"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -61,24 +51,14 @@
    "ziel": "Einmal auf den K2",
    "traum": "Ja",
    "geschafft": "Er steht oben",
-   "mag": [
-    "angesehene Ziele",
-    "große Höhe",
-    "Himalaya"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "stur",
-    "widerstandsfähig"
-   ],
+   "mag": ["angesehene Ziele", "große Höhe", "Himalaya"],
+   "charakter": ["ehrgeizig", "stur", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8611,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -90,22 +70,14 @@
    "ziel": "Einmal auf einen Achttausender, egal welchen",
    "traum": "Ja",
    "geschafft": "Er steht auf einem der 14",
-   "mag": [
-    "große Höhe",
-    "Himalaya"
-   ],
-   "charakter": [
-    "optimistisch",
-    "diszipliniert"
-   ],
+   "mag": ["große Höhe", "Himalaya"],
+   "charakter": ["optimistisch", "diszipliniert"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 8035,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -117,23 +89,14 @@
    "ziel": "Auf einen bestimmten Achttausender, zum Beispiel den Nanga Parbat",
    "traum": "Ja",
    "geschafft": "Er steht auf genau diesem",
-   "mag": [
-    "große Höhe",
-    "Himalaya",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stur",
-    "ehrgeizig"
-   ],
+   "mag": ["große Höhe", "Himalaya", "angesehene Ziele"],
+   "charakter": ["stur", "ehrgeizig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -145,22 +108,14 @@
    "ziel": "Einmal über 7.000 m",
    "traum": "Ja",
    "geschafft": "Er steht auf einem Siebentausender",
-   "mag": [
-    "große Höhe",
-    "Himalaya"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "vorsichtig"
-   ],
+   "mag": ["große Höhe", "Himalaya"],
+   "charakter": ["abenteuerlustig", "vorsichtig"],
    "hinweis": "",
    "schwere": {
     "stufe": 6,
     "hoehe": 7100,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -172,21 +127,14 @@
    "ziel": "Einmal über 6.000 m",
    "traum": "Ja",
    "geschafft": "Er steht auf einem Sechstausender",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "vorsichtig",
-    "bescheiden"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["vorsichtig", "bescheiden"],
    "hinweis": "Meist nur für Leute, die nie groß weg waren",
    "schwere": {
     "stufe": 5,
     "hoehe": 6100,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -198,14 +146,8 @@
    "ziel": "Auf den Berg, den man von zuhause sieht",
    "traum": "Ja",
    "geschafft": "Er steht auf dem höchsten oder wertvollsten Berg seiner Heimat",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "bescheiden",
-    "ohne Ehrgeiz",
-    "treu"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["bescheiden", "ohne Ehrgeiz", "treu"],
    "hinweis": "Kindheitstraum, gibt es oft schon mit 6 (P186)",
    "schwere": {
     "stufe": 4,
@@ -223,14 +165,8 @@
    "ziel": "Aufs Matterhorn",
    "traum": "Ja",
    "geschafft": "Er steht oben, Route egal",
-   "mag": [
-    "berühmte Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "stolz",
-    "ohne Ehrgeiz"
-   ],
+   "mag": ["berühmte Ziele", "Alpen"],
+   "charakter": ["stolz", "ohne Ehrgeiz"],
    "hinweis": "",
    "schwere": {
     "stufe": 5,
@@ -248,14 +184,8 @@
    "ziel": "Auf den Mont Blanc",
    "traum": "Ja",
    "geschafft": "Er steht oben",
-   "mag": [
-    "berühmte Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "gesellig",
-    "ohne Ehrgeiz"
-   ],
+   "mag": ["berühmte Ziele", "Alpen"],
+   "charakter": ["gesellig", "ohne Ehrgeiz"],
    "hinweis": "",
    "schwere": {
     "stufe": 4,
@@ -273,22 +203,14 @@
    "ziel": "Auf den Cerro Torre oder Fitz Roy",
    "traum": "Ja",
    "geschafft": "Er steht oben",
-   "mag": [
-    "angesehene Ziele",
-    "Patagonien"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "stur"
-   ],
+   "mag": ["angesehene Ziele", "Patagonien"],
+   "charakter": ["abenteuerlustig", "stur"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 3405,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "patagonien"
-    ],
+    "erstes_mal": ["patagonien"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -300,21 +222,14 @@
    "ziel": "Auf den höchsten Berg eines anderen Kontinents",
    "traum": "Ja",
    "geschafft": "Er steht auf einem der sieben",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "gesellig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["abenteuerlustig", "gesellig"],
    "hinweis": "",
    "schwere": {
     "stufe": 5,
     "hoehe": 6961,
     "koennen": "Eis",
-    "erstes_mal": [
-     "kontinent"
-    ],
+    "erstes_mal": ["kontinent"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -326,13 +241,8 @@
    "ziel": "Auf den höchsten Berg des eigenen Landes",
    "traum": "Nein",
    "geschafft": "Er steht oben",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "stolz",
-    "bescheiden"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["stolz", "bescheiden"],
    "hinweis": ""
   },
   {
@@ -341,14 +251,8 @@
    "ziel": "Auf einen Gipfel, den kaum einer kennt",
    "traum": "Nein",
    "geschafft": "Berg mit Wert 5 oder 10, außerhalb der Heimat",
-   "mag": [
-    "Erstbesteigungen"
-   ],
-   "charakter": [
-    "verschlossen",
-    "bescheiden",
-    "unabhängig"
-   ],
+   "mag": ["Erstbesteigungen"],
+   "charakter": ["verschlossen", "bescheiden", "unabhängig"],
    "hinweis": ""
   },
   {
@@ -357,16 +261,8 @@
    "ziel": "Die Eiger-Nordwand",
    "traum": "Ja",
    "geschafft": "Durchstiegen",
-   "mag": [
-    "angesehene Ziele",
-    "berühmte Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "furchtlos",
-    "wetteifernd"
-   ],
+   "mag": ["angesehene Ziele", "berühmte Ziele", "Alpen"],
+   "charakter": ["ehrgeizig", "furchtlos", "wetteifernd"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
@@ -384,14 +280,8 @@
    "ziel": "Die Matterhorn-Nordwand",
    "traum": "Ja",
    "geschafft": "Durchstiegen",
-   "mag": [
-    "angesehene Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "ruhig unter Druck"
-   ],
+   "mag": ["angesehene Ziele", "Alpen"],
+   "charakter": ["ehrgeizig", "ruhig unter Druck"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
@@ -409,14 +299,8 @@
    "ziel": "Der Walkerpfeiler an den Grandes Jorasses",
    "traum": "Ja",
    "geschafft": "Durchstiegen",
-   "mag": [
-    "angesehene Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "ruhig unter Druck"
-   ],
+   "mag": ["angesehene Ziele", "Alpen"],
+   "charakter": ["ehrgeizig", "ruhig unter Druck"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
@@ -434,23 +318,14 @@
    "ziel": "El Capitan",
    "traum": "Ja",
    "geschafft": "Über irgendeine Route durch die Wand",
-   "mag": [
-    "Bigwall",
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "felskletterer",
-    "nur Fels",
-    "geduldig"
-   ],
+   "mag": ["Bigwall", "Westküste der USA"],
+   "charakter": ["felskletterer", "nur Fels", "geduldig"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
     "hoehe": 2307,
     "koennen": "Fels",
-    "erstes_mal": [
-     "bigwall"
-    ],
+    "erstes_mal": ["bigwall"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -462,13 +337,8 @@
    "ziel": "Eine Route, die ein großes Vorbild eröffnet hat",
    "traum": "Ja",
    "geschafft": "Dieselbe Route wiederholt",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "treu",
-    "bescheiden"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["treu", "bescheiden"],
    "hinweis": "Vorbild ist jemand aus der Hall of Fame",
    "schwere": {
     "stufe": 8,
@@ -486,22 +356,14 @@
    "ziel": "Eine große Wand an einem Achttausender",
    "traum": "Ja",
    "geschafft": "Gipfel über eine Wand statt über den Normalweg",
-   "mag": [
-    "große Höhe",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "waghalsig"
-   ],
+   "mag": ["große Höhe", "angesehene Ziele"],
+   "charakter": ["ehrgeizig", "waghalsig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -513,13 +375,8 @@
    "ziel": "Die schwerste Wand der Heimat",
    "traum": "Nein",
    "geschafft": "Schwerste Route im eigenen Gebirge geklettert",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stur",
-    "stolz"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["stur", "stolz"],
    "hinweis": ""
   },
   {
@@ -528,14 +385,8 @@
    "ziel": "Die erste große Nordwand",
    "traum": "Nein",
    "geschafft": "Eine Nordwand ab Stufe 6",
-   "mag": [
-    "Alpen",
-    "Winter"
-   ],
-   "charakter": [
-    "entschlossen",
-    "optimistisch"
-   ],
+   "mag": ["Alpen", "Winter"],
+   "charakter": ["entschlossen", "optimistisch"],
    "hinweis": ""
   },
   {
@@ -544,13 +395,8 @@
    "ziel": "Die erste Bigwall mit Nacht in der Wand",
    "traum": "Nein",
    "geschafft": "Route mit mindestens einem Biwak in der Wand",
-   "mag": [
-    "Bigwall"
-   ],
-   "charakter": [
-    "felskletterer",
-    "geduldig"
-   ],
+   "mag": ["Bigwall"],
+   "charakter": ["felskletterer", "geduldig"],
    "hinweis": ""
   },
   {
@@ -559,14 +405,8 @@
    "ziel": "Ein langer, schöner Grat",
    "traum": "Nein",
    "geschafft": "Gratroute ab 1.000 m Länge",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "gelassen",
-    "ohne Ehrgeiz",
-    "gesellig"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["gelassen", "ohne Ehrgeiz", "gesellig"],
    "hinweis": ""
   },
   {
@@ -575,23 +415,14 @@
    "ziel": "Als Erster auf einem Achttausender",
    "traum": "Ja",
    "geschafft": "Erstbesteigung, er war oben",
-   "mag": [
-    "Erstbesteigungen",
-    "große Höhe"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "wetteifernd",
-    "abenteuerlustig"
-   ],
+   "mag": ["Erstbesteigungen", "große Höhe"],
+   "charakter": ["ehrgeizig", "wetteifernd", "abenteuerlustig"],
    "hinweis": "1963 nur noch Shishapangma",
    "schwere": {
     "stufe": 7,
     "hoehe": 8027,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -603,22 +434,14 @@
    "ziel": "Als Erster auf einem berühmten Gipfel",
    "traum": "Ja",
    "geschafft": "Erstbesteigung ab Wert 50",
-   "mag": [
-    "Erstbesteigungen",
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "selbstsicher"
-   ],
+   "mag": ["Erstbesteigungen", "berühmte Ziele"],
+   "charakter": ["ehrgeizig", "selbstsicher"],
    "hinweis": "Etwa Cerro Torre oder der höchste offene Berg",
    "schwere": {
     "stufe": 9,
     "hoehe": 3128,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "patagonien"
-    ],
+    "erstes_mal": ["patagonien"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -630,22 +453,14 @@
    "ziel": "Auf den höchsten Berg, der noch frei ist",
    "traum": "Ja",
    "geschafft": "Erstbesteigung des höchsten unbestiegenen Bergs",
-   "mag": [
-    "Erstbesteigungen",
-    "große Höhe"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "abenteuerlustig"
-   ],
+   "mag": ["Erstbesteigungen", "große Höhe"],
+   "charakter": ["wetteifernd", "abenteuerlustig"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 7570,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -657,13 +472,8 @@
    "ziel": "Als Erster auf irgendeinem Gipfel",
    "traum": "Ja",
    "geschafft": "Eine Erstbesteigung",
-   "mag": [
-    "Erstbesteigungen"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "optimistisch"
-   ],
+   "mag": ["Erstbesteigungen"],
+   "charakter": ["abenteuerlustig", "optimistisch"],
    "hinweis": "Für kleine Leute groß, für große Training",
    "schwere": {
     "stufe": 5,
@@ -681,22 +491,14 @@
    "ziel": "Einen Siebentausender als Erster",
    "traum": "Ja",
    "geschafft": "Erstbesteigung ab 7.000 m",
-   "mag": [
-    "Erstbesteigungen",
-    "Himalaya"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "selbstsicher"
-   ],
+   "mag": ["Erstbesteigungen", "Himalaya"],
+   "charakter": ["abenteuerlustig", "selbstsicher"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 7300,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -708,13 +510,8 @@
    "ziel": "Zehn Erstbesteigungen",
    "traum": "Ja",
    "geschafft": "Zehn eigene",
-   "mag": [
-    "Erstbesteigungen"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "widerstandsfähig"
-   ],
+   "mag": ["Erstbesteigungen"],
+   "charakter": ["abenteuerlustig", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "stufe": 6,
@@ -732,21 +529,14 @@
    "ziel": "Mehr Erstbesteigungen als jeder andere",
    "traum": "Ja",
    "geschafft": "Platz 1 in der Chronik",
-   "mag": [
-    "Erstbesteigungen"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "ehrgeizig"
-   ],
+   "mag": ["Erstbesteigungen"],
+   "charakter": ["wetteifernd", "ehrgeizig"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 6500,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -758,24 +548,14 @@
    "ziel": "Ein ganzes unbekanntes Gebiet erkunden",
    "traum": "Ja",
    "geschafft": "Mindestens fünf Erstbesteigungen in derselben Gegend",
-   "mag": [
-    "Erstbesteigungen",
-    "Himalaya",
-    "Patagonien"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "unabhängig",
-    "visionär"
-   ],
+   "mag": ["Erstbesteigungen", "Himalaya", "Patagonien"],
+   "charakter": ["abenteuerlustig", "unabhängig", "visionär"],
    "hinweis": "",
    "schwere": {
     "stufe": 6,
     "hoehe": 6000,
     "koennen": "Eis",
-    "erstes_mal": [
-     "kontinent"
-    ],
+    "erstes_mal": ["kontinent"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -787,13 +567,8 @@
    "ziel": "Auf einen Gipfel, der einem weggeschnappt wurde, trotzdem",
    "traum": "Nein",
    "geschafft": "Derselbe Berg, ohne Rekord",
-   "mag": [
-    "Erstbesteigungen"
-   ],
-   "charakter": [
-    "stur",
-    "widerstandsfähig"
-   ],
+   "mag": ["Erstbesteigungen"],
+   "charakter": ["stur", "widerstandsfähig"],
    "hinweis": ""
   },
   {
@@ -802,23 +577,14 @@
    "ziel": "Eine neue Route an einem Achttausender",
    "traum": "Ja",
    "geschafft": "Erstbegehung an einem der 14",
-   "mag": [
-    "neue Routen",
-    "große Höhe"
-   ],
-   "charakter": [
-    "visionär",
-    "ehrgeizig",
-    "abenteuerlustig"
-   ],
+   "mag": ["neue Routen", "große Höhe"],
+   "charakter": ["visionär", "ehrgeizig", "abenteuerlustig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -830,15 +596,8 @@
    "ziel": "Eine neue Route durch die Eiger-Nordwand",
    "traum": "Ja",
    "geschafft": "Erstbegehung dort",
-   "mag": [
-    "neue Routen",
-    "berühmte Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "stur"
-   ],
+   "mag": ["neue Routen", "berühmte Ziele", "Alpen"],
+   "charakter": ["ehrgeizig", "stur"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
@@ -856,14 +615,8 @@
    "ziel": "Eine neue Route an einem weltberühmten Berg",
    "traum": "Ja",
    "geschafft": "Erstbegehung ab Wert 100",
-   "mag": [
-    "neue Routen",
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "stolz"
-   ],
+   "mag": ["neue Routen", "berühmte Ziele"],
+   "charakter": ["ehrgeizig", "stolz"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
@@ -881,23 +634,14 @@
    "ziel": "Eine neue Route am El Capitan",
    "traum": "Ja",
    "geschafft": "Erstbegehung dort",
-   "mag": [
-    "neue Routen",
-    "Bigwall",
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "felskletterer",
-    "visionär"
-   ],
+   "mag": ["neue Routen", "Bigwall", "Westküste der USA"],
+   "charakter": ["felskletterer", "visionär"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
     "hoehe": 2307,
     "koennen": "Fels",
-    "erstes_mal": [
-     "bigwall"
-    ],
+    "erstes_mal": ["bigwall"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -909,15 +653,8 @@
    "ziel": "Die direkte Linie durch eine große Wand",
    "traum": "Ja",
    "geschafft": "Direttissima ab Wert 50 (P193)",
-   "mag": [
-    "neue Routen",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stur",
-    "visionär",
-    "kontrollierend"
-   ],
+   "mag": ["neue Routen", "angesehene Ziele"],
+   "charakter": ["stur", "visionär", "kontrollierend"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
@@ -935,14 +672,8 @@
    "ziel": "Mehr neue Routen in den Alpen als jeder vor ihm",
    "traum": "Ja",
    "geschafft": "Platz 1 in der Chronik für das Gebirge",
-   "mag": [
-    "neue Routen",
-    "Alpen"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "ehrgeizig"
-   ],
+   "mag": ["neue Routen", "Alpen"],
+   "charakter": ["wetteifernd", "ehrgeizig"],
    "hinweis": "Geht für jedes Gebirge",
    "schwere": {
     "stufe": 8,
@@ -960,14 +691,8 @@
    "ziel": "100 neue Routen",
    "traum": "Ja",
    "geschafft": "100 eigene Erstbegehungen",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "abenteuerlustig",
-    "widerstandsfähig"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["diszipliniert", "abenteuerlustig", "widerstandsfähig"],
    "hinweis": "Auch 25 oder 50, je nachdem was er schon hat",
    "schwere": {
     "stufe": 8,
@@ -985,21 +710,14 @@
    "ziel": "Neue Routen auf jedem Kontinent",
    "traum": "Ja",
    "geschafft": "Je eine auf sechs Kontinenten",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "unabhängig"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["abenteuerlustig", "unabhängig"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 5000,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "kontinent"
-    ],
+    "erstes_mal": ["kontinent"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1011,13 +729,8 @@
    "ziel": "Eine Route mit dem eigenen Namen",
    "traum": "Ja",
    "geschafft": "Erstbegehung, die nach ihm heißt",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "stolz",
-    "egoistisch"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["stolz", "egoistisch"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
@@ -1035,13 +748,8 @@
    "ziel": "Die erste eigene neue Route",
    "traum": "Nein",
    "geschafft": "Eine Erstbegehung",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "optimistisch"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["abenteuerlustig", "optimistisch"],
    "hinweis": ""
   },
   {
@@ -1050,13 +758,8 @@
    "ziel": "Zehn neue Routen in der Heimat",
    "traum": "Nein",
    "geschafft": "Zehn in der Heimatregion",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "bescheiden",
-    "treu"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["bescheiden", "treu"],
    "hinweis": ""
   },
   {
@@ -1065,14 +768,8 @@
    "ziel": "Eine neue Route, die keiner wiederholt",
    "traum": "Nein",
    "geschafft": "Zehn Jahre ohne Wiederholung",
-   "mag": [
-    "neue Routen",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stolz",
-    "waghalsig"
-   ],
+   "mag": ["neue Routen", "angesehene Ziele"],
+   "charakter": ["stolz", "waghalsig"],
    "hinweis": "Er merkt es erst später"
   },
   {
@@ -1081,15 +778,8 @@
    "ziel": "Eine Linie, an der andere gescheitert sind",
    "traum": "Nein",
    "geschafft": "Route, an der schon mehrere umgekehrt sind",
-   "mag": [
-    "neue Routen",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "stur",
-    "selbstsicher"
-   ],
+   "mag": ["neue Routen", "angesehene Ziele"],
+   "charakter": ["wetteifernd", "stur", "selbstsicher"],
    "hinweis": ""
   },
   {
@@ -1098,13 +788,8 @@
    "ziel": "Jedes Jahr eine neue Route",
    "traum": "Nein",
    "geschafft": "Zehn Jahre hintereinander",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "gelassen"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["diszipliniert", "gelassen"],
    "hinweis": ""
   },
   {
@@ -1113,24 +798,14 @@
    "ziel": "Ohne Sauerstoff auf den Everest",
    "traum": "Ja",
    "geschafft": "Oben ohne Flasche",
-   "mag": [
-    "große Höhe",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "visionär",
-    "ehrgeizig",
-    "stur"
-   ],
+   "mag": ["große Höhe", "Alpinstil"],
+   "charakter": ["visionär", "ehrgeizig", "stur"],
    "hinweis": "Erst wenn er daran glaubt",
    "schwere": {
     "stufe": 8,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya",
-     "ohne O2"
-    ],
+    "erstes_mal": ["himalaya", "ohne O2"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": true
    },
@@ -1142,23 +817,14 @@
    "ziel": "Einen Achttausender ohne Sauerstoff",
    "traum": "Ja",
    "geschafft": "Oben ohne Flasche",
-   "mag": [
-    "große Höhe",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "visionär",
-    "bescheiden"
-   ],
+   "mag": ["große Höhe", "Alpinstil"],
+   "charakter": ["visionär", "bescheiden"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya",
-     "ohne O2"
-    ],
+    "erstes_mal": ["himalaya", "ohne O2"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -1170,23 +836,14 @@
    "ziel": "Einen Achttausender im Alpinstil",
    "traum": "Ja",
    "geschafft": "Ohne Lager und Fixseile",
-   "mag": [
-    "Alpinstil",
-    "große Höhe"
-   ],
-   "charakter": [
-    "unabhängig",
-    "visionär",
-    "entschlossen"
-   ],
+   "mag": ["Alpinstil", "große Höhe"],
+   "charakter": ["unabhängig", "visionär", "entschlossen"],
    "hinweis": "Erst wenn er daran glaubt (P195, P242)",
    "schwere": {
     "stufe": 8,
     "hoehe": 8047,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": true
    },
@@ -1198,24 +855,14 @@
    "ziel": "Einen Achttausender allein",
    "traum": "Ja",
    "geschafft": "Allein vom Basislager bis oben",
-   "mag": [
-    "allein",
-    "große Höhe"
-   ],
-   "charakter": [
-    "unabhängig",
-    "verschlossen",
-    "furchtlos"
-   ],
+   "mag": ["allein", "große Höhe"],
+   "charakter": ["unabhängig", "verschlossen", "furchtlos"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya",
-     "allein"
-    ],
+    "erstes_mal": ["himalaya", "allein"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -1227,23 +874,14 @@
    "ziel": "Eine der sechs großen Nordwände allein",
    "traum": "Ja",
    "geschafft": "Allein durchstiegen",
-   "mag": [
-    "allein",
-    "Alpen"
-   ],
-   "charakter": [
-    "unabhängig",
-    "furchtlos",
-    "egoistisch"
-   ],
+   "mag": ["allein", "Alpen"],
+   "charakter": ["unabhängig", "furchtlos", "egoistisch"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 4208,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "allein"
-    ],
+    "erstes_mal": ["allein"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -1255,24 +893,16 @@
    "ziel": "Eine große Wand ohne Seil",
    "traum": "Ja",
    "geschafft": "Frei allein, ab 300 m und Wert 8",
-   "mag": [
-    "frei allein"
-   ],
-   "charakter": [
-    "furchtlos",
-    "waghalsig",
-    "ruhig unter Druck"
-   ],
+   "mag": ["frei allein"],
+   "charakter": ["furchtlos", "waghalsig", "ruhig unter Druck"],
    "hinweis": "Erst wenn er daran glaubt",
    "schwere": {
     "stufe": 8,
     "hoehe": 2500,
     "koennen": "Fels",
-    "erstes_mal": [
-     "ohne Seil"
-    ],
+    "erstes_mal": ["ohne Seil"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": null
   },
@@ -1282,22 +912,14 @@
    "ziel": "El Capitan frei klettern",
    "traum": "Ja",
    "geschafft": "Alle Stellen frei",
-   "mag": [
-    "Bigwall",
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "visionär",
-    "felskletterer"
-   ],
+   "mag": ["Bigwall", "Westküste der USA"],
+   "charakter": ["visionär", "felskletterer"],
    "hinweis": "Erst wenn er daran glaubt",
    "schwere": {
     "stufe": 10,
     "hoehe": 2307,
     "koennen": "Fels",
-    "erstes_mal": [
-     "bigwall"
-    ],
+    "erstes_mal": ["bigwall"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": true
    },
@@ -1309,14 +931,8 @@
    "ziel": "Zeigen, dass es ohne Haken geht",
    "traum": "Ja",
    "geschafft": "Eine Route ab Wert 50 frei, die vorher Haken brauchte",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "visionär",
-    "stolz",
-    "streitlustig"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["visionär", "stolz", "streitlustig"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
@@ -1334,15 +950,8 @@
    "ziel": "Nie wieder Sauerstoff nehmen",
    "traum": "Nein",
    "geschafft": "Zehn Jahre durchgehalten, mit mindestens drei Achttausender-Versuchen",
-   "mag": [
-    "Alpinstil",
-    "große Höhe"
-   ],
-   "charakter": [
-    "starr",
-    "visionär",
-    "stolz"
-   ],
+   "mag": ["Alpinstil", "große Höhe"],
+   "charakter": ["starr", "visionär", "stolz"],
    "hinweis": "Vorsatz"
   },
   {
@@ -1351,14 +960,8 @@
    "ziel": "Nie einen Bohrhaken setzen",
    "traum": "Nein",
    "geschafft": "Zehn Jahre durchgehalten",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "starr",
-    "visionär",
-    "stolz"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["starr", "visionär", "stolz"],
    "hinweis": "Vorsatz"
   },
   {
@@ -1367,14 +970,8 @@
    "ziel": "Nur noch zu zweit und leicht",
    "traum": "Nein",
    "geschafft": "Fünf große Touren ohne fremde Hilfe",
-   "mag": [
-    "Alpinstil"
-   ],
-   "charakter": [
-    "unabhängig",
-    "misstrauisch",
-    "verschlossen"
-   ],
+   "mag": ["Alpinstil"],
+   "charakter": ["unabhängig", "misstrauisch", "verschlossen"],
    "hinweis": "Vorsatz"
   },
   {
@@ -1383,13 +980,8 @@
    "ziel": "Die erste Tour allein",
    "traum": "Nein",
    "geschafft": "Eine Tour ab Stufe 5 allein",
-   "mag": [
-    "allein"
-   ],
-   "charakter": [
-    "unabhängig",
-    "verschlossen"
-   ],
+   "mag": ["allein"],
+   "charakter": ["unabhängig", "verschlossen"],
    "hinweis": ""
   },
   {
@@ -1398,14 +990,8 @@
    "ziel": "Eine Route frei schaffen, die er nur mit Haken konnte",
    "traum": "Nein",
    "geschafft": "Dieselbe Route frei",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stur",
-    "felskletterer",
-    "diszipliniert"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["stur", "felskletterer", "diszipliniert"],
    "hinweis": ""
   },
   {
@@ -1414,14 +1000,8 @@
    "ziel": "Einen Grad schwerer als je zuvor",
    "traum": "Nein",
    "geschafft": "Neue schwerste Stelle",
-   "mag": [
-    "Bigwall"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "felskletterer",
-    "nur Fels"
-   ],
+   "mag": ["Bigwall"],
+   "charakter": ["ehrgeizig", "felskletterer", "nur Fels"],
    "hinweis": ""
   },
   {
@@ -1430,14 +1010,8 @@
    "ziel": "Als Erster auf der Welt einen neuen Grad",
    "traum": "Ja",
    "geschafft": "Schwerste freie Stelle der Welt",
-   "mag": [
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "nur Fels",
-    "wetteifernd",
-    "ehrgeizig"
-   ],
+   "mag": ["Westküste der USA"],
+   "charakter": ["nur Fels", "wetteifernd", "ehrgeizig"],
    "hinweis": "",
    "schwere": {
     "stufe": 10,
@@ -1455,27 +1029,16 @@
    "ziel": "El Capitan ohne Seil",
    "traum": "Ja",
    "geschafft": "Frei allein durch die ganze Wand",
-   "mag": [
-    "frei allein",
-    "Bigwall",
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "furchtlos",
-    "ruhig unter Druck",
-    "nur Fels"
-   ],
+   "mag": ["frei allein", "Bigwall", "Westküste der USA"],
+   "charakter": ["furchtlos", "ruhig unter Druck", "nur Fels"],
    "hinweis": "Erst wenn er daran glaubt, in echt 2017",
    "schwere": {
     "stufe": 10,
     "hoehe": 2307,
     "koennen": "Fels",
-    "erstes_mal": [
-     "bigwall",
-     "ohne Seil"
-    ],
+    "erstes_mal": ["bigwall", "ohne Seil"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "USA"
   },
@@ -1485,23 +1048,14 @@
    "ziel": "Als Erster ohne Seil durch eine berühmte Wand",
    "traum": "Ja",
    "geschafft": "Erste Begehung frei allein, ab Wert 50",
-   "mag": [
-    "frei allein",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "furchtlos",
-    "wetteifernd",
-    "selbstsicher"
-   ],
+   "mag": ["frei allein", "angesehene Ziele"],
+   "charakter": ["furchtlos", "wetteifernd", "selbstsicher"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 3000,
     "koennen": "Fels",
-    "erstes_mal": [
-     "ohne Seil"
-    ],
+    "erstes_mal": ["ohne Seil"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1513,14 +1067,8 @@
    "ziel": "Die Hausroute ohne Seil",
    "traum": "Nein",
    "geschafft": "Eine Route, die er gut kennt, frei allein",
-   "mag": [
-    "frei allein"
-   ],
-   "charakter": [
-    "selbstsicher",
-    "ruhig unter Druck",
-    "waghalsig"
-   ],
+   "mag": ["frei allein"],
+   "charakter": ["selbstsicher", "ruhig unter Druck", "waghalsig"],
    "hinweis": ""
   },
   {
@@ -1529,22 +1077,14 @@
    "ziel": "Zehn große Touren allein",
    "traum": "Ja",
    "geschafft": "Zehn ab Stufe 6 allein",
-   "mag": [
-    "allein"
-   ],
-   "charakter": [
-    "verschlossen",
-    "unabhängig",
-    "misstrauisch"
-   ],
+   "mag": ["allein"],
+   "charakter": ["verschlossen", "unabhängig", "misstrauisch"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 3500,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "allein"
-    ],
+    "erstes_mal": ["allein"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -1556,23 +1096,14 @@
    "ziel": "Ein neuer Weg auf einen großen Berg, ganz allein",
    "traum": "Ja",
    "geschafft": "Erstbegehung ab Wert 50 allein",
-   "mag": [
-    "allein",
-    "neue Routen"
-   ],
-   "charakter": [
-    "unabhängig",
-    "visionär",
-    "egoistisch"
-   ],
+   "mag": ["allein", "neue Routen"],
+   "charakter": ["unabhängig", "visionär", "egoistisch"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 4200,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "allein"
-    ],
+    "erstes_mal": ["allein"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1584,23 +1115,14 @@
    "ziel": "Die Eiger-Nordwand im Winter",
    "traum": "Ja",
    "geschafft": "Im Winter durchstiegen",
-   "mag": [
-    "Winter",
-    "Alpen",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "widerstandsfähig",
-    "stur"
-   ],
+   "mag": ["Winter", "Alpen", "angesehene Ziele"],
+   "charakter": ["widerstandsfähig", "stur"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
     "hoehe": 3967,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "winter"
-    ],
+    "erstes_mal": ["winter"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -1612,24 +1134,14 @@
    "ziel": "Einen Achttausender im Winter",
    "traum": "Ja",
    "geschafft": "Im Winter oben",
-   "mag": [
-    "Winter",
-    "große Höhe"
-   ],
-   "charakter": [
-    "widerstandsfähig",
-    "geduldig",
-    "diszipliniert"
-   ],
+   "mag": ["Winter", "große Höhe"],
+   "charakter": ["widerstandsfähig", "geduldig", "diszipliniert"],
    "hinweis": "Erst wenn er daran glaubt",
    "schwere": {
     "stufe": 8,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya",
-     "winter"
-    ],
+    "erstes_mal": ["himalaya", "winter"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": true
    },
@@ -1641,22 +1153,14 @@
    "ziel": "Als Erster im Winter auf einem berühmten Berg",
    "traum": "Ja",
    "geschafft": "Erste Winterbesteigung ab Wert 50",
-   "mag": [
-    "Winter",
-    "Erstbesteigungen"
-   ],
-   "charakter": [
-    "widerstandsfähig",
-    "ehrgeizig"
-   ],
+   "mag": ["Winter", "Erstbesteigungen"],
+   "charakter": ["widerstandsfähig", "ehrgeizig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 4208,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "winter"
-    ],
+    "erstes_mal": ["winter"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1668,13 +1172,8 @@
    "ziel": "Eine große Wand der Heimat im Winter",
    "traum": "Nein",
    "geschafft": "Im Winter durchstiegen",
-   "mag": [
-    "Winter"
-   ],
-   "charakter": [
-    "widerstandsfähig",
-    "stur"
-   ],
+   "mag": ["Winter"],
+   "charakter": ["widerstandsfähig", "stur"],
    "hinweis": ""
   },
   {
@@ -1683,12 +1182,8 @@
    "ziel": "Jeden Winter eine schwere Tour",
    "traum": "Nein",
    "geschafft": "Fünf Winter hintereinander",
-   "mag": [
-    "Winter"
-   ],
-   "charakter": [
-    "diszipliniert"
-   ],
+   "mag": ["Winter"],
+   "charakter": ["diszipliniert"],
    "hinweis": ""
   },
   {
@@ -1697,22 +1192,14 @@
    "ziel": "Die Eiger-Nordwand so schnell wie keiner",
    "traum": "Ja",
    "geschafft": "Schnellste Zeit",
-   "mag": [
-    "Tempo",
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "ungeduldig"
-   ],
+   "mag": ["Tempo", "berühmte Ziele"],
+   "charakter": ["wetteifernd", "ungeduldig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 3967,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "tempo"
-    ],
+    "erstes_mal": ["tempo"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1724,22 +1211,14 @@
    "ziel": "Den Rekord an einem berühmten Berg",
    "traum": "Ja",
    "geschafft": "Schnellste Zeit ab Wert 50",
-   "mag": [
-    "Tempo"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "ungeduldig",
-    "selbstsicher"
-   ],
+   "mag": ["Tempo"],
+   "charakter": ["wetteifernd", "ungeduldig", "selbstsicher"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 4478,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "tempo"
-    ],
+    "erstes_mal": ["tempo"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1751,22 +1230,14 @@
    "ziel": "Zwei große Wände an einem Tag",
    "traum": "Ja",
    "geschafft": "Zwei Wände ab Wert 50 in 24 Stunden",
-   "mag": [
-    "Tempo",
-    "Alpen"
-   ],
-   "charakter": [
-    "ungeduldig",
-    "ehrgeizig"
-   ],
+   "mag": ["Tempo", "Alpen"],
+   "charakter": ["ungeduldig", "ehrgeizig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 4208,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "tempo"
-    ],
+    "erstes_mal": ["tempo"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1778,22 +1249,14 @@
    "ziel": "Zwei Achttausender auf einer Reise",
    "traum": "Ja",
    "geschafft": "Zwei Gipfel in einer Saison",
-   "mag": [
-    "große Höhe",
-    "Tempo"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "selbstsicher"
-   ],
+   "mag": ["große Höhe", "Tempo"],
+   "charakter": ["ehrgeizig", "selbstsicher"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 8035,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1805,22 +1268,14 @@
    "ziel": "Einen Achttausender überschreiten",
    "traum": "Ja",
    "geschafft": "Auf einer Seite hinauf, auf der anderen hinunter",
-   "mag": [
-    "große Höhe",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "visionär",
-    "entschlossen"
-   ],
+   "mag": ["große Höhe", "Alpinstil"],
+   "charakter": ["visionär", "entschlossen"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8047,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -1832,13 +1287,8 @@
    "ziel": "Einen ganzen Gebirgskamm in einem Zug",
    "traum": "Ja",
    "geschafft": "Überschreitung von mindestens fünf Gipfeln",
-   "mag": [
-    "Tempo"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "widerstandsfähig"
-   ],
+   "mag": ["Tempo"],
+   "charakter": ["diszipliniert", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
@@ -1856,13 +1306,8 @@
    "ziel": "Die Hausroute schneller als letztes Mal",
    "traum": "Nein",
    "geschafft": "Eigene Bestzeit",
-   "mag": [
-    "Tempo"
-   ],
-   "charakter": [
-    "ungeduldig",
-    "diszipliniert"
-   ],
+   "mag": ["Tempo"],
+   "charakter": ["ungeduldig", "diszipliniert"],
    "hinweis": ""
   },
   {
@@ -1871,13 +1316,8 @@
    "ziel": "Schneller als der Rivale",
    "traum": "Nein",
    "geschafft": "Bessere Zeit auf derselben Route",
-   "mag": [
-    "Tempo"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "streitlustig"
-   ],
+   "mag": ["Tempo"],
+   "charakter": ["wetteifernd", "streitlustig"],
    "hinweis": ""
   },
   {
@@ -1886,26 +1326,16 @@
    "ziel": "Everest und Lhotse in einem Zug",
    "traum": "Ja",
    "geschafft": "Beide Gipfel, ohne dazwischen ins Basislager abzusteigen",
-   "mag": [
-    "große Höhe",
-    "Alpinstil",
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "visionär",
-    "entschlossen"
-   ],
+   "mag": ["große Höhe", "Alpinstil", "berühmte Ziele"],
+   "charakter": ["ehrgeizig", "visionär", "entschlossen"],
    "hinweis": "Das letzte Projekt von Ueli Steck",
    "schwere": {
     "stufe": 8,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Himalaya"
   },
@@ -1915,25 +1345,16 @@
    "ziel": "Als Erster zwei Achttausender verbinden",
    "traum": "Ja",
    "geschafft": "Erste Überschreitung von einem zum anderen",
-   "mag": [
-    "große Höhe",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "visionär",
-    "ehrgeizig",
-    "wetteifernd"
-   ],
+   "mag": ["große Höhe", "Alpinstil"],
+   "charakter": ["visionär", "ehrgeizig", "wetteifernd"],
    "hinweis": "In echt 1984, Gasherbrum I und II",
    "schwere": {
     "stufe": 8,
     "hoehe": 8035,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Himalaya"
   },
@@ -1943,25 +1364,16 @@
    "ziel": "Das ganze Hufeisen, Nuptse, Lhotse und Everest",
    "traum": "Ja",
    "geschafft": "Alle drei Gipfel am Stück",
-   "mag": [
-    "große Höhe",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "visionär",
-    "waghalsig",
-    "widerstandsfähig"
-   ],
+   "mag": ["große Höhe", "Alpinstil"],
+   "charakter": ["visionär", "waghalsig", "widerstandsfähig"],
    "hinweis": "In echt wohl bis heute offen",
    "schwere": {
     "stufe": 9,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Himalaya"
   },
@@ -1971,24 +1383,16 @@
    "ziel": "Drei Achttausender am Stück",
    "traum": "Ja",
    "geschafft": "Alle drei ohne Pause im Basislager",
-   "mag": [
-    "große Höhe",
-    "Tempo"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "widerstandsfähig"
-   ],
+   "mag": ["große Höhe", "Tempo"],
+   "charakter": ["ehrgeizig", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 8047,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Himalaya"
   },
@@ -1998,21 +1402,14 @@
    "ziel": "Alle Gipfel eines Achttausenders",
    "traum": "Ja",
    "geschafft": "Jeden Nebengipfel in einer Überschreitung",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "stur"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["diszipliniert", "stur"],
    "hinweis": "Etwa Broad Peak oder Kangchenjunga",
    "schwere": {
     "stufe": 8,
     "hoehe": 8047,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -2024,25 +1421,16 @@
    "ziel": "Einen Achttausender über den längsten Grat",
    "traum": "Ja",
    "geschafft": "Gipfel über den längsten Grat des Bergs",
-   "mag": [
-    "große Höhe",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "geduldig",
-    "widerstandsfähig",
-    "stur"
-   ],
+   "mag": ["große Höhe", "Alpinstil"],
+   "charakter": ["geduldig", "widerstandsfähig", "stur"],
    "hinweis": "Etwa der Mazenograt am Nanga Parbat",
    "schwere": {
     "stufe": 9,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Himalaya"
   },
@@ -2052,23 +1440,14 @@
    "ziel": "Eine Wand hinauf, die andere wieder hinunter",
    "traum": "Ja",
    "geschafft": "Zwei verschiedene Wände ab Wert 50 am selben Berg",
-   "mag": [
-    "angesehene Ziele",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "entschlossen",
-    "waghalsig",
-    "visionär"
-   ],
+   "mag": ["angesehene Ziele", "Alpinstil"],
+   "charakter": ["entschlossen", "waghalsig", "visionär"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 7000,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -2080,26 +1459,16 @@
    "ziel": "Die drei großen Nordwände in einem Zug",
    "traum": "Ja",
    "geschafft": "Alle drei ohne Ruhetag dazwischen",
-   "mag": [
-    "Tempo",
-    "Alpen",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "ehrgeizig",
-    "ungeduldig"
-   ],
+   "mag": ["Tempo", "Alpen", "angesehene Ziele"],
+   "charakter": ["wetteifernd", "ehrgeizig", "ungeduldig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 4478,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "tempo"
-    ],
+    "erstes_mal": ["tempo"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Alpen"
   },
@@ -2109,24 +1478,16 @@
    "ziel": "Alle 82 Viertausender in einem Sommer",
    "traum": "Ja",
    "geschafft": "Alle 82 in höchstens 100 Tagen",
-   "mag": [
-    "Tempo",
-    "Alpen"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "widerstandsfähig"
-   ],
+   "mag": ["Tempo", "Alpen"],
+   "charakter": ["diszipliniert", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 4808,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "tempo"
-    ],
+    "erstes_mal": ["tempo"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Alpen"
   },
@@ -2136,24 +1497,16 @@
    "ziel": "Alle Gipfel der Fitz-Roy-Kette",
    "traum": "Ja",
    "geschafft": "Die ganze Kette am Stück",
-   "mag": [
-    "Patagonien",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "visionär",
-    "furchtlos"
-   ],
+   "mag": ["Patagonien", "Alpinstil"],
+   "charakter": ["visionär", "furchtlos"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
     "hoehe": 3405,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "patagonien"
-    ],
+    "erstes_mal": ["patagonien"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": null
   },
@@ -2163,24 +1516,16 @@
    "ziel": "Alle Gipfel der Cerro-Torre-Kette",
    "traum": "Ja",
    "geschafft": "Die ganze Kette am Stück",
-   "mag": [
-    "Patagonien",
-    "Alpinstil"
-   ],
-   "charakter": [
-    "visionär",
-    "stur"
-   ],
+   "mag": ["Patagonien", "Alpinstil"],
+   "charakter": ["visionär", "stur"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
     "hoehe": 3128,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "patagonien"
-    ],
+    "erstes_mal": ["patagonien"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": null
   },
@@ -2190,25 +1535,16 @@
    "ziel": "El Capitan und Half Dome an einem Tag",
    "traum": "Ja",
    "geschafft": "Beide in 24 Stunden",
-   "mag": [
-    "Tempo",
-    "Bigwall",
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "felskletterer",
-    "ungeduldig"
-   ],
+   "mag": ["Tempo", "Bigwall", "Westküste der USA"],
+   "charakter": ["felskletterer", "ungeduldig"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
     "hoehe": 2694,
     "koennen": "Fels",
-    "erstes_mal": [
-     "tempo"
-    ],
+    "erstes_mal": ["tempo"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "USA"
   },
@@ -2218,14 +1554,8 @@
    "ziel": "Der ganze Peutereygrat auf den Mont Blanc",
    "traum": "Ja",
    "geschafft": "Am Stück bis zum Gipfel",
-   "mag": [
-    "Alpen",
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "geduldig",
-    "diszipliniert"
-   ],
+   "mag": ["Alpen", "angesehene Ziele"],
+   "charakter": ["geduldig", "diszipliniert"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
@@ -2243,21 +1573,14 @@
    "ziel": "Der große Kamm im Kaukasus",
    "traum": "Ja",
    "geschafft": "Mindestens fünf Gipfel am Stück",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "widerstandsfähig",
-    "diszipliniert"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["widerstandsfähig", "diszipliniert"],
    "hinweis": "Etwa die Besengi-Mauer",
    "schwere": {
     "stufe": 7,
     "hoehe": 5200,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "kontinent"
-    ],
+    "erstes_mal": ["kontinent"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -2269,14 +1592,8 @@
    "ziel": "Alle Gipfel der Heimat an einem Tag",
    "traum": "Nein",
    "geschafft": "Mindestens fünf Gipfel in 24 Stunden",
-   "mag": [
-    "Tempo",
-    "Alpen"
-   ],
-   "charakter": [
-    "ungeduldig",
-    "wetteifernd"
-   ],
+   "mag": ["Tempo", "Alpen"],
+   "charakter": ["ungeduldig", "wetteifernd"],
    "hinweis": ""
   },
   {
@@ -2285,26 +1602,16 @@
    "ziel": "Alle 14 Achttausender",
    "traum": "Ja",
    "geschafft": "Alle 14",
-   "mag": [
-    "große Höhe",
-    "Himalaya",
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "wetteifernd",
-    "diszipliniert"
-   ],
+   "mag": ["große Höhe", "Himalaya", "berühmte Ziele"],
+   "charakter": ["ehrgeizig", "wetteifernd", "diszipliniert"],
    "hinweis": "Erst wenn er daran glaubt, meistens ab dem vierten oder fünften",
    "schwere": {
     "stufe": 8,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Himalaya"
   },
@@ -2314,24 +1621,16 @@
    "ziel": "Die Seven Summits",
    "traum": "Ja",
    "geschafft": "Alle sieben",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "diszipliniert"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["abenteuerlustig", "diszipliniert"],
    "hinweis": "Erst ab den 1980ern eine bekannte Liste",
    "schwere": {
     "stufe": 7,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya",
-     "kontinent"
-    ],
+    "erstes_mal": ["himalaya", "kontinent"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": null
   },
@@ -2341,21 +1640,14 @@
    "ziel": "Der Schneeleopard",
    "traum": "Ja",
    "geschafft": "Alle fünf Siebentausender der Sowjetunion",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "widerstandsfähig"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["diszipliniert", "widerstandsfähig"],
    "hinweis": "Nur wer dort hindarf",
    "schwere": {
     "stufe": 7,
     "hoehe": 7495,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -2367,14 +1659,8 @@
    "ziel": "Alle 82 Viertausender der Alpen",
    "traum": "Ja",
    "geschafft": "Alle 82",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "geduldig",
-    "gelassen"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["diszipliniert", "geduldig", "gelassen"],
    "hinweis": "",
    "schwere": {
     "stufe": 6,
@@ -2392,14 +1678,8 @@
    "ziel": "Die drei großen Nordwände",
    "traum": "Ja",
    "geschafft": "Eiger, Matterhorn, Grandes Jorasses",
-   "mag": [
-    "angesehene Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "diszipliniert"
-   ],
+   "mag": ["angesehene Ziele", "Alpen"],
+   "charakter": ["ehrgeizig", "diszipliniert"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
@@ -2417,14 +1697,8 @@
    "ziel": "Die sechs großen Nordwände",
    "traum": "Ja",
    "geschafft": "Alle sechs",
-   "mag": [
-    "angesehene Ziele",
-    "Alpen"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "widerstandsfähig"
-   ],
+   "mag": ["angesehene Ziele", "Alpen"],
+   "charakter": ["ehrgeizig", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
@@ -2442,25 +1716,16 @@
    "ziel": "Alle sechs Nordwände allein oder im Winter",
    "traum": "Ja",
    "geschafft": "Alle sechs in diesem Stil",
-   "mag": [
-    "allein",
-    "Winter",
-    "Alpen"
-   ],
-   "charakter": [
-    "furchtlos",
-    "widerstandsfähig"
-   ],
+   "mag": ["allein", "Winter", "Alpen"],
+   "charakter": ["furchtlos", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
     "hoehe": 4478,
     "koennen": "Fels und Eis",
-    "erstes_mal": [
-     "allein"
-    ],
+    "erstes_mal": ["allein"],
     "noch_niemand": true,
-    "gilt_als_unmoeglich": true
+    "gilt_als_unmoeglich": false
    },
    "gegend": "Alpen"
   },
@@ -2470,14 +1735,8 @@
    "ziel": "Alle Gipfel des Heimatgebirges",
    "traum": "Nein",
    "geschafft": "Alle Ziele der Region",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "bescheiden",
-    "geduldig",
-    "treu"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["bescheiden", "geduldig", "treu"],
    "hinweis": ""
   },
   {
@@ -2486,21 +1745,14 @@
    "ziel": "Auf jedem Kontinent ein Gipfel",
    "traum": "Ja",
    "geschafft": "Sechs Kontinente",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "gesellig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["abenteuerlustig", "gesellig"],
    "hinweis": "",
    "schwere": {
     "stufe": 6,
     "hoehe": 6961,
     "koennen": "Eis",
-    "erstes_mal": [
-     "kontinent"
-    ],
+    "erstes_mal": ["kontinent"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -2512,14 +1764,8 @@
    "ziel": "100 verschiedene Gipfel",
    "traum": "Nein",
    "geschafft": "100 in der Chronik",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "gelassen",
-    "ohne Ehrgeiz",
-    "diszipliniert"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["gelassen", "ohne Ehrgeiz", "diszipliniert"],
    "hinweis": ""
   },
   {
@@ -2528,14 +1774,8 @@
    "ziel": "Jedes Jahr ein neues Gebirge",
    "traum": "Nein",
    "geschafft": "Fünf Jahre hintereinander",
-   "mag": [
-    "Himalaya",
-    "Patagonien"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "unabhängig"
-   ],
+   "mag": ["Himalaya", "Patagonien"],
+   "charakter": ["abenteuerlustig", "unabhängig"],
    "hinweis": ""
   },
   {
@@ -2544,13 +1784,8 @@
    "ziel": "Jeden Monat am Berg",
    "traum": "Nein",
    "geschafft": "Ein Jahr lang",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "ohne Ehrgeiz"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["diszipliniert", "ohne Ehrgeiz"],
    "hinweis": ""
   },
   {
@@ -2559,22 +1794,14 @@
    "ziel": "Öfter auf dem Everest als jeder andere",
    "traum": "Ja",
    "geschafft": "Platz 1 in der Chronik",
-   "mag": [
-    "große Höhe",
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "diszipliniert"
-   ],
+   "mag": ["große Höhe", "berühmte Ziele"],
+   "charakter": ["wetteifernd", "diszipliniert"],
    "hinweis": "Erst spät, wenn viele hinaufgehen",
    "schwere": {
     "stufe": 7,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -2586,21 +1813,14 @@
    "ziel": "Die meisten Achttausender seines Landes",
    "traum": "Ja",
    "geschafft": "Platz 1 unter seinen Landsleuten",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "stolz"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["wetteifernd", "stolz"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 8126,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": false,
     "gilt_als_unmoeglich": false
    },
@@ -2612,14 +1832,8 @@
    "ziel": "Der Beste der Welt",
    "traum": "Ja",
    "geschafft": "Höchstes Ansehen von allen",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "wetteifernd",
-    "egoistisch"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["ehrgeizig", "wetteifernd", "egoistisch"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -2631,13 +1845,8 @@
    "ziel": "Der Beste im eigenen Land",
    "traum": "Ja",
    "geschafft": "Höchstes Ansehen im Land",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "stolz"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["wetteifernd", "stolz"],
    "hinweis": "",
    "schwere": {
     "schritte": 3
@@ -2649,13 +1858,8 @@
    "ziel": "In die Hall of Fame",
    "traum": "Ja",
    "geschafft": "Aufgenommen (P212)",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stolz",
-    "ehrgeizig"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["stolz", "ehrgeizig"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -2667,13 +1871,8 @@
    "ziel": "Besser als der Rivale",
    "traum": "Nein",
    "geschafft": "Mehr Ansehen als er",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "streitlustig"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["wetteifernd", "streitlustig"],
    "hinweis": ""
   },
   {
@@ -2682,13 +1881,8 @@
    "ziel": "Schaffen, woran der Rivale gescheitert ist",
    "traum": "Nein",
    "geschafft": "Dieselbe Route",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "stur"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["wetteifernd", "stur"],
    "hinweis": ""
   },
   {
@@ -2697,15 +1891,12 @@
    "ziel": "Besser als der Vater oder der Mentor",
    "traum": "Ja",
    "geschafft": "Höheres Lebenswerk als er",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "unsicher",
-    "stolz"
-   ],
-   "hinweis": "Nur mit kletterndem Elternteil oder Mentor"
+   "mag": ["angesehene Ziele"],
+   "charakter": ["ehrgeizig", "unsicher", "stolz"],
+   "hinweis": "Nur mit kletterndem Elternteil oder Mentor",
+   "schwere": {
+    "schritte": 3
+   }
   },
   {
    "nr": 115,
@@ -2713,14 +1904,8 @@
    "ziel": "Es den Zweiflern zeigen",
    "traum": "Nein",
    "geschafft": "Ein Ziel, das ihm jemand ausgeredet hat",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stur",
-    "unsicher",
-    "streitlustig"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["stur", "unsicher", "streitlustig"],
    "hinweis": ""
   },
   {
@@ -2729,13 +1914,8 @@
    "ziel": "Dahin zurück, wo er gescheitert ist",
    "traum": "Nein",
    "geschafft": "Derselbe Berg oder dieselbe Route",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "stur",
-    "widerstandsfähig"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["stur", "widerstandsfähig"],
    "hinweis": ""
   },
   {
@@ -2744,14 +1924,8 @@
    "ziel": "Weltweit berühmt werden",
    "traum": "Ja",
    "geschafft": "2.000 Ruhm",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "stolz",
-    "egoistisch",
-    "gesellig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["stolz", "egoistisch", "gesellig"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -2763,13 +1937,8 @@
    "ziel": "Als erste Frau auf einen berühmten Gipfel",
    "traum": "Ja",
    "geschafft": "Erste Frau dort (P191)",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "feminist"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["ehrgeizig", "feminist"],
    "hinweis": "Nur Frauen",
    "schwere": {
     "stufe": 8,
@@ -2787,21 +1956,14 @@
    "ziel": "Eine Expedition nur mit Frauen",
    "traum": "Ja",
    "geschafft": "Gipfel ab 7.000 m mit reinem Frauenteam",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "feminist",
-    "geborener Anführer"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["feminist", "geborener Anführer"],
    "hinweis": "Nur Frauen",
    "schwere": {
     "stufe": 7,
     "hoehe": 7000,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -2813,22 +1975,14 @@
    "ziel": "Als Erster aus dem eigenen Land auf den Everest",
    "traum": "Ja",
    "geschafft": "Erster Landsmann oben",
-   "mag": [
-    "berühmte Ziele",
-    "große Höhe"
-   ],
-   "charakter": [
-    "stolz",
-    "ehrgeizig"
-   ],
+   "mag": ["berühmte Ziele", "große Höhe"],
+   "charakter": ["stolz", "ehrgeizig"],
    "hinweis": "",
    "schwere": {
     "stufe": 7,
     "hoehe": 8849,
     "koennen": "Eis",
-    "erstes_mal": [
-     "himalaya"
-    ],
+    "erstes_mal": ["himalaya"],
     "noch_niemand": true,
     "gilt_als_unmoeglich": false
    },
@@ -2840,14 +1994,8 @@
    "ziel": "Mit dem besten Freund auf den Traumberg",
    "traum": "Ja",
    "geschafft": "Beide oben, Berg ab Wert 50",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "treu",
-    "gesellig",
-    "teamspieler"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["treu", "gesellig", "teamspieler"],
    "hinweis": "",
    "schwere": {
     "stufe": 8,
@@ -2865,14 +2013,11 @@
    "ziel": "Mit dem eigenen Kind auf einen großen Berg",
    "traum": "Ja",
    "geschafft": "Beide oben, Berg ab Wert 25",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "treu",
-    "mitfühlend"
-   ],
-   "hinweis": "Nur mit Kind"
+   "mag": ["Alpen"],
+   "charakter": ["treu", "mitfühlend"],
+   "hinweis": "Nur mit Kind",
+   "schwere": null,
+   "schwere_vom": "gewählten Berg"
   },
   {
    "nr": 123,
@@ -2880,15 +2025,11 @@
    "ziel": "Den toten Partner ehren und zu Ende bringen, was er wollte",
    "traum": "Ja",
    "geschafft": "Sein Ziel geschafft",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "treu",
-    "mitfühlend",
-    "stur"
-   ],
-   "hinweis": "Nur nach einem Todesfall"
+   "mag": ["angesehene Ziele"],
+   "charakter": ["treu", "mitfühlend", "stur"],
+   "hinweis": "Nur nach einem Todesfall",
+   "schwere": null,
+   "schwere_vom": "gewählten Berg"
   },
   {
    "nr": 124,
@@ -2896,13 +2037,8 @@
    "ziel": "Mit der Frau oder dem Mann auf einen Viertausender",
    "traum": "Nein",
    "geschafft": "Beide oben",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "treu",
-    "gesellig"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["treu", "gesellig"],
    "hinweis": "Nur mit Partner"
   },
   {
@@ -2911,14 +2047,8 @@
    "ziel": "Immer mit derselben Seilschaft",
    "traum": "Nein",
    "geschafft": "Zehn große Touren zusammen",
-   "mag": [
-    "Belagerung"
-   ],
-   "charakter": [
-    "treu",
-    "teamspieler",
-    "misstrauisch"
-   ],
+   "mag": ["Belagerung"],
+   "charakter": ["treu", "teamspieler", "misstrauisch"],
    "hinweis": ""
   },
   {
@@ -2927,14 +2057,8 @@
    "ziel": "Alle wieder heil heimbringen",
    "traum": "Nein",
    "geschafft": "Zehn geleitete Touren ohne Toten",
-   "mag": [
-    "Belagerung"
-   ],
-   "charakter": [
-    "verantwortungsbewusst",
-    "vorsichtig",
-    "aufopfernd"
-   ],
+   "mag": ["Belagerung"],
+   "charakter": ["verantwortungsbewusst", "vorsichtig", "aufopfernd"],
    "hinweis": ""
   },
   {
@@ -2943,15 +2067,8 @@
    "ziel": "Das ganze Team auf den Gipfel",
    "traum": "Nein",
    "geschafft": "Auf einer Expedition waren alle oben",
-   "mag": [
-    "Belagerung",
-    "große Höhe"
-   ],
-   "charakter": [
-    "teamspieler",
-    "geborener Anführer",
-    "kontrollierend"
-   ],
+   "mag": ["Belagerung", "große Höhe"],
+   "charakter": ["teamspieler", "geborener Anführer", "kontrollierend"],
    "hinweis": ""
   },
   {
@@ -2960,14 +2077,8 @@
    "ziel": "Einen Jungen groß machen",
    "traum": "Nein",
    "geschafft": "Sein Schützling erreicht 1.000 Ansehen",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "geborener Anführer",
-    "mitfühlend",
-    "geduldig"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["geborener Anführer", "mitfühlend", "geduldig"],
    "hinweis": "Mentor, kommt mit 9.2"
   },
   {
@@ -2976,14 +2087,8 @@
    "ziel": "Einmal mit einem der Großen klettern",
    "traum": "Nein",
    "geschafft": "Tour mit jemandem ab 3.000 Ansehen",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "unsicher",
-    "bescheiden",
-    "vertrauensvoll"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["unsicher", "bescheiden", "vertrauensvoll"],
    "hinweis": ""
   },
   {
@@ -2992,16 +2097,8 @@
    "ziel": "Auf eine große Expedition eingeladen werden",
    "traum": "Nein",
    "geschafft": "Teilnahme an einer Expedition ab 7.000 m",
-   "mag": [
-    "Belagerung",
-    "große Höhe"
-   ],
-   "charakter": [
-    "teamspieler",
-    "unsicher",
-    "konfliktscheu",
-    "unentschlossen"
-   ],
+   "mag": ["Belagerung", "große Höhe"],
+   "charakter": ["teamspieler", "unsicher", "konfliktscheu", "unentschlossen"],
    "hinweis": ""
   },
   {
@@ -3010,13 +2107,8 @@
    "ziel": "Frauen in die Expeditionen holen",
    "traum": "Nein",
    "geschafft": "Drei Expeditionen mit Frauen im Team geleitet",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "feminist",
-    "streitlustig"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["feminist", "streitlustig"],
    "hinweis": ""
   },
   {
@@ -3025,14 +2117,8 @@
    "ziel": "Einen Vermissten heimholen",
    "traum": "Nein",
    "geschafft": "Gefunden und hinuntergebracht",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "aufopfernd",
-    "treu",
-    "abgebrüht"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["aufopfernd", "treu", "abgebrüht"],
    "hinweis": "Nur nach einem Todesfall"
   },
   {
@@ -3041,14 +2127,8 @@
    "ziel": "Vom Klettern leben",
    "traum": "Ja",
    "geschafft": "Drei Jahre ohne anderen Beruf",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "unabhängig",
-    "ehrgeizig",
-    "verantwortungslos"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["unabhängig", "ehrgeizig", "verantwortungslos"],
    "hinweis": "",
    "schwere": {
     "schritte": 3
@@ -3060,14 +2140,8 @@
    "ziel": "Bergführer werden",
    "traum": "Nein",
    "geschafft": "Prüfung bestanden",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "verantwortungsbewusst",
-    "gesellig",
-    "geduldig"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["verantwortungsbewusst", "gesellig", "geduldig"],
    "hinweis": ""
   },
   {
@@ -3076,13 +2150,8 @@
    "ziel": "Ein Buch schreiben, das alle lesen",
    "traum": "Nein",
    "geschafft": "Bestseller",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "stolz",
-    "gesellig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["stolz", "gesellig"],
    "hinweis": ""
   },
   {
@@ -3091,15 +2160,8 @@
    "ziel": "Dorthin ziehen, wo die Berge sind",
    "traum": "Nein",
    "geschafft": "Umgezogen in ein großes Klettergebiet (P205)",
-   "mag": [
-    "Alpen",
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "unabhängig",
-    "undiszipliniert",
-    "entschlossen"
-   ],
+   "mag": ["Alpen", "Westküste der USA"],
+   "charakter": ["unabhängig", "undiszipliniert", "entschlossen"],
    "hinweis": ""
   },
   {
@@ -3108,14 +2170,8 @@
    "ziel": "Einen Sommer lang nur klettern",
    "traum": "Nein",
    "geschafft": "Drei Monate am Stück am Berg",
-   "mag": [
-    "Westküste der USA"
-   ],
-   "charakter": [
-    "undiszipliniert",
-    "verantwortungslos",
-    "gelassen"
-   ],
+   "mag": ["Westküste der USA"],
+   "charakter": ["undiszipliniert", "verantwortungslos", "gelassen"],
    "hinweis": ""
   },
   {
@@ -3124,14 +2180,8 @@
    "ziel": "Einmal nach Nepal",
    "traum": "Nein",
    "geschafft": "Dort gewesen, Gipfel egal",
-   "mag": [
-    "Himalaya"
-   ],
-   "charakter": [
-    "optimistisch",
-    "gesellig",
-    "vertrauensvoll"
-   ],
+   "mag": ["Himalaya"],
+   "charakter": ["optimistisch", "gesellig", "vertrauensvoll"],
    "hinweis": ""
   },
   {
@@ -3140,13 +2190,8 @@
    "ziel": "Einmal nach Patagonien",
    "traum": "Nein",
    "geschafft": "Dort gewesen, Gipfel egal",
-   "mag": [
-    "Patagonien"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "optimistisch"
-   ],
+   "mag": ["Patagonien"],
+   "charakter": ["abenteuerlustig", "optimistisch"],
    "hinweis": ""
   },
   {
@@ -3155,14 +2200,8 @@
    "ziel": "Einmal ins Yosemite",
    "traum": "Nein",
    "geschafft": "Dort geklettert",
-   "mag": [
-    "Westküste der USA",
-    "Bigwall"
-   ],
-   "charakter": [
-    "felskletterer",
-    "nur Fels"
-   ],
+   "mag": ["Westküste der USA", "Bigwall"],
+   "charakter": ["felskletterer", "nur Fels"],
    "hinweis": ""
   },
   {
@@ -3171,15 +2210,8 @@
    "ziel": "Einfach schöne Touren mit Freunden",
    "traum": "Nein",
    "geschafft": "Zehn Touren im Jahr, alle kommen heil heim",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "ohne Ehrgeiz",
-    "gesellig",
-    "gelassen",
-    "anpassungsfähig"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["ohne Ehrgeiz", "gesellig", "gelassen", "anpassungsfähig"],
    "hinweis": "Wer keinen Ehrgeiz hat, dem reicht das"
   },
   {
@@ -3188,14 +2220,8 @@
    "ziel": "Gesund alt werden und trotzdem noch klettern",
    "traum": "Nein",
    "geschafft": "Mit 60 noch aktiv",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "vorsichtig",
-    "bescheiden",
-    "ängstlich"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["vorsichtig", "bescheiden", "ängstlich"],
    "hinweis": ""
   },
   {
@@ -3204,13 +2230,8 @@
    "ziel": "Nach der Verletzung wieder so gut wie vorher",
    "traum": "Nein",
    "geschafft": "Wieder auf altem Stand",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "widerstandsfähig",
-    "stur"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["widerstandsfähig", "stur"],
    "hinweis": "Nur nach schwerer Verletzung"
   },
   {
@@ -3219,14 +2240,8 @@
    "ziel": "Die eigene Angst besiegen",
    "traum": "Nein",
    "geschafft": "Eine ausgesetzte Route ab eigenem Können",
-   "mag": [
-    "Bigwall"
-   ],
-   "charakter": [
-    "ängstlich",
-    "neigt zu Panik",
-    "unsicher"
-   ],
+   "mag": ["Bigwall"],
+   "charakter": ["ängstlich", "neigt zu Panik", "unsicher"],
    "hinweis": ""
   },
   {
@@ -3235,14 +2250,8 @@
    "ziel": "Nach einem Unglück wieder an denselben Berg",
    "traum": "Nein",
    "geschafft": "Derselbe Berg",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "furchtlos",
-    "abgebrüht",
-    "gefühlskalt"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["furchtlos", "abgebrüht", "gefühlskalt"],
    "hinweis": ""
   },
   {
@@ -3251,13 +2260,8 @@
    "ziel": "Ohne Führer und ohne Hilfe auf einen Viertausender",
    "traum": "Nein",
    "geschafft": "Selbst geführt oben",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "unabhängig",
-    "selbstsicher"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["unabhängig", "selbstsicher"],
    "hinweis": ""
   },
   {
@@ -3266,13 +2270,8 @@
    "ziel": "Endlich ein Gipfel nach vielen Rückschlägen",
    "traum": "Nein",
    "geschafft": "Irgendein Gipfel nach drei gescheiterten Touren",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "leicht entmutigt",
-    "pessimistisch"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["leicht entmutigt", "pessimistisch"],
    "hinweis": ""
   },
   {
@@ -3281,15 +2280,8 @@
    "ziel": "Jede Tour so planen, dass nichts schiefgehen kann",
    "traum": "Nein",
    "geschafft": "Zehn Touren ohne Verletzung und ohne Notbiwak",
-   "mag": [
-    "Belagerung"
-   ],
-   "charakter": [
-    "pessimistisch",
-    "vorsichtig",
-    "starr",
-    "ängstlich"
-   ],
+   "mag": ["Belagerung"],
+   "charakter": ["pessimistisch", "vorsichtig", "starr", "ängstlich"],
    "hinweis": "Vorsatz"
   },
   {
@@ -3298,15 +2290,8 @@
    "ziel": "Dort gehen, wo die anderen gehen",
    "traum": "Nein",
    "geschafft": "Fünf bekannte Normalwege mit anderen",
-   "mag": [
-    "Belagerung",
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "konfliktscheu",
-    "unentschlossen",
-    "unsicher"
-   ],
+   "mag": ["Belagerung", "berühmte Ziele"],
+   "charakter": ["konfliktscheu", "unentschlossen", "unsicher"],
    "hinweis": ""
   },
   {
@@ -3315,13 +2300,8 @@
    "ziel": "Überall zurechtkommen",
    "traum": "Nein",
    "geschafft": "Auf Fels, Eis, Grat und in der Höhe je eine Tour ab eigenem Können",
-   "mag": [
-    "neue Routen"
-   ],
-   "charakter": [
-    "anpassungsfähig",
-    "gelassen"
-   ],
+   "mag": ["neue Routen"],
+   "charakter": ["anpassungsfähig", "gelassen"],
    "hinweis": ""
   },
   {
@@ -3330,14 +2310,8 @@
    "ziel": "Nehmen, was kommt",
    "traum": "Nein",
    "geschafft": "Fünf spontane Touren im Jahr",
-   "mag": [
-    "Alpinstil"
-   ],
-   "charakter": [
-    "anpassungsfähig",
-    "undiszipliniert",
-    "verantwortungslos"
-   ],
+   "mag": ["Alpinstil"],
+   "charakter": ["anpassungsfähig", "undiszipliniert", "verantwortungslos"],
    "hinweis": ""
   },
   {
@@ -3346,14 +2320,8 @@
    "ziel": "Einmal im Leben etwas zu Ende bringen",
    "traum": "Nein",
    "geschafft": "Ein großes Projekt geschafft",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "leicht entmutigt",
-    "undiszipliniert",
-    "unentschlossen"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["leicht entmutigt", "undiszipliniert", "unentschlossen"],
    "hinweis": ""
   },
   {
@@ -3362,14 +2330,8 @@
    "ziel": "Ruhig bleiben, wenn es ernst wird",
    "traum": "Nein",
    "geschafft": "Einen Notfall ohne Panik überstanden",
-   "mag": [
-    "Alpen"
-   ],
-   "charakter": [
-    "neigt zu Panik",
-    "leicht entmutigt",
-    "ängstlich"
-   ],
+   "mag": ["Alpen"],
+   "charakter": ["neigt zu Panik", "leicht entmutigt", "ängstlich"],
    "hinweis": ""
   },
   {
@@ -3378,15 +2340,8 @@
    "ziel": "Immer denselben Berg, bis er jede Route kennt",
    "traum": "Nein",
    "geschafft": "Alle Routen an einem Berg",
-   "mag": [
-    "Alpen",
-    "Bigwall"
-   ],
-   "charakter": [
-    "starr",
-    "pessimistisch",
-    "treu"
-   ],
+   "mag": ["Alpen", "Bigwall"],
+   "charakter": ["starr", "pessimistisch", "treu"],
    "hinweis": ""
   },
   {
@@ -3395,14 +2350,8 @@
    "ziel": "Gipfel zuerst, Freunde später",
    "traum": "Nein",
    "geschafft": "Drei große Gipfel in einem Jahr",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "gefühlskalt",
-    "egoistisch",
-    "abgebrüht"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["gefühlskalt", "egoistisch", "abgebrüht"],
    "hinweis": ""
   },
   {
@@ -3411,14 +2360,8 @@
    "ziel": "Nur noch mit Leuten, denen er ganz vertraut",
    "traum": "Nein",
    "geschafft": "Fünf große Touren nur mit Leuten ab 80 Vertrauen",
-   "mag": [
-    "Alpinstil"
-   ],
-   "charakter": [
-    "misstrauisch",
-    "verschlossen",
-    "konfliktscheu"
-   ],
+   "mag": ["Alpinstil"],
+   "charakter": ["misstrauisch", "verschlossen", "konfliktscheu"],
    "hinweis": "Vorsatz"
   },
   {
@@ -3427,14 +2370,8 @@
    "ziel": "Jemandem das Leben retten",
    "traum": "Nein",
    "geschafft": "Eine Rettung geschafft",
-   "mag": [
-    "große Höhe"
-   ],
-   "charakter": [
-    "aufopfernd",
-    "mitfühlend",
-    "ruhig unter Druck"
-   ],
+   "mag": ["große Höhe"],
+   "charakter": ["aufopfernd", "mitfühlend", "ruhig unter Druck"],
    "hinweis": "Kommt meist erst nach einem Unglück"
   },
   {
@@ -3443,14 +2380,8 @@
    "ziel": "Mit Leuten aus aller Welt klettern",
    "traum": "Nein",
    "geschafft": "Touren mit Partnern aus fünf Ländern",
-   "mag": [
-    "Himalaya"
-   ],
-   "charakter": [
-    "vertrauensvoll",
-    "gesellig",
-    "anpassungsfähig"
-   ],
+   "mag": ["Himalaya"],
+   "charakter": ["vertrauensvoll", "gesellig", "anpassungsfähig"],
    "hinweis": ""
   },
   {
@@ -3459,15 +2390,8 @@
    "ziel": "Die gefährlichste Wand, an die sich keiner traut",
    "traum": "Ja",
    "geschafft": "Route, vor der alle umkehren, ab Wert 50",
-   "mag": [
-    "angesehene Ziele",
-    "neue Routen"
-   ],
-   "charakter": [
-    "waghalsig",
-    "furchtlos",
-    "gefühlskalt"
-   ],
+   "mag": ["angesehene Ziele", "neue Routen"],
+   "charakter": ["waghalsig", "furchtlos", "gefühlskalt"],
    "hinweis": "",
    "schwere": {
     "stufe": 9,
@@ -3485,15 +2409,8 @@
    "ziel": "Den Everest mit dem eigenen Team schaffen",
    "traum": "Ja, als Organisator",
    "geschafft": "Expedition geleitet, jemand war oben",
-   "mag": [
-    "Belagerung",
-    "berühmte Ziele",
-    "große Höhe"
-   ],
-   "charakter": [
-    "geborener Anführer",
-    "kontrollierend"
-   ],
+   "mag": ["Belagerung", "berühmte Ziele", "große Höhe"],
+   "charakter": ["geborener Anführer", "kontrollierend"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -3506,14 +2423,8 @@
    "ziel": "Seinen Berg bezwingen, egal wie oft er hinmuss",
    "traum": "Ja, als Organisator",
    "geschafft": "Sein Schicksalsberg, jemand war oben",
-   "mag": [
-    "Belagerung",
-    "große Höhe"
-   ],
-   "charakter": [
-    "stur",
-    "kontrollierend"
-   ],
+   "mag": ["Belagerung", "große Höhe"],
+   "charakter": ["stur", "kontrollierend"],
    "hinweis": "Wie Hellerkamm am Nanga Parbat",
    "schwere": {
     "schritte": 3
@@ -3526,14 +2437,8 @@
    "ziel": "Eine große neue Route organisieren",
    "traum": "Ja, als Organisator",
    "geschafft": "Erstbegehung ab 7.000 m unter seiner Leitung",
-   "mag": [
-    "Belagerung",
-    "neue Routen"
-   ],
-   "charakter": [
-    "geborener Anführer",
-    "visionär"
-   ],
+   "mag": ["Belagerung", "neue Routen"],
+   "charakter": ["geborener Anführer", "visionär"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -3546,14 +2451,8 @@
    "ziel": "Mehr Achttausender-Expeditionen als jeder andere",
    "traum": "Ja, als Organisator",
    "geschafft": "Platz 1 in der Chronik",
-   "mag": [
-    "Belagerung",
-    "große Höhe"
-   ],
-   "charakter": [
-    "wetteifernd",
-    "diszipliniert"
-   ],
+   "mag": ["Belagerung", "große Höhe"],
+   "charakter": ["wetteifernd", "diszipliniert"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -3566,14 +2465,8 @@
    "ziel": "Das eigene Land auf einen Achttausender bringen",
    "traum": "Ja, als Organisator",
    "geschafft": "Erster Landsmann auf einem Achttausender, unter seiner Leitung",
-   "mag": [
-    "Belagerung",
-    "große Höhe"
-   ],
-   "charakter": [
-    "stolz",
-    "verantwortungsbewusst"
-   ],
+   "mag": ["Belagerung", "große Höhe"],
+   "charakter": ["stolz", "verantwortungsbewusst"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -3586,13 +2479,8 @@
    "ziel": "Den Verein zum besten des Landes machen",
    "traum": "Ja, als Organisator",
    "geschafft": "Höchstes Ansehen unter den Vereinen",
-   "mag": [
-    "angesehene Ziele"
-   ],
-   "charakter": [
-    "kontrollierend",
-    "wetteifernd"
-   ],
+   "mag": ["angesehene Ziele"],
+   "charakter": ["kontrollierend", "wetteifernd"],
    "hinweis": "",
    "schwere": {
     "schritte": 3
@@ -3605,13 +2493,8 @@
    "ziel": "Zu Fuß zum Südpol",
    "traum": "Ja",
    "geschafft": "Geschafft",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "widerstandsfähig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["abenteuerlustig", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "schritte": 4
@@ -3623,14 +2506,8 @@
    "ziel": "Durch die Antarktis von Küste zu Küste",
    "traum": "Ja",
    "geschafft": "Geschafft",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "ehrgeizig",
-    "unabhängig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["abenteuerlustig", "ehrgeizig", "unabhängig"],
    "hinweis": "",
    "schwere": {
     "schritte": 5
@@ -3642,13 +2519,8 @@
    "ziel": "Über das Eis von Grönland",
    "traum": "Ja",
    "geschafft": "Geschafft",
-   "mag": [
-    "Winter"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "widerstandsfähig"
-   ],
+   "mag": ["Winter"],
+   "charakter": ["abenteuerlustig", "widerstandsfähig"],
    "hinweis": "",
    "schwere": {
     "schritte": 3
@@ -3660,13 +2532,8 @@
    "ziel": "Durch eine große Wüste",
    "traum": "Ja",
    "geschafft": "Sahara, Ténéré, Gobi oder Taklamakan",
-   "mag": [
-    "Tempo"
-   ],
-   "charakter": [
-    "abenteuerlustig",
-    "verschlossen"
-   ],
+   "mag": ["Tempo"],
+   "charakter": ["abenteuerlustig", "verschlossen"],
    "hinweis": "",
    "schwere": {
     "schritte": 3
@@ -3678,14 +2545,8 @@
    "ziel": "Auf den Spuren eines alten Entdeckers",
    "traum": "Ja",
    "geschafft": "Eine der nachgestellten Fahrten",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "treu",
-    "visionär",
-    "geduldig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["treu", "visionär", "geduldig"],
    "hinweis": "",
    "schwere": {
     "schritte": 3
@@ -3697,13 +2558,8 @@
    "ziel": "Zu beiden Polen",
    "traum": "Ja",
    "geschafft": "Südpol und Nordpol",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "ehrgeizig",
-    "wetteifernd"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["ehrgeizig", "wetteifernd"],
    "hinweis": "",
    "schwere": {
     "schritte": 5
@@ -3715,13 +2571,8 @@
    "ziel": "Alle 23 Abenteuer",
    "traum": "Ja",
    "geschafft": "Alle",
-   "mag": [
-    "berühmte Ziele"
-   ],
-   "charakter": [
-    "diszipliniert",
-    "abenteuerlustig"
-   ],
+   "mag": ["berühmte Ziele"],
+   "charakter": ["diszipliniert", "abenteuerlustig"],
    "hinweis": "",
    "schwere": {
     "schritte": 5
@@ -3733,14 +2584,8 @@
    "ziel": "Noch leichte neue Routen in den Alpen",
    "traum": "Nein",
    "geschafft": "Fünf in Halbrente",
-   "mag": [
-    "neue Routen",
-    "Alpen"
-   ],
-   "charakter": [
-    "gelassen",
-    "bescheiden"
-   ],
+   "mag": ["neue Routen", "Alpen"],
+   "charakter": ["gelassen", "bescheiden"],
    "hinweis": "Nur Halbrente"
   }
  ],
@@ -3775,5 +2620,22 @@
    "sonst": "dasselbe Ziel"
   }
  },
- "land_gesperrt": "Der Traum wartet, bis es wieder aufmacht. Bis dahin plant er große Projekte woanders"
+ "land_gesperrt": "Der Traum wartet, bis es wieder aufmacht. Bis dahin plant er große Projekte woanders",
+ "sammlungen": {
+  "quelle": "P216",
+  "jede_tour_die_fehlt": "großes Projekt",
+  "die_letzte": "Lebenstraum"
+ },
+ "spieler": "sucht selbst aus, seine Figur schlägt fünf vor, geht auch ohne",
+ "aufgeben": {
+  "quelle": "P216 und P289",
+  "fragt_sich_nach_so_vielen_gescheiterten_reisen": {
+   "normal": 3,
+   "ungeduldig oder leicht entmutigt": 2,
+   "stur": null
+  },
+  "wechseln": "heißt aufgeben, außer der neue Traum liegt mehr Schritte entfernt",
+  "verfassung": -10
+ },
+ "feste_schritte": "zählen nur beim Aussuchen. Aufbrechen darf er, wenn ihm bei Ausdauer, Überleben, Orientierung und Nerven höchstens 2 Punkte fehlen (P217)"
 }

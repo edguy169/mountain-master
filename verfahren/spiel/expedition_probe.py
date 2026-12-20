@@ -65,7 +65,7 @@ def lauf(r,ziel='traum',leiter=None,tage=62,nK=12,nH=20,schreib=None):
             vh=[('gut' if WE[tag+d]==(r.random()<(.71 if d<=3 else .6)) else 'schlecht') for d in range(8)];x=gipfelstart(L,vh,5,tage-tag,8)
             if x=='zu spät':ende='Zeit vorbei';break
             if x=='los' or x=='warten' and False:
-                kand=sorted([p for p in fit if Of[p.name]>=60 and p.name not in oben and KR and macht_noch_mit(p,L)=='macht mit'],key=lambda p:-(p.k['eis']+p.k['hoehe']+Of[p.name]/20))
+                kand=sorted([p for p in fit if Of[p.name]>=70 and p.name not in oben and KR and macht_noch_mit(p,L)=='macht mit'],key=lambda p:-(p.k['eis']+p.k['hoehe']+p.k['ausdauer'])/3*Of[p.name]/10)     # P236
                 if len(kand)<2:ende='keine Leute mehr für den Gipfel';break
                 team=kand[:2];gipfeltag=gipfeltag0=tag+5;versuche+=1;S(tag,'Gipfelteam geht los:',[p.name for p in team])
         if team and tag==gipfeltag:

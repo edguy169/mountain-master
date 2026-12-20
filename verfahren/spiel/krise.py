@@ -60,14 +60,18 @@ def geld_knapp(leiter,fehlt,erspartes,ziel,traeger,lohn_am_tag,tage):
 def ueberfaellig(mit_funk,verpasst=0,tage_danach=0.):
     U=K['ueberfaellig'];return verpasst>=U['mit_funk_verpasste_meldungen'] if mit_funk else tage_danach>=U['ohne_funk_tage_nach_verabredung']
 
-def haelt_durch(hoehe,schutz,essen_tage=0):
+def haelt_durch(hoehe,schutz,essen_tage=0,verletzt=0,oedem=False):
+    """verletzt: 0 bis 4 wie bei den Verletzungen"""
+    if oedem:return min(2,haelt_durch(hoehe,schutz,essen_tage,verletzt))
+    if verletzt>=4:schutz='nichts'
+    elif verletzt==3 and schutz=='zelt':schutz='biwak'
     t=next(v for h,v in K['haelt_durch_tage'][schutz] if hoehe<=h)
     return t+(essen_tage if schutz=='zelt' and hoehe<=K['zelt_zaehlt_essen_bis_m'] else 0)
 
-def aussicht(hoehe,schutz,tage_vermisst,tage_hin,essen_tage=0):
-    """Wie in P170: reicht die Zeit, ist sie gut, reicht sie halb, gering, sonst keine."""
-    rest=haelt_durch(hoehe,schutz,essen_tage)-tage_vermisst
-    return 'gut' if rest>=tage_hin else 'gering' if rest>=tage_hin/2 and rest>0 else 'keine'
+def aussicht(hoehe,schutz,tage_vermisst,tage_hin,essen_tage=0,tage_zurueck=None,verletzt=0,oedem=False):
+    """Wie in P170: reicht die Zeit, ist sie gut, reicht sie halb, gering, sonst keine. Es zählen Hinweg und Rückweg bis ins nächste Lager, der Rückweg dauert sonst halb so lang."""
+    rest=haelt_durch(hoehe,schutz,essen_tage,verletzt,oedem)-tage_vermisst;weg=tage_hin+(tage_hin/2 if tage_zurueck is None else tage_zurueck)
+    return 'gut' if rest>=weg else 'gering' if rest>=weg/2 and rest>0 else 'keine'
 
 def suchtrupp(gruppe,naehe,ziel,gefahr,auss):
     """Wer geht heute suchen? Ohne Aussicht keiner mehr, außer den Engsten, und die nur bei halber Grenze."""
@@ -75,8 +79,10 @@ def suchtrupp(gruppe,naehe,ziel,gefahr,auss):
     for p in gruppe:
         n=naehe.get(p.name,'team')
         gr=E.grenze_rettung(p,n,ziel,auss if auss!='keine' else 'gut')
-        if auss=='keine':gr=gr*E.W['dableiben_anteil_der_grenze'] if n=='eng' else -1
+        if auss=='keine':gr=gr*E.W['dableiben_anteil_der_grenze'] if n in('eng','freund') else -1
         if gefahr<=gr:R.append(p)
+    if auss=='keine':                                    # nur die Engsten, ein Freund höchstens als Begleiter
+        E_=[p for p in R if naehe.get(p.name)=='eng'];R=E_ if len(E_)!=1 else E_+[p for p in R if p not in E_][:1]
     return R if len(R)>=2 else []                        # allein sucht niemand
 
 def von_aussen(zustand,gelaende,hoehe,helfer_da,tage_runter,haelt_tage,hilft_mit=False):

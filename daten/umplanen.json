@@ -7,13 +7,8 @@
    "gross": 0.1,
    "traum": 0.2
   },
-  "wort_brechen_nur_fuer_traum": [
-   "treu",
-   "verantwortungsbewusst"
-  ],
-  "wort_egal": [
-   "egoistisch"
-  ],
+  "wort_brechen_nur_fuer_traum": ["treu", "verantwortungsbewusst"],
+  "wort_egal": ["egoistisch"],
   "wort_halb_ab_monaten": 3
  },
  "beruf": {
@@ -26,17 +21,8 @@
    "Arzt": 5,
    "Anwalt": 5
   },
-  "mehr_zeit": [
-   "Skigebiet",
-   "Waldarbeit",
-   "Bau",
-   "Bergführer",
-   "Teilzeit"
-  ],
-  "nur_wo_es_das_gibt": [
-   "Skigebiet",
-   "Waldarbeit"
-  ],
+  "mehr_zeit": ["Skigebiet", "Waldarbeit", "Bau", "Bergführer", "Teilzeit"],
+  "nur_wo_es_das_gibt": ["Skigebiet", "Waldarbeit"],
   "lohn": {
    "Teilzeit": 300,
    "Hilfsarbeit": 600,
@@ -47,7 +33,17 @@
    "Waldarbeit": 1320,
    "Skigebiet": 1500,
    "Arzt": 2000,
-   "Anwalt": 2250
+   "Anwalt": 2250,
+   "Büro": 700,
+   "Handwerk": 700
+  },
+  "lehre": {
+   "quelle": "P300",
+   "berufe": ["Büro", "Handwerk"],
+   "jahre": 3,
+   "lohn_in_der_lehre": 200,
+   "ab_alter": 15,
+   "danach_kein_studium": true
   }
  }
 }

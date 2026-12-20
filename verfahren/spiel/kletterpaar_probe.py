@@ -7,10 +7,10 @@ def passt(a,b,jahr):
 def verbinden(a,b,jahr):
     "a ist der, bei dem es so weit war. Danach haben beide denselben Lebenslauf, nur im eigenen Alter"
     frau=a if a['frau'] else b;v=a['plan'];k=[x+frau['geb'] for x in frau['plan']['kinder'] if x+frau['geb']>jahr] if frau is a or frau['plan']['kinder'] else []
-    trennt=v['getrennt']+a['geb'] if v['getrennt'] else None
     for x in(a,b):
         f=lambda alter:None if alter is None else alter+a['geb']-x['geb']
-        x['plan']=dict(zusammen=jahr-x['geb'],heirat=f(v['heirat']),getrennt=f(v['getrennt']),kinder=[j-x['geb'] for j in k if not trennt or j<trennt]);x['paar']=id(v)
+        x['plan']=dict(zusammen=jahr-x['geb'],heirat=f(v['heirat']),getrennt=None,kinder=[j-x['geb'] for j in k])       # getrennt wird nach P265 gerechnet, nicht aus dem Lebenslauf
+        x['paar']=id(v)
 def lauf(n=620,frauen=.05,freunde=6,r=None):
     L=[dict(geb=1963-r.randint(18,45),frau=r.random()<frauen) for _ in range(n)]
     for x in L:x['plan']=plan(x['geb'],x['frau'],r)

@@ -1,6 +1,6 @@
 {
  "regel": "P185",
- "hinweis": "Was nicht in der Liste steht, braucht keine Genehmigung. Einzelne gesperrte Berge (P75) werden vorher geprüft. Preise stehen im Konzept, Tabelle nach Höhe.",
+ "hinweis": "Was nicht in der Liste steht, braucht keine Genehmigung. Einzelne gesperrte Berge (P75) werden vorher geprüft.",
  "laender": [
   {
    "land": "Nepal",
@@ -11,10 +11,7 @@
    "gueltig_wochen": null,
    "platz": "team_je_berg_und_saison",
    "wer": "alle",
-   "saison": [
-    "fruehjahr",
-    "herbst"
-   ],
+   "saison": ["fruehjahr", "herbst"],
    "hoechstens_leute": null,
    "einladung": false,
    "hinweis": ""
@@ -42,10 +39,7 @@
    "gueltig_wochen": null,
    "platz": "team_je_berg_und_saison",
    "wer": "alle",
-   "saison": [
-    "fruehjahr",
-    "herbst"
-   ],
+   "saison": ["fruehjahr", "herbst"],
    "hoechstens_leute": null,
    "einladung": false,
    "hinweis": ""
@@ -59,11 +53,7 @@
    "gueltig_wochen": null,
    "platz": "frei",
    "wer": "alle",
-   "saison": [
-    "fruehjahr",
-    "herbst",
-    "winter"
-   ],
+   "saison": ["fruehjahr", "herbst", "winter"],
    "hoechstens_leute": null,
    "einladung": false,
    "hinweis": ""
@@ -77,11 +67,7 @@
    "gueltig_wochen": null,
    "platz": "frei",
    "wer": "alle",
-   "saison": [
-    "fruehjahr",
-    "herbst",
-    "winter"
-   ],
+   "saison": ["fruehjahr", "herbst", "winter"],
    "hoechstens_leute": null,
    "einladung": false,
    "hinweis": ""
@@ -319,10 +305,7 @@
    "gueltig_wochen": null,
    "platz": "team_je_berg_und_saison",
    "wer": "auslaender",
-   "saison": [
-    "fruehjahr",
-    "herbst"
-   ],
+   "saison": ["fruehjahr", "herbst"],
    "hoechstens_leute": null,
    "einladung": true,
    "hinweis": ""
@@ -330,6 +313,21 @@
   {
    "land": "Bhutan",
    "von": 1994,
+   "bis": 2002,
+   "art": "ein_berg_feste_route",
+   "vorlauf_monate": 12,
+   "gueltig_wochen": null,
+   "platz": "team_je_berg_und_saison",
+   "wer": "auslaender",
+   "saison": ["fruehjahr", "herbst"],
+   "hoechstens_leute": null,
+   "einladung": true,
+   "hinweis": "Nur unter 6.000 m, darüber gesperrt (P75)",
+   "nur_unter_m": 6000
+  },
+  {
+   "land": "Bhutan",
+   "von": 2003,
    "bis": 9999,
    "art": "zu",
    "vorlauf_monate": null,
@@ -364,9 +362,7 @@
    "gueltig_wochen": 8,
    "platz": "frei",
    "wer": "alle",
-   "saison": [
-    "sommer"
-   ],
+   "saison": ["sommer"],
    "hoechstens_leute": null,
    "einladung": true,
    "hinweis": "Westen über die Lager im Pamir"
@@ -804,38 +800,28 @@
  },
  "einzelne_berge": [
   {
-   "berge": [
-    "Denali",
-    "Mount Foraker"
-   ],
+   "berge": ["Denali", "Mount Foraker"],
    "von": 1980,
    "bis": 1994,
    "vorlauf_monate": 0,
    "preis_je_person": 0
   },
   {
-   "berge": [
-    "Denali",
-    "Mount Foraker"
-   ],
+   "berge": ["Denali", "Mount Foraker"],
    "von": 1995,
    "bis": 9999,
    "vorlauf_monate": 2,
    "preis_je_person": 50
   },
   {
-   "berge": [
-    "Aconcagua"
-   ],
+   "berge": ["Aconcagua"],
    "von": 1983,
    "bis": 9999,
    "vorlauf_monate": 0,
    "preis_je_person": 100
   },
   {
-   "berge": [
-    "Kilimandscharo"
-   ],
+   "berge": ["Kilimandscharo"],
    "von": 1977,
    "bis": 9999,
    "vorlauf_monate": 0,
@@ -843,26 +829,7 @@
    "fuehrer_pflicht_ab": 1991
   },
   {
-   "berge": [
-    "Imja Tse",
-    "Lobuche East",
-    "Mera Peak",
-    "Hiunchuli",
-    "Paldor",
-    "Singu Chuli",
-    "Tharpu Chuli",
-    "Mardi Himal",
-    "Kusum Kanguru",
-    "Kongde Ri",
-    "Khongma Tse",
-    "Pokhalde",
-    "Ganja La Chuli",
-    "Chulu East",
-    "Chulu West",
-    "Pisang Peak",
-    "Parchemuche",
-    "Ramdung"
-   ],
+   "berge": ["Imja Tse", "Lobuche East", "Mera Peak", "Hiunchuli", "Paldor", "Singu Chuli", "Tharpu Chuli", "Mardi Himal", "Kusum Kanguru", "Kongde Ri", "Khongma Tse", "Pokhalde", "Ganja La Chuli", "Chulu East", "Chulu West", "Pisang Peak", "Parchemuche", "Ramdung"],
    "von": 1978,
    "bis": 9999,
    "vorlauf_monate": 0,
@@ -873,21 +840,7 @@
    "hinweis": "Die 18 Trekkingberge in Nepal. Gilt auch für Gipfel, die erst beim Bauen als Nebengipfel dazukommen (P215). Keine Expeditionsgenehmigung nötig. Preis und Tage geschätzt"
   },
   {
-   "berge": [
-    "Cholatse",
-    "Kyajo Ri",
-    "Nirekha",
-    "Abi",
-    "Ombigaichen",
-    "Pharilapcha",
-    "Chhukung Ri",
-    "Langsisa Ri",
-    "Yubra Himal",
-    "Yala",
-    "Larkya",
-    "Cherigo",
-    "Bokta"
-   ],
+   "berge": ["Cholatse", "Kyajo Ri", "Nirekha", "Abi", "Ombigaichen", "Pharilapcha", "Chhukung Ri", "Langsisa Ri", "Yubra Himal", "Yala", "Larkya", "Cherigo", "Bokta"],
    "von": 2002,
    "bis": 9999,
    "vorlauf_monate": 0,
@@ -902,12 +855,346 @@
   "quelle": "P288",
   "zuerst": "früherer Antrag",
   "fruehestens_jahre_vorher": 3,
-  "selber_monat": [
-   "staat",
-   "verein",
-   "privat"
-  ],
+  "selber_monat": ["staat", "verein", "privat"],
   "danach": "höheres Ansehen des Leiters",
   "plaetze_je_leiter_und_berg": 1
- }
+ },
+ "gesperrte_berge": [
+  {
+   "berg": "Machapuchare",
+   "ziele": ["OBJ_HIMALAYA_ANNAPURNA_HIMAL_MACHAPUCHARE"],
+   "von": 1963,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Shiprock",
+   "ziele": ["OBJ_NORTH_AMERICA_COLORADO_PLATEAU_SHIPROCK"],
+   "von": 1971,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Nanda Devi (Main / Sanctuary access)",
+   "ziele": ["OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_DEVI"],
+   "von": 1983,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Changabang",
+   "ziele": ["OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHANGABANG"],
+   "von": 1983,
+   "bis": 1996,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Kalanka",
+   "ziele": ["OBJ_HIMALAYA_GARHWAL_HIMALAYA_KALANKA"],
+   "von": 1983,
+   "bis": 1996,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Nun",
+   "ziele": ["OBJ_HIMALAYA_KASHMIR_HIMALAYA_NUN"],
+   "von": 1990,
+   "bis": 2002,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Kun",
+   "ziele": ["OBJ_HIMALAYA_KASHMIR_HIMALAYA_KUN"],
+   "von": 1990,
+   "bis": 2002,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Cerro Kishtwar",
+   "ziele": ["OBJ_HIMALAYA_KISHTWAR_HIMALAYA_CERRO_KISHTWAR"],
+   "von": 1994,
+   "bis": 2010,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Kangchenjunga",
+   "ziele": ["OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA"],
+   "von": 1991,
+   "bis": 9999,
+   "seite": "nur von Indien aus"
+  },
+  {
+   "berg": "Kabru",
+   "ziele": ["OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU"],
+   "von": 1991,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Kabru South",
+   "ziele": ["OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU_SOUTH"],
+   "von": 1991,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Pandim",
+   "ziele": ["OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_PANDIM"],
+   "von": 1991,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Siniolchu",
+   "ziele": ["OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU"],
+   "von": 1991,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Popocatépetl",
+   "ziele": ["OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_POPOCATEPETL"],
+   "von": 1995,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Puncak Jaya (Carstensz Pyramid)",
+   "ziele": ["OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_JAYA"],
+   "von": 1996,
+   "bis": 2005,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Tseringma (Dolma Kang, 6333 m)",
+   "ziele": ["OBJ_HIMALAYA_ROLWALING_HIMAL_TSERINGMA"],
+   "von": 1969,
+   "bis": 1978,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Saltoro / Siachen objectives — Pakistan side",
+   "ziele": ["OBJ_KARAKORAM_SIACHEN_MUZTAGH_SALTORO_KANGRI", "OBJ_KARAKORAM_SALTORO_MOUNTAINS_GHENT_KANGRI_I", "OBJ_KARAKORAM_SALTORO_MOUNTAINS_K12", "OBJ_KARAKORAM_SALTORO_MOUNTAINS_SHERPI_KANGRI_I"],
+   "von": 1982,
+   "bis": 9999,
+   "seite": "nur von Pakistan aus"
+  },
+  {
+   "berg": "Mount Karisimbi",
+   "ziele": ["OBJ_EAST_AFRICA_VIRUNGA_MOUNT_KARISIMBI"],
+   "von": 1992,
+   "bis": 1999,
+   "seite": "nur von Ruanda aus"
+  },
+  {
+   "berg": "Mount Kailash",
+   "ziele": ["OBJ_HIMALAYA_TIBET_HIMALAYA_MOUNT_KAILASH"],
+   "von": 1963,
+   "bis": 9999,
+   "seite": "ganz"
+  },
+  {
+   "berg": "Kawagebo (Meili Snow Mountain)",
+   "ziele": ["OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_KAWAGEBO"],
+   "von": 2001,
+   "bis": 9999,
+   "seite": "ganz"
+  }
+ ],
+ "preise": {
+  "quelle": "P185, in M, Höhe des Gipfels. Ein neuer Preis gilt ab dem 1. Januar des Jahres",
+  "Nepal": {
+   "Everest": {
+    "1963": 4000,
+    "1990": 5000,
+    "2000": 6000,
+    "2010": 7000,
+    "2020": 8000
+   },
+   "8000": {
+    "1963": 3000,
+    "1990": 3000,
+    "2000": 3500,
+    "2010": 3500,
+    "2020": 2500
+   },
+   "7000": {
+    "1963": 2000,
+    "1990": 2000,
+    "2000": 2000,
+    "2010": 2000,
+    "2020": 1250
+   },
+   "6000": {
+    "1963": 1000,
+    "1990": 1000,
+    "2000": 1000,
+    "2010": 1000,
+    "2020": 750
+   },
+   "darunter": {
+    "1963": 500,
+    "1990": 500,
+    "2000": 500,
+    "2010": 500,
+    "2020": 250
+   }
+  },
+  "Pakistan": {
+   "K2": {
+    "1963": 4000,
+    "1990": 4000,
+    "2000": 5000,
+    "2010": 3000,
+    "2020": 4000
+   },
+   "8000": {
+    "1963": 3000,
+    "1990": 3000,
+    "2000": 4000,
+    "2010": 2250,
+    "2020": 3000
+   },
+   "7000": {
+    "1963": 2000,
+    "1990": 2000,
+    "2000": 2000,
+    "2010": 1000,
+    "2020": 1500
+   },
+   "6000": {
+    "1963": 1250,
+    "1990": 1250,
+    "2000": 1000,
+    "2010": 500,
+    "2020": 500
+   },
+   "darunter": {
+    "1963": 750,
+    "1990": 750,
+    "2000": 500,
+    "2010": 0,
+    "2020": 0
+   }
+  },
+  "Indien": {
+   "8000": {
+    "1963": 3000,
+    "1990": 3000,
+    "2000": 3000,
+    "2010": 3000,
+    "2020": 3000
+   },
+   "7000": {
+    "1963": 1500,
+    "1990": 1500,
+    "2000": 1250,
+    "2010": 1000,
+    "2020": 1000
+   },
+   "6000": {
+    "1963": 750,
+    "1990": 750,
+    "2000": 750,
+    "2010": 700,
+    "2020": 700
+   },
+   "darunter": {
+    "1963": 250,
+    "1990": 250,
+    "2000": 500,
+    "2010": 500,
+    "2020": 500
+   }
+  },
+  "China ab 1980": {
+   "Everest und K2": {
+    "1963": 4000,
+    "1990": 4000,
+    "2000": 5000,
+    "2010": 5000,
+    "2020": 5000
+   },
+   "8000": {
+    "1963": 3000,
+    "1990": 3000,
+    "2000": 4000,
+    "2010": 4000,
+    "2020": 4000
+   },
+   "7000": {
+    "1963": 2000,
+    "1990": 2000,
+    "2000": 3000,
+    "2010": 3000,
+    "2020": 3000
+   },
+   "6000": {
+    "1963": 1000,
+    "1990": 1000,
+    "2000": 2000,
+    "2010": 2000,
+    "2020": 2000
+   },
+   "darunter": {
+    "1963": 500,
+    "1990": 500,
+    "2000": 1000,
+    "2010": 1000,
+    "2020": 1000
+   }
+  },
+  "Bhutan": {
+   "7000": {
+    "1983": 3000,
+    "1990": 4000
+   },
+   "6000": {
+    "1983": 2000,
+    "1990": 3000
+   },
+   "darunter": {
+    "1983": 1000,
+    "1990": 2000,
+    "bis": 2002
+   }
+  },
+  "Grönland": {
+   "alle": {
+    "1963": 1000,
+    "1990": 750,
+    "2020": 1000
+   }
+  },
+  "Afghanistan": {
+   "alle": {
+    "1963": 500,
+    "2003": 250
+   }
+  },
+  "Kirgistan, Kasachstan, ab 2000 Tadschikistan": {
+   "7000": 500,
+   "sonst": 250
+  },
+  "Russland und Georgien ab 1990": {
+   "alle": 250
+  },
+  "Indonesien": {
+   "alle": {
+    "1990": 1500,
+    "2010": 2000,
+    "2020": 2500
+   }
+  },
+  "fuer_wie_viele": {
+   "bis_1999": "das ganze Team",
+   "ab_2000": {
+    "Nepal": "je angefangene 4, ab 2020 jeder einzeln",
+    "Pakistan": "je angefangene 4",
+    "Indien": "je angefangene 2",
+    "sonst": "das ganze Team"
+   }
+  }
+ },
+ "entschieden_wird": "am Ende des Monats, über alle Anträge aus diesem Monat (P288). Das gilt überall, wo platz mit team_je beginnt"
 }

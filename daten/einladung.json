@@ -1,0 +1,12 @@
+{
+ "quelle": "P298, Startwerte. Programm verfahren/spiel/einladung_probe.py",
+ "vertrauen_ab": 40,
+ "gruende": {
+  "ziel": {"was": "großes Projekt oder Lebenstraum (P216)", "grenze_wie": "gross oder traum"},
+  "mag": {"was": "die Tour passt zu mindestens einer Vorliebe (P150)", "grenze_wie": "normal"},
+  "freund": {"was": "ein Freund fragt", "sympathie_ab": 58, "grenze_wie": "normal"},
+  "training": {"was": "er lernt dabei etwas (P217) oder passt sich für sein nächstes Ziel an die Höhe an", "hoechstens_leichter": 1, "grenze_wie": "training", "expedition_nur_fuer_grosses_ziel": true}
+ },
+ "ohne_grund": "nur gegen Geld (P233)",
+ "macht_er_nicht": "immer Nein (P150)"
+}

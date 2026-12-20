@@ -1,0 +1,11 @@
+{
+ "quelle": "P299, Startwerte. Nach der Sterbetafel 2020/2022 für Männer in Deutschland (Destatis), gerundet. Programm verfahren/spiel/altern_probe.py",
+ "geprueft": "einmal im Jahr am 1. Januar, dazwischen gleichmäßig",
+ "chance_im_jahr": {"40": 0.001, "50": 0.0035, "60": 0.01, "70": 0.024, "75": 0.037, "80": 0.06, "85": 0.1, "90": 0.18, "95": 0.28, "100": 0.4},
+ "unter_40": 0,
+ "frauen_mal": 0.6,
+ "vorerkrankung_mal": {"Herzinfarkt": 2, "Schlaganfall": 2},
+ "dauerschaden_macht_aelter_jahre": 0.3,
+ "dauerschaden_hoechstens_jahre": 3,
+ "gilt_fuer": "alle, auch Organisatoren, Gäste, die Hall of Fame und den Spieler"
+}

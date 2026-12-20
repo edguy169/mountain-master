@@ -1,0 +1,53 @@
+"""Das Wetter eines Tages (P302). Je Großwetterlage wechseln sich gute und schlechte Phasen ab, daraus wird je Zone und Höhe das Wetter von je acht Stunden."""
+import json,os,random,math
+from datetime import date,timedelta
+W=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/wetter.json'),encoding='utf8'));Z=W['zonen'];LAGEN={}
+for k,z in Z.items():LAGEN.setdefault(z['grosswetterlage'],[]).append(k)
+def mittel(lage,was,m):return sum(Z[k][was][m] for k in LAGEN[lage])/len(LAGEN[lage])
+def phasen(lage,saat,start,tage):
+    """Liste (Beginn in Tagen, Ende, Art, Stärke 0 bis 1, Temperatur). Dieselbe Saat gibt immer dasselbe Wetter."""
+    r=random.Random(f'{saat}|{lage}');t=-r.random()*5;R=[];gut=True;P=W['phasen']['anteil_schlecht'];T=W['temperatur']
+    while t<tage:
+        m=(start+timedelta(days=max(0,t))).month-1;g=mittel(lage,'fenster_tage',m);p=P['grund']+P['niederschlag']*mittel(lage,'niederschlag',m)+P['sturm']*mittel(lage,'sturm',m)
+        l=(g if gut else g*p/(1-p))*r.uniform(.3,1.7);art='gut' if gut else 'sturm' if r.random()<W['phasen']['sturmphase_anteil_mal']*mittel(lage,'sturm',m) else 'schlecht'
+        R.append((t,t+l,art,r.random(),(T['gute_phase'] if gut else T['schlechte_phase'])+r.uniform(-1,1)*T['zufall_je_phase']));t+=l;gut=not gut
+    return R
+def t5500(breite,tag):
+    L=W['temperatur']['auf_5500_m'];a,b=next((x,y) for x,y in zip(L,L[1:]) if x[0]<=breite<=y[0]);f=(breite-a[0])/(b[0]-a[0]);m,am=(a[i]+(b[i]-a[i])*f for i in(1,2))
+    return m+am*math.cos(2*math.pi*(tag.timetuple().tm_yday-(206 if breite>=0 else 25))/365)
+def gefuehlt(t,v):return t if v<5 or t>10 else 13.12+.6215*t-11.37*v**.16+.3965*t*v**.16
+def stufe(v):return [n for n,g in W['windstufen_kmh'].items() if v>=g][-1]
+def schritt(zone,hoehe,tag,s,ph,r):
+    """Wetter von acht Stunden. s: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht. ph: Phase. r: Zufall nur für diese Zone und diesen Schritt."""
+    z=Z[zone];m=tag.month-1;_,_,art,st,dt=ph;T=W['temperatur'];N=W['niederschlag'];V=W['wind_kmh'];km=hoehe/1000
+    g=T['tag_nacht'];am=g['bis_2000_m']+(g['ab_4000_m']-g['bis_2000_m'])*min(1,max(0,(hoehe-2000)/2000));am*=1 if art=='gut' else g['bei_schlechtem_wetter_mal']
+    t=t5500(z['breite'],tag)+T['je_1000_m']*(km-5.5)+dt+(-am,am,0)[s]
+    lo,hi=V[art];v=(8+8*km)*(.15+1.5*z['wind'][m]**1.5)*(lo+(hi-lo)*st)*(1+r.uniform(-1,1)*V['zufall_je_schritt'])
+    nass=art!='gut' and r.random()<(N['in_der_sturmphase'] if art=='sturm' else N['chance_je_schritt']['grund']+N['chance_je_schritt']['niederschlag']*z['niederschlag'][m])
+    warm=t+6.5*(km-W['gewitter']['null_grad_grenze_mindestens_m']/1000)>0;blitz=s>0 and warm and r.random()<W['gewitter']['gut' if art=='gut' else 'schlecht']*z['niederschlag'][m];nass=nass or blitz
+    a=r.uniform(*N['cm_schnee']['sturm' if art=='sturm' or blitz else 'normal'])*(.3+.8*z['niederschlag'][m]) if nass else 0
+    nebel=art!='gut' and not nass and r.random()<W['nebel_chance_bei_schlechtem_wetter_ohne_niederschlag']
+    return dict(grad=round(t,1),wind=round(v),stufe=stufe(v),gefuehlt=round(gefuehlt(t,v),1),regen_mm=round(a) if nass and t>=N['schnee_unter_grad'] else 0,schnee_cm=round(a) if nass and t<N['schnee_unter_grad'] else 0,gewitter=blitz,nebel=nebel,phase=art)
+def verlauf(zone,hoehe,start,tage,saat=1):
+    P=phasen(Z[zone]['grosswetterlage'],saat,start,tage);i=0;R=[]
+    for d in range(tage):
+        for s in range(3):
+            while P[i][1]<=d+s/3:i+=1
+            R.append((start+timedelta(days=d),s,schritt(zone,hoehe,start+timedelta(days=d),s,P[i],random.Random(f'{saat}|{zone}|{d}|{s}'))))
+    return R
+def guter_tag(drei):return all(x['schnee_cm']+x['regen_mm']==0 and not x['nebel'] and x['wind']<60 for x in drei)
+if __name__=='__main__':
+    import sys
+    F=[('Everest, Gipfel','KHUMBU_MAHALANGUR_HIMAL',8849),('K2, Gipfel','BALTORO_MUZTAGH',8611),('Eiger, Gipfel','BERNESE_ALPS',3967),('Cerro Torre, Gipfel','CHALTEN_MASSIF',3128),('Denali, Gipfel','ALASKA_RANGE',6190),('El Capitan, oben','YOSEMITE_VALLEY',2300)];J=12
+    print('%-20s %-5s %6s %8s %7s %8s %8s %9s %8s'%('Wo','Monat','Grad','gefühlt','km/h','gut','Fenster','Schnee','Gewitter'))
+    E={}
+    for n,z,h in F:
+        V=verlauf(z,h,date(1963,1,1),365*J)
+        for mo in(1,5,7,10):
+            T=[[V[3*d+s][2] for s in range(3)] for d in range(365*J) if V[3*d][0].month==mo];X=[x for t in T for x in t];g=[guter_tag(t) for t in T];L=[];k=0
+            for a in g+[False]:
+                if a:k+=1
+                elif k:L.append(k);k=0
+            w=lambda a:sum(x[a] for x in X)/len(X);E[n,mo]=(w('grad'),sum(g)/len(g));print('%-20s %-5d %6.0f %8.0f %7.0f %7.0f%% %8.1f %6.0f cm %7.0f%%'%(n,mo,w('grad'),w('gefuehlt'),w('wind'),100*sum(g)/len(g),sum(L)/max(1,len(L)),sum(x['schnee_cm'] for x in X)/J,100*sum(any(x['gewitter'] for x in t) for t in T)/len(T)))
+    assert -30<E['Everest, Gipfel',5][0]<-22 and E['Everest, Gipfel',5][1]>2*E['Everest, Gipfel',7][1]*.9 and E['K2, Gipfel',7][1]>E['K2, Gipfel',1][1] and E['Cerro Torre, Gipfel',1][1]<.45
+    assert verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)==verlauf('BERNESE_ALPS',3967,date(1963,1,1),9);print('ok')

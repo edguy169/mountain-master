@@ -36,3 +36,5 @@ if __name__=='__main__':
         for p in (False,True):
             X=[wahl(r,e,m,p,r.random()<.25) for e,m in HR if f(e)];print('%-27s %-13s Abenteuer %2.0f %%, leiten %2.0f %%, kleiner %2.0f %%'%(n,'lebt davon' if p else 'normaler Job',*(100*sum(x in g for x in X)/len(X) for g in(AB,range(160,166),W['kleiner']))))
     m=punkte({'ehrgeizig','stur','abenteuerlustig','unabhängig'},42,1,1);assert stand(m)=='voll dabei' and stand(punkte({'vorsichtig','gesellig'},35))=='ruhiger'
+    feuer=lambda e:D['start']+D['bedeutung'][B.bedeutung(e)]+sum(D['eigenschaften'].get(x,0) for x in e);HH=[e for e,v in zip(E,V) if v[60]=='Halbrente'];x=sum(feuer(e)>=D['comeback']['feuer_ab'] for e in HH)/len(HH)
+    print('Feuer für ein Comeback (P296) haben %.1f %% der Leute in Halbrente'%(100*x));assert .005<x<.06

@@ -38,7 +38,12 @@ def gefahr(p,m,gruppe=()):
     g+=W['vorrat_knapp']*m.vorrat_knapp+W['weg_weit']*m.weg_weit
     return min(100.,g*schlimmer(p))
 
-def grenze(p,ziel,neuland=False,halb=False,rivale=False,zuschauer=False):
+def stunden_bis_leer(p,flasche=None):
+    """So viele Stunden hält er noch durch: Energie geteilt durch den normalen Verbrauch (Leer nach), mit Flasche höchstens so lange, wie sie reicht."""
+    L=((1,10),(2,11),(4,15),(6,18),(8,22),(10,27));a=min(10,max(1,p.k['ausdauer']));x,y=next((u,v) for u,v in zip(L,L[1:]) if a<=v[0])
+    t=(x[1]+(y[1]-x[1])*(a-x[0])/(y[0]-x[0]))*p.energie/100;return t if flasche is None else min(t,flasche)
+
+def grenze(p,ziel,neuland=False,halb=False,rivale=False,zuschauer=False,familie=1.,gescheitert=False):
     """Wie viel nimmt p für dieses Ziel in Kauf."""
     x=W['ziel'][ziel];f=W['grenze'];e=p.eig
     for n in('waghalsig','vorsichtig'):
@@ -50,6 +55,9 @@ def grenze(p,ziel,neuland=False,halb=False,rivale=False,zuschauer=False):
     if halb and 'stur' in e:x*=f['stur']
     if rivale and 'wetteifernd' in e:x*=f['wetteifernd']
     if zuschauer and 'stolz' in e:x*=f['stolz']
+    if zuschauer and 'bescheiden' in e:x*=.9            # P297
+    if gescheitert and 'unsicher' in e:x*=.9
+    x*=familie                                          # 0,7 bis 1 nach P269
     return min(W['deckel'],x)
 
 def grenze_rettung(p,naehe,ziel,aussicht='gut'):
@@ -80,7 +88,7 @@ def helfen(p,naehe,ziel,formen,aussicht='gut',gruppe=(),dableiben=None):
 def verboten(p,m,schock=False):                        # das macht kein anderer Kletterer freiwillig
     if m.art in p.macht_nie: return True
     if not m.zum_ziel or m.art in('warten','biwak'): return False
-    return m.wetter=='sturm' or p.verletzt>=3 or schock or m.rueckweg<W['rueckweg'][-1][0] \
+    return m.wetter in('sturm','gewitter') or p.verfassung<W['verfassung_unter_geht_nicht_weiter_hoch'] or p.verletzt>=3 or schock or m.rueckweg<W['rueckweg'][-1][0] \
         or (m.summe is not None and m.summe<=-W['zu_schwer_ab'])
 
 def wunsch(p,moegl,gr,gruppe=(),abstieg=False,schock=False):
@@ -95,13 +103,13 @@ def wunsch(p,moegl,gr,gruppe=(),abstieg=False,schock=False):
     # 1 das Schnellste, bei dem er sich wohlfühlt. Ungeduldige warten nicht, Starre nehmen nur den geplanten Weg
     for h,g,i in sorted(hin):
         a=moegl[i].art
-        if g<=gr-ab and not(a=='warten' and 'ungeduldig' in p.eig) and not(a in('umweg','haken') and 'starr' in p.eig):return moegl[i],'gern',g
+        if g<=gr-ab and not(a in('warten','biwak') and 'ungeduldig' in p.eig) and not(a in('umweg','haken') and 'starr' in p.eig):return moegl[i],'gern',g
     # 2 sonst das Ungefährlichste, wenn es gerade noch geht
-    rest=sorted((g,h,i) for h,g,i in hin if moegl[i].art!='warten')
+    rest=sorted((g,h,i) for h,g,i in hin if moegl[i].art not in('warten','biwak'))
     if rest and rest[0][0]<=gr:return moegl[rest[0][2]],'mit Bedenken',rest[0][0]
     # 3 sonst warten, wenn es hilft
     for h,g,i in sorted(hin):
-        if moegl[i].art=='warten' and g<=gr:return moegl[i],'wartet',g
+        if moegl[i].art in('warten','biwak') and g<=gr:return moegl[i],'wartet',g
     # 4 sonst das Ungefährlichste von allem, auch Haken oder Flasche, die er eigentlich nicht wollte. Meist heißt das zurück, manchmal biwakieren oder nach oben heraus
     z=sorted((gefahr(p,m,gruppe),m.zum_ziel,i) for i,m in enumerate(moegl) if not verboten(p,m,schock) and not m.allein)
     g,x,i=z[0];return moegl[i],'kehrt um' if not x else 'Notlösung',g
@@ -137,8 +145,8 @@ def haltung(p,plan,gr,gruppe,fuer,fuehrer=None,auftrag=False,schock=False):
     if a>=W['mitgehen']['weigert']:return 'murrt' if 'konfliktscheu' in p.eig else 'widerspricht'
     return 'weigert sich'
 
-def gruppe_entscheidet(gruppe,moegl,grenzen,lage,fuehrer=None,art='freunde',rolle=None,wissen=None,auftrag=False,feld='fels',abstieg=False,fest=None):
-    """moegl: dict Name -> Liste von Möglichkeiten aus seiner Sicht (gleiche Reihenfolge). fest: Wahl des Spielers {Person: Index}."""
+def gruppe_entscheidet(gruppe,moegl,grenzen,lage,fuehrer=None,art='freunde',rolle=None,wissen=None,auftrag=False,feld='fels',abstieg=False,fest=None,letztes_wort=True):
+    """letztes_wort: False, wenn der Führer nur die Punkte bekommt, aber abgestimmt wird (P182). moegl: dict Name -> Liste von Möglichkeiten aus seiner Sicht (gleiche Reihenfolge). fest: Wahl des Spielers {Person: Index}."""
     fest=fest or {};wissen=wissen or {};W_={};pkt={}
     for p in gruppe:
         ms=moegl[p.name]
@@ -149,7 +157,7 @@ def gruppe_entscheidet(gruppe,moegl,grenzen,lage,fuehrer=None,art='freunde',roll
             if any(verboten(o,moegl[o.name][i]) for o in gruppe): m,h,g=wunsch(p,[x for j,x in enumerate(ms) if j!=i],grenzen[p.name],gruppe,abstieg)
         W_[p.name]=(ms.index(m),h,g);pkt[ms.index(m)]=pkt.get(ms.index(m),0)+stimme(p,gruppe,lage,fuehrer,art,rolle,wissen.get(p.name,1.),feld)
     plan=max(pkt,key=lambda i:(pkt[i],-i))               # ohne Führer zählen alle Stimmen zusammen
-    if fuehrer and fuehrer not in fest:                  # ein Führer hat das letzte Wort, lässt sich aber umstimmen
+    if fuehrer and letztes_wort and fuehrer not in fest:                  # ein Führer hat das letzte Wort, lässt sich aber umstimmen
         w0=W_[fuehrer.name][0];st=lambda p:stimme(p,gruppe,lage,fuehrer,art,rolle,wissen.get(p.name,1.),feld)
         stur=sum(W['umstimmen'].get(n,0) for n in fuehrer.eig);best=(st(fuehrer)+stur,w0)
         for i in pkt:
@@ -196,12 +204,15 @@ def findet_weg(orient,bekannt=0,stunden=1,wetter='gut',nacht=False):
 def findet_vermissten(orient,ueberl,ort=0.,stunden=2,wetter='gut'):
     S=W['suche_vermisst'];return max(.015,min(.94,S['grund']+S['orientierung']*orient+S['ueberleben']*ueberl+S['ort_bekannt']*ort+S['stunde']*min(S['stunden_max'],stunden)-S['wetter'][wetter]))
 
-def weigerung_aufloesen(gruppe,erg,wege_weiter,wege_zurueck,sachen_reichen=True):
+def weigerung_aufloesen(gruppe,erg,wege_weiter,wege_zurueck,sachen_reichen=True,abstieg=False,moegl=None):
     """Nach gruppe_entscheidet: Weigert sich jemand, wird geteilt, wenn beide Teile heil wegkommen. Sonst kehren alle um.
-    Gibt ('alle',plan), ('teilen',[weiter],[zurück]) oder ('alle kehren um',Grund)."""
+    Im Abstieg, oder wenn er gerade das Umkehren nicht will, nehmen alle das Ungefährlichste aus seiner Sicht, moegl je Name. Gibt ('alle',plan), ('teilen',[weiter],[zurück]) oder ('alle kehren um',Grund)."""
     weg=[p for p in gruppe if erg['haltung'][p.name]=='weigert sich'];allein=[p for p in gruppe if erg['haltung'][p.name]=='geht allein weiter']
     if not weg and not allein:return ('alle',erg['plan'])
     if weg:weiter,zurueck=[p for p in gruppe if p not in weg],weg
     else:weiter,zurueck=allein,[p for p in gruppe if p not in allein]
     ok,grund=darf_teilen([weiter,zurueck],[wege_weiter,wege_zurueck],sachen_reichen)
-    return ('teilen',weiter,zurueck) if ok else ('alle kehren um',grund)
+    if ok:return ('teilen',weiter,zurueck)
+    if weg and moegl and (abstieg or not moegl[weg[0].name][erg['plan']].zum_ziel):
+        ms=moegl[weg[0].name];return ('zusammen das Ungefährlichste',min((i for i,m in enumerate(ms) if not m.allein),key=lambda i:gefahr(weg[0],ms[i],gruppe)))
+    return ('alle kehren um',grund)

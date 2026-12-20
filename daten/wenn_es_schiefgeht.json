@@ -19,58 +19,22 @@
  },
  "haelt_durch_tage": {
   "zelt": [
-   [
-    6000,
-    7
-   ],
-   [
-    7000,
-    5
-   ],
-   [
-    8000,
-    4
-   ],
-   [
-    9000,
-    2
-   ]
+   [6000, 7],
+   [7000, 5],
+   [8000, 4],
+   [9000, 2]
   ],
   "biwak": [
-   [
-    6000,
-    6
-   ],
-   [
-    7000,
-    4
-   ],
-   [
-    8000,
-    2
-   ],
-   [
-    9000,
-    1
-   ]
+   [6000, 6],
+   [7000, 4],
+   [8000, 2],
+   [9000, 1]
   ],
   "nichts": [
-   [
-    6000,
-    5
-   ],
-   [
-    7000,
-    3
-   ],
-   [
-    8000,
-    1
-   ],
-   [
-    9000,
-    0.5
-   ]
+   [6000, 5],
+   [7000, 3],
+   [8000, 1],
+   [9000, 0.5]
   ]
  },
  "zelt_zaehlt_essen_bis_m": 7000,
@@ -138,11 +102,7 @@
   "begleiter": 1,
   "heimreise": "Flugzeug",
   "liegend_plaetze": 2,
-  "versicherung_zahlt": [
-   "Rettung",
-   "Krankenhaus",
-   "Heimflug"
-  ],
+  "versicherung_zahlt": ["Rettung", "Krankenhaus", "Heimflug"],
   "krankenhaus_m_je_tag": {
    "sonst": 30,
    "USA": {
@@ -153,16 +113,15 @@
    }
   },
   "zu_hause_zahlt": {
-   "kasse_oder_staat": [
-    "Europa",
-    "Kanada",
-    "Australien",
-    "Neuseeland",
-    "Japan",
-    "Länder mit Staatskader"
-   ],
+   "kasse_oder_staat": ["Europa", "Kanada", "Australien", "Neuseeland", "Japan", "Länder mit Staatskader"],
    "USA": "Versicherung vom Arbeitgeber, nur mit fester Arbeit",
    "sonst": "selbst"
   }
+ },
+ "haelt_durch_wer": {
+  "leicht und mittel verletzt": "wie gesund",
+  "schwer": "höchstens biwak",
+  "sehr schwer": "immer nichts",
+  "Ödem": "höchstens 2 Tage, mit Flasche bleibt es stehen"
  }
 }

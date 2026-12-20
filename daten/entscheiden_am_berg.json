@@ -28,22 +28,10 @@
  },
  "grundgefahr": 8,
  "chance_stufen": [
-  [
-   0.05,
-   70
-  ],
-  [
-   0.01,
-   45
-  ],
-  [
-   0.003,
-   25
-  ],
-  [
-   0.0005,
-   10
-  ]
+  [0.05, 70],
+  [0.01, 45],
+  [0.003, 25],
+  [0.0005, 10]
  ],
  "je_punkt_zu_schwer": 5.5,
  "je_fehlversuch": 12,
@@ -53,101 +41,37 @@
   "wind": 7,
   "schnee": 9,
   "wind_schnee": 16,
-  "sturm": 20
+  "sturm": 20,
+  "nebel": 9,
+  "gewitter": 20
  },
- "verletzung": [
-  0,
-  4,
-  12,
-  24,
-  24
- ],
- "kaelte": [
-  0,
-  8,
-  20,
-  36
- ],
- "hoehe": [
-  0,
-  8,
-  16,
-  25
- ],
- "andere": [
-  0,
-  3,
-  6,
-  11
- ],
+ "verletzung": [0, 4, 12, 24, 24],
+ "kaelte": [0, 8, 20, 36],
+ "hoehe": [0, 8, 16, 25],
+ "andere": [0, 3, 6, 11],
  "vorrat_knapp": 6,
  "weg_weit": 5,
  "rueckweg": [
-  [
-   1.5,
-   0
-  ],
-  [
-   1.25,
-   10
-  ],
-  [
-   1.0,
-   25
-  ],
-  [
-   0.9,
-   40
-  ]
+  [1.5, 0],
+  [1.25, 10],
+  [1.0, 25],
+  [0.9, 40]
  ],
  "nacht": 15,
  "faktor_energie": [
-  [
-   70,
-   0
-  ],
-  [
-   45,
-   0.04
-  ],
-  [
-   25,
-   0.07
-  ],
-  [
-   10,
-   0.16
-  ],
-  [
-   -1,
-   0.26
-  ]
+  [70, 0],
+  [45, 0.04],
+  [25, 0.07],
+  [10, 0.16],
+  [-1, 0.26]
  ],
  "faktor_verfassung": [
-  [
-   65,
-   0
-  ],
-  [
-   40,
-   0.02
-  ],
-  [
-   20,
-   0.05
-  ],
-  [
-   -1,
-   0.11
-  ]
+  [65, 0],
+  [40, 0.02],
+  [20, 0.05],
+  [-1, 0.11]
  ],
- "faktor_verletzung": [
-  0,
-  0.04,
-  0.1,
-  0.3,
-  0.3
- ],
+ "faktor_verletzung": [0, 0.04, 0.1, 0.3, 0.3],
  "abstand": {
   "normal": 10,
   "entschlossen": 5,
@@ -171,10 +95,7 @@
   "egoistisch": 0.65,
   "gefuehlskalt": 0.65
  },
- "helfen_spanne": [
-  0.5,
-  1.5
- ],
+ "helfen_spanne": [0.5, 1.5],
  "stimme": {
   "koennen": 42,
   "fuehrung": 22,
@@ -195,22 +116,10 @@
  "umstimmen_je_weitere": 5,
  "umstimmen_hoechstens": 10,
  "stimme_energie": [
-  [
-   50,
-   1
-  ],
-  [
-   30,
-   0.82
-  ],
-  [
-   15,
-   0.62
-  ],
-  [
-   -1,
-   0.35
-  ]
+  [50, 1],
+  [30, 0.82],
+  [15, 0.62],
+  [-1, 0.35]
  ],
  "koennen_je_lage": {
   "stelle": {
@@ -243,7 +152,12 @@
    "risiko": 0.3,
    "nerven": 0.2
   },
-  "planen":{"orientierung":0.4,"risiko":0.4,"ueberleben":0.2},"rueckzug": {
+  "planen": {
+   "orientierung": 0.4,
+   "risiko": 0.4,
+   "ueberleben": 0.2
+  },
+  "rueckzug": {
    "risiko": 0.5,
    "ueberleben": 0.3,
    "ausdauer": 0.2
@@ -273,7 +187,9 @@
    "wind": 0.08,
    "schnee": 0.2,
    "wind_schnee": 0.2,
-   "sturm": 0.3
+   "sturm": 0.3,
+   "nebel": 0.2,
+   "gewitter": 0.3
   },
   "nacht": 0.12
  },
@@ -284,18 +200,9 @@
  },
  "sauerstoffgeraet_flicken_je_punkt_ueberleben": 0.1,
  "seilschaft": {
-  "fels_und_steiles_eis": [
-   2,
-   3
-  ],
-  "grat_und_firn": [
-   2,
-   4
-  ],
-  "gletscher": [
-   3,
-   6
-  ],
+  "fels_und_steiles_eis": [2, 3],
+  "grat_und_firn": [2, 4],
+  "gletscher": [3, 6],
   "dreier_im_fels_dauer": 1.3
  },
  "suche_vermisst": {
@@ -310,7 +217,9 @@
    "wind": 0.05,
    "schnee": 0.1,
    "wind_schnee": 0.1,
-   "sturm": 0.2
+   "sturm": 0.2,
+   "nebel": 0.1,
+   "gewitter": 0.2
   }
  },
  "rettung_geringe_aussicht": {
@@ -324,5 +233,21 @@
   "egoistisch": 0.8,
   "gefuehlskalt": 0.8
  },
- "dableiben_anteil_der_grenze": 0.5
+ "dableiben_anteil_der_grenze": 0.5,
+ "grenze_dazu": {
+  "bescheiden vor anderen (P297)": 0.9,
+  "unsicher nach einer gescheiterten Tour (P297)": 0.9,
+  "Familie (P269)": [0.95, 0.7],
+  "Halbrente (P213)": "jede Bergtour wie training",
+  "beim Helfen": "gelten diese Abzüge nicht"
+ },
+ "verfassung_unter_geht_nicht_weiter_hoch": 10,
+ "verirren": {
+  "je_stelle_bei_orientierung_5": 0.05,
+  "je_punkt_weniger_mal": 1.33,
+  "nachts_mal": 1.42,
+  "schnell_mal": 1.22,
+  "nur_bei": ["Nacht", "Nebel", "Sturm"]
+ },
+ "stueck": "bis zum nächsten Platz auf der Linie (Lager, Hütte, Biwakplatz, Sattel, Gipfel), zuhause das gefährlichste Stück der Route"
 }

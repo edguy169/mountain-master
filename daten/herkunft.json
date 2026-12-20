@@ -1,0 +1,1848 @@
+{
+ "quelle": "Alter Stand, P82 und P152",
+ "anteile_prozent": {
+  "GERMAN": {
+   "land": "Germany",
+   "1963": 10.0,
+   "1970": 8.25,
+   "1980": 6.5,
+   "1990": 6.25,
+   "2000": 5.75,
+   "2010": 5.25,
+   "2020": 5.5
+  },
+  "AUSTRIAN": {
+   "land": "Austria",
+   "1963": 12.0,
+   "1970": 9.5,
+   "1980": 8.0,
+   "1990": 6.75,
+   "2000": 6.25,
+   "2010": 5.75,
+   "2020": 5.25
+  },
+  "SWISS": {
+   "land": "Switzerland",
+   "1963": 13.0,
+   "1970": 9.5,
+   "1980": 8.0,
+   "1990": 6.75,
+   "2000": 6.25,
+   "2010": 6.0,
+   "2020": 5.25
+  },
+  "BRITISH": {
+   "land": "United Kingdom",
+   "1963": 5.0,
+   "1970": 6.0,
+   "1980": 6.25,
+   "1990": 6.0,
+   "2000": 6.0,
+   "2010": 5.75,
+   "2020": 5.5
+  },
+  "SPANISH": {
+   "land": "Spain",
+   "1963": 0.75,
+   "1970": 1.5,
+   "1980": 2.25,
+   "1990": 4.0,
+   "2000": 4.75,
+   "2010": 5.5,
+   "2020": 5.5
+  },
+  "FRENCH": {
+   "land": "France",
+   "1963": 5.0,
+   "1970": 5.75,
+   "1980": 6.25,
+   "1990": 6.0,
+   "2000": 6.0,
+   "2010": 5.75,
+   "2020": 5.5
+  },
+  "ITALIAN": {
+   "land": "Italy",
+   "1963": 5.0,
+   "1970": 5.25,
+   "1980": 5.5,
+   "1990": 6.0,
+   "2000": 6.0,
+   "2010": 5.75,
+   "2020": 5.5
+  },
+  "NORWEGIAN": {
+   "land": "Norway",
+   "1963": 0.5,
+   "1970": 0.75,
+   "1980": 0.75,
+   "1990": 1.0,
+   "2000": 1.0,
+   "2010": 1.0,
+   "2020": 1.0
+  },
+  "SWEDISH": {
+   "land": "Sweden",
+   "1963": 0.5,
+   "1970": 0.75,
+   "1980": 0.75,
+   "1990": 1.0,
+   "2000": 1.0,
+   "2010": 1.0,
+   "2020": 1.0
+  },
+  "SLOVAK": {
+   "land": "Slovakia",
+   "1963": 0.5,
+   "1970": 0.75,
+   "1980": 1.0,
+   "1990": 1.25,
+   "2000": 1.25,
+   "2010": 1.25,
+   "2020": 1.25
+  },
+  "SLOVENIAN": {
+   "land": "Slovenia",
+   "1963": 0.5,
+   "1970": 0.75,
+   "1980": 1.0,
+   "1990": 1.25,
+   "2000": 1.25,
+   "2010": 1.25,
+   "2020": 1.5
+  },
+  "POLISH": {
+   "land": "Poland",
+   "1963": 1.0,
+   "1970": 3.25,
+   "1980": 5.25,
+   "1990": 4.0,
+   "2000": 3.5,
+   "2010": 2.75,
+   "2020": 2.5
+  },
+  "CZECH": {
+   "land": "Czechia",
+   "1963": 0.25,
+   "1970": 0.5,
+   "1980": 1.0,
+   "1990": 1.0,
+   "2000": 1.25,
+   "2010": 1.25,
+   "2020": 1.25
+  },
+  "RUSSIAN": {
+   "land": "Russia",
+   "1963": 1.0,
+   "1970": 2.0,
+   "1980": 2.25,
+   "1990": 2.25,
+   "2000": 2.25,
+   "2010": 2.0,
+   "2020": 1.75
+  },
+  "KAZAKH": {
+   "land": "Kazakhstan",
+   "1963": 1.0,
+   "1970": 1.5,
+   "1980": 1.75,
+   "1990": 1.75,
+   "2000": 1.5,
+   "2010": 1.5,
+   "2020": 1.5
+  },
+  "GEORGIAN": {
+   "land": "Georgia",
+   "1963": 0.5,
+   "1970": 1.0,
+   "1980": 1.0,
+   "1990": 1.0,
+   "2000": 1.0,
+   "2010": 1.0,
+   "2020": 1.0
+  },
+  "KYRGYZ": {
+   "land": "Kyrgyzstan",
+   "1963": 0.5,
+   "1970": 1.0,
+   "1980": 1.25,
+   "1990": 1.25,
+   "2000": 1.25,
+   "2010": 1.25,
+   "2020": 1.5
+  },
+  "CHINESE": {
+   "land": "China",
+   "1963": 2.5,
+   "1970": 1.5,
+   "1980": 1.5,
+   "1990": 2.0,
+   "2000": 2.5,
+   "2010": 2.75,
+   "2020": 3.0
+  },
+  "NEPALESE": {
+   "land": "Nepal",
+   "1963": 0.0,
+   "1970": 1.0,
+   "1980": 2.0,
+   "1990": 3.0,
+   "2000": 4.0,
+   "2010": 5.0,
+   "2020": 5.5
+  },
+  "PAKISTANI": {
+   "land": "Pakistan",
+   "1963": 0.0,
+   "1970": 0.5,
+   "1980": 0.75,
+   "1990": 1.0,
+   "2000": 1.0,
+   "2010": 1.25,
+   "2020": 1.25
+  },
+  "INDIAN": {
+   "land": "India",
+   "1963": 0.5,
+   "1970": 0.75,
+   "1980": 1.0,
+   "1990": 1.25,
+   "2000": 1.25,
+   "2010": 1.5,
+   "2020": 1.5
+  },
+  "JAPANESE": {
+   "land": "Japan",
+   "1963": 2.5,
+   "1970": 5.0,
+   "1980": 5.25,
+   "1990": 4.0,
+   "2000": 3.25,
+   "2010": 2.75,
+   "2020": 2.25
+  },
+  "AUSTRALIAN": {
+   "land": "Australia",
+   "1963": 1.0,
+   "1970": 1.5,
+   "1980": 1.25,
+   "1990": 1.25,
+   "2000": 1.25,
+   "2010": 1.25,
+   "2020": 1.5
+  },
+  "NEW_ZEALANDER": {
+   "land": "New Zealand",
+   "1963": 2.0,
+   "1970": 2.25,
+   "1980": 2.25,
+   "1990": 2.25,
+   "2000": 2.25,
+   "2010": 2.25,
+   "2020": 2.5
+  },
+  "AMERICAN": {
+   "land": "USA",
+   "1963": 20.0,
+   "1970": 16.5,
+   "1980": 14.25,
+   "1990": 13.5,
+   "2000": 13.0,
+   "2010": 12.75,
+   "2020": 12.5
+  },
+  "CANADIAN": {
+   "land": "Canada",
+   "1963": 10.0,
+   "1970": 8.25,
+   "1980": 6.75,
+   "1990": 6.0,
+   "2000": 6.0,
+   "2010": 5.5,
+   "2020": 5.25
+  },
+  "ARGENTINIAN": {
+   "land": "Argentina",
+   "1963": 2.0,
+   "1970": 1.75,
+   "1980": 2.0,
+   "1990": 2.25,
+   "2000": 2.5,
+   "2010": 2.75,
+   "2020": 2.75
+  },
+  "CHILEAN": {
+   "land": "Chile",
+   "1963": 0.5,
+   "1970": 0.75,
+   "1980": 0.75,
+   "1990": 1.0,
+   "2000": 1.25,
+   "2010": 1.5,
+   "2020": 1.75
+  },
+  "PERUVIAN": {
+   "land": "Peru",
+   "1963": 0.5,
+   "1970": 0.5,
+   "1980": 0.75,
+   "1990": 1.0,
+   "2000": 1.0,
+   "2010": 1.25,
+   "2020": 1.5
+  },
+  "BOLIVIAN": {
+   "land": "Bolivia",
+   "1963": 0.25,
+   "1970": 0.25,
+   "1980": 0.5,
+   "1990": 0.75,
+   "2000": 1.0,
+   "2010": 1.25,
+   "2020": 1.5
+  },
+  "ECUADORIAN": {
+   "land": "Ecuador",
+   "1963": 0.25,
+   "1970": 0.25,
+   "1980": 0.5,
+   "1990": 0.75,
+   "2000": 1.0,
+   "2010": 1.25,
+   "2020": 1.5
+  },
+  "COLOMBIAN": {
+   "land": "Colombia",
+   "1963": 0.5,
+   "1970": 0.5,
+   "1980": 0.75,
+   "1990": 1.0,
+   "2000": 1.0,
+   "2010": 1.25,
+   "2020": 1.5
+  },
+  "KENYAN": {
+   "land": "Kenya",
+   "1963": 0.1,
+   "1970": 0.25,
+   "1980": 0.25,
+   "1990": 0.5,
+   "2000": 0.5,
+   "2010": 0.5,
+   "2020": 0.5
+  },
+  "SOUTH_AFRICAN": {
+   "land": "South Africa",
+   "1963": 0.4,
+   "1970": 0.5,
+   "1980": 0.75,
+   "1990": 1.0,
+   "2000": 1.0,
+   "2010": 1.25,
+   "2020": 1.5
+  }
+ },
+ "zwischen_den_jahren": "gleichmäßig",
+ "wohnort": {
+  "häufig": 0.9,
+  "selten": 0.1,
+  "liste": [
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__SIERRA_NEVADA__HIGH_SIERRA",
+    "name": "High Sierra",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_VALLEY",
+    "name": "Yosemite Valley",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_TUOLUMNE",
+    "name": "Yosemite / Tuolumne",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__FRONT_RANGE",
+    "name": "Front Range",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__NORTH_CASCADES",
+    "name": "North Cascades",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__CENTRAL_WASHINGTON_CASCADES",
+    "name": "Central Washington Cascades",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__OREGON_CASCADES",
+    "name": "Oregon Cascades",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__SOUTHERN_WASHINGTON_CASCADES",
+    "name": "Southern Washington Cascades",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__CALIFORNIA_CASCADES",
+    "name": "California Cascades",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE",
+    "name": "Teton Range",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__WIND_RIVER_RANGE",
+    "name": "Wind River Range",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__SAWATCH_RANGE",
+    "name": "Sawatch Range",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__OLYMPIC_MOUNTAINS__OLYMPIC_MOUNTAINS",
+    "name": "Olympic Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__BLACK_HILLS__NORTHWESTERN_BLACK_HILLS",
+    "name": "Northwestern Black Hills",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__ALASKA_RANGE__ALASKA_RANGE",
+    "name": "Alaska Range",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__SAINT_ELIAS_MOUNTAINS__SAINT_ELIAS_MOUNTAINS",
+    "name": "Saint Elias Mountains",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__WRANGELL_MOUNTAINS__WRANGELL_MOUNTAINS",
+    "name": "Wrangell Mountains",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__COLORADO_PLATEAU__GRAND_CANYON",
+    "name": "Grand Canyon",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__COLORADO_PLATEAU__NAVAJO_VOLCANIC_FIELD",
+    "name": "Navajo Volcanic Field",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "ARGENTINIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__PRINCIPAL_CORDILLERA",
+    "name": "Principal Cordillera",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ARGENTINIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__CENTRAL_VOLCANIC_ZONE",
+    "name": "Central Volcanic Zone",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ARGENTINIAN",
+    "gegend": "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CHALTEN_MASSIF",
+    "name": "Chaltén Massif",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AUSTRALIAN",
+    "gegend": "SUB_OCEANIA__AUSTRALIAN_ALPS__VICTORIAN_ALPS",
+    "name": "Victorian Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRALIAN",
+    "gegend": "SUB_OCEANIA__AUSTRALIAN_ALPS__SNOWY_MOUNTAINS",
+    "name": "Snowy Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRALIAN",
+    "gegend": "SUB_OCEANIA__BLUE_MOUNTAINS__MOUNT_PIDDINGTON",
+    "name": "Mount Piddington",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRALIAN",
+    "gegend": "SUB_OCEANIA__TASMANIAN_SEA_CLIFFS__TASMAN_PENINSULA",
+    "name": "Tasman Peninsula",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRALIAN",
+    "gegend": "SUB_OCEANIA__WARRUMBUNGLE_RANGE__WARRUMBUNGLES",
+    "name": "Warrumbungles",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRALIAN",
+    "gegend": "SUB_OCEANIA__EASTERN_ARTHUR_RANGE__EASTERN_ARTHUR_RANGE",
+    "name": "Eastern Arthur Range",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AUSTRALIAN",
+    "gegend": "SUB_OCEANIA__LORD_HOWE_ISLAND_GROUP__LORD_HOWE_ISLAND",
+    "name": "Lord Howe Island",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS",
+    "name": "Berchtesgaden Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__HOHE_TAUERN",
+    "name": "Hohe Tauern",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__KAISER_MOUNTAINS",
+    "name": "Kaiser Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__DACHSTEIN_MOUNTAINS",
+    "name": "Dachstein Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__TOTES_GEBIRGE",
+    "name": "Totes Gebirge",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS",
+    "name": "Wetterstein Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__OETZTAL_ALPS",
+    "name": "Ötztal Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__ENNSTAL_ALPS",
+    "name": "Ennstal Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__ZILLERTAL_ALPS",
+    "name": "Zillertal Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__LECHTAL_ALPS",
+    "name": "Lechtal Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__STUBAI_ALPS",
+    "name": "Stubai Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__GLOCKNER_GROUP",
+    "name": "Glockner Group",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__SILVRETTA",
+    "name": "Silvretta",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__RIESERFERNER_GROUP",
+    "name": "Rieserferner Group",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "BOLIVIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_REAL",
+    "name": "Cordillera Real",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "BOLIVIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_OCCIDENTAL",
+    "name": "Cordillera Occidental",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__GRAMPIAN_MOUNTAINS__LOCHABER_BEN_NEVIS",
+    "name": "Lochaber / Ben Nevis",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__ERYRI_SNOWDONIA__GLYDERAU",
+    "name": "Glyderau",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__LAKE_DISTRICT__SCAFELL_MASSIF",
+    "name": "Scafell Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__ERYRI_SNOWDONIA__SNOWDON_MASSIF",
+    "name": "Snowdon Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__GRAMPIAN_MOUNTAINS__GLENCOE_ETIVE",
+    "name": "Glencoe / Etive",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__CAIRNGORMS__CENTRAL_CAIRNGORMS",
+    "name": "Central Cairngorms",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__LAKE_DISTRICT__PILLAR_ENNERDALE",
+    "name": "Pillar / Ennerdale",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__CUILLIN__BLACK_CUILLIN",
+    "name": "Black Cuillin",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "BRITISH",
+    "gegend": "SUB_EUROPE__SCOTTISH_ISLANDS_SEA_CLIFFS__ORKNEY",
+    "name": "Orkney",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__CANADIAN_ROCKIES",
+    "name": "Canadian Rockies",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__COLUMBIA_MOUNTAINS__SELKIRK_MOUNTAINS",
+    "name": "Selkirk Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__NORTH_CASCADES",
+    "name": "North Cascades",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__COLUMBIA_MOUNTAINS__BUGABOOS",
+    "name": "Bugaboos",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__COAST_MOUNTAINS__WADDINGTON_RANGE",
+    "name": "Waddington Range",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__SAINT_ELIAS_MOUNTAINS__SAINT_ELIAS_MOUNTAINS",
+    "name": "Saint Elias Mountains",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND",
+    "name": "Baffin Island",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND_AUYUITTUQ",
+    "name": "Baffin Island / Auyuittuq",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__MACKENZIE_MOUNTAINS__MACKENZIE_MOUNTAINS",
+    "name": "Mackenzie Mountains",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__ELLESMERE_ISLAND",
+    "name": "Ellesmere Island",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHILEAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__PRINCIPAL_CORDILLERA",
+    "name": "Principal Cordillera",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CHILEAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__CENTRAL_VOLCANIC_ZONE",
+    "name": "Central Volcanic Zone",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CHILEAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_OCCIDENTAL",
+    "name": "Cordillera Occidental",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHILEAN",
+    "gegend": "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__TORRES_DEL_PAINE",
+    "name": "Torres del Paine",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHILEAN",
+    "gegend": "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CORDILLERA_DARWIN",
+    "name": "Cordillera Darwin",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__DAXUE_MOUNTAINS",
+    "name": "Daxue Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__MEILI_SNOW_MOUNTAINS",
+    "name": "Meili Snow Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__QIONGLAI_MOUNTAINS",
+    "name": "Qionglai Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__YULONG_SNOW_MOUNTAINS",
+    "name": "Yulong Snow Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HUANGSHAN__HUANGSHAN_MASSIF",
+    "name": "Huangshan Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI",
+    "name": "Altai",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN",
+    "name": "Central Tien Shan",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__PAMIR__KONGUR_SHAN",
+    "name": "Kongur Shan",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__TRANSHIMALAYA__GANGDISE_KAILASH_RANGE",
+    "name": "Gangdise / Kailash Range",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HIMALAYA__NAMCHA_BARWA_HIMAL",
+    "name": "Namcha Barwa Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HIMALAYA__NALAKANKAR_HIMAL",
+    "name": "Nalakankar Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HIMALAYA__LABUCHE_LAPCHE_KANG_GROUP",
+    "name": "Labuche / Lapche Kang Group",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HIMALAYA__MAHALANGUR_HIMAL",
+    "name": "Mahalangur Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "CHINESE",
+    "gegend": "SUB_ASIA__HIMALAYA__BHUTAN_HIMALAYA",
+    "name": "Bhutan Himalaya",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "COLOMBIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__COLOMBIAN_ANDES",
+    "name": "Colombian Andes",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CZECH",
+    "gegend": "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS",
+    "name": "High Tatras",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ECUADORIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__ECUADORIAN_ANDES",
+    "name": "Ecuadorian Andes",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "FRENCH",
+    "gegend": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+    "name": "Mont Blanc Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "FRENCH",
+    "gegend": "SUB_EUROPE__PYRENEES__PYRENEES",
+    "name": "Pyrenees",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "FRENCH",
+    "gegend": "SUB_EUROPE__ALPS__ECRINS_MASSIF",
+    "name": "Écrins Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "FRENCH",
+    "gegend": "SUB_EUROPE__MONTE_CINTO_MASSIF__CORSICA",
+    "name": "Corsica",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "GEORGIAN",
+    "gegend": "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS",
+    "name": "Greater Caucasus",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "GERMAN",
+    "gegend": "SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS",
+    "name": "Berchtesgaden Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "GERMAN",
+    "gegend": "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS",
+    "name": "Wetterstein Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__GARHWAL_HIMALAYA",
+    "name": "Garhwal Himalaya",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__HIMACHAL_HIMALAYA",
+    "name": "Himachal Himalaya",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__KASHMIR_HIMALAYA",
+    "name": "Kashmir Himalaya",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__KUMAON_HIMALAYA",
+    "name": "Kumaon Himalaya",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_HIMAL",
+    "name": "Kangchenjunga Himal",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__KISHTWAR_HIMALAYA",
+    "name": "Kishtwar Himalaya",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__JANAK_HIMAL",
+    "name": "Janak Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "INDIAN",
+    "gegend": "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_JANAK_HIMAL",
+    "name": "Kangchenjunga / Janak Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__DOLOMITES",
+    "name": "Dolomites",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__BRENTA_DOLOMITES",
+    "name": "Brenta Dolomites",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__ORTLER_ALPS",
+    "name": "Ortler Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__ADAMELLO_PRESANELLA_ALPS",
+    "name": "Adamello-Presanella Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__GRAIAN_ALPS",
+    "name": "Graian Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__PENNINE_ALPS",
+    "name": "Pennine Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+    "name": "Mont Blanc Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__APENNINES__APENNINES",
+    "name": "Apennines",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__ZILLERTAL_ALPS",
+    "name": "Zillertal Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__OETZTAL_ALPS",
+    "name": "Ötztal Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__BERNINA_RANGE",
+    "name": "Bernina Range",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__BREGAGLIA_RANGE",
+    "name": "Bregaglia Range",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "ITALIAN",
+    "gegend": "SUB_EUROPE__ALPS__RIESERFERNER_GROUP",
+    "name": "Rieserferner Group",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "JAPANESE",
+    "gegend": "SUB_ASIA__JAPANESE_ALPS__HIDA_MOUNTAINS",
+    "name": "Hida Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "JAPANESE",
+    "gegend": "SUB_ASIA__JAPANESE_VOLCANOES__MOUNT_FUJI",
+    "name": "Mount Fuji",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "JAPANESE",
+    "gegend": "SUB_ASIA__ECHIGO_MOUNTAINS__TANIGAWA_RANGE",
+    "name": "Tanigawa Range",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "JAPANESE",
+    "gegend": "SUB_ASIA__JAPANESE_ALPS__TATEYAMA_HIDA_MOUNTAINS",
+    "name": "Tateyama / Hida Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "JAPANESE",
+    "gegend": "SUB_ASIA__YATSUGATAKE_MOUNTAINS__YATSUGATAKE_MASSIF",
+    "name": "Yatsugatake Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "JAPANESE",
+    "gegend": "SUB_ASIA__JAPANESE_ALPS__AKAISHI_MOUNTAINS",
+    "name": "Akaishi Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "KAZAKH",
+    "gegend": "SUB_ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN",
+    "name": "Central Tien Shan",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "KAZAKH",
+    "gegend": "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI",
+    "name": "Altai",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "KENYAN",
+    "gegend": "SUB_AFRICA__MOUNT_KENYA_MASSIF__MOUNT_KENYA",
+    "name": "Mount Kenya",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "KENYAN",
+    "gegend": "SUB_AFRICA__NDOTO_MOUNTAINS__NDOTO_MOUNTAINS",
+    "name": "Ndoto Mountains",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "KYRGYZ",
+    "gegend": "SUB_ASIA__TIEN_SHAN__ALA_ARCHA_KYRGYZ_ALA_TOO",
+    "name": "Ala Archa / Kyrgyz Ala-Too",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "KYRGYZ",
+    "gegend": "SUB_ASIA__PAMIR_ALAI__PAMIR_ALAI",
+    "name": "Pamir-Alai",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "KYRGYZ",
+    "gegend": "SUB_ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN",
+    "name": "Central Tien Shan",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "KYRGYZ",
+    "gegend": "SUB_ASIA__PAMIR__TRANS_ALAY_RANGE",
+    "name": "Trans-Alay Range",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "KYRGYZ",
+    "gegend": "SUB_ASIA__TIEN_SHAN__WESTERN_KOKSHAAL_TOO",
+    "name": "Western Kokshaal-Too",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__ANNAPURNA_HIMAL",
+    "name": "Annapurna Himal",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__DHAULAGIRI_HIMAL",
+    "name": "Dhaulagiri Himal",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__KHUMBU_MAHALANGUR_HIMAL",
+    "name": "Khumbu / Mahalangur Himal",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__LANGTANG_HIMAL",
+    "name": "Langtang Himal",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__MANASLU_HIMAL",
+    "name": "Manaslu Himal",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_HIMAL",
+    "name": "Kangchenjunga Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__MAHALANGUR_HIMAL",
+    "name": "Mahalangur Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__JUGAL_HIMAL",
+    "name": "Jugal Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__GANESH_HIMAL",
+    "name": "Ganesh Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__KANGCHENJUNGA_JANAK_HIMAL",
+    "name": "Kangchenjunga / Janak Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__SRINGI_HIMAL",
+    "name": "Sringi Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__GURANS_HIMAL",
+    "name": "Gurans Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__JANAK_HIMAL",
+    "name": "Janak Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEPALESE",
+    "gegend": "SUB_ASIA__HIMALAYA__ROLWALING_HIMAL",
+    "name": "Rolwaling Himal",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "NEW_ZEALANDER",
+    "gegend": "SUB_OCEANIA__SOUTHERN_ALPS__NEW_ZEALAND_SOUTHERN_ALPS",
+    "name": "New Zealand Southern Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NEW_ZEALANDER",
+    "gegend": "SUB_OCEANIA__SOUTHERN_ALPS__SOUTH_ISLAND",
+    "name": "South Island",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NORWEGIAN",
+    "gegend": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__JOTUNHEIMEN",
+    "name": "Jotunheimen",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NORWEGIAN",
+    "gegend": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__ROMSDAL_ALPS",
+    "name": "Romsdal Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NORWEGIAN",
+    "gegend": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__LOFOTEN",
+    "name": "Lofoten",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NORWEGIAN",
+    "gegend": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__LYNGEN_ALPS",
+    "name": "Lyngen Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NORWEGIAN",
+    "gegend": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__NORDLAND_MOUNTAINS",
+    "name": "Nordland Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "NORWEGIAN",
+    "gegend": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__JOSTEDALSBREEN",
+    "name": "Jostedalsbreen",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__HIMALAYA__WESTERN_HIMALAYA",
+    "name": "Western Himalaya",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__KARAKORAM__RAKAPOSHI_HARAMOSH_MOUNTAINS",
+    "name": "Rakaposhi-Haramosh Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__KARAKORAM__BATURA_MUZTAGH",
+    "name": "Batura Muztagh",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__HINDU_KUSH__HIGH_HINDU_KUSH",
+    "name": "High Hindu Kush",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__KARAKORAM__HISPAR_MUZTAGH",
+    "name": "Hispar Muztagh",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__KARAKORAM__SPANTIK_SOSBUN_MOUNTAINS",
+    "name": "Spantik-Sosbun Mountains",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__KARAKORAM__MASHERBRUM_MOUNTAINS",
+    "name": "Masherbrum Mountains",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__KARAKORAM__BALTORO_MUZTAGH",
+    "name": "Baltoro Muztagh",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "PAKISTANI",
+    "gegend": "SUB_ASIA__KARAKORAM__TRANGO_GROUP",
+    "name": "Trango Group",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "PERUVIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_BLANCA",
+    "name": "Cordillera Blanca",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "PERUVIAN",
+    "gegend": "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_HUAYHUASH",
+    "name": "Cordillera Huayhuash",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "POLISH",
+    "gegend": "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS",
+    "name": "High Tatras",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "RUSSIAN",
+    "gegend": "SUB_EUROPE__CAUCASUS__GREATER_CAUCASUS",
+    "name": "Greater Caucasus",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "RUSSIAN",
+    "gegend": "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI",
+    "name": "Altai",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "SLOVAK",
+    "gegend": "SUB_EUROPE__CARPATHIANS__HIGH_TATRAS",
+    "name": "High Tatras",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SLOVENIAN",
+    "gegend": "SUB_EUROPE__ALPS__JULIAN_ALPS",
+    "name": "Julian Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SOUTH_AFRICAN",
+    "gegend": "SUB_AFRICA__CAPE_FOLD_MOUNTAINS__CAPE_PENINSULA",
+    "name": "Cape Peninsula",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SOUTH_AFRICAN",
+    "gegend": "SUB_AFRICA__DRAKENSBERG__DRAKENSBERG",
+    "name": "Drakensberg",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SPANISH",
+    "gegend": "SUB_EUROPE__PYRENEES__PYRENEES",
+    "name": "Pyrenees",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SPANISH",
+    "gegend": "SUB_EUROPE__CANTABRIAN_MOUNTAINS__PICOS_DE_EUROPA",
+    "name": "Picos de Europa",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SPANISH",
+    "gegend": "SUB_EUROPE__BAETIC_MOUNTAINS__SIERRA_NEVADA",
+    "name": "Sierra Nevada",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWEDISH",
+    "gegend": "SUB_EUROPE__SCANDINAVIAN_MOUNTAINS__KEBNEKAISE_MASSIF",
+    "name": "Kebnekaise Massif",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__BERNESE_ALPS",
+    "name": "Bernese Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__BERNINA_RANGE",
+    "name": "Bernina Range",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__BREGAGLIA_RANGE",
+    "name": "Bregaglia Range",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__PENNINE_ALPS",
+    "name": "Pennine Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__SILVRETTA",
+    "name": "Silvretta",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF",
+    "name": "Mont Blanc Massif",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__URI_ALPS",
+    "name": "Uri Alps",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__RATIKON",
+    "name": "Rätikon",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "SWISS",
+    "gegend": "SUB_EUROPE__ALPS__RATIKON",
+    "name": "Rätikon",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AUSTRIAN",
+    "gegend": "SUB_EUROPE__ALPS__KARWENDEL",
+    "name": "Karwendel",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "GERMAN",
+    "gegend": "SUB_EUROPE__ALPS__KARWENDEL",
+    "name": "Karwendel",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "FRENCH",
+    "gegend": "SUB_EUROPE__PROVENCE_LIMESTONE__VERDON_GORGE",
+    "name": "Verdon Gorge",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "GERMAN",
+    "gegend": "SUB_EUROPE__ELBE_SANDSTONE_MOUNTAINS__SAXON_SWITZERLAND",
+    "name": "Saxon Switzerland",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "GERMAN",
+    "gegend": "SUB_EUROPE__FRANCONIAN_JURA__NORTHERN_FRANCONIAN_JURA",
+    "name": "Northern Franconian Jura",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "CANADIAN",
+    "gegend": "SUB_NORTH_AMERICA__COAST_MOUNTAINS__SQUAMISH_SEA_TO_SKY",
+    "name": "Squamish / Sea-to-Sky",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__COLORADO_PLATEAU__ZION_CANYON",
+    "name": "Zion Canyon",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__BLACK_CANYON_OF_THE_GUNNISON__BLACK_CANYON_OF_THE_GUNNISON",
+    "name": "Black Canyon of the Gunnison",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__SMITH_ROCK__SMITH_ROCK_STATE_PARK",
+    "name": "Smith Rock State Park",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__PENINSULAR_RANGES__SAN_JACINTO_MOUNTAINS",
+    "name": "San Jacinto Mountains",
+    "wie_oft": "häufig"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__COLORADO_PLATEAU__CASTLE_VALLEY",
+    "name": "Castle Valley",
+    "wie_oft": "selten"
+   },
+   {
+    "herkunft": "AMERICAN",
+    "gegend": "SUB_NORTH_AMERICA__COLORADO_PLATEAU__FISHER_TOWERS",
+    "name": "Fisher Towers",
+    "wie_oft": "selten"
+   }
+  ]
+ },
+ "profil_und_talent_je_region": {
+  "zeichen": {
+   "++": "viel öfter",
+   "+": "öfter",
+   "=": "normal",
+   "-": "seltener",
+   "--": "sehr selten",
+   "Ø": "gar nicht"
+  },
+  "regions": ["EUROPE", "EASTERN_EUROPE", "USSR", "CHINA", "HIMALAYA", "KARAKORAM", "HINDU_KUSH", "JAPAN", "OCEANIA", "NORTH_AMERICA", "SOUTH_AMERICA", "AFRICA"],
+  "skill_distribution_profiles": ["ALL_ROUNDER", "ROCK_CLIMBER", "ICE_MIXED", "HIGH_ALTITUDE", "BIG_WALL", "ENDURANCE_SPEED", "SURVIVAL_EXPLORER", "EXPEDITION_LEADER"],
+  "talent_templates": ["ALPINE_ALL_ROUNDER", "ROCK_BIG_WALL", "ICE_MIXED", "HIGH_ALTITUDE", "ENDURANCE_SPEED", "SURVIVAL_EXPLORER", "EXPEDITION_LEADER"],
+  "skill_profile_region_bias": {
+   "EUROPE": {
+    "ALL_ROUNDER": "++",
+    "ROCK_CLIMBER": "+",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "=",
+    "BIG_WALL": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "=",
+    "EXPEDITION_LEADER": "+"
+   },
+   "EASTERN_EUROPE": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "=",
+    "ICE_MIXED": "++",
+    "HIGH_ALTITUDE": "=",
+    "BIG_WALL": "-",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "USSR": {
+    "ALL_ROUNDER": "=",
+    "ROCK_CLIMBER": "-",
+    "ICE_MIXED": "++",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "--",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "++"
+   },
+   "CHINA": {
+    "ALL_ROUNDER": "-",
+    "ROCK_CLIMBER": "-",
+    "ICE_MIXED": "=",
+    "HIGH_ALTITUDE": "++",
+    "BIG_WALL": "--",
+    "ENDURANCE_SPEED": "=",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "+"
+   },
+   "HIMALAYA": {
+    "ALL_ROUNDER": "=",
+    "ROCK_CLIMBER": "-",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "++",
+    "BIG_WALL": "--",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "++",
+    "EXPEDITION_LEADER": "-"
+   },
+   "KARAKORAM": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "=",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "++",
+    "BIG_WALL": "--",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "++",
+    "EXPEDITION_LEADER": "-"
+   },
+   "HINDU_KUSH": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "=",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "++",
+    "BIG_WALL": "--",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "++",
+    "EXPEDITION_LEADER": "-"
+   },
+   "JAPAN": {
+    "ALL_ROUNDER": "++",
+    "ROCK_CLIMBER": "+",
+    "ICE_MIXED": "++",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "=",
+    "EXPEDITION_LEADER": "+"
+   },
+   "OCEANIA": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "+",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "NORTH_AMERICA": {
+    "ALL_ROUNDER": "=",
+    "ROCK_CLIMBER": "++",
+    "ICE_MIXED": "=",
+    "HIGH_ALTITUDE": "=",
+    "BIG_WALL": "++",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "SOUTH_AMERICA": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "+",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "++",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "AFRICA": {
+    "ALL_ROUNDER": "=",
+    "ROCK_CLIMBER": "+",
+    "ICE_MIXED": "--",
+    "HIGH_ALTITUDE": "=",
+    "BIG_WALL": "=",
+    "ENDURANCE_SPEED": "=",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   }
+  },
+  "talent_template_region_bias": {
+   "EUROPE": {
+    "ALPINE_ALL_ROUNDER": "++",
+    "ROCK_BIG_WALL": "+",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "=",
+    "EXPEDITION_LEADER": "+"
+   },
+   "EASTERN_EUROPE": {
+    "ALPINE_ALL_ROUNDER": "+",
+    "ROCK_BIG_WALL": "=",
+    "ICE_MIXED": "++",
+    "HIGH_ALTITUDE": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "USSR": {
+    "ALPINE_ALL_ROUNDER": "=",
+    "ROCK_BIG_WALL": "-",
+    "ICE_MIXED": "++",
+    "HIGH_ALTITUDE": "+",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "++"
+   },
+   "CHINA": {
+    "ALPINE_ALL_ROUNDER": "-",
+    "ROCK_BIG_WALL": "-",
+    "ICE_MIXED": "=",
+    "HIGH_ALTITUDE": "++",
+    "ENDURANCE_SPEED": "=",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "+"
+   },
+   "HIMALAYA": {
+    "ALPINE_ALL_ROUNDER": "=",
+    "ROCK_BIG_WALL": "=",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "++",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "++",
+    "EXPEDITION_LEADER": "="
+   },
+   "KARAKORAM": {
+    "ALPINE_ALL_ROUNDER": "+",
+    "ROCK_BIG_WALL": "=",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "++",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "++",
+    "EXPEDITION_LEADER": "="
+   },
+   "HINDU_KUSH": {
+    "ALPINE_ALL_ROUNDER": "+",
+    "ROCK_BIG_WALL": "=",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "++",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "++",
+    "EXPEDITION_LEADER": "="
+   },
+   "JAPAN": {
+    "ALPINE_ALL_ROUNDER": "++",
+    "ROCK_BIG_WALL": "+",
+    "ICE_MIXED": "++",
+    "HIGH_ALTITUDE": "+",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "=",
+    "EXPEDITION_LEADER": "+"
+   },
+   "OCEANIA": {
+    "ALPINE_ALL_ROUNDER": "+",
+    "ROCK_BIG_WALL": "+",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "+",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "NORTH_AMERICA": {
+    "ALPINE_ALL_ROUNDER": "=",
+    "ROCK_BIG_WALL": "++",
+    "ICE_MIXED": "=",
+    "HIGH_ALTITUDE": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "SOUTH_AMERICA": {
+    "ALPINE_ALL_ROUNDER": "+",
+    "ROCK_BIG_WALL": "++",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "+",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "AFRICA": {
+    "ALPINE_ALL_ROUNDER": "=",
+    "ROCK_BIG_WALL": "+",
+    "ICE_MIXED": "-",
+    "HIGH_ALTITUDE": "=",
+    "ENDURANCE_SPEED": "=",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   }
+  },
+  "rationale": {
+   "EUROPE": "Alpine Allround-/Mixed-Tradition plus starke organisierte Expeditionskultur; Rock bleibt relevant, High Altitude aber nicht regionaler Grundfokus.",
+   "EASTERN_EUROPE": "Alpine und besonders Winter-/Ice-Mixed-Schwerpunkt; Ausdauer/Survival erhöht, Big Wall weniger prägend.",
+   "USSR": "Winter, große Gebirge und stark organisierte Team-/Expeditionsstrukturen; High Altitude und Expedition Leadership erhöht, Big Wall klar randständig.",
+   "CHINA": "Historisch stark vorselektierter staatlicher High-Altitude-/Expeditionspool; unabhängige Rock-/Big-Wall-Spezialisierung deutlich schwächer.",
+   "HIMALAYA": "High Altitude, Ice/Mixed, Ausdauer und Survival dominieren den lokalen persistenten Kletterpool; Big Wall und formale Expedition-Leader-Spezialisierung seltener.",
+   "KARAKORAM": "Extremes High-Altitude-, technisches und abgelegenes Terrain; Allround/Mixed/Survival stark, Big-Wall-Interesse im regionalen Character-Pool trotzdem niedrig gemäß Preference-Authority.",
+   "HINDU_KUSH": "High Altitude, abgelegenes Terrain und breite alpine Selbstständigkeit; Big Wall als regionaler Schwerpunkt selten.",
+   "JAPAN": "Starke alpine und Winter-/Mixed-Tradition sowie ausgeprägte Himalaya-Orientierung; deshalb auch High-Altitude- und Expedition-Profile erhöht.",
+   "OCEANIA": "Neuseeländische Alpine-Tradition plus australische Rock-Szene; Himalaya-Orientierung erhöht High Altitude, Survival/Endurance bleiben wichtig.",
+   "NORTH_AMERICA": "Rock und Big Wall sind die klaren regionalen Schwerpunkte; Endurance/Explorer erhöht, übrige Profile bleiben breit möglich.",
+   "SOUTH_AMERICA": "Patagonien/Anden verbinden Big Wall, Rock, Mixed und High Altitude; deshalb mehrere technische Profile gleichzeitig erhöht.",
+   "AFRICA": "Südafrikanische Rock-Tradition und starke Explorer/Survival-Komponente; Ice/Mixed als breiter Regionaltyp sehr selten, übrige Profile neutral."
+  },
+  "laws": ["Origin/Home are drawn before regional profile/template weighting; weights never feed back into Origin probability.", "SKILL_BUDGET is the sole current-strength authority.", "SKILL_DISTRIBUTION_PROFILE controls current Skill allocation only.", "TALENT_LEVEL + TALENT_TEMPLATE controls learning potential and Skill-9/10 channels only.", "Talent-template regional bias is selection/recognition bias in the persistent climbing pool, not a biological nationality modifier.", "No Ø cells are used at this broad regional resolution; -- represents near-absence.", "Talent Template is drawn before Skill Distribution Profile for Generated Characters.", "Talent Template never changes Skill Budget or Talent Level probability.", "Talent-to-skill-profile links are soft weights only; no -- or Ø cross-system exclusions are used.", "Final Skill Distribution Profile weight is the product of its base/regional weight and the selected Talent-Template correlation weight, plus only later explicitly-authorized Trait/Preference profile multipliers; then weights are renormalized."],
+  "talent_template_to_skill_profile_bias": {
+   "ALPINE_ALL_ROUNDER": {
+    "ALL_ROUNDER": "++",
+    "ROCK_CLIMBER": "+",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "=",
+    "BIG_WALL": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "ROCK_BIG_WALL": {
+    "ALL_ROUNDER": "=",
+    "ROCK_CLIMBER": "++",
+    "ICE_MIXED": "-",
+    "HIGH_ALTITUDE": "-",
+    "BIG_WALL": "++",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "=",
+    "EXPEDITION_LEADER": "="
+   },
+   "ICE_MIXED": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "-",
+    "ICE_MIXED": "++",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "-",
+    "ENDURANCE_SPEED": "=",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "HIGH_ALTITUDE": {
+    "ALL_ROUNDER": "=",
+    "ROCK_CLIMBER": "-",
+    "ICE_MIXED": "+",
+    "HIGH_ALTITUDE": "++",
+    "BIG_WALL": "-",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "ENDURANCE_SPEED": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "=",
+    "ICE_MIXED": "=",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "+",
+    "ENDURANCE_SPEED": "++",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "="
+   },
+   "SURVIVAL_EXPLORER": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "-",
+    "ICE_MIXED": "=",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "=",
+    "ENDURANCE_SPEED": "+",
+    "SURVIVAL_EXPLORER": "++",
+    "EXPEDITION_LEADER": "+"
+   },
+   "EXPEDITION_LEADER": {
+    "ALL_ROUNDER": "+",
+    "ROCK_CLIMBER": "=",
+    "ICE_MIXED": "=",
+    "HIGH_ALTITUDE": "+",
+    "BIG_WALL": "=",
+    "ENDURANCE_SPEED": "=",
+    "SURVIVAL_EXPLORER": "+",
+    "EXPEDITION_LEADER": "++"
+   }
+  }
+ }
+}

@@ -1,12 +1,6 @@
 {
  "quelle": "P289 bis P291",
- "gefragt_wird_bei": [
-  "Traum erfüllt oder aufgegeben",
-  "bleibender Schaden",
-  "enger Freund oder Partner am Berg gestorben",
-  "Kind geboren",
-  "mit 40, 45, 50 und so weiter"
- ],
+ "gefragt_wird_bei": ["Traum erfüllt oder aufgegeben", "bleibender Schaden", "enger Freund oder Partner am Berg gestorben", "Kind geboren", "mit 40, 45, 50 und so weiter", "die Reise zum Traum ist zum dritten Mal gescheitert (ziele.json, aufgeben)", "nach einem schlimmen Erlebnis, wenn er so drauf ist (P248)"],
  "start": 2,
  "alter": {
   "35": -1,
@@ -48,50 +42,9 @@
  "halbrente_ziele": {
   "quelle": "P290",
   "auswahl": "wie P216, ohne die Bergziele über seiner Grenze aus P213",
-  "gross": [
-   160,
-   161,
-   162,
-   163,
-   164,
-   166,
-   167,
-   168,
-   169,
-   170,
-   171,
-   172
-  ],
-  "kleiner": [
-   102,
-   106,
-   121,
-   122,
-   126,
-   128,
-   131,
-   134,
-   135,
-   141,
-   142,
-   154,
-   157,
-   158,
-   173
-  ],
-  "verkauft_sich": [
-   135,
-   160,
-   161,
-   162,
-   166,
-   167,
-   168,
-   169,
-   170,
-   171,
-   172
-  ],
+  "gross": [160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171, 172],
+  "kleiner": [102, 106, 121, 122, 126, 128, 131, 134, 135, 141, 142, 154, 157, 158, 173],
+  "verkauft_sich": [135, 160, 161, 162, 166, 167, 168, 169, 170, 171, 172],
   "mal": {
    "gross_und_ehrgeizig_oder_wetteifernd": 2,
    "gross_und_ohne_ehrgeiz": 0.5,
@@ -102,11 +55,15 @@
  },
  "rente": {
   "quelle": "P291",
-  "wann": [
-   "Körper schafft auch kleinere Ziele nicht mehr",
-   "-6 Punkte oder weniger"
-  ],
+  "wann": ["Körper schafft auch kleinere Ziele nicht mehr", "-6 Punkte oder weniger"],
   "laufendes_ziel": "bringt er noch zu Ende",
   "bester_freund_aus_der_kindheit": "höchstens Halbrente, solange der Spieler klettert"
+ },
+ "comeback": {
+  "quelle": "P296",
+  "feuer_ab": 4,
+  "feuer_aus": ["start", "bedeutung", "eigenschaften"],
+  "anlass": ["ein enger Freund lädt ihn auf eine große Tour ein", "sein alter Traumberg wird wieder frei", "ein Rivale greift seinen Rekord an"],
+  "koerper": "schafft das Ziel noch (P170)"
  }
 }

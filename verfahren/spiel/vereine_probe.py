@@ -16,7 +16,7 @@ def tour(r,gross,f):
     if r.random()<(.15 if gross else .04):
         for _ in range(r.choices((1,2,3),(70,20,10))[0]):b+=Q['toter_schlecht_gefuehrt'] if r.random()<.5-.1*(f-5) else Q['toter_ohne_schuld']
     return b
-LAND={'USA':(2,2,90),'Deutschland':(1,2,45),'Japan':(2,3,46),'Österreich':(1,3,54),'Schweiz':(1,2,58),'Großbritannien':(1,2,37),'Frankreich':(1,2,34),'Italien':(1,2,32),'Kanada':(1,1,45),'Indien':(1,0,20),'Spanien':(0,1,8),'Neuseeland':(0,1,9),'Argentinien':(0,1,9),'Slowenien':(0,1,5),'Südkorea':(0,1,10)}
+LAND={'USA':(2,2,90),'Deutschland':(2,2,45),'Japan':(2,3,46),'Österreich':(1,3,54),'Schweiz':(1,2,58),'Großbritannien':(1,2,37),'Frankreich':(1,2,34),'Italien':(1,2,32),'Kanada':(1,1,45),'Indien':(1,0,20),'Spanien':(0,1,8),'Neuseeland':(0,1,9),'Argentinien':(0,1,9),'Slowenien':(0,1,5),'Südkorea':(0,1,10)}
 def lauf(r,jahre=40):
     S=[];G=Counter();N=Counter();dauer=[];frei={l:[r.randint(5,9)] for l,(g,k,n) in LAND.items() if g}
     def neu(l,j,mindest=0):
@@ -47,7 +47,7 @@ def lauf(r,jahre=40):
 if __name__=='__main__':
     G,N,A=Counter(),Counter(),[]
     for s in range(60):g,n,d=lauf(random.Random(s));G+=g;N+=n;A+=d
-    print('Wechsel bei 36 Vereinen im Jahr: %.1f | im Schnitt %.0f Jahre im Amt'%(sum(G.values())/60/40,sum(A)/len(A)))
+    print('Wechsel bei 37 Vereinen im Jahr: %.1f | im Schnitt %.0f Jahre im Amt'%(sum(G.values())/60/40,sum(A)/len(A)))
     print('Warum:',{k:'%d %%'%(100*v/sum(G.values())) for k,v in G.most_common()});print('Wer kommt:',{k:'%d %%'%(100*v/sum(N.values())) for k,v in N.most_common()},'| Kletterer werden Organisator, im Jahr %.1f'%(N['Kletterer']/60/40))
     r=random.Random(4);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(8000)];print('So viele Kletterer würden es machen: %d %%, mit geborener Anführer %d %%'%(100*sum(map(will,L))/8000,100*sum(will(e) for e in L if 'geborener anführer' in e)/sum('geborener anführer' in e for e in L)))
     assert urteil(bilanz([-1]))=='bleibt' and urteil(bilanz([-1,-1]))!='bleibt' and urteil(bilanz([-1-4]))=='muss gehen' and bilanz([3,-1,-1,-1])==-3

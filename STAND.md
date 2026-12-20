@@ -13,7 +13,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 
 Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
 
-**Prüfläufe am Konzept (freigegeben am 20.12.2026).** Unabhängig von den Schritten oben sind drei Prüfläufe an Konzept v390 freigegeben, je einer für die Entscheidungen am Berg, die Entscheidungen fürs Leben und den Rest. Sie ändern nichts am Konzept und an den Daten, sondern schreiben nur ihren Bericht nach `pruefung/`.
+**Prüfläufe am Konzept (abgeschlossen am 20.12.2026).** Die drei Berichte liegen in `pruefung/` und sind mit Konzept v391 eingearbeitet. Es ist keine weitere Prüfung freigegeben.
 
 Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im Yosemite-Tal fehlen sie noch, sie werden beim nächsten freigegebenen Schritt mit nachgetragen. Das ist keine neue Freigabe.
 
