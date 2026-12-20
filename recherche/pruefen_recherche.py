@@ -1,4 +1,5 @@
-"""Prüft Recherchedateien. python3 recherche/pruefen_recherche.py recherche/massiv_01/OBJ_....json [weitere]. Ohne Fehler steht am Ende ok"""
+"""Prüft Recherchedateien. python3 recherche/pruefen_recherche.py recherche/massiv_01/OBJ_....json [weitere]. Ohne Fehler steht am Ende ok.
+okay heißt nur, dass die Form stimmt. Ob die Angaben stimmen, muss man selbst gegen die Quelle prüfen"""
 import json,sys,os
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));R=json.load(open(W+'/daten/routen.json',encoding='utf8'))
 BAU=set('Weg und Geröll|Flacher Gletscher|Gletscherbruch|Randkluft|Firnhang|Firngrat|Eiswand|Rinne|Steiles und dünnes Eis|Raueis und Eispilz|Leichter Fels|Felsgrat|Platte|Riss|Kamin|Verschneidung|Steile Wand|Dach und Überhang|Quergang|Fels mit Schnee und Eis'.split('|'))
@@ -28,5 +29,18 @@ for f in sys.argv[1:]:
         if 'vor_1963' not in r:F.append(n+': vor_1963 fehlt')
         elif r.get('jahr') and r['vor_1963']!=(r['jahr']<1963):F.append(n+': vor_1963 passt nicht zum Jahr')
         if r.get('jahr') and r['jahr']>=1963 and r.get('rang_bis_1962'):F.append(n+': Rang bis 1962, aber erst später begangen')
+    # Verschärft am 20.12.2026: kein Schema, echte Suche, Punkte richtig benannt
+    N={};mus={};alt='massiv_06' in os.path.abspath(f) or 'massiv_09' in os.path.abspath(f)
+    for r in [] if alt else L:
+        n=r['id'][-40:];p=r.get('wegpunkte') or [];a=r.get('abschnitte') or []
+        for q in p:N.setdefault(q['name'].strip().lower(),set()).add(q['z'])
+        if any('(Abschnitt' in x['name'] for x in a):F.append(n+': Abschnitte nur durchnummeriert statt beschrieben')
+        if p and any(q['name'].lower().startswith('gipfel') for q in p[:-1]):F.append(n+': Gipfel steht nicht als letzter Wegpunkt')
+        if p and r.get('art')!='ATTEMPT' and not r.get('endet_unter_gipfel') and d.get('hoehe') and abs(p[-1]['z']-d['hoehe'])>60:F.append(n+': letzter Wegpunkt liegt nicht auf Gipfelhöhe')
+        if not r.get('gleich_wie') and a:mus.setdefault(tuple((x['baustein'],x['fels'],x['eis']) for x in a),[]).append(n)
+        if not r['id'].startswith('MM_NEU') and len(r.get('gesucht') or [])<3:F.append(n+': gesucht fehlt (mindestens 3 Suchanfragen)')
+        if not r['id'].startswith('MM_NEU') and len({q.split('/')[2] for q in r.get('quellen') or [] if '://' in q})<2 and len(r.get('gesucht') or [])<5:F.append(n+': nur eine Internetseite, dann mindestens 5 Suchanfragen')
+    F+=[f'{k}: dieselbe Stelle mit verschiedenen Höhen {sorted(v)}' for k,v in N.items() if max(v)-min(v)>40]
+    F+=[f'gleiche Abschnitte bei {len(v)} Routen: {", ".join(v)}' for v in mus.values() if len(v)>=3]
     print(os.path.basename(f),len(L),'Routen,',len(F),'Fehler');[print('  ',x) for x in F];schlecht+=len(F)
 print('ok' if not schlecht else f'{schlecht} Fehler')
