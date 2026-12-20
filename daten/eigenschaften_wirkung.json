@@ -1,0 +1,48 @@
+{
+ "quelle": "P297, Startwerte",
+ "nur fels": {
+  "ziele_mit_schnee_oder_eis_mal": 0.25
+ },
+ "felskletterer": {
+  "zaehlt_wie": "Mag Bigwall"
+ },
+ "vertrauensvoll": {
+  "vertrauen_fremder_start": 60
+ },
+ "misstrauisch": {
+  "vertrauen_fremder_start": 40,
+  "_": "Mit Ruf (P130) gilt der Wert aus dem Ruf, 10 mehr oder weniger"
+ },
+ "treu": {
+  "wort_gebrochen_gegen_ihn_mal": 2,
+  "bricht_sein_wort_freund_ab_sympathie": 58,
+  "bricht_es_dann": "nie, auch nicht für den Lebenstraum",
+  "guter_grund": [
+   "krank",
+   "verletzt",
+   "jemand in Not",
+   "zu gefährlich nach P170"
+  ]
+ },
+ "streitlustig": {
+  "schwerer_streit_mal": 1.5,
+  "gilt_fuer": "beide"
+ },
+ "verschlossen": {
+  "abende_bis_sympathie_mal": 2
+ },
+ "unsicher": {
+  "nach_gescheiterter_tour_gefahr_mal": 0.9,
+  "bis": "wieder eine Tour klappt"
+ },
+ "abgebrüht": {
+  "toter_im_team_sympathie_bei_mitfuehlenden": -5
+ },
+ "stolz": {
+  "entschuldigt_sich": "nur bei engen Freunden ab 68"
+ },
+ "bescheiden": {
+  "entschuldigt_sich": "immer",
+  "andere_sehen_zu_gefahr_mal": 0.9
+ }
+}
