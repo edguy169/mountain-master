@@ -1,4 +1,4 @@
-Mountain Master Konzept v407
+Mountain Master Konzept v408
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -17312,7 +17312,8 @@ passiert, die man kennt, kommt immer rein. Eine Wiederholung ohne Rekord ist son
    •   News brauchen Zeit. Aus den Alpen, Nordamerika und Japan steht alles im selben Monat drin.
        Aus allen anderen Gebirgen kommt es bis 1989 einen Monat später, danach auch sofort. Wer
        selbst am Berg ist, liest alles erst nach der Rückkehr.
-   •   Alles andere steht im Archiv zum Nachschlagen.
+   •   Ältere Ausgaben kann man in der Zeitung zurückblättern, alles über einen Berg steht auf seiner
+       Seite (P304).
    •   Man selbst steht nach denselben Regeln auch drin.
    •   News können falsch sein, aber nur so, wie es die Leute gerade wissen. Wer für tot gehalten wird
        und zurückkommt (P191), kann seinen eigenen Nachruf lesen. Im nächsten Monat steht dann
@@ -19573,7 +19574,7 @@ Angefangen
  6.2     Ansicht     Der Rest der Oberfläche. Seitenliste, Stil, Zuhause,
                      Welt, die Seite eines Bergs, das Malen einer Route,
                      Kletterer und Planung stehen (P304), es fehlen
-                     Archiv, Expedition und Am Berg
+                     Expedition und Am Berg
 
  6.3     Ansicht     Gesichter der Kletterer                                L42
 
@@ -19846,23 +19847,19 @@ A5, A6, A15, A16, A18, A30, A31, A32, A33, A34, A35, A36, A37 und A38.
 7. Oberfläche und Arbeitsregeln
 
 Oberfläche
-Das Spiel hat fünf Hauptseiten (P304, Startwerte). Dazu kommen zwei Seiten, die es nur auf Tour gibt,
+Das Spiel hat vier Hauptseiten (P304, Startwerte). Dazu kommen zwei Seiten, die es nur auf Tour gibt,
 nämlich Expedition vom ersten Tag des Anmarschs bis zum Rückmarsch und die Ansicht am Berg.
 
  Seite          Was dort steht
 
  Zuhause        „Was jetzt?“, Post mit Einladungen, Kalender mit
                 Wochenplan, Arbeit und Training, Geld und Kredit,
-                Gesundheit, Partner und Kinder, Wohnung und
-                Ausrüstung
+                Bücher und Filme, Gesundheit, Partner und Kinder,
+                Wohnung und Ausrüstung
 
- Welt           Karte, Berge und Routen mit 3D-Ansicht und
-                Bildern, Jahreszeit, Genehmigungen, News, wer wo
-                unterwegs ist
-
- Kletterer      Man selbst mit Fähigkeiten, Eigenschaften,
-                Verletzungen, Ansehen und Ruhm, dazu alle, die
-                man kennt, auch Mentor und Schützling
+ Welt           Karte, Berge und Routen mit 3D-Ansicht, Bildern
+                und Geschichte, Jahreszeit, Genehmigungen, News
+                mit älteren Ausgaben, wer wo unterwegs ist
 
 
 
@@ -19870,13 +19867,16 @@ nämlich Expedition vom ersten Tag des Anmarschs bis zum Rückmarsch und die Ans
                                                                                                  355 / 359
  Seite          Was dort steht
 
+ Kletterer      Man selbst mit Fähigkeiten, Eigenschaften,
+                Verletzungen, Ansehen und Ruhm, dazu alle, die
+                man kennt, auch Mentor und Schützling. Die Liste
+                aller Kletterer mit Lebenswerk und Hall of Fame und
+                die eigenen Touren
+
  Planung        Lebenstraum, Merkliste und laufende Planung mit
                 Ziel, Team, Zeitraum, Genehmigung, Reise, Kosten
                 und Packliste. Verein und Stiftung, wenn man dort
                 eine Rolle hat
-
- Archiv         Eigene Chronik, Rekorde, Erstbesteigungen, Hall of
-                Fame, Routen, Bücher und Filme
 
  Expedition     Basislager, Gruppen und Aufträge, Lager und
                 Vorräte, Wetter, Funk
@@ -19917,14 +19917,29 @@ ist der Knopf grau und sagt das.
 
 Kletterer. Links steht die Liste mit einem selbst, dem Seilpartner und allen, die man kennt, dazu bei
 jedem die Beziehung und was gerade wichtig ist, also auf Tour, verletzt oder hat geschrieben. Rechts
-stehen die Person mit Ansehen, Ruhm und Ruf in Worten, die zehn Fähigkeiten als Balken, Charakter
-und Vorlieben und die besten Touren. Bei einem selbst kommt die Gesundheit dazu, bei anderen, was
-
 
 
                                                                                                    356 / 359
-sie von einem halten. Was man nicht genau weiß, steht als Spanne da (P305). Von hier aus lädt man
+stehen die Person mit Ansehen, Ruhm und Ruf in Worten, die zehn Fähigkeiten als Balken, Charakter
+und Vorlieben und die besten Touren. Bei einem selbst kommt die Gesundheit dazu, bei anderen, was
+sie von einem halten. Was man nicht genau weiß, steht als Spanne da (P305). Von hier aus lädt man
 jemanden ein oder fragt nach Bildern.
+
+Ein Archiv gibt es nicht. Alles steht da, wo man es sucht.
+
+    •   Geschichte eines Bergs. Auf der Seite eines Bergs gibt es neben der 3D-Ansicht den Reiter
+        Geschichte. Oben steht, wann, von wem und über welche Route er zum ersten Mal bestiegen
+        wurde. Darunter stehen nach Jahren alle Ersten, also neue Routen, im Winter, allein und andere
+        Rekorde. Wer ein Profil hat, lässt sich anklicken (P211). Daneben steht, was dort noch niemand
+        geschafft hat, und das kann man sich merken. Bei jeder Route in der Liste steht außerdem, wer
+        sie wann zuerst geklettert ist.
+    •   Alle Kletterer. Eine Liste mit Geburtsjahr, Land, größter Tour, dem, was er gerade macht, und
+        Lebenswerk (P86). Am Anfang ist sie nach Lebenswerk sortiert, ein Klick auf eine Spalte sortiert
+        um. Filtern kann man nach aktiv, aufgehört, tot, Hall of Fame, Bekannten und Land. Die eigene
+        Zeile steht immer unten dabei.
+    •   Eigene Touren. Jede Tour mit Datum, Partner und Ausgang, auch wenn man umgekehrt ist. Jede
+        lässt sich noch einmal nachlesen. Auf die eigene Seite kommt man auch über das Bild unten
+        links.
 
 Planung, die Übersicht. Oben stehen der Lebenstraum und was dafür noch fehlt, also Können,
 Erfahrung, Partner und Geld, dazu die Suche nach einem Schritt dazwischen (P216). Darunter zeigt ein
@@ -19955,7 +19970,11 @@ stehen nur Einladungen, Antworten und Angebote.
 
 Wenn jemand fragt. Ein Klick auf Antworten legt ein Blatt Papier über die Seite, mit der Frage und
 höchstens drei Antworten in eigenen Worten. Weiß die eigene Figur etwas, das dabei hilft, steht es als
-handschriftlicher Gedanke darüber. So sehen alle Ereignisse mit Auswahl aus. Das Beispiel ist Anna, die
+
+
+
+                                                                                                   357 / 359
+handschriftlicher Gedanke darüber. So sehen alle Ereignisse mit Auswahl aus. Das Beispiel ist Anna, die
 wissen will, was man im August macht (P257).
 
 Stil. Dunkler Schiefer als Grund, altes Papier für das, was man tun oder lesen soll, dazu Büroklammer,
@@ -19971,14 +19990,10 @@ Gezeichnet sind bisher Zuhause, Welt, die Seite eines Bergs, das Malen einer Rou
 Planung mit einer kleinen und einer großen Tour. Berg und Felder darauf sind El Capitan aus der fertigen
 3D-Ansicht.
 
-    •   Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
-    •   Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
-    •   Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
-
-
-
-                                                                                                   357 / 359
-    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
+    •    Normale Sprache (§ 53). Interne Namen und Abkürzungen sieht der Spieler nie.
+    •    Was nicht geht, sagt warum (§ 56.1). Der Knopf ist grau und nennt den Grund.
+    •    Eine Entscheidung nach der anderen (§ 56). Erst kommt das Ergebnis, dann die nächste Szene.
+    •    Nur, was der Kletterer weiß (§ 57, § 69). Wie es jemandem am anderen Ende des Bergs geht,
          erfährt man nicht einfach so.
     •    Man sieht, wo Geld und Zeit geblieben sind.
     •    Im Notfall steht die Rettung ganz vorn und alles andere wartet (§ 48.1).
@@ -20009,6 +20024,10 @@ Regeln fürs Programmieren
  Anschauen verändert nichts (§ 70)                  Eine geöffnete Seite darf keine Zeit kosten und
                                                     nichts auswürfeln
 
+
+                                                                                                      358 / 359
+ Regel                                              Warum
+
  Nichts entsteht umsonst (§ 68)                     Essen, Sauerstoff und Zeit verschwinden nicht und
                                                     tauchen nicht auf
 
@@ -20028,11 +20047,7 @@ Regeln fürs Programmieren
  Lange heißt nicht kaputt (§ 75.1)                  Eine harte Tour darf dauern, solange sich etwas
                                                     bewegt
 
-
-
-
-                                                                                                      358 / 359
-Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
+Das letzte Gesetz des alten Regelwerks bleibt auch hier das wichtigste. Es gibt nur eine Welt, und alle
 Teile des Spiels müssen sich auf dieselbe beziehen.
 
 Eine Lehre kommt dazu. Das alte Regelwerk war am Ende über 450.000 Zeichen lang, und das Spiel war
