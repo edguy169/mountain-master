@@ -397,9 +397,11 @@
   "dazu": "die Fahrt (P73)",
   "zaehlt_auch": "der Partner kommt auf eine normale Tour mit, die er sich zutraut",
   "urlaubstage": "wie bei jeder Tour",
-  "training": "keines, Erholung wie zuhause",
   "wegsein_zaehlt": false,
   "versprochene_reise_mindestens_tage": 7,
-  "im_wochenplan": false
+  "im_wochenplan": false,
+  "erholt_wie": "gut, freier Tag (lebensstandard.json), egal wie man zuhause lebt",
+  "training": "keines",
+  "trauer": "zählt für Gesellige wie auf Tour mit einem Freund (P54)"
  }
 }
