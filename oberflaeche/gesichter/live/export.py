@@ -24,6 +24,7 @@ for r_ in('caucasian','african','asian'):
 for g_ in('male','female'):
     for a_ in('baby','child'):
         for w_ in('averageweight','minweight'):R.add(f'macrodetails/universal-{g_}-{a_}-averagemuscle-{w_}')
+R|={'head/head-age-incr','cheek/l-cheek-trans-down','cheek/r-cheek-trans-down','cheek/l-cheek-inner-decr','cheek/r-cheek-inner-decr','eyes/l-eye-bag-height-incr','eyes/r-eye-bag-height-incr','eyes/l-eye-height2-decr','eyes/r-eye-height2-decr','nose/nose-scale-vert-incr','mouth/mouth-upperlip-volume-decr'}
 R=sorted(R);print(len(R),'Regler',len(proben),'Proben')
 V,F=lade();nehm=set()
 for p in proben+list(LEUTE.values()):
