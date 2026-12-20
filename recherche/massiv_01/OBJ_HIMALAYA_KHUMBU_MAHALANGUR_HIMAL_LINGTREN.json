@@ -2,635 +2,545 @@
  "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LINGTREN",
  "name": "Lingtren",
  "hoehe": 6713,
- "lat": 28.02748,
- "lon": 86.85525,
+ "lat": 28.02793,
+ "lon": 86.8547,
  "gestein": [
-  "Gneis (Südwand, schwarz), darüber Granitlager (Wikipedia)"
+  {
+   "was": "Südwand des Lingtren über dem Sattel zum Pumori",
+   "gestein": "Schwarzer Gneis, darüber eine dicke Lage aus massivem Granit",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+  }
  ],
  "orte": [
   {
    "art": "gipfel",
    "name": "Gipfel Lingtren",
-   "lat": 28.02748,
-   "lon": 86.85525,
+   "lat": 28.02793,
+   "lon": 86.8547,
    "z": 6713,
    "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakbook.org/peakbook-element/56268/Lingtren.html"
+  },
+  {
+   "art": "gipfel",
+   "name": "Lingtrennup (Xi Lingchain), Nebengipfel westlich des Lingtren",
+   "lat": 28.0347,
+   "lon": 86.8078,
+   "z": 6396,
+   "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
    "quelle": "https://en.wikipedia.org/wiki/Lingtren"
   },
   {
    "art": "lager",
-   "name": "West-Rongbuk-Gletscher, Zugang (Basis geschätzt)",
-   "lat": 28.005,
-   "lon": 86.81139,
-   "z": 5400,
+   "name": "Basislager 1935 im Rongbuk-Tal (Himalayan Database: Everest-Basislager der Erkundung)",
+   "lat": 28.17083,
+   "lon": 86.83806,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
+  },
+  {
+   "art": "ort",
+   "name": "West-Rongbuk-Gletscher auf rund 6000 m nördlich des Sattels zwischen Pumori und Lingtren",
+   "lat": 28.0375,
+   "lon": 86.84667,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Pumori und Lingtren, Lager 2 vom 9. August 1935",
+   "lat": 28.02111,
+   "lon": 86.84667,
+   "z": 6126,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
    "quelle": "https://en.wikipedia.org/wiki/Lingtren"
   }
  ],
- "bemerkung_orte": "Wikipedia nennt kein Basislager für Lingtren, nur dass der Berg vom Everest-Basislager aus weniger als 5 km entfernt sichtbar ist.",
+ "bemerkung_orte": "Der Gipfel steht mit der Höhe 6713 m (Himalayan Database, Peakbook, Wikipedia nennt in der Kopfzeile 6749 m und nennt 6714 und 6674 m als Abweichungen) und mit den Koordinaten aus der UTM-Angabe von Peakbook (45R 485717 3100305, von mir umgerechnet; die Seite Nepal Himal Peak Profile gibt 28°01'39\" N 86°51'26\" E, das sind rund 150 m Unterschied). Alle anderen Orte sind geschätzt: Die Höhen stammen aus den genannten Quellen, die Lagen sind aus dem Höhengitter (Copernicus 30 m) an diese Höhen angepasst und können um mehrere Kilometer danebenliegen. Basislager 1935 im Rongbuk-Tal mit 5000 m (Himalayan Database, dort EverestBC, das Basislager der ganzen Erkundung 1935, nicht ein eigenes für den Lingtren). Sattel zwischen Pumori und Lingtren mit 6126 m (Wikipedia englisch); seine Lage ist der tiefste Punkt des Grats zwischen den beiden Gipfeln im Höhengitter (dort 6100 m), von mir berechnet. Der West-Rongbuk-Gletscher liegt nach Wikipedia in der Nähe des Lingtren bei rund 6000 m. Der Nebengipfel Lingtrennup (Xi Lingchain) mit 6396 m und den Koordinaten 28.0347 N 86.8078 E steht nach Wikipedia englisch; er liegt nicht am Weg zum Hauptgipfel und ist nur als Ort eingetragen. Lager 1 (5. August 1935) hat in der Himalayan Database keine Höhe und keinen Ort und steht darum nicht in der Liste. Das Lager 2 (9. August) heißt dort C2.Col, ebenfalls ohne Höhe; hier ist es mit dem Sattel zwischen Pumori und Lingtren gleichgesetzt (siehe offen an der Route).",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar. Einen Bericht über den Aufstieg selbst fand ich nicht. Das Himalayan Journal 8 und das Alpine Journal 1936 (Shipton) beschreiben den Ausflug an den West-Rongbuk-Gletscher nur in wenigen Sätzen und nennen weder den Lingtren noch den Sattel; das Buch von Astill (2005), Shipton \"Upon that Mountain\", Unsworth (2000) und Isserman und Weaver (2010), auf die Wikipedia sich stützt, liegen mir nicht vor. Zweifel an der Besteigung. Ein Beitrag im SummitPost-Forum schreibt, Shipton und Bryant hätten nur kleinere Gipfel bestiegen und nicht den Lingtren. Das ist eine schwache Quelle, die Himalayan Database, Wikipedia (englisch, deutsch) und Peakbook führen die Erstbesteigung 1935. Schiefer Name: Shipton schreibt von Gipfeln um 21.000 Fuß, der Lingtren hat rund 22.000 Fuß; Wikipedia setzt den Nebengipfel Lingtrennup (rund 21.000 Fuß) vor den Hauptgipfel. Weitere Besteigungen. Die Himalayan Database führt nur 1935 und 2024. Die Wikipedia nennt keine weitere allgemein anerkannte Besteigung seit 1935; die Behauptung von Bart Vos in seinem Buch \"Hoger dan de Dhaulagiri\" von 1993 (Besteigung, in Nepal gestartet, dann nach Tibet gewechselt) gilt nach Wikipedia als widerlegt; das Buch habe ich nicht gesehen. 2024 hatte eine dänische Gruppe unter Thomas Vendelbo Brown eine Genehmigung für den Lingtren (Himalayan Database LING24101, Route \"S Side\", kein Gipfel, höchster Punkt 0 m); nach den Anmerkungen dort nutzte sie die Genehmigung, um zum Everest-Basislager zu kommen und für den Lobuche East zu trainieren. Das ist keine Begehung und steht darum nicht als Route. Die Liste des Projekts führt außerdem eine Nordwand mit dem Jahr 1965. Weder Wikipedia noch die Himalayan Database nennen eine Nordwand oder eine Besteigung 1965.",
  "routen": [
   {
    "id": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE",
-   "name": "Erstbesteigung 1935 (Route nicht beschrieben)",
+   "name": "Südwestgrat von Norden (Erstbesteigung 1935): vom Rongbuk-Tal über den West-Rongbuk-Gletscher zum Sattel zwischen Pumori und Lingtren und über den Südwestgrat zum Gipfel",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1935,
-   "erstbegeher": "Eric Shipton, Leslie Vickery Bryant (erst Nebengipfel Lingtrennup, dann Hauptgipfel)",
-   "rang_bis_1962": 4,
+   "erstbegeher": "Eric Shipton und Dan (Leslie Vickery) Bryant am 10. August 1935 (britische Erkundung des Everest 1935; vier Angeheuerte in der Himalayan Database, keiner am Gipfel)",
+   "rang_bis_1962": 2,
    "frei_bis_1962": null,
-   "grad_original": "keine Angabe, Infobox: Weg über Gletscher, Schnee und Eis",
-   "grad_uiaa": null,
-   "wert_fels": 1,
+   "grad_original": "Kein Grad genannt. Wikipedia: leichteste Route \"glacier/snow/ice from West Rongbuk Glacier\"",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt, es ist kein Grad belegt)",
+   "wert_fels": 0,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
-   "jahr_genau": "belegt",
-   "vor_1963": true,
    "wegpunkte": [
     {
-     "name": "West-Rongbuk-Gletscher (Tibet)",
-     "lat": 28.03028,
-     "lon": 86.82917,
-     "z": 5400,
+     "name": "Basislager 1935 im Rongbuk-Tal (Himalayan Database: Everest-Basislager der Erkundung)",
+     "lat": 28.17083,
+     "lon": 86.83806,
+     "z": 5000,
      "genau": "geschätzt"
     },
     {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 28.03194,
-     "lon": 86.83222,
-     "z": 5663,
+     "name": "West-Rongbuk-Gletscher auf rund 6000 m nördlich des Sattels zwischen Pumori und Lingtren",
+     "lat": 28.0375,
+     "lon": 86.84667,
+     "z": 6000,
      "genau": "geschätzt"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 28.02528,
-     "lon": 86.8325,
-     "z": 5925,
+     "name": "Sattel zwischen Pumori und Lingtren, Lager 2 vom 9. August 1935",
+     "lat": 28.02111,
+     "lon": 86.84667,
+     "z": 6126,
      "genau": "geschätzt"
     },
     {
-     "name": "Firnhang (Abschnitt 3), oberes Ende",
-     "lat": 28.02722,
-     "lon": 86.84806,
-     "z": 6188,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4), oberes Ende",
-     "lat": 28.02722,
-     "lon": 86.85111,
-     "z": 6450,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5), oberes Ende",
-     "lat": 28.02806,
-     "lon": 86.85444,
+     "name": "Gipfel Lingtren",
+     "lat": 28.02793,
+     "lon": 86.8547,
      "z": 6713,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5400,
-     "bis_z": 5663,
+     "name": "Vom Basislager im Rongbuk-Tal über den Rongbuk-Gletscher und den West-Rongbuk-Gletscher bis unter den Sattel zwischen Pumori und Lingtren; Lager 1 stand am 5. August irgendwo auf diesem Stück (Höhe und Ort nicht genannt); der Weg im Einzelnen und die Steilheit sind nicht beschrieben, geschätzt",
+     "von_z": 5000,
+     "bis_z": 6000,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 15,
+     "steil_grad": 8,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5663,
-     "bis_z": 5925,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3)",
-     "von_z": 5925,
-     "bis_z": 6188,
+     "name": "Vom West-Rongbuk-Gletscher hinauf zum Sattel zwischen Pumori und Lingtren, dort Lager 2 am 9. August (Nebel, keine Sicht); die Steilheit ist nicht genannt und geschätzt",
+     "von_z": 6000,
+     "bis_z": 6126,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+     "quelle": "https://en.wikipedia.org/wiki/1935_British_Mount_Everest_reconnaissance_expedition"
     },
     {
-     "name": "Firnhang (Abschnitt 4)",
-     "von_z": 6188,
-     "bis_z": 6450,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5)",
-     "von_z": 6450,
+     "name": "Südwestgrat vom Sattel zum Gipfel, am 10. August um 11.20 Uhr erreicht; im Gelände Gletscher, Schnee und Eis, die Steilheit ist nicht genannt und geschätzt; beim Abstieg über einen schmalen Eisgrat brach eine Wechte, Bryant stürzte über 150 m und wurde von Shipton am Seil gehalten (Wikipedia, ob das dieser Grat war, steht nicht da)",
+     "von_z": 6126,
      "bis_z": 6713,
      "baustein": "Firngrat",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 1,
+     "steil_grad": 40,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
+     "fest": null,
+     "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Lingtren"
+    "https://himalayan-database.climbing-history.org/expedition/LING35201/1935",
+    "https://himalayan-database.climbing-history.org/peak/LING",
+    "https://himalayan-database.climbing-history.org/peak/LING/route/SW Ridge from N",
+    "https://en.wikipedia.org/wiki/Lingtren",
+    "https://en.wikipedia.org/wiki/1935_British_Mount_Everest_reconnaissance_expedition",
+    "https://www.himalayanclub.org/hj/8/1/the-mount-everest-reconnaissance-1935/",
+    "https://peakbook.org/peakbook-element/56268/Lingtren.html",
+    "https://de.wikipedia.org/wiki/Lingtren",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%201-14%20Shipton%20Mt%20Everest%20Recce.pdf",
+    "https://www.himalayanclub.org/hj/35/6/the-mount-everest-reconnaissance-1935-2/",
+    "https://www.summitpost.org/phpBB3/post850288.html"
    ],
-   "offen": "Wikipedia nennt die Route nicht. Die Zuordnung zum Westgrat stammt aus daten/routen.json und ist nicht belegt. rang 4 (kleines Team, kein Stützpunktsystem) ist eine Annahme zur Zwei Mann Besteigung. Seit 1935 gibt es keine anerkannte weitere Besteigung, die Behauptung von Bart Vos 1993 gilt als widerlegt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. "
+   "offen": "Zuordnung. Der Eintrag der Liste heißt West Ridge / First-Ascent Route und trägt das Jahr 1935. Die Himalayan Database nennt die Route der Erstbesteigung \"SW Ridge from N\", also Südwestgrat von Norden (Peakseite LING und Expedition LING35201); von einem Westgrat steht dort nichts. Ich habe beide Namen als dieselbe Linie behandelt, weil es nur diese eine belegte Route gibt; das ist meine Zuordnung. Erstbesteiger und Tag. Eric Shipton und Dan Bryant (Neuseeland), Gipfel am 10. August 1935 um 11.20 Uhr, höchster Punkt 6713 m (Himalayan Database LING35201; Wikipedia, Peakbook, Wikipedia deutsch nennen dieselben Erstbesteiger). Die Himalayan Database nennt das Basislager am 6. Juli mit 5000 m, Lager 1 am 5. August, Lager 2 (\"C2.Col\") am 9. August, ohne Höhen für beide Lager; 39 Tage insgesamt und 35 Tage bis zum Gipfel (Himalayan Database; das Ende war am 14. August 1935). Sattel. Die Himalayan Database schreibt \"C2.Col\". Wikipedia (1935 British Mount Everest reconnaissance expedition) schreibt, Shipton und Bryant hätten den Sattel zwischen Pumori und Lingtren am 9. August im Nebel erreicht und am 11. August noch einmal (dabei das erste Foto des Khumbu-Eisbruchs). Das Himalayan Journal 8 schreibt, sie hätten zweimal auf dem Kamm eines Sattels übernachtet, ohne Höhe und ohne Namen. Dass Lager 2 auf dem Sattel zwischen Pumori und Lingtren stand, ist mein Schluss aus den Daten (9. August in beiden Quellen); belegt ist es nicht ausdrücklich. Die Sattelhöhe 6126 m nennt Wikipedia englisch. Lingtrennup. Wikipedia englisch schreibt, sie hätten zuerst den vorgelagerten Nebengipfel Lingtrennup bestiegen und dann den Hauptgipfel. Wann und wie das lief, nennt keine gelesene Quelle; der Nebengipfel liegt rund 4,5 km westlich des Hauptgipfels und steht nicht in den Wegpunkten. Sturz. Wikipedia englisch (nach Shipton 1936, Unsworth 2000, Isserman und Weaver 2010, Astill 2005): beim Abstieg über einen schmalen Eisgrat brach eine Wechte, Bryant stürzte über 150 m (500 Fuß), Shipton hielt das Seil, Bryant stieg selbst wieder auf; im Himalayan Journal 8 und im Alpine Journal 1936 (Shipton) steht nichts dazu, ich habe dort danach gesucht. Darum ist die Gefahr Wechte nur für den Gratabschnitt eingetragen, und ob es dieser Grat war, ist offen. Rang 2, geschätzt. Die Himalayan Database nennt vier Angeheuerte (Pasang aus Gyangtse, Tsering Tarki aus Shigatse, Angtensing Sherpa und Aila Kitar Sherpa aus dem Khumbu), keinen am Gipfel, kein Fixseil, keinen Sauerstoff. Die Zahl gilt für die Eintragung der Expedition, die in der Datenbank auch die Erkundung des Everest und den Versuch am Changtse nennt; ob und wie weit Sherpas für diese Besteigung Lasten über das Basislager hinaus trugen, steht nirgends. Bei 1 bis 12 Trägern über dem Basislager ist es Rang 2, ohne Träger wäre es Rang 3 oder 4. frei_bis_1962 bleibt null, weil es um Schnee und Eis geht. Gelände und Grad. Kein Bergsteigergrad ist belegt, keine Quelle beschreibt den Aufstieg; Wikipedia nennt in der Kopfzeile nur \"glacier/snow/ice from West Rongbuk Glacier\" als leichteste Route. Alle Steilheiten und die Gliederung der drei Abschnitte sind geschätzt. Eis 3 für den Südwestgrat ist eine Schätzung. Höhen und Orte. Basislager 5000 m (Himalayan Database), Sattel 6126 m und Gipfel 6713 m, West-Rongbuk-Gletscher rund 6000 m (Wikipedia, die Angabe gilt \"near Lingtren\"). Alle Lagen außer dem Gipfel sind aus dem Höhengitter geschätzt, das Basislager liegt in Wirklichkeit weit entfernt im Rongbuk-Tal (rund 15 bis 20 km). Zweifel. Ein Forenbeitrag auf SummitPost bestreitet die Besteigung des Lingtren überhaupt; siehe bemerkung_fehlend. Stufe C, weil von der Linie fast nichts beschrieben ist (nur Daten, Lagerzahl und Sattel); belegt sind Jahr, Erstbesteiger, Gipfelhöhe, Basislager und der Sattel mit dem Datum.",
+   "gesucht": [
+    "Lingtren first ascent 1935 Shipton Tilman west ridge Khumbu",
+    "Lingtren himalayan-database peak LING routes expeditions",
+    "Lingtren Erstbesteigung 1935 Shipton Bryant Besteigungsgeschichte Nordseite Rongbuk",
+    "Alpine Journal 1936 Shipton Mount Everest Reconnaissance 1935 west Rongbuk peaks climbed Bryant",
+    "Shipton Bryant \"Lingtren\" 1935 fell 500 feet cornice survived Isserman Weaver Fallen Giants OR Unsworth",
+    "Shipton Bryant August 1935 West Rongbuk glacier Lingtren climb \"Upon that Mountain\" cornice fell Bryant rope",
+    "New Zealander Bryant fell cornice Everest reconnaissance 1935 Shipton rope peak 22,000 feet escape paperspast",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LING35201/1935",
+    "Abruf https://himalayan-database.climbing-history.org/peak/LING",
+    "Abruf https://en.wikipedia.org/wiki/Lingtren",
+    "Abruf https://en.wikipedia.org/wiki/1935_British_Mount_Everest_reconnaissance_expedition",
+    "Abruf https://de.wikipedia.org/wiki/Lingtren",
+    "Abruf https://www.himalayanclub.org/hj/8/1/the-mount-everest-reconnaissance-1935/",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%201-14%20Shipton%20Mt%20Everest%20Recce.pdf",
+    "Abruf https://www.himalayanclub.org/hj/35/6/the-mount-everest-reconnaissance-1935-2/",
+    "Abruf https://peakbook.org/peakbook-element/56268/Lingtren.html",
+    "Treffer https://www.summitpost.org/phpBB3/post850288.html",
+    "Treffer https://publications.americanalpineclub.org/articles/12200648800/The-Forgotten-Adventure-Mount-Everest-The-Reconnaissance-1935"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LINGTREN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestgrat von Norden über den West-Rongbuk-Gletscher und den Sattel zwischen Pumori und Lingtren zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Shipton und Bryant am 10. August 1935 (einzige belegte Besteigung des Bergs)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt. Wikipedia: leichteste Route \"glacier/snow/ice from West Rongbuk Glacier\"",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt, es ist kein Grad belegt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1935 im Rongbuk-Tal (Himalayan Database: Everest-Basislager der Erkundung)",
+     "lat": 28.17083,
+     "lon": 86.83806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West-Rongbuk-Gletscher auf rund 6000 m nördlich des Sattels zwischen Pumori und Lingtren",
+     "lat": 28.0375,
+     "lon": 86.84667,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Pumori und Lingtren, Lager 2 vom 9. August 1935",
+     "lat": 28.02111,
+     "lon": 86.84667,
+     "z": 6126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lingtren",
+     "lat": 28.02793,
+     "lon": 86.8547,
+     "z": 6713,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Basislager im Rongbuk-Tal über den Rongbuk-Gletscher und den West-Rongbuk-Gletscher bis unter den Sattel zwischen Pumori und Lingtren; Lager 1 stand am 5. August irgendwo auf diesem Stück (Höhe und Ort nicht genannt); der Weg im Einzelnen und die Steilheit sind nicht beschrieben, geschätzt",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
+    },
+    {
+     "name": "Vom West-Rongbuk-Gletscher hinauf zum Sattel zwischen Pumori und Lingtren, dort Lager 2 am 9. August (Nebel, keine Sicht); die Steilheit ist nicht genannt und geschätzt",
+     "von_z": 6000,
+     "bis_z": 6126,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/1935_British_Mount_Everest_reconnaissance_expedition"
+    },
+    {
+     "name": "Südwestgrat vom Sattel zum Gipfel, am 10. August um 11.20 Uhr erreicht; im Gelände Gletscher, Schnee und Eis, die Steilheit ist nicht genannt und geschätzt; beim Abstieg über einen schmalen Eisgrat brach eine Wechte, Bryant stürzte über 150 m und wurde von Shipton am Seil gehalten (Wikipedia, ob das dieser Grat war, steht nicht da)",
+     "von_z": 6126,
+     "bis_z": 6713,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lingtren",
+    "https://himalayan-database.climbing-history.org/expedition/LING35201/1935",
+    "https://himalayan-database.climbing-history.org/peak/LING",
+    "https://himalayan-database.climbing-history.org/peak/LING/route/SW Ridge from N",
+    "https://peakbook.org/peakbook-element/56268/Lingtren.html",
+    "https://en.wikipedia.org/wiki/1935_British_Mount_Everest_reconnaissance_expedition"
+   ],
+   "offen": "Gleiche Linie wie ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE. Wikipedia englisch nennt in der Kopfzeile als leichteste Route Gletscher, Schnee und Eis vom West-Rongbuk-Gletscher; das ist die Seite, von der aus die Himalayan Database die Erstbesteigung führt (Südwestgrat von Norden). Eine Besteigung von der Nepal-Seite ist nirgends belegt: die Himalayan Database führt 2024 eine dänische Fahrt (\"S Side\", kein Gipfel, höchster Punkt 0 m) und Wikipedia schreibt von einer geplanten, 2013 abgesagten südafrikanischen Fahrt. Einen leichteren Weg kenne ich aus den Quellen nicht; er könnte auf der Nepal-Seite liegen und ist nicht erkundet. Alles Weitere steht bei der Erstbesteigung.",
+   "gesucht": [
+    "Lingtren himalayan-database peak LING routes expeditions",
+    "Lingtren north face Pumori Lingtren climb Khumbu route description",
+    "Lingtren 2024 Danish expedition south side Khumbu attempt",
+    "Lingtren 6713 attempt north face West Rongbuk glacier Tibet expedition climbers",
+    "Lingtren summit 2025 OR 2026 climb Nepal side permit expedition first Nepal-side ascent",
+    "Lingtren Bart Vos 1993 claim ascent disputed Shipton Bryant 1935 Lingtren summit",
+    "Abruf https://en.wikipedia.org/wiki/Lingtren",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LING35201/1935",
+    "Abruf https://himalayan-database.climbing-history.org/peak/LING",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LING24101/2024",
+    "Abruf https://peakbook.org/peakbook-element/56268/Lingtren.html",
+    "Treffer https://explorersweb.com/climbers-pumori-this-spring/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LINGTREN_ABSTIEG",
+   "name": "Üblicher Abstieg: auf dem Aufstiegsweg über den Südwestgrat und den Sattel zurück zum West-Rongbuk-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "wie der Aufstieg",
+   "grad_uiaa": "wie der Aufstieg",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1935 im Rongbuk-Tal (Himalayan Database: Everest-Basislager der Erkundung)",
+     "lat": 28.17083,
+     "lon": 86.83806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West-Rongbuk-Gletscher auf rund 6000 m nördlich des Sattels zwischen Pumori und Lingtren",
+     "lat": 28.0375,
+     "lon": 86.84667,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Pumori und Lingtren, Lager 2 vom 9. August 1935",
+     "lat": 28.02111,
+     "lon": 86.84667,
+     "z": 6126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lingtren",
+     "lat": 28.02793,
+     "lon": 86.8547,
+     "z": 6713,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Basislager im Rongbuk-Tal über den Rongbuk-Gletscher und den West-Rongbuk-Gletscher bis unter den Sattel zwischen Pumori und Lingtren; Lager 1 stand am 5. August irgendwo auf diesem Stück (Höhe und Ort nicht genannt); der Weg im Einzelnen und die Steilheit sind nicht beschrieben, geschätzt",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
+    },
+    {
+     "name": "Vom West-Rongbuk-Gletscher hinauf zum Sattel zwischen Pumori und Lingtren, dort Lager 2 am 9. August (Nebel, keine Sicht); die Steilheit ist nicht genannt und geschätzt",
+     "von_z": 6000,
+     "bis_z": 6126,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/1935_British_Mount_Everest_reconnaissance_expedition"
+    },
+    {
+     "name": "Südwestgrat vom Sattel zum Gipfel, am 10. August um 11.20 Uhr erreicht; im Gelände Gletscher, Schnee und Eis, die Steilheit ist nicht genannt und geschätzt; beim Abstieg über einen schmalen Eisgrat brach eine Wechte, Bryant stürzte über 150 m und wurde von Shipton am Seil gehalten (Wikipedia, ob das dieser Grat war, steht nicht da)",
+     "von_z": 6126,
+     "bis_z": 6713,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lingtren",
+    "https://www.himalayanclub.org/hj/8/1/the-mount-everest-reconnaissance-1935/",
+    "https://himalayan-database.climbing-history.org/expedition/LING35201/1935",
+    "https://himalayan-database.climbing-history.org/peak/LING"
+   ],
+   "offen": "Einen üblichen Abstieg gibt es nicht, der Berg ist nur 1935 bestiegen. Das Himalayan Journal 8 (Shipton) schreibt für die Wasserscheide, auf der anderen Seite (Khumbu) hätten sie keinen Weg hinunter gefunden und seien auf dem Anstiegsweg zurück; ob das den Abstieg vom Lingtren selbst meint, steht nicht da. Wikipedia englisch erwähnt den Abstieg über einen schmalen Eisgrat, auf dem eine Wechte brach (siehe Erstbesteigung). Die Himalayan Database nennt den Beginn des Abstiegs nicht. Der Eintrag nimmt deshalb den Aufstiegsweg als Abstieg an; das ist meine Annahme.",
+   "gesucht": [
+    "Lingtren Erstbesteigung 1935 Shipton Bryant Besteigungsgeschichte Nordseite Rongbuk",
+    "Shipton Bryant \"Lingtren\" 1935 fell 500 feet cornice survived Isserman Weaver Fallen Giants OR Unsworth",
+    "Shipton Bryant August 1935 West Rongbuk glacier Lingtren climb \"Upon that Mountain\" cornice fell Bryant rope",
+    "New Zealander Bryant fell cornice Everest reconnaissance 1935 Shipton rope peak 22,000 feet escape paperspast",
+    "Shipton Bryant 1935 Lingtren cornice fell Bryant 500 feet Shipton held rope West Rongbuk Lingtrennup",
+    "Abruf https://www.himalayanclub.org/hj/8/1/the-mount-everest-reconnaissance-1935/",
+    "Abruf https://en.wikipedia.org/wiki/Lingtren",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
   },
   {
    "id": "ROUTE_LINGTREN_NORTH_FACE",
-   "name": "Nordwand",
+   "name": "Nordwand (nur der Name ist belegt, Verlauf geschätzt)",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "keine Angabe",
-   "grad_uiaa": null,
-   "wert_fels": 1,
-   "wert_eis": 5,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt, es ist kein Grad belegt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1935 im Rongbuk-Tal (Himalayan Database: Everest-Basislager der Erkundung)",
+     "lat": 28.17083,
+     "lon": 86.83806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West-Rongbuk-Gletscher auf rund 6000 m nördlich des Sattels zwischen Pumori und Lingtren",
+     "lat": 28.0375,
+     "lon": 86.84667,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lingtren",
+     "lat": 28.02793,
+     "lon": 86.8547,
+     "z": 6713,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Basislager im Rongbuk-Tal über den Rongbuk-Gletscher und den West-Rongbuk-Gletscher bis unter die Nordseite des Lingtren; im Altbestand steht nur der Name, der Weg ist geschätzt",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Nordseite des Gipfelbaus vom West-Rongbuk-Gletscher zum Gipfel; nichts darüber ist belegt, Steilheit und Bausteine sind geschätzt",
+     "von_z": 6000,
+     "bis_z": 6713,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lingtren",
+    "https://himalayan-database.climbing-history.org/peak/LING",
+    "https://himalayan-database.climbing-history.org/expedition/LING35201/1935",
+    "https://peakbook.org/peakbook-element/56268/Lingtren.html",
+    "https://de.wikipedia.org/wiki/Lingtren",
+    "https://www.summitpost.org/phpBB3/post850288.html"
+   ],
+   "offen": "Nur der Name ist belegt. Der Eintrag der Liste heißt North Face und trägt das Jahr 1965. Keine Quelle nennt eine Nordwand oder eine Besteigung oder einen Versuch 1965: die Himalayan Database führt für den Lingtren nur 1935 und 2024, Wikipedia englisch und deutsch kennen nur die Erstbesteigung 1935, Peakbook nennt keine Besteigung. Das Jahr ist darum nicht übernommen. Wikipedia schreibt, der Berg gehöre zu einem Gebilde, das nach Norden in den West-Rongbuk-Gletscher reicht; mehr zur Nordseite steht nicht da. Die Linie ist ein Strich vom Basislager über den West-Rongbuk-Gletscher zum Gipfel, alle Steilheiten sind geschätzt. vor_1963 steht auf false, weil keine Quelle eine Begehung vor 1963 außer 1935 kennt; die Linie von 1935 verläuft von Norden und kann mit dieser Nordseite zusammenfallen (die Himalayan Database nennt sie \"SW Ridge from N\"), das ist offen.",
+   "gesucht": [
+    "Lingtren north face Pumori Lingtren climb Khumbu route description",
+    "Lingtren 6713 attempt north face West Rongbuk glacier Tibet expedition climbers",
+    "Lingtren north face first ascent 1965 OR attempt Chinese expedition West Rongbuk Lingtren",
+    "Lingtren Erstbesteigung 1935 Shipton Bryant Besteigungsgeschichte Nordseite Rongbuk",
+    "Lingtren Bart Vos 1993 claim ascent disputed Shipton Bryant 1935 Lingtren summit",
+    "Abruf https://en.wikipedia.org/wiki/Lingtren",
+    "Abruf https://himalayan-database.climbing-history.org/peak/LING",
+    "Abruf https://peakbook.org/peakbook-element/56268/Lingtren.html",
+    "Abruf https://de.wikipedia.org/wiki/Lingtren",
+    "Treffer https://www.summitpost.org/phpBB3/post850288.html"
+   ],
    "vor_1963": false,
-   "wegpunkte": [
-    {
-     "name": "Fuß der Nordwand",
-     "lat": 28.05556,
-     "lon": 86.8525,
-     "z": 5400,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 28.04861,
-     "lon": 86.85194,
-     "z": 5663,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 28.03944,
-     "lon": 86.85583,
-     "z": 5925,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3), oberes Ende",
-     "lat": 28.03417,
-     "lon": 86.85528,
-     "z": 6188,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Eiswand (Abschnitt 4), oberes Ende",
-     "lat": 28.03583,
-     "lon": 86.85972,
-     "z": 6450,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5), oberes Ende",
-     "lat": 28.02806,
-     "lon": 86.85444,
-     "z": 6713,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5400,
-     "bis_z": 5663,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 15,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5663,
-     "bis_z": 5925,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3)",
-     "von_z": 5925,
-     "bis_z": 6188,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Eiswand (Abschnitt 4)",
-     "von_z": 6188,
-     "bis_z": 6450,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 5,
-     "steil_grad": 65,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5)",
-     "von_z": 6450,
-     "bis_z": 6713,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    }
-   ],
-   "stufe": "C",
-   "quellen": [
-    "https://en.wikipedia.org/wiki/Lingtren"
-   ],
-   "offen": "Nur der Name ist belegt. Das Jahr 1965 im Altbestand ist nicht bestätigt, Wikipedia kennt keine weitere Route. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. "
-  },
-  {
-   "id": "MM_NEU_LINGTREN_LEICHTESTER_WEG",
-   "name": "Leichtester Weg (Normalweg): Erstbesteigung 1935 (Route nicht beschrieben)",
-   "art": "ROUTE",
-   "wichtig": "A",
-   "jahr": 1935,
-   "erstbegeher": "Eric Shipton, Leslie Vickery Bryant (erst Nebengipfel Lingtrennup, dann Hauptgipfel)",
-   "rang_bis_1962": 4,
-   "frei_bis_1962": null,
-   "grad_original": "keine Angabe, Infobox: Weg über Gletscher, Schnee und Eis",
-   "grad_uiaa": null,
-   "wert_fels": 1,
-   "wert_eis": 3,
-   "mixed": null,
-   "linie_art": "grat",
-   "jahr_genau": "belegt",
-   "vor_1963": true,
-   "wegpunkte": [
-    {
-     "name": "West-Rongbuk-Gletscher (Tibet)",
-     "lat": 28.03028,
-     "lon": 86.82917,
-     "z": 5400,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 28.03194,
-     "lon": 86.83222,
-     "z": 5663,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 28.02528,
-     "lon": 86.8325,
-     "z": 5925,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3), oberes Ende",
-     "lat": 28.02722,
-     "lon": 86.84806,
-     "z": 6188,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4), oberes Ende",
-     "lat": 28.02722,
-     "lon": 86.85111,
-     "z": 6450,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5), oberes Ende",
-     "lat": 28.02806,
-     "lon": 86.85444,
-     "z": 6713,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5400,
-     "bis_z": 5663,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 15,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5663,
-     "bis_z": 5925,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3)",
-     "von_z": 5925,
-     "bis_z": 6188,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4)",
-     "von_z": 6188,
-     "bis_z": 6450,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5)",
-     "von_z": 6450,
-     "bis_z": 6713,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    }
-   ],
-   "stufe": "C",
-   "quellen": [
-    "https://en.wikipedia.org/wiki/Lingtren"
-   ],
-   "offen": "Dieselbe Linie wie ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. ",
-   "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
-  },
-  {
-   "id": "MM_NEU_LINGTREN_ABSTIEG",
-   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 1935 (Route nicht beschrieben)",
-   "art": "ROUTE",
-   "wichtig": "A",
-   "jahr": 1935,
-   "erstbegeher": "Eric Shipton, Leslie Vickery Bryant (erst Nebengipfel Lingtrennup, dann Hauptgipfel)",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
-   "grad_original": "keine Angabe, Infobox: Weg über Gletscher, Schnee und Eis",
-   "grad_uiaa": null,
-   "wert_fels": 1,
-   "wert_eis": 3,
-   "mixed": null,
-   "linie_art": "grat",
-   "jahr_genau": "belegt",
-   "vor_1963": true,
-   "wegpunkte": [
-    {
-     "name": "West-Rongbuk-Gletscher (Tibet)",
-     "lat": 28.03028,
-     "lon": 86.82917,
-     "z": 5400,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 28.03194,
-     "lon": 86.83222,
-     "z": 5663,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 28.02528,
-     "lon": 86.8325,
-     "z": 5925,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3), oberes Ende",
-     "lat": 28.02722,
-     "lon": 86.84806,
-     "z": 6188,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4), oberes Ende",
-     "lat": 28.02722,
-     "lon": 86.85111,
-     "z": 6450,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5), oberes Ende",
-     "lat": 28.02806,
-     "lon": 86.85444,
-     "z": 6713,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5400,
-     "bis_z": 5663,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 15,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5663,
-     "bis_z": 5925,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3)",
-     "von_z": 5925,
-     "bis_z": 6188,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4)",
-     "von_z": 6188,
-     "bis_z": 6450,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    },
-    {
-     "name": "Firngrat (Abschnitt 5)",
-     "von_z": 6450,
-     "bis_z": 6713,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
-    }
-   ],
-   "stufe": "C",
-   "quellen": [
-    "https://en.wikipedia.org/wiki/Lingtren"
-   ],
-   "offen": "Dieselbe Linie wie ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. ",
-   "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+   "jahr_genau": null
   }
  ]
 }
