@@ -211,7 +211,7 @@
   "ueberleben": 0.025,
   "ort_bekannt": 0.12,
   "stunde": 0.055,
-  "stunden_max": 4,
+  "stunden_max": 4, "chance_min": 0.015, "chance_max": 0.94,
   "wetter": {
    "gut": 0,
    "wind": 0.05,
@@ -244,10 +244,13 @@
  "verfassung_unter_geht_nicht_weiter_hoch": 10,
  "verirren": {
   "je_stelle_bei_orientierung_5": 0.05,
-  "je_punkt_weniger_mal": 1.33,
+  "je_punkt_weniger_mal": 1.33, "je_punkt_mehr_mal": 0.75,
   "nachts_mal": 1.42,
   "schnell_mal": 1.22,
   "nur_bei": ["Nacht", "Nebel", "Sturm"]
  },
- "stueck": "bis zum nächsten Platz auf der Linie (Lager, Hütte, Biwakplatz, Sattel, Gipfel), zuhause das gefährlichste Stück der Route"
+ "stueck": "bis zum nächsten Platz auf der Linie (Lager, Hütte, Biwakplatz, Sattel, Gipfel), zuhause das gefährlichste Stück der Route",
+ "keine_rettung_zuschlag": {"punkte": 10, "nur": ["vorsichtig", "ängstlich", "verantwortungsbewusst"], "quelle": "P151, P170"},
+ "gefahr_auf_dem_stueck": ["Sturz", "Stein", "Lawine", "Serac", "Spalte", "Wechte", "altes Fixseil"],
+ "rueckweg_unbekannt_mal": 1.6
 }

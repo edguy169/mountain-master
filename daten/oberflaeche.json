@@ -1,6 +1,9 @@
 {
  "quelle": "P304, Startwerte. Seiten und Stil der Oberfläche, Bilder in oberflaeche/",
  "sprache": "Englisch (P40), alle Texte in einer eigenen Datei, damit später eine deutsche Fassung möglich ist",
+ "einheiten": {"standard": ["Meter", "Celsius"], "umschaltbar": ["Fuß", "Fahrenheit"], "quelle": "P324"},
+ "wartezeiten_s": {"klick": 0.2, "naechste_szene": 1, "neuer_kopf": 0.5, "gegend_laden": 5, "spielstand_laden": 10, "quelle": "P324"},
+ "skalieren": "ganze Seite im Verhältnis 16 zu 9, Rand Schiefer, kleinste Schrift gilt bei 1600 Breite (P325)",
  "groesse_px": [
   1600,
   900
@@ -127,7 +130,7 @@
   }
  },
  "expedition": {
-  "im_menue": "nur auf Tour mit Basislager, an der Stelle von Home",
+  "im_menue": "auf jeder Tour mit mehr als einem Tag, an der Stelle von Home; ohne Basislager Hütte oder Zeltplatz statt der Lager (P325)",
   "bereiche": [
    "What now? höchstens drei",
    "Berg mit Route, Lagern, Vorräten je Lager und wer wo ist",
@@ -146,7 +149,7 @@
   },
   "aufgabe_aendern": [
    "Wer geht zusammen?",
-   "On the mountain, ab zwei Leuten",
+   "On the mountain, auch einzeln (allein losschicken geht, die Figur warnt nur, P309)",
    "At base camp, auch einzeln",
    "Do this on every quiet day"
   ],

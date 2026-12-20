@@ -33,9 +33,9 @@ def ruhm(stuecke,zuschlag):
     r=[(rb(b),k) for b,_,k in stuecke]
     return sum(b*k for b,k in r)*zuschlag if zuschlag>=1.5 else sum(b*k for b,k in r if k>1)
 if __name__=='__main__':
-    b=Buch();L=['Lhotse','Lhotse Mitte','Lhotse Shar'];st=[('8000',7,1),('8000n',8,5),('8000n',7,5)]
-    z=b.zuschlag(L);print('Lhotse mit Sauerstoff, als Erster',wert(st,z),'Ruhm',ruhm(st,z));assert z==2 and round(wert(st,z))==3900
-    o=[('8000',9,2),('8000n',9,10),('8000n',8,10)];print('Ohne Sauerstoff, dazu der Preis',wert(o,z,preise=1500));assert round(wert(o,z,preise=1500))==14700
+    b=Buch();L=['Lhotse','Lhotse Mitte','Lhotse Shar'];st=[('8000',7,2),('8000n',8,5),('8000n',7,5)];P=U['preis_erster_achttausender_ueberhaupt']  # Lhotse 1963 erst 2 oben, also erste Wiederholung
+    z=b.zuschlag(L);print('Lhotse mit Sauerstoff, als Erster',wert(st,z,preise=P),'Ruhm',ruhm(st,z));assert z==2 and round(wert(st,z,preise=P))==9300 and ruhm(st,z)==700
+    o=[('8000',9,4),('8000n',9,10),('8000n',8,10)];print('Ohne Sauerstoff, dazu die Preise',wert(o,z,preise=1500+P));assert round(wert(o,z,preise=1500+P))==21700
     b.eintragen(L);assert b.zuschlag(L[::-1])==1.5                       # andere Richtung ist dieselbe Überschreitung
     assert b.zuschlag(['Lhotse','Lhotse Mitte'])==1.5                      # ein Teil davon ist nicht neu
     assert b.zuschlag(['Zacken']+L)==1.5 and b.zuschlag(['Nuptse']+L[:2])==2 # ein Zacken mehr reicht nicht, die Hälfte neu schon

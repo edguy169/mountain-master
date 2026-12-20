@@ -2,7 +2,7 @@
 
 Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
 
-Maßgeblich ist `konzept/Konzept_v430.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
+Maßgeblich ist `konzept/Konzept_v431.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
 
 ## 1. Gebiete und Stücke (P312)
 - Was gebaut wird, steht in `daten/karten.json`. Ein **Gebiet** ist alles, was zusammenhängt (Ziele bis 30 km Luftlinie auseinander). Gebaut wird **Stück für Stück**, jedes mit höchstens so viel Gelände wie 40 mal 40 km. Die alte Nummer aus der Massivliste steht dabei (`massivliste`).
@@ -96,7 +96,7 @@ Maßgeblich ist `konzept/Konzept_v430.txt`. Wichtige Stellen per Suche: "Berge a
 - Am Handy ersetzt Antippen die Maus.
 - Gipfel, Hütten und Lagerplätze haben Schilder, die sich nicht überdecken.
 - Tages- und Jahreszeit verstellbar, Neuschnee zuschaltbar, wenn es die Geschwindigkeit nicht verdirbt.
-- Läuft im normalen Browser auf einem durchschnittlichen Rechner flüssig, auch am Handy bedienbar.
+- Läuft im normalen Browser auf einem durchschnittlichen Rechner flüssig, auch am Handy bedienbar. Das gilt nur für die Probeansicht, das Spiel selbst läuft unter Windows (P313, P324, P325).
 - Eine Ansicht für alle Massive. Ansicht und Daten sind getrennt, damit eine Verbesserung überall wirkt. Anzeigetexte stehen gesammelt an einer Stelle, jetzt auf Deutsch, weil das Spiel später auf Englisch kommt.
 
 ## 6. Daten und ihre Fallen

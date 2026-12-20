@@ -35,7 +35,7 @@ def vor_dem_paar(eig,stufe,antwort='Wahrheit',ruhm=0,klettert=False,sympathie=68
     """Er fragt, was man da oben macht. Gibt Sympathie danach, was er weiß, und wie es weitergeht"""
     c=charakter(eig)
     if stufe<=c:return sympathie,stufe,'Paar'
-    if klettert or ruhm>=1000:antwort='Wahrheit'
+    if klettert or ruhm>=G['ruhm_ganzes_land']:antwort='Wahrheit'
     weiss={'Wahrheit':stufe,'herunterspielen':stufe-1,'ausweichen':1}[antwort];d=max(0,weiss-c)
     x=sympathie-(G['darueber_sympathie'][min(d,3)-1] if d else 0)
     return x,weiss,'Paar' if x>=68 else 'weitere Treffen' if x>=45 else 'nichts daraus'

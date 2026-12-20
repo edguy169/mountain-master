@@ -40,7 +40,7 @@ def gefahr(p,m,gruppe=()):
 
 def stunden_bis_leer(p,flasche=None):
     """So viele Stunden hält er noch durch: Energie geteilt durch den normalen Verbrauch (Leer nach), mit Flasche höchstens so lange, wie sie reicht."""
-    L=((1,10),(2,11),(4,15),(6,18),(8,22),(10,27));a=min(10,max(1,p.k['ausdauer']));x,y=next((u,v) for u,v in zip(L,L[1:]) if a<=v[0])
+    L=((1,10),(2,11),(4,15),(6,18),(8,22),(10,26));a=min(10,max(1,p.k['ausdauer']));x,y=next((u,v) for u,v in zip(L,L[1:]) if a<=v[0])
     t=(x[1]+(y[1]-x[1])*(a-x[0])/(y[0]-x[0]))*p.energie/100;return t if flasche is None else min(t,flasche)
 
 def grenze(p,ziel,neuland=False,halb=False,rivale=False,zuschauer=False,familie=1.,gescheitert=False):

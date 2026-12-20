@@ -34,7 +34,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 - Gelände ist ein Netz von oben. Jede Wand ab rund 70 Grad und 80 m Höhe bekommt zusätzlich ein Wandnetz von vorn. Das Verfahren findet diese Wände selbst, eine Fußlinie von Hand in der Konfig brauchen nur Wände mit recherchierten Routen. Felder, Routen und die Wand von vorn in der Ansicht benutzen dasselbe Wandnetz.
 - `ansicht/` ist die gemeinsame Ansicht (siehe `ansicht/LIESMICH.md`). Sie kann Anschauen, Route malen (am Berg und in der Wand von vorn), Routenliste, Farbe nach Schwierigkeit oder Gefahr, frei oder mit Haken, Wissen, Tageszeit, Neuschnee, zweite Farbreihe.
 - Das private Artifact mit der Ansicht hat die Kennung `bfb36060-3187-4733-95f1-e59002ab7020`. Für ein neues Massiv `python3 ansicht/packen.py` laufen lassen und dasselbe Artifact um die neuen Dateien ergänzen, dann bleibt es bei einem Link.
-- Noch offen in der Ansicht: Muster für Spalten und Wechten (kommen mit dem Everest).
+- Bauliste der Ansicht für den Prototyp (Konzept v431, P325): Muster für Spalten und Wechten (kommen mit dem Everest), eigener Punkt durchgezogen und gestrichelt, Kamera geht mit, Sicht bei Nebel und Nacht, andere Leute, verirrt mit Fragezeichen, Schnee nur wo es geschneit hat, Ring um die nächsten Felder beim Malen, Planen erst ab oben, Tageszeit rund um die Uhr (heute nur 6 bis 19 Uhr), Lager und Depots als Schild, Fixseil dünn gelb, Spur dünn grau, Werte beim Klick nur in Worten, Texte auf Englisch, three.js mitliefern, Werte je Feld vom Kern statt eigener Rechnung (Funktion spanne in ansicht/app.js fällt weg).
 
 ## Schritt 3, Yosemite-Tal fertig (17.12.2026)
 
