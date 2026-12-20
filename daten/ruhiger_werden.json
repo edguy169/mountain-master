@@ -1,0 +1,112 @@
+{
+ "quelle": "P289 bis P291",
+ "gefragt_wird_bei": [
+  "Traum erfüllt oder aufgegeben",
+  "bleibender Schaden",
+  "enger Freund oder Partner am Berg gestorben",
+  "Kind geboren",
+  "mit 40, 45, 50 und so weiter"
+ ],
+ "start": 2,
+ "alter": {
+  "35": -1,
+  "40": -2,
+  "45": -3,
+  "55": -4,
+  "65": -6,
+  "75": -8,
+  "80": -11
+ },
+ "je_bleibender_schaden": -1,
+ "je_toter_freund": -1,
+ "hoechstens_je": -3,
+ "bedeutung": {
+  "lebensinhalt": 2,
+  "sehr_wichtig": 0,
+  "hobby": -1
+ },
+ "eigenschaften": {
+  "ehrgeizig": 1,
+  "stur": 1,
+  "abenteuerlustig": 1,
+  "wetteifernd": 1,
+  "widerstandsfähig": 1,
+  "waghalsig": 1,
+  "leicht entmutigt": -1,
+  "ohne ehrgeiz": -1,
+  "gelassen": -1,
+  "vorsichtig": -1,
+  "ängstlich": -1
+ },
+ "muss_davon_leben": 1,
+ "ergebnis": {
+  "ab 0": "neuer Traum wie bisher (P216)",
+  "-1 und -2": "kleinerer Traum, höchstens so gefährlich wie ein großes Projekt",
+  "-3 bis -5": "Halbrente",
+  "-6 und weniger": "ganz aufgehört"
+ },
+ "halbrente_ziele": {
+  "quelle": "P290",
+  "auswahl": "wie P216, ohne die Bergziele über seiner Grenze aus P213",
+  "gross": [
+   160,
+   161,
+   162,
+   163,
+   164,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172
+  ],
+  "kleiner": [
+   102,
+   106,
+   121,
+   122,
+   126,
+   128,
+   131,
+   134,
+   135,
+   141,
+   142,
+   154,
+   157,
+   158,
+   173
+  ],
+  "verkauft_sich": [
+   135,
+   160,
+   161,
+   162,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172
+  ],
+  "mal": {
+   "gross_und_ehrgeizig_oder_wetteifernd": 2,
+   "gross_und_ohne_ehrgeiz": 0.5,
+   "verkauft_sich_und_er_lebt_davon": 2
+  },
+  "koennen": "Ausdauer, Überleben, Orientierung und Nerven entscheiden, ob es sofort geht oder erst ein kleineres kommt (P217)",
+  "danach": "sucht er das nächste"
+ },
+ "rente": {
+  "quelle": "P291",
+  "wann": [
+   "Körper schafft auch kleinere Ziele nicht mehr",
+   "-6 Punkte oder weniger"
+  ],
+  "laufendes_ziel": "bringt er noch zu Ende",
+  "bester_freund_aus_der_kindheit": "höchstens Halbrente, solange der Spieler klettert"
+ }
+}

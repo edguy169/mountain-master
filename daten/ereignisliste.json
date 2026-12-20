@@ -1,7 +1,7 @@
 {
  "stand": "v381, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P288",
+ "fertig_fuer": "P230 bis P291",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1517,6 +1517,69 @@
     "ohne Genehmigung"
    ],
    "beispiel": "Ihr Berg ist leider schon weg. Also nicht weg, aber vergeben"
+  },
+  {
+   "nr": 118,
+   "regel": [
+    "P289"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Freund will es ruhiger angehen und sagt es dir",
+   "auswahl": [
+    "Verstehen",
+    "überreden wollen",
+    "aufziehen"
+   ],
+   "beispiel": "Ich will die Kinder noch mal sehen, bevor sie größer sind als ich"
+  },
+  {
+   "nr": 119,
+   "regel": [
+    "P289"
+   ],
+   "wo": "News",
+   "wann": "Ein bekannter Kletterer geht in Halbrente",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Keine Achttausender mehr, sagt er. Seine Frau hat mitgeschrieben"
+  },
+  {
+   "nr": 120,
+   "regel": [
+    "P290"
+   ],
+   "wo": "News",
+   "wann": "Jemand in Halbrente bricht zu einem Abenteuer auf",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Ruhestand hatte er sich wärmer vorgestellt. Minus 40 Grad, 2.000 Kilometer"
+  },
+  {
+   "nr": 121,
+   "regel": [
+    "P290"
+   ],
+   "wo": "Post",
+   "wann": "Ein Freund in Halbrente fragt, ob du auf sein Abenteuer mitkommst",
+   "auswahl": [
+    "Mitkommen",
+    "ablehnen"
+   ],
+   "beispiel": "Kein Fels, kein Eis. Also doch, Eis schon. Aber flach"
+  },
+  {
+   "nr": 122,
+   "regel": [
+    "P291"
+   ],
+   "wo": "News",
+   "wann": "Einer hört ganz auf",
+   "auswahl": [
+    "Weiter"
+   ],
+   "beispiel": "Der Pickel hängt jetzt über dem Kamin. Er hängt gerade"
   }
  ]
 }
