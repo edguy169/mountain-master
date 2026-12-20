@@ -25,6 +25,11 @@ def miene(zahl,eigenschaften,jz):
     r=random.Random(zahl*31+int(jz));M=G['miene'];z={m:sum(e in M[m] for e in eigenschaften) for m in('laechelt','grimmig','skeptisch')};b=max(z.values());best=[m for m in z if z[m]==b]
     m=best[0] if b and len(best)==1 else M['sonst']
     return r.choice([x for x in('laechelt','grimmig','skeptisch','ruhig') if x!=m]) if r.random()<M['passt_nicht'] else m
+def miene_jetzt(vom_charakter,energie=100,verfassung=100,schwer_verletzt=False,tage_seit_grossem_erfolg=None):
+    """So schaut jemand gerade. Gilt auch für den Spieler"""
+    if energie<30 or schwer_verletzt or verfassung<40:return 'muede'
+    if tage_seit_grossem_erfolg is not None and tage_seit_grossem_erfolg<=7:return 'laechelt'
+    return vom_charakter
 def aussehen(zahl,geboren,jahr,liste='DEUTSCH',frau=False,eigenschaften=()):
     """Alles, was der Zeichner braucht. jahr ist das Jahr, in dem das Bild entsteht"""
     jz=jahrzehnt(jahr);f=random.Random(zahl*104729+5);r=random.Random(zahl*13+int(jz)*101);alter=jahr-geboren;ty=NAMEN['typ'][liste];Y=G['typen'][ty];dunkles=ty!='europa'
@@ -52,4 +57,5 @@ if __name__=='__main__':
     K={v['kuerzel'] for v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','kuerzel.json'),encoding='utf8'))['eigenschaften'].values()};assert all(e in K for m in('laechelt','grimmig','skeptisch') for e in G['miene'][m])
     assert all(aussehen(1,1940,1963,k)['typ'] in G['typen'] for k in NAMEN['listen'])
     print('Haarfarben Schweden',Counter(aussehen(i,1940,1963,'SKANDINAVISCH_SE')['haarton'] for i in range(1000)).most_common(4))
+    assert [miene_jetzt('grimmig'),miene_jetzt('laechelt',energie=20),miene_jetzt('ruhig',verfassung=39),miene_jetzt('grimmig',tage_seit_grossem_erfolg=3),miene_jetzt('grimmig',verfassung=10,tage_seit_grossem_erfolg=1)]==['grimmig','muede','muede','laechelt','muede']
     print('ok')

@@ -1,6 +1,9 @@
 from mountain import *
 G='#A9B4BB'
+EIGEN={'Anna','Sepp','Lisl','Kurt','Ray','Jack'}
 def kreisbild(b,n,s):
+    v=n.split('<')[0].split()[0]
+    if v in EIGEN:return f'<img alt="" src="bild/{v.lower()}.webp" style="width: {s}px; height: {s}px; border-radius: 50%; object-fit: cover; flex: none">'
     return f'<img alt="" src="/_blob/{B[b]}" style="width: {s}px; height: {s}px; border-radius: 50%; object-fit: cover; flex: none">' if b else f'<span aria-hidden="true" style="width: {s}px; height: {s}px; border-radius: 50%; border: 1px solid #5E6C75; box-sizing: border-box; display: grid; place-items: center; flex: none; {BC}; font-size: {s*.42:.0f}px; color: #D9DEE0">{n[0]}</span>'
 def person(n,u,b=None,an=False,f='#B4BEC3'):
     return f'<button type="button" aria-pressed="{"true" if an else "false"}" style="display: flex; align-items: center; gap: 11px; min-height: 50px; padding: 4px 10px; border-radius: 4px; {"background: #35505F; border: 1px solid #7FA0B0" if an else "background: none; border: 1px solid transparent"}; font-family: inherit; text-align: left; color: #F3F1EA">{kreisbild(b,n,36)}<span style="min-width: 0"><span style="display: block; font-size: 16px; font-weight: 500">{n}</span>'+(f'<span style="display: block; font-size: 14px; color: {"#D3DEE3" if an else f}">{u}</span>' if u else '')+'</span></button>'

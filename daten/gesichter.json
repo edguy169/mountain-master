@@ -14,8 +14,42 @@
  "tote": "behalten ihr letztes Bild. Wer vor 1963 gestorben ist, hat einen Holzschnitt",
  "alte_bilder": "bleiben im Reiter History",
  "spieler": {
-  "beim_erstellen": 8,
-  "neu_wuerfeln": true
+  "quelle": "P311",
+  "schritte": [
+   "Start",
+   "Home",
+   "Look",
+   "Talent",
+   "Character"
+  ],
+  "zeilen": {
+   "Looks": "Vorschlag aus der Heimat, frei änderbar",
+   "Face": 30,
+   "Hair": "alle des Jahrzehnts",
+   "Hair colour": "ohne grau und weiß",
+   "Beard": [
+    "Clean shaven",
+    "Stubble",
+    "Thin moustache",
+    "Moustache",
+    "Thick moustache",
+    "Full beard"
+   ],
+   "Glasses": [
+    "None",
+    "Round"
+   ],
+   "Headwear": [
+    "None",
+    "Wool hat",
+    "Felt hat",
+    "Headband",
+    "Goggles"
+   ]
+  },
+  "name": "schreiben oder würfeln (verfahren/spiel/namen.py)",
+  "knopf_zufall": "Random look",
+  "spaeter": "Frisur und Bart jederzeit im eigenen Profil, zum neuen Jahrzehnt nur älter"
  },
  "miene": {
   "laechelt": [
@@ -39,9 +73,15 @@
    "RESERVED"
   ],
   "sonst": "ruhig",
-  "passt_nicht": 0.33
+  "passt_nicht": 0.33,
+  "jetzt": {
+   "muede": "Energie unter 30, schwer verletzt oder Verfassung unter 40",
+   "laechelt": "7 Tage nach einem geschafften großen Projekt oder Lebenstraum",
+   "sonst": "die Miene vom Charakter"
+  },
+  "gilt_fuer": "alle, auch den Spieler. Niemand wählt sie aus. Bei anderen sieht man den letzten bekannten Stand"
  },
- "zustand": "müde, verletzt und vereist stehen als Wort neben dem Bild und nicht im Bild",
+ "zustand": "müde oder niedergeschlagen sieht man an der Miene. Verletzt und vereist stehen nur als Wort neben dem Bild",
  "grau_ab_jahre": [
   35,
   60

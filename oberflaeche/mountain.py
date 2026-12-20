@@ -15,7 +15,7 @@ def legende():
     st='<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><rect width="24" height="24" fill="#C9C2B4"/><path d="M-2 10 10-2M2 22 22 2M14 26 26 14" stroke="#23221E" stroke-width="2"/></svg>'
     w=lambda x,t:f'<span style="display: inline-flex; align-items: center; gap: 7px">{x}{t}</span>'
     return f'<div style="display: flex; align-items: center; gap: 18px; font-size: 15px; color: #D5DBDE"><span style="display: flex; align-items: center; gap: 8px">Difficulty<span style="display: flex; border-radius: 3px; overflow: hidden">{k}</span></span>{w(pu,"Rockfall")}{w(st,"Avalanches")}</div>'
-JACK=[('Thursday, 14 March 1963','Saturday, 11 May 1963'),('Munich, 6 °C, cloudy','Yosemite Valley, 19 °C, clear'),('1,240 M','310 M'),('Toni Berger','Jack Miller'),(B['ich'],B['werner'])]
+JACK=[('Thursday, 14 March 1963','Saturday, 11 May 1963'),('Munich, 6 °C, cloudy','Yosemite Valley, 19 °C, clear'),('1,240 M','310 M'),('Toni Berger','Jack Miller'),('/_blob/'+B['ich'],'bild/jack.webp')]
 def rahmen(main,titel):
     h=re.sub(r'<main .*?</main>',lambda m:main,w,flags=re.S).replace('<title>World</title>',f'<title>{titel}</title>')
     for a,c in JACK:
