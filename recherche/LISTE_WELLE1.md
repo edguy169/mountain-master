@@ -5,7 +5,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 1.1 Khumbu mit Everest (17 Ziele, 79 Einträge)
 
 - [x] Mount Everest (8849 m), 17, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST.json`
-- [ ] Makalu (8485 m), 11, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU.json`
+- [x] Makalu (8485 m), 11, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU.json`
 - [ ] Ama Dablam (6812 m), 8, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM.json`
 - [ ] Lhotse (8516 m), 4, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE.json`
 - [ ] Lhotse Middle (8410 m), 4, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_MIDDLE.json`
