@@ -17,6 +17,8 @@ Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
 
 Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im Yosemite-Tal fehlen sie noch, sie werden beim nächsten freigegebenen Schritt mit nachgetragen. Das ist keine neue Freigabe.
 
+**Kartenliste (20.12.2026, P312).** Gebaut wird ab jetzt nach `daten/karten.json` in Stücken ohne Naht, siehe `REGELN.md` Abschnitt 1. Schritt 4 ist Stück 3.2, Schritt 5 ist Stück 1.1. Bei Stück 3.2 kommen gegenüber den 20 Bergen drei dazu (Bietschhorn, Oberaarhorn, Nesthorn). Das ist keine neue Freigabe.
+
 ## Was schon da ist
 
 - Festgelegt sind `REGELN.md`, `FORMAT.md` (Datenformat), `verfahren/BAUPLAN.md` (Verfahren) und `recherche/FORMAT_RECHERCHE.md` (Recherche und Umrechnung der Grade).
@@ -85,24 +87,36 @@ Vier Aufträge. Erstens Form der Felder, zweitens Grat, Wasser, Schlitz und die 
 - Gesteinskarten. Die freie Schnittstelle macrostrat.org antwortet, ist aber grob.
 - Genaue Höhen für Österreich und Teile Kanadas.
 
-## Massive der Welle 1
+## Stücke der Welle 1
 
-Nr. ist die Nummer aus `daten/massivliste.json`.
+Nummer und Name aus `daten/karten.json` (304 Gebiete, 352 Stücke, P312). In Klammern die Nummer aus der alten Massivliste, so heißen auch die Ordner und Konfigs (`massiv_09`).
 
-| Nr. | Gebiet | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
+| Stück | Name | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
 |---|---|---|---|---|---|
-| 1 | Khumbu mit Everest | offen | | | |
-| 2 | Cho Oyu und Gyachung Kang | offen | | | |
-| 3 | Baltoro mit K2 | offen | | | |
-| 4 | Trango | offen | | | |
-| 5 | Mont Blanc | offen | | | |
-| 6 | Berner Alpen | offen | | | |
-| 7 | Walliser Alpen | offen | | | |
-| 8 | Dolomiten | offen | | | |
-| 9 | Yosemite-Tal | fertig am 17.12.2026, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 69.056 | 12, 44, 15 (71 Einträge, davon 62 aus der Liste und 9 leichteste Wege und Abstiege) | Die Lage der neuen Linien ist geschätzt, siehe `offen.md` |
-| 10 | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
-| 11 | Annapurna | offen | | | |
-| 12 | Dhaulagiri | offen | | | |
-| 13 | Nanga Parbat | offen | | | |
-| 14 | Alaska Range | offen | | | |
-| 15 | Torres del Paine | offen | | | |
+| 1.1 (1) | Khumbu mit Everest | offen | | | |
+| 1.2 (2) | Cho Oyu | offen | | | |
+| 2.1 (3, 167) | Baltoro mit K2, Broad Peak | offen | | | |
+| 2.2 (3, 4, 167) | Baltoro mit K2, Nameless Tower | offen | | | |
+| 2.3 (3) | Baltoro mit K2, K2 | offen | | | |
+| 3.1 (5) | Mont Blanc | offen | | | |
+| 3.2 (6) | Eiger, Mönch und Jungfrau | offen | | | |
+| 3.3 (6) | Berner Alpen, Blüemlisalphorn | offen | | | |
+| 3.4 (6) | Berner Alpen, Wildhorn | offen | | | |
+| 3.5 (7) | Walliser Alpen, Breithorn | offen | | | |
+| 3.6 (7) | Walliser Alpen, Matterhorn | offen | | | |
+| 3.7 (7) | Walliser Alpen, Grand Combin | offen | | | |
+| 4.1 (8) | Dolomiten, Tre Cime di Lavaredo | offen | | | |
+| 4.2 (8) | Dolomiten, Marmolada | offen | | | |
+| 4.3 (8) | Dolomiten, Cimon della Pala | offen | | | |
+| 5.1 (9) | Yosemite-Tal | fertig am 17.12.2026, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 69.056 | 12, 44, 15 (71 Einträge, davon 62 aus der Liste und 9 leichteste Wege und Abstiege) | Die Lage der neuen Linien ist geschätzt, siehe `offen.md`. Nebengipfel und Nachbarfelder am Rand fehlen noch |
+| 6.1 (10) | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
+| 7.1 (11) | Annapurna I | offen | | | |
+| 7.2 (11) | Annapurna II | offen | | | |
+| 8.1 (12) | Dhaulagiri | offen | | | |
+| 9.1 (13) | Nanga Parbat | offen | | | |
+| 10.1 (14) | Alaska Range, Denali | offen | | | |
+| 10.2 (14) | Alaska Range, Mount Foraker | offen | | | |
+| 11.1 (14) | Alaska Range, Mount Hayes | offen | | | |
+| 11.2 (14) | Alaska Range, Mount Deborah | offen | | | |
+| 12.1 (14) | Alaska Range, Mount Russell | offen | | | |
+| 13.1 (15) | Torres del Paine | offen | | | |

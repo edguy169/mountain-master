@@ -2,13 +2,17 @@
 
 Grundsatz vom Auftraggeber: Alles, was sich mit Quellen finden lässt, realistisch machen. Für alles andere gilt die beste begründete Schätzung, und gut ist. Geschätztes wird im Datensatz markiert.
 
-Maßgeblich ist `konzept/Konzept_v419.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
+Maßgeblich ist `konzept/Konzept_v420.txt`. Wichtige Stellen per Suche: "Berge aus Feldern", "Geländebausteine", "Gestein", "Wie schwer ein Feld ist", "Lagerplätze", "Ganze Regionen", "Schnee auf den Feldern", P97, P99, P101 bis P118. Bei Widerspruch gilt das Konzept.
 
-## 1. Ein Massiv
-- Gebaut wird massivweise, nicht bergweise. "Bauen als" in der Liste sagt, was zusammengehört.
-- Grenzen liegen in tiefen Tälern, nie auf einem Grat.
-- Richtgröße je Teil höchstens rund 40 mal 40 km. Größere Gebiete (Dolomiten, Walliser Alpen, Alaska Range, Neuseeländische Alpen) in benachbarte Teile schneiden. Liegen Ziele weit auseinander, bekommt jede Gruppe ihren eigenen Teil.
-- Der Anmarsch außerhalb der Region wird nicht gebaut.
+## 1. Gebiete und Stücke (P312)
+- Was gebaut wird, steht in `daten/karten.json`. Ein **Gebiet** ist alles, was zusammenhängt (Ziele bis 30 km Luftlinie auseinander). Gebaut wird **Stück für Stück**, jedes mit höchstens so viel Gelände wie 40 mal 40 km. Die alte Nummer aus der Massivliste steht dabei (`massivliste`).
+- Die Grenzen in der Liste sind geschätzt. Beim Bauen liegen sie im tiefen Tal, nie auf einem Grat. Auch der Außenrand eines Gebiets geht bis ins nächste tiefe Tal.
+- Stücke passen ohne Naht aneinander. Jedes Feld am Rand speichert sein Nachbarfeld im nächsten Stück. Ist das Nachbarstück noch nicht gebaut, wird die Randlinie gespeichert und das Nachbarstück schließt genau daran an.
+- Beim Bauen einen Streifen von 2 km der Nachbarn mitrechnen, damit Lawinen, Wind und Wandnetze über die Grenze stimmen. Gespeichert wird nur das eigene Stück.
+- Alles Gelände zwischen den Zielen eines Gebiets wird mitgebaut, auch wo kein Ziel liegt.
+- Der Anmarsch außerhalb des Gebiets wird nicht gebaut.
+- Liegt ein Ziel in `massivliste.json` nur `ungefähr`, zuerst die Lage klären. Zeigt sich dabei, dass es in ein anderes Stück gehört, melden.
+- Einträge mit `doppelt_von` sind derselbe Berg wie ein anderer, ihre Routen gehören zu diesem.
 
 ## 2. Felder
 - Ein Feld ist nur der Untergrund mit seinen Informationen. Das Spiel rechnet den Weg des Kletterers, einen Wurf je rund 100 m Weg an der schwersten Stelle darin. Wie fein eine Wand geteilt ist, macht sie also weder schwerer noch leichter (P105).

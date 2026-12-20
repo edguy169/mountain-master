@@ -7,7 +7,7 @@ Bergsteiger-Karrierespiel mit echten Bergen, Start 1963. Hier entstehen die 3D-M
 | `REGELN.md` | Regeln für den Bau, zuerst lesen |
 | `STAND.md` | Welches Massiv fertig ist |
 | `konzept/` | Das Spielkonzept |
-| `daten/` | Massivliste, alte Routen mit Quellen, Hütten und Lager |
+| `daten/` | Kartenliste (`karten.json`), Massivliste, alte Routen mit Quellen, Hütten und Lager |
 | `werkzeug/` | Lädt Höhen, Gletscher, Satellitenbilder und Karten |
 | `verfahren/` | Programme, die ein Massiv bauen und prüfen |
 | `ansicht/` | Die gemeinsame 3D-Ansicht |
