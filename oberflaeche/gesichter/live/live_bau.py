@@ -16,7 +16,7 @@ for n,t in TY:
         GE[f'{t}{fr}']=L
 daten=dict(regler=RN,gesichter=GE,typen=[dict(name=n,id=t,haut=HAUT[G['typen'][t]['haut']],ton=TON[G['typen'][t]['haut']],kraus=G['typen'][t].get('haar')=='kraus',herkunft=G['typen'][t]['kopf']) for n,t in TY],jacken=KL,miene=MIENE,E=E_)
 open('live/daten.js','w').write('export const KOPF="'+base64.b64encode(open('kopf.bin.gz','rb').read()).decode()+'";\nexport const D='+json.dumps(daten,separators=(',',':'))+';\n')
-for f in('kopf.js','druck.js','three.js'):shutil.copy(f,'live/'+f)
+for f in('kopf.js','licht.js','druck.js','three.js'):shutil.copy(f,'live/'+f)
 for f in('papier.jpg','schiefer.jpg'):shutil.copy('/home/claude/ui/neu/bild/'+f,'live/'+f)
 h=open('live/roh.html').read().replace('bild/papier','papier').replace('bild/schiefer','schiefer')
 h=re.sub(r'<link rel="stylesheet"[^>]*>','<meta name=viewport content="width=device-width,initial-scale=1"><title>Mountain Master, New climber live</title><style>'+''.join(f"@font-face{{font-family:'Barlow';font-weight:{w};src:url(barlow-latin-{w}-normal.woff2)}}" for w in(400,500,600))+''.join(f"@font-face{{font-family:'Barlow Condensed';font-weight:{w};src:url(barlow-condensed-latin-{w}-normal.woff2)}}" for w in(600,700))+'html,body{margin:0;background:#14181b;overflow-x:hidden}#buehne{position:relative;width:1600px;height:900px;transform-origin:0 0;overflow:hidden}button{cursor:pointer}button:hover{filter:brightness(1.15)}#probe{position:absolute;left:0;right:0;bottom:0;height:64px;background:#0f1214;border-top:1px solid #3A444B;display:flex;align-items:center;gap:22px;padding:0 56px;box-sizing:border-box;font:500 17px Barlow,sans-serif;color:#C3CBCF}#probe input{width:560px;accent-color:#E6DCC6}#probe b{color:#F3F1EA;font-weight:600}</style>',h)
