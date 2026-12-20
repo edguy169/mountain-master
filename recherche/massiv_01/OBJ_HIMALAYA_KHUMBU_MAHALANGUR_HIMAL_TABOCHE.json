@@ -1,0 +1,1070 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_TABOCHE",
+ "name": "Taboche",
+ "hoehe": 6495,
+ "lat": 27.8975,
+ "lon": 86.77917,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Taboche",
+   "lat": 27.8975,
+   "lon": 86.77917,
+   "z": 6495,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Taboche"
+  },
+  {
+   "art": "ort",
+   "name": "Pheriche und Dingboche (Dörfer unter dem Berg)",
+   "lat": 27.89111,
+   "lon": 86.81528,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Taboche"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt nur Pheriche und Dingboche unter dem Berg. Kein Basislager, kein Gestein genannt. Höhe 4400 m geschätzt.",
+ "routen": [
+  {
+   "id": "ROUTE_TABOCHE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung 1974 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Louis Dubost, Paul Gendre, Jacques Brugirard; Leitung Yannick Seigneur und Jean-Christian Michel (französische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, Infobox: Fels, Schnee und Eis",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Über Pheriche und Dingboche",
+     "lat": 27.86972,
+     "lon": 86.78667,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.88111,
+     "lon": 86.79917,
+     "z": 4749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.88056,
+     "lon": 86.78833,
+     "z": 5098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.88861,
+     "lon": 86.785,
+     "z": 5448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.89444,
+     "lon": 86.78583,
+     "z": 5797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.89556,
+     "lon": 86.77806,
+     "z": 6146,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6), oberes Ende",
+     "lat": 27.89778,
+     "lon": 86.77972,
+     "z": 6495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4400,
+     "bis_z": 4749,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4749,
+     "bis_z": 5098,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5098,
+     "bis_z": 5448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5448,
+     "bis_z": 5797,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 5797,
+     "bis_z": 6146,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6)",
+     "von_z": 6146,
+     "bis_z": 6495,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Taboche"
+   ],
+   "offen": "Wikipedia: Erstbesteigung 1974 durch eine französische Expedition, die Route wird nicht genannt. Die Zuordnung zum Südostgrat stammt aus daten/routen.json. Höhe 4400 m des Zugangs ist geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6495 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_TABOCHE_NORTHEAST_FACE_1989",
+   "name": "Direkte Nordostwand (Winter 1989)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Jeff Lowe, John Roskelley (Alpinstil, Gipfel 13. Februar)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 27.91167,
+     "lon": 86.79944,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.90889,
+     "lon": 86.79167,
+     "z": 4749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.9025,
+     "lon": 86.78611,
+     "z": 5098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.89472,
+     "lon": 86.78972,
+     "z": 5448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.90056,
+     "lon": 86.78167,
+     "z": 5797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.90111,
+     "lon": 86.77694,
+     "z": 6146,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.89778,
+     "lon": 86.77972,
+     "z": 6495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4400,
+     "bis_z": 4749,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4749,
+     "bis_z": 5098,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5098,
+     "bis_z": 5448,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5448,
+     "bis_z": 5797,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5)",
+     "von_z": 5797,
+     "bis_z": 6146,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6146,
+     "bis_z": 6495,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Taboche"
+   ],
+   "offen": "Fehlt in daten/routen.json (dort Ostwand 1965, nicht bestätigt, Gleichsetzung offen). Wikipedia: direkte Nordostwand, Winter, Alpinstil. Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6495 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_TABOCHE_EAST_FACE",
+   "name": "Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 27.90056,
+     "lon": 86.80806,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.8975,
+     "lon": 86.80361,
+     "z": 4749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.89389,
+     "lon": 86.79694,
+     "z": 5098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.89472,
+     "lon": 86.78972,
+     "z": 5448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 4), oberes Ende",
+     "lat": 27.89444,
+     "lon": 86.78583,
+     "z": 5797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.895,
+     "lon": 86.78194,
+     "z": 6146,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.89778,
+     "lon": 86.77972,
+     "z": 6495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4400,
+     "bis_z": 4749,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4749,
+     "bis_z": 5098,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5098,
+     "bis_z": 5448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Eiswand (Abschnitt 4)",
+     "von_z": 5448,
+     "bis_z": 5797,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5797,
+     "bis_z": 6146,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6146,
+     "bis_z": 6495,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Taboche"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1965 im Altbestand ist mit der Erstbesteigung 1974 nach Wikipedia nicht vereinbar. Möglicherweise ist die Nordostwand von 1989 gemeint, das ist offen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6495 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_TABOCHE_NORTH_FACE_2009",
+   "name": "Direkte Nordwand (2009)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Fumitaka Ichimura, Genki Narumi (Japan, Gipfel 28. November)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI AI5 R, 1500 m (Wikipedia)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 27.91194,
+     "lon": 86.78917,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.90806,
+     "lon": 86.78917,
+     "z": 4749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.9025,
+     "lon": 86.78278,
+     "z": 5098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.90528,
+     "lon": 86.77639,
+     "z": 5448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.90056,
+     "lon": 86.78167,
+     "z": 5797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 27.90111,
+     "lon": 86.77694,
+     "z": 6146,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.89778,
+     "lon": 86.77972,
+     "z": 6495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4400,
+     "bis_z": 4749,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4749,
+     "bis_z": 5098,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5098,
+     "bis_z": 5448,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4)",
+     "von_z": 5448,
+     "bis_z": 5797,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5797,
+     "bis_z": 6146,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6146,
+     "bis_z": 6495,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Taboche"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: VI AI5 R, 1500 m. AI5 entspricht Eis 7 (geschätzt), R heißt schlecht abgesichert. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6495 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_TABOCHE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Erstbesteigung 1974 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Louis Dubost, Paul Gendre, Jacques Brugirard; Leitung Yannick Seigneur und Jean-Christian Michel (französische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, Infobox: Fels, Schnee und Eis",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Über Pheriche und Dingboche",
+     "lat": 27.86972,
+     "lon": 86.78667,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.88111,
+     "lon": 86.79917,
+     "z": 4749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.88056,
+     "lon": 86.78833,
+     "z": 5098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.88861,
+     "lon": 86.785,
+     "z": 5448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.89444,
+     "lon": 86.78583,
+     "z": 5797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.89556,
+     "lon": 86.77806,
+     "z": 6146,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6), oberes Ende",
+     "lat": 27.89778,
+     "lon": 86.77972,
+     "z": 6495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4400,
+     "bis_z": 4749,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4749,
+     "bis_z": 5098,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5098,
+     "bis_z": 5448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5448,
+     "bis_z": 5797,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 5797,
+     "bis_z": 6146,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6)",
+     "von_z": 6146,
+     "bis_z": 6495,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Taboche"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_TABOCHE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6495 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TABOCHE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TABOCHE_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 1974 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Louis Dubost, Paul Gendre, Jacques Brugirard; Leitung Yannick Seigneur und Jean-Christian Michel (französische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, Infobox: Fels, Schnee und Eis",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Über Pheriche und Dingboche",
+     "lat": 27.86972,
+     "lon": 86.78667,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.88111,
+     "lon": 86.79917,
+     "z": 4749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.88056,
+     "lon": 86.78833,
+     "z": 5098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.88861,
+     "lon": 86.785,
+     "z": 5448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.89444,
+     "lon": 86.78583,
+     "z": 5797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.89556,
+     "lon": 86.77806,
+     "z": 6146,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6), oberes Ende",
+     "lat": 27.89778,
+     "lon": 86.77972,
+     "z": 6495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4400,
+     "bis_z": 4749,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4749,
+     "bis_z": 5098,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5098,
+     "bis_z": 5448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5448,
+     "bis_z": 5797,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 5797,
+     "bis_z": 6146,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 6)",
+     "von_z": 6146,
+     "bis_z": 6495,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taboche"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Taboche"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_TABOCHE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6495 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TABOCHE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

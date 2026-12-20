@@ -1,0 +1,646 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE",
+ "name": "Imja Tse (Island Peak)",
+ "hoehe": 6165,
+ "lat": 27.91667,
+ "lon": 86.93333,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Imja Tse",
+   "lat": 27.91667,
+   "lon": 86.93333,
+   "z": 6165,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Pareshaya Gyab",
+   "lat": 27.925,
+   "lon": 86.93,
+   "z": 5087,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager (Lage geschätzt)",
+   "lat": 27.92,
+   "lon": 86.933,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia: Basislager Pareshaya Gyab auf 5087 m, Hochlager auf etwa 5600 m. Die Lage der beiden Lager ist geschätzt, Baujahre nicht genannt. Gestein nicht genannt.",
+ "routen": [
+  {
+   "id": "ROUTE_IMJA_TSE_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Normalroute (Nordostgrat laut Infobox), Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Hans-Rudolf von Gunten und zwei Sherpas (Schweizer Team)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (Wikipedia), etwa 100 m fixe Seile zum Gipfelgrat",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager Pareshaya Gyab",
+     "lat": 27.92139,
+     "lon": 86.91944,
+     "z": 5087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92444,
+     "lon": 86.92556,
+     "z": 5303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 2), oberes Ende",
+     "lat": 27.92722,
+     "lon": 86.93278,
+     "z": 5518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.9225,
+     "lon": 86.93028,
+     "z": 5734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.91694,
+     "lon": 86.93139,
+     "z": 5949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.92056,
+     "lon": 86.93528,
+     "z": 6165,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 5087,
+     "bis_z": 5303,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 2)",
+     "von_z": 5303,
+     "bis_z": 5518,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5518,
+     "bis_z": 5734,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5734,
+     "bis_z": 5949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 5949,
+     "bis_z": 6165,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Imja_Tse"
+   ],
+   "offen": "Wikipedia: Hauptgipfel 1956 durch von Gunten mit zwei Sherpas, Normalroute über felsige Stufen und eine Geröllrinne, dann steiler Schnee und Eishang, Hochlager etwa 5600 m. Dass 1956 die Normalroute ging, ist eine Annahme. Der Altbestand nennt Südgrat und 1953, das passt nicht zu den Angaben der Seite. rang 1 ist eine Annahme. Eine große Spalte unter dem Gipfelgrat zwang Teams oft zur Umkehr, seit Herbst 2016 liegt dort eine fixe 5 m Aluminiumleiter. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6165 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_IMJA_TSE_SOUTHWEST_RIDGE",
+   "name": "Südwestgipfel (britische Besteigung 1953, Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": "Tenzing Norgay, Charles Evans, Alfred Gregory, Charles Wylie und sieben Sherpas (britische Everest Expedition, Trainingsübung)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang Imja Tal",
+     "lat": 27.90583,
+     "lon": 86.91722,
+     "z": 5087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.90917,
+     "lon": 86.92444,
+     "z": 5290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.91222,
+     "lon": 86.9225,
+     "z": 5492,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.9125,
+     "lon": 86.92917,
+     "z": 5695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.91667,
+     "lon": 86.92778,
+     "z": 5897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 27.91972,
+     "lon": 86.93444,
+     "z": 6100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 5087,
+     "bis_z": 5290,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5290,
+     "bis_z": 5492,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5492,
+     "bis_z": 5695,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5695,
+     "bis_z": 5897,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 5897,
+     "bis_z": 6100,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Imja_Tse"
+   ],
+   "offen": "Wikipedia: Südwestgipfel 1953 von der britischen Expedition als Training erstiegen. Welche Route, ist nicht genannt, die Zuordnung zum Südwestgrat stammt aus dem Altbestand. Die Höhe des Südwestgipfels steht nicht in den Daten, 6100 m ist geschätzt. rang 1 ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6165 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_IMJA_TSE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Normalroute (Nordostgrat laut Infobox), Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Hans-Rudolf von Gunten und zwei Sherpas (Schweizer Team)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (Wikipedia), etwa 100 m fixe Seile zum Gipfelgrat",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager Pareshaya Gyab",
+     "lat": 27.92139,
+     "lon": 86.91944,
+     "z": 5087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92444,
+     "lon": 86.92556,
+     "z": 5303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 2), oberes Ende",
+     "lat": 27.92722,
+     "lon": 86.93278,
+     "z": 5518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.9225,
+     "lon": 86.93028,
+     "z": 5734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.91694,
+     "lon": 86.93139,
+     "z": 5949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.92056,
+     "lon": 86.93528,
+     "z": 6165,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 5087,
+     "bis_z": 5303,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 2)",
+     "von_z": 5303,
+     "bis_z": 5518,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5518,
+     "bis_z": 5734,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5734,
+     "bis_z": 5949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 5949,
+     "bis_z": 6165,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Imja_Tse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_IMJA_TSE_SOUTH_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6165 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_IMJA_TSE_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_IMJA_TSE_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Normalroute (Nordostgrat laut Infobox), Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Hans-Rudolf von Gunten und zwei Sherpas (Schweizer Team)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (Wikipedia), etwa 100 m fixe Seile zum Gipfelgrat",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager Pareshaya Gyab",
+     "lat": 27.92139,
+     "lon": 86.91944,
+     "z": 5087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92444,
+     "lon": 86.92556,
+     "z": 5303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 2), oberes Ende",
+     "lat": 27.92722,
+     "lon": 86.93278,
+     "z": 5518,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.9225,
+     "lon": 86.93028,
+     "z": 5734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.91694,
+     "lon": 86.93139,
+     "z": 5949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.92056,
+     "lon": 86.93528,
+     "z": 6165,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 5087,
+     "bis_z": 5303,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 2)",
+     "von_z": 5303,
+     "bis_z": 5518,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5518,
+     "bis_z": 5734,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5734,
+     "bis_z": 5949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 5949,
+     "bis_z": 6165,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Imja_Tse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Imja_Tse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_IMJA_TSE_SOUTH_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6165 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_IMJA_TSE_SOUTH_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

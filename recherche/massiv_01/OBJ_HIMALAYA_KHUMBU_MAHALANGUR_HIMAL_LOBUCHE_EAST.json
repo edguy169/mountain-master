@@ -1,0 +1,1563 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LOBUCHE_EAST",
+ "name": "Lobuche East",
+ "hoehe": 6119,
+ "lat": 27.95836,
+ "lon": 86.79093,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lobuche East",
+   "lat": 27.95836,
+   "lon": 86.79093,
+   "z": 6119,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+  },
+  {
+   "art": "ort",
+   "name": "Dzongla (Dorf, Startpunkt Route 2010)",
+   "lat": 27.93861,
+   "lon": 86.78472,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt nur ein vorgeschobenes Basislager ohne Lage und Höhe, und Dzongla als Start. Gestein nicht genannt (nur der markante Südwestpfeiler erwähnt). Höhe von Dzongla geschätzt.",
+ "routen": [
+  {
+   "id": "ROUTE_LOBUCHE_EAST_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Südsporn (Normalweg, Erstbesteigung 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Laurence Nielson, Ang Gyalzen Sherpa (25. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang von Süden",
+     "lat": 27.94222,
+     "lon": 86.8,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.94083,
+     "lon": 86.79722,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.94778,
+     "lon": 86.7975,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.95028,
+     "lon": 86.79556,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.95389,
+     "lon": 86.79222,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Wikipedia: Erstbesteigung von Lobuche East am 25. April 1984, die Route wird nicht genannt, der Normalweg ist der Südsporn. Dass 1984 der Südsporn ging, ist eine Annahme. Der Altbestand nennt Südostgrat und 1955, das gehört nach Wikipedia zu Lobuche West (1955, Südschulter, Erstbegeher nicht genannt). Zugangshöhe 4900 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_LOBUCHE_EAST_EAST_FACE",
+   "name": "Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 27.94944,
+     "lon": 86.8125,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.96056,
+     "lon": 86.80806,
+     "z": 5144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.96278,
+     "lon": 86.80417,
+     "z": 5388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.96361,
+     "lon": 86.79722,
+     "z": 5631,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 4), oberes Ende",
+     "lat": 27.95778,
+     "lon": 86.79361,
+     "z": 5875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5144,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5144,
+     "bis_z": 5388,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5388,
+     "bis_z": 5631,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Eiswand (Abschnitt 4)",
+     "von_z": 5631,
+     "bis_z": 5875,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5875,
+     "bis_z": 6119,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia nennt keine Ostwand, das Jahr 1965 im Altbestand ist nicht bestätigt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_LOBUCHE_EAST_WEST_PILLAR_1991",
+   "name": "Westpfeiler zum Nordwestgipfel (1991, Fixseile)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Eric Brand, Pemba Norbu",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers",
+     "lat": 27.94944,
+     "lon": 86.77389,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.95556,
+     "lon": 86.77861,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.955,
+     "lon": 86.78389,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.95528,
+     "lon": 86.7875,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 27.96,
+     "lon": 86.78806,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: mit Fixseilen. Ziel ist der Nordwestgipfel, seine Höhe liegt nicht in den Daten. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_LOBUCHE_EAST_WEST_PILLAR_1995",
+   "name": "Westpfeiler (1995, 6b+)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Carlos Miguel, Eduard Sanchez",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b+ mit einer Hakenstelle (Wikipedia)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers",
+     "lat": 27.94944,
+     "lon": 86.77389,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.95556,
+     "lon": 86.77861,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.955,
+     "lon": 86.78389,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 3), oberes Ende",
+     "lat": 27.95528,
+     "lon": 86.7875,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 27.96,
+     "lon": 86.78806,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: 6b+ mit einer Hakenstelle, kreuzt die Route von 1991 auf halber Höhe. 6b+ ist als UIAA VII geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_LOBUCHE_EAST_TALKING_ABOUT_TSAMPA",
+   "name": "Talking About Tsampa (Nordostwand, 1998)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Tomaž Humar, Janez Jeglič, Carlos Carsolio (Alpinstil, 900 m)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, 900 m",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 27.95694,
+     "lon": 86.80583,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.96028,
+     "lon": 86.8025,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.96139,
+     "lon": 86.79972,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.96,
+     "lon": 86.79583,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.95944,
+     "lon": 86.7925,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: neue Alpinstil Route an der Nordostwand. Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_LOBUCHE_EAST_NIGHT_TERRORS",
+   "name": "Night Terrors (Südwestwand, 2010)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Joel Kauffman, Jarad Vilhauer (30. Oktober, 37 Stunden vom Basislager zum Gipfel)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 27.93917,
+     "lon": 86.78639,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.94889,
+     "lon": 86.785,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.94861,
+     "lon": 86.78917,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.95333,
+     "lon": 86.78944,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.95472,
+     "lon": 86.79139,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: neue Route an der Südwestwand. Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_LOBUCHE_EAST_LE_QUATUOR_A_CORDES",
+   "name": "Le Quatuor à Cordes (2010, 1100 m)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Antonin Cecchini, Laurent Thévenot, Aurélien Vaissière, Symon Welfringer (Start in Dzongla)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, 1100 m",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Dzongla",
+     "lat": 27.94944,
+     "lon": 86.77389,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.95556,
+     "lon": 86.77861,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.955,
+     "lon": 86.78389,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 3), oberes Ende",
+     "lat": 27.95528,
+     "lon": 86.7875,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 27.96,
+     "lon": 86.78806,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: ähnlich der Route von 1995. Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_LOBUCHE_EAST_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Südsporn (Normalweg, Erstbesteigung 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Laurence Nielson, Ang Gyalzen Sherpa (25. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang von Süden",
+     "lat": 27.94222,
+     "lon": 86.8,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.94083,
+     "lon": 86.79722,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.94778,
+     "lon": 86.7975,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.95028,
+     "lon": 86.79556,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.95389,
+     "lon": 86.79222,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_LOBUCHE_EAST_SOUTHEAST_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_LOBUCHE_EAST_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LOBUCHE_EAST_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Südsporn (Normalweg, Erstbesteigung 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Laurence Nielson, Ang Gyalzen Sherpa (25. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang von Süden",
+     "lat": 27.94222,
+     "lon": 86.8,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.94083,
+     "lon": 86.79722,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.94778,
+     "lon": 86.7975,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.95028,
+     "lon": 86.79556,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.95389,
+     "lon": 86.79222,
+     "z": 5713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 5), oberes Ende",
+     "lat": 27.95722,
+     "lon": 86.79111,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.9575,
+     "lon": 86.79278,
+     "z": 6119,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4900,
+     "bis_z": 5103,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5103,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5306,
+     "bis_z": 5510,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5510,
+     "bis_z": 5713,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firnhang (Abschnitt 5)",
+     "von_z": 5713,
+     "bis_z": 5916,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5916,
+     "bis_z": 6119,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lobuche_East"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lobuche_East"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_LOBUCHE_EAST_SOUTHEAST_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6119 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_LOBUCHE_EAST_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

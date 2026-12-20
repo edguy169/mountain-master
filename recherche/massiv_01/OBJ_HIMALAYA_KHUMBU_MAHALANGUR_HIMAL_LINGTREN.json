@@ -1,0 +1,636 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LINGTREN",
+ "name": "Lingtren",
+ "hoehe": 6713,
+ "lat": 28.02748,
+ "lon": 86.85525,
+ "gestein": [
+  "Gneis (Südwand, schwarz), darüber Granitlager (Wikipedia)"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lingtren",
+   "lat": 28.02748,
+   "lon": 86.85525,
+   "z": 6713,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+  },
+  {
+   "art": "lager",
+   "name": "West-Rongbuk-Gletscher, Zugang (Basis geschätzt)",
+   "lat": 28.005,
+   "lon": 86.81139,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt kein Basislager für Lingtren, nur dass der Berg vom Everest-Basislager aus weniger als 5 km entfernt sichtbar ist.",
+ "routen": [
+  {
+   "id": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung 1935 (Route nicht beschrieben)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Eric Shipton, Leslie Vickery Bryant (erst Nebengipfel Lingtrennup, dann Hauptgipfel)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe, Infobox: Weg über Gletscher, Schnee und Eis",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "West-Rongbuk-Gletscher (Tibet)",
+     "lat": 28.03028,
+     "lon": 86.82917,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 28.03194,
+     "lon": 86.83222,
+     "z": 5663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 28.02528,
+     "lon": 86.8325,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 28.02722,
+     "lon": 86.84806,
+     "z": 6188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 28.02722,
+     "lon": 86.85111,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 28.02806,
+     "lon": 86.85444,
+     "z": 6713,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5400,
+     "bis_z": 5663,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5663,
+     "bis_z": 5925,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5925,
+     "bis_z": 6188,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6188,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6450,
+     "bis_z": 6713,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lingtren"
+   ],
+   "offen": "Wikipedia nennt die Route nicht. Die Zuordnung zum Westgrat stammt aus daten/routen.json und ist nicht belegt. rang 4 (kleines Team, kein Stützpunktsystem) ist eine Annahme zur Zwei Mann Besteigung. Seit 1935 gibt es keine anerkannte weitere Besteigung, die Behauptung von Bart Vos 1993 gilt als widerlegt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_LINGTREN_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 28.05556,
+     "lon": 86.8525,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 28.04861,
+     "lon": 86.85194,
+     "z": 5663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 28.03944,
+     "lon": 86.85583,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 28.03417,
+     "lon": 86.85528,
+     "z": 6188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 4), oberes Ende",
+     "lat": 28.03583,
+     "lon": 86.85972,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 28.02806,
+     "lon": 86.85444,
+     "z": 6713,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5400,
+     "bis_z": 5663,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5663,
+     "bis_z": 5925,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5925,
+     "bis_z": 6188,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Eiswand (Abschnitt 4)",
+     "von_z": 6188,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6450,
+     "bis_z": 6713,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lingtren"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1965 im Altbestand ist nicht bestätigt, Wikipedia kennt keine weitere Route. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_LINGTREN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Erstbesteigung 1935 (Route nicht beschrieben)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Eric Shipton, Leslie Vickery Bryant (erst Nebengipfel Lingtrennup, dann Hauptgipfel)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe, Infobox: Weg über Gletscher, Schnee und Eis",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "West-Rongbuk-Gletscher (Tibet)",
+     "lat": 28.03028,
+     "lon": 86.82917,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 28.03194,
+     "lon": 86.83222,
+     "z": 5663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 28.02528,
+     "lon": 86.8325,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 28.02722,
+     "lon": 86.84806,
+     "z": 6188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 28.02722,
+     "lon": 86.85111,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 28.02806,
+     "lon": 86.85444,
+     "z": 6713,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5400,
+     "bis_z": 5663,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5663,
+     "bis_z": 5925,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5925,
+     "bis_z": 6188,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6188,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6450,
+     "bis_z": 6713,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lingtren"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LINGTREN_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 1935 (Route nicht beschrieben)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Eric Shipton, Leslie Vickery Bryant (erst Nebengipfel Lingtrennup, dann Hauptgipfel)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe, Infobox: Weg über Gletscher, Schnee und Eis",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "West-Rongbuk-Gletscher (Tibet)",
+     "lat": 28.03028,
+     "lon": 86.82917,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 28.03194,
+     "lon": 86.83222,
+     "z": 5663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 28.02528,
+     "lon": 86.8325,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 28.02722,
+     "lon": 86.84806,
+     "z": 6188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 28.02722,
+     "lon": 86.85111,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 28.02806,
+     "lon": 86.85444,
+     "z": 6713,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5400,
+     "bis_z": 5663,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5663,
+     "bis_z": 5925,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5925,
+     "bis_z": 6188,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6188,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6450,
+     "bis_z": 6713,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lingtren"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lingtren"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6713 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
