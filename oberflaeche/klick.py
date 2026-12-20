@@ -1,12 +1,12 @@
 """Baut die Vorschau zum Durchklicken: jedes Bild bekommt unsichtbare Knöpfe genau da, wo im Entwurf Knöpfe sind."""
 import json,subprocess,sys
 from playwright.sync_api import sync_playwright
-S=dict(Main='1_Home.jpg',Question='10_Question.jpg',World='2_World.jpg',Mountain='3_Mountain.jpg',Draw='4_New_route.jpg',Climbers='5_Climbers_you.jpg',Climber='6_Climbers_Werner.jpg',Planning='7_Planning.jpg',Trip='8_Trip.jpg',Expedition='9_Expedition.jpg',Everyone='11_All_climbers.jpg',Matterhorn='12_Matterhorn.jpg',Yours='13_Your_history.jpg',Terral='14_Terral_history.jpg',Mumford='15_Mumford_history.jpg',MumfordP='16_Mumford_profile.jpg',Basecamp='17_Expedition_basecamp.jpg',Tomorrow='18_Tomorrow.jpg')
-MENU=[('Expedition','Basecamp'),('Home','Main'),('World','World'),('Climbers','Climbers'),('Planning','Planning')]
+S=dict(Main='1_Home.jpg',Question='10_Question.jpg',World='2_World.jpg',Mountain='3_Mountain.jpg',Draw='4_New_route.jpg',Climbers='5_Climbers_you.jpg',Climber='6_Climbers_Werner.jpg',Planning='7_Planning.jpg',Trip='8_Trip.jpg',Expedition='9_Expedition.jpg',Everyone='11_All_climbers.jpg',Matterhorn='12_Matterhorn.jpg',Yours='13_Your_history.jpg',Terral='14_Terral_history.jpg',Mumford='15_Mumford_history.jpg',MumfordP='16_Mumford_profile.jpg',Basecamp='17_Expedition_basecamp.jpg',Tomorrow='18_Tomorrow.jpg',Climb='19_On_the_mountain.jpg',Night='20_Emergency.jpg')
+MENU=[('Expedition','Basecamp'),('The climb','Climb'),('Home','Main'),('World','World'),('Climbers','Climbers'),('Planning','Planning')]
 Z={'Main':{'Answer':'Question','Plan a trip':'Planning','Ask for leave':'Trip'},
  'Question':{'“Hans':'Main','“A few':'Main','“I don':'Main'},
  'World':{'Open the Matterhorn':'Matterhorn','Everyone':'Everyone','Matterhorn':'Matterhorn','New route':'Draw','Werner':'Climber'},
- 'Mountain':{'History':'Matterhorn','Yosemite Valley':'World','Draw a line':'Draw','Continue':'Draw'},
+ 'Mountain':{'History':'Matterhorn','Yosemite Valley':'World','Draw a line':'Draw','Continue':'Draw','Plan the Nose':'Climb'},'Climb':{'Climb on':'Night','Change the route':'Draw'},'Night':{'Change the route':'Draw'},
  'Draw':{'El Capitan':'Mountain','World':'World','Yosemite Valley':'World'},
  'Climbers':{'Werner':'Climber','All climbers':'Everyone','History':'Yours'},'Climber':{'Toni Berger':'Climbers','All climbers':'Everyone'},'Everyone':{'Climbers':'Climbers','Toni Berger':'Climbers','Lucien Terral':'Terral'},'Yours':{'Profile':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Terral':{'Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Basecamp':{'Change':'Tomorrow'},'Tomorrow':{'OK':'Basecamp','Cancel':'Basecamp'},'MumfordP':{'History':'Mumford','Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Mumford':{'Profile':'MumfordP','Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Matterhorn':{'Albert Mumford':'MumfordP','Valais Alps':'World','On the mountain':'Mountain','Plan the':'Trip'},'Planning':{},'Trip':{'Planning':'Planning'},'Expedition':{'Planning':'Planning','Until something':'Basecamp'}}
 aus={}

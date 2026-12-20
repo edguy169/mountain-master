@@ -154,5 +154,40 @@
   "ohne_funk": "Ort und Zustand sind der letzte bekannte Stand mit Datum",
   "anmarsch": "dieselbe Seite, statt der Lager die Etappen"
  },
- "neben_einem_knopf": "nur eine Zahl, eine Frist oder eine Warnung, nie eine Erklärung, was der Knopf bringt"
+ "neben_einem_knopf": "nur eine Zahl, eine Frist oder eine Warnung, nie eine Erklärung, was der Knopf bringt",
+ "am_berg": {
+  "menue": "The climb, ganz oben an der Stelle von Home",
+  "links": "Berg in 3D (daten/ansicht_am_berg.json), darunter Legende und Change the route",
+  "szene": {
+   "saetze_hoechstens": 4,
+   "moeglichkeit_zeigt": [
+    "Dauer",
+    "Warnung, wenn die Figur die Gefahr kennt"
+   ],
+   "geht_nicht": "grau mit Grund",
+   "partner": "ein Satz mit Bild, nur wenn er etwas will",
+   "notfall": "roter Streifen Emergency"
+  },
+  "seilschaft": [
+   "Zustand in einem Wort",
+   "Essen in Tagen",
+   "Rucksäcke per Klick"
+  ],
+  "heute": {
+   "zeilen": 3,
+   "klick": "ganze Tour"
+  },
+  "oben": [
+   "Datum",
+   "Uhrzeit",
+   "Ort",
+   "Höhe",
+   "Wetter"
+  ],
+  "spielweise": {
+   "Play it all": "Selbst spielen",
+   "Only danger": "Frag mich, wenn es gefährlich wird",
+   "Skip to the end": "Ganz überspringen"
+  }
+ }
 }
