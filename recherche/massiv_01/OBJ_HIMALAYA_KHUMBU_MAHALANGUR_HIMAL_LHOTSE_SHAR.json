@@ -1,0 +1,636 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_SHAR",
+ "name": "Lhotse Shar",
+ "hoehe": 8383,
+ "lat": 27.95833,
+ "lon": 86.94333,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lhotse Shar",
+   "lat": 27.95833,
+   "lon": 86.94333,
+   "z": 8383,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+  },
+  {
+   "art": "lager",
+   "name": "Südlicher Gletscher",
+   "lat": 27.91361,
+   "lon": 86.91083,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+  }
+ ],
+ "bemerkung_orte": "Nur der Gipfel ist belegt, der Gletscher ist aus dem Altbestand geschätzt. Gestein: keine geöffnete Quelle.",
+ "bemerkung_fehlend": "Versuch 1980 Jaeger am Lhotse Shar, zuletzt bei 8200 m gesehen (Wikipedia). Nicht eingetragen, keine Linie.",
+ "routen": [
+  {
+   "id": "ROUTE_LHOTSE_SHAR_SOUTHWEST_RIDGE_SOUTHEAST_RIDGE_FIRST_ASCENT_1970",
+   "name": "Südwestgrat und Südostgrat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Sepp Mayerl, Rolf Walter (Österreicher, 12. Mai 1970)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Südlicher Gletscher",
+     "lat": 27.92556,
+     "lon": 86.91389,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South glacier approach, oberes Ende",
+     "lat": 27.94,
+     "lon": 86.94083,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Ridge lower, oberes Ende",
+     "lat": 27.94944,
+     "lon": 86.94639,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Ridge mixed, oberes Ende",
+     "lat": 27.95667,
+     "lon": 86.93944,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broad southeast snow slope to false summit, oberes Ende",
+     "lat": 27.95778,
+     "lon": 86.94472,
+     "z": 8100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corniced ridge and steep summit face, oberes Ende",
+     "lat": 27.96139,
+     "lon": 86.93278,
+     "z": 8383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "South glacier approach",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Southwest Ridge lower",
+     "von_z": 6000,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Southwest Ridge mixed",
+     "von_z": 6900,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Broad southeast snow slope to false summit",
+     "von_z": 7600,
+     "bis_z": 8100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Corniced ridge and steep summit face",
+     "von_z": 8100,
+     "bis_z": 8383,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lhotse"
+   ],
+   "offen": "Wikipedia: Erstbesteigung am 12. Mai 1970 durch Mayerl und Walter, die Route nennt die Seite nicht, sie stammt aus daten/routen.json. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. "
+  },
+  {
+   "id": "ROUTE_LHOTSE_SHAR_SOUTHSOUTHEAST_RIDGE_JAPANESE_ATTEMPT_1965",
+   "name": "Versuch 1965 am Süd-Südostgrat (Japaner)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Japanische Expedition (Namen nicht belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Südlicher Gletscher",
+     "lat": 27.92556,
+     "lon": 86.91389,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South glacier approach, oberes Ende",
+     "lat": 27.94,
+     "lon": 86.94083,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South-southeast ridge lower, oberes Ende",
+     "lat": 27.94944,
+     "lon": 86.94639,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South-southeast ridge mixed, oberes Ende",
+     "lat": 27.95667,
+     "lon": 86.93944,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broad upper snow slope to ridge notch, oberes Ende",
+     "lat": 27.95778,
+     "lon": 86.94472,
+     "z": 8100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deep notch, corniced upper ridge and summit face, oberes Ende",
+     "lat": 27.96139,
+     "lon": 86.93278,
+     "z": 8383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "South glacier approach",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "South-southeast ridge lower",
+     "von_z": 6000,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "South-southeast ridge mixed",
+     "von_z": 6900,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Broad upper snow slope to ridge notch",
+     "von_z": 7600,
+     "bis_z": 8100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Deep notch, corniced upper ridge and summit face",
+     "von_z": 8100,
+     "bis_z": 8383,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lhotse"
+   ],
+   "offen": "Wikipedia: 1965 japanische Expedition an Lhotse Shar bis 8100 m. Der Altbestand führt Abschnitte bis zum Gipfel, der Versuch endete aber bei 8100 m, die Abschnitte darüber sind nicht begangen worden. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. "
+  },
+  {
+   "id": "MM_NEU_LHOTSE_SHAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Südwestgrat und Südostgrat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Sepp Mayerl, Rolf Walter (Österreicher, 12. Mai 1970)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Südlicher Gletscher",
+     "lat": 27.92556,
+     "lon": 86.91389,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South glacier approach, oberes Ende",
+     "lat": 27.94,
+     "lon": 86.94083,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Ridge lower, oberes Ende",
+     "lat": 27.94944,
+     "lon": 86.94639,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Ridge mixed, oberes Ende",
+     "lat": 27.95667,
+     "lon": 86.93944,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broad southeast snow slope to false summit, oberes Ende",
+     "lat": 27.95778,
+     "lon": 86.94472,
+     "z": 8100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corniced ridge and steep summit face, oberes Ende",
+     "lat": 27.96139,
+     "lon": 86.93278,
+     "z": 8383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "South glacier approach",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Southwest Ridge lower",
+     "von_z": 6000,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Southwest Ridge mixed",
+     "von_z": 6900,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Broad southeast snow slope to false summit",
+     "von_z": 7600,
+     "bis_z": 8100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Corniced ridge and steep summit face",
+     "von_z": 8100,
+     "bis_z": 8383,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lhotse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_LHOTSE_SHAR_SOUTHWEST_RIDGE_SOUTHEAST_RIDGE_FIRST_ASCENT_1970, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_LHOTSE_SHAR_SOUTHWEST_RIDGE_SOUTHEAST_RIDGE_FIRST_ASCENT_1970"
+  },
+  {
+   "id": "MM_NEU_LHOTSE_SHAR_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Südwestgrat und Südostgrat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Sepp Mayerl, Rolf Walter (Österreicher, 12. Mai 1970)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Südlicher Gletscher",
+     "lat": 27.92556,
+     "lon": 86.91389,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South glacier approach, oberes Ende",
+     "lat": 27.94,
+     "lon": 86.94083,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Ridge lower, oberes Ende",
+     "lat": 27.94944,
+     "lon": 86.94639,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Ridge mixed, oberes Ende",
+     "lat": 27.95667,
+     "lon": 86.93944,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broad southeast snow slope to false summit, oberes Ende",
+     "lat": 27.95778,
+     "lon": 86.94472,
+     "z": 8100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corniced ridge and steep summit face, oberes Ende",
+     "lat": 27.96139,
+     "lon": 86.93278,
+     "z": 8383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "South glacier approach",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Southwest Ridge lower",
+     "von_z": 6000,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Southwest Ridge mixed",
+     "von_z": 6900,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Broad southeast snow slope to false summit",
+     "von_z": 7600,
+     "bis_z": 8100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    },
+    {
+     "name": "Corniced ridge and steep summit face",
+     "von_z": 8100,
+     "bis_z": 8383,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Lhotse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lhotse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_LHOTSE_SHAR_SOUTHWEST_RIDGE_SOUTHEAST_RIDGE_FIRST_ASCENT_1970, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_LHOTSE_SHAR_SOUTHWEST_RIDGE_SOUTHEAST_RIDGE_FIRST_ASCENT_1970"
+  }
+ ]
+}
