@@ -8,13 +8,13 @@ def seite(liste):
     gut=[e for e in liste if kommt_rein(**{k:v for k,v in e.items() if k!='name'})]
     return [e['name'] for e in sorted(gut,key=lambda e:(not e.get('eigenes_ziel',False),not e.get('bekannter',False),-max(e.get('wert',0),e.get('ansehen_toter',0))))]
 F=[dict(name='Neue Route an der Watzmann-Ostwand durch Österreicher',wo='land',wert=150),
-   dict(name='Neue Route im Wetterstein, Stufe 6, regionaler Berg',wo='region',wert=30),
-   dict(name='Dieselbe Route in Patagonien',wo='welt',wert=30),
+   dict(name='Neue Route im Wetterstein, Stufe 6, regionaler Berg',wo='region',wert=60),
+   dict(name='Dieselbe Route in Patagonien',wo='welt',wert=60),
    dict(name='Wiederholung der Eiger-Nordwand durch Deutsche',wo='land',wert=300,rekord=False),
    dict(name='Wiederholung der Eiger-Nordwand durch Japaner',wo='welt',wert=300,rekord=False),
    dict(name='Neue Route in der Eiger-Nordwand durch Japaner',wo='welt',wert=900),
-   dict(name='Erstbesteigung des Cerro Torre',wo='welt',wert=750),
-   dict(name='Kaum bekannter 6.000er, Erstbesteigung durch Italiener',wo='welt',wert=25),
+   dict(name='Erstbesteigung des Cerro Torre',wo='welt',wert=1050),
+   dict(name='Kaum bekannter 6.000er, Erstbesteigung durch Italiener',wo='welt',wert=50),
    dict(name='Bekannter Japaner mit Ansehen 800 stirbt',wo='welt',ansehen_toter=800),
    dict(name='Dein Seilpartner mit Ansehen 50 stirbt',wo='region',ansehen_toter=50,bekannter=True)]
 if __name__=='__main__':

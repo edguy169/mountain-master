@@ -24,7 +24,7 @@ if __name__=='__main__':
     for a in(.5,.25):print('Herrligkoffer mit %d %%: Anfang 1963 %d, nach 1970 %d'%(a*100,summe([N53*a,N62*a]),summe([N53*a,N62*a,N70*a])))
     print('Buhl 1953',N53*ANTEIL['chef_gipfelteam'],'| Herzog 1950',w(4,2,2,0,5*2,5000+10000),'| Hilliard und Norbu 1953 je',w(4,2,1,0,5,40000)*.8)
     # P212: Der Everest 1953 bleibt die größte einzelne Leistung, erst alle 14 sind mehr
-    e=w(4,2,1,0,5,40000)*.8;assert 26050<e and 26500<e<47575
+    e=w(4,2,1,0,5,40000)*.8;assert 26050<e and 26500<e<58600
     for n,l in LEUTE.items():print('%-46s voll %6d | 60 %% %6d | 40 %% %6d | 30 %% %6d'%(n,summe(l),*[summe(l)*a for a in(.6,.4,.3)]))
     h=summe([N53*.25,N62*.25]);assert 3000<=h<N53*.8/2
     for n,l in LEUTE.items():

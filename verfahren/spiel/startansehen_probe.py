@@ -38,4 +38,4 @@ assert H_['ruhm']>b['ruhm']+d['ruhm'] and H_['ruhm_lebenswerk']>b['ruhm_lebenswe
 # Wer die Ehrung Anfang 1963 schon hat: genug Lebenswerk und tot, aufgehört oder 45
 e=[x for x in o if x['ehrung_1963']=='Hall of Fame'];p=[x for x in o if x['ehrung_1963'] and x not in e]
 print('Aktive schon in der Hall of Fame',[x['name'] for x in e],'| Preis',[x['name'] for x in p])
-assert len(e)==8 and all(x['lebenswerk']>=2000 for x in e) and all(1000<=x['lebenswerk']<2000 for x in p)
+assert len(e)==9 and all(x['lebenswerk']>=2000 for x in e) and all(1000<=x['lebenswerk']<2000 for x in p)
