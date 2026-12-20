@@ -1,0 +1,1573 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_MONCH",
+ "name": "Mönch",
+ "hoehe": 4110,
+ "lat": 46.55833,
+ "lon": 7.99722,
+ "gestein": [
+  {
+   "was": "Nordwand unten (Lauper-Rippe)",
+   "gestein": "Kalkstein, oben Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/lauper-rib/579367/c-"
+  },
+  {
+   "was": "Nordwestwand",
+   "gestein": "schlechter, steinschlaggefährdeter Fels",
+   "fest": "sehr brüchig",
+   "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mönch",
+   "lat": 46.55851,
+   "lon": 7.99725,
+   "z": 4110,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+  },
+  {
+   "art": "huette",
+   "name": "Mönchsjochhütte",
+   "lat": 46.55002,
+   "lon": 8.01166,
+   "z": 3657,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": "CAMP_ALPS_MOENCHSJOCH",
+   "quelle": "https://de.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "art": "ort",
+   "name": "Jungfraujoch (Bahnhof und Touristenhaus)",
+   "lat": 46.5472,
+   "lon": 7.98581,
+   "z": 3454,
+   "genau": "geschätzt",
+   "baujahr": 1912,
+   "lager": "CAMP_ALPS_JUNGFRAUJOCH_TOURIST_HOUSE",
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "huette",
+   "name": "Guggihütte SAC",
+   "lat": 46.55433,
+   "lon": 7.95438,
+   "z": 2791,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GUGGIHUETTE",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+  },
+  {
+   "art": "ort",
+   "name": "Station Eigergletscher",
+   "lat": 46.575,
+   "lon": 7.974,
+   "z": 2320,
+   "genau": "geschätzt",
+   "baujahr": 1898,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "lager",
+   "name": "Gletscherbecken unter der Lauper-Rippe (SummitPost: etwa 3100 m)",
+   "lat": 46.55875,
+   "lon": 7.98186,
+   "z": 3100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/579371/lauper-route.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Einmündung der Lauper-Route in den Nordostgrat (SummitPost: etwa 4030 m)",
+   "lat": 46.55858,
+   "lon": 7.99845,
+   "z": 4030,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/lauper-route/579371"
+  },
+  {
+   "art": "markant",
+   "name": "Nollen (Eiswall am Nordwestbollwerk)",
+   "lat": 46.55405,
+   "lon": 7.97031,
+   "z": 3550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+  }
+ ],
+ "bemerkung_orte": "Die Höhen der Mönchsjochhütte (3657 m), des Jungfraujochs (3454 m), der Guggihütte (2791 m) und der Station Eigergletscher (2320 m) stammen aus de.wikipedia, SAC und SummitPost, die Koordinaten sind geschätzt. Die Mönchsjochhütte ist laut de.wikipedia (Eiger-Seite) seit 1979 in Betrieb, 1963 stand sie noch nicht. Die Guggihütte steht nach daten/lager_und_huetten.json 1963, ein Baujahr nennt keine geöffnete Seite. Die Höhe des Nollen (3550 m) ist geschätzt, keine Quelle nennt sie. Zustand 1963: Bahn und Jungfraujoch seit 1912 (de.wikipedia Jungfraubahn), das Sphinx-Observatorium wird dort ohne Baujahr erwähnt. Echte Mönch-Routen, die ich im SAC-Archiv fand und nicht eingetragen habe, weil dort nur Name und Grad stehen: Südwand (S), Südwand-Abbrüche, Südwandcouloir, Westwand (Zentral-Couloir, Fuchs-Kohler, Faden-Couloir, Hintermeier-Sporrer), Nordwand Diagonal-Route, Ochsner-Pitelka, Leysin-Couloir, Rathmayr (SS IV), Nordostwand (SS-).",
+ "routen": [
+  {
+   "id": "ROUTE_MOENCH_EAST_RIDGE_SOUTH_ARM_NORMAL_ROUTE",
+   "name": "Südarm des Ostgrates (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (SAC), ZS- (SAC-Archiv, Führer), ZS- mit II UIAA (de.wikipedia), PD (thecrag)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbeginn",
+     "lat": 46.55388,
+     "lon": 8.00356,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": 46.55731,
+     "lon": 8.00049,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Grat",
+     "von_z": 3657,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    },
+    {
+     "name": "Felsgrat bis II",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+    },
+    {
+     "name": "Gipfelfirn mit Wechten",
+     "von_z": 4000,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/m-nch/150525"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)",
+    "https://summitpost.org/m-nch/150525",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/"
+   ],
+   "offen": "Erstbesteigung des Berges am 15. August 1857 durch Christian Almer, Christian Kaufmann, Ulrich Kaufmann und Sigismund Porges (de.wikipedia, Timeline). Welche Linie sie nahmen, steht in keiner geöffneten Quelle, deshalb ist jahr hier leer und die Erstbegeher ebenfalls. Der Normalweg ist seit langem Standard (SAC: Normalweg, 3 bis 4 Stunden, 650 m), rang 4 und frei true sind daher eine Annahme. Grad stimmt in SAC (AD-), Führerliste (ZS-) und de.wikipedia (ZS-, II) überein, 2 bis 3,5 Stunden ab Hütte. Das Jungfraujoch (3454 m) ist der alternative Ausgang. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MOENCH_EAST_RIDGE_NORTHEAST_ARM",
+   "name": "Nordostarm des Ostgrates",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), ZS (Führer), ZS mit III+ UIAA (de.wikipedia)",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbeginn",
+     "lat": 46.55388,
+     "lon": 8.00291,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm",
+     "lat": 46.55751,
+     "lon": 8.00044,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Grat",
+     "von_z": 3657,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    },
+    {
+     "name": "Felsgrat bis III+",
+     "von_z": 3850,
+     "bis_z": 4020,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 4020,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen in allen geöffneten Seiten (SAC-Archiv nennt nur Führerauflagen). Das Jahr 1930 der alten Liste stammt von dort und ist nicht belegt. Grad SAC AD, Führer ZS, de.wikipedia ZS mit III+ (3 bis 4 Stunden SAC, 4 bis 5 Stunden de.wikipedia). rang 4, frei true sind Annahmen für eine klassische Gratroute. SAC: 560 m Aufstieg und 120 m Abstieg, das passt zum Start an der Hütte. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MOENCH_NORTHEAST_RIDGE",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+ (SAC), ZS+ (Führer 2013), ZS (de.wikipedia)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels am Grat",
+     "lat": 46.55621,
+     "lon": 8.00181,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 46.55776,
+     "lon": 8.00063,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang und Schneegrat",
+     "von_z": 3657,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    },
+    {
+     "name": "Felsgrat",
+     "von_z": 3900,
+     "bis_z": 4030,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 4030,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen in allen geöffneten Seiten (altes Jahr 1930 nicht belegt). Grad: SAC AD+ (4 bis 5 Stunden, 570 m und 120 m Abstieg), Führer ZS+, de.wikipedia ZS. wert_fels 4 ist eine Schätzung aus AD+, die Quellen nennen keinen UIAA-Wert. SummitPost nennt den Nordostgrat der Lauper-Route ab etwa 4030 m (SummitPost Lauper), das ist ein anderer Teil. rang 4 und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MOENCH_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+ (SAC), ZS+ (Führer), ZS+ mit III- UIAA (de.wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jungfraujoch",
+     "lat": 46.5472,
+     "lon": 7.98581,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Felsen",
+     "lat": 46.55391,
+     "lon": 7.99206,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm",
+     "lat": 46.55719,
+     "lon": 7.99462,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang und Schneegrat ab dem Jungfraujoch",
+     "von_z": 3454,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    },
+    {
+     "name": "Felsgrat bis III-",
+     "von_z": 3750,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 4000,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen in den geöffneten Seiten (altes Jahr 1930 nicht belegt). SAC empfiehlt die Route ausdrücklich (SAC-Archiv). Grad: SAC AD+ (3 bis 4 Stunden, 670 m), de.wikipedia ZS+ mit III- (3 bis 4 Stunden ab Jungfraujoch). rang 4, frei true sind Annahmen. Das Jungfraujoch liegt nach dem Höhengitter bei 3454 m. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MOENCH_NOLLEN_ROUTE",
+   "name": "Nordwestbollwerk (Nollen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (SAC, thecrag), S (de.wikipedia, Führer), 70 Grad, 1320 m (bergsteigen.com)",
+   "grad_uiaa": "V",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Guggihütte",
+     "lat": 46.55433,
+     "lon": 7.95438,
+     "z": 2791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.55407,
+     "lon": 7.96669,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nollen",
+     "lat": 46.55405,
+     "lon": 7.97031,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oben Nollen",
+     "lat": 46.55718,
+     "lon": 7.9862,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": 46.55806,
+     "lon": 7.99398,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Gletscher",
+     "von_z": 2791,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/nollen-route-nordwestbollwerk/"
+    },
+    {
+     "name": "Gletscherbruch und Randkluft",
+     "von_z": 3050,
+     "bis_z": 3350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/nollen-route-nordwestbollwerk/"
+    },
+    {
+     "name": "Eisnollen, Eiswall",
+     "von_z": 3350,
+     "bis_z": 3650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/nollen-route-nordwestbollwerk/"
+    },
+    {
+     "name": "Firnwand zum Südwestgrat",
+     "von_z": 3650,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/nollen-route-nordwestbollwerk/"
+    },
+    {
+     "name": "Südwestgrat im Firn zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/nollen-route-nordwestbollwerk/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)",
+    "https://www.bergsteigen.com/touren/eisklettern/nollen-route-nordwestbollwerk/",
+    "https://summitpost.org/m-nch/150525",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
+    "https://cosleyhouston.com/monch-nollen.htm"
+   ],
+   "offen": "Erstbegeher und Jahr fehlen in den geöffneten Seiten. Der Nollen ist ein Eiswall am Nordwestbollwerk, SAC nennt D, 6 bis 8 Stunden, 1350 m, de.wikipedia S (6 bis 10 Stunden ab Guggihütte 2791 m), bergsteigen.com 70 Grad, 1320 m, 7 Stunden, Einstieg 2791 m. Ein Besucher auf SummitPost schrieb, der Nollen sei damals fast senkrecht gewesen (SummitPost-Log), das Eis schwankt je nach Jahr, ich nehme 70 Grad, wert_eis 5. Abstieg über den Südostgrat (bergsteigen.com). rang 4 und frei true sind Annahmen. Der Zustieg zur Guggihütte (2791 m) liegt nach SAC bei 2791 m, die Koordinate ist aus dem Höhengitter geschätzt. Die Höhen der Abschnitte sind geschätzt, nur Hütte und Gipfel sind belegt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MOENCH_NORTH_FACE_LAUPER_ROUTE",
+   "name": "Nordwand, Lauper-Route (Nordwandrippe)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1921,
+   "erstbegeher": "Hans Lauper, Max Liniger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD IV 60 Grad (SummitPost); TD (SAC); SS IV (Führer 2010); TD (UKClimbing)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Guggihütte",
+     "lat": 46.55433,
+     "lon": 7.95438,
+     "z": 2791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": 46.55406,
+     "lon": 7.96828,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld",
+     "lat": 46.55405,
+     "lon": 7.97031,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe",
+     "lat": 46.55841,
+     "lon": 7.98457,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rippe",
+     "lat": 46.55677,
+     "lon": 7.99245,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 46.5582,
+     "lon": 7.99505,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Gletscher zum Gletscherbecken",
+     "von_z": 2791,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/579371/lauper-route.html"
+    },
+    {
+     "name": "Südwestflanke II, 80 m, brüchiger Fels zum Eisfeld",
+     "von_z": 3100,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/579371/lauper-route.html"
+    },
+    {
+     "name": "Eisfeld und Lauper-Rippe",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/579371/lauper-route.html"
+    },
+    {
+     "name": "Felsrippe mit der Schlüsselstelle (senkrechter Riss)",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/579371/lauper-route.html"
+    },
+    {
+     "name": "Gneisfels und Schneegrat zum Nordostgrat",
+     "von_z": 3850,
+     "bis_z": 4030,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/579371/lauper-route.html"
+    },
+    {
+     "name": "Schneegrat 40 Grad zum Gipfel",
+     "von_z": 4030,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/579371/lauper-route.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/579371/lauper-route.html",
+    "https://summitpost.org/lauper-route/579371",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://www.ukclimbing.com/logbook/c.php?i=73033",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20233-236%20Connor%20Europe.pdf",
+    "https://summitpost.org/m-nch-lauper-route/661677"
+   ],
+   "offen": "Jahr und Erstbegeher: 23. Juli 1921 durch Hans Lauper und Max Liniger, zugleich die Erstbegehung der Nordwand (SummitPost). Die alte Liste in daten/routen.json hat 1938, das stimmt nach SummitPost nicht. Die Erstbegeher gingen von der Station Eigergletscher (2320 m) über den stark zerklüfteten Eigergletscher (SummitPost). Heute geht man meist von der Guggihütte (SummitPost, 10 bis 12 Stunden, 1470 m, SAC TD, 8 bis 10 Stunden). Ich nehme die Guggihütte als Einstieg, dort ist die Höhe belegt. Eis bis 60 Grad (SummitPost), die Neigung der übrigen Teile ist geschätzt. Die Seilschaft Lauper und Liniger war zu zweit und ohne Fixseile, deshalb rang 4, wahrscheinlich ohne Hakenhilfe, deshalb frei true (Annahme). Der Abstieg erfolgt über den Südostgrat in etwa 2 Stunden (SummitPost). Die Höhe 4030 m für den Nordostgrat ist aus SummitPost. Die Lage der Abschnitte ist geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MOENCH_NORTH_FACE_HASTON_EISTRUP",
+   "name": "Nordwand, Haston-Eistrup (Eiscouloir)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Dougal Haston, Ole Eistrup",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED- (SummitPost); AS- V (Führer 2010); Ausstiegsvariante 2007 mit 65 und 85 Grad (BMC)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 46.5605,
+     "lon": 7.959,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs",
+     "lat": 46.5573,
+     "lon": 7.97167,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oben Engstelle",
+     "lat": 46.55718,
+     "lon": 7.98633,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat",
+     "lat": 46.55806,
+     "lon": 7.99398,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Fuß des Couloirs",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    },
+    {
+     "name": "Couloir mit Engstelle",
+     "von_z": 3200,
+     "bis_z": 3700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    },
+    {
+     "name": "Obere Eiswand zum Grat",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    },
+    {
+     "name": "Schneegrat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch",
+    "https://services.thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch",
+    "https://www.summitpost.org/haston-eistrup/579357",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+   ],
+   "offen": "September 1976, Haston und Eistrup (BMC). Sie folgten dem Couloir durch die Engstelle zwischen den Felsen der Nordwestwand links und dem großen Serac des Nollen (BMC 2011). Grad ED- (SummitPost-Bildtext), AS- V (Führer). Die Neigung des ursprünglichen Wegs steht nicht in den geöffneten Seiten, die Ausstiegsvariante von 2007 hat 65 und 85 Grad und danach 250 m mit 50 bis 55 Grad (BMC), ich nehme 70 Grad im Mittel und wert_eis 6. Einstieg 2900 m und Zwischenhöhen geschätzt, die Wand ist nach BMC etwa 1000 m hoch. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MOENCH_MOENCHEXPRESS",
+   "name": "Nordwand, Siegrist-Steck (Mönchexpress)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Stephan Siegrist, Ueli Steck",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AS (Führer 2010, SAC-Archiv)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.564,
+     "lon": 7.974,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.56117,
+     "lon": 7.98363,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.55865,
+     "lon": 7.99167,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat",
+     "lat": 46.55888,
+     "lon": 7.99498,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    },
+    {
+     "name": "Nordwand",
+     "von_z": 3200,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    },
+    {
+     "name": "Schneegrat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+   ],
+   "offen": "Das SAC-Archiv führt 'Nordwand, Route Siegrist-Steck (Mönchexpress)' mit dem Grad AS (Führer 2010). Jahr, Länge, Verlauf und Höhen stehen in keiner geöffneten Seite, das Jahr 2000 der alten Liste ist nicht belegt. Siegrist und Steck waren nach lacrux.com und bergsteigen.com 2004 für die Nordwand-Trilogie unterwegs, ob das dieselbe Route ist, ist offen. Der ganze Verlauf ist hier ein Platzhalter aus dem Grad (Einstieg, Abschnitte, Lage), nichts davon ist beschrieben. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "ROUTE_MONCH_NORTH_FACE_RENSHAWWILKINSON",
+   "name": "Nordwand, Renshaw-Wilkinson (Winter)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "erstbegeher": "Dick Renshaw, Dave Wilkinson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AS (Führer 2010, SAC-Archiv)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 46.564,
+     "lon": 7.968,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.56135,
+     "lon": 7.97912,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.55768,
+     "lon": 7.99113,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat",
+     "lat": 46.55842,
+     "lon": 7.99419,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    },
+    {
+     "name": "Nordwand im Winter",
+     "von_z": 3200,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    },
+    {
+     "name": "Schneegrat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20233-236%20Connor%20Europe.pdf",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+   ],
+   "offen": "BMC: wenige Monate nach Haston und Eistrup (September 1976) besuchten Dick Renshaw und Dave Wilkinson die Nordwestwand im Winter. Das Alpine Journal 1978 nennt Renshaw und Wilkinson im Dezember 1976 (nur Suchauszug gelesen). Ich nehme Dezember 1976. Grad AS (Führer). Der Verlauf ist nirgends beschrieben, alles ist Platzhalter. Das SMC-Journal 1977 aus der alten Liste habe ich nicht öffnen können. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "MM_NEU_MOENCH_NORTHWEST_FACE_HUTTON_INAEBNIT_RUBI",
+   "name": "Nordwestwand, Hutton-Inäbnit-Rubi (1934)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1934,
+   "erstbegeher": "Frau Hutton-Rudolf mit den Führern Adolf Rubi und Peter Inäbnit",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AS V (Führer 2010, SAC-Archiv)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 46.564,
+     "lon": 7.97,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.56126,
+     "lon": 7.97954,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.55865,
+     "lon": 7.99167,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat",
+     "lat": 46.55842,
+     "lon": 7.99419,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    },
+    {
+     "name": "Nordwestwand, direkte Linie",
+     "von_z": 3200,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    },
+    {
+     "name": "Obere Wand zum Grat",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    },
+    {
+     "name": "Schneegrat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+   ],
+   "offen": "Fehlt in daten/routen.json, ist aber echt: BMC nennt als erste Route an der Nordwestwand eine direkte Linie, August 1934, Frau Hutton-Rudolf, geführt von Adolf Rubi und Peter Inabnit, Fels schlecht und steinschlaggefährdet in trockenen Jahren. Das SAC-Archiv führt sie als 'Route Hutton-Inäbnit-Rubi', AS V. Der Verlauf ist nicht beschrieben, Platzhalter aus dem Grad. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung."
+  },
+  {
+   "id": "MM_NEU_MOENCH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Mönch (Südarm des Ostgrates)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (SAC), ZS- (SAC-Archiv, Führer), ZS- mit II UIAA (de.wikipedia), PD (thecrag)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbeginn",
+     "lat": 46.55388,
+     "lon": 8.00356,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": 46.55731,
+     "lon": 8.00049,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Grat",
+     "von_z": 3657,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    },
+    {
+     "name": "Felsgrat bis II",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+    },
+    {
+     "name": "Gipfelfirn mit Wechten",
+     "von_z": 4000,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/m-nch/150525"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)",
+    "https://summitpost.org/m-nch/150525",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/"
+   ],
+   "offen": "Der leichteste Weg ist der Normalweg, SAC AD-, Führer ZS-, de.wikipedia ZS- mit II. Er ist dieselbe Linie wie ROUTE_MOENCH_EAST_RIDGE_SOUTH_ARM_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOENCH_ABSTIEG",
+   "name": "Üblicher Abstieg über den Südarm des Ostgrates",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SAC), ZS- (SAC-Archiv, Führer), ZS- mit II UIAA (de.wikipedia), PD (thecrag)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbeginn",
+     "lat": 46.55388,
+     "lon": 8.00356,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": 46.55731,
+     "lon": 8.00049,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mönch",
+     "lat": 46.55851,
+     "lon": 7.99725,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Grat",
+     "von_z": 3657,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    },
+    {
+     "name": "Felsgrat bis II",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
+    },
+    {
+     "name": "Gipfelfirn mit Wechten",
+     "von_z": 4000,
+     "bis_z": 4110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/m-nch/150525"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)",
+    "https://summitpost.org/m-nch/150525",
+    "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/"
+   ],
+   "offen": "SummitPost nennt den Abstieg über den Südostgrat (Normalweg) in etwa 2 Stunden zur Mönchsjochhütte, dort fahren viele zum Jungfraujoch zurück (SummitPost Lauper-Route, SummitPost Mönch). Nach den Nordwandrouten wird ebenso abgestiegen. Abseilstellen nennt keine geöffnete Quelle. Die Wegpunkte laufen wie bei den anderen Einträgen von unten nach oben. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung.",
+   "verlauf": "gelaende"
+  }
+ ]
+}
