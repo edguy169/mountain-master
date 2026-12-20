@@ -109,7 +109,28 @@
    "Toter im Team",
    "steht in den News"
   ],
-  "dann": "Wort gebrochen (P130) und der Ärger für die echte Stufe"
+  "dann": "Wort gebrochen (P130) und der Ärger für die echte Stufe",
+  "vertrauen": {
+   "quelle": "P307, Startwerte",
+   "kennengelernt": "ruhig mindestens bis zur höchsten Stufe, die man in den zwei Jahren vor dem Zusammenkommen geschafft hat",
+   "kennengelernt_jahre": 2,
+   "je_touren": 3,
+   "dann_mehr": 1,
+   "zaehlt_wenn": [
+    "Stufe lag über seiner Grenze",
+    "Wahrheit gesagt oder er wusste es schon",
+    "gesund heimgekommen",
+    "niemand im Team gestorben"
+   ],
+   "hoechstens_stufe": 3,
+   "zurueck_auf_charakter_wenn": [
+    "Lüge fliegt auf",
+    "schwer verletzt",
+    "Toter im Team"
+   ],
+   "kind_unter_6": "zieht danach noch eine Stufe ab",
+   "gilt_nicht_fuer": "wie lange man weg ist (P255)"
+  }
  },
  "geld": {
   "gilt_ab": "Zusammenziehen, mit oder ohne Trauschein (P201)",
