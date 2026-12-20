@@ -1,0 +1,875 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHAMLANG",
+ "name": "Chamlang",
+ "hoehe": 7319,
+ "lat": 27.77583,
+ "lon": 86.98,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Chamlang",
+   "lat": 27.77583,
+   "lon": 86.98,
+   "z": 7319,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+  },
+  {
+   "art": "lager",
+   "name": "Zugang unter dem Chamlang (Basis geschätzt)",
+   "lat": 27.755,
+   "lon": 86.9925,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt kein Basislager. Die Höhe 5200 m ist geschätzt. Gestein steht nicht in der Seite.",
+ "routen": [
+  {
+   "id": "ROUTE_CHAMLANG_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung 1962 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": null,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang Chamlang",
+     "lat": 27.75306,
+     "lon": 86.99278,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.75056,
+     "lon": 86.98444,
+     "z": 5553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.74917,
+     "lon": 86.98,
+     "z": 5906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.75972,
+     "lon": 86.98,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.76472,
+     "lon": 86.98333,
+     "z": 6613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.76917,
+     "lon": 86.98167,
+     "z": 6966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.77694,
+     "lon": 86.98111,
+     "z": 7319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5200,
+     "bis_z": 5553,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5553,
+     "bis_z": 5906,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5906,
+     "bis_z": 6260,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6260,
+     "bis_z": 6613,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6613,
+     "bis_z": 6966,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6966,
+     "bis_z": 7319,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chamlang"
+   ],
+   "offen": "Wikipedia nennt nur den Tag der Erstbesteigung, 31. Mai 1962, ohne Namen und Route. Die Zuordnung zum Südgrat stammt aus daten/routen.json und ist nicht belegt. rang 1 ist eine Annahme (Expedition), die Seite sagt nichts zum Stil. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7319 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHAMLANG_NORTH_FACE",
+   "name": "Nordwand (In the Shadow of Lies, 2021)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2021,
+   "erstbegeher": "Charles Dubouloz, Benjamin Védrines",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 27.78639,
+     "lon": 86.96861,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.78889,
+     "lon": 86.97667,
+     "z": 5553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.78694,
+     "lon": 86.97972,
+     "z": 5906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.785,
+     "lon": 86.98167,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.78028,
+     "lon": 86.97667,
+     "z": 6613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.77917,
+     "lon": 86.97944,
+     "z": 6966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.77694,
+     "lon": 86.98111,
+     "z": 7319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5200,
+     "bis_z": 5553,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5553,
+     "bis_z": 5906,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5906,
+     "bis_z": 6260,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4)",
+     "von_z": 6260,
+     "bis_z": 6613,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 6613,
+     "bis_z": 6966,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6966,
+     "bis_z": 7319,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chamlang"
+   ],
+   "offen": "Wikipedia: 2021 neue direkte Linie durch die Nordwand, genannt In the Shadow of Lies. Das Jahr 1972 im Altbestand wird nicht übernommen, ob es dieselbe Linie ist, bleibt offen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7319 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHAMLANG_NORTH_SPUR_GRIFFITH_HOUSEMAN_ATTEMPT_2016",
+   "name": "Nordsporn (historisches Projekt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordsporns",
+     "lat": 27.78667,
+     "lon": 86.96806,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.78306,
+     "lon": 86.97083,
+     "z": 5624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.78472,
+     "lon": 86.97778,
+     "z": 6048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.77944,
+     "lon": 86.97417,
+     "z": 6471,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.78139,
+     "lon": 86.98111,
+     "z": 6895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 27.77694,
+     "lon": 86.98111,
+     "z": 7319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5200,
+     "bis_z": 5624,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5624,
+     "bis_z": 6048,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 6048,
+     "bis_z": 6471,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6471,
+     "bis_z": 6895,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 6895,
+     "bis_z": 7319,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chamlang"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia nennt keinen Nordsporn und keine Versuche. Das Jahr 2016 und die Namen Griffith, Houseman stehen nur im Namen aus dem Altbestand und sind nicht bestätigt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7319 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_CHAMLANG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Erstbesteigung 1962 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": null,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang Chamlang",
+     "lat": 27.75306,
+     "lon": 86.99278,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.75056,
+     "lon": 86.98444,
+     "z": 5553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.74917,
+     "lon": 86.98,
+     "z": 5906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.75972,
+     "lon": 86.98,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.76472,
+     "lon": 86.98333,
+     "z": 6613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.76917,
+     "lon": 86.98167,
+     "z": 6966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.77694,
+     "lon": 86.98111,
+     "z": 7319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5200,
+     "bis_z": 5553,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5553,
+     "bis_z": 5906,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5906,
+     "bis_z": 6260,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6260,
+     "bis_z": 6613,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6613,
+     "bis_z": 6966,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6966,
+     "bis_z": 7319,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chamlang"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_CHAMLANG_SOUTH_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7319 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CHAMLANG_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHAMLANG_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 1962 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang Chamlang",
+     "lat": 27.75306,
+     "lon": 86.99278,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.75056,
+     "lon": 86.98444,
+     "z": 5553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.74917,
+     "lon": 86.98,
+     "z": 5906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.75972,
+     "lon": 86.98,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 27.76472,
+     "lon": 86.98333,
+     "z": 6613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.76917,
+     "lon": 86.98167,
+     "z": 6966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.77694,
+     "lon": 86.98111,
+     "z": 7319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5200,
+     "bis_z": 5553,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5553,
+     "bis_z": 5906,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5906,
+     "bis_z": 6260,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6260,
+     "bis_z": 6613,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6613,
+     "bis_z": 6966,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6966,
+     "bis_z": 7319,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chamlang"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chamlang"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_CHAMLANG_SOUTH_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7319 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CHAMLANG_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

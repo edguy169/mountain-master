@@ -1,0 +1,1526 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHOLATSE",
+ "name": "Cholatse",
+ "hoehe": 6440,
+ "lat": 27.92,
+ "lon": 86.76611,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cholatse",
+   "lat": 27.92,
+   "lon": 86.76611,
+   "z": 6440,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+  },
+  {
+   "art": "lager",
+   "name": "Chola-Gletscher, Ostflanke",
+   "lat": 27.90667,
+   "lon": 86.78694,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt nur den Chola-Gletscher an der Ostflanke. Die Höhe 4800 m ist geschätzt. Basislager und Gestein stehen nicht in der Seite.",
+ "bemerkung_fehlend": "Winterbegehung der Nordwand am 16. Januar 2005 (Park Jung-hun, Choi Gang-sik) und Solo am 15. April 2005 (Ueli Steck) sind Wiederholungen der Nordwand und nicht eigens eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_CHOLATSE_SOUTHWEST_RIDGE_FIRST_ASCENT_NORMAL_ROUTE",
+   "name": "Südwestgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Vern Clevenger, Galen Rowell, John Roskelley, Bill O'Connor, Peter Hackett (22. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Chola-Gletscher",
+     "lat": 27.90667,
+     "lon": 86.78694,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.90778,
+     "lon": 86.77556,
+     "z": 5210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2), oberes Ende",
+     "lat": 27.90722,
+     "lon": 86.7725,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.91722,
+     "lon": 86.76167,
+     "z": 6030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5210,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2)",
+     "von_z": 5210,
+     "bis_z": 5620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5620,
+     "bis_z": 6030,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6030,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Wikipedia: Erstbesteigung am 22. April 1982 über den Südwestgrat. daten/routen.json nennt dagegen 1979, ich nehme das Jahr der geöffneten Seite. Weitere Begehung des Südwestgrats am 12. Mai 2005 (Kevin Thaw, Conrad Anker und andere). Das Jahr 1982 liegt nach 1963, deshalb rang leer. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOLATSE_NORTH_FACE_FRENCH_RUSSIAN_SYSTEM",
+   "name": "Nordwand (französische Route 1996)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Boris Badaroux, Philippe Batoux, Marc Challamel, Christophe Mora, Paul Robach",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV+, 90 Grad, 1600 m (Wikipedia), drei Tage",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 27.94056,
+     "lon": 86.76444,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.93722,
+     "lon": 86.76083,
+     "z": 5073,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.93111,
+     "lon": 86.76,
+     "z": 5347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.92361,
+     "lon": 86.76556,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.92306,
+     "lon": 86.76361,
+     "z": 5893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne (Abschnitt 5), oberes Ende",
+     "lat": 27.92083,
+     "lon": 86.76472,
+     "z": 6167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5073,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5073,
+     "bis_z": 5347,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5347,
+     "bis_z": 5620,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4)",
+     "von_z": 5620,
+     "bis_z": 5893,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Rinne (Abschnitt 5)",
+     "von_z": 5893,
+     "bis_z": 6167,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6167,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Wikipedia: Nordwand 1996 durch ein französisches Team in drei Tagen, IV+, 90 Grad, 1600 m, die Route führt durch die Mitte der Nordwand und mündet in den Nordwestgrat. Eine erste Nordwand-Begehung nennt die Seite schon 1984 ohne Namen. Die russische Variante vom Winter 2010 (Cibitoke und andere, 6B, VI+, A2, 80 Grad) trifft bei etwa 5900 m auf die französische Route, die Gleichsetzung mit dem Namen French/Russian System ist aus daten/routen.json. wert_eis 6 (80 bis 90 Grad) ist aus der Gradangabe geschätzt. Ueli Steck stieg am 15. April 2005 solo durch die Nordwand, Park und Choi am 16. Januar 2005 im Winter (beide nicht einzeln eingetragen). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOLATSE_NORTH_FACE_1984",
+   "name": "Nordwand (erste Begehung 1984)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 27.94056,
+     "lon": 86.76444,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.93722,
+     "lon": 86.76083,
+     "z": 5073,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.93111,
+     "lon": 86.76,
+     "z": 5347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.92361,
+     "lon": 86.76556,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.92306,
+     "lon": 86.76361,
+     "z": 5893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne (Abschnitt 5), oberes Ende",
+     "lat": 27.92083,
+     "lon": 86.76472,
+     "z": 6167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5073,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5073,
+     "bis_z": 5347,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5347,
+     "bis_z": 5620,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 4)",
+     "von_z": 5620,
+     "bis_z": 5893,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Rinne (Abschnitt 5)",
+     "von_z": 5893,
+     "bis_z": 6167,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6167,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia nennt für 1984 die erste Begehung der Nordwand, ohne Namen und ohne Linie. Alles ist geschätzt und entspricht der Linie von 1996 nur grob. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOLATSE_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Nordwestgrat",
+     "lat": 27.92583,
+     "lon": 86.74083,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92361,
+     "lon": 86.75222,
+     "z": 5128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2), oberes Ende",
+     "lat": 27.92611,
+     "lon": 86.75667,
+     "z": 5456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.92417,
+     "lon": 86.76056,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4), oberes Ende",
+     "lat": 27.91972,
+     "lon": 86.76333,
+     "z": 6112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5128,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2)",
+     "von_z": 5128,
+     "bis_z": 5456,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5456,
+     "bis_z": 5784,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 4)",
+     "von_z": 5784,
+     "bis_z": 6112,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6112,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia nennt den Nordwestgrat nur als Einmündung der Nordwand 1996. Die 1979 im Altbestand stehende Begehung ist nirgends bestätigt. vor_1963 false ist eine Annahme, weil der Berg nach Wikipedia erst 1982 erstbestiegen wurde. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOLATSE_NORTHEAST_FACE",
+   "name": "Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 27.93278,
+     "lon": 86.78472,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.92222,
+     "lon": 86.775,
+     "z": 5128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.92472,
+     "lon": 86.76583,
+     "z": 5456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.91972,
+     "lon": 86.76889,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.92111,
+     "lon": 86.76444,
+     "z": 6112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5128,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5128,
+     "bis_z": 5456,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5456,
+     "bis_z": 5784,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5784,
+     "bis_z": 6112,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6112,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia nennt keine Nordostwand. vor_1963 false, weil der Berg erst 1982 erstbestiegen wurde (Wikipedia). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOLATSE_WEST_RIB",
+   "name": "Westrippe",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Westrippe",
+     "lat": 27.91944,
+     "lon": 86.73917,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.91472,
+     "lon": 86.745,
+     "z": 5128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2), oberes Ende",
+     "lat": 27.91528,
+     "lon": 86.75222,
+     "z": 5456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.915,
+     "lon": 86.75972,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.91972,
+     "lon": 86.76333,
+     "z": 6112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5128,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2)",
+     "von_z": 5128,
+     "bis_z": 5456,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5456,
+     "bis_z": 5784,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5784,
+     "bis_z": 6112,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6112,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1972 im Altbestand ist mit der Erstbesteigung 1982 (Wikipedia) nicht vereinbar und wird nicht übernommen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOLATSE_WEST_FACE_JUST_ONE_SOLUTION",
+   "name": "Westwand (Just One Solution)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 27.91944,
+     "lon": 86.73917,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.91472,
+     "lon": 86.745,
+     "z": 5128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2), oberes Ende",
+     "lat": 27.91528,
+     "lon": 86.75222,
+     "z": 5456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 3), oberes Ende",
+     "lat": 27.915,
+     "lon": 86.75972,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4), oberes Ende",
+     "lat": 27.91972,
+     "lon": 86.76333,
+     "z": 6112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5128,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2)",
+     "von_z": 5128,
+     "bis_z": 5456,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 3)",
+     "von_z": 5456,
+     "bis_z": 5784,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 4)",
+     "von_z": 5784,
+     "bis_z": 6112,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6112,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1979 im Altbestand ist mit der Erstbesteigung 1982 (Wikipedia) nicht vereinbar. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOLATSE_NORTH_FACE_BROTHERS_IN_ARMS",
+   "name": "Nordwand, linke Flanke (Brothers In Arms)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2021,
+   "erstbegeher": "Französisches Team (Namen nicht belegt, 25. bis 29. Oktober)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, VI, M5+, WI5, 1600 m (Wikipedia)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 27.94056,
+     "lon": 86.76444,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.93722,
+     "lon": 86.76083,
+     "z": 5073,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.93306,
+     "lon": 86.75806,
+     "z": 5347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 3), oberes Ende",
+     "lat": 27.92472,
+     "lon": 86.76389,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.92306,
+     "lon": 86.76361,
+     "z": 5893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5), oberes Ende",
+     "lat": 27.92083,
+     "lon": 86.76472,
+     "z": 6167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5073,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5073,
+     "bis_z": 5347,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 3)",
+     "von_z": 5347,
+     "bis_z": 5620,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5620,
+     "bis_z": 5893,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Steile Wand (Abschnitt 5)",
+     "von_z": 5893,
+     "bis_z": 6167,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6167,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: Brothers In Arms, ED, VI, M5+, WI5, 1600 m, Oktober 2021. M5+ gibt Fels 5 bis 6 und Eis 5 bis 6, WI5 gibt Eis 7. Die Linie ist geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_CHOLATSE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Südwestgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Vern Clevenger, Galen Rowell, John Roskelley, Bill O'Connor, Peter Hackett (22. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Chola-Gletscher",
+     "lat": 27.90667,
+     "lon": 86.78694,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.90778,
+     "lon": 86.77556,
+     "z": 5210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2), oberes Ende",
+     "lat": 27.90722,
+     "lon": 86.7725,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.91722,
+     "lon": 86.76167,
+     "z": 6030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5210,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2)",
+     "von_z": 5210,
+     "bis_z": 5620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5620,
+     "bis_z": 6030,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6030,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_CHOLATSE_SOUTHWEST_RIDGE_FIRST_ASCENT_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CHOLATSE_SOUTHWEST_RIDGE_FIRST_ASCENT_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHOLATSE_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Südwestgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Vern Clevenger, Galen Rowell, John Roskelley, Bill O'Connor, Peter Hackett (22. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Chola-Gletscher",
+     "lat": 27.90667,
+     "lon": 86.78694,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.90778,
+     "lon": 86.77556,
+     "z": 5210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2), oberes Ende",
+     "lat": 27.90722,
+     "lon": 86.7725,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3), oberes Ende",
+     "lat": 27.91722,
+     "lon": 86.76167,
+     "z": 6030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 27.92,
+     "lon": 86.76528,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5210,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 2)",
+     "von_z": 5210,
+     "bis_z": 5620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 3)",
+     "von_z": 5620,
+     "bis_z": 6030,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6030,
+     "bis_z": 6440,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Cholatse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Cholatse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_CHOLATSE_SOUTHWEST_RIDGE_FIRST_ASCENT_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6440 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CHOLATSE_SOUTHWEST_RIDGE_FIRST_ASCENT_NORMAL_ROUTE"
+  }
+ ]
+}
