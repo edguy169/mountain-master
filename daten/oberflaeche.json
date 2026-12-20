@@ -1,0 +1,12 @@
+{
+ "quelle": "P304, Startwerte. Seiten und Stil der Oberfläche, Bilder in oberflaeche/",
+ "sprache": "Englisch (P40), alle Texte in einer eigenen Datei, damit später eine deutsche Fassung möglich ist",
+ "groesse_px": [1600, 900],
+ "seiten": ["Home", "World", "Climbers", "Planning", "Archive"],
+ "nur_auf_tour": ["Expedition", "On the mountain"],
+ "was_jetzt": {"hoechstens": 3, "reihenfolge": ["Notfall", "Frist läuft zuerst ab", "fehlt für den nächsten Termin", "Form oder Ausrüstung lässt nach"]},
+ "farben": {"grund": "#1D2327", "kasten": "#2C343A", "rand": "#47535B", "papier": "#E0D7C3", "schrift": "#F3F1EA", "gewaehlt": "#35505F", "gut": "#A3C093", "achtung": "#E8AE5C", "gefahr": "#A33E32"},
+ "schriften": {"ueberschrift": "Barlow Condensed", "text": "Barlow", "handschrift": "Kalam", "zeitung": "Old Standard TT"},
+ "kleinste_schrift_px": 14,
+ "zustand": "immer Zeichen und Wort, nie nur Farbe, nie Prozent"
+}
