@@ -44,7 +44,7 @@
     "Wool hat",
     "Felt hat",
     "Headband",
-    "Goggles"
+    "Goggles", "Helmet", "Hood", "Fur hood"
    ]
   },
   "name": "schreiben oder würfeln (verfahren/spiel/namen.py)",
@@ -137,40 +137,8 @@
    0.46
   ]
  },
- "auf_dem_kopf": {
-  "1960": {
-   "nichts": 0.55,
-   "muetze": 0.22,
-   "hut": 0.13,
-   "stirn": 0.1
-  },
-  "1970": {
-   "nichts": 0.6,
-   "muetze": 0.15,
-   "stirnband": 0.2,
-   "stirn": 0.05
-  },
-  "1980": {
-   "nichts": 0.45,
-   "muetze": 0.1,
-   "stirnband": 0.3,
-   "stirn": 0.15
-  },
-  "1990": {
-   "nichts": 0.6,
-   "muetze": 0.3,
-   "stirnband": 0.1
-  },
-  "2000": {
-   "nichts": 0.6,
-   "muetze": 0.4
-  },
-  "2010": {
-   "nichts": 0.6,
-   "muetze": 0.4
-  }
- },
- "vorrat": "129 Vorgefertigte und die toten Legenden sind für jedes Spiel gleich und werden vorher gezeichnet. Die Gewürfelten entstehen aus ihrer Zahl. Ob das Spiel sie selbst zeichnet oder aus einem Vorrat nimmt, klärt Thema 10",
+ "auf_dem_kopf": {"1960": {"nichts": 0.45, "muetze": 0.22, "hut": 0.13, "stirn": 0.1, "helm": 0.04, "kapuze": 0.06}, "1970": {"nichts": 0.49, "muetze": 0.15, "stirnband": 0.2, "stirn": 0.05, "helm": 0.05, "kapuze": 0.06}, "1980": {"nichts": 0.31, "muetze": 0.1, "stirnband": 0.3, "stirn": 0.15, "helm": 0.08, "kapuze": 0.06}, "1990": {"nichts": 0.44, "muetze": 0.3, "stirnband": 0.1, "helm": 0.1, "kapuze": 0.06}, "2000": {"nichts": 0.42, "muetze": 0.4, "helm": 0.12, "kapuze": 0.06}, "2010": {"nichts": 0.39, "muetze": 0.4, "helm": 0.15, "kapuze": 0.06}},
+ "vorrat": "129 Vorgefertigte und die toten Legenden sind für jedes Spiel gleich und werden vorher gezeichnet. Alle anderen zeichnet das Spiel selbst aus ihrer Zahl (P313, oberflaeche/gesichter/live)",
  "typen": {
   "europa": {
    "kopf": {
