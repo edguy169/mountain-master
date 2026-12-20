@@ -1,7 +1,7 @@
 {
- "stand": "v409",
+ "stand": "v410",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P307",
+ "fertig_fuer": "P230 bis P308",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1872,6 +1872,40 @@
     "ausweichen"
    ],
    "beispiel": "Was machst du da oben eigentlich genau?"
+  },
+  {
+   "nr": 145,
+   "regel": [
+    "P308"
+   ],
+   "wo": "News",
+   "wann": "Die Suche nach einem Vermissten wird aufgegeben",
+   "auswahl": [],
+   "beispiel": "Zuletzt sah man ihn auf 7.900 Metern, er ging nach oben"
+  },
+  {
+   "nr": 146,
+   "regel": [
+    "P308"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man findet jemanden, der seit Jahren verschollen ist",
+   "auswahl": [
+    "Nach Kamera und Papieren suchen",
+    "begraben",
+    "in Ruhe lassen"
+   ],
+   "beispiel": "In der Jacke steckt eine Rechnung aus einem Hotel, zwanzig Jahre alt"
+  },
+  {
+   "nr": 147,
+   "regel": [
+    "P308"
+   ],
+   "wo": "News",
+   "wann": "Ein Gletscher gibt einen Verschollenen frei",
+   "auswahl": [],
+   "beispiel": "Nach 61 Jahren weiß man jetzt, was aus ihm wurde"
   }
  ]
 }

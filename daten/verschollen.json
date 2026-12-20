@@ -1,0 +1,42 @@
+{
+ "quelle": "P308, Startwerte",
+ "verschollen_wenn": [
+  "niemand hat gesehen, was passiert ist",
+  "die Suche ist vorbei, ohne ihn zu finden (P178)"
+ ],
+ "im_spiel": "Das Spiel weiß, was wirklich war. In Chronik, News und Profil steht nur, was die Leute wissen",
+ "eintrag": "verschollen seit Jahr, am Berg, zuletzt gesehen wo und von wem",
+ "gipfel": "zählt nur bis dahin, wo man ihn zuletzt gesehen hat (P190)",
+ "trauer": "wie bei einem Toten, sobald ihn alle aufgeben (P54, P178)",
+ "spaeter_gefunden": {
+  "liegt_frei": {
+   "wer_das_feld_betritt_findet_ihn": 0.5,
+   "nicht_bei": [
+    "Neuschnee",
+    "Nacht",
+    "Nebel"
+   ]
+  },
+  "unter_lawine_oder_in_spalte": {
+   "gibt_der_gletscher_frei_nach_jahren": [
+    40,
+    90
+   ],
+   "dann": "findet ihn irgendwer, steht in den News"
+  }
+ },
+ "dann_klaert_sich": {
+  "ursache": 1.0,
+  "wie_weit_er_war": 0.5,
+  "wodurch": "Kamera, Zettel oder etwas, das er oben lassen wollte"
+ },
+ "war_er_der_erste": "die Chronik wird berichtigt, wer bis dahin als Erster galt, behält Ansehen und Ruhm",
+ "vergleich": {
+  "himalaya_tote": 1187,
+  "davon_verschwunden": 54,
+  "everest_1921_bis_2006_ueber_dem_basislager": {
+   "tote_teilnehmer": 192,
+   "davon_verschwunden": 27
+  }
+ }
+}
