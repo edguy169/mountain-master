@@ -1,94 +1,110 @@
 {
-  "quelle": "P198, Startwerte",
-  "offen_fuer": [
-    "niemanden",
-    "Frauen",
-    "Männer",
-    "beide"
+ "quelle": "P198, Startwerte",
+ "offen_fuer": [
+  "niemanden",
+  "Frauen",
+  "Männer",
+  "beide"
+ ],
+ "ab_alter": 18,
+ "begegnung_je_woche_zuhause": 0.025,
+ "treffen_gut": {
+  "passt": 0.55,
+  "weder_noch": 0.4,
+  "gegensatz": 0.2
+ },
+ "unternehmung_gefaellt": 0.2,
+ "unternehmung_gefaellt_nicht": -0.2,
+ "rest_geht_schief": 0.4,
+ "sympathie": {
+  "gut": 6,
+  "geht_so": 2,
+  "schlecht": -5
+ },
+ "paar_ab_sympathie": 68,
+ "vorbei_unter_sympathie": 45,
+ "vorbei_nach_wochen_ohne_treffen": 8,
+ "kletterer_fragen_ab": "Freund",
+ "nach_absage_wieder_fragen_nach_monaten": 12,
+ "hoechstens_treffen": 6,
+ "kletterer_sieht_einen_nur_als_freund": 0.5,
+ "npc_steht_auf_eigenes_oder_beide": 0.04,
+ "person_von_ausserhalb": {
+  "eigenschaften": "wie Kletterer, aber mit den Faktoren unten. Sportliche ohne Faktoren",
+  "faehigkeiten_start": 1,
+  "sportlich_anteil": 0.33,
+  "sportlich_ausdauer_kraft": [
+   2,
+   3
   ],
-  "ab_alter": 18,
-  "begegnung_je_woche_zuhause": 0.025,
-  "treffen_gut": {
-    "passt": 0.55,
-    "weder_noch": 0.4,
-    "gegensatz": 0.2
+  "talent_sportlich": [
+   "Normal",
+   "Gut"
+  ],
+  "talent_sonst": [
+   "Niedrig",
+   "Normal"
+  ],
+  "lernt_wie_alle": true,
+  "kommt_mit": "wenn sie es sich zutraut (P170)",
+  "gibt_es_nicht": [
+   "Visionär",
+   "Felskletterer",
+   "Nur Fels"
+  ],
+  "faktor_unsportlich": {
+   "Abenteuerlustig": 0.5,
+   "Waghalsig": 0.5,
+   "Furchtlos": 0.5,
+   "Wetteifernd": 0.5,
+   "Vorsichtig": 2,
+   "Ängstlich": 2,
+   "Gesellig": 2,
+   "Ohne Ehrgeiz": 2
   },
-  "unternehmung_gefaellt": 0.2,
-  "unternehmung_gefaellt_nicht": -0.2,
-  "rest_geht_schief": 0.4,
-  "sympathie": {
-    "gut": 6,
-    "geht_so": 2,
-    "schlecht": -5
+  "berufe_frauen_je_100": {
+   "1963": {
+    "Büro": 34,
+    "Hilfsarbeit und Fabrik": 34,
+    "Teilzeit": 10,
+    "Handwerk": 10,
+    "Lehrer": 9,
+    "Arzt": 1,
+    "Ingenieur": 0,
+    "Anwalt": 0,
+    "Kameramann": 1,
+    "Reich": 1
+   },
+   "2020": {
+    "Büro": 34,
+    "Hilfsarbeit und Fabrik": 16,
+    "Teilzeit": 15,
+    "Handwerk": 8,
+    "Lehrer": 14,
+    "Arzt": 5,
+    "Ingenieur": 4,
+    "Anwalt": 2,
+    "Kameramann": 1,
+    "Reich": 1
+   }
   },
-  "paar_ab_sympathie": 68,
-  "vorbei_unter_sympathie": 45,
-  "vorbei_nach_wochen_ohne_treffen": 8,
-  "kletterer_fragen_ab": "Freund",
-  "nach_absage_wieder_fragen_nach_monaten": 12,
-  "hoechstens_treffen": 6,
-  "kletterer_sieht_einen_nur_als_freund": 0.5,
-  "npc_steht_auf_eigenes_oder_beide": 0.04,
-  "person_von_ausserhalb": {
-    "eigenschaften": "wie Kletterer, aber mit den Faktoren unten. Sportliche ohne Faktoren",
-    "faehigkeiten_start": 1,
-    "sportlich_anteil": 0.33,
-    "sportlich_ausdauer_kraft": [
-      2,
-      3
-    ],
-    "talent_sportlich": [
-      "Normal",
-      "Gut"
-    ],
-    "talent_sonst": [
-      "Niedrig",
-      "Normal"
-    ],
-    "lernt_wie_alle": true,
-    "kommt_mit": "wenn sie es sich zutraut (P170)",
-    "gibt_es_nicht": [
-      "Visionär",
-      "Felskletterer",
-      "Nur Fels"
-    ],
-    "faktor_unsportlich": {
-      "Abenteuerlustig": 0.5,
-      "Waghalsig": 0.5,
-      "Furchtlos": 0.5,
-      "Wetteifernd": 0.5,
-      "Vorsichtig": 2,
-      "Ängstlich": 2,
-      "Gesellig": 2,
-      "Ohne Ehrgeiz": 2
-    },
-    "berufe_frauen_je_100": {
-      "1963": {
-        "Büro": 34,
-        "Hilfsarbeit und Fabrik": 34,
-        "Teilzeit": 10,
-        "Handwerk": 10,
-        "Lehrer": 9,
-        "Arzt": 1,
-        "Ingenieur": 0,
-        "Anwalt": 0,
-        "Kameramann": 1,
-        "Reich": 1
-      },
-      "2020": {
-        "Büro": 34,
-        "Hilfsarbeit und Fabrik": 16,
-        "Teilzeit": 15,
-        "Handwerk": 8,
-        "Lehrer": 14,
-        "Arzt": 5,
-        "Ingenieur": 4,
-        "Anwalt": 2,
-        "Kameramann": 1,
-        "Reich": 1
-      }
-    },
-    "berufe_maenner": "Tabelle der Kletterer (P159) ohne Bergführer und Saisonarbeit",
-    "berufe_dazwischen": "gleichmäßig zwischen 1963 und 2020, wie bei den Kletterern (P159). Nach 2020 bleibt es stehen"
-  }
+  "berufe_maenner": "Tabelle der Kletterer (P159) ohne Bergführer und Saisonarbeit",
+  "berufe_dazwischen": "gleichmäßig zwischen 1963 und 2020, wie bei den Kletterern (P159). Nach 2020 bleibt es stehen"
+ },
+ "was_machst_du_da_oben": {
+  "quelle": "P307, Startwerte",
+  "wann": "bei Sympathie 68, bevor man ein Paar wird, und nur wenn die höchste Stufe (P257) der letzten zwei Jahre über dem liegt, was er vom Charakter her mitmacht",
+  "ohne_frage_weiss_es": [
+   "Kletterer",
+   "wen das ganze Land kennt, Ruhm ab 1000"
+  ],
+  "ruhm_ab": 1000,
+  "antworten": {
+   "Wahrheit": "kostet einmal Sympathie wie in partner.json gefahr darueber_sympathie, danach weiß er es",
+   "herunterspielen": "klingt eine Stufe harmloser, nur das weiß er dann",
+   "ausweichen": "er weiß nichts, es zählt nur sein Charakter"
+  },
+  "unter_68": "weitere Treffen, die sechs zählen von vorn",
+  "unter_45": "es wird nichts daraus"
+ }
 }

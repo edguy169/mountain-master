@@ -20,6 +20,14 @@ class Grenze:
         if ehrlich and stufe>s.ruhig(kind):
             s.gut+=1
             if s.gut>=V['je_touren'] and s.wert<s.oben:s.wert+=V['dann_mehr'];s.gut=0
+def vor_dem_paar(eig,stufe,antwort='Wahrheit',ruhm=0,klettert=False,sympathie=68):
+    """Er fragt, was man da oben macht. Gibt Sympathie danach, was er weiß, und wie es weitergeht"""
+    c=charakter(eig)
+    if stufe<=c:return sympathie,stufe,'Paar'
+    if klettert or ruhm>=1000:antwort='Wahrheit'
+    weiss={'Wahrheit':stufe,'herunterspielen':stufe-1,'ausweichen':1}[antwort];d=max(0,weiss-c)
+    x=sympathie-(G['darueber_sympathie'][min(d,3)-1] if d else 0)
+    return x,weiss,'Paar' if x>=68 else 'weitere Treffen' if x>=45 else 'nichts daraus'
 def leben(eig,vorher,stufe,je_jahr,jahre=10):
     """Sympathie nach jedem Jahr, wenn man je_jahr Touren dieser Stufe macht"""
     g=Grenze(eig,vorher);x=75;L=[]
@@ -37,4 +45,7 @@ if __name__=='__main__':
     g=Grenze((),3);assert g.aerger(3)==0 and g.aerger(3,True)==5 and g.aerger(4)==5
     g.heimgekommen(3,gesund=False);assert g.aerger(3)==5
     assert Grenze(('abenteuerlustig',),4).aerger(4)==0 and Grenze(('waghalsig','furchtlos'),1).aerger(4)==0
+    for n,e in(('abenteuerlustig',('abenteuerlustig',)),('normal',()),('ängstlich',('ängstlich',))):
+        print('%-16s ab Sympathie 68:'%n,{k:{a:vor_dem_paar(e,k,a)[0::2] for a in('Wahrheit','herunterspielen','ausweichen')} for k in(3,4)})
+    assert vor_dem_paar(('ängstlich',),4)[2]=='nichts daraus' and vor_dem_paar((),4)[2]=='weitere Treffen' and vor_dem_paar((),2)[2]=='Paar'
     print('ok')

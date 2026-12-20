@@ -1,5 +1,5 @@
 {
- "stand": "v405",
+ "stand": "v406",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
  "fertig_fuer": "P230 bis P307",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
@@ -1857,6 +1857,21 @@
    "wann": "Partner traut einem eine Stufe mehr zu",
    "auswahl": [],
    "beispiel": "Diesmal fragt sie nicht mehr, ob es gefährlich ist. Nur, wann du wieder da bist"
+  },
+  {
+   "nr": 144,
+   "regel": [
+    "P198",
+    "P307"
+   ],
+   "wo": "Zuhause",
+   "wann": "Kurz bevor man ein Paar wird, und man hat Gefährlicheres gemacht, als dem anderen lieb ist",
+   "auswahl": [
+    "Wahrheit",
+    "herunterspielen",
+    "ausweichen"
+   ],
+   "beispiel": "Was machst du da oben eigentlich genau?"
   }
  ]
 }
