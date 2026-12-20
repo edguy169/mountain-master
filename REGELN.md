@@ -96,7 +96,7 @@ Maßgeblich ist `konzept/Konzept_v430.txt`. Wichtige Stellen per Suche: "Berge a
 - Am Handy ersetzt Antippen die Maus.
 - Gipfel, Hütten und Lagerplätze haben Schilder, die sich nicht überdecken.
 - Tages- und Jahreszeit verstellbar, Neuschnee zuschaltbar, wenn es die Geschwindigkeit nicht verdirbt.
-- Läuft im normalen Browser auf einem durchschnittlichen Rechner flüssig, auch am Handy bedienbar.
+- Läuft im normalen Browser auf einem durchschnittlichen Rechner flüssig, auch am Handy bedienbar. Das gilt nur für die Probeansicht, das Spiel selbst läuft unter Windows (P313, P324, P325).
 - Eine Ansicht für alle Massive. Ansicht und Daten sind getrennt, damit eine Verbesserung überall wirkt. Anzeigetexte stehen gesammelt an einer Stelle, jetzt auf Deutsch, weil das Spiel später auf Englisch kommt.
 
 ## 6. Daten und ihre Fallen

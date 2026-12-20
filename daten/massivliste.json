@@ -21,7 +21,8 @@
 "lat": 27.98806,
 "lon": 86.925,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU",
@@ -32,7 +33,8 @@
 "lat": 27.88917,
 "lon": 87.08861,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM",
@@ -54,7 +56,8 @@
 "lat": 27.96167,
 "lon": 86.93333,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_MIDDLE",
@@ -65,7 +68,8 @@
 "lat": 27.9605,
 "lon": 86.9375,
 "koord": "gut",
-"neu": false
+"neu": false,
+"nebengipfel_von": "Lhotse"
 },
 {
 "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_SHAR",
@@ -76,7 +80,8 @@
 "lat": 27.95833,
 "lon": 86.94333,
 "koord": "gut",
-"neu": false
+"neu": false,
+"nebengipfel_von": "Lhotse"
 },
 {
 "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHOLATSE",
@@ -223,7 +228,8 @@
 "lat": 28.09417,
 "lon": 86.66083,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_GYACHUNG_KANG",
@@ -260,7 +266,8 @@
 "lat": 35.88111,
 "lon": 76.51333,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_NAMELESS_TOWER",
@@ -282,7 +289,8 @@
 "lat": 35.81056,
 "lon": 76.56806,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II",
@@ -293,7 +301,8 @@
 "lat": 35.7575,
 "lon": 76.65278,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I",
@@ -304,7 +313,8 @@
 "lat": 35.72444,
 "lon": 76.69639,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_IV",
@@ -348,7 +358,8 @@
 "lat": 35.82083,
 "lon": 76.565,
 "koord": "gut",
-"neu": false
+"neu": false,
+"nebengipfel_von": "Broad Peak"
 },
 {
 "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_ULI_BIAHO_TOWER",
@@ -2754,7 +2765,8 @@
 "lat": 28.59611,
 "lon": 83.82028,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III",
@@ -2857,7 +2869,8 @@
 "lat": 28.69667,
 "lon": 83.49,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_II",
@@ -2949,7 +2962,8 @@
 "lat": 35.23917,
 "lon": 74.59,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 }
 ]
 },
@@ -7770,7 +7784,8 @@
 "lat": 27.703,
 "lon": 88.14735,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG",
@@ -7781,7 +7796,8 @@
 "lat": 27.7052,
 "lon": 88.1367,
 "koord": "gut",
-"neu": false
+"neu": false,
+"nebengipfel_von": "Kangchenjunga"
 },
 {
 "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU",
@@ -7814,7 +7830,8 @@
 "lat": 27.6917,
 "lon": 88.1543,
 "koord": "gut",
-"neu": false
+"neu": false,
+"nebengipfel_von": "Kangchenjunga"
 },
 {
 "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL",
@@ -7825,7 +7842,8 @@
 "lat": 27.6965,
 "lon": 88.1509,
 "koord": "gut",
-"neu": false
+"neu": false,
+"nebengipfel_von": "Kangchenjunga"
 },
 {
 "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU",
@@ -8302,7 +8320,8 @@
 "lat": 28.55,
 "lon": 84.55972,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_MANASLU_HIMAL_HIMALCHULI",
@@ -11135,7 +11154,8 @@
 "lat": 28.35222,
 "lon": 85.77972,
 "koord": "gut",
-"neu": false
+"neu": false,
+"hauptgipfel_8000": true
 },
 {
 "id": "OBJ_HIMALAYA_JUGAL_HIMAL_DORJE_LHAKPA",
