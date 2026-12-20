@@ -1,0 +1,1970 @@
+{
+ "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU",
+ "name": "Makalu",
+ "hoehe": 8485,
+ "lat": 27.8897,
+ "lon": 87.0889,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Makalu",
+   "lat": 27.8897,
+   "lon": 87.0889,
+   "z": 8485,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Makalu"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Barun",
+   "lat": 27.86333,
+   "lon": 87.13389,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Makalu"
+  },
+  {
+   "art": "scharte",
+   "name": "Makalu La",
+   "lat": 27.90111,
+   "lon": 87.09722,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Makalu"
+  },
+  {
+   "art": "lager",
+   "name": "Kama-Gletscher, Zugang Nordostgrat",
+   "lat": 27.895,
+   "lon": 87.15278,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Makalu"
+  }
+ ],
+ "bemerkung_orte": "Alle Orte geschätzt (Höhen aus dem Altbestand, Lage grob). Wikipedia nennt weder Lagerorte noch Basislager-Höhe noch Gestein, deshalb gestein leer. Baujahr gibt es für Lagerplätze nicht.",
+ "bemerkung_fehlend": "Echte Routen, die in daten/routen.json fehlen und die Wikipedia nennt: 1981 Jerzy Kukuczka solo über die Nordwestseite und den Nordgrat, 1982 Andrzej Czok über die Westwand bis 8000 m und den Nordwestgrat, 1997 Westwand (russische Expedition). Nicht eingetragen, weil Verlauf und Höhen fehlen.",
+ "routen": [
+  {
+   "id": "ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE",
+   "name": "Nordwand und Nordostgrat über den Makalu La (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Lionel Terray, Jean Couzy (Expedition Jean Franco)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87444,
+     "lon": 87.12028,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barun Glacier approach, oberes Ende",
+     "lat": 27.90528,
+     "lon": 87.11139,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu Glacier, oberes Ende",
+     "lat": 27.90694,
+     "lon": 87.105,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu La headwall, oberes Ende",
+     "lat": 27.89944,
+     "lon": 87.07917,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu La to northwest ridge, oberes Ende",
+     "lat": 27.88861,
+     "lon": 87.08694,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper northwest ridge, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Barun Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu Glacier",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu La headwall",
+     "von_z": 6500,
+     "bis_z": 7400,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu La to northwest ridge",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper northwest ridge",
+     "von_z": 7900,
+     "bis_z": 8300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8300,
+     "bis_z": 8485,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Wikipedia: Erstbesteigung am 15. Mai 1955 durch Terray und Couzy, Route über den Makalu La zwischen Makalu und Kangchungtse, die Standardroute. Große französische Expedition mit Lagerkette, rang 1. Dass keine Haken zum Hochziehen nötig waren (frei true), ist eine Annahme. Der Altbestand nennt weitere Namen (Terral, Magnani, Franquet, Couzet), die Seite nicht. Grad nirgends genannt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MAKALU_SOUTHEAST_RIDGE",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Y. Ozaki, A. Tanaka (Japaner)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87444,
+     "lon": 87.12028,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barun Glacier approach, oberes Ende",
+     "lat": 27.86528,
+     "lon": 87.09278,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southeast Ridge lower, oberes Ende",
+     "lat": 27.87194,
+     "lon": 87.1,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southeast Ridge mixed, oberes Ende",
+     "lat": 27.87639,
+     "lon": 87.09722,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Southeast Ridge, oberes Ende",
+     "lat": 27.89111,
+     "lon": 87.09,
+     "z": 8100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Barun Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Southeast Ridge lower",
+     "von_z": 5800,
+     "bis_z": 6700,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Southeast Ridge mixed",
+     "von_z": 6700,
+     "bis_z": 7400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper Southeast Ridge",
+     "von_z": 7400,
+     "bis_z": 8100,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8100,
+     "bis_z": 8485,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Wikipedia: 1970 durch die Japaner Y. Ozaki und A. Tanaka am 23. Mai, die Amerikaner waren 1954 bei 7100 m umgekehrt (Namen mit Kurzform aus der Seite). Vornamen sind nicht belegt, ich lasse die Kurzformen stehen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MAKALU_SOUTH_FACE",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Jugoslawische Expedition unter Aleš Kunaver (Gipfelleute nicht in der Seite)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87444,
+     "lon": 87.12028,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barun Glacier approach, oberes Ende",
+     "lat": 27.86306,
+     "lon": 87.08944,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower South Face, oberes Ende",
+     "lat": 27.87056,
+     "lon": 87.09444,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Face mixed wall, oberes Ende",
+     "lat": 27.88,
+     "lon": 87.08889,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central South Face, oberes Ende",
+     "lat": 27.88472,
+     "lon": 87.08806,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper South Face, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Barun Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Lower South Face",
+     "von_z": 5800,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "South Face mixed wall",
+     "von_z": 6600,
+     "bis_z": 7300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Central South Face",
+     "von_z": 7300,
+     "bis_z": 7900,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper South Face",
+     "von_z": 7900,
+     "bis_z": 8300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8300,
+     "bis_z": 8485,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Wikipedia nennt 1975 die Südwand durch eine von Aleš Kunaver geleitete Expedition (jugoslawisch oder slowenisch), ohne Gipfelnamen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MAKALU_SOUTHWEST_FACE",
+   "name": "Südpfeiler (tschechoslowakische Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Karel Schubert, Milan Kriššák, Jorge Camprubi (tschechoslowakische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.86444,
+     "lon": 87.06833,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barun Glacier approach, oberes Ende",
+     "lat": 27.86972,
+     "lon": 87.07528,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Face lower, oberes Ende",
+     "lat": 27.8775,
+     "lon": 87.08472,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Face slabs, oberes Ende",
+     "lat": 27.88278,
+     "lon": 87.08028,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Southwest Face, oberes Ende",
+     "lat": 27.88333,
+     "lon": 87.09028,
+     "z": 7800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Pillar connection, oberes Ende",
+     "lat": 27.89222,
+     "lon": 87.0875,
+     "z": 8200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Barun Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Southwest Face lower",
+     "von_z": 5800,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Southwest Face slabs",
+     "von_z": 6600,
+     "bis_z": 7200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper Southwest Face",
+     "von_z": 7200,
+     "bis_z": 7800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "West Pillar connection",
+     "von_z": 7800,
+     "bis_z": 8200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8200,
+     "bis_z": 8485,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Wikipedia nennt 1976 den Südpfeiler durch die tschechoslowakische Expedition, Schubert und Kriššák mit Camprubi (Spanien) am Hauptgipfel, ohne Quelle auf der Seite. Der Name Südwestpfeiler in daten/routen.json weicht von Wikipedia (Südpfeiler) ab, ich setze beide gleich als Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MAKALU_WEST_PILLAR",
+   "name": "Westpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": "Bernard Mellet, Yannick Seigneur (Franzosen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Makalu-Gletscher",
+     "lat": 27.88028,
+     "lon": 87.0425,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu Glacier approach, oberes Ende",
+     "lat": 27.89111,
+     "lon": 87.06,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Pillar toe, oberes Ende",
+     "lat": 27.89583,
+     "lon": 87.07167,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lower West Pillar, oberes Ende",
+     "lat": 27.88778,
+     "lon": 87.08028,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper West Pillar, oberes Ende",
+     "lat": 27.89556,
+     "lon": 87.08333,
+     "z": 7800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pillar crux/headwall, oberes Ende",
+     "lat": 27.89222,
+     "lon": 87.0875,
+     "z": 8200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Makalu Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "West Pillar toe",
+     "von_z": 5800,
+     "bis_z": 6600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Lower West Pillar",
+     "von_z": 6600,
+     "bis_z": 7200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper West Pillar",
+     "von_z": 7200,
+     "bis_z": 7800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Pillar crux/headwall",
+     "von_z": 7800,
+     "bis_z": 8200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8200,
+     "bis_z": 8485,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Wikipedia: 1971 durch die Franzosen B. Mellet und Y. Seigneur. Zweite Begehung 1980 durch John Roskelley und Begleiter ohne Sherpas und ohne Flaschensauerstoff. wert_fels 8 (Altbestand) ist nicht geprüft. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MAKALU_WEST_RIDGE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Makalu-Gletscher",
+     "lat": 27.88028,
+     "lon": 87.0425,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu Glacier approach, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.05778,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge lower, oberes Ende",
+     "lat": 27.89583,
+     "lon": 87.07167,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge mixed, oberes Ende",
+     "lat": 27.89611,
+     "lon": 87.07833,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper West Ridge, oberes Ende",
+     "lat": 27.89556,
+     "lon": 87.085,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northwest ridge merge, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Makalu Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "West Ridge lower",
+     "von_z": 5800,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "West Ridge mixed",
+     "von_z": 6600,
+     "bis_z": 7300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper West Ridge",
+     "von_z": 7300,
+     "bis_z": 8000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Northwest ridge merge",
+     "von_z": 8000,
+     "bis_z": 8300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8300,
+     "bis_z": 8485,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia nennt für 1982 Andrzej Czok über die Westwand bis 8000 m und den Nordwestgrat, das ist nicht eindeutig dieser Westgrat, deshalb Jahr leer. vor_1963 false ist eine Annahme, weil in den geöffneten Seiten keine frühere Begehung steht. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MAKALU_NORTHEAST_RIDGE_JAPANESE_ROUTE",
+   "name": "Nordostgrat (Japanische Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Kama-Gletscher",
+     "lat": 27.895,
+     "lon": 87.15278,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kama Glacier approach, oberes Ende",
+     "lat": 27.89917,
+     "lon": 87.13028,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northeast flank, oberes Ende",
+     "lat": 27.90222,
+     "lon": 87.12139,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northeast Ridge lower, oberes Ende",
+     "lat": 27.89361,
+     "lon": 87.1025,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Northeast Ridge, oberes Ende",
+     "lat": 27.89222,
+     "lon": 87.0875,
+     "z": 8200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kama Glacier approach",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Northeast flank",
+     "von_z": 6000,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Northeast Ridge lower",
+     "von_z": 6900,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper Northeast Ridge",
+     "von_z": 7600,
+     "bis_z": 8200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8200,
+     "bis_z": 8485,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Nur der Name ist belegt. Weder Wikipedia noch die geöffneten Seiten nennen eine Nordostgrat-Begehung, vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MAKALU_WEST_FACE_KURTYKA_MACINTYRE_KUKUCZKA_PROJECT_1981",
+   "name": "Westwand (Projekt Kurtyka, MacIntyre, Kukuczka)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Makalu-Gletscher",
+     "lat": 27.88028,
+     "lon": 87.0425,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu Glacier approach, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.05778,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Face lower, oberes Ende",
+     "lat": 27.89583,
+     "lon": 87.07167,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central West Face, oberes Ende",
+     "lat": 27.9,
+     "lon": 87.07667,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper West Face project line, oberes Ende",
+     "lat": 27.89194,
+     "lon": 87.0825,
+     "z": 7600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northwest ridge connection, oberes Ende",
+     "lat": 27.89222,
+     "lon": 87.0875,
+     "z": 8200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Makalu Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "West Face lower",
+     "von_z": 5800,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Central West Face",
+     "von_z": 6600,
+     "bis_z": 7200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper West Face project line",
+     "von_z": 7200,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Northwest ridge connection",
+     "von_z": 7600,
+     "bis_z": 8200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8200,
+     "bis_z": 8485,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia: Westwand erstmals 1997 durch eine russische Expedition nach sieben gescheiterten Versuchen zwischen 1977 und 1996, die Namen des Altbestands tauchen dort nicht auf. Deshalb Jahr leer und vor_1963 false. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ATTEMPT_MAKALU_1954_042",
+   "name": "Versuch 1954, Südostgrat",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": "Amerikaner (California Himalayan Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87417,
+     "lon": 87.1175,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Aufstiegs",
+     "lat": 27.86972,
+     "lon": 87.10028,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 27.87667,
+     "lon": 87.09333,
+     "z": 7100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat bis 7100 m (unten)",
+     "von_z": 5800,
+     "bis_z": 6450,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Südostgrat bis 7100 m (oben)",
+     "von_z": 6450,
+     "bis_z": 7100,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Wikipedia: die amerikanische California Himalayan Expedition kehrte am Südostgrat bei 7100 m wegen Stürmen um. Die Neuseeland-Expedition mit Hillary blieb wegen Verletzung und Krankheit niedrig. Der Anfangspunkt 5800 m ist aus dem Altbestand geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ATTEMPT_MAKALU_1954_043",
+   "name": "Versuch 1954, Richtung Nordsattel",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": "Nur der Name ist belegt (neuseeländische Expedition mit Hillary, Wikipedia: blieb wegen Verletzung und Krankheit niedrig)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87639,
+     "lon": 87.12111,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Aufstiegs",
+     "lat": 27.90806,
+     "lon": 87.11167,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 27.89194,
+     "lon": 87.07333,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang zum Nordsattel (unten)",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Zugang zum Nordsattel (oben)",
+     "von_z": 6100,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Nur der Name ist belegt. Die Höhen sind aus dem Altbestand geschätzt, Wikipedia nennt keinen Höchstpunkt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ATTEMPT_MAKALU_1961_044",
+   "name": "Versuch 1960 und 1961, Silver-Hut-Expedition",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Silver-Hut-Expedition (Hillary)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87639,
+     "lon": 87.12111,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Aufstiegs",
+     "lat": 27.90806,
+     "lon": 87.11167,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 27.89944,
+     "lon": 87.07917,
+     "z": 7400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordsattel-Weg (unten)",
+     "von_z": 5700,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Nordsattel-Weg (oben)",
+     "von_z": 6550,
+     "bis_z": 7400,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Wikipedia: die Silver-Hut-Expedition versuchte 1960 und 1961 den Gipfel ohne Sauerstoff, beide Versuche scheiterten, ein genaues Datum für 1961 steht nicht auf der Seite. Der Höchstpunkt ist unbekannt, 7400 m (Makalu La) ist aus dem Altbestand geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MAKALU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Makalu (Normalweg über den Makalu La)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Lionel Terray, Jean Couzy (Expedition Jean Franco)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87444,
+     "lon": 87.12028,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barun Glacier approach, oberes Ende",
+     "lat": 27.90528,
+     "lon": 87.11139,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu Glacier, oberes Ende",
+     "lat": 27.90694,
+     "lon": 87.105,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu La headwall, oberes Ende",
+     "lat": 27.89944,
+     "lon": 87.07917,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu La to northwest ridge, oberes Ende",
+     "lat": 27.88861,
+     "lon": 87.08694,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper northwest ridge, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Barun Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu Glacier",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu La headwall",
+     "von_z": 6500,
+     "bis_z": 7400,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu La to northwest ridge",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper northwest ridge",
+     "von_z": 7900,
+     "bis_z": 8300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8300,
+     "bis_z": 8485,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MAKALU_ABSTIEG",
+   "name": "Üblicher Abstieg über den Makalu La",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Lionel Terray, Jean Couzy (Expedition Jean Franco)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in der geöffneten Seite",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Barun-Gletscher",
+     "lat": 27.87444,
+     "lon": 87.12028,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barun Glacier approach, oberes Ende",
+     "lat": 27.90528,
+     "lon": 87.11139,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu Glacier, oberes Ende",
+     "lat": 27.90694,
+     "lon": 87.105,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu La headwall, oberes Ende",
+     "lat": 27.89944,
+     "lon": 87.07917,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Makalu La to northwest ridge, oberes Ende",
+     "lat": 27.88861,
+     "lon": 87.08694,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper northwest ridge, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit pyramid, oberes Ende",
+     "lat": 27.89139,
+     "lon": 87.08861,
+     "z": 8485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Barun Glacier approach",
+     "von_z": 4850,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu Glacier",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu La headwall",
+     "von_z": 6500,
+     "bis_z": 7400,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Makalu La to northwest ridge",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Upper northwest ridge",
+     "von_z": 7900,
+     "bis_z": 8300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    },
+    {
+     "name": "Summit pyramid",
+     "von_z": 8300,
+     "bis_z": 8485,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Makalu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Makalu"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Basislager und Gipfel, Höhe aus dem Raster angepasst). Die Abschnitte stammen aus dem Altbestand, ihre Werte für Fels und Eis sind übernommen und nicht geprüft, Steilheit und Gefahren sind daraus geschätzt, alle_tage bleibt leer. Gipfelhöhe 8485 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE"
+  }
+ ]
+}
