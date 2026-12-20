@@ -1,6 +1,6 @@
 # Auftrag Schritt 4c: Karten kleiner machen
 
-Stand 21.12.2026. Gilt erst, wenn Schritt 4 fertig ist (beide Prüfungen ja, neue Linien und Blindprobe ausgewertet). Vorher nur messen, nichts am Verfahren ändern.
+Stand 21.12.2026. Zwischenschritt nach Schritt 4. Beginnt erst, wenn Schritt 4 fertig ist (beide Prüfungen ja, neue Linien und Blindprobe ausgewertet) und der Auftraggeber ihn freigibt.
 
 ## Warum
 
@@ -14,7 +14,7 @@ Hochgerechnet aus Yosemite (34 MB für 87 km²) und Eiger (rund 300 MB für 1.48
 
 ## Was zu tun ist
 
-1. **Messen (schon am Ende von Schritt 4).** Die Eiger-Karte aufteilen wie oben: Gelände, Wandnetze, Felder, Nachbarn, Bilder, Sonstiges, je in MB und Prozent. Ins Protokoll von Schritt 4.
+1. **Messen.** Die Eiger-Karte aufteilen wie oben: Gelände, Wandnetze, Felder, Nachbarn, Bilder, Sonstiges, je in MB und Prozent.
 2. **Gelände in Stufen.** Fein bleibt es an Routen, Lagern, Hütten, Wegen, Zustiegen, am Wandfuß und überall, wo es steiler als rund 30 Grad ist. Grob wird es im Wald, auf Almen, im Tal und am Kartenrand. Der Bereich vom Fuß der Berge bis zum Talboden bekommt die gröbste Stufe. Die Felder liegen weiter genau so auf dem Gelände wie vorher, es darf keine Lücke und keinen Sprung an den Übergängen geben.
 3. **Felder und Nachbarn gepackt speichern.** Im Yosemite-Tal werden aus 8,4 MB so rund 3 MB. Das Spiel entpackt beim Laden. Die Ladezeit einer Gegend bleibt unter 5 Sekunden (P324).
 4. **Vergleich der Wandnetze.** Am El Capitan ein Bild derselben Wand mit dem heutigen Punktabstand (rund 2 m) und mit 4 m, gleicher Blick, gleiche Felder. Der Auftraggeber entscheidet danach, welcher Abstand gilt. Bis dahin bleibt es bei 2 m.
