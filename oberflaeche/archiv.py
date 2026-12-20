@@ -1,6 +1,7 @@
 """Was früher Archiv hieß: alle Kletterer, die Geschichte eines Bergs und die eigenen Touren. Jede Liste steht da, wo man sie sucht."""
 import json
 from planning import *
+from climbers import chip as climber_chip
 D='/home/claude/mountain-master/daten/' if __import__('os').path.exists('/home/claude/mountain-master/daten/') else '../daten/'
 lade=lambda p:json.load(open(D+p,encoding='utf8'))
 TH='font-size: 15px; font-weight: 500; color: #B4BEC3'
@@ -26,7 +27,7 @@ def was(x):
 Z=[('',[t(i,G),link(x['name'],x['ehrung_1963']=='Hall of Fame'),t(x['geboren']),t(LAND[FI.get(x['name']) or PG[x['name']]]),t(FUER[x['name']]),was(x),t(f"{round(x['lebenswerk'],-2):,}",'#F3F1EA',True,True)]) for i,x in enumerate(leute_,1)]
 Z.append(('background: #35505F; margin: 8px -20px 0; padding: 0 20px; border: 0; border-radius: 0 0 4px 4px',[t(''),link('Toni Berger'),t(1938),t('Germany'),t('Watzmann, East Face 1962'),t('climbing',GR),t('40','#F3F1EA',True,True)]))
 alle=f'''{MA}{oben("Climbers","All climbers","",suche("Find a climber")).replace("World.dc.html","Climbers.dc.html")}
-<div style="display: flex; gap: 8px; flex: none">{chip("Everyone",True)}{chip("Climbing")}{chip("Retired")}{chip("Dead")}{chip("Missing")}{chip("Hall of Fame")}{chip("People I know")}<span style="margin-left: auto">{chip("Any country")}</span></div>
+<div style="display: flex; gap: 8px; flex: none">{chip("Everyone",True)}{chip("Climbing")}{chip("Retired")}{chip("Dead")}{chip("Hall of Fame")}{chip("People I know")}<span style="margin-left: auto">{chip("Any country")}</span></div>
 <section style="{KASTEN}; flex: 1; min-height: 0; padding: 4px 20px 0; gap: 0; overflow: hidden">{tabelle("28px 250px 60px 140px minmax(0,1fr) 170px 90px",[t(""),kopfzelle("Name"),kopfzelle("Born"),kopfzelle("Country"),kopfzelle("Known for"),kopfzelle("Now"),kopfzelle("Legacy",True,True)],Z,40)}</section></main>'''
 # ---------- Geschichte eines Bergs ----------
 offen=lambda a,b:f'<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span><strong style="font-weight: 600">{a}</strong>, {b}</span><button type="button" style="height: 40px; padding: 0 14px; border-radius: 4px; background: none; border: 1px solid #7FA0B0; color: #F3F1EA; font-family: inherit; font-size: 15px; font-weight: 500">Remember</button></div>'
@@ -48,10 +49,10 @@ gesch=f'''{MA}{oben("Valais Alps","Matterhorn","4,478 m, Switzerland and Italy",
 <section style="{KASTEN}; gap: 9px">{kopf("Nobody has done this yet")}{offen("North Face","alone in winter")}{offen("North Face","a direct line")}</section></div></div></main>'''
 # ---------- Lebenslauf im Profil, beim Spieler und bei jedem anderen ----------
 LESEN='<button type="button" style="justify-self: end; height: 34px; padding: 0 12px; border-radius: 4px; background: none; border: 1px solid #7FA0B0; color: #F3F1EA; font-family: inherit; font-size: 15px; font-weight: 500">Read</button>'
-def lebenslauf(wer,kopfteil,zeilen,chips_,rechts='',hoehe=40,tot=False):
+def lebenslauf(wer,kopfteil,zeilen,chips_,rechts='',hoehe=40):
     Z=[('',[t(d),(t(x,'#E6C87A') if leben else link(x).replace('min-height: 38px','min-height: 30px').replace('font-size: 17px','font-size: 16px')),t(m,'#F3F1EA'),t(a,OC if 'turned' in a or 'off' in a or 'never' in a else GR if a in('done','summit') else '#D5DBDE'),LESEN if lesen else t('')]) for d,x,m,a,leben,lesen in zeilen]
     k=f'<section style="{KASTEN}; flex: 1; min-height: 0; padding: 2px 20px 0; gap: 0; overflow: hidden">{tabelle("126px minmax(0,1.5fr) minmax(0,1.1fr) 170px 64px",[kopfzelle("When",True),kopfzelle("What"),kopfzelle("With"),kopfzelle("How it went"),t("")],Z,hoehe)}</section>'
-    return f'{MA.replace("flex-direction: column; gap: 16px","gap: 18px")}{liste(wer)}<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px">{kopfteil}{reiter(1,rechts or chips_) if not tot else chr(60)+'div style="display: flex; justify-content: flex-end">'+chips_+chr(60)+'/div>'}{k}</div></main>'
+    return f'{MA.replace("flex-direction: column; gap: 16px","gap: 18px")}{liste(wer)}<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px">{kopfteil}{reiter(1,rechts or chips_) }{k}</div></main>'
 wahl=f'<span style="display: flex; gap: 8px">{chip("Everything",True)}{chip("Climbs")}{chip("Life")}</span>'
 T_=[('9 Mar 1963','Crag near Kochel','Hans','done',0,1),('October 1962','You and Anna became a couple','','',1,0),('19 Aug 1962','Watzmann, East Face','Hans','done',0,1),('4 Aug 1962','Ortler, North Face','Hans','turned back, storm',0,1),('8 July 1962','Schüsselkar, South Face','Hans, Werner','done',0,1),('17 June 1962','Fleischbank, East Face','Lisl','done',0,1),('February 1962','Broken finger','','six weeks off',1,0),('22 Sep 1961','Zugspitze, Jubilee Ridge','Sepp','done',0,1),('13 Aug 1961','Totenkirchl','Kurt','done',0,1),('11 June 1961','Höllentorkopf','alone','done',0,1),('1957','Joiner, apprenticeship finished','','',1,0),('1955','Sepp became your mentor','','',1,0)]
 kopf_ich=kopfpapier('ich','Toni Berger','24, joiner from Munich. Talented on rock.',[('In the scene','known around Munich'),('In public','nobody knows you'),('As a partner','reliable')])
@@ -67,9 +68,18 @@ TT=[(str(x['jahr']),NE[x['tour']],mit(x),ausgang(x),0,0) for x in sorted(LT['tou
 terral=lebenslauf('Niemand',kopfpapier(None,'Lucien Terral','41, mountain guide from the Mont Blanc area.',[('In the scene','one of the best in the world'),('In public','known all over France'),('Legacy',f"{round(LT['lebenswerk'],-2):,}")]).replace('border: 1px solid #5E6C75','border: 2px solid #5B564A').replace('color: #D9DEE0','color: #23221E'),TT,wahl)
 # Albert Mumford, seit 1895 verschollen: kein Profil mehr, nur die Geschichte
 AM=[('1895','Nanga Parbat, first attempt','','never came back',0,0),('1893','Requin and Plan','','summit',0,0),('1892','Grépon, without a guide','','summit',0,0),('1888','Dychtau, first ascent','','summit',0,0),('1881','Grépon, first ascent','','summit',0,0),('1881','Aiguille Verte, Charpoua side','','summit',0,0),('1879','Matterhorn, Zmutt Ridge, new route','','summit',0,0)]
-mumford=lebenslauf('Niemand',kopfpapier(None,'Albert Mumford'+STERN.replace('#E6C87A','#8A6A12'),'Born 1855, Great Britain',[('What happened','missing on Nanga Parbat since 1895'),('Legacy',f"{round(ALLE['Albert Mumford']['lebenswerk'],-1):,}")]).replace('border: 1px solid #5E6C75','border: 2px solid #5B564A').replace('color: #D9DEE0','color: #23221E'),AM,wahl,tot=True)
+MU=next(x for x in lade('hall_of_fame_tote.json')['leute'] if x['name']=='Albert Mumford')
+tinte=lambda h:h.replace('border: 1px solid #5E6C75; box-sizing: border-box; display: grid; place-items: center; flex: none; font-family: \'Barlow Condensed\', sans-serif; font-size: 44px; color: #D9DEE0','border: 2px solid #5B564A; box-sizing: border-box; display: grid; place-items: center; flex: none; font-family: \'Barlow Condensed\', sans-serif; font-size: 44px; color: #23221E')
+kopf_mu=tinte(kopfpapier(None,'Albert Mumford'+STERN.replace('#E6C87A','#8A6A12'),'1855 to 1895, merchant from Kent, Great Britain',[('Hall of Fame','one of the greatest of his time'),('Legacy',f"{round(ALLE['Albert Mumford']['lebenswerk'],-1):,}"),('Death','disappeared on Nanga Parbat, 1895')]))
+mumford=lebenslauf('Niemand',kopf_mu,AM,wahl)
+EN_={'Fels':'Rock','Eis':'Ice','Ausdauer':'Endurance','Kraft':'Strength','Höhe':'Altitude','Überleben':'Survival','Orientierung':'Navigation','Einschätzung':'Judgement','Nerven':'Nerves','Führung':'Leadership'}
+mum_p=seite3('Niemand',kopf_mu,
+ f'<section style="{ST(492)}">{kopf("Skills",f"<span style=\'color: {G}; font-size: 15px\'>in his best years</span>")}<div style="height: 4px"></div>{"".join(balken(EN_[k],v) for k,v in MU["werte"].items())}</section>',
+ f'<section style="{KASTEN}; gap: 10px">{kopf("Character")}{chips(*[climber_chip(x) for x in ("visionary","adventurous","fearless","independent")])}<div style="display: grid; grid-template-columns: 74px minmax(0,1fr); gap: 5px 10px; padding-top: 2px"><span style="color: {G}">Loved</span><span>light climbing, new routes, first ascents</span></div></section>'+
+ f'<section style="{KASTEN}; gap: 9px">{kopf("Last seen")}<div>On his way over a high pass on Nanga Parbat, with two companions</div></section>'+
+ f'<section style="{KASTEN}; flex: 1; gap: 9px">{kopf("Best climbs")}<div style="display: flex; flex-direction: column; gap: 6px">{tour(1888,"Dychtau, first ascent")}{tour(1881,"Grépon, first ascent")}{tour(1879,"Matterhorn, Zmutt Ridge, new route")}</div></section>')
 if __name__=='__main__':
-    for d,m,n,ti in(('Everyone',alle,'Climbers','All climbers'),('Matterhorn',gesch,'World','Matterhorn'),('Yours',eigen,'Climbers','Your history'),('Terral',terral,'Climbers','Lucien Terral'),('Mumford',mumford,'Climbers','Albert Mumford')):
+    for d,m,n,ti in(('Everyone',alle,'Climbers','All climbers'),('Matterhorn',gesch,'World','Matterhorn'),('Yours',eigen,'Climbers','Your history'),('Terral',terral,'Climbers','Lucien Terral'),('Mumford',mumford,'Climbers','Albert Mumford'),('MumfordP',mum_p,'Climbers','Albert Mumford')):
         h=re.sub(r'<main .*?</main>',lambda _:m,w,flags=re.S).replace('<title>World</title>',f'<title>{ti}</title>')
         if n=='Climbers':h=h.replace(nav('World','welt',True),nav('World','welt')).replace(nav('Climbers','leute'),nav('Climbers','leute',True))
         open(f'project/{d}.dc.html','w',encoding='utf8').write(h)
