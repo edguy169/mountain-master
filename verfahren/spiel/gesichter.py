@@ -41,11 +41,18 @@ def aussehen(zahl,geboren,jahr,liste='DEUTSCH',frau=False,eigenschaften=()):
     if brille and kopf=='stirn':kopf='nichts'
     lo,hi=G['haar_laenge'][jz];bart=not frau and alter>=18 and r.random()<G['bart_anteil'][jz]*(.5 if ty in('ostasien','zentralasien','anden') else 1);wahl=lambda q:r.choices(*zip(*q.items()))[0];art=wahl(G['bart_arten']) if bart else None
     if art=='schnauz':art='schnauz_'+f.choices(*zip(*G['schnauz_arten'].items()))[0]
-    return dict(zahl=zahl,jahrzehnt=jz,stil=G['stil_ab'][jz],alter=alter,frau=frau,typ=ty,herkunft=Y['kopf'],haut=Y['haut'],kraus=Y.get('haar')=='kraus',form=form(zahl,frau),rot=hf=='RED',haarton=round(haar0+(.62-haar0)*weiss,3),haar=round(r.uniform(lo,hi)*(1.5 if frau else 1),2),zurueck=frau and r.random()<.6,scheitel=f.choice([-1,1])*f.uniform(.15,.4),kahl=round(kahl,2),bart=art,brille=brille,kopf=kopf,miene=miene(zahl,eigenschaften,jz),
+    return dict(zahl=zahl,jahrzehnt=jz,alter=alter,frau=frau,typ=ty,herkunft=Y['kopf'],haut=Y['haut'],kraus=Y.get('haar')=='kraus',form=form(zahl,frau),rot=hf=='RED',haarton=round(haar0+(.36-haar0)*weiss,3),haar=round(r.uniform(lo,hi)*(1.5 if frau else 1),2),zurueck=frau and r.random()<.6,scheitel=f.choice([-1,1])*f.uniform(.15,.4),kahl=round(kahl,2),bart=art,brille=brille,kopf=kopf,miene=miene(zahl,eigenschaften,jz),
         dreh=r.choice([-1,1])*r.uniform(8,32),kipp=r.uniform(-4,4),kragen=r.choice(['roll','jacke','jacke']))
+def bart_jetzt(bart,tage,frau=False,alter=30):
+    """Bart nach so vielen Tagen seit dem Aufbruch von zu Hause (P314). Zu Hause ist tage 0"""
+    if frau or alter<18:return bart
+    neu=next((b for t,b in reversed(G['bart_unterwegs']['ab_tag']) if tage>=t),None);rang=lambda b:0 if b is None else 1 if b=='stoppeln' else 2 if b.startswith('schnauz') else 3 if b=='kurz' else 4
+    return neu if rang(neu)>rang(bart) else bart
 if __name__=='__main__':
+    assert [bart_jetzt(None,t) for t in(0,3,4,13,14,39,40)]==[None,None,'stoppeln','stoppeln','kurz','kurz','vollbart']
+    assert [bart_jetzt('schnauz_normal',5),bart_jetzt('schnauz_normal',14),bart_jetzt('vollbart',20),bart_jetzt(None,50,frau=True),bart_jetzt(None,50,alter=16)]==['schnauz_normal','kurz','vollbart',None,None]
     a=[aussehen(5,1940,j) for j in(1963,1970,1985,1999,2008,2015,2031)]
-    assert all(x['form']==a[0]['form'] for x in a) and [x['stil'] for x in a]==['Holzschnitt','Plakat','Heftdruck','Fotokopie','Flächen','Zwei Farben','Zwei Farben'] and a[-1]['haarton']>a[0]['haarton']
+    assert all(x['form']==a[0]['form'] for x in a) and a[-1]['haarton']>a[0]['haarton']
     L=[aussehen(i,1935+i%10,1963) for i in range(3000)];s={json.dumps(x['form'],sort_keys=True) for x in L};assert len(s)==3000
     # wie ähnlich sind sich zwei Leute? mittlerer Abstand der beiden ähnlichsten unter 300
     V=[x['form'] for x in L[:300]];d=lambda p,q:sum(abs(p.get(k,0)-q.get(k,0)) for k in p.keys()|q.keys());m=sorted(d(V[i],V[j]) for i in range(300) for j in range(i));print('Abstand der ähnlichsten zwei',round(m[0],1),'Mitte',round(m[len(m)//2],1))

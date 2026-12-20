@@ -53,3 +53,13 @@ Sonnet hat Sentinel Rock und Washington Column noch einmal recherchiert (`recher
 - **Gipfelhöhe aus dem Gelände.** Die Höhe kommt aus `daten/massivliste.json` und wird am Höhenraster geprüft. Nennt eine Quelle etwas anderes, steht das unter `offen`. Beispiel Washington Column, dort liegt der Kopf der Säule auf rund 1.800 m, Wikipedia nennt 1.935 m.
 - **Einstieg nicht aus der Länge rechnen.** Wo keine Quelle die Höhe des Einstiegs nennt, den Wandfuß am Höhenraster ablesen (`werkzeug/karten/hoehe.py`), nicht Gipfel minus Routenlänge nehmen.
 - **Namen.** In `daten/routen.json` stehen teils Spielnamen. Im Feld `erstbegeher` der Recherche stehen die echten Namen aus den Quellen. Abweichungen müssen nicht gemeldet werden.
+
+## Ergänzungen für die Welle 1 (20.12.2026)
+
+Eiger, Mönch und Jungfrau sind geprüft und brauchbar. Aufgefallen ist, dass an Mönch und Jungfrau bei den meisten alten Routen das Jahr leer blieb. Deshalb gilt ab jetzt zusätzlich:
+
+- **`vor_1963`** steht an jeder Route, `true`, `false` oder `null`, wenn es wirklich offen ist. Das Spiel beginnt im Januar 1963 und muss wissen, was es da schon gibt. Auch ohne genaues Jahr lässt sich das oft sagen, zum Beispiel aus alten Führern oder weil ein Artikel von vor 1963 die Route nennt.
+- **Jahr nicht gleich leer lassen.** Für jede Route mindestens drei verschiedene Suchen nach Jahr und Erstbegehern, auch in der Landessprache des Bergs und auf der eigenen Seite des Erstbegehers. Ist die Erstbesteigung des Bergs belegt und lief sie nach allem, was man weiß, über diese Route, kommt ihr Jahr hinein. Dann steht `"jahr_genau":"wahrscheinlich"` dabei, sonst `"belegt"`. Erfinden bleibt verboten.
+- **`"gleich_wie":"ID"`** steht am leichtesten Weg oder Abstieg, wenn er genau dieselbe Linie wie eine andere Route ist. Dann müssen die Wegpunkte und Abschnitte beider Einträge gleich sein.
+- **Nur ein Name.** Gibt eine Route außer dem Namen nichts her, bekommt sie trotzdem einen Eintrag mit Stufe C, und `offen` beginnt mit „Nur der Name ist belegt.“
+- **Prüfen.** Vor jedem Hochladen `python3 recherche/pruefen_recherche.py DATEI` laufen lassen. Erst hochladen, wenn am Ende `ok` steht.

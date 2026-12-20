@@ -2,16 +2,16 @@
  "quelle": "P310, Startwerte. Gesichter der Kletterer. Gerechnet wird in verfahren/spiel/gesichter.py, gezeichnet in oberflaeche/gesichter/",
  "wer": "alle mit Profil, auch Organisatoren und Partner. Namenlose haben kein Bild",
  "fest_ab_geburt": "Kopfform, Nase, Kinn, Augen, Ohren, schiefe Stellen, Haarfarbe, Hautton, Brille, wie früh grau und kahl. Alles aus einer Zahl, die jeder beim Entstehen bekommt",
- "stil_ab": {
-  "1960": "Holzschnitt",
-  "1970": "Plakat",
-  "1980": "Heftdruck",
-  "1990": "Fotokopie",
-  "2000": "Flächen",
-  "2010": "Zwei Farben"
+ "stil": "Holzschnitt, in jedem Jahr gleich (P314)",
+ "bart_unterwegs": {
+  "quelle": "P314, Startwerte. Nur fürs Auge",
+  "wer": "Männer ab 18, auch Mitkletterer",
+  "ab_tag": [[4, "stoppeln"], [14, "kurz"], [40, "vollbart"]],
+  "laenge": {"stoppeln": 0.028, "kurz": 0.07, "vollbart": 0.14},
+  "zu_hause": "sofort wieder das gewählte Aussehen"
  },
- "neues_bild": "am 1. Januar 1970, 1980, 1990, 2000 und 2010 für alle Lebenden, dazu einmal beim Entstehen. Nach 2010 alle zehn Jahre nur noch älter, der Stil bleibt",
- "tote": "behalten ihr letztes Bild. Wer vor 1963 gestorben ist, hat einen Holzschnitt",
+ "neues_bild": "am 1. Januar 1970, 1980, 1990, 2000 und 2010 für alle Lebenden, dazu einmal beim Entstehen. Nach 2010 alle zehn Jahre nur noch älter",
+ "tote": "behalten ihr letztes Bild",
  "alte_bilder": "bleiben im Reiter History",
  "spieler": {
   "quelle": "P311",
