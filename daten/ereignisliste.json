@@ -1,7 +1,7 @@
 {
  "stand": "v381, P258",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P291",
+ "fertig_fuer": "P230 bis P294",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1580,6 +1580,88 @@
     "Weiter"
    ],
    "beispiel": "Der Pickel hängt jetzt über dem Kamin. Er hängt gerade"
+  },
+  {
+   "nr": 123,
+   "regel": [
+    "P292"
+   ],
+   "wo": "Zeitung",
+   "wann": "Man kommt in die Hall of Fame",
+   "auswahl": [
+    "Freuen",
+    "Interview geben"
+   ],
+   "beispiel": "Ihr Bild hängt jetzt zwischen zwei Toten. Es ist ein Ehrenplatz"
+  },
+  {
+   "nr": 124,
+   "regel": [
+    "P292"
+   ],
+   "wo": "News",
+   "wann": "Ein anderer kommt in die Hall of Fame",
+   "auswahl": [
+    "Gratulieren",
+    "weiterblättern"
+   ],
+   "beispiel": "Er hat sich im Anzug unwohler gefühlt als je in einer Wand"
+  },
+  {
+   "nr": 125,
+   "regel": [
+    "P293"
+   ],
+   "wo": "Post",
+   "wann": "Nach einer großen Tour kommen Anfragen",
+   "auswahl": [
+    "Interviews",
+    "Vorträge",
+    "Buch",
+    "Film",
+    "alles absagen"
+   ],
+   "beispiel": "Dürfen wir Sie anrufen? Wir stehen übrigens schon vor der Tür"
+  },
+  {
+   "nr": 126,
+   "regel": [
+    "P294"
+   ],
+   "wo": "Planung",
+   "wann": "Man leitet und legt fest, wem die Geschichte gehört",
+   "auswahl": [
+    "Alles mir",
+    "erst ich, später jeder",
+    "jeder darf alles"
+   ],
+   "beispiel": "Kleingedrucktes. Daran sind schon mehr Freundschaften gestorben als am Berg"
+  },
+  {
+   "nr": 127,
+   "regel": [
+    "P294"
+   ],
+   "wo": "Einladung",
+   "wann": "Ein Eingeladener will sein eigenes Buch schreiben dürfen",
+   "auswahl": [
+    "Erlauben",
+    "ablehnen"
+   ],
+   "beispiel": "Ich komme mit. Aber schreiben tu ich selbst"
+  },
+  {
+   "nr": 128,
+   "regel": [
+    "P294"
+   ],
+   "wo": "News",
+   "wann": "Einer veröffentlicht, obwohl er nicht darf",
+   "auswahl": [
+    "Weiter",
+    "als Leiter das Geld verlangen"
+   ],
+   "beispiel": "Das Buch heißt Die ganze Wahrheit. Der Anwalt des Leiters liest es gerade"
   }
  ]
 }

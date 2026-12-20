@@ -68,18 +68,118 @@
    "rivale_will_dasselbe": 6,
    "wetteifernd": 8,
    "ehrgeizig": 6,
-   "stolz": 4
+   "stolz": 4,
+   "war_oben_oder_drama": 10,
+   "lebt_davon": 10
   },
   "schwere": {
    "plan verheimlichen": -20,
    "falsches erzählen": 0,
    "gegen die absprache": 4,
-   "opfer beschuldigen": 14
+   "opfer beschuldigen": 14,
+   "trotzdem veröffentlichen": 4
   }
  },
  "spieler": {
   "gegen_die_eigene_art_kostet_verfassung": 10,
   "plan_nur_geheim_bis": "Genehmigung erteilt",
   "beschuldigen_nur": "Leute, die auf der Tour dabei waren, und nur zu etwas, das dort passiert ist"
+ },
+ "rechte": {
+  "quelle": "P53 und P294",
+  "schlagzeile": "bekommt immer jeder",
+  "stufen": {
+   "alles dem Leiter": {
+    "andere": []
+   },
+   "erst der Leiter": {
+    "andere_sofort": [
+     "interviews"
+    ],
+    "andere_nach_jahren": {
+     "1": [
+      "vorträge",
+      "buch",
+      "film"
+     ]
+    }
+   },
+   "jeder alles": {
+    "andere_sofort": [
+     "interviews",
+     "vorträge",
+     "buch",
+     "film"
+    ]
+   }
+  },
+  "festgelegt": "beim Planen zusammen mit dem Geld, vor den Einladungen",
+  "normal": {
+   "geschichte vorab verkauft": "alles dem Leiter",
+   "verein, staat, großer leiter": "erst der Leiter",
+   "freunde": "jeder alles"
+  },
+  "strenger": [
+   "egoistisch",
+   "kontrollierend",
+   "misstrauisch"
+  ],
+  "lockerer": [
+   "teamspieler",
+   "bescheiden"
+  ],
+  "wichtig_fuer": [
+   "stolz",
+   "ehrgeizig",
+   "lebt davon"
+  ],
+  "gegenangebot": 1,
+  "leiter_bleibt_hart": "sagt ab, außer beim Lebenstraum",
+  "gibt_nach": "wenn er ihn für die schwerste Stelle braucht oder ab Sympathie 68, außer die Geschichte ist schon verkauft",
+  "bruch": {
+   "ruhm": "behält er",
+   "geld": "geht an den Leiter",
+   "beziehung": "Wort gebrochen"
+  }
+ },
+ "vermarktung_der_anderen": {
+  "quelle": "P293",
+  "plus": [
+   "stolz",
+   "gesellig",
+   "ehrgeizig"
+  ],
+  "minus": [
+   "verschlossen",
+   "bescheiden"
+  ],
+  "lebt_davon_oder_will_es": "alles, was man ihm anbietet",
+  "mehr_plus": [
+   "interviews",
+   "vorträge",
+   "buch"
+  ],
+  "gleich": [
+   "interviews"
+  ],
+  "mehr_minus": "nur die Schlagzeile, außer er braucht das Geld",
+  "zeit": "nur wenn die Tage frei sind"
+ },
+ "ehrung": {
+  "quelle": "P292",
+  "hall_of_fame": {
+   "ab_lebenswerk": 2000,
+   "verfassung": 10,
+   "hoert_zu_wie_ansehen": 3000
+  },
+  "preis": {
+   "ab_lebenswerk": 1000,
+   "verfassung": 5,
+   "hoert_zu_wie_ansehen": 1000
+  },
+  "ruhm": "Lebenswerk geteilt durch 10 mal Vermarktung, einmal, beim zweiten nur der Unterschied",
+  "tueren": "fürs ganze Leben",
+  "ansehen": 0,
+  "wann": "Januar-Ausgabe der Fachzeitung"
  }
 }
