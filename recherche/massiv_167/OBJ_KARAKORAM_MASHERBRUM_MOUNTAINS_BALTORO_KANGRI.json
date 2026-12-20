@@ -1,0 +1,715 @@
+{
+ "ziel": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_BALTORO_KANGRI",
+ "name": "Baltoro Kangri",
+ "hoehe": 7312,
+ "lat": 35.64797,
+ "lon": 76.66975,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Baltoro Kangri",
+   "lat": 35.64797,
+   "lon": 76.66975,
+   "z": 7312,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt weder Basislager noch Gestein. Der Baltoro Gletscher entspringt am Fuß des Berges.",
+ "routen": [
+  {
+   "id": "ROUTE_BALTORO_KANGRI_CONWAY_SADDLE_MAIN_RIDGE_ROUTE",
+   "name": "Erstbesteigung 1963 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Neun Mitglieder des Ski Alpine Club der Universität Tokio unter Seihei Kato (4. August, am Morgen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Conway Sattel Seite (Lage und Höhe geschätzt)",
+     "lat": 35.67611,
+     "lon": 76.64444,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.67306,
+     "lon": 76.65028,
+     "z": 5385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.66972,
+     "lon": 76.65472,
+     "z": 5771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.66111,
+     "lon": 76.65694,
+     "z": 6156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.65528,
+     "lon": 76.65944,
+     "z": 6541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.64972,
+     "lon": 76.66417,
+     "z": 6927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.63889,
+     "lon": 76.67306,
+     "z": 7312,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5385,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5385,
+     "bis_z": 5771,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5771,
+     "bis_z": 6156,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6156,
+     "bis_z": 6541,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6541,
+     "bis_z": 6927,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6927,
+     "bis_z": 7312,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+   ],
+   "offen": "Wikipedia: Route und Gipfelpunkt werden nicht genannt. Die Zuordnung zur Linie über den Conway Sattel stammt aus dem Altbestand. Das Jahr 1963 liegt nach 1962, deshalb kein rang. Die Vorbesteigung 1892 betraf nur den Nebengipfel Pioneer Peak (siehe dort). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7312 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_BALTORO_KANGRI_BALTORO_KANGRI_V_DYHRENFURTH_ROUTE",
+   "name": "Baltoro Kangri V (Dyhrenfurth Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.67056,
+     "lon": 76.66806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.66944,
+     "lon": 76.66694,
+     "z": 5385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.66361,
+     "lon": 76.67833,
+     "z": 5771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.66167,
+     "lon": 76.67028,
+     "z": 6156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.65389,
+     "lon": 76.67,
+     "z": 6541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.64944,
+     "lon": 76.67139,
+     "z": 6927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.63889,
+     "lon": 76.67306,
+     "z": 7312,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5385,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5385,
+     "bis_z": 5771,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5771,
+     "bis_z": 6156,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6156,
+     "bis_z": 6541,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6541,
+     "bis_z": 6927,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6927,
+     "bis_z": 7312,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1934 im Altbestand ist nicht bestätigt. Ob die Dyhrenfurth Expedition 1934 diese Route ging, ist offen, vor_1963 ist offen (leer gelassen). Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7312 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_BALTORO_KANGRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Erstbesteigung 1963 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Neun Mitglieder des Ski Alpine Club der Universität Tokio unter Seihei Kato (4. August, am Morgen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Conway Sattel Seite (Lage und Höhe geschätzt)",
+     "lat": 35.67611,
+     "lon": 76.64444,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.67306,
+     "lon": 76.65028,
+     "z": 5385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.66972,
+     "lon": 76.65472,
+     "z": 5771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.66111,
+     "lon": 76.65694,
+     "z": 6156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.65528,
+     "lon": 76.65944,
+     "z": 6541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.64972,
+     "lon": 76.66417,
+     "z": 6927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.63889,
+     "lon": 76.67306,
+     "z": 7312,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5385,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5385,
+     "bis_z": 5771,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5771,
+     "bis_z": 6156,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6156,
+     "bis_z": 6541,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6541,
+     "bis_z": 6927,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6927,
+     "bis_z": 7312,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_BALTORO_KANGRI_CONWAY_SADDLE_MAIN_RIDGE_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7312 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_BALTORO_KANGRI_CONWAY_SADDLE_MAIN_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_BALTORO_KANGRI_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 1963 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Neun Mitglieder des Ski Alpine Club der Universität Tokio unter Seihei Kato (4. August, am Morgen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Conway Sattel Seite (Lage und Höhe geschätzt)",
+     "lat": 35.67611,
+     "lon": 76.64444,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.67306,
+     "lon": 76.65028,
+     "z": 5385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.66972,
+     "lon": 76.65472,
+     "z": 5771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.66111,
+     "lon": 76.65694,
+     "z": 6156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.65528,
+     "lon": 76.65944,
+     "z": 6541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.64972,
+     "lon": 76.66417,
+     "z": 6927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.63889,
+     "lon": 76.67306,
+     "z": 7312,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5385,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5385,
+     "bis_z": 5771,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5771,
+     "bis_z": 6156,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6156,
+     "bis_z": 6541,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6541,
+     "bis_z": 6927,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6927,
+     "bis_z": 7312,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_BALTORO_KANGRI_CONWAY_SADDLE_MAIN_RIDGE_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7312 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_BALTORO_KANGRI_CONWAY_SADDLE_MAIN_RIDGE_ROUTE"
+  }
+ ]
+}

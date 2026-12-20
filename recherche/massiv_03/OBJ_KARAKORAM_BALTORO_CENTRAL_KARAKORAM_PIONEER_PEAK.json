@@ -1,0 +1,492 @@
+{
+ "ziel": "OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_PIONEER_PEAK",
+ "name": "Pioneer Peak",
+ "hoehe": 6501,
+ "lat": 35.66139,
+ "lon": 76.66139,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pioneer Peak",
+   "lat": 35.66139,
+   "lon": 76.66139,
+   "z": 6501,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+  },
+  {
+   "art": "lager",
+   "name": "Lager von Conway, 6100 m (Lage geschätzt)",
+   "lat": 35.655,
+   "lon": 76.67,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": 1892,
+   "lager": null,
+   "quelle": "https://expeditions-unlimited.com/en/blog/himalayas/exploring-karakoram-8611-m"
+  }
+ ],
+ "bemerkung_orte": "Expeditions Unlimited: am 25. August 1892 brach Conway von einem Lager auf 6100 m auf. Basislager auf den unteren Hängen des Baltoro Kangri nach dem Himalayan Journal, Lage geschätzt. Gestein nicht belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_PIONEER_PEAK_BALTORO_KANGRI_APPROACH_CONWAY_BRUCE_ZURBRIGGEN_1892",
+   "name": "Erstbesteigung 1892 (Conway, Bruce, Zurbriggen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Martin Conway, Charles Granville Bruce, Matthias Zurbriggen (25. August)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den unteren Hängen des Baltoro Kangri",
+     "lat": 35.67028,
+     "lon": 76.68361,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.67083,
+     "lon": 76.67806,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.66861,
+     "lon": 76.67556,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.66472,
+     "lon": 76.67278,
+     "z": 5901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.66083,
+     "lon": 76.66583,
+     "z": 6201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.65667,
+     "lon": 76.65944,
+     "z": 6501,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5600,
+     "bis_z": 5901,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5901,
+     "bis_z": 6201,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6201,
+     "bis_z": 6501,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Matthias_Zurbriggen",
+    "https://expeditions-unlimited.com/en/blog/himalayas/exploring-karakoram-8611-m",
+    "https://www.himalayanclub.org/hj/48/17/karakoram-the-exploration-period/"
+   ],
+   "offen": "Wikipedia (Zurbriggen) und Expeditions Unlimited: Nebengipfel von Baltoro Kangri, Aufstieg über einen Grat, viele Stufen waren zu schlagen, Barometer zeigte 6888 m, heute 6501 m gemessen. Die Quellen widersprechen sich bei der Höhe (6970, 6550, 6501). rang 4 ist eine Annahme (kleine Gruppe, Träger und Lager unterstützten). Das Himalayan Journal schreibt von mehreren Lagern mit Trägern, rang 2 ist deshalb ebenso möglich. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6501 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_PIONEER_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Erstbesteigung 1892 (Conway, Bruce, Zurbriggen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Martin Conway, Charles Granville Bruce, Matthias Zurbriggen (25. August)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den unteren Hängen des Baltoro Kangri",
+     "lat": 35.67028,
+     "lon": 76.68361,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.67083,
+     "lon": 76.67806,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.66861,
+     "lon": 76.67556,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.66472,
+     "lon": 76.67278,
+     "z": 5901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.66083,
+     "lon": 76.66583,
+     "z": 6201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.65667,
+     "lon": 76.65944,
+     "z": 6501,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5600,
+     "bis_z": 5901,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5901,
+     "bis_z": 6201,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6201,
+     "bis_z": 6501,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Matthias_Zurbriggen",
+    "https://expeditions-unlimited.com/en/blog/himalayas/exploring-karakoram-8611-m",
+    "https://www.himalayanclub.org/hj/48/17/karakoram-the-exploration-period/"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_PIONEER_PEAK_BALTORO_KANGRI_APPROACH_CONWAY_BRUCE_ZURBRIGGEN_1892, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6501 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_PIONEER_PEAK_BALTORO_KANGRI_APPROACH_CONWAY_BRUCE_ZURBRIGGEN_1892"
+  },
+  {
+   "id": "MM_NEU_PIONEER_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 1892 (Conway, Bruce, Zurbriggen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Martin Conway, Charles Granville Bruce, Matthias Zurbriggen (25. August)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den unteren Hängen des Baltoro Kangri",
+     "lat": 35.67028,
+     "lon": 76.68361,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.67083,
+     "lon": 76.67806,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.66861,
+     "lon": 76.67556,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.66472,
+     "lon": 76.67278,
+     "z": 5901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.66083,
+     "lon": 76.66583,
+     "z": 6201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.65667,
+     "lon": 76.65944,
+     "z": 6501,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5600,
+     "bis_z": 5901,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 5901,
+     "bis_z": 6201,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6201,
+     "bis_z": 6501,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Matthias_Zurbriggen",
+    "https://expeditions-unlimited.com/en/blog/himalayas/exploring-karakoram-8611-m",
+    "https://www.himalayanclub.org/hj/48/17/karakoram-the-exploration-period/"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_PIONEER_PEAK_BALTORO_KANGRI_APPROACH_CONWAY_BRUCE_ZURBRIGGEN_1892, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6501 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_PIONEER_PEAK_BALTORO_KANGRI_APPROACH_CONWAY_BRUCE_ZURBRIGGEN_1892"
+  }
+ ]
+}

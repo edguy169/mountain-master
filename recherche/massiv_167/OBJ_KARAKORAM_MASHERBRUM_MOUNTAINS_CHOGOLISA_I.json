@@ -1,0 +1,1035 @@
+{
+ "ziel": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_I",
+ "name": "Chogolisa I (Südwestgipfel)",
+ "hoehe": 7668,
+ "lat": 35.61373,
+ "lon": 76.57608,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Chogolisa I",
+   "lat": 35.61373,
+   "lon": 76.57608,
+   "z": 7668,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Nordseite 1909 (Lage und Höhe geschätzt)",
+   "lat": 35.65472,
+   "lon": 76.53167,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": 1909,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+  },
+  {
+   "art": "lager",
+   "name": "Chogolisa Sattel (Hochlager 1909, Höhe nach Wikipedia, Lage geschätzt)",
+   "lat": 35.62,
+   "lon": 76.55944,
+   "z": 6335,
+   "genau": "geschätzt",
+   "baujahr": 1909,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia: 1909 Basislager auf der Nordseite, Hochlager auf dem Chogolisa Sattel (6335 m). Gestein nicht beschrieben, nur Wächten und senkrechte Nordwand erwähnt.",
+ "routen": [
+  {
+   "id": "ROUTE_CHOGOLISA_I_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung 1975 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Fred Pressl, Gustav Ammerer (2. August), österreichische Expedition unter Eduard Koblmüller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite (Lage und Höhe geschätzt)",
+     "lat": 35.65639,
+     "lon": 76.53944,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.64972,
+     "lon": 76.565,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.64361,
+     "lon": 76.55861,
+     "z": 5889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.63528,
+     "lon": 76.56639,
+     "z": 6334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.62167,
+     "lon": 76.57,
+     "z": 6779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.61722,
+     "lon": 76.57278,
+     "z": 7223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.61194,
+     "lon": 76.57222,
+     "z": 7668,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5445,
+     "bis_z": 5889,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5889,
+     "bis_z": 6334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6334,
+     "bis_z": 6779,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6779,
+     "bis_z": 7223,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7223,
+     "bis_z": 7668,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chogolisa"
+   ],
+   "offen": "Wikipedia nennt die Route nicht und führt den Gipfel als Südwestgipfel mit 7665 m. Der Altbestand sagt Nordostgrat und 1980, das Jahr 1980 passt nicht zur Seite, die Linie ist nicht belegt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7668 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_CHOGOLISA_I_SOUTHWEST_CHOGOLISA_SADDLE_ROUTE",
+   "name": "Südwest und Chogolisa Sattel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.65056,
+     "lon": 76.5275,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.6325,
+     "lon": 76.52472,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.63222,
+     "lon": 76.54778,
+     "z": 5889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.62861,
+     "lon": 76.55417,
+     "z": 6334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.61861,
+     "lon": 76.565,
+     "z": 6779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.61639,
+     "lon": 76.57083,
+     "z": 7223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.61194,
+     "lon": 76.57222,
+     "z": 7668,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5445,
+     "bis_z": 5889,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5889,
+     "bis_z": 6334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6334,
+     "bis_z": 6779,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6779,
+     "bis_z": 7223,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7223,
+     "bis_z": 7668,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chogolisa"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1980 im Altbestand ist nicht bestätigt. Wikipedia nennt einen Hochlagerplatz auf dem Chogolisa Sattel (6335 m). vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7668 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ATTEMPT_CHOGOLISA_I_1957_SOUTHEAST_RIDGE_CHOGOLISA_SADDLE_TOWARD_CHOGOLISA_II",
+   "name": "Südostgrat (Versuch 1957, Buhl und Diemberger)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Hermann Buhl, Diemberger (Buhl stürzte beim Abstieg mit einer Wächte in die Nordwand, seine Leiche wurde nie gefunden)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.65056,
+     "lon": 76.54028,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.62417,
+     "lon": 76.5425,
+     "z": 5410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.62694,
+     "lon": 76.54722,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.62222,
+     "lon": 76.55889,
+     "z": 6230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.62361,
+     "lon": 76.56806,
+     "z": 6640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.61,
+     "lon": 76.57833,
+     "z": 7050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5410,
+     "bis_z": 5820,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5820,
+     "bis_z": 6230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6230,
+     "bis_z": 6640,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6640,
+     "bis_z": 7050,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chogolisa"
+   ],
+   "offen": "Wikipedia: am 25. Juni Lager auf einem Sattel in 6706 m am Südostgrat, am 27. Juni Schneesturm, Umkehr weniger als 610 m unter dem Gipfel. Der Umkehrpunkt 7050 m ist daraus geschätzt (Gipfel 7668 m minus 610 m), nicht belegt. rang 4 ist eine Annahme (zwei Mann, alpiner Stil). Der Altbestand ordnet den Versuch Chogolisa I zu, Wikipedia nennt nur Chogolisa, ob I oder II ist offen. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7668 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_CHOGOLISA_I_ATTEMPT_1909",
+   "name": "Versuch 1909 (Expedition des Herzogs der Abruzzen)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1909,
+   "erstbegeher": "Expedition des Herzogs der Abruzzen (Basislager auf der Nordseite, Hochlager auf dem Chogolisa Sattel 6335 m)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zugang",
+     "lat": 35.65444,
+     "lon": 76.57194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.65139,
+     "lon": 76.57139,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.64194,
+     "lon": 76.56306,
+     "z": 5999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.62833,
+     "lon": 76.56611,
+     "z": 6499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4), oberes Ende",
+     "lat": 35.62139,
+     "lon": 76.57556,
+     "z": 6998,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5), oberes Ende",
+     "lat": 35.61556,
+     "lon": 76.57722,
+     "z": 7498,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5500,
+     "bis_z": 5999,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5999,
+     "bis_z": 6499,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 4)",
+     "von_z": 6499,
+     "bis_z": 6998,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 5)",
+     "von_z": 6998,
+     "bis_z": 7498,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chogolisa"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: Gruppe erreichte 7498 m. Linie nicht genannt. rang 1 ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7668 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_CHOGOLISA_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Erstbesteigung 1975 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Fred Pressl, Gustav Ammerer (2. August), österreichische Expedition unter Eduard Koblmüller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite (Lage und Höhe geschätzt)",
+     "lat": 35.65639,
+     "lon": 76.53944,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.64972,
+     "lon": 76.565,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.64361,
+     "lon": 76.55861,
+     "z": 5889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.63528,
+     "lon": 76.56639,
+     "z": 6334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.62167,
+     "lon": 76.57,
+     "z": 6779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.61722,
+     "lon": 76.57278,
+     "z": 7223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.61194,
+     "lon": 76.57222,
+     "z": 7668,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5445,
+     "bis_z": 5889,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5889,
+     "bis_z": 6334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6334,
+     "bis_z": 6779,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6779,
+     "bis_z": 7223,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7223,
+     "bis_z": 7668,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chogolisa"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_CHOGOLISA_I_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7668 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CHOGOLISA_I_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHOGOLISA_I_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 1975 (Route nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Fred Pressl, Gustav Ammerer (2. August), österreichische Expedition unter Eduard Koblmüller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite (Lage und Höhe geschätzt)",
+     "lat": 35.65639,
+     "lon": 76.53944,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 35.64972,
+     "lon": 76.565,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 35.64361,
+     "lon": 76.55861,
+     "z": 5889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 35.63528,
+     "lon": 76.56639,
+     "z": 6334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 35.62167,
+     "lon": 76.57,
+     "z": 6779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 35.61722,
+     "lon": 76.57278,
+     "z": 7223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 35.61194,
+     "lon": 76.57222,
+     "z": 7668,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5445,
+     "bis_z": 5889,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5889,
+     "bis_z": 6334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6334,
+     "bis_z": 6779,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6779,
+     "bis_z": 7223,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 7223,
+     "bis_z": 7668,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chogolisa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chogolisa"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_CHOGOLISA_I_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7668 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CHOGOLISA_I_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
