@@ -1,0 +1,1317 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_JUNGFRAU",
+ "name": "Jungfrau",
+ "hoehe": 4158,
+ "lat": 46.53678,
+ "lon": 7.96258,
+ "gestein": [
+  {
+   "was": "Rotbrätt-Westwand",
+   "gestein": "fester Fels",
+   "fest": "fest",
+   "quelle": "https://kletterblock.de/en_GB/?p=6519"
+  },
+  {
+   "was": "Nordseite",
+   "gestein": "brüchiger Fels und Eis",
+   "fest": "brüchig",
+   "quelle": "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Jungfrau",
+   "lat": 46.53678,
+   "lon": 7.96258,
+   "z": 4158,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Jungfrau_(Berg)"
+  },
+  {
+   "art": "ort",
+   "name": "Jungfraujoch (Bahnhof und Touristenhaus)",
+   "lat": 46.5472,
+   "lon": 7.98581,
+   "z": 3454,
+   "genau": "geschätzt",
+   "baujahr": 1912,
+   "lager": "CAMP_ALPS_JUNGFRAUJOCH_TOURIST_HOUSE",
+   "quelle": "https://de.wikipedia.org/wiki/Jungfraubahn"
+  },
+  {
+   "art": "huette",
+   "name": "Mönchsjochhütte",
+   "lat": 46.55002,
+   "lon": 8.01166,
+   "z": 3657,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": "CAMP_ALPS_MOENCHSJOCH",
+   "quelle": "https://de.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "art": "huette",
+   "name": "Rottalhütte SAC",
+   "lat": 46.51859,
+   "lon": 7.94846,
+   "z": 2755,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+  },
+  {
+   "art": "huette",
+   "name": "Silberhornhütte SAC",
+   "lat": 46.52075,
+   "lon": 7.93866,
+   "z": 2663,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Jungfrau_(Berg)"
+  },
+  {
+   "art": "huette",
+   "name": "Schmadrihütte SAC",
+   "lat": 46.5158,
+   "lon": 7.921,
+   "z": 2262,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+  },
+  {
+   "art": "huette",
+   "name": "Guggihütte SAC",
+   "lat": 46.55433,
+   "lon": 7.95438,
+   "z": 2791,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GUGGIHUETTE",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+  },
+  {
+   "art": "scharte",
+   "name": "Rottalsattel",
+   "lat": 46.5319,
+   "lon": 7.9678,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+  },
+  {
+   "art": "markant",
+   "name": "Rotbrätt (Gratturm im Nordwestgrat)",
+   "lat": 46.54078,
+   "lon": 7.95863,
+   "z": 3700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://kletterblock.de/en_GB/?p=6519"
+  }
+ ],
+ "bemerkung_orte": "Höhen der Hütten (Mönchsjochhütte 3657, Rottalhütte 2755, Silberhornhütte 2663, Schmadrihütte 2262, Guggihütte 2791) und des Jungfraujochs (3454) stammen aus SAC, de.wikipedia und SummitPost. Die Koordinaten sind geschätzt (Schmadrihütte nur nach Namen, ohne Höhengitterprüfung). Die Höhe 3900 m für den Rottalsattel ist geschätzt, keine geöffnete Quelle nennt sie. Zustand 1963: Bahn und Jungfraujoch standen seit 1912 (de.wikipedia Jungfraubahn). Die Mönchsjochhütte wurde 1979 gebaut und stand 1963 nicht, laut de.wikipedia Eiger-Seite. Baujahre der anderen Hütten stehen in keiner geöffneten Seite.",
+ "bemerkung_fehlend": "Echte Routen, die ich nicht eingetragen habe, weil nur Name, kein Grad: Südwand, Usser Rottalgrat, Silberlouwena, direkter Aufstieg über den Silberhorngletscher, Ostwand Bethmann-Hollweg-Supersaxo, Ostwand von P. 3992 (AS-), Nordostgrat vom Jungfraujoch (SS), Variante direkt vom Jungfraujoch, Rottalsporn von Süden (alle SAC-Archiv). Silberhorn-Nordwestgrat 1865 durch Hornby und Philpott (SummitPost), weil er zum Nebengipfel Silberhorn führt.",
+ "routen": [
+  {
+   "id": "ROUTE_JUNGFRAU_ROTTALSATTEL_AND_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Rottalsattel und Südostgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (SAC), ZS- (Führer 2013), ZS- (de.wikipedia), AD 55 Grad III (Lehmanns-Auszug)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jungfraufirn",
+     "lat": 46.5445,
+     "lon": 7.99389,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rottalsattel",
+     "lat": 46.54062,
+     "lon": 7.97315,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn Firngrat",
+     "lat": 46.53978,
+     "lon": 7.96485,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Jungfraufirn zum Rottalsattel mit Randkluft",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87211936"
+    },
+    {
+     "name": "Südostgrat im Fels, Stelle III",
+     "von_z": 3900,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87211936"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 4050,
+     "bis_z": 4158,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
+    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
+    "https://www.lehmanns.ch/media/87211936"
+   ],
+   "offen": "Erstbesteigung des Berges am 3. August 1811 durch Johann Rudolf und Hieronymus Meyer mit Joseph Bortis und Alois Volken (de.wikipedia, SAC-Archiv, Lehmanns). Sie kamen laut de.wikipedia vom Lötschental über die Südseite, ungefähr auf der heutigen Normalroute, das ist nicht sicher dieselbe Linie, deshalb ist jahr hier leer. rang 4 und frei true sind Annahmen für eine klassische Route. Grad: SAC AD- (4 bis 5 Stunden, 840 m), Führer ZS-, Lehmanns AD mit 55 Grad im Bergschrund und Stelle III. Der Start liegt auf dem Jungfraufirn, der Weg von der Mönchsjochhütte (3657 m) dorthin führt erst abwärts und ist nicht enthalten. Das Jungfraujoch (3454 m) ist der andere Ausgangspunkt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_INNERE_ROTTALGRAT",
+   "name": "Innerer Rottalgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Melchior Anderegg (Angabe nur aus SummitPost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), ZS (Führer), S (Führer 2010), ZS 6 bis 7 Stunden ab Rottalhütte (de.wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rottalhütte",
+     "lat": 46.51859,
+     "lon": 7.94846,
+     "z": 2755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratfuß",
+     "lat": 46.52711,
+     "lon": 7.95678,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 46.53417,
+     "lon": 7.95969,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Gratfuß",
+     "von_z": 2755,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    },
+    {
+     "name": "Felsgrat mit Türmen",
+     "von_z": 3250,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    },
+    {
+     "name": "Firn- und Felsgrat zum Gipfel",
+     "von_z": 3750,
+     "bis_z": 4158,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
+    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
+    "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692"
+   ],
+   "offen": "SummitPost schreibt die Erstbegehung Melchior Anderegg zu, ohne Jahr, ein Jahr steht in keiner geöffneten Seite. Grad: SAC AD (1400 m), Führer ZS und S, de.wikipedia ZS. wert_fels 3 ist eine Schätzung, kein UIAA-Wert genannt. Die Wegführung ist unbekannt. rang 4, frei true sind Annahmen. Die Höhe der Rottalhütte (2755 m) ist belegt (SAC, de.wikipedia), die Koordinate geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_NORTHEAST_RIDGE",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (SAC), S+ IV-V- (Führer 2010 und 2013), D+ (Führer 2002)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jungfraujoch",
+     "lat": 46.5472,
+     "lon": 7.98581,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratansatz",
+     "lat": 46.54279,
+     "lon": 7.97542,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 46.54124,
+     "lon": 7.96807,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn zum Gratansatz",
+     "von_z": 3454,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    },
+    {
+     "name": "Felsgrat IV bis V-",
+     "von_z": 3650,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4158,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
+    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen in allen geöffneten Seiten (altes Jahr nicht belegt). Grad: SAC D (880 m), Führer S+ mit IV-V- (de.wikipedia ebenfalls S+ mit IV, 8 bis 10 Stunden ab Jungfraujoch), Führer 2002 D+. wert_fels 5 für V- ist eine Schätzung. Die Wegführung ist unbekannt. rang 4 und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_NORTHWEST_ROTBRAETTGRAT",
+   "name": "Nordwestgrat (Rotbrättgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (SAC), S und S+ (Führer), D (Führer 2002)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Silberhornhütte",
+     "lat": 46.52075,
+     "lon": 7.93866,
+     "z": 2663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratfuß",
+     "lat": 46.53028,
+     "lon": 7.94828,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rotbrätt",
+     "lat": 46.53429,
+     "lon": 7.95599,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 2663,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    },
+    {
+     "name": "Rotbrätt, Felsgrat",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    },
+    {
+     "name": "Firn- und Felsgrat zum Gipfel",
+     "von_z": 3750,
+     "bis_z": 4158,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
+    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
+   ],
+   "offen": "Der Rotbrättgrat wurde nach dem Alpine Journal 1933 im Jahr 1926 durch Gertsch und Fuchs von Norden erreicht, das ist nicht die Erstbegehung des Grates, deshalb ist jahr leer. Grad: SAC D (1550 m), de.wikipedia S, 8 bis 12 Stunden ab Silberhornhütte (2663 m). wert_fels 4 ist eine Schätzung, kein UIAA-Wert genannt. rang 4, frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_GUGGI_ROUTE",
+   "name": "Guggi-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1865,
+   "erstbegeher": "G. W. Young, H. B. George, Christian Almer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (SummitPost), SS (Führer 2010)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Guggihütte",
+     "lat": 46.55433,
+     "lon": 7.95438,
+     "z": 2791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherhöhe",
+     "lat": 46.54513,
+     "lon": 7.95513,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Flanke",
+     "lat": 46.53999,
+     "lon": 7.96071,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Guggigletscher",
+     "von_z": 2791,
+     "bis_z": 3500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 3500,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3900,
+     "bis_z": 4158,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://EN.wikipedia.com/wiki/Jungfrau",
+    "https://Summitpost.org/jungfrau-the-beautiful-the-seductive-and-the-evil/600692",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+   ],
+   "offen": "en.wikipedia nennt 1865 als erste direkte Route von Lauterbrunnen über die Guggi (Young, George, Almer), SummitPost bestätigt die Guggi-Route mit Jahr 1865 als D. Der Führer 2010 gibt SS. Der genaue Verlauf steht in keiner geöffneten Seite, die Linie ist ein Platzhalter. Neigung und Gefahren sind geschätzt. rang 4 (Seilschaft mit Führer, keine Fixseile) und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_EAST_FACE_RUBI_ROUTE",
+   "name": "Ostwand, Route Rubi",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad (Führer 2010)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Jungfraufirn",
+     "lat": 46.5445,
+     "lon": 7.99389,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 46.54494,
+     "lon": 7.99069,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.54062,
+     "lon": 7.97315,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Jungfraufirn zur Wand",
+     "von_z": 3450,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 3600,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3900,
+     "bis_z": 4158,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+   ],
+   "offen": "Das SAC-Archiv führt nur den Namen im Führer 2010 ohne Grad, ohne Jahr und ohne Erstbegeher. Alles darüber hinaus ist Platzhalter aus dem Namen. Die Werte fels 4 und eis 4 sind reine Schätzung. Der Rang ist offen, weil nicht klar ist, ob sie vor 1963 begangen wurde. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_NORTHWEST_FISCHER_RIB",
+   "name": "Nordwestrippe (Fischer-Rippe)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad (Führer 2010)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Silberhornhütte",
+     "lat": 46.52075,
+     "lon": 7.93866,
+     "z": 2663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherhöhe",
+     "lat": 46.53028,
+     "lon": 7.94828,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippenmitte",
+     "lat": 46.53474,
+     "lon": 7.9562,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Silberhorngletscher",
+     "von_z": 2663,
+     "bis_z": 3300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+    },
+    {
+     "name": "Rippe",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+    },
+    {
+     "name": "Obere Rippe zum Gipfel",
+     "von_z": 3800,
+     "bis_z": 4158,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/"
+   ],
+   "offen": "Das SAC-Archiv führt nur den Namen im Führer 2010 ohne Grad, Jahr und Erstbegeher. Alles darüber hinaus ist Platzhalter. Der Rang ist offen, weil nicht klar ist, ob sie vor 1963 begangen wurde. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_ROTBRAETT_WEST_WALL_FAETZE_UND_BITZE_1990",
+   "name": "Rotbrätt Westwand, Fätze und Bitze",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "Res Leibungut, Christoph Mauerhofer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Rotbrätt",
+     "lat": 46.54256,
+     "lon": 7.95758,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.54167,
+     "lon": 7.9581,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rotbrättgrat",
+     "lat": 46.54078,
+     "lon": 7.95863,
+     "z": 3700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand",
+     "von_z": 3400,
+     "bis_z": 3550,
+     "baustein": "Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kletterblock.de/en_GB/?p=6519"
+    },
+    {
+     "name": "Obere Westwand zum Grat",
+     "von_z": 3550,
+     "bis_z": 3700,
+     "baustein": "Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kletterblock.de/en_GB/?p=6519"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://kletterblock.de/en_GB/?p=6519",
+    "https://www.plattformj.ch/artikel/175171/"
+   ],
+   "offen": "kletterblock nennt vor Silberrücken nur eine andere Route im linken Wandteil; der Name und das Jahr 1990 stammen aus der alten Liste (Leibungut, Mauerhofer), die ich nicht bestätigen konnte. Grad, Länge und Linie sind unbekannt, die Werte (fels 6) sind reine Schätzung. Die Route endet am Rotbrättgrat, nicht am Gipfel. Das Wandstück und seine Höhen sind geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "ROUTE_JUNGFRAU_ROTBRAETT_WEST_WALL_SILBERRUECKEN_2018",
+   "name": "Rotbrätt Westwand, Silberrücken",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "Stephan Siegrist, Roger Schäli",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a+ (Franz.), 9 Seillängen, 350 m",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Rotbrätt",
+     "lat": 46.54256,
+     "lon": 7.95758,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.5418,
+     "lon": 7.95803,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rotbrättgrat",
+     "lat": 46.54078,
+     "lon": 7.95863,
+     "z": 3750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand, untere Seillängen",
+     "von_z": 3400,
+     "bis_z": 3550,
+     "baustein": "Fels",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lasportiva.com/fr/blog/post/roger-schaeli-and-stephan-siegrist-establish-silberrucken-up-jungfrau-in-switzerland"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle 8a+ in der 6. Länge",
+     "von_z": 3550,
+     "bis_z": 3750,
+     "baustein": "Fels",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kletterblock.de/en_GB/?p=6519"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.lasportiva.com/fr/blog/post/roger-schaeli-and-stephan-siegrist-establish-silberrucken-up-jungfrau-in-switzerland",
+    "https://www.plattformj.ch/artikel/175171/",
+    "https://www.bergsteigen.com/news/neuigkeiten/silberruecken-neutour-an-der-rotbraett-westwand-jungfrau/",
+    "https://kletterblock.de/en_GB/?p=6519"
+   ],
+   "offen": "Jahr: la Sportiva und plattformj nennen die Erschließung und erste Begehung 2018, die Rotpunktbegehung im Juni 2019 durch Roger Schäli mit Siegrist (plattformj), bergsteigen.com nennt Juni 2019 als erste Begehung und den Entschluss im Winter 2017. Ich nehme 2018 wie die alte Liste, 2019 ist der freie Durchstieg. Die Route entstand erst nach 1962, deshalb rang und frei leer. Grad 8a+ steht nach der Quelle für 350 m und 9 Seillängen, wert_fels 8 gilt für VIII bis X. Die Haken (haken 2) sind eine Annahme, keine Quelle beschreibt die Sicherung. Höhen von Wandfuß und Ende sind geschätzt (350 m Länge). Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "MM_NEU_JUNGFRAU_NORTH_FACE_LAUPER_SCHUMACHER",
+   "name": "Nordwand, Lauper-Schumacher (1926)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1926,
+   "erstbegeher": "Hans Lauper, Schumacher (Vorname nicht belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad in den geöffneten Seiten",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.52075,
+     "lon": 7.93866,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.52716,
+     "lon": 7.94693,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.53476,
+     "lon": 7.95599,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
+    },
+    {
+     "name": "Nordwand",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3800,
+     "bis_z": 4158,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
+   ],
+   "offen": "Fehlt in daten/routen.json, ist aber nach dem Alpine Journal 1933 echt (Lauper-Schumacher-Route 1926 an der Jungfrau-Nordwand). Ich habe nur den Titel und die Jahreszahl lesen können, nicht den Verlauf. Die Quelle nennt für Schumacher keinen Vornamen. Grad, Verlauf und Höhen unbekannt. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m."
+  },
+  {
+   "id": "MM_NEU_JUNGFRAU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf die Jungfrau (Rottalsattel und Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (SAC), ZS- (Führer 2013), ZS- (de.wikipedia), AD 55 Grad III (Lehmanns-Auszug)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jungfraufirn",
+     "lat": 46.5445,
+     "lon": 7.99389,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rottalsattel",
+     "lat": 46.54062,
+     "lon": 7.97315,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn Firngrat",
+     "lat": 46.53978,
+     "lon": 7.96485,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Jungfraufirn zum Rottalsattel mit Randkluft",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87211936"
+    },
+    {
+     "name": "Südostgrat im Fels, Stelle III",
+     "von_z": 3900,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87211936"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 4050,
+     "bis_z": 4158,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
+    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
+    "https://www.lehmanns.ch/media/87211936"
+   ],
+   "offen": "Der leichteste Weg ist der Normalweg, AD- (SAC), ZS- (Führer, de.wikipedia). Er ist dieselbe Linie wie ROUTE_JUNGFRAU_ROTTALSATTEL_AND_SOUTHEAST_RIDGE_NORMAL_ROUTE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_JUNGFRAU_ABSTIEG",
+   "name": "Üblicher Abstieg über Südostgrat und Rottalsattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SAC), ZS- (Führer 2013), ZS- (de.wikipedia), AD 55 Grad III (Lehmanns-Auszug)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jungfraufirn",
+     "lat": 46.5445,
+     "lon": 7.99389,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rottalsattel",
+     "lat": 46.54062,
+     "lon": 7.97315,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn Firngrat",
+     "lat": 46.53978,
+     "lon": 7.96485,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jungfrau",
+     "lat": 46.53678,
+     "lon": 7.96258,
+     "z": 4158,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Jungfraufirn zum Rottalsattel mit Randkluft",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87211936"
+    },
+    {
+     "name": "Südostgrat im Fels, Stelle III",
+     "von_z": 3900,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87211936"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 4050,
+     "bis_z": 4158,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/jungfrau-977/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/977/archive/",
+    "https://de.wikipedia.org/wiki/Jungfrau_(Berg)",
+    "https://www.lehmanns.ch/media/87211936"
+   ],
+   "offen": "Üblicher Abstieg ist der Normalweg zurück zum Jungfraufirn und zur Mönchsjochhütte oder zum Jungfraujoch (SAC, de.wikipedia). Eine Abseilstelle nennt keine geöffnete Quelle. Wegpunkte laufen wie bei den anderen Einträgen von unten nach oben. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m.",
+   "verlauf": "gelaende"
+  }
+ ]
+}
