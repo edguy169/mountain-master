@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan Prototyp v1
+# Mountain Master Coding-Plan Prototyp v2
 
 Dec 21, 2026 · @Pascal
 
@@ -11,7 +11,7 @@ Der Prototyp ist eine einzelne Tour, vom Ausgangspunkt bis alle wieder unten ode
 | Start, Single climb (Ort und Zeit, Team, Packliste), New climber in vier Schritten, Expedition, Am Berg mit 3D, Notfall, Bericht | Karriere, Kalender, Geld, Urlaub, Genehmigung, Anmarsch, Packen zu Hause |
 | Drei Gebiete: Yosemite-Tal, Eiger, Mönch und Jungfrau, Everest-Gegend | Alle anderen Karten |
 | Jahr 1963 bis 2020 frei, mit Ausrüstung, Hochträgern und Routenwissen dieses Jahres | Szene, News, Partner, Familie, Vereine, Geldgeber |
-| Alles, was man vom Ausgangspunkt aus kann: Linien malen, umplanen, erkunden, Lager bauen, anderen Berg im Gebiet angehen | Andere Teams am Berg, außer sie sind für die Rettung nötig (siehe offene Punkte) |
+| Alles, was man vom Ausgangspunkt aus kann: Linien malen, umplanen, erkunden, Lager bauen, anderen Berg im Gebiet angehen. Dazu Hobbygruppen nach dem Andrang und selbst angelegte Teams (P328) | Große Expeditionen aus der echten Geschichte, außer man legt sie selbst an |
 | Ruhm und Ansehen der Tour als Zahl im Bericht | Was die Zahl in einer Karriere auslöst |
 
 Geschrieben wird von Anfang an so, wie es im fertigen Spiel bleibt. Was der Prototyp weglässt, fällt nur in der Auswahl weg, nicht im Kern.
@@ -34,7 +34,7 @@ Der Aufbau steht in P313 und ist derselbe wie bei All From Nothing. Neu festgele
 
 ## Pakete in Reihenfolge
 
-Der Prototyp hat 32 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1, S2 und S6 nebeneinander, S3 bis S5 bauen aufeinander auf, S7 ist die Abnahme. Ein Paket ist so geschnitten, dass ein Auftrag es in einem Lauf fertig bekommt.
+Der Prototyp hat 33 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1, S2 und S6 nebeneinander, S3 bis S5 bauen aufeinander auf, S7 ist die Abnahme. Ein Paket ist so geschnitten, dass ein Auftrag es in einem Lauf fertig bekommt.
 
 | Nr. | Paket | Was es kann | Konzept | Vorlage in verfahren/spiel | Braucht |
 | --- | --- | --- | --- | --- | --- |
@@ -63,9 +63,10 @@ Der Prototyp hat 32 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1,
 | S4.3 | Neue Linien | Linie malen, Linie selbst finden, Erkundung | P136 | route\_waehlen\_probe | S4.1, S1.4 |
 | S4.4 | Notfall | Vermisste suchen, Rettung, Verirren, verschwunden, Heimweg | P178, P192, P308 | verschollen, heimweg\_probe | S4.1 |
 | S4.5 | Wert der Tour | Stufe, Rekorde, Überschreitung, Ansehen und Ruhm für den Bericht | P127, P316 bis P318 | ueberschreitung, ansehen\_probe, ruhm\_probe | S4.1 |
+| S4.6 | Andere Teams | Hobbygruppen nach dem Andrang von Region, Jahr und Monat, selbst angelegte Teams, alle mit denselben Regeln am Berg | P80, P93, P116, P328 | am\_selben\_berg\_probe, begegnung\_probe | S4.1, S4.2 |
 | S5.1 | Szenen | Ablauf am Berg, wann eine Szene kommt, Überspringen, Tagebuch | P303, P325 | keine | S4.1 |
 | S5.2 | Texte | Ereignisse am Berg auf Englisch, die Bausteine aus Kapitel 4 | A13, A49 | keine | S5.1 |
-| S6.1 | Seiten vor der Tour | Start, Single climb, Team, New climber, Packliste nach den Entwürfen | P323, P325 | Entwürfe | S0.2 |
+| S6.1 | Seiten vor der Tour | Start, Single climb, Team mit weiteren Teams, New climber, Packliste nach den Entwürfen | P323, P325 | Entwürfe | S0.2 |
 | S6.2 | Seiten auf Tour | Expedition, Am Berg, Notfall, Bericht | P303, P304, P325 | Entwürfe | S0.2 |
 | S6.3 | 3D-Ansicht im Spiel | ansicht/ an die Brücke hängen, Werte je Feld vom Kern, Bauliste aus STAND.md | P106, P107, P325 | ansicht/app.js | S0.2, S1.1 |
 | S7.1 | Probetouren | Je Gebiet eine Tour von unten bis oben, dazu feste Szenarien für jede Regel | P135 | alle | alles |
@@ -108,11 +109,10 @@ Jeder Strang läuft in einem eigenen Chat mit dem Repo, Schritt für Schritt wie
 
 ## Was noch fehlt oder riskant ist
 
-Zwei Punkte brauchen eine Entscheidung, bevor S3 beginnt. Der Rest ist Arbeit, die im Plan schon ihren Platz hat.
+Ein Punkt braucht noch eine Entscheidung, die Größe der Karten. Der Rest ist Arbeit, die im Plan schon ihren Platz hat.
 
 | Punkt | Was | Vorschlag |
 | --- | --- | --- |
-| Andere Teams am Berg | Das Konzept regelt den Prototyp nur für das eigene Team. Am Everest 1963 waren die Amerikaner dort | Im Prototyp keine anderen Teams. Rettung kommt nur aus dem eigenen Team |
 | Größe der Karten | Yosemite 37 MB, Eiger rund 300 MB, Everest geschätzt rund 330 MB, zusammen rund 670 MB für die Testversion | Vor dem Bau der Everest-Gegend ein Ziel für alle Karten festlegen und das Verfahren darauf umbauen |
 | Everest-Karte | Noch nicht gebaut, die Recherche läuft | Der Prototyp wird mit Yosemite und Eiger gebaut, Everest kommt in S7 dazu |
 | Englische Texte | Die Liste der Ereignisse beginnt erst bei P230, die Ereignisse am Berg fehlen noch (A49) | Als eigener Schreibauftrag in Welle 4, nur was am Berg passiert |
