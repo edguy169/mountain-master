@@ -36,7 +36,7 @@ kante=open('kante.txt').read().strip()
 root=f'''<div style="width: 1600px; height: 900px; box-sizing: border-box; display: flex; overflow: hidden; background: #1D2327 url(/_blob/{B['schiefer']}); font-family: 'Barlow', sans-serif; color: #F3F1EA; font-size: 16px; line-height: 1.35">
 <nav aria-label="Hauptseiten" style="width: 212px; flex: none; box-sizing: border-box; padding: 20px 16px; display: flex; flex-direction: column; gap: 10px; background: rgba(18,22,25,0.6); border-right: 1px solid #3A444B">
 <img alt="Mountain Master" src="/_blob/{B['logo']}" style="width: 136px; height: 140px; align-self: center; margin-bottom: 16px">
-{nav('Zuhause','home',True)}{nav('Welt','welt')}{nav('Kletterer','leute')}{nav('Planung','plan',n=1)}{nav('Archiv','buch')}
+{nav('Zuhause','home',True)}{nav('Welt','welt')}{nav('Kletterer','leute')}{nav('Planung','plan',n=1)}
 <div style="margin-top: auto; display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid #3A444B"><img alt="" src="/_blob/{B['ich']}" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover"><div><div style="{BC}; font-size: 20px; font-weight: 600">Toni Berger</div><div style="font-size: 15px; color: #B4BEC3">24, Schreiner</div></div></div>
 </nav>
 <div style="flex: 1; min-width: 0; display: flex; flex-direction: column">

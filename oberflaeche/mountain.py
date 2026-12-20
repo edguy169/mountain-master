@@ -31,12 +31,12 @@ berg=f'''{MA}
 <div style="flex: 1; min-height: 0; display: flex; gap: 18px">
 <section aria-label="The mountain in 3D" style="position: relative; width: 880px; flex: none; border-radius: 5px; overflow: hidden; background: #181D21">
 <img alt="El Capitan from the south with the fields of the Nose" src="/_blob/BILDROUTE" style="position: absolute; left: 0; top: 0; width: 880px; height: 644px">{orte}
-<div style="position: absolute; left: 16px; top: 16px; display: flex; gap: 8px">{seite('On the mountain',True)}{seite('Wall from the front')}</div>
+<div style="position: absolute; left: 16px; top: 16px; display: flex; gap: 8px">{seite('On the mountain',True)}{seite('Wall from the front')}{seite('History')}</div>
 <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 64px; box-sizing: border-box; padding: 0 16px; display: flex; align-items: center; background: #181D21; border-top: 1px solid #47535B">{legende()}<button type="button" style="margin-left: auto; height: 40px; padding: 0 14px; border-radius: 4px; background: #2C343A; border: 1px solid #7FA0B0; color: #F3F1EA; font-family: inherit; font-size: 16px; font-weight: 500">Get pictures</button></div></section>
 <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 18px">
 <section style="{KASTEN}; gap: 4px; padding: 16px">{kopf('Known routes','<span style="color: #A9B4BB; font-size: 15px">4 so far</span>')}
 <div style="height: 4px"></div>{route('East Buttress','1953','you can do it',False,GR)}{route('The Nose','1958','hard for you',True,'#F0C27E')}{route('Salvard Wall','1961','hard for you',False,OC)}{route('Dihedral Wall','1962','too hard for now')}
-<div style="display: flex; flex-direction: column; gap: 3px; margin-top: 8px; padding: 10px 12px 0; border-top: 1px solid #47535B">{zeile('Length','1,036 m')}{zeile('Hardest spot','8, with pitons 4')}{zeile('Nights in the wall','several')}</div>
+<div style="display: flex; flex-direction: column; gap: 3px; margin-top: 8px; padding: 10px 12px 0; border-top: 1px solid #47535B">{zeile('First climbed','Warren Hardwick, 1958')}{zeile('Length','1,036 m')}{zeile('Hardest spot','8, with pitons 4')}{zeile('Nights in the wall','several')}</div>
 <button type="button" style="{ZK}; height: 48px; margin-top: 10px; background: #35505F; border: 1px solid #7FA0B0; color: #F3F1EA; font-weight: 600">Plan the Nose</button></section>
 <section aria-label="New route" style="position: relative; flex: 1; filter: drop-shadow(0 4px 7px rgba(0,0,0,0.4))"><div style="height: 100%; box-sizing: border-box; padding: 18px 22px; background: #E0D7C3 url(/_blob/{B['papier']}) right bottom; color: #23221E; display: flex; flex-direction: column; gap: 7px">
 <h2 style="margin: 0; {BC}; font-size: 27px; line-height: 1.1; font-weight: 700">New route</h2>

@@ -9,8 +9,7 @@
   "Home",
   "World",
   "Climbers",
-  "Planning",
-  "Archive"
+  "Planning"
  ],
  "nur_auf_tour": [
   "Expedition",
@@ -73,5 +72,35 @@
   "gedanke": "nur wenn die eigene Figur etwas weiß, das bei der Antwort hilft",
   "nicht_geantwortet": "zählt wie nichts sagen"
  },
- "nur_was_wirkt": "Was im Spiel nichts ändert, steht gar nicht da (P262)"
+ "nur_was_wirkt": "Was im Spiel nichts ändert, steht gar nicht da (P262)",
+ "nachschlagen": {
+  "berg_und_route": "auf der Seite des Bergs unter History: Erstbesteigung mit Route, alle Ersten (neue Route, Winter, allein, Rekorde) aus der Chronik, dazu was noch niemand geschafft hat",
+  "bei_jeder_route": "wer sie wann als Erster gemacht hat",
+  "kletterer": {
+   "liste": "All climbers",
+   "spalten": [
+    "Name",
+    "Born",
+    "Country",
+    "Known for",
+    "Now",
+    "Legacy"
+   ],
+   "sortieren": "Klick auf die Spalte, am Anfang nach Legacy",
+   "filter": [
+    "Everyone",
+    "Climbing",
+    "Retired",
+    "Dead",
+    "Hall of Fame",
+    "People I know",
+    "Land"
+   ],
+   "eigene_zeile": "steht immer unten dabei",
+   "legacy": "Lebenswerk (P86), auf Hunderter gerundet, unter 1000 auf Zehner"
+  },
+  "eigene_touren": "auf der eigenen Seite, jede Tour lässt sich nachlesen",
+  "news": "ältere Ausgaben in der Zeitung auf World",
+  "buecher_und_filme": "Home, Arbeit und Geld"
+ }
 }

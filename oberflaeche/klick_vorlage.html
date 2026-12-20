@@ -25,7 +25,7 @@ function setze(n,x=f.clientWidth/2,y=f.clientHeight/2){const alt=s||n;n=Math.min
 function sag(t){$('t').textContent=t;$('t').classList.add('an');clearTimeout(uhr);uhr=setTimeout(()=>$('t').classList.remove('an'),2600)}
 function zeig(n,merken=true){const q=S[n];b.src=q.bild;b.alt='Entwurf: '+n;k.textContent='';
  for(const[x,y,br,h,t,z]of q.knoepfe){const e=document.createElement('button');e.setAttribute('aria-label',t||'Knopf');e.style.cssText=`left:${x/16}%;top:${y/9}%;width:${br/16}%;height:${h/9}%`;
-  e.onclick=()=>{if(zog)return;if(!z)return sag('Das ist noch nicht gezeichnet.');zeig(z);if(z==='Mountain'&&n==='World')sag('Als Beispiel siehst du El Capitan, weil dieser Berg schon fertig gebaut ist.')};k.append(e)}
+  e.onclick=()=>{if(zog)return;if(!z)return sag('Das ist noch nicht gezeichnet.');zeig(z);if(z==='Mountain'&&n==='Matterhorn')sag('In 3D siehst du als Beispiel El Capitan, weil dieser Berg schon fertig gebaut ist.');if(z==='Matterhorn'&&n==='Mountain')sag('Die Geschichte ist am Beispiel Matterhorn gezeichnet.')};k.append(e)}
  if(merken)try{history.pushState(n,'')}catch{}}
 $('p').onclick=()=>setze(s*1.3);$('m').onclick=()=>setze(s/1.3);
 f.addEventListener('wheel',e=>{e.preventDefault();const r=f.getBoundingClientRect();setze(s*Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
