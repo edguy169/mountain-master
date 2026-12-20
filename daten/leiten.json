@@ -25,4 +25,6 @@
 "rueckmarsch":{"tempo_mal":0.8,"packen_tage":2,"kg_je_traeger":30,"verletzter_getragen_tempo_mal":2,"verletzter_geht_tempo_mal":1.5,"traeger_fuer_verletzten":6,"traeger_leer_tempo_mal":0.67},
 "ohne_chef":{"fuehrung_mindestens":3,"anfuehrer_ab_leuten":4,"anfuehrer_vorsprung":15},
 "spieler_stufen":{"uhrzeit_schritt_stunden":1,"reserve":["knapp","normal","mit Spielraum"],"lager":["wenige","normal","viele"]},
-"abbau":{"ziel":"normal","energie_ab":50,"kg_je_person":15}}
+"abbau":{"ziel":"normal","energie_ab":50,"kg_je_person":15},
+"nicht_allein":{"quelle":"P309, Startwerte","mindestens":{"spalten":2,"weg_suchen":2,"sonst_am_berg":2},"lieber_zu_dritt_ab_team":6,"allein_erlaubt_wenn_alles":["gesund (unter 24 und keine Verletzung)","Tag und gute Sicht","Weg bekannt, ohne Spalten, oder durchgehend Fixseile"],"basislager":"dort darf jeder für sich etwas tun","einer_faellt_aus":"der Partner bleibt bei ihm unten oder geht als Dritter mit einer anderen Seilschaft","spieler":"darf sich selbst allein losschicken, seine Figur warnt","gilt_nicht":"Art Allein und Allein ohne Seil"}
+}

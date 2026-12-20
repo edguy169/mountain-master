@@ -8,7 +8,7 @@ Z={'Main':{'Answer':'Question','Plan a trip':'Planning','Ask for leave':'Trip'},
  'World':{'Open the Matterhorn':'Matterhorn','Everyone':'Everyone','Matterhorn':'Matterhorn','New route':'Draw','Werner':'Climber'},
  'Mountain':{'History':'Matterhorn','Yosemite Valley':'World','Draw a line':'Draw','Continue':'Draw'},
  'Draw':{'El Capitan':'Mountain','World':'World','Yosemite Valley':'World'},
- 'Climbers':{'Werner':'Climber','All climbers':'Everyone','History':'Yours'},'Climber':{'Toni Berger':'Climbers','All climbers':'Everyone'},'Everyone':{'Climbers':'Climbers','Toni Berger':'Climbers','Lucien Terral':'Terral'},'Yours':{'Profile':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Terral':{'Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Basecamp':{'Change':'Tomorrow','Go up':'Tomorrow','Carry some':'Tomorrow'},'Tomorrow':{'OK':'Basecamp','Cancel':'Basecamp'},'MumfordP':{'History':'Mumford','Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Mumford':{'Profile':'MumfordP','Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Matterhorn':{'Albert Mumford':'MumfordP','Valais Alps':'World','On the mountain':'Mountain','Plan the':'Trip'},'Planning':{},'Trip':{'Planning':'Planning'},'Expedition':{'Planning':'Planning','Until something':'Basecamp'}}
+ 'Climbers':{'Werner':'Climber','All climbers':'Everyone','History':'Yours'},'Climber':{'Toni Berger':'Climbers','All climbers':'Everyone'},'Everyone':{'Climbers':'Climbers','Toni Berger':'Climbers','Lucien Terral':'Terral'},'Yours':{'Profile':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Terral':{'Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Basecamp':{'Change':'Tomorrow'},'Tomorrow':{'OK':'Basecamp','Cancel':'Basecamp'},'MumfordP':{'History':'Mumford','Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Mumford':{'Profile':'MumfordP','Toni Berger':'Climbers','Werner':'Climber','All climbers':'Everyone'},'Matterhorn':{'Albert Mumford':'MumfordP','Valais Alps':'World','On the mountain':'Mountain','Plan the':'Trip'},'Planning':{},'Trip':{'Planning':'Planning'},'Expedition':{'Planning':'Planning','Until something':'Basecamp'}}
 aus={}
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome');s=b.new_page(viewport={'width':1600,'height':900})
@@ -20,7 +20,7 @@ with sync_playwright() as p:
         for t,x,y,w,h in r:
             if w<6 or h<6:continue
             if n=='Question' and not t.startswith('“'):continue
-            if n=='Tomorrow' and not(310<x<1290 and 130<y<770):continue
+            if n=='Tomorrow' and not(310<x<1290 and 100<y<790):continue
             z=None
             if x<212:z=next((m for k,m in MENU if t.startswith(k)),None)
             else:

@@ -131,7 +131,7 @@
   "bereiche": [
    "What now? höchstens drei",
    "Berg mit Route, Lagern, Vorräten je Lager und wer wo ist",
-   "Team mit Ort, Zustand und Aufgabe für morgen",
+   "Team nach Seilschaften, mit Ort, Zustand und gemeinsamer Aufgabe für morgen",
    "Wetter 5 Tage, so gut wie die Quelle",
    "Vorräte",
    "Plan"
@@ -145,8 +145,9 @@
    "noch_nicht": "gestrichelt"
   },
   "aufgabe_aendern": [
-   "On the mountain",
-   "At base camp",
+   "Wer geht zusammen?",
+   "On the mountain, ab zwei Leuten",
+   "At base camp, auch einzeln",
    "Do this on every quiet day"
   ],
   "nur_mitglied": "statt Change steht bei einem selbst Ask, bei den anderen nichts, denn der Leiter entscheidet",

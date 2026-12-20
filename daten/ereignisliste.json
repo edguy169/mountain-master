@@ -1,7 +1,7 @@
 {
- "stand": "v413",
+ "stand": "v414",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P308",
+ "fertig_fuer": "P230 bis P309",
  "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
  "ereignisse": [
   {
@@ -1906,6 +1906,20 @@
    "wann": "Jemand findet einen, der vor langer Zeit verschwunden ist",
    "auswahl": [],
    "beispiel": "Nach 61 Jahren weiß man jetzt, was aus ihm wurde"
+  },
+  {
+   "nr": 148,
+   "regel": [
+    "P309"
+   ],
+   "wo": "Basislager",
+   "wann": "Einer aus der Seilschaft fällt aus",
+   "auswahl": [
+    "Partner bleibt bei ihm",
+    "Partner geht als Dritter mit",
+    "Selbst allein los (nur für sich selbst)"
+   ],
+   "beispiel": "Werner kann nicht. Und jetzt stehst du ohne Partner da"
   }
  ]
 }
