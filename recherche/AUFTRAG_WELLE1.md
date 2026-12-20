@@ -1,6 +1,6 @@
 # Auftrag Routenrecherche Welle 1
 
-Freigegeben am 20.12.2026. Nur Recherche, kein Bau.
+Nur Recherche, kein Bau. **Stand 20.12.2026 abends:** Der erste Durchgang war zu ungenau. Freigegeben ist nur Stück 1.1 Khumbu, neu und nach den Regeln vom Ende von `FORMAT_RECHERCHE.md`. Danach wird geprüft, dann kommt der Rest.
 
 ## Was zu tun ist
 

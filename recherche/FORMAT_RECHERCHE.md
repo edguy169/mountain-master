@@ -63,3 +63,14 @@ Eiger, Mönch und Jungfrau sind geprüft und brauchbar. Aufgefallen ist, dass an
 - **`"gleich_wie":"ID"`** steht am leichtesten Weg oder Abstieg, wenn er genau dieselbe Linie wie eine andere Route ist. Dann müssen die Wegpunkte und Abschnitte beider Einträge gleich sein.
 - **Nur ein Name.** Gibt eine Route außer dem Namen nichts her, bekommt sie trotzdem einen Eintrag mit Stufe C, und `offen` beginnt mit „Nur der Name ist belegt.“
 - **Prüfen.** Vor jedem Hochladen `python3 recherche/pruefen_recherche.py DATEI` laufen lassen. Erst hochladen, wenn am Ende `ok` steht.
+
+## Nachgeschärft nach dem ersten Durchgang der Welle 1 (20.12.2026, abends)
+
+Die Stücke 1.1 bis 2.2 waren in rund 25 Minuten fertig und sind so nicht brauchbar. Bei 331 von 357 Einträgen steht nur eine einzige Quelle, meist die Wikipedia-Seite des Bergs. Die Abschnitte sind aus einem Schema erzeugt („Gletscherbruch (Abschnitt 2)“), und die Namen der Wegpunkte sind verrutscht (der Nordsattel am Everest steht auf 6.400 statt rund 7.020 m, der Gipfel auf 8.700). Deshalb gilt:
+
+- **Jede Route einzeln recherchieren.** Nie ein Programm Routen, Abschnitte oder Wegpunkte aus `daten/routen.json` erzeugen lassen. Ein Programm darf nur Höhen ablesen, speichern und prüfen.
+- **`gesucht`** steht an jeder Route, eine Liste der wirklich benutzten Suchanfragen. Mindestens 3, und mindestens 5, wenn am Ende nur eine Internetseite etwas hergab. Die Wikipedia-Seite des Bergs allein reicht nie.
+- **Quellen für den Himalaya und den Karakorum.** American Alpine Journal, Himalayan Journal, Alpine Journal, Himalayan Database, alpinist.com, explorersweb.com, planetmountain.com, SummitPost, Wikipedia in anderen Sprachen. Ist eine Seite gesperrt, nach dem Titel oder den Namen suchen, oft steht derselbe Bericht woanders.
+- **Wegpunkte haben den Namen des Orts, an dem sie liegen, und dessen echte Höhe.** Der Gipfel ist immer der letzte. Endet eine Route vorher, steht `"endet_unter_gipfel":true` dabei. Dieselbe Stelle hat an allen Routen des Bergs dieselbe Höhe.
+- **Abschnitte beschreiben diese eine Route** mit echten Namen oder in Worten, was dort ist („Couloir unter dem Felsband“). Durchnummerierte Abschnitte sind verboten.
+- **Am Ende jedes Bergs** drei Angaben selbst noch einmal gegen die Quelle halten und das Ergebnis ins Commit schreiben.

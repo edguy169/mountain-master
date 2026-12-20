@@ -1,0 +1,20 @@
+{
+ "stand": "v424, P316, Startwerte. Stichtag 1. Januar 1963",
+ "zuschlag": {"erster": 2, "erste_wiederholung": 1.5, "danach": 1.1},
+ "ein_berg_ab_m": 7000,
+ "neu_ab_anteil": 0.5,
+ "erschlossene_gebirge": "In den Alpen und anderen 1963 gut erschlossenen Gebirgen (dieselben wie bei den Nebengipfeln, P215) gilt jede Verbindung zwischen Nachbargipfeln als gemacht, deren schwerste Stelle höchstens 6 ist",
+ "abgelegene_gebirge": "Überall sonst ist alles offen, was nicht unter bekannt steht",
+ "bekannt": [
+  {"was": "Uschba, Nord- und Südgipfel", "gebirge": "Kaukasus"},
+  {"was": "Besengi-Mauer", "gebirge": "Kaukasus"},
+  {"was": "Schchelda", "gebirge": "Kaukasus"},
+  {"was": "Pik Lenin bis Pik 19", "gebirge": "Pamir"},
+  {"was": "Aiguilles du Diable", "gebirge": "Alpen"},
+  {"was": "Meije", "gebirge": "Alpen"},
+  {"was": "Petit und Grand Dru", "gebirge": "Alpen"},
+  {"was": "Hohe Tatra, ganzer Kamm, auch im Winter (1959)", "gebirge": "Tatra"},
+  {"was": "Cuillin", "gebirge": "Schottland"}
+ ],
+ "einzelne_berge_ab_7000_m": "Noch keiner. Am Everest versucht es die amerikanische Expedition im Frühjahr 1963"
+}

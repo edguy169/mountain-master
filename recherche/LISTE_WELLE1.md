@@ -4,62 +4,62 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 1.1 Khumbu mit Everest (17 Ziele, 79 Einträge)
 
-- [x] Mount Everest (8849 m), 17, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST.json`
-- [x] Makalu (8485 m), 11, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU.json`
-- [x] Ama Dablam (6812 m), 8, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM.json`
-- [x] Lhotse (8516 m), 4, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE.json`
-- [x] Lhotse Middle (8410 m), 4, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_MIDDLE.json`
-- [x] Lhotse Shar (8383 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_SHAR.json`
-- [x] Cholatse (6440 m), 6, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHOLATSE.json`
-- [x] Nuptse (7861 m), 5, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_NUPTSE.json`
-- [x] Pumori (7161 m), 5, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_PUMORI.json`
-- [x] Chamlang (7319 m), 3, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHAMLANG.json`
-- [x] Kangchungtse (7678 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_KANGCHUNGTSE.json`
-- [x] Baruntse (7129 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_BARUNTSE.json`
-- [x] Lingtren (6713 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LINGTREN.json`
-- [x] Taboche (6495 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_TABOCHE.json`
-- [x] Mera Peak (6476 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MERA_PEAK.json`
-- [x] Imja Tse (6165 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE.json`
-- [x] Lobuche East (6119 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LOBUCHE_EAST.json`
+- [ ] Mount Everest (8849 m), 17, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST.json`
+- [ ] Makalu (8485 m), 11, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU.json`
+- [ ] Ama Dablam (6812 m), 8, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM.json`
+- [ ] Lhotse (8516 m), 4, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE.json`
+- [ ] Lhotse Middle (8410 m), 4, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_MIDDLE.json`
+- [ ] Lhotse Shar (8383 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_SHAR.json`
+- [ ] Cholatse (6440 m), 6, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHOLATSE.json`
+- [ ] Nuptse (7861 m), 5, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_NUPTSE.json`
+- [ ] Pumori (7161 m), 5, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_PUMORI.json`
+- [ ] Chamlang (7319 m), 3, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHAMLANG.json`
+- [ ] Kangchungtse (7678 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_KANGCHUNGTSE.json`
+- [ ] Baruntse (7129 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_BARUNTSE.json`
+- [ ] Lingtren (6713 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LINGTREN.json`
+- [ ] Taboche (6495 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_TABOCHE.json`
+- [ ] Mera Peak (6476 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MERA_PEAK.json`
+- [ ] Imja Tse (6165 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE.json`
+- [ ] Lobuche East (6119 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LOBUCHE_EAST.json`
 
 ## Stück 1.2 Rolwaling Himal, Cho Oyu (7 Ziele, 21 Einträge)
 
-- [x] Cho Oyu (8188 m), 8, `recherche/massiv_02/OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU.json`
-- [x] Gaurishankar (7134 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR.json`
-- [x] Kang Nachugo (6735 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_KANG_NACHUGO.json`
-- [x] Chobutse (6686 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_CHOBUTSE.json`
-- [x] Gyachung Kang (7952 m), 2, `recherche/massiv_02/OBJ_HIMALAYA_TIBET_HIMALAYA_GYACHUNG_KANG.json`
-- [x] Melungtse (7181 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_MELUNGTSE.json`
-- [x] Tseringma (6333 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_TSERINGMA.json`
+- [ ] Cho Oyu (8188 m), 8, `recherche/massiv_02/OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU.json`
+- [ ] Gaurishankar (7134 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR.json`
+- [ ] Kang Nachugo (6735 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_KANG_NACHUGO.json`
+- [ ] Chobutse (6686 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_CHOBUTSE.json`
+- [ ] Gyachung Kang (7952 m), 2, `recherche/massiv_02/OBJ_HIMALAYA_TIBET_HIMALAYA_GYACHUNG_KANG.json`
+- [ ] Melungtse (7181 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_MELUNGTSE.json`
+- [ ] Tseringma (6333 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_TSERINGMA.json`
 
 ## Stück 2.1 Baltoro mit K2, Broad Peak (13 Ziele, 48 Einträge)
 
-- [x] Broad Peak (8051 m), 8, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK.json`
-- [x] Gasherbrum II (8035 m), 8, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II.json`
-- [x] Gasherbrum I (8080 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I.json`
-- [x] Gasherbrum IV (7932 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_IV.json`
-- [x] Broad Peak Central (8011 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_BROAD_PEAK_CENTRAL.json`
-- [x] Chogolisa I (7668 m), 3, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_I.json`
-- [x] Gasherbrum III (7946 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_III.json`
-- [x] Mitre Peak (6010 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MITRE_PEAK.json`
-- [x] Pioneer Peak (6501 m), 1, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_PIONEER_PEAK.json`
-- [x] Chogolisa II (7654 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_II.json`
-- [x] Baltoro Kangri (7312 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_BALTORO_KANGRI.json`
-- [x] Gasherbrum V (7147 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_V.json`
-- [x] Gasherbrum VI (6979 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_VI.json`
+- [ ] Broad Peak (8051 m), 8, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK.json`
+- [ ] Gasherbrum II (8035 m), 8, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II.json`
+- [ ] Gasherbrum I (8080 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I.json`
+- [ ] Gasherbrum IV (7932 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_IV.json`
+- [ ] Broad Peak Central (8011 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_BROAD_PEAK_CENTRAL.json`
+- [ ] Chogolisa I (7668 m), 3, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_I.json`
+- [ ] Gasherbrum III (7946 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_III.json`
+- [ ] Mitre Peak (6010 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MITRE_PEAK.json`
+- [ ] Pioneer Peak (6501 m), 1, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_PIONEER_PEAK.json`
+- [ ] Chogolisa II (7654 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_II.json`
+- [ ] Baltoro Kangri (7312 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_BALTORO_KANGRI.json`
+- [ ] Gasherbrum V (7147 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_V.json`
+- [ ] Gasherbrum VI (6979 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_VI.json`
 
 ## Stück 2.2 Baltoro mit K2, K2 (10 Ziele, 53 Einträge)
 
-- [x] K2 (8611 m), 11, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_K2.json`
-- [x] Nameless Tower (6239 m), 10, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_NAMELESS_TOWER.json`
-- [x] Shipton Spire (5885 m), 10, `recherche/massiv_04/OBJ_KARAKORAM_TRANGO_GROUP_SHIPTON_SPIRE.json`
-- [x] Masherbrum (7821 m), 6, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM.json`
-- [x] Muztagh Tower (7276 m), 3, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER.json`
-- [x] Great Trango Tower (6286 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GREAT_TRANGO_TOWER.json`
-- [x] Uli Biaho Tower (6109 m), 5, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_ULI_BIAHO_TOWER.json`
-- [x] Laila Peak (6096 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_LAILA_PEAK.json`
-- [x] Skyang Kangri (7545 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKYANG_KANGRI.json`
-- [x] Skil Brum (7410 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKIL_BRUM.json`
+- [ ] K2 (8611 m), 11, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_K2.json`
+- [ ] Nameless Tower (6239 m), 10, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_NAMELESS_TOWER.json`
+- [ ] Shipton Spire (5885 m), 10, `recherche/massiv_04/OBJ_KARAKORAM_TRANGO_GROUP_SHIPTON_SPIRE.json`
+- [ ] Masherbrum (7821 m), 6, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM.json`
+- [ ] Muztagh Tower (7276 m), 3, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER.json`
+- [ ] Great Trango Tower (6286 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GREAT_TRANGO_TOWER.json`
+- [ ] Uli Biaho Tower (6109 m), 5, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_ULI_BIAHO_TOWER.json`
+- [ ] Laila Peak (6096 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_LAILA_PEAK.json`
+- [ ] Skyang Kangri (7545 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKYANG_KANGRI.json`
+- [ ] Skil Brum (7410 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKIL_BRUM.json`
 
 ## Stück 3.1 Mont Blanc (62 Ziele, 292 Einträge)
 
