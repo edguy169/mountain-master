@@ -1,27 +1,40 @@
 from belichte import *
 m='macrodetails/'
-def mk(ges='male',rasse='caucasian',alt=0,mager=.6,**z):
+def mk(ges='male',rasse='caucasian',alt=0,mager=.15,**z):
     w={f'{m}{rasse}-{ges}-young':1-alt,f'{m}{rasse}-{ges}-old':alt}
     for a,g in(('young',1-alt),('old',alt)):
         w[f'{m}universal-{ges}-{a}-averagemuscle-minweight']=g*mager;w[f'{m}universal-{ges}-{a}-averagemuscle-averageweight']=g*(1-mager)
     for k,v in z.items():w[k.replace('__','/').replace('_','-')]=v
     return w
+E_='expression/units/caucasian/'
+MIENE=dict(
+ ruhig={'mouth-corner-puller':.18,'eyebrows-left-up':.1},
+ laechelt={'mouth-corner-puller':.75,'eye-left-slit':.25,'eye-right-slit':.25,'nose-left-elevation':.1},
+ lacht={'mouth-corner-puller':1.0,'mouth-open':.14,'mouth-upward-retraction':.45,'eye-left-slit':.5,'eye-right-slit':.5,'eyebrows-left-extern-up':.3,'eyebrows-right-extern-up':.3},
+ grimmig={'eyebrows-left-down':.7,'eyebrows-right-down':.7,'mouth-compression':.5,'eye-left-slit':.35,'eye-right-slit':.35,'mouth-depression':.25},
+ muede={'eye-left-closure':.28,'eye-right-closure':.32,'eyebrows-left-inner-up':.5,'eyebrows-right-inner-up':.5,'mouth-depression':.35},
+ skeptisch={'eyebrows-left-up':.8,'eyebrows-right-down':.4,'mouth-corner-puller':.3,'mouth-compression':.2})
+def mit(p,miene,f=1.0):
+    q=copy.deepcopy(p);q['frau']=any('female' in k for k in q['form'])
+    for k,v in MIENE[miene].items():q['form'][E_+k]=v*f
+    return q
+import copy
 def sei(n,v):return {f'{a}__{b}_{n}'.replace('-','_'):v for a,b in()} 
 L1=dict(himmel=.22,sonne=7,von=(-35,38));L2=dict(himmel=.2,sonne=7.5,von=(28,46));L3=dict(himmel=.28,sonne=6.5,von=(-48,30));L4=dict(himmel=.25,sonne=7,von=(50,34))
-auf={'eyes__l_eye_height2_incr':.5,'eyes__r_eye_height2_incr':.5,'eyes__l_eye_height3_incr':.35,'eyes__r_eye_height3_incr':.35}
+auf={'eyes__l_eye_height2_incr':.6,'eyes__r_eye_height2_incr':.6,'eyes__l_eye_height3_incr':.4,'eyes__r_eye_height3_incr':.4,'eyes__l_eye_scale_incr':.25,'eyes__r_eye_scale_incr':.25}
 P={
-'toni':dict(seed=11,form=mk(alt=.02,nose__nose_hump_incr=.45,head__head_rectangular=.4,asym__asym_nose_1_l=.4,asym__asym_jaw_1_l=.3,chin__chin_width_incr=.4,**auf),haar=.50,seiten=.22,scheitel=.36,nachvorn=-.35,licht=L1,dreh=22,kragen='roll',pulli=.10,jacke=.16),
+'toni':dict(seed=11,form=mk(alt=.02,nose__nose_hump_incr=.45,head__head_oval=.5,asym__asym_nose_1_l=.4,asym__asym_jaw_1_l=.3,chin__chin_width_decr=.35,cheek__l_cheek_bones_incr=.3,cheek__r_cheek_bones_incr=.3,**auf),haar=.50,seiten=.22,scheitel=.36,nachvorn=-.35,licht=L1,dreh=22,kragen='roll',pulli=.10,jacke=.16),
 'hans':dict(seed=12,form=mk(alt=.22,mager=.2,head__head_square=.5,nose__nose_volume_incr=.6,nose__nose_scale_horiz_incr=.4,**auf),haar=.3,bart=.24,kopfbedeckung='muetze',licht=L2,dreh=-26,falten=.9,kragen='jacke',jacke=.35,hutton=.06),
-'werner':dict(seed=13,form=mk(alt=.08,mager=.9,head__head_oval=.6,nose__nose_point_up=.4,chin__chin_height_incr=.4,asym__asym_mouth_1_r=.5,**auf),haar=.42,seiten=.2,scheitel=-.34,haarton=.16,brille='duenn',licht=L3,dreh=14,kragen='jacke',jacke=.12,pulli=.4),
-'sepp':dict(seed=14,form=mk(alt=.62,mager=.6,nose__nose_hump_incr=.7,nose__nose_scale_vert_incr=.5,ears__l_ear_scale_incr=.6,ears__r_ear_scale_incr=.6,mouth__mouth_laugh_lines_in=.6),haar=.2,seiten=.3,haarton=.35,bartton=.10,bart=.11,bartart='schnauz',bartdichte=9000,kopfbedeckung='hut',licht=dict(himmel=.3,sonne=6,von=(62,24)),dreh=-16,falten=2.2,kragen='jacke',jacke=.2),
-'lisl':dict(seed=15,form=mk('female',alt=.03,mager=.5,cheek__l_cheek_bones_incr=.5,cheek__r_cheek_bones_incr=.5,head__head_oval=.4,nose__nose_point_up=.3,**auf),haar=.62,seiten=.8,wirr=.05,zurueck=1,haarton=.10,kopfbedeckung='stirnband',brauen=700,licht=L1,dreh=30,falten=.25,kragen='roll',pulli=.5,jacke=.08,schwere=.1),
-'pasang':dict(seed=16,form=mk(rasse='asian',alt=.2,mager=.5,cheek__l_cheek_bones_incr=.7,cheek__r_cheek_bones_incr=.7,head__head_square=.3),haar=.34,seiten=.45,scheitel=.1,nachvorn=-.8,haarton=.015,haut=.26,licht=L2,dreh=-20,falten=1.0,kragen='jacke',jacke=.45,pulli=.06,ansatz=-.04),
-'kurt':dict(seed=17,form=mk(alt=.16,mager=.4,chin__chin_prominent_incr=.6,chin__chin_cleft_incr=.8,nose__nose_curve_convex=.6,head__head_triangular=.3),haar=.45,seiten=.3,scheitel=.3,haarton=.22,brille='stirn',bart=.028,bartdichte=16000,licht=L3,dreh=32,falten=.9,kragen='jacke',jacke=.06,pulli=.3),
-'ray':dict(seed=18,form=mk(alt=.1,mager=.7,nose__nose_scale_vert_incr=.4,head__head_diamond=.4,asym__asym_brown_1_l=.6),haar=.50,seiten=.6,wirr=.07,scheitel=.3,bart=.14,brille='auf',licht=L4,dreh=-30,falten=.6,kragen='roll',pulli=.35,jacke=.3),
+'werner':dict(seed=13,form=mk(alt=.08,mager=.15,head__head_oval=.6,nose__nose_point_up=.4,chin__chin_height_incr=.4,asym__asym_mouth_1_r=.5,**auf),haar=.42,seiten=.2,scheitel=-.34,haarton=.16,brille='duenn',licht=L3,dreh=14,kragen='jacke',jacke=.12,pulli=.4),
+'sepp':dict(seed=14,form=mk(alt=.62,mager=.2,nose__nose_hump_incr=.7,nose__nose_scale_vert_incr=.5,ears__l_ear_scale_incr=.6,ears__r_ear_scale_incr=.6,mouth__mouth_laugh_lines_in=.6),haar=.2,seiten=.3,haarton=.35,bartton=.10,bart=.11,bartart='schnauz',bartdichte=9000,kopfbedeckung='hut',licht=dict(himmel=.3,sonne=6,von=(62,24)),dreh=-16,falten=2.2,kragen='jacke',jacke=.2),
+'lisl':dict(seed=15,form=mk('female',alt=.03,mager=.15,cheek__l_cheek_bones_incr=.5,cheek__r_cheek_bones_incr=.5,head__head_oval=.4,nose__nose_point_up=.3,**auf),haar=.62,seiten=.8,wirr=.05,zurueck=1,haarton=.10,kopfbedeckung='stirnband',brauen=700,licht=L1,dreh=30,falten=.25,kragen='roll',pulli=.5,jacke=.08,schwere=.1),
+'pasang':dict(seed=16,form=mk(rasse='asian',alt=.2,mager=.15,cheek__l_cheek_bones_incr=.7,cheek__r_cheek_bones_incr=.7,head__head_square=.3),haar=.34,seiten=.45,scheitel=.1,nachvorn=-.8,haarton=.015,haut=.26,licht=L2,dreh=-20,falten=1.0,kragen='jacke',jacke=.45,pulli=.06,ansatz=-.04),
+'kurt':dict(seed=17,form=mk(alt=.16,mager=.1,chin__chin_prominent_incr=.6,chin__chin_cleft_incr=.8,nose__nose_curve_convex=.6,head__head_triangular=.3),haar=.45,seiten=.3,scheitel=.3,haarton=.22,brille='stirn',bart=.028,bartdichte=16000,licht=L3,dreh=32,falten=.9,kragen='jacke',jacke=.06,pulli=.3),
+'ray':dict(seed=18,form=mk(alt=.1,mager=.2,nose__nose_scale_vert_incr=.4,head__head_diamond=.4,asym__asym_brown_1_l=.6),haar=.50,seiten=.6,wirr=.07,scheitel=.3,bart=.14,brille='auf',licht=L4,dreh=-30,falten=.6,kragen='roll',pulli=.35,jacke=.3),
 }
 import copy
 def alter(p,alt,**z):
-    q=copy.deepcopy(p);f=q['form'];mg=.6;W=dict(mk(alt=alt,mager=mg))
+    q=copy.deepcopy(p);f=q['form'];mg=.6;W=dict(mk(alt=alt,mager=.1))
     for k in list(f):
         if k.startswith('macrodetails'):del f[k]
     f.update(W);q.update(z);return q
@@ -38,7 +51,8 @@ P['t10']=alter(P['toni'],.80,haut=HT,haarton=W_,haar=.26,seiten=.3,ansatz=.16,ba
 P['a70']=dict(copy.deepcopy(P['lisl']),haut=HT,haarton=(.25,.11,.03),hutton=(.8,.35,.05),pulli=(.5,.12,.05),jacke=(.30,.18,.08))
 P['a80']=dict(copy.deepcopy(P['kurt']),haut=HT,haarton=(.30,.16,.05),bartton=(.25,.13,.05),jacke=(.65,.03,.35),pulli=(.05,.35,.7),kopfbedeckung=None)
 P['a90']=dict(copy.deepcopy(P['pasang']),haut=HD,haarton=.012,jacke=(.65,.45,.03),pulli=(.03,.12,.35))
-P['a00']=dict(seed=33,form=mk('female',rasse='asian',alt=.06,mager=.5,head__head_oval=.4,**auf),haut=HT,haar=.6,seiten=.8,wirr=.05,zurueck=1,haarton=.012,kopfbedeckung='muetze',hutton=(.05,.25,.45),licht=L3,dreh=-24,falten=.3,kragen='jacke',jacke=(.12,.42,.10),pulli=.1)
+P['a00']=dict(seed=33,form=mk('female',rasse='asian',alt=.06,mager=.15,head__head_oval=.4,**auf),haut=HT,haar=.6,seiten=.8,wirr=.05,zurueck=1,haarton=.012,kopfbedeckung='muetze',hutton=(.05,.25,.45),licht=L3,dreh=-24,falten=.3,kragen='jacke',jacke=(.12,.42,.10),pulli=.1)
 P['a10']=dict(copy.deepcopy(P['ray']),haut=HT,haarton=(.10,.05,.025),bartton=(.12,.06,.03),jacke=(.03,.14,.30),pulli=(.7,.3,.03),brille='auf')
 if __name__=='__main__':
-    for n in sys.argv[1:] or P:person(P[n],f'/home/claude/kopf/l_{n}.png',gr=640,samples=24)
+    M=dict(toni='laechelt',hans='lacht',werner='skeptisch',sepp='laechelt',lisl='laechelt',pasang='lacht',kurt='grimmig',ray='ruhig',t70='lacht',t80='laechelt',t90='skeptisch',t00='laechelt',t10='laechelt',a70='laechelt',a80='grimmig',a90='laechelt',a00='laechelt',a10='ruhig',hanseis='muede')
+    for n in sys.argv[1:] or P:person(mit(P[n],M.get(n,'ruhig')),f'/home/claude/kopf/l_{n}.png',gr=640,samples=24)

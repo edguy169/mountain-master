@@ -86,20 +86,29 @@ def kurv(name,P,r,mat):
 def welt(licht,samples=48,gr=512):
     bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=samples;s.cycles.use_denoising=True;s.cycles.device='CPU';s.render.resolution_x=s.render.resolution_y=gr
     s.view_settings.view_transform='Standard';s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGBA';s.render.film_transparent=True;s.cycles.max_bounces=4
-    w=bpy.data.worlds.new('w');s.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(1,1,1,1);w.node_tree.nodes['Background'].inputs[1].default_value=licht['himmel']
-    l=bpy.data.lights.new('sonne','SUN');l.energy=licht['sonne'];l.angle=math.radians(licht.get('weich',3));o=bpy.data.objects.new('sonne',l);s.collection.objects.link(o);a,h=map(math.radians,licht['von']);o.rotation_euler=Vector((math.sin(a)*math.cos(h),-math.cos(a)*math.cos(h),math.sin(h))).to_track_quat('Z','Y').to_euler()
+    w=bpy.data.worlds.new('w');s.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(1,1,1,1);w.node_tree.nodes['Background'].inputs[1].default_value=licht['himmel']*1.7
+    l=bpy.data.lights.new('sonne','SUN');l.energy=licht['sonne'];l.angle=math.radians(licht.get('weich',9));o=bpy.data.objects.new('sonne',l);s.collection.objects.link(o);a,h=map(math.radians,licht['von']);o.rotation_euler=Vector((math.sin(a)*math.cos(h),-math.cos(a)*math.cos(h),math.sin(h))).to_track_quat('Z','Y').to_euler()
     return s
 def person(p,raus,gr=900,samples=48):
     rnd=np.random.default_rng(p['seed']);s=welt(p['licht'],samples,gr)
     V,F=kopf(p['form']);V=B(V);aug=[V[np.unique(np.concatenate([np.array(x) for x in F[f'helper-{k}-eye']]))] for k in'lr'];ac=[a.mean(0) for a in aug];am=(ac[0]+ac[1])/2;hz=am[2]
-    koerper=[f for f in F['body'] if V[f][:,2].mean()>hz-2.6 and abs(V[f][:,0]).max()<3.2];haut=stoff('haut',p.get('haut',.42),.5,[('n',3,.25*p.get('falten',.5)),('n',14,.28*p.get('falten',.5)),('n',60,.10)],sss=.12)
-    K=netz('kopf',V,koerper,haut);v,n,f=fest(K);bvh=BVHTree.FromPolygons([Vector(a) for a in v],f)
-    weiss=stoff('weiss',.55,.2);schwarz=stoff('iris',p.get('iris',.06),.1);stoff('lippe',.3)
+    koerper=[f for f in F['body'] if V[f][:,2].mean()>hz-2.6 and abs(V[f][:,0]).max()<3.2];haut=stoff('haut',p.get('haut',.42),.5,[('n',3,.07*p.get('falten',.5)),('n',16,.10*p.get('falten',.5)),('n',70,.06)],sss=.12)
+    K=netz('kopf',V,koerper,haut);kc=np.array([x.co for x in K.data.vertices]);mu=V[np.unique(np.concatenate([np.array(x) for x in F['helper-upper-teeth']]))];mz=mu[:,2].min()+.05
+    xa,dz=abs(kc[:,0]),kc[:,2]-hz;vo=kc[:,1]<am[1]+.05;weich=lambda d:np.clip(1.5-d,0,1)
+    lip=weich(np.hypot(kc[:,0]/.27,(kc[:,2]-mz)/.105))*vo;aug_=weich(np.hypot((xa-abs(ac[0][0]))/.22,dz/.13)*1.0)*vo;bk=weich(np.hypot((xa-.48)/.24,(dz+.38)/.20))*vo
+    hf=np.array(p['haut'] if isinstance(p.get('haut',.42),tuple) else (p.get('haut',.42),)*3);lf=hf*np.array([.82,.42,.40]) if isinstance(p.get('haut'),tuple) else hf*.50
+    C=hf[None]*(1-(.16 if p.get('frau') else .14)*aug_[:,None])*(1-.16*bk[:,None]*np.array([0.2,1,1]));C=C*(1-lip[:,None])+lf*lip[:,None]*1.0
+    at=K.data.color_attributes.new('ton','FLOAT_COLOR','POINT');at.data.foreach_set('color',np.concatenate([C,np.ones((len(C),1))],1).astype('f').ravel());nt=haut.node_tree;an_=nt.nodes.new('ShaderNodeAttribute');an_.attribute_name='ton';nt.links.new(an_.outputs['Color'],next(x for x in nt.nodes if x.type=='BSDF_PRINCIPLED').inputs['Base Color'])
+    v,n,f=fest(K);bvh=BVHTree.FromPolygons([Vector(a) for a in v],f)
+    weiss=stoff('weiss',.62,.35);iris=stoff('iris',p.get('iris',.10),.4);rand=stoff('irisrand',.015,.4);pup=stoff('pupille',.002,.3);hell=bpy.data.materials.new('hell');hell.use_nodes=True;hb=next(x for x in hell.node_tree.nodes if x.type=='BSDF_PRINCIPLED');hb.inputs['Emission Color'].default_value=(1,1,1,1);hb.inputs['Emission Strength'].default_value=1.2
+    for l_ in 'lr':
+        for k_ in ('12' if p.get('frau') else '2'):netz('wimper'+l_+k_,V,F[f'helper-{l_}-eyelashes-{k_}'],rand,1)
+    netz('zahno',V,F['helper-upper-teeth'],stoff('zahn',.75,.3),1);netz('zahnu',V,F['helper-lower-teeth'],bpy.data.materials['zahn'],1)
+    w0=math.radians(p.get('dreh',20));kam=np.array([math.sin(w0),-math.cos(w0),0])
     for c,a in zip(ac,aug):
-        r=(a.max(0)-a.min(0))[0]/2;bpy.ops.mesh.primitive_uv_sphere_add(radius=r*.985,location=c,segments=48,ring_count=32);o=bpy.context.object;bpy.ops.object.shade_smooth();o.data.materials.append(weiss);o.data.materials.append(schwarz)
-        bl=np.array([math.sin(p.get('blick',0)),-math.cos(p.get('blick',0)),-.06]);bl/=np.linalg.norm(bl)
-        for q in o.data.polygons:
-            if np.dot(np.array(q.center)/np.linalg.norm(q.center),bl)>.885:q.material_index=1
+        r=(a.max(0)-a.min(0))[0]/2*.985;bpy.ops.mesh.primitive_uv_sphere_add(radius=r,location=c,segments=160,ring_count=100);o=bpy.context.object;bpy.ops.object.shade_smooth();[o.data.materials.append(x) for x in(weiss,iris,rand,pup)]
+        bl=kam*p.get('kontakt',.8)+np.array([0,-1,0])*(1-p.get('kontakt',.8))+np.array([p.get('blick',0),0,p.get('blickhoch',0)]);bl/=np.linalg.norm(bl);me=o.data;pc=np.empty(len(me.polygons)*3);me.polygons.foreach_get('center',pc);pc=pc.reshape(-1,3);co=pc@bl/np.linalg.norm(pc,axis=1);me.polygons.foreach_set('material_index',np.select([co>.978,co>.905,co>.878],[3,1,2],0).astype('i'))
+        gl_=bl+np.array([-.16 if p['licht']['von'][0]<0 else .16,0,.20]);gl_/=np.linalg.norm(gl_);bpy.ops.mesh.primitive_uv_sphere_add(radius=.020,location=c+gl_*(r+.004));bpy.context.object.data.materials.append(hell)
     haarm=stoff('haar',p.get('haarton',.03),.45);oben=v[:,2].max();vorn=v[(abs(v[:,0])<.1)&(v[:,2]>hz+.3)][:,1].min();mitte=am[1]+.75
     # Ansatz: vorn hoch, über dem Ohr tief, im Nacken am tiefsten
     an=p.get('ansatz',0)
@@ -117,8 +126,8 @@ def person(p,raus,gr=900,samples=48):
         N=p.get('dichte',42000);q,no=streu(v,n,f,(lambda c:skalp(c)*(c[:,2]<hz+.42)) if muetze in('muetze','hut') else skalp,N if not muetze else N//2,rnd);haare('haare',wachse(q,no,kamm,p['haar']*np.interp(q[:,2],[hz-.2,hz+.45,hz+.95],[p.get('seiten',.35),p.get('seiten',.35)*.5+.45,1])*(.8+.4*rnd.random(len(q))),p.get('schwere',.18),bvh,rnd,wirr=p.get('wirr',.12)),.0030,haarm)
     # Augenbrauen
     def brau(c):
-        x=abs(c[:,0]);m=hz+.185+.06*np.sin(np.clip((x-.1)/.42,0,1)*2.4)+p.get('braue',0);return ((x>.10)&(x<.54)&(abs(c[:,2]-m)<.032*(1.25-np.clip((x-.1)/.5,0,1)*.8))&(c[:,1]<am[1])).astype(float)
-    q,no=streu(v,n,f,brau,p.get('brauen',1100),rnd);haare('brauen',wachse(q,no,lambda x:np.stack([np.sign(x[:,0]),0*x[:,0],.25*np.ones(len(x))],1),.085*np.ones(len(q)),.02,bvh,rnd,k=4,wirr=.1,ab=.006),.0030,haarm)
+        x=abs(c[:,0]);m=hz+.165+p.get('braue',0)+.05*np.sin(np.clip((x-.1)/.42,0,1)*2.4)*1;return ((x>.10)&(x<.54)&(abs(c[:,2]-m)<.032*(1.25-np.clip((x-.1)/.5,0,1)*.8))&(c[:,1]<am[1])).astype(float)
+    q,no=streu(v,n,f,brau,p.get('brauen',420 if p.get('frau') else 750),rnd);haare('brauen',wachse(q,no,lambda x:np.stack([np.sign(x[:,0]),0*x[:,0],.25*np.ones(len(x))],1),.085*np.ones(len(q)),.02,bvh,rnd,k=4,wirr=.1,ab=.006),.0030,haarm)
     if p.get('bart',0)>0:
         mund=hz-.78
         def bartm(c):
@@ -144,7 +153,7 @@ def person(p,raus,gr=900,samples=48):
     if muetze=='stirnband':
         for i in range(2):rohr('stb'+str(i),bvh,(0,mitte),hz+.50+.11*i,.40,.03,.06,stoff('sb',p.get('hutton',.5),.9,[('n',30,.5)]),flach=1.4,wellig=.006)
     if muetze=='hut':
-        fi=stoff('filz',p.get('hutton',.06),.95,[('n',20,.3)]);mf=[x for x in koerper if V[x][:,2].min()>hz+.42];o=netz('hutk',V,mf,fi,3);d=o.modifiers.new('d','DISPLACE');d.strength=.11;d.mid_level=0
+        fi=stoff('filz',p.get('hutton',.06),.95,[('n',20,.3)]);mf=[x for x in koerper if V[x][:,2].min()>hz+.42];V2=V.copy();zt=hz+.42;hoch=V2[:,2]>zt;V2[hoch,2]=zt+(V2[hoch,2]-zt)*1.28;V2[hoch,2]-=.34*np.exp(-(V2[hoch,0]/.22)**2)*np.clip((V2[hoch,2]-zt-.55)/.3,0,1);o=netz('hutk',V2,mf,fi,3);d=o.modifiers.new('d','DISPLACE');d.strength=.11;d.mid_level=0
         rohr('hutb',bvh,(0,mitte),hz+.56,.20,.05,.05,stoff('hb',.02,.6),flach=1.6)
         for i in range(5):rohr('kr'+str(i),bvh,(0,mitte),hz+.46+.014*i*i-.05*i,.20,.04+.085*i,.065,fi,flach=.35,wellig=.025)
     if p.get('brille')=='duenn':
