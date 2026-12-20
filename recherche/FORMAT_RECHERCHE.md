@@ -44,3 +44,12 @@ Je Ziel (Berg oder Wand) eine Datei `recherche/massiv_NN/ZIEL_ID.json`. Nur Fakt
 - **Linien aus dem Modell.** Gibt es kein Topo, wird die Linie auf eine Säule des Wandnetzes gelegt (`recherche/massiv_09/yosemite_routen.py`). Dann stimmen die Höhen der Wegpunkte von selbst, und `genau` ist `geschätzt`.
 - **Kein Gehgelände in schweren Abschnitten.** Ein Abschnitt ab Fels 3 muss dort liegen, wo das Gelände auch steil ist. Für Zustieg, Ausstieg und Gipfelplatten eigene Abschnitte mit Fels 0 bis 2 anlegen. Bänder und Lagerplätze als Ort eintragen.
 - **Abseilstellen.** Wo auf einem Abstieg abgeseilt wird, kommt ein eigener Abschnitt mit `"abseilen": true` und `"hoehe_m"` hin, `fels` und `eis` sind dort 0. Nie einen kleinen Klettergrad eintragen, nur weil man dort abseilt. `wert_fels` der Route ist die schwerste Stelle ohne die Abseilabschnitte. Auf Wegen über das Gelände erkennt das Programm steile Stufen (über 60 Grad) auch selbst als Abseilstelle.
+
+## Ergänzungen nach dem Vergleichstest mit Sonnet (20.12.2026)
+
+Sonnet hat Sentinel Rock und Washington Column noch einmal recherchiert (`recherche/test_sonnet/`). Jahr und Erstbegeher stimmten bei 7 von 7 Routen mit dem vorhandenen Stand überein, stichprobenweise geöffnete Quellen auch. Sonnet darf deshalb die Routenrecherche machen. Vier Punkte sind dabei genauer zu beachten.
+
+- **Rang bis 1962 richtig einordnen.** Ein kleines Team, das in einem Zug von unten nach oben klettert, alles selbst trägt und keine Fixseile hängen lässt, zählt als Alpinstil (4), auch wenn es Tage dauert und Haken schlägt. Selbstständig (3) ist es nur mit Fixseilen, die stehen bleiben oder zum Auf- und Absteigen dienen.
+- **Gipfelhöhe aus dem Gelände.** Die Höhe kommt aus `daten/massivliste.json` und wird am Höhenraster geprüft. Nennt eine Quelle etwas anderes, steht das unter `offen`. Beispiel Washington Column, dort liegt der Kopf der Säule auf rund 1.800 m, Wikipedia nennt 1.935 m.
+- **Einstieg nicht aus der Länge rechnen.** Wo keine Quelle die Höhe des Einstiegs nennt, den Wandfuß am Höhenraster ablesen (`werkzeug/karten/hoehe.py`), nicht Gipfel minus Routenlänge nehmen.
+- **Namen.** In `daten/routen.json` stehen teils Spielnamen. Im Feld `erstbegeher` der Recherche stehen die echten Namen aus den Quellen. Abweichungen müssen nicht gemeldet werden.
