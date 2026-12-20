@@ -1,0 +1,1174 @@
+{
+ "ziel": "OBJ_HIMALAYA_ROLWALING_HIMAL_MELUNGTSE",
+ "name": "Melungtse",
+ "hoehe": 7181,
+ "lat": 27.97111,
+ "lon": 86.4375,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hauptgipfel Melungtse (Ostgipfel)",
+   "lat": 27.97111,
+   "lon": 86.4375,
+   "z": 7181,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+  },
+  {
+   "art": "ort",
+   "name": "Zugang Südseite (Lage und Höhe geschätzt)",
+   "lat": 27.94222,
+   "lon": 86.42611,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt weder Basislager noch Gestein. Zwei Bonington Expeditionen 1987 und 1988.",
+ "routen": [
+  {
+   "id": "ROUTE_MX_MELUNGTSE_SOUTHEAST_FACE_MAIN_SUMMIT_FIRST_ASCENT",
+   "name": "Südostwand (Erstbesteigung 1992)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Marko Prezelj, Andrej Štremfelj (23. Oktober), Slowenen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, etwa 2000 m, unter zweieinhalb Tage auf und ab",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Südseite (Höhe geschätzt)",
+     "lat": 27.94361,
+     "lon": 86.44694,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.94111,
+     "lon": 86.45167,
+     "z": 5312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.95444,
+     "lon": 86.43611,
+     "z": 5623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.95611,
+     "lon": 86.43167,
+     "z": 5935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.96806,
+     "lon": 86.44194,
+     "z": 6246,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.96917,
+     "lon": 86.43306,
+     "z": 6558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 6), oberes Ende",
+     "lat": 27.97278,
+     "lon": 86.43139,
+     "z": 6869,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7), oberes Ende",
+     "lat": 27.97139,
+     "lon": 86.43056,
+     "z": 7181,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5312,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5312,
+     "bis_z": 5623,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5623,
+     "bis_z": 5935,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5935,
+     "bis_z": 6246,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5)",
+     "von_z": 6246,
+     "bis_z": 6558,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 6)",
+     "von_z": 6558,
+     "bis_z": 6869,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7)",
+     "von_z": 6869,
+     "bis_z": 7181,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Melungtse"
+   ],
+   "offen": "Wikipedia: Südostwand, etwa 2000 m, Hauptgipfel (Ostgipfel). Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7181 m (Hauptgipfel, Ostgipfel) nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MELUNGTSE_SOUTHEAST_RIDGE_ATTEMPT_1982",
+   "name": "Südostgrat (Versuch 1982, Bill Denz)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": "Bill Denz (illegal über die Grenze von Nepal)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Grenze Nepal Tibet",
+     "lat": 27.94361,
+     "lon": 86.44694,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.94056,
+     "lon": 86.44944,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.93806,
+     "lon": 86.45611,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.95306,
+     "lon": 86.43556,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.95444,
+     "lon": 86.43389,
+     "z": 6000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Melungtse"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: kehrte weit unten an der Route um. Die Umkehrhöhe 6000 m ist geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7181 m (Hauptgipfel, Ostgipfel) nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MELUNGTSE_WEST_SUMMIT_1988",
+   "name": "Westgipfel Melungtse II (1988)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Andy Fanshawe, Alan Hinkes (Expedition unter Chris Bonington)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Westseite",
+     "lat": 27.97944,
+     "lon": 86.40417,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.96167,
+     "lon": 86.40778,
+     "z": 5337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.97972,
+     "lon": 86.42028,
+     "z": 5674,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.97806,
+     "lon": 86.42472,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 27.97639,
+     "lon": 86.42639,
+     "z": 6349,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 27.97472,
+     "lon": 86.43,
+     "z": 6686,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.97139,
+     "lon": 86.43056,
+     "z": 7023,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5337,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5337,
+     "bis_z": 5674,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5674,
+     "bis_z": 6012,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 6012,
+     "bis_z": 6349,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6349,
+     "bis_z": 6686,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6686,
+     "bis_z": 7023,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Melungtse"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: erreichten den Westgipfel Melungtse II (7023 m), nicht den Hauptgipfel. Route und Koordinate des Westgipfels sind nicht belegt, Linie geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7181 m (Hauptgipfel, Ostgipfel) nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MELUNGTSE_EAST_RIDGE_ATTEMPT_1990",
+   "name": "Ostgrat (Versuch 1990)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Ostseite",
+     "lat": 27.95972,
+     "lon": 86.46806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.965,
+     "lon": 86.47417,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.96833,
+     "lon": 86.46694,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.97278,
+     "lon": 86.46972,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4), oberes Ende",
+     "lat": 27.96972,
+     "lon": 86.44472,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 4)",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Melungtse"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: Versuch am Ostgrat des Hauptgipfels, weit unter dem Gipfel gescheitert. Umkehrhöhe 6200 m geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7181 m (Hauptgipfel, Ostgipfel) nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MELUNGTSE_NORTH_FACE_ATTEMPT_1999",
+   "name": "Nordwand (Versuch 1999)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 27.99861,
+     "lon": 86.44278,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.99306,
+     "lon": 86.45111,
+     "z": 5375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.99,
+     "lon": 86.44861,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.98167,
+     "lon": 86.44167,
+     "z": 6125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.97528,
+     "lon": 86.43417,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5375,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5375,
+     "bis_z": 5750,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5750,
+     "bis_z": 6125,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 6125,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Melungtse"
+   ],
+   "offen": "Fehlt in daten/routen.json. Wikipedia: Abbruch etwa 1600 m unter dem Gipfel am östlichen Ende wegen eines neuntägigen Sturms. Die Höhe von 6500 m ist geschätzt und nicht gleich dieser Angabe. Ein Versuch 2005 mit zwei Russen endete bei etwa 6300 m wegen einer Verletzung. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7181 m (Hauptgipfel, Ostgipfel) nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_MELUNGTSE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Südostwand (Erstbesteigung 1992)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Marko Prezelj, Andrej Štremfelj (23. Oktober), Slowenen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, etwa 2000 m, unter zweieinhalb Tage auf und ab",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Südseite (Höhe geschätzt)",
+     "lat": 27.94361,
+     "lon": 86.44694,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.94111,
+     "lon": 86.45167,
+     "z": 5312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.95444,
+     "lon": 86.43611,
+     "z": 5623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.95611,
+     "lon": 86.43167,
+     "z": 5935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.96806,
+     "lon": 86.44194,
+     "z": 6246,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.96917,
+     "lon": 86.43306,
+     "z": 6558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 6), oberes Ende",
+     "lat": 27.97278,
+     "lon": 86.43139,
+     "z": 6869,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7), oberes Ende",
+     "lat": 27.97139,
+     "lon": 86.43056,
+     "z": 7181,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5312,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5312,
+     "bis_z": 5623,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5623,
+     "bis_z": 5935,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5935,
+     "bis_z": 6246,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5)",
+     "von_z": 6246,
+     "bis_z": 6558,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 6)",
+     "von_z": 6558,
+     "bis_z": 6869,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7)",
+     "von_z": 6869,
+     "bis_z": 7181,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Melungtse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MX_MELUNGTSE_SOUTHEAST_FACE_MAIN_SUMMIT_FIRST_ASCENT, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7181 m (Hauptgipfel, Ostgipfel) nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MX_MELUNGTSE_SOUTHEAST_FACE_MAIN_SUMMIT_FIRST_ASCENT"
+  },
+  {
+   "id": "MM_NEU_MELUNGTSE_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Südostwand (Erstbesteigung 1992)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Marko Prezelj, Andrej Štremfelj (23. Oktober), Slowenen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe, etwa 2000 m, unter zweieinhalb Tage auf und ab",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Südseite (Höhe geschätzt)",
+     "lat": 27.94361,
+     "lon": 86.44694,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
+     "lat": 27.94111,
+     "lon": 86.45167,
+     "z": 5312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
+     "lat": 27.95444,
+     "lon": 86.43611,
+     "z": 5623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3), oberes Ende",
+     "lat": 27.95611,
+     "lon": 86.43167,
+     "z": 5935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.96806,
+     "lon": 86.44194,
+     "z": 6246,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.96917,
+     "lon": 86.43306,
+     "z": 6558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 6), oberes Ende",
+     "lat": 27.97278,
+     "lon": 86.43139,
+     "z": 6869,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7), oberes Ende",
+     "lat": 27.97139,
+     "lon": 86.43056,
+     "z": 7181,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher (Abschnitt 1)",
+     "von_z": 5000,
+     "bis_z": 5312,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Gletscherbruch (Abschnitt 2)",
+     "von_z": 5312,
+     "bis_z": 5623,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Eiswand (Abschnitt 3)",
+     "von_z": 5623,
+     "bis_z": 5935,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5935,
+     "bis_z": 6246,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Steiles und dünnes Eis (Abschnitt 5)",
+     "von_z": 6246,
+     "bis_z": 6558,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 6)",
+     "von_z": 6558,
+     "bis_z": 6869,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    },
+    {
+     "name": "Firngrat (Abschnitt 7)",
+     "von_z": 6869,
+     "bis_z": 7181,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Melungtse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Melungtse"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MX_MELUNGTSE_SOUTHEAST_FACE_MAIN_SUMMIT_FIRST_ASCENT, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 7181 m (Hauptgipfel, Ostgipfel) nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MX_MELUNGTSE_SOUTHEAST_FACE_MAIN_SUMMIT_FIRST_ASCENT"
+  }
+ ]
+}

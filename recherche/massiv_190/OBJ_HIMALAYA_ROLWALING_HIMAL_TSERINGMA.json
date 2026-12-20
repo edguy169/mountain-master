@@ -1,0 +1,734 @@
+{
+ "ziel": "OBJ_HIMALAYA_ROLWALING_HIMAL_TSERINGMA",
+ "name": "Tseringma (Dolma Kang)",
+ "hoehe": 6333,
+ "lat": 27.94028,
+ "lon": 86.34389,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Tseringma (Dolma Kang)",
+   "lat": 27.94028,
+   "lon": 86.34389,
+   "z": 6333,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/37/6/australian-gauri-shankar-tseringma-expedition/"
+  },
+  {
+   "art": "ort",
+   "name": "Dorf Na (Rolwaling)",
+   "lat": 27.91111,
+   "lon": 86.35139,
+   "z": 4183,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+  }
+ ],
+ "bemerkung_orte": "AAJ nennt das Dorf Na auf 4183 m als Basis, Lage geschätzt. Gestein nicht belegt. Der Berg heißt auch Dolma Khang, er gilt als Nebengipfel von Gaurishankar. Zwischen 2008 und 2014 gab es keine Genehmigungen.",
+ "routen": [
+  {
+   "id": "ROUTE_TSERINGMA_SOUTHEAST_FACE_SOUTH_RIDGE_FIRST_ASCENT_1980",
+   "name": "Südostwand, Rinne, Südgrat (Erstbesteigung 1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Paul Richards, Shambu Tamang, Graham Brammer (australische Expedition unter Patrick Cullinan, 11. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Dorf Na (4183 m)",
+     "lat": 27.91444,
+     "lon": 86.3525,
+     "z": 4183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92722,
+     "lon": 86.33667,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.92944,
+     "lon": 86.34278,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.93333,
+     "lon": 86.34222,
+     "z": 5258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne (Abschnitt 4), oberes Ende",
+     "lat": 27.93306,
+     "lon": 86.34778,
+     "z": 5616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.94028,
+     "lon": 86.34139,
+     "z": 5975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.94972,
+     "lon": 86.34,
+     "z": 6333,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4183,
+     "bis_z": 4541,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4541,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4900,
+     "bis_z": 5258,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Rinne (Abschnitt 4)",
+     "von_z": 5258,
+     "bis_z": 5616,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5616,
+     "bis_z": 5975,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5975,
+     "bis_z": 6333,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/6/australian-gauri-shankar-tseringma-expedition/",
+    "https://publications.americanalpineclub.org/articles/13201216236",
+    "https://himalayan-database.climbing-history.org/expedition/DOLM80101/1980"
+   ],
+   "offen": "Himalayan Journal: erste Besteigung. AAJ 2023: die Australier erreichten die große Rinne über halber Höhe schräg von links, weiter zum Südgrat. Die Südostwand der Japaner im Herbst 1980 (Gipfel 15. Oktober, Leitung Michio Yuasa, dritte Besteigung) ist in der Linie unbekannt. Himalayan Database nennt die Route SE Ridge. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6333 m (Dolma Kang) nach daten/massivliste.json. Die Quellen sind Suchtreffer, die Seiten selbst nicht geöffnet. "
+  },
+  {
+   "id": "MM_NEU_TSERINGMA_SOUTHEAST_FACE_ALPINE_2022",
+   "name": "Südostwand, alpiner Stil (Mai 2022)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2022,
+   "erstbegeher": "Tomeu Rubí, Pep Roig (4. Mai 2022)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Dorf Na (4183 m)",
+     "lat": 27.91444,
+     "lon": 86.3525,
+     "z": 4183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92722,
+     "lon": 86.33667,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.92944,
+     "lon": 86.34278,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.93333,
+     "lon": 86.34222,
+     "z": 5258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne (Abschnitt 4), oberes Ende",
+     "lat": 27.93306,
+     "lon": 86.34778,
+     "z": 5616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.94028,
+     "lon": 86.34139,
+     "z": 5975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.94972,
+     "lon": 86.34,
+     "z": 6333,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4183,
+     "bis_z": 4541,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/an-alpine-style-ascent-of-dolma-kang-and-a-mystery-solved/"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4541,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/an-alpine-style-ascent-of-dolma-kang-and-a-mystery-solved/"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4900,
+     "bis_z": 5258,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/an-alpine-style-ascent-of-dolma-kang-and-a-mystery-solved/"
+    },
+    {
+     "name": "Rinne (Abschnitt 4)",
+     "von_z": 5258,
+     "bis_z": 5616,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/an-alpine-style-ascent-of-dolma-kang-and-a-mystery-solved/"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5616,
+     "bis_z": 5975,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/an-alpine-style-ascent-of-dolma-kang-and-a-mystery-solved/"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5975,
+     "bis_z": 6333,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/an-alpine-style-ascent-of-dolma-kang-and-a-mystery-solved/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/an-alpine-style-ascent-of-dolma-kang-and-a-mystery-solved/",
+    "https://publications.americanalpineclub.org/articles/13201216236"
+   ],
+   "offen": "Fehlt in daten/routen.json. Explorersweb und AAJ: nach eigener Angabe der Kletterer möglicherweise die erste Besteigung der Wand im alpinen Stil. Werte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6333 m (Dolma Kang) nach daten/massivliste.json. Die Quellen sind Suchtreffer, die Seiten selbst nicht geöffnet. "
+  },
+  {
+   "id": "MM_NEU_TSERINGMA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Südostwand, Rinne, Südgrat (Erstbesteigung 1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Paul Richards, Shambu Tamang, Graham Brammer (australische Expedition unter Patrick Cullinan, 11. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Dorf Na (4183 m)",
+     "lat": 27.91444,
+     "lon": 86.3525,
+     "z": 4183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92722,
+     "lon": 86.33667,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.92944,
+     "lon": 86.34278,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.93333,
+     "lon": 86.34222,
+     "z": 5258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne (Abschnitt 4), oberes Ende",
+     "lat": 27.93306,
+     "lon": 86.34778,
+     "z": 5616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.94028,
+     "lon": 86.34139,
+     "z": 5975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.94972,
+     "lon": 86.34,
+     "z": 6333,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4183,
+     "bis_z": 4541,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4541,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4900,
+     "bis_z": 5258,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Rinne (Abschnitt 4)",
+     "von_z": 5258,
+     "bis_z": 5616,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5616,
+     "bis_z": 5975,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5975,
+     "bis_z": 6333,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/6/australian-gauri-shankar-tseringma-expedition/",
+    "https://publications.americanalpineclub.org/articles/13201216236",
+    "https://himalayan-database.climbing-history.org/expedition/DOLM80101/1980"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_TSERINGMA_SOUTHEAST_FACE_SOUTH_RIDGE_FIRST_ASCENT_1980, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6333 m (Dolma Kang) nach daten/massivliste.json. Die Quellen sind Suchtreffer, die Seiten selbst nicht geöffnet. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TSERINGMA_SOUTHEAST_FACE_SOUTH_RIDGE_FIRST_ASCENT_1980"
+  },
+  {
+   "id": "MM_NEU_TSERINGMA_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Südostwand, Rinne, Südgrat (Erstbesteigung 1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Paul Richards, Shambu Tamang, Graham Brammer (australische Expedition unter Patrick Cullinan, 11. April)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Dorf Na (4183 m)",
+     "lat": 27.91444,
+     "lon": 86.3525,
+     "z": 4183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.92722,
+     "lon": 86.33667,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.92944,
+     "lon": 86.34278,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.93333,
+     "lon": 86.34222,
+     "z": 5258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne (Abschnitt 4), oberes Ende",
+     "lat": 27.93306,
+     "lon": 86.34778,
+     "z": 5616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5), oberes Ende",
+     "lat": 27.94028,
+     "lon": 86.34139,
+     "z": 5975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.94972,
+     "lon": 86.34,
+     "z": 6333,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4183,
+     "bis_z": 4541,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 4541,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 4900,
+     "bis_z": 5258,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Rinne (Abschnitt 4)",
+     "von_z": 5258,
+     "bis_z": 5616,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 5)",
+     "von_z": 5616,
+     "bis_z": 5975,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 5975,
+     "bis_z": 6333,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216236"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/6/australian-gauri-shankar-tseringma-expedition/",
+    "https://publications.americanalpineclub.org/articles/13201216236",
+    "https://himalayan-database.climbing-history.org/expedition/DOLM80101/1980"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_TSERINGMA_SOUTHEAST_FACE_SOUTH_RIDGE_FIRST_ASCENT_1980, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6333 m (Dolma Kang) nach daten/massivliste.json. Die Quellen sind Suchtreffer, die Seiten selbst nicht geöffnet. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TSERINGMA_SOUTHEAST_FACE_SOUTH_RIDGE_FIRST_ASCENT_1980"
+  }
+ ]
+}

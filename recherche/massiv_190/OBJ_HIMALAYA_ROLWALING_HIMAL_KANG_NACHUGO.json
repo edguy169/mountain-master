@@ -1,0 +1,851 @@
+{
+ "ziel": "OBJ_HIMALAYA_ROLWALING_HIMAL_KANG_NACHUGO",
+ "name": "Kang Nachugo",
+ "hoehe": 6735,
+ "lat": 27.90604,
+ "lon": 86.44246,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kang Nachugo",
+   "lat": 27.90604,
+   "lon": 86.44246,
+   "z": 6735,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+  },
+  {
+   "art": "ort",
+   "name": "Rolwaling Tal (Zugang, Lage und Höhe geschätzt)",
+   "lat": 27.89222,
+   "lon": 86.43028,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+  }
+ ],
+ "bemerkung_orte": "Wikipedia nennt weder Basislager noch Gestein noch weitere Routen.",
+ "routen": [
+  {
+   "id": "ROUTE_MX_KANG_NACHUGO_FIRST_KNOWN_ASCENT",
+   "name": "Erstbesteigung 2008 (Südwand und Westgrat laut Quellentitel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Joe Puryear, David Gottlieb",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Rolwaling (Höhe geschätzt)",
+     "lat": 27.89222,
+     "lon": 86.43028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.89194,
+     "lon": 86.43639,
+     "z": 5122,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.89694,
+     "lon": 86.43806,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.89806,
+     "lon": 86.44028,
+     "z": 5768,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.90139,
+     "lon": 86.44056,
+     "z": 6090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 27.90389,
+     "lon": 86.44111,
+     "z": 6412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.90694,
+     "lon": 86.44139,
+     "z": 6735,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5122,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5122,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5445,
+     "bis_z": 5768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5768,
+     "bis_z": 6090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6090,
+     "bis_z": 6412,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6412,
+     "bis_z": 6735,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kang_Nachugo"
+   ],
+   "offen": "Wikipedia: 2008 durch Puryear und Gottlieb. Die Seite nennt keine Route, nur der Titel einer zitierten Quelle sagt South Face and West Ridge. Der Altbestand sagt Westgrat. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6735 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MX_KANG_NACHUGO_MONSOON_ROUTE",
+   "name": "Monsoon (Südwestwand und SSO Grat, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 27.89222,
+     "lon": 86.43028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.8925,
+     "lon": 86.43611,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.89583,
+     "lon": 86.43917,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.89556,
+     "lon": 86.44583,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.89889,
+     "lon": 86.44528,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5150,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5500,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kang_Nachugo"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 2013 im Altbestand ist nicht bestätigt, Wikipedia kennt die Route nicht. Die Höhe 6200 m der Wegpunkte ist geschätzt, ein Umkehrpunkt ist nicht belegt. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6735 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "ROUTE_MX_KANG_NACHUGO_JAPANESE_SUCCESSFUL_ROUTE",
+   "name": "Südwand und Westgrat (japanische Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 27.89222,
+     "lon": 86.43028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.89194,
+     "lon": 86.43639,
+     "z": 5122,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.89694,
+     "lon": 86.43806,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.89806,
+     "lon": 86.44028,
+     "z": 5768,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.90139,
+     "lon": 86.44056,
+     "z": 6090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 27.90389,
+     "lon": 86.44111,
+     "z": 6412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.90694,
+     "lon": 86.44139,
+     "z": 6735,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5122,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5122,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5445,
+     "bis_z": 5768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5768,
+     "bis_z": 6090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6090,
+     "bis_z": 6412,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6412,
+     "bis_z": 6735,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kang_Nachugo"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 2016 im Altbestand ist nicht bestätigt, Wikipedia kennt die Route nicht. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6735 m nach daten/massivliste.json. "
+  },
+  {
+   "id": "MM_NEU_KANG_NACHUGO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg): Erstbesteigung 2008 (Südwand und Westgrat laut Quellentitel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Joe Puryear, David Gottlieb",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Rolwaling (Höhe geschätzt)",
+     "lat": 27.89222,
+     "lon": 86.43028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.89194,
+     "lon": 86.43639,
+     "z": 5122,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.89694,
+     "lon": 86.43806,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.89806,
+     "lon": 86.44028,
+     "z": 5768,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.90139,
+     "lon": 86.44056,
+     "z": 6090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 27.90389,
+     "lon": 86.44111,
+     "z": 6412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.90694,
+     "lon": 86.44139,
+     "z": 6735,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5122,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5122,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5445,
+     "bis_z": 5768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5768,
+     "bis_z": 6090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6090,
+     "bis_z": 6412,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6412,
+     "bis_z": 6735,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kang_Nachugo"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MX_KANG_NACHUGO_FIRST_KNOWN_ASCENT, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6735 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MX_KANG_NACHUGO_FIRST_KNOWN_ASCENT"
+  },
+  {
+   "id": "MM_NEU_KANG_NACHUGO_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg): Erstbesteigung 2008 (Südwand und Westgrat laut Quellentitel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Joe Puryear, David Gottlieb",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Zugang Rolwaling (Höhe geschätzt)",
+     "lat": 27.89222,
+     "lon": 86.43028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg und Geröll (Abschnitt 1), oberes Ende",
+     "lat": 27.89194,
+     "lon": 86.43639,
+     "z": 5122,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2), oberes Ende",
+     "lat": 27.89694,
+     "lon": 86.43806,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3), oberes Ende",
+     "lat": 27.89806,
+     "lon": 86.44028,
+     "z": 5768,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
+     "lat": 27.90139,
+     "lon": 86.44056,
+     "z": 6090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5), oberes Ende",
+     "lat": 27.90389,
+     "lon": 86.44111,
+     "z": 6412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6), oberes Ende",
+     "lat": 27.90694,
+     "lon": 86.44139,
+     "z": 6735,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll (Abschnitt 1)",
+     "von_z": 4800,
+     "bis_z": 5122,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Flacher Gletscher (Abschnitt 2)",
+     "von_z": 5122,
+     "bis_z": 5445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firnhang (Abschnitt 3)",
+     "von_z": 5445,
+     "bis_z": 5768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
+     "von_z": 5768,
+     "bis_z": 6090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Felsgrat (Abschnitt 5)",
+     "von_z": 6090,
+     "bis_z": 6412,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    },
+    {
+     "name": "Firngrat (Abschnitt 6)",
+     "von_z": 6412,
+     "bis_z": 6735,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kang_Nachugo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kang_Nachugo"
+   ],
+   "offen": "Dieselbe Linie wie ROUTE_MX_KANG_NACHUGO_FIRST_KNOWN_ASCENT, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6735 m nach daten/massivliste.json. ",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MX_KANG_NACHUGO_FIRST_KNOWN_ASCENT"
+  }
+ ]
+}
