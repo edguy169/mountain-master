@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan Prototyp v4
+# Mountain Master Coding-Plan Prototyp v5
 
 Dec 21, 2026 · @Pascal
 
@@ -86,9 +86,23 @@ Ein Paket ist fertig, wenn seine Proben in C# dasselbe ergeben wie in Python und
 | Tempo | Zeit je Szene und je Spieltag wird bei jedem Test mitgeschrieben, Grenzen aus P324 | Immer, rot wenn über der Grenze |
 | Gesamtlauf | Alle Proben einmal | Höchstens einmal am Ende eines Strangs |
 | Probetouren | The Nose 1975, Eiger-Nordwand 1966, Everest Südsattel 1963, jeweils mit erstelltem und mit gewürfeltem Team | S7.1 |
-| Windows | Bauen und Starten auf dem PC des Entwicklers | Am Ende von S0, S6 und S7 |
+| Dateizugriffe | Zählt, wie oft das Spiel während einer Spielwoche und während einer Szene Dateien liest oder schreibt | Immer, rot bei jedem Zugriff außer Speichern und Laden einer neuen Gegend |
+| Alte gegen junge Woche | Dieselbe Spielwoche einmal kurz nach dem Start und einmal aus einem Spielstand nach rund 30 Spieljahren. Den alten Spielstand einmal erzeugen und danach wiederverwenden | Ab S2 bei jedem Paket, rot wenn die alte Woche langsamer ist |
+| Spielstand und Arbeitsspeicher | Größe des Spielstands und Arbeitsspeicher nach 1, 10 und 30 Spieljahren | Ab S2 bei jedem Paket, rot wenn etwas schneller wächst als die Zahl der Leute |
+| Windows | Bauen und Starten auf dem PC des Entwicklers | Wenn es im Fenster etwas zu sehen gibt, also am Ende von S6 und S7 |
 
 GitHub Actions gibt es nicht, sie kosten Geld. Echte Fehler werden sofort behoben und nicht in einen späteren Strang geschoben.
+
+## Tempo und Speicher von Anfang an
+
+Ein Spiel wird nicht am Ende schnell gemacht, sondern bleibt es von Anfang an. Die Regeln stehen im Konzept (P117, P145, P324), dazu kommen die Erfahrungen aus einem früheren Projekt, wo zu spät gemessen wurde.
+
+- **Einmal lesen.** Die Dateien aus daten/ werden beim Start einmal gelesen, eine Gegend einmal beim Betreten. Danach arbeitet das Spiel nur im Speicher. Während einer Spielwoche oder einer Szene liest und schreibt es keine Datei.
+- **Schreiben nur beim Speichern.** Nichts wird zwischendurch auf die Platte geschrieben, auch kein Protokoll je Schritt. Beim Speichern wird der Stand einmal geschrieben.
+- **Alte Jahre kosten nichts.** Woche 2.000 ist so schnell wie Woche 2. Mehr Zeit darf nur durch mehr Leute entstehen, und nur im selben Verhältnis (P117).
+- **Nur speichern, was später gebraucht wird.** Beim Spieler der Verlauf, bei allen anderen nur der aktuelle Stand (P145). Ein Verlaufswert kommt nur in den Spielstand, wenn das Spiel ihn später wirklich ausliest.
+- **Kein Suchen in langen Listen in Schleifen.** Was oft gebraucht wird, liegt einmal nachgeschlagen bereit, zum Beispiel die Nachbarn eines Felds oder die Leute an einem Berg.
+- **Messen statt hoffen.** Die Tests oben laufen bei jedem Paket mit. Rot heißt sofort umbauen, nicht später.
 
 ## Arbeitsweise
 
@@ -104,8 +118,8 @@ Jeder Strang läuft in einem eigenen Chat mit dem Repo, Schritt für Schritt wie
 | 6 | S7 | Probetouren und Paket |
 
 - **Ordner.** Der Kern liegt in spiel/kern/, je Strang ein Unterordner. Die Oberfläche in spiel/oberflaeche/. Die Python-Vorlagen bleiben, wo sie sind.
-- **Fertig heißt** Proben gleich, Tempo unter der Grenze, Bericht in STAND.md, alles auf GitHub. Erst dann gibt es den nächsten Auftrag.
-- **Windows.** Am Ende von S0, S6 und S7 bekommt der Entwickler eine Datei zum Doppelklicken, die baut, startet und das Ergebnis in eine Textdatei schreibt.
+- **Fertig heißt** Proben gleich, Tempo unter der Grenze, keine Dateizugriffe während des Spielens, Spielstand und Speicher wachsen nicht mit der Spieldauer, Bericht in STAND.md, alles auf GitHub. Erst dann gibt es den nächsten Auftrag.
+- **Windows.** Am Ende von S6 und S7 bekommt der Entwickler eine Datei zum Doppelklicken, die baut, startet und das Ergebnis in eine Textdatei schreibt.
 - **Kartenbau und Recherche** laufen in ihren Chats weiter. Der Prototyp nimmt zuerst Yosemite, dann Eiger, Everest kommt zuletzt dazu.
 
 ## Was noch fehlt oder riskant ist
