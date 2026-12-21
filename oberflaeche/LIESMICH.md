@@ -7,4 +7,4 @@ Entwürfe der Hauptseiten (Konzept P304), auf Englisch wie das Spiel. `home.png`
 Die Entwürfe sind Vorlagen für Aussehen und Aufbau, kein Spielcode. Personen, Geld und Termine darauf sind Beispiele.
 `neu_kletterer.py` baut die Seite New climber (`new_climber.png`, P311), die Köpfe dazu `gesichter/baukasten.py`. Die kleinen Gesichter auf allen Seiten macht `gesichter/ui_leute.py`.
 
-Entwürfe für den Prototyp (P323, P325): `prototyp.py` baut Start, Single climb (Where and when, Team, Packing), New climber in vier Schritten (Home, Look, Talent, Character, ohne den Schritt Start) und den Bericht. Die Bilder heißen `prototype_*.png`.
+Entwürfe für den Prototyp (P323, P325): `prototyp.py` baut Start, Single climb (Where and when, Team, Packing), New climber in vier Schritten (Home, Look, Talent, Character, ohne den Schritt Start) und den Bericht, dazu Menü und Einstellungen. Die Bilder heißen `prototype_*.png`.
