@@ -1,0 +1,1359 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN",
+ "name": "Agassizhorn",
+ "hoehe": 3947,
+ "lat": 46.5465806,
+ "lon": 8.1144389,
+ "gestein": [
+  {
+   "was": "Gesamter Berg (Aarmassiv)",
+   "gestein": "in keiner gelesenen Quelle beschrieben",
+   "fest": null,
+   "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Agassizhorn",
+   "lat": 46.5465806,
+   "lon": 8.1144389,
+   "z": 3947,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Agassizhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Finsteraarhornhütte (SAC)",
+   "lat": 46.52158,
+   "lon": 8.11475,
+   "z": 3048,
+   "genau": "geschätzt",
+   "baujahr": 1905,
+   "lager": null,
+   "quelle": "https://summitpost.org/finsteraarhorn-hut/266124"
+  },
+  {
+   "art": "scharte",
+   "name": "Agassizjoch",
+   "lat": 46.544,
+   "lon": 8.1175,
+   "z": 3747,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Agassizhorn"
+  }
+ ],
+ "bemerkung_orte": "Orte: Gipfel nach Wikipedia (46,5465806 / 8,1144389), Höhe 3947 m (Wikipedia 3947 m, mountain-forecast 3946 m; das Spiel führt 3947 m). Finsteraarhornhütte 3048 m (SummitPost, 2003 neu gebaut, 110 Plätze), Baujahr 1905 wie in der Finsteraarhorn-Datei dieses Repos übernommen (dort nach der Hüttengeschichte gelesen, hier nicht erneut geprüft), Koordinate 46,52158 / 8,11475 aus derselben Datei; SummitPost nennt nur Schweizer Koordinaten 651860 / 152520. Das Agassizjoch (3747 m, Wikipedia „key col“) hat im Raster etwa 3722 m, die Koordinate ist geschätzt. Zum Gestein am Agassizhorn sagt keine gelesene Seite etwas; deshalb steht dort nur der Vermerk, dass es nicht beschrieben ist.",
+ "bemerkung_fehlend": "Nicht eingetragen: die SW-Flanke (SummitPost führt „SW flank“ in der Liste der Finsteraarhornhütte, ohne Beschreibung), der Nordostgrat (mountainfieldguide, ohne Beschreibung), die Skitour (PeakVisor, dieselbe Linie wie die Normalroute), der Übergang vom Agassizjoch zum Aarbiwak (SAC-Portal, SummitPost-Forum, keine Beschreibung der Linie). Offen: Jahr und Begeher der Erstbesteigung, Jahr, Begeher und Grade von Westnordwestgrat und Nordwandsporn (SAC-Archiv Berner Alpen nicht gelesen, SAC-Portal-Seite zum Agassizhorn nicht gefunden). Die Nordwand hat im Raster über 600 m, ihr Name und ihre Linie sind nur über den „Nordwandsporn“ der Vorlage gedeckt.",
+ "routen": [
+  {
+   "id": "ROUTE_AGASSIZHORN_SOUTHEAST_ROUTE_VIA_AGASSIZJOCH",
+   "name": "Südostroute über das Agassizjoch (von der Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS (SAC-Skala nach mountainfieldguide, etwa PD), 3,5 bis 4,5 Stunden, rund 880 m",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher westlich der Hütte",
+     "lat": 46.5225,
+     "lon": 8.111,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, unterer Teil",
+     "lat": 46.5246,
+     "lon": 8.107,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand",
+     "lat": 46.527,
+     "lon": 8.107,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, Mitte",
+     "lat": 46.5294,
+     "lon": 8.107,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter dem Grat von P. 3406",
+     "lat": 46.5318,
+     "lon": 8.107,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, oberer Teil",
+     "lat": 46.5342,
+     "lon": 8.107,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone hinter dem Grat von P. 3406",
+     "lat": 46.5366,
+     "lon": 8.107,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang nach Nordosten, unterer Teil",
+     "lat": 46.539,
+     "lon": 8.107,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5402,
+     "lon": 8.1082,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5414,
+     "lon": 8.1094,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Spalten",
+     "lat": 46.5426,
+     "lon": 8.1094,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Agassizjoch",
+     "lat": 46.5438,
+     "lon": 8.1106,
+     "z": 3645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Mitte",
+     "lat": 46.5438,
+     "lon": 8.113,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Ostteil",
+     "lat": 46.5438,
+     "lon": 8.1154,
+     "z": 3715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agassizjoch",
+     "lat": 46.544,
+     "lon": 8.1175,
+     "z": 3747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5452,
+     "lon": 8.1162,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5458,
+     "lon": 8.1153,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Agassizhorn",
+     "lat": 46.5465806,
+     "lon": 8.1144389,
+     "z": 3947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Fieschergletscher am Ostrand nach Norden, bis hinter den Grat von P. 3406, Spalten",
+     "von_z": 3000,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Spaltenreiche Hänge nach Nordosten zum Agassizjoch",
+     "von_z": 3410,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, Fels und Firn",
+     "von_z": 3747,
+     "bis_z": 3947,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://mountainfieldguide.com/agassizhorn/",
+    "https://peakvisor.com/ski-touring/agassizhorn",
+    "https://summitpost.org/finsteraarhorn-hut/266124",
+    "https://en.wikipedia.org/wiki/Agassizhorn",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1866, „Rudolf Baumgartner“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher der Erstbesteigung stehen in keiner gelesenen Quelle (sechs Suchen; die Datenbank gptkb.org nennt „28. August 1841“ mit der Gruppe um Agassiz, das gilt nicht als Beleg: maschinell erzeugte Seite ohne Quelle, und die Gruppe von 1841 stieg auf die Jungfrau). Belegt ist die Normalroute: die deutsche Wikipedia (gelesen über eine Kopie auf flic.kr) beschreibt von der Finsteraarhornhütte nach Westen hinunter auf den Fieschergletscher, an dessen Ostrand hinauf bis hinter den Grat, der von P. 3406 herabzieht, durch Spaltenhänge nach Nordosten zum Agassizjoch (3747 m) und über den Südostgrat zum Gipfel; mountainfieldguide nennt WS, 3,5 bis 4,5 Stunden, rund 880 m ab der Hütte (3048 m); die Skitour auf PeakVisor kreuzt dasselbe Joch (981 m Anstieg, höchstens 32 Grad). SummitPost führt den Agassizhorn-Aufstieg „from SE, SW flank, WNW ridge“ in der Routenliste der Finsteraarhornhütte, ohne Beschreibung. Die Wegpunkte folgen dem Text nach dem Raster; „P. 3406“ ist im Raster nicht sicher zu finden, die Linie liegt am Ostrand des Gletschers in der Nähe. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad II am Südostgrat und 40 Grad sind aus WS geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "gesucht": [
+    "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
+    "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
+    "Agassizhorn Erstbesteigung 1841 Desor Agassiz Leuthold Währen Agassizjoch Besteigung",
+    "sac-cas.ch sac-route-portal Agassizhorn alpinism Finsteraarhornhütte Agassizjoch Südostgrat",
+    "Agassizhorn summitpost Agassizhorn Finsteraarhorn hut Agassizjoch route",
+    "Agassizhorn Nordwand Agassizhorn Westgrat Nordwestgrat Schwierigkeit Tour Bericht hikr Agassizhorn Besteigung",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://mountainfieldguide.com/agassizhorn/",
+    "Abruf https://peakvisor.com/ski-touring/agassizhorn",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Treffer https://en.wikipedia.org/wiki/Agassizhorn",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "Treffer https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_AGASSIZHORN_WEST_NORTHWEST_RIDGE",
+   "name": "Westnordwestgrat (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher westlich der Hütte",
+     "lat": 46.5225,
+     "lon": 8.111,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, unterer Teil",
+     "lat": 46.5246,
+     "lon": 8.107,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand",
+     "lat": 46.527,
+     "lon": 8.107,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, Mitte",
+     "lat": 46.5294,
+     "lon": 8.107,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter dem Grat von P. 3406",
+     "lat": 46.5318,
+     "lon": 8.107,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, oberer Teil",
+     "lat": 46.5342,
+     "lon": 8.107,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone hinter dem Grat von P. 3406",
+     "lat": 46.5366,
+     "lon": 8.107,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang nach Nordosten, unterer Teil",
+     "lat": 46.539,
+     "lon": 8.107,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5402,
+     "lon": 8.1082,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5414,
+     "lon": 8.1094,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Spalten",
+     "lat": 46.5426,
+     "lon": 8.1094,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang zum Westgrat",
+     "lat": 46.5458,
+     "lon": 8.1072,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westnordwestgrat, unterer Teil",
+     "lat": 46.5464,
+     "lon": 8.109,
+     "z": 3735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westnordwestgrat, Mitte",
+     "lat": 46.5464,
+     "lon": 8.1108,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westnordwestgrat, oberer Teil",
+     "lat": 46.5464,
+     "lon": 8.1126,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westnordwestgrat unter dem Gipfel",
+     "lat": 46.5465,
+     "lon": 8.1135,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Agassizhorn",
+     "lat": 46.5465806,
+     "lon": 8.1144389,
+     "z": 3947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Fieschergletscher am Ostrand nach Norden, bis hinter den Grat von P. 3406, Spalten",
+     "von_z": 3000,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Spaltenreiche Hänge nach Norden zum Grat",
+     "von_z": 3410,
+     "bis_z": 3640,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/agassizhorn/"
+    },
+    {
+     "name": "Westnordwestgrat zum Gipfel, Fels und Firn",
+     "von_z": 3640,
+     "bis_z": 3947,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/agassizhorn/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/agassizhorn/",
+    "https://summitpost.org/finsteraarhorn-hut/266124",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://peakvisor.com/ski-touring/agassizhorn"
+   ],
+   "offen": "Nur der Name ist belegt. Mountainfieldguide nennt für den Agassizhorn „historische Führer“ mit dem West-Nordwest-Grat, dem Nordostgrat und Nordwandrouten, viel ernster als die Normalroute, und SummitPost führt „WNW ridge“ in der Routenliste der Finsteraarhornhütte; beide ohne Jahr, Begeher, Grad oder Verlauf (sechs Suchen). Der Platzhalter in daten/routen.json (1895, „Andreas Bühler“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Westen (3917 m, 3844 m bei 360 m, 3735 m bei 450 m, 3627 m bei 1 km); der Zugang folgt der Normalroute am Fieschergletscher und zweigt auf dem Plateau nach Nordwesten ab. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad, Neigung und Eisanteil sind angenommen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "gesucht": [
+    "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
+    "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
+    "Agassizhorn Erstbesteigung 1841 Desor Agassiz Leuthold Währen Agassizjoch Besteigung",
+    "sac-cas.ch sac-route-portal Agassizhorn alpinism Finsteraarhornhütte Agassizjoch Südostgrat",
+    "Agassizhorn summitpost Agassizhorn Finsteraarhorn hut Agassizjoch route",
+    "Agassizhorn Nordwand Agassizhorn Westgrat Nordwestgrat Schwierigkeit Tour Bericht hikr Agassizhorn Besteigung",
+    "Abruf https://mountainfieldguide.com/agassizhorn/",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://peakvisor.com/ski-touring/agassizhorn"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_AGASSIZHORN_NORTH_FACE_SPUR",
+   "name": "Nordwandsporn (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher westlich der Hütte",
+     "lat": 46.5225,
+     "lon": 8.111,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, unterer Teil",
+     "lat": 46.5246,
+     "lon": 8.107,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand",
+     "lat": 46.527,
+     "lon": 8.107,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, Mitte",
+     "lat": 46.5294,
+     "lon": 8.107,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter dem Grat von P. 3406",
+     "lat": 46.5318,
+     "lon": 8.107,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, oberer Teil",
+     "lat": 46.5342,
+     "lon": 8.107,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone hinter dem Grat von P. 3406",
+     "lat": 46.5366,
+     "lon": 8.107,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang nach Nordosten, unterer Teil",
+     "lat": 46.539,
+     "lon": 8.107,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5402,
+     "lon": 8.1082,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5414,
+     "lon": 8.1094,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Spalten",
+     "lat": 46.5426,
+     "lon": 8.1094,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Agassizjoch",
+     "lat": 46.5438,
+     "lon": 8.1106,
+     "z": 3645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Mitte",
+     "lat": 46.5438,
+     "lon": 8.113,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Ostteil",
+     "lat": 46.5438,
+     "lon": 8.1154,
+     "z": 3715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agassizjoch",
+     "lat": 46.544,
+     "lon": 8.1175,
+     "z": 3747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg nördlich des Jochs, oben",
+     "lat": 46.5452,
+     "lon": 8.118,
+     "z": 3675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg nördlich des Jochs, Mitte",
+     "lat": 46.5464,
+     "lon": 8.1198,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordbecken, oberer Teil",
+     "lat": 46.5476,
+     "lon": 8.1198,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordbecken, Mitte",
+     "lat": 46.5488,
+     "lon": 8.119,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.55,
+     "lon": 8.118,
+     "z": 3305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordsporns",
+     "lat": 46.55,
+     "lon": 8.1162,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsporn, unterer Teil",
+     "lat": 46.5488,
+     "lon": 8.1162,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsporn, Mitte",
+     "lat": 46.5476,
+     "lon": 8.1162,
+     "z": 3735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsporn, oberer Teil",
+     "lat": 46.5464,
+     "lon": 8.1162,
+     "z": 3865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Agassizhorn",
+     "lat": 46.5465806,
+     "lon": 8.1144389,
+     "z": 3947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Fieschergletscher am Ostrand nach Norden, bis hinter den Grat von P. 3406, Spalten",
+     "von_z": 3000,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Spaltenreiche Hänge nach Nordosten zum Agassizjoch",
+     "von_z": 3410,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Vom Joch nach Norden hinunter in das Becken unter der Nordwand",
+     "von_z": 3747,
+     "bis_z": 3305,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Randkluft und Firn am Fuß des Sporns",
+     "von_z": 3305,
+     "bis_z": 3500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/agassizhorn/"
+    },
+    {
+     "name": "Nordsporn, Eis und Fels, steil",
+     "von_z": 3500,
+     "bis_z": 3865,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/agassizhorn/"
+    },
+    {
+     "name": "Oberer Teil des Sporns zum Gipfel",
+     "von_z": 3865,
+     "bis_z": 3947,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/agassizhorn/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/agassizhorn/",
+    "https://summitpost.org/finsteraarhorn-hut/266124",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://peakvisor.com/ski-touring/agassizhorn"
+   ],
+   "offen": "Nur der Name ist belegt. Mountainfieldguide erwähnt „Nordwandrouten und steilere Misch- und Eislinien“ am Agassizhorn, viel ernster als die Normalroute, ohne Namen, Jahr, Begeher oder Grad; ein Nordwandsporn steht in keiner gelesenen Quelle (sechs Suchen). Der Platzhalter in daten/routen.json (1905, „Jack Butler“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster fällt die Nordseite vom Gipfel (3925 m) auf rund 3300 m im Becken, gut 600 m Höhe, mit steilem Aufbau im oberen Teil; als Sporn ist die Linie am Nordostrand des Gipfelaufbaus gelegt (3735 m bei 46,5476 N). Der Zugang von der Hütte über das Agassizjoch und dann nach Norden hinunter in das Becken ist aus dem Raster geschätzt, ein Zugang aus dem Norden (Grindelwalder Seite) ist nicht beschrieben. Der Weg geht zwischendurch runter (Hütte auf den Gletscher, Joch ins Nordbecken). Grad, Neigung und Eisanteil sind angenommen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "gesucht": [
+    "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
+    "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
+    "Agassizhorn Erstbesteigung 1841 Desor Agassiz Leuthold Währen Agassizjoch Besteigung",
+    "sac-cas.ch sac-route-portal Agassizhorn alpinism Finsteraarhornhütte Agassizjoch Südostgrat",
+    "Agassizhorn summitpost Agassizhorn Finsteraarhorn hut Agassizjoch route",
+    "Agassizhorn Nordwand Agassizhorn Westgrat Nordwestgrat Schwierigkeit Tour Bericht hikr Agassizhorn Besteigung",
+    "Abruf https://mountainfieldguide.com/agassizhorn/",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://peakvisor.com/ski-touring/agassizhorn"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_AGASSIZHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostroute über das Agassizjoch)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS (SAC-Skala nach mountainfieldguide, etwa PD), 3,5 bis 4,5 Stunden, rund 880 m",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher westlich der Hütte",
+     "lat": 46.5225,
+     "lon": 8.111,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, unterer Teil",
+     "lat": 46.5246,
+     "lon": 8.107,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand",
+     "lat": 46.527,
+     "lon": 8.107,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, Mitte",
+     "lat": 46.5294,
+     "lon": 8.107,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter dem Grat von P. 3406",
+     "lat": 46.5318,
+     "lon": 8.107,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, oberer Teil",
+     "lat": 46.5342,
+     "lon": 8.107,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone hinter dem Grat von P. 3406",
+     "lat": 46.5366,
+     "lon": 8.107,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang nach Nordosten, unterer Teil",
+     "lat": 46.539,
+     "lon": 8.107,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5402,
+     "lon": 8.1082,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5414,
+     "lon": 8.1094,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Spalten",
+     "lat": 46.5426,
+     "lon": 8.1094,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Agassizjoch",
+     "lat": 46.5438,
+     "lon": 8.1106,
+     "z": 3645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Mitte",
+     "lat": 46.5438,
+     "lon": 8.113,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Ostteil",
+     "lat": 46.5438,
+     "lon": 8.1154,
+     "z": 3715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agassizjoch",
+     "lat": 46.544,
+     "lon": 8.1175,
+     "z": 3747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5452,
+     "lon": 8.1162,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5458,
+     "lon": 8.1153,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Agassizhorn",
+     "lat": 46.5465806,
+     "lon": 8.1144389,
+     "z": 3947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Fieschergletscher am Ostrand nach Norden, bis hinter den Grat von P. 3406, Spalten",
+     "von_z": 3000,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Spaltenreiche Hänge nach Nordosten zum Agassizjoch",
+     "von_z": 3410,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, Fels und Firn",
+     "von_z": 3747,
+     "bis_z": 3947,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://mountainfieldguide.com/agassizhorn/",
+    "https://peakvisor.com/ski-touring/agassizhorn",
+    "https://summitpost.org/finsteraarhorn-hut/266124",
+    "https://en.wikipedia.org/wiki/Agassizhorn",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+   ],
+   "offen": "Die Normalroute von der Finsteraarhornhütte (WS) ist die leichteste Linie auf den Gipfel. Annahme: Wegpunkte und Abschnitte wie die Südostroute. Der Eintrag in daten/routen.json (1866, „Rudolf Baumgartner“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher der Erstbesteigung stehen in keiner gelesenen Quelle (sechs Suchen; die Datenbank gptkb.org nennt „28. August 1841“ mit der Gruppe um Agassiz, das gilt nicht als Beleg: maschinell erzeugte Seite ohne Quelle, und die Gruppe von 1841 stieg auf die Jungfrau). Belegt ist die Normalroute: die deutsche Wikipedia (gelesen über eine Kopie auf flic.kr) beschreibt von der Finsteraarhornhütte nach Westen hinunter auf den Fieschergletscher, an dessen Ostrand hinauf bis hinter den Grat, der von P. 3406 herabzieht, durch Spaltenhänge nach Nordosten zum Agassizjoch (3747 m) und über den Südostgrat zum Gipfel; mountainfieldguide nennt WS, 3,5 bis 4,5 Stunden, rund 880 m ab der Hütte (3048 m); die Skitour auf PeakVisor kreuzt dasselbe Joch (981 m Anstieg, höchstens 32 Grad). SummitPost führt den Agassizhorn-Aufstieg „from SE, SW flank, WNW ridge“ in der Routenliste der Finsteraarhornhütte, ohne Beschreibung. Die Wegpunkte folgen dem Text nach dem Raster; „P. 3406“ ist im Raster nicht sicher zu finden, die Linie liegt am Ostrand des Gletschers in der Nähe. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad II am Südostgrat und 40 Grad sind aus WS geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "gesucht": [
+    "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
+    "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
+    "Agassizhorn Erstbesteigung 1841 Desor Agassiz Leuthold Währen Agassizjoch Besteigung",
+    "sac-cas.ch sac-route-portal Agassizhorn alpinism Finsteraarhornhütte Agassizjoch Südostgrat",
+    "Agassizhorn summitpost Agassizhorn Finsteraarhorn hut Agassizjoch route",
+    "Agassizhorn Nordwand Agassizhorn Westgrat Nordwestgrat Schwierigkeit Tour Bericht hikr Agassizhorn Besteigung",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://mountainfieldguide.com/agassizhorn/",
+    "Abruf https://peakvisor.com/ski-touring/agassizhorn",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Treffer https://en.wikipedia.org/wiki/Agassizhorn",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "Treffer https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_AGASSIZHORN_SOUTHEAST_ROUTE_VIA_AGASSIZJOCH"
+  },
+  {
+   "id": "MM_NEU_AGASSIZHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Südostroute zur Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS (SAC-Skala nach mountainfieldguide, etwa PD), 3,5 bis 4,5 Stunden, rund 880 m",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher westlich der Hütte",
+     "lat": 46.5225,
+     "lon": 8.111,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, unterer Teil",
+     "lat": 46.5246,
+     "lon": 8.107,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand",
+     "lat": 46.527,
+     "lon": 8.107,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Ostrand, Mitte",
+     "lat": 46.5294,
+     "lon": 8.107,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter dem Grat von P. 3406",
+     "lat": 46.5318,
+     "lon": 8.107,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, oberer Teil",
+     "lat": 46.5342,
+     "lon": 8.107,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone hinter dem Grat von P. 3406",
+     "lat": 46.5366,
+     "lon": 8.107,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang nach Nordosten, unterer Teil",
+     "lat": 46.539,
+     "lon": 8.107,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5402,
+     "lon": 8.1082,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5414,
+     "lon": 8.1094,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Spalten",
+     "lat": 46.5426,
+     "lon": 8.1094,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Agassizjoch",
+     "lat": 46.5438,
+     "lon": 8.1106,
+     "z": 3645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Mitte",
+     "lat": 46.5438,
+     "lon": 8.113,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau, Ostteil",
+     "lat": 46.5438,
+     "lon": 8.1154,
+     "z": 3715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agassizjoch",
+     "lat": 46.544,
+     "lon": 8.1175,
+     "z": 3747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5452,
+     "lon": 8.1162,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5458,
+     "lon": 8.1153,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Agassizhorn",
+     "lat": 46.5465806,
+     "lon": 8.1144389,
+     "z": 3947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Fieschergletscher am Ostrand nach Norden, bis hinter den Grat von P. 3406, Spalten",
+     "von_z": 3000,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Spaltenreiche Hänge nach Nordosten zum Agassizjoch",
+     "von_z": 3410,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, Fels und Firn",
+     "von_z": 3747,
+     "bis_z": 3947,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://mountainfieldguide.com/agassizhorn/",
+    "https://peakvisor.com/ski-touring/agassizhorn",
+    "https://summitpost.org/finsteraarhorn-hut/266124",
+    "https://en.wikipedia.org/wiki/Agassizhorn",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+   ],
+   "offen": "Als Abstieg gilt der Aufstiegsweg zurück zur Hütte (mountainfieldguide: Normalroute von der Finsteraarhornhütte); vom Joch führt auch ein Übergang zum Aarbiwak (SAC-Portal nennt das Agassizjoch als Übergang). Die Abschnitte gelten in Gegenrichtung. Der Eintrag in daten/routen.json (1866, „Rudolf Baumgartner“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher der Erstbesteigung stehen in keiner gelesenen Quelle (sechs Suchen; die Datenbank gptkb.org nennt „28. August 1841“ mit der Gruppe um Agassiz, das gilt nicht als Beleg: maschinell erzeugte Seite ohne Quelle, und die Gruppe von 1841 stieg auf die Jungfrau). Belegt ist die Normalroute: die deutsche Wikipedia (gelesen über eine Kopie auf flic.kr) beschreibt von der Finsteraarhornhütte nach Westen hinunter auf den Fieschergletscher, an dessen Ostrand hinauf bis hinter den Grat, der von P. 3406 herabzieht, durch Spaltenhänge nach Nordosten zum Agassizjoch (3747 m) und über den Südostgrat zum Gipfel; mountainfieldguide nennt WS, 3,5 bis 4,5 Stunden, rund 880 m ab der Hütte (3048 m); die Skitour auf PeakVisor kreuzt dasselbe Joch (981 m Anstieg, höchstens 32 Grad). SummitPost führt den Agassizhorn-Aufstieg „from SE, SW flank, WNW ridge“ in der Routenliste der Finsteraarhornhütte, ohne Beschreibung. Die Wegpunkte folgen dem Text nach dem Raster; „P. 3406“ ist im Raster nicht sicher zu finden, die Linie liegt am Ostrand des Gletschers in der Nähe. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad II am Südostgrat und 40 Grad sind aus WS geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "gesucht": [
+    "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
+    "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
+    "Agassizhorn Erstbesteigung 1841 Desor Agassiz Leuthold Währen Agassizjoch Besteigung",
+    "sac-cas.ch sac-route-portal Agassizhorn alpinism Finsteraarhornhütte Agassizjoch Südostgrat",
+    "Agassizhorn summitpost Agassizhorn Finsteraarhorn hut Agassizjoch route",
+    "Agassizhorn Nordwand Agassizhorn Westgrat Nordwestgrat Schwierigkeit Tour Bericht hikr Agassizhorn Besteigung",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://mountainfieldguide.com/agassizhorn/",
+    "Abruf https://peakvisor.com/ski-touring/agassizhorn",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Treffer https://en.wikipedia.org/wiki/Agassizhorn",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "Treffer https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_AGASSIZHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
