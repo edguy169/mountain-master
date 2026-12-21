@@ -1,0 +1,1396 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_GSPALTENHORN",
+ "name": "Gspaltenhorn",
+ "hoehe": 3436,
+ "lat": 46.51151,
+ "lon": 7.8281,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Kalk",
+   "fest": null,
+   "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+  },
+  {
+   "was": "Nordwestgrat, unterer und mittlerer Teil",
+   "gestein": "Kalk, am Grat meist gut",
+   "fest": "normal",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+  },
+  {
+   "was": "Nordwestgrat, Gipfelbereich",
+   "gestein": "Kalk, eher schlecht",
+   "fest": "brüchig",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gspaltenhorn",
+   "lat": 46.51151,
+   "lon": 7.8281,
+   "z": 3436,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+  },
+  {
+   "art": "huette",
+   "name": "Gspaltenhornhütte (SAC)",
+   "lat": 46.51,
+   "lon": 7.811,
+   "z": 2455,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/h/gspaltenhornhuette"
+  },
+  {
+   "art": "scharte",
+   "name": "Bütlassesattel",
+   "lat": 46.5174,
+   "lon": 7.8221,
+   "z": 3020,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/35354"
+  },
+  {
+   "art": "markant",
+   "name": "P. 3222, felsige Schulter am Nordwestgrat",
+   "lat": 46.5147,
+   "lon": 7.8243,
+   "z": 3222,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+  },
+  {
+   "art": "markant",
+   "name": "Böser Tritt (Platten mit Fixseilen)",
+   "lat": 46.5122,
+   "lon": 7.82568,
+   "z": 3370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+  },
+  {
+   "art": "markant",
+   "name": "Rote Zähne (drei Türme am Südwestgrat)",
+   "lat": 46.5072,
+   "lon": 7.82318,
+   "z": 3225,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+  },
+  {
+   "art": "ort",
+   "name": "Kilchbalm (Fuß der Nordostwand, Biwakplatz)",
+   "lat": 46.52026,
+   "lon": 7.84207,
+   "z": 1930,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach SummitPost (46,51151 / 7,8281), Höhe 3436 m (SAC, SummitPost, Bergwelten); die Koordinate der Massivliste (46,51139 / 7,82778) liegt rund 25 m daneben. Gspaltenhornhütte 2455 m (SAC; Bergwelten 2458 m, Wikiloc 2456 m); die Koordinate ist geschätzt (46,51 / 7,81 laut mountain-forecast, nur auf zwei Stellen), das Raster liest dort 2447 m. Ein Baujahr der Hütte steht in keiner gelesenen Quelle (SAC-Hüttenbau-Verzeichnis nennt nur Umbau und Erweiterung 2000 bis 2020), deshalb leer. Bütlassesattel 3020 m (SAC, Bergwelten), Lage nach dem Raster geschätzt (Raster 2981 m). P. 3222, Böser Tritt, Rote Zähne und Kilchbalm sind nach den Beschreibungen und dem Raster geschätzt. Gestein nach SummitPost („magnificent limestone peak“) und SAC (Fels am Grat meist gut, im Gipfelbereich eher schlecht).",
+ "bemerkung_fehlend": "Nicht eingetragen sind der Ostgrat und die Südostwand (Brügger und Kohler, 5. September 1932, D bis IV+, rund sechs Stunden ab der Mutthornhütte), weil keine große Wand mit bekannter Linie, ferner der Zugang vom Gamchilücke (ZS), die Routen Bichsei/Munter und Chilchbalmgrat (nur Namen im SAC-Archiv, ohne Verlauf). Offen: genauer Verlauf von Welzenbach-Route und Schatz-Route, Zugang zum Südwestgrat, Baujahr und genaue Lage der Hütte, ob die Erstbesteiger 1869 über den Nordwestgrat gingen. Die SAC-Seite zum Nordwestgrat und das Archiv wurden gelesen; zu Südwestgrat und Nordostwand gab es nur Gradangaben.",
+ "routen": [
+  {
+   "id": "ROUTE_GSPALTENHORN_NORTHWEST_RIDGE_LEITERNGRAT",
+   "name": "Nordwestgrat (Leiterngrat), Normalweg von der Gspaltenhornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "George E. Foster mit den Führern Jakob Anderegg und Hans Baumann",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- und 2b (SAC), ZS- (SAC-Archiv 2011 und 2013, Jungfrau Region), WS+ (Bergwelten), PD+ und II+ (SummitPost), 3,5 bis 6 Stunden, rund 1000 m",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gspaltenhornhütte",
+     "lat": 46.51,
+     "lon": 7.811,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg über die Alpweide und Geröll",
+     "lat": 46.511,
+     "lon": 7.8125,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutthang unter der Bütlasse",
+     "lat": 46.5122,
+     "lon": 7.815,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt und Firn im Südhang der Bütlasse",
+     "lat": 46.514,
+     "lon": 7.8178,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilerer Schutthang",
+     "lat": 46.515,
+     "lon": 7.819,
+     "z": 2840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Sattel",
+     "lat": 46.5162,
+     "lon": 7.8205,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bütlassesattel",
+     "lat": 46.5174,
+     "lon": 7.8221,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrücken nach dem Sattel",
+     "lat": 46.5155,
+     "lon": 7.8232,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsiger Absatz am Grat",
+     "lat": 46.5153,
+     "lon": 7.8236,
+     "z": 3115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3222, felsige Schulter",
+     "lat": 46.5147,
+     "lon": 7.8243,
+     "z": 3222,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Turm",
+     "lat": 46.51415,
+     "lon": 7.82541,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Scharte hinter dem Turm",
+     "lat": 46.51276,
+     "lon": 7.82513,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Böser Tritt",
+     "lat": 46.5122,
+     "lon": 7.82568,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat, oberer Teil",
+     "lat": 46.5119,
+     "lon": 7.827,
+     "z": 3405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gspaltenhorn",
+     "lat": 46.51151,
+     "lon": 7.8281,
+     "z": 3436,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Weg und Geröll in den Südhang der Bütlasse, Steinschlag",
+     "von_z": 2455,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35354"
+    },
+    {
+     "name": "Geröll und Firn zum Bütlassesattel",
+     "von_z": 2800,
+     "bis_z": 3020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Schutthang und Felsrücken zur Schulter P. 3222",
+     "von_z": 3020,
+     "bis_z": 3222,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Gratturm und breite Scharte mit Fixseil",
+     "von_z": 3222,
+     "bis_z": 3335,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Böser Tritt, Platten mit Fixseilen",
+     "von_z": 3335,
+     "bis_z": 3380,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Gipfelgrat mit Eisenbügeln, brüchiger Fels",
+     "von_z": 3380,
+     "bis_z": 3436,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive",
+    "https://www.summitpost.org/gspaltenhorn/151610",
+    "https://summitpost.org/northwest-ridge/164106",
+    "https://www.bergwelten.com/t/b/35354",
+    "https://jungfrauregion.swiss/en/map/detail/gspaltenhorn-118bcb3a-64d0-49be-b3f3-03ffd7607158.html"
+   ],
+   "offen": "Belegt ist die Erstbesteigung des Berges am 10. Juli 1869 durch George E. Foster mit Jakob Anderegg und Hans Baumann (SummitPost; Alpine Journal 1869, Alpine Notes, nur im Suchtreffer gesehen, nicht abgerufen). Dass diese Gruppe über den Nordwestgrat ging, steht in den gelesenen Seiten nicht ausdrücklich; SummitPost nennt den Nordwestgrat als Normalweg und führt die Erstbesteiger beim Berg, ich setze die Linie deshalb als wahrscheinlich gleich (Jahr „wahrscheinlich“). Der Eintrag in daten/routen.json (1869, „Wilhelm Schmitz“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus SummitPost. Verlauf nach dem SAC-Portal (Stand 2018) und Bergwelten. Von der Gspaltenhornhütte (2455 m) in etwa anderthalb Stunden zum Bütlassesattel (3020 m, Steinschlag im Südhang der Bütlasse ab etwa 2800 m); dann über Geröll zur felsigen Schulter P. 3222, über den Grat (Grad II) mit einem Schlussturm zu einer breiten Scharte mit Bohrhaken und meist einem Fixseil, über den Bösen Tritt (Platten, Fixseile) und über ausgesetztes Gelände mit Eisenbügeln zum Gipfel; Fixseile und Ausrüstung wurden im Herbst 2018 erneuert. Fels laut SAC am Grat meist gut, im Gipfelbereich eher schlecht; SummitPost nennt eine enge Verschneidung (II) beim Abklettern in eine Scharte unter dem oberen Grat. Abstieg gleich wie Aufstieg. Ob ein Eisanteil vorkommt, hängt von der Jahreszeit ab (Steigeisen nur bei hartem Schnee); ich setze Eis 1 nur im Sattelhang. Der Weg hat die Höhe zwischendurch nicht verloren, nur 30 m Abstieg laut SAC, die ich nicht eintrage. Grad der Platten (III-) ist geschätzt. Rang 4, weil Foster mit zwei Führern in einem Tag aufstieg; frei nach dem Grad (II) anzunehmen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m). Das Raster liest den schmalen Kalkgipfel viel zu niedrig (Raster 3144 m am Gipfelpunkt, höchste Zelle in der Nähe 3235 m, gegen 3436 m); darum weichen die Punkte im Gipfelbereich (etwa die obersten 150 Höhenmeter und P. 3222) um 90 bis 300 m vom Raster ab, wo die Linie wirklich steil zum Gipfel hinaufführt.",
+   "gesucht": [
+    "Gspaltenhorn Nordostwand Welzenbach 1932 Route Wandhöhe Schwierigkeit",
+    "Gspaltenhorn Rote Zähne Südwestgrat Leiterngrat Nordwestgrat Gspaltenhornhütte Route",
+    "Gspaltenhorn 3436 first ascent 1869 Erstbesteigung Geschichte",
+    "Gspaltenhornhütte SAC Baujahr erbaut Geschichte Hütte 2455 m Koordinaten",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive",
+    "Abruf https://www.summitpost.org/gspaltenhorn/151610",
+    "Abruf https://summitpost.org/northwest-ridge/164106",
+    "Abruf https://www.bergwelten.com/t/b/35354",
+    "Treffer https://jungfrauregion.swiss/en/map/detail/gspaltenhorn-118bcb3a-64d0-49be-b3f3-03ffd7607158.html",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1869_files/AJ%201869%20Vol%204%20382-384%20Alpine%20Notes.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GSPALTENHORN_SOUTHWEST_RIDGE_ROTI_ZEND",
+   "name": "Südwestgrat (Roti Zend, Rote Zähne), von der Gspaltenhornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "erstbegeher": "H. Brantschen, J. Knubel, S. W. Herford und G. W. Young",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D, bis V (SummitPost); im SAC-Archiv SS- (2011)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gspaltenhornhütte",
+     "lat": 46.51,
+     "lon": 7.811,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang südlich der Hütte",
+     "lat": 46.509,
+     "lon": 7.8125,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutthang unter dem Südwestgrat",
+     "lat": 46.507,
+     "lon": 7.814,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutthang, oberer Teil",
+     "lat": 46.505,
+     "lon": 7.815,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grates",
+     "lat": 46.50359,
+     "lon": 7.81791,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat, erster Turm",
+     "lat": 46.50498,
+     "lon": 7.81985,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen den Türmen",
+     "lat": 46.50637,
+     "lon": 7.82152,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm der Roten Zähne",
+     "lat": 46.5072,
+     "lon": 7.82318,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Turm der Roten Zähne",
+     "lat": 46.50804,
+     "lon": 7.82429,
+     "z": 3265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat nach den Türmen",
+     "lat": 46.50887,
+     "lon": 7.82485,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Gipfelbau",
+     "lat": 46.51082,
+     "lon": 7.82596,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat von Südwest",
+     "lat": 46.51109,
+     "lon": 7.82624,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gspaltenhorn",
+     "lat": 46.51151,
+     "lon": 7.8281,
+     "z": 3436,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Hang und Geröll zum Fuß des Südwestgrats",
+     "von_z": 2455,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Erster Turm der Roten Zähne",
+     "von_z": 2900,
+     "bis_z": 3130,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Zweiter und dritter Turm, steile Wandstufen",
+     "von_z": 3130,
+     "bis_z": 3265,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Grat zum Gipfelbau",
+     "von_z": 3265,
+     "bis_z": 3355,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3355,
+     "bis_z": 3436,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/gspaltenhorn/151610",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive"
+   ],
+   "offen": "Belegt nur durch SummitPost (eine Quelle): Südwestgrat „Rote Zähne“, D bis V, drei große Türme, 10 bis 13 Stunden von der Hütte, Erstbegehung am 14. Juli 1914 durch H. Brantschen, J. Knubel, S. W. Herford und G. W. Young. Das SAC-Archiv führt den Südwestgrat (Roti Zend) mit SS- (Ausgabe 2011), ohne Verlauf. Der Eintrag in daten/routen.json (1905, „Franz Möller“, „gewürfelt“, Jahr „geschätzt“) ist ein Platzhalter und nicht belegt. Die Wegpunkte folgen dem Südwestgrat nach dem Raster; wo der Grat beginnt und wie man von der Hütte hinkommt, steht in keiner gelesenen Quelle, der Zugang über den Südhang ist geschätzt. Die drei Türme setze ich als reine Anstiege ein; ob man zwischen den Türmen absteigt, ist nicht belegt (Raster zeigt Einschnitte im Grat). Fels- und Eisanteile, Neigungen und die Einteilung in Turmstufen sind geschätzt; Eis kommt nicht vor. Rang 4, weil die Gruppe mit dem Führer Knubel in einem Tag von der Hütte aufstieg, nicht weiter belegt; frei unbekannt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m). Das Raster liest den schmalen Kalkgipfel viel zu niedrig (Raster 3144 m am Gipfelpunkt, höchste Zelle in der Nähe 3235 m, gegen 3436 m); darum weichen die Punkte im Gipfelbereich (etwa die obersten 150 Höhenmeter und P. 3222) um 90 bis 300 m vom Raster ab, wo die Linie wirklich steil zum Gipfel hinaufführt.",
+   "gesucht": [
+    "Gspaltenhorn Nordostwand Welzenbach 1932 Route Wandhöhe Schwierigkeit",
+    "Gspaltenhorn Rote Zähne Südwestgrat Leiterngrat Nordwestgrat Gspaltenhornhütte Route",
+    "Gspaltenhorn 3436 first ascent 1869 Erstbesteigung Geschichte",
+    "Gspaltenhornhütte SAC Baujahr erbaut Geschichte Hütte 2455 m Koordinaten",
+    "Abruf https://www.summitpost.org/gspaltenhorn/151610",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GSPALTENHORN_NORTHEAST_FACE",
+   "name": "Nordostwand (Welzenbach-Route, rechter Wandteil)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "A. Drexel, E. Schulze und Willo Welzenbach",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD, Fels IV, Eis bis 60 Grad (SummitPost), 11 bis 13 Stunden",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand im Kilchbalm",
+     "lat": 46.52026,
+     "lon": 7.84207,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil, Schutt und Rinnen",
+     "lat": 46.51943,
+     "lon": 7.84041,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, steilere Platten",
+     "lat": 46.51832,
+     "lon": 7.83902,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Teil, Eis und Fels",
+     "lat": 46.51776,
+     "lon": 7.83707,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Teil, Rippe",
+     "lat": 46.51637,
+     "lon": 7.83652,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Teil, oberer Rand",
+     "lat": 46.51554,
+     "lon": 7.83485,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Eisfelder",
+     "lat": 46.51443,
+     "lon": 7.83374,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Fels",
+     "lat": 46.51359,
+     "lon": 7.83207,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelwand",
+     "lat": 46.51248,
+     "lon": 7.83068,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelhang unter dem Gipfel",
+     "lat": 46.512,
+     "lon": 7.8295,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gspaltenhorn",
+     "lat": 46.51151,
+     "lon": 7.8281,
+     "z": 3436,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Kilchbalm über Schutt und Platten in die Wand",
+     "von_z": 1930,
+     "bis_z": 2390,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Fels und Eis im unteren Wandteil",
+     "von_z": 2390,
+     "bis_z": 2860,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Eisfelder der oberen Wand",
+     "von_z": 2860,
+     "bis_z": 3300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Gipfelwand im Fels",
+     "von_z": 3300,
+     "bis_z": 3436,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/gspaltenhorn/151610",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive"
+   ],
+   "offen": "Belegt nur durch SummitPost (eine Quelle): Nordostwand, Welzenbach-Route im rechten Teil der Wand, TD, Fels IV, Eis bis 60 Grad, 11 bis 13 Stunden, erste Begehung am 7. September 1932 durch A. Drexel, E. Schulze und Willo Welzenbach; die Wand ist laut SummitPost rund 1700 m hoch (Zugang von Mürren oder Gimmelwald mit Biwak im Kilchbalm). Nach dem Raster sind es vom Wandfuß (etwa 1930 m) bis zum Gipfel rund 1500 Höhenmeter. Das SAC-Archiv führt die Nordostwand mit SS (Chilchbalmgrat und Nordostwand, 2011), ohne Verlauf. Der Eintrag in daten/routen.json (1895, „Johannes Frank“, „gewürfelt“, Jahr „geschätzt“) ist ein Platzhalter und nicht belegt; die erste Begehung 1932 ist die Welzenbach-Route. Verlauf nur als Fallinie vom Gipfel nach Nordosten nach dem Raster, die genaue Linie im rechten Wandteil ist nicht bekannt. Neigungen, Fels- und Eisanteile sind geschätzt, nur die Grade stehen in SummitPost. Rang 4, weil die kleine Gruppe die Wand in einem Zug durchstieg (Biwak am Fuß); frei unbekannt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m). Das Raster liest den schmalen Kalkgipfel viel zu niedrig (Raster 3144 m am Gipfelpunkt, höchste Zelle in der Nähe 3235 m, gegen 3436 m); darum weichen die Punkte im Gipfelbereich (etwa die obersten 150 Höhenmeter und P. 3222) um 90 bis 300 m vom Raster ab, wo die Linie wirklich steil zum Gipfel hinaufführt.",
+   "gesucht": [
+    "Gspaltenhorn Nordostwand Welzenbach 1932 Route Wandhöhe Schwierigkeit",
+    "Gspaltenhorn Rote Zähne Südwestgrat Leiterngrat Nordwestgrat Gspaltenhornhütte Route",
+    "Gspaltenhorn 3436 first ascent 1869 Erstbesteigung Geschichte",
+    "Gspaltenhornhütte SAC Baujahr erbaut Geschichte Hütte 2455 m Koordinaten",
+    "Abruf https://www.summitpost.org/gspaltenhorn/151610",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GSPALTENHORN_NORTHEAST_FACE_SCHATZ_ROUTE",
+   "name": "Nordostwand direkt (Haltiner-Reiss-Schatz-Route, Kilchbalm)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": "E. Haltiner, E. Reiss und R. Schatz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, Fels IV bis V+, Eis bis 60 Grad (SummitPost), 12 bis 18 Stunden",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand im Kilchbalm",
+     "lat": 46.52193,
+     "lon": 7.83624,
+     "z": 1895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil, Schutt",
+     "lat": 46.51998,
+     "lon": 7.83568,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, Platten",
+     "lat": 46.51859,
+     "lon": 7.83457,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Teil, Rippe",
+     "lat": 46.51693,
+     "lon": 7.83318,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Teil, Eis",
+     "lat": 46.51526,
+     "lon": 7.83179,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Eisfelder",
+     "lat": 46.51387,
+     "lon": 7.83013,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Fels",
+     "lat": 46.51248,
+     "lon": 7.82957,
+     "z": 3210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelwand",
+     "lat": 46.512,
+     "lon": 7.829,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gspaltenhorn",
+     "lat": 46.51151,
+     "lon": 7.8281,
+     "z": 3436,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Kilchbalm über Schutt in die Wand",
+     "von_z": 1895,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Platten und Rinnen im unteren Wandteil",
+     "von_z": 2300,
+     "bis_z": 2690,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Eisfelder und Fels im mittleren Teil",
+     "von_z": 2690,
+     "bis_z": 3070,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    },
+    {
+     "name": "Gipfelwand im Fels",
+     "von_z": 3070,
+     "bis_z": 3436,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gspaltenhorn/151610"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/gspaltenhorn/151610"
+   ],
+   "offen": "Belegt nur durch SummitPost (eine Quelle): Nordostwand direkt (Kilchbalm), „Schatz-Route“, TD+, Fels IV bis V+, Eis bis 60 Grad, 12 bis 18 Stunden, 29. und 30. Juli 1951, E. Haltiner, E. Reiss und R. Schatz. Das SAC-Archiv nennt die Route „Haltiner/Reiss/Schatz“ mit SS (2011), ohne Verlauf. Wie die Linie in der Wand verläuft (SummitPost nennt sie nur „direkt“), steht in keiner gelesenen Quelle; die Wegpunkte folgen einer Fallinie vom Gipfel nach Nord bis Nordost nach dem Raster und sind geschätzt. Die Route ist nur über zwei Nächte belegt (29. und 30. Juli); der Rang für die Zeit bis 1962 ist offen, weil nicht klar ist, ob Fixseile oder Biwaks genutzt wurden. Neigungen, Fels- und Eisanteile geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m). Das Raster liest den schmalen Kalkgipfel viel zu niedrig (Raster 3144 m am Gipfelpunkt, höchste Zelle in der Nähe 3235 m, gegen 3436 m); darum weichen die Punkte im Gipfelbereich (etwa die obersten 150 Höhenmeter und P. 3222) um 90 bis 300 m vom Raster ab, wo die Linie wirklich steil zum Gipfel hinaufführt.",
+   "gesucht": [
+    "Gspaltenhorn Nordostwand Welzenbach 1932 Route Wandhöhe Schwierigkeit",
+    "Gspaltenhorn Rote Zähne Südwestgrat Leiterngrat Nordwestgrat Gspaltenhornhütte Route",
+    "Gspaltenhorn 3436 first ascent 1869 Erstbesteigung Geschichte",
+    "Gspaltenhornhütte SAC Baujahr erbaut Geschichte Hütte 2455 m Koordinaten",
+    "Abruf https://www.summitpost.org/gspaltenhorn/151610",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GSPALTENHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestgrat, Leiterngrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "George E. Foster mit den Führern Jakob Anderegg und Hans Baumann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- und 2b (SAC), ZS- (SAC-Archiv 2011 und 2013, Jungfrau Region), WS+ (Bergwelten), PD+ und II+ (SummitPost), 3,5 bis 6 Stunden, rund 1000 m",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gspaltenhornhütte",
+     "lat": 46.51,
+     "lon": 7.811,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg über die Alpweide und Geröll",
+     "lat": 46.511,
+     "lon": 7.8125,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutthang unter der Bütlasse",
+     "lat": 46.5122,
+     "lon": 7.815,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt und Firn im Südhang der Bütlasse",
+     "lat": 46.514,
+     "lon": 7.8178,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilerer Schutthang",
+     "lat": 46.515,
+     "lon": 7.819,
+     "z": 2840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Sattel",
+     "lat": 46.5162,
+     "lon": 7.8205,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bütlassesattel",
+     "lat": 46.5174,
+     "lon": 7.8221,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrücken nach dem Sattel",
+     "lat": 46.5155,
+     "lon": 7.8232,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsiger Absatz am Grat",
+     "lat": 46.5153,
+     "lon": 7.8236,
+     "z": 3115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3222, felsige Schulter",
+     "lat": 46.5147,
+     "lon": 7.8243,
+     "z": 3222,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Turm",
+     "lat": 46.51415,
+     "lon": 7.82541,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Scharte hinter dem Turm",
+     "lat": 46.51276,
+     "lon": 7.82513,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Böser Tritt",
+     "lat": 46.5122,
+     "lon": 7.82568,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat, oberer Teil",
+     "lat": 46.5119,
+     "lon": 7.827,
+     "z": 3405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gspaltenhorn",
+     "lat": 46.51151,
+     "lon": 7.8281,
+     "z": 3436,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Weg und Geröll in den Südhang der Bütlasse, Steinschlag",
+     "von_z": 2455,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35354"
+    },
+    {
+     "name": "Geröll und Firn zum Bütlassesattel",
+     "von_z": 2800,
+     "bis_z": 3020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Schutthang und Felsrücken zur Schulter P. 3222",
+     "von_z": 3020,
+     "bis_z": 3222,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Gratturm und breite Scharte mit Fixseil",
+     "von_z": 3222,
+     "bis_z": 3335,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Böser Tritt, Platten mit Fixseilen",
+     "von_z": 3335,
+     "bis_z": 3380,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Gipfelgrat mit Eisenbügeln, brüchiger Fels",
+     "von_z": 3380,
+     "bis_z": 3436,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive",
+    "https://www.summitpost.org/gspaltenhorn/151610",
+    "https://summitpost.org/northwest-ridge/164106",
+    "https://www.bergwelten.com/t/b/35354",
+    "https://jungfrauregion.swiss/en/map/detail/gspaltenhorn-118bcb3a-64d0-49be-b3f3-03ffd7607158.html"
+   ],
+   "offen": "Der Nordwestgrat (AD-, T-Normalweg mit Fixseilen) ist die leichteste Linie auf den Gipfel. Annahme: Wegpunkte und Abschnitte wie die Nordwestgrat-Route. Belegt ist die Erstbesteigung des Berges am 10. Juli 1869 durch George E. Foster mit Jakob Anderegg und Hans Baumann (SummitPost; Alpine Journal 1869, Alpine Notes, nur im Suchtreffer gesehen, nicht abgerufen). Dass diese Gruppe über den Nordwestgrat ging, steht in den gelesenen Seiten nicht ausdrücklich; SummitPost nennt den Nordwestgrat als Normalweg und führt die Erstbesteiger beim Berg, ich setze die Linie deshalb als wahrscheinlich gleich (Jahr „wahrscheinlich“). Der Eintrag in daten/routen.json (1869, „Wilhelm Schmitz“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus SummitPost. Verlauf nach dem SAC-Portal (Stand 2018) und Bergwelten. Von der Gspaltenhornhütte (2455 m) in etwa anderthalb Stunden zum Bütlassesattel (3020 m, Steinschlag im Südhang der Bütlasse ab etwa 2800 m); dann über Geröll zur felsigen Schulter P. 3222, über den Grat (Grad II) mit einem Schlussturm zu einer breiten Scharte mit Bohrhaken und meist einem Fixseil, über den Bösen Tritt (Platten, Fixseile) und über ausgesetztes Gelände mit Eisenbügeln zum Gipfel; Fixseile und Ausrüstung wurden im Herbst 2018 erneuert. Fels laut SAC am Grat meist gut, im Gipfelbereich eher schlecht; SummitPost nennt eine enge Verschneidung (II) beim Abklettern in eine Scharte unter dem oberen Grat. Abstieg gleich wie Aufstieg. Ob ein Eisanteil vorkommt, hängt von der Jahreszeit ab (Steigeisen nur bei hartem Schnee); ich setze Eis 1 nur im Sattelhang. Der Weg hat die Höhe zwischendurch nicht verloren, nur 30 m Abstieg laut SAC, die ich nicht eintrage. Grad der Platten (III-) ist geschätzt. Rang 4, weil Foster mit zwei Führern in einem Tag aufstieg; frei nach dem Grad (II) anzunehmen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m). Das Raster liest den schmalen Kalkgipfel viel zu niedrig (Raster 3144 m am Gipfelpunkt, höchste Zelle in der Nähe 3235 m, gegen 3436 m); darum weichen die Punkte im Gipfelbereich (etwa die obersten 150 Höhenmeter und P. 3222) um 90 bis 300 m vom Raster ab, wo die Linie wirklich steil zum Gipfel hinaufführt.",
+   "gesucht": [
+    "Gspaltenhorn Nordostwand Welzenbach 1932 Route Wandhöhe Schwierigkeit",
+    "Gspaltenhorn Rote Zähne Südwestgrat Leiterngrat Nordwestgrat Gspaltenhornhütte Route",
+    "Gspaltenhorn 3436 first ascent 1869 Erstbesteigung Geschichte",
+    "Gspaltenhornhütte SAC Baujahr erbaut Geschichte Hütte 2455 m Koordinaten",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive",
+    "Abruf https://www.summitpost.org/gspaltenhorn/151610",
+    "Abruf https://summitpost.org/northwest-ridge/164106",
+    "Abruf https://www.bergwelten.com/t/b/35354",
+    "Treffer https://jungfrauregion.swiss/en/map/detail/gspaltenhorn-118bcb3a-64d0-49be-b3f3-03ffd7607158.html",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1869_files/AJ%201869%20Vol%204%20382-384%20Alpine%20Notes.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_GSPALTENHORN_NORTHWEST_RIDGE_LEITERNGRAT"
+  },
+  {
+   "id": "MM_NEU_GSPALTENHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordwestgrat zur Gspaltenhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "George E. Foster mit den Führern Jakob Anderegg und Hans Baumann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- und 2b (SAC), ZS- (SAC-Archiv 2011 und 2013, Jungfrau Region), WS+ (Bergwelten), PD+ und II+ (SummitPost), 3,5 bis 6 Stunden, rund 1000 m",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gspaltenhornhütte",
+     "lat": 46.51,
+     "lon": 7.811,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg über die Alpweide und Geröll",
+     "lat": 46.511,
+     "lon": 7.8125,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutthang unter der Bütlasse",
+     "lat": 46.5122,
+     "lon": 7.815,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt und Firn im Südhang der Bütlasse",
+     "lat": 46.514,
+     "lon": 7.8178,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilerer Schutthang",
+     "lat": 46.515,
+     "lon": 7.819,
+     "z": 2840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Sattel",
+     "lat": 46.5162,
+     "lon": 7.8205,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bütlassesattel",
+     "lat": 46.5174,
+     "lon": 7.8221,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrücken nach dem Sattel",
+     "lat": 46.5155,
+     "lon": 7.8232,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsiger Absatz am Grat",
+     "lat": 46.5153,
+     "lon": 7.8236,
+     "z": 3115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3222, felsige Schulter",
+     "lat": 46.5147,
+     "lon": 7.8243,
+     "z": 3222,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Turm",
+     "lat": 46.51415,
+     "lon": 7.82541,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Scharte hinter dem Turm",
+     "lat": 46.51276,
+     "lon": 7.82513,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Böser Tritt",
+     "lat": 46.5122,
+     "lon": 7.82568,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat, oberer Teil",
+     "lat": 46.5119,
+     "lon": 7.827,
+     "z": 3405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gspaltenhorn",
+     "lat": 46.51151,
+     "lon": 7.8281,
+     "z": 3436,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Weg und Geröll in den Südhang der Bütlasse, Steinschlag",
+     "von_z": 2455,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35354"
+    },
+    {
+     "name": "Geröll und Firn zum Bütlassesattel",
+     "von_z": 2800,
+     "bis_z": 3020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Schutthang und Felsrücken zur Schulter P. 3222",
+     "von_z": 3020,
+     "bis_z": 3222,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Gratturm und breite Scharte mit Fixseil",
+     "von_z": 3222,
+     "bis_z": 3335,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Böser Tritt, Platten mit Fixseilen",
+     "von_z": 3335,
+     "bis_z": 3380,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    },
+    {
+     "name": "Gipfelgrat mit Eisenbügeln, brüchiger Fels",
+     "von_z": 3380,
+     "bis_z": 3436,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive",
+    "https://www.summitpost.org/gspaltenhorn/151610",
+    "https://summitpost.org/northwest-ridge/164106",
+    "https://www.bergwelten.com/t/b/35354",
+    "https://jungfrauregion.swiss/en/map/detail/gspaltenhorn-118bcb3a-64d0-49be-b3f3-03ffd7607158.html"
+   ],
+   "offen": "Als Abstieg gilt der Normalweg zurück zur Hütte (SAC: Abstieg wie Aufstieg, 2 bis 3 Stunden). Die Abschnitte gelten in Gegenrichtung. Belegt ist die Erstbesteigung des Berges am 10. Juli 1869 durch George E. Foster mit Jakob Anderegg und Hans Baumann (SummitPost; Alpine Journal 1869, Alpine Notes, nur im Suchtreffer gesehen, nicht abgerufen). Dass diese Gruppe über den Nordwestgrat ging, steht in den gelesenen Seiten nicht ausdrücklich; SummitPost nennt den Nordwestgrat als Normalweg und führt die Erstbesteiger beim Berg, ich setze die Linie deshalb als wahrscheinlich gleich (Jahr „wahrscheinlich“). Der Eintrag in daten/routen.json (1869, „Wilhelm Schmitz“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus SummitPost. Verlauf nach dem SAC-Portal (Stand 2018) und Bergwelten. Von der Gspaltenhornhütte (2455 m) in etwa anderthalb Stunden zum Bütlassesattel (3020 m, Steinschlag im Südhang der Bütlasse ab etwa 2800 m); dann über Geröll zur felsigen Schulter P. 3222, über den Grat (Grad II) mit einem Schlussturm zu einer breiten Scharte mit Bohrhaken und meist einem Fixseil, über den Bösen Tritt (Platten, Fixseile) und über ausgesetztes Gelände mit Eisenbügeln zum Gipfel; Fixseile und Ausrüstung wurden im Herbst 2018 erneuert. Fels laut SAC am Grat meist gut, im Gipfelbereich eher schlecht; SummitPost nennt eine enge Verschneidung (II) beim Abklettern in eine Scharte unter dem oberen Grat. Abstieg gleich wie Aufstieg. Ob ein Eisanteil vorkommt, hängt von der Jahreszeit ab (Steigeisen nur bei hartem Schnee); ich setze Eis 1 nur im Sattelhang. Der Weg hat die Höhe zwischendurch nicht verloren, nur 30 m Abstieg laut SAC, die ich nicht eintrage. Grad der Platten (III-) ist geschätzt. Rang 4, weil Foster mit zwei Führern in einem Tag aufstieg; frei nach dem Grad (II) anzunehmen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m). Das Raster liest den schmalen Kalkgipfel viel zu niedrig (Raster 3144 m am Gipfelpunkt, höchste Zelle in der Nähe 3235 m, gegen 3436 m); darum weichen die Punkte im Gipfelbereich (etwa die obersten 150 Höhenmeter und P. 3222) um 90 bis 300 m vom Raster ab, wo die Linie wirklich steil zum Gipfel hinaufführt.",
+   "gesucht": [
+    "Gspaltenhorn Nordostwand Welzenbach 1932 Route Wandhöhe Schwierigkeit",
+    "Gspaltenhorn Rote Zähne Südwestgrat Leiterngrat Nordwestgrat Gspaltenhornhütte Route",
+    "Gspaltenhorn 3436 first ascent 1869 Erstbesteigung Geschichte",
+    "Gspaltenhornhütte SAC Baujahr erbaut Geschichte Hütte 2455 m Koordinaten",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/alpinism/nw-grat-leiterngrat-290",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gspaltenhorn-860/archive",
+    "Abruf https://www.summitpost.org/gspaltenhorn/151610",
+    "Abruf https://summitpost.org/northwest-ridge/164106",
+    "Abruf https://www.bergwelten.com/t/b/35354",
+    "Treffer https://jungfrauregion.swiss/en/map/detail/gspaltenhorn-118bcb3a-64d0-49be-b3f3-03ffd7607158.html",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1869_files/AJ%201869%20Vol%204%20382-384%20Alpine%20Notes.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GSPALTENHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
