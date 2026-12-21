@@ -1,0 +1,368 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_FLAMBEAU",
+ "name": "Grand Flambeau",
+ "hoehe": 3559,
+ "lat": 45.847634,
+ "lon": 6.927485,
+ "gestein": [
+  {
+   "was": "Satelliten am Col Flambeau, zu denen der Grand Flambeau gehört",
+   "gestein": "Granit",
+   "fest": null,
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/grand-flambeau-ezio-marlier-discovers-two-mixed-climbs-mont-blanc-massif.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Grand Flambeau",
+   "lat": 45.847634,
+   "lon": 6.927485,
+   "z": 3559,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grand_Flambeau"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Torino (neue Hütte)",
+   "lat": 45.84514,
+   "lon": 6.93378,
+   "z": 3382,
+   "genau": "belegt",
+   "baujahr": 1952,
+   "lager": 160,
+   "quelle": "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de Saussure",
+   "lat": 45.84667,
+   "lon": 6.92944,
+   "z": 3428,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/grand-flambeau/520797"
+  }
+ ],
+ "bemerkung_orte": "Torino-Hütte, neue Hütte 3382 m (refuges.info, 1952 gebaut, 2015 renoviert), liegt rund 600 m ostsüdöstlich des Gipfels. Der Col des Flambeaux (3407 m nach gulliver) und die Pointe Helbronner (Bergstation der Seilbahn) sind genannt, ihre Lage ist nicht gelesen und nicht eingetragen.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Datum und Linie des Nordgrats (Erstbegeher unbekannt nach SummitPost; gulliver führt eine Tour Nordgrat und Westseite, Grad und Linie nicht gelesen), der Südwand vom Toules-Gletscher (Bron, Chabod, Lanier, 6.6.1940) und der Westflanke vom Colle Est de Toules (Croux, Ferrari, Petigax, 7.9.1896, nach SummitPost, ohne Linie). Die modernen Mixed-Routen an der Nordwand (La Vie in Rosa TD+ M6, 2019, Start 3360 m) und an der Ostseite (Cuori di ghiaccio, Monia Mena ED- M6+) sind kürzer als 300 Höhenmeter und deshalb nicht eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_GRAND_FLAMBEAU_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Südostgrat vom Col de Saussure (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Henri Cordier mit Jacob Anderegg und Kaspar Maurer am 20. Juli 1876 (Wikipedia, SummitPost)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F+ bis PD- (Wikipedia)",
+   "grad_uiaa": "Fels II, Eis 35 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Géant-Gletscher, Kopf",
+     "lat": 45.8459,
+     "lon": 6.9316,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Saussure",
+     "lat": 45.84667,
+     "lon": 6.92944,
+     "z": 3428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte",
+     "lat": 45.84715,
+     "lon": 6.9285,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Flambeau",
+     "lat": 45.847634,
+     "lon": 6.927485,
+     "z": 3559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte oder von der Pointe Helbronner auf leichtem Gletscher nach Nordwesten, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3428,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-flambeau/520797"
+    },
+    {
+     "name": "Vom Col de Saussure auf dem Grenzgrat nach Westen, gut 100 m bis zum Gipfel, Fels und Schnee, Neigung geschätzt",
+     "von_z": 3428,
+     "bis_z": 3559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-flambeau/520797"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Grand_Flambeau",
+    "https://www.summitpost.org/grand-flambeau/520797",
+    "https://www.planetmountain.com/en/routes/la-vie-in-rosa-grand-flambeau.html",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/",
+    "https://www.gulliver.it/?p=297081",
+    "https://Summitpost.org/punta-helbronner/783980"
+   ],
+   "gesucht": [
+    "Grand Flambeau 3559 Mont Blanc massif first ascent normal route Rifugio Torino Col du Flambeau Flambeau ridge",
+    "Grand Flambeau Petit Flambeau Aiguille de Toule Pointe Helbronner traversée arête Flambeaux cotation",
+    "refuges.info Refuge Torino 3375 coordonnées Lon Lat Col du Géant Salle à Manger Dent du Géant"
+   ],
+   "offen": "Der Dateneintrag nennt 1865 und einen Südgrat, das ist nicht belegt. Die echte Normalroute ist der Südostgrat vom Col de Saussure (Wikipedia, SummitPost). Der Col de Saussure hat 3428 m nach SummitPost, seine Lage ist aus dem Höhengitter geschätzt (Treffer mit Güte 0,01), ebenso Gletscherpunkt und Gratmitte. Die Gipfelhöhe schwankt in den Quellen (3559 m Wikipedia, 3566 m SummitPost und Planetmountain), das Höhengitter liest am Gipfel rund 80 m zu tief. Die Gipfelkoordinaten stammen von Wikipedia. Eine zweite Möglichkeit an der Ostsüdostseite entlang einer kleinen Rippe am Ostcouloir ist nur erwähnt, ohne Zahlen. Gehzeiten fehlen in den Quellen."
+  },
+  {
+   "id": "MM_NEU_GRAND_FLAMBEAU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat vom Col de Saussure",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "siehe Südostgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F+ bis PD- (Wikipedia)",
+   "grad_uiaa": "Fels II, Eis 35 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Géant-Gletscher, Kopf",
+     "lat": 45.8459,
+     "lon": 6.9316,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Saussure",
+     "lat": 45.84667,
+     "lon": 6.92944,
+     "z": 3428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte",
+     "lat": 45.84715,
+     "lon": 6.9285,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Flambeau",
+     "lat": 45.847634,
+     "lon": 6.927485,
+     "z": 3559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte oder von der Pointe Helbronner auf leichtem Gletscher nach Nordwesten, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3428,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-flambeau/520797"
+    },
+    {
+     "name": "Vom Col de Saussure auf dem Grenzgrat nach Westen, gut 100 m bis zum Gipfel, Fels und Schnee, Neigung geschätzt",
+     "von_z": 3428,
+     "bis_z": 3559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-flambeau/520797"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Grand_Flambeau",
+    "https://www.summitpost.org/grand-flambeau/520797",
+    "https://www.planetmountain.com/en/routes/la-vie-in-rosa-grand-flambeau.html",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/",
+    "https://www.gulliver.it/?p=297081",
+    "https://Summitpost.org/punta-helbronner/783980"
+   ],
+   "gesucht": [
+    "Grand Flambeau 3559 Mont Blanc massif first ascent normal route Rifugio Torino Col du Flambeau Flambeau ridge",
+    "Grand Flambeau Petit Flambeau Aiguille de Toule Pointe Helbronner traversée arête Flambeaux cotation",
+    "refuges.info Refuge Torino 3375 coordonnées Lon Lat Col du Géant Salle à Manger Dent du Géant"
+   ],
+   "offen": "Der Dateneintrag nennt 1865 und einen Südgrat, das ist nicht belegt. Die echte Normalroute ist der Südostgrat vom Col de Saussure (Wikipedia, SummitPost). Der Col de Saussure hat 3428 m nach SummitPost, seine Lage ist aus dem Höhengitter geschätzt (Treffer mit Güte 0,01), ebenso Gletscherpunkt und Gratmitte. Die Gipfelhöhe schwankt in den Quellen (3559 m Wikipedia, 3566 m SummitPost und Planetmountain), das Höhengitter liest am Gipfel rund 80 m zu tief. Die Gipfelkoordinaten stammen von Wikipedia. Eine zweite Möglichkeit an der Ostsüdostseite entlang einer kleinen Rippe am Ostcouloir ist nur erwähnt, ohne Zahlen. Gehzeiten fehlen in den Quellen.",
+   "gleich_wie": "ROUTE_GRAND_FLAMBEAU_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GRAND_FLAMBEAU_ABSTIEG",
+   "name": "Abstieg: Südostgrat zum Col de Saussure und zur Torino-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Südostgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F+ bis PD- (Wikipedia)",
+   "grad_uiaa": "Fels II, Eis 35 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Géant-Gletscher, Kopf",
+     "lat": 45.8459,
+     "lon": 6.9316,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Saussure",
+     "lat": 45.84667,
+     "lon": 6.92944,
+     "z": 3428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte",
+     "lat": 45.84715,
+     "lon": 6.9285,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Flambeau",
+     "lat": 45.847634,
+     "lon": 6.927485,
+     "z": 3559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte oder von der Pointe Helbronner auf leichtem Gletscher nach Nordwesten, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3428,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-flambeau/520797"
+    },
+    {
+     "name": "Vom Col de Saussure auf dem Grenzgrat nach Westen, gut 100 m bis zum Gipfel, Fels und Schnee, Neigung geschätzt",
+     "von_z": 3428,
+     "bis_z": 3559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-flambeau/520797"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Grand_Flambeau",
+    "https://www.summitpost.org/grand-flambeau/520797",
+    "https://www.planetmountain.com/en/routes/la-vie-in-rosa-grand-flambeau.html",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/",
+    "https://www.gulliver.it/?p=297081",
+    "https://Summitpost.org/punta-helbronner/783980"
+   ],
+   "gesucht": [
+    "Grand Flambeau 3559 Mont Blanc massif first ascent normal route Rifugio Torino Col du Flambeau Flambeau ridge",
+    "Grand Flambeau Petit Flambeau Aiguille de Toule Pointe Helbronner traversée arête Flambeaux cotation",
+    "refuges.info Refuge Torino 3375 coordonnées Lon Lat Col du Géant Salle à Manger Dent du Géant"
+   ],
+   "offen": "Der Dateneintrag nennt 1865 und einen Südgrat, das ist nicht belegt. Die echte Normalroute ist der Südostgrat vom Col de Saussure (Wikipedia, SummitPost). Der Col de Saussure hat 3428 m nach SummitPost, seine Lage ist aus dem Höhengitter geschätzt (Treffer mit Güte 0,01), ebenso Gletscherpunkt und Gratmitte. Die Gipfelhöhe schwankt in den Quellen (3559 m Wikipedia, 3566 m SummitPost und Planetmountain), das Höhengitter liest am Gipfel rund 80 m zu tief. Die Gipfelkoordinaten stammen von Wikipedia. Eine zweite Möglichkeit an der Ostsüdostseite entlang einer kleinen Rippe am Ostcouloir ist nur erwähnt, ohne Zahlen. Gehzeiten fehlen in den Quellen.",
+   "gleich_wie": "ROUTE_GRAND_FLAMBEAU_SOUTH_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
