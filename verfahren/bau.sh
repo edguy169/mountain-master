@@ -4,7 +4,15 @@ set -e
 cd "$(dirname "$0")/.."
 gcc -O3 -march=native -fopenmp -shared -fPIC -o verfahren/kern.so verfahren/kern.c -lm
 python3 verfahren/laden.py "$1"
-python3 verfahren/bau.py "$1"
+if python3 -c "import json,sys;sys.exit(0 if json.load(open('verfahren/konfig/massiv_%02d.json'%int(sys.argv[1]))).get('kachel_km') else 1)" "$1"; then
+  # grosses Stueck (P312): Gefahren fuer das ganze Stueck, dann Einheit fuer Einheit bauen und zusammensetzen
+  python3 verfahren/gefahren.py "$1"
+  python3 verfahren/stueck.py "$1" einheiten
+  python3 verfahren/stueck.py "$1" alle neu
+  python3 verfahren/stueck.py "$1" zusammen
+else
+  python3 verfahren/bau.py "$1"
+fi
 # beide Pruefungen laufen immer, das Ergebnis ist nur gut, wenn beide gut sind
 P=0
 python3 verfahren/pruefen.py "$1" || P=1

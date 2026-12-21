@@ -54,7 +54,7 @@ def schreiben(M):
     for k,a in F.items():
         t={'float32':'f4','uint8':'u1','uint16':'u2','uint32':'u4','int16':'i2'}[str(a.dtype)];sp.append(dict(name=k,typ=t,von=von));b=a.astype('<'+t).tobytes();bl.append(b);von+=len(b)
     open(O+'felder.bin','wb').write(b''.join(bl));mb+=von
-    gest=[K['gestein']['standard']]+[f['gestein'] for f in K['gestein'].get('flaechen',[])]
+    gest=[K['gestein']['standard']]+([K['gestein']['linie']['nord']] if K['gestein'].get('linie') else [])+[f['gestein'] for f in K['gestein'].get('flaechen',[])]
     json.dump(dict(n=int(M.nf),spalten=sp,verzeichnis=dict(art=bau.ART,baustein=bau.BAUSTEIN,boden=bau.BODEN,gestein=gest,fest=bau.FEST,herkunft=bau.HERK),huetten={}),open(O+'felder.json','w'),ensure_ascii=False)
     o=np.lexsort((M.P[:,1],M.P[:,0]));rec=np.zeros(len(o),dtype=[('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')]);rec['a']=M.P[o,0];rec['b']=M.P[o,1];rec['l']=M.Pl[o];rec['dz']=M.Pdz[o]
     open(O+'nachbarn.bin','wb').write(rec.tobytes());json.dump(dict(n=len(o),satz=12),open(O+'nachbarn.json','w'));mb+=len(o)*12

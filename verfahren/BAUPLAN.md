@@ -153,3 +153,56 @@ Nach Abschnitt 8 der Regeln, über das gespeicherte Format gelesen, nicht über 
 7. Formregeln: 0 Felder in Feldern (außer Wasser ab 400 m² und Orten), 0 zu schmale oder zu lange Felder, 0 zu hohe Felder im Wandnetz, 0 Gratfelder im Wandnetz, 0 Gratfelder über 110 m, 0 fehlende Säulen und 0 abgerissene Stücke in Wandnetzen, 0 Schlitze und Löcher in Wänden von Hand.
 8. `widerspruch.py`: 0 Fehler, jeden Hinweis ansehen, Stichprobe lesen.
 5. und 6. macht die Ansicht (Bildschirmfotos, Fehler, Ladezeit). Datenmenge je Massiv steht im Bericht.
+
+## Große Stücke mit Nachbarn (`grenze.py`, `gefahren.py`, `stueck.py`, seit Stück 3.2)
+
+Ein Stück aus `daten/karten.json` ist kein Rechteck mehr. `sh verfahren/bau.sh NN` erkennt es an `kachel_km` in der Konfig und baut so:
+
+1. **Grenze (`grenze.py`, P312).** Aus groben Höhen (Copernicus, 30 m). Jeder selbständige Berg (ab 600 m über der Scharte zum nächsthöheren) bekommt das Gelände, von dem aus man bergauf zu ihm kommt. Die Grenzen dieser Gebiete liegen von selbst im Tal. Zum Stück gehören die Gebiete der eigenen Ziele und aller selbständigen Berge dazwischen. Gerechnet wird mit 2 km Streifen der Nachbarn, gespeichert werden dort nur Höhen.
+2. **Gefahren (`gefahren.py`).** Lawinen (P101), Eisschlag (P102), Spalten und Randkluft (P111) und Wechten (P114) werden einmal für das ganze Stück samt Streifen gerechnet, damit an keiner inneren Grenze etwas fehlt. Die Felder lesen ihre Werte daraus.
+3. **Einheiten (`stueck.py einheiten`).** Der Speicher reicht nicht für das ganze Stück auf einmal. Es wird entlang der Täler in Einheiten geteilt (hier 18, die größte 239 km²). Alle Berge mit recherchierten Routen liegen zusammen in einer Einheit. Jede Einheit rechnet mit 2,5 km Rand, Felder bekommt nur ihr eigenes Gelände.
+4. **Keine Klippe an einer Grenze (`stueck.py klippen`).** Auf flachem Talboden liegt die Grenze oft genau am Fuß einer Klippe. Aus so einer Wand wird kein Wandnetz, übrig bleiben senkrechte Punkte ohne Form. Deshalb kommt jede steile Stelle (ab 60 Grad, mit 30 m Rand), die näher als 45 m an einer Grenze liegt, ganz auf die Seite ihres größeren Teils. Das gilt auch für die Grenze des Stücks. Große Wände, die eine Grenze kreuzen, bleiben geteilt: die Höhe der Wand zählt über die Grenze hinweg, und der Rest auf jeder Seite darf als Wandnetz klein sein.
+4a. **Kein schmaler Streifen am Wasser (`stueck.py zipfel`).** Läuft eine Grenze ein paar Meter neben einem Fluss oder See, bleibt dazwischen Land, das für ein Feld zu schmal ist. Land unter 25 m Breite zwischen Wasser und einer Grenze kommt zur anderen Seite. Jede Einheit ist danach ein einziges Stück, Inseln kommen zur Einheit daneben.
+5. **Bauen (`stueck.py alle`).** Jede Einheit in einem eigenen Lauf mit `bau.py`, das Ergebnis liegt in `~/mm_arbeit/NN/einheit_EE.pkl`.
+6. **Zusammensetzen (`stueck.py zusammen`).** Felder im Gelände aller Einheiten zuerst, dann die Wandfelder. Nachbarn über die Grenzen der Einheiten kommen aus dem Raster (zwei Felder mit gemeinsamer Kante, zwischen denen keine 15 m Höhe fehlen). Dann Nebengipfel, Randlinie, Randfelder und die Ausgabe nach `FORMAT.md`.
+
+## Eis, Firn und Gletscher (`bau.py`, `eis_und_gefahr`)
+
+- **Untergrund.** Gletscher aus dem Gletscherarchiv (RGI). Darauf Eis unter der Schneegrenze der Konfig, Firn darüber. Helle Flächen im Bild ab 200 m unter der Schneegrenze sind Firn, auch ohne Gletscher. Bis 150 m neben einem Gletscher liegt Moräne.
+- **Schwierigkeit im Eis** nach der Steilheit wie im Konzept: bis 30 Grad 1, bis 40 Grad 2, bis 50 Grad 3, bis 60 Grad 4, bis 75 Grad 5, bis 82 Grad 6, darüber 7. Unter 30 Grad geht man.
+- **Bausteine.** Flacher Gletscher, Firnhang, Firngrat (auf Gratfeldern), Eiswand ab 50 Grad. Gletscherbruch, wo die Spalten Stufe 3 haben, Randkluft, wo eine liegt.
+- **Vereister Fels.** Fels unter 70 Grad wird „Fels mit Schnee und Eis“ (Eis mindestens 2, Anteil 40 %), wenn er auf der Nordseite mehr als 100 m oder sonst mehr als 600 m über der Schneegrenze liegt. Felsgrate bleiben Fels.
+- **Gestein.** Die Konfig kann eine Linie nennen, nördlich davon steht ein anderes Gestein mit anderer Festigkeit (hier Kalk nördlich, Gneis südlich, geschätzt). Der Steinschlag zählt nördlich mit der Festigkeit mehr (P103).
+
+## Routen seit Stück 3.2 (`bau.py`, `routen_felder`)
+
+- **Wegpunkte.** Liegt ein Wegpunkt mehr als 40 m neben seiner Höhe, gilt das Gelände: er rückt an die nächste Stelle mit dieser Höhe (bis 600 m weit). Gibt es die Höhe dort nicht, fällt er weg. Beides steht in `offen` der Route.
+- **Wege über das Gelände** (`verlauf: gelaende`) suchen sich von Wegpunkt zu Wegpunkt den leichtesten Weg über die Felder (steil ist teuer, Wandnetze und Wasser sehr). Eine gerade Linie liefe quer über jede Stufe.
+- **Welcher Abschnitt zählt.** Je Feld der leichteste Abschnitt aller Routen darüber. Auf Gletscher und Firn zählt zuerst ein Abschnitt, der Eis nennt.
+- **Kein Wert in der Recherche.** Nennt eine Route für Fels oder Eis keinen Wert, bleibt dort das Gelände, wie es ist, und die Route bekommt den Wert des Modells mit Vermerk.
+- **Nicht zu trennen.** Hat die schwerste Stelle einer Route keinen Platz, weil alle ihre Felder auch auf einer leichteren Route liegen, ist ihre Linie im Modell nicht von dieser zu trennen. Sie bleibt ohne Felder im Datensatz (`ohne_linie`) und setzt keine Werte, genau wie Routen, von denen nur der Name belegt ist.
+- **`gleich_wie`.** Derselbe Weg wie eine andere Route wird nur einmal gebaut, der Eintrag teilt deren Felder.
+
+## Letzte Reste der Form (`bau.py`, `rest_aufloesen`)
+
+Bleiben nach allen Runden einzelne Felder im Gelände zu schmal, zu lang oder zu hoch, läuft ein letzter Schritt mit bis zu 14 Runden. Er misst etwas strenger als die Prüfung, weil die dieselben Maße aus den gespeicherten Kacheln leicht anders misst.
+
+- Breit genug, aber zu lang: der Länge nach in kurze Stücke teilen.
+- Sonst Punkt für Punkt an die Felder daneben geben (nur über eine Kante). Ein Punkt kommt zu dem Nachbarfeld, das mit ihm zusammen unter 110 m Höhe bleibt. Wasser kommt nur zu Wasser. Ab der vierten Runde darf Land auch zu einem Weg oder Grat daneben, die sind von der Breite ausgenommen.
+- In den letzten Runden kommt ein Rest als Ganzes zu einem Nachbarn, wenn das neue Feld alle Regeln einhält, sonst gehen seine Punkte an das größte Feld daneben.
+- Hängt ein Rest nur an einem Wandnetz, gehört er dazu.
+
+Was so nicht unterkommt, bleibt stehen und fällt in der Prüfung auf.
+
+## Wandnetze in Schluchten und kleine Stufen (`bau.py`, `wandstueck`)
+
+- Der Blick auf eine Wand beginnt am tiefsten Punkt vor ihr. In einer engen Schlucht steht man 16 m vor der Wand schon auf der Kante gegenüber, früher galt die Wand dann als zu Ende und blieb ohne Netz.
+- Ausgewählt wird eine Wand ab 80 m Höhe samt rundem Fuß und runder Kante. Im Netz selbst reichen 65 m, sonst bliebe eine senkrechte Stufe von 70 bis 80 m ohne Netz und ohne brauchbare Felder.
+
+## Nebengipfel (`nebengipfel.py`, P215)
+
+Gerechnet auf 10 m (der höchste Punkt je Zelle). Für jeden Gipfel die Höhe über der Scharte zum nächsthöheren. Mit Namen in OpenStreetMap (höchstens 150 m entfernt) reichen 30 m, ohne Namen 100 m, er heißt dann nach seiner Höhe. Der Rand des Rasters gilt als höher als alles, damit kein Hang am Rand als Gipfel zählt. Jeder Nebengipfel gehört zum nächstgelegenen Ziel. Für ein schon gebautes Massiv trägt `nachtrag.py` Nebengipfel und Randlinie nach, ohne neu zu bauen.
+
+## Neue Linien (`linien_suchen.py`, P136)
+
+Sucht für einen Berg Linien aus den Feldern, je nach Können in Fels und Eis, Wissen und Charakter des Kletterers verschiedene. Die Beschreibung steht oben im Programm. Ergebnis der Probe in `recherche/massiv_NN/neue_linien.json`, der Blindprobe in `recherche/massiv_NN/blindprobe.json`.

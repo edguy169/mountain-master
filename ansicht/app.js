@@ -7,7 +7,9 @@ const S={zustand:0,farbe:0,haken:0,wissen:0,paint:[],route:null,hover:-1,plan:0,
 let dirty=true;const neu=()=>{dirty=true};
 function fehler(e){console.error(e);const f=$('fehler');f.style.display='block';f.textContent=T.fehler+' '+(e&&e.message||e)}
 // Im Artifact liegen Binaerdateien verlustfrei als PNG vor (ansicht/packen.py), lokal und auf GitHub im Original
-async function ausPng(u){const r=await fetch(u+'.png');if(!r.ok)throw new Error(u+' '+r.status);S.bytes+=+(r.headers.get('content-length')||0);const bm=await createImageBitmap(await r.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'}),c=new OffscreenCanvas(bm.width,bm.height),x=c.getContext('2d',{willReadFrequently:true});x.drawImage(bm,0,0);
+async function ausPng(u){if(S.teile===undefined)S.teile=await fetch('teile.json').then(r=>r.ok?r.json():{}).catch(()=>({}));const nt=S.teile[u];
+ if(nt){const p=await Promise.all([...Array(nt).keys()].map(i=>einPng(u+'.'+i))),o=new Uint8Array(p.reduce((s,b)=>s+b.byteLength,0));let q=0;for(const b of p){o.set(new Uint8Array(b),q);q+=b.byteLength}return o.buffer}return einPng(u)}
+async function einPng(u){const r=await fetch(u+'.png');if(!r.ok)throw new Error(u+' '+r.status);S.bytes+=+(r.headers.get('content-length')||0);const bm=await createImageBitmap(await r.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'}),c=new OffscreenCanvas(bm.width,bm.height),x=c.getContext('2d',{willReadFrequently:true});x.drawImage(bm,0,0);
  const d=x.getImageData(0,0,bm.width,bm.height).data,n=bm.width*bm.height,o=new Uint8Array(n*3);for(let i=0,j=0;i<n;i++){o[j++]=d[4*i];o[j++]=d[4*i+1];o[j++]=d[4*i+2]}const l=o[0]|o[1]<<8|o[2]<<16|o[3]<<24;return o.buffer.slice(4,4+l)}
 async function hol(u,art){S.lade++;lade();try{if(art!=='json'){if(S.png)return await ausPng(u);const r=await fetch(u).catch(()=>null);if(!r||!r.ok){const b=await ausPng(u);S.png=true;return b}S.bytes+=+(r.headers.get('content-length')||0);return art==='gz'?await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():await r.arrayBuffer()}
  const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);S.bytes+=+(r.headers.get('content-length')||0);return await r.json()}finally{S.lade--;lade()}}
@@ -28,7 +30,7 @@ const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000),str
 strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.497;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
 const U={uFeld:{value:null},uZust:{value:null},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
  uSonne:{value:new THREE.Vector3(.3,.8,.5)},uKamera:{value:new THREE.Vector3()},uMaus:{value:new THREE.Vector3(1e9,0,0)},uHover:{value:-1},uZustand:{value:0},uFarbe:{value:0},uSchnee:{value:0},uWissen:{value:0},uPick:{value:0},
- uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0}};
+ uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0},uFeldN:{value:1}};
 const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;uniform sampler2D uMaske,tNormal;uniform vec2 uMaskeGr;uniform float uRes,uHatMaske;
 void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vWelt=w.xyz;vN=normal;
 #ifndef WAND
@@ -38,7 +40,7 @@ void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vWelt=w.xyz;vN=normal;
  gl_Position=projectionMatrix*viewMatrix*w;}`;
 const FS=`precision highp float;precision highp sampler2D;
 uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
-uniform float uHover,uZustand,uFarbe,uSchnee,uWissen,uFeldB,uRes,uHatMaske;uniform vec3 uFels;uniform int uPick;in vec2 vUv;in vec3 vWelt;in vec3 vN;layout(location=0) out vec4 farbe;
+uniform float uHover,uZustand,uFarbe,uSchnee,uWissen,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;in vec2 vUv;in vec3 vWelt;in vec3 vN;layout(location=0) out vec4 farbe;
 float fid(ivec2 p){p=clamp(p,ivec2(0),ivec2(uIdGr)-1);vec4 c=texelFetch(tId,p,0);return floor(c.r*255.+.5)+floor(c.g*255.+.5)*256.+floor(c.b*255.+.5)*65536.;}
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
@@ -63,8 +65,10 @@ void main(){
  if(uPick==1){farbe=vec4(mod(id,256.)/255.,mod(floor(id/256.),256.)/255.,floor(id/65536.)/255.,1.);return;}
  if(uPick==2){float q=min(dist,131071.)*128.;farbe=vec4(mod(q,256.)/255.,mod(floor(q/256.),256.)/255.,floor(q/65536.)/255.,1.);return;}
  float rand=1.-smoothstep(0.,length(fwidth(p))*1.3+.02,best-zw);
- ivec2 fp=ivec2(int(mod(id,uFeldB)),int(floor(id/uFeldB)));vec4 fd=texelFetch(uFeld,fp,0);vec4 zs=texelFetch(uZust,fp,0)*255.;
- rand*=mix(1.,1.-smoothstep(500.,1000.,dist),step(7.5,floor(fd.g*255.+.5)));      // weitab grosse Felder zeigen ihre Linien nur aus der Naehe
+ bool leer=id>=uFeldN;      // ausserhalb des Stuecks (Streifen der Nachbarn) gibt es Gelaende, aber keine Felder
+ ivec2 fp=leer?ivec2(0):ivec2(int(mod(id,uFeldB)),int(floor(id/uFeldB)));vec4 fd=texelFetch(uFeld,fp,0);vec4 zs=texelFetch(uZust,fp,0)*255.;
+ if(leer){rand=0.;fd=vec4(0.);zs=vec4(0.);}
+ rand*=mix(1.,1.-smoothstep(500.,1000.,dist),step(7.5,mod(floor(fd.g*255.+.5),16.)));      // weitab grosse Felder zeigen ihre Linien nur aus der Naehe
 #ifdef WAND
  vec3 n=normalize(vN);if(dot(n,uKamera-vWelt)<0.)n=-n;
  vec3 alb=fels(vWelt,dist);
@@ -80,17 +84,24 @@ void main(){
  vec3 col=alb*(vec3(.36,.42,.52)*(.72+.28*n.y)+vec3(1.08,1.,.88)*dif*mix(.12,1.,sch));
  // Felder
  float wertf=floor(fd.r*255.+.5);float fl=floor(fd.g*255.+.5);float art=mod(fl,4.);float gb=floor(fd.b*255.+.5);float ab=floor(fd.a*255.+.5);
- float law=mod(gb,4.),stn=mod(floor(gb/4.),4.),ser=mod(floor(gb/16.),4.),lag=mod(ab,4.),wec=mod(floor(ab/4.),4.);
+ float law=mod(gb,4.),stn=mod(floor(gb/4.),4.),ser=mod(floor(gb/16.),4.),spa=floor(gb/64.),lag=mod(ab,4.),wec=mod(floor(ab/4.),4.),rk=mod(floor(fl/16.),2.),sdir=floor(fl/32.);
  vec3 fc;if(uFarbe<.5){fc=art>1.5&&art<2.5?uPal[int(wertf)]:(art<.5?vec3(.86,.78,.56):(art<1.5?vec3(.7,.76,.8):vec3(.25,.5,.9)));}
  else{float g=uFarbe<1.5?max(law,max(stn,ser)):uFarbe<2.5?law:uFarbe<3.5?stn:uFarbe<4.5?ser:uFarbe<5.5?wec:3.-lag;fc=uGef[int(g)];}
  fc=mix(fc,vec3(.55),uWissen>2.5?1.:uWissen*.3);
  float zeig=uZustand<.5?0.:(uZustand<1.5?1.:step(1.5,zs.r));float gemalt=step(.5,zs.r)*step(zs.r,1.5);
- float deck=zeig*.62;if(gemalt>.5)deck=.8;
+ float deck=zeig*.62;if(gemalt>.5)deck=.8;if(leer)deck=0.;
  vec3 uc=fc;
  if(uFarbe<.5&&zeig>.5&&uWissen<2.5){vec2 q=gl_FragCoord.xy;
   if(law>.5){float P=20.-law*4.5;uc=mix(uc,uc*.35,step(abs(fract((q.x+q.y)/P)-.5),.1));}
   if(stn>.5){float P=15.-stn*2.5;uc=mix(uc,uc*.45,step(length(fract(q/P)-.5),.13));}
-  if(ser>.5){float P=20.-ser*4.5;float y=q.y+abs(fract(q.x/9.)-.5)*9.;uc=mix(uc,vec3(.95),step(abs(fract(y/P)-.5),.09));}}
+  if(ser>.5){float P=20.-ser*4.5;float y=q.y+abs(fract(q.x/9.)-.5)*9.;uc=mix(uc,vec3(.95),step(abs(fract(y/P)-.5),.09));}
+  // Spalten: kurze gezackte Risse in der Richtung, in der sie laufen. Die Richtung der Welt wird auf den Bildschirm gebracht und auf 16tel gerundet, damit die Striche ueber Felder durchlaufen
+  if(spa>.5){float an=sdir*.3927;float u=dot(vWelt.xz,vec2(cos(an),sin(an)));vec2 g=vec2(dFdx(u),dFdy(u));float sa=floor(atan(g.x,-g.y)/.3927+.5)*.3927;vec2 r=vec2(q.x*cos(sa)+q.y*sin(sa),q.y*cos(sa)-q.x*sin(sa));
+   float P=27.-spa*5.5;float row=floor(r.y/P);float lx=r.x+row*13.;float zz=(abs(fract(lx/9.)-.5)-.25)*7.;uc=mix(uc,vec3(.05,.13,.45),step(abs((fract(r.y/P)-.5)*P-zz),1.25)*step(fract(lx/30.),.6));}
+  // Randkluft: durchgehende Linie quer zum Hang (alle 20 Hoehenmeter eine)
+  if(rk>.5){float hy=vWelt.y/20.;uc=mix(uc,vec3(.62,.1,.6),1.-smoothstep(1.,1.8,abs(fract(hy)-.5)/max(fwidth(hy),1e-5)));}
+  // Wechten: Reihen kleiner Boegen
+  if(wec>.5){float P=21.-wec*4.;vec2 c=vec2(q.x/13.+floor(q.y/P)*.5,q.y/P);vec2 e=vec2(fract(c.x)-.5,fract(c.y)*P/13.-.15);uc=mix(uc,vec3(.35,.8,.98),step(abs(length(e)-.38),.085)*step(.15,e.y+.15)*step(0.,e.y));}}
  col=mix(col,uc*(.55+.45*dot(col,vec3(.33))/max(dot(alb,vec3(.33)),.05)),deck);
  float mr=1.-clamp(length(vWelt-uMaus)/520.,0.,1.);float kant=uZustand<.5?mr*mr*.85:(zeig*.75*clamp(1.7-dist/6000.,.25,1.)+ (1.-zeig)*mr*mr*.6);
  col=mix(col,vec3(.05,.06,.08),rand*kant);
@@ -117,17 +128,29 @@ async function ladeMassiv(e){
  U.uGr.value.set(K.groesse[0],K.groesse[1]);if(K.felsfarbe)U.uFels.value.set(...K.felsfarbe);U.uRes.value=K.raster.res;U.uMaskeGr.value.set(K.raster.nx,K.raster.ny);
  const hh=Math.ceil(S.n/1024);S.feldDat=new Uint8Array(1024*hh*4);S.zustDat=new Uint8Array(1024*hh*4);
  U.uFeld.value=new THREE.DataTexture(S.feldDat,1024,hh,THREE.RGBAFormat);U.uZust.value=new THREE.DataTexture(S.zustDat,1024,hh,THREE.RGBAFormat);feldTex();zustTex();
- if(K.maske){const t=await new THREE.TextureLoader().loadAsync(O+K.maske);t.flipY=false;t.minFilter=t.magFilter=THREE.LinearFilter;t.generateMipmaps=false;t.needsUpdate=true;U.uMaske.value=t;U.uHatMaske.value=1}else U.uHatMaske.value=0;
+ U.uFeldN.value=S.n;if(K.maske){const t=await new THREE.TextureLoader().loadAsync(O+(K.maske_ansicht||K.maske));t.flipY=false;t.minFilter=t.magFilter=THREE.LinearFilter;t.generateMipmaps=false;t.needsUpdate=true;U.uMaske.value=t;U.uHatMaske.value=1}else U.uHatMaske.value=0;
  // grobe Hoehen fuer Schatten, Kamera und feste Kacheln
  const py=K.pyramide,st=py.stufen[Math.min(1,py.stufen.length-1)];S.gn=[st.nx,st.ny];S.gres=st.res;S.gh=new Float32Array(st.nx*st.ny);
  await Promise.all(py.vorhanden[st.stufe].map(async([X,Y])=>{const k=await holKachel(st.stufe,X,Y);for(let i=0;i<513;i++){const gi=Y*512+i;if(gi>=st.ny)break;for(let j=0;j<513;j++){const gj=X*512+j;if(gj>=st.nx)break;S.gh[gi*st.nx+gj]=k.h[i*513+j]}}}));
  schatten();
- S.fest=[];if((K.wandnetze||[]).length)for(const w of await ladeWaende(O+(K.wandnetze_datei||'waende/netze.mmw'))){wandnetze.push(w);if(!w.selbst)S.fest.push(w.box)}
- S.ansichten=K.ansichten_datei?await ladeAnsichten(O+K.ansichten_datei):[];
+ S.fest=[];S.ansichten=[];S.wdat=null;S.adat=null;
+ if(K.wandnetze_dateien){      // grosses Stueck: je Einheit eine Datei, geladen wird nur, was in der Naehe liegt
+  S.wdat=K.wandnetze_dateien.map(d=>({datei:d,z:'neu',box:[1e9,1e9,-1e9,-1e9],netze:[]}));for(const w of K.wandnetze_liste){const b=S.wdat[w.datei].box;b[0]=Math.min(b[0],w.ort[0]);b[1]=Math.min(b[1],w.ort[1]);b[2]=Math.max(b[2],w.ort[0]);b[3]=Math.max(b[3],w.ort[1])}
+  S.adat=(K.ansichten_dateien||[]).map(d=>({datei:d,z:null}))}
+ else{if((K.wandnetze||[]).length)for(const w of await ladeWaende(O+(K.wandnetze_datei||'waende/netze.mmw'))){wandnetze.push(w);if(!w.selbst)S.fest.push(w.box)}
+  S.ansichten=K.ansichten_datei?await ladeAnsichten(O+K.ansichten_datei):[]}
  $('quellen').textContent=(K.hinweise||[]).join(' · ');liste();legende();wandwahl();
  const g=K.groesse,ziel0=K.waende&&K.waende[0]?K.waende[0].mitte:[g[0]/2,g[1]/2,(K.zmin+K.zmax)/2];
  strg.target.set(ziel0[0],ziel0[2],ziel0[1]);kam.position.set(ziel0[0]-2200,ziel0[2]+900,ziel0[1]+4200);strg.update();orteBauen();neu();
 }
+// Wandnetze einer Einheit laden und wieder freigeben
+function wandDatei(i){const e=S.wdat[i];if(!e.p)e.p=(async()=>{e.z='lädt';const O=S.O;try{const l=await ladeWaende(O+e.datei);if(S.O!==O){l.forEach(w=>{welt.remove(w.mesh)});return}e.netze=l;wandnetze.push(...l);e.z='da';S.wandAlt=true;neu()}catch(x){e.z='fehlt';console.warn(x)}})();e.zuletzt=performance.now();return e.p}
+function wandWeg(i){const e=S.wdat[i];for(const w of e.netze){welt.remove(w.mesh);w.mesh.geometry.dispose();w.mesh.material.uniforms.tId.value.dispose();w.mesh.material.dispose()}wandnetze=wandnetze.filter(w=>!e.netze.includes(w));e.netze=[];e.z='neu';e.p=null}
+function wandNah(){if(!S.wdat)return;const c=strg.target,ab=b=>Math.hypot(Math.max(b[0]-c.x,0,c.x-b[2]),Math.max(b[1]-c.z,0,c.z-b[3]));const h=kam.position.distanceTo(c);
+ S.wdat.forEach((e,i)=>{const d=ab(e.box);if(d<3000+Math.min(h,9000)*.6){if(e.z==='neu')wandDatei(i);else e.zuletzt=performance.now()}});
+ const da=S.wdat.map((e,i)=>[e,i]).filter(([e])=>e.z==='da').sort((a,b)=>a[0].zuletzt-b[0].zuletzt);for(const [e,i] of da.slice(0,Math.max(0,da.length-(mobil?3:6))))if(ab(e.box)>12000)wandWeg(i)}
+async function wandHol(kurz){let w=wandnetze.find(x=>x.kurz===kurz);if(w||!S.wdat)return w;const l=S.K.wandnetze_liste.find(x=>x.kurz===kurz);if(!l)return null;await wandDatei(l.datei);return wandnetze.find(x=>x.kurz===kurz)}
+async function ansichtHol(nr){if(!S.adat||S.ansichten[nr])return S.ansichten[nr];const v=S.K.ansichten_von;let f=0;while(f+1<v.length&&v[f+1]<=nr)f++;const l=await ladeAnsichten(S.O+S.adat[f].datei);l.forEach((k,q)=>{S.ansichten[v[f]+q]=k});return S.ansichten[nr]}
 async function holKachel(st,X,Y){const b=await hol(S.O+`gelaende/${st}_${X}_${Y}.mmk`,'gz');const dv=new DataView(b),n=dv.getUint16(4,true),z0=dv.getFloat32(8,true),zs=dv.getFloat32(12,true);
  const q=new Uint16Array(b.slice(16,16+2*n*n));for(let i=1;i<n;i++)q[i*n]=q[i*n]+q[(i-1)*n];for(let i=0;i<n;i++)for(let j=1;j<n;j++)q[i*n+j]=q[i*n+j]+q[i*n+j-1];
  const h=new Float32Array(n*n);for(let i=0;i<n*n;i++)h[i]=z0+q[i]*zs;return{h,id:new Uint32Array(b.slice(16+2*n*n,16+6*n*n)),n}}
@@ -155,7 +178,7 @@ class Kachel{
 }
 function gibt(st,X,Y){const v=S.K.pyramide.vorhanden[st];return v&&v.some(a=>a[0]===X&&a[1]===Y)}
 function kachel(st,X,Y){const k=st+'_'+X+'_'+Y;let o=kacheln.get(k);if(!o){o=new Kachel(st,X,Y);kacheln.set(k,o)}o.zuletzt=performance.now();return o}
-function lod(){if(!S.K)return;const py=S.K.pyramide,max=py.stufen.length-1,c=kam.position,sicht=[];
+function lod(){if(!S.K)return;wandNah();const py=S.K.pyramide,max=py.stufen.length-1,c=kam.position,sicht=[];
  const besuch=(st,X,Y)=>{const k=kachel(st,X,Y);if(k.z==='neu')k.lade();
   const dx=Math.max(k.x0-c.x,0,c.x-k.x0-k.gr),dz=Math.max(k.y0-c.z,0,c.z-k.y0-k.gr),dy=Math.max(c.y-(k.hi??S.K.zmax),0),d=Math.hypot(dx,dz,dy*.7);
   const fest=S.fest&&S.fest.some(b=>k.x0<b[2]&&k.x0+k.gr>b[0]&&k.y0<b[3]&&k.y0+k.gr>b[1]);
@@ -166,7 +189,7 @@ function lod(){if(!S.K)return;const py=S.K.pyramide,max=py.stufen.length-1,c=kam
   if(k.z==='da')sicht.push(k)};
  for(const [X,Y] of py.vorhanden[0])besuch(0,X,Y);
  for(const k of kacheln.values())if(k.mesh)k.mesh.visible=false;for(const k of sicht)k.mesh.visible=true;
- if(kacheln.size>(mobil?40:90)){const alt=[...kacheln.values()].filter(k=>k.z==='da'&&!k.mesh.visible&&k.st>1).sort((a,b)=>a.zuletzt-b.zuletzt);for(const k of alt.slice(0,kacheln.size-(mobil?40:90))){k.weg();kacheln.delete(k.st+'_'+k.X+'_'+k.Y)}}}
+ if(kacheln.size>(mobil?40:90)){const jetzt=performance.now(),alt=[...kacheln.values()].filter(k=>k.z==='da'&&!k.mesh.visible&&k.st>1&&jetzt-k.zuletzt>4000).sort((a,b)=>a.zuletzt-b.zuletzt);for(const k of alt.slice(0,kacheln.size-(mobil?40:90))){k.weg();kacheln.delete(k.st+'_'+k.X+'_'+k.Y)}}}
 S.bildCache=new Map();
 // ---------- Wandnetz ----------
 // Mittelpunkte der Felder in einem Wandbild
@@ -190,7 +213,7 @@ async function ladeWaende(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.g
  const cu=new Map();for(let v=0;v<nv;v++)for(let u2=0;u2<nu;u2++){const i=v*nu+u2;if(!k.g[i])continue;let e=cu.get(k.feld[i]);if(!e){e=[0,0,0,u2,u2,v,v];cu.set(k.feld[i],e)}e[0]+=u2;e[1]+=v;e[2]++;e[3]=Math.min(e[3],u2);e[4]=Math.max(e[4],u2);e[5]=Math.min(e[5],v);e[6]=Math.max(e[6],v)}
  k.mitte=cu;k.mesh.material.polygonOffset=true;k.mesh.material.polygonOffsetFactor=-2;k.mesh.material.polygonOffsetUnits=-2;aus.push(k)}return aus}
 // ---------- Feld- und Zustandstextur ----------
-function feldTex(){const F=S.F,d=S.feldDat;for(let i=0;i<S.n;i++){d[4*i]=wert(i);d[4*i+1]=F.art[i]|(F.grat[i]<<2)|((F.weitab?F.weitab[i]:0)<<3);d[4*i+2]=F.gefahr_law[i]|(F.gefahr_stein[i]<<2)|(F.gefahr_serac[i]<<4)|(Math.min(F.spalten[i],3)<<6);d[4*i+3]=F.lager[i]|(F.wechte[i]<<2)}U.uFeld.value.needsUpdate=true;S.wandAlt=true;neu()}
+function feldTex(){const F=S.F,d=S.feldDat;for(let i=0;i<S.n;i++){d[4*i]=wert(i);d[4*i+1]=F.art[i]|(F.grat[i]<<2)|((F.weitab?F.weitab[i]:0)<<3)|((F.randkluft?F.randkluft[i]&1:0)<<4)|((F.spalten_richtung&&F.spalten_richtung[i]<180?Math.round(F.spalten_richtung[i]/22.5)%8:0)<<5);d[4*i+2]=F.gefahr_law[i]|(F.gefahr_stein[i]<<2)|(F.gefahr_serac[i]<<4)|(Math.min(F.spalten[i],3)<<6);d[4*i+3]=F.lager[i]|(F.wechte[i]<<2)}U.uFeld.value.needsUpdate=true;S.wandAlt=true;neu()}
 function zustTex(){const d=S.zustDat;d.fill(0);if(S.route)for(const f of S.route.felder)d[4*f]=2;for(const f of S.paint)d[4*f]=1;U.uZust.value.needsUpdate=true;S.wandAlt=true;linien();neu()}
 function linie(p,farbe){const g=new THREE.BufferGeometry().setFromPoints(p);const l=new THREE.Line(g,new THREE.LineBasicMaterial({color:farbe,depthTest:false,transparent:true,opacity:.95}));l.renderOrder=9;l.frustumCulled=false;return l}
 function linien(){for(const l of [linieRoute,liniePaint])if(l){szene.remove(l);l.geometry.dispose()}linieRoute=liniePaint=null;const F=S.F;
@@ -254,7 +277,7 @@ function legende(){const e=$('legende'),p=pal();if(S.farbe===0)e.innerHTML=[1,2,
 // ---------- Wand von vorn (abgewickelt, dieselben Felder) ----------
 let WV={w:null,z:1,x:0,y:0,bild:null};
 function wandwahl(){const s=$('wwahl');s.innerHTML='';(S.K.waende||[]).forEach((w,i)=>{const o=document.createElement('option');o.value=i;o.textContent=w.name;s.appendChild(o)});$('vorn').style.display=(S.K.waende||[]).length?'':'none'}
-function wandAuf(i){$('wwahl').value=i;const a=S.K.waende[i];let w=wandnetze.find(x=>x.kurz===a.wand);if(!w)return;const b=a.bild!=null&&S.ansichten?S.ansichten[a.bild]:null;if(b){if(!b.mitte)b.mitte=mitten(b);w=b}WV.w=w;WV.a=a;$('wand').style.display='block';const c=$('wc');c.width=c.clientWidth*devicePixelRatio;c.height=c.clientHeight*devicePixelRatio;
+async function wandAuf(i){$('wwahl').value=i;const a=S.K.waende[i];let w=await wandHol(a.wand);if(!w)return;const b=a.bild!=null&&S.ansichten?await ansichtHol(a.bild):null;if(b){if(!b.mitte)b.mitte=mitten(b);w=b}WV.w=w;WV.a=a;$('wand').style.display='block';const c=$('wc');c.width=c.clientWidth*devicePixelRatio;c.height=c.clientHeight*devicePixelRatio;
  const u0=Math.max(0,(a.s[0]-w.s0)/w.ds),u1=Math.min(w.nu,(a.s[1]-w.s0)/w.ds);WV.z=Math.min(c.width/((u1-u0)*1.04),c.height/(w.nv*1.15));WV.x=-u0*WV.z+(c.width-(u1-u0)*WV.z)/2;WV.y=c.height*.1;S.wandAlt=true;S.wandNeu=true;orte()}
 function wandBild(){const w=WV.w,{nu,nv}=w,m=3,W=nu*m,H=nv*m,c=WV.bild||(WV.bild=document.createElement('canvas'));c.width=W;c.height=H;const x=c.getContext('2d'),im=x.createImageData(W,H),d=im.data,F=S.F,n=S.n,zust=S.zustDat,gz=S.zustand;
  const idv=(u,v)=>{u=Math.min(Math.max(u,0),nu-1);v=Math.min(Math.max(v,0),nv-1);const i=v*nu+u;return w.g[i]?w.feld[i]:-1};

@@ -117,3 +117,16 @@ Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Kla
 | 11.1 (14) | Alaska Range, Mount Deborah | offen | | | |
 | 12.1 (14) | Alaska Range, Mount Russell | offen | | | |
 | 13.1 (15) | Torres del Paine | offen | | | |
+
+## Schritt 4, Stück 3.2 um Eiger, Mönch und Jungfrau (21.12.2026)
+
+| Teil | Stand |
+|---|---|
+| 1 Bauen | fertig. `massive/massiv_06_eiger_moench_jungfrau/`, 1.481 km², 748.514 Felder, 5.835 Wandnetze, 246 Nebengipfel, Randlinie mit 4.208 Randfeldern. Bauzeit 50 Minuten in 18 Einheiten, 318 MB. `pruefen.py 6` meldet `FERTIG: ja`, `widerspruch.py 6` meldet `WIDERSPRUCHSFREI: ja` |
+| 2 Probe für neue Linien | siehe unten |
+| 3 Blindprobe | siehe unten |
+| 4 Nachtrag Yosemite-Tal | fertig mit Stand a76e02a. 15 Nebengipfel, Randlinie ist der Rand des gebauten Rechtecks, beide Prüfungen ja |
+
+- **Neu im Verfahren.** Große Stücke werden in Einheiten entlang der Täler gebaut und zusammengesetzt (`stueck.py`), Gefahren einmal für das ganze Stück (`gefahren.py`), Grenze im Tal (`grenze.py`), Nebengipfel (`nebengipfel.py`), Nachtrag ohne Neubau (`nachtrag.py`). Beschrieben in `verfahren/BAUPLAN.md` und `FORMAT.md` (jeweils am Ende).
+- **Zu entscheiden** (Einzelheiten in `massive/massiv_06_eiger_moench_jungfrau/offen.md`): Größe des Stücks, Eichung der Lawinen, drei Routen mit unpassenden Wegpunkten, Felsrouten über Eis. Im Yosemite-Tal die Frage, ob das Rechteck bleibt.
+- **Neu bauen.** `sh verfahren/bau.sh 6`. Eine einzelne Einheit: `python3 verfahren/stueck.py 6 bau 1`, danach `python3 verfahren/stueck.py 6 zusammen`.
