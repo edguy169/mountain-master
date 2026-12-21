@@ -69,7 +69,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Nameless Tower (6239 m), 10, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_NAMELESS_TOWER.json`
 - [x] Shipton Spire (5885 m), 10, `recherche/massiv_04/OBJ_KARAKORAM_TRANGO_GROUP_SHIPTON_SPIRE.json`
 - [x] Masherbrum (7821 m), 6, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM.json`
-- [ ] Muztagh Tower (7276 m), 3, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER.json`
+- [x] Muztagh Tower (7276 m), 3, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER.json`
 - [ ] Great Trango Tower (6286 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GREAT_TRANGO_TOWER.json`
 - [ ] Uli Biaho Tower (6109 m), 5, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_ULI_BIAHO_TOWER.json`
 - [ ] Laila Peak (6096 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_LAILA_PEAK.json`
