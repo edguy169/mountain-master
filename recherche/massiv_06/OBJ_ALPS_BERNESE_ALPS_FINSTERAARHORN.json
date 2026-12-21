@@ -1,0 +1,2205 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN",
+ "name": "Finsteraarhorn",
+ "hoehe": 4274,
+ "lat": 46.53736,
+ "lon": 8.12609,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Amphibolit im Aarmassiv",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Finsteraarhorn"
+  },
+  {
+   "was": "Nordwestgrat und Südwestflanke",
+   "gestein": "fester Fels, Gratkletterei II",
+   "fest": "fest",
+   "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+  },
+  {
+   "was": "Südostgrat, Grattürme",
+   "gestein": "brüchige Grattürme, Plattenwand",
+   "fest": "brüchig",
+   "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+  },
+  {
+   "was": "Nordostsporn, Grauer Turm",
+   "gestein": "glatte Platten wie Schieferplatten, Steinschlag in der Wand",
+   "fest": "normal",
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Finsteraarhorn",
+   "lat": 46.5374,
+   "lon": 8.12605,
+   "z": 4274,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Finsteraarhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Finsteraarhornhütte (SAC Oberhasli)",
+   "lat": 46.52172,
+   "lon": 8.11472,
+   "z": 3048,
+   "genau": "geschätzt",
+   "baujahr": 1905,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137"
+  },
+  {
+   "art": "huette",
+   "name": "Oberaarjochhütte (SAC)",
+   "lat": 46.52458,
+   "lon": 8.17299,
+   "z": 3258,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Oberaarjoch_Hut"
+  },
+  {
+   "art": "scharte",
+   "name": "Hugisattel",
+   "lat": 46.53976,
+   "lon": 8.12275,
+   "z": 4088,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/28276"
+  },
+  {
+   "art": "markant",
+   "name": "Frühstücksplatz (Punkt 3616)",
+   "lat": 46.53214,
+   "lon": 8.11753,
+   "z": 3616,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/28276"
+  },
+  {
+   "art": "scharte",
+   "name": "Agassizjoch",
+   "lat": 46.54448,
+   "lon": 8.11692,
+   "z": 3747,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+  },
+  {
+   "art": "scharte",
+   "name": "Gemschlicke",
+   "lat": 46.51653,
+   "lon": 8.14994,
+   "z": 3342,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Oberes Studerjoch",
+   "lat": 46.53436,
+   "lon": 8.13992,
+   "z": 3398,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/studerhorn-1907/alpinism/traverse-west-ridge-east-ridge-170"
+  },
+  {
+   "art": "scharte",
+   "name": "Oberaarjoch",
+   "lat": 46.52589,
+   "lon": 8.17395,
+   "z": 3216,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html"
+  },
+  {
+   "art": "markant",
+   "name": "Vorgipfel Punkt 4167",
+   "lat": 46.53476,
+   "lon": 8.12775,
+   "z": 4167,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+  },
+  {
+   "art": "markant",
+   "name": "Punkt 3883 (Meyers Spitze)",
+   "lat": 46.53337,
+   "lon": 8.12942,
+   "z": 3883,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+  },
+  {
+   "art": "markant",
+   "name": "Grauer Turm am Nordostsporn",
+   "lat": 46.53976,
+   "lon": 8.12692,
+   "z": 3974,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+  }
+ ],
+ "bemerkung_orte": "Orte: Höhen aus Quellen (SAC, Wikipedia, Bergwelten, SummitPost, Bergsteigen.com), Lage aus dem Höhenraster (Copernicus 30 m) auf die Höhe angepasst und geschätzt; im Gipfelbereich liest das Raster rund 190 m zu niedrig, deshalb sind die Gipfelnähe-Punkte als Kammverlauf mit geschätzter Höhe eingetragen. Finsteraarhornhütte: erste Hütte 1905 durch die Sektion Oberhasli mit Material der abgebauten Oberaarjochhütte, rund 200 m höher als die heutige, neue Hütte am heutigen Platz 1924, zuletzt umgebaut 2005 (SAC-Routenportal); die Hütte auf 3048 m, Koordinate nach dem Raster. Oberaarjochhütte 3258 m (Wikipedia, SAC), Koordinate nach dem Raster (Wikipedia nennt 46,52611 / 8,17306), das Baujahr der heutigen Hütte habe ich nicht gefunden (eine ältere Oberaarjochhütte wurde bis 1905 abgebaut). Agassizjoch 3747 m (Wikipedia deutsch), Gemschlicke 3342 m (SummitPost), Hugisattel 4088 m (Bergwelten).",
+ "bemerkung_fehlend": "Nicht eingetragen: zweite Route von Hasler und Amatter 1904 über die rechte Seite der Nordostwand zum Hugisattel (AJ 2004, „öde und ziemlich gefährlich“, Verlauf nicht beschrieben), Ostwand-Direktanstiege von 1909 (Thomas) und 1911 (Millington) zum Nebengipfel (nur Zeiten, kein Verlauf), spätere Routen und Neutouren nach 1963, Winterbegehungen. Offen: Jahr und Erstbegeher von Agassizgrat und Südostgrat, Verlauf und Quelle von Nördlicher Ostwandrippe und Direkter Ostwand über dem Grauen Turm, genaue Lage von Punkt 3604 und Schneesattel am Südostgrat, Baujahr der Oberaarjochhütte. Nicht lesbar: SAC-Routenportal Seite Finsteraarhorn alpinism (Adresse nicht in einem Suchergebnis), camptocamp, Baumgartner-Artikel nur teilweise, Anker/Volken Führer Berner Alpen.",
+ "routen": [
+  {
+   "id": "ROUTE_FINSTERAARHORN_SOUTHWEST_FLANK_AND_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Südwestflanke und Nordwestgrat von der Finsteraarhornhütte (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1829,
+   "erstbegeher": "Jakob Leuthold und Johann Währen (Führer der Expedition von Franz Joseph Hugi, Hugi blieb am Hugisattel zurück)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS- (Wikipedia deutsch, Bergwelten), PD (Wikipedia englisch, UKClimbing), Gratkletterei II (Bergsteigen.com), Eis bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52172,
+     "lon": 8.11472,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig und Couloir hinter der Hütte",
+     "lat": 46.52561,
+     "lon": 8.11611,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher bei 3350 m",
+     "lat": 46.52727,
+     "lon": 8.11667,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatz (Punkt 3616)",
+     "lat": 46.53214,
+     "lon": 8.11753,
+     "z": 3616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher in der Westflanke",
+     "lat": 46.53642,
+     "lon": 8.11981,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hugisattel",
+     "lat": 46.53976,
+     "lon": 8.12275,
+     "z": 4088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfel",
+     "lat": 46.53837,
+     "lon": 8.12442,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig und Schrofen hinter der Hütte bis zum Gletscher",
+     "von_z": 3048,
+     "bis_z": 3350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28276"
+    },
+    {
+     "name": "Steiler Gletscherarm zum Frühstücksplatz am Südwestgrat",
+     "von_z": 3350,
+     "bis_z": 3616,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28276"
+    },
+    {
+     "name": "Südwestflanke, Hartschnee oder Eis mit Spalten zum Hugisattel",
+     "von_z": 3616,
+     "bis_z": 4088,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    },
+    {
+     "name": "Nordwestgrat, Fels II mit Schnee, ausgesetzt",
+     "von_z": 4088,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "https://www.bergwelten.com/t/b/28276",
+    "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "https://www.bergwelten.com/h/finsteraarhornhuette",
+    "https://www.bergfex.com/sommer/wallis/touren/hochtour/29786,finsteraarhorn-4274m-normale-route/"
+   ],
+   "offen": "Die Erstbesteigung am 10. August 1829 durch Jakob Leuthold und Johann Währen nennen Wikipedia, Bergwelten, SummitPost und das Alpine Journal (Farrar 1913, „W flank and NW arête“, das AJ 1913 nennt „Hans Wahren“). Der Eintrag in daten/routen.json (1865, „Ernst Bader“, Quelle „gewürfelt“) ist ein Platzhalter. Franz Joseph Hugi hatte 1828 den Hugisattel erreicht (Wikipedia) und blieb 1829 wegen einer Fußverletzung dort zurück (Bergwelten). Der Weg von 1829 begann nicht an der Finsteraarhornhütte: die erste Hütte steht erst seit 1905 (SAC, rund 200 m höher als die heutige), die heutige seit 1924. Die Route beginnt hier an der Hütte, weil sie die übliche Ausgangshöhe der Linie ist. Höhen: Hütte 3048 m (SAC), Frühstücksplatz 3616 m (Gulliver, Bergzeit), Hugisattel 4088 m (Bergwelten, Wikipedia deutsch; SummitPost und Bergsteigen.com nennen 4094), Couloir endet auf rund 3350 m (Bergsteigen.com). Zeit 4 bis 5 Stunden ab Hütte (Wikipedia). Die Lage der Zwischenpunkte ist aus dem Raster gelegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "Abruf https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "Abruf https://www.bergwelten.com/t/b/28276",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "Abruf https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "Treffer https://www.bergfex.com/sommer/wallis/touren/hochtour/29786,finsteraarhorn-4274m-normale-route/",
+    "Treffer https://www.bergwelten.com/h/finsteraarhornhuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FINSTERAARHORN_INTEGRAL_NORTHWEST_RIDGE_AGASSIZGRAT",
+   "name": "Nordwestgrat vom Agassizjoch (Agassizgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS (Wikipedia deutsch, 3 bis 4 Stunden ab Agassizjoch), AD (Wikipedia englisch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52172,
+     "lon": 8.11472,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig und Couloir hinter der Hütte",
+     "lat": 46.52561,
+     "lon": 8.11611,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher bei 3350 m",
+     "lat": 46.52727,
+     "lon": 8.11667,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher in der Westflanke, oberer Teil",
+     "lat": 46.53364,
+     "lon": 8.11258,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang zum Agassizjoch",
+     "lat": 46.54031,
+     "lon": 8.11536,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agassizjoch",
+     "lat": 46.54448,
+     "lon": 8.11692,
+     "z": 3747,
+     "genau": "belegt"
+    },
+    {
+     "name": "Agassizgrat, unterer Teil",
+     "lat": 46.54226,
+     "lon": 8.11914,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agassizgrat, oberer Teil",
+     "lat": 46.54115,
+     "lon": 8.12108,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hugisattel",
+     "lat": 46.53976,
+     "lon": 8.12275,
+     "z": 4088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfel",
+     "lat": 46.53837,
+     "lon": 8.12442,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig und Schrofen hinter der Hütte bis zum Gletscher",
+     "von_z": 3048,
+     "bis_z": 3350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28276"
+    },
+    {
+     "name": "Gletscher der Westflanke nach Norden, Spalten",
+     "von_z": 3350,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://powderguide.com/en/magazine/tourentipps/tourentipp-finsteraarhorn-ii"
+    },
+    {
+     "name": "Hang zum Agassizjoch",
+     "von_z": 3650,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://powderguide.com/en/magazine/tourentipps/tourentipp-finsteraarhorn-ii"
+    },
+    {
+     "name": "Agassizgrat, Fels und Schnee, ausgesetzt über der Nordostwand",
+     "von_z": 3747,
+     "bis_z": 4088,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel, Fels II",
+     "von_z": 4088,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.bergwelten.com/t/b/28276",
+    "https://powderguide.com/en/magazine/tourentipps/tourentipp-finsteraarhorn-ii",
+    "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
+    "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+   ],
+   "offen": "Jahr und Erstbegeher des Agassizgrats sind in keiner gelesenen Quelle genannt (sieben Suchen, auch auf Deutsch; SAC-Routenportal und Wikipedia nennen nur Grad und Zeit). Der Platzhalter 1905 in daten/routen.json („Herbert Hofmann“, Quelle „gewürfelt“) ist nicht belegt, das Jahr bleibt offen. Alpine Journal 1867 erwähnt den Pass zwischen Finsteraarhorn und Agassizhorn (Agassizjoch) nur als Übergang, nicht den Grat. Die Linie ist der Grat vom Agassizjoch (3747 m, Wikipedia deutsch, im Raster ebenfalls 3747) über den Nordwestgrat zum Hugisattel und Gipfel. Der Zustieg zum Joch von der Hütte ist nirgends beschrieben und nach dem Raster gelegt: über den Weg der Normalroute bis 3350 m, dann nach Norden auf dem Gletscher der Westflanke. Rund 1000 m hohe Nordostwand auf der anderen Seite des Grats (Powderguide). Grad der Gratstücke geschätzt (Fels III), die Quellen nennen nur ZS. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://www.bergwelten.com/t/b/28276",
+    "Abruf https://powderguide.com/en/magazine/tourentipps/tourentipp-finsteraarhorn-ii",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_FINSTERAARHORN_SOUTHEAST_RIDGE",
+   "name": "Südostgrat von der Oberaarjochhütte (Gemschlicke)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D (Bergsteigen.com, Wikipedia englisch), S mit III UIAA (Wikipedia deutsch), Schlüsselstelle V+ oder VI- (Bergsteigen.com, 14 bis 15 Stunden)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberaarjochhütte",
+     "lat": 46.52458,
+     "lon": 8.17299,
+     "z": 3258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberaarjoch",
+     "lat": 46.52589,
+     "lon": 8.17395,
+     "z": 3216,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galmigletscher, Kessel",
+     "lat": 46.51895,
+     "lon": 8.16117,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemschlicke",
+     "lat": 46.51653,
+     "lon": 8.14994,
+     "z": 3341,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Gratkopf",
+     "lat": 46.52365,
+     "lon": 8.14164,
+     "z": 3484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3604 am Südostgrat",
+     "lat": 46.52976,
+     "lon": 8.13525,
+     "z": 3604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3694 (Turm)",
+     "lat": 46.53059,
+     "lon": 8.13275,
+     "z": 3694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3787 (Turm)",
+     "lat": 46.53198,
+     "lon": 8.13108,
+     "z": 3787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3883 (Meyers Spitze)",
+     "lat": 46.53337,
+     "lon": 8.12942,
+     "z": 3883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Punkt 4167",
+     "lat": 46.53476,
+     "lon": 8.12775,
+     "z": 4167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.53587,
+     "lon": 8.12664,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Oberaarjoch und hinunter in den Kessel des Galmigletschers",
+     "von_z": 3258,
+     "bis_z": 3040,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    },
+    {
+     "name": "Hänge zur Gemschlicke",
+     "von_z": 3040,
+     "bis_z": 3341,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    },
+    {
+     "name": "Plattenwand und Grat zu Punkt 3604, brüchig",
+     "von_z": 3341,
+     "bis_z": 3604,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    },
+    {
+     "name": "Brüchige Grattürme Punkt 3694, 3787, 3883",
+     "von_z": 3604,
+     "bis_z": 3883,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    },
+    {
+     "name": "Grat zum Vorgipfel Punkt 4167 und Schlüsselstelle",
+     "von_z": 3883,
+     "bis_z": 4167,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    },
+    {
+     "name": "Gipfelgrat zum Hauptgipfel",
+     "von_z": 4167,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/",
+    "https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "https://www.summitpost.org/view_object.php?object_id=389152",
+    "https://www.bergwelten.com/h/oberaarjochhuette",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1877_files/AJ 1877 Vol 8 269-274 Gardiner Alps.pdf"
+   ],
+   "offen": "Der Platzhalter in daten/routen.json (1915, „Jacques Marchand“, Quelle „gewürfelt“) ist nicht belegt. Ein sicheres Jahr für den ganzen Südostgrat habe ich nicht gefunden (elf Suchen). Belegt ist: Am 16. August 1812 sollen Abbühl, Bortis und Volken über die Ostflanke des Südostgrats den Gipfel erreicht haben (Wikipedia deutsch über Flickr-Text, Bergwelten, Wikipedia englisch), Farrar (AJ 1913) hält das nicht für bewiesen und meint, sie seien an einem Nebengipfel (Punkt 3883, „Meyers Spitze“) geblieben, Henry Cordier (AJ 1877) hält die Erzählung für unmöglich. Cordier mit Jakob Anderegg wiederholte 1876 als Erster die Route von Meyer (Farrar), ob bis zum Hauptgipfel, steht nicht in der gelesenen Zusammenfassung. 1905 (Macdonald) und 1907 (Fynn) stiegen die Strecke Grat bis Gipfel mit Zeitnahme (Farrar). Der Ausgangspunkt der heutigen Route ist die Oberaarjochhütte (3258 m, Wikipedia, Bergwelten) über Oberaarjoch (3216 m) und Gemschlicke (3342 m, SummitPost, im Raster 3341 m); die Wegpunkte folgen Bergsteigen.com. Weil die Hütte etwas über dem Joch steht und dahinter der Kessel des Galmigletschers liegt, geht die Höhe am Anfang runter (3258 auf 3040 m). Der Gratverlauf ist aus dem Raster gelegt. Zwischen Punkt 3604 und Punkt 3694 beschreibt Bergsteigen.com einen kurzen Abstieg zum Schneesattel, das Raster zeigt ihn nicht deutlich und er ist deshalb nicht als eigener Wegpunkt eingetragen. Höhen der Türme 3694, 3787, 3883 und Vorgipfel 4167 stammen aus der Beschreibung. Die Quellen widersprechen sich im Grad (D gegen S mit III), die Schlüsselstelle V+ gilt bei Bergsteigen.com für die Variante, in der Rinne ist es leichter. Fels V ist deshalb der höchste Abschnittswert. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/",
+    "Abruf https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=389152",
+    "Abruf https://www.bergwelten.com/h/oberaarjochhuette",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1877_files/AJ 1877 Vol 8 269-274 Gardiner Alps.pdf",
+    "Treffer https://en.wikipedia.org/wiki/Oberaarjoch_Hut",
+    "Treffer https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_FINSTERAARHORN_SOUTHERN_EAST_FACE_RIB",
+   "name": "Südliche Ostwandrippe vom Oberen Studerjoch",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1898,
+   "erstbegeher": "Rieder und Begleiter (Namen nicht genannt), nach Farrar zu einem Nebengipfel des Südostgrats",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SS mit IV UIAA, 8 bis 10 Stunden ab Oberem Studerjoch (Wikipedia deutsch), TD (Wikipedia englisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Oberaarjochhütte",
+     "lat": 46.52458,
+     "lon": 8.17299,
+     "z": 3258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberaarjoch",
+     "lat": 46.52589,
+     "lon": 8.17395,
+     "z": 3216,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Studergletscher, tiefste Stelle",
+     "lat": 46.53603,
+     "lon": 8.16103,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Studerjoch",
+     "lat": 46.53436,
+     "lon": 8.13992,
+     "z": 3398,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippe auf dem Studerfirn",
+     "lat": 46.53476,
+     "lon": 8.13942,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe, unterer Teil",
+     "lat": 46.53309,
+     "lon": 8.13581,
+     "z": 3455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe, Mitte",
+     "lat": 46.53309,
+     "lon": 8.13442,
+     "z": 3552,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe, oberer Teil",
+     "lat": 46.53337,
+     "lon": 8.13192,
+     "z": 3757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe unter dem Südostgrat",
+     "lat": 46.53448,
+     "lon": 8.12942,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Punkt 4167",
+     "lat": 46.53476,
+     "lon": 8.12775,
+     "z": 4167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.53587,
+     "lon": 8.12664,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Oberaarjoch und über den Studergletscher hinunter",
+     "von_z": 3258,
+     "bis_z": 2950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/studerhorn-1907/alpinism/traverse-west-ridge-east-ridge-170"
+    },
+    {
+     "name": "Gletscher zum Oberen Studerjoch",
+     "von_z": 2950,
+     "bis_z": 3398,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/studerhorn-1907/alpinism/traverse-west-ridge-east-ridge-170"
+    },
+    {
+     "name": "Studerfirn zum Fuß der Rippe",
+     "von_z": 3398,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf"
+    },
+    {
+     "name": "Felsrippe südlich des Hängegletschers, Serac und Steinschlag",
+     "von_z": 3400,
+     "bis_z": 3915,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf"
+    },
+    {
+     "name": "Rippe zum Südostgrat bei Punkt 4167",
+     "von_z": 3915,
+     "bis_z": 4167,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Südostgrat zum Hauptgipfel",
+     "von_z": 4167,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=389152",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/studerhorn-1907/alpinism/traverse-west-ridge-east-ridge-170",
+    "https://www.bergwelten.com/h/oberaarjochhuette"
+   ],
+   "offen": "Wikipedia deutsch nennt die Route „Südliche Ostwandrippe“ mit SS, IV und 8 bis 10 Stunden ab dem Oberen Studerjoch, ohne Jahr und ohne Erstbegeher. Der Platzhalter 1895 in daten/routen.json („Otto Walter“, Quelle „gewürfelt“) ist nicht belegt. Das Alpine Journal 1913 (Farrar) nennt eine „reguläre Felsrippe südlich des Hängegletschers“ in der Ostwand: 1898 soll Rieders Partie sie vom Studerjoch zum Nebengipfel des Südostgrats gegangen sein (von Farrar bezweifelt, ob direkt), 1903 Farrar mit Daniel Maquignaz (Hängegletscher, dann Felsrippe, in rund 2 Stunden auf den Grat), 1907 Farrar mit Reade, 1909 Thomas und 1911 Millington. Das Jahr 1898 ist deshalb „wahrscheinlich“, ein früherer Versuch ist nicht auszuschließen. Die Rippe führt zum Südostgrat und über ihn zum Hauptgipfel, der Wegpunkt am Vorgipfel Punkt 4167 und der Ausgang sind aus der Südostgrat-Beschreibung (Bergsteigen.com) übernommen. Das Obere Studerjoch (3398 m) liegt nach SAC 1,5 Stunden von der Oberaarjochhütte, im Raster auf dem Plateau bei rund 3390 bis 3400 m an der Stelle unter dem Studerhorn. Weil die Hütte über dem Oberaarjoch steht und der Studergletscher tiefer liegt, geht die Höhe am Anfang runter (3258 auf 2950 m). Die Rippe selbst folgt im Raster dem Grat von der Studerfirn-Plateau (3400 m) zum Südostgrat; Lage der Zwischenpunkte geschätzt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=389152",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/studerhorn-1907/alpinism/traverse-west-ridge-east-ridge-170",
+    "Treffer https://www.bergwelten.com/h/oberaarjochhuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_FINSTERAARHORN_NORTHERN_EAST_FACE_RIB",
+   "name": "Nördliche Ostwandrippe (Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Oberaarjochhütte",
+     "lat": 46.52458,
+     "lon": 8.17299,
+     "z": 3258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberaarjoch",
+     "lat": 46.52589,
+     "lon": 8.17395,
+     "z": 3216,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Studergletscher, tiefste Stelle",
+     "lat": 46.53603,
+     "lon": 8.16103,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippe auf dem Studerfirn",
+     "lat": 46.54115,
+     "lon": 8.13581,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe, unterer Teil",
+     "lat": 46.53921,
+     "lon": 8.13442,
+     "z": 3342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe, Mitte",
+     "lat": 46.53837,
+     "lon": 8.13192,
+     "z": 3574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe, oberer Teil",
+     "lat": 46.53893,
+     "lon": 8.12858,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe unter dem Gipfelgrat",
+     "lat": 46.53698,
+     "lon": 8.12719,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Oberaarjoch und über den Studergletscher hinunter",
+     "von_z": 3258,
+     "bis_z": 2950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/studerhorn-1907/alpinism/traverse-west-ridge-east-ridge-170"
+    },
+    {
+     "name": "Gletscher zum Fuß der Wand",
+     "von_z": 2950,
+     "bis_z": 3110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/studerhorn-1907/alpinism/traverse-west-ridge-east-ridge-170"
+    },
+    {
+     "name": "Rippe in der Ostwand, Linie nur nach dem Raster",
+     "von_z": 3110,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    },
+    {
+     "name": "Obere Rippe zum Gipfel",
+     "von_z": 3800,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/133876835@N08/53342794082"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
+   ],
+   "offen": "Nur der Name ist belegt. Weder Wikipedia noch das SAC-Archiv noch das Alpine Journal nennen eine „Nördliche Ostwandrippe“ mit Verlauf, Grad, Jahr oder Erstbegeher (fünf Suchen und Seiten). Der Platzhalter 1895 in daten/routen.json („Cesare Neri“, Quelle „gewürfelt“) ist nicht belegt. Wikipedia deutsch kennt nur die „Südliche Ostwandrippe“; die nördliche Rippe ist deshalb als zweite Linie in der Ostwand nördlich der Südlichen Ostwandrippe angenommen. Die Linie ist rein nach dem Raster als Grat von der Gipfelnähe nach Osten-Nordosten zum Studerfirn gelegt, mit Fels IV als Schätzung. Der Anstieg von der Oberaarjochhütte ist der gleiche wie bei der Südlichen Ostwandrippe, mit runter von 3258 auf 2950 m am Anfang. Alle Höhen, der Grad und der Verlauf sind Annahmen. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_FINSTERAARHORN_DIRECT_EAST_FACE_ABOVE_GREY_TOWER",
+   "name": "Direkte Ostwand über dem Grauen Turm (Lage nach dem Nordostsporn)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordostsporns auf dem Unteraargletscher",
+     "lat": 46.54393,
+     "lon": 8.13192,
+     "z": 3216,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, unterer Teil",
+     "lat": 46.54309,
+     "lon": 8.13136,
+     "z": 3259,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, erste Stufe",
+     "lat": 46.54254,
+     "lon": 8.13025,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, Wandmitte",
+     "lat": 46.54198,
+     "lon": 8.12914,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn über der Mitte",
+     "lat": 46.54115,
+     "lon": 8.12858,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn unter dem Grauen Turm",
+     "lat": 46.54059,
+     "lon": 8.12747,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grauer Turm",
+     "lat": 46.53976,
+     "lon": 8.12692,
+     "z": 3974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkt zum Gipfel",
+     "lat": 46.53837,
+     "lon": 8.12525,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fuß des Sporns bis zum Grauen Turm",
+     "von_z": 3216,
+     "bis_z": 3974,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+    },
+    {
+     "name": "Über dem Grauen Turm direkt zum Gipfel",
+     "von_z": 3974,
+     "bis_z": 4274,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Quelle nennt eine „Direkte Ostwand über dem Grauen Turm“. Der Platzhalter 1915 in daten/routen.json („Hans Leitner“, Quelle „gewürfelt“) ist nicht belegt. Der Graue Turm ist nur auf dem Nordostsporn belegt (Alpine Journal 2004, rund 750 m über dem Fuß). Annahme: die Linie ist die obere Fortsetzung des Sporns über dem Grauen Turm und zählt als eigener Eintrag; sie fällt im Raster mit dem Nordostsporn zusammen. Grad, Jahr und Erstbegeher sind nicht belegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_FINSTERAARHORN_SOUTH_COULOIR_SOUTHEAST_FACE_COULOIR",
+   "name": "Südliches Couloir in der Südostwand (Lage nach dem SAC)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52172,
+     "lon": 8.11472,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig zum Rotloch",
+     "lat": 46.52394,
+     "lon": 8.12056,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 46.52839,
+     "lon": 8.13,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, unterer Teil",
+     "lat": 46.53,
+     "lon": 8.129,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, Mitte",
+     "lat": 46.532,
+     "lon": 8.1282,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, oberer Teil",
+     "lat": 46.534,
+     "lon": 8.1275,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang am Südostgrat",
+     "lat": 46.53587,
+     "lon": 8.12664,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Wandfuß",
+     "von_z": 3048,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/"
+    },
+    {
+     "name": "Südostwand, Rinne",
+     "von_z": 3450,
+     "bis_z": 4220,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 4220,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/",
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
+   ],
+   "offen": "Nur der Name ist belegt. Der Platzhalter 1895 in daten/routen.json („Daniel Morel“, Quelle „gewürfelt“) ist nicht belegt. Das SAC (Die Alpen, „Therese oder Patrick?“) zeigt in einem Buch von Charles Gos (1937) eine Linie mit Biwak etwa bei drei Fünfteln der Wandhöhe, die der Linie von 1982 nahekommt, es ist aber ein Hinweis, kein Beleg für eine frühere Begehung. Die Fragestellung des Artikels ist, ob Therese Baumgartner die erste Begehung machte, beantwortet wird sie nicht. Ob das Couloir hier dasselbe ist wie die Rinne von Colonna und Gabarrou (1982), ist nicht belegt; hier gleiche Linie angenommen. Die Wand ist nach dem SAC knapp 700 m hoch. Die Hütte als Ausgang und der Weg über das Rotloch sind nach den Führern angenommen, die Lage der Rinne ist dem Raster nach gelegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_FINSTERAARHORN_SOUTHEAST_FACE_COULOIR_COLONNA_GABARROU_1982",
+   "name": "Südostwand, Couloir (Colonna und Gabarrou 1982)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Wilfried Colonna und Patrick Gabarrou",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS, IV (SAC-Alpinführer Jungfrau Region 2010, Seiten 469 und 471), Wand knapp 700 m",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52172,
+     "lon": 8.11472,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig zum Rotloch",
+     "lat": 46.52394,
+     "lon": 8.12056,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 46.52839,
+     "lon": 8.13,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, unterer Teil",
+     "lat": 46.53,
+     "lon": 8.129,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, Mitte",
+     "lat": 46.532,
+     "lon": 8.1282,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, oberer Teil",
+     "lat": 46.534,
+     "lon": 8.1275,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang am Südostgrat",
+     "lat": 46.53587,
+     "lon": 8.12664,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Wandfuß",
+     "von_z": 3048,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/"
+    },
+    {
+     "name": "Südostwand, Rinne mit Eis und Schnee (knapp 700 m)",
+     "von_z": 3450,
+     "bis_z": 4220,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 4220,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-suedostgrat/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/",
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
+   ],
+   "offen": "Erstbegehung am 27. Mai 1982 durch Wilfried Colonna und Patrick Gabarrou (SAC, Die Alpen), Grad SS IV nach dem SAC-Führer. Die Begehung liegt nach 1963, vor_1963 ist falsch und rang_bis_1962 deshalb leer. Die Wand ist knapp 700 m hoch, die Linie ist ein Couloir in der Südostwand, die genaue Lage ist nirgends beschrieben und nach dem Raster gelegt (Rinne im Südostgrat-Hang unter dem Vorgipfel). Ausgangshütte, Zeit und Abstieg nennt der SAC-Artikel nicht, Ausgang von der Finsteraarhornhütte ist angenommen. Ein Biwak bei drei Fünfteln der Wandhöhe in einem Buch von 1937 (Gos) zeigt eine ähnliche Linie, ohne zu sagen, wer sie ging. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/therese-oder-patrick-38353/",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FINSTERAARHORN_NORDOSTSPORN_1904",
+   "name": "Nordostsporn (Hasler und Amatter 1904)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1904,
+   "erstbegeher": "Gustav Hasler und Fritz Amatter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ED (heutiger Führer, nach Venables im Alpine Journal 2004), rund 1050 m, 1983 in drei Tagen mit etwa 40 Seillängen",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordostsporns auf dem Unteraargletscher",
+     "lat": 46.54393,
+     "lon": 8.13192,
+     "z": 3216,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, unterer Teil",
+     "lat": 46.54309,
+     "lon": 8.13136,
+     "z": 3259,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, erste Stufe",
+     "lat": 46.54254,
+     "lon": 8.13025,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, Wandmitte",
+     "lat": 46.54198,
+     "lon": 8.12914,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn über der Mitte",
+     "lat": 46.54115,
+     "lon": 8.12858,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn unter dem Grauen Turm",
+     "lat": 46.54059,
+     "lon": 8.12747,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grauer Turm",
+     "lat": 46.53976,
+     "lon": 8.12692,
+     "z": 3974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn über dem Grauen Turm",
+     "lat": 46.53865,
+     "lon": 8.12692,
+     "z": 4090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, oberster Teil",
+     "lat": 46.53837,
+     "lon": 8.12525,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fuß des Sporns und linker Sporn, Biwakplatz",
+     "von_z": 3216,
+     "bis_z": 3454,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+    },
+    {
+     "name": "Sporn in der Mitte der Wand, Felsgrat mit Eis und Schnee",
+     "von_z": 3454,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+    },
+    {
+     "name": "Grauer Turm, glatte Platten wie Schieferplatten (Bell 1902 umgekehrt)",
+     "von_z": 3800,
+     "bis_z": 3974,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+    },
+    {
+     "name": "Sporn über dem Grauen Turm, Fels und Eis",
+     "von_z": 3974,
+     "bis_z": 4180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4180,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%20255-264%20Russell%20100YrsAgo.pdf",
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://www.wikiwand.com/en/articles/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
+   ],
+   "offen": "Neu eingetragen (P319: Nordostwand mit rund 1000 m Höhe, Verlauf bekannt). Erstbegehung am 16. Juli 1904 durch Gustav Hasler und Fritz Amatter (Alpine Journal 2004, Wikipedia, Bergwelten nennt Ostnordostsporn), Abmarsch vom Grimsel am 15. Juli, Fuß um 21.30 Uhr, Aufbruch aus dem Biwak um 3.30 Uhr, Gipfel um 6.30 Uhr (AJ 2004, Venables). Der Sporn steigt rund 1050 m aus einem gespaltenen Fuß auf dem Unteraargletscher, der Graue Turm sitzt rund 750 m über dem Fuß, zum Vorbeikommen brauchten sie knapp drei Stunden; 1902 kehrten Gertrude Bell und ihre Führer am Grauen Turm um. Zweite Begehung 1906 durch V. A. Fynn und H. Brüderlin (starker Steinschlag), dritte 1930 durch Miriam O’Brien (Underhill) mit Adolf und Fritz Rubi. Elf Begehungen zwischen 1904 und 1977 (Wikipedia). Der Grad ED ist der heutige Führer, Fels V und Eis 55 Grad sind geschätzt (keine Quelle nennt Seillängengrade). Die Quellen nennen keine Höhen der Zwischenpunkte, die Wegpunkte folgen dem Kamm im Raster (Sporn in Richtung Nordost vom Gipfel), die Höhen über 3800 m sind aus dem Verhältnis zum Fuß (3224 m) und dem Grauen Turm (750 m darüber) geschätzt, das Raster liest dort 190 m zu niedrig. Ein eigenes Zugangslager gibt es nicht, der Weg kam 1904 vom Grimsel über den Unteraargletscher. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%20255-264%20Russell%20100YrsAgo.pdf",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive",
+    "Treffer https://www.wikiwand.com/en/articles/Finsteraarhorn",
+    "Treffer https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FINSTERAARHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestflanke und Nordwestgrat, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1829,
+   "erstbegeher": "Jakob Leuthold und Johann Währen (Führer der Expedition von Franz Joseph Hugi, Hugi blieb am Hugisattel zurück)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (Wikipedia deutsch, Bergwelten), PD (Wikipedia englisch, UKClimbing), Gratkletterei II (Bergsteigen.com), Eis bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52172,
+     "lon": 8.11472,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig und Couloir hinter der Hütte",
+     "lat": 46.52561,
+     "lon": 8.11611,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher bei 3350 m",
+     "lat": 46.52727,
+     "lon": 8.11667,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatz (Punkt 3616)",
+     "lat": 46.53214,
+     "lon": 8.11753,
+     "z": 3616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher in der Westflanke",
+     "lat": 46.53642,
+     "lon": 8.11981,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hugisattel",
+     "lat": 46.53976,
+     "lon": 8.12275,
+     "z": 4088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfel",
+     "lat": 46.53837,
+     "lon": 8.12442,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig und Schrofen hinter der Hütte bis zum Gletscher",
+     "von_z": 3048,
+     "bis_z": 3350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28276"
+    },
+    {
+     "name": "Steiler Gletscherarm zum Frühstücksplatz am Südwestgrat",
+     "von_z": 3350,
+     "bis_z": 3616,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28276"
+    },
+    {
+     "name": "Südwestflanke, Hartschnee oder Eis mit Spalten zum Hugisattel",
+     "von_z": 3616,
+     "bis_z": 4088,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    },
+    {
+     "name": "Nordwestgrat, Fels II mit Schnee, ausgesetzt",
+     "von_z": 4088,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "https://www.bergwelten.com/t/b/28276",
+    "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "https://www.bergwelten.com/h/finsteraarhornhuette",
+    "https://www.bergfex.com/sommer/wallis/touren/hochtour/29786,finsteraarhorn-4274m-normale-route/"
+   ],
+   "offen": "Der Normalweg von der Finsteraarhornhütte ist die leichteste Linie (ZS-, PD). Annahme: Wegpunkte und Abschnitte wie die Route Südwestflanke und Nordwestgrat. Die Erstbesteigung am 10. August 1829 durch Jakob Leuthold und Johann Währen nennen Wikipedia, Bergwelten, SummitPost und das Alpine Journal (Farrar 1913, „W flank and NW arête“, das AJ 1913 nennt „Hans Wahren“). Der Eintrag in daten/routen.json (1865, „Ernst Bader“, Quelle „gewürfelt“) ist ein Platzhalter. Franz Joseph Hugi hatte 1828 den Hugisattel erreicht (Wikipedia) und blieb 1829 wegen einer Fußverletzung dort zurück (Bergwelten). Der Weg von 1829 begann nicht an der Finsteraarhornhütte: die erste Hütte steht erst seit 1905 (SAC, rund 200 m höher als die heutige), die heutige seit 1924. Die Route beginnt hier an der Hütte, weil sie die übliche Ausgangshöhe der Linie ist. Höhen: Hütte 3048 m (SAC), Frühstücksplatz 3616 m (Gulliver, Bergzeit), Hugisattel 4088 m (Bergwelten, Wikipedia deutsch; SummitPost und Bergsteigen.com nennen 4094), Couloir endet auf rund 3350 m (Bergsteigen.com). Zeit 4 bis 5 Stunden ab Hütte (Wikipedia). Die Lage der Zwischenpunkte ist aus dem Raster gelegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "Abruf https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "Abruf https://www.bergwelten.com/t/b/28276",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "Abruf https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "Treffer https://www.bergfex.com/sommer/wallis/touren/hochtour/29786,finsteraarhorn-4274m-normale-route/",
+    "Treffer https://www.bergwelten.com/h/finsteraarhornhuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_FINSTERAARHORN_SOUTHWEST_FLANK_AND_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_FINSTERAARHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordwestgrat und Südwestflanke zur Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1829,
+   "erstbegeher": "Jakob Leuthold und Johann Währen (Führer der Expedition von Franz Joseph Hugi, Hugi blieb am Hugisattel zurück)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (Wikipedia deutsch, Bergwelten), PD (Wikipedia englisch, UKClimbing), Gratkletterei II (Bergsteigen.com), Eis bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52172,
+     "lon": 8.11472,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig und Couloir hinter der Hütte",
+     "lat": 46.52561,
+     "lon": 8.11611,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher bei 3350 m",
+     "lat": 46.52727,
+     "lon": 8.11667,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatz (Punkt 3616)",
+     "lat": 46.53214,
+     "lon": 8.11753,
+     "z": 3616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher in der Westflanke",
+     "lat": 46.53642,
+     "lon": 8.11981,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hugisattel",
+     "lat": 46.53976,
+     "lon": 8.12275,
+     "z": 4088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfel",
+     "lat": 46.53837,
+     "lon": 8.12442,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Finsteraarhorn",
+     "lat": 46.5374,
+     "lon": 8.12605,
+     "z": 4274,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig und Schrofen hinter der Hütte bis zum Gletscher",
+     "von_z": 3048,
+     "bis_z": 3350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28276"
+    },
+    {
+     "name": "Steiler Gletscherarm zum Frühstücksplatz am Südwestgrat",
+     "von_z": 3350,
+     "bis_z": 3616,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28276"
+    },
+    {
+     "name": "Südwestflanke, Hartschnee oder Eis mit Spalten zum Hugisattel",
+     "von_z": 3616,
+     "bis_z": 4088,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    },
+    {
+     "name": "Nordwestgrat, Fels II mit Schnee, ausgesetzt",
+     "von_z": 4088,
+     "bis_z": 4274,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "https://flic.kr/photos/133876835@N08/53342794082",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "https://www.bergwelten.com/t/b/28276",
+    "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "https://www.bergwelten.com/h/finsteraarhornhuette",
+    "https://www.bergfex.com/sommer/wallis/touren/hochtour/29786,finsteraarhorn-4274m-normale-route/"
+   ],
+   "offen": "Bergsteigen.com nennt als Abstieg den Aufstiegsweg; die Abschnitte gelten in Gegenrichtung. Die Erstbesteigung am 10. August 1829 durch Jakob Leuthold und Johann Währen nennen Wikipedia, Bergwelten, SummitPost und das Alpine Journal (Farrar 1913, „W flank and NW arête“, das AJ 1913 nennt „Hans Wahren“). Der Eintrag in daten/routen.json (1865, „Ernst Bader“, Quelle „gewürfelt“) ist ein Platzhalter. Franz Joseph Hugi hatte 1828 den Hugisattel erreicht (Wikipedia) und blieb 1829 wegen einer Fußverletzung dort zurück (Bergwelten). Der Weg von 1829 begann nicht an der Finsteraarhornhütte: die erste Hütte steht erst seit 1905 (SAC, rund 200 m höher als die heutige), die heutige seit 1924. Die Route beginnt hier an der Hütte, weil sie die übliche Ausgangshöhe der Linie ist. Höhen: Hütte 3048 m (SAC), Frühstücksplatz 3616 m (Gulliver, Bergzeit), Hugisattel 4088 m (Bergwelten, Wikipedia deutsch; SummitPost und Bergsteigen.com nennen 4094), Couloir endet auf rund 3350 m (Bergsteigen.com). Zeit 4 bis 5 Stunden ab Hütte (Wikipedia). Die Lage der Zwischenpunkte ist aus dem Raster gelegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "gesucht": [
+    "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
+    "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
+    "Finsteraarhorn Agassizgrat Nordwestgrat integral Erstbegehung Agassizjoch",
+    "Finsteraarhorn Nordostpfeiler Nordostwand Hasler Amatter 1904 Erstbegehung Route Geschichte",
+    "Finsteraarhorn Ostwand Rippe Erstbegehung Studerjoch Oberaarjochhütte Ostwand TD Route Jahr",
+    "Finsteraarhorn Südostgrat Erstbegehung Erstbegeher Jahr Studerhorn Gemschlicke Oberaarjoch Geschichte Hugi",
+    "Finsteraarhorn Nordwestgrat Agassizgrat Agassizjoch ganzer Grat Finsteraarhornhütte SAC Tourenportal Hochtour ZS",
+    "camptocamp Finsteraarhorn face est nervure sud-est Grey Tower couloir Colonna Gabarrou description",
+    "Oberaarjochhütte SAC Baujahr erbaut Geschichte Oberaarjoch Hütte 3256 m",
+    "Finsteraarhornhütte SAC Oberhasli Geschichte erbaut 1905 1924 Hütte Fieschergletscher Baujahr",
+    "Cordier Jakob Anderegg 1876 Finsteraarhorn Südostgrat Studerjoch Meyer Route Wiederholung Gipfel erreicht",
+    "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
+    "Abruf https://flic.kr/photos/133876835@N08/53342794082",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
+    "Abruf https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "Abruf https://www.bergwelten.com/t/b/28276",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "Abruf https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "Treffer https://www.bergfex.com/sommer/wallis/touren/hochtour/29786,finsteraarhorn-4274m-normale-route/",
+    "Treffer https://www.bergwelten.com/h/finsteraarhornhuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_FINSTERAARHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
