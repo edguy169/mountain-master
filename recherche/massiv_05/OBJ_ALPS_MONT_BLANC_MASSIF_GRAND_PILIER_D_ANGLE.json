@@ -146,7 +146,7 @@
      "steil_grad": 80,
      "griffe": 2,
      "haken": 8,
-     "fest": "fest",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
@@ -474,7 +474,7 @@
      "steil_grad": 80,
      "griffe": 2,
      "haken": 8,
-     "fest": "fest",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
@@ -522,7 +522,7 @@
      "steil_grad": 60,
      "griffe": 2,
      "haken": 0,
-     "fest": "fest",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
@@ -553,7 +553,7 @@
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1953,
-   "jahr_genau": "belegt",
+   "jahr_genau": "wahrscheinlich",
    "erstbegeher": "R. Hechtel und G. Kittelmann, 24. bis 26. Juli 1953",
    "rang_bis_1962": 3,
    "frei_bis_1962": null,
@@ -581,9 +581,9 @@
     },
     {
      "name": "Pointe Welzenbach (Lage geschätzt)",
-     "lat": 45.81398,
-     "lon": 6.89419,
-     "z": 3555,
+     "lat": 45.81305,
+     "lon": 6.89472,
+     "z": 3355,
      "genau": "geschätzt"
     },
     {
@@ -654,9 +654,9 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Südgrat der Aiguille Noire, meist am laufenden Seil, Stellen 4c und 5a",
+     "name": "Südgrat der Aiguille Noire, meist am laufenden Seil, Stellen 4c und 5a, bis zur Pointe Welzenbach",
      "von_z": 2673,
-     "bis_z": 3555,
+     "bis_z": 3355,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 0,
@@ -670,13 +670,13 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Ecke an der Pointe Ottoz, 5c",
-     "von_z": 3555,
+     "name": "Pointe Brendel und Pointe Ottoz, Stellen bis 5c, Ecke an der Pointe Ottoz",
+     "von_z": 3355,
      "bis_z": 3590,
-     "baustein": "Verschneidung",
+     "baustein": "Felsgrat",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 70,
      "griffe": 2,
      "haken": 3,
      "fest": "fest",
@@ -729,7 +729,7 @@
      "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
-     "fest": "fest",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
@@ -841,14 +841,16 @@
     "https://mono.gulliver.it/?p=436492",
     "https://www.ukclimbing.com/articles/page.php?id=4415",
     "https://grivel.com/blogs/grivel-stories/integrale-2-0-a-new-take-on-a-lengend",
-    "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle"
+    "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle",
+    "https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
    "gesucht": [
     "Peuterey integral Aiguille Noire Aiguille Blanche Grand Pilier d'Angle Mont Blanc first integral ascent year party Bivacco Craveri Lampugnani route description",
     "Abruf https://www.ukclimbing.com/articles/page.php?id=8414",
-    "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/"
+    "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
-   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. explorersweb schreibt vom Integral mit Gottner, Schmaderer und Krobath im Juli 1934, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen von Pointe Welzenbach (3.555 m), Ottoz (3.586 m) und Bich (3.753 m) stammen von UKC. Der Weg geht zwischen Wegpunkten runter."
+   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter."
   },
   {
    "id": "ROUTE_GRAND_PILIER_D_ANGLE_NORTH_FACE_BONATTIZAPPELLI",
@@ -1180,7 +1182,7 @@
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1953,
-   "jahr_genau": "belegt",
+   "jahr_genau": "wahrscheinlich",
    "erstbegeher": "R. Hechtel und G. Kittelmann, 24. bis 26. Juli 1953",
    "rang_bis_1962": 3,
    "frei_bis_1962": null,
@@ -1208,9 +1210,9 @@
     },
     {
      "name": "Pointe Welzenbach (Lage geschätzt)",
-     "lat": 45.81398,
-     "lon": 6.89419,
-     "z": 3555,
+     "lat": 45.81305,
+     "lon": 6.89472,
+     "z": 3355,
      "genau": "geschätzt"
     },
     {
@@ -1281,9 +1283,9 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Südgrat der Aiguille Noire, meist am laufenden Seil, Stellen 4c und 5a",
+     "name": "Südgrat der Aiguille Noire, meist am laufenden Seil, Stellen 4c und 5a, bis zur Pointe Welzenbach",
      "von_z": 2673,
-     "bis_z": 3555,
+     "bis_z": 3355,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 0,
@@ -1297,13 +1299,13 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Ecke an der Pointe Ottoz, 5c",
-     "von_z": 3555,
+     "name": "Pointe Brendel und Pointe Ottoz, Stellen bis 5c, Ecke an der Pointe Ottoz",
+     "von_z": 3355,
      "bis_z": 3590,
-     "baustein": "Verschneidung",
+     "baustein": "Felsgrat",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 70,
      "griffe": 2,
      "haken": 3,
      "fest": "fest",
@@ -1356,7 +1358,7 @@
      "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
-     "fest": "fest",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
@@ -1468,14 +1470,16 @@
     "https://mono.gulliver.it/?p=436492",
     "https://www.ukclimbing.com/articles/page.php?id=4415",
     "https://grivel.com/blogs/grivel-stories/integrale-2-0-a-new-take-on-a-lengend",
-    "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle"
+    "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle",
+    "https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
    "gesucht": [
     "Peuterey integral Aiguille Noire Aiguille Blanche Grand Pilier d'Angle Mont Blanc first integral ascent year party Bivacco Craveri Lampugnani route description",
     "Abruf https://www.ukclimbing.com/articles/page.php?id=8414",
-    "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/"
+    "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
-   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. explorersweb schreibt vom Integral mit Gottner, Schmaderer und Krobath im Juli 1934, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen von Pointe Welzenbach (3.555 m), Ottoz (3.586 m) und Bich (3.753 m) stammen von UKC. Der Weg geht zwischen Wegpunkten runter.",
+   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter.",
    "gleich_wie": "ROUTE_GRAND_PILIER_D_ANGLE_PEUTEREY_INTEGRAL"
   },
   {
@@ -1484,7 +1488,7 @@
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": null,
-   "jahr_genau": "belegt",
+   "jahr_genau": "wahrscheinlich",
    "erstbegeher": "wie Peuterey-Integral",
    "rang_bis_1962": 3,
    "frei_bis_1962": null,
@@ -1512,9 +1516,9 @@
     },
     {
      "name": "Pointe Welzenbach (Lage geschätzt)",
-     "lat": 45.81398,
-     "lon": 6.89419,
-     "z": 3555,
+     "lat": 45.81305,
+     "lon": 6.89472,
+     "z": 3355,
      "genau": "geschätzt"
     },
     {
@@ -1585,9 +1589,9 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Südgrat der Aiguille Noire, meist am laufenden Seil, Stellen 4c und 5a",
+     "name": "Südgrat der Aiguille Noire, meist am laufenden Seil, Stellen 4c und 5a, bis zur Pointe Welzenbach",
      "von_z": 2673,
-     "bis_z": 3555,
+     "bis_z": 3355,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 0,
@@ -1601,13 +1605,13 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Ecke an der Pointe Ottoz, 5c",
-     "von_z": 3555,
+     "name": "Pointe Brendel und Pointe Ottoz, Stellen bis 5c, Ecke an der Pointe Ottoz",
+     "von_z": 3355,
      "bis_z": 3590,
-     "baustein": "Verschneidung",
+     "baustein": "Felsgrat",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 70,
      "griffe": 2,
      "haken": 3,
      "fest": "fest",
@@ -1660,7 +1664,7 @@
      "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
-     "fest": "fest",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
@@ -1772,14 +1776,16 @@
     "https://mono.gulliver.it/?p=436492",
     "https://www.ukclimbing.com/articles/page.php?id=4415",
     "https://grivel.com/blogs/grivel-stories/integrale-2-0-a-new-take-on-a-lengend",
-    "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle"
+    "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle",
+    "https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
    "gesucht": [
     "Peuterey integral Aiguille Noire Aiguille Blanche Grand Pilier d'Angle Mont Blanc first integral ascent year party Bivacco Craveri Lampugnani route description",
     "Abruf https://www.ukclimbing.com/articles/page.php?id=8414",
-    "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/"
+    "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
-   "offen": "Nach UKC geht der Abstieg vom Mont Blanc über den Arête des Bosses zum Goûter oder über den Dreimonts-Weg zur Aiguille du Midi, der Eintrag wiederholt den Aufstieg als Weg. Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. explorersweb schreibt vom Integral mit Gottner, Schmaderer und Krobath im Juli 1934, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen von Pointe Welzenbach (3.555 m), Ottoz (3.586 m) und Bich (3.753 m) stammen von UKC. Der Weg geht zwischen Wegpunkten runter.",
+   "offen": "Nach UKC geht der Abstieg vom Mont Blanc über den Arête des Bosses zum Goûter oder über den Dreimonts-Weg zur Aiguille du Midi, der Eintrag wiederholt den Aufstieg als Weg. Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter.",
    "gleich_wie": "ROUTE_GRAND_PILIER_D_ANGLE_PEUTEREY_INTEGRAL"
   }
  ]
