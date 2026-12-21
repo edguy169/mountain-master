@@ -1,0 +1,1604 @@
+{
+ "ziel": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_GANGAPURNA",
+ "name": "Gangapurna",
+ "hoehe": 7455,
+ "lat": 28.60472,
+ "lon": 83.96417,
+ "gestein": [
+  {
+   "was": "Annapurna-Massiv, oberhalb der Annapurna-Abschiebung",
+   "gestein": "unmetamorphe Meeresablagerungen der Tethys (Annapurna-Formation, Gelbe Formation); die Quelle sagt nicht, welche Teile der Gangapurna darin liegen",
+   "fest": null,
+   "quelle": "https://virtualexplorer.com.au/article/2014/337/the-deepest-canyon-of-the-earth/tethyan.sedimentary.html"
+  },
+  {
+   "was": "Annapurna-Massiv, Grenze zwischen Gneis unten und Tethys-Gesteinen oben",
+   "gestein": "flach nach Norden fallende Störung (Annapurna Detachment, 20 bis 30 Grad), unten Gneis und Marmor, oben unmetamorphe Gesteine; die Quelle ordnet keine Route zu",
+   "fest": null,
+   "quelle": "https://earth.web.ox.ac.uk/node/3827661"
+  },
+  {
+   "was": "Südwand der Gangapurna, Kanadier 1981",
+   "gestein": "Felsrinnen mit Wassereis und gemischtes Gelände von 75 bis 80 Grad, Gesteinsart nicht genannt",
+   "fest": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gangapurna",
+   "lat": 28.60472,
+   "lon": 83.96417,
+   "z": 7455,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/GANG"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1965 der Deutschen im Annapurna-Heiligtum",
+   "lat": 28.53306,
+   "lon": 83.91194,
+   "z": 3750,
+   "genau": "geschätzt",
+   "baujahr": 1965,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 1965 auf der linken Seitenmoräne",
+   "lat": 28.555,
+   "lon": 83.93861,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": 1965,
+   "lager": "Lager 1",
+   "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 1965 am Rand des Eisbruchs",
+   "lat": 28.565,
+   "lon": 83.96194,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": 1965,
+   "lager": "Lager 2",
+   "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 1965 auf der Felsrippe (Balkon)",
+   "lat": 28.58083,
+   "lon": 83.96472,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": 1965,
+   "lager": "Lager 3",
+   "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 1965 unter dem Eisabbruch",
+   "lat": 28.58306,
+   "lon": 83.97556,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": 1965,
+   "lager": "Lager 4",
+   "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Gangapurna und Annapurna III (Lager 5 1965)",
+   "lat": 28.59583,
+   "lon": 83.98389,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": 1965,
+   "lager": "Lager 5",
+   "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1981 der Kanadier im Annapurna-Heiligtum",
+   "lat": 28.54028,
+   "lon": 83.92556,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": 1981,
+   "lager": "Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1983 der Jugoslawen nördlich des Bergs",
+   "lat": 28.63528,
+   "lon": 83.98444,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": 1983,
+   "lager": "Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG83302/1983"
+  }
+ ],
+ "bemerkung_orte": "Höhen nach dem Himalayan Journal 27 (Fuß in Meter umgerechnet) und der Himalayan Database. Lagen im Copernicus-Gitter an die Höhe angepasst und geschätzt, nur der Gipfel hat feste Koordinaten (Massivliste). Das Gitter liest an steilen Wänden sehr niedrig.",
+ "bemerkung_fehlend": "Nicht beschrieben sind 1974 die Japaner am Ostgrat von Süden (Gipfel 13. Mai), 1981 die Meiji-Universität am Nordwestgrat und Nordostgrat (Lawine mit zwei Toten, Abbruch bei 7000 m laut Explorersweb, die Datenbank führt Gipfel am 26. September), 1983 Amerikaner und Österreicher am Ostgrat von Süden, 1984 und 1985 die Südkoreaner an der Nordwand (Gipfel 31. Januar 1985), 1985 Briten am Ostsporn und Nordostgrat und Polen am Ostgrat, 1986 Südkoreaner am Nordwestgrat und Nordostgrat und am Ostgrat von Süden, 1987 Isländer, 1989 Jugoslawen an der Nordwand und am Nordostgrat, 1991 Schweizer am Nordwestsporn und Nordostgrat, 1991 Spanier an der Nordwand (bis 5900 m, dann Nordsporn zum Nordgrat bis 6400 m nach dem AAJ 1992), 1991 Amerikaner, 1998 Briten und 2018 Australier am Ostgrat und Westgrat, 1999 Amerikaner am Südgrat, 2009 Iraner am Ostgrat von Norden, 2015 Japaner am Nordostgrat, 2016 Japaner an der Nordwand, 2019 Italiener an der Nordseite auf der koreanischen Route und 2022 Ecuadorianer an der Südwand. Für diese Einträge fehlen Lager und Gelände. Das Gelände der Gangapurna-West-Versuche (2017 Messner und Pruenster, Nordwand bis 6200 m, 2019 Amerikaner, Südostsporn) gehört zum Nachbargipfel.",
+ "routen": [
+  {
+   "id": "ROUTE_GANGAPURNA_SOUTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Südseite zum Sattel zur Annapurna III und Ostgrat, Erstbesteigung (Deutsche 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Gunter Hauser, Ludwig Greissl, Hermann Kollensperger, Erich Reismüller, Ang Temba Sherpa und Phu Dorje Sherpa am 6. Mai 1965 um 14.35 Uhr (Leiter Hauser, Deutscher Alpenverein), zweite Gruppe am 8. Mai um 10.20 Uhr (Wünsche, Seibold und Pemba Norbu, laut Datenbank auch Ehlers und Ekkerlein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, Eishang 55 Grad",
+   "grad_uiaa": "Fels 0, Eis 4 (aus 55 Grad)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1965",
+     "lat": 28.53306,
+     "lon": 83.91194,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1965 auf 14.100 Fuß",
+     "lat": 28.555,
+     "lon": 83.93861,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1965 auf 16.400 Fuß",
+     "lat": 28.565,
+     "lon": 83.96194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1965 auf 18.700 Fuß",
+     "lat": 28.58083,
+     "lon": 83.96472,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1965 auf 20.350 Fuß",
+     "lat": 28.58306,
+     "lon": 83.97556,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zur Annapurna III, Lager 5 1965 auf 22.300 Fuß",
+     "lat": 28.59583,
+     "lon": 83.98389,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangapurna",
+     "lat": 28.60472,
+     "lon": 83.96417,
+     "z": 7455,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Östlicher Annapurna-Gletscher, eine große Spalte und ein Eissee sperrten den direkten Zugang, deshalb über die linke Seitenmoräne, Basislager am 6. April, Lager 1 auf rund 14.100 Fuß etwa 350 Fuß über dem Gletscher, am 21. April von einer Staublawine zerstört (ein Zelt über die Moräne gefegt, niemand verletzt, Verpflegung verloren)",
+     "von_z": 3750,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Anstieg zum Rand des Eisbruchs, Gelände nicht näher beschrieben, Lager 2 auf rund 16.400 Fuß (die Datenbank nennt 5000 m, ein Brief 4900 m)",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Eisbruch mit riesigen Eisblöcken zwischen Lager 2 und 3, durch eine Rinne zu einer Felsrippe wie ein Balkon, Lager 3 auf rund 18.700 Fuß (5700 m)",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Steile Hänge unter einem Eisabbruch, Lager 4 auf rund 20.350 Fuß, Schnee floss über den Abbruch und begrub die Zelte, Neigung geschätzt",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Eiswand von rund 1300 Fuß (etwa 400 m) zum Sattel zwischen Gangapurna und Annapurna III, über eine Randkluft, dann harter Firn und ein Eishang mit 55 Grad, Fixseile, Stufen und Haken, sieben Tage in der Wand bei Schneesturm, ständige Lawinengefahr, Hänge vor 11 Uhr gequert, Lager 5 auf rund 22.300 Fuß am Sattel, am 9. Mai traf beim Abstieg eine große Lawine Lager 4 und verschüttete Ehlers und Phurbar Kitar",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": true,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Ostgrat über einen Vorgipfel zum Hauptgipfel, tiefer Schnee mit Spuren treten, starker Wind, am 6. Mai ab etwa 8 Uhr von Lager 5, Gipfel um 14.35 Uhr, danach Sturm, Abstieg zum Lager 5 in der Dämmerung, Neigung geschätzt",
+     "von_z": 6800,
+     "bis_z": 7455,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/",
+    "https://himalayan-database.climbing-history.org/expedition/GANG65101/1965",
+    "https://himalayan-database.climbing-history.org/peak/GANG",
+    "https://en.wikipedia.org/wiki/Gangapurna",
+    "https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+   ],
+   "offen": "Wikipedia nennt die Linie Südwand und Ostgrat, die Datenbank Ostgrat von Süden, das Himalayan Journal Südflanke mit dem Sattel zwischen Gangapurna und Annapurna III. Höhen in Fuß (Himalayan Journal 27, Bericht von Hauser, aus dem Alpine Journal übersetzt) in Meter umgerechnet, Basislager 12.300 Fuß (3750 m), Lager 1 14.100 Fuß (4297 m), Lager 2 16.400 Fuß (4999 m), Lager 3 18.700 Fuß (5700 m), Lager 4 20.350 Fuß (6203 m), Lager 5 22.300 Fuß (6797 m). Die Datenbank nennt 3750, 4300, 5000, 5700, 6200 und 6800 m und für das Fixseil 0 m, die Briefe beschreiben aber Fixseile in der Eiswand. Die Gipfelzeit 14.35 Uhr (Datenbank) und 2.35 Uhr nachmittags (Himalayan Journal) stimmt überein. Die Datenbank führt sechs Erstbesteiger, Wikipedia nur drei (Reismüller und die beiden Sherpas), peakbook nennt den 5. Mai. Das Himalayan Journal nennt als zweite Gruppe Wünsche, Seibold und Pemba Norbu, Ekkerlein und Ehlers kamen später an, die Datenbank führt beide als Gipfelbesteiger. Die Neigungen außer 55 Grad und die Lage der Lager im Gitter sind geschätzt (Stufe B). Das Hochgebirgsgestein ist nicht beschrieben.",
+   "gesucht": [
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Abruf https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG65101/1965",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG",
+    "Abruf https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "Treffer https://en.wikipedia.org/wiki/Gangapurna",
+    "Abruf https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GANGAPURNA_NORTH_FACE",
+   "name": "Nordwand und Nordostgrat (Jugoslawen 1983)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Stane Belak-Srauf, Pavle Kozjek, Marjan Kregar und Emil Tratnik am 27. Oktober 1983 (Jugoslawische Expedition, Leiter Belak-Srauf, zehn Mitglieder, ohne Sauerstoff)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, Eis 60 bis 65 Grad",
+   "grad_uiaa": "Fels 0, Eis 5 (aus 60 bis 65 Grad)",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1983",
+     "lat": 28.63528,
+     "lon": 83.98444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager 1983",
+     "lat": 28.62917,
+     "lon": 83.98278,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1983",
+     "lat": 28.62417,
+     "lon": 83.97889,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1983",
+     "lat": 28.61472,
+     "lon": 83.97417,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Nordostgrat 1983 auf rund 7000 m",
+     "lat": 28.60972,
+     "lon": 83.96778,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangapurna",
+     "lat": 28.60472,
+     "lon": 83.96417,
+     "z": 7455,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anreise Dumre und Manang zum Basislager am 8. Oktober (4900 m laut Lagerliste, Novak nennt 5200 m), Vorgeschobenes Basislager am 10. Oktober auf 5300 m, Zustieg geschätzt",
+     "von_z": 4900,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG83302/1983"
+    },
+    {
+     "name": "Hänge zu Lager 1, am 15. Oktober auf 5600 m, bis zu 2 m Neuschnee zerstörte die Zelte, sie wurden neu aufgebaut (Novak), Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG83302/1983"
+    },
+    {
+     "name": "Hänge zu Lager 2, am 17. Oktober auf 6150 m (Novak nennt rund 5900 m), Steinschlag traf Tratnik, ein Serac traf Brisar, beide nicht schwer verletzt, Neigung geschätzt",
+     "von_z": 5600,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG83302/1983"
+    },
+    {
+     "name": "Hauptschwierigkeit zwischen Lager 2 und dem Grat auf rund 7000 m, hartes Eis mit 60 bis 65 Grad, Fixseil bis zum Grat (1200 m Fixseil insgesamt)",
+     "von_z": 6150,
+     "bis_z": 7000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": true,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG83302/1983"
+    },
+    {
+     "name": "Nordostgrat, am 27. Oktober um 2 Uhr von Lager 2 aufgebrochen, letztes Fixseil ab 7000 m, Gipfel um 12.40 Uhr bei starkem Wind und klarem Wetter, Tratnik stieg vom Basislager auf und stand um 13 Uhr oben, Neigung geschätzt",
+     "von_z": 7000,
+     "bis_z": 7455,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG83302/1983"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GANG83302/1983",
+    "https://himalayan-database.climbing-history.org/peak/GANG",
+    "https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "https://publications.americanalpineclub.org/articles/12199024901/Asia-Nepal-Gangapurna-North-Face"
+   ],
+   "offen": "Die Liste nennt die Linie Nordwand. Die Datenbank führt zwei Besteigungen als Nordwand und Nordostgrat, 1983 die Jugoslawen unter Belak-Srauf (hier beschrieben) und 1989 Jugoslawen (Gipfel 1. Oktober 1989, nicht gelesen). Explorersweb nennt Nordwand zum Nordostgrat mit erster Begehung 1983. Das AAJ 1990 spricht von einer kleinen slowenischen Mannschaft auf der bis dahin unbegangenen Nordwand (nur als Suchtreffer gesehen), die Fotohinweise der Datenbank nennen slowenische Routen von 1983 und 1989. Basislager 4900 m (Lagerliste) gegen 5200 m (Novak) und Lager 2 6150 m gegen rund 5900 m (Novak) sind ein Widerspruch der Quelle, hier gelten die Lagerlisten. Die Datenbank gibt die Gipfelzeit mit 12.40 Uhr an, ein Mitglied nennt 13 Uhr. Die Lage der Lager am Nordhang ist geschätzt, nur 60 bis 65 Grad ist eine Angabe der Quelle (Stufe B).",
+   "gesucht": [
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG83302/1983",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG",
+    "Abruf https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "Treffer https://publications.americanalpineclub.org/articles/12199024901/Asia-Nepal-Gangapurna-North-Face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANGAPURNA_SUEDWAND_KANADIER_1981",
+   "name": "Südwand, Kanadier 1981 (Alpinstil)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "John Lauchlan und James Blench am 30. April 1981 gegen 15 Uhr (Kanadische Expedition, Leiter Lauchlan, vier Mitglieder aus Seebe in Alberta, ohne Sauerstoff, ohne Fixseile), Dwayne Congdon und Dave McNab kehrten am 27. April um",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, Eis bis rund 80 Grad, gemischt 75 bis 80 Grad",
+   "grad_uiaa": "Fels 5, Eis 6 (aus 80 Grad Eis und 75 bis 80 Grad gemischt)",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1981",
+     "lat": 28.54028,
+     "lon": 83.92556,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akklimatisationslager 1981",
+     "lat": 28.55083,
+     "lon": 83.94,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager 1981",
+     "lat": 28.5525,
+     "lon": 83.96,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle 1981 auf 5480 m",
+     "lat": 28.57972,
+     "lon": 83.94833,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager an der Randkluft 1981",
+     "lat": 28.57944,
+     "lon": 83.96361,
+     "z": 5940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schneehöhle 1981",
+     "lat": 28.59,
+     "lon": 83.94667,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serac-Biwak 1981",
+     "lat": 28.59806,
+     "lon": 83.96111,
+     "z": 6860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels-Biwak 1981",
+     "lat": 28.60139,
+     "lon": 83.96333,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1981 auf 7070 m",
+     "lat": 28.6025,
+     "lon": 83.96194,
+     "z": 7070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangapurna",
+     "lat": 28.60472,
+     "lon": 83.96417,
+     "z": 7455,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anreise Pokhara, Modi Khola, Annapurna-Heiligtum, Basislager am 28. März, Akklimatisationslager am 7. April auf 4570 m, Gelände geschätzt",
+     "von_z": 4000,
+     "bis_z": 4570,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    },
+    {
+     "name": "Zustieg zum Vorgeschobenen Basislager am 10. April auf 5190 m, ab hier ohne Fixseile im Alpinstil, Gelände geschätzt",
+     "von_z": 4570,
+     "bis_z": 5190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    },
+    {
+     "name": "Wand mit rund 45 Grad, Schneehöhle am 15. April auf 5480 m",
+     "von_z": 5190,
+     "bis_z": 5480,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    },
+    {
+     "name": "Wand mit rund 45 Grad zur Randkluft, Lager an der Randkluft am 20. April auf 5940 m",
+     "von_z": 5480,
+     "bis_z": 5940,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    },
+    {
+     "name": "Eiswand mit rund 60 Grad, Schneehöhle am 23. April auf 6550 m, Congdon und McNab kehrten am 27. April um",
+     "von_z": 5940,
+     "bis_z": 6550,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": true,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    },
+    {
+     "name": "Felsrinnen mit Wassereis, nach der Quelle zwischen etwa 6500 und 7000 m sehr schwieriges Klettern mit bis zu rund 80 Grad Eis, Serac-Biwak am 27. April auf 6860 m, Verteilung der Neigung geschätzt",
+     "von_z": 6550,
+     "bis_z": 6860,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": true,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    },
+    {
+     "name": "Gemischtes Gelände mit 75 bis 80 Grad, Fels-Biwak am 28. April auf 6950 m, schlechtes Biwak am 29. April auf 7070 m, Verteilung der Neigung geschätzt",
+     "von_z": 6860,
+     "bis_z": 7070,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": true,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    },
+    {
+     "name": "Oberer Teil, nicht beschrieben, Gipfel am 30. April gegen 15 Uhr durch Lauchlan und Blench, Blench litt stark unter der Höhe, Lauchlan ließ ihn am 1. Mai bis zur oberen Schneehöhle ab, Neigung geschätzt",
+     "von_z": 7070,
+     "bis_z": 7455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GANG81101/1981",
+    "https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "https://publications.americanalpineclub.org/articles/12198223301",
+    "https://publications.americanalpineclub.org/articles/13201214165",
+    "https://www.pioletsdor.net/index.php/en/archives/home-2/2017-honoured-ascents/84-gangapurna-7-455m-nepal"
+   ],
+   "offen": "Die Datenbank nennt die Südwand als neue Route, 45 Grad, eine Eiswand mit 60 Grad und Felsrinnen mit Wassereis, Wasserfallkletterer als Mitglieder, 21.500 bis 23.000 Fuß sehr schwierig, die Lager als Schneehöhlen und Biwaks mit Höhen und Daten. Das Basislager gibt die Datenbank mit 4000 m an (13.500 Fuß). Quellen sind AAJ 56 (1982), Mountain 80 (Juli 1981) und das Canadian Alpine Journal 65 (1982), die ich nur als Titel in der Datenbank und als Suchtreffer sah. Die Datenbank trägt für Congdon und McNab irrtümlich ein Gipfeldatum am 23. April. Explorersweb nennt die Gipfelzeit 15 Uhr, die Datenbank gegen 15 Uhr. Die Verteilung der steilen Teile auf die drei oberen Abschnitte ist geschätzt, die Quelle nennt nur die Spannen. Das Piolet-d-Or-Archiv sieht die koreanische Südwandroute von 2016 als direkte Variante dieser Kanadierroute, Näheres ist nicht gelesen (Stufe B).",
+   "gesucht": [
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG81101/1981",
+    "Abruf https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "Treffer https://publications.americanalpineclub.org/articles/12198223301",
+    "Treffer https://publications.americanalpineclub.org/articles/13201214165",
+    "Treffer https://www.pioletsdor.net/index.php/en/archives/home-2/2017-honoured-ascents/84-gangapurna-7-455m-nepal"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANGAPURNA_NORDWAND_FRANZOSEN_VERSUCH_1990",
+   "name": "Nordwand, Versuch der Franzosen 1990 (bis 6440 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "Französische Expedition unter Pierre Neyret (fünf Mitglieder, ohne Träger und Sauerstoff), höchster Punkt 6440 m (Neyret und Bruno Beatrix), 6400 m (Deslandres, Elisabeth und Jacques Neyret), ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, 50 bis 60 Grad",
+   "grad_uiaa": "Fels 0, Eis 4 (aus 50 bis 60 Grad)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1990 der Franzosen",
+     "lat": 28.63194,
+     "lon": 83.98944,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1990, östlich der Lawinenbahn vom Tarke Kang",
+     "lat": 28.62722,
+     "lon": 83.985,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Fixseils am 18. Oktober 1990",
+     "lat": 28.61472,
+     "lon": 83.97444,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1990 in der Nordwand",
+     "lat": 28.60972,
+     "lon": 83.97306,
+     "z": 6440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Basislager am 30. September, Lager 1 am 5. Oktober auf 5400 m, wegen einer großen Lawine vom Tarke Kang weit östlich davon aufgestellt, Zustieg geschätzt",
+     "von_z": 4850,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG90301/1990"
+    },
+    {
+     "name": "Schnee und Eis mit rund 50 bis 60 Grad, schwierig, Fixseil bis 6100 m am 18. Oktober, 30 cm Neuschnee beim Warten in Lager 1, ein Tag im Basislager wegen Lawinen",
+     "von_z": 5400,
+     "bis_z": 6100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": true,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG90301/1990"
+    },
+    {
+     "name": "Fixseil bis 6400 m am 20. Oktober, am 22. Oktober verließen Bruno Beatrix und Pierre Neyret Lager 1, Neyret blieb am Ende des Fixseils müde und kalt zurück, Beatrix verlor einen Verpflegungssack und stieg ebenfalls ab, höchster Punkt 6440 m",
+     "von_z": 6100,
+     "bis_z": 6440,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": true,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG90301/1990"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GANG90301/1990",
+    "https://publications.americanalpineclub.org/articles/12199123903",
+    "https://himalayan-database.climbing-history.org/peak/GANG",
+    "https://publications.americanalpineclub.org/articles/12199024901/Asia-Nepal-Gangapurna-North-Face"
+   ],
+   "offen": "Die Datenbank führt die Expedition mit Gipfeldatum 22. Oktober 1990 im Kopf, die Felder sagen ohne Gipfel und Abbruch bei 6440 m (Widerspruch, hier gilt ohne Gipfel). Der AAJ-Titel heißt Nordwestwand, die Datenbank Nordwand. Die Tabelle nennt 0 m Fixseil, die Notizen beschreiben rund 200 m nach dem 5. Oktober, dann Fixseil bis 6100 m am 18. und 6400 m am 20. Oktober. Das AAJ 1991 spricht vom Versuch einer zweiten Begehung der jugoslawischen Route von 1989 an der Nordwestwand (nur als Suchtreffer gesehen). Die Lage der Wegpunkte ist geschätzt (Stufe C).",
+   "gesucht": [
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG90301/1990",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG",
+    "Treffer https://publications.americanalpineclub.org/articles/12199123903",
+    "Treffer https://publications.americanalpineclub.org/articles/12199024901/Asia-Nepal-Gangapurna-North-Face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GANGAPURNA_NORDWESTGRAT_JAPANER_VERSUCH_1971",
+   "name": "Nordwestgrat, Versuch der Japaner aus Hachioji 1971 (bis rund 6960 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Hachioji Himalaya Mountaineering Expedition unter Katsuhiko Miyoshi (sieben Mitglieder, vier Träger, ohne Sauerstoff), höchster Punkt rund 6960 m (Datenbank 7000 m), ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, Eisgrat messerscharf",
+   "grad_uiaa": "Fels 0, Eis 5 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1971 mitten auf dem Gletscher",
+     "lat": 28.64111,
+     "lon": 83.96056,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1971 nahe dem Aufstiegsgrat",
+     "lat": 28.62722,
+     "lon": 83.94167,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1971 am Steilhang",
+     "lat": 28.61278,
+     "lon": 83.94778,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1971, 150 m unter dem Schneedom",
+     "lat": 28.60833,
+     "lon": 83.95833,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1971 auf dem Messergrat",
+     "lat": 28.60667,
+     "lon": 83.95722,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1971, rund 60 m über Lager 4",
+     "lat": 28.60806,
+     "lon": 83.96083,
+     "z": 6960,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Basislager auf 5000 m (Gepäck am 1. April oben), Lager 1 am 5. April auf 5300 m nahe dem Aufstiegsgrat, später Vorgeschobenes Basislager, von dort Lawinen vom Glacier Dome gesehen",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+    },
+    {
+     "name": "Zwei Eisbrüche, der erste von rund 10 m wurde von Maniwa und Miyoshi geklettert, der zweite von rund 30 m kostete fünf Tage mit Schraubhaken und Strickleiter, Lage der Stufen geschätzt, Lager 2 am 12. April auf 6000 m am Steilhang",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": true,
+     "quelle": "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+    },
+    {
+     "name": "Steilhänge zu Lager 3 am 29. April auf 6750 m, rund 150 m unter dem Schneedom genannten Nebengipfel, Neigung geschätzt",
+     "von_z": 6000,
+     "bis_z": 6750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+    },
+    {
+     "name": "Grat zu Lager 4 am 10. Mai auf 6900 m, die Strecke zwischen Lager 3 und 4 mit Eishaken und leichten Metallstäben alle 10 m gesichert, Neigung geschätzt",
+     "von_z": 6750,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": true,
+     "quelle": "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+    },
+    {
+     "name": "Messerscharfer Eisgrat, bis 11. Mai rund 60 m über Lager 4 gesichert, am Abend des 12. Mai Abbruch, nach der Einschätzung brauchten die nächsten 300 m viele weitere gute Tage, die Datenbank nennt 7000 m als höchsten Punkt, Neigung geschätzt",
+     "von_z": 6900,
+     "bis_z": 6960,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": true,
+     "quelle": "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/",
+    "https://himalayan-database.climbing-history.org/expedition/GANG71101/1971",
+    "https://himalayan-database.climbing-history.org/peak/GANG",
+    "https://explorersweb.com/forgotten-7000ers-gangapurna/"
+   ],
+   "offen": "Das Himalayan Journal 31 (Miyoshi) beschreibt den Nordwestgrat mit Lagern auf 5300, 6000, 6750 und 6900 m und Abbruch am 12. Mai, ohne Gipfel. Die Datenbank führt die Expedition als Nordwestgrat und Nordostgrat mit Gipfeldatum 10. Mai 1971 im Kopf und Gipfelfeldern auf falsch, Abbruch bei 7000 m (Widerspruch, hier gilt ohne Gipfel). Das Himalayan Journal nennt rund 3600 m mitgebrachte Fixseile aus 8 und 6 mm Nylon. Die Nordwand der Gangapurna steht nur als Fotounterschrift (vom Lager 3). Die Lage der Wegpunkte und die Neigungen sind geschätzt (Stufe C).",
+   "gesucht": [
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Abruf https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG71101/1971",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG",
+    "Abruf https://explorersweb.com/forgotten-7000ers-gangapurna/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GANGAPURNA_WESTGRAT_SUED_JAPANER_1971",
+   "name": "Westgrat von Süden (Japaner aus Nagano 1971)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Kiyoshi Shimizu, Takeshi Akahane und Girme Dorje Sherpa am 15. Oktober 1971 um 14.15 Uhr (Nagano Mountaineering Association, Leiter Shimizu, zehn Mitglieder und acht Träger, ohne Sauerstoff), danach acht Tote",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 1971 der Nagano-Expedition",
+     "lat": 28.57639,
+     "lon": 83.92278,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1971 (Lawine 16. Oktober)",
+     "lat": 28.58889,
+     "lon": 83.93778,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1971",
+     "lat": 28.59889,
+     "lon": 83.94139,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1971",
+     "lat": 28.60444,
+     "lon": 83.95722,
+     "z": 7120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangapurna",
+     "lat": 28.60472,
+     "lon": 83.96417,
+     "z": 7455,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Basislager (Annapurna-Heiligtum, Beginn am 7. September, Höhe nicht genannt) zu Lager 1 am 15. September auf 5180 m, Gelände nicht beschrieben, geschätzt",
+     "von_z": 5180,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG71301/1971"
+    },
+    {
+     "name": "Hänge zu Lager 3 am 9. Oktober auf 6850 m, die Japaner in Lager 3 hielten die Strecke für lawinengefährdet, Lager 2 auf 5900 m wurde am Nachmittag des 16. Oktober vermutlich von einer Lawine weggefegt, sechs Tote, Gelände geschätzt",
+     "von_z": 5900,
+     "bis_z": 6850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": true,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG71301/1971"
+    },
+    {
+     "name": "Westgrat zu Lager 4 am 13. Oktober auf 7120 m, Gelände nicht beschrieben, geschätzt",
+     "von_z": 6850,
+     "bis_z": 7120,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG71301/1971"
+    },
+    {
+     "name": "Gipfelaufbau, am 15. Oktober um 14.15 Uhr Shimizu, Akahane und Girme Dorje Sherpa auf dem Gipfel, Rückkehr zu Lager 4 gegen 19 Uhr, Gelände geschätzt",
+     "von_z": 7120,
+     "bis_z": 7455,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GANG71301/1971"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GANG71301/1971",
+    "https://himalayan-database.climbing-history.org/peak/GANG",
+    "https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "https://en.wikipedia.org/wiki/Gangapurna"
+   ],
+   "offen": "Die Datenbank nennt Lager 1 am 15. September auf 5180 m, Lager 2 am 22. September auf 5900 m, Lager 3 am 9. Oktober auf 6850 m, Lager 4 am 13. Oktober auf 7120 m und den Gipfel am 15. Oktober um 14.15 Uhr, Fixseile 0 m. Am 16. Oktober um 18 Uhr brach der Funkkontakt zu Lager 2 ab (drei Japaner und drei Sherpas), Lager 2 war vermutlich am Nachmittag von einer Lawine weggefegt, Girme Dorje und Pemba Norbu stiegen am 17. Oktober ab und verschwanden am 18. Oktober zwischen Lager 2 und 3 (rund 6300 m), insgesamt drei Mitglieder und fünf Sherpas tot (Explorersweb nennt acht Tote). Wikipedia nennt als zweite Besteigung 1971 eine japanische Expedition. Die Datenbank beschreibt weder Gelände noch Schwierigkeit (die Seite war gekürzt), die Neigungen und die Lage im Gitter sind geschätzt (Stufe C). Das Basislager hat keine Höhenangabe und ist deshalb kein Wegpunkt.",
+   "gesucht": [
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG71301/1971",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG",
+    "Abruf https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "Treffer https://en.wikipedia.org/wiki/Gangapurna"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANGAPURNA_SUEDWAND_DIREKT_KOREANER_2016",
+   "name": "Südwand direkt, Korean Way (Koreaner 2016)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": "Koreanische Mannschaft 2016, Gipfel am 20. Oktober 2016 laut Datenbankliste (Expedition GANG16301)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+",
+   "grad_uiaa": "Fels 6, Eis 5 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand 2016",
+     "lat": 28.58222,
+     "lon": 83.97194,
+     "z": 5955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2016 unter den Hauptschwierigkeiten",
+     "lat": 28.59417,
+     "lon": 83.95861,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangapurna",
+     "lat": 28.60472,
+     "lon": 83.96417,
+     "z": 7455,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Beginn der Hauptschwierigkeiten, Biwak auf 6000 m, Lage geschätzt",
+     "von_z": 5955,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/index.php/en/archives/home-2/2017-honoured-ascents/84-gangapurna-7-455m-nepal"
+    },
+    {
+     "name": "Südwand, nicht belegt, geschätzt, die Quelle nennt nur ED+ und 1500 m Wandhöhe",
+     "von_z": 6000,
+     "bis_z": 7455,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": true,
+     "quelle": "https://www.pioletsdor.net/index.php/en/archives/home-2/2017-honoured-ascents/84-gangapurna-7-455m-nepal"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214165",
+    "https://www.pioletsdor.net/index.php/en/archives/home-2/2017-honoured-ascents/84-gangapurna-7-455m-nepal",
+    "https://himalayan-database.climbing-history.org/peak/GANG"
+   ],
+   "offen": "Nur der Name ist belegt. Gesehen habe ich nur Ausschnitte der Suchergebnisse. Das AAJ 2017 (Kim Chang-ho) nennt die neue Linie Korean Way an der Südwand der Gangapurna mit der Bewertung ED+, das Piolet-d-Or-Archiv nennt 1500 m und ein Biwak auf 6000 m unter dem Beginn der Hauptschwierigkeiten und beschreibt sie als Variante der kanadischen Südwandroute von 1981. Die Datenbankliste führt 2016 eine koreanische Expedition an der Südwand mit Gipfel am 20. Oktober 2016. Alle Höhen außer dem Biwak auf 6000 m und die Neigungen sind geschätzt, der Fuß der Wand auf 5955 m ist aus 1500 m Wandhöhe berechnet.",
+   "gesucht": [
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "Treffer https://publications.americanalpineclub.org/articles/13201214165",
+    "Treffer https://www.pioletsdor.net/index.php/en/archives/home-2/2017-honoured-ascents/84-gangapurna-7-455m-nepal",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANGAPURNA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostgrat von Süden, Linie 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Gunter Hauser, Ludwig Greissl, Hermann Kollensperger, Erich Reismüller, Ang Temba Sherpa und Phu Dorje Sherpa am 6. Mai 1965 um 14.35 Uhr (Leiter Hauser, Deutscher Alpenverein), zweite Gruppe am 8. Mai um 10.20 Uhr (Wünsche, Seibold und Pemba Norbu, laut Datenbank auch Ehlers und Ekkerlein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, Eishang 55 Grad",
+   "grad_uiaa": "Fels 0, Eis 4 (aus 55 Grad)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1965",
+     "lat": 28.53306,
+     "lon": 83.91194,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1965 auf 14.100 Fuß",
+     "lat": 28.555,
+     "lon": 83.93861,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1965 auf 16.400 Fuß",
+     "lat": 28.565,
+     "lon": 83.96194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1965 auf 18.700 Fuß",
+     "lat": 28.58083,
+     "lon": 83.96472,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1965 auf 20.350 Fuß",
+     "lat": 28.58306,
+     "lon": 83.97556,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zur Annapurna III, Lager 5 1965 auf 22.300 Fuß",
+     "lat": 28.59583,
+     "lon": 83.98389,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangapurna",
+     "lat": 28.60472,
+     "lon": 83.96417,
+     "z": 7455,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Östlicher Annapurna-Gletscher, eine große Spalte und ein Eissee sperrten den direkten Zugang, deshalb über die linke Seitenmoräne, Basislager am 6. April, Lager 1 auf rund 14.100 Fuß etwa 350 Fuß über dem Gletscher, am 21. April von einer Staublawine zerstört (ein Zelt über die Moräne gefegt, niemand verletzt, Verpflegung verloren)",
+     "von_z": 3750,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Anstieg zum Rand des Eisbruchs, Gelände nicht näher beschrieben, Lager 2 auf rund 16.400 Fuß (die Datenbank nennt 5000 m, ein Brief 4900 m)",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Eisbruch mit riesigen Eisblöcken zwischen Lager 2 und 3, durch eine Rinne zu einer Felsrippe wie ein Balkon, Lager 3 auf rund 18.700 Fuß (5700 m)",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Steile Hänge unter einem Eisabbruch, Lager 4 auf rund 20.350 Fuß, Schnee floss über den Abbruch und begrub die Zelte, Neigung geschätzt",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Eiswand von rund 1300 Fuß (etwa 400 m) zum Sattel zwischen Gangapurna und Annapurna III, über eine Randkluft, dann harter Firn und ein Eishang mit 55 Grad, Fixseile, Stufen und Haken, sieben Tage in der Wand bei Schneesturm, ständige Lawinengefahr, Hänge vor 11 Uhr gequert, Lager 5 auf rund 22.300 Fuß am Sattel, am 9. Mai traf beim Abstieg eine große Lawine Lager 4 und verschüttete Ehlers und Phurbar Kitar",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": true,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Ostgrat über einen Vorgipfel zum Hauptgipfel, tiefer Schnee mit Spuren treten, starker Wind, am 6. Mai ab etwa 8 Uhr von Lager 5, Gipfel um 14.35 Uhr, danach Sturm, Abstieg zum Lager 5 in der Dämmerung, Neigung geschätzt",
+     "von_z": 6800,
+     "bis_z": 7455,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/",
+    "https://himalayan-database.climbing-history.org/expedition/GANG65101/1965",
+    "https://himalayan-database.climbing-history.org/peak/GANG",
+    "https://en.wikipedia.org/wiki/Gangapurna",
+    "https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+   ],
+   "offen": "Die Datenbank führt acht Expeditionen auf Ostgrat von Süden und ähnlichen Linien, Explorersweb nennt den Ostgrat von Süden als Weg der Erstbesteiger und weitere Linien (Westgrat von Süden 1971, Südwand 1981, Nordwand zum Nordostgrat 1983). Wikipedia nennt die Linie Südwand und Ostgrat, die Datenbank Ostgrat von Süden, das Himalayan Journal Südflanke mit dem Sattel zwischen Gangapurna und Annapurna III. Höhen in Fuß (Himalayan Journal 27, Bericht von Hauser, aus dem Alpine Journal übersetzt) in Meter umgerechnet, Basislager 12.300 Fuß (3750 m), Lager 1 14.100 Fuß (4297 m), Lager 2 16.400 Fuß (4999 m), Lager 3 18.700 Fuß (5700 m), Lager 4 20.350 Fuß (6203 m), Lager 5 22.300 Fuß (6797 m). Die Datenbank nennt 3750, 4300, 5000, 5700, 6200 und 6800 m und für das Fixseil 0 m, die Briefe beschreiben aber Fixseile in der Eiswand. Die Gipfelzeit 14.35 Uhr (Datenbank) und 2.35 Uhr nachmittags (Himalayan Journal) stimmt überein. Die Datenbank führt sechs Erstbesteiger, Wikipedia nur drei (Reismüller und die beiden Sherpas), peakbook nennt den 5. Mai. Das Himalayan Journal nennt als zweite Gruppe Wünsche, Seibold und Pemba Norbu, Ekkerlein und Ehlers kamen später an, die Datenbank führt beide als Gipfelbesteiger. Die Neigungen außer 55 Grad und die Lage der Lager im Gitter sind geschätzt (Stufe B). Das Hochgebirgsgestein ist nicht beschrieben.",
+   "gesucht": [
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Abruf https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG65101/1965",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG",
+    "Abruf https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "Treffer https://en.wikipedia.org/wiki/Gangapurna",
+    "Abruf https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_GANGAPURNA_SOUTH_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GANGAPURNA_ABSTIEG",
+   "name": "Üblicher Abstieg (Linie 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Gunter Hauser, Ludwig Greissl, Hermann Kollensperger, Erich Reismüller, Ang Temba Sherpa und Phu Dorje Sherpa am 6. Mai 1965 um 14.35 Uhr (Leiter Hauser, Deutscher Alpenverein), zweite Gruppe am 8. Mai um 10.20 Uhr (Wünsche, Seibold und Pemba Norbu, laut Datenbank auch Ehlers und Ekkerlein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, Eishang 55 Grad",
+   "grad_uiaa": "Fels 0, Eis 4 (aus 55 Grad)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1965",
+     "lat": 28.53306,
+     "lon": 83.91194,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1965 auf 14.100 Fuß",
+     "lat": 28.555,
+     "lon": 83.93861,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1965 auf 16.400 Fuß",
+     "lat": 28.565,
+     "lon": 83.96194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1965 auf 18.700 Fuß",
+     "lat": 28.58083,
+     "lon": 83.96472,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1965 auf 20.350 Fuß",
+     "lat": 28.58306,
+     "lon": 83.97556,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zur Annapurna III, Lager 5 1965 auf 22.300 Fuß",
+     "lat": 28.59583,
+     "lon": 83.98389,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangapurna",
+     "lat": 28.60472,
+     "lon": 83.96417,
+     "z": 7455,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Östlicher Annapurna-Gletscher, eine große Spalte und ein Eissee sperrten den direkten Zugang, deshalb über die linke Seitenmoräne, Basislager am 6. April, Lager 1 auf rund 14.100 Fuß etwa 350 Fuß über dem Gletscher, am 21. April von einer Staublawine zerstört (ein Zelt über die Moräne gefegt, niemand verletzt, Verpflegung verloren)",
+     "von_z": 3750,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Anstieg zum Rand des Eisbruchs, Gelände nicht näher beschrieben, Lager 2 auf rund 16.400 Fuß (die Datenbank nennt 5000 m, ein Brief 4900 m)",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Eisbruch mit riesigen Eisblöcken zwischen Lager 2 und 3, durch eine Rinne zu einer Felsrippe wie ein Balkon, Lager 3 auf rund 18.700 Fuß (5700 m)",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Steile Hänge unter einem Eisabbruch, Lager 4 auf rund 20.350 Fuß, Schnee floss über den Abbruch und begrub die Zelte, Neigung geschätzt",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Eiswand von rund 1300 Fuß (etwa 400 m) zum Sattel zwischen Gangapurna und Annapurna III, über eine Randkluft, dann harter Firn und ein Eishang mit 55 Grad, Fixseile, Stufen und Haken, sieben Tage in der Wand bei Schneesturm, ständige Lawinengefahr, Hänge vor 11 Uhr gequert, Lager 5 auf rund 22.300 Fuß am Sattel, am 9. Mai traf beim Abstieg eine große Lawine Lager 4 und verschüttete Ehlers und Phurbar Kitar",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": true,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    },
+    {
+     "name": "Ostgrat über einen Vorgipfel zum Hauptgipfel, tiefer Schnee mit Spuren treten, starker Wind, am 6. Mai ab etwa 8 Uhr von Lager 5, Gipfel um 14.35 Uhr, danach Sturm, Abstieg zum Lager 5 in der Dämmerung, Neigung geschätzt",
+     "von_z": 6800,
+     "bis_z": 7455,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/",
+    "https://himalayan-database.climbing-history.org/expedition/GANG65101/1965",
+    "https://himalayan-database.climbing-history.org/peak/GANG",
+    "https://en.wikipedia.org/wiki/Gangapurna",
+    "https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+   ],
+   "offen": "Die Erstbesteiger stiegen am Gipfeltag in der Dämmerung zum Lager 5 ab, die zweite Gruppe kam in schlechtem Wetter über die Eiswand ab (fünf Mann Nacht in Lager 4, zwei in Lager 3). Abseilstellen nennt der Bericht nicht. Die Datenbank führt acht Expeditionen auf Ostgrat von Süden und ähnlichen Linien, Explorersweb nennt den Ostgrat von Süden als Weg der Erstbesteiger und weitere Linien (Westgrat von Süden 1971, Südwand 1981, Nordwand zum Nordostgrat 1983). Wikipedia nennt die Linie Südwand und Ostgrat, die Datenbank Ostgrat von Süden, das Himalayan Journal Südflanke mit dem Sattel zwischen Gangapurna und Annapurna III. Höhen in Fuß (Himalayan Journal 27, Bericht von Hauser, aus dem Alpine Journal übersetzt) in Meter umgerechnet, Basislager 12.300 Fuß (3750 m), Lager 1 14.100 Fuß (4297 m), Lager 2 16.400 Fuß (4999 m), Lager 3 18.700 Fuß (5700 m), Lager 4 20.350 Fuß (6203 m), Lager 5 22.300 Fuß (6797 m). Die Datenbank nennt 3750, 4300, 5000, 5700, 6200 und 6800 m und für das Fixseil 0 m, die Briefe beschreiben aber Fixseile in der Eiswand. Die Gipfelzeit 14.35 Uhr (Datenbank) und 2.35 Uhr nachmittags (Himalayan Journal) stimmt überein. Die Datenbank führt sechs Erstbesteiger, Wikipedia nur drei (Reismüller und die beiden Sherpas), peakbook nennt den 5. Mai. Das Himalayan Journal nennt als zweite Gruppe Wünsche, Seibold und Pemba Norbu, Ekkerlein und Ehlers kamen später an, die Datenbank führt beide als Gipfelbesteiger. Die Neigungen außer 55 Grad und die Lage der Lager im Gitter sind geschätzt (Stufe B). Das Hochgebirgsgestein ist nicht beschrieben.",
+   "gesucht": [
+    "himalayan-database Gangapurna 7455m expeditions first ascent 1965 German route",
+    "Gangapurna north face attempt expedition Gangapurna north-west ridge 1971 Himalayan Journal",
+    "Gangapurna south face 1981 Lauchlan Blench alpine style Slovene north face Gangapurna Kozjek Tratnik",
+    "Abruf https://www.himalayanclub.org/hj/27/4/the-german-himalayan-expedition-1965/",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/GANG65101/1965",
+    "Abruf https://himalayan-database.climbing-history.org/peak/GANG",
+    "Abruf https://explorersweb.com/forgotten-7000ers-gangapurna/",
+    "Treffer https://en.wikipedia.org/wiki/Gangapurna",
+    "Abruf https://www.himalayanclub.org/hj/31/13/gangapurna-north-west-ridge-1971/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GANGAPURNA_LEICHTESTER_WEG"
+  }
+ ]
+}
