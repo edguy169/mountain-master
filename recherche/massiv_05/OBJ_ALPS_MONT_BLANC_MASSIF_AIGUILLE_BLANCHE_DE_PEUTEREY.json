@@ -1,0 +1,787 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_BLANCHE_DE_PEUTEREY",
+ "name": "Aiguille Blanche de Peuterey",
+ "hoehe": 4112,
+ "lat": 45.82444,
+ "lon": 6.88278,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille Blanche de Peuterey",
+   "lat": 45.82444,
+   "lon": 6.88278,
+   "z": 4112,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "gipfel",
+   "name": "Aiguille Noire de Peuterey",
+   "lat": 45.815,
+   "lon": 6.89361,
+   "z": 3773,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+  },
+  {
+   "art": "huette",
+   "name": "Biwak Craveri",
+   "lat": 45.8197,
+   "lon": 6.8882,
+   "z": 3445,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguille-blanche-de-peuterey/151151"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 4.112 m und Lage aus daten/massivliste.json, im 30-m-Höhengitter liegt die Massivlistenkoordinate bei 3.997 m, das Gitter schleift die Gratspitzen, der Gipfel bleibt auf der Massivlistenkoordinate. Nach UKC hat der Berg drei Gipfel (Südost 4.107 m, Haupt 4.112 m, Nordwest 4.104 m). Biwak Craveri 3.445 m nach SummitPost (andere SummitPost-Seite 3.490 m, nicht in der Hüttenliste), Lage geschätzt, das Gitter nennt 3.450 m bei 45,81875 N, 6,88792 E. Aiguille Noire 3.773 m aus der Massivliste. Der Wandfuß der Nordwand (3.412 m) ist aus 700 m Wandhöhe gerechnet, die Lage kommt aus dem Gitter, der Fuß am Frêney-Gletscher (3.368 m) ist nur aus dem Gitter vermutet. Rifugio Monzino (2.590 m nach der Hüttenliste, 2.561 m nach SummitPost, nach der Hüttenliste 1965 gebaut) gehört zu diesem Gipfel, es fehlt hier, weil keine Route daraus startet und die Lage nicht belegt ist. SummitPost nennt außerdem die Biwaks Alberico und Borgna (3.674 m) und Brenva (3.140 m), ohne Lage, sie fehlen hier.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: die Route der Erstbesteigung von 1885 (Wikipedia nennt nur den Gipfel), Brendel und Schaller an der Südwestwand im August 1930 (explorersweb nennt nur die Tatsache), die Boccalatte-Gervasutti-Route an der Pointe Gugliermina (nur als Teil des Super-Integrals von Casarotto genannt, ohne Linie und Höhe), die Route von Olivet und Roulin am schrägen Sporn 1974 (Alpine Journal, nur Datum und TD, ohne Linie), Zugang zum Biwak Craveri über die Dames Anglaises (ohne Weg und Höhen), die Seillängen und Teilhöhen aller Routen (geschätzt), Hütte oder Biwak für den Zustieg zur Nordwand. SummitPost führt für den Berg keine Routen. Die Jahre aus daten/routen.json weichen beim Normalweg (1901, kein Jahr belegt), bei der Nordwand (1935 gegen 1933) und beim Integral (1963 gegen 1953 oder 1934) ab.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_BLANCHE_DE_PEUTEREY_SOUTHEAST_RIDGE_VIA_DAMES_ANGLAISES_NORMAL_ROUTE",
+   "name": "Südostgrat über die Dames Anglaises, Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Normalweg, spätestens bei der Überschreitung des Peutereygrats bekannt)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+ (Wikipedia)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Biwak Craveri (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.8197,
+     "lon": 6.8882,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte (Lage geschätzt)",
+     "lat": 45.82329,
+     "lon": 6.8841,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey, Hauptgipfel",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat der Aiguille Blanche, Mischgelände, meist mäßig steil, Kamin 4a, Schnee und Felsbänder (Höhen geschätzt)",
+     "von_z": 3445,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    },
+    {
+     "name": "Schneegrat mit heikler Wechte zum Hauptgipfel, kann vereist sein",
+     "von_z": 3950,
+     "bis_z": 4112,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "https://www.ukclimbing.com/articles/page.php?id=8414",
+    "https://www.summitpost.org/aiguille-blanche-de-peuterey/151151"
+   ],
+   "gesucht": [
+    "Aiguille Blanche de Peuterey routes Chabod Grivel north face Gugliermina Boccalatte Gervasutti southwest face Peuterey ridge first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "Abruf https://www.summitpost.org/aiguille-blanche-de-peuterey/151151",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=8414"
+   ],
+   "offen": "Wikipedia führt den Südostgrat als leichtesten Weg mit D+. UKC beschreibt den Südostgrat nach dem Biwak Craveri als meist mäßig steiles Gelände, das sich nur schwer mit der Wegbeschreibung abgleichen ließ, überwiegend am laufenden Seil über Schnee und Felsbänder, mit einem Kamin 4a und am Ende einem Schneegrat mit heikler Wechte zum Hauptgipfel. Nach UKC hat der Berg drei Gipfel, Südostgipfel 4.107 m, Hauptgipfel 4.112 m und Nordwestgipfel 4.104 m. Das Biwak Craveri liegt nach SummitPost auf 3.445 m (eine andere SummitPost-Seite nennt 3.490 m), der Zugang über die Brèche des Dames Anglaises wird dort als Kletterei innerhalb der Kletterei beschrieben, Weg und Höhen dieses Zugangs stehen in keiner gelesenen Quelle, der Eintrag beginnt deshalb am Biwak. Wer die Route zuerst ging, steht in keiner gelesenen Quelle, Wikipedia nennt als Erstbesteigung des Berges den 31. Juli 1885 (Henry Seymour King mit Emile Rey, Ambros Supersaxo und Aloys Anthamatten), ohne die Route. Der Weg war spätestens bei der ersten Überschreitung des Peutereygrats bekannt (Wikipedia 1934, UKC 1953), das Jahr 1901 aus daten/routen.json ist durch keine Quelle gedeckt und steht deshalb nicht als Jahr. Die Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_BLANCHE_DE_PEUTEREY_PEUTEREY_INTEGRAL_CONTINUATION",
+   "name": "Peuterey-Integral, Fortsetzung vom Gipfel der Aiguille Noire zum Gipfel der Aiguille Blanche",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "R. Hechtel und G. Kittelmann, 24. bis 26. Juli 1953",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, V+ (UKC)",
+   "grad_uiaa": "V+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aiguille Noire de Peuterey, Hauptgipfel",
+     "lat": 45.815,
+     "lon": 6.89361,
+     "z": 3773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dames Anglaises (Höhe und Lage geschätzt)",
+     "lat": 45.81848,
+     "lon": 6.8896,
+     "z": 3530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak Craveri (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.8197,
+     "lon": 6.8882,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte (Lage geschätzt)",
+     "lat": 45.82329,
+     "lon": 6.8841,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey, Hauptgipfel",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vierzehn Abseilstellen nach Norden von der Aiguille Noire (Gesamthöhe geschätzt)",
+     "von_z": 3773,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414",
+     "abseilen": true,
+     "hoehe_m": 273
+    },
+    {
+     "name": "Überschreitung der Dames Anglaises, brüchiger Fels (Höhen geschätzt)",
+     "von_z": 3500,
+     "bis_z": 3560,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    },
+    {
+     "name": "Zwei bis drei Abseilstellen zum Biwak Craveri (Höhe des Biwaks nach SummitPost)",
+     "von_z": 3560,
+     "bis_z": 3445,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=436492",
+     "abseilen": true,
+     "hoehe_m": 115
+    },
+    {
+     "name": "Südostgrat der Aiguille Blanche, Mischgelände, meist mäßig steil, Kamin 4a, Schnee und Felsbänder (Höhen geschätzt)",
+     "von_z": 3445,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    },
+    {
+     "name": "Schneegrat mit heikler Wechte zum Hauptgipfel, kann vereist sein",
+     "von_z": 3950,
+     "bis_z": 4112,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=8414",
+    "https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
+    "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "https://mono.gulliver.it/?p=436492"
+   ],
+   "gesucht": [
+    "Aiguille Blanche de Peuterey routes Chabod Grivel north face Gugliermina Boccalatte Gervasutti southwest face Peuterey ridge first ascent",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=8414",
+    "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey"
+   ],
+   "offen": "Der Eintrag beschreibt den Teil des Peuterey-Integrals zwischen dem Gipfel der Aiguille Noire und dem Gipfel der Aiguille Blanche, der Südgrat der Aiguille Noire und der Grat zum Mont Blanc gehören zu den Einträgen der anderen Gipfel. UKC nennt vierzehn Abseilstellen nach Norden, explorersweb nennt für die Erstbegeher zehn Abseilstellen in die Brèche des Dames Anglaises, dann folgen die Dames Anglaises mit brüchigem Fels, zwei bis drei Abseilstellen zum Biwak Craveri (Gulliver) und der Südostgrat der Blanche, am Ende mit heikler Wechte. Rockfax und UKC nennen für das ganze Integral TD+, V+. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, Wikipedia nennt für den ganzen Grat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934. Die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, es folgt wie in den Einträgen des Grand Pilier d’Angle und der Aiguille Noire dem Jahr 1953, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhe des Biwaks Craveri folgt SummitPost (3.445 m), die Höhen der Dames Anglaises sind geschätzt. Der Weg geht zwischen Wegpunkten runter."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_BLANCHE_DE_PEUTEREY_NORTH_FACE",
+   "name": "Nordwand, Chabod und Grivel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Renato Chabod und Aimé Grivel, 4. September 1933",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "VI D (planetmountain Text), IV D (planetmountain Routenzeile)",
+   "grad_uiaa": "IV",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand (Höhe aus 700 m Wandhöhe, Lage aus dem Gitter)",
+     "lat": 45.82847,
+     "lon": 6.88708,
+     "z": 3412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der dünnen Gratschneide (Lage geschätzt)",
+     "lat": 45.82652,
+     "lon": 6.885,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Seracs (Lage geschätzt)",
+     "lat": 45.82566,
+     "lon": 6.88408,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey, Hauptgipfel",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft am Fuß der Wand, nach der Beschreibung der Abfahrt von 2010 mit Überklettern der Randkluft",
+     "von_z": 3412,
+     "bis_z": 3430,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+    },
+    {
+     "name": "Unterer Abschlusshang der Abfahrt, Lawinengefahr nach dem Alpine Journal (Höhen und Werte geschätzt)",
+     "von_z": 3430,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20136-145%20Notes%20W%20Alps.pdf"
+    },
+    {
+     "name": "Dünne Gratschneide unter dem Serac (Höhen geschätzt)",
+     "von_z": 3750,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+    },
+    {
+     "name": "Serac, Abfahrt mit rund 40 m Abseilstelle durch die Mitte (Höhenlage geschätzt)",
+     "von_z": 3900,
+     "bis_z": 3940,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+    },
+    {
+     "name": "Oberer Hang, steiler als 50 Grad (Höhen geschätzt)",
+     "von_z": 3940,
+     "bis_z": 4112,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20136-145%20Notes%20W%20Alps.pdf"
+   ],
+   "gesucht": [
+    "Aiguille Blanche de Peuterey routes Chabod Grivel north face Gugliermina Boccalatte Gervasutti southwest face Peuterey ridge first ascent",
+    "Aiguille Blanche de Peuterey west face central spur 1974 first ascent Gugliermina southwest face Boccalatte Gervasutti Brouillard Frêney",
+    "Abruf https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+   ],
+   "offen": "Erstbegehung am 4. September 1933 durch Renato Chabod und Aimé Grivel, rund 700 m. planetmountain nennt im Text Schwierigkeiten bis VI D, die Routenzeile derselben Seite nennt IV D, die beiden Angaben widersprechen sich, der Wert folgt IV. Das Jahr 1935 aus daten/routen.json passt nicht zur Quelle, die Route wird mit 1933 geführt. Die Beschreibung stammt aus der Skiabfahrt von Francesco Civra Dano und Luca Rolli am 4. Juni 2010, der zweiten nach der von Stefano De Benedetti 1980. Der erste Hang ist steiler als 50 Grad, dann folgt ein Serac mit rund 40 m Abseilstelle durch seine Mitte, darunter eine dünne Gratschneide und der Abschlusshang bis zum Fuß der Nordwand. Die Abschnitte stehen deshalb von unten nach oben in dieser Reihenfolge, Höhen und Werte sind geschätzt, belegt sind nur Reihenfolge, die Seraczone von rund 40 m und der Hang über 50 Grad. Der Wandfuß bei 3.412 m folgt aus 700 m Wandhöhe, die Lage aus dem Gitter. Der Zustieg ging 2010 nachts über das Brenva-Becken mit Abseilen im Dunkeln und über die Randkluft, ob von einer Hütte oder einem Biwak, steht dort nicht. Nach dem Alpine Journal 1970 gelang Eric Jones mit C. Phillips am 20. August 1970 die erste britische Begehung, dabei herrschte beträchtliche Lawinengefahr."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_BLANCHE_DE_PEUTEREY_WEST_FACE_CENTRAL_SPUR",
+   "name": "Westwand, Mittlerer Sporn (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß am Frêney-Gletscher (nur vermutet, Höhe aus dem Gitter)",
+     "lat": 45.81903,
+     "lon": 6.88181,
+     "z": 3368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Westwand, Mittlerer Sporn (nur vermutet)",
+     "lat": 45.82174,
+     "lon": 6.8823,
+     "z": 3740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey, Hauptgipfel",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3368,
+     "bis_z": 4112,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20256-259%20OConnor%20Alps.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20256-259%20OConnor%20Alps.pdf",
+    "https://www.summitpost.org/aiguille-blanche-de-peuterey/151151"
+   ],
+   "gesucht": [
+    "Aiguille Blanche de Peuterey west face central spur 1974 first ascent Gugliermina southwest face Boccalatte Gervasutti Brouillard Frêney",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20256-259%20OConnor%20Alps.pdf",
+    "Abruf https://www.summitpost.org/aiguille-blanche-de-peuterey/151151"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Lage, Erstbegeher, Grad oder Länge des Mittleren Sporns der Westwand, Lage und Werte sind geschätzt, der Beginn am Frêney-Gletscher ist nur angenommen. Das Alpine Journal 1975 meldet für 1974 eine neue Route am schrägen Sporn (Oblique spur) von P. Olivet und D. Roulin am 22. und 23. August, vom Frêney-Gletscher zum Südostgipfel, TD. Ob diese Route der Mittlere Sporn ist, steht dort nicht, sie ist deshalb nicht als eigener Eintrag aufgenommen. Das Jahr 1974 stammt aus daten/routen.json und deckt sich mit der Meldung des Alpine Journal. Die SummitPost-Seite des Berges führt keine Routen."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_BLANCHE_DE_PEUTEREY_NORTH_FACE_GULLY_BASTIEN_COUTIN",
+   "name": "Nordwand, Rinne rechts des Seracs, Bastien, Coutin, Gaudin und Julien",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "erstbegeher": "M. Bastien, M. Coutin, G. Gaudin und P. Julien, 1952",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III, D (planetmountain)",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand (Höhe aus 700 m Wandhöhe, Lage aus dem Gitter)",
+     "lat": 45.82847,
+     "lon": 6.88708,
+     "z": 3412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne (Lage geschätzt)",
+     "lat": 45.82537,
+     "lon": 6.88378,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey, Hauptgipfel",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft am Fuß der Wand (Werte geschätzt)",
+     "von_z": 3412,
+     "bis_z": 3430,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+    },
+    {
+     "name": "Rinne rechts des Seracs der Nordwand (Höhen und Werte geschätzt)",
+     "von_z": 3430,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+    },
+    {
+     "name": "Oberer Teil der Rinne zum Gipfelgrat (Höhen und Werte geschätzt)",
+     "von_z": 3950,
+     "bis_z": 4112,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+   ],
+   "gesucht": [
+    "Aiguille Blanche de Peuterey routes Chabod Grivel north face Gugliermina Boccalatte Gervasutti southwest face Peuterey ridge first ascent",
+    "Aiguille Blanche de Peuterey west face central spur 1974 first ascent Gugliermina southwest face Boccalatte Gervasutti Brouillard Frêney",
+    "Abruf https://www.planetmountain.com/en/news/snow-ski-skimountaineering/grivel-chabod-aig-blanche-de-peuterey-ski-descent.html"
+   ],
+   "offen": "planetmountain nennt die Rinne rechts des Seracs der Nordwand, 700 m, III, D, erstmals durchstiegen 1952 von M. Bastien, M. Coutin, G. Gaudin und P. Julien. Civra Dano und Rolli stiegen 2010 in dieser Rinne auf und fuhren über die Route von 1933 ab. Mehr zur Linie, zu Längen und zum Stil von 1952 steht in der gelesenen Seite nicht, Höhen und Werte der Abschnitte sind geschätzt, der Stil (Rang 3) ist angenommen. Der Wandfuß bei 3.412 m folgt aus 700 m Wandhöhe der Nordwand."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_BLANCHE_DE_PEUTEREY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Normalweg, spätestens bei der Überschreitung des Peutereygrats bekannt)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+ (Wikipedia)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Biwak Craveri (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.8197,
+     "lon": 6.8882,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte (Lage geschätzt)",
+     "lat": 45.82329,
+     "lon": 6.8841,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey, Hauptgipfel",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat der Aiguille Blanche, Mischgelände, meist mäßig steil, Kamin 4a, Schnee und Felsbänder (Höhen geschätzt)",
+     "von_z": 3445,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    },
+    {
+     "name": "Schneegrat mit heikler Wechte zum Hauptgipfel, kann vereist sein",
+     "von_z": 3950,
+     "bis_z": 4112,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "https://www.ukclimbing.com/articles/page.php?id=8414",
+    "https://www.summitpost.org/aiguille-blanche-de-peuterey/151151"
+   ],
+   "gesucht": [
+    "Aiguille Blanche de Peuterey routes Chabod Grivel north face Gugliermina Boccalatte Gervasutti southwest face Peuterey ridge first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "Abruf https://www.summitpost.org/aiguille-blanche-de-peuterey/151151",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=8414"
+   ],
+   "offen": "Wikipedia führt den Südostgrat als leichtesten Weg mit D+. UKC beschreibt den Südostgrat nach dem Biwak Craveri als meist mäßig steiles Gelände, das sich nur schwer mit der Wegbeschreibung abgleichen ließ, überwiegend am laufenden Seil über Schnee und Felsbänder, mit einem Kamin 4a und am Ende einem Schneegrat mit heikler Wechte zum Hauptgipfel. Nach UKC hat der Berg drei Gipfel, Südostgipfel 4.107 m, Hauptgipfel 4.112 m und Nordwestgipfel 4.104 m. Das Biwak Craveri liegt nach SummitPost auf 3.445 m (eine andere SummitPost-Seite nennt 3.490 m), der Zugang über die Brèche des Dames Anglaises wird dort als Kletterei innerhalb der Kletterei beschrieben, Weg und Höhen dieses Zugangs stehen in keiner gelesenen Quelle, der Eintrag beginnt deshalb am Biwak. Wer die Route zuerst ging, steht in keiner gelesenen Quelle, Wikipedia nennt als Erstbesteigung des Berges den 31. Juli 1885 (Henry Seymour King mit Emile Rey, Ambros Supersaxo und Aloys Anthamatten), ohne die Route. Der Weg war spätestens bei der ersten Überschreitung des Peutereygrats bekannt (Wikipedia 1934, UKC 1953), das Jahr 1901 aus daten/routen.json ist durch keine Quelle gedeckt und steht deshalb nicht als Jahr. Die Teilhöhen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_BLANCHE_DE_PEUTEREY_SOUTHEAST_RIDGE_VIA_DAMES_ANGLAISES_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_BLANCHE_DE_PEUTEREY_ABSTIEG",
+   "name": "Üblicher Abstieg über den Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Südostgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+ (Wikipedia)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Biwak Craveri (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.8197,
+     "lon": 6.8882,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte (Lage geschätzt)",
+     "lat": 45.82329,
+     "lon": 6.8841,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey, Hauptgipfel",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat der Aiguille Blanche, Mischgelände, meist mäßig steil, Kamin 4a, Schnee und Felsbänder (Höhen geschätzt)",
+     "von_z": 3445,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    },
+    {
+     "name": "Schneegrat mit heikler Wechte zum Hauptgipfel, kann vereist sein",
+     "von_z": 3950,
+     "bis_z": 4112,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "https://www.ukclimbing.com/articles/page.php?id=8414",
+    "https://www.summitpost.org/aiguille-blanche-de-peuterey/151151"
+   ],
+   "gesucht": [
+    "Aiguille Blanche de Peuterey routes Chabod Grivel north face Gugliermina Boccalatte Gervasutti southwest face Peuterey ridge first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "Abruf https://www.summitpost.org/aiguille-blanche-de-peuterey/151151",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=8414"
+   ],
+   "offen": "Der Abstieg ist für die Aiguille Blanche allein in keiner gelesenen Quelle beschrieben, UKC beschreibt beim Integral den Abstieg vom Hauptgipfel zum Col de Peuterey, der Eintrag wiederholt den Aufstieg als Weg. Wikipedia führt den Südostgrat als leichtesten Weg mit D+. UKC beschreibt den Südostgrat nach dem Biwak Craveri als meist mäßig steiles Gelände, das sich nur schwer mit der Wegbeschreibung abgleichen ließ, überwiegend am laufenden Seil über Schnee und Felsbänder, mit einem Kamin 4a und am Ende einem Schneegrat mit heikler Wechte zum Hauptgipfel. Nach UKC hat der Berg drei Gipfel, Südostgipfel 4.107 m, Hauptgipfel 4.112 m und Nordwestgipfel 4.104 m. Das Biwak Craveri liegt nach SummitPost auf 3.445 m (eine andere SummitPost-Seite nennt 3.490 m), der Zugang über die Brèche des Dames Anglaises wird dort als Kletterei innerhalb der Kletterei beschrieben, Weg und Höhen dieses Zugangs stehen in keiner gelesenen Quelle, der Eintrag beginnt deshalb am Biwak. Wer die Route zuerst ging, steht in keiner gelesenen Quelle, Wikipedia nennt als Erstbesteigung des Berges den 31. Juli 1885 (Henry Seymour King mit Emile Rey, Ambros Supersaxo und Aloys Anthamatten), ohne die Route. Der Weg war spätestens bei der ersten Überschreitung des Peutereygrats bekannt (Wikipedia 1934, UKC 1953), das Jahr 1901 aus daten/routen.json ist durch keine Quelle gedeckt und steht deshalb nicht als Jahr. Die Teilhöhen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_BLANCHE_DE_PEUTEREY_SOUTHEAST_RIDGE_VIA_DAMES_ANGLAISES_NORMAL_ROUTE"
+  }
+ ]
+}

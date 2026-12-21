@@ -69,7 +69,7 @@
    "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
   }
  ],
- "bemerkung_orte": "Gipfelhöhe 4.243 m und Lage aus daten/massivliste.json, im 30-m-Höhengitter liegt die Massivlistenkoordinate bei 3.880 m und das Maximum der Umgebung (4.313 m) bei 45,8284 N, 6,8762 E, das Gitter schleift die Gratspitzen, der Gipfel bleibt auf der Massivlistenkoordinate. Aiguille Blanche (4.112 m) und Aiguille Noire (3.773 m) aus der Massivliste, UKC nennt 3.772 m. Rifugio Borelli 2.325 m aus daten/lager_und_huetten.json (Gitter 2.337 m, Lage aus dem Gitter). Wandfüße (3.343 m, 3.393 m, 3.493 m) sind aus den Wandhöhen der Quellen gerechnet, die Lage stammt aus dem Gitter. Col de Peuterey, Biwak Craveri und die Dames Anglaises stehen in keiner gelesenen Quelle mit Höhe, die Werte und Lagen sind geschätzt. Rifugio Monzino (2.590 m, nach der Hüttenliste 1965 gebaut) gehört zu diesem Gipfel, es fehlt hier, weil keine Route daraus startet und die Lage nicht belegt ist. Das Fourche-Biwak ist nicht in der Hüttenliste und fehlt.",
+ "bemerkung_orte": "Gipfelhöhe 4.243 m und Lage aus daten/massivliste.json, im 30-m-Höhengitter liegt die Massivlistenkoordinate bei 3.880 m und das Maximum der Umgebung (4.313 m) bei 45,8284 N, 6,8762 E, das Gitter schleift die Gratspitzen, der Gipfel bleibt auf der Massivlistenkoordinate. Aiguille Blanche (4.112 m) und Aiguille Noire (3.773 m) aus der Massivliste, UKC nennt 3.772 m. Rifugio Borelli 2.325 m aus daten/lager_und_huetten.json (Gitter 2.337 m, Lage aus dem Gitter). Wandfüße (3.343 m, 3.393 m, 3.493 m) sind aus den Wandhöhen der Quellen gerechnet, die Lage stammt aus dem Gitter. Das Biwak Craveri (3.445 m nach SummitPost, andere Seite 3.490 m) ist in der Lage geschätzt, Col de Peuterey und die Dames Anglaises stehen in keiner gelesenen Quelle mit Höhe, die Werte und Lagen sind geschätzt. Rifugio Monzino (2.590 m, nach der Hüttenliste 1965 gebaut) gehört zu diesem Gipfel, es fehlt hier, weil keine Route daraus startet und die Lage nicht belegt ist. Das Fourche-Biwak ist nicht in der Hüttenliste und fehlt.",
  "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Linien und Seillängen von Divine Providence (nur Berichte, kein Topo), der Originalausstieg von Cecchinel und Nominé, die Zeit und Linie des Zugangs von 1957 und 1962, Höhen von Craveri-Biwak, Dames Anglaises und Col de Peuterey. Die Jahre aus daten/routen.json weichen beim Peuterey-Integral (1963 gegen 1953) ab, bei Divine Providence nennen die Quellen unterschiedliche Daten (Juni, Juli, August 1984, SummitPost 1986), nur das Jahr 1984 passt zu daten/routen.json. Bei SummitPost stehen weitere Routen der Nordostseite nur mit Namen, Grad und Länge, ohne Linie, und sind nicht aufgenommen. Es sind die Via Faux Pas (1983, Fijałkowski und Kozaczkiewicz, 900 m), die tschechoslowakische Direkte (Haiducik, Jasko, Pochyly, Juli 1984, 900 m) und die polnische Route (Chrobak, Laukajtys, Mróz, 800 m, SummitPost nennt 1984, das Alpine Journal 1970 die Südostwand im Juli 1970, ED), außerdem Bonatti und Zappelli am 11. und 12. Oktober 1963 (600 m, V+, TD+).",
  "routen": [
   {
@@ -601,10 +601,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Biwak Craveri (Höhe und Lage geschätzt)",
+     "name": "Biwak Craveri (Höhe nach SummitPost, Lage geschätzt)",
      "lat": 45.8197,
      "lon": 6.8882,
-     "z": 3500,
+     "z": 3445,
      "genau": "geschätzt"
     },
     {
@@ -736,9 +736,9 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Zwei bis drei Abseilstellen zum Biwak Craveri (Höhen geschätzt)",
+     "name": "Zwei bis drei Abseilstellen zum Biwak Craveri (Höhe des Biwaks nach SummitPost)",
      "von_z": 3560,
-     "bis_z": 3500,
+     "bis_z": 3445,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -751,11 +751,11 @@
      "alle_tage": null,
      "quelle": "https://mono.gulliver.it/?p=436492",
      "abseilen": true,
-     "hoehe_m": 60
+     "hoehe_m": 115
     },
     {
      "name": "Südostgrat der Aiguille Blanche, Mischgelände mit Kamin 4a",
-     "von_z": 3500,
+     "von_z": 3445,
      "bis_z": 3950,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -850,7 +850,7 @@
     "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
     "Abruf https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
-   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter."
+   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Das Craveri-Biwak liegt nach der SummitPost-Seite der Aiguille Blanche auf 3.445 m (eine andere SummitPost-Seite nennt 3.490 m), die Höhen der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter."
   },
   {
    "id": "ROUTE_GRAND_PILIER_D_ANGLE_NORTH_FACE_BONATTIZAPPELLI",
@@ -1230,10 +1230,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Biwak Craveri (Höhe und Lage geschätzt)",
+     "name": "Biwak Craveri (Höhe nach SummitPost, Lage geschätzt)",
      "lat": 45.8197,
      "lon": 6.8882,
-     "z": 3500,
+     "z": 3445,
      "genau": "geschätzt"
     },
     {
@@ -1365,9 +1365,9 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Zwei bis drei Abseilstellen zum Biwak Craveri (Höhen geschätzt)",
+     "name": "Zwei bis drei Abseilstellen zum Biwak Craveri (Höhe des Biwaks nach SummitPost)",
      "von_z": 3560,
-     "bis_z": 3500,
+     "bis_z": 3445,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -1380,11 +1380,11 @@
      "alle_tage": null,
      "quelle": "https://mono.gulliver.it/?p=436492",
      "abseilen": true,
-     "hoehe_m": 60
+     "hoehe_m": 115
     },
     {
      "name": "Südostgrat der Aiguille Blanche, Mischgelände mit Kamin 4a",
-     "von_z": 3500,
+     "von_z": 3445,
      "bis_z": 3950,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -1479,7 +1479,7 @@
     "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
     "Abruf https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
-   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter.",
+   "offen": "Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Das Craveri-Biwak liegt nach der SummitPost-Seite der Aiguille Blanche auf 3.445 m (eine andere SummitPost-Seite nennt 3.490 m), die Höhen der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter.",
    "gleich_wie": "ROUTE_GRAND_PILIER_D_ANGLE_PEUTEREY_INTEGRAL"
   },
   {
@@ -1536,10 +1536,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Biwak Craveri (Höhe und Lage geschätzt)",
+     "name": "Biwak Craveri (Höhe nach SummitPost, Lage geschätzt)",
      "lat": 45.8197,
      "lon": 6.8882,
-     "z": 3500,
+     "z": 3445,
      "genau": "geschätzt"
     },
     {
@@ -1671,9 +1671,9 @@
      "quelle": "https://www.ukclimbing.com/articles/page.php?id=8414"
     },
     {
-     "name": "Zwei bis drei Abseilstellen zum Biwak Craveri (Höhen geschätzt)",
+     "name": "Zwei bis drei Abseilstellen zum Biwak Craveri (Höhe des Biwaks nach SummitPost)",
      "von_z": 3560,
-     "bis_z": 3500,
+     "bis_z": 3445,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -1686,11 +1686,11 @@
      "alle_tage": null,
      "quelle": "https://mono.gulliver.it/?p=436492",
      "abseilen": true,
-     "hoehe_m": 60
+     "hoehe_m": 115
     },
     {
      "name": "Südostgrat der Aiguille Blanche, Mischgelände mit Kamin 4a",
-     "von_z": 3500,
+     "von_z": 3445,
      "bis_z": 3950,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -1785,7 +1785,7 @@
     "Abruf https://explorersweb.com/aiguille-noire-de-peuterey-climbing-stories-of-the-black-needle/",
     "Abruf https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey"
    ],
-   "offen": "Nach UKC geht der Abstieg vom Mont Blanc über den Arête des Bosses zum Goûter oder über den Dreimonts-Weg zur Aiguille du Midi, der Eintrag wiederholt den Aufstieg als Weg. Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Die Höhen von Craveri-Biwak, der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter.",
+   "offen": "Nach UKC geht der Abstieg vom Mont Blanc über den Arête des Bosses zum Goûter oder über den Dreimonts-Weg zur Aiguille du Midi, der Eintrag wiederholt den Aufstieg als Weg. Rockfax und UKC nennen TD+, V+, rund 4.500 m Aufstieg und meist zwei bis drei Tage, vier Teile (Südgrat Aiguille Noire 1.100 m mit 14 Abseilstellen, Dames Anglaises bis zum Biwak Craveri, Aiguille Blanche mit Abstieg zum Col de Peuterey, Grat des Grand Pilier d’Angle zum Mont Blanc de Courmayeur und Mont Blanc). Der Eintrag endet auf dem Gipfel des Grand Pilier d’Angle, die restlichen 550 m bis zum Mont Blanc gehören zu den Einträgen dieses Gipfels. Als Erstbegeher des Integrals nennt UKC R. Hechtel und G. Kittelmann vom 24. bis 26. Juli 1953, das Jahr stimmt mit dem Eintrag zum Mont Blanc überein. Wikipedia und explorersweb nennen für den ganzen Peutereygrat mit der Aiguille Noire Göttner, Schmaderer und Krobath vom 28. bis 31. Juli 1934, die Quellen widersprechen sich, das Jahr ist daher nur wahrscheinlich, das Jahr 1963 aus daten/routen.json ist durch keine Quelle gedeckt. Das Craveri-Biwak liegt nach der SummitPost-Seite der Aiguille Blanche auf 3.445 m (eine andere SummitPost-Seite nennt 3.490 m), die Höhen der Dames Anglaises und des Col de Peuterey stehen in keiner gelesenen Quelle und sind geschätzt, die Höhe 4.208 m des oberen Eccles-Couloirs folgt dem Sattel der Wikipedia-Seite. Die Höhen der Gratpunkte sind Welzenbach 3.355 m (Wikipedia, UKC nennt 3.555 m, die Folge der Gratpunkte spricht für 3.355 m), Ottoz 3.586 m (UKC) und Bich 3.753 m (Wikipedia, UKC). Der Weg geht zwischen Wegpunkten runter.",
    "gleich_wie": "ROUTE_GRAND_PILIER_D_ANGLE_PEUTEREY_INTEGRAL"
   }
  ]
