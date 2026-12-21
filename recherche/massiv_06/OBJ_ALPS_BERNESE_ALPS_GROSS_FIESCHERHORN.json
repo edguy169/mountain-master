@@ -1,0 +1,1249 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN",
+ "name": "Gross Fiescherhorn",
+ "hoehe": 4049,
+ "lat": 46.55139,
+ "lon": 8.06111,
+ "gestein": [
+  {
+   "was": "Südostgrat oberhalb des Fieschersattels",
+   "gestein": "fester Fels, Gesteinsart nicht genannt",
+   "fest": "fest",
+   "quelle": "https://www.bergwelten.com/t/b/28119"
+  },
+  {
+   "was": "Nordgrat 1926 (Bericht Amstutz)",
+   "gestein": "plattiger, schneebedeckter Fels, weiter oben Granitblöcke mit guten Griffen",
+   "fest": null,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1926_files/AJ 1926 Vol 38 215-218 Amstutz Fiescherwand.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Grosses Fiescherhorn",
+   "lat": 46.55139,
+   "lon": 8.06111,
+   "z": 4049,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Mönchsjochhütte (SAC)",
+   "lat": 46.55002,
+   "lon": 8.01166,
+   "z": 3657,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/28119"
+  },
+  {
+   "art": "scharte",
+   "name": "Fieschersattel",
+   "lat": 46.5495,
+   "lon": 8.065,
+   "z": 3923,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/28119"
+  },
+  {
+   "art": "gipfel",
+   "name": "Walcherhorn",
+   "lat": 46.55625,
+   "lon": 8.05036,
+   "z": 3692,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/alpinism/"
+  },
+  {
+   "art": "huette",
+   "name": "Finsteraarhornhütte (SAC)",
+   "lat": 46.52158,
+   "lon": 8.11475,
+   "z": 3048,
+   "genau": "geschätzt",
+   "baujahr": 1905,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137"
+  },
+  {
+   "art": "huette",
+   "name": "Konkordiahütte (SAC)",
+   "lat": 46.503,
+   "lon": 8.005,
+   "z": 2850,
+   "genau": "geschätzt",
+   "baujahr": 1877,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150694"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach Wikipedia (46,55139 / 8,06111), Höhe 4049 m (Wikipedia, Bergwelten, SummitPost; ein Tourenfeld bei Bergwelten nennt 4021 m, dort ist der Text 4049 m). Mönchsjochhütte 3650 m (Bergwelten, SummitPost), im Spiel 3657 m; Baujahr 1979 und Koordinate 46,55002 / 8,01166 aus der Mönch-Datei dieses Repos übernommen, hier nicht erneut geprüft. Fieschersattel 3923 m (Tourenseite und SummitPost), Koordinate geschätzt nach dem Raster (3916 m). Walcherhorn 3692 m (SAC-Portal), Lage nach dem Raster geschätzt. Finsteraarhornhütte 3048 m (SAC-Portal) mit Baujahr 1905 und Konkordiahütte 2850 m (SummitPost) mit Baujahr 1877 aus den Grünhorn- und Finsteraarhorn-Dateien dieses Repos übernommen, hier nicht erneut geprüft. Gestein, nur zwei kurze Angaben: fester Fels am Südostgrat (Bergwelten) und die Beschreibung des Nordgrats 1926 aus dem Alpine Journal; zur Gesteinsart sagt sonst keine gelesene Seite etwas.",
+ "bemerkung_fehlend": "Nicht eingetragen sind die Erstbesteigung von 1862 am Südwestgrat (Moore, George, Almer, Kaufmann; die Quellen nennen „Südwestgrat“ und „Südwestwand“ ohne Linie, englische Wikipedia nennt den Südwestgrat sogar heute noch Normalweg, Bergwelten sagt kaum begangen), der Nordgrat von 1926 durch W. Amstutz und P. von Schumacher (Wikipedia nennt den 13. August 1926 und 15 Stunden; der Bericht im Alpine Journal beginnt am 2. August, beschreibt einen etwa 1000 m hohen Grat von Bäregg aus in Richtung des kleineren Gipfels, Datum und Linie sind daraus nicht eindeutig) und der Nordgrat von 1929 durch Welzenbach und Tillmann (8,5 Stunden, Wikipedia). Bei der Nordwand fehlen Grad, Wandhöhe, Verlauf und Zugang aus dem Norden. Zum Nordwestgrat fehlen Erstbegeher, Jahr und Wegpunkte. Weitere Wandrouten am Grossen Fiescherhorn nennt keine gelesene Quelle (die neue Route „Zébu“ von Schüpbach, Kolly und Sala liegt in der Nordwestwand des Klein Fiescherhorns und gehört zu einem anderen Ziel). SAC-Seite zum Grossen Fiescherhorn selbst nicht gefunden, nur die Seite zum Walcherhorn und die zur Finsteraarhornhütte.",
+ "routen": [
+  {
+   "id": "ROUTE_GROSS_FIESCHERHORN_SOUTHEAST_RIDGE",
+   "name": "Südostgrat über den Fieschersattel (Normalweg, von der Mönchsjochhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (Bergwelten), WS+ (Skiführer-Auszug), etwa 5 Stunden, 800 m",
+   "grad_uiaa": "II bis III-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Abstieg von der Hütte",
+     "lat": 46.5503,
+     "lon": 8.0205,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Teil",
+     "lat": 46.5503,
+     "lon": 8.025,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.55,
+     "lon": 8.03,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, tiefste Stelle",
+     "lat": 46.5498,
+     "lon": 8.036,
+     "z": 3345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Beginn des Anstiegs",
+     "lat": 46.5496,
+     "lon": 8.044,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld nach Nordosten",
+     "lat": 46.5494,
+     "lon": 8.048,
+     "z": 3435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone unter dem Hang",
+     "lat": 46.5492,
+     "lon": 8.052,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Westflanke des Hinteren Fiescherhorns",
+     "lat": 46.549,
+     "lon": 8.055,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang vor der Randkluft",
+     "lat": 46.5488,
+     "lon": 8.0575,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilhang unter dem Fieschersattel",
+     "lat": 46.5489,
+     "lon": 8.06,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilhang, oberer Teil",
+     "lat": 46.5491,
+     "lon": 8.062,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschersattel",
+     "lat": 46.5495,
+     "lon": 8.065,
+     "z": 3923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, erster Aufschwung",
+     "lat": 46.5502,
+     "lon": 8.064,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, zweiter Aufschwung",
+     "lat": 46.5508,
+     "lon": 8.0625,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5511,
+     "lon": 8.0618,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grosses Fiescherhorn",
+     "lat": 46.55139,
+     "lon": 8.06111,
+     "z": 4049,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Osten hinunter auf das Ewigschneefeld, Spalten",
+     "von_z": 3657,
+     "bis_z": 3360,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    },
+    {
+     "name": "Ewigschneefeld bis zum Anstieg, spaltenreich zwischen 3300 und 3600 m",
+     "von_z": 3360,
+     "bis_z": 3560,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    },
+    {
+     "name": "Hang nach Nordosten unter der Westflanke des Hinteren Fiescherhorns",
+     "von_z": 3560,
+     "bis_z": 3830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    },
+    {
+     "name": "Schlusshang unter der Randkluft zum Fieschersattel, blankes Eis möglich",
+     "von_z": 3830,
+     "bis_z": 3923,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87277041"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, die ersten zwei Aufschwünge östlich umgangen, dann fester Fels",
+     "von_z": 3923,
+     "bis_z": 4049,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/28119",
+    "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "https://summitpost.org/mountain/150694",
+    "https://www.lehmanns.ch/media/87277041",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "https://wikiwand.com/en/articles/Gross_Fiescherhorn",
+    "https://summitpost.org/finsteraarhorn-hut/266124"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1862, „Thomas Harrison“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Die Erstbesteigung des Berges war am 23. Juli 1862 durch Adolphus Warburton Moore und H. B. George mit den Führern Christian Almer und Ulrich Kaufmann (Wikipedia, SummitPost, Bergwelten), aber über den Südwestgrat bzw. die Südwestwand und nicht über den Südostgrat. Deshalb steht hier kein Jahr. Die Quellen widersprechen sich, ob der Südwestgrat heute noch Normalweg ist (englische Wikipedia) oder kaum noch begangen wird (Bergwelten). Eingetragen ist der Südostgrat als Normalweg, so nennen ihn Bergwelten, der Skiführer-Auszug und das SAC-Portal (Skitour über den Fieschersattel). Belegt ist der Verlauf von der Mönchsjochhütte (3650 m) hinunter auf das Ewigschneefeld (Bergwelten: auf etwa 3300 m, Tourenseite: bis etwa 3250 m), an der Westflanke des Hinteren Fiescherhorns hinauf, über die Randkluft zum Fieschersattel (3923 m, Tourenseite und SummitPost) und über den Südostgrat zum Gipfel, wobei die ersten zwei Felsaufschwünge östlich umgangen werden. Der Schlusshang zum Sattel ist auf 100 m etwa 50 Grad steil (Skiführer-Auszug). Grad ZS- bei Bergwelten (Tour 5 Stunden, 800 m), WS+ im Skiführer (Kletterei II), Bergwelten-Porträt nennt die Kletterei am Grat III- oder Umgehung im Firn. Zwischen 3300 und 3600 m ist der Gletscher stark gespalten. Dieselbe Linie wird von der Konkordiahütte (über das Ewigschneefeld, SummitPost, 6 Stunden) und von der Finsteraarhornhütte (über den Fiescherfirn bis etwa 3700 m, dann nach Westen zum Sattel, Bergwelten und SAC-Portal AD-) erreicht; diese Zugänge sind nicht einzeln eingetragen. Die Wegpunkte folgen dem Text nach dem Raster. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen zwischen den genannten Punkten und die Anteile Fels und Eis sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m).",
+   "gesucht": [
+    "Gross Fiescherhorn Nordwand Erstbegehung Nordwestgrat Walchergrat Südostgrat Route",
+    "Grosses Fiescherhorn 4049 first ascent 1862 Harrison Fiescherhorn Nordwand Hörnli Route history",
+    "sac-cas.ch sac-route-portal Gross Fiescherhorn alpinism Finsteraarhornhütte Südostgrat Fieschersattel",
+    "Fiescherwand Welzenbach Tillmann 1930 Nordwand Grosses Fiescherhorn Wandhöhe Schwierigkeit Route",
+    "Fiescherwand Grosses Fiescherhorn Nordwand Routen Erstbegeher Ischmeer Bäregg Stieregg Eiswand Führer Berner Alpen",
+    "Abruf https://www.bergwelten.com/t/b/28119",
+    "Abruf https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Treffer https://www.lehmanns.ch/media/87277041",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "Treffer https://wikiwand.com/en/articles/Gross_Fiescherhorn"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GROSS_FIESCHERHORN_NORTHWEST_RIDGE_WALCHERGRAT",
+   "name": "Nordwestgrat (Walchergrat) über das Walcherhorn (von der Mönchsjochhütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS (Bergwelten, etwas schwieriger als der Normalweg), AD (SummitPost-Bericht 2005)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Abstieg von der Hütte",
+     "lat": 46.5503,
+     "lon": 8.0205,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Teil",
+     "lat": 46.5503,
+     "lon": 8.025,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.55,
+     "lon": 8.03,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld nach Nordosten",
+     "lat": 46.552,
+     "lon": 8.048,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke des Walcherhorns, unterer Teil",
+     "lat": 46.5534,
+     "lon": 8.05,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walcherhorn",
+     "lat": 46.55625,
+     "lon": 8.05036,
+     "z": 3692,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Schulter hinter dem Walcherhorn",
+     "lat": 46.5557,
+     "lon": 8.052,
+     "z": 3765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Block",
+     "lat": 46.5557,
+     "lon": 8.0529,
+     "z": 3785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Mitte",
+     "lat": 46.55458,
+     "lon": 8.05564,
+     "z": 3775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, oberer Teil",
+     "lat": 46.55375,
+     "lon": 8.0573,
+     "z": 3835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Firngrat",
+     "lat": 46.55292,
+     "lon": 8.05897,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfel",
+     "lat": 46.55153,
+     "lon": 8.06008,
+     "z": 3990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grosses Fiescherhorn",
+     "lat": 46.55139,
+     "lon": 8.06111,
+     "z": 4049,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Osten hinunter auf das Ewigschneefeld, Spalten",
+     "von_z": 3657,
+     "bis_z": 3360,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    },
+    {
+     "name": "Ewigschneefeld nach Nordosten zum Fuß der Südflanke",
+     "von_z": 3360,
+     "bis_z": 3640,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    },
+    {
+     "name": "Südflanke zum Walcherhorn, einfacher Schneegipfel",
+     "von_z": 3640,
+     "bis_z": 3692,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/archive/"
+    },
+    {
+     "name": "Nordwestgrat vom Walcherhorn, Firn und Fels, Wechten",
+     "von_z": 3692,
+     "bis_z": 3890,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/fiescherhorn/climbers-log/150694/d-1357"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel, teils blanker Firngrat",
+     "von_z": 3890,
+     "bis_z": 4049,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/28119",
+    "https://summitpost.org/fiescherhorn/climbers-log/150694/d-1357",
+    "https://summitpost.org/mountain/150694",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/alpinism/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/archive/",
+    "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1915, „Wolfgang Köhler“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher des ersten Aufstiegs stehen in keiner gelesenen Quelle (fünf Suchen). Belegt ist die Route. Die Bergwelten-Tourenseite nennt den Walchergrat von der Mönchsjochhütte mit weniger Höhenverlust am Anfang als beim Normalweg, Grad ZS, ernster als der Normalweg, ohne Wegpunkte. Ihr Text lässt vom Hüttenabstieg zum Ewigschneefeld gleichmäßig zum Grat ansteigen und über teils blanken Firngrat zum Gipfel. Der SummitPost-Bericht vom 10. August 2005 nennt den Nordwestgrat AD, viel Schnee, starker Wind, Aufstieg von der Mönchsjochhütte. SummitPost beschreibt den Weg über das Ewigschneefeld, quer unter dem Walcherhorn und auf den Grat bei 3613 m (Schnee, Eis, Wechte, Fels, 5 Stunden); das SAC-Portal nennt das Walcherhorn (3692 m) als Gipfel im Nordwestgrat des Grossen Fiescherhorns mit einer Südflanke als Normalweg (F, 300 m Aufstieg) und die Überschreitung Nordwestgrat und Südflanke mit AD (ältere Führer ZS und PD). Welchen Teil des Grats SummitPost mit 3613 m meint, ist im Raster nicht eindeutig; die Linie führt hier über das Walcherhorn selbst, weil der Grat dort beginnt. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen und Fels- und Eisanteile sind geschätzt. Die Beschreibung im Bergwelten-Porträt („Fieschergrat“) nennt nur den Namen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m).",
+   "gesucht": [
+    "Gross Fiescherhorn Nordwand Erstbegehung Nordwestgrat Walchergrat Südostgrat Route",
+    "Grosses Fiescherhorn 4049 first ascent 1862 Harrison Fiescherhorn Nordwand Hörnli Route history",
+    "sac-cas.ch sac-route-portal Gross Fiescherhorn alpinism Finsteraarhornhütte Südostgrat Fieschersattel",
+    "Fiescherwand Welzenbach Tillmann 1930 Nordwand Grosses Fiescherhorn Wandhöhe Schwierigkeit Route",
+    "Fiescherwand Grosses Fiescherhorn Nordwand Routen Erstbegeher Ischmeer Bäregg Stieregg Eiswand Führer Berner Alpen",
+    "Abruf https://www.bergwelten.com/t/b/28119",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/alpinism/",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/archive/",
+    "Abruf https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "Treffer https://summitpost.org/fiescherhorn/climbers-log/150694/d-1357"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GROSS_FIESCHERHORN_NORTH_FACE",
+   "name": "Nordwand (Fiescherwand), direkter Weg Welzenbach und Tillmann",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Willo Welzenbach und Heinz Tillmann",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Fiescherwand am Ischmeer",
+     "lat": 46.5607,
+     "lon": 8.06369,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, Ischmeer, Mitte",
+     "lat": 46.56014,
+     "lon": 8.06203,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand, Eishang",
+     "lat": 46.55903,
+     "lon": 8.0623,
+     "z": 2865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand, Gletscherbruch",
+     "lat": 46.5582,
+     "lon": 8.06175,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand, Eiswand",
+     "lat": 46.55708,
+     "lon": 8.06314,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand, Eisfeld",
+     "lat": 46.55625,
+     "lon": 8.06258,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand, Felsgürtel",
+     "lat": 46.55542,
+     "lon": 8.06203,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Mischgelände",
+     "lat": 46.55458,
+     "lon": 8.06119,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Felsstufe",
+     "lat": 46.55375,
+     "lon": 8.06092,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Gipfelaufbau",
+     "lat": 46.55264,
+     "lon": 8.0623,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelfirn",
+     "lat": 46.55181,
+     "lon": 8.06147,
+     "z": 3990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grosses Fiescherhorn",
+     "lat": 46.55139,
+     "lon": 8.06111,
+     "z": 4049,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandfuß am Ischmeer, Bergschrund und Eishang",
+     "von_z": 2700,
+     "bis_z": 3030,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1926_files/AJ 1926 Vol 38 215-218 Amstutz Fiescherwand.pdf"
+    },
+    {
+     "name": "Mittlere Wand, steile Eisfelder",
+     "von_z": 3030,
+     "bis_z": 3500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn"
+    },
+    {
+     "name": "Obere Wand, Fels mit Schnee und Eis, brüchig",
+     "von_z": 3500,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn"
+    },
+    {
+     "name": "Gipfelaufbau, Firn und Fels",
+     "von_z": 3900,
+     "bis_z": 4049,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "https://summitpost.org/mountain/150694",
+    "https://alpinejournal.org.uk/Contents/Contents_1926_files/AJ 1926 Vol 38 215-218 Amstutz Fiescherwand.pdf"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1905, „Jean-Pierre Roussel“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Belegt ist die erste direkte Durchsteigung der Fiescherwand durch Willo Welzenbach und Heinz Tillmann am 5. September 1930 (englische Wikipedia). Die beiden stiegen am Morgen ein, nahmen eine Linie direkt zum Gipfel und waren nach zwölf Stunden oben. SummitPost nennt die Wand beeindruckend und sehr schwierig und Welzenbach den Erstbegeher. Kein Grad, keine Wandhöhe und kein Verlauf stehen in den gelesenen Quellen (fünf Suchen); das Raster zeigt vom Ischmeer (2700 m) bis zum Gipfel rund 1350 Höhenmeter mit Neigungen um 50 bis 55 Grad. Die Linie ist deshalb die Fallinie zum Gipfel nach dem Raster (geschätzt). Zugang von Grindelwald (Bäregg) ist nicht eingetragen. Rang 4 (Alpinstil), weil zwei Kletterer ohne Führer in einem Tag von unten nach oben stiegen (Wikipedia), freies Klettern ist nicht belegt. Grad, Neigungen, Fels- und Eisanteile sind geschätzt. Der Vorstieg von 1926 (Amstutz und von Schumacher) am Nordgrat und der von 1929 (Welzenbach und Tillmann, 8,5 Stunden) sind nicht eingetragen, weil ihre Linie nicht eindeutig ist (siehe bemerkung_fehlend). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m).",
+   "gesucht": [
+    "Gross Fiescherhorn Nordwand Erstbegehung Nordwestgrat Walchergrat Südostgrat Route",
+    "Grosses Fiescherhorn 4049 first ascent 1862 Harrison Fiescherhorn Nordwand Hörnli Route history",
+    "sac-cas.ch sac-route-portal Gross Fiescherhorn alpinism Finsteraarhornhütte Südostgrat Fieschersattel",
+    "Fiescherwand Welzenbach Tillmann 1930 Nordwand Grosses Fiescherhorn Wandhöhe Schwierigkeit Route",
+    "Fiescherwand Grosses Fiescherhorn Nordwand Routen Erstbegeher Ischmeer Bäregg Stieregg Eiswand Führer Berner Alpen",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1926_files/AJ 1926 Vol 38 215-218 Amstutz Fiescherwand.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROSS_FIESCHERHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostgrat über den Fieschersattel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (Bergwelten), WS+ (Skiführer-Auszug), etwa 5 Stunden, 800 m",
+   "grad_uiaa": "II bis III-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Abstieg von der Hütte",
+     "lat": 46.5503,
+     "lon": 8.0205,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Teil",
+     "lat": 46.5503,
+     "lon": 8.025,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.55,
+     "lon": 8.03,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, tiefste Stelle",
+     "lat": 46.5498,
+     "lon": 8.036,
+     "z": 3345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Beginn des Anstiegs",
+     "lat": 46.5496,
+     "lon": 8.044,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld nach Nordosten",
+     "lat": 46.5494,
+     "lon": 8.048,
+     "z": 3435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone unter dem Hang",
+     "lat": 46.5492,
+     "lon": 8.052,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Westflanke des Hinteren Fiescherhorns",
+     "lat": 46.549,
+     "lon": 8.055,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang vor der Randkluft",
+     "lat": 46.5488,
+     "lon": 8.0575,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilhang unter dem Fieschersattel",
+     "lat": 46.5489,
+     "lon": 8.06,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilhang, oberer Teil",
+     "lat": 46.5491,
+     "lon": 8.062,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschersattel",
+     "lat": 46.5495,
+     "lon": 8.065,
+     "z": 3923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, erster Aufschwung",
+     "lat": 46.5502,
+     "lon": 8.064,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, zweiter Aufschwung",
+     "lat": 46.5508,
+     "lon": 8.0625,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5511,
+     "lon": 8.0618,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grosses Fiescherhorn",
+     "lat": 46.55139,
+     "lon": 8.06111,
+     "z": 4049,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Osten hinunter auf das Ewigschneefeld, Spalten",
+     "von_z": 3657,
+     "bis_z": 3360,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    },
+    {
+     "name": "Ewigschneefeld bis zum Anstieg, spaltenreich zwischen 3300 und 3600 m",
+     "von_z": 3360,
+     "bis_z": 3560,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    },
+    {
+     "name": "Hang nach Nordosten unter der Westflanke des Hinteren Fiescherhorns",
+     "von_z": 3560,
+     "bis_z": 3830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    },
+    {
+     "name": "Schlusshang unter der Randkluft zum Fieschersattel, blankes Eis möglich",
+     "von_z": 3830,
+     "bis_z": 3923,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87277041"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, die ersten zwei Aufschwünge östlich umgangen, dann fester Fels",
+     "von_z": 3923,
+     "bis_z": 4049,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/28119",
+    "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "https://summitpost.org/mountain/150694",
+    "https://www.lehmanns.ch/media/87277041",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "https://wikiwand.com/en/articles/Gross_Fiescherhorn",
+    "https://summitpost.org/finsteraarhorn-hut/266124"
+   ],
+   "offen": "Der Normalweg über den Fieschersattel (ZS-, WS+) ist die leichteste Linie auf den Gipfel. Annahme: Wegpunkte und Abschnitte wie die Südostroute. Der Eintrag in daten/routen.json (1862, „Thomas Harrison“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Die Erstbesteigung des Berges war am 23. Juli 1862 durch Adolphus Warburton Moore und H. B. George mit den Führern Christian Almer und Ulrich Kaufmann (Wikipedia, SummitPost, Bergwelten), aber über den Südwestgrat bzw. die Südwestwand und nicht über den Südostgrat. Deshalb steht hier kein Jahr. Die Quellen widersprechen sich, ob der Südwestgrat heute noch Normalweg ist (englische Wikipedia) oder kaum noch begangen wird (Bergwelten). Eingetragen ist der Südostgrat als Normalweg, so nennen ihn Bergwelten, der Skiführer-Auszug und das SAC-Portal (Skitour über den Fieschersattel). Belegt ist der Verlauf von der Mönchsjochhütte (3650 m) hinunter auf das Ewigschneefeld (Bergwelten: auf etwa 3300 m, Tourenseite: bis etwa 3250 m), an der Westflanke des Hinteren Fiescherhorns hinauf, über die Randkluft zum Fieschersattel (3923 m, Tourenseite und SummitPost) und über den Südostgrat zum Gipfel, wobei die ersten zwei Felsaufschwünge östlich umgangen werden. Der Schlusshang zum Sattel ist auf 100 m etwa 50 Grad steil (Skiführer-Auszug). Grad ZS- bei Bergwelten (Tour 5 Stunden, 800 m), WS+ im Skiführer (Kletterei II), Bergwelten-Porträt nennt die Kletterei am Grat III- oder Umgehung im Firn. Zwischen 3300 und 3600 m ist der Gletscher stark gespalten. Dieselbe Linie wird von der Konkordiahütte (über das Ewigschneefeld, SummitPost, 6 Stunden) und von der Finsteraarhornhütte (über den Fiescherfirn bis etwa 3700 m, dann nach Westen zum Sattel, Bergwelten und SAC-Portal AD-) erreicht; diese Zugänge sind nicht einzeln eingetragen. Die Wegpunkte folgen dem Text nach dem Raster. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen zwischen den genannten Punkten und die Anteile Fels und Eis sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m).",
+   "gesucht": [
+    "Gross Fiescherhorn Nordwand Erstbegehung Nordwestgrat Walchergrat Südostgrat Route",
+    "Grosses Fiescherhorn 4049 first ascent 1862 Harrison Fiescherhorn Nordwand Hörnli Route history",
+    "sac-cas.ch sac-route-portal Gross Fiescherhorn alpinism Finsteraarhornhütte Südostgrat Fieschersattel",
+    "Fiescherwand Welzenbach Tillmann 1930 Nordwand Grosses Fiescherhorn Wandhöhe Schwierigkeit Route",
+    "Fiescherwand Grosses Fiescherhorn Nordwand Routen Erstbegeher Ischmeer Bäregg Stieregg Eiswand Führer Berner Alpen",
+    "Abruf https://www.bergwelten.com/t/b/28119",
+    "Abruf https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Treffer https://www.lehmanns.ch/media/87277041",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "Treffer https://wikiwand.com/en/articles/Gross_Fiescherhorn"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_GROSS_FIESCHERHORN_SOUTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_GROSS_FIESCHERHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Südostgrat zum Fieschersattel und zurück zur Mönchsjochhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (Bergwelten), WS+ (Skiführer-Auszug), etwa 5 Stunden, 800 m",
+   "grad_uiaa": "II bis III-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55002,
+     "lon": 8.01166,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Abstieg von der Hütte",
+     "lat": 46.5503,
+     "lon": 8.0205,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Teil",
+     "lat": 46.5503,
+     "lon": 8.025,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.55,
+     "lon": 8.03,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, tiefste Stelle",
+     "lat": 46.5498,
+     "lon": 8.036,
+     "z": 3345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Beginn des Anstiegs",
+     "lat": 46.5496,
+     "lon": 8.044,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld nach Nordosten",
+     "lat": 46.5494,
+     "lon": 8.048,
+     "z": 3435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone unter dem Hang",
+     "lat": 46.5492,
+     "lon": 8.052,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Westflanke des Hinteren Fiescherhorns",
+     "lat": 46.549,
+     "lon": 8.055,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang vor der Randkluft",
+     "lat": 46.5488,
+     "lon": 8.0575,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilhang unter dem Fieschersattel",
+     "lat": 46.5489,
+     "lon": 8.06,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilhang, oberer Teil",
+     "lat": 46.5491,
+     "lon": 8.062,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschersattel",
+     "lat": 46.5495,
+     "lon": 8.065,
+     "z": 3923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, erster Aufschwung",
+     "lat": 46.5502,
+     "lon": 8.064,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, zweiter Aufschwung",
+     "lat": 46.5508,
+     "lon": 8.0625,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5511,
+     "lon": 8.0618,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grosses Fiescherhorn",
+     "lat": 46.55139,
+     "lon": 8.06111,
+     "z": 4049,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Osten hinunter auf das Ewigschneefeld, Spalten",
+     "von_z": 3657,
+     "bis_z": 3360,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    },
+    {
+     "name": "Ewigschneefeld bis zum Anstieg, spaltenreich zwischen 3300 und 3600 m",
+     "von_z": 3360,
+     "bis_z": 3560,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    },
+    {
+     "name": "Hang nach Nordosten unter der Westflanke des Hinteren Fiescherhorns",
+     "von_z": 3560,
+     "bis_z": 3830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    },
+    {
+     "name": "Schlusshang unter der Randkluft zum Fieschersattel, blankes Eis möglich",
+     "von_z": 3830,
+     "bis_z": 3923,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87277041"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, die ersten zwei Aufschwünge östlich umgangen, dann fester Fels",
+     "von_z": 3923,
+     "bis_z": 4049,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28119"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/28119",
+    "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "https://summitpost.org/mountain/150694",
+    "https://www.lehmanns.ch/media/87277041",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "https://wikiwand.com/en/articles/Gross_Fiescherhorn",
+    "https://summitpost.org/finsteraarhorn-hut/266124"
+   ],
+   "offen": "Als Abstieg gilt der Normalweg zurück (SummitPost: Traversierung zur Finsteraarhornhütte über Fieschersattel und Fiescherfirn ist ebenfalls üblich). Die Abschnitte gelten in Gegenrichtung. Der Eintrag in daten/routen.json (1862, „Thomas Harrison“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Die Erstbesteigung des Berges war am 23. Juli 1862 durch Adolphus Warburton Moore und H. B. George mit den Führern Christian Almer und Ulrich Kaufmann (Wikipedia, SummitPost, Bergwelten), aber über den Südwestgrat bzw. die Südwestwand und nicht über den Südostgrat. Deshalb steht hier kein Jahr. Die Quellen widersprechen sich, ob der Südwestgrat heute noch Normalweg ist (englische Wikipedia) oder kaum noch begangen wird (Bergwelten). Eingetragen ist der Südostgrat als Normalweg, so nennen ihn Bergwelten, der Skiführer-Auszug und das SAC-Portal (Skitour über den Fieschersattel). Belegt ist der Verlauf von der Mönchsjochhütte (3650 m) hinunter auf das Ewigschneefeld (Bergwelten: auf etwa 3300 m, Tourenseite: bis etwa 3250 m), an der Westflanke des Hinteren Fiescherhorns hinauf, über die Randkluft zum Fieschersattel (3923 m, Tourenseite und SummitPost) und über den Südostgrat zum Gipfel, wobei die ersten zwei Felsaufschwünge östlich umgangen werden. Der Schlusshang zum Sattel ist auf 100 m etwa 50 Grad steil (Skiführer-Auszug). Grad ZS- bei Bergwelten (Tour 5 Stunden, 800 m), WS+ im Skiführer (Kletterei II), Bergwelten-Porträt nennt die Kletterei am Grat III- oder Umgehung im Firn. Zwischen 3300 und 3600 m ist der Gletscher stark gespalten. Dieselbe Linie wird von der Konkordiahütte (über das Ewigschneefeld, SummitPost, 6 Stunden) und von der Finsteraarhornhütte (über den Fiescherfirn bis etwa 3700 m, dann nach Westen zum Sattel, Bergwelten und SAC-Portal AD-) erreicht; diese Zugänge sind nicht einzeln eingetragen. Die Wegpunkte folgen dem Text nach dem Raster. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen zwischen den genannten Punkten und die Anteile Fels und Eis sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m).",
+   "gesucht": [
+    "Gross Fiescherhorn Nordwand Erstbegehung Nordwestgrat Walchergrat Südostgrat Route",
+    "Grosses Fiescherhorn 4049 first ascent 1862 Harrison Fiescherhorn Nordwand Hörnli Route history",
+    "sac-cas.ch sac-route-portal Gross Fiescherhorn alpinism Finsteraarhornhütte Südostgrat Fieschersattel",
+    "Fiescherwand Welzenbach Tillmann 1930 Nordwand Grosses Fiescherhorn Wandhöhe Schwierigkeit Route",
+    "Fiescherwand Grosses Fiescherhorn Nordwand Routen Erstbegeher Ischmeer Bäregg Stieregg Eiswand Führer Berner Alpen",
+    "Abruf https://www.bergwelten.com/t/b/28119",
+    "Abruf https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
+    "Treffer https://www.lehmanns.ch/media/87277041",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "Treffer https://wikiwand.com/en/articles/Gross_Fiescherhorn"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GROSS_FIESCHERHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
