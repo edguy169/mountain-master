@@ -1,0 +1,785 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_PIZ_BOE",
+ "name": "Piz Boè",
+ "hoehe": 3152,
+ "lat": 46.51,
+ "lon": 11.82778,
+ "gestein": [
+  {
+   "was": "Piz Boè, Normalweg und Südwand mit der Ferrata Piazzetta",
+   "gestein": "Die Gesteinsart nennt keine gelesene Seite, die Sellagruppe ist eine Felshochebene mit Wänden. Im Normalweg gibt es Schutt, Schotter und Sand (tourentipp), im Einstieg der Ferrata Piazzetta ist die Wand glatt poliert (via-ferrata.de), der Abstieg über die Westflanke gilt als brüchiges Geröll (summitpost)",
+   "fest": "normal",
+   "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Piz Boè",
+   "lat": 46.51,
+   "lon": 11.82778,
+   "z": 3152,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/a/bergportrait-piz-boe-3-152-m",
+   "bemerkung": "Höhe 3152 m nach bergwelten, hoehenrausch, tourentipp und summitpost, höchster Gipfel der Sellagruppe und leichtester Dreitausender der Dolomiten. Koordinaten der Massivliste, summitpost nennt 46,5098 Nord und 11,8292 Ost, via-ferrata.de 46,509026 und 11,828156"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Piz Fassa (Gipfelhütte)",
+   "lat": 46.51,
+   "lon": 11.82778,
+   "z": 3152,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 6,
+   "quelle": "https://Summitpost.org/piz-bo/150827",
+   "bemerkung": "Private Hütte auf dem Gipfel mit 6 Schlafplätzen nach summitpost, offen etwa Mitte Juni bis Ende September (hoehenrausch). Das Baujahr nennt keine gelesene Quelle. Tourentipp schreibt Rifugio Fassa"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Boè",
+   "lat": 46.5135,
+   "lon": 11.8265,
+   "z": 2871,
+   "genau": "geschätzt",
+   "baujahr": 1898,
+   "lager": 69,
+   "quelle": "https://planetoutdoor.de/touren/wandern/wandern-suedtirol-piz-boe-3152-m",
+   "bemerkung": "Höhe 2871 m (tourentipp), planetoutdoor nennt 2873 m. 1898 von der Sektion Bamberg des Alpenvereins erbaut, im Ersten Weltkrieg zerstört, 1924 von der SAT wieder aufgebaut (planetoutdoor, nur als Suchtreffer gelesen). 69 Plätze im Sommer, 4 im Winter, offen vom 20. Juni bis 20. September (summitpost). Lage nur grob geschätzt, nördlich des Gipfels"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Forcella Pordoi",
+   "lat": 46.5035,
+   "lon": 11.8205,
+   "z": 2829,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get",
+   "bemerkung": "Hütte in der Pordoischarte, Höhe 2829 m nach tourentipp, hoehenrausch nennt 2848 m. Offen von Mitte Juni bis Ende September (hoehenrausch). Das Baujahr nennt keine gelesene Quelle. Die Seilbahn zum Sass Pordoi (2950 m) spart gut eine Stunde Aufstieg (tourentipp). Lage geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Pordoischarte (Forcella Pordoi)",
+   "lat": 46.5035,
+   "lon": 11.8205,
+   "z": 2829,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get",
+   "bemerkung": "Höhe 2829 m nach tourentipp, 2848 m nach hoehenrausch. Lage geschätzt"
+  },
+  {
+   "art": "ort",
+   "name": "Pordoijoch (Passo Pordoi)",
+   "lat": 46.4885,
+   "lon": 11.8135,
+   "z": 2239,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get",
+   "bemerkung": "Höhe 2239 m nach tourentipp, hoehenrausch nennt 2242 m. Ausgangspunkt des Normalwegs mit Seilbahn-Talstation. Lage nur grob geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3152 m (bergwelten, hoehenrausch, tourentipp, summitpost). Pordoijoch 2239 m (tourentipp, hoehenrausch 2242 m), Pordoischarte und Hütte 2829 m (tourentipp, hoehenrausch 2848 m), Rifugio Boè 2871 m (tourentipp, planetoutdoor 2873 m, 1898 gebaut, 1924 wieder aufgebaut), Capanna Piz Fassa auf dem Gipfel mit 6 Plätzen. Die Lage aller Hütten, Pässe und Punkte ist nur grob geschätzt, der Gipfel hat die Koordinaten der Massivliste. Das Höhenraster ist an den Wänden unbrauchbar, die Höhen der Wegpunkte sind aus den Angaben der Quellen verteilt.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Eine Kletterroute durch eine Wand des Piz Boè mit Name, Erstbegeher, Grad und Verlauf fand keine Suche, summitpost nennt keine Wandrouten und verweist auf das Buch Sella Langkofel Extrem, der Kletterführer von Panico (nur als Suchtreffer gefunden) war nicht lesbar. Die Route Scharfe Helene (320 m, VIII-, Simon Gietl und Mark Oberlechner, 2013) liegt im Crep de Boè und nicht am Piz Boè, der Artikel nennt den Piz Boè nicht, sie ist deshalb nicht aufgenommen. Der Lichtenfelser Steig (A/B, von der Franz-Kostner-Hütte, bergsteigen.com und summitpost) und der Vallon-Klettersteig führen ebenfalls zum Gipfel, ihr Verlauf und ihr Jahr waren nur in Suchtreffern und teils im Abstieg beschrieben, sie sind nicht eingetragen. Der Weg von der Boèhütte (Felsriegel mit Drahtseil, Westflanke, blockiger Grat) ist nur in einem Suchtreffer (tourentipp) beschrieben. Das Baujahr der Ferrata Piazzetta und der Gipfelhütte nennt keine gelesene Seite.",
+ "routen": [
+  {
+   "id": "ROUTE_PIZ_BO_NORMAL_ROUTE_FROM_PORDOI_BO_H_TTE",
+   "name": "Normalweg ab dem Pordoijoch über die Pordoischarte und den Südwestrücken",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann und G. Ischara am 30. Juli 1864 (bergwelten), Einheimische Jäger waren laut bergwelten schon früher oben",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg T3 (hoehenrausch), 3 von 6 (tourentipp), 920 Höhenmeter, 2,5 Stunden im Aufstieg und 1,5 Stunden im Abstieg (tourentipp)",
+   "grad_uiaa": "Fels 2 (gesicherte Stufen)",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pordoijoch",
+     "lat": 46.4885,
+     "lon": 11.8135,
+     "z": 2239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrinne unter der Pordoischarte",
+     "lat": 46.496,
+     "lon": 11.817,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pordoischarte mit Rifugio Forcella Pordoi",
+     "lat": 46.5035,
+     "lon": 11.8205,
+     "z": 2829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Nordflanke des Sass de Forcia",
+     "lat": 46.5055,
+     "lon": 11.824,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau mit Wegweiser zum Weg 638",
+     "lat": 46.5072,
+     "lon": 11.8262,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandige Serpentinen und Schotterhang",
+     "lat": 46.5085,
+     "lon": 11.827,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrücken des Piz Boè",
+     "lat": 46.5093,
+     "lon": 11.8274,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Boè",
+     "lat": 46.51,
+     "lon": 11.82778,
+     "z": 3152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 627 über die Wiese und in vielen Serpentinen durch die Schuttrinne zur Pordoischarte",
+     "von_z": 2239,
+     "bis_z": 2829,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Breiter Weg quert flach die Nordflanke des Sass de Forcia nach Osten, dann rechts auf den Weg 638",
+     "von_z": 2829,
+     "bis_z": 2890,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Sandige Serpentinen und ein Schotterhang zum Südwestrücken",
+     "von_z": 2890,
+     "bis_z": 3070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Gipfelrücken mit einigen harmlosen, drahtseilgesicherten Felsstufen",
+     "von_z": 3070,
+     "bis_z": 3152,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1455/pdf/get",
+    "https://www.hoehenrausch.de/berge/piz-boe/wanderung-pordoijoch-sellagruppe/",
+    "https://www.bergwelten.com/a/bergportrait-piz-boe-3-152-m",
+    "https://Summitpost.org/piz-bo/150827",
+    "https://www.hoehenrausch.de/berge/piz-boe/"
+   ],
+   "offen": "Belegt sind Verlauf, Höhen, Grad und Zeiten (tourentipp, hoehenrausch), die Lage der Punkte und die Zwischenhöhen sind geschätzt. Die Höhe der Pordoischarte schwankt (2829 m tourentipp, 2848 m hoehenrausch). Das Jahr 1864 ist die erste touristische Besteigung des Berges, für die Linie nennt keine gelesene Quelle den Weg der Erstbesteiger, es gilt wahrscheinlich über diesen Weg und nicht als belegt. Summitpost beschreibt den Normalweg über den Südwestgrat und den Abstieg über die Westflanke als brüchiges Geröll mit Einbahnregelung auf dem letzten Stück. Der Name der Liste nennt die Boèhütte, von dort führt ein weiterer Gipfelanstieg über Geröll, einen Felsriegel mit Drahtseil, die Westflanke und einen blockigen Grat (tourentipp 437, nur als Suchtreffer gelesen), er ist nicht eigens eingetragen",
+   "gesucht": [
+    "Piz Boè Normalweg Pordoijoch Boèhütte Klettersteig Brigata Tridentina Piazzetta Erstbesteigung 1864 Schwierigkeit",
+    "Piz Boè Sellagruppe Erstbesteigung Besteigungsgeschichte Südwand Kletterrouten Piz Boè Wand Route Erstbegeher",
+    "Abruf https://www.tourentipp.com/portal/touren/1455/pdf/get",
+    "Abruf https://www.bergwelten.com/a/bergportrait-piz-boe-3-152-m",
+    "Abruf https://Summitpost.org/piz-bo/150827",
+    "Abruf https://www.hoehenrausch.de/berge/piz-boe/",
+    "Treffer https://www.hoehenrausch.de/berge/piz-boe/wanderung-pordoijoch-sellagruppe/",
+    "Treffer https://www.tourentipp.com/portal/touren/437/pdf/get"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_PIZ_BO_PIAZZETTA_VIA_FERRATA_SOUTH_FACE",
+   "name": "Via Attrezzata Cesare Piazzetta durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Nicht belegt, den Erbauer der Ferrata und das Jahr der Einrichtung nennt keine gelesene Quelle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klettersteig D (hoehenrausch, bergfex), D/E (via-ferrata.de), sehr schwierig (planetmountain), Einstieg bei 2640 bis 2670 m, rund 300 m Klettersteig, 900 Höhenmeter, 4 bis 6 Stunden",
+   "grad_uiaa": "Fels 5 (D, D/E)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kriegerdenkmal und Ossario del Pordoi",
+     "lat": 46.4895,
+     "lon": 11.8105,
+     "z": 2210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Ferrata Piazzetta",
+     "lat": 46.5012,
+     "lon": 11.8205,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiserne Leiter und Wand zum ersten Band",
+     "lat": 46.50206,
+     "lon": 11.82139,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Band mit der Hängebrücke",
+     "lat": 46.50249,
+     "lon": 11.82183,
+     "z": 2715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band nach der steilen Querung",
+     "lat": 46.50361,
+     "lon": 11.82294,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte orange Markierungen",
+     "lat": 46.50447,
+     "lon": 11.82375,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Inschrift auf dem Fels",
+     "lat": 46.50601,
+     "lon": 11.82507,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Weg 638",
+     "lat": 46.50807,
+     "lon": 11.82657,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Boè",
+     "lat": 46.51,
+     "lon": 11.82778,
+     "z": 3152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Serpentinen vom Kriegerdenkmal zum Einstieg, rund eine Stunde",
+     "von_z": 2210,
+     "bis_z": 2640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/piz-boe/"
+    },
+    {
+     "name": "Erste 10 m sehr glatt und senkrecht (D/E), Überhang mit Eisentritt, Leiter, steile Wand und glatte Platte zum ersten Band",
+     "von_z": 2640,
+     "bis_z": 2695,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/reviews/23842"
+    },
+    {
+     "name": "Sehr enger Kamin, rückwärts, Rucksack besser hochziehen, dann zweites Band und Hängebrücke",
+     "von_z": 2695,
+     "bis_z": 2715,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/reviews/23842"
+    },
+    {
+     "name": "Steile, ausgesetzte Querung und Aufstieg zum Band, glatt poliert",
+     "von_z": 2715,
+     "bis_z": 2780,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/reviews/23842"
+    },
+    {
+     "name": "Senkrechte Stufe von 15 m mit kurzem Überhang, links über dem Kabel",
+     "von_z": 2780,
+     "bis_z": 2830,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/reviews/23842"
+    },
+    {
+     "name": "Alte Linie über gemischten Fels und Schutt, einige steile Stufen, C bis B",
+     "von_z": 2830,
+     "bis_z": 3040,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/piz-boe/"
+    },
+    {
+     "name": "Weg 638 über gestufte Felsen und Schutt, gesicherte und ungesicherte Stellen, zum Gipfel",
+     "von_z": 3040,
+     "bis_z": 3152,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/reviews/23842"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.via-ferrata.de/klettersteige/reviews/23842",
+    "https://www.hoehenrausch.de/berge/piz-boe/",
+    "https://www.planetmountain.com/en/routes/via-ferrata-cesare-piazzetta-piz-boe.html",
+    "https://www.bergfex.at/sommer/trentino/touren/klettersteig/572045,via-ferrata-cesare-piazzetta/",
+    "https://mountainproject.com/route/111378422/ferrata-cesare-piazzetta",
+    "https://www.ukclimbing.com/logbook/crags/piz_boe-21066/cesare_piazetta_vf-42103"
+   ],
+   "offen": "Belegt sind der Verlauf mit den Höhen (Leiter 2685 m, erstes Band 2695 m, Hängebrücke 2715 m, Band 2780 m, alte Markierungen 2830 m, Inschrift 2920 m), der Einstieg bei 2640 m (via-ferrata.de) oder 2670 m (hoehenrausch), der Grad und die Zeiten. Die Lage der Punkte ist geschätzt, die Zwischenhöhe 3040 m zur Einmündung in den Weg 638 ist verteilt. Planetmountain nennt rund 300 m Ferrata und 900 m Aufstieg (nur als Suchtreffer gelesen). Das Jahr der Einrichtung des Klettersteigs und sein Erbauer nennt keine gelesene Seite, auch nicht nach vier Suchen. Der Eintrag der Liste nennt 1982, das stammt aus keiner Quelle und ist nicht übernommen, die Route bleibt ohne Jahr und ohne Angabe, ob sie vor 1963 bestand. Ein Rezensent hält den unteren Teil für unterbewertet (via-ferrata.de)",
+   "gesucht": [
+    "Piz Boè Normalweg Pordoijoch Boèhütte Klettersteig Brigata Tridentina Piazzetta Erstbesteigung 1864 Schwierigkeit",
+    "Piz Boè Sellagruppe Erstbesteigung Besteigungsgeschichte Südwand Kletterrouten Piz Boè Wand Route Erstbegeher",
+    "Via ferrata Cesare Piazzetta Piz Boè anno inaugurazione costruita Pordoi storia Cesare Piazzetta chi era",
+    "Abruf https://www.via-ferrata.de/klettersteige/reviews/23842",
+    "Abruf https://www.hoehenrausch.de/berge/piz-boe/",
+    "Treffer https://www.planetmountain.com/en/routes/via-ferrata-cesare-piazzetta-piz-boe.html",
+    "Treffer https://www.bergfex.at/sommer/trentino/touren/klettersteig/572045,via-ferrata-cesare-piazzetta/",
+    "Treffer https://mountainproject.com/route/111378422/ferrata-cesare-piazzetta",
+    "Treffer https://www.ukclimbing.com/logbook/crags/piz_boe-21066/cesare_piazetta_vf-42103"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PIZ_BOE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg ab dem Pordoijoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann und G. Ischara am 30. Juli 1864 (bergwelten), Einheimische Jäger waren laut bergwelten schon früher oben",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg T3 (hoehenrausch), 3 von 6 (tourentipp), 920 Höhenmeter, 2,5 Stunden im Aufstieg und 1,5 Stunden im Abstieg (tourentipp)",
+   "grad_uiaa": "Fels 2 (gesicherte Stufen)",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pordoijoch",
+     "lat": 46.4885,
+     "lon": 11.8135,
+     "z": 2239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrinne unter der Pordoischarte",
+     "lat": 46.496,
+     "lon": 11.817,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pordoischarte mit Rifugio Forcella Pordoi",
+     "lat": 46.5035,
+     "lon": 11.8205,
+     "z": 2829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Nordflanke des Sass de Forcia",
+     "lat": 46.5055,
+     "lon": 11.824,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau mit Wegweiser zum Weg 638",
+     "lat": 46.5072,
+     "lon": 11.8262,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandige Serpentinen und Schotterhang",
+     "lat": 46.5085,
+     "lon": 11.827,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrücken des Piz Boè",
+     "lat": 46.5093,
+     "lon": 11.8274,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Boè",
+     "lat": 46.51,
+     "lon": 11.82778,
+     "z": 3152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 627 über die Wiese und in vielen Serpentinen durch die Schuttrinne zur Pordoischarte",
+     "von_z": 2239,
+     "bis_z": 2829,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Breiter Weg quert flach die Nordflanke des Sass de Forcia nach Osten, dann rechts auf den Weg 638",
+     "von_z": 2829,
+     "bis_z": 2890,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Sandige Serpentinen und ein Schotterhang zum Südwestrücken",
+     "von_z": 2890,
+     "bis_z": 3070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Gipfelrücken mit einigen harmlosen, drahtseilgesicherten Felsstufen",
+     "von_z": 3070,
+     "bis_z": 3152,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1455/pdf/get",
+    "https://www.hoehenrausch.de/berge/piz-boe/wanderung-pordoijoch-sellagruppe/",
+    "https://www.bergwelten.com/a/bergportrait-piz-boe-3-152-m",
+    "https://Summitpost.org/piz-bo/150827",
+    "https://www.hoehenrausch.de/berge/piz-boe/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg ab dem Pordoijoch, nach hoehenrausch der leichteste Dreitausender der Dolomiten, mit Seilbahn bis zum Sass Pordoi (2950 m) in rund 10 Minuten zur Pordoischarte (tourentipp). Die Wegpunkte beginnen am Pordoijoch.",
+   "gesucht": [
+    "Piz Boè Normalweg Pordoijoch Boèhütte Klettersteig Brigata Tridentina Piazzetta Erstbesteigung 1864 Schwierigkeit",
+    "Abruf https://www.tourentipp.com/portal/touren/1455/pdf/get",
+    "Abruf https://www.hoehenrausch.de/berge/piz-boe/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PIZ_BO_NORMAL_ROUTE_FROM_PORDOI_BO_H_TTE"
+  },
+  {
+   "id": "MM_NEU_PIZ_BOE_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg zurück zur Pordoischarte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann und G. Ischara am 30. Juli 1864 (bergwelten), Einheimische Jäger waren laut bergwelten schon früher oben",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg T3 (hoehenrausch), 3 von 6 (tourentipp), 920 Höhenmeter, 2,5 Stunden im Aufstieg und 1,5 Stunden im Abstieg (tourentipp)",
+   "grad_uiaa": "Fels 2 (gesicherte Stufen)",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pordoijoch",
+     "lat": 46.4885,
+     "lon": 11.8135,
+     "z": 2239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrinne unter der Pordoischarte",
+     "lat": 46.496,
+     "lon": 11.817,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pordoischarte mit Rifugio Forcella Pordoi",
+     "lat": 46.5035,
+     "lon": 11.8205,
+     "z": 2829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Nordflanke des Sass de Forcia",
+     "lat": 46.5055,
+     "lon": 11.824,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau mit Wegweiser zum Weg 638",
+     "lat": 46.5072,
+     "lon": 11.8262,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandige Serpentinen und Schotterhang",
+     "lat": 46.5085,
+     "lon": 11.827,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrücken des Piz Boè",
+     "lat": 46.5093,
+     "lon": 11.8274,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Boè",
+     "lat": 46.51,
+     "lon": 11.82778,
+     "z": 3152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 627 über die Wiese und in vielen Serpentinen durch die Schuttrinne zur Pordoischarte",
+     "von_z": 2239,
+     "bis_z": 2829,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Breiter Weg quert flach die Nordflanke des Sass de Forcia nach Osten, dann rechts auf den Weg 638",
+     "von_z": 2829,
+     "bis_z": 2890,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Sandige Serpentinen und ein Schotterhang zum Südwestrücken",
+     "von_z": 2890,
+     "bis_z": 3070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    },
+    {
+     "name": "Gipfelrücken mit einigen harmlosen, drahtseilgesicherten Felsstufen",
+     "von_z": 3070,
+     "bis_z": 3152,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1455/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1455/pdf/get",
+    "https://www.hoehenrausch.de/berge/piz-boe/wanderung-pordoijoch-sellagruppe/",
+    "https://www.bergwelten.com/a/bergportrait-piz-boe-3-152-m",
+    "https://Summitpost.org/piz-bo/150827",
+    "https://www.hoehenrausch.de/berge/piz-boe/"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben, im Abstieg geht es vom Gipfel runter über den Südwestrücken zur Pordoischarte und weiter zum Pordoijoch oder mit der Seilbahn vom Sass Pordoi. Rund 1,5 Stunden (tourentipp).",
+   "gesucht": [
+    "Piz Boè Normalweg Pordoijoch Boèhütte Klettersteig Brigata Tridentina Piazzetta Erstbesteigung 1864 Schwierigkeit",
+    "Abruf https://www.tourentipp.com/portal/touren/1455/pdf/get",
+    "Abruf https://www.via-ferrata.de/klettersteige/reviews/23842"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PIZ_BO_NORMAL_ROUTE_FROM_PORDOI_BO_H_TTE"
+  }
+ ]
+}
