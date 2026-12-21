@@ -1,0 +1,1698 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN",
+ "name": "Lauteraarhorn",
+ "hoehe": 4042,
+ "lat": 46.583389,
+ "lon": 8.128417,
+ "gestein": [
+  {
+   "was": "Gesamter Berg (Aarmassiv)",
+   "gestein": "Gneis, von guter Qualität",
+   "fest": "normal",
+   "quelle": "https://www.wikiwand.com/ca/Lauteraarhorn"
+  },
+  {
+   "was": "Südostgrat",
+   "gestein": "Gneis, schöner fester Fels",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338"
+  },
+  {
+   "was": "Südwestgrat und das Band in der Südwand",
+   "gestein": "Gneis, loser Fels, schlecht zu sichern",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+  },
+  {
+   "was": "Westwand",
+   "gestein": "Gneis, faul, steinschlägig",
+   "fest": "brüchig",
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf"
+  },
+  {
+   "was": "Lauteraargrat",
+   "gestein": "Gneis, überwiegend fest, stellenweise faul",
+   "fest": "normal",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%20300-304%20Schreckhorn%20Bell.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lauteraarhorn",
+   "lat": 46.583389,
+   "lon": 8.128417,
+   "z": 4042,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lauteraarhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Aarbiwak (SAC Pilatus)",
+   "lat": 46.55547,
+   "lon": 8.1522,
+   "z": 2731,
+   "genau": "belegt",
+   "baujahr": 1976,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+  },
+  {
+   "art": "huette",
+   "name": "Schreckhornhütte (SAC Basel)",
+   "lat": 46.58184,
+   "lon": 8.09866,
+   "z": 2530,
+   "genau": "belegt",
+   "baujahr": 1981,
+   "lager": null,
+   "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+  },
+  {
+   "art": "huette",
+   "name": "Strahlegghütte, alte Hütte (nach Lawine 1976/77 beschädigt, aufgegeben)",
+   "lat": 46.5836,
+   "lon": 8.103,
+   "z": 2682,
+   "genau": "geschätzt",
+   "baujahr": 1910,
+   "lager": null,
+   "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+  },
+  {
+   "art": "markant",
+   "name": "Gaag, oberes Ende",
+   "lat": 46.5841,
+   "lon": 8.1136,
+   "z": 3200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+  },
+  {
+   "art": "scharte",
+   "name": "Strahleggpass",
+   "lat": 46.5788,
+   "lon": 8.1196,
+   "z": 3332,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/strahleggpass-4809/alpinism/from-aarbiwak-156"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel (4015 m)",
+   "lat": 46.587,
+   "lon": 8.1271,
+   "z": 4015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lauteraarhorn"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mittelgipfel (4014 m)",
+   "lat": 46.5858,
+   "lon": 8.1282,
+   "z": 4014,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lauteraarhorn"
+  },
+  {
+   "art": "scharte",
+   "name": "Schrecksattel",
+   "lat": 46.5884,
+   "lon": 8.1232,
+   "z": 3914,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lauteraarhorn"
+  },
+  {
+   "art": "scharte",
+   "name": "Lauteraarjoch (Punkt 3915)",
+   "lat": 46.582,
+   "lon": 8.1312,
+   "z": 3915,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338"
+  },
+  {
+   "art": "markant",
+   "name": "Schulter am Südwestgrat",
+   "lat": 46.5819,
+   "lon": 8.126,
+   "z": 3750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+  }
+ ],
+ "bemerkung_orte": "Orte: Gipfel nach Wikipedia (46,583389 / 8,128417), Höhe 4042 m. Aarbiwak 2731 m (SAC, MySwitzerland), Koordinate 46,55547 / 8,1522 aus refuges.info (von der Landeskarte abgelesen, dort 2733 m); Baujahr 1976 ist eine Annahme aus SummitPost („bis 1976 gab es keine Hütte“), nicht aus einer Bauurkunde. Schreckhornhütte 2530 m, Baujahr 1981 und die alte Strahlegghütte (1910, Lawine 1976/77) wie beim Schreckhorn. Strahleggpass 3332 m (SAC-Portal; der Abstieg beginnt etwas nördlich des tiefsten Punkts), Lauteraarjoch 3915 m (SummitPost), Schulter 3750 m (SummitPost), Schrecksattel 3914 m (aus der Schartenhöhe 128 m, Wikipedia). Die Koordinaten dieser Punkte sind aus dem Raster geschätzt. Das Raster liest den Gipfelaufbau 40 bis 100 m zu niedrig.",
+ "bemerkung_fehlend": "Nicht eingetragen: Skiabfahrt durch die Südwand-Rinne (bis 48 Grad, keine eigene Linie), Südwestgrat ohne das Band (Variante b der SummitPost-Legende, nirgends beschrieben), Überschreitung zum Schreckhorn in Gegenrichtung, die Lauteraarhütte (2392 m) als Hütte (zu weit, mit dem Aarbiwak über 10 Stunden), die beiden östlichen Rippen, die die Jungfrau Region als lange kombinierte Anstiege nennt (kein Name, keine Quelle zum Verlauf). Offen: Linie der Erstbesteigung 1842 (Südwestgrat nur wahrscheinlich), wer die Südwand-Rinne zuerst begangen hat, erste Überschreitung des Lauteraargrats, Grade aus dem SAC-Archiv (Berner Alpen 5, Seite nicht gefunden). Keine große Wand über 300 m außer der Südwand mit der Rinne; die Westwand ist nach Maund nur grob beschrieben.",
+ "routen": [
+  {
+   "id": "ROUTE_LAUTERAARHORN_SOUTH_FACE_COULOIR_AND_SOUTHEAST_SOUTH_RIDGE",
+   "name": "Südwand-Rinne und Südostgrat vom Aarbiwak (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (SAC-Führer nach Bielefeldt), AD+ (SummitPost), Rinne bis 48 bis 50 Grad",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Aarbiwak",
+     "lat": 46.55547,
+     "lon": 8.1522,
+     "z": 2731,
+     "genau": "belegt"
+    },
+    {
+     "name": "Strahleggletscher, unterer Teil",
+     "lat": 46.564,
+     "lon": 8.14,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Strahleggletscher, oberer Teil",
+     "lat": 46.5688,
+     "lon": 8.1335,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand-Rinne",
+     "lat": 46.5712,
+     "lon": 8.1295,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, unterer Teil",
+     "lat": 46.5735,
+     "lon": 8.1302,
+     "z": 3115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, Mitte",
+     "lat": 46.576,
+     "lon": 8.1305,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, oberer Teil",
+     "lat": 46.579,
+     "lon": 8.1308,
+     "z": 3555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, obere Engstelle",
+     "lat": 46.581,
+     "lon": 8.1312,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lauteraarjoch (Punkt 3915)",
+     "lat": 46.582,
+     "lon": 8.1312,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5826,
+     "lon": 8.1304,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5832,
+     "lon": 8.1296,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauteraarhorn",
+     "lat": 46.583389,
+     "lon": 8.128417,
+     "z": 4042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Aarbiwak über Finsteraar- und Strahleggletscher zum Fuß der Rinne",
+     "von_z": 2731,
+     "bis_z": 2960,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    },
+    {
+     "name": "Rinne unten, Firn",
+     "von_z": 2960,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    },
+    {
+     "name": "Rinne oben, steiler (bis etwa 48 bis 50 Grad), Eisschrauben nötig",
+     "von_z": 3300,
+     "bis_z": 3915,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338"
+    },
+    {
+     "name": "Südostgrat, schöner fester Fels, II bis II+",
+     "von_z": 3915,
+     "bis_z": 4042,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bielefeldt.de/lauteraar.htm",
+    "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "https://summitpost.org/lauteraarhorn/150939",
+    "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1842, „Heinz Schmidt“, „gewürfelt“) ist ein Platzhalter. Jahr und Begeher gelten nicht für diese Linie, die Erstbesteigung von 1842 ging nach dem Alpine Journal 1862 vom Strahleck aus und wohl über den Südwestgrat (siehe dort). Wer die Rinne zuerst durchstieg, steht in keiner gelesenen Quelle. Belegt ist die heutige Standardroute: vom Aarbiwak (2731 m) über den Strahleggletscher zum Fuß der Südwand-Rinne, die Rinne (rund 900 m, nach Bielefeldt 40 Grad und oben steiler, nach SummitPost höchstens 48 bis 50 Grad) zum Südostgrat bei etwa 3900 m (Lauteraarjoch, Punkt 3915) und über den Grat (II bis II+, fester Fels) zum Gipfel. Bielefeldt 2001: Aufbruch 2.30 Uhr, Rinneneinstieg eine Stunde später auf 2960 m (Höhenmesser), steiler ab etwa 3020 m, Grat gegen 8 Uhr, Gipfel rund eine Stunde später, Abstieg auf derselben Linie (Rinne eine Stunde). Die Hütteneinstufung ZS- stammt aus dem SAC-Führer nach Bielefeldt, SummitPost gibt AD+. Gefahr: Lawinen, vor allem wenn man die Rinne zu spät am Morgen betritt; Bielefeldt berichtet von vier Toten in der Rinne zwei Wochen nach seiner Tour. Bei nicht tief gefrorenem Schnee rät SummitPost zum felsigen Westrand. Der Weg vom Aarbiwak zum Fuß der Rinne führt nach SummitPost über den Strahleggletscher nach Nordosten und quert unter den Südwestflanken des Klein Lauteraarhorns auf 3200 bis 3300 m, Bielefeldt steigt direkt zum Rinneneinstieg; die Zwischenpunkte sind aus dem Raster gelegt. Das Raster liest den Südostgrat 40 bis 60 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "gesucht": [
+    "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
+    "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
+    "sac-cas.ch sac-route-portal lauteraarhorn-1024 alpinism Lauteraarhorn 4042 m Südwand Couloir Südostgrat",
+    "Lauteraarhorn Südwestgrat Erstbegehung Jahr Lauteraargrat Schreckhorn Überschreitung erste",
+    "Lauteraarhorn west face Lauteraar glacier first ascent climb Westwand",
+    "Aarbiwak Lauteraarhorn Biwak Baujahr 2731 m Koordinaten",
+    "Schreckhorn Lauteraarhorn Grat erste Überschreitung 1902 Lauteraargrat Geschichte",
+    "Desor Escher von der Linth 1842 Lauteraarhorn Besteigung Route Strahleck Gletscher Aufstieg",
+    "sac-cas.ch sac-route-portal Lauteraarhorn alpinism Aarbiwak Südwandcouloir Südostgrat ZS-",
+    "Abruf https://www.bielefeldt.de/lauteraar.htm",
+    "Abruf https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "Abruf https://summitpost.org/lauteraarhorn/150939",
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "Treffer https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "Treffer https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_LAUTERAARHORN_NORTHWEST_RIDGE_LAUTERAARGRAT",
+   "name": "Nordwestgrat (Lauteraargrat) vom Schrecksattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "S+ für den Grat (SummitPost, Stellen bis IV), Gesamtüberschreitung D+/S+ (SummitPost) und D (Global Summit Guide)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schreckhornhütte",
+     "lat": 46.58184,
+     "lon": 8.09866,
+     "z": 2530,
+     "genau": "belegt"
+    },
+    {
+     "name": "Platz der alten Strahlegghütte am Fuß des Gaag",
+     "lat": 46.5836,
+     "lon": 8.103,
+     "z": 2682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gaag, oberes Ende",
+     "lat": 46.5841,
+     "lon": 8.1136,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schreckfirn, unterer Teil",
+     "lat": 46.585,
+     "lon": 8.1156,
+     "z": 3310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schreckfirn, oberer Teil",
+     "lat": 46.5848,
+     "lon": 8.1175,
+     "z": 3393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schreckfirn, Fuß der Rinne",
+     "lat": 46.5857,
+     "lon": 8.1195,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne, unterer Teil",
+     "lat": 46.5862,
+     "lon": 8.1215,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne, Mitte",
+     "lat": 46.5868,
+     "lon": 8.1226,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne, oberer Teil",
+     "lat": 46.5877,
+     "lon": 8.124,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrecksattel",
+     "lat": 46.5884,
+     "lon": 8.1232,
+     "z": 3914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, erster Turm",
+     "lat": 46.588,
+     "lon": 8.1253,
+     "z": 3945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Zacken",
+     "lat": 46.5876,
+     "lon": 8.1259,
+     "z": 3985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (4015 m)",
+     "lat": 46.587,
+     "lon": 8.1271,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen Nord- und Hauptgipfel",
+     "lat": 46.5858,
+     "lon": 8.1278,
+     "z": 4025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, letzter Aufschwung",
+     "lat": 46.5849,
+     "lon": 8.1282,
+     "z": 4033,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauteraarhorn",
+     "lat": 46.583389,
+     "lon": 8.128417,
+     "z": 4042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und flacher Gletscher (Oberer Ischmeer) zum Platz der alten Strahlegghütte",
+     "von_z": 2530,
+     "bis_z": 2682,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Gaag, Schutt und Schneefelder, Steinschlag",
+     "von_z": 2682,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Schreckfirn nach Nordosten, Spalten",
+     "von_z": 3200,
+     "bis_z": 3470,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/lauteraargrat-traverse-from-schreckhor/160440"
+    },
+    {
+     "name": "Oberes Couloir zum Schrecksattel, steil, bei Ausaperung heikel",
+     "von_z": 3470,
+     "bis_z": 3914,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/lauteraargrat-traverse-from-schreckhor/160440"
+    },
+    {
+     "name": "Lauteraargrat: Zacken und Türme, Stellen IV, scharf und ausgesetzt",
+     "von_z": 3914,
+     "bis_z": 4042,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/lauteraargrat-traverse-from-schreckhor/160440"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/lauteraargrat-traverse-from-schreckhor/160440",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%20300-304%20Schreckhorn%20Bell.pdf",
+    "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf",
+    "https://globalsummitguide.com/mountains-schreckhorn-switzerland/",
+    "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1905, „Daniel McKenzie“, „gewürfelt“) ist ein Platzhalter. Die Linie ist der Grat vom Schrecksattel (3914 m) zum Gipfel; SummitPost gibt dafür S+, Stellen bis UIAA IV, 4 bis 5 Stunden, und rät, nahe am Grat zu bleiben, weil der Fels daneben brüchig ist. Die übliche Überschreitung (Schreckhornhütte, Schreckhorn 4078 m, hinunter zum Sattel, Grat, Abstieg zum Aarbiwak, D+/S+, sehr lang) geht über den Schreckhorn-Gipfel. Das ist im Spiel keine Linie, die nur steigt; deshalb ist der Zugang hier über das obere Schreckcouloir zum Schrecksattel gelegt, den Weg der Erstbesteigung des Schreckhorns, den SummitPost und das Schreckhorn-Blatt beschreiben. Ein Jahr für den Grat steht nirgends als Erstbegehung. Bell und Smythe machten die Überschreitung vom Schreckhorn zum Lauteraarhorn am 28. Juli 1925 (Alpine Journal 1925, Gipfel 17.18 Uhr, Abstieg zur Strahlegghütte um 21.50 Uhr, Grat „fester Fels, stellenweise faul“); ob das die erste war, sagt der Artikel nicht, Bell schreibt nur, Smythe habe die Geschichte der Route gekannt. Deshalb ist die Route vor 1963 begangen (Rang 4 durch 1925), aber ohne Jahr der Erstbegehung. Maund stieg 1881 von Westen auf einen Grat und folgte dessen Zacken und Schneiden zum Gipfel; ob das derselbe Grat ist, ist offen (siehe Westwand). Grad und Länge der Gratstrecke aus SummitPost, die Höhen im Gipfelbereich aus dem Kammverlauf (das Raster liest den Grat 40 bis 110 m zu niedrig). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "gesucht": [
+    "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
+    "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
+    "sac-cas.ch sac-route-portal lauteraarhorn-1024 alpinism Lauteraarhorn 4042 m Südwand Couloir Südostgrat",
+    "Lauteraarhorn Südwestgrat Erstbegehung Jahr Lauteraargrat Schreckhorn Überschreitung erste",
+    "Lauteraarhorn west face Lauteraar glacier first ascent climb Westwand",
+    "Aarbiwak Lauteraarhorn Biwak Baujahr 2731 m Koordinaten",
+    "Schreckhorn Lauteraarhorn Grat erste Überschreitung 1902 Lauteraargrat Geschichte",
+    "Desor Escher von der Linth 1842 Lauteraarhorn Besteigung Route Strahleck Gletscher Aufstieg",
+    "sac-cas.ch sac-route-portal Lauteraarhorn alpinism Aarbiwak Südwandcouloir Südostgrat ZS-",
+    "Abruf https://www.summitpost.org/lauteraargrat-traverse-from-schreckhor/160440",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%20300-304%20Schreckhorn%20Bell.pdf",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf",
+    "Abruf https://globalsummitguide.com/mountains-schreckhorn-switzerland/",
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "Treffer https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_LAUTERAARHORN_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat vom Strahleggpass, mit dem Band in der Südwand (von der Schreckhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1842,
+   "erstbegeher": "Pierre Jean Édouard Desor, Christian Girard und Arnold Escher von der Linth mit den Führern Melchior Bannholzer und Jakob Leuthold",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D- (SummitPost), III und bis 50 Grad Firn",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schreckhornhütte",
+     "lat": 46.58184,
+     "lon": 8.09866,
+     "z": 2530,
+     "genau": "belegt"
+    },
+    {
+     "name": "Platz der alten Strahlegghütte am Fuß des Gaag",
+     "lat": 46.5836,
+     "lon": 8.103,
+     "z": 2682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gaag, oberes Ende",
+     "lat": 46.5841,
+     "lon": 8.1136,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn nach Osten zum Strahleggpass",
+     "lat": 46.5815,
+     "lon": 8.1165,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Strahleggpass",
+     "lat": 46.5788,
+     "lon": 8.1196,
+     "z": 3332,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, unterer Teil",
+     "lat": 46.5799,
+     "lon": 8.1213,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat bei 3490",
+     "lat": 46.5805,
+     "lon": 8.1221,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, Fels",
+     "lat": 46.581,
+     "lon": 8.1235,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat vor der Schulter",
+     "lat": 46.5808,
+     "lon": 8.1257,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südwestgrat",
+     "lat": 46.5819,
+     "lon": 8.126,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat zum Fuß der Gipfelwand",
+     "lat": 46.5827,
+     "lon": 8.1265,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Band, Quergang in der Südwand",
+     "lat": 46.5822,
+     "lon": 8.1282,
+     "z": 3845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Südostgrat über Punkt 3915",
+     "lat": 46.5824,
+     "lon": 8.1298,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5832,
+     "lon": 8.1296,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauteraarhorn",
+     "lat": 46.583389,
+     "lon": 8.128417,
+     "z": 4042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und flacher Gletscher (Oberer Ischmeer) zum Platz der alten Strahlegghütte",
+     "von_z": 2530,
+     "bis_z": 2682,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Gaag, Schutt und Schneefelder, Steinschlag",
+     "von_z": 2682,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Firnfeld nach Osten zum Strahleggpass",
+     "von_z": 3200,
+     "bis_z": 3332,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Südwestgrat bis zur Schulter, loser Fels, Stellen III",
+     "von_z": 3332,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Firngrat zum Fuß der Gipfelwand, bis 50 Grad",
+     "von_z": 3750,
+     "bis_z": 3830,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Das Band: Quergang über Bänder und Rinnen der Südwand, loser Fels, schlecht zu sichern",
+     "von_z": 3830,
+     "bis_z": 3900,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Rinne zum Südostgrat über Punkt 3915",
+     "von_z": 3900,
+     "bis_z": 4005,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, II",
+     "von_z": 4005,
+     "bis_z": 4042,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/sw-ridge-via-the-band/156368",
+    "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "https://summitpost.org/lauteraarhorn/150939",
+    "https://en.wikipedia.org/wiki/Lauteraarhorn",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1862_files/PPG%201862%20S2%20V2%203-14%20Schreckhorn%20Stephen.pdf",
+    "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf",
+    "https://alpinejournal.org.uk/Contents/Contents_1894_files/AJ%201894%20Vol%2017%20104-122%20Speer%20Mittelhorn.pdf",
+    "https://jungfrauregion.swiss/en/map/detail/lauteraarhorn-07f97878-19bb-4176-8864-c8226510616c.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/strahleggpass-4809/alpinism/from-aarbiwak-156"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1905, „Vincent Faure“, „gewürfelt“) ist ein Platzhalter. Die Linie ist die Standardroute von der Schreckhornhütte nach SummitPost (D-, UIAA III, bis 50 Grad Firn): Hütte, Ostufer des Oberen Ischmeers, alte Strahlegghütte, Firn über dem Gaag nach Osten zum Strahleggpass (3332 m, SAC-Portal), Südwestgrat (lose, Stellen III) bis zur Schulter bei 3750 m, Firngrat zum Fuß der Gipfelwand, dann „das Band“: Rechtsquergang über ein Bandsystem der Südwand und mehrere Rinnen zu der Rinne, die über Punkt 3915 zum Südostgrat führt, und über den Grat zum Gipfel. Zeit 6 bis 7 Stunden von der Hütte. Die Foto-Legende zeigt zwei Linien, den Südwestgrat mit dem Band (a) und den Südwestgrat ohne Band (b); b ist nirgends beschrieben und hier nicht eingetragen. Das Jahr 1842 ist die Erstbesteigung des Berges durch Desor, Girard, Escher von der Linth mit Bannholzer und Leuthold am 8. August 1842 (Wikipedia, Jungfrau Region, Alpine Journal 1894). Die Linie von 1842 ist in keiner gelesenen Quelle beschrieben. Nach dem Alpine Journal 1862 (Stephen) brach die Partie vom Strahleck auf, stieg mit großer Mühe zu einem Grat, der zum Gipfel zu führen schien, und folgte ihm bis zu einer rund 3 m tiefen Einsenkung und einem scharfen Schneegrat dahinter. Das passt zu einem Weg vom Strahleggpass über den Südwestgrat, bewiesen ist es nicht; deshalb steht das Jahr als wahrscheinlich. Die Partie wollte auf den Schreckhorn und kam aus Versehen auf den Lauteraarhorn (SummitPost, Wikipedia zum Schreckhorn). Peakbook nennt als Datum den 7. August 1865, das widerspricht allen anderen Quellen. Der Grad des Südwestgrats stammt aus einer Quelle von heute. Das Raster liest den Gipfelaufbau 40 bis 100 m zu niedrig, die Höhen dort sind aus dem Kammverlauf gelegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "gesucht": [
+    "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
+    "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
+    "sac-cas.ch sac-route-portal lauteraarhorn-1024 alpinism Lauteraarhorn 4042 m Südwand Couloir Südostgrat",
+    "Lauteraarhorn Südwestgrat Erstbegehung Jahr Lauteraargrat Schreckhorn Überschreitung erste",
+    "Lauteraarhorn west face Lauteraar glacier first ascent climb Westwand",
+    "Aarbiwak Lauteraarhorn Biwak Baujahr 2731 m Koordinaten",
+    "Schreckhorn Lauteraarhorn Grat erste Überschreitung 1902 Lauteraargrat Geschichte",
+    "Desor Escher von der Linth 1842 Lauteraarhorn Besteigung Route Strahleck Gletscher Aufstieg",
+    "sac-cas.ch sac-route-portal Lauteraarhorn alpinism Aarbiwak Südwandcouloir Südostgrat ZS-",
+    "Abruf https://summitpost.org/sw-ridge-via-the-band/156368",
+    "Abruf https://summitpost.org/lauteraarhorn/150939",
+    "Abruf https://en.wikipedia.org/wiki/Lauteraarhorn",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1862_files/PPG%201862%20S2%20V2%203-14%20Schreckhorn%20Stephen.pdf",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf",
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "Treffer https://alpinejournal.org.uk/Contents/Contents_1894_files/AJ%201894%20Vol%2017%20104-122%20Speer%20Mittelhorn.pdf",
+    "Treffer https://jungfrauregion.swiss/en/map/detail/lauteraarhorn-07f97878-19bb-4176-8864-c8226510616c.html",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/strahleggpass-4809/alpinism/from-aarbiwak-156"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_LAUTERAARHORN_WEST_FACE",
+   "name": "Westwand von der Schwarzegg-Hütte (Maund 1881)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1881,
+   "erstbegeher": "J. Oakley Maund und Baumann mit den Führern Maurer und Rey",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schreckhornhütte",
+     "lat": 46.58184,
+     "lon": 8.09866,
+     "z": 2530,
+     "genau": "belegt"
+    },
+    {
+     "name": "Platz der alten Strahlegghütte am Fuß des Gaag",
+     "lat": 46.5836,
+     "lon": 8.103,
+     "z": 2682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gaag, oberes Ende",
+     "lat": 46.5841,
+     "lon": 8.1136,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schreckfirn, unterer Teil",
+     "lat": 46.585,
+     "lon": 8.1156,
+     "z": 3310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schreckfirn unter dem Gipfel",
+     "lat": 46.5845,
+     "lon": 8.1185,
+     "z": 3390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsen unter dem gelben Fleck",
+     "lat": 46.585,
+     "lon": 8.121,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelber Fleck, Wende nach links",
+     "lat": 46.5858,
+     "lon": 8.123,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, oberer Teil",
+     "lat": 46.5868,
+     "lon": 8.1241,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, unter dem Grat",
+     "lat": 46.5876,
+     "lon": 8.125,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat erreicht",
+     "lat": 46.588,
+     "lon": 8.1253,
+     "z": 3945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Zacken",
+     "lat": 46.5876,
+     "lon": 8.1259,
+     "z": 3985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (4015 m)",
+     "lat": 46.587,
+     "lon": 8.1271,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen Nord- und Hauptgipfel",
+     "lat": 46.5858,
+     "lon": 8.1278,
+     "z": 4025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, letzter Aufschwung",
+     "lat": 46.5849,
+     "lon": 8.1282,
+     "z": 4033,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauteraarhorn",
+     "lat": 46.583389,
+     "lon": 8.128417,
+     "z": 4042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und flacher Gletscher (Oberer Ischmeer) zum Platz der alten Strahlegghütte",
+     "von_z": 2530,
+     "bis_z": 2682,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Gaag, Schutt und Schneefelder, Steinschlag",
+     "von_z": 2682,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sw-ridge-via-the-band/156368"
+    },
+    {
+     "name": "Schreckfirn nach Osten zum Wandfuß",
+     "von_z": 3200,
+     "bis_z": 3390,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf"
+    },
+    {
+     "name": "Felsen der Westwand, faul und steinschlägig, ein Couloir",
+     "von_z": 3390,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf"
+    },
+    {
+     "name": "Steile Platten und ausgesetzte Wand zum Grat, nach links",
+     "von_z": 3800,
+     "bis_z": 3945,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf"
+    },
+    {
+     "name": "Grat zum Gipfel, Zacken und Schneiden",
+     "von_z": 3945,
+     "bis_z": 4042,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%20300-304%20Schreckhorn%20Bell.pdf",
+    "https://www.summitpost.org/lauteraargrat-traverse-from-schreckhor/160440",
+    "https://summitpost.org/lauteraarhorn/150939"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1905, „Erich Berger“, „gewürfelt“) ist ein Platzhalter. Belegt ist die Besteigung „von Westen“ von Maund im Alpine Journal 1882: Aufbruch von der Schwarzegg-Hütte um 0.45 Uhr, über den Schreckgletscher zu einer Stelle fast unter dem Gipfel, Felsen zu einem gelben Fleck, dann nach links auf die ausgesetzte Wand, um 8.30 Uhr am Grat, dann über Felszähne und Schneiden, Gipfel gegen 10.15 Uhr (rund 9 Stunden ohne Halte), Abstieg über den Felsgrat zwischen Abschwung und Strahleck, Gleiten zum Strahleckgletscher und zum Grimsel. Hauptgefahr Steinschlag, fauler Fels, ein Couloir, eine Platte, die man bäuchlings umgeht; Maund vermutet, der Ruf der Steinschlaggefahr habe frühere Versuche verhindert. Das Datum steht nicht im Text; die Besteigung lag eine Woche nach einem Versuch am 27. Juli und wurde im Dezember 1881 im Alpine Club vorgetragen, daher 1881. Ob es die erste Begehung dieser Wand war, steht nicht im Artikel. Dass das die Linie aus daten/routen.json ist, ist eine Annahme: der Name Westwand passt. Die Schwarzegg-Hütte (1877) ist nicht lokalisiert; der Hüttenweg ist hier wie bei den anderen Routen von der Schreckhornhütte gelegt. Der Grat, den Maund erreicht, liegt vermutlich nahe dem Schrecksattel am Nordwestgrat; die genaue Stelle ist nicht überliefert. Ein Grad steht nicht im Artikel, III ist geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "gesucht": [
+    "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
+    "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
+    "sac-cas.ch sac-route-portal lauteraarhorn-1024 alpinism Lauteraarhorn 4042 m Südwand Couloir Südostgrat",
+    "Lauteraarhorn Südwestgrat Erstbegehung Jahr Lauteraargrat Schreckhorn Überschreitung erste",
+    "Lauteraarhorn west face Lauteraar glacier first ascent climb Westwand",
+    "Aarbiwak Lauteraarhorn Biwak Baujahr 2731 m Koordinaten",
+    "Schreckhorn Lauteraarhorn Grat erste Überschreitung 1902 Lauteraargrat Geschichte",
+    "Desor Escher von der Linth 1842 Lauteraarhorn Besteigung Route Strahleck Gletscher Aufstieg",
+    "sac-cas.ch sac-route-portal Lauteraarhorn alpinism Aarbiwak Südwandcouloir Südostgrat ZS-",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1882_files/AJ%201882%20Vol%2011%2027-39%20Maund%20Lauteraarhorn.pdf",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%20300-304%20Schreckhorn%20Bell.pdf",
+    "Abruf https://www.summitpost.org/lauteraargrat-traverse-from-schreckhor/160440",
+    "Abruf https://summitpost.org/lauteraarhorn/150939"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_LAUTERAARHORN_SUEDWAND_FELSEN_WESTRAND_DER_RINNE",
+   "name": "Südwand, Felsen am Westrand der Rinne und Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Gradangabe für die Felsen; geschätzt II bis III, Südostgrat II+ (Bielefeldt)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Aarbiwak",
+     "lat": 46.55547,
+     "lon": 8.1522,
+     "z": 2731,
+     "genau": "belegt"
+    },
+    {
+     "name": "Strahleggletscher, unterer Teil",
+     "lat": 46.564,
+     "lon": 8.14,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsen westlich der Rinne",
+     "lat": 46.5718,
+     "lon": 8.1283,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsen westlich der Rinne, unterer Teil",
+     "lat": 46.576,
+     "lon": 8.1285,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsen westlich der Rinne, Mitte",
+     "lat": 46.579,
+     "lon": 8.1287,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsen westlich der Rinne, oberer Teil",
+     "lat": 46.581,
+     "lon": 8.1288,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem Rinnenausgang",
+     "lat": 46.582,
+     "lon": 8.1292,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5832,
+     "lon": 8.1296,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauteraarhorn",
+     "lat": 46.583389,
+     "lon": 8.128417,
+     "z": 4042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Aarbiwak zum Fuß der Felsen",
+     "von_z": 2731,
+     "bis_z": 2990,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    },
+    {
+     "name": "Felsen am Westrand der Rinne, brüchig, geschützt vor Lawinen",
+     "von_z": 2990,
+     "bis_z": 3850,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338"
+    },
+    {
+     "name": "Südostgrat, fester Fels, II bis II+",
+     "von_z": 3850,
+     "bis_z": 4042,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "https://summitpost.org/sw-ridge-via-the-band/156368",
+    "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "https://summitpost.org/lauteraarhorn/150939",
+    "https://www.bielefeldt.de/lauteraar.htm"
+   ],
+   "offen": "Neu eingetragen (P319: Südwand mit rund 900 m Höhe, Linie bekannt). Belegt ist nur, dass es neben der Rinne die losen Felsen an der Westseite gibt: SummitPost rät, bei nicht tief gefrorenem Schnee die Rinne zu meiden und die Felsen am Westrand zu benutzen, und nennt sie als Abstieg zum Aarbiwak; die Foto-Legende „Routes on Lauteraarhorn and Schreckhorn“ zeigt sie als rote Punkte am felsigen Westrand der Rinne. Jahr und Begeher sind nicht überliefert. Grad und Länge der Felsstrecke stehen in keiner Quelle, die Werte sind geschätzt; die Wegpunkte liegen im Raster rund 30 m westlich der Rinne. Nur die Lage am Westrand ist belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "gesucht": [
+    "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
+    "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
+    "sac-cas.ch sac-route-portal lauteraarhorn-1024 alpinism Lauteraarhorn 4042 m Südwand Couloir Südostgrat",
+    "Lauteraarhorn Südwestgrat Erstbegehung Jahr Lauteraargrat Schreckhorn Überschreitung erste",
+    "Lauteraarhorn west face Lauteraar glacier first ascent climb Westwand",
+    "Aarbiwak Lauteraarhorn Biwak Baujahr 2731 m Koordinaten",
+    "Schreckhorn Lauteraarhorn Grat erste Überschreitung 1902 Lauteraargrat Geschichte",
+    "Desor Escher von der Linth 1842 Lauteraarhorn Besteigung Route Strahleck Gletscher Aufstieg",
+    "sac-cas.ch sac-route-portal Lauteraarhorn alpinism Aarbiwak Südwandcouloir Südostgrat ZS-",
+    "Abruf https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "Abruf https://summitpost.org/sw-ridge-via-the-band/156368",
+    "Abruf https://summitpost.org/lauteraarhorn/150939",
+    "Abruf https://www.bielefeldt.de/lauteraar.htm",
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_LAUTERAARHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwand-Rinne und Südostgrat vom Aarbiwak)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (SAC-Führer nach Bielefeldt), AD+ (SummitPost), Rinne bis 48 bis 50 Grad",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Aarbiwak",
+     "lat": 46.55547,
+     "lon": 8.1522,
+     "z": 2731,
+     "genau": "belegt"
+    },
+    {
+     "name": "Strahleggletscher, unterer Teil",
+     "lat": 46.564,
+     "lon": 8.14,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Strahleggletscher, oberer Teil",
+     "lat": 46.5688,
+     "lon": 8.1335,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand-Rinne",
+     "lat": 46.5712,
+     "lon": 8.1295,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, unterer Teil",
+     "lat": 46.5735,
+     "lon": 8.1302,
+     "z": 3115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, Mitte",
+     "lat": 46.576,
+     "lon": 8.1305,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, oberer Teil",
+     "lat": 46.579,
+     "lon": 8.1308,
+     "z": 3555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, obere Engstelle",
+     "lat": 46.581,
+     "lon": 8.1312,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lauteraarjoch (Punkt 3915)",
+     "lat": 46.582,
+     "lon": 8.1312,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5826,
+     "lon": 8.1304,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5832,
+     "lon": 8.1296,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauteraarhorn",
+     "lat": 46.583389,
+     "lon": 8.128417,
+     "z": 4042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Aarbiwak über Finsteraar- und Strahleggletscher zum Fuß der Rinne",
+     "von_z": 2731,
+     "bis_z": 2960,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    },
+    {
+     "name": "Rinne unten, Firn",
+     "von_z": 2960,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    },
+    {
+     "name": "Rinne oben, steiler (bis etwa 48 bis 50 Grad), Eisschrauben nötig",
+     "von_z": 3300,
+     "bis_z": 3915,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338"
+    },
+    {
+     "name": "Südostgrat, schöner fester Fels, II bis II+",
+     "von_z": 3915,
+     "bis_z": 4042,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bielefeldt.de/lauteraar.htm",
+    "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "https://summitpost.org/lauteraarhorn/150939",
+    "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+   ],
+   "offen": "Die Standardroute vom Aarbiwak (ZS-, AD+) ist die leichteste Linie auf den Gipfel; der Südwestgrat mit dem Band (D-) ist schwerer. Annahme: Wegpunkte und Abschnitte wie die Route Südwand-Rinne. Der Eintrag in daten/routen.json (1842, „Heinz Schmidt“, „gewürfelt“) ist ein Platzhalter. Jahr und Begeher gelten nicht für diese Linie, die Erstbesteigung von 1842 ging nach dem Alpine Journal 1862 vom Strahleck aus und wohl über den Südwestgrat (siehe dort). Wer die Rinne zuerst durchstieg, steht in keiner gelesenen Quelle. Belegt ist die heutige Standardroute: vom Aarbiwak (2731 m) über den Strahleggletscher zum Fuß der Südwand-Rinne, die Rinne (rund 900 m, nach Bielefeldt 40 Grad und oben steiler, nach SummitPost höchstens 48 bis 50 Grad) zum Südostgrat bei etwa 3900 m (Lauteraarjoch, Punkt 3915) und über den Grat (II bis II+, fester Fels) zum Gipfel. Bielefeldt 2001: Aufbruch 2.30 Uhr, Rinneneinstieg eine Stunde später auf 2960 m (Höhenmesser), steiler ab etwa 3020 m, Grat gegen 8 Uhr, Gipfel rund eine Stunde später, Abstieg auf derselben Linie (Rinne eine Stunde). Die Hütteneinstufung ZS- stammt aus dem SAC-Führer nach Bielefeldt, SummitPost gibt AD+. Gefahr: Lawinen, vor allem wenn man die Rinne zu spät am Morgen betritt; Bielefeldt berichtet von vier Toten in der Rinne zwei Wochen nach seiner Tour. Bei nicht tief gefrorenem Schnee rät SummitPost zum felsigen Westrand. Der Weg vom Aarbiwak zum Fuß der Rinne führt nach SummitPost über den Strahleggletscher nach Nordosten und quert unter den Südwestflanken des Klein Lauteraarhorns auf 3200 bis 3300 m, Bielefeldt steigt direkt zum Rinneneinstieg; die Zwischenpunkte sind aus dem Raster gelegt. Das Raster liest den Südostgrat 40 bis 60 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "gesucht": [
+    "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
+    "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
+    "sac-cas.ch sac-route-portal lauteraarhorn-1024 alpinism Lauteraarhorn 4042 m Südwand Couloir Südostgrat",
+    "Lauteraarhorn Südwestgrat Erstbegehung Jahr Lauteraargrat Schreckhorn Überschreitung erste",
+    "Lauteraarhorn west face Lauteraar glacier first ascent climb Westwand",
+    "Aarbiwak Lauteraarhorn Biwak Baujahr 2731 m Koordinaten",
+    "Schreckhorn Lauteraarhorn Grat erste Überschreitung 1902 Lauteraargrat Geschichte",
+    "Desor Escher von der Linth 1842 Lauteraarhorn Besteigung Route Strahleck Gletscher Aufstieg",
+    "sac-cas.ch sac-route-portal Lauteraarhorn alpinism Aarbiwak Südwandcouloir Südostgrat ZS-",
+    "Abruf https://www.bielefeldt.de/lauteraar.htm",
+    "Abruf https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "Abruf https://summitpost.org/lauteraarhorn/150939",
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "Treffer https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "Treffer https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_LAUTERAARHORN_SOUTH_FACE_COULOIR_AND_SOUTHEAST_SOUTH_RIDGE"
+  },
+  {
+   "id": "MM_NEU_LAUTERAARHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Südwand-Rinne zum Aarbiwak)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS- (SAC-Führer nach Bielefeldt), AD+ (SummitPost), Rinne bis 48 bis 50 Grad",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Aarbiwak",
+     "lat": 46.55547,
+     "lon": 8.1522,
+     "z": 2731,
+     "genau": "belegt"
+    },
+    {
+     "name": "Strahleggletscher, unterer Teil",
+     "lat": 46.564,
+     "lon": 8.14,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Strahleggletscher, oberer Teil",
+     "lat": 46.5688,
+     "lon": 8.1335,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand-Rinne",
+     "lat": 46.5712,
+     "lon": 8.1295,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, unterer Teil",
+     "lat": 46.5735,
+     "lon": 8.1302,
+     "z": 3115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, Mitte",
+     "lat": 46.576,
+     "lon": 8.1305,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, oberer Teil",
+     "lat": 46.579,
+     "lon": 8.1308,
+     "z": 3555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne, obere Engstelle",
+     "lat": 46.581,
+     "lon": 8.1312,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lauteraarjoch (Punkt 3915)",
+     "lat": 46.582,
+     "lon": 8.1312,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5826,
+     "lon": 8.1304,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5832,
+     "lon": 8.1296,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauteraarhorn",
+     "lat": 46.583389,
+     "lon": 8.128417,
+     "z": 4042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Aarbiwak über Finsteraar- und Strahleggletscher zum Fuß der Rinne",
+     "von_z": 2731,
+     "bis_z": 2960,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    },
+    {
+     "name": "Rinne unten, Firn",
+     "von_z": 2960,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    },
+    {
+     "name": "Rinne oben, steiler (bis etwa 48 bis 50 Grad), Eisschrauben nötig",
+     "von_z": 3300,
+     "bis_z": 3915,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338"
+    },
+    {
+     "name": "Südostgrat, schöner fester Fels, II bis II+",
+     "von_z": 3915,
+     "bis_z": 4042,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/lauteraar.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bielefeldt.de/lauteraar.htm",
+    "https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "https://summitpost.org/lauteraarhorn/150939",
+    "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+   ],
+   "offen": "Bielefeldt und SummitPost nennen als Abstieg den Aufstiegsweg durch die Rinne zum Aarbiwak (eine Stunde für die Rinne); bei weichem Schnee die Felsen am Westrand. Die Abschnitte gelten in Gegenrichtung. Der Eintrag in daten/routen.json (1842, „Heinz Schmidt“, „gewürfelt“) ist ein Platzhalter. Jahr und Begeher gelten nicht für diese Linie, die Erstbesteigung von 1842 ging nach dem Alpine Journal 1862 vom Strahleck aus und wohl über den Südwestgrat (siehe dort). Wer die Rinne zuerst durchstieg, steht in keiner gelesenen Quelle. Belegt ist die heutige Standardroute: vom Aarbiwak (2731 m) über den Strahleggletscher zum Fuß der Südwand-Rinne, die Rinne (rund 900 m, nach Bielefeldt 40 Grad und oben steiler, nach SummitPost höchstens 48 bis 50 Grad) zum Südostgrat bei etwa 3900 m (Lauteraarjoch, Punkt 3915) und über den Grat (II bis II+, fester Fels) zum Gipfel. Bielefeldt 2001: Aufbruch 2.30 Uhr, Rinneneinstieg eine Stunde später auf 2960 m (Höhenmesser), steiler ab etwa 3020 m, Grat gegen 8 Uhr, Gipfel rund eine Stunde später, Abstieg auf derselben Linie (Rinne eine Stunde). Die Hütteneinstufung ZS- stammt aus dem SAC-Führer nach Bielefeldt, SummitPost gibt AD+. Gefahr: Lawinen, vor allem wenn man die Rinne zu spät am Morgen betritt; Bielefeldt berichtet von vier Toten in der Rinne zwei Wochen nach seiner Tour. Bei nicht tief gefrorenem Schnee rät SummitPost zum felsigen Westrand. Der Weg vom Aarbiwak zum Fuß der Rinne führt nach SummitPost über den Strahleggletscher nach Nordosten und quert unter den Südwestflanken des Klein Lauteraarhorns auf 3200 bis 3300 m, Bielefeldt steigt direkt zum Rinneneinstieg; die Zwischenpunkte sind aus dem Raster gelegt. Das Raster liest den Südostgrat 40 bis 60 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "gesucht": [
+    "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
+    "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
+    "sac-cas.ch sac-route-portal lauteraarhorn-1024 alpinism Lauteraarhorn 4042 m Südwand Couloir Südostgrat",
+    "Lauteraarhorn Südwestgrat Erstbegehung Jahr Lauteraargrat Schreckhorn Überschreitung erste",
+    "Lauteraarhorn west face Lauteraar glacier first ascent climb Westwand",
+    "Aarbiwak Lauteraarhorn Biwak Baujahr 2731 m Koordinaten",
+    "Schreckhorn Lauteraarhorn Grat erste Überschreitung 1902 Lauteraargrat Geschichte",
+    "Desor Escher von der Linth 1842 Lauteraarhorn Besteigung Route Strahleck Gletscher Aufstieg",
+    "sac-cas.ch sac-route-portal Lauteraarhorn alpinism Aarbiwak Südwandcouloir Südostgrat ZS-",
+    "Abruf https://www.bielefeldt.de/lauteraar.htm",
+    "Abruf https://summitpost.org/s-face-couloir-and-se-ridge-normal-way/156338",
+    "Abruf https://summitpost.org/lauteraarhorn/150939",
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "Treffer https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
+    "Treffer https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_LAUTERAARHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
