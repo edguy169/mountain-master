@@ -1,0 +1,2320 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_WETTERHORN",
+ "name": "Wetterhorn",
+ "hoehe": 3690,
+ "lat": 46.63875,
+ "lon": 8.11553,
+ "gestein": [
+  {
+   "was": "Wetterhorn, Nordwand und Westpfeiler",
+   "gestein": "Kalk (Hochgebirgskalk)",
+   "fest": "normal",
+   "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/"
+  },
+  {
+   "was": "Willsgrätli und Gipfelflanke",
+   "gestein": "schlechter, aber leichter Fels",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/wetterhorn/150630"
+  },
+  {
+   "was": "Nordwand der Scheidegg-Seite (1929)",
+   "gestein": "Kalk mit Platten und Kaminen, Steinschlag",
+   "fest": "brüchig",
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Wetterhorn",
+   "lat": 46.63875,
+   "lon": 8.11553,
+   "z": 3690,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Wetterhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Glecksteinhütte (SAC)",
+   "lat": 46.625,
+   "lon": 8.1,
+   "z": 2316,
+   "genau": "geschätzt",
+   "baujahr": 1880,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/h/glecksteinhuette"
+  },
+  {
+   "art": "huette",
+   "name": "Dossenhütte (SAC)",
+   "lat": 46.6535,
+   "lon": 8.1625,
+   "z": 2663,
+   "genau": "geschätzt",
+   "baujahr": 1899,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000082/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Scheidegg-Wetterhorn (Nordgipfel)",
+   "lat": 46.6435,
+   "lon": 8.113,
+   "z": 3361,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+  },
+  {
+   "art": "scharte",
+   "name": "Wettersattel",
+   "lat": 46.6372,
+   "lon": 8.1215,
+   "z": 3440,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/wetterhorn/150630"
+  },
+  {
+   "art": "scharte",
+   "name": "Wellhornsattel",
+   "lat": 46.642,
+   "lon": 8.12,
+   "z": 3199,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/s/41754"
+  },
+  {
+   "art": "scharte",
+   "name": "Dossensattel",
+   "lat": 46.6504,
+   "lon": 8.1626,
+   "z": 3035,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/wetterhorn/150630"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwand (Grosse Scheidegg)",
+   "lat": 46.6525,
+   "lon": 8.1094,
+   "z": 1930,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/"
+  }
+ ],
+ "bemerkung_orte": "Orte: Gipfel nach Wikipedia (46,63875 / 8,11553), Höhe 3690 m (Wikipedia 3690 und 3692 m, SummitPost 3701 m, die Quellen streiten; das Spiel führt 3690 m). Glecksteinhütte 2316 m (SAC; Wikipedia 2317 m); die Koordinate steht in keiner gelesenen Quelle (mountain-forecast: rund 1,8 km vom Gipfel, 46,62 / 8,10), die Lage ist aus dem Raster geschätzt (Zelle 2316 m). Baujahr 1880 für die erste Hütte (swissinfo und SummitPost); Bergwelten nennt 1870 für die erste Hütte für Touristen, das Hotel Gleckstein 1902 oder 1904 (Bergwelten, widersprüchlich), wegwandern.ch Baujahr 1908, SummitPost 1920 Neubau für 60 Personen; die Angaben sind nicht aufgelöst. Dossenhütte 2663 m (SAC), Lage aus dem Raster geschätzt (Zelle 2672 m, Tossengrat nördlich des Dossen), Baujahr rund 1899 (Timbatec: „111 Jahre alt“ im Jahr 2010, daraus gerechnet, nicht belegt). Scheidegg-Wetterhorn 3361 m (SAC „Le Wetterhorn“, Die Alpen), im Raster 3410 m; die Quellen nennen 3360, 3361 und 3414 m. Wettersattel in den Quellen 3470 bis 3500 m (SummitPost 3500, SAC-Portal Mittelhorn 230 m unter 3704), im Raster 3390 bis 3460 m, hier 3440 m. Wellhornsattel 3199 m (Bergwelten), Dossensattel 3035 m (SummitPost).",
+ "bemerkung_fehlend": "Nicht eingetragen: Nordgrat (Farrar mit Daniel Maquignaz und J. Köderbach 1897, Grat), Westgrat und Gratüberschreitung zum Mittelhorn und Rosenhorn, Schwarzwaldfirn direkt von Norden 1933 (Michel, Brügger, Thöni, Wand nicht groß beschrieben), Scheideggwetterhorn Nordostpfeiler (AS-), direkte Nordwand (AS), Trikolore (EX, Westteil der Nordwand, niederländischer Bericht von 2003, Jahr der Erstbegehung nicht belegt), Into the Wild (Nordwestwand Scheideggwetterhorn 2009, 450 m, Burdet und Zambetti), Winterbegehungen (Meta Brevoort 1874), Skitouren. Offen: Jahr und Erstbegeher von Südwestgrat, direktem Südwestgrat und Südwand, ob „nördlicher Wandteil“ (SAC 1996) die Linie Finzis ist, Linien und Namen der Kato-Route und des Westpfeilers 1970 (der SAC-Bericht „Une expédition hivernale au Wetterhorn“ stand in keinem Suchergebnis und ist nicht gelesen), Koordinaten der Hütten, wie die Westkante 1945 genau verlief. Nicht lesbar: SAC-Routenbeschreibungen (nur Namen und Grade im Archiv), Camptocamp, Führer Berner Alpen 5, Die Alpen Juni 1945 (Ostwand).",
+ "routen": [
+  {
+   "id": "ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE",
+   "name": "Von der Dossenhütte über Wellhornsattel und Wettersattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC-Portal, französischer Führer 2002), WS (Berner Alpen 5, 1996, und Auswahlführer 2013)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Dossenhütte",
+     "lat": 46.6535,
+     "lon": 8.1625,
+     "z": 2663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Dossensattel",
+     "lat": 46.65215,
+     "lon": 8.16319,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dossensattel",
+     "lat": 46.6504,
+     "lon": 8.1626,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir hinunter zum Rosenlauigletscher",
+     "lat": 46.647,
+     "lon": 8.155,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rosenlauigletscher, unterer Teil",
+     "lat": 46.645,
+     "lon": 8.145,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rosenlauigletscher, oberer Teil",
+     "lat": 46.643,
+     "lon": 8.136,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wellhornsattel",
+     "lat": 46.642,
+     "lon": 8.12,
+     "z": 3199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Traverse zum Wettersattel",
+     "lat": 46.6395,
+     "lon": 8.1215,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wettersattel",
+     "lat": 46.6372,
+     "lon": 8.1215,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, unterer Teil",
+     "lat": 46.63917,
+     "lon": 8.12034,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, oberer Teil",
+     "lat": 46.63917,
+     "lon": 8.11895,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, Mitte",
+     "lat": 46.63889,
+     "lon": 8.11756,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, oberer Teil",
+     "lat": 46.63889,
+     "lon": 8.11645,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dossenhütte zum Dossensattel, Gratweg und Felsbänder",
+     "von_z": 2663,
+     "bis_z": 3035,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Couloir (Fels auf Eis) hinunter zum Rosenlauigletscher",
+     "von_z": 3035,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Rosenlauigletscher zum Wellhornsattel, viele Spalten",
+     "von_z": 2900,
+     "bis_z": 3199,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/s/41754"
+    },
+    {
+     "name": "Steile Traverse zum Wettersattel",
+     "von_z": 3199,
+     "bis_z": 3440,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Ostgrat und Gipfelflanke vom Wettersattel",
+     "von_z": 3440,
+     "bis_z": 3690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://outdoor.ch/en/outdoor-activities/wetterhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "https://summitpost.org/wetterhorn/150630",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/tossen-dossen-513/alpinism/via-dossensattel-and-the-north-ridge-305",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000082/",
+    "https://www.bergwelten.com/t/s/41754",
+    "https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+   ],
+   "offen": "Jahr und Erstbegeher dieser Route sind in keiner gelesenen Quelle genannt (sechzehn Suchen). Der Platzhalter 1865 in daten/routen.json (Quelle „gewürfelt“) ist nicht belegt. Es ist der Normalweg von der Dossenhütte: 5 bis 6 Stunden, 1225 m Aufstieg und 215 m Zwischenabstieg (SAC-Portal). Nach SummitPost (Route 3) vom Hüttenweg zu einem Sattel auf 3035 m nördlich des Dossen (Dossensattel), durch ein Couloir mit Fels auf Eis hinunter zum Rosenlauigletscher, über den Gletscher zum Wellhornsattel (3199 m, Bergwelten), dann steile Traverse zum Wettersattel und zum Gipfel; die Gletscherroute ist stark zerspalten und im Frühjahr beliebt (Skitour). Die Wegpunkte nach dem Couloir liegen 135 m tiefer als der Dossensattel: runter und wieder hinauf, deshalb steht „runter“ hier im Text. Die Dossenhütte (2663 m, SAC) steht auf der Tossengrat; ihr Baujahr ist aus der Angabe „111 Jahre alt“ im Jahr 2010 (Timbatec) auf rund 1899 geschätzt. Die Route ist spätestens seit der Hütte begehbar, aber ein Jahr dafür ist nicht belegt: vor_1963 bleibt offen. 1945 stiegen Etter und Reiss von der Dossenhütte aus durch die Nordostwand (eigene Route unten). Der Weg vom Dossensattel zum Gletscher liegt im Raster geschätzt; nach SAC-Dossen-Portal führt ein Felsband „leicht fallend“ durch die Nordwestflanke des Dossen. Die Höhe des Wellhornsattels (3199 m) stimmt mit dem Raster (3160 m) auf 40 m, der Dossensattel (3035 m, SummitPost) liegt im Raster bei 2975 m. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "Abruf https://summitpost.org/wetterhorn/150630",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/tossen-dossen-513/alpinism/via-dossensattel-and-the-north-ridge-305",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000082/",
+    "Treffer https://www.bergwelten.com/t/s/41754",
+    "Treffer https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_WETTERHORN_WILLSGRAETLI",
+   "name": "Willsgrätli von der Glecksteinhütte über Chrinnengletscher und Wettersattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1854,
+   "erstbegeher": "Alfred Wills mit Auguste Balmat, Auguste Simond, Ulrich Lauener und Peter Bohren (Christian Almer stieß unterwegs dazu)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (SAC-Archiv 2002, SAC-Portal), ZS- (SAC 1996, 2013)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Glecksteinhütte",
+     "lat": 46.625,
+     "lon": 8.1,
+     "z": 2316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang über der Hütte",
+     "lat": 46.62667,
+     "lon": 8.10172,
+     "z": 2433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne zum Chrinnengletscher",
+     "lat": 46.6275,
+     "lon": 8.1045,
+     "z": 2566,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chrinnengletscher, Rand",
+     "lat": 46.62944,
+     "lon": 8.10506,
+     "z": 2673,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Willsgrätli",
+     "lat": 46.63111,
+     "lon": 8.10617,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Willsgrätli, unterer Teil",
+     "lat": 46.6325,
+     "lon": 8.10784,
+     "z": 2826,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Willsgrätli, Mitte",
+     "lat": 46.63333,
+     "lon": 8.11061,
+     "z": 2952,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Willsgrätli, oberer Teil",
+     "lat": 46.635,
+     "lon": 8.11172,
+     "z": 3133,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Gipfelaufbau",
+     "lat": 46.63639,
+     "lon": 8.11339,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau zum Wettersattel",
+     "lat": 46.6368,
+     "lon": 8.118,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wettersattel",
+     "lat": 46.6372,
+     "lon": 8.1215,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, unterer Teil",
+     "lat": 46.63917,
+     "lon": 8.12034,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, oberer Teil",
+     "lat": 46.63917,
+     "lon": 8.11895,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, Mitte",
+     "lat": 46.63889,
+     "lon": 8.11756,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, oberer Teil",
+     "lat": 46.63889,
+     "lon": 8.11645,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne über der Hütte",
+     "von_z": 2316,
+     "bis_z": 2570,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Chrinnengletscher bis zum Fuß des Willsgrätli",
+     "von_z": 2570,
+     "bis_z": 2750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/"
+    },
+    {
+     "name": "Willsgrätli, langer Grat mit Steilstufe (fixe Seile 38 und 22 m) und schlechtem Fels",
+     "von_z": 2750,
+     "bis_z": 3330,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+    },
+    {
+     "name": "Plateau unter dem Gipfelaufbau zum Wettersattel",
+     "von_z": 3330,
+     "bis_z": 3440,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Ostgrat und Gipfelflanke vom Wettersattel, im Frühsommer Schnee, später Fels",
+     "von_z": 3440,
+     "bis_z": 3690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://outdoor.ch/en/outdoor-activities/wetterhorn"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "https://summitpost.org/wetterhorn-during-the-golden-and-the-post-golden-age/593265",
+    "https://summitpost.org/wetterhorn/150630",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://en.wikipedia.org/wiki/Wetterhorn",
+    "https://www.swissinfo.ch/eng/fresh-snow-forces-team-to-abandon-assault-on-wetterhorn/2224608",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1953_files/AJ59%201953%20179-200%20Graham%20Brown%20Wetterhorner.pdf",
+    "https://outdoor.ch/en/outdoor-activities/wetterhorn",
+    "https://www.bergwelten.com/h/glecksteinhuette"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1943, Quelle „gewürfelt“) ist ein Platzhalter. Belegt ist die Besteigung durch Alfred Wills am 17. September 1854 (swissinfo, Brief an seine Mutter vom 18. September im Alpine Journal 1952; SummitPost nennt irrtümlich den 27. August, Wikipedia „September 1854“). Seine Partie nahm die Linie vom Gleckstein über den Chrinnengletscher und den langen Grat, der heute Willsgrätli heißt, zum Plateau unter dem Gipfel (SummitPost). Der Gipfel war aber schon am 31. August 1844 von Hans Jaun und Melchior Bannholzer erreicht worden (Wikipedia), ihr Weg ist nicht bekannt, und das Alpine Journal 1952 zweifelt, welcher der drei Wetterhörner es war; 1845 eine strittige Besteigung durch Roth und Fankhauser. Für diesen Eintrag zählt deshalb 1854 als erste belegte Begehung dieser Linie, nicht als Erstbesteigung des Berges. Grad AD- (SAC-Portal, französischer Führer 2002), ZS- (Berner Alpen 5, 1996, und Auswahlführer 2013); Zeit 5 bis 6 Stunden, 1380 m Aufstieg (SAC-Portal). Nach dem Artikel „Le Wetterhorn“ (Die Alpen 1945) hat der Westgrat (Willsgrätli) eine Steilstufe: am 5. Juli 1902 umgingen sie Wicks, Bradby und Wilson mit den Führern Henri Rey und Ulrich Almer westlich, am 24. August 1928 durchstieg sie Uramatsu mit den Führern Steuri und Brawand, Ende Juli 1943 legten rund zehn Grindelwalder Führer dort feste Seile (38 und 22 m, Geld vom SAC). Ob dieser „Westgrat“ des Artikels genau das Willsgrätli ist, ist nach dem Wortlaut der Zusammenfassung nur wahrscheinlich. Letzter Aufschwung zum Gipfel: Wills beschrieb 1854 einen etwa 300 m langen Eishang bis 70 Grad, heute ist es eine steile Firnflanke oder Fels (outdoor.ch, Bergwelten). Das Raster zeigt am Gipfelgrat 80 bis 90 m weniger als die gewollte Höhe, der Wettersattel liegt in den Quellen bei 3470 bis 3500 m (SAC-Portal Mittelhorn 230 m unter 3704, SummitPost), im Raster 3390 bis 3460 m, hier 3440 m. Der Weg von der Hütte zum Chrinnengletscher ist aus dem Kammverlauf im Raster gelegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "Abruf https://summitpost.org/wetterhorn-during-the-golden-and-the-post-golden-age/593265",
+    "Abruf https://summitpost.org/wetterhorn/150630",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Abruf https://en.wikipedia.org/wiki/Wetterhorn",
+    "Treffer https://www.swissinfo.ch/eng/fresh-snow-forces-team-to-abandon-assault-on-wetterhorn/2224608",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1953_files/AJ59%201953%20179-200%20Graham%20Brown%20Wetterhorner.pdf",
+    "Treffer https://outdoor.ch/en/outdoor-activities/wetterhorn",
+    "Treffer https://www.bergwelten.com/h/glecksteinhuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WETTERHORN_DIRECT_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat (direkter Südwestgrat, Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "S+ (Berner Alpen 5, 1996), SS (Auswahlführer 2013), D+ (französischer Führer 2002); „direkter Südwestgrat“ als Variante SS (1996)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Glecksteinhütte",
+     "lat": 46.625,
+     "lon": 8.1,
+     "z": 2316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang über der Hütte",
+     "lat": 46.62667,
+     "lon": 8.10172,
+     "z": 2433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne zum Chrinnengletscher",
+     "lat": 46.6275,
+     "lon": 8.1045,
+     "z": 2566,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chrinnengletscher, Rand",
+     "lat": 46.62944,
+     "lon": 8.10506,
+     "z": 2673,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Willsgrätli",
+     "lat": 46.63111,
+     "lon": 8.10617,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, unterer Teil",
+     "lat": 46.6325,
+     "lon": 8.10784,
+     "z": 2826,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, Mitte",
+     "lat": 46.63333,
+     "lon": 8.11061,
+     "z": 2952,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, oberer Teil",
+     "lat": 46.635,
+     "lon": 8.11172,
+     "z": 3133,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Gipfelaufbau",
+     "lat": 46.63639,
+     "lon": 8.11339,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat unter dem Gipfel",
+     "lat": 46.63833,
+     "lon": 8.11395,
+     "z": 3547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne über der Hütte",
+     "von_z": 2316,
+     "bis_z": 2570,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Chrinnengletscher bis zum Fuß des Grats",
+     "von_z": 2570,
+     "bis_z": 2750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/"
+    },
+    {
+     "name": "Südwestgrat, Fels mit Kletterstellen",
+     "von_z": 2750,
+     "bis_z": 3330,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/"
+    },
+    {
+     "name": "Gipfelaufbau, steiler Grat",
+     "von_z": 3330,
+     "bis_z": 3690,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "https://summitpost.org/wetterhorn/150630",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht, wann der Südwestgrat oder die Variante „direkter Südwestgrat“ zuerst begangen wurde oder wer es war (vier Suchen, auch Die Alpen „Neue Bergfahrten“). Der Platzhalter in daten/routen.json (1930, Quelle „gewürfelt“, Konfidenz niedrig) ist nicht belegt; vor_1963 bleibt offen. Belegt sind nur die Gradangaben im SAC-Routenarchiv (Berner Alpen 5, 1996: „Über den Südwestgrat S+“ und „Variante über den direkten Südwestgrat SS“; französischer Führer 2002 D+; Auswahlführer 2013 SS). Der Verlauf ist nach dem Kammverlauf im Raster gelegt: der Grat läuft vom Gipfel nach Südwesten (Richtung 215 Grad) zur Glecksteinhütte hinab; er ist auch die Linie des Willsgrätli bis zum Plateau, ab dort steigt die direkte Variante im Grat weiter, statt zum Wettersattel zu queren. Der Fels ist hier IV bis V und 50 bis 60 Grad steil nur geschätzt (SS-Stufe), keine Quelle beschreibt die Stellen. Der Gipfelgrat ist im Raster nur rund 30 m unter der Quellenhöhe. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "Abruf https://summitpost.org/wetterhorn/150630",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_WETTERHORN_NORTH_FACE",
+   "name": "Nordwand (Weg von Finzi, Grosse Scheidegg zum Scheidegg-Wetterhorn und Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "erstbegeher": "Dr. Nicolo Finzi mit den Walliser Führern Franz Josef Biner und Joseph Knubel",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SS (Berner Alpen 5, 1996, „durch den nördlichen Wandteil“)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand (Grosse Scheidegg)",
+     "lat": 46.6525,
+     "lon": 8.1094,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, Schutt und Bänder",
+     "lat": 46.6507,
+     "lon": 8.1096,
+     "z": 2129,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenband in der Wandmitte",
+     "lat": 46.6489,
+     "lon": 8.1098,
+     "z": 2408,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fallrinne",
+     "lat": 46.6471,
+     "lon": 8.11,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand unter dem Nordgipfel",
+     "lat": 46.6453,
+     "lon": 8.1103,
+     "z": 3068,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scheidegg-Wetterhorn (Nordgipfel)",
+     "lat": 46.6435,
+     "lon": 8.113,
+     "z": 3361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 46.64169,
+     "lon": 8.11447,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 46.64003,
+     "lon": 8.11503,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandfuß, Schnee und Schutt, schräg nach rechts zur mittleren Plattenzone",
+     "von_z": 1930,
+     "bis_z": 2410,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/"
+    },
+    {
+     "name": "Plattenband, langer Quergang nach Osten, Kamin und schwierige Platte",
+     "von_z": 2410,
+     "bis_z": 2690,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/"
+    },
+    {
+     "name": "Fallrinne und steile Wand zum Nordgipfel",
+     "von_z": 2690,
+     "bis_z": 3361,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/"
+    },
+    {
+     "name": "Nordgrat vom Scheidegg-Wetterhorn zum Hauptgipfel",
+     "von_z": 3361,
+     "bis_z": 3690,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-3-4939/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/ski-touring/",
+    "https://summitpost.org/wetterhorn-during-the-golden-and-the-post-golden-age/593265"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1938, Quelle „gewürfelt“) ist ein Platzhalter. Belegt ist die Erstdurchsteigung der Nordwand am 9. September 1929 durch N. S. Finzi mit Franz Biner und Joseph Knubel (Die Alpen 1945 von Fred Müller, „Le Wetterhorn“, Neue Bergfahrten 1929, AJ 1946). Sie führt von der Grossen Scheidegg über rund 1200 bis 1400 m zum Nordgipfel (Scheidegg-Wetterhorn, 3361 m): zu einem kleinen Schneefleck, schräg rechts zum mittleren Plattenband, in langem Quergang nach Osten durch die Fallrinne, dann zum Scheidegg-Wetterhorn. Finzis Partie stieg nicht auf den Hauptgipfel, sondern ab zur Glecksteinhütte über das Hühnergutzgletscher. Die zweite Begehung 1930 durch Joseph Georges mit W. G. Standring ging weiter zum Hauptgipfel (19.30 Uhr, 9 Stunden ab der Scheidegg, in „Le Wetterhorn“ „vom Nordgrat verbunden“). Bis 1943 folgten vier bis fünf weitere Partien; 1944 benutzten alle fünf eine direkte Variante, die die zwei Kamine meidet. Die Höhe der Schwierigkeiten ist nicht extrem, Haken nur an einer 30-m-Stelle (ein rostiger und ein zweiter Haken), Steinschlag gefährlich (Die Alpen 1945). Der Eintrag im SAC-Archiv „Durch den nördlichen Wandteil SS“ und „Variante durch die Nordwand“ ist als dieselbe Linie angenommen; nach SAC-Portal Scheideggwetterhorn gibt es dort noch die Direkte Nordwand (AS) und andere. Die Wegpunkte nach dem Raster: Wandfuß bei 1930 m, Wandhöhe bis zum Nordgipfel rund 1430 m, Nordgrat bis zum Hauptgipfel 330 m. Das Raster liest den Nordgipfel bei 3410 m (SAC: 3361 m), das ist 50 m mehr. Die Linie im unteren Teil liegt nur nach dem Raster in der Fallinie (Richtung 355 Grad vom Nordgipfel), nicht nach einer beschriebenen Linie. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "Abruf https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "Abruf https://summitpost.org/wetterhorn-during-the-golden-and-the-post-golden-age/593265",
+    "Treffer https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-3-4939/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/ski-touring/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WETTERHORN_SOUTH_FACE",
+   "name": "Südwand (durch den südlichen Wandteil, Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS (Berner Alpen 5, 1996, „durch den südlichen Wandteil“), „Variante durch die Südwand“ ohne Grad",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Glecksteinhütte",
+     "lat": 46.625,
+     "lon": 8.1,
+     "z": 2316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang über der Hütte",
+     "lat": 46.62667,
+     "lon": 8.10172,
+     "z": 2433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chrinnengletscher",
+     "lat": 46.63,
+     "lon": 8.11,
+     "z": 2728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke, unterer Teil",
+     "lat": 46.63078,
+     "lon": 8.11758,
+     "z": 3057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke, oberer Teil",
+     "lat": 46.63337,
+     "lon": 8.11485,
+     "z": 3114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand unter dem Gipfel",
+     "lat": 46.63606,
+     "lon": 8.11519,
+     "z": 3327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne über der Hütte",
+     "von_z": 2316,
+     "bis_z": 2570,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Chrinnengletscher zum Wandfuß",
+     "von_z": 2570,
+     "bis_z": 2730,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/"
+    },
+    {
+     "name": "Südwand, Fels mit Kletterstellen",
+     "von_z": 2730,
+     "bis_z": 3330,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3330,
+     "bis_z": 3690,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "https://summitpost.org/wetterhorn/150630",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
+   ],
+   "offen": "Nur der Name ist belegt. Das SAC-Routenarchiv (Berner Alpen 5, 1996) führt „Durch den südlichen Wandteil SS“ und „Variante durch die Südwand“, ohne Lage, Jahr oder Erstbegeher; keine weitere Quelle beschreibt die Route (drei Suchen, auch englisch und französisch). Die Platzhalter in daten/routen.json (1938, Quelle „gewürfelt“) sind nicht belegt; vor_1963 bleibt offen. Ob „südlicher Wandteil“ die Südflanke über dem Chrinnengletscher oder einen Teil der Nordwand meint, steht nicht in den Quellen (im Archiv stehen „nördlicher“ und „südlicher Wandteil“ als zwei Routen nebeneinander, die Nordwand ist als „nördlicher Wandteil“ eingetragen). Die Linie ist hier als Südwand über dem Chrinnengletscher nach dem Raster in Richtung 185 Grad vom Gipfel gelegt, mit Fels IV als Schätzung. Alle Höhen, Grad und Verlauf sind Annahmen. Der Gipfelaufbau im Raster liegt 40 m über der gewollten Höhe. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "Abruf https://summitpost.org/wetterhorn/150630",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_WETTERHORN_NORTH_FACE_WEST_PILLAR_INTEGRAL_1970",
+   "name": "Nordwand, ganzer Westpfeiler (Trachsel und von Känel)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Trachsel und von Känel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AS (SAC-Archiv), 6a, 30 Seillängen, 1000 m (SAC-Portal Scheideggwetterhorn Westpfeiler)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers",
+     "lat": 46.6504,
+     "lon": 8.1021,
+     "z": 1888,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler, unterer Teil",
+     "lat": 46.649,
+     "lon": 8.1038,
+     "z": 2036,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler, Mitte",
+     "lat": 46.6476,
+     "lon": 8.1054,
+     "z": 2302,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler, oberer Teil",
+     "lat": 46.6463,
+     "lon": 8.1071,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 46.6449,
+     "lon": 8.1088,
+     "z": 3044,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scheidegg-Wetterhorn (Nordgipfel)",
+     "lat": 46.6435,
+     "lon": 8.113,
+     "z": 3361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 46.64169,
+     "lon": 8.11447,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 46.64003,
+     "lon": 8.11503,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandfuß und untere Pfeilerstufen",
+     "von_z": 1888,
+     "bis_z": 2300,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/"
+    },
+    {
+     "name": "Westpfeiler, Platten, Risse und Kamine, Pfeilerkante",
+     "von_z": 2300,
+     "bis_z": 3044,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/"
+    },
+    {
+     "name": "Pfeilerkopf zum Nordgipfel",
+     "von_z": 3044,
+     "bis_z": 3361,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/"
+    },
+    {
+     "name": "Nordgrat vom Scheidegg-Wetterhorn zum Hauptgipfel",
+     "von_z": 3361,
+     "bis_z": 3690,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/",
+    "https://www.sac-cas.ch/de/die-alpen/scheidegg-wetterhorn-ueber-die-westkante-6000/",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://rab.equipment/basecamp/sirens-on-the-scheidegg-wetterhorn",
+    "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/",
+    "https://en.wikipedia.org/wiki/Wetterhorn"
+   ],
+   "offen": "Das Jahr 1970 und die Namen stehen nur in daten/routen.json (nach einem SAC-Bericht „Une expédition hivernale au Wetterhorn“, in Die Alpen); diesen Bericht habe ich nicht gelesen (seine Adresse stand in keinem Suchergebnis), deshalb nur „wahrscheinlich“. Das SAC-Portal nennt den Westpfeiler als „Westpfeiler 6a, 30 Seillängen, 12 bis 16 Stunden, 1000 Hm, West, Kalk“ und im Archiv „Über den ganzen Westpfeiler AS“; die Besteigung der Westkante vom 24. Juni 1945 durch Edwin Krähenbühl mit Jakob Pargätzi ist die Vorläuferin (nur Teile). Die Route endet nach dem Scheideggwetterhorn (3361 m); ich habe den Nordgrat zum Hauptgipfel (330 m) angehängt, weil das Ziel der Wetterhorn ist: es ist nicht belegt, dass die Erstbegeher ihn gegangen sind. Der Pfeiler ist nach dem Raster als Kamm in Richtung 320 Grad vom Nordgipfel gelegt (Wandfuß bei 1890 m, der Westrand der Wand). Haken und Grad VI (6a) sind für 1970 geschätzt, das SAC-Portal nennt 6a für die heutige Begehung. Eine genaue Linie liegt nicht vor. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/",
+    "Abruf https://en.wikipedia.org/wiki/Wetterhorn",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/",
+    "Treffer https://www.sac-cas.ch/de/die-alpen/scheidegg-wetterhorn-ueber-die-westkante-6000/",
+    "Treffer https://rab.equipment/basecamp/sirens-on-the-scheidegg-wetterhorn"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_WETTERHORN_NORTH_FACE_KATO_ROUTE_1971",
+   "name": "Nordwand, Kato-Route (japanische Mannschaft)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Japanische Mannschaft um Kato",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AS (SAC-Archiv „Durch die direkte Nordwand“ nicht sicher gleich)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand (Grosse Scheidegg)",
+     "lat": 46.6525,
+     "lon": 8.1094,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, Schutt und Bänder",
+     "lat": 46.6507,
+     "lon": 8.1096,
+     "z": 2129,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wandstufen",
+     "lat": 46.6488,
+     "lon": 8.1119,
+     "z": 2509,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 46.647,
+     "lon": 8.1114,
+     "z": 2791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand, Gipfeldreieck",
+     "lat": 46.6453,
+     "lon": 8.111,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scheidegg-Wetterhorn (Nordgipfel)",
+     "lat": 46.6435,
+     "lon": 8.113,
+     "z": 3361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 46.64169,
+     "lon": 8.11447,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 46.64003,
+     "lon": 8.11503,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandfuß und untere Stufen",
+     "von_z": 1930,
+     "bis_z": 2510,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/"
+    },
+    {
+     "name": "Mittlere Wand, Platten und Bänder, ohne Rückzug (Belagerungsstil)",
+     "von_z": 2510,
+     "bis_z": 3120,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/"
+    },
+    {
+     "name": "Gipfeldreieck, steile Wand",
+     "von_z": 3120,
+     "bis_z": 3361,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/"
+    },
+    {
+     "name": "Nordgrat vom Scheidegg-Wetterhorn zum Hauptgipfel",
+     "von_z": 3361,
+     "bis_z": 3690,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/",
+    "https://www.sac-cas.ch/de/die-alpen/scheidegg-wetterhorn-ueber-die-westkante-6000/",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/"
+   ],
+   "offen": "Das Jahr 1971, die japanische Mannschaft und die Angabe „vier Wochen“ stehen nur in daten/routen.json (nach dem SAC-Bericht „Une expédition hivernale au Wetterhorn“, Die Alpen); den Bericht habe ich nicht gelesen (die Adresse stand in keinem Suchergebnis). Auch dass diese Route die „Kato-Route“ im Gipfeldreieck ist, ist deshalb nur „wahrscheinlich“. Weitere Quellen zu diesem Kato (Takio Kato, Eiger-Direttissima 1969) sind nur über die Eiger-Nordwand gefunden. Das SAC-Archiv führt „Durch die direkte Nordwand AS“ ohne Jahr; es ist nicht belegt, dass sie mit der Kato-Route gleich ist. Die Linie ist nach dem Raster in Richtung 10 Grad vom Nordgipfel gelegt (Mitte der Wand), Fels VI, Haken und Steilheit sind für die Belagerungsbegehung geschätzt. Die Route endet am Scheideggwetterhorn (3361 m), ich habe den Nordgrat zum Hauptgipfel angehängt; es ist nicht belegt, dass die Erstbegeher ihn gegangen sind. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/",
+    "Treffer https://www.sac-cas.ch/de/die-alpen/scheidegg-wetterhorn-ueber-die-westkante-6000/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_WETTERHORN_NORDOSTWAND_1945",
+   "name": "Nordostwand direkt vom Schwarzwaldgletscher (Etter und Reiss)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1945,
+   "erstbegeher": "H. Etter und E. Reiss",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Grad (Alpine Journal 1946)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schwarzwaldgletscher",
+     "lat": 46.6455,
+     "lon": 8.1191,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 46.6438,
+     "lon": 8.1182,
+     "z": 3011,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Felsrand",
+     "lat": 46.6421,
+     "lon": 8.1173,
+     "z": 3228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordostwand",
+     "lat": 46.6404,
+     "lon": 8.1164,
+     "z": 3523,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwarzwaldgletscher zum Fuß der Wand, Randkluft",
+     "von_z": 2915,
+     "bis_z": 3015,
+     "baustein": "Randkluft",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf"
+    },
+    {
+     "name": "Nordostwand am linken Rand der Felsen, Fels und Firn",
+     "von_z": 3015,
+     "bis_z": 3523,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3523,
+     "bis_z": 3690,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/ski-touring/",
+    "https://summitpost.org/wetterhorn-during-the-golden-and-the-post-golden-age/593265"
+   ],
+   "offen": "Neu eingetragen (P319: Wand über 300 m, Linie bekannt). Belegt: Alpine Journal 1946 (Alpine Notes, Wetterhorn): „Herren Etter und Reiss haben am 20. Mai 1945 die Nordostwand direkt vom Schwarzwaldgletscher erstiegen, entlang des linken Randes der Felsen“ (mit Verweis auf Die Alpen, Juni 1945). Der Artikel „Le Wetterhorn“ (Die Alpen 1945) nennt dieselbe Begehung „Face est“, von der Dossenhütte aus 18 Stunden, Gipfel 21 Uhr bei Mondschein, ohne Grad. Die Wand liegt nach dem Raster in Richtung 20 bis 40 Grad vom Gipfel und ist rund 780 m hoch (Schwarzwaldgletscher bei 2915 m). Die Linie ist nach dem Raster in Richtung 20 Grad gelegt, „linker Rand“ der Felsen ist nicht genauer; der Zustieg von der Dossenhütte (über den Rosenlauigletscher) ist nicht abgebildet, die Wegpunkte beginnen am Gletscher. Grad, Haken, Fels IV und Eis 3 sind Schätzungen. Es gab nach SummitPost (Route 4) später eine Frühjahrsroute über den Rosenlauigletscher. Das Raster liest den Gipfelaufbau 170 m zu niedrig am Fuß des letzten Aufschwungs (3523 m). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Abruf https://summitpost.org/wetterhorn-during-the-golden-and-the-post-golden-age/593265",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/ski-touring/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WETTERHORN_WESTKANTE_1945",
+   "name": "Nordwand, Westkante (Krähenbühl und Pargätzi)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1945,
+   "erstbegeher": "Edwin Krähenbühl mit Jakob Pargätzi (Grindelwald)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "sechster Grad (Die Alpen 1945, „sixième degré“)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand (Grosse Scheidegg)",
+     "lat": 46.6525,
+     "lon": 8.1094,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, Schutt und Bänder",
+     "lat": 46.6507,
+     "lon": 8.1096,
+     "z": 2129,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenband in der Wandmitte",
+     "lat": 46.6489,
+     "lon": 8.1098,
+     "z": 2408,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fallrinne",
+     "lat": 46.6471,
+     "lon": 8.11,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 46.6449,
+     "lon": 8.1088,
+     "z": 3044,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scheidegg-Wetterhorn (Nordgipfel)",
+     "lat": 46.6435,
+     "lon": 8.113,
+     "z": 3361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 46.64169,
+     "lon": 8.11447,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 46.64003,
+     "lon": 8.11503,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Finzis Weg bis zum langen Quergang",
+     "von_z": 1930,
+     "bis_z": 2690,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf"
+    },
+    {
+     "name": "Westkante, sehr schwierig, ausgesetzt (sechster Grad)",
+     "von_z": 2690,
+     "bis_z": 3361,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+    },
+    {
+     "name": "Nordgrat vom Scheidegg-Wetterhorn zum Hauptgipfel",
+     "von_z": 3361,
+     "bis_z": 3690,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/scheidegg-wetterhorn-ueber-die-westkante-6000/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/"
+   ],
+   "offen": "Neu eingetragen (P319: Wand über 300 m, Linie bekannt). Belegt: erste Besteigung der Westkante (Westecke der Nordwand) am 24. Juni 1945 durch Edwin Krähenbühl mit dem Grindelwalder Führer Jakob Pargätzi, 16,5 Stunden Kletterei ab der Grossen Scheidegg, Gipfel des Scheidegg-Wetterhorns um 19 Uhr, „sechster Grad“ (Die Alpen 1945, „Le Wetterhorn“; Alpine Journal 1946: gleicher Tag und Namen). Nach dem Alpine Journal folgte die Partie Finzis Route bis zu deren langem Quergang nach Osten, zickzackte dann zum Fuß des Westgrats und stieg diesen bis zum Gipfel des Scheidegg-Wetterhorns; „Scheidegg-Wetterhorn über die Westkante“ (Die Alpen) beschreibt dieselbe Begehung: langer waagrechter Quergang nach links und Steilstufe, dann dem östlichen Begrenzungsgrätchen des Nordwanddreiecks bis zum Gipfel (der Kantenbeschrieb widerspricht einer Linie am Westrand; deshalb ist die Linie unsicher). Die Wegpunkte folgen Finzis Linie bis zum Quergang und dann dem Pfeilerkopf nach dem Raster (Richtung 320 Grad vom Nordgipfel); den genauen Wechsel gibt keine Quelle an. Ob die Partie den Hauptgipfel erreichte, steht nicht in den Quellen, der Nordgrat zum Hauptgipfel (330 m) ist angehängt. Haken sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1946_files/AJ55%201946%20324-336%20Reviews.pdf",
+    "Abruf https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/scheideggwetterhorn-8787/alpinklettern/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/wetterhorn-nordwand-5890/",
+    "Treffer https://www.sac-cas.ch/de/die-alpen/scheidegg-wetterhorn-ueber-die-westkante-6000/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WETTERHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von der Dossenhütte über Wellhornsattel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC-Portal, französischer Führer 2002), WS (Berner Alpen 5, 1996, und Auswahlführer 2013)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Dossenhütte",
+     "lat": 46.6535,
+     "lon": 8.1625,
+     "z": 2663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Dossensattel",
+     "lat": 46.65215,
+     "lon": 8.16319,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dossensattel",
+     "lat": 46.6504,
+     "lon": 8.1626,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir hinunter zum Rosenlauigletscher",
+     "lat": 46.647,
+     "lon": 8.155,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rosenlauigletscher, unterer Teil",
+     "lat": 46.645,
+     "lon": 8.145,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rosenlauigletscher, oberer Teil",
+     "lat": 46.643,
+     "lon": 8.136,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wellhornsattel",
+     "lat": 46.642,
+     "lon": 8.12,
+     "z": 3199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Traverse zum Wettersattel",
+     "lat": 46.6395,
+     "lon": 8.1215,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wettersattel",
+     "lat": 46.6372,
+     "lon": 8.1215,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, unterer Teil",
+     "lat": 46.63917,
+     "lon": 8.12034,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, oberer Teil",
+     "lat": 46.63917,
+     "lon": 8.11895,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, Mitte",
+     "lat": 46.63889,
+     "lon": 8.11756,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, oberer Teil",
+     "lat": 46.63889,
+     "lon": 8.11645,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dossenhütte zum Dossensattel, Gratweg und Felsbänder",
+     "von_z": 2663,
+     "bis_z": 3035,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Couloir (Fels auf Eis) hinunter zum Rosenlauigletscher",
+     "von_z": 3035,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Rosenlauigletscher zum Wellhornsattel, viele Spalten",
+     "von_z": 2900,
+     "bis_z": 3199,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/s/41754"
+    },
+    {
+     "name": "Steile Traverse zum Wettersattel",
+     "von_z": 3199,
+     "bis_z": 3440,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Ostgrat und Gipfelflanke vom Wettersattel",
+     "von_z": 3440,
+     "bis_z": 3690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://outdoor.ch/en/outdoor-activities/wetterhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "https://summitpost.org/wetterhorn/150630",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/tossen-dossen-513/alpinism/via-dossensattel-and-the-north-ridge-305",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000082/",
+    "https://www.bergwelten.com/t/s/41754",
+    "https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+   ],
+   "offen": "Der leichteste Weg ist nach SAC-Portal die Route von der Dossenhütte über den Wellhornsattel (PD, WS), leichter bewertet als das Willsgrätli (AD-, ZS-). Annahme: Wegpunkte und Abschnitte wie die Dossen-Route; runter und wieder hinauf nach dem Couloir. Jahr und Erstbegeher dieser Route sind in keiner gelesenen Quelle genannt (sechzehn Suchen). Der Platzhalter 1865 in daten/routen.json (Quelle „gewürfelt“) ist nicht belegt. Es ist der Normalweg von der Dossenhütte: 5 bis 6 Stunden, 1225 m Aufstieg und 215 m Zwischenabstieg (SAC-Portal). Nach SummitPost (Route 3) vom Hüttenweg zu einem Sattel auf 3035 m nördlich des Dossen (Dossensattel), durch ein Couloir mit Fels auf Eis hinunter zum Rosenlauigletscher, über den Gletscher zum Wellhornsattel (3199 m, Bergwelten), dann steile Traverse zum Wettersattel und zum Gipfel; die Gletscherroute ist stark zerspalten und im Frühjahr beliebt (Skitour). Die Wegpunkte nach dem Couloir liegen 135 m tiefer als der Dossensattel: runter und wieder hinauf, deshalb steht „runter“ hier im Text. Die Dossenhütte (2663 m, SAC) steht auf der Tossengrat; ihr Baujahr ist aus der Angabe „111 Jahre alt“ im Jahr 2010 (Timbatec) auf rund 1899 geschätzt. Die Route ist spätestens seit der Hütte begehbar, aber ein Jahr dafür ist nicht belegt: vor_1963 bleibt offen. 1945 stiegen Etter und Reiss von der Dossenhütte aus durch die Nordostwand (eigene Route unten). Der Weg vom Dossensattel zum Gletscher liegt im Raster geschätzt; nach SAC-Dossen-Portal führt ein Felsband „leicht fallend“ durch die Nordwestflanke des Dossen. Die Höhe des Wellhornsattels (3199 m) stimmt mit dem Raster (3160 m) auf 40 m, der Dossensattel (3035 m, SummitPost) liegt im Raster bei 2975 m. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "Abruf https://summitpost.org/wetterhorn/150630",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/tossen-dossen-513/alpinism/via-dossensattel-and-the-north-ridge-305",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000082/",
+    "Treffer https://www.bergwelten.com/t/s/41754",
+    "Treffer https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_WETTERHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Weg des Aufstiegs, Abseilstellen am Willsgrätli)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC-Portal, französischer Führer 2002), WS (Berner Alpen 5, 1996, und Auswahlführer 2013)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Dossenhütte",
+     "lat": 46.6535,
+     "lon": 8.1625,
+     "z": 2663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Dossensattel",
+     "lat": 46.65215,
+     "lon": 8.16319,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dossensattel",
+     "lat": 46.6504,
+     "lon": 8.1626,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir hinunter zum Rosenlauigletscher",
+     "lat": 46.647,
+     "lon": 8.155,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rosenlauigletscher, unterer Teil",
+     "lat": 46.645,
+     "lon": 8.145,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rosenlauigletscher, oberer Teil",
+     "lat": 46.643,
+     "lon": 8.136,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wellhornsattel",
+     "lat": 46.642,
+     "lon": 8.12,
+     "z": 3199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Traverse zum Wettersattel",
+     "lat": 46.6395,
+     "lon": 8.1215,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wettersattel",
+     "lat": 46.6372,
+     "lon": 8.1215,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, unterer Teil",
+     "lat": 46.63917,
+     "lon": 8.12034,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, oberer Teil",
+     "lat": 46.63917,
+     "lon": 8.11895,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, Mitte",
+     "lat": 46.63889,
+     "lon": 8.11756,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelflanke, oberer Teil",
+     "lat": 46.63889,
+     "lon": 8.11645,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wetterhorn",
+     "lat": 46.63875,
+     "lon": 8.11553,
+     "z": 3690,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dossenhütte zum Dossensattel, Gratweg und Felsbänder",
+     "von_z": 2663,
+     "bis_z": 3035,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Couloir (Fels auf Eis) hinunter zum Rosenlauigletscher",
+     "von_z": 3035,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Rosenlauigletscher zum Wellhornsattel, viele Spalten",
+     "von_z": 2900,
+     "bis_z": 3199,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/s/41754"
+    },
+    {
+     "name": "Steile Traverse zum Wettersattel",
+     "von_z": 3199,
+     "bis_z": 3440,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wetterhorn/150630"
+    },
+    {
+     "name": "Ostgrat und Gipfelflanke vom Wettersattel",
+     "von_z": 3440,
+     "bis_z": 3690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://outdoor.ch/en/outdoor-activities/wetterhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "https://summitpost.org/wetterhorn/150630",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/tossen-dossen-513/alpinism/via-dossensattel-and-the-north-ridge-305",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000082/",
+    "https://www.bergwelten.com/t/s/41754",
+    "https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/"
+   ],
+   "offen": "Nach SummitPost (Route 1) und dem Artikel „Le Wetterhorn“ steigt man auf dem Aufstiegsweg ab, am Willsgrätli mit festen Seilen und Abseilstellen (Eisenbolzen). Hier ist der Abstieg wie der leichteste Weg abgebildet; die Abschnitte gelten in Gegenrichtung (runter). Jahr und Erstbegeher dieser Route sind in keiner gelesenen Quelle genannt (sechzehn Suchen). Der Platzhalter 1865 in daten/routen.json (Quelle „gewürfelt“) ist nicht belegt. Es ist der Normalweg von der Dossenhütte: 5 bis 6 Stunden, 1225 m Aufstieg und 215 m Zwischenabstieg (SAC-Portal). Nach SummitPost (Route 3) vom Hüttenweg zu einem Sattel auf 3035 m nördlich des Dossen (Dossensattel), durch ein Couloir mit Fels auf Eis hinunter zum Rosenlauigletscher, über den Gletscher zum Wellhornsattel (3199 m, Bergwelten), dann steile Traverse zum Wettersattel und zum Gipfel; die Gletscherroute ist stark zerspalten und im Frühjahr beliebt (Skitour). Die Wegpunkte nach dem Couloir liegen 135 m tiefer als der Dossensattel: runter und wieder hinauf, deshalb steht „runter“ hier im Text. Die Dossenhütte (2663 m, SAC) steht auf der Tossengrat; ihr Baujahr ist aus der Angabe „111 Jahre alt“ im Jahr 2010 (Timbatec) auf rund 1899 geschätzt. Die Route ist spätestens seit der Hütte begehbar, aber ein Jahr dafür ist nicht belegt: vor_1963 bleibt offen. 1945 stiegen Etter und Reiss von der Dossenhütte aus durch die Nordostwand (eigene Route unten). Der Weg vom Dossensattel zum Gletscher liegt im Raster geschätzt; nach SAC-Dossen-Portal führt ein Felsband „leicht fallend“ durch die Nordwestflanke des Dossen. Die Höhe des Wellhornsattels (3199 m) stimmt mit dem Raster (3160 m) auf 40 m, der Dossensattel (3035 m, SummitPost) liegt im Raster bei 2975 m. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "gesucht": [
+    "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
+    "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
+    "Wetterhorn Südwestgrat direkt Südwand Erstbegehung Wetterhorn SAC Tourenportal Hochtour",
+    "une expédition hivernale au Wetterhorn Les Alpes SAC Trachsel von Känel pilier ouest 1970 Kato",
+    "Scheidegg-Wetterhorn Nordwand Japaner-Direttissima 1971 Kato Yasuo Takio Höhe Gipfel 3361 Route Beschreibung",
+    "Wetterhorn Nordwestgrat Südwestgrat Wetterhorn Erstbegehung Kletterführer Wetterhorn Dossenhütte Wellhornsattel Beschreibung",
+    "sac-cas.ch die-alpen Wetterhorn Winterexpedition Nordwand Scheidegg-Wetterhorn Westpfeiler Kato-Route",
+    "Scheidegg Wetterhorn West Pillar first ascent 1970 Trachsel von Känel north face route description grade",
+    "sac-cas.ch sac-route-portal wetterhorn-2200 alpinism Von der Glecksteinhütte über Chrinnengletscher, Willsgrätli und Wettersattel",
+    "Wetterhorn Ostwand Etter Reiss 1945 Dossenhütte Rosenlauigletscher Erstbegehung Wetterhorn Ostwand Die Alpen",
+    "Wetterhorn Südwand Südwestgrat Hick Chrinnengletscher Erstbegehung Wetterhorn Südwestgrat Geschichte SAC",
+    "Dossenhütte SAC Geschichte erbaut Baujahr Dossenhütte 2663 Rosenlaui Hütte gebaut",
+    "\"Wetterhorn\" Südwestgrat direkt Neue Bergfahrten in den Schweizer Alpen Die Alpen Erstbegehung Wetterhorn Südwand Rosenlauigletscher",
+    "Glecksteinhütte Koordinaten 2316 m Lat Lon refuges.info Glecksteinhütte Wetterhorn",
+    "Glecksteinhütte Geschichte erbaut 1880 Sektion Grindelwald Hütte Gleckstein Baujahr Neubau",
+    "Dossenhütte refuges.info refuge garde coordonnées Dossenhütte 2663 m Rosenlauibiwak",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/wetterhorn-2200/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2200/archive",
+    "Abruf https://summitpost.org/wetterhorn/150630",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/tossen-dossen-513/alpinism/via-dossensattel-and-the-north-ridge-305",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000082/",
+    "Treffer https://www.bergwelten.com/t/s/41754",
+    "Treffer https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_WETTERHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
