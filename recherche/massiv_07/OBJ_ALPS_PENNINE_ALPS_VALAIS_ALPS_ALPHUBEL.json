@@ -1,0 +1,758 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL",
+ "name": "Alphubel",
+ "hoehe": 4206,
+ "lat": 46.06294,
+ "lon": 7.86391,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gletscherberg, Rotgrat eisfreier Fels",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Alphubel"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Alphubel",
+   "lat": 46.06294,
+   "lon": 7.86391,
+   "z": 4206,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Alphubel"
+  },
+  {
+   "art": "huette",
+   "name": "Täschhütte",
+   "lat": 46.05154,
+   "lon": 7.82997,
+   "z": 2701,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_TAESCHHUTTE",
+   "quelle": "https://www.refuges.info/point/2269/refuge-garde/taschhtte/en/geo:46.05154,7.82997"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4206 m, 46.06294 / 7.86391). Täschhütte 2701 m, Lage 46.05154 / 7.82997 (refuges.info, Luftbild). Die Längflue (2869 m) hat keine gelesene Koordinate, ihre Lage und alle Zwischenpunkte sind geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Begeher und Jahr der Rotgrat-Begehung und der Ostflanke, Zeiten der Teilstrecken, Lage der Längflue, Bestätigung des Feegletschers als Teil der Ostroute, weitere Routen (Nordgrat vom Mischabeljoch AD-, Nordgrat der Nordgipfel D IV+) nur im Hinweis.",
+ "routen": [
+  {
+   "id": "ROUTE_ALPHUBEL_EISNASE_VIA_ALPHUBELJOCH",
+   "name": "Südostgrat (Eisnase) von der Täschhütte über das Alphubeljoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "erstbegeher": "Leslie Stephen und T. W. Hinchliff mit Melchior Anderegg und Peter Perren, 9. August 1860",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC), WS (Wikipedia)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Täschhütte",
+     "lat": 46.05154,
+     "lon": 7.82997,
+     "z": 2701,
+     "genau": "belegt"
+    },
+    {
+     "name": "Alphubelgletscher bei P. 3300",
+     "lat": 46.05496,
+     "lon": 7.84015,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher bei 3640 m",
+     "lat": 46.05895,
+     "lon": 7.85203,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alphubeljoch",
+     "lat": 46.06066,
+     "lon": 7.85712,
+     "z": 3771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisnase auf dem Südostgrat",
+     "lat": 46.0618,
+     "lon": 7.86052,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alphubel",
+     "lat": 46.06294,
+     "lon": 7.86391,
+     "z": 4206,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Deutlicher Weg Richtung Alphubelsee, über die Schreienden Bäche und den Chumiboden zum Alphubelgletscher",
+     "von_z": 2701,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1685/pdf/get"
+    },
+    {
+     "name": "Alphubelgletscher aufwärts zum Alphubeljoch, zerklüftet",
+     "von_z": 3300,
+     "bis_z": 3771,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.tourentipp.com/portal/touren/1685/pdf/get"
+    },
+    {
+     "name": "Vom Joch auf dem Südostgrat, P. 3904 links lassen, Firnhang",
+     "von_z": 3771,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150215/alphubel.html"
+    },
+    {
+     "name": "Südostgrat (Eisnase) zum Gipfel, bis 40 Grad",
+     "von_z": 3950,
+     "bis_z": 4206,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150215/alphubel.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Alphubel",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/alphubel-7757/alpinism/from-the-taeschhuette-via-the-suedost-ridge-eisnase-647",
+    "https://www.summitpost.org/mountain/rock/150215/alphubel.html",
+    "https://Summitpost.org/alphubel/150215",
+    "https://www.tourentipp.com/portal/touren/1685/pdf/get",
+    "https://www.bergwelten.com/a/bergportrait-alphubel-4-206-m",
+    "https://zermatt.swiss/p/alphubel-01tVj000005DiZvIAK",
+    "https://www.refuges.info/point/2269/refuge-garde/taschhtte/en/geo:46.05154,7.82997"
+   ],
+   "offen": "Südostgrat (Eisnase) von der Täschhütte über Alphubelgletscher und Alphubeljoch (SAC: PD, I, 4 bis 5 h, 1505 m; Wikipedia: etwa 5 h, WS; SummitPost: PD, bis 40 Grad, 2 h vom Alphubeljoch; Joch 3771 m und Punkt 3640 m nach tourentipp, Gletscher bei P. 3300 nach SAC). Erstbesteigung am 9. August 1860 durch Leslie Stephen und T. W. Hinchliff mit Melchior Anderegg und Peter Perren, von Täsch über das Alphubeljoch und den Südostgrat (Wikipedia, SummitPost: Anstieg der ersten Besteiger, SAC, zermatt.swiss); Bergwelten nennt zusätzlich den Führer Franz Andenmatten und für den Berg 1868 als Jahr der Erstbesteigung, ein Widerspruch. Rang 4 und frei true sind eine Annahme. Täschhütte 2701 m, Lage 46.05154 / 7.82997 (refuges.info, Luftbild). Die Höhe 3950 m und die Lage aller Zwischenpunkte sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Alphubel 4206 Normalweg Täschhütte Alphubeljoch Rotgrat Eisnase Erstbesteigung 1860 Route Grad",
+    "refuges.info Täschhütte 2701 coordonnées Lon Lat refuge",
+    "Abruf https://en.wikipedia.org/wiki/Alphubel",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/alphubel-7757/alpinism/from-the-taeschhuette-via-the-suedost-ridge-eisnase-647"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ALPHUBEL_EAST_SIDE_VIA_FEEGLETSCHER",
+   "name": "Ostflanke von der Längflue über den Feegletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Längflue (Bergbahn)",
+     "lat": 46.082,
+     "lon": 7.9,
+     "z": 2869,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feegletscher",
+     "lat": 46.07247,
+     "lon": 7.88195,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alphubeljoch",
+     "lat": 46.06066,
+     "lon": 7.85712,
+     "z": 3771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke",
+     "lat": 46.06203,
+     "lon": 7.86119,
+     "z": 4125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alphubel",
+     "lat": 46.06294,
+     "lon": 7.86391,
+     "z": 4206,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Längflue über den Feegletscher Richtung Alphubeljoch, große Spalte auf dem Normalweg",
+     "von_z": 2869,
+     "bis_z": 3771,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://Summitpost.org/alphubel/150215"
+    },
+    {
+     "name": "Vom Joch nordwärts unter dem Gipfelaufbau, dann in die Ostflanke",
+     "von_z": 3771,
+     "bis_z": 4125,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1685/pdf/get"
+    },
+    {
+     "name": "Geradeaus bis etwa 35 Grad zum Gipfel (4125 m ist das Ende der Skiroute)",
+     "von_z": 4125,
+     "bis_z": 4206,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/alphubel/150215"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/alphubel/150215",
+    "https://summitpost.org/alphubel-east-flank-normal-route-from-l-ngflue/872474",
+    "https://www.tourentipp.com/portal/touren/1685/pdf/get",
+    "https://www.bergwelten.com/a/bergportrait-alphubel-4-206-m"
+   ],
+   "offen": "Ostflanke (Normalweg von der Längflue, nach SummitPost mit einer großen Spalte; zuerst Richtung Alphubeljoch, dann gerade hinauf bis etwa 35 Grad auf 4206 m oder rechts auf 4125 m für Ski; tourentipp: am Alphubeljoch nordwärts unterhalb des Gipfelaufbaus vorbei). Die ID nennt „East Side via Feegletscher“, in keiner gelesenen Quelle steht der Feegletscher mit dieser Route; die Zuordnung ist eine Annahme. Wer die Ostseite zuerst begangen hat, ist offen: SummitPost nennt die Erstbegeher unbekannt, eine andere SummitPost-Seite spricht von 22 Jahren nach 1860 (H. Dubi und weitere Namen, abgeschnitten), die Platzhalterliste nennt 1860 mit anderem Namen. Die Längflue (2869 m nach SummitPost) hat keine gelesene Koordinate, ihre Lage ist geschätzt. Der Abstieg von der Ostflanke führt laut Bergwelten zuerst auf dem Normalweg nach Osten bis unter den obersten Steilhang, dann nach Süden ins Alphubeljoch. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Alphubel 4206 Normalweg Täschhütte Alphubeljoch Rotgrat Eisnase Erstbesteigung 1860 Route Grad",
+    "refuges.info Täschhütte 2701 coordonnées Lon Lat refuge",
+    "Abruf https://Summitpost.org/alphubel/150215",
+    "Abruf https://summitpost.org/alphubel-east-flank-normal-route-from-l-ngflue/872474"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_ALPHUBEL_ROTGRAT",
+   "name": "Westgrat (Rotgrat) von der Täschhütte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III+ (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Täschhütte",
+     "lat": 46.05154,
+     "lon": 7.82997,
+     "z": 2701,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel am Weissgrat",
+     "lat": 46.05382,
+     "lon": 7.83676,
+     "z": 3141,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefpunkt hinter dem Sattel",
+     "lat": 46.05496,
+     "lon": 7.84015,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3637 am Rotgrat",
+     "lat": 46.05781,
+     "lon": 7.84864,
+     "z": 3637,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obergrat des Rotgrats",
+     "lat": 46.06123,
+     "lon": 7.85882,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alphubel",
+     "lat": 46.06294,
+     "lon": 7.86391,
+     "z": 4206,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nordwärts zum Sattel 3141 am Weissgrat",
+     "von_z": 2701,
+     "bis_z": 3141,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/alphubel/150215"
+    },
+    {
+     "name": "Hinter dem Sattel leicht hinunter, dann vom Pfad weg Richtung P. 3637",
+     "von_z": 3141,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/alphubel/150215"
+    },
+    {
+     "name": "Aufstieg zu P. 3637 am Rotgrat",
+     "von_z": 3100,
+     "bis_z": 3637,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/alphubel/150215"
+    },
+    {
+     "name": "Rotgrat aufwärts, überwiegend Fels, III+",
+     "von_z": 3637,
+     "bis_z": 4100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/alphubel/150215"
+    },
+    {
+     "name": "Letzte zwei plattige Seillängen oben am Rotgrat zum Gipfelhang",
+     "von_z": 4100,
+     "bis_z": 4206,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/alphubel/climbers-log/150215"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/alphubel/150215",
+    "https://en.wikipedia.org/wiki/Alphubel",
+    "https://www.summitpost.org/alphubel/climbers-log/150215",
+    "https://www.refuges.info/point/2269/refuge-garde/taschhtte/en/geo:46.05154,7.82997"
+   ],
+   "offen": "Westgrat (Rotgrat) von der Täschhütte (SummitPost: interessante gemischte Tour, AD, III+, Schwierigkeit meist im Fels, 1500 m ab Hütte, 6 h; Wikipedia: ein markanter eisfreier Felsgrat, der nach Westen zur Täschhütte abfällt; Logbuch: zwei plattige Seillängen oben). Der Weg geht hinter dem Sattel 3141 m runter auf etwa 3100 m (geschätzt). Begeher und Jahr der Erstbegehung stehen in keiner gelesenen Quelle, deshalb leer (die Platzhalterliste nennt 1895 mit anderem Namen). Höhen 3100 m und 4100 m sind geschätzt. Täschhütte 46.05154 / 7.82997 (refuges.info, Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Alphubel 4206 Normalweg Täschhütte Alphubeljoch Rotgrat Eisnase Erstbesteigung 1860 Route Grad",
+    "refuges.info Täschhütte 2701 coordonnées Lon Lat refuge",
+    "Abruf https://Summitpost.org/alphubel/150215",
+    "Abruf https://en.wikipedia.org/wiki/Alphubel"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ALPHUBEL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat von der Täschhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "erstbegeher": "Leslie Stephen und T. W. Hinchliff mit Melchior Anderegg und Peter Perren, 9. August 1860",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC), WS (Wikipedia)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Täschhütte",
+     "lat": 46.05154,
+     "lon": 7.82997,
+     "z": 2701,
+     "genau": "belegt"
+    },
+    {
+     "name": "Alphubelgletscher bei P. 3300",
+     "lat": 46.05496,
+     "lon": 7.84015,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher bei 3640 m",
+     "lat": 46.05895,
+     "lon": 7.85203,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alphubeljoch",
+     "lat": 46.06066,
+     "lon": 7.85712,
+     "z": 3771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisnase auf dem Südostgrat",
+     "lat": 46.0618,
+     "lon": 7.86052,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alphubel",
+     "lat": 46.06294,
+     "lon": 7.86391,
+     "z": 4206,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Deutlicher Weg Richtung Alphubelsee, über die Schreienden Bäche und den Chumiboden zum Alphubelgletscher",
+     "von_z": 2701,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1685/pdf/get"
+    },
+    {
+     "name": "Alphubelgletscher aufwärts zum Alphubeljoch, zerklüftet",
+     "von_z": 3300,
+     "bis_z": 3771,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.tourentipp.com/portal/touren/1685/pdf/get"
+    },
+    {
+     "name": "Vom Joch auf dem Südostgrat, P. 3904 links lassen, Firnhang",
+     "von_z": 3771,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150215/alphubel.html"
+    },
+    {
+     "name": "Südostgrat (Eisnase) zum Gipfel, bis 40 Grad",
+     "von_z": 3950,
+     "bis_z": 4206,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150215/alphubel.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Alphubel",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/alphubel-7757/alpinism/from-the-taeschhuette-via-the-suedost-ridge-eisnase-647",
+    "https://www.summitpost.org/mountain/rock/150215/alphubel.html",
+    "https://Summitpost.org/alphubel/150215",
+    "https://www.tourentipp.com/portal/touren/1685/pdf/get",
+    "https://www.bergwelten.com/a/bergportrait-alphubel-4-206-m",
+    "https://zermatt.swiss/p/alphubel-01tVj000005DiZvIAK",
+    "https://www.refuges.info/point/2269/refuge-garde/taschhtte/en/geo:46.05154,7.82997"
+   ],
+   "offen": "Wikipedia: viele Routen im Bereich PD, der Anstieg von der Täschhütte über das Alphubeljoch ist der klassische Weg. Gleiche Linie wie ROUTE_ALPHUBEL_EISNASE_VIA_ALPHUBELJOCH.",
+   "gesucht": [
+    "Alphubel 4206 Normalweg Täschhütte Alphubeljoch Rotgrat Eisnase Erstbesteigung 1860 Route Grad",
+    "refuges.info Täschhütte 2701 coordonnées Lon Lat refuge",
+    "Abruf https://en.wikipedia.org/wiki/Alphubel",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/alphubel-7757/alpinism/from-the-taeschhuette-via-the-suedost-ridge-eisnase-647"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ALPHUBEL_EISNASE_VIA_ALPHUBELJOCH"
+  },
+  {
+   "id": "MM_NEU_ALPHUBEL_ABSTIEG",
+   "name": "Üblicher Abstieg: Südostgrat zurück zum Alphubeljoch und zur Täschhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "erstbegeher": "Leslie Stephen und T. W. Hinchliff mit Melchior Anderegg und Peter Perren, 9. August 1860",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC), WS (Wikipedia)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Täschhütte",
+     "lat": 46.05154,
+     "lon": 7.82997,
+     "z": 2701,
+     "genau": "belegt"
+    },
+    {
+     "name": "Alphubelgletscher bei P. 3300",
+     "lat": 46.05496,
+     "lon": 7.84015,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher bei 3640 m",
+     "lat": 46.05895,
+     "lon": 7.85203,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alphubeljoch",
+     "lat": 46.06066,
+     "lon": 7.85712,
+     "z": 3771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisnase auf dem Südostgrat",
+     "lat": 46.0618,
+     "lon": 7.86052,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alphubel",
+     "lat": 46.06294,
+     "lon": 7.86391,
+     "z": 4206,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Deutlicher Weg Richtung Alphubelsee, über die Schreienden Bäche und den Chumiboden zum Alphubelgletscher",
+     "von_z": 2701,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1685/pdf/get"
+    },
+    {
+     "name": "Alphubelgletscher aufwärts zum Alphubeljoch, zerklüftet",
+     "von_z": 3300,
+     "bis_z": 3771,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.tourentipp.com/portal/touren/1685/pdf/get"
+    },
+    {
+     "name": "Vom Joch auf dem Südostgrat, P. 3904 links lassen, Firnhang",
+     "von_z": 3771,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150215/alphubel.html"
+    },
+    {
+     "name": "Südostgrat (Eisnase) zum Gipfel, bis 40 Grad",
+     "von_z": 3950,
+     "bis_z": 4206,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150215/alphubel.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Alphubel",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/alphubel-7757/alpinism/from-the-taeschhuette-via-the-suedost-ridge-eisnase-647",
+    "https://www.summitpost.org/mountain/rock/150215/alphubel.html",
+    "https://Summitpost.org/alphubel/150215",
+    "https://www.tourentipp.com/portal/touren/1685/pdf/get",
+    "https://www.bergwelten.com/a/bergportrait-alphubel-4-206-m",
+    "https://zermatt.swiss/p/alphubel-01tVj000005DiZvIAK",
+    "https://www.refuges.info/point/2269/refuge-garde/taschhtte/en/geo:46.05154,7.82997"
+   ],
+   "offen": "SAC: Abstieg über die Aufstiegsroute oder auf dem Normalweg und dann zurück zum Alphubeljoch (Täschhütte oder Mittelallalin) oder weiter zur Längflue, runter. Gleiche Linie wie ROUTE_ALPHUBEL_EISNASE_VIA_ALPHUBELJOCH.",
+   "gesucht": [
+    "Alphubel 4206 Normalweg Täschhütte Alphubeljoch Rotgrat Eisnase Erstbesteigung 1860 Route Grad",
+    "refuges.info Täschhütte 2701 coordonnées Lon Lat refuge",
+    "Abruf https://en.wikipedia.org/wiki/Alphubel",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/alphubel-7757/alpinism/from-the-taeschhuette-via-the-suedost-ridge-eisnase-647"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ALPHUBEL_EISNASE_VIA_ALPHUBELJOCH"
+  }
+ ]
+}
