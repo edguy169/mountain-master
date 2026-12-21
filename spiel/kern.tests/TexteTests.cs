@@ -109,7 +109,7 @@ public static class TexteTests
 
     // ---- Umschalten über die Brücke -------------------------------------------------------------------------------------
 
-    [Pruefung("klick")]
+    [Pruefung("gegend")]   // startet den Kern mit Laden der Gegend
     public static void Die_Sprache_laesst_sich_umschalten_und_bleibt_gemerkt()
     {
         string wurzel = Ort.Wurzel();
@@ -169,7 +169,7 @@ public static class TexteTests
         finally { Ort.Aufraeumen(ordner); }
     }
 
-    [Pruefung("klick")]
+    [Pruefung("gegend")]   // startet den Kern mit Laden der Gegend
     public static void Meldungen_beim_Laden_stehen_in_der_gewaehlten_Sprache()
     {
         string wurzel = Ort.Kopie(Ort.Wurzel());

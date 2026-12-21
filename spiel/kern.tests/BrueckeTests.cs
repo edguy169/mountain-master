@@ -34,7 +34,7 @@ public static class BrueckeTests
         Ist.Gleich(2, antw[1]["daten"]!["nr"]!.GetValue<int>(), "zweiter Wurf zählt weiter");
     }
 
-    [Pruefung("klick")]
+    [Pruefung("gegend")]   // lädt die Gegend mit, die Zeit des Klicks misst die Prüfung darunter
     public static void Start_fragen_meldet_was_geladen_wurde()
     {
         var (kern, antw) = Neu();
