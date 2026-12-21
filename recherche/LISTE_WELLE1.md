@@ -200,7 +200,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Sass Rigais (3025 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SASS_RIGAIS.json`
 - [x] Langkofel (3181 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_LANGKOFEL.json`
 - [x] Delagoturm (2790 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_DELAGOTURM.json`
-- [ ] Kesselkogel (3004 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_KESSELKOGEL.json`
+- [x] Kesselkogel (3004 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_KESSELKOGEL.json`
 - [ ] Cima della Vezzana (3192 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMA_DELLA_VEZZANA.json`
 - [ ] Piz Boè (3152 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_PIZ_BOE.json`
 - [ ] Rosengartenspitze (2981 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_ROSENGARTENSPITZE.json`
