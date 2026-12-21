@@ -15161,6 +15161,7 @@
 "ziele": [
 {
 "id": "ADV_GLOBAL_POLAR_CIRCUMNAVIGATION_TRANSGLOBE_EXPEDITION",
+"gestrichen": "P331",
 "name": "Transglobe Expedition",
 "hoehe": 0.0,
 "wichtig": "B",
@@ -15207,6 +15208,7 @@
 "ziele": [
 {
 "id": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION",
+"nur": "Überquerung von Südgeorgien zu Fuß, die Bootsfahrt ist die Anreise (P331)",
 "name": "Shackleton Endurance Escape Recreation",
 "hoehe": 0.0,
 "wichtig": "B",
@@ -15230,6 +15232,7 @@
 "ziele": [
 {
 "id": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_NANSEN_FRAM_ARCTIC_DRIFT_EXPEDITION",
+"gestrichen": "P331",
 "name": "Nansen Fram / Arctic Drift Expedition",
 "hoehe": 0.0,
 "wichtig": "B",
