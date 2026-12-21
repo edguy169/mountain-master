@@ -1,4 +1,4 @@
-Mountain Master Konzept v443
+Mountain Master Konzept v444
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P332. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P333. Bei der Ansicht (P24) steht
 der Berg in 3D (P106, P303), die übrigen Seiten sind gezeichnet (P304). Was aus dem alten Regelwerk
 schon übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -5497,19 +5497,25 @@ kann ein Plan falsch sein.
 
  In der Wand                  Die Nachbarfelder genau                     Ob es weiter oben noch geht
 
-   •     Der Spieler zeichnet die Linie selbst. Der Kletterer sagt seine Meinung dazu. Was er nicht sehen
-         kann, ist als unbekannt markiert. Wer nicht zeichnen will, lässt ihn Linien vorschlagen (P136).
-         Das sind nicht nur bekannte Routen, sondern auch neue, die es in echt nie gab. Er sucht sie mit
-         dem, was er weiß oder glaubt, und mit seinem eigenen Können. Es ist derselbe Planer, den auch
-         die anderen Kletterer benutzen. Er schlägt zwei oder drei Linien vor und sagt zu jeder kurz seine
-         Meinung. Man kann eine nehmen, sie ändern oder selbst zeichnen. Ob der Vorschlag gut ist,
-         sagt das Spiel nicht dazu.
-   •     Orientierung entscheidet, wie viel man aus einem Foto liest. Die anderen Kletterer benutzen
-         dieselbe Suche mit ihrem eigenen Wissen und Können.
-   •     Fotos und Berichte sind etwas wert. Man kann sie kaufen, tauschen oder verschweigen. Eine
-         Erkundung lohnt sich auch ohne Gipfel.
-   •     Mit den Jahrzehnten gibt es mehr Bilder. Von wie vielen Bergseiten es welche zu kaufen gibt,
-         steht bei den Werten nach Jahr (P80).
+   •    Der Spieler zeichnet die Linie selbst. Er hält die Maustaste gedrückt und zieht die Linie über die
+        Wand, am besten in der Ansicht Wand von vorn (P333). Das Spiel macht daraus eine Kette von
+        Feldern, die aneinanderliegen. Zieht er über ein Feld hinweg, das nicht anschließt, füllt der
+        Kletterer die Lücke mit dem, was er weiß, und das Stück ist markiert. Danach markiert das Spiel
+        die schwersten und gefährlichsten Stellen. Ein Klick auf eine davon zeigt bis zu zwei Umwege in
+        der Nähe, die der Kletterer in Feldern sucht, die er kennt, jeweils mit seiner Meinung, ein Klick
+        übernimmt den Umweg. Feld für Feld klicken, Zurück und Löschen gehen weiter. Der Kletterer
+        sagt seine Meinung dazu. Was er nicht sehen kann, ist als unbekannt markiert. Wer nicht
+        zeichnen will, lässt ihn Linien vorschlagen (P136). Das sind nicht nur bekannte Routen, sondern
+        auch neue, die es in echt nie gab. Er sucht sie mit dem, was er weiß oder glaubt, und mit seinem
+        eigenen Können. Es ist derselbe Planer, den auch die anderen Kletterer benutzen. Er schlägt
+        zwei oder drei Linien vor und sagt zu jeder kurz seine Meinung. Man kann eine nehmen, sie
+        ändern oder selbst zeichnen. Ob der Vorschlag gut ist, sagt das Spiel nicht dazu.
+   •    Orientierung entscheidet, wie viel man aus einem Foto liest. Die anderen Kletterer benutzen
+        dieselbe Suche mit ihrem eigenen Wissen und Können.
+   •    Fotos und Berichte sind etwas wert. Man kann sie kaufen, tauschen oder verschweigen. Eine
+        Erkundung lohnt sich auch ohne Gipfel.
+   •    Mit den Jahrzehnten gibt es mehr Bilder. Von wie vielen Bergseiten es welche zu kaufen gibt,
+        steht bei den Werten nach Jahr (P80).
 
 Was man über einen Berg weiß (P168)
 
@@ -5532,18 +5538,16 @@ erzählt bekommt, macht die eigene Schätzung genauer (P238).
  Erzählt bekommen                    Was ein anderer weiß                             Eine Stufe schlechter
                                                                                       als bei ihm
 
-Jedes Feld hat zwei Sorten Wissen, nämlich wie schwer es ist und wie gefährlich. Lagerplätze merkt man
-sich genauso.
-
- Stufe                  Wie schwer                   Wie gefährlich
-
- Grau                   Nie gesehen                  Nie gesehen
-
 
 
 
                                                                                                         99 / 375
- Stufe                 Wie schwer                   Wie gefährlich
+Jedes Feld hat zwei Sorten Wissen, nämlich wie schwer es ist und wie gefährlich. Lagerplätze merkt man
+sich genauso.
+
+ Stufe                 Wie schwer                   Wie gefährlich
+
+ Grau                  Nie gesehen                  Nie gesehen
 
  Unsicher              Vom Foto, etwa „4 bis 7“     Vom Foto oder der Karte, etwa „steiler Hang,
                                                     darüber ein Serac, da könnte etwas kommen“
@@ -5590,78 +5594,78 @@ Welcher das ist, kommt aus seinen Entscheidungen fürs Leben (P145).
 Wann man was lernt (P221, Startwerte). Vieles bekommt man nebenbei mit, ohne dass man etwas
 anklickt. Schwierigkeit und Gefahr lernt man immer getrennt.
 
- Von selbst              Wann               Schwierigkeit                   Gefahr
-
- Auf der Route und       Sofort             Bekannt                         Bis 300 m alle Stellen, mal
- direkt daneben                                                             Risikoeinschätzung
 
 
                                                                                                      100 / 375
- Von selbst             Wann                   Schwierigkeit                   Gefahr
+Von selbst             Wann                   Schwierigkeit                   Gefahr
 
- Im Vorbeigehen bis     Nach jedem             Sucher zwei Drittel der         Für alle ein Drittel der
- 5 km                   Abschnitt einer        sichtbaren Felder, wer neue     sichtbaren Stellen, mal
-                        Tour, bei freier       Routen mag ein Drittel, alle    Risikoeinschätzung
-                        Sicht                  anderen nichts
+Auf der Route und      Sofort                 Bekannt                         Bis 300 m alle Stellen, mal
+direkt daneben                                                                Risikoeinschätzung
 
- Jemand erzählt         Beim Gespräch          Eine Stufe schlechter als bei   Eine Stufe schlechter als bei
- davon                                         ihm                             ihm
+Im Vorbeigehen bis     Nach jedem             Sucher zwei Drittel der         Für alle ein Drittel der
+5 km                   Abschnitt einer        sichtbaren Felder, wer neue     sichtbaren Stellen, mal
+                       Tour, bei freier       Routen mag ein Drittel, alle    Risikoeinschätzung
+                       Sicht                  anderen nichts
 
- Ein anderer schafft    Ein halbes Jahr        Ziemlich sicher                 Ziemlich sicher
- eine Route             danach
+Jemand erzählt         Beim Gespräch          Eine Stufe schlechter als bei   Eine Stufe schlechter als bei
+davon                                         ihm                             ihm
+
+Ein anderer schafft    Ein halbes Jahr        Ziemlich sicher                 Ziemlich sicher
+eine Route             danach
 
 
 
- Nur wenn man es       Was es kostet       Schwierigkeit                       Gefahr
- macht
+Nur wenn man es       Was es kostet       Schwierigkeit                       Gefahr
+macht
 
- Bild kaufen und       10 M                Eine ganze Bergseite, so wie        Dasselbe, unsicher
- anschauen             (geschätzt)         man sie vom besten Platz sieht,
-                       und ein freier      unsicher
-                       Abend
+Bild kaufen und       10 M                Eine ganze Bergseite, so wie        Dasselbe, unsicher
+anschauen             (geschätzt)         man sie vom besten Platz sieht,
+                      und ein freier      unsicher
+                      Abend
 
- Bilder von einem      Nur ein freier      Alles, was man von seiner           Dasselbe, unsicher
- Freund anschauen      Abend               Route aus sieht, unsicher. Auch
-                                           Seiten, von denen es nichts zu
-                                           kaufen gibt
+Bilder von einem      Nur ein freier      Alles, was man von seiner           Dasselbe, unsicher
+Freund anschauen      Abend               Route aus sieht, unsicher. Auch
+                                          Seiten, von denen es nichts zu
+                                          kaufen gibt
 
- Mit dem Fernglas      Einen Tag im        Alles, was man von dort sieht,      Zwei Drittel der Stellen, mal
- hinschauen            Basislager          ziemlich sicher                     Risikoeinschätzung, ziemlich
-                       (P78)                                                   sicher
+Mit dem Fernglas      Einen Tag im        Alles, was man von dort sieht,      Zwei Drittel der Stellen, mal
+hinschauen            Basislager          ziemlich sicher                     Risikoeinschätzung, ziemlich
+                      (P78)                                                   sicher
 
- Vom Lager aus         Tage                Nichts                              Wie oft etwas kommt. Am
- zuschauen                                                                     Anfang liegt man bis zu 2
-                                                                               Stufen daneben, nach 2
-                                                                               Tagen 1, nach 14 Tagen
-                                                                               stimmt es
+Vom Lager aus         Tage                Nichts                              Wie oft etwas kommt. Am
+zuschauen                                                                     Anfang liegt man bis zu 2
+                                                                              Stufen daneben, nach 2
+                                                                              Tagen 1, nach 14 Tagen
+                                                                              stimmt es
 
-    •   Gewürfelt wird bei der Schwierigkeit einmal je Feld und Tour. Bei der Gefahr gilt P104, also
-        einmal je Stelle, Ort und Tag. Bei Nacht und Sturm gibt es aus der Ferne nichts.
-    •   Risikoeinschätzung. Mit 3 erkennt man die Hälfte, mit 5 zwei Drittel, mit 8 89 % und mit 10 alles
-        (P104). Mit 5 sieht man eine Steinschlagrinne im Vorbeigehen also mit 22 % je Abschnitt.
-    •   Orientierung und Risikoeinschätzung entscheiden, wie genau man schätzt (siehe Tabelle).
-    •   Sucher mit Fernglas im Rucksack schauen unterwegs von selbst durch. Ihre zwei Drittel sind
-        dann ziemlich sicher statt unsicher.
-    •   Welche Stufe man hat, steht bei P219. Wer bewusst hinschaut, sieht auf jeder Stufe gleich viel.
-    •   Bilder bekommt man nie von selbst. Wie man an sie kommt, steht bei P223.
+  •   Gewürfelt wird bei der Schwierigkeit einmal je Feld und Tour. Bei der Gefahr gilt P104, also
+      einmal je Stelle, Ort und Tag. Bei Nacht und Sturm gibt es aus der Ferne nichts.
+  •   Risikoeinschätzung. Mit 3 erkennt man die Hälfte, mit 5 zwei Drittel, mit 8 89 % und mit 10 alles
+      (P104). Mit 5 sieht man eine Steinschlagrinne im Vorbeigehen also mit 22 % je Abschnitt.
+  •   Orientierung und Risikoeinschätzung entscheiden, wie genau man schätzt (siehe Tabelle).
+  •   Sucher mit Fernglas im Rucksack schauen unterwegs von selbst durch. Ihre zwei Drittel sind
+      dann ziemlich sicher statt unsicher.
+  •   Welche Stufe man hat, steht bei P219. Wer bewusst hinschaut, sieht auf jeder Stufe gleich viel.
+  •   Bilder bekommt man nie von selbst. Wie man an sie kommt, steht bei P223.
 
-Wie genau man aus einem Bild lernt (P221, Startwerte). Wie oft etwas kommt, hat Stufen von 0 bis 10
+
+
+
+                                                                                                         101 / 375
+Wie genau man aus einem Bild lernt (P221, Startwerte). Wie oft etwas kommt, hat Stufen von 0 bis 10
 (P301). Auf dem Bild sieht man die ganze Bergseite, aber nicht jeden Griff und auch nicht, wie oft eine
 Lawine kommt. Das muss man schätzen, und das lernt man nur mit Erfahrung.
 
+ Fähigkeit       Schwierigkeit, mit          Wo etwas kommen könnte,         Wie oft etwas kommt, mit
+                 Orientierung                mit Risikoeinschätzung          Risikoeinschätzung
 
+ 3               Bis zu 1,7 Punkte daneben   Erkennt 33 % der Stellen        Bis zu 2,5 Stufen daneben
 
-                                                                                                          101 / 375
- Fähigkeit       Schwierigkeit, mit            Wo etwas kommen könnte,        Wie oft etwas kommt, mit
-                 Orientierung                  mit Risikoeinschätzung         Risikoeinschätzung
+ 5               Bis zu 1,5 Punkte daneben   Erkennt 44 % der Stellen        Bis zu 2 Stufen daneben
 
- 3               Bis zu 1,7 Punkte daneben     Erkennt 33 % der Stellen       Bis zu 2,5 Stufen daneben
+ 8               Bis zu 1,3 Punkte daneben   Erkennt 59 % der Stellen        Bis zu 1,5 Stufen daneben
 
- 5               Bis zu 1,5 Punkte daneben     Erkennt 44 % der Stellen       Bis zu 2 Stufen daneben
-
- 8               Bis zu 1,3 Punkte daneben     Erkennt 59 % der Stellen       Bis zu 1,5 Stufen daneben
-
- 10              Bis zu 1,1 Punkte daneben     Erkennt 67 % der Stellen       Bis zu 1 Stufe daneben
+ 10              Bis zu 1,1 Punkte daneben   Erkennt 67 % der Stellen        Bis zu 1 Stufe daneben
 
       •   Eine übersehene Stelle sagt die Figur nicht an. Man weiß also nicht, dass man etwas übersehen
           hat.
@@ -5676,14 +5680,14 @@ Lawine kommt. Das muss man schätzen, und das lernt man nur mit Erfahrung.
 Griffe und Risse (P224). Ab Wert 6 hängt fast alles daran, ob es etwas zum Festhalten gibt. Eine Risslinie
 findet man auch auf einem Bild, winzige Griffe nicht.
 
- Woher                      Was man erkennt                                   Was man nicht erkennt
+ Woher                      Was man erkennt                                 Was man nicht erkennt
 
- Bild                       Große Risse, Kamine, Verschneidungen und          Dünne Risse und kleine
-                            Dächer mit guten Rissen                           Griffe
+ Bild                       Große Risse, Kamine, Verschneidungen und        Dünne Risse und kleine
+                            Dächer mit guten Rissen                         Griffe
 
- Fernglas                   Dazu auch dünne Risse                             Kleine Griffe
+ Fernglas                   Dazu auch dünne Risse                           Kleine Griffe
 
- Feld direkt daneben        Alles                                             Nichts
+ Feld direkt daneben        Alles                                           Nichts
 
       •   Was man erkennt, schätzt man so genau wie oben, vom Bild also je nach Orientierung bis zu 1,1
           bis 1,7 daneben und mit dem Fernglas bis zu 0,5.
@@ -5695,22 +5699,17 @@ findet man auch auf einem Bild, winzige Griffe nicht.
       •   Andere Kletterer schätzen genauso. Beim Bauen wird für jede neue Linie beides gespeichert, die
           Schätzung vom Bild und die mit dem Fernglas.
 
- Schwere Stellen der      Risslinie     Mit dem Fernglas         Beim Rest vom Bild geschätzt
- echten Routen im         auf dem
- Yosemite-Tal             Bild zu
-                          sehen
-
- Wert 6 bis 7             56 %          80 %                     Im Schnitt richtig, meistens bis zu 1,7
-                                                                 daneben
 
 
 
-
-                                                                                                      102 / 375
+                                                                                                   102 / 375
  Schwere Stellen der     Risslinie     Mit dem Fernglas       Beim Rest vom Bild geschätzt
  echten Routen im        auf dem
  Yosemite-Tal            Bild zu
                          sehen
+
+ Wert 6 bis 7            56 %          80 %                   Im Schnitt richtig, meistens bis zu 1,7
+                                                              daneben
 
  Wert 8 bis 10           21 %          37 %                   Im Schnitt 0,6 zu leicht, meistens
                                                               zwischen 1 zu schwer und 2 zu leicht
@@ -5758,9 +5757,7 @@ Was man sich über einen Berg erzählt (P238, Startwerte). Man kann jeden fragen
 (P84) und der schon dort war oder die Wand kennt. Wie viel er sagt, läuft fast wie bei den Bildern.
 
 
-
-
-                                                                                                  103 / 375
+                                                                                                   103 / 375
 Wer gefragt wird                                         Was er sagt
 
 Sympathie mindestens 50                                  Alles, was er weiß
