@@ -1,0 +1,863 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_MONTE_CRISTALLO",
+ "name": "Monte Cristallo",
+ "hoehe": 3221,
+ "lat": 46.57517,
+ "lon": 12.20037,
+ "gestein": [
+  {
+   "was": "Südostwand und Südgrat, Normalweg",
+   "gestein": "Brüchige Felsen, Bänder, Rinnen und Geröll, bei Nässe sehr glatt, eine Gesteinsart nennt keine gelesene Seite (summitpost)",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+  },
+  {
+   "was": "Grava de Cerigeres und Passo del Cristallo",
+   "gestein": "Steile Geröllrinne, oben oft Schnee und Eis, nur durch Steinmänner markiert (summitpost)",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+  },
+  {
+   "was": "Südwand",
+   "gestein": "Bänder und Felsabsätze, die Nordwand trägt zwei Gletscher, eine Gesteinsart steht nicht da (summitpost)",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/cristallo/151898"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monte Cristallo",
+   "lat": 46.5767,
+   "lon": 12.2003,
+   "z": 3221,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/cristallo/151898",
+   "bemerkung": "Höhe 3221 m, Hauptgipfel im Südosten der Gruppe, daneben Cima di Mezzo 3154 m und Cima Nordwest 2950 m (summitpost). Koordinaten nach summitpost (46.57670 N, 12.20030 E), die Massivliste liegt mit 46.57517 N, 12.20037 E rund 170 m südlich davon. Erstbesteigung am 14. September 1865 durch Paul Grohmann mit Angelo Dimai und Santo Siorpaes (summitpost, montagna.tv als Treffer)."
+  },
+  {
+   "art": "ort",
+   "name": "Passo Tre Croci",
+   "lat": 46.5562,
+   "lon": 12.2045,
+   "z": 1809,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://aroundus.com/p/11673488-passo-tre-croci",
+   "bemerkung": "Straßenpass zwischen Cortina und Misurina, 1809 m (aroundus, mountain-forecast, Suchtreffer), summitpost und komoot nennen 1805 m. Koordinaten 46.55620 N, 12.20450 E nach aroundus (Suchtreffer), mountain-forecast nennt 46.56 N, 12.20 E. Ausgangspunkt des Normalwegs."
+  },
+  {
+   "art": "ort",
+   "name": "Col de Varda",
+   "lat": 46.569,
+   "lon": 12.208,
+   "z": 2300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543",
+   "bemerkung": "Latschenrücken am Weg 203, rund 2300 m und etwa 1 Stunde ab Tre Croci (summitpost), hier beginnt die steile Geröllrinne Grava de Cerigeres. Die Lage ist aus dem Höhenmodell geschätzt, sie ist nur auf wenige hundert Meter genau."
+  },
+  {
+   "art": "scharte",
+   "name": "Passo del Cristallo",
+   "lat": 46.574,
+   "lon": 12.2055,
+   "z": 2805,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543",
+   "bemerkung": "Einstieg in die Kletterei, 2805 m (summitpost), summitpost nennt in der Gebietsseite 2808 m, gulliver rund 2808 m. Die Lage ist aus dem Höhenmodell und dem Verlauf der Rinne geschätzt, sie ist nur auf wenige hundert Meter genau. Reste von Stellungen aus dem Ersten Weltkrieg liegen in der Rinne (gulliver)."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Son Forca",
+   "lat": 46.5683,
+   "lon": 12.1853,
+   "z": 2235,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Cristallo",
+   "bemerkung": "Höhe 2235 m und GPS N 46°34′06.0″, E 12°11′07.1″ nach magicoveneto, summitpost nennt 2215 m. Sessellift ab Rio Gere. Das Höhenmodell passt mit rund 2210 m. Das Baujahr steht auf keiner gelesenen Seite, magicoveneto nennt die Hütte ehemals Franchetti."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Lorenzi",
+   "lat": 46.583,
+   "lon": 12.1936,
+   "z": 2932,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Cristallo",
+   "bemerkung": "Höhe 2932 m und GPS N 46°34′58.9″, E 12°11′37.0″ nach magicoveneto, summitpost nennt 2918 m, andere Quellen 3000 m. Privat, seit 2016 geschlossen (Suchtreffer flickr mit Wikipedia-Text). Bergstation der Seilbahn an der Forcella Staunies. Es liegt an den Klettersteigen Bianchi und Ivano Dibona und nicht am Normalweg. Das Baujahr steht auf keiner gelesenen Seite."
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3221 m nach den Koordinaten von summitpost (46.57670 N, 12.20030 E), die Massivliste liegt rund 170 m südlich. Die Koordinaten und Höhen von Son Forca (2235 m) und Lorenzi (2932 m) stammen von magicoveneto und passen zum Höhenmodell, summitpost nennt 2215 m und 2918 m. Der Passo Tre Croci hat 1809 m (aroundus, mountain-forecast), summitpost nennt 1805 m. Col de Varda und Passo del Cristallo sind nur aus dem Höhenmodell und dem Verlauf des Weges geschätzt. Das Baujahr keiner Hütte steht auf den gelesenen Seiten.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die planetmountain-Seiten zu den Klettersteigen Marino Bianchi und Ivano Dibona wurden nur als Suchtreffer gesehen. Die Wikipedia-Seite zur Cristallo-Gruppe wurde nur als Suchtreffer gesehen, nicht geöffnet. Nicht eingetragen sind die Wandrouten zum Hauptgipfel, die summitpost mit Länge und Grad nennt, die Westwand Pompanin und Sinigaglia (700 m, Grad 3), die Westwand Dallamano und Ghirardini (600 m, Grad 4) und die Südwestkante Casara (900 m, Grad 3 bis 4), weil für sie kein Verlauf, kein Jahr und keine Erstbegeher gelesen wurden, zwei Suchanfragen dazu ergaben nichts. Die Südkante Dimai (750 m) führt zur Cima di Mezzo, der Südgrat Castiglioni (1000 m) zum Piz Popena, beide gehören nicht zum Hauptgipfel. Zu den Hüttenzeiten gibt es keine Seite, die den Normalweg mit Wegzeiten von Son Forca beschreibt.",
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_CRISTALLO_SOUTHEAST_FACE_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg über die Südostwand und den Südgrat, vom Passo Tre Croci",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1865,
+   "erstbegeher": "Paul Grohmann mit den Führern Angelo Dimai und Santo Siorpaes am 14. September 1865 (summitpost, montagna.tv als Treffer)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD, II+ UIAA (summitpost), PD+ mit einer Stelle III (gulliver)",
+   "grad_uiaa": "UIAA II+, eine Stelle nach einer Quelle III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Passo Tre Croci",
+     "lat": 46.5562,
+     "lon": 12.2045,
+     "z": 1809,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Varda",
+     "lat": 46.569,
+     "lon": 12.208,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Cristallo",
+     "lat": 46.574,
+     "lon": 12.2055,
+     "z": 2805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Große Cengia",
+     "lat": 46.57429,
+     "lon": 12.20494,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Kamine",
+     "lat": 46.57481,
+     "lon": 12.20394,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel mit Felskopf",
+     "lat": 46.57527,
+     "lon": 12.20306,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Große Cengia",
+     "lat": 46.57553,
+     "lon": 12.20256,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse über Cortina",
+     "lat": 46.57578,
+     "lon": 12.20206,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, Wandstufen",
+     "lat": 46.57611,
+     "lon": 12.20144,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung am Südgrat",
+     "lat": 46.57637,
+     "lon": 12.20094,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cristallo",
+     "lat": 46.5767,
+     "lon": 12.2003,
+     "z": 3221,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 203 durch Latschenhänge zum Col de Varda",
+     "von_z": 1809,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Weg 221 durch die steile Geröllrinne Grava de Cerigeres zum Passo del Cristallo, die letzten Meter sehr steil, oft Schnee und Eis",
+     "von_z": 2300,
+     "bis_z": 2805,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Vom Pass links auf ein schmales Band, enge Stelle mit alter Brücke, mehrere Rinnen bis zur Unteren Großen Cengia",
+     "von_z": 2805,
+     "bis_z": 2850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Einfache Felsen mit roter Markierung, zwei Kamine, der erste im ersten, der zweite im zweiten Grad mit einer Stelle II+, nach gulliver dort III",
+     "von_z": 2850,
+     "bis_z": 2930,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Band nach links, brüchiger Fels zu einem kleinen Sattel mit auffälligem Felskopf, 20 m Rinne II+, Kamin I zur Oberen Großen Cengia",
+     "von_z": 2930,
+     "bis_z": 3040,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Obere Große Cengia nach links zu einer Terrasse mit Blick auf Cortina und den Pomagagnon",
+     "von_z": 3040,
+     "bis_z": 3080,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Südgrat mit kurzen Wandstufen im ersten und zweiten Grad und einer Verschneidung von 10 bis 15 m im Grad II+",
+     "von_z": 3080,
+     "bis_z": 3170,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat bis zum höchsten Punkt, nach gulliver Platte II+ La Lasta, dann Gratschneide",
+     "von_z": 3170,
+     "bis_z": 3221,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=439082"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-to-the-main-summit/328543",
+    "https://www.gulliver.it/?p=439082",
+    "https://summitpost.org/cristallo/151898",
+    "https://summitpost.org/cristallo/175049",
+    "https://www.hike.uno/forum/slo/monte_cristallo_3221/39/7588",
+    "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Cristallo",
+    "https://aroundus.com/p/11673488-passo-tre-croci",
+    "https://www.mountain-forecast.com/passes/Passo-Tre-Croci",
+    "https://dlib.si/stream/URN:NBN:SI:doc-8PWO9HU6/44ca631d-d824-4f37-969c-10566622e8ca/PDF",
+    "https://www.montagna.tv/262136/160-anni-fa-la-conquista-del-monte-cristallo/",
+    "https://flic.kr/photos/133876835@N08/52632719890"
+   ],
+   "offen": "Belegt sind der Zustieg vom Passo Tre Croci (1805 m) auf Weg 203 zum Col de Varda (rund 2300 m, rund 1 Stunde) und auf Weg 221 durch die Rinne Grava de Cerigeres zum Passo del Cristallo (2805 m, rund 2,5 Stunden, letzte Meter sehr steil, oft Schnee und Eis, dann Steigeisen und Pickel), der Beginn der Route links am großen Steinmann, das schmale Band mit alter Brücke bis zur Unteren Großen Cengia, zwei Kamine (der erste I, der zweite II mit einer Stelle II+), das Band nach links zu einem Sattel mit Felskopf, die 20 m lange Rinne II+ und ein Kamin zur Oberen Großen Cengia, die Terrasse, der Südgrat mit Wandstufen, einer Verschneidung von 10 bis 15 m (II+) und der ausgesetzte Grat, vom Pass etwa 2 Stunden und von Tre Croci etwa 4,5 Stunden (summitpost), der Abstieg auf demselben Weg mit mehreren Abseilstellen an Bohrhaken mit Schlingen in Felsnischen, nach gulliver drei Abseilstellen mit einem 50-m-Seil (summitpost, gulliver). Die Quellen unterscheiden sich im Schwierigkeitsgrad, summitpost nennt PD und II+, gulliver PD+ mit einem Kamin III (Seil am Ende), einem Kamin II (Seil am Ende) und der 20 m hohen Platte II+ La Lasta, und sie ordnen die Kamine verschieden. Die Höhen zwischen dem Pass und dem Gipfel sind geschätzt, die Lagen auf der Karte stammen aus der Richtung vom Pass zum Gipfel. Der Höhenunterschied ist nach gulliver rund 1500 m, nach der Differenz der Höhen 1416 m. Die Gebietsseite von summitpost gibt für den Normalweg Südostwand 450 m im Grad 2, an anderer Stelle Ostwand 700 m im Grad 2. Nach summitpost wurde der Normalweg am 14. September 1865 von Grohmann erstbegangen. In daten/routen.json steht Alessandro Santoro und 1865 als geschätzt, die Liste nennt zusätzlich 1935 als erstes Jahr, das passt nicht zu den gelesenen Seiten. Rang 2 ist angenommen, weil Grohmann mit zwei Führern aus Cortina ging.",
+   "gesucht": [
+    "Monte Cristallo via normale Passo Tre Croci Forcella Grande cengia difficoltà 3221 relazione",
+    "Cristallo 3221 normal route summitpost southeast face south ridge Rifugio Son Forca Forcella Grande Cristallo di Mezzo",
+    "Passo Tre Croci coordinate GPS 1805 m Cortina Misurina passo latitudine longitudine",
+    "Abruf https://summitpost.org/normal-route-to-the-main-summit/328543",
+    "Abruf https://www.gulliver.it/?p=439082",
+    "Abruf https://summitpost.org/cristallo/151898",
+    "Abruf https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Cristallo",
+    "Treffer https://summitpost.org/cristallo/175049",
+    "Treffer https://www.hike.uno/forum/slo/monte_cristallo_3221/39/7588",
+    "Treffer https://aroundus.com/p/11673488-passo-tre-croci",
+    "Treffer https://www.mountain-forecast.com/passes/Passo-Tre-Croci",
+    "Treffer https://dlib.si/stream/URN:NBN:SI:doc-8PWO9HU6/44ca631d-d824-4f37-969c-10566622e8ca/PDF",
+    "Treffer https://www.montagna.tv/262136/160-anni-fa-la-conquista-del-monte-cristallo/",
+    "Treffer https://flic.kr/photos/133876835@N08/52632719890"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONTE_CRISTALLO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg vom Passo Tre Croci",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1865,
+   "erstbegeher": "Paul Grohmann mit den Führern Angelo Dimai und Santo Siorpaes am 14. September 1865 (summitpost, montagna.tv als Treffer)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD, II+ UIAA (summitpost), PD+ mit einer Stelle III (gulliver)",
+   "grad_uiaa": "UIAA II+, eine Stelle nach einer Quelle III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Passo Tre Croci",
+     "lat": 46.5562,
+     "lon": 12.2045,
+     "z": 1809,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Varda",
+     "lat": 46.569,
+     "lon": 12.208,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Cristallo",
+     "lat": 46.574,
+     "lon": 12.2055,
+     "z": 2805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Große Cengia",
+     "lat": 46.57429,
+     "lon": 12.20494,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Kamine",
+     "lat": 46.57481,
+     "lon": 12.20394,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel mit Felskopf",
+     "lat": 46.57527,
+     "lon": 12.20306,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Große Cengia",
+     "lat": 46.57553,
+     "lon": 12.20256,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse über Cortina",
+     "lat": 46.57578,
+     "lon": 12.20206,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, Wandstufen",
+     "lat": 46.57611,
+     "lon": 12.20144,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung am Südgrat",
+     "lat": 46.57637,
+     "lon": 12.20094,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cristallo",
+     "lat": 46.5767,
+     "lon": 12.2003,
+     "z": 3221,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 203 durch Latschenhänge zum Col de Varda",
+     "von_z": 1809,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Weg 221 durch die steile Geröllrinne Grava de Cerigeres zum Passo del Cristallo, die letzten Meter sehr steil, oft Schnee und Eis",
+     "von_z": 2300,
+     "bis_z": 2805,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Vom Pass links auf ein schmales Band, enge Stelle mit alter Brücke, mehrere Rinnen bis zur Unteren Großen Cengia",
+     "von_z": 2805,
+     "bis_z": 2850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Einfache Felsen mit roter Markierung, zwei Kamine, der erste im ersten, der zweite im zweiten Grad mit einer Stelle II+, nach gulliver dort III",
+     "von_z": 2850,
+     "bis_z": 2930,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Band nach links, brüchiger Fels zu einem kleinen Sattel mit auffälligem Felskopf, 20 m Rinne II+, Kamin I zur Oberen Großen Cengia",
+     "von_z": 2930,
+     "bis_z": 3040,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Obere Große Cengia nach links zu einer Terrasse mit Blick auf Cortina und den Pomagagnon",
+     "von_z": 3040,
+     "bis_z": 3080,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Südgrat mit kurzen Wandstufen im ersten und zweiten Grad und einer Verschneidung von 10 bis 15 m im Grad II+",
+     "von_z": 3080,
+     "bis_z": 3170,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat bis zum höchsten Punkt, nach gulliver Platte II+ La Lasta, dann Gratschneide",
+     "von_z": 3170,
+     "bis_z": 3221,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=439082"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-to-the-main-summit/328543",
+    "https://www.gulliver.it/?p=439082",
+    "https://summitpost.org/cristallo/151898",
+    "https://summitpost.org/cristallo/175049",
+    "https://www.hike.uno/forum/slo/monte_cristallo_3221/39/7588",
+    "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Cristallo",
+    "https://aroundus.com/p/11673488-passo-tre-croci",
+    "https://www.mountain-forecast.com/passes/Passo-Tre-Croci",
+    "https://dlib.si/stream/URN:NBN:SI:doc-8PWO9HU6/44ca631d-d824-4f37-969c-10566622e8ca/PDF",
+    "https://www.montagna.tv/262136/160-anni-fa-la-conquista-del-monte-cristallo/",
+    "https://flic.kr/photos/133876835@N08/52632719890"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Das ist der leichteste gelesene Weg auf den Hauptgipfel (II+ nach summitpost). Die Klettersteige Marino Bianchi und Ivano Dibona (planetmountain, Treffer) führen auf die Cima di Mezzo (3154 m) und den Cristallino d'Ampezzo (3008 m), nicht auf den Hauptgipfel. Wer zum Hauptgipfel will, nimmt den Normalweg.",
+   "gesucht": [
+    "Monte Cristallo via normale Passo Tre Croci Forcella Grande cengia difficoltà 3221 relazione",
+    "Cristallo 3221 normal route summitpost southeast face south ridge Rifugio Son Forca Forcella Grande Cristallo di Mezzo",
+    "Abruf https://summitpost.org/normal-route-to-the-main-summit/328543",
+    "Abruf https://summitpost.org/cristallo/151898",
+    "Treffer https://www.planetmountain.com/it/itinerari/via-ferrata-marino-bianchi-cristallo-di-mezzo.html",
+    "Treffer https://www.planetmountain.com/en/routes/sentiero-ivano-dibona-cristallino-d-ampezzo-3008m.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONTE_CRISTALLO_SOUTHEAST_FACE_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONTE_CRISTALLO_ABSTIEG",
+   "name": "Üblicher Abstieg, über den Normalweg zum Passo Tre Croci",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1865,
+   "erstbegeher": "Paul Grohmann mit den Führern Angelo Dimai und Santo Siorpaes am 14. September 1865 (summitpost, montagna.tv als Treffer)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD, II+ UIAA (summitpost), PD+ mit einer Stelle III (gulliver)",
+   "grad_uiaa": "UIAA II+, eine Stelle nach einer Quelle III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Passo Tre Croci",
+     "lat": 46.5562,
+     "lon": 12.2045,
+     "z": 1809,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Varda",
+     "lat": 46.569,
+     "lon": 12.208,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Cristallo",
+     "lat": 46.574,
+     "lon": 12.2055,
+     "z": 2805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Große Cengia",
+     "lat": 46.57429,
+     "lon": 12.20494,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Kamine",
+     "lat": 46.57481,
+     "lon": 12.20394,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel mit Felskopf",
+     "lat": 46.57527,
+     "lon": 12.20306,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Große Cengia",
+     "lat": 46.57553,
+     "lon": 12.20256,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse über Cortina",
+     "lat": 46.57578,
+     "lon": 12.20206,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, Wandstufen",
+     "lat": 46.57611,
+     "lon": 12.20144,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung am Südgrat",
+     "lat": 46.57637,
+     "lon": 12.20094,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cristallo",
+     "lat": 46.5767,
+     "lon": 12.2003,
+     "z": 3221,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 203 durch Latschenhänge zum Col de Varda",
+     "von_z": 1809,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Weg 221 durch die steile Geröllrinne Grava de Cerigeres zum Passo del Cristallo, die letzten Meter sehr steil, oft Schnee und Eis",
+     "von_z": 2300,
+     "bis_z": 2805,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Vom Pass links auf ein schmales Band, enge Stelle mit alter Brücke, mehrere Rinnen bis zur Unteren Großen Cengia",
+     "von_z": 2805,
+     "bis_z": 2850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Einfache Felsen mit roter Markierung, zwei Kamine, der erste im ersten, der zweite im zweiten Grad mit einer Stelle II+, nach gulliver dort III",
+     "von_z": 2850,
+     "bis_z": 2930,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Band nach links, brüchiger Fels zu einem kleinen Sattel mit auffälligem Felskopf, 20 m Rinne II+, Kamin I zur Oberen Großen Cengia",
+     "von_z": 2930,
+     "bis_z": 3040,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Obere Große Cengia nach links zu einer Terrasse mit Blick auf Cortina und den Pomagagnon",
+     "von_z": 3040,
+     "bis_z": 3080,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Südgrat mit kurzen Wandstufen im ersten und zweiten Grad und einer Verschneidung von 10 bis 15 m im Grad II+",
+     "von_z": 3080,
+     "bis_z": 3170,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-to-the-main-summit/328543"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat bis zum höchsten Punkt, nach gulliver Platte II+ La Lasta, dann Gratschneide",
+     "von_z": 3170,
+     "bis_z": 3221,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=439082"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-to-the-main-summit/328543",
+    "https://www.gulliver.it/?p=439082",
+    "https://summitpost.org/cristallo/151898",
+    "https://summitpost.org/cristallo/175049",
+    "https://www.hike.uno/forum/slo/monte_cristallo_3221/39/7588",
+    "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Cristallo",
+    "https://aroundus.com/p/11673488-passo-tre-croci",
+    "https://www.mountain-forecast.com/passes/Passo-Tre-Croci",
+    "https://dlib.si/stream/URN:NBN:SI:doc-8PWO9HU6/44ca631d-d824-4f37-969c-10566622e8ca/PDF",
+    "https://www.montagna.tv/262136/160-anni-fa-la-conquista-del-monte-cristallo/",
+    "https://flic.kr/photos/133876835@N08/52632719890"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben, es geht also runter. Mit mehreren Abseilstellen an Bohrhaken mit Schlingen in Felsnischen, nach gulliver drei Abseilstellen mit einem 50-m-Seil und rund 30 m Reepschnur, die Route ist beim Abstieg leicht zu verfehlen, auf Steinmänner und rote Markierungen achten (summitpost, gulliver). Ein Bergsteiger nennt im Eintrag von summitpost 5 Stunden hinauf und 4 Stunden hinunter, die Dauer hängt von der Zahl der Abseilungen ab.",
+   "gesucht": [
+    "Monte Cristallo via normale Passo Tre Croci Forcella Grande cengia difficoltà 3221 relazione",
+    "Abruf https://summitpost.org/normal-route-to-the-main-summit/328543",
+    "Abruf https://www.gulliver.it/?p=439082",
+    "Treffer https://summitpost.org/cristallo/175049"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONTE_CRISTALLO_SOUTHEAST_FACE_SOUTH_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
