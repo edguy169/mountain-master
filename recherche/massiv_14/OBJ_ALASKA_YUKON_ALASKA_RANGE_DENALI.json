@@ -1,0 +1,2894 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI",
+ "name": "Denali",
+ "hoehe": 6190,
+ "lat": 63.0695,
+ "lon": -151.0074,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv",
+   "gestein": "Quarz-Monzonit (granitischer Pluton), überwiegend rosa",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Denali"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Denali (Südgipfel)",
+   "lat": 63.0695,
+   "lon": -151.0074,
+   "z": 6190,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Denali"
+  },
+  {
+   "art": "lager",
+   "name": "Kahiltna-Basislager",
+   "lat": 62.9736,
+   "lon": -151.162,
+   "z": 2195,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.nps.gov/dena/planyourvisit/expeditionplanning.htm"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf 14.200 Fuß",
+   "lat": 63.0603,
+   "lon": -151.0581,
+   "z": 4328,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager auf 17.200 Fuß",
+   "lat": 63.0673,
+   "lon": -151.0405,
+   "z": 5243,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Denali Pass",
+   "lat": 63.0782,
+   "lon": -151.0181,
+   "z": 5547,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105953883"
+  },
+  {
+   "art": "markant",
+   "name": "Football Field",
+   "lat": 63.0746,
+   "lon": -151.006,
+   "z": 5944,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105953883"
+  },
+  {
+   "art": "markant",
+   "name": "Windy Corner",
+   "lat": 63.0621,
+   "lon": -151.085,
+   "z": 4054,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+  },
+  {
+   "art": "scharte",
+   "name": "McGonagall-Pass",
+   "lat": 63.2328,
+   "lon": -150.7311,
+   "z": 1751,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.topozone.com/?p=727708"
+  },
+  {
+   "art": "markant",
+   "name": "Browne Tower",
+   "lat": 63.1028,
+   "lon": -150.9278,
+   "z": 4305,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.topozone.com/alaska/denali-ak/summit/browne-tower/"
+  },
+  {
+   "art": "markant",
+   "name": "Cassin Ledge (13.000 Fuß)",
+   "lat": 63.0545,
+   "lon": -151.0368,
+   "z": 3962,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager der West Rib (16.300 Fuß)",
+   "lat": 63.0632,
+   "lon": -151.0437,
+   "z": 4968,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+  }
+ ],
+ "bemerkung_orte": "Höhen und Namen der Orte stammen aus den genannten Quellen. Die Lagen sind aus dem Höhengitter (Copernicus 30 m) an die gewollte Höhe angepasst und geschätzt, nur Gipfel, McGonagall-Pass und Browne Tower haben Koordinaten aus Quellen (Wikipedia, TopoZone). Die Gitterzellen am Gipfel lesen zu niedrig (6180 statt 6190 m), die Punkte nahe am Gipfel stehen auf gerechneten Koordinaten. Gipfelhöhe 6190 m (20.310 Fuß, NPS-Vermessung 2015, Wikipedia); frühere Angaben 6194 m (20.320 Fuß). Lager des Kahiltna-Basislagers 7.200 Fuß (2.195 m, NPS).",
+ "bemerkung_fehlend": "Fehlt: Pioneer Ridge, East Buttress (1963), Wickersham Wall und Northwest Buttress (liegen am Nordgipfel, siehe Denali North Peak), Southeast Spur (1962) und weitere Südwandrouten (Haston-Scott 1976, Japanische Direkt 1977, Milan-Kriššak-Route der Slowaken und Briten 1980, Light Traveler 2001, Canadian Direct) sind nicht einzeln recherchiert, weil Grad und Verlauf nur beiläufig in den gelesenen Berichten standen. Nicht gelesen wurden der Originalbericht von 1984 im AAJ (nur der Neudruck 2023), das Alpine Journal 1977 zur Messner-Rinne außerhalb einer Zeile, und Berichte zu den frühen Südwand-Versuchen. Die Quellenadresse für das Diamond in daten/routen.json (12198415000) führt zu einem Bericht über die Wickersham Wall. Die Adressen 12197715800, 12198415000 und 12198517200 aus daten/routen.json wurden einmal ohne vorherige Suche geöffnet, das war ein Fehler gegen die Webregel, danach nur noch Adressen aus Suchergebnissen.",
+ "routen": [
+  {
+   "id": "ROUTE_DENALI_WEST_BUTTRESS",
+   "name": "West Buttress (Erstbegehung 1951, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": "Bradford Washburn, William Hackett, Jerry More und weitere der Gruppen Washburn und Denver; Gipfeltage 10. Juli 1951 (Washburn, Gale, Hackett, Buchtel) und 13. Juli 1951 (Ambler, Bishop, Griffiths, More)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Mod. Snow (Hang bis 45 bis 50 Grad an der Kopfwand)",
+   "grad_uiaa": "Fels 1, Eis 3",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kahiltna-Basislager",
+     "lat": 62.9736,
+     "lon": -151.162,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 7.800 Fuß",
+     "lat": 63.0018,
+     "lon": -151.1379,
+     "z": 2377,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 9.500 Fuß",
+     "lat": 63.0458,
+     "lon": -151.1558,
+     "z": 2896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 11.000 Fuß",
+     "lat": 63.0607,
+     "lon": -151.12,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windy Corner",
+     "lat": 63.0621,
+     "lon": -151.085,
+     "z": 4054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 14.200 Fuß",
+     "lat": 63.0603,
+     "lon": -151.0581,
+     "z": 4328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kopfwand auf 15.400 Fuß",
+     "lat": 63.0625,
+     "lon": -151.0505,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf 16.200 Fuß",
+     "lat": 63.066,
+     "lon": -151.0455,
+     "z": 4938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf 17.200 Fuß",
+     "lat": 63.0673,
+     "lon": -151.0405,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Denali Pass",
+     "lat": 63.0782,
+     "lon": -151.0181,
+     "z": 5547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Football Field",
+     "lat": 63.0746,
+     "lon": -151.006,
+     "z": 5944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kahiltna-Gletscher vom Basislager bis zum Lager auf 11.000 Fuß (Spaltenzone, mit Ski)",
+     "von_z": 2195,
+     "bis_z": 3353,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Motorcycle Hill und Squirrel Hill, Schneehänge bis Windy Corner",
+     "von_z": 3353,
+     "bis_z": 4054,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Windy Corner, Querung unter Spalten und Wind",
+     "von_z": 4054,
+     "bis_z": 4328,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Vorbau zur Kopfwand über dem 14.200-Fuß-Lager",
+     "von_z": 4328,
+     "bis_z": 4694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Kopfwand mit Fixseilen bis zum Grat auf 16.200 Fuß",
+     "von_z": 4694,
+     "bis_z": 4938,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Grat mit Granitstufe nahe 16.000 Fuß bis zum Hochlager",
+     "von_z": 4938,
+     "bis_z": 5243,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Firnhang vom Hochlager zum Denali Pass",
+     "von_z": 5243,
+     "bis_z": 5547,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Querung vom Denali Pass zum Football Field",
+     "von_z": 5547,
+     "bis_z": 5944,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Pig Hill und Gipfelgrat mit Wächten",
+     "von_z": 5944,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
+    "https://summitpost.org/route/159690/west-buttress.html",
+    "https://www.mountainproject.com/route/105953883",
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "https://www.nps.gov/dena/planyourvisit/expeditionplanning.htm"
+   ],
+   "offen": "Jahr und Erstbegeher stehen im AAJ 1952 (Washburn), bei SummitPost, Mountain Project und beim NPS gleich. Ein Teil der Gruppe, die Washburn-Gruppe (Washburn, Gale, Hackett, Buchtel), stand am 10. Juli 1951 um 17.30 Uhr oben, die Denver-Gruppe am 13. Juli 1951. Lager heute (Fuß) 7.200 Basislager, 7.800, 9.500, 11.000, 14.200 und 17.200. 1951 standen die Lager anders (Kahiltna Pass 10.000, Peters Basin 8.500, Windy Corner 13.000, Depot 14.000, Randspalte 15.400, 16.000, 17.000 bis 17.300 im Iglu, Denali Pass 18.200). Die Lagerkoordinaten sind aus dem Höhengitter an die Höhe angepasst und geschätzt. Der AAJ-Bericht von 1951 nennt 40 Grad Schnee bis 14.000 Fuß, 45 bis 50 Grad Blankeis über der Randspalte und eine Granitstufe um 16.000 Fuß, der letzte Hang vor dem Gipfel 45 Grad mit Sastrugi. SummitPost nennt die Kopfwand zwischen 15.400 und 16.200 Fuß mit 55 Grad, die AAI-Angabe 40 bis 45 Grad, hier steht 50 Grad (Eis 3). Gipfel 6190 m (20.310 Fuß, Vermessung 2015), das Höhengitter liest 6180 m. Football Field steht bei SummitPost und Mountain Project auf 19.500 Fuß, das Alpine-Journal-Material zur West Rib nennt 19.200 Fuß. Rang 3, weil zwei Gruppen mit Abwurf von 2.570 Pfund Vorräten (22. Juni 1951) über Depots arbeiteten, aber ohne Hochträger und ohne Sauerstoff. Frei bleibt wahr, weil keine technische Kletterei vorkommt. Erste Solobesteigung Naomi Uemura 1970, erste Winterbesteigung Genet, Davidson, Johnston am 1. März 1967.",
+   "gesucht": [
+    "Abruf https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
+    "Abruf https://summitpost.org/route/159690/west-buttress.html",
+    "Abruf https://www.mountainproject.com/route/105953883",
+    "Treffer https://publications.americanalpineclub.org/articles/12195221300",
+    "Treffer https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "Treffer https://www.nps.gov/dena/planyourvisit/expeditionplanning.htm"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DENALI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, West Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Mod. Snow (Hang bis 45 bis 50 Grad an der Kopfwand)",
+   "grad_uiaa": "Fels 1, Eis 3",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kahiltna-Basislager",
+     "lat": 62.9736,
+     "lon": -151.162,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 7.800 Fuß",
+     "lat": 63.0018,
+     "lon": -151.1379,
+     "z": 2377,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 9.500 Fuß",
+     "lat": 63.0458,
+     "lon": -151.1558,
+     "z": 2896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 11.000 Fuß",
+     "lat": 63.0607,
+     "lon": -151.12,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windy Corner",
+     "lat": 63.0621,
+     "lon": -151.085,
+     "z": 4054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 14.200 Fuß",
+     "lat": 63.0603,
+     "lon": -151.0581,
+     "z": 4328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kopfwand auf 15.400 Fuß",
+     "lat": 63.0625,
+     "lon": -151.0505,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf 16.200 Fuß",
+     "lat": 63.066,
+     "lon": -151.0455,
+     "z": 4938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf 17.200 Fuß",
+     "lat": 63.0673,
+     "lon": -151.0405,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Denali Pass",
+     "lat": 63.0782,
+     "lon": -151.0181,
+     "z": 5547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Football Field",
+     "lat": 63.0746,
+     "lon": -151.006,
+     "z": 5944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kahiltna-Gletscher vom Basislager bis zum Lager auf 11.000 Fuß (Spaltenzone, mit Ski)",
+     "von_z": 2195,
+     "bis_z": 3353,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Motorcycle Hill und Squirrel Hill, Schneehänge bis Windy Corner",
+     "von_z": 3353,
+     "bis_z": 4054,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Windy Corner, Querung unter Spalten und Wind",
+     "von_z": 4054,
+     "bis_z": 4328,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Vorbau zur Kopfwand über dem 14.200-Fuß-Lager",
+     "von_z": 4328,
+     "bis_z": 4694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Kopfwand mit Fixseilen bis zum Grat auf 16.200 Fuß",
+     "von_z": 4694,
+     "bis_z": 4938,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Grat mit Granitstufe nahe 16.000 Fuß bis zum Hochlager",
+     "von_z": 4938,
+     "bis_z": 5243,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Firnhang vom Hochlager zum Denali Pass",
+     "von_z": 5243,
+     "bis_z": 5547,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Querung vom Denali Pass zum Football Field",
+     "von_z": 5547,
+     "bis_z": 5944,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Pig Hill und Gipfelgrat mit Wächten",
+     "von_z": 5944,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
+    "https://summitpost.org/route/159690/west-buttress.html",
+    "https://www.mountainproject.com/route/105953883",
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "https://www.nps.gov/dena/planyourvisit/expeditionplanning.htm"
+   ],
+   "offen": "Der leichteste Weg ist die West Buttress, derselbe Verlauf wie die Normalroute. Wegpunkte und Abschnitte sind gleich.",
+   "gesucht": [
+    "Abruf https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
+    "Abruf https://summitpost.org/route/159690/west-buttress.html",
+    "Abruf https://www.mountainproject.com/route/105953883",
+    "Treffer https://publications.americanalpineclub.org/articles/12195221300",
+    "Treffer https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "Treffer https://www.nps.gov/dena/planyourvisit/expeditionplanning.htm"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_DENALI_WEST_BUTTRESS"
+  },
+  {
+   "id": "MM_NEU_DENALI_ABSTIEG",
+   "name": "Üblicher Abstieg, West Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Mod. Snow (Hang bis 45 bis 50 Grad an der Kopfwand)",
+   "grad_uiaa": "Fels 1, Eis 3",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kahiltna-Basislager",
+     "lat": 62.9736,
+     "lon": -151.162,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 7.800 Fuß",
+     "lat": 63.0018,
+     "lon": -151.1379,
+     "z": 2377,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 9.500 Fuß",
+     "lat": 63.0458,
+     "lon": -151.1558,
+     "z": 2896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 11.000 Fuß",
+     "lat": 63.0607,
+     "lon": -151.12,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windy Corner",
+     "lat": 63.0621,
+     "lon": -151.085,
+     "z": 4054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 14.200 Fuß",
+     "lat": 63.0603,
+     "lon": -151.0581,
+     "z": 4328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kopfwand auf 15.400 Fuß",
+     "lat": 63.0625,
+     "lon": -151.0505,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf 16.200 Fuß",
+     "lat": 63.066,
+     "lon": -151.0455,
+     "z": 4938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf 17.200 Fuß",
+     "lat": 63.0673,
+     "lon": -151.0405,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Denali Pass",
+     "lat": 63.0782,
+     "lon": -151.0181,
+     "z": 5547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Football Field",
+     "lat": 63.0746,
+     "lon": -151.006,
+     "z": 5944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kahiltna-Gletscher vom Basislager bis zum Lager auf 11.000 Fuß (Spaltenzone, mit Ski)",
+     "von_z": 2195,
+     "bis_z": 3353,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Motorcycle Hill und Squirrel Hill, Schneehänge bis Windy Corner",
+     "von_z": 3353,
+     "bis_z": 4054,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Windy Corner, Querung unter Spalten und Wind",
+     "von_z": 4054,
+     "bis_z": 4328,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Vorbau zur Kopfwand über dem 14.200-Fuß-Lager",
+     "von_z": 4328,
+     "bis_z": 4694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Kopfwand mit Fixseilen bis zum Grat auf 16.200 Fuß",
+     "von_z": 4694,
+     "bis_z": 4938,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Grat mit Granitstufe nahe 16.000 Fuß bis zum Hochlager",
+     "von_z": 4938,
+     "bis_z": 5243,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/"
+    },
+    {
+     "name": "Firnhang vom Hochlager zum Denali Pass",
+     "von_z": 5243,
+     "bis_z": 5547,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Querung vom Denali Pass zum Football Field",
+     "von_z": 5547,
+     "bis_z": 5944,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    },
+    {
+     "name": "Pig Hill und Gipfelgrat mit Wächten",
+     "von_z": 5944,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/159690/west-buttress.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
+    "https://summitpost.org/route/159690/west-buttress.html",
+    "https://www.mountainproject.com/route/105953883",
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "https://www.nps.gov/dena/planyourvisit/expeditionplanning.htm"
+   ],
+   "offen": "Der übliche Abstieg verläuft auf der West Buttress, in umgekehrter Richtung zum Aufstieg (Wegpunkte hier in Aufstiegsrichtung wie bei der Route). Heute meist bis zum 14.200-Fuß-Lager und dann weiter zum Basislager.",
+   "gesucht": [
+    "Abruf https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
+    "Abruf https://summitpost.org/route/159690/west-buttress.html",
+    "Abruf https://www.mountainproject.com/route/105953883",
+    "Treffer https://publications.americanalpineclub.org/articles/12195221300",
+    "Treffer https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "Treffer https://www.nps.gov/dena/planyourvisit/expeditionplanning.htm"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_DENALI_WEST_BUTTRESS"
+  },
+  {
+   "id": "ROUTE_DENALI_MULDROW_GLACIER",
+   "name": "Muldrow-Gletscher und Karstens-Grat (Erstbesteigung 1913)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Hudson Stuck, Harry Karstens, Walter Harper, Robert Tatum; Gipfel am 7. Juni 1913 kurz nach Mittag, Harper zuerst",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Steep Snow (Mountain Project), kein Grad der Erstbesteiger",
+   "grad_uiaa": "Fels 0, Eis 3 (Karstens-Grat geschätzt 45 Grad)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "McGonagall-Pass",
+     "lat": 63.2328,
+     "lon": -150.7311,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Lower Icefall auf 6.700 Fuß",
+     "lat": 63.1898,
+     "lon": -150.8482,
+     "z": 2042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Depot auf 8.000 Fuß im mittleren Muldrow-Gletscher",
+     "lat": 63.165,
+     "lon": -150.897,
+     "z": 2438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Gletscherlager auf 10.800 Fuß",
+     "lat": 63.1284,
+     "lon": -150.932,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karstens-Scharte auf 11.000 Fuß",
+     "lat": 63.1196,
+     "lon": -150.9188,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Lager auf dem Karstens-Grat (12.200 Fuß)",
+     "lat": 63.108,
+     "lon": -150.92,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Browne Tower",
+     "lat": 63.1028,
+     "lon": -150.9278,
+     "z": 4305,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Grand Basin (17.500 Fuß)",
+     "lat": 63.0831,
+     "lon": -150.975,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Denali Pass",
+     "lat": 63.0782,
+     "lon": -151.0181,
+     "z": 5547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Football Field",
+     "lat": 63.0746,
+     "lon": -151.006,
+     "z": 5944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Muldrow-Gletscher vom McGonagall-Pass zum Fuß des Lower Icefall (Spalten, seit dem Schub 2021 zerrissen)",
+     "von_z": 1751,
+     "bis_z": 2042,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    },
+    {
+     "name": "Umgehung des Lower Icefall durch die Rinne rechts davon, Weiterweg auf dem Muldrow",
+     "von_z": 2042,
+     "bis_z": 2438,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    },
+    {
+     "name": "Mittlerer Muldrow-Gletscher bis zum letzten Gletscherlager (Hill of Cracks)",
+     "von_z": 2438,
+     "bis_z": 3292,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    },
+    {
+     "name": "Aufstieg zur Karstens-Scharte am Fuß des Grats",
+     "von_z": 3292,
+     "bis_z": 3353,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/dena/learn/historyculture/1913ex.htm"
+    },
+    {
+     "name": "Karstens-Grat bis zum flachen Lager auf 12.200 Fuß (1913 drei Wochen Stufenschlagen)",
+     "von_z": 3353,
+     "bis_z": 3719,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/dena/learn/historyculture/1913ex.htm"
+    },
+    {
+     "name": "Schmaler Karstens-Grat bis zum Browne Tower",
+     "von_z": 3719,
+     "bis_z": 4305,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    },
+    {
+     "name": "Harper-Gletscher an der Harper Icefall vorbei bis ins Grand Basin",
+     "von_z": 4305,
+     "bis_z": 5334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    },
+    {
+     "name": "Oberer Harper-Gletscher zum Denali Pass",
+     "von_z": 5334,
+     "bis_z": 5547,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    },
+    {
+     "name": "Querung vom Denali Pass zum Football Field",
+     "von_z": 5547,
+     "bis_z": 5944,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    },
+    {
+     "name": "Pig Hill und Gipfelgrat",
+     "von_z": 5944,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107221642/muldrow-glacier"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.nps.gov/dena/learn/historyculture/1913ex.htm",
+    "https://www.mountainproject.com/route/107221642/muldrow-glacier",
+    "https://www.nps.gov/dena/blogs/climbing-the-muldrow-post-2021-surge.htm",
+    "https://www.topozone.com/alaska/denali-ak/summit/browne-tower/",
+    "https://alaska.guide/ridge/karstens-ridge",
+    "https://www.topozone.com/?p=727708",
+    "https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm"
+   ],
+   "offen": "Jahr, Erstbegeher und Gipfeltag stehen beim NPS (1913-Bericht) und bei Wikipedia gleich. Zustieg ab dem letzten Holz im Cache Creek zum McGonagall-Pass, Depot auf 8.000 Fuß, letztes Gletscherlager auf 10.800 Fuß (Anfang Mai), Lager oben auf dem Grat am 30. Mai unter dem Browne Tower, Hochlager im Grand Basin auf 17.500 Fuß, Aufbruch um 3 Uhr morgens (NPS 1913ex, Stuck). Die Route umgeht den Great Icefall (Harper Icefall) über den Karstens-Grat. Höhen im Gelände sind aus dem Höhengitter an die genannten Fußhöhen angepasst und geschätzt. Der Browne Tower steht in der USGS-Karte auf 14.124 Fuß (4.305 m, TopoZone), Mountain Project nennt 14.600 Fuß, hier steht der USGS-Wert. Mountain Project nennt Fuß des Lower Icefall auf 6.700 Fuß, die Karstens-Grat-Lager auf 12.200 Fuß. Die Steilheit des Grats (45 Grad) ist geschätzt, keine Quelle nennt sie. Der Weg vom Grand Basin zum Gipfel folgt der heutigen Beschreibung (Mountain Project, über Denali Pass), der genaue Weg von 1913 oberhalb des Hochlagers ist hier nicht belegt. Die Quelle nennt für das Muldrow-Gletscherstück heute Probleme durch den Gletscherschub 2021, damals nicht. Rang 3 ist eingeschätzt, weil Hundegespanne und Helfer Lasten bis zum Gletscher brachten, Fixseile nicht belegt sind und der Grat über Stufen geschlagen wurde.",
+   "gesucht": [
+    "Abruf https://www.nps.gov/dena/learn/historyculture/1913ex.htm",
+    "McGonagall Pass Denali National Park coordinates elevation Muldrow Glacier Karstens Ridge Browne Tower Harper Icefall",
+    "Browne Tower Denali Karstens Ridge elevation latitude longitude",
+    "Treffer https://www.mountainproject.com/route/107221642/muldrow-glacier",
+    "Treffer https://www.nps.gov/dena/blogs/climbing-the-muldrow-post-2021-surge.htm",
+    "Treffer https://www.topozone.com/alaska/denali-ak/summit/browne-tower/",
+    "Treffer https://alaska.guide/ridge/karstens-ridge"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENALI_WEST_RIB",
+   "name": "West Rib (Erstbegehung 1959)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Jake Breitenbach, Bill Buckingham, Barry Corbet, Pete Sinclair; 19. Juni 1959",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Grad IV, AI3 (Mountain Project)",
+   "grad_uiaa": "Fels 3 (Felsbänder, geschätzt), Eis 5 (AI3)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf 7.800 Fuß",
+     "lat": 63.0018,
+     "lon": -151.1379,
+     "z": 2377,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Einstiegsrinne der West Rib (11.100 Fuß)",
+     "lat": 63.0459,
+     "lon": -151.067,
+     "z": 3383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisdom unter der West Rib (13.200 Fuß)",
+     "lat": 63.0534,
+     "lon": -151.0607,
+     "z": 4023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Cutoff in die West Rib (15.700 Fuß)",
+     "lat": 63.0618,
+     "lon": -151.0467,
+     "z": 4785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager der West Rib (16.300 Fuß)",
+     "lat": 63.0632,
+     "lon": -151.0437,
+     "z": 4968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Orient Express (18.000 Fuß)",
+     "lat": 63.0668,
+     "lon": -151.034,
+     "z": 5486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Football Field",
+     "lat": 63.0746,
+     "lon": -151.006,
+     "z": 5944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordostgabel des Kahiltna-Gletschers mit Spaltenzone an der Mündung",
+     "von_z": 2377,
+     "bis_z": 3383,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+    },
+    {
+     "name": "Einstiegsrinne (Chicken Couloir) vom Gletscher zum Eisdom",
+     "von_z": 3383,
+     "bis_z": 4023,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+    },
+    {
+     "name": "Eisdom und Eisstufen der Rippe bis zur Einmündung des Cutoff (AI3-Stellen)",
+     "von_z": 4023,
+     "bis_z": 4785,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+    },
+    {
+     "name": "Rippe bis zum Hochlager auf 16.300 Fuß",
+     "von_z": 4785,
+     "bis_z": 4968,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+    },
+    {
+     "name": "Zwei Felsbänder und enge Rinne mit Fixseilen bis zum Orient Express",
+     "von_z": 4968,
+     "bis_z": 5486,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+    },
+    {
+     "name": "Orient Express zum Football Field",
+     "von_z": 5486,
+     "bis_z": 5944,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+    },
+    {
+     "name": "Pig Hill und Gipfelgrat",
+     "von_z": 5944,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105982748/the-west-rib"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105982748/the-west-rib",
+    "https://www.gore-ljudje.si/objave/boris_/Januar/ZgodovinaDenali2015.pdf",
+    "https://time.com/archive/6806745/sport-the-great-one-2",
+    "https://publications.americanalpineclub.org/articles/12199005000"
+   ],
+   "offen": "Jahr und Erstbegeher stehen bei Mountain Project (Juni 1959), in der Zusammenstellung des NPS (Gipfeltag 19. Juni 1959, siehe AAJ 1960) und im TIME-Bericht gleich. Verlauf nach Mountain Project (heutige Beschreibung), Höhen in Fuß: Einstiegsrinne (Chicken Couloir) an der Nordostgabel zwischen 11.100 und 13.300, Eisdom auf 13.200, Cutoff vom 14.200-Fuß-Lager zur Rippe auf etwa 15.700, Hochlager der Oberen West Rib (Riblet) auf 16.300, zwei Felsbänder zwischen 16.300 und 18.000, Fixseile in der engen Rinne zwischen 16.500 und 17.000, Einmündung in den Orient Express um 18.000. Football Field steht dort auf 19.200 Fuß, hier auf 19.500 Fuß wie bei der West Buttress. Wo die AI3-Stellen liegen, nennt keine Quelle, sie sind auf den Eisdom bis zum Cutoff gelegt. Der Felsgrad der Felsbänder ist nicht belegt, geschätzt Fels 3. Abstieg heute über den Orient Express zum Lager auf 16.300 Fuß oder über die West Buttress. Die Spaltenzone an der Mündung der Nordostgabel hält viele Mannschaften ab (Mountain Project). Wickwire-Variante 1972, erste Solobesteigung Kammerlander 1977 (Zusammenstellung beim NPS), Winter-Solo Staeheli am 11. März 1989 (AAJ 1990). Rang 3 ist eingeschätzt, ob Fixseile hängen blieben, steht in den gelesenen Quellen nicht. Frei bleibt leer, weil unbekannt.",
+   "gesucht": [
+    "Mount McKinley West Rib 1959 Breitenbach Buckingham Corbet Sinclair American Alpine Journal",
+    "Abruf https://www.mountainproject.com/route/105982748/the-west-rib",
+    "Treffer https://www.gore-ljudje.si/objave/boris_/Januar/ZgodovinaDenali2015.pdf",
+    "Treffer https://time.com/archive/6806745/sport-the-great-one-2",
+    "Treffer https://publications.americanalpineclub.org/articles/12199005000"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENALI_CASSIN_RIDGE",
+   "name": "Cassin Ridge (Erstbegehung 1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Riccardo Cassin, Gigi Alippi, Luigino Airoldi, Jack Canali, Romano Perego, Annibale Zucchi; Gipfel am 19. Juli 1961 gegen 23 Uhr",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Grad V, 5.8, WI4 (Mountain Project)",
+   "grad_uiaa": "Fels V bis 5.8, Eis WI4",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager auf der Südostgabel (7.750 Fuß)",
+     "lat": 63.0095,
+     "lon": -151.1374,
+     "z": 2362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Cassin-Randkluft (12.200 Fuß)",
+     "lat": 63.05,
+     "lon": -151.0461,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin Ledge (13.000 Fuß)",
+     "lat": 63.0545,
+     "lon": -151.0368,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 14.000 Fuß über dem hängenden Gletscher",
+     "lat": 63.056,
+     "lon": -151.0348,
+     "z": 4267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 15.600 Fuß am ersten Felsband",
+     "lat": 63.0577,
+     "lon": -151.0302,
+     "z": 4755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 16.700 Fuß über dem zweiten Felsband",
+     "lat": 63.0601,
+     "lon": -151.0253,
+     "z": 5090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin-Grat auf 17.300 Fuß",
+     "lat": 63.0615,
+     "lon": -151.0226,
+     "z": 5273,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Lager auf 18.500 Fuß",
+     "lat": 63.0641,
+     "lon": -151.0171,
+     "z": 5639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kahiltna Horn",
+     "lat": 63.068,
+     "lon": -151.009,
+     "z": 6059,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Südostgabel des Kahiltna-Gletschers zum Fuß der Randkluft",
+     "von_z": 2362,
+     "bis_z": 3719,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Randkluft und steile Rinne bis zur Cassin Ledge (heutiger Einstieg, WI4)",
+     "von_z": 3719,
+     "bis_z": 3962,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Hängender Gletscher zum Lager auf 14.000 Fuß",
+     "von_z": 3962,
+     "bis_z": 4267,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Rinnen und Rampen zum ersten Felsband",
+     "von_z": 4267,
+     "bis_z": 4755,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Erstes Felsband (Granit, bis 5.8)",
+     "von_z": 4755,
+     "bis_z": 5090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Zweites Felsband (Granit, bis 5.8)",
+     "von_z": 5090,
+     "bis_z": 5273,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Eis- und Firngrat von 17.300 bis 18.500 Fuß",
+     "von_z": 5273,
+     "bis_z": 5639,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Flaches Lager zum Kahiltna Horn",
+     "von_z": 5639,
+     "bis_z": 6059,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6059,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105954372/cassin-ridge?print=1"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/105954372/cassin-ridge?print=1",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20355-360%20Henderson%20NAmerica%20Notes.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/denali-cassin-ridge-climbed-francois-cazzanelli-francesco-ratti-west-rib-stefano-stradelli-roger-bovard.html",
+    "https://www.montagna.tv/25388/cassin-e-la-sud-del-mount-mckinley-3/",
+    "https://publications.americanalpineclub.org/articles/12196801000",
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1"
+   ],
+   "offen": "Jahr und Erstbegeher stehen bei Mountain Project, Planetmountain, im Alpine Journal 1962 (Henderson) und in der Wikipedia gleich. Gipfeltag 19. Juli 1961, rund 23 Uhr (Mountain Project, Montagna.tv), die Zusammenstellung beim NPS (gore-ljudje-PDF) nennt den 16. Juli 1961, hier steht der 19. Juli, weil zwei Quellen ihn gleich nennen und Planetmountain die Expedition mit 6. bis 19. Juli angibt. Höhen aus der Mountain-Project-Beschreibung (Fuß): Zustieg verlässt die Südostgabel auf 7.750, Fuß der Randkluft 12.200, Cassin Ledge um 13.000, Lager auf 14.000 am Ende des hängenden Gletschers, Lager auf 15.600 am ersten Felsband, Lager auf 16.700 über dem zweiten Felsband, Grat ab 17.300, flaches Lager auf 18.500, Einmündung in die West Buttress am Kahiltna Horn. Der Einstieg über die Rinne (WI4) gehört zur heutigen Beschreibung und zur Variante der Japaner von 1967 über die Nordostgabel; 1961 begannen die Italiener von der Ostgabel. Fels bis 5.8 steht bei Mountain Project für die beiden Felsbänder, genauere Verteilung nicht belegt. Höhen der Lagerplätze und des Kahiltna Horn sind aus dem Höhengitter angepasst und geschätzt. Rang 3 ist eingeschätzt (sechs Italiener, Lager, Fixseile in den unteren Teilen wahrscheinlich, nicht belegt). Erste Solobesteigung Charles Porter 1976 (Alpine Journal 1977, 36 Stunden vom oberen Ende der Japanischen Rinne).",
+   "gesucht": [
+    "Cassin Ridge Mount McKinley 1961 Italian expedition Cassin Canali Alippi summit date American Alpine Journal 1962",
+    "Abruf https://mountainproject.com/route/105954372/cassin-ridge?print=1",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20355-360%20Henderson%20NAmerica%20Notes.pdf",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/denali-cassin-ridge-climbed-francois-cazzanelli-francesco-ratti-west-rib-stefano-stradelli-roger-bovard.html",
+    "Treffer https://www.montagna.tv/25388/cassin-e-la-sud-del-mount-mckinley-3/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENALI_SOUTH_BUTTRESS_WYOMING_RIB",
+   "name": "South Buttress (Erstbegehung 1954, Thayer-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "Elton Thayer, George Argus, Leslie Viereck, Morton Wood; Gipfel am 15. Mai 1954",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad der Erstbesteiger; Schnee und Eis",
+   "grad_uiaa": "Fels 1, Eis 3 (geschätzt)",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Ruth-Gletscher, West Fork, Fuß der Rippe",
+     "lat": 62.9948,
+     "lon": -150.8485,
+     "z": 1963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 13.500 Fuß am Südgrat",
+     "lat": 63.037,
+     "lon": -150.9545,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 15.000 Fuß auf dem Südgrat",
+     "lat": 63.0421,
+     "lon": -150.9667,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 16.000 Fuß am Südgrat",
+     "lat": 63.0569,
+     "lon": -150.996,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ruth-Gletscher, West Fork, Spaltengelände bis zum Fuß des Grats",
+     "von_z": 1963,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13195501801/Alaska-Mount-McKinley"
+    },
+    {
+     "name": "Steile Auffahrt auf den Südgrat, schwerste Stelle des Anstiegs nach Wood (Camp 2 unter dem Südgrat)",
+     "von_z": 3000,
+     "bis_z": 4115,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://archive.dartmouthalumnimagazine.com/article/1954/10/1/tragedy-on-mt-mckinley"
+    },
+    {
+     "name": "Südgrat von 13.500 bis Punkt 15.000 (Wechten, Felstürme)",
+     "von_z": 4115,
+     "bis_z": 4572,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13195501801/Alaska-Mount-McKinley"
+    },
+    {
+     "name": "Südgrat bis zum Lager auf 16.000 Fuß",
+     "von_z": 4572,
+     "bis_z": 4877,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://akfatal.net/Thayer 1954-05-15.htm"
+    },
+    {
+     "name": "Obere Schneefelder zum Südgipfel, Verlauf nicht belegt",
+     "von_z": 4877,
+     "bis_z": 6190,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13195501801/Alaska-Mount-McKinley"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13195501801/Alaska-Mount-McKinley",
+    "https://akfatal.net/Thayer 1954-05-15.htm",
+    "https://archive.dartmouthalumnimagazine.com/article/1954/10/1/tragedy-on-mt-mckinley",
+    "https://jukebox.uaf.edu/interviews/2943",
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1"
+   ],
+   "offen": "Jahr, Erstbegeher und Gipfeltag (15. Mai 1954) stehen im AAJ 1955 (Kurzmeldung), beim NPS und bei akfatal gleich. Thayer stürzte am 16. Mai 1954 beim Abstieg und starb; der NPS nennt die Besteigung zugleich die erste Überschreitung des Bergs. Zustieg mit Zug nach Curry am 17. April 1954, über den Chulitna und den Ruth-Gletscher, Vorräte mit Abwurf. Lager auf 13.500 und 16.000 Fuß stehen in den gelesenen Berichten, ohne dass ich die einzelne Seite zur Zahl nachweisen kann. Der Punkt 15.000 Fuß ist der Name aus dem Bericht von Casarotto 1984 für die Stelle am Südgrat. Alles zwischen 16.000 Fuß und dem Gipfel ist nicht belegt. Das Gelände unter dem Grat ist geschätzt, es fehlt die Höhe der Lager im Amphitheater. Stufe C, weil Verlauf und Grad zum großen Teil geschätzt sind. Verwandte Routen: Southeast Spur 1962 (Everett, Cochrane) und South Buttress Ramp 1965 (Japaner); letzte Begehung der Thayer-Route 1996 (Westman, Puryear), nach meinen Notizen. Rang 3 ist eingeschätzt (Vierergruppe mit Abwurf, keine Hochträger).",
+   "gesucht": [
+    "Mount McKinley South Buttress 1954 Thayer Argus Viereck Wood first ascent American Alpine Journal",
+    "Treffer https://publications.americanalpineclub.org/articles/13195501801/Alaska-Mount-McKinley",
+    "Treffer https://akfatal.net/Thayer 1954-05-15.htm",
+    "Treffer https://archive.dartmouthalumnimagazine.com/article/1954/10/1/tragedy-on-mt-mckinley",
+    "Treffer https://jukebox.uaf.edu/interviews/2943"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENALI_SLOVAK_DIRECT",
+   "name": "Slovak Direct (Erstbegehung 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Blažej Adam, František Korl, Anton Križo; 13. bis 23. Mai 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AAJ 1985 UIAA IV bis V+ (Erstbegeher); heute VI, 5.9 X, M6, WI6 (Gripped), WI6 M6+ A2 (AAJ 2023)",
+   "grad_uiaa": "Fels A2 (7), Eis WI6 (8)",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": "M6+",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager der Slowaken unter der Südwand (2.700 m)",
+     "lat": 63.0101,
+     "lon": -151.0737,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Schneefeld über dem hängenden Gletscher",
+     "lat": 63.0554,
+     "lon": -151.0271,
+     "z": 4608,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager des zweiten Teams (5.800 m)",
+     "lat": 63.0652,
+     "lon": -151.0157,
+     "z": 5788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelwächte unter dem Südgipfel (rund 10 m unter dem Gipfel)",
+     "lat": 63.0693,
+     "lon": -151.0067,
+     "z": 6180,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand mit langem Quergang, fragwürdigem Fels und Eis bis zum Bergschrund",
+     "von_z": 2700,
+     "bis_z": 4600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216592"
+    },
+    {
+     "name": "Großes Schneefeld (45 Grad) über dem hängenden Gletscher und rechte Wandmitte",
+     "von_z": 4600,
+     "bis_z": 5800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 7,
+     "eis": 8,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216592"
+    },
+    {
+     "name": "Obere Wand und Gipfelgrat, Wächte unter dem Gipfel",
+     "von_z": 5800,
+     "bis_z": 6180,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216592"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216592",
+    "https://explorersweb.com/slovak-direct-first-free-ascent-controversy/",
+    "https://www.planetmountain.com/en/news/alpinism/slovak-direct-on-denali-climbed-by-bullock-and-houseman.html",
+    "https://gripped.com/?p=44594"
+   ],
+   "offen": "Nur drei Höhen sind belegt: Basislager 2.700 m (10. Mai), Hochlager des zweiten Teams auf 5.800 m und der Gipfelbereich. Das Schneefeld in der Wandmitte (Tag fünf, 45 Grad, über dem hängenden Gletscher) ist ohne Höhe beschrieben, die Höhe 4.600 m ist geschätzt, nach der Cassin-Linie. Die Abschnitte sind deshalb sehr grob, Stufe C. Quelle für Verlauf und Tage ist der Bericht im AAJ 2023 (nach dem Bericht der Besteiger); es nennt Start am 13. Mai mit Vorräten für 14 Tage, elf Tage, Gipfelnähe gegen 1 Uhr nachts am 23. Mai, die Slowaken meldeten, den Gipfel um etwa 10 m verfehlt zu haben (Wächte), der Herausgeber vermerkt, sie seien über die Haston-Scott-Route von 1976 weiter. Vorräte und Haken laut AAJ 150 Felshaken und 40 Eishaken. Das Unterstützungsteam (Adamík, Šakula, Velič) und Leiter Haberland (Metropol Košice) stehen im AAJ-Bericht. Der Grad ist uneinheitlich: Erstbegeher UIAA IV bis V+ (AAJ 1985, nach Explorersweb), heute WI6 M6+ A2 (AAJ 2023), Planetmountain WI6+ M8. Hier gilt A2 als 7 (kein freier Grad) und WI6 als 8. Die Route verläuft rechts der Cassin Ridge und mündet weit oben in sie (Alpinist), der Abstieg ging über den Südostgrat und die Rampe. Erste freie Begehung durch Nemec und Sabovcik (Explorersweb).",
+   "gesucht": [
+    "Denali Slovak Direct 1984 Adam Korl Krizo American Alpine Journal",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216592",
+    "Treffer https://explorersweb.com/slovak-direct-first-free-ascent-controversy/",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/slovak-direct-on-denali-climbed-by-bullock-and-houseman.html",
+    "Treffer https://gripped.com/?p=44594"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENALI_DENALI_DIAMOND",
+   "name": "Denali Diamond (Erstbegehung 1983)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Bryan Becker, Rolf Graage; 24. Mai bis 10. Juni 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 6, 5.9 A3 (Alpinist), AAJ 2020 M6 WI5+ dazu",
+   "grad_uiaa": "Fels A3 (8), Eis WI5+ (7), M6",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager auf der Südostgabel (7.750 Fuß)",
+     "lat": 63.0095,
+     "lon": -151.1374,
+     "z": 2362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand unter dem Diamond (Seattle Ramp)",
+     "lat": 63.0485,
+     "lon": -151.0584,
+     "z": 3658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diamantförmiger Block, 2.500 Fuß über dem Einstieg",
+     "lat": 63.0555,
+     "lon": -151.0445,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Diamond in die Cassin Ridge (17.500 Fuß)",
+     "lat": 63.0642,
+     "lon": -151.0296,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kahiltna Horn",
+     "lat": 63.068,
+     "lon": -151.009,
+     "z": 6059,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über die Seattle Ramp zum Fuß der Südwestwand, etwa sechs Seillängen leichtes Schnee- und Eisgelände",
+     "von_z": 2362,
+     "bis_z": 3658,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/denali-diamond-the-new-cassin/"
+    },
+    {
+     "name": "Granitwand bis zum diamantförmigen Block (5.9, A1 bis A2)",
+     "von_z": 3658,
+     "bis_z": 4420,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=14100"
+    },
+    {
+     "name": "Dach von 25 Fuß (A3)",
+     "von_z": 4420,
+     "bis_z": 4440,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/denali-diamond-the-new-cassin/"
+    },
+    {
+     "name": "Wand bis zum Ende der Felsen mit Biwaks vier und fünf, schwerste Mixed- und Technoseillänge, Spindrift",
+     "von_z": 4440,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 8,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/denali-diamond-the-new-cassin/"
+    },
+    {
+     "name": "Eisfelder und Rinnen bis zur Einmündung in die Cassin Ridge",
+     "von_z": 5100,
+     "bis_z": 5334,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/denali-diamond-the-new-cassin/"
+    },
+    {
+     "name": "Obere Schneefelder entlang der Cassin Ridge bis zum Kahiltna Horn",
+     "von_z": 5334,
+     "bis_z": 6059,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/denali-diamond-the-new-cassin/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6059,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/denali-diamond-the-new-cassin/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/newswire/denali-diamond-the-new-cassin/",
+    "https://gripped.com/?p=14100",
+    "https://publications.americanalpineclub.org/articles/13201215682",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ 2003 21-27 Parnell Denali.pdf"
+   ],
+   "offen": "Jahr, Erstbegeher und Daten (24. Mai bis 10. Juni 1983, 17 Tage, neun Klettertage) stehen in zwei Alpinist-Berichten und bei Gripped gleich. Die Quelle in daten/routen.json führt zu einem anderen Bericht und wurde nicht benutzt. Grad nach Alpinist Alaska Grade 6, 5.9 A3, 7.800 Fuß; AAJ 2020 (Astorga, Lund, 2015) nennt zusätzlich M6 WI5+. Die Route nimmt eine Schwäche in steilem Granit, passiert nach 2.500 Fuß den diamantförmigen Block (Gripped), hat ein 25 Fuß langes Dach mit A3, danach nach Becker die schwerste anhaltende Mixed- und Technoseillänge seines Lebens (Alpinist), insgesamt 37 Seillängen (Alpinist), 38 nach einem anderen Alpinist-Bericht. Sie mündet auf 17.500 Fuß in die Cassin Ridge (Alpinist). Der Einstieg wird heute über die Seattle Ramp erreicht, die Erstbegeher begannen nach etwa sechs Seillängen leichten Schnee und Eises (Alpinist). Die Höhe des Wandfußes (3.658 m) ist aus dem Höhengitter an der Wandbasis gelesen, nicht belegt, die Höhe des Diamantblocks ist daraus gerechnet (plus 2.500 Fuß, 762 m). Die Aufteilung der Abschnitte ist grob geschätzt (Stufe C); es gibt keinen Bericht mit Höhen je Seillänge. Technoabschnitte zählen A3 als 8 (kein freier Grad bekannt); die freie Wand davor 5.9 als UIAA VI (6). Zweite Begehung 2002 (Parnell, Cool, AJ 2003), fünfte 2007 (Haley, Westman, 45 Stunden 45 Minuten), siebte 2015 (Astorga, Lund, erste Frauen). Der Abstieg erfolgt über die Normalroute.",
+   "gesucht": [
+    "Denali Diamond Becker Graage 1983 south face new Cassin Alpinist",
+    "Abruf https://alpinist.com/newswire/denali-diamond-the-new-cassin/",
+    "Treffer https://gripped.com/?p=14100",
+    "Treffer https://publications.americanalpineclub.org/articles/13201215682",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ 2003 21-27 Parnell Denali.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENALI_RIDGE_OF_NO_RETURN",
+   "name": "Ridge of No Return (Erstbegehung 1984, Solo)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Renato Casarotto (allein); Aufstieg bis zum Punkt 15.000 Fuß am 11. Mai 1984, 21.30 Uhr",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fels Grad 5 (Türme), Eis bis 65 Grad (Casarotto, AAJ 1985)",
+   "grad_uiaa": "Fels 5, Eis 5",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ruth-Gletscher, West Fork, Fuß der Ridge of No Return",
+     "lat": 62.995,
+     "lon": -150.857,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felstürme in der Mitte der Rippe",
+     "lat": 63.0177,
+     "lon": -150.9224,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 15.000 Fuß auf dem Südgrat",
+     "lat": 63.0421,
+     "lon": -150.9667,
+     "z": 4572,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Rippe über dem West Fork des Ruth-Gletschers, Schneegrat mit Wechten",
+     "von_z": 2440,
+     "bis_z": 3500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198517200/Mount-McKinley-Ridge-of-No-Return"
+    },
+    {
+     "name": "Felstürme der Rippe (Fünfer, nach Casarotto Grad 5)",
+     "von_z": 3500,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198517200/Mount-McKinley-Ridge-of-No-Return"
+    },
+    {
+     "name": "Obere Rippe, steilstes Stück bis 65 Grad, zum Punkt 15.000 Fuß",
+     "von_z": 4000,
+     "bis_z": 4572,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198517200/Mount-McKinley-Ridge-of-No-Return"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198517200/Mount-McKinley-Ridge-of-No-Return",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1994_files/AJ 1994 274-276 North America.pdf"
+   ],
+   "offen": "Jahr, Name und Daten (Aufbruch vom Basislager auf dem Ruth-Gletscher 29. April, Punkt 15.000 Fuß um 21.30 Uhr am 11. Mai 1984) stehen im AAJ 1985 (Casarotto). Die Rippe zieht vom Punkt 15.000 auf dem Südgrat nach Südosten zum West Fork des Ruth-Gletschers, rund drei Meilen lang, etwa 7.000 Fuß Höhenunterschied, nach Casarotto klettert man Felstürme vom Grad 5, die steilste Stelle 65 Grad, fünf Felshaken, sechs Eisschrauben und ein Deadman, ohne Fixseile, alleine. Das Ende der Route ist der Punkt 15.000 Fuß (4.575 m) auf dem South Buttress, nicht der Gipfel, deshalb endet_unter_gipfel. Der Abstieg ging auf einer neuen Linie rund eine Drittelmeile östlich des Normalabstiegs der South Buttress über etwa 3.500 Fuß Eis von 70 Grad, das steht nicht auf der Route. Das Basislager hat keine belegte Höhe, der Fuß der Rippe (2.440 m) ist aus Casarottos 7.000 Fuß unter dem Punkt 15.000 Fuß gerechnet und am Höhengitter abgelesen, die Felstürme in der Mitte (3.500 m) sind geschätzt. Zweite Begehung 1993 durch vier Franzosen (Cret, Molinatti, Rizzardo, Robach) in drei Tagen, Casarotto brauchte zwölf Tage allein; die Route endet bei 4575 m auf der South Buttress (Alpine Journal 1994).",
+   "gesucht": [
+    "Casarotto Ridge of No Return Mount McKinley 1984 American Alpine Journal",
+    "Abruf https://publications.americanalpineclub.org/articles/12198517200/Mount-McKinley-Ridge-of-No-Return",
+    "Alpine Journal 1994 Ridge of No Return Mount McKinley Casarotto second ascent French South Buttress",
+    "Treffer https://mail.alpinejournal.org.uk/Contents/Contents_1994_files/AJ 1994 274-276 North America.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_DENALI_MESSNER_COULOIR",
+   "name": "Messner Couloir (Erstbegehung 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Reinhold Messner, Oswald Oelz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad der Erstbegeher; FATMAP Steilheit bis 61 Grad",
+   "grad_uiaa": "Fels 0, Eis 5 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager auf 14.200 Fuß",
+     "lat": 63.0603,
+     "lon": -151.0581,
+     "z": 4328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messner-Rinne auf 15.000 Fuß (geschätzt)",
+     "lat": 63.0622,
+     "lon": -151.0556,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messner-Rinne auf 16.400 Fuß (geschätzt)",
+     "lat": 63.0667,
+     "lon": -151.0452,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messner-Rinne auf 17.700 Fuß (geschätzt)",
+     "lat": 63.0704,
+     "lon": -151.0342,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Football Field",
+     "lat": 63.0746,
+     "lon": -151.006,
+     "z": 5944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Messner-Rinne über dem Lager auf 14.200 Fuß",
+     "von_z": 4328,
+     "bis_z": 5000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/318691"
+    },
+    {
+     "name": "Obere Messner-Rinne, steilste Stelle bis 61 Grad",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/318691"
+    },
+    {
+     "name": "Ausstieg zum Football Field",
+     "von_z": 5700,
+     "bis_z": 5944,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/318691"
+    },
+    {
+     "name": "Pig Hill und Gipfelgrat",
+     "von_z": 5944,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/318691"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ%201977%20242-244%20Connor%20N%20America.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/jost-kobusch-climbs-denali-messner-couloir-solo-in-winter.html",
+    "https://publications.americanalpineclub.org/articles/13201216519",
+    "https://fatmap.com/routeid/318691"
+   ],
+   "offen": "Jahr 1976 nach dem Alpine Journal 1977 (Bericht über die Saison 1976: Messner und Oelz stiegen an der Südwestflanke auf und ab, Start am Punkt 4.250 m am Westgrat) und nach dem NPS; Planetmountain und andere nennen 1977, das ist ein Widerspruch und bleibt offen. Der Verlauf ist nur grob belegt: Die Rinne zweigt knapp über 4.000 m von der West Buttress ab, FATMAP beschreibt sie als große Fläche, die direkt über dem Lager 14.200 in eine Rinne führt, Maximum 61 Grad, 1.880 m Abfahrt ab dem Gipfel. Kobusch ging 2023 im Winter von 14.200 Fuß aus in einem Zug durch die Rinne zum Gipfel (AAJ 2023). Wo die Rinne endet, ist nicht belegt (ich setze das Football Field). Die Zwischenpunkte der Rinne (4.572, 5.000 und 5.700 m) sind Höhen entlang einer geschätzten Linie, die Namen mit Fußzahlen sind nur Beschriftung. Mountain Project nennt AI2, die Seite habe ich beim Lesen nicht mit Adresse festgehalten und führe sie deshalb nicht als Quelle. Eis 5 stützt sich auf die 61 Grad der FATMAP-Angabe, die Maximalsteilheit der Skiabfahrt.",
+   "gesucht": [
+    "Messner Couloir Denali 1976 Messner Oelz southwest face first ascent",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ%201977%20242-244%20Connor%20N%20America.pdf",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/jost-kobusch-climbs-denali-messner-couloir-solo-in-winter.html",
+    "Treffer https://publications.americanalpineclub.org/articles/13201216519",
+    "Treffer https://fatmap.com/routeid/318691"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DENALI_AMERICAN_DIRECT",
+   "name": "American Direct (Südwand, Erstbegehung 1967)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "Dennis Eberl, Roman Laba, Dave Seidman, Graham Thompson (Expedition von Del Langbauer)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad im Bericht, schwere Eis- und Granitwand",
+   "grad_uiaa": "Fels 5 (geschätzt), Eis 5 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager der American Direct (11.200 Fuß)",
+     "lat": 63.0379,
+     "lon": -151.0456,
+     "z": 3414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grassy Ledge (Lager 1, 13.200 Fuß)",
+     "lat": 63.0512,
+     "lon": -151.0285,
+     "z": 4023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 der American Direct (14.000 Fuß)",
+     "lat": 63.0528,
+     "lon": -151.0265,
+     "z": 4267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spiral Camp (Lager 3, 15.000 Fuß)",
+     "lat": 63.0545,
+     "lon": -151.0244,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 der American Direct (15.600 Fuß)",
+     "lat": 63.0555,
+     "lon": -151.0233,
+     "z": 4755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 der American Direct (16.800 Fuß)",
+     "lat": 63.0581,
+     "lon": -151.0201,
+     "z": 5121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 der American Direct (18.400 Fuß)",
+     "lat": 63.063,
+     "lon": -151.0139,
+     "z": 5608,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tunnel durch die Wächte (19.100 Fuß)",
+     "lat": 63.0652,
+     "lon": -151.0113,
+     "z": 5822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Denali (Südgipfel)",
+     "lat": 63.0695,
+     "lon": -151.0074,
+     "z": 6190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinnen unter den Granitpfeilern bis zum Grassy Ledge (2.500 Fuß Eisrinnen)",
+     "von_z": 3414,
+     "bis_z": 4023,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196801000"
+    },
+    {
+     "name": "Mittlere Wand mit Spiral Camp (Fixseile, Eis und Fels)",
+     "von_z": 4023,
+     "bis_z": 4572,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196801000"
+    },
+    {
+     "name": "Eisfeld und Rampen bis unter die Granitpfeiler",
+     "von_z": 4572,
+     "bis_z": 5121,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196801000"
+    },
+    {
+     "name": "Drei Granitpfeiler zwischen 16.800 und 18.800 Fuß",
+     "von_z": 5121,
+     "bis_z": 5730,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196801000"
+    },
+    {
+     "name": "Obere Schneefelder und Tunnel durch die Wächte auf 19.100 Fuß",
+     "von_z": 5730,
+     "bis_z": 5822,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196801000"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5822,
+     "bis_z": 6190,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196801000"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196801000",
+    "https://publications.americanalpineclub.org/articles/12198308700",
+    "https://publications.americanalpineclub.org/articles/12197708800/Mount-McKinley-1976",
+    "https://publications.americanalpineclub.org/articles/12197850401"
+   ],
+   "offen": "Neue Route, nicht in daten/routen.json. Quelle ist der AAJ-Bericht 1968 (Langbauer, Laba); Gipfel am 4. August 1967 vor Mitternacht nach meinen Notizen aus dem Bericht, der Bericht schildert den Gipfelabend ohne Datum in der Kurzfassung, das Datum ist deshalb nicht sicher. Lager in Fuß: vorgeschobenes Basislager 11.200, Lager 1 Grassy Ledge 13.200, Lager 2 14.000, Lager 3 Spiral Camp 15.000, Lager 4 15.600, Lager 5 16.800, Lager 6 18.400; die drei Granitpfeiler liegen zwischen 16.800 und 18.800 Fuß; die Wächte wurde auf rund 19.100 Fuß untertunnelt; 6.750 Fuß Fixseil; Einstieg etwa eine Meile weiter oben auf dem Gletscher, hinter dem hängenden Gletscher; 2.500 Fuß Eisrinnen. Der Grad der Pfeiler steht nicht im gelesenen Teil, daher geschätzt (Stufe C). Haston und Scott nutzten die Route 1976 bis 16.800 Fuß und gingen links auf eigener Linie zum Gipfel; die Japaner stiegen 1977 mit neuem Direktstart ein (AAJ 1978), zweite Begehung der American Direct 1983 durch Japaner, nach meinen Notizen. Die Slowaken kletterten 1980 zwischen American Direct und South Buttress. Die Lagerkoordinaten sind aus dem Höhengitter angepasst und geschätzt.",
+   "gesucht": [
+    "Mount McKinley south face 1967 Eberl Laba Seidman Thompson American Direct American Alpine Journal",
+    "Abruf https://publications.americanalpineclub.org/articles/12196801000",
+    "Treffer https://publications.americanalpineclub.org/articles/12198308700",
+    "Treffer https://publications.americanalpineclub.org/articles/12197708800/Mount-McKinley-1976",
+    "Treffer https://publications.americanalpineclub.org/articles/12197850401"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_DENALI_1903_001",
+   "name": "Versuch 1903 (Wickersham), Nordwand über den Peters-Gletscher",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1903,
+   "erstbegeher": "James Wickersham mit vier Begleitern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem unteren Peters-Gletscher",
+     "lat": 63.1538,
+     "lon": -151.0884,
+     "z": 1711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg über den Jeffery-Gletscher in die Nordwand (Zwischenpunkt, geschätzt)",
+     "lat": 63.1297,
+     "lon": -151.0662,
+     "z": 2516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt rund 10.000 Fuß an der Wickersham Wall",
+     "lat": 63.1289,
+     "lon": -151.0245,
+     "z": 3048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Peters-Gletscher mit Eisfall und Spalten",
+     "von_z": 1711,
+     "bis_z": 2516,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/parkhistory/online_books/dena/hrs3.htm"
+    },
+    {
+     "name": "Jeffery-Gletscher und Wandfuß der Nordwand bis zur Umkehr",
+     "von_z": 2516,
+     "bis_z": 3048,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "https://www.nps.gov/parkhistory/online_books/dena/hrs3.htm",
+    "https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm",
+    "https://publications.americanalpineclub.org/articles/12200201900/1910-Mt-McKinleys-North-Peak"
+   ],
+   "offen": "Versuch. Der NPS nennt 1903 als ersten Versuch, Wickersham und vier Begleiter, ab Fairbanks, Umkehr bei rund 10.000 Fuß an der heutigen Wickersham Wall; Wickersham wich dem Eisfall des Peters-Gletschers nach links in den kleineren Jeffery-Gletscher aus (NPS Historic Resource Study). Das Lager auf dem unteren Peters-Gletscher und die Wandhöhen sind aus dem Höhengitter geschätzt, das Datum steht nicht in den gelesenen Seiten. Das OSU-Archiv und andere nennen auch 8.000 Fuß als Umkehrhöhe, hier steht 10.000 Fuß nach dem NPS.",
+   "gesucht": [
+    "1903 Wickersham Cook McKinley attempt Peters Glacier Northwest Buttress elevation reached 1912 Parker Browne Muldrow earthquake",
+    "Treffer https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "Treffer https://www.nps.gov/parkhistory/online_books/dena/hrs3.htm",
+    "Treffer https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm",
+    "Treffer https://publications.americanalpineclub.org/articles/12200201900/1910-Mt-McKinleys-North-Peak"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_DENALI_1903_002",
+   "name": "Versuch 1903 (Cook), Northwest Buttress",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1903,
+   "erstbegeher": "Frederick Cook mit fünf Begleitern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem unteren Peters-Gletscher",
+     "lat": 63.1538,
+     "lon": -151.0884,
+     "z": 1711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northwest Buttress, unterer Teil (geschätzt)",
+     "lat": 63.1297,
+     "lon": -151.0662,
+     "z": 2516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt rund 11.300 Fuß am Northwest Buttress",
+     "lat": 63.1195,
+     "lon": -151.0495,
+     "z": 3444,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Peters-Gletscher zum Fuß des Northwest Buttress",
+     "von_z": 1711,
+     "bis_z": 2516,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1"
+    },
+    {
+     "name": "Northwest Buttress bis zur Umkehr",
+     "von_z": 2516,
+     "bis_z": 3444,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "https://www.nps.gov/parkhistory/online_books/dena/hrs3.htm",
+    "https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm",
+    "https://publications.americanalpineclub.org/articles/12200201900/1910-Mt-McKinleys-North-Peak"
+   ],
+   "offen": "Versuch. Der NPS nennt für 1903 eine sechsköpfige Gruppe unter Frederick Cook am Northwest Buttress, Höhe 11.300 Fuß; die Gruppe umrundete danach den Berg. Das OSU-Archiv beschreibt Cooks Gruppe im August 1903 an einem Südwestgrat, das widerspricht dem NPS (Northwest Buttress); hier gilt der NPS. Die Koordinaten und Zwischenhöhen sind aus dem Höhengitter geschätzt.",
+   "gesucht": [
+    "1903 Wickersham Cook McKinley attempt Peters Glacier Northwest Buttress elevation reached 1912 Parker Browne Muldrow earthquake",
+    "Treffer https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "Treffer https://www.nps.gov/parkhistory/online_books/dena/hrs3.htm",
+    "Treffer https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm",
+    "Treffer https://publications.americanalpineclub.org/articles/12200201900/1910-Mt-McKinleys-North-Peak"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_DENALI_1912_003",
+   "name": "Versuch 1912 (Parker und Browne), Muldrow und Karstens-Grat",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": "Herschel Parker, Belmore Browne und Gefährten",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "McGonagall-Pass",
+     "lat": 63.2328,
+     "lon": -150.7311,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Lower Icefall auf 6.700 Fuß",
+     "lat": 63.1898,
+     "lon": -150.8482,
+     "z": 2042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Depot auf 8.000 Fuß im mittleren Muldrow-Gletscher",
+     "lat": 63.165,
+     "lon": -150.897,
+     "z": 2438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Lager auf dem Karstens-Grat (12.200 Fuß)",
+     "lat": 63.108,
+     "lon": -150.92,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Browne Tower",
+     "lat": 63.1028,
+     "lon": -150.9278,
+     "z": 4305,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Grand Basin (17.500 Fuß)",
+     "lat": 63.0831,
+     "lon": -150.975,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt rund 20.000 Fuß unter dem Südgipfel",
+     "lat": 63.0697,
+     "lon": -151.0083,
+     "z": 6096,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Muldrow-Gletscher bis zum Karstens-Grat",
+     "von_z": 1751,
+     "bis_z": 3719,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1"
+    },
+    {
+     "name": "Karstens-Grat und Harper-Gletscher bis ins Grand Basin",
+     "von_z": 3719,
+     "bis_z": 5334,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm"
+    },
+    {
+     "name": "Aufstieg bis zum Umkehrpunkt unter dem Südgipfel",
+     "von_z": 5334,
+     "bis_z": 6096,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "https://www.nps.gov/parkhistory/online_books/dena/hrs3.htm",
+    "https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm",
+    "https://publications.americanalpineclub.org/articles/12200201900/1910-Mt-McKinleys-North-Peak"
+   ],
+   "offen": "Versuch. Der NPS nennt die Expedition von 1912 (Parker, Browne) als erste ernsthafte, fachlich gute Unternehmung über die Nordroute, und die Zeitleiste sagt, sie erreichte die Höhe von 20.000 Fuß. Eine andere Quelle (Aurora der Universität Alaska, 2023) sagt, Browne sei auf 125 Fuß an den Südgipfel herangekommen. Das widerspricht sich, hier steht 20.000 Fuß aus der NPS-Zeitleiste. Ein Erdbeben hatte den Weg im Jahr 1912 stark verändert, deshalb dauerte der Anstieg 1913 drei Wochen (NPS 1913). Die Punkte folgen der Muldrow-Route von 1913. Der genaue Weg der Gruppe oberhalb des Grats ist nicht belegt.",
+   "gesucht": [
+    "1903 Wickersham Cook McKinley attempt Peters Glacier Northwest Buttress elevation reached 1912 Parker Browne Muldrow earthquake",
+    "Treffer https://www.nps.gov/dena/planyourvisit/climbinghistory.htm?level=1",
+    "Treffer https://www.nps.gov/parkhistory/online_books/dena/hrs3.htm",
+    "Treffer https://www.nps.gov/parkhistory/online_books/dena/hrs3a.htm",
+    "Treffer https://publications.americanalpineclub.org/articles/12200201900/1910-Mt-McKinleys-North-Peak"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
