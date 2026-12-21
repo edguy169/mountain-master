@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan Prototyp v3
+# Mountain Master Coding-Plan Prototyp v4
 
 Dec 21, 2026 · @Pascal
 
@@ -60,7 +60,7 @@ Der Prototyp hat 34 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1,
 | S3.6 | Lager und Vorräte | Zelt, Biwak, Hängematte, Lager bauen, Planer für Vorräte und Packliste | P66, P69, P98, P140, P182 | packliste, planen\_probe | S3.3 |
 | S4.1 | Entscheiden am Berg | Möglichkeiten, Gefahr, Reserve, Grenze, Stimme, Umkehr | P170, P177 | entscheiden, entscheiden\_probe | S3.1 bis S3.6 |
 | S4.2 | Leiten | Plan des Leiters, Gruppen, Seilschaften einteilen, umplanen | P67, P68, P225 | leiten, gruppe\_probe, umplanen\_probe | S4.1 |
-| S4.3 | Neue Linien | Linie malen, Linie selbst finden, Erkundung | P136 | route\_waehlen\_probe | S4.1, S1.4 |
+| S4.3 | Neue Linien | Linie malen, gezogene Linie zur Kette von Feldern machen und Lücken füllen, schwerste Stellen markieren, Umwege um eine Stelle, Linie selbst finden, Erkundung | P136, P333 | route\_waehlen\_probe | S4.1, S1.4 |
 | S4.4 | Notfall | Vermisste suchen, Rettung, Verirren, verschwunden, Heimweg | P178, P192, P308 | verschollen, heimweg\_probe | S4.1 |
 | S4.5 | Wert der Tour | Stufe, Rekorde, Überschreitung, Ansehen und Ruhm für den Bericht | P127, P316 bis P318 | ueberschreitung, ansehen\_probe, ruhm\_probe | S4.1 |
 | S4.6 | Andere Teams | Hobbygruppen nach dem Andrang von Region, Jahr und Monat, selbst angelegte Teams, alle mit denselben Regeln am Berg | P80, P93, P116, P328 | am\_selben\_berg\_probe, begegnung\_probe | S4.1, S4.2 |
@@ -68,7 +68,7 @@ Der Prototyp hat 34 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1,
 | S5.2 | Texte | Ereignisse am Berg auf Englisch, die Bausteine aus Kapitel 4 | A13, A49 | keine | S5.1 |
 | S6.1 | Seiten vor der Tour | Start, Single climb, Team mit weiteren Teams, New climber, Packliste, Menü und Einstellungen nach den Entwürfen | P323, P325 | Entwürfe | S0.2 |
 | S6.2 | Seiten auf Tour | Expedition, Am Berg, Notfall, Bericht | P303, P304, P325 | Entwürfe | S0.2 |
-| S6.3 | 3D-Ansicht im Spiel | ansicht/ an die Brücke hängen, Werte je Feld vom Kern, Bauliste aus STAND.md | P106, P107, P325 | ansicht/app.js | S0.2, S1.1 |
+| S6.3 | 3D-Ansicht im Spiel | ansicht/ an die Brücke hängen, Werte je Feld vom Kern, Bauliste aus STAND.md, Linie mit gedrückter Maustaste ziehen | P106, P107, P325, P333 | ansicht/app.js | S0.2, S1.1 |
 | S7.1 | Probetouren | Je Gebiet eine Tour von unten bis oben, dazu feste Szenarien für jede Regel | P135 | alle | alles |
 | S7.2 | Paket für itch.io | Installer, Einstellungen, Beenden, Testversion | P313, P324 | keine | S7.1 |
 | S7.3 | Deutsche Texte | Alle Texte auf Deutsch, wenn die englischen nach den Probetouren feststehen | P330 | keine | S7.1 |
