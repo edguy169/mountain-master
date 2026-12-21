@@ -1,0 +1,943 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_COLLON",
+ "name": "Mont Collon",
+ "hoehe": 3637,
+ "lat": 45.97707,
+ "lon": 7.50744,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "meist lockerer Fels (Bergwelten), Nordwand nicht fest (SummitPost)",
+   "fest": "brüchig",
+   "quelle": "https://www.bergwelten.com/t/b/44756"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mont Collon",
+   "lat": 45.97707,
+   "lon": 7.50744,
+   "z": 3637,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mont_Collon"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane des Vignettes",
+   "lat": 45.98983,
+   "lon": 7.47567,
+   "z": 3157,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_VIGNETTES",
+   "quelle": "https://www.refuges.info/point/1475/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (3637 m, 45.97707 / 7.50744; Wikipedia 45.97639 / 7.50472, SummitPost 45.98456 / 7.50298 liegen bis rund 900 m auseinander). Cabane des Vignettes 3157 m, Lage 45.98983 / 7.47567 (refuges.info, kartengelesen). Alle Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Fehlt: jede Angabe zu Südgrat, Nordwand, Tryptikon (Namen aus der ID, keine Quelle), Wegpunkte und Grad der Voie du Soleil Levant, Zeiten der Teilstrecken am Westgrat, die genaue Lage von Col de Charmotane und steiler Stufe.",
+ "routen": [
+  {
+   "id": "ROUTE_MONT_COLLON_WEST_RIDGE_FROM_CABANE_DES_VIGNETTES",
+   "name": "Westgrat von der Cabane des Vignettes (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "erstbegeher": "A. Cust und F. Gardiner mit Peter und Johannes Knubel, 3. August 1876",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS (Bergwelten), AD- (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Vignettes",
+     "lat": 45.98983,
+     "lon": 7.47567,
+     "z": 3157,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Charmotane",
+     "lat": 45.986,
+     "lon": 7.4852,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel östlich P. 3204",
+     "lat": 45.98217,
+     "lon": 7.49473,
+     "z": 3204,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 45.9809,
+     "lon": 7.49791,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Stufe im Westgrat",
+     "lat": 45.97962,
+     "lon": 7.50109,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand am Gipfelkopf",
+     "lat": 45.97809,
+     "lon": 7.5049,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Collon",
+     "lat": 45.97707,
+     "lon": 7.50744,
+     "z": 3637,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Col des Vignettes und am P. 3160 vorbei hinunter auf die große Firnfläche des Col de Charmotane",
+     "von_z": 3157,
+     "bis_z": 3023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Im Bogen erst Richtung L’Évêque, dann Richtung Chancelier, zum Firnsattel östlich P. 3204",
+     "von_z": 3023,
+     "bis_z": 3204,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Zum Westgrat und auf dem Grat zur steilen Stufe",
+     "von_z": 3204,
+     "bis_z": 3450,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Steile Stufe, rechts auf einem Band an der Südseite, dann tieferes Band und Kamin zum dritten Band zurück zum Grat, abseilbar",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Oberer leichter Grat bis zum Gletscher bei 3580 m",
+     "von_z": 3500,
+     "bis_z": 3580,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Gletscher und loses Gestein zum Gipfel",
+     "von_z": 3580,
+     "bis_z": 3637,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mont_Collon",
+    "https://www.bergwelten.com/t/b/44756",
+    "https://www.summitpost.org/view_object.php?object_id=403787",
+    "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787",
+    "https://www.refuges.info/point/1475/"
+   ],
+   "offen": "Westgrat von der Cabane des Vignettes (Bergwelten: Mittel, ZS, 610 hm Aufstieg, 140 hm Abstieg, 4,6 km, 8 h, Abstieg über dieselbe Route, die steile Stufe lässt sich abseilen; Kletterei einfach, Fels meist locker). SummitPost (Nutzerkommentar): AD-. Wikipedia: Der Anstieg über den Westgrat, erstmals am 3. August 1876 von A. Cust und F. Gardiner mit den Führern Peter und Johannes Knubel aus St. Niklaus, ist heute der Normalweg. Die Platzhalterliste nennt 1867 mit anderem Namen; Wikipedia nennt für den Berg die Erstbesteigung am 31. Juli 1867 durch George Edward Foster, Hans Baumann und Johann Kronig, ohne Linie. Hier gilt 1876 für den Westgrat. Rang 4 und frei true sind eine Annahme. Der Weg geht von der Hütte zuerst runter zum Col de Charmotane (3023 m). Hütte 3157 m (3158 m refuges.info), Lage 45.98983 / 7.47567 (kartengelesen). Die Höhen 3330 m, 3450 m, 3500 m sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Collon 3637 west ridge Cabane des Vignettes first ascent 1867 Mont Collon north face Tryptikon",
+    "refuges.info Cabane des Vignettes 3157 coordonnées",
+    "Signalkuppe Punta Gnifetti 1842 first ascent Giovanni Gnifetti normal route Capanna Gnifetti Margherita hut grade F PD",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Collon",
+    "Abruf https://www.bergwelten.com/t/b/44756"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONT_COLLON_SOUTH_RIDGE",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col südlich des Berges",
+     "lat": 45.96661,
+     "lon": 7.50709,
+     "z": 3429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat Mitte",
+     "lat": 45.97184,
+     "lon": 7.50726,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Collon",
+     "lat": 45.97707,
+     "lon": 7.50744,
+     "z": 3637,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col aufwärts, nur nach dem Namen skizziert",
+     "von_z": 3429,
+     "bis_z": 3550,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mont_Collon"
+    },
+    {
+     "name": "Südgrat zum Gipfel, nur skizziert",
+     "von_z": 3550,
+     "bis_z": 3637,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mont_Collon"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mont_Collon",
+    "https://www.summitpost.org/view_object.php?object_id=403787"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia nennt nur die Höhe des Schlüssel-Cols südlich des Berges (3429 m), nicht aber eine Route. Der Südgrat steht in keiner gelesenen Quelle mit Begehern, Grad oder Verlauf. Die Lage des Cols ist geschätzt. Die ID nennt das Jahr 1905, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Collon 3637 west ridge Cabane des Vignettes first ascent 1867 Mont Collon north face Tryptikon",
+    "refuges.info Cabane des Vignettes 3157 coordonnées",
+    "Signalkuppe Punta Gnifetti 1842 first ascent Giovanni Gnifetti normal route Capanna Gnifetti Margherita hut grade F PD",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Collon",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=403787"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MONT_COLLON_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "schwierig (SummitPost, ohne Grad)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 45.98511,
+     "lon": 7.50434,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 45.98064,
+     "lon": 7.50606,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Collon",
+     "lat": 45.97707,
+     "lon": 7.50744,
+     "z": 3637,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand, nur nach dem Namen skizziert",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787"
+    },
+    {
+     "name": "Obere Nordwand, nur skizziert",
+     "von_z": 3300,
+     "bis_z": 3637,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=403787",
+    "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787",
+    "https://en.wikipedia.org/wiki/Mont_Collon"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost (Nutzerkommentar nach einem Führer): an der Nordwand gibt es nur schwierige Routen, der Fels ist nicht fest, sie wird selten begangen, SummitPost spricht von „interessanten Routen“ ohne Namen. Verlauf, Begeher und Grad fehlen. Die ID nennt das Jahr 1915, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Collon 3637 west ridge Cabane des Vignettes first ascent 1867 Mont Collon north face Tryptikon",
+    "refuges.info Cabane des Vignettes 3157 coordonnées",
+    "Signalkuppe Punta Gnifetti 1842 first ascent Giovanni Gnifetti normal route Capanna Gnifetti Margherita hut grade F PD",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=403787",
+    "Abruf https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MONT_COLLON_NORTH_FACE_TRYPTIKON_1989",
+   "name": "Nordwand, Tryptikon",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "VI",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand (Tryptikon)",
+     "lat": 45.98511,
+     "lon": 7.50434,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (Tryptikon)",
+     "lat": 45.98198,
+     "lon": 7.50555,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Collon",
+     "lat": 45.97707,
+     "lon": 7.50744,
+     "z": 3637,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nur nach dem Namen skizziert",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787"
+    },
+    {
+     "name": "Obere Wand, nur skizziert",
+     "von_z": 3200,
+     "bis_z": 3637,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=403787",
+    "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (zwei Suchen, Wikipedia, Bergwelten, SummitPost) steht diese Route mit Begehern, Grad oder Verlauf. Die ID nennt das Jahr 1989, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Collon 3637 west ridge Cabane des Vignettes first ascent 1867 Mont Collon north face Tryptikon",
+    "refuges.info Cabane des Vignettes 3157 coordonnées",
+    "Signalkuppe Punta Gnifetti 1842 first ascent Giovanni Gnifetti normal route Capanna Gnifetti Margherita hut grade F PD",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=403787",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Collon"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MONT_COLLON_VOIE_DU_SOLEIL_LEVANT",
+   "name": "Voie du Soleil Levant (Südostsporn)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS, 5a (Bergwelten)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostsporns",
+     "lat": 45.97141,
+     "lon": 7.51589,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spornmitte",
+     "lat": 45.97424,
+     "lon": 7.51166,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Collon",
+     "lat": 45.97707,
+     "lon": 7.50744,
+     "z": 3637,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sporn, nur nach Name und Grad skizziert",
+     "von_z": 3300,
+     "bis_z": 3480,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Oberer Sporn zum Gipfel, nur skizziert",
+     "von_z": 3480,
+     "bis_z": 3637,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44756",
+    "https://en.wikipedia.org/wiki/Mont_Collon"
+   ],
+   "offen": "Nur der Name ist belegt. Bergwelten nennt die Voie du Soleil Levant am Südostsporn als schöne, meist einsame Besteigung für erfahrene Alpinisten, Grad SS/5a, ohne Wegpunkte, Höhen oder Begeher. Neu gefunden, nicht in der ID-Liste. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Collon 3637 west ridge Cabane des Vignettes first ascent 1867 Mont Collon north face Tryptikon",
+    "refuges.info Cabane des Vignettes 3157 coordonnées",
+    "Signalkuppe Punta Gnifetti 1842 first ascent Giovanni Gnifetti normal route Capanna Gnifetti Margherita hut grade F PD",
+    "Abruf https://www.bergwelten.com/t/b/44756",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Collon"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MONT_COLLON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat von der Cabane des Vignettes",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "erstbegeher": "A. Cust und F. Gardiner mit Peter und Johannes Knubel, 3. August 1876",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS (Bergwelten), AD- (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Vignettes",
+     "lat": 45.98983,
+     "lon": 7.47567,
+     "z": 3157,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Charmotane",
+     "lat": 45.986,
+     "lon": 7.4852,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel östlich P. 3204",
+     "lat": 45.98217,
+     "lon": 7.49473,
+     "z": 3204,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 45.9809,
+     "lon": 7.49791,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Stufe im Westgrat",
+     "lat": 45.97962,
+     "lon": 7.50109,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand am Gipfelkopf",
+     "lat": 45.97809,
+     "lon": 7.5049,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Collon",
+     "lat": 45.97707,
+     "lon": 7.50744,
+     "z": 3637,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Col des Vignettes und am P. 3160 vorbei hinunter auf die große Firnfläche des Col de Charmotane",
+     "von_z": 3157,
+     "bis_z": 3023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Im Bogen erst Richtung L’Évêque, dann Richtung Chancelier, zum Firnsattel östlich P. 3204",
+     "von_z": 3023,
+     "bis_z": 3204,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Zum Westgrat und auf dem Grat zur steilen Stufe",
+     "von_z": 3204,
+     "bis_z": 3450,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Steile Stufe, rechts auf einem Band an der Südseite, dann tieferes Band und Kamin zum dritten Band zurück zum Grat, abseilbar",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Oberer leichter Grat bis zum Gletscher bei 3580 m",
+     "von_z": 3500,
+     "bis_z": 3580,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Gletscher und loses Gestein zum Gipfel",
+     "von_z": 3580,
+     "bis_z": 3637,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mont_Collon",
+    "https://www.bergwelten.com/t/b/44756",
+    "https://www.summitpost.org/view_object.php?object_id=403787",
+    "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787",
+    "https://www.refuges.info/point/1475/"
+   ],
+   "offen": "Bergwelten: Normalweg, alpinistisch eher wenig, der Gipfel ist das Ziel. Der Weg geht zuerst runter zum Col de Charmotane. Gleiche Linie wie ROUTE_MONT_COLLON_WEST_RIDGE_FROM_CABANE_DES_VIGNETTES.",
+   "gesucht": [
+    "Mont Collon 3637 west ridge Cabane des Vignettes first ascent 1867 Mont Collon north face Tryptikon",
+    "refuges.info Cabane des Vignettes 3157 coordonnées",
+    "Signalkuppe Punta Gnifetti 1842 first ascent Giovanni Gnifetti normal route Capanna Gnifetti Margherita hut grade F PD",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Collon",
+    "Abruf https://www.bergwelten.com/t/b/44756"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONT_COLLON_WEST_RIDGE_FROM_CABANE_DES_VIGNETTES"
+  },
+  {
+   "id": "MM_NEU_MONT_COLLON_ABSTIEG",
+   "name": "Üblicher Abstieg: Westgrat zurück zur Cabane des Vignettes",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "erstbegeher": "A. Cust und F. Gardiner mit Peter und Johannes Knubel, 3. August 1876",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS (Bergwelten), AD- (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Vignettes",
+     "lat": 45.98983,
+     "lon": 7.47567,
+     "z": 3157,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Charmotane",
+     "lat": 45.986,
+     "lon": 7.4852,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel östlich P. 3204",
+     "lat": 45.98217,
+     "lon": 7.49473,
+     "z": 3204,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 45.9809,
+     "lon": 7.49791,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Stufe im Westgrat",
+     "lat": 45.97962,
+     "lon": 7.50109,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand am Gipfelkopf",
+     "lat": 45.97809,
+     "lon": 7.5049,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Collon",
+     "lat": 45.97707,
+     "lon": 7.50744,
+     "z": 3637,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Col des Vignettes und am P. 3160 vorbei hinunter auf die große Firnfläche des Col de Charmotane",
+     "von_z": 3157,
+     "bis_z": 3023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Im Bogen erst Richtung L’Évêque, dann Richtung Chancelier, zum Firnsattel östlich P. 3204",
+     "von_z": 3023,
+     "bis_z": 3204,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Zum Westgrat und auf dem Grat zur steilen Stufe",
+     "von_z": 3204,
+     "bis_z": 3450,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Steile Stufe, rechts auf einem Band an der Südseite, dann tieferes Band und Kamin zum dritten Band zurück zum Grat, abseilbar",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Oberer leichter Grat bis zum Gletscher bei 3580 m",
+     "von_z": 3500,
+     "bis_z": 3580,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    },
+    {
+     "name": "Gletscher und loses Gestein zum Gipfel",
+     "von_z": 3580,
+     "bis_z": 3637,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44756"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mont_Collon",
+    "https://www.bergwelten.com/t/b/44756",
+    "https://www.summitpost.org/view_object.php?object_id=403787",
+    "https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787",
+    "https://www.refuges.info/point/1475/"
+   ],
+   "offen": "Bergwelten: Abstieg über dieselbe Route (140 hm Abstieg angegeben), die steile Stufe kann abgeseilt werden, vom Col de Charmotane geht es wieder rauf zur Hütte, der Gipfelabstieg selbst läuft runter. Gleiche Linie wie ROUTE_MONT_COLLON_WEST_RIDGE_FROM_CABANE_DES_VIGNETTES.",
+   "gesucht": [
+    "Mont Collon 3637 west ridge Cabane des Vignettes first ascent 1867 Mont Collon north face Tryptikon",
+    "refuges.info Cabane des Vignettes 3157 coordonnées",
+    "Signalkuppe Punta Gnifetti 1842 first ascent Giovanni Gnifetti normal route Capanna Gnifetti Margherita hut grade F PD",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Collon",
+    "Abruf https://www.bergwelten.com/t/b/44756"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONT_COLLON_WEST_RIDGE_FROM_CABANE_DES_VIGNETTES"
+  }
+ ]
+}
