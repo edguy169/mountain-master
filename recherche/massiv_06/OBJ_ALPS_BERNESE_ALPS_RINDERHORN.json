@@ -1,0 +1,713 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_RINDERHORN",
+ "name": "Rinderhorn",
+ "hoehe": 3449,
+ "lat": 46.41355,
+ "lon": 7.6543,
+ "gestein": [
+  {
+   "was": "Südwand zum Dalatal",
+   "gestein": "Kalk, mächtige brüchige Wand",
+   "fest": "brüchig",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/1503/archive"
+  },
+  {
+   "was": "Ostgrat",
+   "gestein": "Fels, Art nicht genannt, sehr brüchig und lose",
+   "fest": "sehr brüchig",
+   "quelle": "https://summitpost.org/rinderhorn/151460"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Rinderhorn",
+   "lat": 46.41355,
+   "lon": 7.6543,
+   "z": 3449,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/rinderhorn/151460"
+  },
+  {
+   "art": "huette",
+   "name": "Berghotel Schwarenbach",
+   "lat": 46.43203,
+   "lon": 7.62502,
+   "z": 2060,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/5661/refuge-garde/berghotel-Schwarenbach/de/"
+  },
+  {
+   "art": "scharte",
+   "name": "Rindersattel",
+   "lat": 46.41944,
+   "lon": 7.64639,
+   "z": 2908,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+  },
+  {
+   "art": "markant",
+   "name": "Vorgipfel (Punkt 3197)",
+   "lat": 46.41611,
+   "lon": 7.65194,
+   "z": 3197,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+  },
+  {
+   "art": "scharte",
+   "name": "Zackenpass",
+   "lat": 46.41722,
+   "lon": 7.66861,
+   "z": 2750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/balmhorn/151467"
+  }
+ ],
+ "bemerkung_orte": "Berghotel Schwarenbach 2060 m (SAC, refuges.info) mit den Koordinaten von refuges.info, die zum Höhengitter passen (2057 m). Gipfelhöhe 3449 m nach der Massivliste und SAC, SummitPost nennt 3453 m und 3448 m, die Koordinate nach SummitPost. Das Berghotel steht seit 1742 (mountain-forecast), eine Lagerkennung gibt es in der Hüttenliste des Spiels nicht. Rindersattel 2908 m und die Punkte 2229 und 3197 nach SAC.",
+ "bemerkung_fehlend": "Fehlt: Jahr und Erstbegeher von Ostgrat und Westgrat, Verlauf und Grad des Westgrats, die vier Routen in der Nordostflanke und die Route in der Südwand (SummitPost nennt sie, aber nicht empfohlen und ohne Namen), Neigungen am Normalweg (SAC nennt keine). Das SAC-Routenarchiv gab nur den Einleitungstext.",
+ "routen": [
+  {
+   "id": "ROUTE_RINDERHORN_NORTH_RIDGE_VIA_RINDERSATTEL_NORMAL_ROUTE",
+   "name": "Nordgrat über den Rindersattel (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1854,
+   "erstbegeher": "G. Studer mit A. und J. Grichting, 6. September 1854",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC), leichte Schnee- und Eistour mit Hängen bis 43 Grad (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2060,
+     "genau": "belegt"
+    },
+    {
+     "name": "Daubensee, Abzweig vom Gemmiweg (Punkt 2229)",
+     "lat": 46.41889,
+     "lon": 7.62528,
+     "z": 2229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rindersattel",
+     "lat": 46.41944,
+     "lon": 7.64639,
+     "z": 2908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel (Punkt 3197)",
+     "lat": 46.41611,
+     "lon": 7.65194,
+     "z": 3197,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rinderhorn",
+     "lat": 46.41355,
+     "lon": 7.6543,
+     "z": 3449,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg Richtung Gemmipass bis kurz vor den Daubensee",
+     "von_z": 2060,
+     "bis_z": 2229,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Spuren ostwärts ins kleine Tal zwischen Chli Rinderhorn und Rinderhorn, mit Steinmännern, zum Rindersattel allmählich steiler",
+     "von_z": 2229,
+     "bis_z": 2908,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Kurz vor dem Sattel nach rechts queren, bei etwa 2930 m auf den Grat, diesem zum Vorgipfel folgen",
+     "von_z": 2908,
+     "bis_z": 3197,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Vom Vorgipfel nach Südwesten zur 300 m hohen Nordwestflanke, am linken Rand hinauf, oben nach Westen über den letzten, steilen und manchmal vereisten Schneehang (bis 43 Grad)",
+     "von_z": 3197,
+     "bis_z": 3449,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236",
+    "https://summitpost.org/rinderhorn/151460",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/1503/archive",
+    "https://www.refuges.info/point/5661/refuge-garde/berghotel-Schwarenbach/de/"
+   ],
+   "offen": "Erstbesteigung am 6. September 1854 (SAC, SummitPost). Der SAC beschreibt den Nordgrat als Normalweg im Sommer und mit Ski im Winter, 4 bis 4,5 Stunden und 1400 m Aufstieg ab dem Berghotel Schwarenbach, das Eisfeld am Gipfel ist heute fast abgeschmolzen (SAC). Die Höhen von Rindersattel (2908 m), Punkt 2229 und Vorgipfel 3197 m stehen im SAC-Text, die Lagen der Punkte sind aus dem Höhengitter an die Höhen angepasst und geschätzt. Die Neigung 43 Grad nennt SummitPost für die Hänge, die Abschnitte oben sind grob nach den Worten der Quellen eingestuft. Der Fels im Gratstück zwischen Sattel und Vorgipfel wird nicht beschrieben. Rang 4 und frei true sind eine Annahme für eine klassische Gletscherroute mit Führern. Der Abstieg geht über dieselbe Linie (SAC: sichere Steigeisentechnik besonders im Abstieg).",
+   "gesucht": [
+    "Rinderhorn Nordgrat Rindersattel Normalweg Erstbesteigung 1854 Schwarenbach Route",
+    "Rinderhorn Ostgrat Zackenpass Westgrat Route",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236",
+    "Abruf https://summitpost.org/rinderhorn/151460"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_RINDERHORN_EAST_RIDGE",
+   "name": "Ostgrat vom Zackenpass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "S (SummitPost), 2 bis 3 Stunden ab dem Zackenpass über sehr brüchiges, loses Gestein",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2060,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Flanke über dem Kopf des Schwarzgletschers",
+     "lat": 46.425,
+     "lon": 7.66139,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zackenpass",
+     "lat": 46.41722,
+     "lon": 7.66861,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat des Rinderhorns, mittlere Höhe",
+     "lat": 46.41472,
+     "lon": 7.66028,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rinderhorn",
+     "lat": 46.41355,
+     "lon": 7.6543,
+     "z": 3449,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Wegspur vom Berghotel zum Schwarzgletscher und zum Fuß der Flanke (Zugang zum Zackenpass wie beim Balmhorn)",
+     "von_z": 2060,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/balmhorn/151467"
+    },
+    {
+     "name": "Steile Flanke über dem Kopf des Schwarzgletschers zum Zackenpass",
+     "von_z": 2500,
+     "bis_z": 2750,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/balmhorn/151467"
+    },
+    {
+     "name": "Ostgrat vom Zackenpass, 2 bis 3 Stunden über sehr brüchiges, loses Gestein",
+     "von_z": 2750,
+     "bis_z": 3449,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/rinderhorn/151460"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/rinderhorn/151460",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/1503/archive",
+    "https://summitpost.org/balmhorn/151467"
+   ],
+   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930, Christian Eggenberger) war gewürfelt und wird nicht übernommen. SummitPost nennt den Ostgrat mit S, 2 bis 3 Stunden ab dem Zackenpass über sehr brüchiges, loses Gestein. Der Zugang zum Zackenpass ist der des Balmhorn-Zackengrats (SummitPost Balmhorn). Zackenpass 2750 m und die Gratpunkte sind aus dem Höhengitter geschätzt, der UIAA-Wert IV ist aus S und dem losen Fels geschätzt. Abstieg über den Normalweg. vor_1963 ist offen.",
+   "gesucht": [
+    "Rinderhorn Nordgrat Rindersattel Normalweg Erstbesteigung 1854 Schwarenbach Route",
+    "Rinderhorn Ostgrat Zackenpass Westgrat Route",
+    "Abruf https://summitpost.org/rinderhorn/151460",
+    "Abruf https://summitpost.org/balmhorn/151467"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_RINDERHORN_WEST_RIDGE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, mühsam (SummitPost)",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2060,
+     "genau": "belegt"
+    },
+    {
+     "name": "Daubensee, Abzweig vom Gemmiweg (Punkt 2229)",
+     "lat": 46.41889,
+     "lon": 7.62528,
+     "z": 2229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat des Rinderhorns, mittlere Höhe",
+     "lat": 46.41333,
+     "lon": 7.64306,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rinderhorn",
+     "lat": 46.41355,
+     "lon": 7.6543,
+     "z": 3449,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg Richtung Gemmipass bis kurz vor den Daubensee",
+     "von_z": 2060,
+     "bis_z": 2229,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Zugang zum Westgrat, Linie nur dem Namen nach",
+     "von_z": 2229,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/rinderhorn/151460"
+    },
+    {
+     "name": "Westgrat zum Gipfel, mühsam",
+     "von_z": 2800,
+     "bis_z": 3449,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/rinderhorn/151460"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/rinderhorn/151460"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt den Westgrat nur als Abstieg, der mühsam zu begehen ist. Jahr, Erstbegeher, Grad und Verlauf fanden mehrere Suchen nicht, die Angabe der alten Liste (1930) war gewürfelt. Der Zugang und die Abschnitte sind geschätzt und liegen nur nach dem Höhengitter. vor_1963 ist offen.",
+   "gesucht": [
+    "Rinderhorn Nordgrat Rindersattel Normalweg Erstbesteigung 1854 Schwarenbach Route",
+    "Rinderhorn Ostgrat Zackenpass Westgrat Route",
+    "Abruf https://summitpost.org/rinderhorn/151460"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_RINDERHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordgrat über den Rindersattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1854,
+   "erstbegeher": "wie die Erstbesteigung 1854",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC), leichte Schnee- und Eistour mit Hängen bis 43 Grad (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2060,
+     "genau": "belegt"
+    },
+    {
+     "name": "Daubensee, Abzweig vom Gemmiweg (Punkt 2229)",
+     "lat": 46.41889,
+     "lon": 7.62528,
+     "z": 2229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rindersattel",
+     "lat": 46.41944,
+     "lon": 7.64639,
+     "z": 2908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel (Punkt 3197)",
+     "lat": 46.41611,
+     "lon": 7.65194,
+     "z": 3197,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rinderhorn",
+     "lat": 46.41355,
+     "lon": 7.6543,
+     "z": 3449,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg Richtung Gemmipass bis kurz vor den Daubensee",
+     "von_z": 2060,
+     "bis_z": 2229,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Spuren ostwärts ins kleine Tal zwischen Chli Rinderhorn und Rinderhorn, mit Steinmännern, zum Rindersattel allmählich steiler",
+     "von_z": 2229,
+     "bis_z": 2908,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Kurz vor dem Sattel nach rechts queren, bei etwa 2930 m auf den Grat, diesem zum Vorgipfel folgen",
+     "von_z": 2908,
+     "bis_z": 3197,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Vom Vorgipfel nach Südwesten zur 300 m hohen Nordwestflanke, am linken Rand hinauf, oben nach Westen über den letzten, steilen und manchmal vereisten Schneehang (bis 43 Grad)",
+     "von_z": 3197,
+     "bis_z": 3449,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236",
+    "https://summitpost.org/rinderhorn/151460",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/1503/archive",
+    "https://www.refuges.info/point/5661/refuge-garde/berghotel-Schwarenbach/de/"
+   ],
+   "offen": "Der Nordgrat ist der Normalweg (SAC, SummitPost: nur dieser Anstieg wird empfohlen). Gleiche Linie wie ROUTE_RINDERHORN_NORTH_RIDGE_VIA_RINDERSATTEL_NORMAL_ROUTE.",
+   "gesucht": [
+    "Rinderhorn Nordgrat Rindersattel Normalweg Erstbesteigung 1854 Schwarenbach Route",
+    "Rinderhorn Ostgrat Zackenpass Westgrat Route",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236",
+    "Abruf https://summitpost.org/rinderhorn/151460"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_RINDERHORN_NORTH_RIDGE_VIA_RINDERSATTEL_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_RINDERHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordgrat zum Berghotel Schwarenbach",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC), leichte Schnee- und Eistour mit Hängen bis 43 Grad (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2060,
+     "genau": "belegt"
+    },
+    {
+     "name": "Daubensee, Abzweig vom Gemmiweg (Punkt 2229)",
+     "lat": 46.41889,
+     "lon": 7.62528,
+     "z": 2229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rindersattel",
+     "lat": 46.41944,
+     "lon": 7.64639,
+     "z": 2908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel (Punkt 3197)",
+     "lat": 46.41611,
+     "lon": 7.65194,
+     "z": 3197,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rinderhorn",
+     "lat": 46.41355,
+     "lon": 7.6543,
+     "z": 3449,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg Richtung Gemmipass bis kurz vor den Daubensee",
+     "von_z": 2060,
+     "bis_z": 2229,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Spuren ostwärts ins kleine Tal zwischen Chli Rinderhorn und Rinderhorn, mit Steinmännern, zum Rindersattel allmählich steiler",
+     "von_z": 2229,
+     "bis_z": 2908,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Kurz vor dem Sattel nach rechts queren, bei etwa 2930 m auf den Grat, diesem zum Vorgipfel folgen",
+     "von_z": 2908,
+     "bis_z": 3197,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    },
+    {
+     "name": "Vom Vorgipfel nach Südwesten zur 300 m hohen Nordwestflanke, am linken Rand hinauf, oben nach Westen über den letzten, steilen und manchmal vereisten Schneehang (bis 43 Grad)",
+     "von_z": 3197,
+     "bis_z": 3449,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236",
+    "https://summitpost.org/rinderhorn/151460",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/1503/archive",
+    "https://www.refuges.info/point/5661/refuge-garde/berghotel-Schwarenbach/de/"
+   ],
+   "offen": "Der Abstieg folgt dem Aufstieg über die Nordwestflanke und den Nordgrat (SAC). SummitPost empfiehlt den Westgrat nur für den Abstieg, nennt ihn aber mühsam. Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Rinderhorn Nordgrat Rindersattel Normalweg Erstbesteigung 1854 Schwarenbach Route",
+    "Rinderhorn Ostgrat Zackenpass Westgrat Route",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rinderhorn-1503/alpinism/n-ridge-236",
+    "Abruf https://summitpost.org/rinderhorn/151460"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_RINDERHORN_NORTH_RIDGE_VIA_RINDERSATTEL_NORMAL_ROUTE"
+  }
+ ]
+}
