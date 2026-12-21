@@ -1,0 +1,1197 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_CINQUE_TORRI",
+ "name": "Cinque Torri",
+ "hoehe": 2361,
+ "lat": 46.50925,
+ "lon": 12.05397,
+ "gestein": [
+  {
+   "was": "Alle Türme, Gesamtbild",
+   "gestein": "Dolomit in heller, grauer Färbung, die Südwände meist trocken und gelblich weiß mit waagrechten Leisten, die überhängenden Nordwände dunkelgrau, fest und löcherig (planetmountain, thecrag). Die Seite von ukclimbing nennt als Gesteinsart Dolerit, das passt nicht zu den übrigen Seiten",
+   "fest": "fest",
+   "quelle": "https://planetmountain.com/en/crags/cinque-torri.html"
+  },
+  {
+   "was": "Via Miriam an der Südseite der Cima Sud",
+   "gestein": "Die erste Seillänge ist von unzähligen Begehungen glatt poliert, der Gipfelteil laut einem Bericht locker und wenig abgesichert (gulliver, mountainproject, Suchtreffer)",
+   "fest": "normal",
+   "quelle": "https://www.gulliver.it/itinerari/torre-grande-cima-sud-cinque-torri-via-miriam/2023/06/30/289661/"
+  },
+  {
+   "was": "Via delle Guide an der Cima Ovest",
+   "gestein": "Im ganzen ordentlicher Fels, in den mittleren Seillängen fest, auf den Bändern liegen lose Steine, der Gipfel ist eine geneigte glatte Platte (mountainproject)",
+   "fest": "normal",
+   "quelle": "https://www.mountainproject.com/route/106502679/via-delle-guide"
+  },
+  {
+   "was": "Normalweg der Cima Nord",
+   "gestein": "Guter Fels, an einigen Stellen etwas schmierig (summitpost)",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+  },
+  {
+   "was": "Nordwestkante des Torre Barancio",
+   "gestein": "Die Platte ist leicht, stellenweise poliert, die letzten rund 6 m zum Gipfel haben schlechteren Fels (mountainproject)",
+   "fest": "normal",
+   "quelle": "https://www.mountainproject.com/v/112489161"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Torre Grande Cima Sud",
+   "lat": 46.50895,
+   "lon": 12.05192,
+   "z": 2361,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://27crags.com/crags/cinque-torri/routelist/torre-grande-south",
+   "bemerkung": "Höhe 2361 m nach mountainproject, thecrag und planetmountain (Gesamthöhe der Gruppe), mountainproject nennt die Cima Sud den höchsten Gipfel. summitpost nennt dagegen die Cima Nord mit 2350 m den höchsten Gipfel der Gruppe, zur Cima Sud steht dort nichts. Die Koordinaten sind der Punkt des Sektors Torre Grande Süd bei 27crags (Suchtreffer), thecrag nennt für die ganze Gruppe 46.509701 N, 12.051661 E, die Massivliste liegt rund 150 m östlich davon. Das Höhenmodell zeigt wegen der schmalen Türme nur rund 2230 m."
+  },
+  {
+   "art": "gipfel",
+   "name": "Torre Grande Cima Nord",
+   "lat": 46.50947,
+   "lon": 12.05182,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/torre-grande-cima-nord/331474",
+   "bemerkung": "Höhe 2350 m nach summitpost, dort als höchster Gipfel der Gruppe bezeichnet. Die Lage ist der Punkt des Sektors Torre Grande Nord bei 27crags (Suchtreffer), die Seite von summitpost nennt 46.51015 N, 12.05054 E, rund 80 m weiter nordwestlich, dieser Wert liegt fast auf dem Torre Quarta Alta (46.51036 N, 12.05045 E), deshalb wird er hier nicht verwendet."
+  },
+  {
+   "art": "gipfel",
+   "name": "Torre Grande Cima Ovest",
+   "lat": 46.509,
+   "lon": 12.0513,
+   "z": 2340,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644",
+   "bemerkung": "Die Höhe der Cima Ovest nennt keine gelesene Seite, 2340 m ist aus der Höhe der Cima Sud und der Routenlänge von rund 140 m der Via delle Guide geschätzt. Die Lage ist nur nach der Beschreibung (westlich der Cima Sud, vom Rifugio Scoiattoli am besten zu sehen) geschätzt und kann um bis zu 100 m falsch sein."
+  },
+  {
+   "art": "gipfel",
+   "name": "Torre Barancio",
+   "lat": 46.5099,
+   "lon": 12.0502,
+   "z": 2307,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=912108",
+   "bemerkung": "Höhe 2307 m nach summitpost (Suchtreffer). Der Turm gehört zur Dreiergruppe Lusy, Barancio und Romana (dritter Turm, Torre Seconda). Die Lage ist nur nach dem Zustieg geschätzt (vom Rifugio Scoiattoli zur Torre Grande, westlich um den Turm herum, dann nach Osten zum Barancio), sie kann um mehr als 100 m falsch sein."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Cinque Torri",
+   "lat": 46.50819,
+   "lon": 12.05475,
+   "z": 2137,
+   "genau": "belegt",
+   "baujahr": 1904,
+   "lager": 24,
+   "quelle": "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Giau",
+   "bemerkung": "Höhe 2137 m (planetmountain, CAI Veneto, bergwelten), Koordinaten N 46°30′29.5″, E 12°03′17.1″ nach magicoveneto (Suchtreffer), im Höhenmodell 2134 m. Eröffnet 1904 nach einem Suchtreffer von komoot, 24 Schlafplätze nach bergwelten, mountain-forecast nennt 43 Plätze. Hierher fährt die Straße, von hier etwa 10 Minuten zu den Türmen (bergsteigen.com, Suchtreffer)."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Scoiattoli",
+   "lat": 46.50822,
+   "lon": 12.04703,
+   "z": 2255,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 69,
+   "quelle": "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Giau",
+   "bemerkung": "Höhe 2255 m (CAI Veneto, bergwelten, komoot), Koordinaten N 46°30′29.6″, E 12°02′49.3″ nach magicoveneto (Suchtreffer), im Höhenmodell 2250 m. 69 Plätze nach mountain-forecast (Suchtreffer). Bergstation des Sessellifts, von hier etwa 5 bis 10 Minuten zu den Einstiegen (summitpost, mountainproject). Ein Baujahr nennt keine gelesene Seite."
+  }
+ ],
+ "bemerkung_orte": "Höhe 2361 m der Torre Grande Cima Sud nach mountainproject, thecrag und planetmountain, summitpost nennt für die Cima Nord 2350 m als höchsten Gipfel. Die Koordinaten der Türme stammen aus den Sektoren bei 27crags (Suchtreffer), die Lage der Cima Ovest und des Torre Barancio ist nur geschätzt, die Massivliste liegt rund 150 m östlich der Torre Grande bei der Hütte. Die Höhenmodelle unterschätzen die schmalen Türme um mehr als 100 m, die Höhen der Türme stammen daher aus den Seiten (Cima Sud 2361 m, Cima Nord 2350 m, Barancio 2307 m). Die Hütten Rifugio Cinque Torri (2137 m) und Rifugio Scoiattoli (2255 m) haben Koordinaten von magicoveneto (Suchtreffer), die zum Höhenmodell passen. Das Baujahr 1904 der Hütte Cinque Torri nennt nur ein Suchtreffer von komoot.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Seite von mountainproject zur Via Miriam wurde wegen einer Sperre nicht geöffnet, sie ist nur als Suchtreffer vertreten. Die Seiten von dolomiti.org und gulliver zu den Routen sind ebenfalls nur Suchtreffer. Nicht eingetragen sind Routen ohne gelesenes Jahr und ohne gelesene Erstbegeher, die Diretta Dimai (6a+ nach planetmountain, 8 Seillängen, ursprünglich mit Trittleitern), die Fessura Dimai (VI), die Via Franceschi (6b), die Direttissima Scoiattoli (6c+), die Via delle Raponzole, die Via Olga an der Cima Ovest (Nordwestverschneidung, 5c), die Normalwege der Torre Romana, der Torre Latina, der Torre Quarta Alta (IV, rund 95 m, 4 Seillängen, summitpost), der Torre Quarta Bassa und der Torre Inglese, die Via Lusy Pompanin und die Via Dibona Nascè. Die Türme sind alle niedriger als rund 300 m, die Regel der Klettergärten (bekannteste Routen je Wand, höchstens zehn) wird mit sechs Routen eingehalten.",
+ "routen": [
+  {
+   "id": "ROUTE_CINQUE_TORRI_CINQUE_TORRI_CLASSIC_TOWER_CLIMBING_CIRCUIT",
+   "name": "Cinque Torri Classic Tower Climbing Circuit, Verlauf nicht belegt",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": "Nicht belegt. In daten/routen.json steht nur, es sei ein alter Weg, der seit jeher begangen werde",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "keine Angabe",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Cinque Torri",
+     "lat": 46.50819,
+     "lon": 12.05475,
+     "z": 2137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Torre Grande (geschätzt)",
+     "lat": 46.5088,
+     "lon": 12.052,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platzhalter, mittlerer Teil",
+     "lat": 46.50887,
+     "lon": 12.05199,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Grande Cima Sud",
+     "lat": 46.50895,
+     "lon": 12.05192,
+     "z": 2361,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Cinque Torri zum Fuß der Türme, Platzhalter",
+     "von_z": 2137,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/crags/cinque-torri.html"
+    },
+    {
+     "name": "Untere Wand der Torre Grande, Platzhalter",
+     "von_z": 2200,
+     "bis_z": 2280,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/crags/cinque-torri.html"
+    },
+    {
+     "name": "Obere Wand bis zur Cima Sud, Platzhalter",
+     "von_z": 2280,
+     "bis_z": 2361,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/crags/cinque-torri.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://planetmountain.com/en/crags/cinque-torri.html",
+    "https://www.dolomiti.org/en/cortina/experiences/climbing/climbing-cinque-torri/",
+    "https://www.mountainproject.com/area/106502648/cinque-torri-group"
+   ],
+   "offen": "Nur der Name ist belegt. Er stammt aus daten/routen.json. Keine gelesene Seite kennt einen Weg mit dem Namen Classic Tower Climbing Circuit, die Seite dolomiti.org wurde nur als Suchtreffer gesehen. Planetmountain und mountainproject nennen kein Gebiet mit einem solchen Rundweg, sie führen stattdessen einzelne klassische Routen an den Türmen. Das Jahr 1930 stimmt mit der Erstbegehung der Via delle Guide (15. Juli 1930, summitpost und mountainproject) überein, ob der Eintrag so gemeint ist, steht nirgends. Die Wegpunkte sind Platzhalter auf der Luftlinie zur Cima Sud, der Rang 3 ist angenommen. Die echten Routen stehen in den übrigen Einträgen dieser Datei.",
+   "gesucht": [
+    "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
+    "Cinque Torri Torre Grande via Dimai Nascè via delle Guide Torre Inglese Torre Latina Torre Romana vie classiche prima salita anno",
+    "Abruf https://planetmountain.com/en/crags/cinque-torri.html",
+    "Abruf https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "Abruf https://www.thecrag.com/it/arrampicata/italy/dolomites/cinque-torri",
+    "Treffer https://www.dolomiti.org/en/cortina/experiences/climbing/climbing-cinque-torri/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CINQUE_TORRI_VIA_DELLE_GUIDE_1930",
+   "name": "Via delle Guide, Westgipfel der Torre Grande",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Pietro Dallamano und Renato Ghirardini am 15. Juli 1930 (summitpost, mountainproject), planetmountain und gulliver schreiben Dallamaro",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA IV, der erste Überhang IV+ (summitpost), UIAA V nach mountainproject, rund 140 m und 4 Seillängen",
+   "grad_uiaa": "UIAA IV bis IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Cinque Torri",
+     "lat": 46.50819,
+     "lon": 12.05475,
+     "z": 2137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Via delle Guide (geschätzt)",
+     "lat": 46.50895,
+     "lon": 12.0515,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Seillänge, Überhang",
+     "lat": 46.50896,
+     "lon": 12.05147,
+     "z": 2235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne links der großen Platte",
+     "lat": 46.50897,
+     "lon": 12.05144,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Überhang",
+     "lat": 46.50898,
+     "lon": 12.05139,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Grande Cima Ovest",
+     "lat": 46.509,
+     "lon": 12.0513,
+     "z": 2340,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Cinque Torri zum Grasgrat und zum Einstieg, in wenigen Minuten ab der Bergstation",
+     "von_z": 2137,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106502679/via-delle-guide"
+    },
+    {
+     "name": "Seillänge 1, nach rechts zu einem waagrechten Band unter den Ausbuchtungen (III+), 6 m weiter der anstrengende Überhang (IV), guter Stand darüber",
+     "von_z": 2200,
+     "bis_z": 2235,
+     "baustein": "Dach und Überhang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644"
+    },
+    {
+     "name": "Seillänge 2, gelbliche Rinne links einer großen Platte, dann nach rechts zum Stand unter der nächsten Ausbuchtung (II+ bis III)",
+     "von_z": 2235,
+     "bis_z": 2260,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644"
+    },
+    {
+     "name": "Seillänge 3, nach links über den Überhang (IV), dann gerade hinauf (III)",
+     "von_z": 2260,
+     "bis_z": 2295,
+     "baustein": "Dach und Überhang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644"
+    },
+    {
+     "name": "Seillänge 4, kurze steile Passagen und Kamine (III) zum Gipfel, eine geneigte glatte Platte",
+     "von_z": 2295,
+     "bis_z": 2340,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644",
+    "https://www.mountainproject.com/route/106502679/via-delle-guide",
+    "https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "https://planetmountain.com/en/crags/cinque-torri.html",
+    "https://www.thecrag.com/it/arrampicata/italy/dolomites/cinque-torri"
+   ],
+   "offen": "Belegt sind die Erstbegehung am 15. Juli 1930 durch Pietro Dallamano und Renato Ghirardini (summitpost nennt die Kürzel P. Dallamano und R. Ghirardini, mountainproject die Vornamen, planetmountain und gulliver schreiben Dallamaro), der Zustieg, der Verlauf der vier Seillängen mit den Graden (summitpost), die Stände mit Ringen und die Dauer von unter zwei Stunden. Die Quellen unterscheiden sich im Grad, summitpost nennt UIAA IV mit einem Überhang IV+ und planetmountain ebenfalls IV, mountainproject nennt UIAA V bei 5.6 und 4c und die Länge von etwa 91 m (4 Seillängen), summitpost rund 140 m (35, 25, 35, 35 m). Im Abstieg widersprechen sich die Quellen, summitpost nennt zwei Abseiler von je 20 m an der Ostseite und dann eine Rinne nach Norden, mountainproject drei Abseiler von etwa 25 m über die Nordseite mit der Scharte zwischen Cima Ovest und Cima Nord und den Rückweg um die Westseite. Die Höhe der Cima Ovest steht nirgends, 2340 m ist geschätzt, die Höhe des Einstiegs (2200 m) ist aus der Routenlänge geschätzt, die Höhen zwischen Einstieg und Gipfel sind aus den Seillängen geschätzt. Die Route ist nach mountainproject die einfachste der klassischen Mehrseillängenrouten der Cinque Torri. Der Rang 3 ist angenommen.",
+   "gesucht": [
+    "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
+    "Cinque Torri Torre Grande via Dimai Nascè via delle Guide Torre Inglese Torre Latina Torre Romana vie classiche prima salita anno",
+    "Abruf https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644",
+    "Abruf https://www.mountainproject.com/route/106502679/via-delle-guide",
+    "Abruf https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "Abruf https://planetmountain.com/en/crags/cinque-torri.html",
+    "Abruf https://www.thecrag.com/it/arrampicata/italy/dolomites/cinque-torri",
+    "Treffer https://www.gulliver.it/?p=796741"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CINQUE_TORRI_VIA_MIRIAM_1927",
+   "name": "Via Miriam, Südwand der Cima Sud",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "erstbegeher": "Angelo und Giuseppe Dimai und Arturo Gaspari am 29. Juni 1927 (mountainproject, ukclimbing, Suchtreffer), bergsteigen.com und thecrag nennen zusätzlich Miriam O'Brien (Suchtreffer)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA V+ (Suchtreffer von gulliver und planetmountain nennen V und V+), rund 190 m (bergsteigen.com), 5 oder 6 Seillängen",
+   "grad_uiaa": "UIAA V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Cinque Torri",
+     "lat": 46.50819,
+     "lon": 12.05475,
+     "z": 2137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Via Miriam (geschätzt)",
+     "lat": 46.50885,
+     "lon": 12.052,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter dem Überhang",
+     "lat": 46.50888,
+     "lon": 12.052,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang nach links",
+     "lat": 46.5089,
+     "lon": 12.05199,
+     "z": 2275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": 46.50893,
+     "lon": 12.05195,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Grande Cima Sud",
+     "lat": 46.50895,
+     "lon": 12.05192,
+     "z": 2361,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Cinque Torri in rund 10 Minuten zum Einstieg unter der Verschneidung auf der Südostkante",
+     "von_z": 2137,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-miriam/"
+    },
+    {
+     "name": "Seillänge 1, stark polierte Verschneidung im Grad V+",
+     "von_z": 2200,
+     "bis_z": 2225,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/torre-grande-cima-sud-cinque-torri-via-miriam/2023/06/30/289661/"
+    },
+    {
+     "name": "Seillänge 2, leicht, aber luftig, bis unter den schattigen Überhang in der Mitte des Pfeilers",
+     "von_z": 2225,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-grande-sud-de-cinque-torri-via-miriam/295437"
+    },
+    {
+     "name": "Seillänge 3, Quergang nach links, die Schlüsselstelle der Route",
+     "von_z": 2250,
+     "bis_z": 2275,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/cinque_torri-2131/myriam-37819"
+    },
+    {
+     "name": "Seillängen 4 und 5, hinauf über die Südwand zum Gipfel der Cima Sud, zuletzt leichter",
+     "von_z": 2275,
+     "bis_z": 2361,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-grande-sud-de-cinque-torri-via-miriam/295437"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thecrag.com/en/climbing/italy/dolomites/torre-grande/route/107018361",
+    "https://www.bergsteigen.com/touren/klettern/via-miriam/",
+    "https://www.summitpost.org/cima-grande-sud-de-cinque-torri-via-miriam/295437",
+    "https://www.gulliver.it/itinerari/torre-grande-cima-sud-cinque-torri-via-miriam/2023/06/30/289661/",
+    "https://www.ukclimbing.com/logbook/crags/cinque_torri-2131/myriam-37819",
+    "https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "https://planetmountain.com/en/crags/cinque-torri.html",
+    "https://www.thecrag.com/it/arrampicata/italy/dolomites/cinque-torri"
+   ],
+   "offen": "Belegt sind die Erstbegehung am 29. Juni 1927 durch Angelo und Giuseppe Dimai und Arturo Gaspari (mountainproject, ukclimbing) mit Miriam O'Brien nach bergsteigen.com und thecrag, der Grad V+ der ersten Seillänge (gulliver) und V (planetmountain), die Länge von etwa 190 m und der Einstieg auf rund 2200 m (bergsteigen.com), 5 Seillängen (mountainproject) oder 6 (planetmountain), die ersten zwei Seillängen sind dieselben wie bei der Diretta Dimai, der grobe Verlauf mit den drei Seillängen bis zum schattigen Überhang in der Mitte des Pfeilers, dem Quergang nach links und der Südwand (summitpost), der Abstieg durch Abseilen nach Süden und dann nach Westen in die große Scharte zwischen Cima Sud und Torre Grande, ein Bericht kam mit einem 70-m-Seil aus (mountainproject). Die Seillängen, ihre Grade und die Höhen dazwischen sind geschätzt, die Seite von mountainproject zur Route wurde wegen einer Sperre nicht geöffnet, alle Angaben stammen aus Suchtreffern. Die Quellen widersprechen sich bei den Erstbegehern (mit oder ohne Miriam O'Brien) und der Zahl der Seillängen. Die Cima Sud gilt nach mountainproject als höchster Gipfel, nach summitpost die Cima Nord. Der Rang 3 ist angenommen, weil zwei Bergführer vorangingen.",
+   "gesucht": [
+    "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
+    "Cinque Torri Torre Grande via Miriam Myriam 1927 prima salita Dimai Scoiattoli Cima Sud parete sud storia",
+    "Abruf https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "Abruf https://planetmountain.com/en/crags/cinque-torri.html",
+    "Abruf https://www.thecrag.com/it/arrampicata/italy/dolomites/cinque-torri",
+    "Treffer https://thecrag.com/en/climbing/italy/dolomites/torre-grande/route/107018361",
+    "Treffer https://www.bergsteigen.com/touren/klettern/via-miriam/",
+    "Treffer https://www.summitpost.org/cima-grande-sud-de-cinque-torri-via-miriam/295437",
+    "Treffer https://www.gulliver.it/itinerari/torre-grande-cima-sud-cinque-torri-via-miriam/2023/06/30/289661/",
+    "Treffer https://www.ukclimbing.com/logbook/crags/cinque_torri-2131/myriam-37819",
+    "Treffer https://mountainproject.com/route/106910646/south-face-via-miriam?print=1",
+    "Treffer https://www.mountainproject.com/route/107422737"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CINQUE_TORRI_VIA_FINLANDIA_1959",
+   "name": "Via Finlandia, Ostwand der Cima Nord",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Walter Gstrein und Matti Jokinen am 27. Juli 1959 (ukclimbing, Seite gelesen), gripped nennt im Nachruf auf Jokinen 1958",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI+ nach Rockfax mit den Seillängen IV, VI, VI+, VI-, V+, französisch 6b (ukclimbing, thecrag), VII- nach mountainproject, rund 125 m",
+   "grad_uiaa": "UIAA VI+ bis VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Cinque Torri",
+     "lat": 46.50819,
+     "lon": 12.05475,
+     "z": 2137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Via Finlandia (geschätzt)",
+     "lat": 46.5094,
+     "lon": 12.05195,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ecke der zweiten Seillänge",
+     "lat": 46.50943,
+     "lon": 12.05193,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechtsquergang an Pockets",
+     "lat": 46.50944,
+     "lon": 12.05191,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss und schwarze Platte",
+     "lat": 46.50945,
+     "lon": 12.05187,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Grande Cima Nord",
+     "lat": 46.50947,
+     "lon": 12.05182,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Cinque Torri zum Fuß der kurzen Wand unter der Ecke, der Einstieg ist mit FIN beschriftet",
+     "von_z": 2137,
+     "bis_z": 2225,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37827"
+    },
+    {
+     "name": "Seillänge 1, kurzer Riss, dann nach links zur Ecke (IV)",
+     "von_z": 2225,
+     "bis_z": 2235,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37827"
+    },
+    {
+     "name": "Seillänge 2, durch die Ecke, eine schwierige Stelle an der rechten Wand, dann Quergang nach links zum Stand (VI)",
+     "von_z": 2235,
+     "bis_z": 2270,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37827"
+    },
+    {
+     "name": "Seillänge 3, steil, Rechtsquergang an Pockets (VI+)",
+     "von_z": 2270,
+     "bis_z": 2290,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37827"
+    },
+    {
+     "name": "Seillänge 4, zerbrochene Risse und eine schwarze Platte (VI-)",
+     "von_z": 2290,
+     "bis_z": 2320,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37827"
+    },
+    {
+     "name": "Seillänge 5, kleines Dach und Schuttband bis zum Gipfel (V+)",
+     "von_z": 2320,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37827"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=37827",
+    "https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "https://planetmountain.com/en/crags/cinque-torri.html",
+    "https://www.thecrag.com/it/arrampicata/italy/dolomites/cinque-torri",
+    "https://gripped.com/?p=8153"
+   ],
+   "offen": "Belegt sind die Erstbegehung am 27. Juli 1959 durch W. Gstrein und M. Jokinen (ukclimbing, Seite gelesen, mountainproject nennt 1959), die Länge von rund 125 m in fünf Seillängen mit 10, 35, 20, 30 und 30 m, die Grade der Seillängen nach Rockfax (IV, VI, VI+, VI-, V+) und ukclimbing (französisch 2, 6a, 6b, 6b, 6a), der Verlauf der Seillängen mit dem Einstieg unter der Ecke, dem Rechtsquergang an Pockets, den zerbrochenen Rissen und der schwarzen Platte, der Abstieg mit mehreren Abseilern (die Berichte widersprechen sich bei der ersten Abseilstrecke von etwa 20 m) und die teilweise gebohrte, teilweise mit alten Haken eingerichtete Sicherung, bei der nach ukclimbing viele Haken fehlen. Die Quellen widersprechen sich im Grad (Rockfax VI+, mountainproject VII- und 5.10+ bei 6 Seillängen, planetmountain und thecrag höchstens 6b bei 5 Seillängen) und im Jahr (gripped nennt im Nachruf 1958 für die Erstbegehung), das Jahr 1959 ist daher als wahrscheinlich eingetragen. Dass die Route die Ostwand der Cima Nord durchsteigt, nennen mountainproject (Seite gelesen) und thecrag, die Seite von ukclimbing nennt weder Turm noch Wand. Die Höhen zwischen Einstieg (2225 m aus der Routenlänge geschätzt) und Gipfel sind aus den Seillängen geschätzt. Die Absicherung (Haken 2) ist ein Schätzwert. Der Rang 4 ist angenommen, weil zwei Kletterer ohne Hilfe auf einer neuen Linie stiegen.",
+   "gesucht": [
+    "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
+    "Cinque Torri via Finlandia Torre Grande Cima Nord 1959 prima salita finlandesi Scoiattoli",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=37827",
+    "Abruf https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "Abruf https://planetmountain.com/en/crags/cinque-torri.html",
+    "Abruf https://www.thecrag.com/it/arrampicata/italy/dolomites/cinque-torri",
+    "Treffer https://gripped.com/?p=8153"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CINQUE_TORRI_BARANCIO_NORDWESTKANTE_1934",
+   "name": "Nordwestkante des Torre Barancio",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "erstbegeher": "Ignazio Dibona, Pietro Apollonio und Dino Stefani im September 1934 (mountainproject, Seite gelesen), eine zweite Seite von mountainproject schreibt F. Stefani und 1934",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V (5.6 YDS, 4c französisch) nach mountainproject, UIAA IV nach thecrag und gulliver, rund 91 bis 110 m, 3 Seillängen",
+   "grad_uiaa": "UIAA IV bis V",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Cinque Torri",
+     "lat": 46.50819,
+     "lon": 12.05475,
+     "z": 2137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Nordwestkante (geschätzt)",
+     "lat": 46.50975,
+     "lon": 12.0503,
+     "z": 2216,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dach der ersten Seillänge",
+     "lat": 46.50978,
+     "lon": 12.0503,
+     "z": 2235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz zwischen den Gipfeln",
+     "lat": 46.50984,
+     "lon": 12.05027,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Barancio",
+     "lat": 46.5099,
+     "lon": 12.0502,
+     "z": 2307,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Cinque Torri zur Torre Grande, westlich um den Turm und die kleinere Formation, dann nach Osten zum Torre Barancio",
+     "von_z": 2137,
+     "bis_z": 2216,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/112489161"
+    },
+    {
+     "name": "Seillänge 1, Platte rechts der Kante mit gelegentlichem Stemmen zur linken Wand, unangenehmes Dach mit einem Haken",
+     "von_z": 2216,
+     "bis_z": 2235,
+     "baustein": "Dach und Überhang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/112489161"
+    },
+    {
+     "name": "Seillänge 2, leichte, stellenweise polierte Platte bis zum großen Absatz in der Scharte zwischen den beiden Gipfeln",
+     "von_z": 2235,
+     "bis_z": 2270,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/112489161"
+    },
+    {
+     "name": "Seillänge 3, über Griffe zum Absatz und über steileres Gelände zum Gipfel, die letzten 6 m mit schlechterem Fels",
+     "von_z": 2270,
+     "bis_z": 2307,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/112489161"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/112489161",
+    "https://www.mountainproject.com/v/108243653",
+    "https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "https://www.summitpost.org/view_object.php?object_id=912108"
+   ],
+   "offen": "Belegt sind die Erstbegehung im September 1934 durch Ignazio Dibona, Pietro Apollonio und Dino Stefani (mountainproject, Seite gelesen), der Grad (UIAA V, 5.6 und 4c nach mountainproject, UIAA IV nach thecrag und gulliver, Suchtreffer), die Länge von etwa 91 m in drei Seillängen (mountainproject) oder 110 m (thecrag), der Verlauf mit dem Dach der ersten Seillänge, der Platte rechts der Kante, dem großen Absatz zwischen den Gipfeln und dem steileren Gelände zum Gipfel, der Abstieg mit zwei Abseilern von je 25 m an der Südseite zurück zum Einstieg, dazu die Warnung, das Seil nicht durch den Ring auf dem Gipfel zu ziehen. Die Quellen widersprechen sich im Vornamen von Stefani (Dino oder F.) und im Grad (IV oder V). Die Höhe des Torre Barancio (2307 m) nennt nur ein Suchtreffer von summitpost, der Einstieg (2216 m) ist aus der Länge geschätzt, die Höhen dazwischen sind geschätzt. Der Rang 3 ist angenommen.",
+   "gesucht": [
+    "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
+    "Torre del Barancio spigolo nord-ovest Dibona Apollonio Stefani prima salita anno Cinque Torri Torre Romana via normale camino",
+    "Abruf https://www.mountainproject.com/v/112489161",
+    "Abruf https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "Treffer https://www.mountainproject.com/v/108243653",
+    "Treffer https://www.summitpost.org/view_object.php?object_id=912108",
+    "Treffer https://www.gulliver.it/?p=796741"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CINQUE_TORRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg der Cima Nord",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Nicht genannt, die Seite von summitpost nennt weder Erstbegeher noch Jahr",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA III+, Gesamtlänge rund 180 m (summitpost)",
+   "grad_uiaa": "UIAA III+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Cinque Torri",
+     "lat": 46.50819,
+     "lon": 12.05475,
+     "z": 2137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg im Couloir zwischen Cima Ovest und Cima Nord (geschätzt)",
+     "lat": 46.50925,
+     "lon": 12.0516,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin der ersten Seillänge",
+     "lat": 46.50928,
+     "lon": 12.05164,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felszacken, Stand",
+     "lat": 46.5093,
+     "lon": 12.05167,
+     "z": 2235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fixseil über die ausgesetzte Wand",
+     "lat": 46.50938,
+     "lon": 12.05176,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Grande Cima Nord",
+     "lat": 46.50947,
+     "lon": 12.05182,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Scoiattoli um den Fuß der Cima Ovest in rund 20 Minuten zum Couloir",
+     "von_z": 2137,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillänge 1, Couloir und Kamin, im Grad III mit einer Stelle IV an Haken",
+     "von_z": 2200,
+     "bis_z": 2220,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillänge 2, Grad II bis III bis zu einem Stand am Felszacken",
+     "von_z": 2220,
+     "bis_z": 2235,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillänge 3, rund 100 m überwiegend Gehgelände, Stellen bis III+, ein Fixseil über eine ausgesetzte Wand",
+     "von_z": 2235,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillängen 4 und 5, rund 50 m durchgehend III+, ein Tunnel mit Schlingen hilft beim Queren, der Stand liegt wenige Meter unter dem Gipfel",
+     "von_z": 2300,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/torre-grande-cima-nord/331474",
+    "https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "https://planetmountain.com/en/crags/cinque-torri.html",
+    "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644"
+   ],
+   "offen": "Belegt sind der Grad UIAA III+, die Gesamtlänge von rund 180 m, der Zustieg vom Rifugio Scoiattoli in rund 20 Minuten zum Couloir, das die Cima Ovest von der Cima Nord trennt, die Seillängen mit den Graden (25, 15, 100 und zweimal 25 m), die Stände mit einbetonierten Eisenringen, der Abstieg auf demselben Weg in zwei Abseilern von 60 m oder in vier kürzeren, der gute Fels mit schmierigen Stellen und die Koordinaten 46.51015 N, 12.05054 E (summitpost), die aber fast auf dem Torre Quarta Alta liegen und hier nicht verwendet werden (summitpost). Erstbegeher und Jahr nennt keine gelesene Quelle. Dass dies der leichteste Weg auf den höchsten Gipfel ist, folgt aus den gelesenen Seiten (die Via delle Guide führt auf die Cima Ovest, die Via Miriam und die Via Finlandia sind schwerer), die Normalwege der Cima Sud sind nicht gelesen. Welcher Gipfel der höchste ist, ist nicht sicher, summitpost nennt die Cima Nord mit 2350 m, mountainproject und thecrag die Cima Sud mit 2361 m. Die Länge von 180 m schließt viel Gehgelände ein, der Höhenunterschied ist daher kleiner, der Einstieg (2200 m) ist geschätzt, die Höhen zwischen Einstieg und Gipfel sind aus den Seillängen geschätzt.",
+   "gesucht": [
+    "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
+    "Cinque Torri Torre Grande via Dimai Nascè via delle Guide Torre Inglese Torre Latina Torre Romana vie classiche prima salita anno",
+    "Abruf https://summitpost.org/torre-grande-cima-nord/331474",
+    "Abruf https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "Abruf https://planetmountain.com/en/crags/cinque-torri.html",
+    "Treffer https://summitpost.org/torre-quarta-alta/1007383",
+    "Treffer https://www.dolomiti.org/en/cortina/experiences/climbing/climbing-cinque-torri/"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CINQUE_TORRI_ABSTIEG",
+   "name": "Üblicher Abstieg, über den Normalweg der Cima Nord",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Nicht genannt, die Seite von summitpost nennt weder Erstbegeher noch Jahr",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA III+, Gesamtlänge rund 180 m (summitpost)",
+   "grad_uiaa": "UIAA III+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Cinque Torri",
+     "lat": 46.50819,
+     "lon": 12.05475,
+     "z": 2137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg im Couloir zwischen Cima Ovest und Cima Nord (geschätzt)",
+     "lat": 46.50925,
+     "lon": 12.0516,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin der ersten Seillänge",
+     "lat": 46.50928,
+     "lon": 12.05164,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felszacken, Stand",
+     "lat": 46.5093,
+     "lon": 12.05167,
+     "z": 2235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fixseil über die ausgesetzte Wand",
+     "lat": 46.50938,
+     "lon": 12.05176,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Grande Cima Nord",
+     "lat": 46.50947,
+     "lon": 12.05182,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Scoiattoli um den Fuß der Cima Ovest in rund 20 Minuten zum Couloir",
+     "von_z": 2137,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillänge 1, Couloir und Kamin, im Grad III mit einer Stelle IV an Haken",
+     "von_z": 2200,
+     "bis_z": 2220,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillänge 2, Grad II bis III bis zu einem Stand am Felszacken",
+     "von_z": 2220,
+     "bis_z": 2235,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillänge 3, rund 100 m überwiegend Gehgelände, Stellen bis III+, ein Fixseil über eine ausgesetzte Wand",
+     "von_z": 2235,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    },
+    {
+     "name": "Seillängen 4 und 5, rund 50 m durchgehend III+, ein Tunnel mit Schlingen hilft beim Queren, der Stand liegt wenige Meter unter dem Gipfel",
+     "von_z": 2300,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-grande-cima-nord/331474"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/torre-grande-cima-nord/331474",
+    "https://www.mountainproject.com/area/106502648/cinque-torri-group",
+    "https://planetmountain.com/en/crags/cinque-torri.html",
+    "https://summitpost.org/torre-grande-cima-ovest-via-della-guide/161644"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg der Cima Nord in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben, es geht also runter. Nach summitpost entweder in zwei Abseilern von 60 m oder in vier kürzeren Abseilern über denselben Weg, die Stände haben einbetonierte Eisenringe. Die Türme werden fast alle durch Abseilen verlassen, die Mehrseillängenrouten haben eigene Abseilstände (planetmountain). Von den anderen Routen verlassen die Via delle Guide, die Via Miriam und die Nordwestkante des Torre Barancio ihre Gipfel ebenfalls abseilend (mountainproject), zum Rifugio sind es dann wenige Minuten zu Fuß.",
+   "gesucht": [
+    "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
+    "Abruf https://summitpost.org/torre-grande-cima-nord/331474",
+    "Abruf https://planetmountain.com/en/crags/cinque-torri.html",
+    "Abruf https://www.mountainproject.com/route/106502679/via-delle-guide"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_CINQUE_TORRI_LEICHTESTER_WEG"
+  }
+ ]
+}

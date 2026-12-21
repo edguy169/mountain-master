@@ -232,7 +232,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Sorapiss (3205 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SORAPISS.json`
 - [x] Monte Cristallo (3221 m), 1, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MONTE_CRISTALLO.json`
 - [x] Antelao (3263 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_ANTELAO.json`
-- [ ] Cinque Torri (2361 m), 1, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CINQUE_TORRI.json`
+- [x] Cinque Torri (2361 m), 1, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CINQUE_TORRI.json`
 
 ## Stück 6.1 Chaltén mit Fitz Roy und Cerro Torre (17 Ziele, 122 Einträge)
 
