@@ -39,11 +39,11 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Gasherbrum I (8080 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I.json`
 - [x] Gasherbrum IV (7932 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_IV.json`
 - [x] Broad Peak Central (8011 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_BROAD_PEAK_CENTRAL.json`
-- [ ] Chogolisa I (7668 m), 3, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_I.json`
+- [x] Chogolisa I (7668 m), 3, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_I.json`
 - [x] Gasherbrum III (7946 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_III.json`
 - [ ] Mitre Peak (6010 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MITRE_PEAK.json`
 - [ ] Pioneer Peak (6501 m), 1, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_PIONEER_PEAK.json`
-- [ ] Chogolisa II (7654 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_II.json`
+- [x] Chogolisa II (7654 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_II.json`
 - [ ] Baltoro Kangri (7312 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_BALTORO_KANGRI.json`
 - [ ] Gasherbrum V (7147 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_V.json`
 - [ ] Gasherbrum VI (6979 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_VI.json`
