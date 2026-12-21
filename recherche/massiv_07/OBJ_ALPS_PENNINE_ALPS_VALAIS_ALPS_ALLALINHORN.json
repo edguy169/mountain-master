@@ -1,0 +1,496 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALLALINHORN",
+ "name": "Allalinhorn",
+ "hoehe": 4027,
+ "lat": 46.04614,
+ "lon": 7.89481,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, Normalweg ganz auf Gletscher",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/allalinhorn/150292"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Allalinhorn",
+   "lat": 46.04614,
+   "lon": 7.89481,
+   "z": 4027,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640"
+  },
+  {
+   "art": "huette",
+   "name": "Britanniahütte",
+   "lat": 46.06007,
+   "lon": 7.93507,
+   "z": 3027,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_BRITANNIA",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-britanniahuette-via-the-west-flank-965"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4027 m, 46.04614 / 7.89481; SummitPost 46.04581 / 7.89576). Britanniahütte 3027 m (SAC), Lage 46.06007 / 7.93507 (refuges.info, Luftbild). Die Bergstation Mittelallalin (3457 m) und das Feejoch haben keine gelesene Koordinate, ihre Lagen und alle Zwischenpunkte sind geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Koordinaten und Höhen am Hohlaubgrat, Neigung der Westflanke, Wegverlauf von Südwestgrat (Erstbesteigung 1856), Nordostgrat (Dübi 1882) und Südwand (Supersaxo 1886) nur im Hinweis, Lage von Mittelallalin und Feejoch.",
+ "routen": [
+  {
+   "id": "ROUTE_ALLALINHORN_WEST_FLANK_VIA_FEEJOCH",
+   "name": "Normalweg von Mittelallalin über das Feejoch (WNW-Grat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "erstbegeher": "Franz-Josef Andenmatten mit Leslie Stephen, F. W. Short, F. W. Jacomb, C. Fisher, Moritz Anthamatten, Peter Taugwalder und Johann Kronig, 1. August 1860",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD- (SAC), F+ (SummitPost), L (saas-fee.ch)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Mittelallalin",
+     "lat": 46.0525,
+     "lon": 7.906,
+     "z": 3457,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Richtung Feejoch",
+     "lat": 46.049,
+     "lon": 7.8945,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feejoch",
+     "lat": 46.0455,
+     "lon": 7.883,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "WNW-Grat Mitte",
+     "lat": 46.04588,
+     "lon": 7.89009,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Allalinhorn",
+     "lat": 46.04614,
+     "lon": 7.89481,
+     "z": 4027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation Mittelallalin über den Gletscher südwestwärts Richtung Feejoch, technisch leicht, viele Spalten",
+     "von_z": 3457,
+     "bis_z": 3820,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://Summitpost.org/allalinhorn-normal-route/977793"
+    },
+    {
+     "name": "Vom Feejoch auf dem WNW-Grat (Westflanke) zum Gipfel, Firn, kaum Schwierigkeiten",
+     "von_z": 3820,
+     "bis_z": 4027,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640",
+    "https://www.summitpost.org/allalinhorn/150292",
+    "https://summitpost.org/mountain/150292",
+    "https://Summitpost.org/allalinhorn-normal-route/977793",
+    "https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0",
+    "https://www.bergwelten.com/a/bergportrait-allalinhorn-4-027-m"
+   ],
+   "offen": "Normalweg von der Bergstation Mittelallalin über das Feejoch und den WNW-Grat (SAC: PD-, 2:15 bis 3 h, 571 m; SummitPost: F+, keine echten Schwierigkeiten, Feejoch 3820 m, in anderer Fassung 3826 m, Station 3457 m (SummitPost-Route; SAC 3456 m); saas-fee.ch: West-Flanke L; Wikipedia: Nordwestgrat PD, Schneetour). Das Feejoch steht bei Bergwelten mit 3826 m, bei SAC mit 3807 m, hier ist 3820 m gesetzt, die Lage ist ohnehin geschätzt. Die Platzhalter-ID „West Flank via Feejoch“ wird mit dem Normalweg gleichgesetzt, in den Quellen steht der Normalweg als WNW-Grat, Nordwestgrat und Westflanke. zermatt.swiss: der Normalweg (Nordwestgrat) wurde erstmals am 1. August 1860 von Franz-Josef Andenmatten mit Leslie Stephen, F. W. Short, Frederick William Jacomb, C. Fisher, Moritz Anthamatten, Peter Taugwalder und Johann Kronig begangen; Rang 4 und frei true sind eine Annahme (große Partie mit Führern). Die Erstbesteigung des Berges am 28. August 1856 (Edward Levi Ames mit Pfarrer Johann Josef Imseng und Franz-Josef Andenmatten) ging über den Südwestgrat, nicht über diese Linie. Mittelallalin ohne gelesene Koordinate, Station und Feejoch sind in der Lage geschätzt, ebenso die Höhen 3640 m und 3940 m. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Allalinhorn 4027 Normalweg Feejoch Hohlaubgrat Britanniahütte Erstbesteigung 1856 Route Schwierigkeit",
+    "Berghaus Fluhalp 2616 Zermatt coordinates latitude longitude Rimpfischhorn Rimpfischwänge approach",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640",
+    "Abruf https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ALLALINHORN_HOHLAUBGRAT_EAST_RIDGE",
+   "name": "Hohlaubgrat (Ostgrat) von der Britanniahütte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1887,
+   "erstbegeher": "Harold Ward Topham und C. H. Redall mit Aloys Supersaxo, 12. Juli 1887",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SummitPost-Route), AD (SummitPost-Berg), WS+ (saas-fee.ch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Britanniahütte",
+     "lat": 46.06007,
+     "lon": 7.93507,
+     "z": 3027,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hohlaubgletscher",
+     "lat": 46.05798,
+     "lon": 7.92903,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel unter dem Felsgrat",
+     "lat": 46.05311,
+     "lon": 7.91494,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": 46.04865,
+     "lon": 7.90206,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Allalinhorn",
+     "lat": 46.04614,
+     "lon": 7.89481,
+     "z": 4027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Hohlaubgletscher hinab, dann auf dem Pfad zum Strahlhorn nach rechts Richtung Allalinhorn",
+     "von_z": 3027,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hohlaubgrat-east-ridge/156872"
+    },
+    {
+     "name": "Der untere Felsgrat wird meist auf dem Gletscher umgangen, Alternativ Kraxelei II zum Schneesattel",
+     "von_z": 2950,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hohlaubgrat-east-ridge/156872"
+    },
+    {
+     "name": "Schneegrat mit steilerer Mitte bis zur Felsstufe, keine echte Schwierigkeit",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hohlaubgrat-east-ridge/156872"
+    },
+    {
+     "name": "Felsstufe direkt, Metallstangen als Standplätze, je nach Jahreszeit mit Schnee und Eis, dann Schneefeld zum Gipfel",
+     "von_z": 3850,
+     "bis_z": 4027,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hohlaubgrat-east-ridge/156872"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/hohlaubgrat-east-ridge/156872",
+    "https://www.summitpost.org/allalinhorn/150292",
+    "https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0",
+    "https://www.tourentipp.com/portal/touren/331/pdf/get",
+    "https://summitpost.org/mountain/150292"
+   ],
+   "offen": "Hohlaubgrat (Ostgrat) von der Britanniahütte (SummitPost-Route: PD, Schnee oder Eis bis 40 Grad, Fels bis II, die Felsstufe ist die Schlüsselstelle; SummitPost-Berg: AD, einiges gemischtes Klettern; saas-fee.ch: WS+; tourentipp: 1050 Hm, 6:30 h). Der Weg geht zuerst von der Hütte zum Hohlaubgletscher runter (3027 auf 2950 m, die 2950 m nennt der SAC bei der Rimpfischhorn-Westflanke). zermatt.swiss: Heinrich Dübi stieg am 27. Juli 1882 mit den Führern Alphons und Peter Supersaxo über den Nordostgrat auf und über den Hohlaubgrat ab; die erste Begehung des Hohlaubgrats im Aufstieg gelang am 12. Juli 1887 Harold Ward Topham und C. H. Redall mit dem Führer Aloys Supersaxo. Rang 4 und frei true sind eine Annahme; die Platzhalterliste nennt 1895 mit anderem Namen. Die Seite nennt außer dem Gipfel (rund 4000 m) keine Höhen, die Höhen von Sattel (3600 m) und Felsstufe (3850 m) und alle Lagen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Allalinhorn 4027 Normalweg Feejoch Hohlaubgrat Britanniahütte Erstbesteigung 1856 Route Schwierigkeit",
+    "Berghaus Fluhalp 2616 Zermatt coordinates latitude longitude Rimpfischhorn Rimpfischwänge approach",
+    "Abruf https://summitpost.org/hohlaubgrat-east-ridge/156872",
+    "Abruf https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ALLALINHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg von Mittelallalin über das Feejoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "erstbegeher": "Franz-Josef Andenmatten mit Leslie Stephen, F. W. Short, F. W. Jacomb, C. Fisher, Moritz Anthamatten, Peter Taugwalder und Johann Kronig, 1. August 1860",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD- (SAC), F+ (SummitPost), L (saas-fee.ch)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Mittelallalin",
+     "lat": 46.0525,
+     "lon": 7.906,
+     "z": 3457,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Richtung Feejoch",
+     "lat": 46.049,
+     "lon": 7.8945,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feejoch",
+     "lat": 46.0455,
+     "lon": 7.883,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "WNW-Grat Mitte",
+     "lat": 46.04588,
+     "lon": 7.89009,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Allalinhorn",
+     "lat": 46.04614,
+     "lon": 7.89481,
+     "z": 4027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation Mittelallalin über den Gletscher südwestwärts Richtung Feejoch, technisch leicht, viele Spalten",
+     "von_z": 3457,
+     "bis_z": 3820,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://Summitpost.org/allalinhorn-normal-route/977793"
+    },
+    {
+     "name": "Vom Feejoch auf dem WNW-Grat (Westflanke) zum Gipfel, Firn, kaum Schwierigkeiten",
+     "von_z": 3820,
+     "bis_z": 4027,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640",
+    "https://www.summitpost.org/allalinhorn/150292",
+    "https://summitpost.org/mountain/150292",
+    "https://Summitpost.org/allalinhorn-normal-route/977793",
+    "https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0",
+    "https://www.bergwelten.com/a/bergportrait-allalinhorn-4-027-m"
+   ],
+   "offen": "Wikipedia: leichteste Route Nordwestgrat, PD, Schneetour; SAC: PD- vom Mittelallalin. Gleiche Linie wie ROUTE_ALLALINHORN_WEST_FLANK_VIA_FEEJOCH.",
+   "gesucht": [
+    "Allalinhorn 4027 Normalweg Feejoch Hohlaubgrat Britanniahütte Erstbesteigung 1856 Route Schwierigkeit",
+    "Berghaus Fluhalp 2616 Zermatt coordinates latitude longitude Rimpfischhorn Rimpfischwänge approach",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640",
+    "Abruf https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ALLALINHORN_WEST_FLANK_VIA_FEEJOCH"
+  },
+  {
+   "id": "MM_NEU_ALLALINHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Normalweg zurück nach Mittelallalin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "erstbegeher": "Franz-Josef Andenmatten mit Leslie Stephen, F. W. Short, F. W. Jacomb, C. Fisher, Moritz Anthamatten, Peter Taugwalder und Johann Kronig, 1. August 1860",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD- (SAC), F+ (SummitPost), L (saas-fee.ch)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Mittelallalin",
+     "lat": 46.0525,
+     "lon": 7.906,
+     "z": 3457,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Richtung Feejoch",
+     "lat": 46.049,
+     "lon": 7.8945,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feejoch",
+     "lat": 46.0455,
+     "lon": 7.883,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "WNW-Grat Mitte",
+     "lat": 46.04588,
+     "lon": 7.89009,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Allalinhorn",
+     "lat": 46.04614,
+     "lon": 7.89481,
+     "z": 4027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation Mittelallalin über den Gletscher südwestwärts Richtung Feejoch, technisch leicht, viele Spalten",
+     "von_z": 3457,
+     "bis_z": 3820,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://Summitpost.org/allalinhorn-normal-route/977793"
+    },
+    {
+     "name": "Vom Feejoch auf dem WNW-Grat (Westflanke) zum Gipfel, Firn, kaum Schwierigkeiten",
+     "von_z": 3820,
+     "bis_z": 4027,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640",
+    "https://www.summitpost.org/allalinhorn/150292",
+    "https://summitpost.org/mountain/150292",
+    "https://Summitpost.org/allalinhorn-normal-route/977793",
+    "https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0",
+    "https://www.bergwelten.com/a/bergportrait-allalinhorn-4-027-m"
+   ],
+   "offen": "SummitPost beschreibt keinen Abstieg des Hohlaubgrats und legt den Normalweg nahe, runter. Gleiche Linie wie ROUTE_ALLALINHORN_WEST_FLANK_VIA_FEEJOCH.",
+   "gesucht": [
+    "Allalinhorn 4027 Normalweg Feejoch Hohlaubgrat Britanniahütte Erstbesteigung 1856 Route Schwierigkeit",
+    "Berghaus Fluhalp 2616 Zermatt coordinates latitude longitude Rimpfischhorn Rimpfischwänge approach",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/allalinhorn-7755/alpinism/from-mittelallalin-wnw-ridge-640",
+    "Abruf https://zermatt.swiss/p/allalinhorn-01tVj000005DnRWIA0"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ALLALINHORN_WEST_FLANK_VIA_FEEJOCH"
+  }
+ ]
+}

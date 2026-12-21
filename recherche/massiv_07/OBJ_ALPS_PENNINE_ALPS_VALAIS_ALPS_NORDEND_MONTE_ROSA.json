@@ -1,0 +1,663 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_NORDEND_MONTE_ROSA",
+ "name": "Nordend (Monte Rosa)",
+ "hoehe": 4608,
+ "lat": 45.94199,
+ "lon": 7.86993,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/nordend/150580"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Nordend",
+   "lat": 45.94199,
+   "lon": 7.86993,
+   "z": 4608,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.Wikipedia.org/wiki/Nordend"
+  },
+  {
+   "art": "huette",
+   "name": "Monte-Rosa-Hütte",
+   "lat": 45.95698,
+   "lon": 7.81459,
+   "z": 2883,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_MONTE_ROSA_HUT",
+   "quelle": "https://www.bergwelten.com/t/b/44757"
+  },
+  {
+   "art": "biwak",
+   "name": "Biwak Città di Gallarate",
+   "lat": 45.9445,
+   "lon": 7.878,
+   "z": 3970,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/cresta-santa-catherina-ne-ridge/156384"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4608 m, 45.94199 / 7.86993; Wikipedia 45.94222 / 7.87). Monte-Rosa-Hütte 2883 m, Lage 45.95698 / 7.81459. Silbersattel (4517 m) und Biwak Città di Gallarate (3970 m) ohne gelesene Koordinaten, ihre Lagen und alle Zwischenpunkte sind geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Heutige Verhältnisse am Silbersattel, Höhen von Zwischenpunkten des Silbersattelwegs, genauer Verlauf der Cresta di Santa Caterina (SummitPost verweist auf eine eigene Beschreibung), Lage des Biwaks. Weitere Routen (Südwestsporn Morshead 1877, Ostwand Brioschi 1876, Cresta del Poeta) stehen nur im Hinweis.",
+ "routen": [
+  {
+   "id": "ROUTE_NORDEND_MONTE_ROSA_NORMAL_ROUTE_VIA_SILBERSATTEL",
+   "name": "Normalweg über den Silbersattel von der Monte-Rosa-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "F. T. und E. N. Buxton und J. J. Cowell mit Michel Payot, 26. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+ (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Monte-Rosa-Hütte",
+     "lat": 45.95698,
+     "lon": 7.81459,
+     "z": 2883,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 3109",
+     "lat": 45.95497,
+     "lon": 7.8211,
+     "z": 3109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Gletscher",
+     "lat": 45.95329,
+     "lon": 7.82652,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte-Rosa-Gletscher oben",
+     "lat": 45.94189,
+     "lon": 7.86338,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silbersattel",
+     "lat": 45.94021,
+     "lon": 7.8688,
+     "z": 4517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nordend",
+     "lat": 45.94199,
+     "lon": 7.86993,
+     "z": 4608,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über die Moräne des Grenzgletschers oder etwas direkter über Felsplatten zu P. 3109",
+     "von_z": 2883,
+     "bis_z": 3109,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44757"
+    },
+    {
+     "name": "Nach Südwesten ansteigend zum Gletscher bei etwa 3250 m",
+     "von_z": 3109,
+     "bis_z": 3250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44757"
+    },
+    {
+     "name": "Monte-Rosa-Gletscher aufwärts, viele Spalten (aber weniger heimtückisch als der Grenzgletscher)",
+     "von_z": 3250,
+     "bis_z": 4450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/nordend/150580"
+    },
+    {
+     "name": "Aufstieg zum Silbersattel, Randspalten am Sattel",
+     "von_z": 4450,
+     "bis_z": 4517,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nordend/150580"
+    },
+    {
+     "name": "Vom Silbersattel auf dem Schneegrat nach Norden, meist leicht, gegen Ende eine Stelle II, Wechten (nicht zur italienischen Seite), nach trockenem Sommer Eis möglich",
+     "von_z": 4517,
+     "bis_z": 4608,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nordend/150580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/nordend/150580",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/460",
+    "https://summitpost.org/dufourspitze-italian-normal-route/877959",
+    "https://www.bergwelten.com/t/b/44757",
+    "https://www.Wikipedia.org/wiki/Nordend"
+   ],
+   "offen": "Normalweg von der Monte-Rosa-Hütte über den Monte-Rosa-Gletscher und den Silbersattel (SummitPost-Berg: PD+, 1850 m Aufstieg, 6 bis 10 h je nach Schnee; der Silbersattel steht mit 4517 m und an anderer Stelle 4515 m; SAC: Normalweg nicht unterschätzen, der Grat vom Silbersattel erweist sich oft als schwierig; Bergwelten: Hütte 2882 m, P. 3109, Gletscher bei etwa 3250 m; SummitPost-Route der Dufourspitze: Nordend über Nordwestflanke, Silbersattel und Südgrat PD, 5 bis 7 h; Abstieg auf derselben Route). Erstbesteigung am 26. August 1861 durch F. T. und E. N. Buxton und J. J. Cowell mit dem Führer Michel Payot über den Südsüdwestgrat (SummitPost; zermatt.swiss nennt Michel-Clément Payot, Edward North, John Jeremy Cowell, Thomas Fowell Buxton); dass dieser Südsüdwestgrat dem Grat vom Silbersattel entspricht, ist eine Annahme, ebenso Rang 4 und frei true. Die Monte-Rosa-Hütte nennt SummitPost an einer Stelle 2795 m (alte Hütte) und an anderer 2883 m, hier 2883 m (Lagerliste), Lage 45.95698 / 7.81459 aus den Daten zu Zumsteinspitze und Dufourspitze. Die Lage des Silbersattels und alle Zwischenpunkte sind geschätzt, die Höhe 4450 m ebenso. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Nordend Monte Rosa 4608 Normalweg Silbersattel Monte-Rosa-Hütte Erstbesteigung 1861 Cresta di Santa Caterina Nordend",
+    "Abruf https://summitpost.org/nordend/150580",
+    "Abruf https://www.bergwelten.com/t/b/44757"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NORDEND_MONTE_ROSA_CRESTA_DI_SANTA_CATERINA",
+   "name": "Cresta di Santa Caterina (Nordostgrat) vom Biwak Città di Gallarate",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "erstbegeher": "V. J. E. Ryan mit Georg und Joseph Lochmatter, 1906",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD, V+ (SummitPost)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak Città di Gallarate",
+     "lat": 45.9445,
+     "lon": 7.878,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jägerjoch",
+     "lat": 45.94437,
+     "lon": 7.8776,
+     "z": 3910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Grats",
+     "lat": 45.94412,
+     "lon": 7.87679,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 45.94299,
+     "lon": 7.87316,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nordend",
+     "lat": 45.94199,
+     "lon": 7.86993,
+     "z": 4608,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak hinunter zum großen Schneesattel des Jägerjochs",
+     "von_z": 3970,
+     "bis_z": 3910,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cresta-santa-catherina-ne-ridge/156384"
+    },
+    {
+     "name": "Vom Jägerjoch über leichte Felsen und Schnee zum Beginn des Grats bei etwa 4000 m",
+     "von_z": 3910,
+     "bis_z": 4000,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cresta-santa-catherina-ne-ridge/156384"
+    },
+    {
+     "name": "Cresta di Santa Caterina, vier Felsaufschwünge, V+ am ersten, etwa 400 m Felskletterei in gutem Fels",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cresta-santa-catherina-ne-ridge/156384"
+    },
+    {
+     "name": "Oberer Teil bis zum Gipfel, gemischt, nur grob skizziert",
+     "von_z": 4300,
+     "bis_z": 4608,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cresta-santa-catherina-ne-ridge/156384"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/cresta-santa-catherina-ne-ridge/156384",
+    "https://summitpost.org/nordend/150580",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/460"
+   ],
+   "offen": "Cresta di Santa Caterina (Nordostgrat). SummitPost (Routenseite): TD, V+ UIAA am ersten Felsaufschwung, 700 m Höhenunterschied, davon 450 m Grat; die Route folgt dem Grenzgrat vom Nordend hinunter zum großen Schneesattel des Jägerjochs (3910 m) mit vier Felsaufschwüngen, ist verglichen mit den Routen der Ostwand praktisch frei von objektiven Gefahren und hat rund 400 m Felskletterei in gutem Fels; Start an der Gornergratstation, weiter zum Biwak Città di Gallarate (CAI, 3970 m) nahe der Spitze des Jägerhorns nordöstlich des Nordend; Start auch von der Monte-Rosa-Hütte möglich; Abstieg über den Silbersattel zur Monte-Rosa-Hütte in etwa 3 h. Der Weg geht zuerst vom Biwak zum Jägerjoch runter (3970 auf 3910 m). Die erste Begehung nennt die SummitPost-Berg-Seite: V. J. E. Ryan mit Georg und Joseph Lochmatter 1906 (die Platzhalterliste nennt 1905); Rang 4 und frei true sind eine Annahme (Führer Lochmatter). Das Biwak hat keine gelesene Koordinate, seine Lage nordöstlich des Gipfels ist geschätzt, ebenso die Höhen 4000 m und 4300 m, die Lage des Gratansatzes und die Einteilung der Felsaufschwünge; der obere Teil ist nur grob skizziert. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Nordend Monte Rosa 4608 Normalweg Silbersattel Monte-Rosa-Hütte Erstbesteigung 1861 Cresta di Santa Caterina Nordend",
+    "Abruf https://summitpost.org/cresta-santa-catherina-ne-ridge/156384",
+    "Abruf https://summitpost.org/nordend/150580"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NORDEND_MONTE_ROSA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg über den Silbersattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "F. T. und E. N. Buxton und J. J. Cowell mit Michel Payot, 26. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+ (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Monte-Rosa-Hütte",
+     "lat": 45.95698,
+     "lon": 7.81459,
+     "z": 2883,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 3109",
+     "lat": 45.95497,
+     "lon": 7.8211,
+     "z": 3109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Gletscher",
+     "lat": 45.95329,
+     "lon": 7.82652,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte-Rosa-Gletscher oben",
+     "lat": 45.94189,
+     "lon": 7.86338,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silbersattel",
+     "lat": 45.94021,
+     "lon": 7.8688,
+     "z": 4517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nordend",
+     "lat": 45.94199,
+     "lon": 7.86993,
+     "z": 4608,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über die Moräne des Grenzgletschers oder etwas direkter über Felsplatten zu P. 3109",
+     "von_z": 2883,
+     "bis_z": 3109,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44757"
+    },
+    {
+     "name": "Nach Südwesten ansteigend zum Gletscher bei etwa 3250 m",
+     "von_z": 3109,
+     "bis_z": 3250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44757"
+    },
+    {
+     "name": "Monte-Rosa-Gletscher aufwärts, viele Spalten (aber weniger heimtückisch als der Grenzgletscher)",
+     "von_z": 3250,
+     "bis_z": 4450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/nordend/150580"
+    },
+    {
+     "name": "Aufstieg zum Silbersattel, Randspalten am Sattel",
+     "von_z": 4450,
+     "bis_z": 4517,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nordend/150580"
+    },
+    {
+     "name": "Vom Silbersattel auf dem Schneegrat nach Norden, meist leicht, gegen Ende eine Stelle II, Wechten (nicht zur italienischen Seite), nach trockenem Sommer Eis möglich",
+     "von_z": 4517,
+     "bis_z": 4608,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nordend/150580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/nordend/150580",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/460",
+    "https://summitpost.org/dufourspitze-italian-normal-route/877959",
+    "https://www.bergwelten.com/t/b/44757",
+    "https://www.Wikipedia.org/wiki/Nordend"
+   ],
+   "offen": "SummitPost nennt den Anstieg über den Silbersattel die Normalroute (Südgrat, PD). Gleiche Linie wie ROUTE_NORDEND_MONTE_ROSA_NORMAL_ROUTE_VIA_SILBERSATTEL.",
+   "gesucht": [
+    "Nordend Monte Rosa 4608 Normalweg Silbersattel Monte-Rosa-Hütte Erstbesteigung 1861 Cresta di Santa Caterina Nordend",
+    "Abruf https://summitpost.org/nordend/150580",
+    "Abruf https://www.bergwelten.com/t/b/44757"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NORDEND_MONTE_ROSA_NORMAL_ROUTE_VIA_SILBERSATTEL"
+  },
+  {
+   "id": "MM_NEU_NORDEND_MONTE_ROSA_ABSTIEG",
+   "name": "Üblicher Abstieg: über die Aufstiegsroute zur Monte-Rosa-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "F. T. und E. N. Buxton und J. J. Cowell mit Michel Payot, 26. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+ (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Monte-Rosa-Hütte",
+     "lat": 45.95698,
+     "lon": 7.81459,
+     "z": 2883,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 3109",
+     "lat": 45.95497,
+     "lon": 7.8211,
+     "z": 3109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Gletscher",
+     "lat": 45.95329,
+     "lon": 7.82652,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte-Rosa-Gletscher oben",
+     "lat": 45.94189,
+     "lon": 7.86338,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silbersattel",
+     "lat": 45.94021,
+     "lon": 7.8688,
+     "z": 4517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nordend",
+     "lat": 45.94199,
+     "lon": 7.86993,
+     "z": 4608,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über die Moräne des Grenzgletschers oder etwas direkter über Felsplatten zu P. 3109",
+     "von_z": 2883,
+     "bis_z": 3109,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44757"
+    },
+    {
+     "name": "Nach Südwesten ansteigend zum Gletscher bei etwa 3250 m",
+     "von_z": 3109,
+     "bis_z": 3250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44757"
+    },
+    {
+     "name": "Monte-Rosa-Gletscher aufwärts, viele Spalten (aber weniger heimtückisch als der Grenzgletscher)",
+     "von_z": 3250,
+     "bis_z": 4450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/nordend/150580"
+    },
+    {
+     "name": "Aufstieg zum Silbersattel, Randspalten am Sattel",
+     "von_z": 4450,
+     "bis_z": 4517,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nordend/150580"
+    },
+    {
+     "name": "Vom Silbersattel auf dem Schneegrat nach Norden, meist leicht, gegen Ende eine Stelle II, Wechten (nicht zur italienischen Seite), nach trockenem Sommer Eis möglich",
+     "von_z": 4517,
+     "bis_z": 4608,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nordend/150580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/nordend/150580",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/460",
+    "https://summitpost.org/dufourspitze-italian-normal-route/877959",
+    "https://www.bergwelten.com/t/b/44757",
+    "https://www.Wikipedia.org/wiki/Nordend"
+   ],
+   "offen": "SummitPost und Bergwelten: Abstieg auf derselben Route zurück, runter; auch der Abstieg von der Cresta di Santa Caterina geht über den Silbersattel zur Monte-Rosa-Hütte. Gleiche Linie wie ROUTE_NORDEND_MONTE_ROSA_NORMAL_ROUTE_VIA_SILBERSATTEL.",
+   "gesucht": [
+    "Nordend Monte Rosa 4608 Normalweg Silbersattel Monte-Rosa-Hütte Erstbesteigung 1861 Cresta di Santa Caterina Nordend",
+    "Abruf https://summitpost.org/nordend/150580",
+    "Abruf https://www.bergwelten.com/t/b/44757"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NORDEND_MONTE_ROSA_NORMAL_ROUTE_VIA_SILBERSATTEL"
+  }
+ ]
+}
