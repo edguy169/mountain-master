@@ -1,0 +1,992 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_CIMA_DELLA_VEZZANA",
+ "name": "Cima della Vezzana",
+ "hoehe": 3192,
+ "lat": 46.28947,
+ "lon": 11.83032,
+ "gestein": [
+  {
+   "was": "Cima della Vezzana, Wege und Gipfelgrat",
+   "gestein": "Die gelesenen Quellen nennen die Gesteinsart nicht, sie sprechen nur von felsigen Wänden, Geröllhängen und einem weiß-sandigen Plateau in der Valle delle Comelle (summitpost), der Gipfelgrat ist ein einfacher Felsgrat mit roten Markierungen",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Cima della Vezzana",
+   "lat": 46.28947,
+   "lon": 11.83032,
+   "z": 3192,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Summitpost.org/cima-della-vezzana/154847",
+   "bemerkung": "Höhe 3192 m nach summitpost, trentino.com und wikipedia, höchster Gipfel der Pale di San Martino. Summitpost nennt 46,28970 Nord und 11,82980 Ost, die Massivliste 46,28947 und 11,83032, wikipedia nennt einen groben Wert (46,25 Nord, 11,86722 Ost), der nicht übernommen ist"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Rosetta (Giovanni Pedrotti)",
+   "lat": 46.2722,
+   "lon": 11.8065,
+   "z": 2581,
+   "genau": "geschätzt",
+   "baujahr": 1889,
+   "lager": 70,
+   "quelle": "https://www.planetmountain.com/en/mountain-huts/rifugio-rosetta-giovanni-pedrotti-val-cismon.html",
+   "bemerkung": "Höhe 2581 m und 70 Betten nach planetmountain und bergwelten (summitpost nennt 2578 m), gebaut 1889 nach bergwelten. Ausgangspunkt der Normalroute, von der Bergstation der Seilbahn 15 Minuten zu Fuß. Lage nur grob geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Passo del Travignolo (Forcella del Travignolo)",
+   "lat": 46.2872,
+   "lon": 11.8272,
+   "z": 2925,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396",
+   "bemerkung": "Höhe 2925 m nach summitpost, gulliver.it nennt 2938 m. Er trennt die Cima della Vezzana vom Cimon della Pala (trentino.com). Lage zwischen beiden Gipfeln geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Passo Bettega",
+   "lat": 46.2775,
+   "lon": 11.815,
+   "z": 2667,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396",
+   "bemerkung": "Höhe 2667 m nach summitpost. Lage geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Fiamme Gialle",
+   "lat": 46.2848,
+   "lon": 11.8236,
+   "z": 3005,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 9,
+   "quelle": "https://www.planetmountain.com/it/rifugi/bivacco-fiamme-gialle-val-cismon.html",
+   "bemerkung": "Höhe 3005 m nach summitpost und planetmountain, 9 Plätze nach planetmountain. Ein Weg zweigt am Passo del Travignolo links dorthin ab, der Weg zum Gipfel geht rechts weiter (summitpost). Der heutige Stand ist offen, eine Bildunterschrift bei planetmountain nennt das Biwak das alte. Lage geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3192 m (summitpost, trentino.com, wikipedia). Rifugio Rosetta 2581 m (planetmountain, summitpost nennt 2578 m), Passo del Travignolo 2925 m (summitpost, gulliver.it nennt 2938 m), Passo Bettega 2667 m, Sattel vor dem Gipfelgrat 3050 m, Bivacco Fiamme Gialle 3005 m (summitpost). Das Bivacco Brunner in der Valle Strut ist nur als Name belegt, eine Höhe nennt keine gelesene Quelle und es steht deshalb nicht unter den Orten. Die Lage aller Hütten, Pässe und Punkte ist nur grob geschätzt. Das Höhenraster ist an den Wänden unbrauchbar, die Höhen der Wegpunkte sind aus den Angaben der Quellen verteilt.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Eine Kletterroute durch die Nord- oder Südwand der Cima della Vezzana mit Name, Erstbegeher, Grad und Verlauf fand keine Suche, die Wände sind nach den gelesenen Quellen vor allem für den Gletscher, Eisrinnen und Wege bekannt. Die Via Ferrata Bolver-Lugli führt zum Bivacco Fiamme Gialle und von dort in rund einer Stunde auf die Vezzana (mono.gulliver.it, nur als Suchtreffer gelesen), sie ist bei der Datei des Cimon della Pala eingetragen und hier nicht doppelt aufgenommen. Die Seiten von planetmountain zur Normalroute und zur Ferrata Gabitta d'Ignoti und die Routenseite von summitpost zum Canalino del Travignolo ließen sich nicht abrufen, ihre Angaben stammen nur aus den Suchtreffern. Das Baujahr der Ferrata Gabitta d'Ignoti und des Bivacco Brunner nennt keine gelesene Seite.",
+ "routen": [
+  {
+   "id": "ROUTE_CIMA_DELLA_VEZZANA_SOUTH_RIDGE_FROM_PASSO_TRAVIGNOLO",
+   "name": "Normalweg von Süden über die Valle dei Cantoni und den Passo del Travignolo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1902,
+   "erstbegeher": "A. und G. von Radiis im August 1902 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (gulliver.it, Südwestroute von der Rosetta-Hütte), einige Stellen I UIAA (summitpost), 610 Höhenmeter und etwas mehr als 3 Stunden vom Rifugio Rosetta",
+   "grad_uiaa": "Fels 1 (I), Eis 2 bei Schnee",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Rosetta (Pedrotti)",
+     "lat": 46.2722,
+     "lon": 11.8065,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo Bettega",
+     "lat": 46.2775,
+     "lon": 11.815,
+     "z": 2667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talgrund der Valle dei Cantoni",
+     "lat": 46.28,
+     "lon": 11.8225,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Couloir unter dem Passo del Travignolo",
+     "lat": 46.285,
+     "lon": 11.8255,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Travignolo",
+     "lat": 46.2872,
+     "lon": 11.8272,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf 3050 m vor dem Gipfelgrat",
+     "lat": 46.2885,
+     "lon": 11.829,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima della Vezzana",
+     "lat": 46.28947,
+     "lon": 11.83032,
+     "z": 3192,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg Nr. 716 zum Passo Bettega, die Felswände der Pale di San Martino rechts",
+     "von_z": 2581,
+     "bis_z": 2667,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Vom Passo Bettega runter in die Valle dei Cantoni",
+     "von_z": 2667,
+     "bis_z": 2540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Durch die Valle dei Cantoni hinauf Richtung Passo del Travignolo, Schneefelder je nach Jahreszeit",
+     "von_z": 2540,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Steiler Couloir unter dem Passo del Travignolo, im Juni und Anfang Juli Steigeisen",
+     "von_z": 2800,
+     "bis_z": 2925,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Geröllhang, teils mit Schnee, zum Sattel, links davon eine Spalte mit Warnschild",
+     "von_z": 2925,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Einfacher Felsgrat mit roter Markierung nach links zum Gipfel, einige Stellen I",
+     "von_z": 3050,
+     "bis_z": 3192,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "https://www.gulliver.it/?p=459173",
+    "https://en.wikipedia.org/wiki/Vezzana",
+    "https://Summitpost.org/cima-della-vezzana/154847",
+    "https://www.bergwelten.com/t/b/47787"
+   ],
+   "offen": "Belegt sind der Verlauf mit den Höhen (Passo Bettega 2667 m, Passo del Travignolo 2925 m, Sattel 3050 m), die Zeit und der Grad (summitpost). Das Jahr 1902 gilt nach summitpost für diese Route, es ist eine einzige Quelle und deshalb wahrscheinlich, nicht belegt. Wikipedia nennt für die erste Besteigung des Berges den 5. September 1872 über den Gletscher im Norden, trentino.com und summitpost nennen 1878, das ist eine andere Linie. Der Eintrag der Liste nennt 1878 und heißt Südgrat, die Quellen sagen für diese Route nichts von einem Südgrat, der Name ist aus der Liste übernommen. Die Lage der Punkte ist geschätzt, der Weg geht vom Passo Bettega runter in die Valle dei Cantoni auf rund 2540 m und danach wieder rauf. Der Schnee schwankt stark, im Juni und Anfang Juli braucht man Steigeisen",
+   "gesucht": [
+    "Cima della Vezzana Normalweg Erstbesteigung 1872 Pale di San Martino Route Schwierigkeit Passo Travignolo Biwak",
+    "Cima della Vezzana via normale ghiacciaio del Travignolo parete nord via classica prima salita Pale di San Martino",
+    "Abruf https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "Abruf https://www.gulliver.it/?p=459173",
+    "Abruf https://en.wikipedia.org/wiki/Vezzana",
+    "Treffer https://Summitpost.org/cima-della-vezzana/154847",
+    "Treffer https://www.bergwelten.com/t/b/47787",
+    "Treffer https://mono.gulliver.it/itinerari/vezzana-cima-bolver-lugli"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_CIMA_DELLA_VEZZANA_VAL_STRUT_EAST_ROUTE",
+   "name": "Ostroute durch die Valle Strut mit der Ferrata Gabitta d'Ignoti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Nicht belegt, die erste Begehung dieser Route nennt keine gelesene Quelle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kurze leichte Ferrata, Schwierigkeit mittel (planetmountain), Felsstellen im Grad I (hiking-buddies), rund 1000 m Aufstieg und 6 Stunden für die ganze Runde (planetmountain)",
+   "grad_uiaa": "Fels 2 (Ferrata)",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Rosetta (Pedrotti)",
+     "lat": 46.2722,
+     "lon": 11.8065,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Valle delle Comelle, weißer Sandboden",
+     "lat": 46.279,
+     "lon": 11.842,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mündung der Valle Strut",
+     "lat": 46.286,
+     "lon": 11.844,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivacco Brunner in der Valle Strut",
+     "lat": 46.288,
+     "lon": 11.842,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Gletscher der Valle Strut",
+     "lat": 46.29,
+     "lon": 11.838,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ferrata Gabitta d'Ignoti",
+     "lat": 46.2912,
+     "lon": 11.8335,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Ferrata und Schutt unter dem Gipfel",
+     "lat": 46.291,
+     "lon": 11.832,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima della Vezzana",
+     "lat": 46.28947,
+     "lon": 11.83032,
+     "z": 3192,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg Nr. 703 von der Hütte runter zum weißen Sandboden der Valle delle Comelle",
+     "von_z": 2581,
+     "bis_z": 2280,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Valle delle Comelle und Valle Strut hinauf bis zum Bivacco Brunner, auf dem Weg bleiben",
+     "von_z": 2280,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ferrata-gabitta-d-ignoti-e-cima-vezzana-cima-vezzana.html"
+    },
+    {
+     "name": "Kleiner Gletscher der Valle Strut, Zustand vorher erfragen, im Juli 2004 ohne Steigeisen begangen",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Felsstufen im Grad I bis zur Ferrata",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hiking-buddies.com/routes/routes_list/409"
+    },
+    {
+     "name": "Kurze und leichte Ferrata Gabitta d'Ignoti mit Drahtseil, rund 120 m, nicht zwingend",
+     "von_z": 2900,
+     "bis_z": 3050,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ferrata-gabitta-d-ignoti-e-cima-vezzana-cima-vezzana.html"
+    },
+    {
+     "name": "Rotmarkierte Geröllrinne (Weg 716) und Felsgrat zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3192,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ferrata-gabitta-d-ignoti-e-cima-vezzana-cima-vezzana.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "https://www.planetmountain.com/it/itinerari/via-ferrata-gabitta-d-ignoti-e-cima-vezzana-cima-vezzana.html",
+    "https://www.visitdolomitibellunesi.com/en/what-to-do/hiking/ferrate/gabitta-d-ignoti-via-ferrata",
+    "https://www.hiking-buddies.com/routes/routes_list/409"
+   ],
+   "offen": "Belegt sind die Stationen der Route (Weg 703, Valle delle Comelle, Valle Strut, Bivacco Brunner, kleiner Gletscher, Ferrata Gabitta d'Ignoti mit rund 120 m, Weg 716 zum Gipfel), die Schwierigkeit und die Gesamtzeit. Die Höhen (außer dem Sandboden bei rund 2280 m, das ergibt sich aus den 300 m unter der Hütte in summitpost), die Reihenfolge der Zwischenpunkte und die Lage sind geschätzt. Planetmountain nennt die Runde in beiden Richtungen, summitpost beschreibt den Abstieg durch die Valle Strut, hier ist sie im Aufstieg angegeben. Der Weg geht erst von der Hütte runter in die Valle delle Comelle auf rund 2280 m. Das Jahr der Ferrata, ihr Erbauer und die erste Begehung der Route nennt keine gelesene Quelle, auch nicht nach drei Suchen. Der Eintrag der Liste nennt 1930 und heißt Val Strut Ost, ein Jahr und Erstbegeher fehlen in den Quellen, es bleibt ohne Jahr und ohne Angabe, ob die Route vor 1963 bestand. Das Bivacco Brunner ist nur als Name belegt, seine Höhe nennt keine gelesene Quelle",
+   "gesucht": [
+    "Cima della Vezzana Normalweg Erstbesteigung 1872 Pale di San Martino Route Schwierigkeit Passo Travignolo Biwak",
+    "Ferrata Gabitta d'Ignoti Cima Vezzana Valle Strut ghiacciaio Val delle Comelle Rosetta descrizione ferrata anno",
+    "Abruf https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "Treffer https://www.planetmountain.com/it/itinerari/via-ferrata-gabitta-d-ignoti-e-cima-vezzana-cima-vezzana.html",
+    "Treffer https://www.visitdolomitibellunesi.com/en/what-to-do/hiking/ferrate/gabitta-d-ignoti-via-ferrata",
+    "Treffer https://www.hiking-buddies.com/routes/routes_list/409",
+    "Treffer https://www.summitpost.org/cima-della-vezzana/climbers-log/154847",
+    "Treffer https://www.sanmartino.com/en/itineraries/colverde-ferrata-bolver-lugli-vezzana-rifugio-pedrotti"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CIMA_DELLA_VEZZANA_CANALINO_DEL_TRAVIGNOLO",
+   "name": "Canalino del Travignolo, Nordroute über den Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1872,
+   "erstbegeher": "Douglas William Freshfield und Charles Comyns Tucker am 5. September 1872 (wikipedia, planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Alpin PD (summitpost), 1300 m Aufstieg (planetmountain), als Skitour begangen (summitpost)",
+   "grad_uiaa": "Eis 3, Fels 1 (PD)",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Val Venegia, Beginn der Route",
+     "lat": 46.301,
+     "lon": 11.814,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vallone unter dem Ghiacciaio del Travignolo",
+     "lat": 46.29687,
+     "lon": 11.81795,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Reste des Ghiacciaio del Travignolo",
+     "lat": 46.29353,
+     "lon": 11.82114,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des steilen Endcanalone",
+     "lat": 46.28987,
+     "lon": 11.82465,
+     "z": 2725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Travignolo",
+     "lat": 46.2872,
+     "lon": 11.8272,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf 3050 m vor dem Gipfelgrat",
+     "lat": 46.2885,
+     "lon": 11.829,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima della Vezzana",
+     "lat": 46.28947,
+     "lon": 11.83032,
+     "z": 3192,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Val Venegia und unteres Vallone zum Gletscherrest",
+     "von_z": 1890,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/cima-della-vezzana.html"
+    },
+    {
+     "name": "Weite Mulde des Ghiacciaio del Travignolo, heute stark zurückgegangen",
+     "von_z": 2450,
+     "bis_z": 2725,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/cima-della-vezzana.html"
+    },
+    {
+     "name": "Steiler Endcanalone der Westseite, rund 200 m, die Wechte an der Forcella vermeiden",
+     "von_z": 2725,
+     "bis_z": 2925,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/cima-della-vezzana.html"
+    },
+    {
+     "name": "Vom Passo del Travignolo über leichte Hänge, Schnee oder leichten Fels zum Sattel",
+     "von_z": 2925,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-della-vezzana-via-canalino-del-travignolo/167254"
+    },
+    {
+     "name": "Gipfelgrat mit Fels und Schnee zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3192,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-della-vezzana-via-canalino-del-travignolo/167254"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/cima-della-vezzana-via-canalino-del-travignolo/167254",
+    "https://www.planetmountain.com/it/itinerari/cima-della-vezzana.html",
+    "https://en.wikipedia.org/wiki/Vezzana",
+    "https://www.summitpost.org/show/route_link.pl/route_id/6600/object_id/5799"
+   ],
+   "offen": "Belegt sind Name, Grad PD, Jahr und Erstbegeher, dass der Aufstieg vom Val Venegia über den Gletscher des Travignolo und den Passo del Travignolo führt (wikipedia, summitpost, planetmountain), dazu der steile Endcanalone von rund 200 m unter der Forcella und die Wechte dort. Der Fuß der Route ist aus den 1300 m Aufstieg bei planetmountain zu rund 1890 m gerechnet, alle Zwischenhöhen, die Neigungen und die Lage sind geschätzt. Das Jahr ist wahrscheinlich 1872, summitpost und trentino.com nennen 1878 (summitpost schreibt Juni 1878), wikipedia und planetmountain nennen September 1872, dazu verweist wikipedia auf den Alpine Journal 1872. Wikipedia sagt, die beiden seien ohne Führer gegangen. Die Seiten von summitpost und planetmountain waren zum Teil nicht abrufbar, Verlauf und Zeiten stehen nur in den gelesenen Suchtreffern, der Gletscher ist heute stark geschwunden (planetmountain)",
+   "gesucht": [
+    "Cima della Vezzana Normalweg Erstbesteigung 1872 Pale di San Martino Route Schwierigkeit Passo Travignolo Biwak",
+    "Cima della Vezzana via normale ghiacciaio del Travignolo parete nord via classica prima salita Pale di San Martino",
+    "Cima della Vezzana parete nord parete sud via di roccia prima salita Vezzana Nordwand Südwand Kletterroute Erstbegeher Seillängen Grad",
+    "Abruf https://en.wikipedia.org/wiki/Vezzana",
+    "Treffer https://www.summitpost.org/cima-della-vezzana-via-canalino-del-travignolo/167254",
+    "Treffer https://www.summitpost.org/show/route_link.pl/route_id/6600/object_id/5799",
+    "Treffer https://www.planetmountain.com/it/itinerari/cima-della-vezzana.html",
+    "Treffer https://www.trentino.com/en/highlights/nature-and-landscape/mountains-in-trentino/dolomites/pale-di-san-martino/vezzana",
+    "Treffer https://www.trentino.com/de/highlights/natur-und-landschaft/gebirge-im-trentino/dolomiten/palagruppe/cima-vezzana/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CIMA_DELLA_VEZZANA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg von Süden",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1902,
+   "erstbegeher": "A. und G. von Radiis im August 1902 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (gulliver.it, Südwestroute von der Rosetta-Hütte), einige Stellen I UIAA (summitpost), 610 Höhenmeter und etwas mehr als 3 Stunden vom Rifugio Rosetta",
+   "grad_uiaa": "Fels 1 (I), Eis 2 bei Schnee",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Rosetta (Pedrotti)",
+     "lat": 46.2722,
+     "lon": 11.8065,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo Bettega",
+     "lat": 46.2775,
+     "lon": 11.815,
+     "z": 2667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talgrund der Valle dei Cantoni",
+     "lat": 46.28,
+     "lon": 11.8225,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Couloir unter dem Passo del Travignolo",
+     "lat": 46.285,
+     "lon": 11.8255,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Travignolo",
+     "lat": 46.2872,
+     "lon": 11.8272,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf 3050 m vor dem Gipfelgrat",
+     "lat": 46.2885,
+     "lon": 11.829,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima della Vezzana",
+     "lat": 46.28947,
+     "lon": 11.83032,
+     "z": 3192,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg Nr. 716 zum Passo Bettega, die Felswände der Pale di San Martino rechts",
+     "von_z": 2581,
+     "bis_z": 2667,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Vom Passo Bettega runter in die Valle dei Cantoni",
+     "von_z": 2667,
+     "bis_z": 2540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Durch die Valle dei Cantoni hinauf Richtung Passo del Travignolo, Schneefelder je nach Jahreszeit",
+     "von_z": 2540,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Steiler Couloir unter dem Passo del Travignolo, im Juni und Anfang Juli Steigeisen",
+     "von_z": 2800,
+     "bis_z": 2925,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Geröllhang, teils mit Schnee, zum Sattel, links davon eine Spalte mit Warnschild",
+     "von_z": 2925,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Einfacher Felsgrat mit roter Markierung nach links zum Gipfel, einige Stellen I",
+     "von_z": 3050,
+     "bis_z": 3192,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "https://www.gulliver.it/?p=459173",
+    "https://en.wikipedia.org/wiki/Vezzana",
+    "https://Summitpost.org/cima-della-vezzana/154847",
+    "https://www.bergwelten.com/t/b/47787"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg von Süden, nach trentino.com ein technisch nicht sehr anspruchsvoller Weg, nach summitpost mit einigen Stellen im ersten Grad. Der Weg geht vom Passo Bettega erst runter in die Valle dei Cantoni auf rund 2540 m und danach rauf.",
+   "gesucht": [
+    "Cima della Vezzana Normalweg Erstbesteigung 1872 Pale di San Martino Route Schwierigkeit Passo Travignolo Biwak",
+    "Abruf https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "Treffer https://www.trentino.com/en/highlights/nature-and-landscape/mountains-in-trentino/dolomites/pale-di-san-martino/vezzana"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_CIMA_DELLA_VEZZANA_SOUTH_RIDGE_FROM_PASSO_TRAVIGNOLO"
+  },
+  {
+   "id": "MM_NEU_CIMA_DELLA_VEZZANA_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg zurück zur Rosetta-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1902,
+   "erstbegeher": "A. und G. von Radiis im August 1902 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (gulliver.it, Südwestroute von der Rosetta-Hütte), einige Stellen I UIAA (summitpost), 610 Höhenmeter und etwas mehr als 3 Stunden vom Rifugio Rosetta",
+   "grad_uiaa": "Fels 1 (I), Eis 2 bei Schnee",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Rosetta (Pedrotti)",
+     "lat": 46.2722,
+     "lon": 11.8065,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo Bettega",
+     "lat": 46.2775,
+     "lon": 11.815,
+     "z": 2667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talgrund der Valle dei Cantoni",
+     "lat": 46.28,
+     "lon": 11.8225,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Couloir unter dem Passo del Travignolo",
+     "lat": 46.285,
+     "lon": 11.8255,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Travignolo",
+     "lat": 46.2872,
+     "lon": 11.8272,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf 3050 m vor dem Gipfelgrat",
+     "lat": 46.2885,
+     "lon": 11.829,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima della Vezzana",
+     "lat": 46.28947,
+     "lon": 11.83032,
+     "z": 3192,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg Nr. 716 zum Passo Bettega, die Felswände der Pale di San Martino rechts",
+     "von_z": 2581,
+     "bis_z": 2667,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Vom Passo Bettega runter in die Valle dei Cantoni",
+     "von_z": 2667,
+     "bis_z": 2540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Durch die Valle dei Cantoni hinauf Richtung Passo del Travignolo, Schneefelder je nach Jahreszeit",
+     "von_z": 2540,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Steiler Couloir unter dem Passo del Travignolo, im Juni und Anfang Juli Steigeisen",
+     "von_z": 2800,
+     "bis_z": 2925,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Geröllhang, teils mit Schnee, zum Sattel, links davon eine Spalte mit Warnschild",
+     "von_z": 2925,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    },
+    {
+     "name": "Einfacher Felsgrat mit roter Markierung nach links zum Gipfel, einige Stellen I",
+     "von_z": 3050,
+     "bis_z": 3192,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-val-dei-cantoni/167396"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "https://www.gulliver.it/?p=459173",
+    "https://en.wikipedia.org/wiki/Vezzana",
+    "https://Summitpost.org/cima-della-vezzana/154847",
+    "https://www.bergwelten.com/t/b/47787"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben. 3,5 bis 4 Stunden bis zur Hütte (summitpost). Man geht im Abstieg vom Gipfel runter bis in die Valle dei Cantoni und am Ende wieder rauf zum Passo Bettega. Summitpost empfiehlt als Abstieg die Runde durch die Valle Strut und die Valle delle Comelle.",
+   "gesucht": [
+    "Cima della Vezzana Normalweg Erstbesteigung 1872 Pale di San Martino Route Schwierigkeit Passo Travignolo Biwak",
+    "Abruf https://summitpost.org/normal-route-val-dei-cantoni/167396",
+    "Treffer https://www.summitpost.org/cima-della-vezzana/climbers-log/154847"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_CIMA_DELLA_VEZZANA_SOUTH_RIDGE_FROM_PASSO_TRAVIGNOLO"
+  }
+ ]
+}
