@@ -129,4 +129,5 @@ Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Kla
 
 - **Neu im Verfahren.** Große Stücke werden in Einheiten entlang der Täler gebaut und zusammengesetzt (`stueck.py`), Gefahren einmal für das ganze Stück (`gefahren.py`), Grenze im Tal (`grenze.py`), Nebengipfel (`nebengipfel.py`), Nachtrag ohne Neubau (`nachtrag.py`). Beschrieben in `verfahren/BAUPLAN.md` und `FORMAT.md` (jeweils am Ende).
 - **Zu entscheiden** (Einzelheiten in `massive/massiv_06_eiger_moench_jungfrau/offen.md`): Größe des Stücks, Eichung der Lawinen, drei Routen mit unpassenden Wegpunkten, Felsrouten über Eis. Im Yosemite-Tal die Frage, ob das Rechteck bleibt.
+- **Ansicht.** Das private Artifact ist um das Stück ergänzt (Stand 1797825073-bf27). Dort liegt das Gelände des großen Stücks auf 10 m statt 5 m, sonst wären es zu viele Dateien. Felder, Wandnetze und Routen sind vollständig. Dateien über 20 MB sind in Teile zerlegt (`teile.json`).
 - **Neu bauen.** `sh verfahren/bau.sh 6`. Eine einzelne Einheit: `python3 verfahren/stueck.py 6 bau 1`, danach `python3 verfahren/stueck.py 6 zusammen`.

@@ -21,4 +21,11 @@ for d,_,fs in os.walk(M):
     for f in sorted(fs):
         if d==M or f.endswith(('.md','.txt')) or f in ('maske.png','gebiet.png') and os.path.exists(os.path.join(d,'maske_ansicht.png')):continue      # die volle Maske braucht nur die Pruefung
         p=os.path.join(d,f);rein(p,'massive/'+os.path.relpath(p,M))
+# Grosse Stuecke kommen ohne die feinste Stufe des Gelaendes ins Artifact (10 m statt 5 m), sonst sind es zu viele und zu grosse Dateien. Felder, Wandnetze und Routen bleiben vollstaendig
+for o in sorted(os.listdir(Z+'massive')):
+    mj=Z+'massive/'+o+'/massiv.json'
+    if not os.path.exists(mj):continue
+    K=json.load(open(mj));py=K['pyramide'];f=str(py['stufen'][-1]['stufe'])
+    if len(py['vorhanden'][f])>200:
+        weg='massive/%s/gelaende/%s_'%(o,f);L[:]=[e for e in L if not e['as'].startswith(weg)];py['stufen']=py['stufen'][:-1];del py['vorhanden'][f];K['artifact_ohne_stufe']=int(f);json.dump(K,open(mj,'w'),ensure_ascii=False)
 json.dump(TEILE,open(Z+'teile.json','w'));L.append({'as':'teile.json','path':Z+'teile.json'});json.dump(L,open('/tmp/mm_artifact_dateien.json','w'));print(len(L),'Dateien',round(sum(os.path.getsize(e['path']) for e in L)/1e6,1),'MB',sorted(set(e['as'].rsplit('.',1)[-1] for e in L)))
