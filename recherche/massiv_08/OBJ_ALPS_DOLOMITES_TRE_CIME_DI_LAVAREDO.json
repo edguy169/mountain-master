@@ -1,0 +1,5444 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+ "name": "Tre Cime di Lavaredo",
+ "hoehe": 2999,
+ "lat": 46.61861,
+ "lon": 12.30556,
+ "gestein": [
+  {
+   "was": "Cima Grande, Nordwand mit Comici-Dimai, Hasse-Brandler und den modernen Routen",
+   "gestein": "Dolomit, steile und überhängende gelbe Kalkwände (thecrag nennt Dolomit und steile Kalkwände). Planetmountain nennt bei einer modernen Route links der Comici den oberen Teil locker, die Spanier-Route verläuft auf gelben, teils morschen Wandteilen (planetmountain)",
+   "fest": "normal",
+   "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+  },
+  {
+   "was": "Cima Ovest, Nordwand und Cassin-Route",
+   "gestein": "Dolomit. Summitpost nennt die Cima Ovest überwiegend fest, die Cassin-Route nach planetmountain auf recht festem Fels, die Normalrouten an Ovest und Piccola sind poliert",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+  },
+  {
+   "was": "Cima Grande, Südwand mit dem Normalweg",
+   "gestein": "Dolomit. Das Normalweg-Gelände ist nach bergsteigen.com und summitpost ein Klettergelände mit Kaminen und Terrassenbändern, der Fels ist laut summitpost abgeklettert und stellenweise poliert",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+  },
+  {
+   "was": "Cima Piccola, Südostkante und Normalweg, Cima Piccolissima",
+   "gestein": "Dolomit. Die Normalroute der Cima Piccola ist nach summitpost hart und poliert, der Fels der Cassin-Route an der Piccolissima war ursprünglich locker und ist nach UKClimbing durch viele Begehungen besser geworden. Die Route Mazzetta links der Cassin nennt planetmountain bei der freien Begehung bello marcio, also morsch",
+   "fest": "normal",
+   "quelle": "https://www.ukclimbing.com/logbook/crags/tre_cime-10552/cassin-135857"
+  },
+  {
+   "was": "Cima Grande, Westwand mit der Dülfer-Route",
+   "gestein": "Dolomit. Der Fels der Dülfer-Route wird im Heft Giovane Montagna als ottima, also sehr gut, bezeichnet. Kamin und Verschneidung nur nach trockener Zeit begehen",
+   "fest": "fest",
+   "quelle": "https://giovanemontagna.org//public/images/rivista/articoli/09 - 2-14 Una montagna di vie - pag. da 34 a 36.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Cima Grande (Große Zinne)",
+   "lat": 46.61861,
+   "lon": 12.30556,
+   "z": 2999,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+   "bemerkung": "Höhe 2999 m (thecrag, wikipedia), summitpost nennt 2998 m. Koordinaten der Massivliste. Erstbesteigung 21. August 1869 durch Paul Grohmann mit Franz Innerkofler und Peter Salcher"
+  },
+  {
+   "art": "gipfel",
+   "name": "Cima Ovest (Westliche Zinne)",
+   "lat": 46.619,
+   "lon": 12.3025,
+   "z": 2973,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+   "bemerkung": "Höhe 2973 m (summitpost, wikipedia). Lage aus dem Aufbau der Gruppe geschätzt, die Quellen nennen keine Koordinaten. Erstbesteigung 21. August 1879 durch Michel Innerkofler mit G. Ploner"
+  },
+  {
+   "art": "gipfel",
+   "name": "Cima Piccola (Kleine Zinne)",
+   "lat": 46.618,
+   "lon": 12.309,
+   "z": 2857,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+   "bemerkung": "Höhe 2857 m (summitpost), die slowakische Seite von Wikipedia nennt 2875 m. Lage geschätzt. Erstbesteigung 25. Juli 1881 durch Michel und Hans Innerkofler"
+  },
+  {
+   "art": "gipfel",
+   "name": "Punta di Frida",
+   "lat": 46.6177,
+   "lon": 12.3112,
+   "z": 2792,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+   "bemerkung": "Höhe 2792 m nach summitpost. Lage geschätzt"
+  },
+  {
+   "art": "gipfel",
+   "name": "Cima Piccolissima (Kleinste Zinne)",
+   "lat": 46.6174,
+   "lon": 12.3135,
+   "z": 2700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+   "bemerkung": "Höhe 2700 m nach summitpost. Lage geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Auronzo (Auronzohütte)",
+   "lat": 46.6122,
+   "lon": 12.2955,
+   "z": 2330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+   "bemerkung": "Höhe 2330 m nach summitpost, der Parkplatz liegt nach planetmountain bei 2320 m. Ausgangspunkt der Südwandrouten, mautpflichtige Straße von Misurina. Baujahr und Bettenzahl nennt keine gelesene Seite. Lage grob geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Lavaredo (Lavaredohütte)",
+   "lat": 46.6185,
+   "lon": 12.318,
+   "z": 2344,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+   "bemerkung": "Höhe 2344 m nach summitpost und komoot, Hütte am Paternsattel. Ausgangspunkt für die Nordwände und die Dibona-Kante (Zustieg rund 40 Minuten). Baujahr und Betten nennt keine gelesene Seite. Lage grob geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Locatelli (Drei-Zinnen-Hütte)",
+   "lat": 46.6233,
+   "lon": 12.3215,
+   "z": 2405,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+   "bemerkung": "Höhe 2405 m nach summitpost. Baujahr und Betten nennt keine gelesene Seite. Lage grob geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella Lavaredo (Paternsattel)",
+   "lat": 46.6205,
+   "lon": 12.315,
+   "z": 2454,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/the-first-complete-skyline-traverse-of-iconic-dolomites-route",
+   "bemerkung": "Höhe 2454 m nach explorersweb. Hier führt der Weg zu den Nordwänden vorbei. Lage geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Cima Grande 2999 m (thecrag, wikipedia, Koordinaten der Massivliste), summitpost nennt 2998 m. Cima Ovest 2973 m, Cima Piccola 2857 m, Punta di Frida 2792 m, Cima Piccolissima 2700 m (summitpost). Auronzohütte 2330 m (Parkplatz 2320 m), Lavaredohütte 2344 m, Drei-Zinnen-Hütte (Locatelli) 2405 m, Forcella Lavaredo 2454 m. Die Lage aller Gipfel außer der Cima Grande und aller Hütten ist nur grob aus der Gruppe geschätzt, die gelesenen Seiten nennen keine Koordinaten. Das Höhenraster ist an den Wänden unbrauchbar, die Höhen der Wegpunkte stammen aus den Wandhöhen der Quellen (Nordwand der Cima Grande 540 bis 550 m, Cima Ovest 450 bis 500 m).",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Nur der Name belegt sind Via degli Italiani, Guides Route, Vrata Modrosti, Le Voci del Coro, Au Milieu de Nulle Part, Yellowstone, Robinson Crusoe und Moč Misli, die Linien sind Platzhalter. Ohne Verlauf sind Camillotto Pellesier, Via degli Spagnoli, Forever Young, Couzy, Specchio di Monica und mehrere Neubegehungen, der Verlauf von Comici, Cassin, Hasse-Brandler und Dibona ist nur nach Höhe und Grad belegt. Hüttenbaujahre und Betten nennt keine gelesene Seite. Die Seiten thecrag (außer der Übersicht), die Kletterführer und mehrere Routenseiten von planetmountain und bergsteigen.com lieferten nur Teile. Nicht eingetragen sind weitere Routen, die in den gelesenen Seiten vorkommen, darunter Pressknödl an der Cima Ovest, Mazzetta und Killer an der Piccolissima, Ötzi trifft Yeti sowie die Normalrouten der Cima Ovest, der Cima Piccola und der Punta di Frida. Die Namen aus der Liste mit anderen Namen oder Jahren in den Quellen sind in den Einträgen vermerkt, auch Listennamen wie Camillotto Pellissier (Quellen schreiben Pellesier oder Pellisier) und Barbier.",
+ "routen": [
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORMAL_ROUTE",
+   "name": "Normalweg durch die Südwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Paul Grohmann mit den Führern Franz Innerkofler und Peter Salcher am 21. August 1869 (thecrag, bergwelten)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III (mountainproject), II/III (bergsteigen.com), 14 Seillängen, 420 bis 450 m",
+   "grad_uiaa": "UIAA III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute an der Südwand der Cima Grande",
+     "lat": 46.614,
+     "lon": 12.3045,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, Ende der unteren Wand",
+     "lat": 46.61598,
+     "lon": 12.30535,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, enger Kamin",
+     "lat": 46.61697,
+     "lon": 12.30554,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, oberes Terrassenband",
+     "lat": 46.61752,
+     "lon": 12.30558,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz an der Auronzohütte zum Einstieg in der Schlucht zwischen Cima Grande und Cima Piccola, laut summitpost bis zu 1 Stunde",
+     "von_z": 2330,
+     "bis_z": 2580,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cima-grande-south-face-ordinary-route/163474"
+    },
+    {
+     "name": "Untere Wand, Stufen und Platten in Grad II bis III",
+     "von_z": 2580,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route"
+    },
+    {
+     "name": "Kamine und erstes Terrassenband",
+     "von_z": 2760,
+     "bis_z": 2850,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    },
+    {
+     "name": "Enger Kamin, Schlüsselstelle der Route",
+     "von_z": 2850,
+     "bis_z": 2900,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    },
+    {
+     "name": "Oberes Terrassenband und leichter Gipfelaufbau",
+     "von_z": 2900,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route",
+    "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/",
+    "https://www.tourentipp.com/portal/touren/1750/pdf/get",
+    "https://summitpost.org/cima-grande-south-face-ordinary-route/163474",
+    "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "offen": "Belegt sind Erstbesteiger, Datum, Grad, Seillängen (mountainproject 14 Längen bei 424 m, thecrag 450 m), die Schlüsselstelle im engen Kamin, das obere Terrassenband und der Abstieg mit mehreren Abseilstellen. Thecrag schreibt, die Wege der drei Erstbesteigungen seien noch heute die Normalwege. Die Höhen der Zwischenpunkte und die Lage des Einstiegs sind geschätzt, der Einstieg liegt nach bergsteigen.com bei rund 2580 m. Summitpost nennt den Gipfel mit 2998 m, die anderen Quellen mit 2999 m. Der Name Paul Grohnert in der Liste ist falsch geschrieben, gemeint ist Paul Grohmann.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+    "Treffer https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route",
+    "Treffer https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/",
+    "Treffer https://www.tourentipp.com/portal/touren/1750/pdf/get",
+    "Treffer https://summitpost.org/cima-grande-south-face-ordinary-route/163474"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_COMICI_DIMAI",
+   "name": "Comici-Dimai durch die Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "erstbegeher": "Emilio Comici mit Giuseppe und Angelo Dimai, 12. bis 14. August 1933, zwei Nächte in der Wand (summitpost, montagna.tv)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VII oder VI/A0 (summitpost), 7 mit 6 obligatorisch (bergsteigen.com), 16 bis 17 Seillängen, 540 bis 550 m",
+   "grad_uiaa": "UIAA VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Comici, nach der zweiten Seillänge",
+     "lat": 46.61972,
+     "lon": 12.30551,
+     "z": 2565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Comici, nach den ersten schweren Längen",
+     "lat": 46.6194,
+     "lon": 12.30575,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Comici, Biwak nach den letzten Schwierigkeiten",
+     "lat": 46.61899,
+     "lon": 12.30576,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Comici, obere Wand",
+     "lat": 46.61879,
+     "lon": 12.30567,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/comici-grosse-zinne-nordwand/"
+    },
+    {
+     "name": "Untere Wand, erste Seillängen in Grad 3 und 4 nach dem Topo (80 m und 30 m)",
+     "von_z": 2455,
+     "bis_z": 2565,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://app.bergsteigen.com/fileadmin/userdaten/import/topos/comici_grosse_zinne_nordwand_topo_klettern_0.pdf"
+    },
+    {
+     "name": "Senkrechte bis überhängende Wand, schwere Längen 6+ bis 7- mit A0, rund 250 m der Wand stecken fast alle Haken",
+     "von_z": 2565,
+     "bis_z": 2690,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://app.bergsteigen.com/fileadmin/userdaten/import/topos/comici_grosse_zinne_nordwand_topo_klettern_0.pdf"
+    },
+    {
+     "name": "Mittlerer Wandteil bis zur orangefarbenen Wand, Biwak nach den letzten Schwierigkeiten",
+     "von_z": 2690,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/260716/comici-i-fratelli-dimai-e-la-nord-della-cima-grande-di-lavaredo/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2850,
+     "bis_z": 2930,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+    },
+    {
+     "name": "Letzte Längen bis zum Gipfel",
+     "von_z": 2930,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/cima-grande-di-lavaredo-comici-dimai-route-north-wall/754866",
+    "https://www.bergsteigen.com/touren/klettern/comici-grosse-zinne-nordwand/",
+    "https://app.bergsteigen.com/fileadmin/userdaten/import/topos/comici_grosse_zinne_nordwand_topo_klettern_0.pdf",
+    "https://www.mountainproject.com/route/106200481/north-face-comici",
+    "https://www.montagna.tv/260716/comici-i-fratelli-dimai-e-la-nord-della-cima-grande-di-lavaredo/",
+    "https://www.giovanemontagna.org//public/images/rivista/articoli/05 - 1-14 Le Lavaredo e la classe di E. Comici - pag. da 12 a 16.pdf",
+    "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+   ],
+   "offen": "Belegt sind Erstbegeher, Datum, Länge 550 m, die Grade (summitpost VII oder VI/A0, bergsteigen.com 7 mit 6 obligatorisch), die ersten sieben Seillängen mit Länge und Grad (80 m Grad 3, 30 m Grad 4, dann 25 m 7 mit 6/A0, 28 m 6+, 30 m 7-, 22 m 6, 20 m 7- mit 6/A0), die Zahl der Haken (rund 75 auf den ersten 250 m, insgesamt 90 nach montagna.tv) und ein Biwak nach den letzten Schwierigkeiten an der orangefarbenen Wand. Wo genau das Biwak liegt, nennt keine gelesene Quelle, die Höhen der Zwischenpunkte sind geschätzt. Comici ging die Route 1937 allein (wikipedia). Die Namen Emilio Comisso und Aldo Dimaier in der Liste sind verfälscht, gemeint sind Emilio Comici und die Brüder Giuseppe und Angelo Dimai.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Cima Grande Nordwand 1932 Comici Versuch Dimai erster Versuch Nordwand Große Zinne Geschichte",
+    "Abruf https://www.montagna.tv/260716/comici-i-fratelli-dimai-e-la-nord-della-cima-grande-di-lavaredo/",
+    "Abruf https://www.giovanemontagna.org//public/images/rivista/articoli/05 - 1-14 Le Lavaredo e la classe di E. Comici - pag. da 12 a 16.pdf",
+    "Treffer https://Summitpost.org/cima-grande-di-lavaredo-comici-dimai-route-north-wall/754866",
+    "Treffer https://www.bergsteigen.com/touren/klettern/comici-grosse-zinne-nordwand/",
+    "Treffer https://app.bergsteigen.com/fileadmin/userdaten/import/topos/comici_grosse_zinne_nordwand_topo_klettern_0.pdf",
+    "Treffer https://www.mountainproject.com/route/106200481/north-face-comici",
+    "Treffer https://www.wikiwand.com/en/articles/Emilio_Comici"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_D_LFER_ROUTE",
+   "name": "Dülfer-Route durch die Westwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1913,
+   "erstbegeher": "Hans Dülfer und Walter von Bernuth am 18. August 1913 (Giovane Montagna, planetmountain schreibt von Bermuth)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V+ (planetmountain), V bis VI- (summitpost, mountainproject), 220 bis 350 m",
+   "grad_uiaa": "UIAA V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westwand der Cima Grande",
+     "lat": 46.6187,
+     "lon": 12.304,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer, Ende der Verschneidung",
+     "lat": 46.61866,
+     "lon": 12.30501,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer, oberer Kamin",
+     "lat": 46.61863,
+     "lon": 12.30546,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz über Schutt in die Schlucht zwischen Cima Ovest und Cima Grande bis zum Wandfuß",
+     "von_z": 2330,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route"
+    },
+    {
+     "name": "Untere Wand in Verschneidung und Kamin",
+     "von_z": 2750,
+     "bis_z": 2850,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/via-dulfer-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Schlüssellängen im Kamin, gerade Linie, V+ bis VI-",
+     "von_z": 2850,
+     "bis_z": 2940,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/via-dulfer-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Ausstieg durch den oberen Kamin, dann leichter zum Gipfel",
+     "von_z": 2940,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/via-dulfer-cima-grande-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/via-dulfer-cima-grande-di-lavaredo.html",
+    "https://giovanemontagna.org//public/images/rivista/articoli/09 - 2-14 Una montagna di vie - pag. da 34 a 36.pdf",
+    "https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group",
+    "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "offen": "Belegt sind Erstbegeher, Datum (18. August 1913), Westseite, die Verschneidung (Diedro Ovest) mit Ausstieg durch den oberen Kamin, Grad 5+ (planetmountain), die Wandhöhe 250 m (planetmountain), 220 m (Giovane Montagna) und der Hinweis, nur nach einer trockenen Zeit zu klettern. Summitpost nennt 350 m und V bis 6, mountainproject VI- in 10 Seillängen, die Quellen weichen voneinander ab. Die Zwischenhöhen und der Wandfuß bei 2750 m sind aus 250 m Wandhöhe abgeleitet und geschätzt. Der Name Hans Dülmer in der Liste ist verfälscht, gemeint ist Hans Dülfer.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/en/routes/via-dulfer-cima-grande-di-lavaredo.html",
+    "Treffer https://giovanemontagna.org//public/images/rivista/articoli/09 - 2-14 Una montagna di vie - pag. da 34 a 36.pdf",
+    "Treffer https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group",
+    "Treffer https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_DIBONA_EDGE",
+   "name": "Dibona-Kante, Nordostkante der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1909,
+   "erstbegeher": "Angelo Dibona und E. Stübler 1909 (Giovane Montagna, summitpost), thecrag nennt Rudl Eller allein 1908",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA IV+ (mountainproject), 17 Seillängen, 550 bis 640 m",
+   "grad_uiaa": "UIAA IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Dibona-Kante",
+     "lat": 46.6196,
+     "lon": 12.306,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dibona-Kante, nach den unteren Seillängen",
+     "lat": 46.61934,
+     "lon": 12.30618,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dibona-Kante, Mitte der Kante",
+     "lat": 46.61901,
+     "lon": 12.30612,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dibona-Kante, oberer Teil",
+     "lat": 46.61879,
+     "lon": 12.30586,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordostkante, rund 40 Minuten",
+     "von_z": 2344,
+     "bis_z": 2460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group"
+    },
+    {
+     "name": "Untere Kante",
+     "von_z": 2460,
+     "bis_z": 2600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group"
+    },
+    {
+     "name": "Mittlere Kante, Grad IV",
+     "von_z": 2600,
+     "bis_z": 2780,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group"
+    },
+    {
+     "name": "Obere Kante",
+     "von_z": 2780,
+     "bis_z": 2900,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group"
+    },
+    {
+     "name": "Gipfelaufbau, leichter",
+     "von_z": 2900,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group",
+    "https://giovanemontagna.org//public/images/rivista/articoli/09 - 2-14 Una montagna di vie - pag. da 34 a 36.pdf",
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "https://www.dreizinnen.com/en/activity/climbing-tour-cima-picolissima-via-preu-v_492"
+   ],
+   "offen": "Belegt sind Erstbegeher (1909 nach Giovane Montagna und summitpost, thecrag nennt Rudl Eller 1908 allein), 17 Seillängen und Grad IV+ (mountainproject), Länge 550 bis 640 m je nach Quelle, der Zustieg von der Lavaredohütte. Das Jahr bleibt 1909, weil zwei Quellen es nennen. Die Zwischenhöhen und der Wandfuß bei 2460 m sind geschätzt, ein genauerer Verlauf der Kante liegt in den gelesenen Quellen nicht vor. Der Name Angelo Dibella in der Liste ist verfälscht.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://mountainproject.com/area/classics/106200473/tre-cime-di-lavaredo-drei-zinnen-group",
+    "Treffer https://giovanemontagna.org//public/images/rivista/articoli/09 - 2-14 Una montagna di vie - pag. da 34 a 36.pdf",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.dreizinnen.com/en/activity/climbing-tour-cima-picolissima-via-preu-v_492"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_NORTH_FACE_CASSIN_RATTI",
+   "name": "Cassin-Ratti durch die Nordwand der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Riccardo Cassin und Vittorio Ratti, 28. bis 30. August 1935, zwei Biwaks (planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI-/A2 (summitpost), heute frei bis 7a (planetmountain), 7 mit 6+ obligatorisch (bergsteigen.com), 450 bis 500 m",
+   "grad_uiaa": "UIAA VIII, obligatorisch VI+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin, nach den unteren Seillängen",
+     "lat": 46.62049,
+     "lon": 12.30229,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin, Querung in die Wandmitte",
+     "lat": 46.62017,
+     "lon": 12.30253,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin, obere Wand",
+     "lat": 46.61952,
+     "lon": 12.30267,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1960_files/AJ%201960%20182-185%20Bonington%20Tre%20Cime.pdf"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2475,
+     "bis_z": 2560,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/via-cassin-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Lange Querung in die Mitte der Wand (Alpine Journal 1960)",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1960_files/AJ%201960%20182-185%20Bonington%20Tre%20Cime.pdf"
+    },
+    {
+     "name": "Schwere Seillängen, anhaltend bis 7a frei",
+     "von_z": 2650,
+     "bis_z": 2830,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/via-cassin-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Wand und Gipfelaufbau",
+     "von_z": 2830,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/via-cassin-cima-ovest-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/via-cassin-cima-ovest-di-lavaredo.html",
+    "https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1960_files/AJ%201960%20182-185%20Bonington%20Tre%20Cime.pdf",
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "offen": "Belegt sind Erstbegeher, Datum und zwei Biwaks (planetmountain), die Lage an der Nordwand der Cima Ovest, die lange Querung in die Wandmitte (Alpine Journal 1960), Grade (summitpost VI-/A2, planetmountain frei bis 7a auf recht festem Fels, bergsteigen.com 7 mit 6+ obligatorisch) und die Länge (summitpost 450 m, andere 500 m). Die erste freie Begehung von Jean-Claude Droyer 1979 ist nur in einer früheren Lesung belegt. Wo die schweren Längen liegen, nennt keine gelesene Seite, die Zwischenhöhen sind geschätzt. Die Namen Renato Caselli und Attilio Rattini in der Liste sind verfälscht.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://planetmountain.com/en/routes/via-cassin-cima-ovest-di-lavaredo.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1960_files/AJ%201960%20182-185%20Bonington%20Tre%20Cime.pdf",
+    "Treffer https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLA_YELLOW_EDGE",
+   "name": "Gelbe Kante (Spigolo Giallo) an der Cima Piccola",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "erstbegeher": "Emilio Comici, Mary Varale und Renato Zanutti, 1933 (planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI+ (planetmountain), 350 m, 14 Seillängen",
+   "grad_uiaa": "UIAA VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südostkante der Cima Piccola",
+     "lat": 46.6175,
+     "lon": 12.3095,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Kante, untere Risse",
+     "lat": 46.61771,
+     "lon": 12.30968,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Kante, Schlüsselstelle",
+     "lat": 46.6179,
+     "lon": 12.30934,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel der Cima Piccola",
+     "lat": 46.618,
+     "lon": 12.309,
+     "z": 2850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz in die Schlucht zwischen Cima Piccola und Cima Grande zum Wandfuß",
+     "von_z": 2330,
+     "bis_z": 2510,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/spigolo-giallo-cima-piccola-di-lavaredo.html"
+    },
+    {
+     "name": "Untere Kante und Risse",
+     "von_z": 2510,
+     "bis_z": 2650,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/spigolo-giallo-cima-piccola-di-lavaredo.html"
+    },
+    {
+     "name": "Gelbe Kante, Schlüsselstellen",
+     "von_z": 2650,
+     "bis_z": 2780,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/spigolo-giallo-cima-piccola-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Kante zum Vorgipfel",
+     "von_z": 2780,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/spigolo-giallo-cima-piccola-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/spigolo-giallo-cima-piccola-di-lavaredo.html",
+    "https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Belegt sind Erstbegeher, Jahr 1933, Südostseite, Grad VI+, Länge 350 m und das Ende am Vorgipfel, von dort führen leichte Felsen (Roccette) zum Hauptgipfel, die nicht eingetragen sind. Höhe des Vorgipfels und die Zwischenpunkte sind geschätzt. Der Name Emilio Comisso in der Liste ist verfälscht, gemeint ist Emilio Comici, die beiden Begleiter fehlen dort. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/en/routes/spigolo-giallo-cima-piccola-di-lavaredo.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLA_GUIDES_ROUTE",
+   "name": "Guides Route an der Cima Piccola",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südostkante der Cima Piccola",
+     "lat": 46.6175,
+     "lon": 12.3095,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Guides Route, untere Wand",
+     "lat": 46.61769,
+     "lon": 12.30968,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Guides Route, obere Wand",
+     "lat": 46.61786,
+     "lon": 12.30945,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Piccola",
+     "lat": 46.618,
+     "lon": 12.309,
+     "z": 2857,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz zum Wandfuß der Cima Piccola",
+     "von_z": 2330,
+     "bis_z": 2510,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+    },
+    {
+     "name": "Wand der Route, Verlauf nicht belegt, als Platzhalter eine Linie zum Gipfel",
+     "von_z": 2510,
+     "bis_z": 2760,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+    },
+    {
+     "name": "Gipfelaufbau, Platzhalter",
+     "von_z": 2760,
+     "bis_z": 2857,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Nur der Name ist belegt. Der Name Guides Route und Stuart Clarke im Jahr 1909 stammen aus der Liste, keine gelesene Quelle nennt eine Route dieses Namens an den Drei Zinnen, das Listenjahr und der Name sind nach der Art der Liste verfälscht. Welche Route gemeint ist, ist offen, die Erstbesteigung der Cima Piccola machten Michel und Hans Innerkofler am 25. Juli 1881 (thecrag), ob die Route damit zusammenhängt, ist nicht belegt. Die Linie ist ein Platzhalter und nicht belegt, Wandfuß und Höhen sind geschätzt. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://summitpost.org/cima-piccola-sw-face-normal-route-innerkofler-route/748856"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_PREUSS_ROUTE",
+   "name": "Preuss-Riss an der Cima Piccolissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "erstbegeher": "Paul Preuss und Paul Relly (bergsteigen.com), 1911 (dreizinnen.com)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V (bergsteigen.com 5 mit 5 obligatorisch), 240 bis 250 m, 8 Seillängen (thecrag)",
+   "grad_uiaa": "UIAA V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Preuss-Risses an der Gedenktafel",
+     "lat": 46.6176,
+     "lon": 12.3145,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Preuss-Riss, untere Seillängen",
+     "lat": 46.61753,
+     "lon": 12.31451,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Preuss-Riss, Mitte",
+     "lat": 46.61748,
+     "lon": 12.31424,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Piccolissima",
+     "lat": 46.6174,
+     "lon": 12.3135,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz zum Einstieg an der Gedenktafel, rund 50 Minuten laut Topo",
+     "von_z": 2330,
+     "bis_z": 2460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/preussriss/"
+    },
+    {
+     "name": "Untere Seillängen",
+     "von_z": 2460,
+     "bis_z": 2540,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/preussriss/"
+    },
+    {
+     "name": "Mittlerer Teil des Preußrisses",
+     "von_z": 2540,
+     "bis_z": 2610,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/preussriss/"
+    },
+    {
+     "name": "Obere Seillängen zum Gipfel",
+     "von_z": 2610,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/preussriss/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/preussriss/",
+    "https://www.dreizinnen.com/en/activity/climbing-tour-cima-picolissima-via-preu-v_492",
+    "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "offen": "Belegt sind Erstbegeher (Paul Preuss und Paul Relly), Jahr 1911, der Preußriss, Grad 5 (5 obligatorisch), die Länge 240 bis 250 m (thecrag 8 Seillängen), der Einstieg bei der Gedenktafel und 50 Minuten Zustieg vom Parkplatz. Wandfuß und Zwischenpunkte sind geschätzt. Der Name Paul Preisner in der Liste ist falsch geschrieben, gemeint ist Paul Preuss, der Eintrag endet auf der Cima Piccolissima (2700 m), nicht am Hauptgipfel. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.bergsteigen.com/touren/klettern/preussriss/",
+    "Treffer https://www.dreizinnen.com/en/activity/climbing-tour-cima-picolissima-via-preu-v_492"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_CASSIN_ROUTE",
+   "name": "Cassin-Route an der Cima Piccolissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "erstbegeher": "Riccardo Cassin, Luigi Pozzi und Gigi Vitali, 1934 (planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VII- (UKClimbing Rockfax), 250 m, 11 Seillängen",
+   "grad_uiaa": "UIAA VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Cassin-Route an der Piccolissima",
+     "lat": 46.6172,
+     "lon": 12.3138,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin Piccolissima, untere Wand",
+     "lat": 46.61727,
+     "lon": 12.31405,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin Piccolissima, Mittelteil",
+     "lat": 46.61733,
+     "lon": 12.31398,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Piccolissima",
+     "lat": 46.6174,
+     "lon": 12.3135,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz zum Wandfuß der Piccolissima",
+     "von_z": 2330,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/tre_cime-10552/cassin-135857"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2455,
+     "bis_z": 2540,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/tre_cime-10552/cassin-135857"
+    },
+    {
+     "name": "Schwerer Mittelteil der Route",
+     "von_z": 2540,
+     "bis_z": 2610,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/tre_cime-10552/cassin-135857"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2610,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/tre_cime-10552/cassin-135857"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/tre_cime-10552/cassin-135857",
+    "https://planetmountain.com/en/routes/via-cassin-cima-piccolissima-di-lavaredo.html",
+    "https://www.planetmountain.com/it/itinerari/via-cassin-cima-piccolissima-di-lavaredo.html",
+    "https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Jahr (planetmountain), Länge 250 m und 11 Seillängen, der Grad VII- (UKClimbing) und der Hinweis von Rockfax, der Fels sei anfangs locker gewesen und inzwischen besser. Der Verlauf der einzelnen Längen ist nicht gelesen, die Höhen der Zwischenpunkte sind geschätzt. Die Route endet auf der Cima Piccolissima (2700 m), nicht am Hauptgipfel. Der Name Renato Caselli in der Liste ist verfälscht. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.ukclimbing.com/logbook/crags/tre_cime-10552/cassin-135857",
+    "Treffer https://www.planetmountain.com/it/itinerari/via-cassin-cima-piccolissima-di-lavaredo.html",
+    "Treffer https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_SVIZZERI",
+   "name": "Schweizer Führe (Italo Svizzera) durch die Nordwand der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Candido Bellodis, Beniamino Franceschi, Albin Schelbert und Hugo Weber, 1959 (planetmountain), alpinist.com schreibt Scheibert und Weber",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "7b frei, 6/A2 obligatorisch (planetmountain), 500 m",
+   "grad_uiaa": "UIAA IX-, obligatorisch VI",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schweizer Führe, nach den unteren Seillängen",
+     "lat": 46.62042,
+     "lon": 12.30235,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schweizer Führe, große Überhänge",
+     "lat": 46.61999,
+     "lon": 12.30262,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schweizer Führe, obere Wand",
+     "lat": 46.61941,
+     "lon": 12.30265,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2475,
+     "bis_z": 2580,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Überhänge und Querung, schwerste Längen der Route, 7b frei",
+     "von_z": 2580,
+     "bis_z": 2700,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2700,
+     "bis_z": 2860,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2860,
+     "bis_z": 2973,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html",
+    "https://alpinist.com/?p=56405",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2059-63%20Scott%20CimaO.pdf",
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Belegt sind Erstbegeher (Jahr 1959, vier Namen), die Länge 500 m und die Grade 7b frei mit 6/A2 obligatorisch (planetmountain), Kurt Alberts freie Begehung 1987 (alpinist.com). Ob die Schweizer Führe und die Italo Svizzera dieselbe Route sind, nennt keine Quelle ausdrücklich, alpinist.com schreibt Swiss Route mit Scheibert und Weber 1959, planetmountain Italo Svizzera mit Schelbert und Weber, es ist sehr wahrscheinlich dieselbe Linie. Wo die schwersten Längen liegen, ist nicht belegt, die Zwischenhöhen sind geschätzt. Die Namen Alwin Schelker und Hugo Wenger in der Liste sind verfälscht.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html",
+    "Treffer https://alpinist.com/?p=56405",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2059-63%20Scott%20CimaO.pdf",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_ITALIANI",
+   "name": "Via degli Italiani an der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Via degli Italiani, untere Wand",
+     "lat": 46.62035,
+     "lon": 12.30241,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Via degli Italiani, obere Wand",
+     "lat": 46.61963,
+     "lon": 12.30268,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf"
+    },
+    {
+     "name": "Wand der Route, Verlauf nicht belegt, als Platzhalter eine Linie zum Gipfel",
+     "von_z": 2475,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf"
+    },
+    {
+     "name": "Gipfelaufbau, Platzhalter",
+     "von_z": 2800,
+     "bis_z": 2973,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf",
+    "https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
+   ],
+   "offen": "Nur der Name ist belegt. Der Name Via degli Italiani, Nicola Leone und das Jahr 1959 stammen aus der Liste, keine gelesene Quelle nennt eine Route dieses Namens. Giovane Montagna behandelt 1959 die Routen der Svizzeri und der Scoiattoli an der Cima Ovest, ob die Liste die Route der Scoiattoli oder eine andere meint, ist offen. Die Linie ist ein Platzhalter und nicht belegt, die Höhen sind geschätzt. Der Name Nicola Leone und das Jahr sind nach der Art der Liste verfälscht und nicht übernommen.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf",
+    "Treffer https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER",
+   "name": "Hasse-Brandler (Direttissima) durch die Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "erstbegeher": "Lothar Brandler, Dieter Hasse, Jörg Lehne und Sigi Löw, Juli 1958 in fünf Tagen (planetmountain, Petzl)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "7a+ frei, 6/A2 obligatorisch (planetmountain), 5.12a (alpinist.com), 18 Seillängen, 550 m",
+   "grad_uiaa": "UIAA VIII+, obligatorisch VI",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hasse-Brandler, nach den unteren Seillängen",
+     "lat": 46.61973,
+     "lon": 12.3055,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hasse-Brandler, große Überhänge",
+     "lat": 46.6195,
+     "lon": 12.30569,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hasse-Brandler, Wandmitte",
+     "lat": 46.61917,
+     "lon": 12.3058,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hasse-Brandler, obere Wand",
+     "lat": 46.61886,
+     "lon": 12.30571,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte über die Forcella Lavaredo unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2455,
+     "bis_z": 2560,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Überhängende Wandteile",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2650,
+     "bis_z": 2780,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2780,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Letzte Längen zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html",
+    "https://www.petzl.com/CH/de/Sport/Neuigkeit/2021-9-30/Petzl-Topo-Hasse-Brandler",
+    "https://alpinist.com/?p=58015",
+    "https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Belegt sind Erstbegeher, Datum (Juli 1958, fünf Tage), Länge 550 m, 18 Seillängen, die Grade (planetmountain 7a+ frei und 6/A2 obligatorisch, alpinist.com 5.12a) und die erste freie Begehung 1987 durch Kurt Albert mit Gerold Sprachmann. Die Zwischenhöhen und die Verteilung der Schwierigkeiten sind geschätzt. Der Eintrag heißt in der Liste Cima Ovest, die Route liegt an der Cima Grande, die Namen Dietrich Hauser, Lothar Brandner und Jürgen Lehner in der Liste sind verfälscht.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Claudio Barbier Cima Grande Nordwand Via Barbier 1988 Erstbegeher Claudio Barbier Memorial Route Grad Seillängen Hasse Brandler Hauser",
+    "Treffer https://www.planetmountain.com/en/routes/hasse-brandler-cima-grande-di-lavaredo.html",
+    "Treffer https://www.petzl.com/CH/de/Sport/Neuigkeit/2021-9-30/Petzl-Topo-Hasse-Brandler",
+    "Treffer https://alpinist.com/?p=58015",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_SPIGOLO_DEGLI_SCOIATTOLI",
+   "name": "Spigolo degli Scoiattoli, Nordwestkante der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Albino Michieli, Lorenzo Lorenzi, Gualtiero Ghedina und Lino Lacedelli, 1959 (planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "7a frei, 6/A1 obligatorisch (planetmountain), 450 m",
+   "grad_uiaa": "UIAA VIII-, obligatorisch VI",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Spigolo degli Scoiattoli",
+     "lat": 46.6188,
+     "lon": 12.3012,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scoiattoli, nach den vier Längen der Cassin-Route",
+     "lat": 46.61884,
+     "lon": 12.30165,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scoiattoli, Mitte der Kante",
+     "lat": 46.6189,
+     "lon": 12.30227,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz zum Wandfuß unter der Nordwestkante",
+     "von_z": 2330,
+     "bis_z": 2530,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/spigolo-scoiattoli-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Die ersten vier Seillängen gleich wie die Cassin-Route",
+     "von_z": 2530,
+     "bis_z": 2610,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/spigolo-scoiattoli-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Kante aufwärts, schwerste Längen",
+     "von_z": 2610,
+     "bis_z": 2760,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/spigolo-scoiattoli-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Kante bis zum Gipfel",
+     "von_z": 2760,
+     "bis_z": 2973,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/spigolo-scoiattoli-cima-ovest-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/spigolo-scoiattoli-cima-ovest-di-lavaredo.html",
+    "https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Belegt sind Erstbegeher, Jahr 1959, Länge 450 m, die Grade (7a, obligatorisch 6/A1) und der Einstieg wie die Cassin-Route in den ersten vier Seillängen. Wandfuß und Zwischenhöhen sind geschätzt. Der Name Renzo Lorandi in der Liste ist verfälscht.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://planetmountain.com/en/routes/spigolo-scoiattoli-cima-ovest-di-lavaredo.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_TRE_CIME_DI_LAVAREDO_1932_014",
+   "name": "Versuch 1932 an der Nordwand der Cima Grande",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1932,
+   "erstbegeher": "Emilio Comici und Renato Zanutti, Ende August 1932, nach Hans Steger mit Paula Wiesinger und Carlesso (Giovane Montagna)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Gradangabe in den Quellen",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Limite Steger",
+     "lat": 46.61993,
+     "lon": 12.30562,
+     "z": 2517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster erreichter Punkt 1932",
+     "lat": 46.6199,
+     "lon": 12.3053,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.giovanemontagna.org//public/images/rivista/articoli/05 - 1-14 Le Lavaredo e la classe di E. Comici - pag. da 12 a 16.pdf"
+    },
+    {
+     "name": "Untere Nordwand bis zum Limite Steger, rund 62 m ab dem Einstieg, und rund 30 m darüber hinaus",
+     "von_z": 2455,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.giovanemontagna.org//public/images/rivista/articoli/05 - 1-14 Le Lavaredo e la classe di E. Comici - pag. da 12 a 16.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.giovanemontagna.org//public/images/rivista/articoli/05 - 1-14 Le Lavaredo e la classe di E. Comici - pag. da 12 a 16.pdf",
+    "https://www.montagna.tv/260716/comici-i-fratelli-dimai-e-la-nord-della-cima-grande-di-lavaredo/"
+   ],
+   "offen": "Belegt sind nach Giovane Montagna, dass Hans Steger mit Paula Wiesinger zuerst rund 62 m weit kam (die Stelle heißt Limite Steger), dass Carlesso später darüber hinaus kam, ohne dass eine Höhe genannt wird, und dass Emilio Comici mit Renato Zanutti Ende August 1932 rund 30 m über das Limite Steger stieg und den Versuch wegen eines fehlenden Seilpartners nicht fortsetzen konnte. Die Höhe von rund 90 m über dem Einstieg ist nur aus diesen zwei Angaben zusammengezählt und ungefähr. Das Jahr der Steger-Versuche nennt der Text nicht, montagna.tv nennt kein Jahr und beschreibt für 1932 nur ein Gespräch zwischen Comici und Kugy. Der Wandfuß bei 2455 m ist geschätzt, der höchste Punkt ist daraus abgeleitet.",
+   "gesucht": [
+    "Cima Grande Nordwand 1932 Comici Versuch Dimai erster Versuch Nordwand Große Zinne Geschichte",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Abruf https://www.giovanemontagna.org//public/images/rivista/articoli/05 - 1-14 Le Lavaredo e la classe di E. Comici - pag. da 12 a 16.pdf",
+    "Abruf https://www.montagna.tv/260716/comici-i-fratelli-dimai-e-la-nord-della-cima-grande-di-lavaredo/",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_CAMILLOTTO_PELLISSIER",
+   "name": "Camillotto Pellesier an der Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "Enrico Mauro und Mirko Minuzzo, 20. bis 29. Juli 1967 mit rund 340 Bohrhaken (8a.nu, planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "frei 8a+ (8a.nu), 7c+ (planetmountain Routenseite), 8b (planetmountain News, lezec.cz), 355 m",
+   "grad_uiaa": "UIAA X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pellesier, untere überhängende Wand",
+     "lat": 46.61963,
+     "lon": 12.30559,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pellesier, mittlere Wand",
+     "lat": 46.61912,
+     "lon": 12.30579,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8a.nu/articles/camillotto-pellesier"
+    },
+    {
+     "name": "Untere Wand, steil bis überhängend, Technoroute von 1967 mit Bohrhaken",
+     "von_z": 2455,
+     "bis_z": 2600,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8a.nu/articles/camillotto-pellesier"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2600,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8a.nu/articles/camillotto-pellesier"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8a.nu/articles/camillotto-pellesier"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.8a.nu/articles/camillotto-pellesier",
+    "https://www.planetmountain.com/it/itinerari/camillotto-pellisier-cima-grande-di-lavaredo.html",
+    "https://alpinist.com/?p=57229"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Jahr, Erstbegeher (Mauro und Minuzzo), die Technotaktik mit rund 340 Bohrhaken und die freie Begehung. Die Grade widersprechen sich, 8a.nu nennt 8a+, planetmountain auf der Routenseite 7c+ bei 355 m und in den Neuigkeiten 8b, lezec.cz ebenfalls 8b. Die erste freie Begehung durch Mauro Bubu Bole nennt planetmountain mit 2003, lezec.cz mit 21. Juni bis 9. Juli 2004. Die Linie ist nur als Platzhalter durch die überhängende Nordwand der Cima Grande gezogen, Wandfuß und Zwischenhöhen sind geschätzt, der Fels 8 ist der Gesamtgrad der freien Begehung.",
+   "gesucht": [
+    "Cima Grande Via degli Spagnoli 1977 Camillotto Pellesier 1967 Nordwand Erstbegeher Spanier Route Drei Zinnen",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.8a.nu/articles/camillotto-pellesier",
+    "Treffer https://www.planetmountain.com/it/itinerari/camillotto-pellisier-cima-grande-di-lavaredo.html",
+    "Treffer https://alpinist.com/?p=57229"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_VIA_DEGLI_SPAGNOLI",
+   "name": "Via degli Spagnoli, Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Die Brüder Gallego (A. und M. A. Gallego) mit M. Lozano, J. Carillo und A. Gomez, 1977 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A3 (planetmountain), erste Wiederholung Mauro Bole 2003 mit 8a+ und drei Stellen A0, erste freie Begehung Much Mayr 2015",
+   "grad_uiaa": "UIAA IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spanier, untere gelbe Wand",
+     "lat": 46.61958,
+     "lon": 12.30564,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spanier, mittlere Wand",
+     "lat": 46.61907,
+     "lon": 12.30579,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/tre-cime-di-lavaredo-mauro-bole-repeats-the-spanish-route.html"
+    },
+    {
+     "name": "Untere Wand, steil bis überhängend",
+     "von_z": 2455,
+     "bis_z": 2620,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/tre-cime-di-lavaredo-mauro-bole-repeats-the-spanish-route.html"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2620,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/tre-cime-di-lavaredo-mauro-bole-repeats-the-spanish-route.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2820,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/tre-cime-di-lavaredo-mauro-bole-repeats-the-spanish-route.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/tre-cime-di-lavaredo-mauro-bole-repeats-the-spanish-route.html",
+    "https://www.planetmountain.com/en/news/climbing/much-mayr-frees-the-spanish-route-on-cima-grande-di-lavaredo.html",
+    "https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Jahr 1977, die Erstbegeher, VI A3, die erste Wiederholung durch Mauro Bole im Oktober 2003 (8a+ mit drei Stellen A0) und die erste freie Begehung am 27. August 2015 durch Much Mayr. Die Linie ist nur ein Platzhalter durch die Nordwand, Wandfuß und Zwischenhöhen sind geschätzt. Der Wert 8 für den Fels stammt aus der Wertung der Wiederholung, die Haken (3) sind geschätzt.",
+   "gesucht": [
+    "Cima Grande Via degli Spagnoli 1977 Camillotto Pellesier 1967 Nordwand Erstbegeher Spanier Route Drei Zinnen",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/en/news/climbing/tre-cime-di-lavaredo-mauro-bole-repeats-the-spanish-route.html",
+    "Treffer https://www.planetmountain.com/en/news/climbing/much-mayr-frees-the-spanish-route-on-cima-grande-di-lavaredo.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_BELLAVISTA",
+   "name": "Bellavista durch das große Dach der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Alexander Huber allein im Winter, März 2000 (huberbuam.de), nach planetmountain Winter 1999",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IX-/A4 (huberbuam.de), später frei 8c (planetmountain)",
+   "grad_uiaa": "UIAA IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bellavista, unter dem großen Dach",
+     "lat": 46.62028,
+     "lon": 12.30246,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bellavista, nach dem Dach",
+     "lat": 46.61991,
+     "lon": 12.30265,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bellavista, obere Wand",
+     "lat": 46.61941,
+     "lon": 12.30265,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    },
+    {
+     "name": "Untere Wand bis zum großen Dach",
+     "von_z": 2475,
+     "bis_z": 2620,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    },
+    {
+     "name": "Großes Dach der Nordwand",
+     "von_z": 2620,
+     "bis_z": 2720,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    },
+    {
+     "name": "Wand nach dem Dach",
+     "von_z": 2720,
+     "bis_z": 2860,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2860,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://m.huberbuam.de/en/alpine-highlights/details/cima-ovest.html",
+    "https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "https://services.thebmc.co.uk/hubers-dolomite-routes-repeated"
+   ],
+   "offen": "Belegt sind Alexander Huber als Erstbegeher im Wintersolo im März 2000 (huberbuam.de) und der Grad IX-/A4. Planetmountain schreibt bei der vierten freien Begehung von einem Wintersolo 1999, das Jahr 2000 steht bei Huber selbst, beide Angaben passen zum Winter 1999 auf 2000. Die Liste nennt 1999. Die erste Wiederholung machte Mauro Bole mit 8c frei (planetmountain), die erste freie Begehung stammt nach früherer Lesung von 2001. Die Zwischenhöhen und die Lage des großen Daches sind geschätzt.",
+   "gesucht": [
+    "Cima Ovest Couzy Route Franzosenführe 1959 Desforges Mazelin Couzet Nordwand Grad; Bauer Rudolph Dach Baur Roof Cima Ovest 1968",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html",
+    "Treffer https://m.huberbuam.de/en/alpine-highlights/details/cima-ovest.html",
+    "Treffer https://services.thebmc.co.uk/hubers-dolomite-routes-repeated"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_AKUT",
+   "name": "Akut an der Nordwand der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Kurt Astner und Urban Ties, August 2000 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a, obligatorisch 7b (planetmountain), X-/8a (Hainz), 15 Seillängen, 500 m",
+   "grad_uiaa": "UIAA X-, obligatorisch VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akut, unter den Dächern",
+     "lat": 46.62035,
+     "lon": 12.30241,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akut, Dachzone",
+     "lat": 46.61991,
+     "lon": 12.30265,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akut, obere Wand",
+     "lat": 46.61944,
+     "lon": 12.30266,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/akut-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Untere Wand, Einstieg zehn Meter rechts der Route Bauer und Rudolph",
+     "von_z": 2475,
+     "bis_z": 2600,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/akut-tre-cime-di-lavaredo.html"
+    },
+    {
+     "name": "Dachzone",
+     "von_z": 2600,
+     "bis_z": 2720,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/akut-tre-cime-di-lavaredo.html"
+    },
+    {
+     "name": "Wand über den Dächern, anhaltend schwer",
+     "von_z": 2720,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/akut-tre-cime-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2850,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/akut-tre-cime-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/akut-cima-ovest-di-lavaredo.html",
+    "https://www.planetmountain.com/en/news/climbing/akut-tre-cime-di-lavaredo.html",
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-oetzi-trifft-yeti.pdf"
+   ],
+   "offen": "Belegt sind Erstbegeher, August 2000, Länge 500 m, 15 Seillängen, die Grade 8a mit 7b obligatorisch (Hainz X-/8a) und der Einstieg zehn Meter rechts der Route Bauer und Rudolph am großen Dach. Die erste freie Begehung machte Kurt Astner am 13. und 15. August 2001 (planetmountain). Die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "Akut Cima Ovest Nordwand Kurt Astner Christoph Hainz 2000 Schwierigkeit",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/en/routes/akut-cima-ovest-di-lavaredo.html",
+    "Treffer https://www.planetmountain.com/en/news/climbing/akut-tre-cime-di-lavaredo.html",
+    "Treffer https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-oetzi-trifft-yeti.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_PAN_AROMA",
+   "name": "Pan Aroma durch das große Dach der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": "Alexander Huber, 2007 (huberbuam.de, alpinist.com)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "XI- (5.14b), 500 m (huberbuam.de, alpinist.com)",
+   "grad_uiaa": "UIAA XI-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pan Aroma, unter dem Dach",
+     "lat": 46.62017,
+     "lon": 12.30253,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pan Aroma, zweite Seillänge im großen Dach",
+     "lat": 46.61988,
+     "lon": 12.30266,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pan Aroma, nach dem Dach",
+     "lat": 46.61955,
+     "lon": 12.30268,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://the.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    },
+    {
+     "name": "Untere Wand bis unter das große Dach",
+     "von_z": 2475,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/huber-adds-big-wall-5-14b-to-cima-ovest/"
+    },
+    {
+     "name": "Großes Dach, schwerste Länge der Route",
+     "von_z": 2650,
+     "bis_z": 2730,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 115,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://the.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    },
+    {
+     "name": "Wand nach dem Dach",
+     "von_z": 2730,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://the.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2820,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://the.huberbuam.de/en/alpine-highlights/details/cima-ovest.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://the.huberbuam.de/en/alpine-highlights/details/cima-ovest.html",
+    "https://alpinist.com/newswire/huber-adds-big-wall-5-14b-to-cima-ovest/"
+   ],
+   "offen": "Belegt sind Alexander Huber als Erstbegeher (2007), der Grad XI- (5.14b) und 500 m. Die Hauptlänge im Dach wird mit 8c bewertet, Siebe Vanhee stufte sie 2021 niedriger ein (planetmountain, siehe Project Fear). Die Linie in der Wand ist nicht beschrieben, die Zwischenhöhen und die Verteilung der Schwierigkeiten sind geschätzt.",
+   "gesucht": [
+    "Cima Ovest Couzy Route Franzosenführe 1959 Desforges Mazelin Couzet Nordwand Grad; Bauer Rudolph Dach Baur Roof Cima Ovest 1968",
+    "Project Fear Cima Ovest Lavaredo Siebe Vanhee Kingline Pan Aroma 8a+",
+    "Treffer https://the.huberbuam.de/en/alpine-highlights/details/cima-ovest.html",
+    "Treffer https://alpinist.com/newswire/huber-adds-big-wall-5-14b-to-cima-ovest/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_VRATA_MODROSTI",
+   "name": "Vrata Modrosti",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vrata Modrosti, untere Wand",
+     "lat": 46.61937,
+     "lon": 12.30576,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Wand der Route, Verlauf nicht belegt, als Platzhalter eine Linie zum Gipfel",
+     "von_z": 2455,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Obere Wand, Platzhalter",
+     "von_z": 2700,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Nur der Name ist belegt. Name, Jahr 1990 und Grad VII+ stammen aus der Liste, eine Route Vrata Modrosti an den Drei Zinnen nennt keine gelesene Quelle, auch nicht mit den slowenischen Suchwörtern. Welche Wand gemeint ist, ist offen, die Linie ist ein Platzhalter auf die Nordwand der Cima Grande ohne Beleg, Höhen sind geschätzt. Das Jahr 1990 der Liste ist nicht übernommen.",
+   "gesucht": [
+    "\"Vrata Modrosti\" Tre Cime di Lavaredo route",
+    "\"Moč misli\" Tre Cime Lavaredo smer Cima",
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_SPECCHIO_DI_MONICA",
+   "name": "Specchio di Monica an der Nordwand der Cima Piccolissima",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": "Dušan Stoupa Janak und Jan Doudlabsky, August 2005 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 7a, mit traditioneller Absicherung (planetmountain)",
+   "grad_uiaa": "UIAA VIII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Piccolissima",
+     "lat": 46.6176,
+     "lon": 12.3138,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Specchio di Monica, untere Wand",
+     "lat": 46.61752,
+     "lon": 12.31406,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Piccolissima",
+     "lat": 46.6174,
+     "lon": 12.3135,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Nordwand der Cima Piccolissima",
+     "von_z": 2330,
+     "bis_z": 2480,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
+    },
+    {
+     "name": "Untere Wand, Platzhalter",
+     "von_z": 2480,
+     "bis_z": 2570,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel, Platzhalter",
+     "von_z": 2570,
+     "bis_z": 2700,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Wand (Nordwand der Piccolissima), Erstbegeher, August 2005, Schwierigkeit bis 7a und traditionelle Absicherung. Das Jahr 2007 der Liste stimmt damit nicht, die Liste nennt VIII, 7a und 6c+ obligatorisch. Die Länge nennt die Quelle nicht, die Höhen und die Linie sind Platzhalter und geschätzt. Der Eintrag endet auf der Cima Piccolissima, nicht am Hauptgipfel. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "\"Specchio di Monica\" Cima Piccola Tre Cime via aperta",
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_LE_VOCI_DEL_CORO",
+   "name": "Le Voci del Coro",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Le Voci del Coro, untere Wand",
+     "lat": 46.61953,
+     "lon": 12.30567,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Le Voci del Coro, mittlere Wand",
+     "lat": 46.61907,
+     "lon": 12.30579,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Untere Wand, Verlauf nicht belegt",
+     "von_z": 2455,
+     "bis_z": 2640,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Mittlere Wand, Platzhalter",
+     "von_z": 2640,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Obere Wand, Platzhalter",
+     "von_z": 2820,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Nur der Name ist belegt. Name, Jahr 2001 und Grad IX (7c, 6c+ obligatorisch) stammen aus der Liste, die gesuchte Seite nennt die Route nicht. Welche Wand gemeint ist, ist offen, die Linie ist ein Platzhalter und nicht belegt, Höhen sind geschätzt. Das Jahr 2001 der Liste ist nicht übernommen.",
+   "gesucht": [
+    "\"Le Voci del Coro\" Tre Cime di Lavaredo via",
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_AU_MILIEU_DE_NULLE_PART",
+   "name": "Au Milieu de Nulle Part",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westwand der Cima Grande",
+     "lat": 46.6187,
+     "lon": 12.304,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Au Milieu de Nulle Part, untere Wand",
+     "lat": 46.61866,
+     "lon": 12.30501,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 2330,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Wand der Route, Verlauf nicht belegt, Platzhalter",
+     "von_z": 2750,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Obere Wand, Platzhalter",
+     "von_z": 2850,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Nur der Name ist belegt. Name, Jahr 2005 und Grad V+ A4+ stammen aus der Liste, die Suche nach Au Milieu de Nulle Part an Cima Ovest, Grande und Piccola fand keine Route. Welche Wand gemeint ist, ist offen, die Linie ist ein Platzhalter an der Westwand der Cima Grande ohne Beleg, Höhen sind geschätzt. Das Jahr 2005 der Liste ist nicht übernommen.",
+   "gesucht": [
+    "\"Au milieu de nulle part\" Cima Ovest OR \"Cima Grande\" OR \"Cima Piccola\" Lavaredo via prima salita",
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_DAS_PHANTOM_DER_ZINNE",
+   "name": "Das Phantom der Zinne an der Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Christoph Hainz und Kurt Astner, 6. bis 12. August 1995 nach früherer Lesung (christoph-hainz.com)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c (IX+), obligatorisch 7a, 17 Seillängen, 550 m",
+   "grad_uiaa": "UIAA IX+, obligatorisch VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Phantom, nach den unteren Seillängen",
+     "lat": 46.61963,
+     "lon": 12.30559,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Phantom, Wandmitte",
+     "lat": 46.61922,
+     "lon": 12.30579,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Phantom, vor dem Schlussdach",
+     "lat": 46.61886,
+     "lon": 12.30571,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/das-phantom-der-zinne-1996"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2455,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/das-phantom-der-zinne-1996"
+    },
+    {
+     "name": "Mittlere Wand, anhaltend schwer",
+     "von_z": 2600,
+     "bis_z": 2760,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/das-phantom-der-zinne-1996"
+    },
+    {
+     "name": "Obere Wand bis zum Schlussdach",
+     "von_z": 2760,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/das-phantom-der-zinne-1996"
+    },
+    {
+     "name": "Obere Wand und Gipfelaufbau",
+     "von_z": 2900,
+     "bis_z": 2999,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/alpinismus/solo-im-winter-simon-gietl-durchsteigt-phantom-der-zinne-7c-7a-obl/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/das-phantom-der-zinne-1996",
+    "https://www.lacrux.com/alpinismus/solo-im-winter-simon-gietl-durchsteigt-phantom-der-zinne-7c-7a-obl/"
+   ],
+   "offen": "Verlauf nur grob belegt. Belegt sind Erstbegeher, Grad 7c (IX+), obligatorisch 7a, 17 Seillängen, 550 m und eine Winter-Solo-Begehung durch Simon Gietl (lacrux). Die Liste nennt 7c+ und 7a+ obligatorisch, die gelesenen Seiten 7c und 7a. Die Adresse der Seite von christoph-hainz.com trägt 1996, eine frühere Lesung nannte den 6. bis 12. August 1995, das Jahr ist daher nur wahrscheinlich. Die Linie in der Wand ist nicht beschrieben, die Zwischenhöhen und die Verteilung der Schwierigkeiten sind geschätzt.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/das-phantom-der-zinne-1996",
+    "Treffer https://www.lacrux.com/alpinismus/solo-im-winter-simon-gietl-durchsteigt-phantom-der-zinne-7c-7a-obl/",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_YELLOWSTONE",
+   "name": "Yellowstone",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yellowstone, untere Wand",
+     "lat": 46.62035,
+     "lon": 12.30241,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yellowstone, obere Wand",
+     "lat": 46.61963,
+     "lon": 12.30268,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Untere Wand, Verlauf nicht belegt",
+     "von_z": 2475,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Obere Wand, Platzhalter",
+     "von_z": 2600,
+     "bis_z": 2800,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Gipfelaufbau, Platzhalter",
+     "von_z": 2800,
+     "bis_z": 2973,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Nur der Name ist belegt. Name, Jahr 1992 und Grad VIII- (6c+) stammen aus der Liste, zwei Suchen mit Yellowstone und den Drei Zinnen fanden keine Route dieses Namens. Welche Wand gemeint ist, ist offen, die Linie ist ein Platzhalter an der Nordwand der Cima Ovest ohne Beleg, Höhen sind geschätzt. Das Jahr 1992 der Liste ist nicht übernommen.",
+   "gesucht": [
+    "\"Yellowstone\" Cima Ovest OR \"Cima Grande\" Lavaredo via 1992 Franc Knez OR Slovenian OR Czech route",
+    "Cima Grande Yellowstone route Tre Cime 1992 OR \"Robinson Crusoe\" Cima Ovest Lavaredo via",
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_FOREVER_YOUNG_MAROS_CERVIENKA_MEMORIAL_ROUTE",
+   "name": "Forever Young, Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Martin Varga und Filip Koman, 15. August 2018 bis 22. September 2019 (bergsteigen.com)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII A2, 14 Seillängen, 470 m, Absicherung S2",
+   "grad_uiaa": "UIAA VIII, A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forever Young, untere Wand",
+     "lat": 46.61958,
+     "lon": 12.30564,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forever Young, Wandmitte",
+     "lat": 46.61912,
+     "lon": 12.30579,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/forever-young-cima-grande/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2455,
+     "bis_z": 2620,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/forever-young-cima-grande/"
+    },
+    {
+     "name": "Wandmitte, VIII mit A2",
+     "von_z": 2620,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/forever-young-cima-grande/"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/forever-young-cima-grande/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/news/neuigkeiten/forever-young-cima-grande/",
+    "https://www.montagna.tv/150781/nuova-via-sulla-nord-della-cima-grande-di-lavaredo-per-martin-varga-e-filip-koman/"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Erstbegeher, 14 Seillängen, 470 m, Grad VIII mit A2, Absicherung S2, 17 Klettertage zwischen dem 15. August 2018 und dem 22. September 2019 und der Name zum Gedenken an Maroš Červienka. Die Linie in der Wand ist nicht beschrieben, die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "\"Forever Young\" Maroš Červienka Tre Cime Lavaredo route",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.bergsteigen.com/news/neuigkeiten/forever-young-cima-grande/",
+    "Treffer https://www.montagna.tv/150781/nuova-via-sulla-nord-della-cima-grande-di-lavaredo-per-martin-varga-e-filip-koman/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CLAUDIO_BARBIER_MEMORIAL_ROUTE",
+   "name": "Via Barbier an der Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Die Brüder Miroslav und Michal Coubal, Sommer 1989 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IX- insgesamt, 600 m (planetmountain)",
+   "grad_uiaa": "UIAA IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barbier, nach den unteren Längen der Comici",
+     "lat": 46.6195,
+     "lon": 12.30569,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barbier, Wandmitte",
+     "lat": 46.61917,
+     "lon": 12.3058,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barbier, obere Wand",
+     "lat": 46.61879,
+     "lon": 12.30567,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+    },
+    {
+     "name": "Unterer Teil der Wand auf der Comici-Route",
+     "von_z": 2455,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/first-winter-ascent-of-via-barbier-by-christoph-hainz-and-kurt-astner.html"
+    },
+    {
+     "name": "Wand der Coubal-Linie, anhaltend schwer",
+     "von_z": 2650,
+     "bis_z": 2780,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2780,
+     "bis_z": 2930,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+    },
+    {
+     "name": "Letzte Längen zum Gipfel",
+     "von_z": 2930,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html",
+    "https://www.planetmountain.com/en/news/alpinism/first-winter-ascent-of-via-barbier-by-christoph-hainz-and-kurt-astner.html",
+    "https://www.planetmountain.com/it/foto/64575"
+   ],
+   "offen": "Verlauf nur grob belegt. Belegt sind Name (Via in ricordo di Claudio Barbier), Erstbegeher, Sommer 1989, Länge 600 m, Gesamtgrad IX- und die Aussage, die Route gelte als die anspruchsvollste der Drei Zinnen. Wiederholungen gab es 1991 durch Christoph Hainz mit Pradella und im Sommer 1997 durch Da Pra und Da Pozzo, die erste Winterbegehung im Januar machten Hainz und Astner, sie stiegen den unteren Teil über die Comici und folgten dann der Coubal-Linie. Das Jahr 1988 der Liste stimmt nicht mit 1989 überein. Die Zwischenhöhen und die Verteilung der Schwierigkeiten sind geschätzt.",
+   "gesucht": [
+    "Claudio Barbier Cima Grande Nordwand Via Barbier 1988 Erstbegeher Claudio Barbier Memorial Route Grad Seillängen Hasse Brandler Hauser",
+    "Via in ricordo di Claudio Barbier Cima Grande Coubal 1988 prima salita parete nord difficoltà",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/cima-grande-di-lavaredo-parete-nord.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/first-winter-ascent-of-via-barbier-by-christoph-hainz-and-kurt-astner.html",
+    "Treffer https://www.planetmountain.com/it/foto/64575"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_ROBINSON_CRUSOE",
+   "name": "Robinson Crusoe",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südostkante der Cima Piccola",
+     "lat": 46.6175,
+     "lon": 12.3095,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Robinson Crusoe, untere Wand",
+     "lat": 46.6177,
+     "lon": 12.30968,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Robinson Crusoe, obere Wand",
+     "lat": 46.61789,
+     "lon": 12.30937,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Piccola",
+     "lat": 46.618,
+     "lon": 12.309,
+     "z": 2857,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 2330,
+     "bis_z": 2510,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Untere Wand, Verlauf nicht belegt",
+     "von_z": 2510,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Obere Wand, Platzhalter",
+     "von_z": 2650,
+     "bis_z": 2780,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Gipfelaufbau, Platzhalter",
+     "von_z": 2780,
+     "bis_z": 2857,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Nur der Name ist belegt. Name, Jahr 2004 und Grad IX- (7b) stammen aus der Liste, die Suche nach Robinson Crusoe an Piccola, Piccolissima und Ovest fand keine Route. Welche Wand gemeint ist, ist offen, die Linie ist ein Platzhalter an der Cima Piccola ohne Beleg, Höhen sind geschätzt. Das Jahr 2004 der Liste ist nicht übernommen. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "\"Robinson Crusoe\" Tre Cime di Lavaredo via Cima Piccola OR Piccolissima OR Ovest 2004 prima salita",
+    "Cima Grande Yellowstone route Tre Cime 1992 OR \"Robinson Crusoe\" Cima Ovest Lavaredo via",
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_MOC_MISLI",
+   "name": "Moč Misli",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moč Misli, untere Wand",
+     "lat": 46.61943,
+     "lon": 12.30573,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Wand der Route, Verlauf nicht belegt, Platzhalter",
+     "von_z": 2455,
+     "bis_z": 2680,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    },
+    {
+     "name": "Obere Wand, Platzhalter",
+     "von_z": 2680,
+     "bis_z": 2999,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
+   ],
+   "offen": "Nur der Name ist belegt. Name, Jahr 1990 und Grad IX- (7b+) stammen aus der Liste, die Suche mit den slowenischen Wörtern fand die Route nicht. Welche Wand gemeint ist, ist offen, die Linie ist ein Platzhalter und nicht belegt, Höhen sind geschätzt. Das Jahr 1990 der Liste ist nicht übernommen.",
+   "gesucht": [
+    "\"Moč misli\" Tre Cime Lavaredo smer Cima",
+    "\"Vrata Modrosti\" Tre Cime di Lavaredo route",
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_ISO_2000",
+   "name": "ISO 2000 an der Nordwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Kurt Astner und Kurt Brugger, 1998 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+, obligatorisch 6c (planetmountain), VIII+ (Hainz), 500 m",
+   "grad_uiaa": "UIAA VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Grande",
+     "lat": 46.62,
+     "lon": 12.3052,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "ISO 2000, untere Wand",
+     "lat": 46.61963,
+     "lon": 12.30559,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "ISO 2000, Wandmitte",
+     "lat": 46.61917,
+     "lon": 12.3058,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "ISO 2000, obere Wand",
+     "lat": 46.61886,
+     "lon": 12.30571,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand",
+     "von_z": 2344,
+     "bis_z": 2455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/iso-2000-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2455,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/iso-2000-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Wandmitte, anhaltend VII bis VIII",
+     "von_z": 2600,
+     "bis_z": 2780,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/iso-2000-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2780,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/iso-2000-cima-grande-di-lavaredo.html"
+    },
+    {
+     "name": "Letzte Längen zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/iso-2000-cima-grande-di-lavaredo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://planetmountain.com/en/routes/iso-2000-cima-grande-di-lavaredo.html",
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-oetzi-trifft-yeti.pdf"
+   ],
+   "offen": "Verlauf nur grob belegt. Belegt sind Erstbegeher, Jahr 1998, Nordseite, Lage links der Comici-Route, Länge 500 m, die Grade 7a+ mit 6c obligatorisch (planetmountain) und VIII+ (Hainz). Die Linie in der Wand ist nicht beschrieben, die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://planetmountain.com/en/routes/iso-2000-cima-grande-di-lavaredo.html",
+    "Treffer https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-oetzi-trifft-yeti.pdf",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_ALPENLIEBE",
+   "name": "Alpenliebe an der Nordwand der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Christoph Hainz und Kurt Astner, 20. bis 24. August und 10. September 1996 (Hainz), andere Quellen nennen August 1998",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IX (Hainz), 500 m",
+   "grad_uiaa": "UIAA IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alpenliebe, unter dem großen Dach",
+     "lat": 46.62017,
+     "lon": 12.30253,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alpenliebe, Wandmitte",
+     "lat": 46.61999,
+     "lon": 12.30262,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alpenliebe, obere Wand",
+     "lat": 46.61944,
+     "lon": 12.30266,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.karpos-outdoor.com/EE/en/stories/alpenliebe"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2475,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/christoph-hainz-alpenliebe.pdf"
+    },
+    {
+     "name": "Mittlere Wand, Dachzone",
+     "von_z": 2650,
+     "bis_z": 2700,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.karpos-outdoor.com/EE/en/stories/alpenliebe"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2700,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/christoph-hainz-alpenliebe.pdf"
+    },
+    {
+     "name": "Obere Seillängen zum Gipfel",
+     "von_z": 2850,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.karpos-outdoor.com/EE/en/stories/alpenliebe"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.christoph-hainz.com/wp-content/uploads/christoph-hainz-alpenliebe.pdf",
+    "https://www.karpos-outdoor.com/EE/en/stories/alpenliebe",
+    "https://www.planetmountain.com/en/news/alpinism/pressknodl-new-route-on-the-cima-ovest-di-lavaredo-by-christoph-hainz-and-kurt-astner.html"
+   ],
+   "offen": "Belegt sind Erstbegeher, Grad IX und die Lage an der Nordwand der Cima Ovest. Der Verlauf in der Wand ist nicht gelesen. Das Jahr stimmt nicht in den Quellen überein, Hainz nennt 20. bis 24. August und 10. September 1996, planetmountain und Karpos August 1998, die Liste 1998. Gewählt ist 1996 nach den Angaben des Erstbegehers, das Jahr ist deshalb nur wahrscheinlich. Die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "Akut Cima Ovest Nordwand Kurt Astner Christoph Hainz 2000 Schwierigkeit",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.christoph-hainz.com/wp-content/uploads/christoph-hainz-alpenliebe.pdf",
+    "Treffer https://www.karpos-outdoor.com/EE/en/stories/alpenliebe",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/pressknodl-new-route-on-the-cima-ovest-di-lavaredo-by-christoph-hainz-and-kurt-astner.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_SPACE_VERTIGO",
+   "name": "Space Vertigo an der Nordwand der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Alessandro Baù, Claudio Migliorini und Nicola Tondini, von unten eingerichtet 2016 bis 2019 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII+ (7a+/7b) obligatorisch, R3",
+   "grad_uiaa": "UIAA VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Space Vertigo, untere Wand",
+     "lat": 46.62049,
+     "lon": 12.30229,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Space Vertigo, Wandmitte",
+     "lat": 46.62006,
+     "lon": 12.30259,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Space Vertigo, obere Wand",
+     "lat": 46.61952,
+     "lon": 12.30267,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/space-vertigo-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2475,
+     "bis_z": 2560,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/space-vertigo-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Überhängende Wand rechts der Couzy",
+     "von_z": 2560,
+     "bis_z": 2680,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/space-vertigo-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Wand bis zum gemeinsamen Stand mit der Alpenliebe",
+     "von_z": 2680,
+     "bis_z": 2830,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/space-vertigo-cima-ovest-di-lavaredo.html"
+    },
+    {
+     "name": "Obere Seillängen zum Gipfel",
+     "von_z": 2830,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/space-vertigo-cima-ovest-di-lavaredo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/space-vertigo-cima-ovest-di-lavaredo.html",
+    "https://www.planetmountain.com/it/notizie/interviste/space-vertigo-alla-cima-ovest-di-lavaredo-intervista-alessandro-bau-claudio-migliorini-nicola-tondini.html",
+    "https://planetmountain.com/en/news/alpinism/new-tre-cime-di-lavaredo-dolomites-rock-climb-alessandro-bau-claudio-migliorini-nicola-tondini.html"
+   ],
+   "offen": "Belegt sind Erstbegeher, die Einrichtung von unten 2016 bis 2019, die Linie rechts der Couzy, ein gemeinsamer Stand mit der Alpenliebe, die Schwierigkeit VIII+ (7a+/7b) obligatorisch, R3 und der Abstieg über die Normalroute der Cima Ovest. Die Liste nennt 2020, das ist nach früherer Lesung das Jahr der freien Begehung jeder einzelnen Seillänge, die Erstbegehung endete 2019 (planetmountain). Die Länge nennen die gelesenen Teile nicht. Die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "Tre Cime Moč Misli Vrata Modrosti Slovenian route Cima Grande Cima Ovest Yellowstone Robinson Crusoe Specchio di Monica Space Vertigo",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/it/itinerari/space-vertigo-cima-ovest-di-lavaredo.html",
+    "Treffer https://www.planetmountain.com/it/notizie/interviste/space-vertigo-alla-cima-ovest-di-lavaredo-intervista-alessandro-bau-claudio-migliorini-nicola-tondini.html",
+    "Treffer https://planetmountain.com/en/news/alpinism/new-tre-cime-di-lavaredo-dolomites-rock-climb-alessandro-bau-claudio-migliorini-nicola-tondini.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_BAUR_ROOF",
+   "name": "Bauer-Rudolph-Route durch das große Dach der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1968,
+   "erstbegeher": "Gerhard Bauer sowie Erich und Walter Rudolph, 1968 (alpinist.com, BMC)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A3, überwiegend an Bohrhaken (BMC), erste britische Begehung 26. Juli 1969 (ED)",
+   "grad_uiaa": "UIAA VII, A3",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bauer-Rudolph, unter dem großen Dach",
+     "lat": 46.62017,
+     "lon": 12.30253,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bauer-Rudolph, Kasparek-Band",
+     "lat": 46.61991,
+     "lon": 12.30265,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2059-63%20Scott%20CimaO.pdf"
+    },
+    {
+     "name": "Untere Wand bis unter das große Dach",
+     "von_z": 2475,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56405"
+    },
+    {
+     "name": "Großes Dach, mit Haken und Bohrhaken",
+     "von_z": 2650,
+     "bis_z": 2720,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/hubers-dolomite-routes-repeated"
+    },
+    {
+     "name": "Wand über dem Dach bis zum Gipfel, nach den Briten 15 Stunden bis zum Kasparek-Band",
+     "von_z": 2720,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2059-63%20Scott%20CimaO.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=56405",
+    "https://services.thebmc.co.uk/hubers-dolomite-routes-repeated",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2059-63%20Scott%20CimaO.pdf"
+   ],
+   "offen": "Verlauf nur grob belegt. Belegt sind Erstbegeher und Jahr 1968, das große Dach, A3 überwiegend an Bohrhaken (BMC), und die erste britische Begehung 1969 von Scott, Upton und Wells mit 15 Stunden bis zum Kasparek-Band (Alpine Journal 1970). Der Name Baur Roof der Liste steht für die Route Bauer-Rudolph. Der freie Wert 7 und die Zwischenhöhen sind geschätzt, aus den Neubegehungen im selben Dach (Project Fear 7b+ bis 8a+) ist er nicht ableitbar. Die Linie ist Teil von Project Fear.",
+   "gesucht": [
+    "Cima Ovest Couzy Route Franzosenführe 1959 Desforges Mazelin Couzet Nordwand Grad; Bauer Rudolph Dach Baur Roof Cima Ovest 1968",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://alpinist.com/?p=56405",
+    "Treffer https://services.thebmc.co.uk/hubers-dolomite-routes-repeated",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2059-63%20Scott%20CimaO.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_PROJECT_FEAR",
+   "name": "Project Fear durch das große Dach der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "Dave MacLeod, 2014 (planetmountain, lacrux)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b+ und 8a+ in den Dachlängen, Hauptlänge von Pan Aroma 8c, Vanhee 2021 8b+/c",
+   "grad_uiaa": "UIAA XI-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Project Fear, unter dem großen Dach",
+     "lat": 46.62017,
+     "lon": 12.30253,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Project Fear, Dach in einem Zug",
+     "lat": 46.61984,
+     "lon": 12.30266,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Project Fear, Pan-Aroma-Länge",
+     "lat": 46.61966,
+     "lon": 12.30268,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/siebe-vanhee-controls-project-fear-on-cima-ovest-di-lavaredo-in-dolomites.html"
+    },
+    {
+     "name": "Untere Wand an der alten Technoroute Bauer und Rudolph von 1968",
+     "von_z": 2475,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/siebe-vanhee-controls-project-fear-on-cima-ovest-di-lavaredo-in-dolomites.html"
+    },
+    {
+     "name": "Das große Dach, Längen 7b+ und 8a+",
+     "von_z": 2650,
+     "bis_z": 2740,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 115,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.co.uk/news/project-fear-repeated-by-siebe-vanhee"
+    },
+    {
+     "name": "Hauptlänge von Pan Aroma, schwerste Länge, 8c",
+     "von_z": 2740,
+     "bis_z": 2790,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/siebe-vanhee-controls-project-fear-on-cima-ovest-di-lavaredo-in-dolomites.html"
+    },
+    {
+     "name": "Weiter über die Cassin-Route zum Gipfel",
+     "von_z": 2790,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/siebe-vanhee-controls-project-fear-on-cima-ovest-di-lavaredo-in-dolomites.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/siebe-vanhee-controls-project-fear-on-cima-ovest-di-lavaredo-in-dolomites.html",
+    "https://www.lacrux.com/en/klettern/siebe-vanhee-repeats-project-fear-8b-c-and-devalues/",
+    "https://www.climber.co.uk/news/project-fear-repeated-by-siebe-vanhee",
+    "https://services.thebmc.co.uk/hubers-dolomite-routes-repeated"
+   ],
+   "offen": "Belegt sind Erstbegeher (MacLeod 2014), die Linie über die alte Technoroute von 1968, den Anschluss an die Hauptlänge von Pan Aroma und den Ausstieg über die Cassin-Route (planetmountain). Siebe Vanhee kletterte am 30. August 2021 die Dachlängen in einer Länge von 50 m und wertete sie mit 8b+/c, die Quellen nennen dafür auch 8c. Die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "Project Fear Cima Ovest Lavaredo Siebe Vanhee Kingline Pan Aroma 8a+",
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.planetmountain.com/en/news/climbing/siebe-vanhee-controls-project-fear-on-cima-ovest-di-lavaredo-in-dolomites.html",
+    "Treffer https://www.lacrux.com/en/klettern/siebe-vanhee-repeats-project-fear-8b-c-and-devalues/",
+    "Treffer https://www.climber.co.uk/news/project-fear-repeated-by-siebe-vanhee",
+    "Treffer https://services.thebmc.co.uk/hubers-dolomite-routes-repeated"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_COUZY_ROUTE",
+   "name": "Couzy-Route an der Nordwand der Cima Ovest",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "René Desmaison, Pierre Mazeaud, Pierre Kohlmann und Bernard Lagesse, 1959 (planetmountain, Giovane Montagna)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "frei 8b (Bole 1999)",
+   "grad_uiaa": "UIAA X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Lavaredo",
+     "lat": 46.6185,
+     "lon": 12.318,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Cima Ovest",
+     "lat": 46.6208,
+     "lon": 12.302,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couzy, untere Wand",
+     "lat": 46.62024,
+     "lon": 12.30249,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couzy, Wandmitte",
+     "lat": 46.61999,
+     "lon": 12.30262,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couzy, obere Wand",
+     "lat": 46.61944,
+     "lon": 12.30266,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Ovest",
+     "lat": 46.619,
+     "lon": 12.3025,
+     "z": 2973,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lavaredohütte unter die Nordwand der Cima Ovest",
+     "von_z": 2344,
+     "bis_z": 2475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/new-tre-cime-di-lavaredo-dolomites-rock-climb-alessandro-bau-claudio-migliorini-nicola-tondini.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2475,
+     "bis_z": 2630,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf"
+    },
+    {
+     "name": "Überhängende Wandmitte",
+     "von_z": 2630,
+     "bis_z": 2700,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/new-tre-cime-di-lavaredo-dolomites-rock-climb-alessandro-bau-claudio-migliorini-nicola-tondini.html"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2700,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf"
+    },
+    {
+     "name": "Obere Seillängen zum Gipfel",
+     "von_z": 2850,
+     "bis_z": 2973,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://planetmountain.com/en/news/alpinism/new-tre-cime-di-lavaredo-dolomites-rock-climb-alessandro-bau-claudio-migliorini-nicola-tondini.html",
+    "https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf",
+    "https://www.thebmc.co.uk/more-hard-free-action-on-the-tre-cime",
+    "https://www.karpos-outdoor.com/EE/en/stories/alpenliebe"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Jahr 1959, die vier Namen der französischen Mannschaft (planetmountain, Giovane Montagna) und die erste freie Begehung durch Mauro Bole 1999 mit 8b. Die Namen Rémi Desforges, Pierre Mazelin und Antoine Couzet in der Liste sind verfälscht, gemeint sind René Desmaison und Pierre Mazeaud mit Kohlmann und Lagesse. Die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "Cima Ovest Couzy Route Franzosenführe 1959 Desforges Mazelin Couzet Nordwand Grad; Bauer Rudolph Dach Baur Roof Cima Ovest 1968",
+    "Cima Grande Via degli Spagnoli 1977 Camillotto Pellesier 1967 Nordwand Erstbegeher Spanier Route Drei Zinnen",
+    "Treffer https://planetmountain.com/en/news/alpinism/new-tre-cime-di-lavaredo-dolomites-rock-climb-alessandro-bau-claudio-migliorini-nicola-tondini.html",
+    "Treffer https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf",
+    "Treffer https://www.thebmc.co.uk/more-hard-free-action-on-the-tre-cime",
+    "Treffer https://www.karpos-outdoor.com/EE/en/stories/alpenliebe"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TRE_CIME_DI_LAVAREDO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg durch die Südwand der Cima Grande",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Paul Grohmann mit den Führern Franz Innerkofler und Peter Salcher am 21. August 1869 (thecrag, bergwelten)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III (mountainproject), II/III (bergsteigen.com), 14 Seillängen, 420 bis 450 m",
+   "grad_uiaa": "UIAA III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute an der Südwand der Cima Grande",
+     "lat": 46.614,
+     "lon": 12.3045,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, Ende der unteren Wand",
+     "lat": 46.61598,
+     "lon": 12.30535,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, enger Kamin",
+     "lat": 46.61697,
+     "lon": 12.30554,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, oberes Terrassenband",
+     "lat": 46.61752,
+     "lon": 12.30558,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz an der Auronzohütte zum Einstieg in der Schlucht zwischen Cima Grande und Cima Piccola, laut summitpost bis zu 1 Stunde",
+     "von_z": 2330,
+     "bis_z": 2580,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cima-grande-south-face-ordinary-route/163474"
+    },
+    {
+     "name": "Untere Wand, Stufen und Platten in Grad II bis III",
+     "von_z": 2580,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route"
+    },
+    {
+     "name": "Kamine und erstes Terrassenband",
+     "von_z": 2760,
+     "bis_z": 2850,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    },
+    {
+     "name": "Enger Kamin, Schlüsselstelle der Route",
+     "von_z": 2850,
+     "bis_z": 2900,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    },
+    {
+     "name": "Oberes Terrassenband und leichter Gipfelaufbau",
+     "von_z": 2900,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route",
+    "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/",
+    "https://www.tourentipp.com/portal/touren/1750/pdf/get",
+    "https://summitpost.org/cima-grande-south-face-ordinary-route/163474",
+    "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg durch die Südwand der Cima Grande. Der leichteste Weg auf den Hauptgipfel ist die Kletterei bis etwa Grad III mit 14 Seillängen (mountainproject), ein Wanderweg zum Gipfel ist nicht belegt.",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TRE_CIME_DI_LAVAREDO_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg der Cima Grande, mit Abseilen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Paul Grohmann mit den Führern Franz Innerkofler und Peter Salcher am 21. August 1869 (thecrag, bergwelten)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III (mountainproject), II/III (bergsteigen.com), 14 Seillängen, 420 bis 450 m",
+   "grad_uiaa": "UIAA III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Auronzo",
+     "lat": 46.6122,
+     "lon": 12.2955,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute an der Südwand der Cima Grande",
+     "lat": 46.614,
+     "lon": 12.3045,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, Ende der unteren Wand",
+     "lat": 46.61598,
+     "lon": 12.30535,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, enger Kamin",
+     "lat": 46.61697,
+     "lon": 12.30554,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalroute, oberes Terrassenband",
+     "lat": 46.61752,
+     "lon": 12.30558,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Grande",
+     "lat": 46.61861,
+     "lon": 12.30556,
+     "z": 2999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Parkplatz an der Auronzohütte zum Einstieg in der Schlucht zwischen Cima Grande und Cima Piccola, laut summitpost bis zu 1 Stunde",
+     "von_z": 2330,
+     "bis_z": 2580,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cima-grande-south-face-ordinary-route/163474"
+    },
+    {
+     "name": "Untere Wand, Stufen und Platten in Grad II bis III",
+     "von_z": 2580,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route"
+    },
+    {
+     "name": "Kamine und erstes Terrassenband",
+     "von_z": 2760,
+     "bis_z": 2850,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    },
+    {
+     "name": "Enger Kamin, Schlüsselstelle der Route",
+     "von_z": 2850,
+     "bis_z": 2900,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    },
+    {
+     "name": "Oberes Terrassenband und leichter Gipfelaufbau",
+     "von_z": 2900,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "https://www.mountainproject.com/route/115406853/cima-grande-south-face-normal-ordinary-route",
+    "https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/",
+    "https://www.tourentipp.com/portal/touren/1750/pdf/get",
+    "https://summitpost.org/cima-grande-south-face-ordinary-route/163474",
+    "https://summitpost.org/tre-cime-di-lavaredo-drei-zinnen/150212"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben. Vom Gipfel geht es über das obere Terrassenband und den engen Kamin runter, an mehreren Abseilstellen, und zurück zum Parkplatz (summitpost).",
+   "gesucht": [
+    "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
+    "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
+    "Treffer https://www.bergsteigen.com/touren/klettern/grosse-zinne-normalweg/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORMAL_ROUTE"
+  }
+ ]
+}

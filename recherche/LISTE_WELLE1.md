@@ -222,7 +222,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 4.2 Dolomiten, Tre Cime di Lavaredo (11 Ziele, 84 Einträge)
 
-- [ ] Tre Cime di Lavaredo (2999 m), 35, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO.json`
+- [x] Tre Cime di Lavaredo (2999 m), 35, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO.json`
 - [ ] Monte Civetta (3220 m), 13, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MONTE_CIVETTA.json`
 - [ ] Tofana di Rozes (3225 m), 9, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TOFANA_DI_ROZES.json`
 - [ ] Torre Trieste (2458 m), 9, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TORRE_TRIESTE.json`
