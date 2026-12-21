@@ -1,0 +1,1243 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_BARRILL",
+ "name": "Mount Barrill",
+ "hoehe": 2332,
+ "lat": 62.96667,
+ "lon": -150.72139,
+ "gestein": [
+  {
+   "was": "Ostwand",
+   "gestein": "Granit, nach Wikipedia rund 2.600 Fuß senkrechter Granit, nach Tackle meist sehr guter Fels",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+  },
+  {
+   "was": "Ostwand, Berichte von 2019",
+   "gestein": "Granit mit schlechtem Fels (Cracker Jack Gravel, Schutt, wasserführende Risse)",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-king-cobra/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Barrill",
+   "lat": 62.96667,
+   "lon": -150.72139,
+   "z": 2332,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+  },
+  {
+   "art": "huette",
+   "name": "Sheldon Mountain House und Landepiste",
+   "lat": 62.966,
+   "lon": -150.751,
+   "z": 1715,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakvisor.com/peak/mount-barrille.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte unter dem Gipfelaufbau",
+   "lat": 62.9655,
+   "lon": -150.723,
+   "z": 2212,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-barrille-southeast-couloir-and-peaks-above-the-ruth-glacier-1975/"
+  },
+  {
+   "art": "lager",
+   "name": "Felsterrasse am Fuß der Rinne, Biwakplatz 1975",
+   "lat": 62.9615,
+   "lon": -150.721,
+   "z": 1560,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-barrille-southeast-couloir-and-peaks-above-the-ruth-glacier-1975/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel (62.96667 N, 150.72139 W, 2332 m) nach Wikipedia und Tackle (AAJ 1992), das Höhengitter zeigt 2.278 m. Lager, Punkte und Zwischenpunkte sind aus dem Höhengitter (Copernicus 30 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt, deshalb geschätzt. Die GPS-Angabe von Mountain Project (62.95864 N, 150.69263 W) liegt auf dem Gletscher im Osten und wurde nicht als Gipfel genutzt. Das Sheldon Mountain House liegt nach Peakvisor rund 1.600 m westlich des Gipfels, die Höhe 1.715 m ist aus dem Gitter.",
+ "bemerkung_fehlend": "Zu den Einträgen. Die Liste führt vier Routen. Die Japanese Couloir und die Cobra Pillar sind mit Berichten belegt. West Ridge ist durch die Westseite ersetzt, weil keine Quelle einen Westgrat beschreibt, und East Face East Buttress ist durch die Österreicherroute Happy End von 1988 ersetzt, weil keine Quelle einen Ostpfeiler nennt. Beides sind Annahmen, die in den Einträgen vermerkt sind. Neu gefunden und aufgenommen sind King Cobra 2019 und Birthday Party 2016. Nicht aufgenommen, weil nur als Name oder Anriss gesehen, sind Baked Alaskan (5.10 plus, Teale und Thelen 2001, nur Wikipedia), Alaska Primer (Gilmore und Johnstone 2011, nur Hinweis der Redaktion im AAJ 2017), der Nordostgrat (AAJ 1981 Titel nur im Suchtreffer) und ein Versuch an der Ostwand von Krakauer 1976 (rund 500 Fuß, AAJ). Der Bericht der Österreicher im AAJ 1989 (Seiten 74 bis 82) und der Bericht der Erstbesteigung von 1957 wurden nicht gefunden.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_BARRILL_JAPANESE_COULOIR",
+   "name": "Japanese Couloir, Südostrinne (1975)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Teruaki Segawa, Kansei Suga, Masayuki Suemasa und Eiji Tsai (Bone and Skin Club, Kobe), 25. und 26. Juli 1975",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade III, Schnee und Eis von 55 bis 70 Grad, 3.000 Fuß (Wikipedia, Mountain Project, American Alpine Institute)",
+   "grad_uiaa": "Eis 5 (55 bis 70 Grad), Fels 2",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Ruth Gorge östlich der Südostrinne",
+     "lat": 62.959,
+     "lon": -150.716,
+     "z": 1463,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsterrasse am Fuß der Rinne, Biwakplatz 1975",
+     "lat": 62.9615,
+     "lon": -150.721,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne mit Schnee und Eis von 55 bis 70 Grad",
+     "lat": 62.963,
+     "lon": -150.724,
+     "z": 1817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinne unter der Scharte, rund 70 Grad",
+     "lat": 62.9645,
+     "lon": -150.723,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Gipfelaufbau",
+     "lat": 62.9655,
+     "lon": -150.723,
+     "z": 2212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Barrill",
+     "lat": 62.96667,
+     "lon": -150.72139,
+     "z": 2332,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltenfeld des Ruth Gorge, am sichersten östlich der Rinne zu queren",
+     "von_z": 1463,
+     "bis_z": 1490,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105976852/mt-barrill"
+    },
+    {
+     "name": "Felsterrasse am Fuß der Rinne, Biwak um Mitternacht bis zum Morgen",
+     "von_z": 1490,
+     "bis_z": 1560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-barrille-southeast-couloir-and-peaks-above-the-ruth-glacier-1975/"
+    },
+    {
+     "name": "Untere Südostrinne mit Schnee und Eis von 55 bis 70 Grad",
+     "von_z": 1560,
+     "bis_z": 1817,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Obere Rinne, Eiskamin mit rund 70 Grad bis zur Scharte",
+     "von_z": 1817,
+     "bis_z": 2212,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-barrille-southeast-couloir-and-peaks-above-the-ruth-glacier-1975/"
+    },
+    {
+     "name": "Quergang über die Schneewand zum Gipfel",
+     "von_z": 2212,
+     "bis_z": 2332,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-barrille-southeast-couloir-and-peaks-above-the-ruth-glacier-1975/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-barrille-southeast-couloir-and-peaks-above-the-ruth-glacier-1975/",
+    "https://www.mountainproject.com/route/107179769/japanese-couloir",
+    "https://en.wikipedia.org/wiki/Mount_Barrille",
+    "https://www.alpineinstitute.com/?p=99883",
+    "https://www.mountainproject.com/area/105976852/mt-barrill",
+    "https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know"
+   ],
+   "offen": "Belegt durch den Bericht von Tsai im AAJ 1977 (Aufstieg am 26. Juli, Biwak auf der Felsterrasse am Fuß der Rinne von Mitternacht bis zum Morgen, rund 70 Grad Eis im Kamin bis zur Scharte, dann Quergang über eine Schneewand zum Gipfel), Wikipedia (Grad III, 55 bis 70 Grad), Mountain Project (3.000 Fuß, Grad III) und American Alpine Institute (III, 55 bis 70 Grad, 3.000 Fuß, meist an einem Tag, kein guter Lagerplatz). Der Bericht von 1977 nennt den Namen Japanese Couloir nicht, er spricht von der Südostrinne, und er nennt keine Höhen. Wikipedia gibt 1976 als Jahr an, der Titel des AAJ sagt 1975, die Daten im Text (9. bis 29. Juli) passen zu einer Fahrt im Sommer 1975, hier gilt 1975. Wikipedia nennt als Erstbegeher ebenfalls die vier Japaner. Die Linie ist aus dem Höhengitter berechnet (Weg mit geringer Steilheit vom Gletscher östlich der Rinne zum Gipfel), Höhen der Abschnitte sind geschätzt, Scharte auf rund 2.200 m angenommen (Gitter), die Länge von rund 900 m (3.000 Fuß) passt zu einem Fuß auf rund 1.430 m. Die Rinne dient laut Mountain Project als Abstieg der Cobra Pillar. Der Abstieg der Erstbegeher wird nicht beschrieben, die Zusammenfassung des AAJ 1977 nennt keinen. Gefahr sind Lawinen und weicher Schnee bei Wärme (Mountain Project) und Spalten am Fuß. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.278 m gegen 2.332 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Ostwand fällt auf rund 500 m Waagrechte um 850 m, das Gitter glättet sie, die Winkel stammen aus den Berichten. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Barrill Alaska Ruth Gorge routes Japanese Couloir West Ridge Cobra Pillar East Face first ascent",
+    "Mount Barrill Wikipedia elevation first ascent Japanese Couloir 1960s Ruth Glacier",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Barrille",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-barrille-southeast-couloir-and-peaks-above-the-ruth-glacier-1975/",
+    "Abruf https://www.mountainproject.com/route/107179769/japanese-couloir",
+    "Abruf https://www.mountainproject.com/area/105976852/mt-barrill",
+    "Treffer https://www.alpineinstitute.com/?p=99883",
+    "Treffer https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_BARRILL_WEST_RIDGE",
+   "name": "West Face, Westseite, Weg der Erstbesteigung 1957",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": "Fred Beckey und John Rupley, 20. Juli 1957",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "keine Wertung in den Quellen, Wikipedia nennt die Westseite als leichteste Route",
+   "grad_uiaa": "Eis 3, Fels 0",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sheldon Mountain House und Landepiste auf dem Gletscher westlich des Gipfels",
+     "lat": 62.966,
+     "lon": -150.751,
+     "z": 1715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherfläche der Westseite",
+     "lat": 62.9645,
+     "lon": -150.74,
+     "z": 1832,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang der Westseite",
+     "lat": 62.965,
+     "lon": -150.73,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfelaufbau",
+     "lat": 62.966,
+     "lon": -150.724,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Barrill",
+     "lat": 62.96667,
+     "lon": -150.72139,
+     "z": 2332,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Landepiste und Gletscherfläche vor dem Sheldon Mountain House, Spalten möglich",
+     "von_z": 1715,
+     "bis_z": 1832,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Eis und Firn der Westseite, flach genug zum Skifahren",
+     "von_z": 1832,
+     "bis_z": 2034,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Hang unter der Schulter, rund 30 Grad",
+     "von_z": 2034,
+     "bis_z": 2207,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Gipfelaufbau mit Schnee",
+     "von_z": 2207,
+     "bis_z": 2332,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Barrille",
+    "https://peakvisor.com/peak/mount-barrille.html",
+    "https://summitpost.org/the-ruth-glacier-and-meeting-a-climbing-legend/634115",
+    "https://www.mountainproject.com/area/105976852/mt-barrill"
+   ],
+   "offen": "Die Liste führt einen West Ridge ohne weitere Angabe. Ein Westgrat mit eigenem Bericht wurde nicht gefunden, die Quellen nennen nur die Westseite als leichteste Route und die Erstbesteigung am 20. Juli 1957 durch Beckey und Rupley. Gemeint ist hier deshalb der Weg über die Westseite von der Landepiste am Sheldon Mountain House (Wikipedia, Peakvisor). Belegt durch Wikipedia (Erstbesteigung 20. Juli 1957 durch Beckey und Rupley ohne Beschreibung der Route, leichteste Route die Westseite, die westliche Seite ist mit Gletschereis bedeckt und sanft genug zum Skifahren, Sheldon Chalet unmittelbar westlich), Peakvisor (Sheldon Mountain House rund 1.600 m westlich des Gipfels) und einen Suchtreffer von Summitpost (Anstiegsversuch über eine Rinne an der Westseite östlich der Landepiste, nur Treffer). Der Bericht der Erstbesteigung von 1957 wurde nicht gefunden, ob Beckey und Rupley über die Westseite oder einen Grat gingen, ist nicht belegt. Die Linie ist aus dem Höhengitter berechnet (Weg mit geringer Steilheit vom Mountain House zum Gipfel, rund 2,2 km), die Winkel sind geschätzt. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.278 m gegen 2.332 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Ostwand fällt auf rund 500 m Waagrechte um 850 m, das Gitter glättet sie, die Winkel stammen aus den Berichten. Rang bis 1962 gilt als selbstständig (zwei Mann), frei, ohne gelesenen Bericht nur geschätzt.",
+   "gesucht": [
+    "Mount Barrill Alaska Ruth Gorge routes Japanese Couloir West Ridge Cobra Pillar East Face first ascent",
+    "Mount Barrill Wikipedia elevation first ascent Japanese Couloir 1960s Ruth Glacier",
+    "Mount Barrille west ridge route Ruth Gorge climb ski first ascent 1957 Beckey Rupley",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Barrille",
+    "Treffer https://peakvisor.com/peak/mount-barrille.html",
+    "Treffer https://summitpost.org/the-ruth-glacier-and-meeting-a-climbing-legend/634115",
+    "Abruf https://www.mountainproject.com/area/105976852/mt-barrill"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_BARRILL_COBRA_PILLAR",
+   "name": "Cobra Pillar (Ostwand, 1991)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Jim Donini und Jack Tackle, 5. bis 10. Juni 1991, fünf Tage mit vier Nächten in der Wand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 plus A3 mit 100 Fuß Hakenkletterei, 23 Felslängen und 7 Längen Eis und Schnee (AAJ 1992), frei 5.11 (Mountain Project, Wikipedia), 2.750 Fuß (Mountain Project), Grad VI",
+   "grad_uiaa": "Fels 8 (A3 an der Kopfwand, frei 5.11), Eis 4 (Eis und Schnee oben)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Cobra Pillar über der Randspalte",
+     "lat": 62.9665,
+     "lon": -150.7125,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leiste bei Seillänge 8, Biwak der ersten zwei Nächte (Höhe geschätzt)",
+     "lat": 62.96655,
+     "lon": -150.7149,
+     "z": 1710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak bei Seillänge 17, zweite zwei Nächte (Höhe geschätzt)",
+     "lat": 62.9666,
+     "lon": -150.71751,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kopfwand mit drei Bohrhaken (Höhe geschätzt)",
+     "lat": 62.96662,
+     "lon": -150.71855,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Felswand bei Seillänge 23 (Höhe geschätzt)",
+     "lat": 62.96663,
+     "lon": -150.71928,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eis und Schnee der letzten sieben Seillängen (Höhe geschätzt)",
+     "lat": 62.96665,
+     "lon": -150.72033,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Barrill",
+     "lat": 62.96667,
+     "lon": -150.72139,
+     "z": 2332,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Pfeilerwand bis zur Leiste bei Seillänge 8, Fels dort mürbe",
+     "von_z": 1480,
+     "bis_z": 1710,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "mürbe",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    },
+    {
+     "name": "Quergang 5.9 mit einem Bohrhaken zum Rissystem in der Mitte der Cobra, danach ein Riss über hunderte Fuß",
+     "von_z": 1710,
+     "bis_z": 1960,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    },
+    {
+     "name": "Blanke Kopfwand von 60 Fuß mit drei Bohrhaken, rund 100 Fuß Hakenkletterei",
+     "von_z": 1960,
+     "bis_z": 2060,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    },
+    {
+     "name": "Morscher Fels über der Kopfwand bis zur Seillänge 23",
+     "von_z": 2060,
+     "bis_z": 2130,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    },
+    {
+     "name": "Sieben Seillängen Eis und Schnee, letzte Länge mit Hakenkletterei an den Eisgeräten im lockeren Schnee",
+     "von_z": 2130,
+     "bis_z": 2332,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/",
+    "https://mountainproject.com/route/120960092/cobra-pillar",
+    "https://publications.americanalpineclub.org/articles/13201212820.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Barrille",
+    "https://www.mountainproject.com/area/105976852/mt-barrill"
+   ],
+   "offen": "Belegt durch den Bericht von Tackle im AAJ 1992 (fünf Tage, vier Nächte in der Wand, 23 Felslängen und 7 Längen Eis und Schnee, Biwakleiste bei Seillänge 8 mit zwei Nächten und Biwak bei Seillänge 17 mit zwei Nächten, Linie links der Pfeilerkante, dann ein Quergang 5.9 mit einem Bohrhaken zu einem Rissystem in der Mitte der Cobra, ein Riss über hunderte Fuß, blanke Kopfwand von 60 Fuß mit drei Bohrhaken, darüber mürber Fels, letzte Länge mit Hakenkletterei an den Eisgeräten in lockerem Schnee, Fels meist sehr gut, unten mürbe, Abstieg über die Rückseite in den eigenen Spuren zum Lager, frühere Versuche 1989 und 1990), Mountain Project (2.750 Fuß, 23 Längen, Grad VI, frei 5.11 durch Nelson und Ogden 2005, Abstieg über die Japanese Couloir, Einstieg heute über einer großen Spalte), Wikipedia (5.11, sechs Tage im Juni 1991 gegen fünf Tage im AAJ, Geschwindigkeitsbegehung Puryear und McNamara 2004) und AAJ 2014 (5.10 A1, 2.600 Fuß, Wilkinson und Honnold in 19 Stunden, Smith und Ozturk 2009 in 12 Stunden). Die Höhen der Abschnitte sind aus den Längenzahlen abgeleitet (30 Längen auf rund 850 m, rund 28 m je Länge) und geschätzt, nur die Biwakleisten bei den Längen 8 und 17 und die 23 Felslängen sind belegt. Die Wand ist laut Mountain Project und Wikipedia fast 2.600 Fuß Granit, die Zahlen schwanken zwischen 2.600 und 2.750 Fuß. Abstieg über die Rückseite (AAJ 1992) oder die Japanese Couloir (Mountain Project). Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.278 m gegen 2.332 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Ostwand fällt auf rund 500 m Waagrechte um 850 m, das Gitter glättet sie, die Winkel stammen aus den Berichten. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Barrill Alaska Ruth Gorge routes Japanese Couloir West Ridge Cobra Pillar East Face first ascent",
+    "Mount Barrill Wikipedia elevation first ascent Japanese Couloir 1960s Ruth Glacier",
+    "Mount Barrille east face Austrians 1988 Orgler Bonapace route American Alpine Journal 1989 Barrille",
+    "Abruf https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/",
+    "Abruf https://mountainproject.com/route/120960092/cobra-pillar",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212820.pdf",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Barrille",
+    "Abruf https://www.mountainproject.com/area/105976852/mt-barrill"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_BARRILL_EAST_FACE_EAST_BUTTRESS",
+   "name": "East Face, Österreicherroute Happy End (1988)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Andreas Orgler und Tommy Bonapace, Juli 1988",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 plus A3, 800 m (Alpinist)",
+   "grad_uiaa": "Fels 8 (A3), Eis 3",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Österreicherroute rechts der Cobra",
+     "lat": 62.9685,
+     "lon": -150.7108,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eckensystem in der unteren Wand (Höhe geschätzt)",
+     "lat": 62.96806,
+     "lon": -150.71335,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand mit Hakenkletterei (Höhe geschätzt)",
+     "lat": 62.96751,
+     "lon": -150.71653,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand unter dem Gipfelgrat (Höhe geschätzt)",
+     "lat": 62.96696,
+     "lon": -150.71971,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Barrill",
+     "lat": 62.96667,
+     "lon": -150.72139,
+     "z": 2332,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechtsgerichtetes Eckensystem in der unteren Ostwand",
+     "von_z": 1500,
+     "bis_z": 1700,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    },
+    {
+     "name": "Mittlere Wand mit Hakenkletterei bis A3",
+     "von_z": 1700,
+     "bis_z": 1950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    },
+    {
+     "name": "Obere Wand mit Rissen zum Gipfelgrat",
+     "von_z": 1950,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    },
+    {
+     "name": "Schnee und Fels zum Gipfel",
+     "von_z": 2200,
+     "bis_z": 2332,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/",
+    "https://alpinist.com/?p=56758",
+    "https://en.wikipedia.org/wiki/Mount_Barrille"
+   ],
+   "offen": "Die Liste führt eine East Face, East Buttress ohne weitere Angabe. Einen Ostpfeiler am Barrill gibt es in keiner gelesenen Quelle, die Ostwand hat nach Tackle (AAJ 1992) vor 1991 nur eine Route in der Mitte, die der Österreicher von 1988 rechts der Cobra Pillar. Gewählt ist diese Route, weil sie die einzige Ostwandroute vor der Cobra Pillar ist. Das ist eine Annahme. Belegt sind nur der Name Happy End und das Grad 5.10 plus A3, 800 m, im Nachruf auf Orgler im Alpinist, und die Lage rechts der Cobra Pillar in einem rechtsgerichteten Eckensystem im AAJ 1992. Der Bericht im AAJ 1989 (Seiten 74 bis 82) wurde nicht gefunden, der Bericht des National Park Service von 1988 war leer. Die Abschnitte sind auf drei Teile der Wand verteilt und nicht belegt, nur Grad und Länge stammen aus dem Alpinist. Die Seite nennt weitere Ostwandrouten nicht. Dazu kommen Baked Alaskan (5.10 plus, Teale und Thelen, Juli 2001, nur Wikipedia, nicht aufgenommen) und ein Versuch von Krakauer 1976 (Ostwand, rund 500 Fuß hoch, er hatte nur zehn Bohrhaken, setzte keinen und kehrte um, ohne Bericht der Linie). Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.278 m gegen 2.332 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Ostwand fällt auf rund 500 m Waagrechte um 850 m, das Gitter glättet sie, die Winkel stammen aus den Berichten. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Barrille east face Austrians 1988 Orgler Bonapace route American Alpine Journal 1989 Barrille",
+    "\"Happy End\" Barrille east face Orgler Bonapace 1988 5.10 A3 Ruth Gorge",
+    "Orgler Bonapace Alaska 1988 Wine Bottle Dickey Happy End Barrille American Alpine Journal 1989 Austrian",
+    "Abruf https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/",
+    "Abruf https://alpinist.com/?p=56758",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Barrille",
+    "Treffer https://americanalpineclub.org/publications/aaj/ham-and-eggs-on-the-mooses-tooth/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_BARRILL_KING_COBRA",
+   "name": "King Cobra (Ostwand, Variante der Cobra Pillar, 2019)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Dan Joll, Kim Ladiges, Alastair McDowell und John Price, Mitte Juni 2019",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.11 frei, 550 m (AAJ 2020), 350 m Neuland (Planet Mountain)",
+   "grad_uiaa": "Fels 8 (5.11, Breitrisse, M7 Zug)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Cobra Pillar über der Randspalte",
+     "lat": 62.9665,
+     "lon": -150.7125,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach der dritten Seillänge der Cobra Pillar (Höhe geschätzt)",
+     "lat": 62.96652,
+     "lon": -150.71339,
+     "z": 1565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptlager auf dem Portaledge, rund 350 m über dem Einstieg",
+     "lat": 62.96657,
+     "lon": -150.71615,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt rund 200 m unter dem Gipfel (Höhe geschätzt)",
+     "lat": 62.96663,
+     "lon": -150.71928,
+     "z": 2130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste drei Längen der Cobra Pillar, dann Abzweig nach rechts in Risse und Breitrisse",
+     "von_z": 1480,
+     "bis_z": 1565,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-king-cobra/"
+    },
+    {
+     "name": "Splitter- und Breitrisse bis zum Hauptlager auf dem Portaledge rund 350 m über dem Einstieg",
+     "von_z": 1565,
+     "bis_z": 1830,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-king-cobra/"
+    },
+    {
+     "name": "Sieben neue Längen mit Breitrissecke (M7) bis zum höchsten Punkt",
+     "von_z": 1830,
+     "bis_z": 2130,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-king-cobra/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-barrill-king-cobra/",
+    "https://www.planetmountain.com/en/news/alpinism/king-cobra-mount-barrill-big-wall-variation-cobra-pillar-alaska.html",
+    "https://www.pressreader.com/canada/gripped/20190801/281543702501639"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den Bericht von McDowell im AAJ 2020 (Variante rechts der Cobra Pillar, Mitte Juni 2019, 550 m, IV 5.11 frei, sieben neue Längen über dem Hauptlager, Portaledge rund 350 m über dem Einstieg, zwei Zweierteams in Zwölf-Stunden-Schichten, schlechter Fels, Schneelage unsicher, umgekehrt rund 200 m unter dem Gipfel und mit Haulbags in rund fünf Stunden abgeseilt) und Planet Mountain (zweigt nach der dritten Länge der Cobra Pillar ab, Risse und Breitrisse, trifft die Pillar nach drei Längen wieder, 350 m Neuland). Planet Mountain schreibt, die Route führe weiter zum Gipfel, der AAJ sagt, der Gipfel sei nicht erreicht worden, hier gilt der AAJ als Hauptquelle, die Route endet rund 200 m unter dem Gipfel. Die Höhen sind geschätzt. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.278 m gegen 2.332 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Ostwand fällt auf rund 500 m Waagrechte um 850 m, das Gitter glättet sie, die Winkel stammen aus den Berichten. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Barrill Alaska Ruth Gorge routes Japanese Couloir West Ridge Cobra Pillar East Face first ascent",
+    "Mount Barrill Wikipedia elevation first ascent Japanese Couloir 1960s Ruth Glacier",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-barrill-king-cobra/",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/king-cobra-mount-barrill-big-wall-variation-cobra-pillar-alaska.html",
+    "Treffer https://www.pressreader.com/canada/gripped/20190801/281543702501639"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_BARRILL_BIRTHDAY_PARTY",
+   "name": "Birthday Party (Nordostwand, 2016)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": "Nicolas Preitner und Teresa Au, 29. April bis 1. Mai 2016, dritter Versuch",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V WI5 plus AI5 R M5, 850 m (AAJ 2017)",
+   "grad_uiaa": "Eis 7 (WI5 plus), Fels 5 (M5)",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand, Beginn am Nachmittag (Höhe geschätzt)",
+     "lat": 62.9735,
+     "lon": -150.7125,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserfall aus Eis und überhängendes Kronleuchtereis (Höhe geschätzt)",
+     "lat": 62.97284,
+     "lon": -150.71335,
+     "z": 1580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak in einer gehackten Eishöhle (Höhe geschätzt)",
+     "lat": 62.97186,
+     "lon": -150.71464,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Eisfall nach 250 m Steilschnee (Höhe geschätzt)",
+     "lat": 62.96981,
+     "lon": -150.71731,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak stehend auf einer schmalen Eisleiste (Höhe geschätzt)",
+     "lat": 62.96816,
+     "lon": -150.71945,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verglaste Felslänge unter dem Gipfelgrat (Höhe geschätzt)",
+     "lat": 62.9671,
+     "lon": -150.72083,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Barrill",
+     "lat": 62.96667,
+     "lon": -150.72139,
+     "z": 2332,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wasserfall aus Eis, rund 60 m, am Ende überhängendes Kronleuchtereis mit Mixed",
+     "von_z": 1500,
+     "bis_z": 1580,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/"
+    },
+    {
+     "name": "Felskamin und Ecke mit Eisspuren, M5, danach Biwak in einer gehackten Eishöhle",
+     "von_z": 1580,
+     "bis_z": 1700,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/"
+    },
+    {
+     "name": "Rund 250 m Steilschnee",
+     "von_z": 1700,
+     "bis_z": 1950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/"
+    },
+    {
+     "name": "Zweiter senkrechter Eisfall mit Kronleuchtereis",
+     "von_z": 1950,
+     "bis_z": 2020,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/"
+    },
+    {
+     "name": "Mehrere leichte Mixedlängen und ein langer Streifen AI5-Eis, schwer abzusichern, Biwak stehend auf einer schmalen Leiste",
+     "von_z": 2020,
+     "bis_z": 2250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/"
+    },
+    {
+     "name": "Letzte Länge verglaster Fels, M5, unter dem Gipfelgrat",
+     "von_z": 2250,
+     "bis_z": 2332,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/",
+    "https://en.wikipedia.org/wiki/Mount_Barrille"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den Bericht von Preitner im AAJ 2017 (850 m, V WI5 plus AI5 R M5, drei Versuche, Start am Nachmittag, zwei Nächte mit minimaler Ausrüstung, erstes Biwak in einer gehackten Höhle, zweites stehend auf einer Eisleiste, etwa 45 Stunden bis zum Gipfelgrat, im Schneetreiben zum Gipfel, Abstieg über die Nordwesthänge im Schnee zum Ruth Gorge, leicht aber lawinengefährlich). Die Höhen der Abschnitte sind geschätzt, der Bericht nennt keine. Die Route liegt links der Alaska Primer (Gilmore und Johnstone 2011), die sie zweimal quert, die Primer wurde nur als Name aus dem Hinweis der Redaktion gesehen und nicht aufgenommen. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.278 m gegen 2.332 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Ostwand fällt auf rund 500 m Waagrechte um 850 m, das Gitter glättet sie, die Winkel stammen aus den Berichten. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Barrill Alaska Ruth Gorge routes Japanese Couloir West Ridge Cobra Pillar East Face first ascent",
+    "Alaska Primer Barrille northeast face Gilmore Johnstone 2011 Ruth Gorge",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Barrille"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_BARRILL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Westseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung in den Quellen, Wikipedia nennt die Westseite als leichteste Route",
+   "grad_uiaa": "Eis 3, Fels 0",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sheldon Mountain House und Landepiste auf dem Gletscher westlich des Gipfels",
+     "lat": 62.966,
+     "lon": -150.751,
+     "z": 1715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherfläche der Westseite",
+     "lat": 62.9645,
+     "lon": -150.74,
+     "z": 1832,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang der Westseite",
+     "lat": 62.965,
+     "lon": -150.73,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfelaufbau",
+     "lat": 62.966,
+     "lon": -150.724,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Barrill",
+     "lat": 62.96667,
+     "lon": -150.72139,
+     "z": 2332,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Landepiste und Gletscherfläche vor dem Sheldon Mountain House, Spalten möglich",
+     "von_z": 1715,
+     "bis_z": 1832,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Eis und Firn der Westseite, flach genug zum Skifahren",
+     "von_z": 1832,
+     "bis_z": 2034,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Hang unter der Schulter, rund 30 Grad",
+     "von_z": 2034,
+     "bis_z": 2207,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Gipfelaufbau mit Schnee",
+     "von_z": 2207,
+     "bis_z": 2332,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Barrille",
+    "https://peakvisor.com/peak/mount-barrille.html",
+    "https://summitpost.org/the-ruth-glacier-and-meeting-a-climbing-legend/634115",
+    "https://www.mountainproject.com/area/105976852/mt-barrill"
+   ],
+   "offen": "Als leichteste Route gilt die Westseite (Wikipedia, Gletschereis, zum Skifahren geeignet). Wegpunkte und Abschnitte sind gleich wie beim Weg der Erstbesteigung über die Westseite.",
+   "gesucht": [
+    "Mount Barrille west ridge route Ruth Gorge climb ski first ascent 1957 Beckey Rupley",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Barrille",
+    "Treffer https://peakvisor.com/peak/mount-barrille.html",
+    "Treffer https://summitpost.org/the-ruth-glacier-and-meeting-a-climbing-legend/634115"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_BARRILL_WEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_BARRILL_ABSTIEG",
+   "name": "Üblicher Abstieg, Westseite zum Mountain House",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung in den Quellen, Wikipedia nennt die Westseite als leichteste Route",
+   "grad_uiaa": "Eis 3, Fels 0",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sheldon Mountain House und Landepiste auf dem Gletscher westlich des Gipfels",
+     "lat": 62.966,
+     "lon": -150.751,
+     "z": 1715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherfläche der Westseite",
+     "lat": 62.9645,
+     "lon": -150.74,
+     "z": 1832,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang der Westseite",
+     "lat": 62.965,
+     "lon": -150.73,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfelaufbau",
+     "lat": 62.966,
+     "lon": -150.724,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Barrill",
+     "lat": 62.96667,
+     "lon": -150.72139,
+     "z": 2332,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Landepiste und Gletscherfläche vor dem Sheldon Mountain House, Spalten möglich",
+     "von_z": 1715,
+     "bis_z": 1832,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Eis und Firn der Westseite, flach genug zum Skifahren",
+     "von_z": 1832,
+     "bis_z": 2034,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Hang unter der Schulter, rund 30 Grad",
+     "von_z": 2034,
+     "bis_z": 2207,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    },
+    {
+     "name": "Gipfelaufbau mit Schnee",
+     "von_z": 2207,
+     "bis_z": 2332,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Barrille"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Barrille",
+    "https://peakvisor.com/peak/mount-barrille.html",
+    "https://summitpost.org/the-ruth-glacier-and-meeting-a-climbing-legend/634115",
+    "https://www.mountainproject.com/area/105976852/mt-barrill"
+   ],
+   "offen": "Als Abstieg dient die Westseite zum Sheldon Mountain House (Wikipedia, zum Skifahren geeignet, Tackle stieg 1991 nach der Cobra Pillar über die Rückseite zum Lager ab, Preitner und Au 2016 über die Nordwesthänge). Die Japanese Couloir wird nach Mountain Project ebenfalls als Abstieg der Cobra Pillar benutzt. Die Wegpunkte stehen hier in Aufstiegsrichtung wie bei der Route.",
+   "gesucht": [
+    "Mount Barrill Alaska Ruth Gorge routes Japanese Couloir West Ridge Cobra Pillar East Face first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Barrille",
+    "Abruf https://americanalpineclub.org/publications/aaj/snake-bit-in-the-alaska-range/",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/",
+    "Abruf https://mountainproject.com/route/120960092/cobra-pillar"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_BARRILL_WEST_RIDGE"
+  }
+ ]
+}

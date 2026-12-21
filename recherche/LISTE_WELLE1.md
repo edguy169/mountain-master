@@ -287,7 +287,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Moose's Tooth (3150 m), 6, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOOSE_S_TOOTH.json`
 - [x] Mount Hunter (4442 m), 5, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTER.json`
 - [x] Mount Dickey (2909 m), 4, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DICKEY.json`
-- [ ] Mount Barrill (2320 m), 4, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_BARRILL.json`
+- [x] Mount Barrill (2320 m), 4, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_BARRILL.json`
 - [ ] Denali North Peak (5934 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI_NORTH_PEAK.json`
 - [ ] Mount Silverthrone (4029 m), 2, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_SILVERTHRONE.json`
 - [ ] Mount Crosson (3883 m), 2, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON.json`
