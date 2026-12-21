@@ -1,0 +1,401 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DE_COURMAYEUR",
+ "name": "Mont Blanc de Courmayeur",
+ "hoehe": 4748,
+ "lat": 45.82838,
+ "lon": 6.86967,
+ "gestein": [
+  {
+   "was": "Peuterey-Grat und Grand Pilier d'Angle",
+   "gestein": "Granit (belegt für die Nachbarin Aiguille Blanche de Peuterey)",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mont Blanc de Courmayeur",
+   "lat": 45.829,
+   "lon": 6.8693,
+   "z": 4748,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mont_Blanc_de_Courmayeur"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Major",
+   "lat": 45.82889,
+   "lon": 6.86889,
+   "z": 4720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/monte-bianco-di-courmayeur/223963"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de Peuterey",
+   "lat": 45.82361,
+   "lon": 6.87972,
+   "z": 3934,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gulliver.it/?p=271909"
+  },
+  {
+   "art": "markant",
+   "name": "Grand Pilier d'Angle",
+   "lat": 45.82583,
+   "lon": 6.87306,
+   "z": 4240,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gulliver.it/?p=243705"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Monzino",
+   "lat": 45.79951,
+   "lon": 6.88369,
+   "z": 2561,
+   "genau": "belegt",
+   "baujahr": 1965,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/1590/"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Lampugnani am Col Eccles",
+   "lat": 45.81993,
+   "lon": 6.87327,
+   "z": 3852,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/6453"
+  }
+ ],
+ "bemerkung_orte": "Rifugio Monzino (2561 m nach refuges.info, 2590 m nach Wikipedia und montagna.tv, 2580 m nach planetmountain; 1965 gebaut als Ersatz für die Capanna Gamba von 1912) und Bivacco Lampugnani am Col Eccles (3852 m nach refuges.info, 3860 m nach planetmountain, ersetzte 2011 das alte Biwak). Weitere Biwaks (Craveri 3490 m, Crippa 3840 m, Refuge Aiguille du Goûter 3817 m) sind genannt, aber nicht eingetragen, weil keine Lage gelesen wurde.",
+ "bemerkung_fehlend": "Nicht gefunden wurden die Linien der Brouillard-Grat-Route (Süden) und der Eccles-Route von 1877, die italienische Normalroute von der Gonella-Hütte (nur Verlauf ohne Höhen) sowie Zeiten und Daten des Peuterey-Integrals (Aiguille Noire, Aiguille Blanche, Col de Peuterey, Grand Pilier d'Angle, Erstbegehung 28. bis 31. Juli 1934 durch Göttner, Schmaderer und Krobath nach Wikipedia, TD+ nach bergsteigen.com, 4500 m Höhenunterschied nach UKC). Der Grat von der Monzino-Hütte über die Aiguille Blanche (D+, über Colletto dell'Innominata 3200 m, Cengie Schneider und die Südostkante zur Calotta 4114 m, dann Abseilen zum Col de Peuterey) steht nur in gulliver und ist nicht eingetragen, weil die Zwischenpunkte keine Lage haben.",
+ "routen": [
+  {
+   "id": "ROUTE_MONT_BLANC_DE_COURMAYEUR_PEUTEREY_RIDGE_MONT_BLANC_DE_COURMAYEUR_TRAVERSE",
+   "name": "Peuterey-Grat vom Col de Peuterey über den Grand Pilier d'Angle",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1893,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Paul Güssfeldt mit Emile Rey, Christian Klucker und César Ollier im August 1893 (Wikipedia, SummitPost); der obere Teil des Grats schon am 31. Juli 1877 durch James Eccles mit Alphonse und Michel Payot (Wikipedia)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "D+ für den ganzen Grat über die Aiguille Blanche (SummitPost, gulliver), Fels bis IV-, meist III und II, Eis bis 55 Grad (SummitPost, bergsteigen.com)",
+   "grad_uiaa": "Fels IV-, Eis 55 Grad",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col de Peuterey",
+     "lat": 45.82361,
+     "lon": 6.87972,
+     "z": 3934,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Pilier d'Angle",
+     "lat": 45.82583,
+     "lon": 6.87306,
+     "z": 4240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Peuterey-Grat, Mischgelände unter dem oberen Grat",
+     "lat": 45.82667,
+     "lon": 6.87222,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide unter dem Gipfelgrat",
+     "lat": 45.82806,
+     "lon": 6.87111,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Courmayeur",
+     "lat": 45.829,
+     "lon": 6.8693,
+     "z": 4748,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col de Peuterey über den Grand Pilier d'Angle im Mischgelände (alternativ Couloir Eccles), Fels bis IV-, Neigung geschätzt",
+     "von_z": 3934,
+     "bis_z": 4240,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=243705"
+    },
+    {
+     "name": "Auf dem Grat über Türme und Schneeflanken weiter, Neigung geschätzt",
+     "von_z": 4240,
+     "bis_z": 4400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=271909"
+    },
+    {
+     "name": "Westseitig über Firn und Fels, Neigung geschätzt",
+     "von_z": 4400,
+     "bis_z": 4600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/peuterey-integral-mont-blanc/"
+    },
+    {
+     "name": "Letzter schmaler, exponierter Eisgrat mit meist vorhandener Wechte, Eis bis 55 Grad",
+     "von_z": 4600,
+     "bis_z": 4748,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/peuterey-integral-mont-blanc/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=243705",
+    "https://www.gulliver.it/?p=271909",
+    "https://www.bergsteigen.com/touren/hochtour/peuterey-integral-mont-blanc/",
+    "https://www.summitpost.org/monte-bianco-di-courmayeur/223963",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/63",
+    "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+    "https://www.ukclimbing.com/articles/page.php?id=8414"
+   ],
+   "gesucht": [
+    "Mont Blanc de Courmayeur 4748 first ascent Peuterey ridge 1893 Güssfeldt Rey Klucker Ollier route Col de Peuterey",
+    "Mont Blanc de Courmayeur Peuterey integral Aiguille Blanche Arête de Peuterey bivouac Craveri Gamba ED- description",
+    "Rifugio Monzino 2590 m Freney Courmayeur refuges.info coordonnées bivacco Eccles 3850 Col Eccles"
+   ],
+   "offen": "Der Dateneintrag nennt 1905 und eine Überschreitung, das ist nicht belegt. Die echte Route ist der Peuterey-Grat, hier nur das Endstück vom Col de Peuterey (3934 m nach gulliver, anderswo 3900 m) über den Grand Pilier d'Angle (4240 m) bis zum Gipfel, weil der Berg dort endet; der ganze Grat über die Aiguille Blanche beginnt an der Monzino-Hütte. Die Quellen widersprechen sich bei der Erstbegehung (Wikipedia 15 bis 19 August 1893, SummitPost 15. August 1893, die Weiterführung über den Col Major zum Mont Blanc ist nicht modelliert). Die Grade (D+, IV-, 55 Grad) gelten für den ganzen Grat, das Endstück ist daraus geschätzt. Mittelpunkte und Neigungen sind aus dem Höhengitter geschätzt, das hier nur rund 25 m zu tief liest."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DE_COURMAYEUR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: vom Mont Blanc über den Col Major",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1822,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Frederick Clissold mit Joseph-Marie Couttet, David Couttet, Pierre-Marie Favret, Jacques Couttet, Jean-Baptiste Simond und Matthie Bosonney am 18. August 1822 (Wikipedia, SummitPost)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "leicht, etwa eine Stunde vom Mont Blanc (gulliver), unschwierig (bergsteigen.com)",
+   "grad_uiaa": "Fels 0, Eis 25 Grad, geschätzt",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mont Blanc, höchster Punkt",
+     "lat": 45.8325,
+     "lon": 6.86417,
+     "z": 4810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Major",
+     "lat": 45.82889,
+     "lon": 6.86889,
+     "z": 4720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Courmayeur",
+     "lat": 45.829,
+     "lon": 6.8693,
+     "z": 4748,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Mont Blanc in den Col Major absteigen, leichtes Gelände, Neigung geschätzt",
+     "von_z": 4810,
+     "bis_z": 4720,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=271909"
+    },
+    {
+     "name": "Vom Col Major kurz zum Gipfel aufsteigen, Neigung geschätzt",
+     "von_z": 4720,
+     "bis_z": 4748,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-bianco-di-courmayeur/223963"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mont_Blanc_de_Courmayeur",
+    "https://www.summitpost.org/monte-bianco-di-courmayeur/223963",
+    "https://www.gulliver.it/?p=271909",
+    "https://www.bergsteigen.com/touren/hochtour/peuterey-integral-mont-blanc/"
+   ],
+   "gesucht": [
+    "Mont Blanc de Courmayeur 4748 first ascent Peuterey ridge 1893 Güssfeldt Rey Klucker Ollier route Col de Peuterey",
+    "Mont Blanc de Courmayeur Peuterey integral Aiguille Blanche Arête de Peuterey bivouac Craveri Gamba ED- description",
+    "Rifugio Monzino 2590 m Freney Courmayeur refuges.info coordonnées bivacco Eccles 3850 Col Eccles"
+   ],
+   "offen": "Der Weg beginnt am Gipfel des Mont Blanc und geht erst runter zum Col Major (4720 m nach SummitPost, etwa 4730 m nach Wikipedia), dann kurz hinauf. Das ist die Linie der Erstbesteigung von 1822, nach Wikipedia und SummitPost stiegen die Männer vom Hauptgipfel ab. Der Aufstieg zum Mont Blanc selbst gehört zu dessen eigener Datei. Die Mont-Blanc-Höhe schwankt in den Quellen (4810 m bei gulliver und bergsteigen.com, 4807 m im Höhengitter). Neigungen sind geschätzt, ein Grad ist nur als leicht belegt."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DE_COURMAYEUR_ABSTIEG",
+   "name": "Abstieg: über den Col Major zum Mont Blanc und weiter hinunter",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe leichtester Weg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "leicht, etwa eine Stunde vom Mont Blanc (gulliver), unschwierig (bergsteigen.com)",
+   "grad_uiaa": "Fels 0, Eis 25 Grad, geschätzt",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mont Blanc, höchster Punkt",
+     "lat": 45.8325,
+     "lon": 6.86417,
+     "z": 4810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Major",
+     "lat": 45.82889,
+     "lon": 6.86889,
+     "z": 4720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Courmayeur",
+     "lat": 45.829,
+     "lon": 6.8693,
+     "z": 4748,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Mont Blanc in den Col Major absteigen, leichtes Gelände, Neigung geschätzt",
+     "von_z": 4810,
+     "bis_z": 4720,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=271909"
+    },
+    {
+     "name": "Vom Col Major kurz zum Gipfel aufsteigen, Neigung geschätzt",
+     "von_z": 4720,
+     "bis_z": 4748,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-bianco-di-courmayeur/223963"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mont_Blanc_de_Courmayeur",
+    "https://www.summitpost.org/monte-bianco-di-courmayeur/223963",
+    "https://www.gulliver.it/?p=271909",
+    "https://www.bergsteigen.com/touren/hochtour/peuterey-integral-mont-blanc/"
+   ],
+   "gesucht": [
+    "Mont Blanc de Courmayeur 4748 first ascent Peuterey ridge 1893 Güssfeldt Rey Klucker Ollier route Col de Peuterey",
+    "Mont Blanc de Courmayeur Peuterey integral Aiguille Blanche Arête de Peuterey bivouac Craveri Gamba ED- description",
+    "Rifugio Monzino 2590 m Freney Courmayeur refuges.info coordonnées bivacco Eccles 3850 Col Eccles"
+   ],
+   "offen": "Der Weg beginnt am Gipfel des Mont Blanc und geht erst runter zum Col Major (4720 m nach SummitPost, etwa 4730 m nach Wikipedia), dann kurz hinauf. Das ist die Linie der Erstbesteigung von 1822, nach Wikipedia und SummitPost stiegen die Männer vom Hauptgipfel ab. Der Aufstieg zum Mont Blanc selbst gehört zu dessen eigener Datei. Die Mont-Blanc-Höhe schwankt in den Quellen (4810 m bei gulliver und bergsteigen.com, 4807 m im Höhengitter). Neigungen sind geschätzt, ein Grad ist nur als leicht belegt.",
+   "gleich_wie": "MM_NEU_MONT_BLANC_DE_COURMAYEUR_LEICHTESTER_WEG"
+  }
+ ]
+}
