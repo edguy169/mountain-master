@@ -1,5 +1,6 @@
 """Probe zu P285: Zwei Gruppen wollen als Erste hinauf. Tun sie sich zusammen?"""
-import json,os,random
+import json,os
+from zufall import Zufall
 import eigenschaften_probe as P
 D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','am_selben_berg.json')))
 def punkte(eig,wichtig,symp=50,lage=()):
@@ -13,7 +14,7 @@ def zusammen(z1,z2,p1,p2,gleiches_land=False):
     if konkurrent(z1,gleiches_land) or konkurrent(z2,gleiches_land):return 'ja, geteilt' if min(p1,p2)>=D['ja_ab'] else 'nein'
     return 'normal nach P170'
 if __name__=='__main__':
-    r=random.Random(5);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(12000)]
+    r=Zufall(5);L=[{x.lower() for x in P.kletterer(r,'Westeuropa')[1]} for _ in range(12000)]
     S=('allein zu gefährlich oder zu schwer',);F=('der andere braucht bis oben höchstens 80 % seiner Zeit',)
     for n,w in (('nicht wichtig','nicht wichtig'),('normal','normal'),('großes Projekt','gross'),('Lebenstraum','traum')):
         z=[]

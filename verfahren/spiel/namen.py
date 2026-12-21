@@ -1,5 +1,6 @@
 """P310: Wie heißt jemand? Die Heimat bestimmt die Namensliste, und die Liste bestimmt auch das Aussehen. So passen Name, Gesicht und Gegend immer zusammen."""
-import json,os,random,hashlib
+import json,os,hashlib
+from zufall import Zufall
 N=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','namen.json'),encoding='utf8'))
 SPERR=set(N['gesperrt'])
 def anteile(land,heimat,jahr):
@@ -11,13 +12,13 @@ def anteile(land,heimat,jahr):
         for k,v in Z.items():A[k]=A.get(k,0)+v
     return A
 def kultur(zahl,land,heimat,geboren):
-    A=anteile(land,heimat,max(1963,geboren+18));k=sorted(A);return random.Random(zahl*6151+3).choices(k,[A[x] for x in k])[0]
+    A=anteile(land,heimat,max(1963,geboren+18));k=sorted(A);return Zufall(zahl*6151+3).choices(k,[A[x] for x in k])[0]
 def echt(name):return hashlib.sha256(name.lower().encode()).hexdigest()[:12] in SPERR
 def passt(v,geboren):
     z=N['vornamen_zeit'].get(v);return not z or z.get('von',0)<=geboren<=z.get('bis',9999)
 def name(zahl,liste,frau=False,geboren=1940,land=None,vergeben=(),nachname=None):
     """nachname: geerbt von den Eltern. vergeben: alle Namen, die Lebende schon tragen"""
-    r=random.Random(zahl*9277+11);L=N['listen'][liste]
+    r=Zufall(zahl*9277+11);L=N['listen'][liste]
     V=N['listen']['ENGLISCH'] if land in N['vorname_englisch'] and liste not in('ENGLISCH','FRANZOESISCH') and r.random()<.8 else L
     vor=[v for v in V['w' if frau else 'm'] if passt(v,geboren)]
     for versuch in range(400):
@@ -35,7 +36,7 @@ if __name__=='__main__':
     D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','herkunft.json'),encoding='utf8'));O=D['wohnort']['liste']
     # ein ganzes Spiel, 620 zum Start und bis 2020 jedes Jahr 42 neue
     for spiel in range(3):
-        r=random.Random(spiel);V=set();G=[];z=spiel*100000
+        r=Zufall(spiel);V=set();G=[];z=spiel*100000
         def neu(jahr,alter):
             global z;z+=1;j=str(min([1963,1970,1980,1990,2000,2010,2020],key=lambda q:abs(q-jahr)));P=D['anteile_prozent'];l=r.choices(list(P),[P[k][j] for k in P])[0];o=[x for x in O if x['herkunft']==l];S=[h for h in N['heimat'][l] if not h.startswith('SUB_')];o=r.choice(S) if r.random()<(.1 if l in('NEPALESE','PAKISTANI') else .6) else r.choices(o,[9 if x['wie_oft']=='häufig' else 1 for x in o])[0]['gegend'];f=r.random()<.1;k=kultur(z,l,o,jahr-alter);n=name(z,k,f,jahr-alter,l,V);V.add(n);G.append((l,o,k,n,jahr))
         for _ in range(620):neu(1963,r.randint(18,45))

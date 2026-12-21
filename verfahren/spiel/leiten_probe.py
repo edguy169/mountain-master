@@ -1,4 +1,5 @@
-import random,statistics as st,itertools
+import statistics as st,itertools
+from zufall import Zufall
 from entscheiden import Person,Moeglichkeit
 import entscheiden as E, krise as KR
 from leiten import *
@@ -7,7 +8,7 @@ def zp(n,r,**k):                                        # 3 bis 6 Eigenschaften 
     e=[r.choice(a) for a in r.sample(PAARE,r.randint(3,6))];w={x:r.randint(4,8) for x in('eis','fels','risiko','ueberleben','fuehrung','ausdauer','hoehe')};w.update(k);return Person(n,e,**w)
 def pz(x,n):return '%3d %%'%round(100*x/n)
 if __name__=='__main__':
-    r=random.Random(1);N=4000
+    r=Zufall(1);N=4000
     print('KRANKHEIT VERSCHWEIGEN (krank 30, Vertrauen zum Leiter 60)')
     L=Person('L',fuehrung=6)
     for ziel in('normal','gross','traum'):

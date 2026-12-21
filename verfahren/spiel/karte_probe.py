@@ -1,6 +1,7 @@
 import os,time,json
 import numpy as np
 from entscheiden import Person
+from zufall import Zufall
 import entscheiden as E, krise as KR
 from karte import *
 d=np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),'everest_sued_60m.npz'));z=d['z'].astype(float);s=d['s'];g=d['g'];h,w=z.shape;idx=np.arange(h*w).reshape(h,w)
@@ -20,7 +21,7 @@ for x,y in zip(st,st[1:]):
 L=np.array(L);t1=time.time()
 def foto(wi,anteil,seed):                               # zusammenhängende Flecken statt einzelner Felder
     from scipy.ndimage import gaussian_filter
-    q=gaussian_filter(np.random.default_rng(seed).normal(size=(h,w)),9).ravel();wi.lerne(np.flatnonzero(q<=np.quantile(q,anteil)),1)
+    q=gaussian_filter(np.array(Zufall(seed).gaussreihe(h*w)).reshape(h,w),9).ravel();wi.lerne(np.flatnonzero(q<=np.quantile(q,anteil)),1)
 def szene(name,anteil,seed=3):
     wi=Wissen(B,name);foto(wi,anteil,seed);wi.lerne(L,2);return wi
 if __name__=='__main__':

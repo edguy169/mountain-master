@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Das Fenster (S0.1): WinForms mit WebView2, zeigt die Oberfläche aus spiel/oberflaeche und reicht Nachrichten zwischen ihr und dem Kern weiter.
+       Gebaut wird es nur unter Windows (start.bat). Unter Linux lässt es sich zur Probe übersetzen, gestartet wird es dort nicht. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MountainMaster</AssemblyName>
+    <RootNamespace>MountainMaster.Fenster</RootNamespace>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2792.45" />
+    <ProjectReference Include="..\kern\kern.csproj" />
+  </ItemGroup>
+
+</Project>

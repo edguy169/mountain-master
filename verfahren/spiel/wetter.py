@@ -1,12 +1,13 @@
 """Das Wetter eines Tages (P302). Je Großwetterlage wechseln sich gute und schlechte Phasen ab, daraus wird je Zone und Höhe das Wetter von je acht Stunden."""
-import json,os,random,math
+import json,os,math
+from zufall import Zufall
 from datetime import date,timedelta
 W=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/wetter.json'),encoding='utf8'));Z=W['zonen'];LAGEN={}
 for k,z in Z.items():LAGEN.setdefault(z['grosswetterlage'],[]).append(k)
 def mittel(lage,was,m):return sum(Z[k][was][m] for k in LAGEN[lage])/len(LAGEN[lage])
 def phasen(lage,saat,start,tage):
     """Liste (Beginn in Tagen, Ende, Art, Stärke 0 bis 1, Temperatur). Dieselbe Saat gibt immer dasselbe Wetter."""
-    r=random.Random(f'{saat}|{lage}');t=-r.random()*5;R=[];gut=True;P=W['phasen']['anteil_schlecht'];T=W['temperatur']
+    r=Zufall(f'{saat}|{lage}');t=-r.random()*5;R=[];gut=True;P=W['phasen']['anteil_schlecht'];T=W['temperatur']
     while t<tage:
         m=(start+timedelta(days=max(0,t))).month-1;g=mittel(lage,'fenster_tage',m);p=P['grund']+P['niederschlag']*mittel(lage,'niederschlag',m)+P['sturm']*mittel(lage,'sturm',m)
         l=(g if gut else g*p/(1-p))*r.uniform(.3,1.7);art='gut' if gut else 'sturm' if r.random()<W['phasen']['sturmphase_anteil_mal']*mittel(lage,'sturm',m) else 'schlecht'
@@ -33,7 +34,7 @@ def verlauf(zone,hoehe,start,tage,saat=1):
     for d in range(tage):
         for s in range(3):
             while P[i][1]<=d+s/3:i+=1
-            R.append((start+timedelta(days=d),s,schritt(zone,hoehe,start+timedelta(days=d),s,P[i],random.Random(f'{saat}|{zone}|{d}|{s}'))))
+            R.append((start+timedelta(days=d),s,schritt(zone,hoehe,start+timedelta(days=d),s,P[i],Zufall(f'{saat}|{zone}|{d}|{s}'))))
     return R
 def sonne(breite,tag,stunde):
     """Wie hoch die Sonne steht, in Grad (P303). Die Uhr geht nach der Sonne, um 12 steht sie am höchsten."""

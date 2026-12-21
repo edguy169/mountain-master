@@ -1,4 +1,4 @@
-import random
+from zufall import Zufall
 from entscheiden import Person,Moeglichkeit
 import entscheiden as E
 from leiten import *
@@ -8,7 +8,7 @@ for p in G:p.vertrauen={o.name:62 for o in G}
 plan=[Moeglichkeit('Plan',9,chance=.004,summe=2,rueckweg=1.1),Moeglichkeit('früher los',10,chance=.001,summe=2,rueckweg=1.5),Moeglichkeit('anderes Ziel',6,chance=.0002,summe=3,rueckweg=1.6)]
 print('Wer plant:',wer_plant(G,A).name,'| ohne Lust:',wer_plant(G,A,False).name,'| Aufgaben',aufgaben_verteilen(G))
 n,mit,ab=plan_einigen(G,{p.name:plan for p in G},A,{p.name:E.grenze(p,'normal') for p in G});print('Annas knapper Plan wird zu:',plan[n].art,'| kommen mit',mit,'| sagen ab',ab)
-r=random.Random(1);z=0;N=3000;U={};AB=0
+r=Zufall(1);z=0;N=3000;U={};AB=0
 for _ in range(N):
     T=[zp(str(i),r,fuehrung=r.randint(2,8)) for i in range(5)]
     for p in T:p.vertrauen={o.name:r.gauss(60,8) for o in T}

@@ -1,6 +1,7 @@
 """P310: Wie sieht jemand aus? Aus einer Zahl entsteht ein Gesicht, das ein Leben lang dasselbe bleibt, nur älter wird.
 Das Programm liefert nur Angaben. Gezeichnet wird in oberflaeche/gesichter/."""
-import json,os,random
+import json,os
+from zufall import Zufall
 from namen import N as NAMEN
 G=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','gesichter.json'),encoding='utf8'))
 KOPF=['oval','round','square','rectangular','triangular','invertedtriangular','diamond']
@@ -13,7 +14,7 @@ SCHIEF=['brown-1','cheek-1','ear-1','ear-2','eye-1','eye-3','eye-5','jaw-1','jaw
 def jahrzehnt(jahr):return str(min(2010,max(1960,jahr//10*10)))
 def form(zahl,frau=False):
     """Kopf ohne Alter, immer gleich"""
-    r=random.Random(zahl*7919+1);g=lambda s:max(-1,min(1,r.gauss(0,.48)))*s;F={f'head/head-{r.choice(KOPF)}':r.uniform(.25,.7)}
+    r=Zufall(zahl*7919+1);g=lambda s:max(-1,min(1,r.gauss(0,.48)))*s;F={f'head/head-{r.choice(KOPF)}':r.uniform(.25,.7)}
     for o,n,a,b,s in REGLER:
         x=g(s*(.75 if frau else 1));F[f'{o}/{n}-{b if x>0 else a}']=abs(x)
     for o,n,a,b,s in PAAR:
@@ -22,7 +23,7 @@ def form(zahl,frau=False):
     for n in r.sample(SCHIEF,3):F[f'asym/asym-{n}-{r.choice("lr")}']=r.uniform(.25,.6)
     return F
 def miene(zahl,eigenschaften,jz):
-    r=random.Random(zahl*31+int(jz));M=G['miene'];z={m:sum(e in M[m] for e in eigenschaften) for m in('laechelt','grimmig','skeptisch')};b=max(z.values());best=[m for m in z if z[m]==b]
+    r=Zufall(zahl*31+int(jz));M=G['miene'];z={m:sum(e in M[m] for e in eigenschaften) for m in('laechelt','grimmig','skeptisch')};b=max(z.values());best=[m for m in z if z[m]==b]
     m=best[0] if b and len(best)==1 else M['sonst']
     return r.choice([x for x in('laechelt','grimmig','skeptisch','ruhig') if x!=m]) if r.random()<M['passt_nicht'] else m
 def miene_jetzt(vom_charakter,energie=100,verfassung=100,schwer_verletzt=False,tage_seit_grossem_erfolg=None):
@@ -32,7 +33,7 @@ def miene_jetzt(vom_charakter,energie=100,verfassung=100,schwer_verletzt=False,t
     return vom_charakter
 def aussehen(zahl,geboren,jahr,liste='DEUTSCH',frau=False,eigenschaften=()):
     """Alles, was der Zeichner braucht. jahr ist das Jahr, in dem das Bild entsteht"""
-    jz=jahrzehnt(jahr);f=random.Random(zahl*104729+5);r=random.Random(zahl*13+int(jz)*101);alter=jahr-geboren;ty=NAMEN['typ'][liste];Y=G['typen'][ty];dunkles=ty!='europa'
+    jz=jahrzehnt(jahr);f=Zufall(zahl*104729+5);r=Zufall(zahl*13+int(jz)*101);alter=jahr-geboren;ty=NAMEN['typ'][liste];Y=G['typen'][ty];dunkles=ty!='europa'
     grau=f.uniform(*G['grau_ab_jahre']);hf=None if dunkles else f.choices(*zip(*NAMEN['haarfarbe'][liste].items()))[0];haar0=.012 if dunkles else G['haartoene'][hf];weiss=max(0,min(1,(alter-grau)/G['weiss_nach_jahren']))
     kahl=0
     if not frau and f.random()<G['kahl_anteil_maenner']:kahl=max(0,min(1,(alter-f.uniform(*G['kahl_ab_jahre']))/25))

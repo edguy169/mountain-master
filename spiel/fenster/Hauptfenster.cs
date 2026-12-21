@@ -1,0 +1,120 @@
+using System.Diagnostics;
+using System.Text.Json.Nodes;
+using Microsoft.Web.WebView2.Core;
+using Microsoft.Web.WebView2.WinForms;
+using MountainMaster.Kern;
+
+namespace MountainMaster.Fenster;
+
+/// <summary>
+/// Das Fenster. Es zeigt die Oberfläche in WebView2 und reicht Nachrichten durch: Auswahlen der Seite gehen an den Kern,
+/// was der Kern schickt, geht an die Seite (P325). Eigene Regeln und eigene Texte hat das Fenster nicht.
+/// </summary>
+public sealed class Hauptfenster : Form
+{
+    private const string Host = "mountainmaster.local";
+
+    private readonly Spielkern _kern;
+    private readonly Protokoll _log;
+    private readonly string _oberflaeche;
+    private readonly string _datenOrdner;
+    private readonly WebView2 _web = new() { Dock = DockStyle.Fill, DefaultBackgroundColor = Color.FromArgb(0x1D, 0x23, 0x27) };
+    private readonly Stopwatch _seitenUhr = new();
+
+    public Hauptfenster(Spielkern kern, Protokoll log, string oberflaeche, string datenOrdner)
+    {
+        _kern = kern;
+        _log = log;
+        _oberflaeche = oberflaeche;
+        _datenOrdner = datenOrdner;
+        BackColor = Color.FromArgb(0x1D, 0x23, 0x27);
+        ClientSize = new Size(1280, 720);     // 16 zu 9, die Seite wird im Verhältnis gezogen (P325)
+        MinimumSize = new Size(640, 360);
+        StartPosition = FormStartPosition.CenterScreen;
+        Controls.Add(_web);
+        Shown += async (_, _) => await StarteAsync();
+        FormClosed += (_, _) => Beende();
+    }
+
+    private async Task StarteAsync()
+    {
+        try
+        {
+            var uhr = Stopwatch.StartNew();
+            var bericht = await Task.Run(() => _kern.Starte());
+            Text = _kern.Texte.Hole("allgemein.titel");
+            _log.Zeile($"Kern gestartet, {bericht}");
+            _log.Zeit("Gegend laden", bericht.Sekunden, Grenzen.GegendSekunden);
+            foreach (var m in bericht.Meldungen) _log.Zeile($"{(m.Schwere == Schwere.Fehler ? "FEHLER" : "Hinweis")} {m.Datei}, {_kern.Texte.Hole(m.Text)}");
+            if (!bericht.Ok) _log.Zeile("ROT  Beim Laden der Daten ist etwas schiefgegangen, die Seite zeigt es an");
+
+            var env = await CoreWebView2Environment.CreateAsync(null, Path.Combine(_datenOrdner, "WebView2"));
+            await _web.EnsureCoreWebView2Async(env);
+            var cw = _web.CoreWebView2;
+            _log.Zeile($"WebView2 {cw.Environment.BrowserVersionString}");
+            cw.Settings.IsZoomControlEnabled = false;
+            cw.Settings.IsStatusBarEnabled = false;
+            cw.Settings.AreDefaultContextMenusEnabled = false;
+            cw.SetVirtualHostNameToFolderMapping(Host, _oberflaeche, CoreWebView2HostResourceAccessKind.Allow);
+            cw.WebMessageReceived += BeiNachrichtVonSeite;
+            cw.NavigationCompleted += (_, e) =>
+            {
+                _log.Zeile(e.IsSuccess ? "Oberfläche geladen" : $"ROT  Oberfläche nicht geladen ({e.WebErrorStatus})");
+                if (e.IsSuccess) _log.Zeit("Seite aufbauen", _seitenUhr.Elapsed.TotalSeconds, Grenzen.SzeneSekunden);
+            };
+            _kern.Bruecke.AnOberflaeche += AnSeite;
+            _seitenUhr.Restart();
+            cw.Navigate($"https://{Host}/index.html");
+            _log.Zeit("Start bis Seite angefordert", uhr.Elapsed.TotalSeconds, Grenzen.GegendSekunden + Grenzen.SzeneSekunden);
+        }
+        catch (WebView2RuntimeNotFoundException)
+        {
+            _log.Zeile("ROT  WebView2 ist nicht installiert");
+            MessageBox.Show(_kern.Texte.Hole("fenster.webview2_fehlt"), _kern.Texte.Hole("allgemein.titel"), MessageBoxButtons.OK, MessageBoxIcon.Error);
+            Close();
+        }
+        catch (Exception e)
+        {
+            _log.Zeile($"ROT  Start fehlgeschlagen, {e}");
+            MessageBox.Show(_kern.Texte.Hole("fenster.start_fehlgeschlagen", ("grund", e.Message)), _kern.Texte.Hole("allgemein.titel"), MessageBoxButtons.OK, MessageBoxIcon.Error);
+            Close();
+        }
+    }
+
+    // Seite an Kern: nur Auswahlen. Die Zeit bis zur Antwort des Kerns zählt als Klick (P324, 0,2 s).
+    private void BeiNachrichtVonSeite(object? sender, CoreWebView2WebMessageReceivedEventArgs e)
+    {
+        string json = e.WebMessageAsJson;
+        var uhr = Stopwatch.StartNew();
+        try { _kern.Bruecke.VonOberflaeche(json); }
+        catch (Exception x) { _log.Zeile($"ROT  Der Kern hat bei einer Nachricht der Seite versagt ({x.Message})"); }
+        uhr.Stop();
+        _log.NachrichtVerarbeitet(uhr.Elapsed.TotalSeconds);
+        _log.Zeile($"Seite an Kern  {Kurz(json)}  {uhr.Elapsed.TotalMilliseconds:0.0} ms{(uhr.Elapsed.TotalSeconds > Grenzen.KlickSekunden ? "  ROT über 200 ms" : "")}");
+        if (uhr.Elapsed.TotalSeconds > Grenzen.KlickSekunden) _log.Zeit("Klick", uhr.Elapsed.TotalSeconds, Grenzen.KlickSekunden);
+    }
+
+    // Kern an Seite.
+    private void AnSeite(string json)
+    {
+        _log.Zeile($"Kern an Seite  {Kurz(json)}");
+        if (IsDisposed || _web.CoreWebView2 is null) return;
+        _web.CoreWebView2.PostWebMessageAsJson(json);
+    }
+
+    private static string Kurz(string json)
+    {
+        try
+        {
+            var n = JsonNode.Parse(json)!.AsObject();
+            return $"{n["seite"]}/{n["art"]}" + (json.Length > 160 ? $" ({json.Length} Zeichen)" : " " + json);
+        }
+        catch (Exception) { return json.Length > 160 ? json[..160] : json; }
+    }
+
+    private void Beende()
+    {
+        _log.Zeile($"Ende nach {_log.SekundenSeitStart:0.0} s, {_log.Nachrichten} Nachrichten von der Seite, die längste brauchte {_log.LangsterKlick * 1000:0.0} ms");
+        _log.Zeile(_log.Rot == 0 ? "FENSTER ALLES IN ORDNUNG" : $"FENSTER ROT, {_log.Rot} Zeiten über der Grenze");
+    }
+}

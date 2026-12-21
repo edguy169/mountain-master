@@ -5,6 +5,7 @@ import numpy as np
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
 import krise as KR, entscheiden as E
+from zufall import Zufall
 W=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/wissen_und_wege.json'),encoding='utf8'))
 
 class Berg:
@@ -27,7 +28,7 @@ class Wissen:
     def __init__(s,berg,name=''):
         s.b=berg;s.name=name;s.s=np.zeros(berg.n,'u1');s.g=np.zeros(berg.n,'u1');s.stand={};s.warnung={};s.abgesucht=set()   # warnung: Feld -> (Zuschlag, gilt bis Tag)
         # stand: Ding -> (Zustand, Tag, von wem)
-        r=np.random.default_rng(zlib.crc32(name.encode()));s.irr=r.uniform(-1,1,(2,berg.n))            # sein Irrtum je Feld bleibt gleich
+        r=Zufall(zlib.crc32(name.encode()));s.irr=-1.+2.*np.array(r.zahlen(2*berg.n)).reshape(2,berg.n)            # sein Irrtum je Feld bleibt gleich
     def lerne(s,felder,stufe,gefahr=None):
         s.s[felder]=np.maximum(s.s[felder],stufe);s.g[felder]=np.maximum(s.g[felder],stufe if gefahr is None else gefahr)
     def geklettert(s,felder):                        # selbst gegangen: bekannt. Wie oft etwas kommt, weiß man davon noch nicht
@@ -42,7 +43,7 @@ class Wissen:
         s.lerne(np.array(sorted(felder)),0,2)
     def erzaehlt_von(s,o,anteil=1.,dinge=None,zufall=None):
         """o erzählt: alles eine Stufe schlechter. anteil und dinge bestimmt der Erzähler (P145)."""
-        m=np.ones(s.b.n,bool) if anteil>=1 else zufall.random(s.b.n)<anteil
+        m=np.ones(s.b.n,bool) if anteil>=1 else np.array(zufall.zahlen(s.b.n))<anteil
         for a,q in((s.s,o.s),(s.g,o.g)):a[m]=np.maximum(a[m],np.maximum(q[m].astype(int)-1,0))
         s.warnung.update({f:v for f,v in o.warnung.items() if m[f] and v[1]>s.warnung.get(f,(0,-1))[1]})
         for d,(z,t,_) in o.stand.items():

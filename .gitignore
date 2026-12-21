@@ -9,3 +9,8 @@ node_modules/
 __pycache__/
 verfahren/kern.so
 .artifact/
+# Programmierung S0
+spiel/*/bin/
+spiel/*/obj/
+spiel/windows_lauf.txt
+.vs/

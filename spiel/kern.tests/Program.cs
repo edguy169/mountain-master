@@ -1,0 +1,68 @@
+using System.Text;
+using MountainMaster.Kern;
+using MountainMaster.Tests;
+
+Console.OutputEncoding = Encoding.UTF8;
+
+string befehl = args.Length > 0 && !args[0].StartsWith("--") ? args[0] : "tests";
+string? Option(string name) { int i = Array.IndexOf(args, name); return i >= 0 && i + 1 < args.Length ? args[i + 1] : null; }
+
+try
+{
+    switch (befehl)
+    {
+        case "tests": return Tests(Option("--filter"));
+        case "proben": return Proben();
+        case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
+        case "bruecke-stdio": return BrueckeStdio();
+        case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;
+        default:
+            Console.WriteLine("Befehle: tests [--filter TEXT] | proben [--python PFAD] | alles | bruecke-stdio | bruecke-liste   (dazu --repo PFAD)");
+            return 2;
+    }
+}
+catch (Exception e)
+{
+    Console.WriteLine("FEHLER: " + e.Message);
+    return 2;
+}
+
+int Tests(string? filter)
+{
+    Ort.Wurzel(Option("--repo"));
+    if (Option("--repo") is string r) Directory.SetCurrentDirectory(r);
+    Console.WriteLine($"Prüfungen des Kerns ({Environment.OSVersion.Platform}, .NET {Environment.Version})");
+    var (gruen, rot, tempo) = PruefungLauf.Alle(filter is null ? null : n => n.Contains(filter, StringComparison.OrdinalIgnoreCase));
+    Console.WriteLine();
+    Console.WriteLine($"{gruen} in Ordnung, {rot} ROT");
+    return rot == 0 ? 0 : 1;
+}
+
+int Proben()
+{
+    string wurzel = Ort.Wurzel(Option("--repo"));
+    var tempo = new Tempo();
+    Console.WriteLine("Probenvergleich Python gegen C#");
+    var erg = Probenvergleich.Alle(wurzel, Option("--python"), Console.Out, tempo);
+    Console.WriteLine();
+    Console.WriteLine("Zeiten");
+    foreach (var m in tempo.Messungen) Console.WriteLine("  " + m);
+    bool alleGruen = erg.All(e => e.Gruen);
+    Console.WriteLine(alleGruen ? "Alle Proben gleich und schnell genug." : "ROT: mindestens eine Probe ist verschieden oder zu langsam.");
+    return alleGruen ? 0 : 1;
+}
+
+// Hilfe für den Test der Oberfläche unter Linux: liest je Zeile eine Nachricht von stdin und schreibt jede Antwort als eine Zeile nach stdout.
+int BrueckeStdio()
+{
+    using var kern = new Spielkern(Ort.Wurzel(Option("--repo")), 1, null, Option("--einstellungen"));
+    kern.Starte();
+    kern.Bruecke.AnOberflaeche += t => Console.Out.WriteLine(t);
+    string? zeile;
+    while ((zeile = Console.In.ReadLine()) is not null)
+    {
+        kern.Bruecke.VonOberflaeche(zeile);
+        Console.Out.Flush();
+    }
+    return 0;
+}

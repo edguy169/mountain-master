@@ -1,0 +1,341 @@
+{
+ "hinweis": "Pflichtdateien in daten/. Der Kern meldet beim Start jede fehlende oder kaputte. Kommt eine Datei dazu, hier eintragen (ein Test erinnert daran).",
+ "dateien": [
+  {
+   "datei": "abgelegenheit.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "absagen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "achttausender_zuschlag.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "altern.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "am_selben_berg.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "anmarsch.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "ansicht_am_berg.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "ausruestung.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "bedeutung_des_kletterns.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "bekannte_zum_start.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "beziehungen_1963.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "eigenschaften_aenderungen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "eigenschaften_verteilung.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "eigenschaften_wirkung.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "einladung.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "einlagern.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "entscheiden_am_berg.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "ereignisliste.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "erfolge_bis_1962.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "erzaehlen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "expeditionen_zum_start.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "familie_npc.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "figuren_aenderungen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "figuren_alt.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "figuren_neu.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "firmen_am_berg.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "frauen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "geld_auftreiben.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "genehmigungen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "gesichter.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "gesichter_auswahl.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "hall_of_fame_lebende.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "hall_of_fame_tote.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "heirat_und_kinder.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "herkunft.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "hochtraeger.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "jahreszeiten.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "karten.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "kennen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "kennenlernen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "kinder_klettern.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "kindheit.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "kuerzel.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "lager_und_huetten.json",
+   "art": "liste"
+  },
+  {
+   "datei": "lebensstandard.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "lebenstraum_1963.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "leiten.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "leute_kennenlernen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "lohn_und_leben.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "markt_regionen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "massivliste.json",
+   "art": "liste"
+  },
+  {
+   "datei": "mentor.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "mitkommen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "nach_erlebnis.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "namen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "neuerungen_news.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "oberflaeche.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "ohne_genehmigung.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "organisatoren_und_gaeste.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "organisieren.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "partner.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "personen_geschichte.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "reisezeit.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "rettung_regionen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "route_aussuchen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "routen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "ruhiger_werden.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "saisonarbeit.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "schlaganfall.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "startansehen_1963.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "ueberschreitungen_1963.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "umplanen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "umziehen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "vereine_und_leiter.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "verschollen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "versorgen_am_berg.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "versuche.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "weiterziehen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "wenn_es_schiefgeht.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "wetter.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "wie_viel_los.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "wissen_lernen.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "wissen_und_wege.json",
+   "art": "objekt"
+  },
+  {
+   "datei": "ziele.json",
+   "art": "objekt"
+  }
+ ]
+}

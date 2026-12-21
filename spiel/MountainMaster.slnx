@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="kern/kern.csproj" />
+  <Project Path="kern.tests/kern.tests.csproj" />
+  <Project Path="fenster/fenster.csproj" />
+  <Project Path="oberflaeche/oberflaeche.csproj" />
+  <File Path="start.bat" />
+  <File Path="BRUECKE.md" />
+  <File Path="BERICHT_S0.md" />
+  <File Path="AUFTRAG_S0.md" />
+</Solution>

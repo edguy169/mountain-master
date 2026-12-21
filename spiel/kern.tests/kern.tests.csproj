@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>MountainMaster.Tests</RootNamespace>
+    <AssemblyName>MountainMaster.Tests</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\kern\kern.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="referenz\**" CopyToOutputDirectory="PreserveNewest" LinkBase="referenz" />
+  </ItemGroup>
+
+</Project>

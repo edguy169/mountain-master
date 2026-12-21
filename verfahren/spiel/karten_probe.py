@@ -4,7 +4,7 @@ P=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','');
 def km(a,b):
     p=math.radians;x=math.sin(p(b[0]-a[0])/2)**2+math.cos(p(a[0]))*math.cos(p(b[0]))*math.sin(p(b[1]-a[1])/2)**2
     return 12742*math.asin(min(1,x**.5))
-Z={z['id']:z for x in D for z in x['ziele']};soll={z['id'] for x in D if x['art']!='Durchquerung' for z in x['ziele'] if not z.get('doppelt_von')}
+Z={z['id']:z for x in D for z in x['ziele']};soll={z['id'] for x in D if x['art']!='Durchquerung' for z in x['ziele'] if not z.get('doppelt_von') and not z['id'].startswith('NEBEN_')}
 ist=[(q,g['nr'],s['nr']) for g in K['gebiete'] for s in g['stuecke'] for q in s['ziele']];F=[]
 if sorted(q for q,_,_ in ist)!=sorted(soll):F.append('Ziele fehlen oder stehen doppelt')
 L=[(Z[q]['lat'],Z[q]['lon'],g,s) for q,g,s in ist]

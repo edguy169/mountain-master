@@ -1,5 +1,6 @@
 """Probe: Talent, Körper, Charakter und Vorlieben der Reihe nach würfeln (P206)."""
-import json,pathlib,random,collections
+import json,pathlib,collections
+from zufall import Zufall
 D=json.loads((pathlib.Path(__file__).parents[2]/'daten/eigenschaften_verteilung.json').read_text())
 AUS={frozenset(x) for x in D['schliesst_aus']};MAL={frozenset(x[:2]):x[2] for x in D['wirkt_auf']};FELS=set(D['nur_mit_felstalent_oder_profil_big_wall'])
 def anzahl(r,art):
@@ -18,7 +19,7 @@ def kletterer(r,region,talent=None,profil_big_wall=False):
             if sum(w.values())>0:hat.append(r.choices(list(w),list(w.values()))[0])
     return talent,hat
 if __name__=='__main__':
-    r=random.Random(1);n=6000
+    r=Zufall(1);n=6000
     print('Talent je Region in %')
     for g,t in D['talent_je_region'].items():s=sum(t.values());print(' ',g,{k:round(100*v/s) for k,v in t.items()})
     print('Je Talent in Westeuropa in %')
