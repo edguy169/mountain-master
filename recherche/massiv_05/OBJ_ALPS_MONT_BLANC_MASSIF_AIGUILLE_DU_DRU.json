@@ -1,0 +1,2598 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+ "name": "Aiguille du Dru",
+ "hoehe": 3754,
+ "lat": 45.93278,
+ "lon": 6.95639,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.wikipedia.org/wiki/Drus"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Grand Dru",
+   "lat": 45.9345,
+   "lon": 6.961,
+   "z": 3754,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "gipfel",
+   "name": "Petit Dru",
+   "lat": 45.9335,
+   "lon": 6.9585,
+   "z": 3733,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+  },
+  {
+   "art": "scharte",
+   "name": "Brèche du Dru",
+   "lat": 45.934,
+   "lon": 6.9598,
+   "z": 3697,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de la Charpoua",
+   "lat": 45.93042,
+   "lon": 6.94708,
+   "z": 2841,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_CHARPOUA",
+   "quelle": "daten/lager_und_huetten.json"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhen Grand Dru 3.754 m und Petit Dru 3.733 m, Brèche du Dru 3.697 m aus SummitPost, die Massivliste führt 3.754 m für den ganzen Berg. Die Koordinaten der Massivliste (45,93278 N, 6,95639 E) liegen im 30-m-Höhengitter etwa 200 m vom Gitterhöchstpunkt (rund 3.590 m, die Nadeln sind im Gitter stark abgeschliffen). Die Gipfel wurden deshalb nach dem Gitter bei 45,9345 N, 6,9610 E (Grand Dru) und 45,9335 N, 6,9585 E (Petit Dru) gesetzt, die Lage ist geschätzt. Hütte Charpoua 2.841 m (Gitter 2.840 m) aus daten/lager_und_huetten.json. Montenvers (Bahnstation) 1.913 m nach SummitPost, die Lage ist aus dem Gitter genommen, das Gitter liegt dort bei 1.893 m. Die Wandfüße der West-, Nord- und Südwand sind aus den Wandhöhen der Quellen abgeleitet und auf Linien zum Gipfel gesetzt, das Gitter glättet die Wände stark, die Zwischenpunkte weichen daher teils um mehrere hundert Meter vom Gitter ab (nur Hinweis).",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Erstbegeher, Verlauf und Länge von Tuccinardi-Schmutz (1975), C’est arrivé demain (1979), Directissime Jean-Claude Bertrand (1986) und Freedom (2007), die Suchen und die Seiten SummitPost, thecrag und Endorfeen führen sie nicht. Cecchinel-Stolzenberg 1976 ist nur als Winterbegehung der Nordwand bei Endorfeen erwähnt. Der Versuch von 1962 ist in keiner gelesenen Quelle belegt. Der Text von Harlin zur Direttissima (American Alpine Journal 1966), Camptocamp und Mont Blanc Lines waren nicht abrufbar. Die Nordwandrouten Petit Jean und Pilier du Trident wurden aufgenommen, Lesueur-Route (Nordwand Grand Dru, 900 m, Jahr unbekannt), Grivel-Frova (1938, Südostwand Grand Dru), die Französische Direkte (Westwand, 1982), Lafaille 2001 und Genfer Route (1981) nur als Zeile bei Endorfeen oder Alpine Journal und ohne Verlauf nicht aufgenommen. Die Verteilung der Schwierigkeiten auf die Abschnitte ist bei allen Routen geschätzt, die Quellen nennen nur die Höchstwerte.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_GRAND_DRU_NORMAL_ROUTE",
+   "name": "Grand Dru, Normalweg (Südostseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Clinton Thomas Dent, James Walker Hartley, Alexander Burgener und Kaspar Maurer, 12. September 1878",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Grand Dru",
+     "lat": 45.931,
+     "lon": 6.959,
+     "z": 3194,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Grand Dru",
+     "lat": 45.93273,
+     "lon": 6.95999,
+     "z": 3474,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Dru",
+     "lat": 45.9345,
+     "lon": 6.961,
+     "z": 3754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Charpoua über Knubel und Gletscher zum Wandfuß",
+     "von_z": 2841,
+     "bis_z": 3194,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Untere Südostflanke, Schutt und Platten",
+     "von_z": 3194,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Felsrippe und Kamine, III und IV",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3650,
+     "bis_z": 3754,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.wikipedia.org/wiki/Drus",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Erstbesteigung am 12. September 1878 durch Clinton Thomas Dent und James Walker Hartley mit den Führern Alexander Burgener und Kaspar Maurer über die Südostwand (SummitPost, Wikipedia). SummitPost gibt für den Normalweg nur AD, ohne Länge, Partei oder Datum. Länge von 560 m und die Verteilung der Schwierigkeiten sind geschätzt, die Quellen nennen sie nicht. Endorfeen nennt den Abstieg vom Grand Dru zur Hütte mit 3 bis 4 Stunden und Abseilstellen von 45, 48, 35 und 50 m. Hütte Charpoua 2.841 m (SummitPost, daten/lager_und_huetten.json)."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_PETIT_DRU_NORMAL_ROUTE",
+   "name": "Petit Dru, Normalweg (Südseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1879,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean Charlet-Straton, Prosper Payot und Frédéric Folliguet, 29. August 1879",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D-, IV, ein Zug 5c (SummitPost)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "flanke",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Petit Dru",
+     "lat": 45.93162,
+     "lon": 6.95888,
+     "z": 3333,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Petit Dru",
+     "lat": 45.93256,
+     "lon": 6.95869,
+     "z": 3533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Charpoua über Knubel und Gletscher zum Wandfuß",
+     "von_z": 2841,
+     "bis_z": 3333,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 3333,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Kamine und Platten, IV",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Gipfelplatte mit einem Zug 5c",
+     "von_z": 3650,
+     "bis_z": 3733,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.wikipedia.org/wiki/Drus",
+    "https://www.montagna.tv/190254/petit-dru/amp/",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Erstbesteigung am 29. August 1879 durch Jean Charlet-Straton, Prosper Payot und Frédéric Folliguet (SummitPost, Endorfeen nennt nur 1879), D-, IV mit einem Zug 5c, 400 m. Die Verteilung der Schwierigkeiten auf die Abschnitte ist geschätzt, die Quellen nennen nur die Höchstwerte. Hütte Charpoua 2.841 m, Petit Dru 3.733 m (SummitPost). Der Weg endet auf dem Petit Dru und damit unter dem Hauptgipfel Grand Dru 3.754 m."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_DRU_TRAVERSE",
+   "name": "Überschreitung Petit Dru und Grand Dru (Dru-Traverse)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Émile Fontaine, Joseph Ravanel und Jean Ravanel, 23. August 1901",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "D, 5c A0 (SummitPost, thecrag)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Dru-Überschreitung",
+     "lat": 45.93194,
+     "lon": 6.95881,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petit Dru, Zwischengipfel",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche du Dru",
+     "lat": 45.934,
+     "lon": 6.9598,
+     "z": 3697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Dru",
+     "lat": 45.9345,
+     "lon": 6.961,
+     "z": 3754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Charpoua über Knubel und Gletscher zum Wandfuß",
+     "von_z": 2841,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/france/petit-dru"
+    },
+    {
+     "name": "Petit Dru, 17 Seillängen auf wechselnder Linie",
+     "von_z": 3400,
+     "bis_z": 3733,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/france/petit-dru"
+    },
+    {
+     "name": "Abseilen vom Petit Dru in die Brèche du Dru",
+     "von_z": 3733,
+     "bis_z": 3697,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://endorfeen.com/the-drus-history-approach-and-route/",
+     "abseilen": true,
+     "hoehe_m": 36
+    },
+    {
+     "name": "Grand Dru, zwei Seillängen",
+     "von_z": 3697,
+     "bis_z": 3754,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/france/petit-dru"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/france/petit-dru",
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.montagna.tv/190254/petit-dru/amp/",
+    "https://www.wikipedia.org/wiki/Drus",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.thecrag.com/en/climbing/france/petit-dru",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Die erste Überschreitung gelang 1887 durch François Simond, Émile Rey und Henri Dunod von Grand Dru zum Petit Dru mit langen Seilen und Hilfe von außen (Endorfeen, Mountain Project, Montagna.tv nennt den 31. August 1887). Die erste Überschreitung ohne Hilfe von außen vom Petit Dru zum Grand Dru machten am 23. August 1901 Émile Fontaine, Joseph Ravanel und Jean Ravanel (Montagna.tv, Wikipedia nennt Ravanel am 23. August 1901). Das Jahr 1901 aus daten/routen.json gilt hier für diese Begehung. SummitPost nennt D, 5c A0, 500 m, thecrag 5c, 900 m, 17 Seillängen auf den Petit Dru und zwei auf den Grand Dru, Endorfeen D, V+/A0, rund 900 m, meist drei Tage, Hütte bis Gipfel 5 bis 7 Stunden. Die erste Winterüberschreitung machten Armand Charlet und Camille Devouassoux am 25. Februar 1938 (Wikipedia). Abseilen in die Brèche du Dru 3.697 m geht ein Stück runter. Die Abseilstellen des Abstiegs vom Grand Dru werden von Endorfeen mit 45, 48, 35 und 50 m genannt. Die Höhe des Wandfußes und die Lage der Punkte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_ALLAIN_LEININGER",
+   "name": "Nordwand, Allain-Leininger (Petit Dru)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pierre Allain und Raymond Leininger, 31. Juli und 1. August 1935",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, 5c (SummitPost)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand",
+     "lat": 45.939,
+     "lon": 6.9571,
+     "z": 2883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand",
+     "lat": 45.93632,
+     "lon": 6.95778,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand mit Eisfeldern und Platten",
+     "von_z": 2883,
+     "bis_z": 3150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Steilstufen und Risse der mittleren Wand",
+     "von_z": 3150,
+     "bis_z": 3400,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Obere Risse, 5c",
+     "von_z": 3400,
+     "bis_z": 3600,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3733,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.thecrag.com/en/climbing/france/petit-dru",
+    "https://www.montagna.tv/190254/petit-dru/amp/",
+    "https://www.wikiwand.com/en/articles/Aiguille_du_Dru",
+    "https://alpinist.com/?p=50939",
+    "https://www.wikipedia.org/wiki/Drus"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://www.thecrag.com/en/climbing/france/petit-dru"
+   ],
+   "offen": "Erstbegehung am 31. Juli und 1. August 1935 durch Pierre Allain und Raymond Leininger (Montagna.tv, Wikiwand nennt den 1. August), eine der sechs großen Nordwände der Alpen. SummitPost gibt TD+, 5c, 850 m, thecrag TD, 850 m, 18 Seillängen. Alpinist beschreibt eine leichte Ausrüstung mit fünf Haken und eine Nacht im Biwak. Der Zustieg über Montenvers oder die Grands Montets und den Nant-Blanc-Gletscher ist in den Quellen nicht beschrieben, deshalb beginnt der Eintrag am Wandfuß. Die Verteilung der Schwierigkeiten ist geschätzt, der Weg endet auf dem Petit Dru und damit unter dem Hauptgipfel Grand Dru."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_WEST_FACE_MAGNONE_ROUTE",
+   "name": "Westwand, Magnone-Route (Petit Dru)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Guido Magnone, Lucien Bérardini, Adrien Dagory und Marcel Lainé, Juli 1952",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "nicht belegt, künstliche Kletterei (Alpinist)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Montenvers (Bahnstation)",
+     "lat": 45.92903,
+     "lon": 6.91875,
+     "z": 1913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Westwand",
+     "lat": 45.934,
+     "lon": 6.951,
+     "z": 2733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Westwand",
+     "lat": 45.93375,
+     "lon": 6.95469,
+     "z": 3233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Montenvers über das Mer de Glace und die Moräne zum Wandfuß, ein Stück geht es zuerst runter",
+     "von_z": 1913,
+     "bis_z": 2733,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50934"
+    },
+    {
+     "name": "Untere Westwand",
+     "von_z": 2733,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50934"
+    },
+    {
+     "name": "Neunzig-Meter-Verschneidung, künstliche Kletterei",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50934"
+    },
+    {
+     "name": "Überhang, von Berardini frei geklettert",
+     "von_z": 3300,
+     "bis_z": 3450,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50934"
+    },
+    {
+     "name": "Rückquerung von der Nordwand auf die Westwand",
+     "von_z": 3450,
+     "bis_z": 3600,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50934"
+    },
+    {
+     "name": "Obere Westwand",
+     "von_z": 3600,
+     "bis_z": 3733,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50934"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=50934",
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://summitpost.org/american-direct-directe-americaine/156830",
+    "https://www.montagna.tv/190254/petit-dru/amp/",
+    "https://services.thebmc.co.uk/chamonix-honours-petit-dru-west-face-anniversaries",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.mountainproject.com/area/121207811/les-drus"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://alpinist.com/?p=50934",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://summitpost.org/american-direct-directe-americaine/156830"
+   ],
+   "offen": "Erstbegehung der Westwand im Juli 1952 durch Guido Magnone, Lucien Bérardini, Adrien Dagory und Marcel Lainé in zwei Abschnitten, der erste Versuch begann am 1. Juli 1952, der zweite am 17. Juli (Alpinist, Montagna.tv). Sie nutzten rund 175 m künstliche Kletterei, bohrten mit einem Handbohrer und kehrten von der Nordwand auf die Westwand zurück. Alpinist nennt eine Wandhöhe von 1.000 m, aber keinen Grad und keine Länge. Der Grad ist nicht belegt, die Werte der Abschnitte sind aus der Beschreibung geschätzt. Der Zustieg von Montenvers über das Mer de Glace dauert nach SummitPost rund 3 Stunden (der Weg geht zuerst runter auf das Eis). Die Westwand ist seit den Felsstürzen 2005 und 2011 stark verändert (Mountain Project). Der Weg endet auf dem Petit Dru unter dem Hauptgipfel."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_SOUTH_FACE_CONTAMINE_ROUTE",
+   "name": "Südwand, Contamine-Route (Grand Dru)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Michel Bastien und André Contamine, 30. Juni 1952",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 6a+ (SummitPost)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwand",
+     "lat": 45.931,
+     "lon": 6.959,
+     "z": 3104,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand",
+     "lat": 45.93245,
+     "lon": 6.95983,
+     "z": 3429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Dru",
+     "lat": 45.9345,
+     "lon": 6.961,
+     "z": 3754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Charpoua über Knubel und Gletscher zum Wandfuß",
+     "von_z": 2841,
+     "bis_z": 3104,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 3104,
+     "bis_z": 3300,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Verschneidungen und Risse",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Schlüsselstelle, 6a+",
+     "von_z": 3500,
+     "bis_z": 3680,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3680,
+     "bis_z": 3754,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://alpinist.com/?p=50934",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.wikipedia.org/wiki/Drus",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://alpinist.com/?p=50934",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Erstbegehung am 30. Juni 1952 durch Michel Bastien und André Contamine (SummitPost, Alpinist, Endorfeen), Südwand des Grand Dru, TD, 6a+ (obligatorisch 6a), 650 m. Alpinist nennt sieben Stunden Kletterzeit und sieben Haken und beschreibt sie als Route am Südpfeiler des Petit Dru, die anderen Quellen setzen sie an den Grand Dru. Erste Winterbegehung 1974 durch N. Jaeger (SummitPost). Die Verteilung der Schwierigkeiten ist geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_SOUTHWEST_PILLAR_BONATTI_ROUTE",
+   "name": "Südwestpfeiler, Bonatti-Route (Petit Dru)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Walter Bonatti (allein), 17. bis 22. August 1955",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "ED+, 5c A1 (SummitPost, thecrag)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Montenvers (Bahnstation)",
+     "lat": 45.92903,
+     "lon": 6.91875,
+     "z": 1913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwestpfeiler",
+     "lat": 45.93381,
+     "lon": 6.95392,
+     "z": 3133,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestpfeiler",
+     "lat": 45.93365,
+     "lon": 6.95621,
+     "z": 3433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Montenvers über das Mer de Glace und die Moräne zum Wandfuß, ein Stück geht es zuerst runter",
+     "von_z": 1913,
+     "bis_z": 3133,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Pfeilerfuß und erste Wandstufen",
+     "von_z": 3133,
+     "bis_z": 3350,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Risse und Verschneidungen, V und A1",
+     "von_z": 3350,
+     "bis_z": 3500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Überhänge der Pfeilermitte, A1",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Gipfelrisse",
+     "von_z": 3650,
+     "bis_z": 3733,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.wikipedia.org/wiki/Drus",
+    "https://www.montagna.tv/190254/petit-dru/amp/",
+    "https://www.thecrag.com/en/climbing/france/petit-dru",
+    "https://www.freytagberndt.com/media/pcs-share/pdfia/9781906148645.pdf",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.mountainproject.com/area/121207811/les-drus"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://www.thecrag.com/en/climbing/france/petit-dru",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Alleinbegehung vom 17. bis 22. August 1955 durch Walter Bonatti am Südwestpfeiler des Petit Dru, dem dritten Versuch, sechs Tage (Wikipedia, SummitPost, Montagna.tv, Endorfeen nennt fünf Tage). SummitPost gibt frei ED+, thecrag 5c A1. Der Pfeiler (nach Freytag-Berndt rund 600 m Granit) ist im Juni 2005 eingestürzt, die Route besteht nicht mehr. Die Pfeilerhöhe von 600 m ist nur aus dem Führertext geschätzt, der Fuß liegt bei 3.133 m. Zustieg von Montenvers wie bei der Westwand. Die Verteilung der Schwierigkeiten ist geschätzt. Der Weg endet auf dem Petit Dru."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_AMERICAN_DIRECT",
+   "name": "American Direct (Westwand, Petit Dru)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gary Hemming und Royal Robbins, 24. bis 26. Juli 1962",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ED-, 6c, 6b obligatorisch (SummitPost)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Montenvers (Bahnstation)",
+     "lat": 45.92903,
+     "lon": 6.91875,
+     "z": 1913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß American Direct",
+     "lat": 45.934,
+     "lon": 6.951,
+     "z": 2733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte American Direct",
+     "lat": 45.93375,
+     "lon": 6.95469,
+     "z": 3233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Montenvers über das Mer de Glace und die Moräne zum Wandfuß, ein Stück geht es zuerst runter",
+     "von_z": 1913,
+     "bis_z": 2733,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/american-direct-directe-americaine/156830"
+    },
+    {
+     "name": "Sockel, bis 5+",
+     "von_z": 2733,
+     "bis_z": 3150,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/american-direct-directe-americaine/156830"
+    },
+    {
+     "name": "Rissfolge, fünf Seillängen 6b",
+     "von_z": 3150,
+     "bis_z": 3450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/american-direct-directe-americaine/156830"
+    },
+    {
+     "name": "Mailly-Verschneidung und 6c-Seillängen",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/american-direct-directe-americaine/156830"
+    },
+    {
+     "name": "Obere Risse, bei den Felsstürzen beschädigt",
+     "von_z": 3650,
+     "bis_z": 3733,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/american-direct-directe-americaine/156830"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/american-direct-directe-americaine/156830",
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.thecrag.com/en/climbing/france/petit-dru",
+    "https://www.freytagberndt.com/media/pcs-share/pdfia/9781906148645.pdf",
+    "https://mountainproject.com/route/121207985/american-direct-north-face-linkup",
+    "https://www.mountainproject.com/area/121207811/les-drus",
+    "https://services.thebmc.co.uk/chamonix-honours-petit-dru-west-face-anniversaries",
+    "https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://summitpost.org/american-direct-directe-americaine/156830",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://www.thecrag.com/en/climbing/france/petit-dru"
+   ],
+   "offen": "Erstbegehung vom 24. bis 26. Juli 1962 durch Gary Hemming und Royal Robbins (SummitPost, Freytag-Berndt), ED-, 6c (6b obligatorisch), nicht weit von 1.000 m (SummitPost), thecrag nennt 1.100 m und 21 Seillängen, Mountain Project 35 Seillängen mit der Verbindung zur Nordwand. Die Wand wurde schon 1962 großenteils frei geklettert, ein Teil wurde mit künstlicher Kletterei gemacht (SummitPost, Grad nicht genannt). Erste Winterbegehung 28. Februar bis 5. März 1975 durch A. Bellic und I. Koller. Erste Alleinbegehung 1971 durch Jean-Claude Droyer (Endorfeen). Zustieg von Montenvers rund 3 Stunden über das Mer de Glace und die Moräne, das Biwak am Klemmblock. Die Felsstürze 2005 und 2011 beschädigten den oberen Teil (Mountain Project). Die Verteilung der Schwierigkeiten ist geschätzt, die Höhe der Stellen ebenso. Der Weg endet auf dem Petit Dru unter dem Hauptgipfel."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_AMERICAN_DIRETTISSIMA",
+   "name": "American Direttissima (Westwand, Petit Dru)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Harlin und Royal Robbins, 10. bis 13. August 1965",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EX (SummitPost)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Montenvers (Bahnstation)",
+     "lat": 45.92903,
+     "lon": 6.91875,
+     "z": 1913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß American Direttissima",
+     "lat": 45.934,
+     "lon": 6.951,
+     "z": 2733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte American Direttissima",
+     "lat": 45.93375,
+     "lon": 6.95469,
+     "z": 3233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Montenvers über das Mer de Glace und die Moräne zum Wandfuß, ein Stück geht es zuerst runter",
+     "von_z": 1913,
+     "bis_z": 2733,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Untere Westwand",
+     "von_z": 2733,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Mittlere Wand mit künstlicher Kletterei",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 16,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3500,
+     "bis_z": 3733,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://summitpost.org/american-direct-directe-americaine/156830",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.mountainproject.com/area/121207811/les-drus",
+    "https://www.wikipedia.org/wiki/Drus"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://summitpost.org/american-direct-directe-americaine/156830",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Erstbegehung vom 10. bis 13. August 1965 durch John Harlin und Royal Robbins (SummitPost, Endorfeen nennt sie die selten wiederholte direkte Route), EX. Harlin schrieb den Bericht Petit Dru, West Face Direttissima im American Alpine Journal 1966 (Wikipedia), der Text war nicht abrufbar. Die Felsstürze von 2005 und 2011 haben sie zerstört (Mountain Project). Der Verlauf ist nicht beschrieben, die Werte der Abschnitte sind geschätzt. Der Weg endet auf dem Petit Dru."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTHEAST_COULOIR_GRAND_COULOIR_DIRECT",
+   "name": "Nordost-Couloir, Grand Couloir (Cecchinel-Jager)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Walter Cecchinel und Claude Jager, Dezember 1973",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, Eis bis 80 Grad (SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordost-Couloir",
+     "lat": 45.93815,
+     "lon": 6.95732,
+     "z": 3033,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordost-Couloir",
+     "lat": 45.93627,
+     "lon": 6.95779,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordost-Couloir (Lage nur vermutet)",
+     "lat": 45.93438,
+     "lon": 6.95828,
+     "z": 3600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Couloir, Eis um 70 Grad",
+     "von_z": 3033,
+     "bis_z": 3350,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Eisschlauch, bis 80 Grad",
+     "von_z": 3350,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://publications.americanalpineclub.org/articles/12200114000",
+    "https://www.planetmountain.com/en/news/alpinism/ueli-steck-mathieu-maynadier-and-jerome-para-in-les-drus-north-couloir-direct.html",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Cecchinel Stolzenberg Dru north face 1976 Tuccinardi Schmutz 1975 \"Freedom\" Petit Dru Nant Blanc face route",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Erstbegehung im Dezember 1973 durch Walter Cecchinel und Claude Jager (American Alpine Journal, Endorfeen nennt 1974), das große Nordost-Couloir, TD+, Eis bis 80 Grad (SummitPost). Die direkte Variante gelang 1977 den Amerikanern Rick Accomazzo und Tobin Sorenson im Alpinstil (Planetmountain). Die Quellen nennen weder Länge noch Ausstieg. Der Fuß liegt aus der Annahme von 700 m bei 3.050 m, das Ende bei 3.600 m ist nur eine Annahme. Der Weg endet damit unter dem Gipfel, die Werte der Abschnitte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_DESTIVELLE_ROUTE",
+   "name": "Westwand, Destivelle-Route (Petit Dru)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Catherine Destivelle (allein), Juni 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, A5 (SummitPost)",
+   "grad_uiaa": "VI, A5",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Montenvers (Bahnstation)",
+     "lat": 45.92903,
+     "lon": 6.91875,
+     "z": 1913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Westwand",
+     "lat": 45.934,
+     "lon": 6.951,
+     "z": 2733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Westwand",
+     "lat": 45.93375,
+     "lon": 6.95469,
+     "z": 3233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Montenvers über das Mer de Glace und die Moräne zum Wandfuß, ein Stück geht es zuerst runter",
+     "von_z": 1913,
+     "bis_z": 2733,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Untere Westwand",
+     "von_z": 2733,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Mittlere Wand, künstliche Kletterei A5",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 20,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3500,
+     "bis_z": 3733,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://services.thebmc.co.uk/chamonix-honours-petit-dru-west-face-anniversaries"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Alleinbegehung im Juni 1991 durch Catherine Destivelle (SummitPost), VI, A5, westliche Wand des Petit Dru (SummitPost, Endorfeen, BMC nennt die Route eine Schöpfung von 1991). Länge und Verlauf stehen in den gelesenen Quellen nicht, die Wandhöhe von 1.000 m und die Werte der Abschnitte sind geschätzt. Der Weg endet auf dem Petit Dru."
+  },
+  {
+   "id": "ATTEMPT_AIGUILLE_DU_DRU_1962_001",
+   "name": "Versuch 1962 an der Westwand (Direkte, Beginn der American Direct)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1962,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Montenvers (Bahnstation)",
+     "lat": 45.92903,
+     "lon": 6.91875,
+     "z": 1913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Versuch 1962",
+     "lat": 45.934,
+     "lon": 6.951,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt Versuch 1962 (Lage unbekannt, geschätzt)",
+     "lat": 45.93387,
+     "lon": 6.95291,
+     "z": 3000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Montenvers über das Mer de Glace und die Moräne zum Wandfuß, ein Stück geht es zuerst runter",
+     "von_z": 1913,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/american-direct-directe-americaine/156830"
+    },
+    {
+     "name": "Untere Westwand, Umkehrpunkt nicht belegt",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/american-direct-directe-americaine/156830"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/american-direct-directe-americaine/156830",
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://alpinist.com/?p=50934"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://summitpost.org/american-direct-directe-americaine/156830",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+   ],
+   "offen": "Nur der Name ist belegt. daten/routen.json führt einen Versuch von 1962 an der direkten Westwand, dessen Beginn mit der American Direct übereinstimmt. Die gelesenen Quellen nennen keinen Versuch, die American Direct gelang vom 24. bis 26. Juli 1962 (SummitPost) und die Direttissima 1965. Beteiligte, Datum und Umkehrpunkt sind nicht belegt, die Lage ist geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_VOIE_DES_GUIDES",
+   "name": "Nordwand, Voie des Guides (Petit Dru)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Yannick Seigneur, Michel Feuillerade, Jean-Paul Paris und Claude Jager, Februar 1967",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, M8+ (Gripped)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand",
+     "lat": 45.939,
+     "lon": 6.9571,
+     "z": 2883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand",
+     "lat": 45.93632,
+     "lon": 6.95778,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2883,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=43872"
+    },
+    {
+     "name": "Mittlere Wand, mixed, künstliche Kletterei in den ersten Begehungen",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=43872"
+    },
+    {
+     "name": "Zwei Seillängen M8+",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 14,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=43872"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3700,
+     "bis_z": 3733,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=43872"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gripped.com/?p=43872",
+    "https://explorersweb.com/?p=93148",
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Abruf https://gripped.com/?p=43872",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Erstbegehung im Februar 1967 durch Yannick Seigneur, Michel Feuillerade, Jean-Paul Paris und Claude Jager mit künstlicher Kletterei (Gripped, Endorfeen nennt die direkte Winterbegehung der Nordwand 1967 durch dieselben vier). 850 m, ED+, M8+ frei (Gripped, Explorersweb). Erste freie Begehung im März 2022 durch Tom Livingstone und Tom Seccombe (Gripped, Lacrux), erste Eintagesbegehung durch Benjamin Védrines (Explorersweb). Die Gripped-Seite nennt zwei Seillängen M8+ und einen Biwakplatz am ersten Tag. Die Verteilung der Schwierigkeiten ist geschätzt. Der Weg endet auf dem Petit Dru."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_TUCCINARDISCHMUTZ",
+   "name": "Nordwand, Tuccinardi-Schmutz (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Tuccinardi-Schmutz (nur vermutet)",
+     "lat": 45.93837,
+     "lon": 6.95726,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Tuccinardi-Schmutz (nur vermutet)",
+     "lat": 45.93594,
+     "lon": 6.95788,
+     "z": 3366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Tuccinardi-Schmutz (Lage nur vermutet)",
+     "lat": 45.9333,
+     "lon": 6.9584,
+     "z": 3693,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3693,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.thecrag.com/en/climbing/france/petit-dru",
+    "https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "gesucht": [
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Cecchinel Stolzenberg Dru north face 1976 Tuccinardi Schmutz 1975 \"Freedom\" Petit Dru Nant Blanc face route",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://www.thecrag.com/en/climbing/france/petit-dru"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1975 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_CECCHINELSTOLZENBERG",
+   "name": "Nordwand, Cecchinel-Stolzenberg (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Walter Cecchinel und Stolzenberg (nur nach dem Namen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Cecchinel-Stolzenberg (nur vermutet)",
+     "lat": 45.939,
+     "lon": 6.9571,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Cecchinel-Stolzenberg (nur vermutet)",
+     "lat": 45.93627,
+     "lon": 6.95779,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Cecchinel-Stolzenberg (Lage nur vermutet)",
+     "lat": 45.9333,
+     "lon": 6.9584,
+     "z": 3693,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2900,
+     "bis_z": 3693,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://endorfeen.com/the-drus-history-approach-and-route/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.thecrag.com/en/climbing/france/petit-dru"
+   ],
+   "gesucht": [
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Cecchinel Stolzenberg Dru north face 1976 Tuccinardi Schmutz 1975 \"Freedom\" Petit Dru Nant Blanc face route",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+   ],
+   "offen": "Nur der Name ist belegt. Endorfeen nennt für 1976 eine Winterbegehung der Nordwand durch Cecchinel und Stolzenberg, ohne Linie. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. "
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_CEST_ARRIVE_DEMAIN",
+   "name": "Nordwand, C’est arrivé demain (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, C’est arrivé demain (nur vermutet)",
+     "lat": 45.93837,
+     "lon": 6.95726,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, C’est arrivé demain (nur vermutet)",
+     "lat": 45.93594,
+     "lon": 6.95788,
+     "z": 3366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, C’est arrivé demain (Lage nur vermutet)",
+     "lat": 45.9333,
+     "lon": 6.9584,
+     "z": 3693,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3693,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.thecrag.com/en/climbing/france/petit-dru",
+    "https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "gesucht": [
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Cecchinel Stolzenberg Dru north face 1976 Tuccinardi Schmutz 1975 \"Freedom\" Petit Dru Nant Blanc face route",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://www.thecrag.com/en/climbing/france/petit-dru"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1979 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_DIRECTISSIME_JEAN_CLAUDE_BERTRAND",
+   "name": "Nordwand, Directissime Jean-Claude Bertrand (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Jean-Claude Bertrand (nur nach dem Namen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Directissime Jean-Claude Bertrand (nur vermutet)",
+     "lat": 45.939,
+     "lon": 6.9571,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Directissime Jean-Claude Bertrand (nur vermutet)",
+     "lat": 45.93627,
+     "lon": 6.95779,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Directissime Jean-Claude Bertrand (Lage nur vermutet)",
+     "lat": 45.9333,
+     "lon": 6.9584,
+     "z": 3693,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2900,
+     "bis_z": 3693,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.thecrag.com/en/climbing/france/petit-dru",
+    "https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "gesucht": [
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Cecchinel Stolzenberg Dru north face 1976 Tuccinardi Schmutz 1975 \"Freedom\" Petit Dru Nant Blanc face route",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://www.thecrag.com/en/climbing/france/petit-dru"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1986 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_FREEDOM",
+   "name": "Nordwand, Freedom (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2007,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Freedom (nur vermutet)",
+     "lat": 45.93837,
+     "lon": 6.95726,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Freedom (nur vermutet)",
+     "lat": 45.93594,
+     "lon": 6.95788,
+     "z": 3366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Freedom (Lage nur vermutet)",
+     "lat": 45.9333,
+     "lon": 6.9584,
+     "z": 3693,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3693,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://endorfeen.com/the-drus-history-approach-and-route/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.thecrag.com/en/climbing/france/petit-dru"
+   ],
+   "gesucht": [
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Cecchinel Stolzenberg Dru north face 1976 Tuccinardi Schmutz 1975 \"Freedom\" Petit Dru Nant Blanc face route",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+   ],
+   "offen": "Nur der Name ist belegt. Endorfeen nennt für 2007 eine neue Route von Dumas und Fredriksen am Dru, ohne Namen und Wand, ob das diese Route ist, steht nicht dort. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. "
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_DRU_PETIT_JEAN",
+   "name": "Petit Jean (Polnische Route, Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jerzy Kukuczka, Voytek Kurtyka und Marek Łukaszewski, 10. bis 14. August 1973",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD sup, VI/A1 (SummitPost)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Petit Jean",
+     "lat": 45.939,
+     "lon": 6.9571,
+     "z": 2883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Petit Jean",
+     "lat": 45.93632,
+     "lon": 6.95778,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petit Dru",
+     "lat": 45.9335,
+     "lon": 6.9585,
+     "z": 3733,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2883,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Mittlere Wand, VI und A1",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3500,
+     "bis_z": 3733,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Petit Dru face nord Voie des Guides Tuccinardi Schmutz Cecchinel Stolzenberg \"C'est arrivé demain\" Bertrand directissime Freedom Drus",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Neu gefunden. Erstbegehung vom 10. bis 14. August 1973 durch Jerzy Kukuczka, Voytek Kurtyka und Marek Łukaszewski (SummitPost), Nordwand des Petit Dru, TD sup (VI/A1). Erste Winterbegehung vom 26. Februar bis 5. März 1976 durch Slavo Drlík und Jaromír Stejskal. Die Länge von 850 m folgt der Wandhöhe der Nordwand, die Linie ist in den Quellen nicht beschrieben, die Werte der Abschnitte sind geschätzt. Aufgenommen, weil die Wand ganz durchstiegen wird. Der Weg endet auf dem Petit Dru."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_DRU_PILIER_DU_TRIDENT",
+   "name": "Pilier du Trident (Südwand, Grand Dru)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Collangettes und Frachon (Auvergnaten, Vornamen nicht belegt), 21. September 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 6b, 5c obligatorisch (SummitPost)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Pilier du Trident",
+     "lat": 45.931,
+     "lon": 6.959,
+     "z": 3054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Pilier du Trident",
+     "lat": 45.93229,
+     "lon": 6.95974,
+     "z": 3404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Dru",
+     "lat": 45.9345,
+     "lon": 6.961,
+     "z": 3754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Charpoua über Knubel und Gletscher zum Wandfuß",
+     "von_z": 2841,
+     "bis_z": 3054,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Pfeilerfuß",
+     "von_z": 3054,
+     "bis_z": 3400,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Risse und Verschneidungen, 6b",
+     "von_z": 3400,
+     "bis_z": 3600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Gipfelpfeiler",
+     "von_z": 3600,
+     "bis_z": 3754,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+   ],
+   "offen": "Neu gefunden. Erstbegehung am 21. September 1978 durch die Auvergnaten Collangettes und Frachon (SummitPost), Südwand des Grand Dru, TD+, 6b (5c obligatorisch), 700 m. Die Vornamen und der Verlauf stehen nicht in den gelesenen Quellen, die Werte der Abschnitte sind geschätzt. Aufgenommen, weil die Wand 700 m durchstiegen wird."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_DRU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg auf den Grand Dru",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Clinton Thomas Dent, James Walker Hartley, Alexander Burgener und Kaspar Maurer, 12. September 1878",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Grand Dru",
+     "lat": 45.931,
+     "lon": 6.959,
+     "z": 3194,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Grand Dru",
+     "lat": 45.93273,
+     "lon": 6.95999,
+     "z": 3474,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Dru",
+     "lat": 45.9345,
+     "lon": 6.961,
+     "z": 3754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Charpoua über Knubel und Gletscher zum Wandfuß",
+     "von_z": 2841,
+     "bis_z": 3194,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Untere Südostflanke, Schutt und Platten",
+     "von_z": 3194,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Felsrippe und Kamine, III und IV",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3650,
+     "bis_z": 3754,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.wikipedia.org/wiki/Drus",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Erstbesteigung am 12. September 1878 durch Clinton Thomas Dent und James Walker Hartley mit den Führern Alexander Burgener und Kaspar Maurer über die Südostwand (SummitPost, Wikipedia). SummitPost gibt für den Normalweg nur AD, ohne Länge, Partei oder Datum. Länge von 560 m und die Verteilung der Schwierigkeiten sind geschätzt, die Quellen nennen sie nicht. Endorfeen nennt den Abstieg vom Grand Dru zur Hütte mit 3 bis 4 Stunden und Abseilstellen von 45, 48, 35 und 50 m. Hütte Charpoua 2.841 m (SummitPost, daten/lager_und_huetten.json).",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_DRU_GRAND_DRU_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_DRU_ABSTIEG",
+   "name": "Üblicher Abstieg: Abseilen über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Grand Dru, Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Grand Dru",
+     "lat": 45.931,
+     "lon": 6.959,
+     "z": 3194,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Grand Dru",
+     "lat": 45.93273,
+     "lon": 6.95999,
+     "z": 3474,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Dru",
+     "lat": 45.9345,
+     "lon": 6.961,
+     "z": 3754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Charpoua über Knubel und Gletscher zum Wandfuß",
+     "von_z": 2841,
+     "bis_z": 3194,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Untere Südostflanke, Schutt und Platten",
+     "von_z": 3194,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Felsrippe und Kamine, III und IV",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3650,
+     "bis_z": 3754,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "https://www.wikipedia.org/wiki/Drus",
+    "https://endorfeen.com/the-drus-history-approach-and-route/",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Petit Dru Grand Dru routes first ascent Allain Leininger Magnone Bonatti pillar American Direct Voie des Guides Cecchinel Stolzenberg",
+    "Abruf https://www.summitpost.org/aiguilles-du-dru-or-les-drus/150757",
+    "Abruf https://endorfeen.com/the-drus-history-approach-and-route/"
+   ],
+   "offen": "Der Abstieg vom Grand Dru geht zur Hütte Charpoua in 3 bis 4 Stunden mit Abseilstellen von 45, 48, 35 und 50 m (Endorfeen), der Eintrag wiederholt den Normalweg als Weg, weil die Abseilstellen nur grob beschrieben sind. Erstbesteigung am 12. September 1878 durch Clinton Thomas Dent und James Walker Hartley mit den Führern Alexander Burgener und Kaspar Maurer über die Südostwand (SummitPost, Wikipedia). SummitPost gibt für den Normalweg nur AD, ohne Länge, Partei oder Datum. Länge von 560 m und die Verteilung der Schwierigkeiten sind geschätzt, die Quellen nennen sie nicht. Endorfeen nennt den Abstieg vom Grand Dru zur Hütte mit 3 bis 4 Stunden und Abseilstellen von 45, 48, 35 und 50 m. Hütte Charpoua 2.841 m (SummitPost, daten/lager_und_huetten.json).",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_DRU_GRAND_DRU_NORMAL_ROUTE"
+  }
+ ]
+}
