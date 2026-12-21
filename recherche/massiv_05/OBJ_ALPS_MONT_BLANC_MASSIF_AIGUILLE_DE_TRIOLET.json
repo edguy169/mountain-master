@@ -1,0 +1,708 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRIOLET",
+ "name": "Aiguille de Triolet",
+ "hoehe": 3870,
+ "lat": 45.91636,
+ "lon": 7.02434,
+ "gestein": [
+  {
+   "was": "ganzer Berg, Nord-, Ost- und Südflanken",
+   "gestein": "gelblicher Granit",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+  },
+  {
+   "was": "Westflanke",
+   "gestein": "fast ganz Eis",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Aiguille de Triolet",
+   "lat": 45.91639,
+   "lon": 7.02444,
+   "z": 3870,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Aiguille_de_Triolet"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de Triolet",
+   "lat": 45.91639,
+   "lon": 7.01667,
+   "z": 3703,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+  },
+  {
+   "art": "scharte",
+   "name": "Brèche des Südostgrats",
+   "lat": 45.91748,
+   "lon": 7.0287,
+   "z": 3370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Couvercle",
+   "lat": 45.91028,
+   "lon": 6.96528,
+   "z": 2687,
+   "genau": "geschätzt",
+   "baujahr": 1904,
+   "lager": null,
+   "quelle": "https://fr.wikipedia.org/wiki/Refuge_du_Couvercle"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Fiorio",
+   "lat": 45.90722,
+   "lon": 7.05056,
+   "z": 2800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+  }
+ ],
+ "bemerkung_orte": "Das Refuge du Couvercle wurde 1904 als einfache Holzhütte gebaut und 1911 von 12 auf 26 Plätze erweitert, ein neues Haus steht rund 70 m daneben, das Baujahr fehlt. Bivacco Fiorio und Rifugio Dalmazzi (2586 m, Baujahr nicht gefunden) liegen auf der italienischen Seite. Alle Lagen sind aus dem 30-m-Höhengitter gelesen, das am Gipfel rund 190 m zu tief liest.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Jahr und Linie der Südostgrat-Erstbegehung, Jahr der Nordwandroute Contamine-Lachenal, Linie der Sechehaye-Route (Berthoud und Sechehaye, 23. August 1907, AD, 650 m) und der Südwand über den Triolet-Gletscher (Frachey und Panei, 11. September 1939). Der Gipfel liegt im Höhengitter zu tief, Whymper nennt 3879 m.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DE_TRIOLET_NORMAL_ROUTE_VIA_GLACIER_DE_TAL_FRE_AND_COL_DE_TRIOLET",
+   "name": "Normalweg vom Refuge du Couvercle über den Talèfre-Gletscher und den Col de Triolet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "J. A. G. Marshall mit U. Almer und J. Fischer am 26. August 1874 (Wikipedia, SummitPost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Fels III, 5,5 bis 7 Stunden vom Couvercle (Eberlein über SummitPost)",
+   "grad_uiaa": "Fels III, Eis 35 Grad",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91028,
+     "lon": 6.96528,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher unten",
+     "lat": 45.91806,
+     "lon": 6.98306,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher oben",
+     "lat": 45.91389,
+     "lon": 7.00583,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Triolet",
+     "lat": 45.91639,
+     "lon": 7.01667,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Triolet",
+     "lat": 45.91639,
+     "lon": 7.02444,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Couvercle über Moränenstufen auf den Talèfre-Gletscher und diesen hinauf, offener Gletscher mit Spalten, Steilheit nicht angegeben",
+     "von_z": 2687,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Gletscherhang hinauf zum Col de Triolet, Steilheit geschätzt",
+     "von_z": 3300,
+     "bis_z": 3703,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Vom Col de Triolet 1,5 bis 2 Stunden über den Grat zum Gipfel, PD, Fels III",
+     "von_z": 3703,
+     "bis_z": 3870,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguille-de-triolet/150746",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/642",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Triolet",
+    "https://mountainfieldguide.com/aiguille-de-triolet/",
+    "https://fr.wikipedia.org/wiki/Refuge_du_Couvercle",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1864_files/AJ%201864%20Vol%201%20372-383%20New%20Expeditions.pdf"
+   ],
+   "gesucht": [
+    "Aiguille de Triolet first ascent 1874 Whymper route north face Triolet normal route Dolent",
+    "Aiguille de Triolet voie normale Couvercle glacier de Talèfre col de Triolet arête sud-est itinéraire",
+    "Col de Triolet 3691 m Talèfre Aiguille de Triolet col coordinates Glacier du Triolet Whymper 1863",
+    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia"
+   ],
+   "offen": "Linie. Die Erstbesteigung am 26. August 1874 ist belegt (SummitPost nennt in der Streckenliste dieselben Männer mit dem 16. August, ein Widerspruch der Quellen). Dass sie über Talèfre-Gletscher und Col de Triolet lief, sagt nur mountainfieldguide.com, deshalb wahrscheinlich. Die Lage des Col de Triolet (3703 m nach SummitPost) ist aus dem Höhengitter geschätzt und nicht bestätigt, Whymper überschritt 1864 einen Col de Triolet vom Couvercle her (Alpine Journal). Die Steilheiten und die Höhe 3300 m auf dem Gletscher sind geschätzt. Die Gipfelhöhe in der Liste ist 3870, Whymper nennt 3879."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_TRIOLET_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg über Talèfre-Gletscher und Col de Triolet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Fels III, 5,5 bis 7 Stunden vom Couvercle (Eberlein über SummitPost)",
+   "grad_uiaa": "Fels III, Eis 35 Grad",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91028,
+     "lon": 6.96528,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher unten",
+     "lat": 45.91806,
+     "lon": 6.98306,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher oben",
+     "lat": 45.91389,
+     "lon": 7.00583,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Triolet",
+     "lat": 45.91639,
+     "lon": 7.01667,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Triolet",
+     "lat": 45.91639,
+     "lon": 7.02444,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Couvercle über Moränenstufen auf den Talèfre-Gletscher und diesen hinauf, offener Gletscher mit Spalten, Steilheit nicht angegeben",
+     "von_z": 2687,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Gletscherhang hinauf zum Col de Triolet, Steilheit geschätzt",
+     "von_z": 3300,
+     "bis_z": 3703,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Vom Col de Triolet 1,5 bis 2 Stunden über den Grat zum Gipfel, PD, Fels III",
+     "von_z": 3703,
+     "bis_z": 3870,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguille-de-triolet/150746",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/642",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Triolet",
+    "https://mountainfieldguide.com/aiguille-de-triolet/",
+    "https://fr.wikipedia.org/wiki/Refuge_du_Couvercle",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1864_files/AJ%201864%20Vol%201%20372-383%20New%20Expeditions.pdf"
+   ],
+   "gesucht": [
+    "Aiguille de Triolet first ascent 1874 Whymper route north face Triolet normal route Dolent",
+    "Aiguille de Triolet voie normale Couvercle glacier de Talèfre col de Triolet arête sud-est itinéraire",
+    "Col de Triolet 3691 m Talèfre Aiguille de Triolet col coordinates Glacier du Triolet Whymper 1863",
+    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia"
+   ],
+   "offen": "Linie. Die Erstbesteigung am 26. August 1874 ist belegt (SummitPost nennt in der Streckenliste dieselben Männer mit dem 16. August, ein Widerspruch der Quellen). Dass sie über Talèfre-Gletscher und Col de Triolet lief, sagt nur mountainfieldguide.com, deshalb wahrscheinlich. Die Lage des Col de Triolet (3703 m nach SummitPost) ist aus dem Höhengitter geschätzt und nicht bestätigt, Whymper überschritt 1864 einen Col de Triolet vom Couvercle her (Alpine Journal). Die Steilheiten und die Höhe 3300 m auf dem Gletscher sind geschätzt. Die Gipfelhöhe in der Liste ist 3870, Whymper nennt 3879.",
+   "gleich_wie": "ROUTE_AIGUILLE_DE_TRIOLET_NORMAL_ROUTE_VIA_GLACIER_DE_TAL_FRE_AND_COL_DE_TRIOLET"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_TRIOLET_ABSTIEG",
+   "name": "Abstieg: auf dem Normalweg zurück über den Col de Triolet zum Couvercle",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Fels III, 5,5 bis 7 Stunden vom Couvercle (Eberlein über SummitPost)",
+   "grad_uiaa": "Fels III, Eis 35 Grad",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91028,
+     "lon": 6.96528,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher unten",
+     "lat": 45.91806,
+     "lon": 6.98306,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher oben",
+     "lat": 45.91389,
+     "lon": 7.00583,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Triolet",
+     "lat": 45.91639,
+     "lon": 7.01667,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Triolet",
+     "lat": 45.91639,
+     "lon": 7.02444,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Couvercle über Moränenstufen auf den Talèfre-Gletscher und diesen hinauf, offener Gletscher mit Spalten, Steilheit nicht angegeben",
+     "von_z": 2687,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Gletscherhang hinauf zum Col de Triolet, Steilheit geschätzt",
+     "von_z": 3300,
+     "bis_z": 3703,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Vom Col de Triolet 1,5 bis 2 Stunden über den Grat zum Gipfel, PD, Fels III",
+     "von_z": 3703,
+     "bis_z": 3870,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguille-de-triolet/150746",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/642",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Triolet",
+    "https://mountainfieldguide.com/aiguille-de-triolet/",
+    "https://fr.wikipedia.org/wiki/Refuge_du_Couvercle",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1864_files/AJ%201864%20Vol%201%20372-383%20New%20Expeditions.pdf"
+   ],
+   "gesucht": [
+    "Aiguille de Triolet first ascent 1874 Whymper route north face Triolet normal route Dolent",
+    "Aiguille de Triolet voie normale Couvercle glacier de Talèfre col de Triolet arête sud-est itinéraire",
+    "Col de Triolet 3691 m Talèfre Aiguille de Triolet col coordinates Glacier du Triolet Whymper 1863",
+    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia"
+   ],
+   "offen": "Linie. Die Erstbesteigung am 26. August 1874 ist belegt (SummitPost nennt in der Streckenliste dieselben Männer mit dem 16. August, ein Widerspruch der Quellen). Dass sie über Talèfre-Gletscher und Col de Triolet lief, sagt nur mountainfieldguide.com, deshalb wahrscheinlich. Die Lage des Col de Triolet (3703 m nach SummitPost) ist aus dem Höhengitter geschätzt und nicht bestätigt, Whymper überschritt 1864 einen Col de Triolet vom Couvercle her (Alpine Journal). Die Steilheiten und die Höhe 3300 m auf dem Gletscher sind geschätzt. Die Gipfelhöhe in der Liste ist 3870, Whymper nennt 3879.",
+   "gleich_wie": "ROUTE_AIGUILLE_DE_TRIOLET_NORMAL_ROUTE_VIA_GLACIER_DE_TAL_FRE_AND_COL_DE_TRIOLET"
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DE_TRIOLET_SOUTHEAST_RIDGE",
+   "name": "Südostgrat über den Pré-de-Bar-Gletscher vom Bivacco Fiorio",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III (SummitPost), über den Pré-de-Bar-Gletscher von Fiorio D, 6 Stunden",
+   "grad_uiaa": "Fels III, Eis 40 Grad, geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Fiorio",
+     "lat": 45.90722,
+     "lon": 7.05056,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche des Südostgrats",
+     "lat": 45.91748,
+     "lon": 7.0287,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Triolet",
+     "lat": 45.91639,
+     "lon": 7.02444,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Bivacco Fiorio über den Pré-de-Bar-Gletscher zur Brèche im Südostgrat, nach Quelle 2,5 Stunden, Steilheit geschätzt",
+     "von_z": 2800,
+     "bis_z": 3370,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Südostgrat von der Brèche zum Gipfel, rund 500 m Höhe, AD, Fels III, weitere 3,5 Stunden",
+     "von_z": 3370,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguille-de-triolet/150746",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/642",
+    "https://compagniadellacima.it/mont-dolent/?print=pdf"
+   ],
+   "gesucht": [
+    "Aiguille de Triolet first ascent 1874 Whymper route north face Triolet normal route Dolent",
+    "Aiguille de Triolet voie normale Couvercle glacier de Talèfre col de Triolet arête sud-est itinéraire",
+    "Col de Triolet 3691 m Talèfre Aiguille de Triolet col coordinates Glacier du Triolet Whymper 1863",
+    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen. SummitPost nennt den Südostgrat ohne Jahr (AD, III, 500 m, Brèche in 2,5 Stunden, Gipfel 3,5 Stunden später) und separat die Route über den Pré-de-Bar-Gletscher mit D und 6 Stunden vom Bivacco Fiorio. Die Brèche liegt bei 3870 minus 500 m, also rund 3370 m, ihre Lage ist aus dem Höhengitter geschätzt. Das Bivacco Fiorio steht bei SummitPost auf 2800 m, bei Compagnia della Cima auf 2735 m, die Lage ist aus dem Gitter geschätzt, Baujahr nicht gefunden."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DE_TRIOLET_CLASSIC_NORTH_FACE_GR_LOZ_ROCH",
+   "name": "Nordwand, Route Gréloz-Roch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "R. Gréloz und A. Roch 1931 (SummitPost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD-, steilste Stelle 58 Grad, mittlere Neigung 54 Grad, 700 bis 800 m Höhe",
+   "grad_uiaa": "Eis 58 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 45.92278,
+     "lon": 7.025,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand",
+     "lat": 45.91889,
+     "lon": 7.025,
+     "z": 3495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Triolet",
+     "lat": 45.91639,
+     "lon": 7.02444,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft am Wandfuß auf rund 3120 m, Höhe geschätzt",
+     "von_z": 3120,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Nordwand in Eis, mittlere Neigung 54 Grad, steilste Stelle 58 Grad, 6 bis 8 Stunden vom Wandfuß (Eberlein über SummitPost)",
+     "von_z": 3150,
+     "bis_z": 3870,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 54,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguille-de-triolet/150746",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/642",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Triolet"
+   ],
+   "gesucht": [
+    "Aiguille de Triolet first ascent 1874 Whymper route north face Triolet normal route Dolent",
+    "Aiguille de Triolet voie normale Couvercle glacier de Talèfre col de Triolet arête sud-est itinéraire",
+    "Col de Triolet 3691 m Talèfre Aiguille de Triolet col coordinates Glacier du Triolet Whymper 1863",
+    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia"
+   ],
+   "offen": "Monat und Tag der Erstbegehung fehlen. Eine Gefahrenangabe fehlt, SummitPost nennt die Nachbarroute Contamine-Lachenal objektiv gefährlich, für Gréloz-Roch steht das nicht dort. Höhenangabe der Wand 700 m (Vanis) oder 800 m (Rébuffat), Fuß auf 3120 m. Lage von Fuß und Mitte aus dem Höhengitter geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_TRIOLET_NORDOSTGRAT_1905",
+   "name": "Nordostgrat über den Pré-de-Bar-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1905,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Émile Fontaine, Jean Ravanel und Léon Tournier am 15. Juli 1905 (SummitPost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, guter Fels, 7 bis 9 Stunden von Fiorio (SummitPost)",
+   "grad_uiaa": "Fels III, Eis 20 Grad, geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Fiorio",
+     "lat": 45.90722,
+     "lon": 7.05056,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Nordostgrat",
+     "lat": 45.9186,
+     "lon": 7.03306,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Triolet",
+     "lat": 45.91639,
+     "lon": 7.02444,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Bivacco Fiorio über den Pré-de-Bar-Gletscher zum Fuß des Nordostgrats, Steilheit geschätzt",
+     "von_z": 2800,
+     "bis_z": 3214,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    },
+    {
+     "name": "Nordostgrat in gutem Fels, AD, 7 bis 9 Stunden vom Bivacco Fiorio insgesamt",
+     "von_z": 3214,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-de-triolet/150746"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguille-de-triolet/150746"
+   ],
+   "gesucht": [
+    "Aiguille de Triolet first ascent 1874 Whymper route north face Triolet normal route Dolent",
+    "Aiguille de Triolet voie normale Couvercle glacier de Talèfre col de Triolet arête sud-est itinéraire",
+    "Col de Triolet 3691 m Talèfre Aiguille de Triolet col coordinates Glacier du Triolet Whymper 1863",
+    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia"
+   ],
+   "offen": "SummitPost nennt die Erstbegehung des Nordostgrats am 15. Juli 1905 und getrennt die Route über den Pré-de-Bar-Gletscher von Fiorio, ohne beides zu verbinden, deshalb wahrscheinlich. Fuß des Grats (3214 m) und Länge sind aus dem Höhengitter geschätzt."
+  }
+ ]
+}
