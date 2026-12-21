@@ -268,7 +268,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 8.1 Dhaulagiri (7 Ziele, 22 Einträge)
 
 - [x] Dhaulagiri I (8167 m), 9, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I.json`
-- [ ] Dhaulagiri II (7751 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_II.json`
+- [x] Dhaulagiri II (7751 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_II.json`
 - [ ] Dhaulagiri IV (7661 m), 3, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_IV.json`
 - [ ] Dhaulagiri III (7715 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_III.json`
 - [ ] Dhaulagiri V (7618 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_V.json`
