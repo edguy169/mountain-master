@@ -23,6 +23,8 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Kartenliste (20.12.2026, P312).** Gebaut wird ab jetzt nach `daten/karten.json` in Stücken ohne Naht, siehe `REGELN.md` Abschnitt 1. Schritt 4 ist Stück 3.2, Schritt 5 ist Stück 1.1. Bei Stück 3.2 kommen gegenüber den 20 Bergen drei dazu (Bietschhorn, Oberaarhorn, Nesthorn). Das ist keine neue Freigabe.
 
+**Aufteilung beim Kartenbau (21.12.2026, vom Auftraggeber angenommen).** Gilt, sobald Schritt 4c von Opus sauber fertig ist, das ist die Probe dafür. Fable entwickelt das Bauverfahren, die 3D-Ansicht und die Eichung weiter und baut die erste Karte jeder neuen Landschaft als Muster. Opus baut alle weiteren Karten einer Landschaft, deren Muster steht, mit den fertigen Werkzeugen, beide Prüfungen müssen ja sagen. Sonnet macht die Recherche und je Karte eine kurze rote Prüfung gegen das Muster. Muster gibt es schon für Alpen mit Gletschern (Eiger) und Granitwände im Tal (Yosemite). Neu als Muster von Fable: Himalaya mit großen Gletschern und Seracs (Khumbu, Schritt 5), Kalktürme mit Bändern (Dolomiten), Inlandeis und Granittürme (Patagonien), Klettergarten (Fränkische Schweiz), Vulkan (Ecuador oder Mexiko), Wüstentürme (Wadi Rum oder Devils Tower), Abenteuer mit grober Reliefkarte (Südpol).
+
 ## Was schon da ist
 
 - Festgelegt sind `REGELN.md`, `FORMAT.md` (Datenformat), `verfahren/BAUPLAN.md` (Verfahren) und `recherche/FORMAT_RECHERCHE.md` (Recherche und Umrechnung der Grade).
