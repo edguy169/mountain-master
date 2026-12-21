@@ -1,0 +1,702 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE",
+ "name": "L'Évêque",
+ "hoehe": 3738,
+ "lat": 45.96444,
+ "lon": 7.50278,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, Südseite eine mächtige Felswand, Nordseite vergletschert (SAC)",
+   "fest": "normal",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/"
+  },
+  {
+   "was": "Südwestgrat",
+   "gestein": "Gesteinsart nicht belegt, laut SummitPost sehr schöner guter Fels, am Einstieg brüchige Felsen (Bergsteigen.com)",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/ev-que/289101"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel L'Évêque",
+   "lat": 45.96444,
+   "lon": 7.50278,
+   "z": 3717,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane des Vignettes",
+   "lat": 45.98983,
+   "lon": 7.47567,
+   "z": 3160,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_VIGNETTES",
+   "quelle": "https://www.refuges.info/point/1475/refuge-garde/cabane-des-Vignettes/en/geo:45.98983,7.47567"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (3738 m, 45.96444 / 7.50278), die Quellen nennen 3717 m (SAC) und 3716 m (SummitPost, mountain-forecast). Cabane des Vignettes 3160 m, Lage 45.98983 / 7.47567 (refuges.info). Col de Charmotane, Col de l'Évêque und alle Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Route der Erstbesteigung von 1867, Zeiten und Höhenmeter der SAC-Routen (die Archivseite nennt keine), Beschreibung des Südostwand-Pfeilers, Lage von Refuge des Bouquetins und Col de l'Évêque, Titel der Gulliver-Seite.",
+ "routen": [
+  {
+   "id": "ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES",
+   "name": "Nordseite und Nordostgrat von der Cabane des Vignettes (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (SAC französisch), L (SAC deutsch)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Vignettes",
+     "lat": 45.98983,
+     "lon": 7.47567,
+     "z": 3160,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col des Vignettes",
+     "lat": 45.9899,
+     "lon": 7.4745,
+     "z": 3164,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Charmotane",
+     "lat": 45.98226,
+     "lon": 7.48298,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe 3300 m (Abzweig zum Col de l'Évêque)",
+     "lat": 45.9708,
+     "lon": 7.49571,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel L'Évêque",
+     "lat": 45.96444,
+     "lon": 7.50278,
+     "z": 3717,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Col des Vignettes",
+     "von_z": 3160,
+     "bis_z": 3164,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Mit weitem Bogen nach Südwesten hinunter in die breite Mulde des Col de Charmotane",
+     "von_z": 3164,
+     "bis_z": 3023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Auf dem Gletscher aufwärts bis etwa 3300 m",
+     "von_z": 3023,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Über den Nord- und Westhang des Gipfels direkt zum Gipfel (Alternative: nach Osten zum Col de l'Évêque)",
+     "von_z": 3300,
+     "bis_z": 3717,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "https://www.gulliver.it/?p=521502",
+    "https://summitpost.org/ev-que/climbers-log/289101",
+    "https://summitpost.org/ev-que/289101",
+    "https://www.mountain-forecast.com/peaks/L-Eveque",
+    "https://www.refuges.info/point/1475/refuge-garde/cabane-des-Vignettes/en/geo:45.98983,7.47567"
+   ],
+   "offen": "Nordseite und Nordostgrat von der Cabane des Vignettes (SAC-Archiv: F nach französischem, L nach deutschem Führer; die Nordseite ist vergletschert). Der Verlauf stammt aus einer Gulliver-Tourenseite, deren Titel ich nicht gelesen habe: vom Col des Vignettes (dort 3180 m) in weitem Bogen nach Südwesten zum Col de Charmotane (3023 m), dann bei etwa 3300 m entweder nach Osten zum Col de l'Évêque (3386 m) oder direkt über den Nord- und Westhang zum Gipfel; Abstieg auf der Aufstiegsroute mit etwa 150 m Gegenanstieg vom Col de Charmotane zum Col des Vignettes. SummitPost-Tourenbuch: Skitour von der Vignettes-Hütte 3,5 h bis zum Gipfel. Der Weg geht vom Col des Vignettes zum Col de Charmotane runter (3164 auf 3023 m). Die ID nennt nur die Nordwand von der Hütte; dass die Nordwand und der Nordostgrat dieselbe leichte Route sind, steht so im SAC-Archiv (N face and NE ridge). Die Erstbesteigung am 5. August 1867 durch A. Baltzer und C. Schroeder nennt das SAC-Archiv ohne Route, deshalb Jahr und Begeher dieser Route leer. Höhe 3717 m (SAC), 3716 m (SummitPost, mountain-forecast), die Massivliste hat 3738 m. Lagen von Col de Charmotane und Zwischenpunkt, die Höhe 3300 m und die Lage des Col des Vignettes (siehe Pigne d'Arolla) sind geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "L'Évêque 3716 Cabane des Vignettes north face south-west ridge first ascent",
+    "L'Evêque 3717 m SAC route portal from Cabane des Vignettes N face NE ridge route description Col de Charmotane",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "Abruf https://www.gulliver.it/?p=521502"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_L_V_QUE_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat vom Col de l'Évêque",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, 4a (SAC franz.), ZS+ (SAC dt.), III/IV (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Vignettes",
+     "lat": 45.98983,
+     "lon": 7.47567,
+     "z": 3160,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Charmotane",
+     "lat": 45.98226,
+     "lon": 7.48298,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Évêque",
+     "lat": 45.961,
+     "lon": 7.4975,
+     "z": 3386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3458",
+     "lat": 45.9622,
+     "lon": 7.49935,
+     "z": 3458,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel (P. 3705)",
+     "lat": 45.9641,
+     "lon": 7.50225,
+     "z": 3705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel L'Évêque",
+     "lat": 45.96444,
+     "lon": 7.50278,
+     "z": 3717,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter zum Col de Charmotane",
+     "von_z": 3160,
+     "bis_z": 3023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/ev-que/climbers-log/289101/d-207422"
+    },
+    {
+     "name": "Über den Gletscher zum Sattel über dem Col de l'Évêque",
+     "von_z": 3023,
+     "bis_z": 3386,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/ev-que/climbers-log/289101/d-207422"
+    },
+    {
+     "name": "Über brüchige Felsen (II) zu P. 3458",
+     "von_z": 3386,
+     "bis_z": 3458,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/leveque-suedwestgrat/"
+    },
+    {
+     "name": "Südwestgrat, sehr schöner guter Fels, III/IV",
+     "von_z": 3458,
+     "bis_z": 3705,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ev-que/289101"
+    },
+    {
+     "name": "Vom Vorgipfel zum Hauptgipfel",
+     "von_z": 3705,
+     "bis_z": 3717,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "https://summitpost.org/ev-que/289101",
+    "https://www.bergsteigen.com/touren/hochtour/leveque-suedwestgrat/",
+    "https://album.clubalpin-idf.com/-%20Reportages/2016-09%20Valais/index.html",
+    "https://www.summitpost.org/ev-que/climbers-log/289101/d-207422"
+   ],
+   "offen": "Südwestgrat ab dem Col de l'Évêque (SAC-Archiv: AD+/4a im französischen Führer 2016 und 2017, ZS+/4a im Auswahlführer 2015, ZS+ im deutschen Führer 2014; ab Cabane des Vignettes oder Refuge des Bouquetins; SummitPost: Südwestgrat vom Col de l'Évêque, sehr schöner guter Fels III/IV; Clubalpin Paris 2016: Südwestgrat AD, Luftiger Grat; Bergsteigen.com: von Arolla zum Refuge des Bouquetins, Haut Glacier d'Arolla, Spaltenzone zwischen etwa 3100 und 3300 m, Col de l'Évêque 3379 m, brüchige Felsen II zu P. 3458, bis dorthin etwa 3 h; der Zustieg von der Cabane des Vignettes über einen Teil der Haute Route sei einfach). Der Weg geht von der Hütte zum Col de Charmotane runter (3160 auf 3023 m). Die Höhe des Col de l'Évêque steht mit 3379 m (Bergsteigen), 3386 m (Gulliver) und 3390 m (Compagnia della Cima), hier 3386 m. Der Vorgipfel hat nach SAC etwa 3705 m und ist vom Hauptgipfel durch einen Firnsattel getrennt, dessen Höhe nicht genannt wird, er ist hier nicht als eigener Punkt gesetzt. Erstbegeher und Jahr des Südwestgrats stehen nicht in den gelesenen Quellen (Erstbesteigung des Berges 5. August 1867, Baltzer und Schroeder, Route nicht genannt). Lagen und Höhen der Zwischenpunkte sind geschätzt, ebenso die Einteilung des Grats in Abschnitte.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "L'Évêque 3716 Cabane des Vignettes north face south-west ridge first ascent",
+    "L'Évêque SW ridge Col de l'Évêque Refuge des Bouquetins AD+ 4a Mitre de l'Évêque arête sud-ouest",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "Abruf https://summitpost.org/ev-que/289101"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_L_V_QUE_SUEDOSTWAND_LINKER_PFEILER_NEUENSCHWANDER",
+   "name": "Südostwand, linker Pfeiler (Route Neuenschwander)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 5b (SAC franz.), S, 5b (SAC dt.)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südostwand",
+     "lat": 45.9625,
+     "lon": 7.5045,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 45.96347,
+     "lon": 7.50364,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel L'Évêque",
+     "lat": 45.96444,
+     "lon": 7.50278,
+     "z": 3717,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeilerteil",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/"
+    },
+    {
+     "name": "Oberer Pfeilerteil zum Gipfel",
+     "von_z": 3500,
+     "bis_z": 3717,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "https://summitpost.org/ev-que/289101"
+   ],
+   "offen": "Nur der Name ist belegt. Das SAC-Archiv führt die Südostwand, linker Pfeiler (Route Neuenschwander, vom Wandfuß) mit D/5b nach dem französischen Führer 2016 und S/5b nach dem deutschen Führer 2014, außerdem den rechten Pfeiler (vom Einstieg) mit D/5b und S/5b; die Südseite des Berges nennt das SAC eine mächtige Felswand. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "L'Evêque 3717 m SAC route portal from Cabane des Vignettes N face NE ridge route description Col de Charmotane",
+    "L'Évêque SW ridge Col de l'Évêque Refuge des Bouquetins AD+ 4a Mitre de l'Évêque arête sud-ouest",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_L_V_QUE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordseite und Nordostgrat von der Cabane des Vignettes",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (SAC französisch), L (SAC deutsch)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Vignettes",
+     "lat": 45.98983,
+     "lon": 7.47567,
+     "z": 3160,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col des Vignettes",
+     "lat": 45.9899,
+     "lon": 7.4745,
+     "z": 3164,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Charmotane",
+     "lat": 45.98226,
+     "lon": 7.48298,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe 3300 m (Abzweig zum Col de l'Évêque)",
+     "lat": 45.9708,
+     "lon": 7.49571,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel L'Évêque",
+     "lat": 45.96444,
+     "lon": 7.50278,
+     "z": 3717,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Col des Vignettes",
+     "von_z": 3160,
+     "bis_z": 3164,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Mit weitem Bogen nach Südwesten hinunter in die breite Mulde des Col de Charmotane",
+     "von_z": 3164,
+     "bis_z": 3023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Auf dem Gletscher aufwärts bis etwa 3300 m",
+     "von_z": 3023,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Über den Nord- und Westhang des Gipfels direkt zum Gipfel (Alternative: nach Osten zum Col de l'Évêque)",
+     "von_z": 3300,
+     "bis_z": 3717,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "https://www.gulliver.it/?p=521502",
+    "https://summitpost.org/ev-que/climbers-log/289101",
+    "https://summitpost.org/ev-que/289101",
+    "https://www.mountain-forecast.com/peaks/L-Eveque",
+    "https://www.refuges.info/point/1475/refuge-garde/cabane-des-Vignettes/en/geo:45.98983,7.47567"
+   ],
+   "offen": "SAC-Archiv: die Nordseite und der Nordostgrat von der Cabane des Vignettes ist die leichteste Route (F beziehungsweise L), es gibt keinen leichteren Weg in den gelesenen Quellen. Gleiche Linie wie ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES; der Weg geht zuerst vom Col des Vignettes zum Col de Charmotane runter.",
+   "gesucht": [
+    "L'Évêque 3716 Cabane des Vignettes north face south-west ridge first ascent",
+    "L'Evêque 3717 m SAC route portal from Cabane des Vignettes N face NE ridge route description Col de Charmotane",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "Abruf https://www.gulliver.it/?p=521502"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES"
+  },
+  {
+   "id": "MM_NEU_L_V_QUE_ABSTIEG",
+   "name": "Üblicher Abstieg: über die Aufstiegsroute zur Cabane des Vignettes",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (SAC französisch), L (SAC deutsch)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Vignettes",
+     "lat": 45.98983,
+     "lon": 7.47567,
+     "z": 3160,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col des Vignettes",
+     "lat": 45.9899,
+     "lon": 7.4745,
+     "z": 3164,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Charmotane",
+     "lat": 45.98226,
+     "lon": 7.48298,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe 3300 m (Abzweig zum Col de l'Évêque)",
+     "lat": 45.9708,
+     "lon": 7.49571,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel L'Évêque",
+     "lat": 45.96444,
+     "lon": 7.50278,
+     "z": 3717,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Col des Vignettes",
+     "von_z": 3160,
+     "bis_z": 3164,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Mit weitem Bogen nach Südwesten hinunter in die breite Mulde des Col de Charmotane",
+     "von_z": 3164,
+     "bis_z": 3023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Auf dem Gletscher aufwärts bis etwa 3300 m",
+     "von_z": 3023,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    },
+    {
+     "name": "Über den Nord- und Westhang des Gipfels direkt zum Gipfel (Alternative: nach Osten zum Col de l'Évêque)",
+     "von_z": 3300,
+     "bis_z": 3717,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=521502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "https://www.gulliver.it/?p=521502",
+    "https://summitpost.org/ev-que/climbers-log/289101",
+    "https://summitpost.org/ev-que/289101",
+    "https://www.mountain-forecast.com/peaks/L-Eveque",
+    "https://www.refuges.info/point/1475/refuge-garde/cabane-des-Vignettes/en/geo:45.98983,7.47567"
+   ],
+   "offen": "Gulliver-Tourenseite: Abstieg auf der Aufstiegsroute, vom Col de Charmotane zum Col des Vignettes sind etwa 150 m Gegenanstieg nötig, runter vom Gipfel zum Col de Charmotane. Gleiche Linie wie ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES.",
+   "gesucht": [
+    "L'Évêque 3716 Cabane des Vignettes north face south-west ridge first ascent",
+    "L'Evêque 3717 m SAC route portal from Cabane des Vignettes N face NE ridge route description Col de Charmotane",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
+    "Abruf https://www.gulliver.it/?p=521502"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES"
+  }
+ ]
+}
