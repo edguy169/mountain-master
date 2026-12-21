@@ -1,0 +1,1201 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_CIMA_SCOTONI",
+ "name": "Cima Scotoni",
+ "hoehe": 2874,
+ "lat": 46.54894,
+ "lon": 11.99656,
+ "gestein": [
+  {
+   "was": "Südwestwand, Bereich der Lacedelli-Route",
+   "gestein": "Kompakter Kalk, gelb und abweisend, nach summitpost grau, gelb und rot und überhängend (ukclimbing, caisag, summitpost)",
+   "fest": "normal",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=21069"
+  },
+  {
+   "was": "Südwestwand, Bereich der Skotonata und Agoge",
+   "gestein": "Recht fester Fels mit einzelnen losen Griffen, bei der Agoge gut mit Rissen, Platten und Überhängen, nur an drei Schlüssellängen etwas lockerer (planetmountain)",
+   "fest": "normal",
+   "quelle": "https://www.planetmountain.com/en/routes/skotonata-galatika-cima-scotoni.html"
+  },
+  {
+   "was": "Rinne zur Forcella del Lago und Nordwestgrat",
+   "gestein": "Geröllrinne mit Weg 20b, darüber gestufter Grat, nach summitpost im zweiten Grad, mehr Angaben fehlen",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/mountain/404925"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Cima Scotoni",
+   "lat": 46.5539,
+   "lon": 12.01,
+   "z": 2874,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://austria-forum.org/af/AustriaWiki/Cima_Scotoni",
+   "bemerkung": "Höhe 2874 m (summitpost, Austria-Forum). Westschulter der Mittleren Fanisspitze (2989 m) in der Fanesgruppe. Koordinaten nach Austria-Forum (46°33′14″ N, 12°0′36″ O), summitpost nennt 46.55423 N, 12.00582 E, die Quellen weichen um rund 340 m ab. Die Koordinaten der Massivliste (46.54894 N, 11.99656 E) liegen rund 1 km südwestlich im Tal bei der Hütte, dort ist das Gelände nur rund 2100 m hoch, sie passen nicht zum Gipfel. Erstbesteigung 1909 durch W. Thiol (summitpost)."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Scotoni",
+   "lat": 46.5531,
+   "lon": 11.9984,
+   "z": 2000,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.magicoveneto.it/trekking/infoRifugiMini.asp?xSezione=Tofane",
+   "bemerkung": "Koordinaten N 46°33′11.2″, E 11°59′54.2″ nach magicoveneto (Suchtreffer). Höhe 2000 m nach magicoveneto, 1985 m nach planetmountain und summitpost (Zustieg), 2040 m nach summitpost (Hüttenabschnitt) und planetmountain (Wanderung). Etwa 45 bis 60 Minuten von der Capanna Alpina. Baujahr und Bettenzahl stehen auf keiner gelesenen Seite. Die Capanna Alpina (1720 m planetmountain und gulliver, 1729 bis 1730 m summitpost) liegt tiefer im Tal, ihre Koordinaten sind nicht gelesen."
+  },
+  {
+   "art": "ort",
+   "name": "Lago Lagazuoi",
+   "lat": 46.552,
+   "lon": 12.005,
+   "z": 2182,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.volpidelvajolet.it/2020/08/escursione-al-rifugio-scotoni-e-al-lago-lagazuoi.html",
+   "bemerkung": "Kleiner Bergsee am Fuß der Südwestwand, 2182 m (volpidelvajolet, Suchtreffer). Er liegt nach dolomiti.it zwischen den Wänden von Cima del Lago, Cima Scotoni und Fanis. Die Lage ist aus dem Höhenmodell geschätzt, sie ist nur auf wenige hundert Meter genau."
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella del Lago",
+   "lat": 46.5555,
+   "lon": 12.006,
+   "z": 2486,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.dolomiti.org/en/cortina/experiences/trekking/day-3-rifugio-fanes-rifugio-lagazuoi",
+   "bemerkung": "Wanderpass zwischen Torre del Lago, Cima del Lago und Cima Scotoni, erreicht über Weg 20b. Höhe 2486 m nach dolomiti.org (Suchtreffer), 2428 m nach gps-tour (Suchtreffer), gulliver nennt 2846 m, was wahrscheinlich ein Zahlendreher ist. Die Lage ist geschätzt. Die planetmountain-Seiten nennen den Pass Forcella der Torre del Lago."
+  },
+  {
+   "art": "ort",
+   "name": "Erste Cengia",
+   "lat": 46.5528,
+   "lon": 12.008,
+   "z": 2450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/404925",
+   "bemerkung": "Erstes durchgehendes Band der Südwestwand, die zwei Bänder teilen die Wand in drei Teile (summitpost). Höhe und Lage sind aus Wandhöhe und Routenlänge geschätzt."
+  },
+  {
+   "art": "ort",
+   "name": "Zweite Cengia",
+   "lat": 46.5533,
+   "lon": 12.009,
+   "z": 2690,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gulliver.it/?p=231583",
+   "bemerkung": "Zweites Band, hier enden nach den Führern die Routen, der Abstieg führt auf dem Band nach links (Westen) zur Forcella del Lago (gulliver, planetmountain). Höhe und Lage sind aus Wandhöhe und Routenlänge geschätzt."
+  }
+ ],
+ "bemerkung_orte": "Die Koordinaten der Massivliste (46.54894 N, 11.99656 E) liegen rund 1 km südwestlich des Gipfels im Tal bei der Hütte, dort ist das Gelände nur rund 2100 m hoch. Als Gipfel ist die Lage nach Austria-Forum eingetragen (46.5539 N, 12.0100 E), summitpost nennt 46.55423 N, 12.00582 E, die Quellen weichen um rund 340 m ab. Die Hütte Scotoni steht nach magicoveneto auf 46.5531 N, 11.9984 E, ihre Höhe schwankt zwischen 1985 m, 2000 m und 2040 m. Die Höhe der Forcella del Lago ist widersprüchlich (2486 m dolomiti.org, 2428 m gps-tour, 2846 m gulliver, wahrscheinlich ein Zahlendreher). Wandfuß 2240 m, erstes Band 2450 m und zweites Band 2690 m sind aus der Wandhöhe von 630 m (summitpost) und der Routenlänge von 450 m (planetmountain) geschätzt, gulliver nennt dagegen die Einstiegshöhe 2474 m, das passt nicht dazu. Die Capanna Alpina (1720 bis 1730 m) ist als Ort nicht eingetragen, ihre Koordinaten sind nicht gelesen.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die planetmountain-Seiten zur Lacedelli-Route, zur Via dei Fachiri, zu Hyperscotoni und zur Skotonata (italienisch) wurden nur als Suchtreffer gesehen. Die Seite zu Hyperscotoni ließ sich nicht öffnen, der Nachruf auf Flavio Ghio und die Seite zu Non abbiate paura di sognare ließen sich nicht lesen. Gelesen wurden summitpost, gulliver (Beschreibung), caisag, die englische Seite der Skotonata und die englische Seite der Agoge. Länge für Länge ist für keine Route belegt, nur die Lacedelli hat einzelne belegte Stellen (Sockel, vierte Länge, erstes Band, Kreuzung bei der 12. Länge, Pilastrino, zweites Band). Nicht eingetragen, weil der Verlauf nicht gelesen ist oder das Jahr fehlt, sind die Direttissima Ivano Dibona (Valleferro, Menardi, Dallago, VI+ A1, 630 m, Jahr nicht belegt), Zauberlehrling (Hainz und Celva, 1990, 7b+, 700 m nach summitpost), Costantini, Apollonio und Pompanin (1945, V, 600 m nach summitpost), Non abbiate paura di sognare (Nicola Tondini, X, Jahr nicht gelesen), Gran Portale (Barbier und Bourgeois, VI, 300 m an der Südwand zum Grat zwischen Cima Scotoni und Fanis di Mezzo), Barbier und Comploi an der Westwand (550 m) und Pisoni und Leonardi an der Südwand (550 m). Das Gran Diedro Dall Oglio gehört zur Cima del Lago. Die genauen Wegzeiten und das Baujahr der Hütte Scotoni und der Capanna Alpina stehen auf keiner gelesenen Seite.",
+ "routen": [
+  {
+   "id": "MM_NEU_CIMA_SCOTONI_LEICHTESTER_WEG",
+   "name": "Normalweg über die Forcella del Lago und den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1909,
+   "erstbegeher": "Nicht belegt. Der Gipfel wurde 1909 von W. Thiol erstbestiegen (summitpost), welchen Weg er nahm, steht dort nicht",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Nordwestgrat im zweiten Grad (summitpost)",
+   "grad_uiaa": "UIAA II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Scotoni",
+     "lat": 46.5531,
+     "lon": 11.9984,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lago Lagazuoi",
+     "lat": 46.552,
+     "lon": 12.005,
+     "z": 2182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Weg 20b",
+     "lat": 46.554,
+     "lon": 12.0056,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella del Lago",
+     "lat": 46.5555,
+     "lon": 12.006,
+     "z": 2486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, untere Stufen",
+     "lat": 46.5551,
+     "lon": 12.0072,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, oberer Teil",
+     "lat": 46.5545,
+     "lon": 12.0088,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cima Scotoni",
+     "lat": 46.5539,
+     "lon": 12.01,
+     "z": 2874,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 20 von der Hütte zum kleinen See",
+     "von_z": 2000,
+     "bis_z": 2182,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.volpidelvajolet.it/2020/08/escursione-al-rifugio-scotoni-e-al-lago-lagazuoi.html"
+    },
+    {
+     "name": "Weg 20b durch die Rinne hinauf zur Forcella del Lago",
+     "von_z": 2182,
+     "bis_z": 2486,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.dolomiti.org/en/cortina/experiences/trekking/day-3-rifugio-fanes-rifugio-lagazuoi"
+    },
+    {
+     "name": "Nordwestgrat, untere Stufen im ersten bis zweiten Grad, Platzhalter nach dem Grad",
+     "von_z": 2486,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/404925"
+    },
+    {
+     "name": "Nordwestgrat bis zum Gipfel im zweiten Grad, Platzhalter nach dem Grad",
+     "von_z": 2650,
+     "bis_z": 2874,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/404925"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/404925",
+    "https://www.summitpost.org/view_object.php?object_id=404925",
+    "https://www.dolomiti.org/en/cortina/experiences/trekking/day-3-rifugio-fanes-rifugio-lagazuoi",
+    "https://www.gulliver.it/?p=231583",
+    "https://www.volpidelvajolet.it/2020/08/escursione-al-rifugio-scotoni-e-al-lago-lagazuoi.html",
+    "https://www.gps-tour.info/sk/tracks/detail.103257.html",
+    "https://www.planetmountain.com/it/itinerari/da-capanna-alpina-al-rifugio-scotoni-dolomiti.html",
+    "https://summitpost.org/cima-del-lago/152596"
+   ],
+   "offen": "Belegt sind der Zustieg von der Capanna Alpina (1720 m planetmountain, 1729 bis 1730 m summitpost) auf Weg 20 zur Hütte und am kleinen See vorbei (summitpost, planetmountain), der Weg 20b durch die Rinne hinauf zur Forcella del Lago zwischen Torre del Lago und Cima Scotoni (dolomiti.org, Suchtreffer), der Nordwestgrat im zweiten Grad von der Forcella del Lago und alternativ ein leichterer Zugang über den Gipfelgrat von der Cima Fanis di Mezzo (summitpost). Die Höhe der Forcella del Lago ist widersprüchlich, 2486 m (dolomiti.org, Suchtreffer), 2428 m (gps-tour, Suchtreffer) und 2846 m (gulliver), die letzte Zahl ist wahrscheinlich ein Zahlendreher, weil ein Wanderpass nicht fast auf Gipfelhöhe 2874 m liegt. Hier gilt 2486 m. Der Nordwestgrat ist auf keiner Seite im Einzelnen beschrieben, die Abschnitte sind Platzhalter nach dem Grad, Höhen und Lagen sind geschätzt. Die Hütte steht mit 1985 m (planetmountain), 2000 m (magicoveneto) und 2040 m (summitpost) in den Quellen, hier gilt 2000 m. Der Weg von der Hütte zum See dauert rund 30 Minuten (volpidelvajolet, Suchtreffer). Belegt ist nur die Erstbesteigung 1909 durch W. Thiol, ob er den Nordwestgrat nahm, steht nicht da. Jahr und Rang 3 sind deshalb Annahmen.",
+   "gesucht": [
+    "Cima Scotoni via normale Lagazuoi Forcella Scotoni difficoltà 2874",
+    "Lago Lagazuoi Cima Scotoni quota lago altitudine Forcella del Lago 2846 sentiero 20",
+    "Rifugio Scotoni Fanes coordinate GPS latitudine longitudine 46.5 12.0 Capanna Alpina",
+    "Abruf https://summitpost.org/mountain/404925",
+    "Abruf https://www.gulliver.it/?p=231583",
+    "Treffer https://www.summitpost.org/view_object.php?object_id=404925",
+    "Treffer https://www.dolomiti.org/en/cortina/experiences/trekking/day-3-rifugio-fanes-rifugio-lagazuoi",
+    "Treffer https://www.gps-tour.info/sk/tracks/detail.103257.html",
+    "Treffer https://www.volpidelvajolet.it/2020/08/escursione-al-rifugio-scotoni-e-al-lago-lagazuoi.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/da-capanna-alpina-al-rifugio-scotoni-dolomiti.html",
+    "Treffer https://summitpost.org/cima-del-lago/152596",
+    "Treffer https://www.dolomiti.it/it/itinerari/fiumi-laghi-cascate/lago-di-lagazuoi/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CIMA_SCOTONI_ABSTIEG",
+   "name": "Üblicher Abstieg, über den Nordwestgrat und die Forcella del Lago zum See",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1909,
+   "erstbegeher": "Nicht belegt. Der Gipfel wurde 1909 von W. Thiol erstbestiegen (summitpost), welchen Weg er nahm, steht dort nicht",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Nordwestgrat im zweiten Grad (summitpost)",
+   "grad_uiaa": "UIAA II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Scotoni",
+     "lat": 46.5531,
+     "lon": 11.9984,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lago Lagazuoi",
+     "lat": 46.552,
+     "lon": 12.005,
+     "z": 2182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Weg 20b",
+     "lat": 46.554,
+     "lon": 12.0056,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella del Lago",
+     "lat": 46.5555,
+     "lon": 12.006,
+     "z": 2486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, untere Stufen",
+     "lat": 46.5551,
+     "lon": 12.0072,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, oberer Teil",
+     "lat": 46.5545,
+     "lon": 12.0088,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cima Scotoni",
+     "lat": 46.5539,
+     "lon": 12.01,
+     "z": 2874,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 20 von der Hütte zum kleinen See",
+     "von_z": 2000,
+     "bis_z": 2182,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.volpidelvajolet.it/2020/08/escursione-al-rifugio-scotoni-e-al-lago-lagazuoi.html"
+    },
+    {
+     "name": "Weg 20b durch die Rinne hinauf zur Forcella del Lago",
+     "von_z": 2182,
+     "bis_z": 2486,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.dolomiti.org/en/cortina/experiences/trekking/day-3-rifugio-fanes-rifugio-lagazuoi"
+    },
+    {
+     "name": "Nordwestgrat, untere Stufen im ersten bis zweiten Grad, Platzhalter nach dem Grad",
+     "von_z": 2486,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/404925"
+    },
+    {
+     "name": "Nordwestgrat bis zum Gipfel im zweiten Grad, Platzhalter nach dem Grad",
+     "von_z": 2650,
+     "bis_z": 2874,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/404925"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/404925",
+    "https://www.summitpost.org/view_object.php?object_id=404925",
+    "https://www.dolomiti.org/en/cortina/experiences/trekking/day-3-rifugio-fanes-rifugio-lagazuoi",
+    "https://www.gulliver.it/?p=231583",
+    "https://www.volpidelvajolet.it/2020/08/escursione-al-rifugio-scotoni-e-al-lago-lagazuoi.html",
+    "https://www.gps-tour.info/sk/tracks/detail.103257.html",
+    "https://www.planetmountain.com/it/itinerari/da-capanna-alpina-al-rifugio-scotoni-dolomiti.html",
+    "https://summitpost.org/cima-del-lago/152596"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben, es geht also runter. Vom Gipfel über den Nordwestgrat zur Forcella del Lago, durch die Rinne nach Süden auf Weg 20b zum See und auf Weg 20 zur Hütte. Von der Forcella aus werden bis zur Capanna Alpina etwa 1 Stunde 45 Minuten angegeben (gulliver). Nach einer Wanddurchsteigung gehen Kletterer meist von der zweiten Cengia nach links zur Forcella del Lago und dann ebenso hinunter (gulliver, summitpost).",
+   "gesucht": [
+    "Cima Scotoni via normale Lagazuoi Forcella Scotoni difficoltà 2874",
+    "Lago Lagazuoi Cima Scotoni quota lago altitudine Forcella del Lago 2846 sentiero 20",
+    "Abruf https://www.gulliver.it/?p=231583",
+    "Abruf https://summitpost.org/mountain/404925",
+    "Treffer https://www.dolomiti.org/en/cortina/experiences/trekking/day-3-rifugio-fanes-rifugio-lagazuoi"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_CIMA_SCOTONI_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_CIMA_SCOTONI_LACEDELLI_ROUTE",
+   "name": "Lacedelli-Route durch die Südwestwand, Via Lacedelli Ghedina Lorenzi (Scoiattoli)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": "Lino Lacedelli, Luigi Ghedina und Guido Lorenzi am 10., 11. und 12. Juni 1952 (gulliver)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "VIII- frei, obligatorisch VI mit A1, 450 m (planetmountain), nach anderen Quellen VI+ mit A0 oder A1",
+   "grad_uiaa": "UIAA VI+ mit A1, frei VIII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Scotoni",
+     "lat": 46.5531,
+     "lon": 11.9984,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwestwand (geschätzt)",
+     "lat": 46.5524,
+     "lon": 12.007,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung unter dem Überhang",
+     "lat": 46.55252,
+     "lon": 12.00743,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang der vierten Länge",
+     "lat": 46.5526,
+     "lon": 12.0077,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Cengia",
+     "lat": 46.55282,
+     "lon": 12.00833,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung mit der Skotonata, 12. Länge",
+     "lat": 46.55307,
+     "lon": 12.00878,
+     "z": 2575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Cengia",
+     "lat": 46.5533,
+     "lon": 12.009,
+     "z": 2690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 20 von der Hütte am See vorbei, dann Spur über Schutt zum Wandfuß",
+     "von_z": 2000,
+     "bis_z": 2240,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html"
+    },
+    {
+     "name": "Start auf kurzem Sockel, dann Verschneidung unter dem Überhang",
+     "von_z": 2240,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html"
+    },
+    {
+     "name": "Schlüsselstelle am Ende der vierten Länge, Ausstieg aus dem Überhang und Querung nach links",
+     "von_z": 2300,
+     "bis_z": 2340,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://caisag.ts.it/via-lacedelli-ghedina-lorenzi-cima-scotoni-fanes-2026/"
+    },
+    {
+     "name": "Heikle ausgesetzte Querungen und Zwängen zum ersten großen Band",
+     "von_z": 2340,
+     "bis_z": 2450,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=21069"
+    },
+    {
+     "name": "Zweite Hälfte in kurzen flüssigen Längen bis über die Kreuzung mit der Skotonata",
+     "von_z": 2450,
+     "bis_z": 2575,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://caisag.ts.it/via-lacedelli-ghedina-lorenzi-cima-scotoni-fanes-2026/"
+    },
+    {
+     "name": "Letzte Längen mit dem Pilastrino bis zur zweiten Cengia",
+     "von_z": 2575,
+     "bis_z": 2690,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/scotoni-cima-via-lacedelli-ghedina-via-degli-scoiattoli/2023/10/07/295045/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=231583",
+    "https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html",
+    "https://caisag.ts.it/via-lacedelli-ghedina-lorenzi-cima-scotoni-fanes-2026/",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21069",
+    "https://www.gulliver.it/itinerari/scotoni-cima-via-lacedelli-ghedina-via-degli-scoiattoli/2023/10/07/295045/",
+    "https://summitpost.org/mountain/404925",
+    "https://austria-forum.org/af/AustriaWiki/Cima_Scotoni",
+    "https://www.planetmountain.com/it/notizie/interviste/simon-gietl-via-lacedelli-free-solo-sulla-cima-scotoni-dolomiti.html",
+    "https://www.montagna.tv/133561/simon-gietl-in-free-solo-sulla-via-lacedelli-sulla-cima-scotoni/",
+    "https://www.montagna.tv/185239/lino-lacedelli/amp/"
+   ],
+   "offen": "Belegt sind Name, die Erstbegeher Lino Lacedelli, Luigi Ghedina und Guido Lorenzi am 10., 11. und 12. Juni 1952 (gulliver), die Südwestlage, der Zustieg über Weg 20 und eine Spur am See vorbei (mindestens eine Stunde nach planetmountain und summitpost, nach gulliver rund 1 Stunde 40 Minuten bis zum Einstieg), der Start auf einem kurzen Sockel unter der Verschneidung, die das Band nicht erreicht (planetmountain, Suchtreffer), die Schlüsselstelle am Ende der vierten Länge mit Ausstieg aus dem Überhang und Querung nach links, VI+ (caisag), heikle ausgesetzte Querungen und ein Zwängen zum ersten großen Band im kompakten Kalk (ukclimbing, Suchtreffer), die Kreuzung mit der Skotonata bei der 12. Länge und der Pilastrino bei der 16. Länge (gulliver, Tourenbericht, Suchtreffer), kurze flüssige Längen in der zweiten Hälfte (caisag) und der Abstieg von der zweiten Cengia nach links zur Forcella del Lago (gulliver). Die Route endet nach den Führern an der zweiten Cengia, der Gipfel wird danach über den Normalweg erreicht, hier ist die Linie nur bis zur zweiten Cengia eingetragen. Die Zahlen widersprechen sich. Die Länge ist 450 m (planetmountain), 478 m Kletterlänge (gulliver), 630 m (summitpost) und laut einem Suchtreffer von Mountain Project 394 m mit 16 Längen. Der Grad ist VIII- frei mit obligatorisch VI und A1 (planetmountain), VI+ mit A0 oder A1 (caisag), VI+ mit A1 (summitpost, Austria-Forum). Die Einstiegshöhe 2474 m (gulliver) passt nicht zur Wandhöhe, deshalb sind Wandfuß 2240 m, erstes Band 2450 m und zweites Band 2690 m aus Wandhöhe und Routenlänge geschätzt. Die Abschnitte sind nach den belegten Stellen aufgeteilt, die Zahl der Haken von 1952 ist nicht belegt. Rang 3 ist angenommen, weil drei Kletterer aus Cortina drei Tage brauchten, die Quellen sagen nichts zum Stil. Frei steht auf nein, weil die Führer A1 nennen. Schon 1951 fand Lacedelli an der Cima Scotoni eine Linie (caisag). Simon Gietl stieg die Route am 18.10.2018 free solo (planetmountain, montagna.tv, Suchtreffer). In daten/routen.json heißen die Erstbegeher Livio Lacetti und Renzo Lorandi und die Route Lacetti Route, das ist verfälscht, echt sind Lino Lacedelli, Luigi Ghedina und Guido Lorenzi. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Cima Scotoni parete sud-ovest via Lacedelli Ghedina Scoiattoli 1952 Lorenzi",
+    "Cima Scotoni via normale Lagazuoi Forcella Scotoni difficoltà 2874",
+    "Abruf https://www.gulliver.it/?p=231583",
+    "Abruf https://caisag.ts.it/via-lacedelli-ghedina-lorenzi-cima-scotoni-fanes-2026/",
+    "Abruf https://summitpost.org/mountain/404925",
+    "Treffer https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=21069",
+    "Treffer https://www.gulliver.it/itinerari/scotoni-cima-via-lacedelli-ghedina-via-degli-scoiattoli/2023/10/07/295045/",
+    "Treffer https://austria-forum.org/af/AustriaWiki/Cima_Scotoni",
+    "Treffer https://www.planetmountain.com/it/notizie/interviste/simon-gietl-via-lacedelli-free-solo-sulla-cima-scotoni-dolomiti.html",
+    "Treffer https://www.montagna.tv/133561/simon-gietl-in-free-solo-sulla-via-lacedelli-sulla-cima-scotoni/",
+    "Treffer https://www.montagna.tv/185239/lino-lacedelli/amp/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CIMA_SCOTONI_SOUTHWEST_FACE_FACHIRI",
+   "name": "Via dei Fachiri durch die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Enzo Cozzolino und Flavio Ghio, 1972 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad 6, obligatorisch 6, 450 m (planetmountain), VI+ (Austria-Forum)",
+   "grad_uiaa": "UIAA VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Scotoni",
+     "lat": 46.5531,
+     "lon": 11.9984,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts der Lacedelli (geschätzt)",
+     "lat": 46.5522,
+     "lon": 12.0076,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gestufter Sockel am Einstieg",
+     "lat": 46.55235,
+     "lon": 12.00795,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Cengia",
+     "lat": 46.55271,
+     "lon": 12.00865,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Cengia",
+     "lat": 46.5533,
+     "lon": 12.009,
+     "z": 2690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 20 von der Hütte am See vorbei, dann Spur zum Wandfuß rechts der Wand",
+     "von_z": 2000,
+     "bis_z": 2240,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/fachiri-cima-scotoni.html"
+    },
+    {
+     "name": "Gestufter Sockel am Einstieg",
+     "von_z": 2240,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/fachiri-cima-scotoni.html"
+    },
+    {
+     "name": "Untere Wand bis zum ersten Band, Platzhalter nach dem Grad",
+     "von_z": 2300,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/fachiri-cima-scotoni.html"
+    },
+    {
+     "name": "Mittlere und obere Wand bis zur zweiten Cengia, Platzhalter nach dem Grad",
+     "von_z": 2450,
+     "bis_z": 2690,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/fachiri-cima-scotoni.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/fachiri-cima-scotoni.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/enzo-cozzolino-il-ricordo-che-si-trova-il-ricordo-che-si-lascia-di-flavio-ghio.html",
+    "https://summitpost.org/mountain/404925",
+    "https://austria-forum.org/af/AustriaWiki/Cima_Scotoni"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Jahr 1972, Südwestwand, Länge 450 m, Grad 6 mit obligatorisch 6, der Einstieg auf einem gestuften Sockel rechts der Wand, der Abstieg von der zweiten Cengia und eine mäßige Absicherung mit langen Hakenabständen laut Kommentar (planetmountain, nur Suchtreffer, die Seite ließ sich nicht öffnen). Nach dem Nachruf auf Flavio Ghio (planetmountain, Suchtreffer, die Seite ließ sich nicht öffnen) nutzten die beiden auf rund 600 m Wand nur zwölf Haken und stiegen alles frei, Cozzolino starb am 18. Juni 1972 an der Torre di Babele, die Erstbegehung liegt also vor diesem Datum. Widersprüche. Die Wandhöhe ist 450 m (planetmountain) oder rund 600 m (Nachruf), der Grad VI (summitpost) oder VI+ (Austria-Forum), summitpost nennt die Erstbegehung eine Winterbegehung, planetmountain nur das Jahr. Wandfuß, Bänder und die Abschnitte sind geschätzt, die Linie führt rechts der Lacedelli, wie genau, ist nicht belegt. In daten/routen.json steht nur Cozzolino und Ghio mit 450 m und ungefähr VI, Vornamen sind ergänzt aus den Quellen. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Cima Scotoni Fachiri Cozzolino Ghio 1972 parete sud-ovest relazione",
+    "Cima Scotoni parete sud-ovest via Lacedelli Ghedina Scoiattoli 1952 Lorenzi",
+    "Abruf https://summitpost.org/mountain/404925",
+    "Treffer https://www.planetmountain.com/it/itinerari/fachiri-cima-scotoni.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/enzo-cozzolino-il-ricordo-che-si-trova-il-ricordo-che-si-lascia-di-flavio-ghio.html",
+    "Treffer https://austria-forum.org/af/AustriaWiki/Cima_Scotoni",
+    "Treffer https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CIMA_SCOTONI_SOUTHWEST_FACE_SKOTONATA_GALATIKA",
+   "name": "Skotonata Galatika durch die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "B. Tassi, G. B. Calloni und I. Zanetti, 1994 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+, obligatorisch 6b+, 450 m (planetmountain)",
+   "grad_uiaa": "UIAA 8+, obligatorisch 7-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Scotoni",
+     "lat": 46.5531,
+     "lon": 11.9984,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwestwand (geschätzt)",
+     "lat": 46.5524,
+     "lon": 12.007,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gebrochener Sockel am Einstieg",
+     "lat": 46.5525,
+     "lon": 12.00736,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Cengia",
+     "lat": 46.55282,
+     "lon": 12.00833,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung mit der Skotonata, 12. Länge",
+     "lat": 46.55307,
+     "lon": 12.00878,
+     "z": 2575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Cengia",
+     "lat": 46.5533,
+     "lon": 12.009,
+     "z": 2690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 20 von der Hütte am See vorbei, dann Spur zum Wandfuß, mindestens eine Stunde",
+     "von_z": 2000,
+     "bis_z": 2240,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/skotonata-galatika-cima-scotoni.html"
+    },
+    {
+     "name": "Links am gebrochenen Sockel hinauf zum ersten Bohrhaken, rund 50 m im dritten Grad",
+     "von_z": 2240,
+     "bis_z": 2290,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/skotonata-galatika-cima-scotoni.html"
+    },
+    {
+     "name": "Untere Wand mit Bohrhaken, die vierte Länge mit vier und die fünfte mit fünf Bohrhaken, Platzhalter nach dem Grad",
+     "von_z": 2290,
+     "bis_z": 2450,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/skotonata-galatika-cima-scotoni.html"
+    },
+    {
+     "name": "Mittlere Wand mit langen Abständen in leichteren Längen, bis zur Kreuzung mit der Lacedelli",
+     "von_z": 2450,
+     "bis_z": 2575,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/skotonata-galatika-cima-scotoni.html"
+    },
+    {
+     "name": "Obere Wand bis zur zweiten Cengia, Platzhalter nach dem Grad",
+     "von_z": 2575,
+     "bis_z": 2690,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/scotoni-cima-via-lacedelli-ghedina-via-degli-scoiattoli/2023/10/07/295045/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/skotonata-galatika-cima-scotoni.html",
+    "https://www.planetmountain.com/it/itinerari/skotonata-galatika-cima-scotoni.html",
+    "https://www.gulliver.it/itinerari/scotoni-cima-via-lacedelli-ghedina-via-degli-scoiattoli/2023/10/07/295045/",
+    "https://caisag.ts.it/via-lacedelli-ghedina-lorenzi-cima-scotoni-fanes-2026/",
+    "https://summitpost.org/mountain/404925",
+    "https://austria-forum.org/af/AustriaWiki/Cima_Scotoni"
+   ],
+   "offen": "Belegt sind Name, Erstbegeher, Jahr 1994, Südwestlage, Länge 450 m (summitpost 400 m), Grad 7c+ mit obligatorisch 6b+, technisch und anstrengend auf recht festem Fels mit einzelnen losen Griffen, der Zustieg mit dem Aufstieg links an einem gebrochenen Sockel zum ersten Bohrhaken (50 m, drittes Grad), Bohrhaken im Vorstieg mit langen Abständen in den leichten Längen, die vierte Länge mit vier und die fünfte mit fünf Bohrhaken, eine Länge 7a+ mit verlängerten Expressen und der Abstieg über die zweite Cengia nach links, dann leicht zur Forcella der Torre del Lago (planetmountain). Die Kreuzung mit der Lacedelli bei der 12. Länge steht im Tourenbericht auf gulliver (Suchtreffer) und im Bericht von caisag. Der Verlauf Länge für Länge ist nicht belegt, die Abschnitte sind Platzhalter nach dem Grad. Nach dem Kommentar von Ivano Zanetti (2013 auf planetmountain) ist die Route bis zum Gipfel eingerichtet, 22 Längen und rund 695 m, die Führer enden an der zweiten Cengia, hier endet die Linie auch dort. Die Bewertung schwankt, 7c+ (planetmountain), nach einem Suchtreffer von 8a.nu eher 7a+ bis 7b+, Austria-Forum nennt IX+ nach UIAA. Die Schreibung ist Galatika (planetmountain) und Galactica (summitpost, Austria-Forum). Höhen von Wandfuß und Bändern sind geschätzt. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Cima Scotoni Skotonata Galatika 1994 7c+ via",
+    "Cima Scotoni parete sud-ovest via Lacedelli Ghedina Scoiattoli 1952 Lorenzi",
+    "Abruf https://www.planetmountain.com/en/routes/skotonata-galatika-cima-scotoni.html",
+    "Abruf https://summitpost.org/mountain/404925",
+    "Treffer https://www.planetmountain.com/it/itinerari/skotonata-galatika-cima-scotoni.html",
+    "Treffer https://www.gulliver.it/itinerari/scotoni-cima-via-lacedelli-ghedina-via-degli-scoiattoli/2023/10/07/295045/",
+    "Treffer https://austria-forum.org/af/AustriaWiki/Cima_Scotoni",
+    "Treffer https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CIMA_SCOTONI_HYPERSCOTONI_1984",
+   "name": "Hyperscotoni durch die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "A. Leviti und F. Mich, 1984 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c, obligatorisch 6b, 450 m (planetmountain)",
+   "grad_uiaa": "UIAA VII, obligatorisch VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Scotoni",
+     "lat": 46.5531,
+     "lon": 11.9984,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwestwand (geschätzt)",
+     "lat": 46.5524,
+     "lon": 12.007,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand der Hyperscotoni",
+     "lat": 46.5526,
+     "lon": 12.0077,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Cengia",
+     "lat": 46.55282,
+     "lon": 12.00833,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Cengia",
+     "lat": 46.5533,
+     "lon": 12.009,
+     "z": 2690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 20 von der Hütte am See vorbei, dann Spur zum Wandfuß",
+     "von_z": 2000,
+     "bis_z": 2240,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/hyperscotoni-cima-scotoni.html"
+    },
+    {
+     "name": "Untere Wand bis zum ersten Band, Platzhalter nach dem Grad",
+     "von_z": 2240,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/hyperscotoni-cima-scotoni.html"
+    },
+    {
+     "name": "Nach der Kreuzung mit der Lacedelli bis zur zweiten Cengia, Platzhalter nach dem Grad",
+     "von_z": 2450,
+     "bis_z": 2690,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/hyperscotoni-cima-scotoni.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/hyperscotoni-cima-scotoni.html",
+    "https://summitpost.org/mountain/404925"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Jahr 1984, Südwestlage, Länge 450 m, Grad 6c mit obligatorisch 6b, der Abstieg über die zweite Cengia nach links zur Forcella der Torre del Lago und nach einem Suchtreffer die Kreuzung mit der Lacedelli nach dem ersten Band (planetmountain, nur Suchtreffer, die Seite ließ sich nicht öffnen). Summitpost führt die Route mit demselben Grad und derselben Länge. Neu gefunden, sie steht nicht in daten/routen.json und durchsteigt als 450-m-Linie die Wand bis zur zweiten Cengia. Die Abschnitte und Höhen sind Platzhalter, die Wand ist hier wie bei den anderen Routen bis zur zweiten Cengia eingetragen. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Cima Scotoni parete sud-ovest via Lacedelli Ghedina Scoiattoli 1952 Lorenzi",
+    "Cima Scotoni Skotonata Galatika 1994 7c+ via",
+    "Abruf https://summitpost.org/mountain/404925",
+    "Treffer https://www.planetmountain.com/it/itinerari/hyperscotoni-cima-scotoni.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/skotonata-galatika-cima-scotoni.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CIMA_SCOTONI_AGOGE_2012",
+   "name": "Agoge durch die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2012,
+   "erstbegeher": "Simon und Manuel Gietl im Mai und Juni 2012 (planetmountain), nach mehreren durch schlechtes Wetter unterbrochenen Versuchen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII/VIII+, 14 Längen von IV+ bis VIII, 400 m (planetmountain)",
+   "grad_uiaa": "UIAA VIII bis VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Scotoni",
+     "lat": 46.5531,
+     "lon": 11.9984,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts der Lacedelli (geschätzt)",
+     "lat": 46.5522,
+     "lon": 12.0076,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gebrochener Sockel der Agoge",
+     "lat": 46.55232,
+     "lon": 12.00789,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Cengia",
+     "lat": 46.55271,
+     "lon": 12.00865,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüssellängen der Agoge",
+     "lat": 46.55308,
+     "lon": 12.00896,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Cengia",
+     "lat": 46.5533,
+     "lon": 12.009,
+     "z": 2690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 20 von der Hütte am See vorbei, dann Spur zum Wandfuß, mindestens eine Stunde",
+     "von_z": 2000,
+     "bis_z": 2240,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/agoge-cima-scotoni.html"
+    },
+    {
+     "name": "Links am gebrochenen Sockel hinauf zum ersten Bohrhaken, rund 50 m im dritten Grad, Start rund 50 m rechts der Lacedelli",
+     "von_z": 2240,
+     "bis_z": 2290,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/agoge-cima-scotoni.html"
+    },
+    {
+     "name": "Untere Wand mit Rissen und Platten bis zum ersten Band, Platzhalter nach dem Grad",
+     "von_z": 2290,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/agoge-cima-scotoni.html"
+    },
+    {
+     "name": "Drei Schlüssellängen mit etwas losem Fels, Platzhalter nach dem Grad",
+     "von_z": 2450,
+     "bis_z": 2600,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/agoge-cima-scotoni.html"
+    },
+    {
+     "name": "Obere Wand mit Rissen und Platten bis zur zweiten Cengia, Platzhalter nach dem Grad",
+     "von_z": 2600,
+     "bis_z": 2690,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/agoge-cima-scotoni.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/agoge-cima-scotoni.html",
+    "https://www.planetmountain.com/it/itinerari/agoge-cima-scotoni.html",
+    "https://summitpost.org/mountain/404925"
+   ],
+   "offen": "Belegt sind Name, Erstbegeher, Mai und Juni 2012, Südwestlage, 400 m Länge, Grad VIII/VIII+, 14 Längen von IV+ bis VIII (die Längen der einzelnen Seillängen ergeben rund 480 m, das passt nicht zu den 400 m), der Start rund 50 m rechts der Lacedelli, guter Fels aus Rissen, Platten und Überhängen mit nur an drei Schlüssellängen etwas losem Fels, wenige Haken, sonst mobile Sicherungen mit Keilen und Klemmgeräten, die Wiederholung dauert 8 bis 10 Stunden und der Abstieg führt über die zweite Cengia nach links zur Forcella der Torre del Lago (planetmountain, englische Seite). Die Seite sagt nicht, dass die Route den Gipfel erreicht. Summitpost nennt dieselbe Route 8b/8b+ mit 400 m, das ist die französische Skala und passt nicht zu VIII/VIII+. Der Verlauf Länge für Länge ist nicht belegt, die Abschnitte sind Platzhalter nach dem Grad, die Höhen sind geschätzt. Neu gefunden, sie steht nicht in daten/routen.json. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Cima Scotoni parete sud-ovest via Lacedelli Ghedina Scoiattoli 1952 Lorenzi",
+    "Cima Scotoni Skotonata Galatika 1994 7c+ via",
+    "Abruf https://www.planetmountain.com/en/routes/agoge-cima-scotoni.html",
+    "Abruf https://summitpost.org/mountain/404925",
+    "Treffer https://www.planetmountain.com/it/itinerari/agoge-cima-scotoni.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/lacedelli-cima-scotoni.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
