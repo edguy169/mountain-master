@@ -1,0 +1,1934 @@
+{
+ "ziel": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III",
+ "name": "Annapurna III",
+ "hoehe": 7555,
+ "lat": 28.58528,
+ "lon": 83.99,
+ "gestein": [
+  {
+   "was": "Annapurna-Massiv, oberhalb der Annapurna-Abschiebung",
+   "gestein": "unmetamorphe Meeresablagerungen der Tethys (Annapurna-Formation, Gelbe Formation, darüber Nilgiri-Formation); die Quelle sagt nicht, welche Teile der Annapurna III darin liegen",
+   "fest": null,
+   "quelle": "https://virtualexplorer.com.au/article/2014/337/the-deepest-canyon-of-the-earth/tethyan.sedimentary.html"
+  },
+  {
+   "was": "Annapurna-Massiv, Grenze zwischen Gneis unten und Tethys-Gesteinen oben",
+   "gestein": "flach nach Norden fallende Störung (Annapurna Detachment, 20 bis 30 Grad), unten Gneis und Marmor, oben unmetamorphe Gesteine; die Quelle ordnet keine Route zu",
+   "fest": null,
+   "quelle": "https://earth.web.ox.ac.uk/node/3827661"
+  },
+  {
+   "was": "Felspfeiler am unteren Südwestgrat (600 m)",
+   "gestein": "brüchiger Fels, von den Erstbegehern mit dem Bild Eldo in einem Mixer beschrieben, Gesteinsart nicht genannt",
+   "fest": "brüchig",
+   "quelle": "https://alpinist.com/?p=57836"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Annapurna III",
+   "lat": 28.58528,
+   "lon": 83.99,
+   "z": 7555,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/ANN3"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1961 bei Manangbhot am Fuß des Eisbruchs",
+   "lat": 28.65417,
+   "lon": 84.00833,
+   "z": 3600,
+   "genau": "geschätzt",
+   "baujahr": 1961,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 1961 (vorgeschobenes Basislager)",
+   "lat": 28.62,
+   "lon": 83.99889,
+   "z": 5730,
+   "genau": "geschätzt",
+   "baujahr": 1961,
+   "lager": "Lager 3",
+   "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 1961",
+   "lat": 28.59333,
+   "lon": 83.98861,
+   "z": 6797,
+   "genau": "geschätzt",
+   "baujahr": 1961,
+   "lager": "Lager 5",
+   "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+  },
+  {
+   "art": "scharte",
+   "name": "Ostkol 1961 (East Col)",
+   "lat": 28.62167,
+   "lon": 83.99778,
+   "z": 5640,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+  },
+  {
+   "art": "scharte",
+   "name": "Ostsattel unter dem Gipfel (24.000 Fuß nach dem AAJ)",
+   "lat": 28.58639,
+   "lon": 83.99556,
+   "z": 7315,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196226800"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1970 der Japanerinnen",
+   "lat": 28.52278,
+   "lon": 83.91972,
+   "z": 3750,
+   "genau": "geschätzt",
+   "baujahr": 1970,
+   "lager": "Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 1970 auf dem Grat zwischen Gangapurna und Annapurna III",
+   "lat": 28.59667,
+   "lon": 83.97611,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": 1970,
+   "lager": "Lager 5",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Basislager 1988 der Briten",
+   "lat": 28.54667,
+   "lon": 84.04194,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": 1988,
+   "lager": "Vorgeschobenes Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN388301/1988"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 2021 der Ukrainer",
+   "lat": 28.50278,
+   "lon": 84.05278,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": 2021,
+   "lager": "Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN321301/2021"
+  }
+ ],
+ "bemerkung_orte": "Höhen nach dem Himalayan Journal (Fuß in Meter umgerechnet), der Himalayan Database, dem Alpine Journal und dem AAJ. Lagen im Copernicus-Gitter an die Höhe angepasst und geschätzt, nur der Gipfel hat feste Koordinaten (Massivliste). Das Gitter liest an steilen Wänden sehr niedrig. Das Basislager 1961 bei Manangbhot hat im Bericht keine Höhe, 3600 m ist geschätzt.",
+ "bemerkung_fehlend": "Nicht gelesen oder nur als Suchtreffer gesehen wurden die Berichte im AAJ 1962 (Seite leitete weiter), AAJ 1971 (Japanerinnen), AAJ 1979 (Connor, Westwand), AAJ 1981 (Schweizer 1980), das Himalayan Journal 30 (Miyazaki 1970) und der Bericht von Fomin im AAJ 2022. Nicht beschrieben sind die Westwand-Expeditionen 1984 (Koreaner), 1994 (Spanier), 1998 (Japaner) und 2002 (Koreaner), die Nordwand der Schweizer 1980 mit Aufstieg über Nordwand und Ostgrat und Abstieg Nordostwand (Gipfel 15. Oktober 1980), die Nordwand der Australier 1980, die Südwestgrat-Besteigung 1986 (Italiener), die Nordwestgrate 1977 (Italiener) und 1991 (Japaner), die Besteigung 1982 von Garrido allein, der Versuch der Ostwand 1991 (Koreaner), die Südgrat-Ostwand-Route der Koreaner von 2007, die Besteigung der Nordwand 1985 (Nepalesen), der Weg 1990 der Koreaner und der Versuch von 2016 (Lama, Auer, Blümel bis 6550 m). Für alle diese Einträge der Himalayan Database fehlen Lager und Gelände.",
+ "routen": [
+  {
+   "id": "ROUTE_ANNAPURNA_III_NORTHEAST_EAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordseite über den Ostbruch und den Ostsattel, Erstbesteigung (Inder 1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Mohan Singh Kohli, Sonam Gyatso und Sonam Girmi am 6. Mai 1961 um 16.15 Uhr, Leiter Kohli, indische Marineexpedition, ohne Sauerstoff",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Eiswand von 200 Fuß, Schlussgrat mit hartem Eis von rund 70 Grad (Himalayan Journal)",
+   "grad_uiaa": "Fels 1, Eis 5 (aus der Neigung von 70 Grad)",
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1961 bei Manangbhot am Fuß des Eisbruchs",
+     "lat": 28.65417,
+     "lon": 84.00833,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1961 auf 15.400 Fuß",
+     "lat": 28.63667,
+     "lon": 83.99806,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1961 auf 17.400 Fuß",
+     "lat": 28.62694,
+     "lon": 83.9975,
+     "z": 5304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostkol 1961 auf 18.500 Fuß",
+     "lat": 28.62167,
+     "lon": 83.99778,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1961 (vorgeschobenes Basislager) auf 18.800 Fuß",
+     "lat": 28.62,
+     "lon": 83.99889,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1961 auf 20.800 Fuß hinter dem Nordschelf",
+     "lat": 28.60139,
+     "lon": 83.98528,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 1961 auf 22.300 Fuß",
+     "lat": 28.59333,
+     "lon": 83.98861,
+     "z": 6797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsattel unter dem Gipfel 1961",
+     "lat": 28.58639,
+     "lon": 83.99556,
+     "z": 7315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna III",
+     "lat": 28.58528,
+     "lon": 83.99,
+     "z": 7555,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch von Manangbhot durch das Tal zum Fuß des Ostbruchs, Höhen der Teilstücke geschätzt, die erste Basislager lag rund eine Meile von Manangbhot, das zweite ab 10. April gegenüber von Braga",
+     "von_z": 3600,
+     "bis_z": 4694,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Ostbruch (das Team lehnte den Großen Nordbruch mit rund 8000 Fuß über dem Basislager ab), Lager 1 am 15. April, Lager 2 am 16. April",
+     "von_z": 4694,
+     "bis_z": 5304,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Hang zum Ostkol auf 18.500 Fuß, rund vier Stunden für 900 Fuß, am 19. April erreicht, Lager 3 am 21. April bezogen",
+     "von_z": 5304,
+     "bis_z": 5730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Eisterrassen über dem Kol, mit gehauenen Stufen und Fixseil überwunden, Lager 4 am 22. April hinter dem Nordschelf",
+     "von_z": 5730,
+     "bis_z": 6340,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Eiswand von etwa 200 Fuß mit gehauenen Stufen zum Nordschelf auf rund 21.000 Fuß, danach Gletschermulde und Umweg von rund zwei Meilen nach Osten",
+     "von_z": 6340,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Nordschelf, rund 3 Meilen lang und 2 Meilen breit, Spaltenumgehung, Lager 5 am 25. April, am 5. Mai auf 22.300 Fuß verlegt",
+     "von_z": 6400,
+     "bis_z": 6797,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Hänge zum Ostsattel, am 6. Mai um 6 Uhr nach Schneefall gestartet, nach fast sieben Stunden im Sattel, Sattel rund 800 Fuß unter dem Gipfel",
+     "von_z": 6797,
+     "bis_z": 7315,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Schlussgrat, zuerst weicher Schnee, dann hartes Eis von rund 70 Grad, ein Felsturm wird umgangen, ein Vorgipfel, um 16.15 Uhr auf dem Gipfel",
+     "von_z": 7315,
+     "bis_z": 7555,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/",
+    "https://publications.americanalpineclub.org/articles/12196226800",
+    "https://himalayan-database.climbing-history.org/expedition/ANN361101/1961",
+    "https://en.wikipedia.org/wiki/Annapurna_III",
+    "https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "offen": "Die Liste führt die Linie als Nordostwand (Wikipedia: Nordostwand, Datenbank: Nordwand), der Bericht von Kohli im Himalayan Journal 25 nennt weder Mristi noch eine Nordostwand, sondern den Ostbruch, den Ostkol und den Nordschelf. Die Höhen sind aus dem Bericht in Fuß umgerechnet (Lager 1 15.400 Fuß, Lager 2 17.400 Fuß, Ostkol 18.500 Fuß, Lager 3 18.800 Fuß, Lager 4 20.800 Fuß, Lager 5 22.300 Fuß). Der Bericht nennt den Ostsattel rund 800 Fuß unter dem Gipfel, das AAJ 1962 nennt ihn 24.000 Fuß hoch. Das Basislager hat im Bericht keine Höhe, 3600 m ist aus der Lage bei Manangbhot geschätzt. Der erste Versuch am 26. April kehrte rund 400 Fuß unter dem Gipfel um (Spaltenumweg von zwei Stunden, ein Sturz von Chaturvedi über 150 Fuß). Abstieg nach Lager 5 im Dunkeln nach 19 Uhr und am nächsten Tag zum Basislager (10.000 Fuß). Die Japaner (1982, Nakase) wollten die indische Route wiederholen und wurden von einer Lawine getroffen, die Schweizer 1980 wählten eine Route etwas nördlich der indischen (AAJ 1981, nur als Suchtreffer gesehen). Die Wegpunkte liegen im Copernicus-Gitter und sind in der Lage geschätzt.",
+   "gesucht": [
+    "Annapurna III 1961 first ascent Indian expedition Kohli northeast face route camps",
+    "Annapurna III Kohli 1961 Himalayan Journal East Col North Shelf camps",
+    "Abruf https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3",
+    "Treffer https://publications.americanalpineclub.org/articles/12196226800",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN361101/1961",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_III_SOUTH_FACE_TO_WEST_RIDGE",
+   "name": "Südseite zum Grat zwischen Gangapurna und Annapurna III, Nordwestgrat (Japanerinnen 1970)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Junko Tabei und Hiroko Hirakawa mit den Sherpas Pasang Nima und Girmi Tenzing am 19. Mai 1970 um 14.45 Uhr, Leiterin Eiko Miyazaki, erste Frauen auf dem Gipfel, Wiederholung durch Japaner 1995 (Saito)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steile Blankeiswand mit losem Fels zwischen Lager 4 und 5, keine Grade genannt",
+   "grad_uiaa": "Fels 3, Eis 5 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1970 der Japanerinnen",
+     "lat": 28.52444,
+     "lon": 83.91639,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1970",
+     "lat": 28.54667,
+     "lon": 83.93444,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1970",
+     "lat": 28.55444,
+     "lon": 83.95194,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1970",
+     "lat": 28.57,
+     "lon": 83.96972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1970",
+     "lat": 28.58306,
+     "lon": 83.97056,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 1970 auf dem Grat zwischen Gangapurna und Annapurna III",
+     "lat": 28.59667,
+     "lon": 83.97611,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna III",
+     "lat": 28.58528,
+     "lon": 83.99,
+     "z": 7555,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch auf der Südseite über das Modi-Khola-Tal, Teilhöhen geschätzt",
+     "von_z": 3750,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+    },
+    {
+     "name": "Gletscher und Moräne zu Lager 2 am 11. April",
+     "von_z": 4350,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+    },
+    {
+     "name": "Hänge zu Lager 3 am 24. April",
+     "von_z": 4800,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+    },
+    {
+     "name": "Hänge zu Lager 4 am 28. April",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+    },
+    {
+     "name": "Steile Blankeiswand mit losem Fels zwischen Lager 4 und 5, Fixseil von etwa 6100 bis 6800 m (Hirakawa), Lager 5 am 16. oder 18. Mai",
+     "von_z": 5900,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+    },
+    {
+     "name": "Grat zwischen Gangapurna und Annapurna III und Nordwestgrat zum Gipfel, am 19. Mai um 14.45 Uhr auf dem Gipfel (ein höheres Lager auf 7300 m wurde im März geplant, in der Datenbank steht es nicht)",
+     "von_z": 6800,
+     "bis_z": 7555,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/ANN370101/1970",
+    "https://himalayanclub.org/hj/30/8/japanese-womens-annapurna-iii-expedition-1970/",
+    "https://publications.americanalpineclub.org/articles/12197143502",
+    "https://himalayan-database.climbing-history.org/peak/ANN3",
+    "https://en.wikipedia.org/wiki/Annapurna_III"
+   ],
+   "offen": "Die Liste nennt die Linie Südwand zum Westgrat. Die Himalayan Database führt die Expedition von 1970 als Nordwestgrat von Südwest, die Beschreibung im AAJ 1971 (Suchtreffer) sagt, die Frauen stiegen von Süden über das Modi Khola auf einer neuen Route zum Gipfel. Hier liegt diese Linie unter der Kennung. Die Datenbank nennt Basislager am 3. April auf 3750 m, Lager 1 am 8. April auf 4350 m, Lager 2 am 11. April auf 4800 m, Lager 3 am 24. April auf 5300 m, Lager 4 am 28. April auf 5900 m, Lager 5 am 18. Mai auf 6800 m (die Notizen sagen 16. Mai), Gipfel am 19. Mai um 14.45 Uhr. Der Bericht im Himalayan Journal 30 (Miyazaki) wurde nur als Titel im Suchtreffer gesehen. Lage und Neigung der Hänge sind geschätzt (Stufe C).",
+   "gesucht": [
+    "Japanese Women's Annapurna III Expedition 1970 Himalayan Journal Miyazaki Tabei route camps southwest northwest ridge",
+    "Annapurna III 1970 Tabei Hirakawa summit Modi Khola route",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN370101/1970",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3",
+    "Treffer https://himalayanclub.org/hj/30/8/japanese-womens-annapurna-iii-expedition-1970/",
+    "Treffer https://publications.americanalpineclub.org/articles/12197143502"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_III_WEST_FACE",
+   "name": "Westwand bis zum Gipfelgrat (Amerikaner 1978)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Amerikanische Expedition unter Steve Van Meter (Spitze Landry und Connor) bis zum Gipfelgrat auf 24.000 Fuß am 20. Oktober 1978, 800 Fuß unter dem Gipfel, ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Hang von 40 Grad, nicht technischer Gipfelgrat",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1978 der Amerikaner im Sanctuary",
+     "lat": 28.5475,
+     "lon": 83.92944,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Couloirs 1978 auf 22.000 Fuß",
+     "lat": 28.57694,
+     "lon": 83.98194,
+     "z": 6706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Gipfelgrat 1978 auf 24.000 Fuß",
+     "lat": 28.58639,
+     "lon": 83.99556,
+     "z": 7315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch vom Basislager im Sanctuary (Basislager am 8. September) zu den unteren Lagern, Höhe und Gelände nicht beschrieben, hier geschätzt",
+     "von_z": 4100,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN378301/1978"
+    },
+    {
+     "name": "Westwand mit Couloir, am Couloir ein Fixseil, nach dem Gipfelversuch am 20. Oktober um 2.30 Uhr zurück in Lager 3, Lage und Länge geschätzt, oberes Ende auf 22.000 Fuß",
+     "von_z": 5200,
+     "bis_z": 6706,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197905900/Annapurna-III-Attempt"
+    },
+    {
+     "name": "Hang von 40 Grad bis zum Gipfelgrat auf 24.000 Fuß, dort am 20. Oktober mittags",
+     "von_z": 6706,
+     "bis_z": 7315,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197905900/Annapurna-III-Attempt"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197905900/Annapurna-III-Attempt",
+    "https://himalayan-database.climbing-history.org/expedition/ANN378301/1978",
+    "https://himalayan-database.climbing-history.org/expedition/ANN382301/1982",
+    "https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "offen": "Der Bericht im AAJ 1979 (Connor, nur als Suchtreffer gesehen, die Seite leitete weiter) nennt eine neue Route durch die Westwand bis 24.000 Fuß, wo sie auf den nicht technischen Gipfelgrat trifft, 800 Fuß unter dem Gipfel, ein Couloir mit Fixseil bis 22.000 Fuß und einen Hang von 40 Grad. Die Datenbank nennt den Treffpunkt 23.600 Fuß am Westgrat und führt die Expedition ohne Gipfel (das Datum 20. Oktober ist der Tag am Gipfelgrat). Die Spanier 1982 (Arias) wählten dieselbe Westwand (Route der Amerikaner 1978 oder direkter), ohne Gipfel. Die Datenbank führt weitere Westwand-Expeditionen 1984 (Koreaner), 1994 (Spanier), 1998 (Japaner) und 2002 (Koreaner) mit Gipfeldaten, Einzelheiten zu ihnen wurden nicht gelesen. Der Gipfelgrat von 800 Fuß ist deshalb nicht belegt begangen und endet an der Vereinigung, Basislager und Gelände darunter sind geschätzt. Die Höhe des Basislagers im Sanctuary ist nicht genannt.",
+   "gesucht": [
+    "Annapurna III west face 1978 American expedition 1982 Spanish route west face camps AAJ",
+    "Annapurna III west face 1978 Van Meter Connor Landry couloir summit ridge",
+    "Treffer https://publications.americanalpineclub.org/articles/12197905900/Annapurna-III-Attempt",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN378301/1978",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN382301/1982",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_III_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat (Cool, Parnell, Varco 2003)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": "Kenton Cool, Ian Parnell und John Varco im Spätherbst 2003 (Datenbank 6. November 2003), Alpinstil, nach dem Mount Everest Foundation 2500 m Route",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10X nach Alpinist, Felswand etwa 5.9 bis 5.10, oberes Band M5 nach Gerüchten",
+   "grad_uiaa": "Fels 7, Eis 4 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Felswand am Südwestgrat 2003",
+     "lat": 28.55,
+     "lon": 83.95306,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak 2003 in der Felswand",
+     "lat": 28.54833,
+     "lon": 83.96056,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schneegrats 2003",
+     "lat": 28.55306,
+     "lon": 83.96917,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneelager 2003, drei Nächte",
+     "lat": 28.56139,
+     "lon": 83.98,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Felsband 2003, Zelt im Spalt",
+     "lat": 28.5775,
+     "lon": 83.98639,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna III",
+     "lat": 28.58528,
+     "lon": 83.99,
+     "z": 7555,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felswand von 600 m (Slowenen 1994 und 2000 mit Fixseil), brüchiger Fels, nach den Erstbegehern technisch etwa 5.9 bis 5.10 (UIAA etwa VI bis VII), zweieinhalb Tage, erstes Biwak auf 5300 m, Höhe des Fußes geschätzt",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%201-13%20Parnell%20Annapurna%20III.pdf"
+    },
+    {
+     "name": "Serac-Korridor von rund 500 m unter einem Rand mit Séracs, die etwa alle 30 Minuten abbrechen, sechsmal vor der Dämmerung gequert (Lage in der Wand nicht angegeben)",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%201-13%20Parnell%20Annapurna%20III.pdf"
+    },
+    {
+     "name": "Schneegrat von 1700 m bis zum Gipfel, drei Nächte auf 6000 m, dreieinhalb Tage bis zum oberen Felsband",
+     "von_z": 5800,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%201-13%20Parnell%20Annapurna%20III.pdf"
+    },
+    {
+     "name": "Oberes Felsband von etwa 200 m auf rund 7000 m, nach Gerüchten M5 (Slowenen), letzter gemischter Abschnitt mit einem Eispfeiler von 6 m",
+     "von_z": 6900,
+     "bis_z": 7100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%201-13%20Parnell%20Annapurna%20III.pdf"
+    },
+    {
+     "name": "Weiter über den Grat zu den Gipfelhängen, eine Gletscherspalte als Notunterkunft, rund fünf Stunden Aufstieg gegen Wind und Schnee",
+     "von_z": 7100,
+     "bis_z": 7555,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%201-13%20Parnell%20Annapurna%20III.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%201-13%20Parnell%20Annapurna%20III.pdf",
+    "https://mef.org.uk/expeditions/anglo-american-annapurna-iii-sw-ridge",
+    "https://alpinist.com/?p=57836",
+    "https://himalayan-database.climbing-history.org/expedition/ANN300301/2000",
+    "https://himalayan-database.climbing-history.org/expedition/ANN394301/1994",
+    "https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "offen": "Die Himalayan Database führt den Südwestgrat 1986 (Italiener, mit Gipfeldatum 25. September 1986), 2000 (Slowenen unter Strmsek, ohne Gipfel) und 2003 (Briten und Amerikaner, mit Gipfel am 6. November 2003). Die Mount Everest Foundation nennt, dass der Grat vorher von mindestens drei Belagerungsexpeditionen versucht wurde, die Slowenen 1994 und 2000 kamen nach dem Alpine Journal durch die untere Felswand (1994 nach der Datenbank über den Südwestgrat und die Westwand, 2000 laut Datenbank über die zwei Grate rechts davon, wohl eine neue Linie). Die Höhen sind dem Bericht von Parnell im Alpine Journal 2004 entnommen (erstes Biwak 5300 m, Schneegrat ab 5800 m, Schneelager 6000 m, oberes Felsband bei 6900 bis 7000 m), Basislager und Abstieg nennt der Bericht nicht, die Lage der Teilstücke und die Höhe des Wandfußes sind geschätzt (Stufe C). Die Angabe 1700 m Schneegrat passt zur Lage ab 5800 m.",
+   "gesucht": [
+    "Annapurna III southwest ridge 2003 Cool Parnell Varco first ascent alpine style",
+    "Annapurna III southwest face couloir route climbed Slovenian 1994 southwest ridge west face Annapurna III 2000 Slovenian",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_2004_files/AJ%202004%201-13%20Parnell%20Annapurna%20III.pdf",
+    "Abruf https://mef.org.uk/expeditions/anglo-american-annapurna-iii-sw-ridge",
+    "Treffer https://alpinist.com/?p=57836",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN300301/2000",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN394301/1994"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_III_SOUTHEAST_RIDGE",
+   "name": "Südostgrat Patience (Balabanov, Fomin, Polezhaiko 2021)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2021,
+   "erstbegeher": "Nikita Balabanov, Mikhail Fomin und Viacheslav Polezhaiko am 6. November 2021 um 10.40 Uhr, Alpinstil in einem Zug ohne Fixseile und ohne vorbereitete Lager, 2950 m, 18 Tage, Piolets d Or 2022 Sonderpreis der Jury",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a A3 M6 80 Grad Eis und 90 Grad Schnee, 2950 m (Piolets d Or 2022)",
+   "grad_uiaa": "Fels 6, Eis 7 (6a, M6, Schnee 90 Grad)",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 2021 der Ukrainer",
+     "lat": 28.50278,
+     "lon": 84.05278,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 2021 auf dem Grat zwischen Annapurna III und IV",
+     "lat": 28.53111,
+     "lon": 84.06278,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 2021",
+     "lat": 28.53417,
+     "lon": 84.05833,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 2021",
+     "lat": 28.54778,
+     "lon": 84.04472,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 2021",
+     "lat": 28.54806,
+     "lon": 84.04417,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 2021",
+     "lat": 28.54514,
+     "lon": 84.0275,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 2021",
+     "lat": 28.5483512,
+     "lon": 84.02449999999999,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 7 2021",
+     "lat": 28.5515624,
+     "lon": 84.0215,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 8 2021",
+     "lat": 28.5547736,
+     "lon": 84.01849999999999,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 9 2021",
+     "lat": 28.5579848,
+     "lon": 84.0155,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 10 2021",
+     "lat": 28.56611,
+     "lon": 83.99611,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 11 2021",
+     "lat": 28.57361,
+     "lon": 83.99278,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 12 2021, Biwak im Schneesturm",
+     "lat": 28.57528,
+     "lon": 83.99222,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 13 2021",
+     "lat": 28.58306,
+     "lon": 83.98944,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna III",
+     "lat": 28.58528,
+     "lon": 83.99,
+     "z": 7555,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Basislager über den Grat zwischen Annapurna III und IV, vorher zur Akklimatisation auf der Annapurna IV, Aufbruch zum Hauptversuch am 23. Oktober um Mitternacht",
+     "von_z": 4600,
+     "bis_z": 5240,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN321301/2021"
+    },
+    {
+     "name": "Gemischter Fels und Eis von etwa 50 bis 60 Grad im unteren Teil der Rippe, die technischen Schwierigkeiten beginnen auf etwa 17.200 Fuß, Höhe der einzelnen Stellen nicht genannt",
+     "von_z": 5240,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN321301/2021"
+    },
+    {
+     "name": "Felsgrat mit Fels bis 6a nach dem Piolets d Or, Lager 3 bis 7",
+     "von_z": 6000,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/index.php/en/archives/2022/2022-honoured-ascents"
+    },
+    {
+     "name": "Kamin von etwa einer Seillänge, nach den Ukrainern extrem schwierig, Lage geschätzt zwischen Lager 8 und 10",
+     "von_z": 6500,
+     "bis_z": 6800,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN321301/2021"
+    },
+    {
+     "name": "Schneezahn mit senkrechtem Schneeabstieg (Schnee bis 90 Grad nach dem Piolets d Or), Lager 10 am 2. November",
+     "von_z": 6800,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/index.php/en/archives/2022/2022-honoured-ascents"
+    },
+    {
+     "name": "Gemischte Passage bis M6 und künstliche Hilfen bis A3 nach dem Piolets d Or, Lager 11 und 12, Biwak am 4. November auf 7000 m im Schneesturm, sitzend auf einem Behelfsplatz",
+     "von_z": 6900,
+     "bis_z": 7000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/index.php/en/archives/2022/2022-honoured-ascents"
+    },
+    {
+     "name": "Steile Eis- und Schneepassage mit Eis bis 80 Grad (Piolets d Or), Lager 13 am 5. November auf 7400 m",
+     "von_z": 7000,
+     "bis_z": 7400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/index.php/en/archives/2022/2022-honoured-ascents"
+    },
+    {
+     "name": "Gipfelhänge, am 6. November um 10.40 Uhr auf dem Gipfel, Abstieg über die Westhänge zum Basislager von Annapurna South mit Abseilen, Hubschrauber am 9. November",
+     "von_z": 7400,
+     "bis_z": 7555,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN321301/2021"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/ANN321301/2021",
+    "https://www.pioletsdor.net/index.php/en/archives/2022/2022-honoured-ascents",
+    "https://publications.americanalpineclub.org/articles/13201216089",
+    "https://himalayan-database.climbing-history.org/peak/ANN3",
+    "https://en.wikipedia.org/wiki/Annapurna_III"
+   ],
+   "offen": "Die Himalayan Database nennt für 2021 Basislager am 23. September auf 4600 m, Lager 1 am 23. Oktober auf 5600 m, Lager 2 auf 5800 m, Lager 3 auf 5600 m (die Notizen sagen 6000 m), Lager 4 auf 6000 m (die Notizen sagen 6100 m), Lager 5 6150 m, Lager 6 6250 m, Lager 7 6400 m, Lager 8 6500 m, Lager 9 6600 m, Lager 10 6800 m, Lager 11 6900 m, Lager 12 7000 m, Lager 13 am 5. November auf 7400 m und den Gipfel am 6. November um 10.40 Uhr. Hier gelten 6000 und 6100 m für Lager 3 und 4. Die Schwierigkeiten (gemischter Fels und Eis von 50 bis 60 Grad, Felsgrat, ein Kamin von einer Seillänge, ein Schneezahn mit senkrechtem Abstieg, eine steile Eis- und Schneepassage) sind in der Datenbank nur der Reihenfolge nach genannt, ihre Höhen sind geschätzt, die Grade 6a, A3, M6, 80 Grad Eis und 90 Grad Schnee stehen in der Piolets-d-Or-Zusammenfassung. Das AAJ 2022 (Fomin) wurde nur als Suchtreffer gesehen. Frühere Versuche am Südostpfeiler, siehe die Einträge 1981 und 2016 (Lama, Auer, Blümel bis 6550 m, nicht gelesen). Der Abstieg ging über die Westhänge zum Basislager von Annapurna South (nicht wie geplant nach Norden), Abseilen auf Eis.",
+   "gesucht": [
+    "Annapurna III southeast ridge 2021 Ukrainian Balabanov Polezhayko Fomin Piolet d'Or route description camps",
+    "Annapurna III Patience southeast ridge 2021 AAJ Fomin 6a A3 M6 route",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN321301/2021",
+    "Treffer https://www.pioletsdor.net/index.php/en/archives/2022/2022-honoured-ascents",
+    "Treffer https://publications.americanalpineclub.org/articles/13201216089",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_III_SOUTHEAST_BUTTRESS_COLTON_LEACH_ATTEMPT_1981",
+   "name": "Südostpfeiler, Versuch (Colton, Leach, Bell 1981, bis rund 6500 m)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "Nick Colton, Tim Leach und Steve Bell, Alpinstil ohne Sauerstoff und ohne Sherpas ab dem Basislager, zwei Versuche, Abbruch am 18. Oktober 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fels Grad V auf 6400 m (Mount Everest Foundation)",
+   "grad_uiaa": "Fels 5, Eis 3 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1981 am Seti Khola",
+     "lat": 28.495,
+     "lon": 84.03944,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager 1981 am Fuß des Pfeilers",
+     "lat": 28.53278,
+     "lon": 84.03972,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Südostpfeiler 1981",
+     "lat": 28.550084000000002,
+     "lon": 84.025,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Basislager über den Seti Khola zum vorgeschobenen Basislager am 2. Oktober, Höhe der Teilstücke geschätzt",
+     "von_z": 3250,
+     "bis_z": 4570,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN381301/1981"
+    },
+    {
+     "name": "Anfangs Schneehang oder Gletscherrinne, über der ein großer Serac häufig abbricht (Alpinist), Lage geschätzt",
+     "von_z": 4570,
+     "bis_z": 5300,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=47087"
+    },
+    {
+     "name": "Pfeiler, Alpinstil, rund 300 Fuß Fixseil, Fels schwierig auch durch die Höhe, nach der Mount Everest Foundation Grad V auf 6400 m",
+     "von_z": 5300,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/british-annapuma-iii-1981-se-pillar"
+    },
+    {
+     "name": "Höchster Punkt, rund 760 m unter dem Ende des Pfeilers (Foundation), die Datenbank nennt 6700 m als Abbruch, nur ein Eispickel für darüberliegendes Eis",
+     "von_z": 6400,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN381301/1981"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/ANN381301/1981",
+    "https://mef.org.uk/expeditions/british-annapuma-iii-1981-se-pillar",
+    "https://services.thebmc.co.uk/annapurna-iii-and-kyashar-british-attempts",
+    "https://alpinist.com/?p=47087"
+   ],
+   "offen": "Die Quellen widersprechen sich beim höchsten Punkt: die Himalayan Database nennt 6700 m (Lager am 18. Oktober), Alpinist und Outside rund 6500 m (21.325 Fuß), die Mount Everest Foundation und Explorersweb 6400 m. Hier gilt 6500 m. Die Datenbank nennt Basislager am 26. September auf 3250 m (die Notizen nennen 11.000 und 16.000 Fuß), vorgeschobenes Basislager am 2. Oktober auf 4570 m (15.000 Fuß), dazwischen Akklimatisation auf dem Ostgrat bis 19.000 Fuß, drei Tage bis knapp unter 22.000 Fuß und die Heimkehr am 19. und 20. Oktober. Die Datenbank führt den Eintrag im Kopf mit Gipfel am 18. Oktober, die Felder sagen ohne Gipfel (Widerspruch). Der Versuch 1991 (Bancroft, USA), 1996 (USA), 2001 (Polen bis 5500 m) und 2007 steht in der Datenbank ohne Einzelheiten. Lage und Höhe der Teilstücke sind geschätzt (Stufe C).",
+   "gesucht": [
+    "Annapurna III 1981 southeast pillar British expedition Colton Leach attempt",
+    "Annapurna III southeast pillar 1981 Colton Leach Bell Seti Khola high point",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN381301/1981",
+    "Treffer https://mef.org.uk/expeditions/british-annapuma-iii-1981-se-pillar",
+    "Treffer https://services.thebmc.co.uk/annapurna-iii-and-kyashar-british-attempts",
+    "Treffer https://alpinist.com/?p=47087"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_III_EAST_RIDGE_DUFF_CAVE_ATTEMPT_1988",
+   "name": "Ostgrat von Süden, Versuch (Duff, Cave 1988, bis 6450 m)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Malcolm Duff und Cave bis 6450 m am 3. Oktober 1988, Alpinstil, abgebrochen wegen Sturm und fehlender Zeit",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht benotet",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1988 der Briten am Seti Khola",
+     "lat": 28.51611,
+     "lon": 84.04111,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager 1988",
+     "lat": 28.54667,
+     "lon": 84.04194,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1 1988",
+     "lat": 28.55194,
+     "lon": 84.04639,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2 bis 4 1988",
+     "lat": 28.561112,
+     "lon": 84.026,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 5 1988 am Fuß der Südostgrat-Wand, höchster Punkt",
+     "lat": 28.567154000000002,
+     "lon": 84.017,
+     "z": 6450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Basislager zum vorgeschobenen Basislager am 17. September, ein Koch starb an Lungenödem, 14 Träger wurden hinabgeschickt",
+     "von_z": 3350,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN388301/1988"
+    },
+    {
+     "name": "Ostgrat von Süden, Alpinstil, Biwak 1 am 29. September auf 5000 m, Duff und Cave stiegen weiter, die anderen kehrten wegen der Höhe um",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN388301/1988"
+    },
+    {
+     "name": "Runder und vergleichsweise flacher Rücken bis rund 6000 m (so beschreibt ihn der Lama-Bericht), Biwaks 2 bis 4 vom 30. September bis 2. Oktober auf 6100 m",
+     "von_z": 5000,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN388301/1988"
+    },
+    {
+     "name": "Am Fuß der Wand des Südostgrats, Biwak 5 am 3. Oktober auf 6450 m, Rückzug zum vorgeschobenen Basislager wegen Sturm und Zeitnot",
+     "von_z": 6100,
+     "bis_z": 6450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN388301/1988"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/ANN388301/1988",
+    "https://services.thebmc.co.uk/annapurna-iii-and-kyashar-british-attempts"
+   ],
+   "offen": "Die Himalayan Database nennt für 1988 Basislager am 11. September auf 3350 m, vorgeschobenes Basislager am 17. September auf 4600 m, Biwak 1 am 29. September auf 5000 m, Biwaks 2 bis 4 auf 6100 m, Biwak 5 am 3. Oktober auf 6450 m (Fuß der Wand des Südostgrats, der Kopf der Seite nennt den Ostgrat von Süden, die Notizen widersprechen sich im Namen). Die Datenbank führt im Kopf einen Gipfel am 3. Oktober, die Felder sagen ohne Gipfel (Widerspruch), Abbruch bei 6450 m. Der britische Versuch von 1985 (Todd, Ostgrat von Süden, ohne Gipfel) und 1983 (Kekus, Ostgrat zur Akklimatisation) stehen nur in der Datenbankliste. Die BMC (Griffin) nennt mehrere Versuche am Ostgrat mit höchsten Punkten etwas über 6000 m. Gelände und Neigung sind nicht beschrieben, die Werte sind geschätzt.",
+   "gesucht": [
+    "Annapurna III east ridge 1988 British expedition Duff Cave summit AAJ",
+    "Annapurna III 1988 Duff Cave east ridge Seti Khola Biwak 6450",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN388301/1988",
+    "Treffer https://services.thebmc.co.uk/annapurna-iii-and-kyashar-british-attempts",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_III_SOUTHWEST_FACE_CENTRAL_COULOIR",
+   "name": "Südwestwand, Zentralcouloir (nur der Name ist belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "Fels 0, Eis 4 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.55,
+     "lon": 83.95306,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Zentralcouloirs",
+     "lat": 28.57444,
+     "lon": 83.97944,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Zentralcouloirs",
+     "lat": 28.57806,
+     "lon": 83.98639,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna III",
+     "lat": 28.58528,
+     "lon": 83.99,
+     "z": 7555,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Südwestwand, Höhe und Gelände nicht belegt, geschätzt",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/ANN3"
+    },
+    {
+     "name": "Zentralcouloir, Neigung nicht belegt, geschätzt",
+     "von_z": 5700,
+     "bis_z": 7000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/ANN3"
+    },
+    {
+     "name": "Gipfelhänge, nicht belegt, geschätzt",
+     "von_z": 7000,
+     "bis_z": 7555,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/ANN3"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "offen": "Nur der Name ist belegt. Die Himalayan Database nennt für die Annapurna III Fotos der Südwestwand (Magazin Mountain 71 von 1980 und Himalayan Journal 228 von 2001, nur als Hinweis im Kopf der Seite), eine Route namens Zentralcouloir in der Südwestwand ist in keiner gelesenen Quelle beschrieben. Die Slowenen 1994 versuchten nach der Datenbank den Südwestgrat und die Westwand. Linie, Höhen und Neigungen sind frei geschätzt und bilden keine belegte Begehung.",
+   "gesucht": [
+    "Annapurna III southwest face couloir route climbed Slovenian 1994 southwest ridge west face Annapurna III 2000 Slovenian",
+    "Annapurna III southwest face central couloir climb",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN394301/1994",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN300301/2000"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_ANNAPURNA_III_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordseite, Linie der Inder 1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Mohan Singh Kohli, Sonam Gyatso und Sonam Girmi am 6. Mai 1961 um 16.15 Uhr, Leiter Kohli, indische Marineexpedition, ohne Sauerstoff",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eiswand von 200 Fuß, Schlussgrat mit hartem Eis von rund 70 Grad (Himalayan Journal)",
+   "grad_uiaa": "Fels 1, Eis 5 (aus der Neigung von 70 Grad)",
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1961 bei Manangbhot am Fuß des Eisbruchs",
+     "lat": 28.65417,
+     "lon": 84.00833,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1961 auf 15.400 Fuß",
+     "lat": 28.63667,
+     "lon": 83.99806,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1961 auf 17.400 Fuß",
+     "lat": 28.62694,
+     "lon": 83.9975,
+     "z": 5304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostkol 1961 auf 18.500 Fuß",
+     "lat": 28.62167,
+     "lon": 83.99778,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1961 (vorgeschobenes Basislager) auf 18.800 Fuß",
+     "lat": 28.62,
+     "lon": 83.99889,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1961 auf 20.800 Fuß hinter dem Nordschelf",
+     "lat": 28.60139,
+     "lon": 83.98528,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 1961 auf 22.300 Fuß",
+     "lat": 28.59333,
+     "lon": 83.98861,
+     "z": 6797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsattel unter dem Gipfel 1961",
+     "lat": 28.58639,
+     "lon": 83.99556,
+     "z": 7315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna III",
+     "lat": 28.58528,
+     "lon": 83.99,
+     "z": 7555,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch von Manangbhot durch das Tal zum Fuß des Ostbruchs, Höhen der Teilstücke geschätzt, die erste Basislager lag rund eine Meile von Manangbhot, das zweite ab 10. April gegenüber von Braga",
+     "von_z": 3600,
+     "bis_z": 4694,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Ostbruch (das Team lehnte den Großen Nordbruch mit rund 8000 Fuß über dem Basislager ab), Lager 1 am 15. April, Lager 2 am 16. April",
+     "von_z": 4694,
+     "bis_z": 5304,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Hang zum Ostkol auf 18.500 Fuß, rund vier Stunden für 900 Fuß, am 19. April erreicht, Lager 3 am 21. April bezogen",
+     "von_z": 5304,
+     "bis_z": 5730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Eisterrassen über dem Kol, mit gehauenen Stufen und Fixseil überwunden, Lager 4 am 22. April hinter dem Nordschelf",
+     "von_z": 5730,
+     "bis_z": 6340,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Eiswand von etwa 200 Fuß mit gehauenen Stufen zum Nordschelf auf rund 21.000 Fuß, danach Gletschermulde und Umweg von rund zwei Meilen nach Osten",
+     "von_z": 6340,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Nordschelf, rund 3 Meilen lang und 2 Meilen breit, Spaltenumgehung, Lager 5 am 25. April, am 5. Mai auf 22.300 Fuß verlegt",
+     "von_z": 6400,
+     "bis_z": 6797,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Hänge zum Ostsattel, am 6. Mai um 6 Uhr nach Schneefall gestartet, nach fast sieben Stunden im Sattel, Sattel rund 800 Fuß unter dem Gipfel",
+     "von_z": 6797,
+     "bis_z": 7315,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Schlussgrat, zuerst weicher Schnee, dann hartes Eis von rund 70 Grad, ein Felsturm wird umgangen, ein Vorgipfel, um 16.15 Uhr auf dem Gipfel",
+     "von_z": 7315,
+     "bis_z": 7555,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/",
+    "https://publications.americanalpineclub.org/articles/12196226800",
+    "https://himalayan-database.climbing-history.org/expedition/ANN361101/1961",
+    "https://en.wikipedia.org/wiki/Annapurna_III",
+    "https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "offen": "Wikipedia nennt als leichteste Route eine Schnee- und Eistour, die Erstbesteigungslinie der Inder von 1961 über die Nordseite ist die einzige Linie, auf der bis 1970 Gipfel erreicht wurden. Die Südseitenroute der Japanerinnen 1970 und die Westwand wurden nicht verglichen. Die Liste führt die Linie als Nordostwand (Wikipedia: Nordostwand, Datenbank: Nordwand), der Bericht von Kohli im Himalayan Journal 25 nennt weder Mristi noch eine Nordostwand, sondern den Ostbruch, den Ostkol und den Nordschelf. Die Höhen sind aus dem Bericht in Fuß umgerechnet (Lager 1 15.400 Fuß, Lager 2 17.400 Fuß, Ostkol 18.500 Fuß, Lager 3 18.800 Fuß, Lager 4 20.800 Fuß, Lager 5 22.300 Fuß). Der Bericht nennt den Ostsattel rund 800 Fuß unter dem Gipfel, das AAJ 1962 nennt ihn 24.000 Fuß hoch. Das Basislager hat im Bericht keine Höhe, 3600 m ist aus der Lage bei Manangbhot geschätzt. Der erste Versuch am 26. April kehrte rund 400 Fuß unter dem Gipfel um (Spaltenumweg von zwei Stunden, ein Sturz von Chaturvedi über 150 Fuß). Abstieg nach Lager 5 im Dunkeln nach 19 Uhr und am nächsten Tag zum Basislager (10.000 Fuß). Die Japaner (1982, Nakase) wollten die indische Route wiederholen und wurden von einer Lawine getroffen, die Schweizer 1980 wählten eine Route etwas nördlich der indischen (AAJ 1981, nur als Suchtreffer gesehen). Die Wegpunkte liegen im Copernicus-Gitter und sind in der Lage geschätzt.",
+   "gesucht": [
+    "Annapurna III 1961 first ascent Indian expedition Kohli northeast face route camps",
+    "Annapurna III Kohli 1961 Himalayan Journal East Col North Shelf camps",
+    "Abruf https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3",
+    "Treffer https://publications.americanalpineclub.org/articles/12196226800",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN361101/1961",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_ANNAPURNA_III_NORTHEAST_EAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ANNAPURNA_III_ABSTIEG",
+   "name": "Üblicher Abstieg (Linie 1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Mohan Singh Kohli, Sonam Gyatso und Sonam Girmi am 6. Mai 1961 um 16.15 Uhr, Leiter Kohli, indische Marineexpedition, ohne Sauerstoff",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eiswand von 200 Fuß, Schlussgrat mit hartem Eis von rund 70 Grad (Himalayan Journal)",
+   "grad_uiaa": "Fels 1, Eis 5 (aus der Neigung von 70 Grad)",
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1961 bei Manangbhot am Fuß des Eisbruchs",
+     "lat": 28.65417,
+     "lon": 84.00833,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1961 auf 15.400 Fuß",
+     "lat": 28.63667,
+     "lon": 83.99806,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1961 auf 17.400 Fuß",
+     "lat": 28.62694,
+     "lon": 83.9975,
+     "z": 5304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostkol 1961 auf 18.500 Fuß",
+     "lat": 28.62167,
+     "lon": 83.99778,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1961 (vorgeschobenes Basislager) auf 18.800 Fuß",
+     "lat": 28.62,
+     "lon": 83.99889,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1961 auf 20.800 Fuß hinter dem Nordschelf",
+     "lat": 28.60139,
+     "lon": 83.98528,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 1961 auf 22.300 Fuß",
+     "lat": 28.59333,
+     "lon": 83.98861,
+     "z": 6797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsattel unter dem Gipfel 1961",
+     "lat": 28.58639,
+     "lon": 83.99556,
+     "z": 7315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna III",
+     "lat": 28.58528,
+     "lon": 83.99,
+     "z": 7555,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch von Manangbhot durch das Tal zum Fuß des Ostbruchs, Höhen der Teilstücke geschätzt, die erste Basislager lag rund eine Meile von Manangbhot, das zweite ab 10. April gegenüber von Braga",
+     "von_z": 3600,
+     "bis_z": 4694,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Ostbruch (das Team lehnte den Großen Nordbruch mit rund 8000 Fuß über dem Basislager ab), Lager 1 am 15. April, Lager 2 am 16. April",
+     "von_z": 4694,
+     "bis_z": 5304,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Hang zum Ostkol auf 18.500 Fuß, rund vier Stunden für 900 Fuß, am 19. April erreicht, Lager 3 am 21. April bezogen",
+     "von_z": 5304,
+     "bis_z": 5730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Eisterrassen über dem Kol, mit gehauenen Stufen und Fixseil überwunden, Lager 4 am 22. April hinter dem Nordschelf",
+     "von_z": 5730,
+     "bis_z": 6340,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Eiswand von etwa 200 Fuß mit gehauenen Stufen zum Nordschelf auf rund 21.000 Fuß, danach Gletschermulde und Umweg von rund zwei Meilen nach Osten",
+     "von_z": 6340,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Nordschelf, rund 3 Meilen lang und 2 Meilen breit, Spaltenumgehung, Lager 5 am 25. April, am 5. Mai auf 22.300 Fuß verlegt",
+     "von_z": 6400,
+     "bis_z": 6797,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Hänge zum Ostsattel, am 6. Mai um 6 Uhr nach Schneefall gestartet, nach fast sieben Stunden im Sattel, Sattel rund 800 Fuß unter dem Gipfel",
+     "von_z": 6797,
+     "bis_z": 7315,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    },
+    {
+     "name": "Schlussgrat, zuerst weicher Schnee, dann hartes Eis von rund 70 Grad, ein Felsturm wird umgangen, ein Vorgipfel, um 16.15 Uhr auf dem Gipfel",
+     "von_z": 7315,
+     "bis_z": 7555,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/",
+    "https://publications.americanalpineclub.org/articles/12196226800",
+    "https://himalayan-database.climbing-history.org/expedition/ANN361101/1961",
+    "https://en.wikipedia.org/wiki/Annapurna_III",
+    "https://himalayan-database.climbing-history.org/peak/ANN3"
+   ],
+   "offen": "Die Inder stiegen am 6. Mai 1961 im Dunkeln über dieselbe Linie zum Lager 5 ab, am Tag darauf zum Basislager. Abseilstellen nennt der Bericht nicht. Wikipedia nennt als leichteste Route eine Schnee- und Eistour, die Erstbesteigungslinie der Inder von 1961 über die Nordseite ist die einzige Linie, auf der bis 1970 Gipfel erreicht wurden. Die Südseitenroute der Japanerinnen 1970 und die Westwand wurden nicht verglichen. Die Liste führt die Linie als Nordostwand (Wikipedia: Nordostwand, Datenbank: Nordwand), der Bericht von Kohli im Himalayan Journal 25 nennt weder Mristi noch eine Nordostwand, sondern den Ostbruch, den Ostkol und den Nordschelf. Die Höhen sind aus dem Bericht in Fuß umgerechnet (Lager 1 15.400 Fuß, Lager 2 17.400 Fuß, Ostkol 18.500 Fuß, Lager 3 18.800 Fuß, Lager 4 20.800 Fuß, Lager 5 22.300 Fuß). Der Bericht nennt den Ostsattel rund 800 Fuß unter dem Gipfel, das AAJ 1962 nennt ihn 24.000 Fuß hoch. Das Basislager hat im Bericht keine Höhe, 3600 m ist aus der Lage bei Manangbhot geschätzt. Der erste Versuch am 26. April kehrte rund 400 Fuß unter dem Gipfel um (Spaltenumweg von zwei Stunden, ein Sturz von Chaturvedi über 150 Fuß). Abstieg nach Lager 5 im Dunkeln nach 19 Uhr und am nächsten Tag zum Basislager (10.000 Fuß). Die Japaner (1982, Nakase) wollten die indische Route wiederholen und wurden von einer Lawine getroffen, die Schweizer 1980 wählten eine Route etwas nördlich der indischen (AAJ 1981, nur als Suchtreffer gesehen). Die Wegpunkte liegen im Copernicus-Gitter und sind in der Lage geschätzt.",
+   "gesucht": [
+    "Annapurna III 1961 first ascent Indian expedition Kohli northeast face route camps",
+    "Annapurna III Kohli 1961 Himalayan Journal East Col North Shelf camps",
+    "Abruf https://www.himalayanclub.org/hj/25/3/annapurna-iii-1961/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN3",
+    "Treffer https://publications.americanalpineclub.org/articles/12196226800",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN361101/1961",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_ANNAPURNA_III_LEICHTESTER_WEG"
+  }
+ ]
+}
