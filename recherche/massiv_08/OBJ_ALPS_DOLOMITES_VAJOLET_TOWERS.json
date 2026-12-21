@@ -1,0 +1,1781 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_VAJOLET_TOWERS",
+ "name": "Vajolet-Türme (Torri del Vajolet)",
+ "hoehe": 2821,
+ "lat": 46.46182,
+ "lon": 11.62733,
+ "gestein": [
+  {
+   "was": "Südliche Türme (Delago, Stabeler, Winkler)",
+   "gestein": "Dolomit, fest und griffig (stadler-markus.de zur Delagokante), gute Felsqualität am Winklerturm (gulliver.it), Gesteinsart Kalkstein nach ukclimbing",
+   "fest": "fest",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=21057"
+  },
+  {
+   "was": "Nordturm, Hauptturm und Ostturm",
+   "gestein": "Dolomit, geringere Felsqualität als die südlichen Türme, deshalb viel weniger Begehungen (alpenverein.de)",
+   "fest": "normal",
+   "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hauptturm (Torre Principale, höchster der Vajolet-Türme)",
+   "lat": 46.46182,
+   "lon": 11.62733,
+   "z": 2821,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150951",
+   "bemerkung": "Höhe 2821 m nach summitpost, mountain-forecast und wikivoyage. Die Lage stammt aus der Massivliste des Projekts, summitpost nennt für die ganze Gruppe 46.46112, 11.62501 (2813 m), wikivoyage einen weiter nordwestlich liegenden Punkt"
+  },
+  {
+   "art": "gipfel",
+   "name": "Delagoturm (Torre Delago)",
+   "lat": 46.46095,
+   "lon": 11.6244,
+   "z": 2790,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/delagokante-delagoturm/",
+   "bemerkung": "Höhe 2790 m nach bergsteigen.com und summitpost. Lage geschätzt, der westlichste der drei Südtürme"
+  },
+  {
+   "art": "gipfel",
+   "name": "Stabelerturm (Torre Stabeler)",
+   "lat": 46.46112,
+   "lon": 11.62501,
+   "z": 2805,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150951",
+   "bemerkung": "Höhe 2805 m nach summitpost. Lage geschätzt, der mittlere der drei Südtürme"
+  },
+  {
+   "art": "gipfel",
+   "name": "Winklerturm (Torre Winkler)",
+   "lat": 46.46125,
+   "lon": 11.6256,
+   "z": 2800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150951",
+   "bemerkung": "Höhe 2800 m nach summitpost. Lage geschätzt, der östlichste der drei Südtürme"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordturm (Torre Nord)",
+   "lat": 46.46215,
+   "lon": 11.627,
+   "z": 2810,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150951",
+   "bemerkung": "Höhe 2810 m nach summitpost. Lage nur grob geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Gartlhütte (Rifugio Re Alberto I)",
+   "lat": 46.4593,
+   "lon": 11.623,
+   "z": 2621,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 45,
+   "quelle": "https://www.planetmountain.com/en/mountain-huts/rifugio-re-alberto-1-gartlhutte-valle-di-fassa-fassatal.html",
+   "bemerkung": "Höhe 2621 m und 45 Plätze nach planetmountain (dazu 4 Plätze im Winterraum). Das Baujahr nennt keine gelesene Quelle, summitpost sagt nur, Tita Piaz habe die erste Unterkunft gekauft und die Hütte gebaut, zu Ehren des belgischen Königs. Die Lage stammt von der Karte des Winterraums bei refuges.info (46.45927, 11.62298), summitpost nennt für die Hütte 46.45743, 11.61804, die beiden Werte liegen gut 500 m auseinander"
+  },
+  {
+   "art": "huette",
+   "name": "Vajolethütte (Rifugio Vajolet)",
+   "lat": 46.4535,
+   "lon": 11.618,
+   "z": 2243,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 143,
+   "quelle": "https://www.bergwelten.com/h/node44351",
+   "bemerkung": "Höhe 2243 m und 143 Betten nach bergwelten, von hier 1 Stunde auf Weg 542 zur Gartlhütte. Die Lage ist nur nach dieser Wegzeit grob geschätzt, ein Baujahr nennt keine gelesene Quelle"
+  }
+ ],
+ "bemerkung_orte": "Höhen nach summitpost. Hauptturm 2821 m, Ostturm 2813 m, Nordturm 2810 m, Stabelerturm 2805 m, Winklerturm 2800 m, Delagoturm 2790 m, Piazturm 2670 m. Das Höhenraster ist an den schmalen Türmen unbrauchbar, die Lagen der Türme sind deshalb geschätzt, nur der Hauptturm folgt der Massivliste. Zustieg zu den Südtürmen. Gartlhütte 2621 m (planetmountain, hoehenrausch.de), 15 Minuten bis zum Einstieg der Delagokante (alpenverein.de). Von der Kölner Hütte über den Santnerpass-Klettersteig zur Gartlhütte 3 Stunden 30, von Pera di Fassa 3 Stunden 30 (alpenverein.de). Vajolethütte 2243 m, 1 Stunde bis zur Gartlhütte (bergwelten). Keine Quelle nennt das Baujahr der Gartlhütte oder der Vajolethütte.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Zu Hauptturm und Nordturm gibt keine gelesene Quelle Verlauf, Grad, Erstbegeher oder Jahr, beide Einträge sind nur Name, geschätzt. Der Ostturm hat keinen eigenen Eintrag in der Liste und keine gelesene Beschreibung. Der Normalweg der Torre Estrema (1895, L. Rizzi und Frank, PD+, III, nach gulliver.it) und die Routen am Piazturm (Südwestgrat, Südgrat, Rossi-Route) sind nicht aufgenommen, weil sie nicht zu den Einträgen der Liste gehören und die Grenze von zehn Routen je Wand erreicht ist. Weitere Südwand-Routen am Delagoturm (Via delle placche matte 1983, Südostgrat Giorgio Poire 1959) und Winklerturm (Südostrinne 1949) sind nur in der Liste von summitpost genannt und ohne Verlauf. Die Dibona-Route von 1910 (ukclimbing, IV+, 8 Seillängen) ist nicht aufgenommen, weil nicht klar ist, an welchem Turm sie liegt. Die Wandhöhen der Türme betragen nur 100 bis 150 m, die Höhen der Zwischenpunkte sind verteilt.",
+ "routen": [
+  {
+   "id": "ROUTE_VAJOLET_TOWERS_DELAGOTURM_SOUTHWEST_EDGE_DELAGO_EDGE",
+   "name": "Delagokante (Südwestkante des Delagoturms)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "erstbegeher": "Giovanni Battista (Tita) Piaz mit Irma Glaser und Francesco Jori im Jahr 1911 (alpenverein.de, bergsteigen.com, montagna.tv)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV+ (alpenverein.de, ukclimbing), bergsteigen.com 4+, ein kurzes Stück 4+, sonst 4 und 4- laut stadler-markus.de; 5 Seillängen, rund 1,5 Stunden Kletterzeit",
+   "grad_uiaa": "Fels 4 (IV+)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am südwestlichen Fußpunkt, Band am Fuß der Kante",
+     "lat": 46.46078,
+     "lon": 11.62425,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 rechts der Kante",
+     "lat": 46.46082,
+     "lon": 11.62429,
+     "z": 2715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 nach der ausgesetzten Schneide",
+     "lat": 46.46086,
+     "lon": 11.62432,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 an der Kante nach dem Riss",
+     "lat": 46.4609,
+     "lon": 11.62435,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 nach der Verschneidung",
+     "lat": 46.46093,
+     "lon": 11.62439,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Delagoturm",
+     "lat": 46.46095,
+     "lon": 11.6244,
+     "z": 2790,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Einstieg, rund 15 Minuten",
+     "von_z": 2621,
+     "bis_z": 2690,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Erste Seillänge rechts der Kante, eine Lochformation wird links umgangen",
+     "von_z": 2690,
+     "bis_z": 2715,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Zweite Seillänge, sehr ausgesetzt auf der Schneide, etwa 10 m nahezu senkrecht",
+     "von_z": 2715,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Dritte Seillänge zurück zur Kante, dann über einen Riss zum Stand",
+     "von_z": 2740,
+     "bis_z": 2760,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Vierte Seillänge rechts der Kante über eine Verschneidung",
+     "von_z": 2760,
+     "bis_z": 2780,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Fünfte Seillänge, Verschneidung und Blockkletterei zum Gipfel",
+     "von_z": 2780,
+     "bis_z": 2790,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8",
+    "https://www.bergsteigen.com/touren/klettern/delagokante-delagoturm/",
+    "https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/dolomiten/vajolett_delagokante.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21057",
+    "https://www.montagna.tv/259079/estate-1900-tita-piaz-sale-la-fessura-della-punta-emma-nasce-larrampicata-spettacolo/"
+   ],
+   "offen": "Die Seillängen mit ihren Graden stammen von alpenverein.de (30, 25, 22, 25 und 20 m, zusammen 122 m, die Seite nennt selbst 130 Klettermeter), bergsteigen.com nennt 100 m in 2 mal 50 m. Der Einstieg liegt bei 2690 m und der Gipfel bei 2790 m (bergsteigen.com), die Höhen der Stände sind daraus verteilt, nicht gemessen. Die Lage der Punkte ist geschätzt. Gesamtzeit mit Zu- und Abstieg 3 Stunden (alpenverein.de) bis 3 Stunden 45 (bergsteigen.com). Meistbegangene Kletterroute der Gruppe, an schönen Tagen Stau am Einstieg. Absicherung alpin mit Schlaghaken, gebohrte oder geklebte Stände mit Ketten. Die Quellen geben Kante und Südseite an, die Lage der Route zur Kante wechselt, immer etwas rechts der Kante",
+   "gesucht": [
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8",
+    "Abruf https://www.bergsteigen.com/touren/klettern/delagokante-delagoturm/",
+    "Treffer https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/dolomiten/vajolett_delagokante.pdf",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=21057",
+    "Treffer https://www.montagna.tv/259079/estate-1900-tita-piaz-sale-la-fessura-della-punta-emma-nasce-larrampicata-spettacolo/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_VAJOLET_TOWERS_STABELERTURM_SOUTHEAST_FLANK_NORMAL_ROUTE",
+   "name": "Stabelerturm Südostgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "H. Helversen und G. Stabeler am 16. Juli 1892 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III und II (summitpost), 150 m; ukclimbing (Rockfax) gibt IV- an, zwei Tourenberichte auf summitpost nennen UIAA III",
+   "grad_uiaa": "Fels 3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Südostgrat des Stabelerturms",
+     "lat": 46.46088,
+     "lon": 11.6249,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Südostgrats",
+     "lat": 46.461,
+     "lon": 11.62496,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stabelerturm",
+     "lat": 46.46112,
+     "lon": 11.62501,
+     "z": 2805,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Fuß des Stabelerturms",
+     "von_z": 2621,
+     "bis_z": 2680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Untere Hälfte des Südostgrats",
+     "von_z": 2680,
+     "bis_z": 2745,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Obere Hälfte des Südostgrats bis zum Gipfel",
+     "von_z": 2745,
+     "bis_z": 2805,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21057"
+   ],
+   "offen": "Nur Grade, Länge, Jahr und Erstbegeher sind belegt, der Verlauf im Einzelnen nicht. Der Einstieg (2680 m) und der Mittelpunkt sind aus der Länge von 150 m geschätzt, die Lage der Punkte ebenso. Welcher Teil III und welcher II ist, steht nicht dabei, hier ist die untere Hälfte III angenommen. Der Grad IV- bei ukclimbing ist heute nicht mehr der der Erstbegehung. Summitpost nennt diesen Weg als einzigen ausdrücklich Normalweg der Südtürme. Die Vornamen der Erstbegeher nennt die Quelle nicht",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Torre Principale Hauptturm Vajolet Nordturm Ostturm Normalweg Erstbesteigung Höhe 2821 Rosengarten",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=21057"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_VAJOLET_TOWERS_WINKLERTURM_SOUTHEAST_WALL_WINKLER_ROUTE",
+   "name": "Winklerriss (Südsüdostwand des Winklerturms)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1887,
+   "erstbegeher": "Georg Winkler allein am 17. September 1887, auf- und abwärts, mit 17 Jahren (Alpine Journal, summitpost, planetmountain, wikipedia)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "IV+, IV-, III, II (summitpost), IV+ nach ukclimbing, 110 m",
+   "grad_uiaa": "Fels 4 (IV+)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Rinne zwischen Winkler- und Stabelerturm",
+     "lat": 46.4611,
+     "lon": 11.62545,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe nach rechts auf den Winklerturm",
+     "lat": 46.46113,
+     "lon": 11.62548,
+     "z": 2715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf dem Band nach der Rampe",
+     "lat": 46.46117,
+     "lon": 11.62552,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winklerriss, enger Kamin",
+     "lat": 46.4612,
+     "lon": 11.62555,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Gipfel",
+     "lat": 46.46123,
+     "lon": 11.62558,
+     "z": 2785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Winklerturm",
+     "lat": 46.46125,
+     "lon": 11.6256,
+     "z": 2800,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zur Rinne zwischen Winkler- und Stabelerturm",
+     "von_z": 2621,
+     "bis_z": 2690,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Rinne, auf der rechten Seite etwa 8 m, dann nach rechts auf den Winklerturm",
+     "von_z": 2690,
+     "bis_z": 2715,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=163033"
+    },
+    {
+     "name": "Rampe und direkt weiter zu einem Stand auf einem Band",
+     "von_z": 2715,
+     "bis_z": 2740,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=163033"
+    },
+    {
+     "name": "Winklerriss, Riss und enger Kamin, die Schlüsselstelle",
+     "von_z": 2740,
+     "bis_z": 2765,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1987_files/AJ%201987%20198-202%20Russell%20100YrsAgo.pdf"
+    },
+    {
+     "name": "Rillen, Bänder und Gratschulter bis zum Gipfel",
+     "von_z": 2765,
+     "bis_z": 2800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1987_files/AJ%201987%20198-202%20Russell%20100YrsAgo.pdf",
+    "https://www.ukclimbing.com/logbook/c.php?i=163033",
+    "https://www.ukclimbing.com/logbook/c.php?i=144418",
+    "https://en.wikipedia.org/wiki/Georg_Winkler"
+   ],
+   "offen": "Winkler stieg von der Rinne zwischen Winkler- und Stabelerturm über Bänder, Rillen und einen engen Kamin, der heute Winklerriss heißt (Alpine Journal). Die zweite Seillänge (III, 30 m, Rinne rechts, dann nach rechts auf den Turm, Rampe, Stand) beschreibt Rockfax auf ukclimbing. Die Reihenfolge der Schwierigkeiten ist aus der Gradfolge von summitpost abgeleitet, die Höhen und die Lage der Punkte sind geschätzt. Das Datum ist nicht einheitlich, ukclimbing nennt den 14. September 1887, summitpost, das Alpine Journal und planetmountain den 17. September. Im Eintrag der Liste steht der Name Winkelmann, die Quellen nennen Georg Winkler. Rockfax rät, unterwegs einige Reepschnüre und Klemmkeile mitzuführen, die Stände sind eingerichtet (gulliver.it)",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Torre Principale Vajolet prima salita Torre Nord Vajolet prima salita 1890s Catinaccio Torri del Vajolet storia prime ascensioni",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1987_files/AJ%201987%20198-202%20Russell%20100YrsAgo.pdf",
+    "Treffer https://www.ukclimbing.com/logbook/c.php?i=163033",
+    "Treffer https://www.ukclimbing.com/logbook/c.php?i=144418",
+    "Treffer https://en.wikipedia.org/wiki/Georg_Winkler",
+    "Abruf https://www.gulliver.it/itinerari/winkler-torre-normale-con-winkler-riss/2015/07/06/201010/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_VAJOLET_TOWERS_DELAGOTURM_SOUTH_WALL_DELAGO_CHIMNEYS",
+   "name": "Delagoturm Südwand (Originalroute von Delago)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "H. Delago im Jahr 1895 (summitpost, ukclimbing), ob allein oder in einer Seilschaft, nennen die Quellen nicht",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "V-, IV, III (summitpost), 120 m; ukclimbing nennt die Kombination aus Delago, Preuß und Piaz IV+ auf 155 m",
+   "grad_uiaa": "Fels 5 (V-)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Delago-Südwand auf der Terrasse vor der verborgenen Rinne",
+     "lat": 46.46075,
+     "lon": 11.6243,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Delago-Kamine in der Südwand",
+     "lat": 46.46083,
+     "lon": 11.62434,
+     "z": 2725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rissstelle der Südwand",
+     "lat": 46.46089,
+     "lon": 11.62437,
+     "z": 2755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Delagoturm",
+     "lat": 46.46095,
+     "lon": 11.6244,
+     "z": 2790,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zur Terrasse vor der verborgenen Rinne",
+     "von_z": 2621,
+     "bis_z": 2680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/preuss_chimney_and_piaz_crack-336213"
+    },
+    {
+     "name": "Kamine der unteren Südwand",
+     "von_z": 2680,
+     "bis_z": 2725,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/preuss_chimney_and_piaz_crack-336213"
+    },
+    {
+     "name": "Rissstelle, die Schlüssellänge",
+     "von_z": 2725,
+     "bis_z": 2755,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Obere Südwand zum Gipfel",
+     "von_z": 2755,
+     "bis_z": 2790,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/preuss_chimney_and_piaz_crack-336213"
+   ],
+   "offen": "Belegt sind Grade, Länge, Jahr und der Beginn auf der ersten Terrasse vor der verborgenen Rinne, dazu Riss und Kamin als Kletterart (ukclimbing). Der genaue Verlauf der Originalroute ist nicht beschrieben, die Höhen und die Lage der Punkte sind geschätzt. Der Eintrag der Liste nennt Delazer 1881, die Quellen nennen H. Delago 1895. Rang 4 ist angenommen, ob Delago allein stieg, sagt keine gelesene Quelle",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/preuss_chimney_and_piaz_crack-336213"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_VAJOLET_TOWERS_MAIN_TOWER_NORMAL_ROUTE",
+   "name": "Hauptturm Normalweg (Torre Principale)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1882,
+   "erstbegeher": "Nicht genannt, volpidelvajolet.it sagt nur, die Torre Principale sei 1882 als erster der Türme erstiegen worden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt, summitpost sagt allgemein, die Normalwege der Türme seien im Grad IV",
+   "grad_uiaa": "Fels 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Hauptturms",
+     "lat": 46.46165,
+     "lon": 11.627,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wandstufe des Hauptturms",
+     "lat": 46.46173,
+     "lon": 11.62716,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hauptturm",
+     "lat": 46.46182,
+     "lon": 11.62733,
+     "z": 2821,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig und Schutt von der Gartlhütte unter die Nordtürme",
+     "von_z": 2621,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.volpidelvajolet.it/2022/05/torri-del-vajolet-come-arrivare.html"
+    },
+    {
+     "name": "Untere Stufe, Verlauf nicht bekannt",
+     "von_z": 2700,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Obere Stufe bis zum Gipfel, Verlauf nicht bekannt",
+     "von_z": 2760,
+     "bis_z": 2821,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.volpidelvajolet.it/2022/05/torri-del-vajolet-come-arrivare.html",
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1882 nennt eine einzige Seite (volpidelvajolet.it) für die Besteigung des Turms, dass sie über diesen Normalweg lief, ist nicht belegt (wahrscheinlich). Verlauf, Grad und Länge sind unbekannt, die Zwischenpunkte, die Lage und der Grad (4, nach der allgemeinen Aussage von summitpost) sind geschätzt. Der Hauptturm ist mit 2821 m der höchste der Türme, laut alpenverein.de sind die Nordtürme wegen geringerer Felsqualität viel weniger besucht. Otto Eisenstecken eröffnete Ende der 1940er Jahre eine Route am Hauptturm (seiseralm.it, nicht gelesen). Keine Erstbegeher bekannt, deshalb Rang offen",
+   "gesucht": [
+    "Torre Principale Hauptturm Vajolet Nordturm Ostturm Normalweg Erstbesteigung Höhe 2821 Rosengarten",
+    "Torre Principale Torre Nord Vajolet via normale Hauptturm Nordturm Vajolettürme Erstbesteigung Jahr Schwierigkeit",
+    "Torre Principale Vajolet prima salita Torre Nord Vajolet prima salita 1890s Catinaccio Torri del Vajolet storia prime ascensioni",
+    "Treffer https://www.volpidelvajolet.it/2022/05/torri-del-vajolet-come-arrivare.html",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_VAJOLET_TOWERS_NORTH_TOWER_NORMAL_ROUTE",
+   "name": "Nordturm Normalweg (Torre Nord)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Nicht genannt, volpidelvajolet.it sagt nur, alle Türme seien noch im 19. Jahrhundert bestiegen worden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt, summitpost sagt allgemein, die Normalwege der Türme seien im Grad IV",
+   "grad_uiaa": "Fels 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vajolethütte (Rifugio Vajolet)",
+     "lat": 46.4535,
+     "lon": 11.618,
+     "z": 2243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig im Talgrund Richtung Passo Principe",
+     "lat": 46.4565,
+     "lon": 11.6205,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter großer Kamin auf dem Band unter den Türmen",
+     "lat": 46.462,
+     "lon": 11.6268,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Nordturm",
+     "lat": 46.46208,
+     "lon": 11.62692,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nordturm",
+     "lat": 46.46215,
+     "lon": 11.627,
+     "z": 2810,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Abzweig und steile Geröllhänge zum Band unter den Türmen",
+     "von_z": 2243,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/vajolet-torre-estrema-del-via-normale/"
+    },
+    {
+     "name": "Zweiter, größerer Kamin und Felsstufen zur Scharte",
+     "von_z": 2600,
+     "bis_z": 2740,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/vajolet-torre-estrema-del-via-normale/"
+    },
+    {
+     "name": "Gipfelaufbau des Nordturms, Verlauf nicht bekannt",
+     "von_z": 2740,
+     "bis_z": 2810,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/vajolet-torre-estrema-del-via-normale/",
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.volpidelvajolet.it/2022/05/torri-del-vajolet-come-arrivare.html"
+   ],
+   "offen": "Nur der Name ist belegt. Gesichert ist nur, dass der zweite, größere Kamin des Bandes unter den Türmen zu den Normalwegen von Nordturm und Ostturm führt (gulliver.it, dort bei der Beschreibung der Torre Estrema). Der Zustieg dazu geht von der Vajolethütte durch den Talgrund Richtung Passo Principe, auf rund 2400 m zweigt links ein undeutlicher Steig zum Band ab. Alles weitere, auch die Höhen von Band und Scharte, ist geschätzt. Das Jahr der Erstbesteigung kennt keine gelesene Quelle, vor 1963 ist es nach der Aussage von volpidelvajolet.it sicher",
+   "gesucht": [
+    "Torre Principale Hauptturm Vajolet Nordturm Ostturm Normalweg Erstbesteigung Höhe 2821 Rosengarten",
+    "Torre Principale Torre Nord Vajolet via normale Hauptturm Nordturm Vajolettürme Erstbesteigung Jahr Schwierigkeit",
+    "Torre Principale Vajolet prima salita Torre Nord Vajolet prima salita 1890s Catinaccio Torri del Vajolet storia prime ascensioni",
+    "Abruf https://www.gulliver.it/itinerari/vajolet-torre-estrema-del-via-normale/",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.volpidelvajolet.it/2022/05/torri-del-vajolet-come-arrivare.html"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_VAJOLET_TOWERS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Stabelerturm Südostgrat (III und II)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "H. Helversen und G. Stabeler am 16. Juli 1892 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III und II (summitpost), 150 m; ukclimbing (Rockfax) gibt IV- an, zwei Tourenberichte auf summitpost nennen UIAA III",
+   "grad_uiaa": "Fels 3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Südostgrat des Stabelerturms",
+     "lat": 46.46088,
+     "lon": 11.6249,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Südostgrats",
+     "lat": 46.461,
+     "lon": 11.62496,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stabelerturm",
+     "lat": 46.46112,
+     "lon": 11.62501,
+     "z": 2805,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Fuß des Stabelerturms",
+     "von_z": 2621,
+     "bis_z": 2680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Untere Hälfte des Südostgrats",
+     "von_z": 2680,
+     "bis_z": 2745,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Obere Hälfte des Südostgrats bis zum Gipfel",
+     "von_z": 2745,
+     "bis_z": 2805,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21057"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg über den Südostgrat des Stabelerturms. Das ist der leichteste belegte Weg auf einen der Türme (III und II nach summitpost). Der Gipfel liegt mit 2805 m nur 16 m unter dem Hauptturm. Abgestiegen wird durch Abseilen in die Lücke zwischen Delago- und Stabelerturm (siehe MM_NEU_VAJOLET_TOWERS_ABSTIEG).",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_VAJOLET_TOWERS_STABELERTURM_SOUTHEAST_FLANK_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_VAJOLET_TOWERS_ABSTIEG",
+   "name": "Üblicher Abstieg, Abseilen in die Lücke zwischen Delago- und Stabelerturm",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "erstbegeher": "Giovanni Battista (Tita) Piaz mit Irma Glaser und Francesco Jori im Jahr 1911 (alpenverein.de, bergsteigen.com, montagna.tv)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV+ (alpenverein.de, ukclimbing), bergsteigen.com 4+, ein kurzes Stück 4+, sonst 4 und 4- laut stadler-markus.de; 5 Seillängen, rund 1,5 Stunden Kletterzeit",
+   "grad_uiaa": "Fels 4 (IV+)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am südwestlichen Fußpunkt, Band am Fuß der Kante",
+     "lat": 46.46078,
+     "lon": 11.62425,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 rechts der Kante",
+     "lat": 46.46082,
+     "lon": 11.62429,
+     "z": 2715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 nach der ausgesetzten Schneide",
+     "lat": 46.46086,
+     "lon": 11.62432,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 an der Kante nach dem Riss",
+     "lat": 46.4609,
+     "lon": 11.62435,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 nach der Verschneidung",
+     "lat": 46.46093,
+     "lon": 11.62439,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Delagoturm",
+     "lat": 46.46095,
+     "lon": 11.6244,
+     "z": 2790,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Einstieg, rund 15 Minuten",
+     "von_z": 2621,
+     "bis_z": 2690,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Erste Seillänge rechts der Kante, eine Lochformation wird links umgangen",
+     "von_z": 2690,
+     "bis_z": 2715,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Zweite Seillänge, sehr ausgesetzt auf der Schneide, etwa 10 m nahezu senkrecht",
+     "von_z": 2715,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Dritte Seillänge zurück zur Kante, dann über einen Riss zum Stand",
+     "von_z": 2740,
+     "bis_z": 2760,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Vierte Seillänge rechts der Kante über eine Verschneidung",
+     "von_z": 2760,
+     "bis_z": 2780,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    },
+    {
+     "name": "Fünfte Seillänge, Verschneidung und Blockkletterei zum Gipfel",
+     "von_z": 2780,
+     "bis_z": 2790,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8",
+    "https://www.bergsteigen.com/touren/klettern/delagokante-delagoturm/",
+    "https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/dolomiten/vajolett_delagokante.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21057",
+    "https://www.montagna.tv/259079/estate-1900-tita-piaz-sale-la-fessura-della-punta-emma-nasce-larrampicata-spettacolo/"
+   ],
+   "offen": "Der übliche Abstieg ist ein Abseilen und hat nicht dieselbe Linie wie der Aufstieg über die Delagokante, die Wegpunkte sind in Aufstiegsrichtung von dieser übernommen. Der erste Abseilhaken liegt an der Ostseite des Delagoturms, von dort geht es in die Lücke zwischen Delago- und Stabelerturm, insgesamt fünf Abseilstellen mit 20, 20, 20, 20 und 25 m (alpenverein.de) mit 50-m-Einfachseil, mit Halbseilen lassen sich je zwei Längen verbinden. Die Haken sind schwer zu finden. Danach zurück zur Gartlhütte, 1 Stunde 15 bis 1 Stunde 45 insgesamt. Bergsteigen.com nennt die Abseilpiste durch die Schlucht zwischen den beiden Türmen mit einzementierten Ringen und rund 2 Stunden. Bei Stau am Einstieg und am Abstieg können sich die Zeiten deutlich verlängern.",
+   "gesucht": [
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8",
+    "Abruf https://www.bergsteigen.com/touren/klettern/delagokante-delagoturm/",
+    "Treffer https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/dolomiten/vajolett_delagokante.pdf",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=21057"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_VAJOLET_TOWERS_DELAGOTURM_SOUTHWEST_EDGE_DELAGO_EDGE"
+  },
+  {
+   "id": "MM_NEU_VAJOLET_TOWERS_DELAGOTURM_PREUSSKAMIN_1911",
+   "name": "Preußkamin (Variante der Delago-Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "erstbegeher": "Paul Preuss, M. Preuß und P. Relly im Jahr 1911 (summitpost), bei ukclimbing Preuss und Relly am 15. Juni 1911",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV+ (summitpost, ukclimbing), 120 m (summitpost), 155 m und 5 Seillängen in der Kombination mit Delago-Südwand und Piaz-Riss (ukclimbing)",
+   "grad_uiaa": "Fels 4 (IV+)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Preußkamin an der Südwand des Delagoturms",
+     "lat": 46.46076,
+     "lon": 11.62432,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Preußkamin, oberer Teil",
+     "lat": 46.46086,
+     "lon": 11.62436,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung nach dem Preußkamin",
+     "lat": 46.46091,
+     "lon": 11.62438,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Delagoturm",
+     "lat": 46.46095,
+     "lon": 11.6244,
+     "z": 2790,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Einstieg",
+     "von_z": 2621,
+     "bis_z": 2680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/preuss_chimney_and_piaz_crack-336213"
+    },
+    {
+     "name": "Preußkamin, enger Kamin im unteren Teil der Südwand",
+     "von_z": 2680,
+     "bis_z": 2740,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Verschneidung und Riss zum Gipfel",
+     "von_z": 2740,
+     "bis_z": 2790,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/preuss_chimney_and_piaz_crack-336213"
+   ],
+   "offen": "Belegt sind Grad, Länge, Jahr und die Erstbegeher, der Verlauf nicht. Der Preußkamin ist laut summitpost eine Variante der Delago-Südwand, ukclimbing führt ihn zusammen mit dem Piaz-Riss (1920) als eine logische Linie der Südwand mit Riss- und Kaminkletterei. Die Höhen der Punkte und ihre Lage sind geschätzt. Das Datum 15. Juni 1911 steht nur bei ukclimbing. Die Namen der Mitbegeher stehen nur mit Anfangsbuchstaben",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/preuss_chimney_and_piaz_crack-336213"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VAJOLET_TOWERS_WINKLERTURM_STEGER_DIREKTE_1929",
+   "name": "Steger-Direkte (Südwand des Winklerturms)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "erstbegeher": "Hans Steger, P. Wiesinger, F. Masè-Dari und A. Paluselli im Jahr 1929 (summitpost, dort H. Steger)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV, V+, V (summitpost), 110 m; VI (ukclimbing, Rockfax)",
+   "grad_uiaa": "Fels 6 (VI, bei summitpost V+)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Steger-Direkte auf dem Band unter der Südwand",
+     "lat": 46.46112,
+     "lon": 11.62548,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung der Steger-Direkten",
+     "lat": 46.46117,
+     "lon": 11.62553,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand der Steger-Direkten",
+     "lat": 46.46122,
+     "lon": 11.62557,
+     "z": 2778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Winklerturm",
+     "lat": 46.46125,
+     "lon": 11.6256,
+     "z": 2800,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Band unter dem Winklerturm",
+     "von_z": 2621,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=163033"
+    },
+    {
+     "name": "Untere Südwand bis zur Verschneidung",
+     "von_z": 2700,
+     "bis_z": 2740,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Verschneidung, die Schlüsselstelle",
+     "von_z": 2740,
+     "bis_z": 2778,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=21057"
+    },
+    {
+     "name": "Letzte Seillänge in der Gipfelwand",
+     "von_z": 2778,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/winkler-torre-2800-m-catinaccio-diretta-steger/2020/09/08/248440/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21057",
+    "https://www.gulliver.it/itinerari/winkler-torre-2800-m-catinaccio-diretta-steger/2020/09/08/248440/",
+    "https://www.ukclimbing.com/logbook/c.php?i=163033"
+   ],
+   "offen": "Belegt sind Grade, Länge, Jahr und Erstbegeher, der Verlauf nur grob (eine Verschneidung, die letzte Länge in der Gipfelwand mit V, Abseilen über drei Stände zum Band, gulliver.it). Die Quellen widersprechen sich im Grad, summitpost nennt V+, ukclimbing VI, hier gilt VI für die Schlüsselstelle. Die Stelle, an der die Steger-Direkte und der Winklerriss nach rechts gehen, beschreibt Rockfax vom ersten Band aus. Die Höhen der Punkte und ihre Lage sind geschätzt. Haken sind geschätzt, die Quellen sagen nur, die Stände seien erneuert",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=21057",
+    "Treffer https://www.gulliver.it/itinerari/winkler-torre-2800-m-catinaccio-diretta-steger/2020/09/08/248440/",
+    "Treffer https://www.ukclimbing.com/logbook/c.php?i=163033"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VAJOLET_TOWERS_STABELERTURM_FEHRMANN_SUEDWAND_1908",
+   "name": "Fehrmann-Route (Südwand des Stabelerturms)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1908,
+   "erstbegeher": "Rudolf Fehrmann und Oliver Perry-Smith im Jahr 1908 (summitpost, dort R. Fehrmann und O. P. Smith), thecrag nennt Fehrmann und Perry-Smith 1908",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV+, IV, IV-, III (summitpost), IV+ (ukclimbing, Fehrmann/Vinatzer), 120 m",
+   "grad_uiaa": "Fels 4 (IV+)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Fehrmann-Route vor der verborgenen Rinne",
+     "lat": 46.4609,
+     "lon": 11.62488,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des steilen Risses in der Mitte der Südwand",
+     "lat": 46.46094,
+     "lon": 11.62491,
+     "z": 2705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fehrmann-Riss",
+     "lat": 46.46101,
+     "lon": 11.62495,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand des Stabelerturms",
+     "lat": 46.46108,
+     "lon": 11.62498,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stabelerturm",
+     "lat": 46.46112,
+     "lon": 11.62501,
+     "z": 2805,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Einstieg vor der verborgenen Rinne",
+     "von_z": 2621,
+     "bis_z": 2680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/fehrmannvinatzer_direct_start-336214"
+    },
+    {
+     "name": "Rechts in die Rinne und auf einem breiten Band unter dem Stabelerturm zur Mitte der Südwand",
+     "von_z": 2680,
+     "bis_z": 2705,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/fehrmannvinatzer_direct_start-336214"
+    },
+    {
+     "name": "Steiler Riss in der Mitte der Südwand",
+     "von_z": 2705,
+     "bis_z": 2745,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 2745,
+     "bis_z": 2780,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Leichte Stufen zum Gipfel",
+     "von_z": 2780,
+     "bis_z": 2805,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21057",
+    "https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/fehrmannvinatzer_direct_start-336214"
+   ],
+   "offen": "Belegt sind Grade, Länge, Jahr, Erstbegeher und der Beginn (vom ersten Band vor der verborgenen Rinne nach rechts in die Rinne, dann auf einem großen Band unter dem Stabelerturm zur Mitte der Südwand unter einen steilen Riss, ukclimbing). Was darüber verläuft, ist nicht beschrieben, die Höhen der Punkte und ihre Lage sind geschätzt. Die Vornamen der Erstbegeher stammen nicht aus der Quelle. Summitpost nennt rund 5 Varianten der Südwand, ukclimbing führt die Route als Fehrmann/Vinatzer mit einem Direkteinstieg im Grad V",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=21057",
+    "Treffer https://www.ukclimbing.com/logbook/crags/vajolet_towers-21057/fehrmannvinatzer_direct_start-336214"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VAJOLET_TOWERS_STABELERTURM_EMMERICH_1943",
+   "name": "Emmerich-Route (Südwestwand des Stabelerturms)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1943,
+   "erstbegeher": "E. Pircher, H. Egger und Otto Eisenstecken im Jahr 1943 (summitpost, dort O. Eisenstecken)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI-, V+, V, VI (summitpost), 120 m; VI (ukclimbing, 5c französisch)",
+   "grad_uiaa": "Fels 6 (VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gartlhütte (Rifugio Re Alberto I)",
+     "lat": 46.4593,
+     "lon": 11.623,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Emmerich-Route in der Südwestwand",
+     "lat": 46.46095,
+     "lon": 11.62478,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Wandstufe der Südwestwand",
+     "lat": 46.46101,
+     "lon": 11.62486,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüssellänge der Emmerich-Route",
+     "lat": 46.46107,
+     "lon": 11.62494,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stabelerturm",
+     "lat": 46.46112,
+     "lon": 11.62501,
+     "z": 2805,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Gartlhütte zum Fuß der Südwestwand",
+     "von_z": 2621,
+     "bis_z": 2690,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Untere Südwestwand",
+     "von_z": 2690,
+     "bis_z": 2730,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    },
+    {
+     "name": "Mittlere Südwestwand mit der Schlüsselstelle",
+     "von_z": 2730,
+     "bis_z": 2770,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=21057"
+    },
+    {
+     "name": "Obere Südwestwand bis zum Gipfel",
+     "von_z": 2770,
+     "bis_z": 2805,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150951"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150951",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21057"
+   ],
+   "offen": "Belegt sind Grade, Länge, Jahr und Erstbegeher, der Verlauf nicht. Die Höhen der Punkte und ihre Lage sind geschätzt. Welcher Teil der Gradfolge wo liegt, ist nicht belegt. Das Jahr 1943 steht nur bei summitpost. Die Haken sind geschätzt. Rang 4 ist angenommen",
+   "gesucht": [
+    "Vajolet-Türme Winklerturm Stabelerturm Delagoturm Erstbesteigung Winkler 1887 Normalweg Schwierigkeit",
+    "Vajolet Towers Torre Delago Delago Edge Südwestkante Delagokante Erstbegeher Grad Länge",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150951",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=21057"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}

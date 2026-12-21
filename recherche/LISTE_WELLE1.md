@@ -194,7 +194,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Marmolada (3343 m), 22, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MARMOLADA.json`
 - [x] Fünffingerspitze (2996 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_FUENFFINGERSPITZE.json`
 - [x] Grohmannspitze (3114 m), 7, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_GROHMANNSPITZE.json`
-- [ ] Vajolet Towers (2821 m), 6, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_VAJOLET_TOWERS.json`
+- [x] Vajolet Towers (2821 m), 6, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_VAJOLET_TOWERS.json`
 - [ ] Cimon della Pala (3184 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMON_DELLA_PALA.json`
 - [ ] Sass Maor (2812 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SASS_MAOR.json`
 - [ ] Sass Rigais (3025 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SASS_RIGAIS.json`
