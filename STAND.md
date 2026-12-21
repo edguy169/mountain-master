@@ -106,7 +106,7 @@ Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Kla
 | 3.3 (6) | Berner Alpen, Blüemlisalphorn | offen | | | |
 | 3.4 (7) | Walliser Alpen, Matterhorn | offen | | | |
 | 3.5 (7) | Walliser Alpen, Weissmies | offen | | | |
-| 4.1 (8) | Dolomiten, Marmolada | offen | | | |
+| 4.1 (8) | Dolomiten, Marmolada | neu recherchiert und fertig (21.12.2026), Prüfung durch den Auftraggeber offen | 13 Ziele | A 7, B 35, C 50 (118 Einträge, davon 92 Routen mit 30 neuen, die nicht in `daten/routen.json` stehen, und je 13 leichteste Wege und Abstiege) | Lagen der Hütten und Zwischenpunkte nur geschätzt, die Höhen an den Wänden aus den Quellenlängen gewählt. Namen und Jahre der Liste (meist 1910 und ähnlich) weichen von den echten Erstbegehern ab, das steht je Route unter `offen`, unbelegte Jahre bleiben leer. Mehrere Kletterführer und Routenseiten (zum Beispiel thecrag, bibliothek.alpenverein.de, planetmountain) waren nicht lesbar und sind nur Suchtreffer. Kesselkogel und Cima della Vezzana haben keine belegte Wandroute, bei der Ferrata Piazzetta am Piz Boè ist das Baujahr unbekannt, an der Rosengartenspitze fehlen Verläufe vieler Ostwandrouten. Je Datei unter `bemerkung_fehlend` |
 | 4.2 (8) | Dolomiten, Tre Cime di Lavaredo | offen | | | |
 | 5.1 (9) | Yosemite-Tal | fertig am 17.12.2026, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 69.056 | 12, 44, 15 (71 Einträge, davon 62 aus der Liste und 9 leichteste Wege und Abstiege) | Die Lage der neuen Linien ist geschätzt, siehe `offen.md`. Nebengipfel und Nachbarfelder am Rand fehlen noch |
 | 6.1 (10) | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
