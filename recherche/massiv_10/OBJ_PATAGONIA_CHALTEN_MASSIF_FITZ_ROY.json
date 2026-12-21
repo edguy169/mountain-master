@@ -258,7 +258,7 @@
   }
  ],
  "bemerkung_orte": "Nur der Gipfel (Wikipedia, Liste der Massive) und Laguna de los Tres 1160 m sowie Paso Superior rund 2000 m (SummitPost, Aguja-Poincenot-Seite) haben Höhen aus Quellen. Die Höhen des Collado (2750 m) und der Gipfelhänge (3205 m) sind aus den Längenangaben der Südwandrouten (650 m, letzte 200 m) abgeleitet, die der Brecha de los Italianos und von La Silla sind Schätzungen aus dem Höhengitter (Copernicus 30 m) und dem Weg 300 m Eis zwischen beiden. Gran Hotel (2500), Col del Bloque Empotrado (2650), Goretta-Pfeiler und Einstiege sind aus den Routenlängen gerechnet. Alle Koordinaten außer dem Gipfel sind geschätzt, weil das 30-m-Gitter an den Nadeln viel zu niedrig liest (Gipfelzelle 2858 m statt 3405 m).",
- "bemerkung_fehlend": "Fehlt: genaue Lage und Höhe von Brecha, La Silla, Collado, Gran Hotel und Bloque-Empotrado-Col (keine Quelle mit Zahlen). Fehlt: Lage der künstlich gekletterten Stellen der Francesa 1952, deshalb ist die ganze Wandstrecke dort mit A3 bewertet. Nicht als eigene Routen aufgenommen: die Überschreitungen Travesía del Fitz (Caldwell, Honnold 2014), Care Bear, Wave Effect und das North Pillar Sit Start (Verbindungen mehrerer Gipfel), die Varianten der Casarotto (Diedro Directo, Kearney-Knight, Chimichurri y Tortas Fritas, Lindblade-Whimp, Gringos Perdidos, Crux del Sur, Amaro Vecchia Romana), Hoser Chimney, Guasos on the Rock, Variante Suiza und Chilota der Californiana, Rocamora-Tarditti und die Supercanaleta Directa. Für Routen ab 2016 fehlen Wiederholungen und spätere Varianten.",
+ "bemerkung_fehlend": "Es fehlen genaue Lage und Höhe von Brecha, La Silla, Collado, Gran Hotel und Bloque-Empotrado-Col (keine Quelle mit Zahlen). Es fehlen Lage der künstlich gekletterten Stellen der Francesa 1952, deshalb ist die ganze Wandstrecke dort mit A3 bewertet. Nicht als eigene Routen aufgenommen sind die Überschreitungen Travesía del Fitz (Caldwell, Honnold 2014), Care Bear, Wave Effect und das North Pillar Sit Start (Verbindungen mehrerer Gipfel), die Varianten der Casarotto (Diedro Directo, Kearney-Knight, Chimichurri y Tortas Fritas, Lindblade-Whimp, Gringos Perdidos, Crux del Sur, Amaro Vecchia Romana), Hoser Chimney, Guasos on the Rock, Variante Suiza und Chilota der Californiana, Rocamora-Tarditti und die Supercanaleta Directa. Für Routen ab 2016 fehlen Wiederholungen und spätere Varianten.",
  "routen": [
   {
    "id": "ROUTE_FITZ_ROY_FRANCESA_FRENCH_ROUTE",
@@ -363,7 +363,7 @@
     "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
     "Francesa 1952 Terray Magnone AAJ Ibañez Fitz Roy first ascent"
    ],
-   "offen": "Lage der künstlich gekletterten Stellen (A3) ist nicht belegt, deshalb sind beide Wandabschnitte mit 8 und Haken 2 angesetzt. Der freie Grad 6a+ steht bei Pataclimb für die heutige Begehung. Einstiegshöhe 2750 m aus der Wandhöhe 650 m abgeleitet. Hochlager und Zustieg: Laguna de los Tres, Paso Superior, Brecha de los Italianos, La Silla (300 m Eis 75 bis 90 Grad).",
+   "offen": "Lage der künstlich gekletterten Stellen (A3) ist nicht belegt, deshalb sind beide Wandabschnitte mit 8 und Haken 2 angesetzt. Der freie Grad 6a+ steht bei Pataclimb für die heutige Begehung. Einstiegshöhe 2750 m aus der Wandhöhe 650 m abgeleitet. Hochlager und Zustieg über Laguna de los Tres, Paso Superior, Brecha de los Italianos, La Silla (300 m Eis 75 bis 90 Grad).",
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -524,7 +524,7 @@
     "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html#franco",
     "Franco-Argentina 1984 Bendinger Brenner Couch Friedrich Fitz Roy"
    ],
-   "offen": "Höhen der Teilstücke aus der Folge der Seillängen gerechnet (Pataclimb nennt keine Höhen). Zweite Begehung 1985 durch Graber, Rowell, Wilson (nach Pataclimb). Abstieg: Abseilen über die Aufstiegslinie.",
+   "offen": "Höhen der Teilstücke aus der Folge der Seillängen gerechnet (Pataclimb nennt keine Höhen). Zweite Begehung 1985 durch Graber, Rowell, Wilson (nach Pataclimb). Abstieg durch Abseilen über die Aufstiegslinie.",
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -1322,7 +1322,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Südwand mit Fixseilen: Risse und Verschneidungen",
+     "name": "Untere Südwand mit Fixseilen, Risse und Verschneidungen",
      "von_z": 2750,
      "bis_z": 3050,
      "baustein": "Riss",
@@ -1804,7 +1804,7 @@
     "Pilar Este Fitz Roy 1976 Ferrari Meles AAJ 1977",
     "Pilar Este Fitz Roy Della Bordella Bacci 2016 alpine style"
    ],
-   "offen": "Vorversuche 1968 (Franzosen), 1971 bis 1972 (Aste, Rovereto) und 1974 (Holdener, Kasper, 200 m unter dem Gipfel). Zweite Begehung der ganzen Route im Alpinstil 2016 (Bacci, Della Bordella, drei Tage). Teilhöhen aus der Gesamtlänge gerechnet, die Lage des Pfeilerkopfes ist geschätzt. Zustieg: Laguna de los Tres, Paso Superior, Glaciar Piedras Blancas Superior.",
+   "offen": "Vorversuche 1968 (Franzosen), 1971 bis 1972 (Aste, Rovereto) und 1974 (Holdener, Kasper, 200 m unter dem Gipfel). Zweite Begehung der ganzen Route im Alpinstil 2016 (Bacci, Della Bordella, drei Tage). Teilhöhen aus der Gesamtlänge gerechnet, die Lage des Pfeilerkopfes ist geschätzt. Zustieg über Laguna de los Tres, Paso Superior, Glaciar Piedras Blancas Superior.",
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -3534,7 +3534,7 @@
     "Tehuelche Fitz Roy 1986 Italian expedition AAJ 1987 Byerly Garibotti 1996 integral",
     "Tehuelche Fitz Roy north face Hoser Chimney Drummond Wilkinson"
    ],
-   "offen": "Zustieg Paso Cuadrado und Glaciar Fitz Roy Norte. Grand Hotel liegt am Fuß des Diedro. Teilhöhen aus 400 m, 200 m und 600 m gerechnet. Abstieg: Abseilen über die Tehuelche.",
+   "offen": "Zustieg Paso Cuadrado und Glaciar Fitz Roy Norte. Grand Hotel liegt am Fuß des Diedro. Teilhöhen aus 400 m, 200 m und 600 m gerechnet. Abstieg durch Abseilen über die Tehuelche.",
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -4046,7 +4046,7 @@
     "Filo Noroeste Fitz Roy Afanassieff 1979 AAJ 1981",
     "Afanassieff route Fitz Roy northwest ridge 6a+ 1550m"
    ],
-   "offen": "In daten/routen.json steht der Name Afanassieff / Northeast Ridge, die Route ist der Nordwestgrat. Abstieg: 45 Abseilstellen, empfohlen ist die Überschreitung zur Francesa. Zustieg Paso Cuadrado, Glaciar Fitz Roy Norte. Solo-Begehung März 2019 (Reynolds). Teilhöhen aus der Länge von 1550 m geschätzt.",
+   "offen": "In daten/routen.json steht der Name Afanassieff / Northeast Ridge, die Route ist der Nordwestgrat. Abstieg mit 45 Abseilstellen, empfohlen ist die Überschreitung zur Francesa. Zustieg Paso Cuadrado, Glaciar Fitz Roy Norte. Solo-Begehung März 2019 (Reynolds). Teilhöhen aus der Länge von 1550 m geschätzt.",
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -5558,7 +5558,7 @@
   },
   {
    "id": "MM_NEU_FITZ_ROY_LEICHTESTER_WEG",
-   "name": "Leichtester Weg: Californiana (Südwestpfeiler)",
+   "name": "Leichtester Weg über die Californiana (Südwestpfeiler)",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1968,
@@ -5675,7 +5675,7 @@
   },
   {
    "id": "MM_NEU_FITZ_ROY_ABSTIEG",
-   "name": "Üblicher Abstieg: Abseilen über die Francesa und Brecha de los Italianos",
+   "name": "Üblicher Abstieg durch Abseilen über die Francesa und Brecha de los Italianos",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1952,
