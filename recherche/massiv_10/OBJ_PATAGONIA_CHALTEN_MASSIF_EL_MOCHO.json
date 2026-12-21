@@ -1,0 +1,3348 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_EL_MOCHO",
+ "name": "El Mocho",
+ "hoehe": 1951,
+ "lat": -49.29291,
+ "lon": -73.07921,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide), nach Pataclimb sehr gegliederter und guter Fels",
+   "fest": "fest",
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+  },
+  {
+   "was": "Untere Hälfte der Nordwand bei der Dulce de Leche",
+   "gestein": "Granit, bei einem Versuch 2009 und 2011 wegen schlechter Felsqualität nach fünf Längen abgebrochen",
+   "fest": "brüchig",
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+  },
+  {
+   "was": "Südwand",
+   "gestein": "Granit, stellenweise sandig",
+   "fest": "normal",
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel El Mocho",
+   "lat": -49.29291,
+   "lon": -73.07921,
+   "z": 1951,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+  },
+  {
+   "art": "lager",
+   "name": "Niponino (Basislager im Torre-Tal)",
+   "lat": -49.2985,
+   "lon": -73.064,
+   "z": 1000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Ostpfeilers",
+   "lat": -49.2935,
+   "lon": -73.0745,
+   "z": 1570,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwand",
+   "lat": -49.2915,
+   "lon": -73.0795,
+   "z": 1520,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Südwand",
+   "lat": -49.2945,
+   "lon": -73.0795,
+   "z": 1550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 1951 m in der Massivliste, Pataclimb nennt 1953 m. Alle anderen Höhen sind aus den Routenlängen abgeleitet, die Koordinaten außer dem Gipfel sind geschätzt. Der Fuß des Ostpfeilers liegt mit 1570 m zwischen den 350 m der Espolón Este und den 400 m der Voie des Bénitiers. Der Fuß der Nordwand liegt mit 1520 m zwischen den 400 m der Frader Pisafe und den 450 m der Approach Team Line, der Fuß der Südwand mit 1550 m auf den 400 m der Back to the Front. Niponino liegt mit 1000 m angesetzt wie bei den Nachbarbergen, der Zustieg wird bei allen Routen als Niponino angegeben, genauere Angaben fehlen.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen bei den meisten Routen nicht auf Pataclimb, die Abschnitte sind aus dem Gesamtgrad und den Angaben verteilt. Die Seite nummeriert die Routen 1 bis 14 und lässt die Nummer 4 aus. Zwei Routen auf der Nordwand (Chalten sin Clecas, Chalten sin Chapas) und die Arigato Chalten stehen nicht auf Pataclimb, sie stammen aus dem AAJ, von Planetmountain und aus Berichten. Die Lage der Voie des Bénitiers zur Espolón Este ist in den Quellen widersprüchlich. Eine Wikipedia-Seite zum Berg wurde nicht gelesen. Das genaue Datum der ersten freien Begehung der Approach Team Line durch Villanueva und Delcoigne nennt der Bericht nicht. Die Verbindung Long Run (Mochito, Mocho und Cerro Torre) steht nicht als Eintrag.",
+ "routen": [
+  {
+   "id": "MM_NEU_EL_MOCHO_ESPOLON_ESTE",
+   "name": "Espolón Este (Ostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Jim Bridwell (USA) und Robert Staszewski (Australien), 28. Februar 1978, erste Besteigung des Berges",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 6b+ C1 (Pataclimb)",
+   "grad_uiaa": "VIII, A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -49.2935,
+     "lon": -73.0745,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Riss der Espolón Este",
+     "lat": -49.29322,
+     "lon": -73.07673,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Risse der Espolón Este",
+     "lat": -49.29305,
+     "lon": -73.07809,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß des Ostpfeilers",
+     "von_z": 1000,
+     "bis_z": 1570,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html"
+    },
+    {
+     "name": "Nach links ziehende Risse im unteren Pfeiler",
+     "von_z": 1570,
+     "bis_z": 1690,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html"
+    },
+    {
+     "name": "Kurzer, schwer abzusichernder breiter Riss, links umgehbar",
+     "von_z": 1690,
+     "bis_z": 1800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html"
+    },
+    {
+     "name": "Risse zum oberen Pfeiler",
+     "von_z": 1800,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/Ebuttress.html"
+   ],
+   "offen": "Die Linie folgt einer Reihe nach links ziehender Risse links der Voie des Bénitiers, einschließlich eines kurzen breiten Risses, der sich links umgehen lässt. Abstieg über die Voie des Bénitiers. Pataclimb nennt als Quellen AAJ 1978 Seite 583 bis 584. Die Höhen und die Aufteilung sind angesetzt. Die Seite der Voie des Bénitiers sagt dagegen, diese beginne links der Erstbegehungsroute, die Quellen widersprechen sich.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_EL_MOCHO_EAST_FACE_BENITIERS_DU_GUIGNOL",
+   "name": "Voie des Bénitiers (Ostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Daniel Anker und Michel Piola (Schweiz), 4. Januar 1989; erste freie Begehung Chris Righter und Josh Wharton, Januar 2011; erste Alleinbegehung Marc-André Leclerc, Oktober 2015, nur eine Länge gesichert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 7b+ (6c C1) (Pataclimb)",
+   "grad_uiaa": "IX, A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -49.2935,
+     "lon": -73.0745,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwerste Länge der Voie des Bénitiers",
+     "lat": -49.29325,
+     "lon": -73.07648,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Espolón Este",
+     "lat": -49.29317,
+     "lon": -73.0771,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß des Ostpfeilers",
+     "von_z": 1000,
+     "bis_z": 1570,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html"
+    },
+    {
+     "name": "Erste Länge, rechts umgehbar",
+     "von_z": 1570,
+     "bis_z": 1600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html"
+    },
+    {
+     "name": "Untere Längen links der Espolón Este",
+     "von_z": 1600,
+     "bis_z": 1730,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html"
+    },
+    {
+     "name": "Schlüssellänge, in der Erstbegehung mit Hakenhilfe",
+     "von_z": 1730,
+     "bis_z": 1780,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html"
+    },
+    {
+     "name": "Obere Längen gemeinsam mit der Linie der ersten Besteigung",
+     "von_z": 1780,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "https://publications.americanalpineclub.org/articles/13201213832"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/benitiers.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213832"
+   ],
+   "offen": "Die Seite nennt bei der Linie, sie beginne links der Route der ersten Besteigung und vereinige sich in den oberen Längen mit ihr. Mountain Project nennt zwölf Längen und 6c C1. Abstieg über dieselbe Route. Pataclimb nennt als Quellen Mountain 130, Vertical 32 und AAJ 1990 Seite 206 bis 209. Der alte Eintrag hieß Bénitiers du Guignol und trug 1995, die Seite nennt 1989, die Zuordnung ist eine Annahme. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_TODO_O_NADA",
+   "name": "Todo o Nada (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Gian Carlo Grassi, Roberto Pe und Mauro Rossi (Italien), 18. November 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 85 Grad (Pataclimb)",
+   "grad_uiaa": "nicht bekannt",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -49.2935,
+     "lon": -73.0745,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Todo o Nada",
+     "lat": -49.29321,
+     "lon": -73.07685,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß des Ostpfeilers",
+     "von_z": 1000,
+     "bis_z": 1570,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/todo.html"
+    },
+    {
+     "name": "Steile Ostwand",
+     "von_z": 1570,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/todo.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/todo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/todo.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/todo.html"
+   ],
+   "offen": "Die Seite nennt weder Grad noch Wegführung, nur die Länge und die Steilheit. Abstieg über dieselbe Route. Der Fels-Wert ist angesetzt. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_BIZCOCHUELO",
+   "name": "Bizcochuelo (Ostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Gian Carlo Grassi, Roberto Pe und Mauro Rossi (Italien), 6. bis 7. Dezember 1986; erste freie Begehung Anfang 2019 Ondrej Huserka und Jozef Kristoffy (Slowakei)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 13 Längen, 7a+ (Pataclimb)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -49.2935,
+     "lon": -73.0745,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Rissystems",
+     "lat": -49.29324,
+     "lon": -73.0766,
+     "z": 1740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Ostpfeilers",
+     "lat": -49.29299,
+     "lon": -73.07858,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß des Ostpfeilers",
+     "von_z": 1000,
+     "bis_z": 1570,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Untere Längen im Rissystem des Pfeilers",
+     "von_z": 1570,
+     "bis_z": 1680,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Mittlere Längen, drei Längen mit Haken",
+     "von_z": 1680,
+     "bis_z": 1790,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Obere Längen des Pfeilers",
+     "von_z": 1790,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Letzte Länge, schlecht abzusichern",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+   ],
+   "offen": "Die Linie folgt einem Risssystem am Ostpfeiler zum Gipfel. Auf den Längen sechs, sieben und zehn stecken Haken, die dreizehnte Länge ist schlecht abzusichern. Der Abstieg ist nicht genannt. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_JINGUS",
+   "name": "Jingus (Variante der Bizcochuelo)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Mason Earle (USA), Nico Favresse und Sean Villanueva (Belgien), Februar 2009",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schwerste Länge 6c (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -49.2935,
+     "lon": -73.0745,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Rissystems",
+     "lat": -49.29324,
+     "lon": -73.0766,
+     "z": 1740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Ostpfeilers",
+     "lat": -49.29299,
+     "lon": -73.07858,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß des Ostpfeilers",
+     "von_z": 1000,
+     "bis_z": 1570,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Untere Längen im Rissystem des Pfeilers",
+     "von_z": 1570,
+     "bis_z": 1680,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Mittlere Längen, drei Längen mit Haken",
+     "von_z": 1680,
+     "bis_z": 1790,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Obere Längen des Pfeilers",
+     "von_z": 1790,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    },
+    {
+     "name": "Letzte Länge, schlecht abzusichern",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/bizcochuelo.html"
+   ],
+   "offen": "Die Variante klettert den unteren Teil der Bizcochuelo und dann weiter links am Pfeiler, die schwerste Stelle ist ein überhängender Fingerriss in der zweitletzten Länge, 6c. Wo genau sie abzweigt, nennt die Seite nicht, Wegpunkte und Abschnitte sind dieselben wie bei der Bizcochuelo.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_EL_MOCHO_BIZCOCHUELO"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_GREY_YELLOW_ARROW",
+   "name": "Grey Yellow Arrow (Nordwand links)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Janez Jeglic, Silvo Karo und Francek Knez (Slowenien) mit Roberto Pe (Italien), 10. bis 11. Dezember 1986, in zwei Tagen; erste freie Begehung Seán Villanueva O'Driscoll und Lucas Rubiolo, Januar 2021",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 7a A0, frei 7a+ (Pataclimb, AAJ 2021)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zur Wandmitte",
+     "lat": -49.29224,
+     "lon": -73.07935,
+     "z": 1745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Riss der Grey Yellow Arrow",
+     "lat": -49.29242,
+     "lon": -73.07931,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Steiles Risssystem ganz links an der Nordwand",
+     "von_z": 1520,
+     "bis_z": 1700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Rampe zur Wandmitte, Zugang zum höchsten Punkt des ersten Tages",
+     "von_z": 1700,
+     "bis_z": 1745,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Breiter Riss, Crux mit Camalot Nummer 6",
+     "von_z": 1745,
+     "bis_z": 1860,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Obere Längen zum Gipfel",
+     "von_z": 1860,
+     "bis_z": 1951,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "https://publications.americanalpineclub.org/articles/13201215765"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215765"
+   ],
+   "offen": "Die Linie folgt einem steilen Risssystem am linken Teil der Nordwand. Die Besteiger kehrten am ersten Tag zum höchsten Punkt über eine Rampe zur Wandmitte zurück. Der Zustieg ist Niponino. Der Abstieg ist nicht genannt, Villanueva und Partner stiegen später über die Approach Team Line ab. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_MORIBITO",
+   "name": "Moribito (Variante der Grey Yellow Arrow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Takaaki Nagato und Yusuke Sato (Japan), Februar 2017",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "180 m, 6c+ (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zur Wandmitte",
+     "lat": -49.29224,
+     "lon": -73.07935,
+     "z": 1745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Riss der Grey Yellow Arrow",
+     "lat": -49.29242,
+     "lon": -73.07931,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Steiles Risssystem ganz links an der Nordwand",
+     "von_z": 1520,
+     "bis_z": 1700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Rampe zur Wandmitte, Zugang zum höchsten Punkt des ersten Tages",
+     "von_z": 1700,
+     "bis_z": 1745,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Breiter Riss, Crux mit Camalot Nummer 6",
+     "von_z": 1745,
+     "bis_z": 1860,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    },
+    {
+     "name": "Obere Längen zum Gipfel",
+     "von_z": 1860,
+     "bis_z": 1951,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/grey.html"
+   ],
+   "offen": "Die Variante folgt zwei Längen der Grey Yellow Arrow, zieht nach links in eine Ecke (160 m, 6c+), mündet an einem großen Band in die Bizcochuelo (6b+) und kehrt zur Grey Yellow Arrow bis zum Gipfel zurück, die letzte Länge 6c+. Die Wegpunkte und Abschnitte sind dieselben wie bei der Grey Yellow Arrow, die echte Linie weicht ab.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_EL_MOCHO_GREY_YELLOW_ARROW"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_LITTLE_BIG_WALL",
+   "name": "Little Big Wall (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Jean Marc Clerc, Rémy Duhoux und Vasken Koutoudjian (Frankreich), 25. Januar 1996, sechs Tage verteilt auf drei Wochen mit 300 m Fixseil",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 15 Längen, 6c A4 (Pataclimb)",
+   "grad_uiaa": "VII, A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Little Big Wall",
+     "lat": -49.29209,
+     "lon": -73.07938,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Längen der Little Big Wall",
+     "lat": -49.29251,
+     "lon": -73.07929,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/little.html"
+    },
+    {
+     "name": "Untere zwei Drittel, schwere Hakenkletterei in flachen Rissen",
+     "von_z": 1520,
+     "bis_z": 1820,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/little.html"
+    },
+    {
+     "name": "Obere Längen, vereinigt sich mit der Approach Team Line",
+     "von_z": 1820,
+     "bis_z": 1930,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/little.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 1930,
+     "bis_z": 1951,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/little.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/little.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/little.html"
+   ],
+   "offen": "Die Seite nennt die unteren zwei Drittel als schwere Hakenkletterei in flachen Rissen. Abstieg über dieselbe Route. Die letzte Länge teilt sie mit der Approach Team Line. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_FRADER_PISAFE",
+   "name": "Frader Pisafe (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Ermanno Salvaterra und Adriano Cavallaro (Italien), 28. Dezember 1993, gewidmet Andreas Kiwscher, der Anfang 1994 beim Abstieg vom Fitz Roy starb",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 6c+, meist 5 bis 6a mit einer kurzen Stelle 6c+ (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des roten Dieders",
+     "lat": -49.29163,
+     "lon": -73.07947,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des roten Dieders",
+     "lat": -49.29229,
+     "lon": -73.07934,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gipfelschneefelds",
+     "lat": -49.29281,
+     "lon": -73.07923,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+    },
+    {
+     "name": "Rotes Dieder in der unteren Wandhälfte, 5 bis 6a",
+     "von_z": 1520,
+     "bis_z": 1620,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+    },
+    {
+     "name": "Kurze Schlüsselstelle 6c+",
+     "von_z": 1620,
+     "bis_z": 1650,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+    },
+    {
+     "name": "Dieder bis zur Wandmitte",
+     "von_z": 1650,
+     "bis_z": 1760,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+    },
+    {
+     "name": "Obere Längen, 5 bis 6a",
+     "von_z": 1760,
+     "bis_z": 1920,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+    },
+    {
+     "name": "Gipfelschneefeld",
+     "von_z": 1920,
+     "bis_z": 1951,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "https://www.planetmountain.com/en/news/climbing/new-climb-el-mocho-patagonia-nico-lewin-ignacio-mulero-leon-riveros.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html",
+    "Abruf https://www.planetmountain.com/en/news/climbing/new-climb-el-mocho-patagonia-nico-lewin-ignacio-mulero-leon-riveros.html"
+   ],
+   "offen": "Die Linie folgt einem auffälligen roten Dieder in der unteren Hälfte und wird von Pataclimb als wahrscheinlich beste Route dieser Wand bezeichnet. Franco Nicolini, Sandro Ballardini, Ferrucio und Pier Paolo Vidi versuchten die untere Hälfte im Oktober 1993. Abstieg über dieselbe Route. Der Name setzt sich aus den Namen der Erstbesteiger zusammen. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_GREETINGS_FROM_BAD_MEN",
+   "name": "Greetings from Bad Men (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Jörn Heller und Robert Jasper (Deutschland), 14. November 1994, in fünf Stunden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, neun Längen, 6a, 95 Grad in der dritten Länge (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Eisrinne",
+     "lat": -49.29179,
+     "lon": -73.07944,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Frader Pisafe",
+     "lat": -49.29238,
+     "lon": -73.07932,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gipfelschneefelds",
+     "lat": -49.29274,
+     "lon": -73.07924,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Eisrinne rechts der Frader Pisafe, zwei Längen",
+     "von_z": 1520,
+     "bis_z": 1610,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Dritte Länge, überhängend (95 Grad), 6a",
+     "von_z": 1610,
+     "bis_z": 1655,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Längen vier und fünf",
+     "von_z": 1655,
+     "bis_z": 1745,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Sechste Länge gemeinsam mit der Frader Pisafe",
+     "von_z": 1745,
+     "bis_z": 1790,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Zwei Längen nach links zum Gipfelschneefeld",
+     "von_z": 1790,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Gipfelschneefeld",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+   ],
+   "offen": "Die Route beginnt in einer Eisrinne rechts der Frader Pisafe, nutzt für die sechste Länge die Frader Pisafe und führt dann nach links zum Gipfelschneefeld. Abstieg über die Frader Pisafe. Die Seite nennt keine Ausrüstung. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Greetings from Bad Men",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Jörn Heller und Robert Jasper (Deutschland), 14. November 1994, in fünf Stunden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, neun Längen, 6a, 95 Grad in der dritten Länge (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Eisrinne",
+     "lat": -49.29179,
+     "lon": -73.07944,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Frader Pisafe",
+     "lat": -49.29238,
+     "lon": -73.07932,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gipfelschneefelds",
+     "lat": -49.29274,
+     "lon": -73.07924,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Eisrinne rechts der Frader Pisafe, zwei Längen",
+     "von_z": 1520,
+     "bis_z": 1610,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Dritte Länge, überhängend (95 Grad), 6a",
+     "von_z": 1610,
+     "bis_z": 1655,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Längen vier und fünf",
+     "von_z": 1655,
+     "bis_z": 1745,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Sechste Länge gemeinsam mit der Frader Pisafe",
+     "von_z": 1745,
+     "bis_z": 1790,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Zwei Längen nach links zum Gipfelschneefeld",
+     "von_z": 1790,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    },
+    {
+     "name": "Gipfelschneefeld",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+   ],
+   "offen": "Die Greetings from Bad Men hat mit 6a nach den Angaben der Seiten den niedrigsten Höchstwert aller Nordwandrouten (die Reggae Time hat 6a A1+ mit Hakenhilfe, die Frader Pisafe mit der kurzen Stelle 6c+). Dass sie der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Die Todo o Nada nennt keinen Grad. Wegpunkte und Abschnitte sind dieselben wie bei der Greetings from Bad Men.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_EL_MOCHO_GREETINGS_FROM_BAD_MEN"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_REGGAE_TIME",
+   "name": "Reggae Time (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Alejandro Garcia, Mario Rinkevicz und Stephen Whewell (Argentinien), 30. Januar 1996, mit einigen Fixseilen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 6a A1+ (Pataclimb)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rissystem der Reggae Time",
+     "lat": -49.29189,
+     "lon": -73.07942,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der letzten Länge der Frader Pisafe",
+     "lat": -49.29278,
+     "lon": -73.07924,
+     "z": 1910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html"
+    },
+    {
+     "name": "Risssystem rechts der Eisrinne der Greetings from Bad Men, mit Hakenhilfe",
+     "von_z": 1520,
+     "bis_z": 1640,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html"
+    },
+    {
+     "name": "Mittlere Längen im Risssystem",
+     "von_z": 1640,
+     "bis_z": 1790,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 1790,
+     "bis_z": 1910,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html"
+    },
+    {
+     "name": "Letzte Länge gemeinsam mit der Frader Pisafe",
+     "von_z": 1910,
+     "bis_z": 1951,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/reggae.html"
+   ],
+   "offen": "Die Route folgt einem Risssystem rechts der ersten Rinne der Greetings from Bad Men, die letzte Länge teilt sie mit der Frader Pisafe. Abstieg über dieselbe Route oder über die Frader Pisafe. Die Seite nennt Anzahl der Längen und Ausrüstung nicht. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_ANITA",
+   "name": "Anita (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Martin Laguna und ein Partner (Argentinien), Januar 2005",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 6b+ (Pataclimb)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Kamins der Anita",
+     "lat": -49.29165,
+     "lon": -73.07947,
+     "z": 1565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Dach im Kamin",
+     "lat": -49.29232,
+     "lon": -73.07933,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html"
+    },
+    {
+     "name": "Erste Länge gemeinsam mit der Reggae Time",
+     "von_z": 1520,
+     "bis_z": 1565,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html"
+    },
+    {
+     "name": "Auffälliger Kamin nach rechts",
+     "von_z": 1565,
+     "bis_z": 1740,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html"
+    },
+    {
+     "name": "Kleines Dach im Kamin, Schlüsselstelle",
+     "von_z": 1740,
+     "bis_z": 1770,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html"
+    },
+    {
+     "name": "Obere Platten, oft nass",
+     "von_z": 1770,
+     "bis_z": 1940,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 1940,
+     "bis_z": 1951,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/anita.html"
+   ],
+   "offen": "Die Linie teilt die erste Länge mit der Reggae Time, geht dann nach rechts zu einem Kamin, in dem ein kleines Dach die Schlüsselstelle ist, und endet in oft nassen Platten. Die Abseillinie liegt rechts der Route. Der Name des Partners steht nicht auf der Seite. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_DULCE_DE_LECHE",
+   "name": "Dulce de Leche (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Luka Krajnc und Tadej Krišelj (Slowenien), Januar 2013; Versuch Ignacio Elorza und María José Moisés 2009 und 2011, nach fünf Längen wegen schlechten Felses umgekehrt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 7a, drei Längen 5, fünf Längen 6b, eine 6b+, zwei 7a (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der unteren drei Längen",
+     "lat": -49.29183,
+     "lon": -73.07943,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüssellängen der Dulce de Leche",
+     "lat": -49.29251,
+     "lon": -73.07929,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+    },
+    {
+     "name": "Untere drei Längen, Schwierigkeit 5, schlechter Fels",
+     "von_z": 1520,
+     "bis_z": 1620,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+    },
+    {
+     "name": "Fünf Längen 6b",
+     "von_z": 1620,
+     "bis_z": 1795,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+    },
+    {
+     "name": "Länge 6b+",
+     "von_z": 1795,
+     "bis_z": 1830,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+    },
+    {
+     "name": "Zwei Längen 7a, auf der zweiten zwei Haken",
+     "von_z": 1830,
+     "bis_z": 1900,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html"
+   ],
+   "offen": "Die Erstbesteiger nannten die Route gut und anhaltend. Auf der zweiten 7a Länge blieben zwei Haken stecken, sonst gibt es keine festen Sicherungen. Abstieg über die Frader Pisafe. Die Reihenfolge der Längen ist angenommen. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_APPROACH_TEAM_LINE",
+   "name": "The Approach Team Line (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Martin Marovski und Viktor Varoshkin (Bulgarien), Januar 2016, in fünf Tagen verteilt auf einen Monat mit 280 m Fixseil; erste freie Begehung durch Seán Villanueva O'Driscoll und Florian Delcoigne",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 13 Längen, 6c A2+ (Pataclimb)",
+   "grad_uiaa": "VIII, A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der vier unteren Längen",
+     "lat": -49.29193,
+     "lon": -73.07941,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsame Länge mit der Grey Yellow Arrow",
+     "lat": -49.29235,
+     "lon": -73.07933,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Risssystem",
+     "lat": -49.29274,
+     "lon": -73.07924,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html"
+    },
+    {
+     "name": "Vier untere Längen, Schlamm und Moos, langsame Hakenhilfe in ausgebrochenen Rissen",
+     "von_z": 1520,
+     "bis_z": 1650,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html"
+    },
+    {
+     "name": "Längen fünf bis sieben",
+     "von_z": 1650,
+     "bis_z": 1760,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html"
+    },
+    {
+     "name": "Achte Länge gemeinsam mit der Grey Yellow Arrow",
+     "von_z": 1760,
+     "bis_z": 1800,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html"
+    },
+    {
+     "name": "Oberes Risssystem, von den Erstbegehern gelobt",
+     "von_z": 1800,
+     "bis_z": 1915,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html"
+    },
+    {
+     "name": "Letzte Länge gemeinsam mit der Little Big Wall",
+     "von_z": 1915,
+     "bis_z": 1951,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "https://explorersweb.com/first-free-climb-of-epic-route-on-patagonias-el-mocho/",
+    "https://publications.americanalpineclub.org/articles/13201215765"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html",
+    "Abruf https://explorersweb.com/first-free-climb-of-epic-route-on-patagonias-el-mocho/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215765"
+   ],
+   "offen": "Bei der Erstbegehung blieben vier Bohrhaken und vier Haken in den ersten vier Längen, alle Stände bis auf einen sind gebohrt. Die Erstbesteiger hielten die Route für frei kletterbar. Der Bericht nennt die freie Begehung die schwerste frei kletterbare Route des Massivs, ein Datum und einen Grad nennt er nicht. Abstieg über die Route, so stiegen auch die Besteiger der drei neuen Routen von 2021 ab. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_CHALTEN_SIN_CLECAS",
+   "name": "Chaltén sin Clecas (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2021,
+   "erstbegeher": "Seán Villanueva O'Driscoll (Belgien) und Gabriel Rocamora, Januar 2021 nach einem ersten Versuch im Dezember 2020",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 7b (AAJ, Planetmountain)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der ersten Länge der Little Big Wall",
+     "lat": -49.29163,
+     "lon": -73.07947,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonaler Spaltenriss im roten Schild",
+     "lat": -49.29229,
+     "lon": -73.07934,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dachriss mit Handklemmern",
+     "lat": -49.29258,
+     "lon": -73.07928,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Erste Länge der Little Big Wall",
+     "von_z": 1520,
+     "bis_z": 1560,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Neue Längen mit moosigen Rissen und Kanten",
+     "von_z": 1560,
+     "bis_z": 1700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Roter Schild mit diagonalem Spaltenriss",
+     "von_z": 1700,
+     "bis_z": 1820,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Dachriss mit Handklemmern",
+     "von_z": 1820,
+     "bis_z": 1890,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Obere Längen zum Gipfel",
+     "von_z": 1890,
+     "bis_z": 1951,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215765",
+    "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html",
+    "https://gripped.com/?p=39945"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215765",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+   ],
+   "offen": "Die Linie beginnt mit der ersten Länge der Little Big Wall und führt dann in neun neuen Längen gerade nach oben. Villanueva nennt den Kletterstil eine Mischung aus nassen moosigen Rissen, blinden Zügen hinter Kanten und einem Dachriss mit Handklemmern. Abstieg über die Approach Team Line. Planetmountain nennt Dezember 2020 für einen ersten Versuch. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_CHALTEN_SIN_CHAPAS",
+   "name": "Chaltén sin Chapas (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2021,
+   "erstbegeher": "Seán Villanueva O'Driscoll (Belgien) und Matías Korten (Argentinien), März 2021, vorher Versuch mit Gabriel Rocamora und Lucas Rubiolo, der nach rund fünf Längen in einer Sackgasse endete",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 7a+ (AAJ, Planetmountain)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der gemeinsamen zwei Längen",
+     "lat": -49.29179,
+     "lon": -73.07944,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ecke rechts der Sackgasse",
+     "lat": -49.29225,
+     "lon": -73.07935,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Die ersten zwei Längen gemeinsam mit der Chaltén sin Clecas",
+     "von_z": 1520,
+     "bis_z": 1610,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Fünf neue Längen rechts der Chaltén sin Clecas",
+     "von_z": 1610,
+     "bis_z": 1750,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Ecke rechts der Sackgasse, zwei weitere Längen",
+     "von_z": 1750,
+     "bis_z": 1850,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    },
+    {
+     "name": "Obere Längen zum Gipfel",
+     "von_z": 1850,
+     "bis_z": 1951,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215765",
+    "https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html",
+    "https://gripped.com/?p=39945"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215765",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/sean-villanueva-climbs-two-new-routes-el-mocho-patagonia.html"
+   ],
+   "offen": "Die Linie nutzt die gleichen zwei ersten Längen wie die Chaltén sin Clecas und führt dann in sieben neuen Längen rechts davon hinauf. Wo die Sackgasse nach der fünften Länge ohne Bohrhaken nicht ging, kletterten sie in eine Ecke rechts davon. Der Name heißt Chaltén ohne Bohrhaken. Abstieg über die Approach Team Line. Die Höhen und die Aufteilung sind angesetzt, die Lage der Ecke ist angenommen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_ARIGATO_CHALTEN",
+   "name": "Arigato Chalten (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2024,
+   "erstbegeher": "Ignacio Mulero (Spanien), Leon Teizan Riveros Molina und Nico Lewin, 2024, ohne Bohrhaken und Haken, in einem kurzen Wetterfenster erstbegangen und wenige Tage später frei geklettert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 7c (Planetmountain)",
+   "grad_uiaa": "X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers in Wandmitte",
+     "lat": -49.29224,
+     "lon": -73.07935,
+     "z": 1745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Hälfte der Frader Pisafe",
+     "lat": -49.29258,
+     "lon": -73.07928,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-climb-el-mocho-patagonia-nico-lewin-ignacio-mulero-leon-riveros.html"
+    },
+    {
+     "name": "Sechs neue Längen im Riss durch die rote Nordwand bis zum Kopf des Pfeilers",
+     "von_z": 1520,
+     "bis_z": 1745,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-climb-el-mocho-patagonia-nico-lewin-ignacio-mulero-leon-riveros.html"
+    },
+    {
+     "name": "Frader Pisafe, rund 200 m bis zum Gipfel",
+     "von_z": 1745,
+     "bis_z": 1951,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-climb-el-mocho-patagonia-nico-lewin-ignacio-mulero-leon-riveros.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/new-climb-el-mocho-patagonia-nico-lewin-ignacio-mulero-leon-riveros.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html",
+    "Abruf https://www.planetmountain.com/en/news/climbing/new-climb-el-mocho-patagonia-nico-lewin-ignacio-mulero-leon-riveros.html"
+   ],
+   "offen": "Die Linie folgt einem Riss in der roten Nordwand zum Kopf eines auffälligen Pfeilers etwa auf halber Höhe und stößt dort auf die Frader Pisafe, die sie für rund 200 m bis zum Gipfel nutzt. Ein genaues Datum nennt der Bericht nicht. Der Abstieg ist nicht genannt. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_BACK_TO_THE_FRONT",
+   "name": "Back to the Front (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Steve Gerberding und Jay Smith (USA), Februar 1992, die ersten fünf Längen fixiert, dann in einem Tag zum Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 6a+ A4 (Pataclimb)",
+   "grad_uiaa": "VII, A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": -49.2945,
+     "lon": -73.0795,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der fünf fixierten Längen",
+     "lat": -49.29391,
+     "lon": -73.07939,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neunte Länge mit Hakenspitzen",
+     "lat": -49.29319,
+     "lon": -73.07926,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Südwand",
+     "von_z": 1000,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+    },
+    {
+     "name": "Erste fünf Längen, fixiert",
+     "von_z": 1550,
+     "bis_z": 1700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+    },
+    {
+     "name": "Sehr steile Wand, Fels stellenweise sandig",
+     "von_z": 1700,
+     "bis_z": 1830,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+    },
+    {
+     "name": "Neunte Länge mit zwei bis drei Zügen an Hakenspitzen",
+     "von_z": 1830,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+    },
+    {
+     "name": "Letzte zwei Längen, stark überhängend",
+     "von_z": 1900,
+     "bis_z": 1951,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/back.html"
+   ],
+   "offen": "Die Linie ist sehr steil. Sie wollten eigentlich an der Südwand des Cerro Torre klettern und wandten sich dem Mocho zu. Pataclimb nennt als Quellen AAJ 1992 Seite 164 bis 172 und Desnivel 73. Die letzten zwei Längen überhängen so stark, dass man sie zum Abseilen fixieren muss. Die Aufteilung ist angesetzt, die Höhen sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_EL_MOCHO_AUSTRACA_ROUTE",
+   "name": "Austriaca (alter Eintrag, liegt an der Aguja Saint-Exupéry und Aguja de l'S)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg im Torre-Tal",
+     "lat": -49.29631,
+     "lon": -73.06861,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -49.2935,
+     "lon": -73.0745,
+     "z": 1570,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß des Ostpfeilers",
+     "von_z": 1000,
+     "bis_z": 1570,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton"
+   ],
+   "offen": "Nur der Name ist belegt. Die Austriaca liegt nach Pataclimb an der Aguja de l'S und Aguja Saint-Exupéry, der alte Eintrag war dem Mocho falsch zugeordnet und trug 1970. Dieser Eintrag zeigt nur den Zustieg zum Ostpfeiler und endet unter dem Gipfel, er ist ein Versuch ohne Bedeutung für diesen Berg.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_EL_MOCHO_NORTH_FACE_LINES",
+   "name": "Nordwand Linien (alter Eintrag)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg im Torre-Tal",
+     "lat": -49.29513,
+     "lon": -73.07145,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Fuß der Nordwand",
+     "von_z": 1000,
+     "bis_z": 1520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton"
+   ],
+   "offen": "Nur der Name ist belegt. Der alte Eintrag nannte keine bestimmte Route und trug 1995. Auf der Nordwand führt Pataclimb mehr als ein Dutzend einzelne Routen, sie stehen mit eigenen Einträgen in dieser Datei. Dieser Eintrag zeigt nur den Zustieg zur Nordwand und endet unter dem Gipfel, er ist ein Versuch ohne eigene Linie.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_EL_MOCHO_ABSTIEG",
+   "name": "Üblicher Abstieg über die Frader Pisafe (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Ermanno Salvaterra und Adriano Cavallaro (Italien), 28. Dezember 1993, bei der Erstbegehung der Frader Pisafe, die Linie dient seitdem als Abstieg der Nordwand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Frader Pisafe (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -49.2915,
+     "lon": -73.0795,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Frader Pisafe",
+     "lat": -49.29229,
+     "lon": -73.07934,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Mocho",
+     "lat": -49.29291,
+     "lon": -73.07921,
+     "z": 1951,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die untere Frader Pisafe zum Wandfuß",
+     "von_z": 1520,
+     "bis_z": 1760,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html",
+     "abseilen": true,
+     "hoehe_m": 240
+    },
+    {
+     "name": "Abseilen über die obere Frader Pisafe vom Gipfel",
+     "von_z": 1760,
+     "bis_z": 1951,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html",
+     "abseilen": true,
+     "hoehe_m": 191
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/dulce.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/greetings.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/mocho/approach.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho.html",
+    "pataclimb El Mocho Torre group Aguja Mocho routes Benitiers du Guignol",
+    "El Mocho Cerro Torre Niponino approach east buttress north face routes Frader Pisafe",
+    "Seán Villanueva El Mocho two new routes 2021 Chalten sin Chapas north face",
+    "Arigato Chalten El Mocho Mulero 7c north face 2024",
+    "Voie des Bénitiers El Mocho Anker Piola 1989 free ascent Righter Wharton",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/mocho/frader.html"
+   ],
+   "offen": "Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Pataclimb nennt als Abstieg der Frader Pisafe, der Greetings from Bad Men und der Dulce de Leche die Frader Pisafe, die Approach Team Line wird nach den Berichten ebenfalls zum Abseilen genutzt. Die Zahl der Abseilstellen steht nicht auf der Seite, die Längen sind aus den Höhen gerechnet. Der Rückweg nach Niponino ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
