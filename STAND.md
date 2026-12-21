@@ -110,7 +110,7 @@ Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Kla
 | 4.2 (8) | Dolomiten, Tre Cime di Lavaredo | offen | | | |
 | 5.1 (9) | Yosemite-Tal | fertig am 17.12.2026, `FERTIG: ja` und `WIDERSPRUCHSFREI: ja` | 69.056 | 12, 44, 15 (71 Einträge, davon 62 aus der Liste und 9 leichteste Wege und Abstiege) | Die Lage der neuen Linien ist geschätzt, siehe `offen.md`. Nebengipfel und Nachbarfelder am Rand fehlen noch |
 | 6.1 (10) | Chaltén mit Fitz Roy und Cerro Torre | offen | | | |
-| 7.1 (11) | Annapurna | offen | | | |
+| 7.1 (11) | Annapurna | neu recherchiert und fertig (21.12.2026), Prüfung durch den Auftraggeber offen | 8 Ziele | A 0, B 24, C 36 (60 Einträge, davon 15 neue Routen, 8 leichteste Wege und 8 Abstiege) | Lagen der Lager nur aus dem Höhengitter geschätzt. Mehrere AAJ-Berichte nur als Suchtreffer gelesen, weil die Seiten weiterleiteten. Einige Kennungen der Liste sind nur dem Namen nach belegt (Annapurna IV Südwestgrat, Lamjung Himal Südwand) oder auf die nächste belegte Linie gelegt (Gangapurna Nordwand auf 1983, Hiunchuli Nordwestwand auf die Nordwand der Koreaner 2009, Annapurna IV Westgrat auf die Linie der Ukrainer). Je Datei unter `bemerkung_fehlend` und `offen` |
 | 8.1 (12) | Dhaulagiri | offen | | | |
 | 9.1 (13) | Nanga Parbat | offen | | | |
 | 10.1 (14) | Alaska Range, Denali | offen | | | |
