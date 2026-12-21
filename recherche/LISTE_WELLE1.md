@@ -241,7 +241,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 7.1 Annapurna (8 Ziele, 29 Einträge)
 
-- [ ] Annapurna I (8091 m), 5, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_I.json`
+- [x] Annapurna I (8091 m), 5, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_I.json`
 - [ ] Annapurna III (7555 m), 8, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III.json`
 - [ ] Annapurna II (7937 m), 4, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_II.json`
 - [ ] Machapuchare (6993 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_MACHAPUCHARE.json`
