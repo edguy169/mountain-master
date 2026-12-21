@@ -277,7 +277,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 9.1 Nanga Parbat (1 Ziele, 4 Einträge)
 
-- [ ] Nanga Parbat (8126 m), 4, `recherche/massiv_13/OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT.json`
+- [x] Nanga Parbat (8126 m), 4, `recherche/massiv_13/OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT.json`
 
 ## Stück 10.1 Alaska Range, Denali (10 Ziele, 58 Einträge)
 
