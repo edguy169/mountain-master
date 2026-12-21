@@ -225,7 +225,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Tre Cime di Lavaredo (2999 m), 35, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO.json`
 - [x] Monte Civetta (3220 m), 13, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MONTE_CIVETTA.json`
 - [x] Tofana di Rozes (3225 m), 9, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TOFANA_DI_ROZES.json`
-- [ ] Torre Trieste (2458 m), 9, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TORRE_TRIESTE.json`
+- [x] Torre Trieste (2458 m), 9, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TORRE_TRIESTE.json`
 - [ ] Monte Pelmo (3168 m), 5, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MONTE_PELMO.json`
 - [ ] Tofana di Mezzo (3244 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TOFANA_DI_MEZZO.json`
 - [ ] Cima Scotoni (2874 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMA_SCOTONI.json`

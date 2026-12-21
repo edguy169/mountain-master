@@ -1,0 +1,1865 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_TORRE_TRIESTE",
+ "name": "Torre Trieste",
+ "hoehe": 2458,
+ "lat": 46.35778,
+ "lon": 12.045,
+ "gestein": [
+  {
+   "was": "Südwand, Südostkante und Südwestwand mit Carlesso-Sandri, Cassin-Ratti, Piussi, Donnafugata und Berhault",
+   "gestein": "Kalk (planetmountain nennt die Torre Trieste einen Mythos aus Kalk). Die Südwand ist steil bis überhängend. Die untere Wand der Donnafugata ist lose, das obere Drittel fest, kompakt und dunkelgrau (Hainz). Der Fels der Piussi-Redaelli gilt als brüchig und heikel (planetmountain). Bei Berhault warnt Bole vor losem Fels",
+   "fest": "normal",
+   "quelle": "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/donnafugata-2004"
+  },
+  {
+   "was": "Westkante und Westschlucht, Tissi-Andrich-Rudatis und Castiglioni-Kahn",
+   "gestein": "Fels nach summitpost an der Castiglioni-Kahn in den Westschluchten brüchig mit Steinschlag bei Gewittern. Die Tissi-Andrich-Rudatis hat nach gulliver Haken, wo sie nötig sind",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/torre-trieste/152549"
+  },
+  {
+   "was": "Normalweg über Forcella Cozzi und Abstieg durch die Westschlucht",
+   "gestein": "Kalk, steile Schluchten und Absätze, im Abstieg viele Abseilstellen, lose Steine und hängende Seile werden bei gulliver und summitpost genannt",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/torre-trieste/152549"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Torre Trieste",
+   "lat": 46.35778,
+   "lon": 12.045,
+   "z": 2458,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/torre-trieste/152549",
+   "bemerkung": "Höhe 2458 m (summitpost), Koordinaten wie in der Massivliste (46.35778, 12.045). Erstbesteigung am 16. Juli 1910 durch Napoleone Cozzi und Alberto Zanutti (summitpost, oeav). Die Südwand fällt rund 700 m ab, auch Torre delle Torri genannt (summitpost, gulliver)."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Mario Vazzoler",
+   "lat": 46.3542,
+   "lon": 12.0309,
+   "z": 1714,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 80,
+   "quelle": "https://peakbook.org/en/peakbook-element/108142/Rifugio+Mario+Vazzoler.html",
+   "bemerkung": "Höhe 1714 m (CAI Veneto, planetmountain). Die Koordinate ist aus der UTM-Angabe von peakbook (33T 271572 5137687) umgerechnet, sie liegt damit rund 1,15 km vom Wandfuß der Südwand entfernt. Betten 56 plus 24 im Lager nach bergwelten, summitpost nennt 52 Betten. Ein Baujahr nennt keine gelesene Seite."
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Trieste",
+   "lat": 46.3438,
+   "lon": 12.0316,
+   "z": 1135,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.opencanyon.org/it/canyon/0e21c7f8-d00b-4666-8901-7800fae974ec/pdf",
+   "bemerkung": "Höhe 1135 m (summitpost, bergwelten, climbfinder). Die Lage ist der Parkplatz am Ende der Straße im Val Corpassa (opencanyon, 46.3438 N, 12.0316 E), von dort geht es auf Weg 555 in rund 1,5 Stunden zur Vazzolerhütte (planetmountain, summitpost). Ein Baujahr und die Betten nennt keine gelesene Seite."
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella Cozzi",
+   "lat": 46.3597,
+   "lon": 12.045,
+   "z": 2373,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+   "bemerkung": "Die Scharte zwischen der Torre Trieste und dem Castello della Busazza, 2373 m nach summitpost (aus dem Suchtreffer). Die Lage ist aus dem Höhenmodell geschätzt, das hier wegen der scharfen Türme ungenau ist."
+  }
+ ],
+ "bemerkung_orte": "Gipfel 2458 m mit den Koordinaten der Massivliste. Die Vazzolerhütte (1714 m, CAI Veneto, planetmountain) ist aus der UTM-Angabe von peakbook umgerechnet, die Capanna Trieste (1135 m) liegt am Ende der Straße im Val Corpassa (opencanyon). Die Forcella Cozzi (2373 m, summitpost) und alle Wandfüße sind aus dem Höhenmodell und den Längen geschätzt, das Höhenmodell unterschätzt die schlanken Türme stark. Den Wandfuß der Südwand nennt gulliver mit 1800 m. Hüttenbaujahre nennt keine gelesene Seite.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die planetmountain-Seiten zu den Routen (Carlesso, Cassin-Ratti, Donnafugata, Piussi-Redaelli, Berhault) ließen sich nicht öffnen, ihre Angaben stammen aus Suchtreffern. Der CAI-Artikel von Redaelli von 1964 wurde nur zur Hälfte gelesen, das PDF-Topo von Hainz und der Kelemina-Führer Civetta (1986) nicht. Ohne Verlauf nicht eingetragen sind die Via dei Polacchi (1970er, VI, A2, 21 Längen, 700 m), die Via Strega (Mazzilis und Maraldo, Juli 2001, VIII, 21 Längen, 700 m), die Hasse-Variante der Carlesso (1956), die Ostwandrouten Dal Pozzo-Fontana, Zigaraga, Scarabelli-Giordano und Bel Tempo e Denaro (je 350 m), die Versuche von Aste und Livanos (1958 und 1959 vor der Piussi) und die Winterbegehung der Südwand 1967 durch Aste und Miorandi. Das Alter von Capanna Trieste und Vazzolerhütte ist offen.",
+ "routen": [
+  {
+   "id": "MM_NEU_TORRE_TRIESTE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über die Forcella Cozzi und den Cozzi-Kamin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1910,
+   "erstbegeher": "Napoleone Cozzi und Alberto Zanutti am 16. Juli 1910 (summitpost, oeav)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III, IV, V, rund 350 m Höhenunterschied und 800 m Weglänge ab dem Busazza-Grat (summitpost), die Seite nennt die Route selten begangen, weil lang und verzwickt",
+   "grad_uiaa": "UIAA III bis V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg 558 Richtung Van delle Sasse (Wald und Schutt)",
+     "lat": 46.3575,
+     "lon": 12.042,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Cozzi",
+     "lat": 46.3597,
+     "lon": 12.045,
+     "z": 2373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Vazzolerhütte auf dem Weg Richtung Van delle Sasse hinauf unter den Busazzagrat",
+     "von_z": 1714,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Schutt und leichte Felsstufen hinauf zum Busazzagrat und zur Forcella Cozzi",
+     "von_z": 2000,
+     "bis_z": 2373,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Letzter Abschnitt vom Sattel durch den Cozzi-Kamin zum Gipfel",
+     "von_z": 2373,
+     "bis_z": 2458,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "https://mono.gulliver.it/?p=232644",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Vazzoler.pdf",
+    "https://www.planetmountain.com/en/mountain-huts/rifugio-mario-vazzol-val-corpassa.html"
+   ],
+   "offen": "Belegt sind die Erstbesteigung am 16. Juli 1910 (summitpost, oeav), die Grade III, IV, V, rund 350 m Höhe und 800 m Weglänge, der Zugang vom Van delle Sasse über den Grat des Castello della Busazza, dann runter zur Forcella Cozzi und der letzte Teil zum Gipfel durch den Cozzi-Kamin (summitpost), und der Abstieg über die Westschlucht mit 9 bis 10 Abseilstellen (600 m Höhenunterschied, 900 m Weglänge). Die Quellen widersprechen sich, oeav nennt für die Erstbesteigung die Ostschlucht, summitpost die Forcella Cozzi und den Busazzagrat. Der Weg verläuft tatsächlich nicht gleichmäßig aufwärts, er führt über den Grat der Busazza höher, dann runter zur Scharte, die Höhen der Wegpunkte sind vereinfacht und geschätzt. Die Höhe der Forcella Cozzi (2373 m) stammt aus einem Suchtreffer von summitpost. Die Quellen geben keine Zeit an, die Vazzolerhütte ist als Ausgangspunkt gewählt, weil summitpost sie als Hütte der Torre nennt.",
+   "gesucht": [
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Rifugio Vazzoler Civetta coordinate latitudine longitudine 1714 m",
+    "peakvisor Rifugio Mario Vazzoler Capanna Trieste mountain hut Civetta coordinates",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Treffer https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+    "Abruf https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "Abruf https://mono.gulliver.it/?p=232644",
+    "Treffer https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Vazzoler.pdf",
+    "Treffer https://www.planetmountain.com/en/mountain-huts/rifugio-mario-vazzol-val-corpassa.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_TRIESTE_ABSTIEG",
+   "name": "Üblicher Abstieg, durch die Westschlucht mit Abseilstellen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1910,
+   "erstbegeher": "Napoleone Cozzi und Alberto Zanutti am 16. Juli 1910 (summitpost, oeav)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III, IV, V, rund 350 m Höhenunterschied und 800 m Weglänge ab dem Busazza-Grat (summitpost), die Seite nennt die Route selten begangen, weil lang und verzwickt",
+   "grad_uiaa": "UIAA III bis V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg 558 Richtung Van delle Sasse (Wald und Schutt)",
+     "lat": 46.3575,
+     "lon": 12.042,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Cozzi",
+     "lat": 46.3597,
+     "lon": 12.045,
+     "z": 2373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Vazzolerhütte auf dem Weg Richtung Van delle Sasse hinauf unter den Busazzagrat",
+     "von_z": 1714,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Schutt und leichte Felsstufen hinauf zum Busazzagrat und zur Forcella Cozzi",
+     "von_z": 2000,
+     "bis_z": 2373,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Letzter Abschnitt vom Sattel durch den Cozzi-Kamin zum Gipfel",
+     "von_z": 2373,
+     "bis_z": 2458,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "https://mono.gulliver.it/?p=232644",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Vazzoler.pdf",
+    "https://www.planetmountain.com/en/mountain-huts/rifugio-mario-vazzol-val-corpassa.html"
+   ],
+   "offen": "Der übliche Abstieg ist ein anderer als der Aufstieg. Von der Gipfelebene geht es der Spur und den Steinmännern nach Westen über Blöcke zum ersten Abseilring, dann runter in einer langen Folge von Abseilstellen (neun bis zehn nach summitpost, mit festen Seilen und einer Doppelseilstelle von 60 m nach gulliver) durch die Westschlucht zurück zum Zugangsgraben, rund 3 Stunden, Vorsicht vor losen Steinen und hängenden Seilen (summitpost, gulliver). Die Wegpunkte dieses Eintrags sind die des Normalwegs in Aufstiegsrichtung. Die Zeit und die Zahl der Seilstellen unterscheiden sich je nach Quelle. Der Abstieg über die Ostwand auf der Bel Tempo e Denaro ist eine Möglichkeit, wenn die Schlucht noch voll Schnee ist (summitpost).",
+   "gesucht": [
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Torre Trieste spigolo sud-est Cassin Ratti 1935 via difficoltà lunghezza",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Abruf https://www.gulliver.it/?p=155260",
+    "Abruf https://mono.gulliver.it/?p=232644"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_TORRE_TRIESTE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_CASTIGLIONIKAHN_SOUTH_FACE",
+   "name": "Castiglioni-Kahn durch die Westschlucht zur Forcella Cozzi",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1929,
+   "erstbegeher": "Nur die Nachnamen Castiglioni und Kahn sind bei summitpost genannt, Vornamen und Jahr sind dort nicht angegeben",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV, V, 500 m (summitpost)",
+   "grad_uiaa": "UIAA IV bis V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westschluchten (geschätzt)",
+     "lat": 46.357,
+     "lon": 12.0395,
+     "z": 1873,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Castiglioni-Kahn, untere Schlucht",
+     "lat": 46.35796,
+     "lon": 12.04181,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Castiglioni-Kahn, obere Schlucht",
+     "lat": 46.35904,
+     "lon": 12.04393,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Cozzi (Ende der Route)",
+     "lat": 46.3597,
+     "lon": 12.045,
+     "z": 2373,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte zum Fuß der Westschluchten",
+     "von_z": 1714,
+     "bis_z": 1873,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Untere Schlucht, Platzhalter nach dem Grad",
+     "von_z": 1873,
+     "bis_z": 2050,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Obere Schlucht und Kamine, Platzhalter",
+     "von_z": 2050,
+     "bis_z": 2250,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Letzte Stufe zur Forcella Cozzi",
+     "von_z": 2250,
+     "bis_z": 2373,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+    "https://summitpost.org/torre-venezia/152529",
+    "https://mountainproject.com/area/109753359/torre-venezia"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind der Name, die Grade IV und V, die Länge von 500 m und die Lage in den Westschluchten, die zur Forcella Cozzi führen, die Route werde wegen Steinschlag und schlechtem Fels selten begangen (summitpost). Das Jahr 1929 steht nur in daten/routen.json, die Seiten nennen keines. Der Name Castiglioni-Kahn gehört nach summitpost und mountainproject zu einer Route an der benachbarten Torre Venezia (Westwand, 1925), ob es an der Torre Trieste dieselbe Bezeichnung ist, ist offen. In daten/routen.json ist die Linie als Südwand geführt und die Erstbegeher heißen Ettore Castellani und Gaetano Kahnert, belegt sind aber nur die Nachnamen Castiglioni und Kahn. Wandfuß und Höhen sind aus 500 m und der Forcella Cozzi (2373 m) gerechnet, die Abschnitte sind Platzhalter. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Torre Trieste spigolo sud-est Cassin Ratti 1935 via difficoltà lunghezza",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Treffer https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+    "Treffer https://summitpost.org/torre-venezia/152529",
+    "Treffer https://mountainproject.com/area/109753359/torre-venezia"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTH_FACE",
+   "name": "Tissi-Andrich durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": "Nur der Name ist belegt, keine Quelle nennt Erstbegeher oder Jahr",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwand (geschätzt)",
+     "lat": 46.3562,
+     "lon": 12.0448,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tissi-Andrich Südwand, untere Wand",
+     "lat": 46.35668,
+     "lon": 12.04519,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tissi-Andrich Südwand, mittlere Wand",
+     "lat": 46.35728,
+     "lon": 12.04527,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Vazzolerhütte zum Fuß der Südwand",
+     "von_z": 1714,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Untere Wand, Platzhalter",
+     "von_z": 1800,
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Mittlere Wand, Platzhalter",
+     "von_z": 2000,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, Platzhalter",
+     "von_z": 2250,
+     "bis_z": 2458,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "https://mono.gulliver.it/?p=232644"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht eine Tissi-Andrich-Route durch die Südwand der Torre Trieste. Belegt ist eine Tissi-Andrich-Rudatis durch die Westkante, erstbegangen am 29. August 1931 (oeav, summitpost), sie hat einen eigenen Eintrag. Die Südwand durchsteigt die Carlesso-Sandri von 1934 (summitpost, planetmountain). Ob der Eintrag dieselbe Route wie die Westkante meint oder ein Irrtum der Liste ist, bleibt offen. Linie, Höhen und Werte sind Platzhalter, der Wandfuß ist wie bei den anderen Südwandrouten bei 1800 m gesetzt (gulliver).",
+   "gesucht": [
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Torre Trieste spigolo sud-est Cassin Ratti 1935 via difficoltà lunghezza",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Abruf https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "Abruf https://mono.gulliver.it/?p=232644",
+    "Treffer https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTHWEST_EDGE",
+   "name": "Tissi-Andrich-Rudatis über die Westkante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Attilio Tissi, Giovanni Andrich und Raffaele Rudatis am 29. August 1931 (oeav, summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD, IV, V, V+, 20 Längen, 650 m (summitpost), eine Stelle VI (oeav), die Variante Couzy-Schatz oben V+, VI- und eine Stelle VI (summitpost)",
+   "grad_uiaa": "UIAA V+ mit einer Stelle VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westkante (Südwestkante)",
+     "lat": 46.3566,
+     "lon": 12.0412,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkante, untere Kante",
+     "lat": 46.35695,
+     "lon": 12.04263,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkante, mittlere Kante",
+     "lat": 46.35731,
+     "lon": 12.04387,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkante, obere Kante",
+     "lat": 46.35758,
+     "lon": 12.04457,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Vazzolerhütte Richtung Capanna Trieste, dann Spur zum Fuß der Südwestkante, rund 40 Minuten",
+     "von_z": 1714,
+     "bis_z": 1810,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=232644"
+    },
+    {
+     "name": "Untere Kante und Wandstufen, Platzhalter nach IV und V",
+     "von_z": 1810,
+     "bis_z": 2000,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=232644"
+    },
+    {
+     "name": "Mittlere Kante, Risse und Wandstellen, Platzhalter nach V und V+",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Schwerere Stellen im oberen Teil, eine Stelle VI",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf"
+    },
+    {
+     "name": "Letztes Stück der Kante zur Gipfelebene, die Variante Couzy-Schatz bleibt in der Kante (VI)",
+     "von_z": 2350,
+     "bis_z": 2458,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=232644"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "https://summitpost.org/torre-trieste/152549",
+    "https://mono.gulliver.it/?p=232644",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Datum (29. August 1931), die Grade IV, V, V+ mit einer Stelle VI, 20 Längen und 650 m, der Zustieg von der Vazzolerhütte (rund 40 Minuten) zum Südwestkantenfuß, dass es die am meisten begangene nicht extreme Route der Torre ist und die Kante oben mit der Variante Couzy-Schatz (V+, VI-, eine Stelle VI) schärfer verläuft, die Haken wo nötig, dass die Route auf die Gipfelebene ausmündet und der Abstieg dann ein Weg durch die Westschlucht ist (gulliver, summitpost). Die Höhen der Abschnitte zwischen Wandfuß (2458 m minus 650 m) und Gipfel sind aus der Länge geschätzt. Gulliver nennt Erstbegeher und Jahr der Route nicht. In daten/routen.json heißen die Erstbegeher Attilio Tessari und Alvise Andreis, belegt sind Attilio Tissi, Giovanni Andrich und Raffaele Rudatis. Die Route heißt in der Liste Südwestkante, bei oeav Westkante, der Fuß liegt an der Südwestkante nach gulliver.",
+   "gesucht": [
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Torre Trieste spigolo sud-est Cassin Ratti 1935 via difficoltà lunghezza",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Abruf https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "Abruf https://mono.gulliver.it/?p=232644",
+    "Treffer https://www.montagna.tv/?p=25472"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_CARLESSOSANDRI_SOUTH_FACE",
+   "name": "Carlesso-Sandri durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "erstbegeher": "Raffaele Carlesso und Bortolo Sandri am 7. und 8. August 1934 (planetmountain, summitpost, oeav)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "ED, VI, VI+ mit A0 und A1, nach oeav Stellen A3, A2, A1, heute frei bis 7a, obligatorisch 6a, 22 Längen, rund 900 m Kletterlänge (gulliver), 600 m Höhe und 900 m Länge (planetmountain), summitpost nennt 37 Längen und 750 m",
+   "grad_uiaa": "UIAA VI+ mit A1 bis A3, frei bis VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwand (Carlesso-Sandri)",
+     "lat": 46.3563,
+     "lon": 12.0446,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carlesso, erste Cengia",
+     "lat": 46.35675,
+     "lon": 12.04505,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carlesso, zweite Cengia",
+     "lat": 46.3572,
+     "lon": 12.04522,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carlesso, Traverse unter dem Dach",
+     "lat": 46.35749,
+     "lon": 12.04515,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Capanna Trieste durch die Rinne unter der Ostwand und über ein Band zur Südwand, rund 1,5 Stunden, von der Vazzolerhütte deutlich kürzer",
+     "von_z": 1714,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=152257"
+    },
+    {
+     "name": "Untere Wand mit schweren Längen 2 und 3 (VII, VII+) und ausgesetzter Querung",
+     "von_z": 1800,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=152257"
+    },
+    {
+     "name": "Rampe und Kamin zur ersten Cengia (Länge 7, V mit A1)",
+     "von_z": 1900,
+     "bis_z": 2000,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=152257"
+    },
+    {
+     "name": "Wand zwischen den Bändern bis zur zweiten Cengia (Länge 10, VI+)",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=152257"
+    },
+    {
+     "name": "Oberer Wandteil mit Länge 13 (VI+ mit A0), Querung unter einem Dach",
+     "von_z": 2200,
+     "bis_z": 2330,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=152257"
+    },
+    {
+     "name": "Letzte Längen im oberen Gelände bis zum Gipfel (V bis III)",
+     "von_z": 2330,
+     "bis_z": 2458,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=152257"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=152257",
+    "https://www.planetmountain.com/it/itinerari/carlesso-cassin-hasse-torre-trieste.html",
+    "https://summitpost.org/raffaele-carlesso/788317",
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Datum (7. und 8. August 1934), die Grade (VI mit A0, nach oeav Stellen A3), Länge und Zahl der Längen (22 nach gulliver), der Zustieg von der Capanna Trieste (1,5 bis 1,75 Stunden) durch die Rinne unter der Ostwand und über ein Band zurück zur Südwand, die Längen 1 bis 3 (die gleichen wie bei der Cassin-Ratti), die erste und zweite Cengia (Längen 7 und 10), Länge 13 (VI+ mit A0), die Querung unter dem Dach in den Längen 14 bis 16, der Ausstieg über die Längen 17 bis 22 zum Gipfel und der Abstieg über die Westseite mit Abseilstellen (gulliver, summitpost). Die Höhen der Bänder und Abschnitte sind aus den Längen geschätzt. Die Zahlen der Quellen widersprechen sich (22 Längen und 900 m bei gulliver, 37 Längen und 750 m bei summitpost, 600 m bei planetmountain), vermutlich zählen sie Varianten und Zugänge anders. Die Hasse-Variante (D. Hasse und P. von Gründherr, 20. und 21. September 1956, A2, VI-, V) im oberen Teil ist nicht eingetragen. In daten/routen.json heißen die Erstbegeher Raffaele Carletto und Ugo Sandrini, belegt sind Carlesso und Sandri. Die Planetmountain-Seite ließ sich nicht öffnen, ihre Angaben stammen aus einem Suchtreffer.",
+   "gesucht": [
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Torre Trieste spigolo sud-est Cassin Ratti 1935 via difficoltà lunghezza",
+    "Abruf https://www.gulliver.it/?p=152257",
+    "Abruf https://summitpost.org/raffaele-carlesso/788317",
+    "Abruf https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Treffer https://www.planetmountain.com/it/itinerari/carlesso-cassin-hasse-torre-trieste.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_DELLOROGIUDICILONGONI",
+   "name": "Dell'Oro-Giudici-Longoni (Via Boga) durch die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1935,
+   "erstbegeher": "Mario Dell'Oro (genannt Boga), G. Giudici und A. Longoni (oeav schreibt Longani), am 16. und 17. August 1935 (oeav, summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V, VI, eine Stelle A1, 700 m (summitpost), nach oeav VI (einzelne Längen), A2 (zwei Längen), V, IV",
+   "grad_uiaa": "UIAA VI mit A1 bis A2",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwestwand (geschätzt)",
+     "lat": 46.356,
+     "lon": 12.043,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boga, untere Wand",
+     "lat": 46.35659,
+     "lon": 12.044,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boga, mittlere Wand",
+     "lat": 46.35722,
+     "lon": 12.04471,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Vazzolerhütte zum Fuß der Südwestwand",
+     "von_z": 1714,
+     "bis_z": 1760,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Untere Wand, Platzhalter",
+     "von_z": 1760,
+     "bis_z": 1990,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Mittlere Wand mit den Stellen im Grad VI, Platzhalter",
+     "von_z": 1990,
+     "bis_z": 2240,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, Platzhalter",
+     "von_z": 2240,
+     "bis_z": 2458,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html",
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Erstbegeher, Datum, die Grade und die Länge von 700 m, dass die Route heute kaum begangen wird, weil die Carlesso und die Cassin im Schatten stehen (summitpost), und die Lage an der Südwestwand (oeav) oder Südwand (summitpost). Die Namen in daten/routen.json (Domenico Orto, Corrado Giudice, Bruno Longhini) sind verfälscht, belegt sind Mario Dell'Oro, G. Giudici und A. Longoni. Wandfuß und Höhen sind aus 700 m geschätzt, die Abschnitte sind Platzhalter nach den Graden.",
+   "gesucht": [
+    "Torre Trieste via Piussi Redaelli direttissima 1959 parete sud-ovest Boga Dell'Oro Giudici Longoni",
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Abruf https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "Treffer https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_CASSINRATTI_SOUTHEAST_EDGE",
+   "name": "Cassin-Ratti über die Südostkante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Riccardo Cassin und Vittorio Ratti, 15. bis 17. August 1935, Ausstieg am 17. August nach drei Tagen (oeav, planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "ED, VI, VI+ mit A0 und A1, VII und VIII- frei (summitpost), nach oeav A2, A1, VI, V+, V, heute höchste Stelle 6b+, obligatorisch 6a, 19 Längen (gulliver), 600 m (planetmountain) bis 700 m (gulliver)",
+   "grad_uiaa": "UIAA VI+ mit A1 bis A2, frei VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südostkante (Cassin-Ratti)",
+     "lat": 46.3563,
+     "lon": 12.0447,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin-Ratti, erste Cengia",
+     "lat": 46.35675,
+     "lon": 12.04511,
+     "z": 1998,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin-Ratti, zweite Cengia",
+     "lat": 46.35698,
+     "lon": 12.04523,
+     "z": 2102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cassin-Ratti, Rissverschneidung der Länge 13",
+     "lat": 46.35728,
+     "lon": 12.04525,
+     "z": 2234,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Capanna Trieste durch die Rinne unter der Ostwand und über das Band zurück zur Südwand, 1:15 bis 1:45 Stunden, von der Vazzolerhütte kürzer",
+     "von_z": 1714,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=155260"
+    },
+    {
+     "name": "Längen 1 bis 3 (die der Carlesso-Sandri), Länge 2 VII, Länge 3 VII+ als ausgesetzte Querung",
+     "von_z": 1800,
+     "bis_z": 1892,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=155260"
+    },
+    {
+     "name": "Längen 4 bis 6 mit Querung unter einem Wulst und großer Verschneidung (VI) bis zur ersten Cengia",
+     "von_z": 1892,
+     "bis_z": 1998,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=155260"
+    },
+    {
+     "name": "Längen 7 bis 10 um die Kante, gelber Riss (VI+), schwarze Ecke, Rampe zur zweiten Cengia",
+     "von_z": 1998,
+     "bis_z": 2102,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=155260"
+    },
+    {
+     "name": "Längen 11 bis 14, Rissverschneidung links der Nische (Länge 13, VII-) als längste Schlüsselstelle",
+     "von_z": 2102,
+     "bis_z": 2234,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=155260"
+    },
+    {
+     "name": "Längen 15 bis 19 mit Rissen, kleiner Dachstelle, Balkon und dem großen Kamin zum Schutt nahe am Gipfel",
+     "von_z": 2234,
+     "bis_z": 2458,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=155260"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=155260",
+    "https://www.planetmountain.com/en/news/alpinism/torre-trieste-via-cassin-ratti-and-never-ending-beauty.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/torre-trieste-la-via-cassin-ratti-e-la-bellezza-che-e-per-sempre.html",
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Datum (Ausstieg am 17. August 1935 nach drei Tagen, planetmountain, oeav), die Zahl der Längen (19) und der Verlauf Länge für Länge mit Graden bei gulliver (Längen 2 und 3 und 13 als schwerste Stellen, erste und zweite Cengia als Fluchtmöglichkeit, Balkon nach Länge 17, Kamin am Schluss), die Länge der Seillängen (insgesamt rund 675 m), der Zustieg von der Capanna Trieste und der Abstieg (rund 3 Stunden, Abseilen mit festen Seilen). Gulliver nennt Erstbegeher und Jahr nicht. Die Höhen der Bänder sind aus den Seillängen im Verhältnis zur Wandhöhe (Wandfuß 1800 m nach gulliver) geschätzt. Länge 14 ist bei gulliver als Variante zur ursprünglichen Linie bezeichnet. Die Zahlen widersprechen sich (21 Längen und 600 m bei summitpost, 19 bei gulliver). In daten/routen.json heißen die Erstbegeher Renato Caselli und Attilio Rattini, belegt sind Riccardo Cassin und Vittorio Ratti. Die Seite von planetmountain zur Route nennt die Südostkante.",
+   "gesucht": [
+    "Torre Trieste spigolo sud-est Cassin Ratti 1935 via difficoltà lunghezza",
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Abruf https://www.gulliver.it/?p=155260",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/torre-trieste-via-cassin-ratti-and-never-ending-beauty.html",
+    "Abruf https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/torre-trieste-la-via-cassin-ratti-e-la-bellezza-che-e-per-sempre.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_PIUSSIREDAELLI_DIRETTISSIMA",
+   "name": "Piussi-Redaelli Direttissima durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Ignazio Piussi und Giorgio Redaelli (oeav schreibt Radaelli), 6. bis 10. September 1959 (planetmountain, oeav)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "VI, VI+, A1, A2, A3 (VIII und VIII+ frei), 21 Längen, 750 m (summitpost), frei 7b und 730 m (planetmountain), rund 450 m überhängend, vier Biwaks, rund 420 Haken (CAI 1964)",
+   "grad_uiaa": "UIAA VI+ mit A1 bis A3, frei VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Piussi-Redaelli (40 m links der Versuche von Aste und Livanos)",
+     "lat": 46.356,
+     "lon": 12.0441,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piussi, Platte unter dem gelben Fels",
+     "lat": 46.35615,
+     "lon": 12.04428,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piussi, Fuß der großen Verschneidung",
+     "lat": 46.35649,
+     "lon": 12.04465,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piussi, große Cengia",
+     "lat": 46.35666,
+     "lon": 12.0448,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piussi, überhängende Technikstrecke",
+     "lat": 46.357,
+     "lon": 12.045,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piussi, Carlesso-Kamin",
+     "lat": 46.35747,
+     "lon": 12.04505,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Vazzolerhütte zum Fuß der Südwand, links der alten Versuche",
+     "von_z": 1714,
+     "bis_z": 1730,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-trieste/152549"
+    },
+    {
+     "name": "Kompakte Wand unter der gelben Platte, in den ersten drei Tagen nur rund 60 m in 30 Stunden",
+     "von_z": 1730,
+     "bis_z": 1790,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf"
+    },
+    {
+     "name": "Technisch überhängende Strecke des vierten Tages mit Sitzbiwak, rund 30 m",
+     "von_z": 1790,
+     "bis_z": 1820,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf"
+    },
+    {
+     "name": "Brüchige Überhänge, große lose Platte rechts umgangen, bis zum Fuß der großen Verschneidung",
+     "von_z": 1820,
+     "bis_z": 1930,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf"
+    },
+    {
+     "name": "Große Verschneidung bis zur großen Cengia",
+     "von_z": 1930,
+     "bis_z": 2000,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf"
+    },
+    {
+     "name": "Überhängende Technikstrecke mit Biwaks auf einem engen und einem bequemen Band, rund 140 m an zwei Tagen",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf"
+    },
+    {
+     "name": "Wand bis zum oberen Kamin der Carlesso-Route",
+     "von_z": 2140,
+     "bis_z": 2330,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf"
+    },
+    {
+     "name": "Oberer Kamin der Carlesso-Route zum Gipfel, rund zwei Stunden",
+     "von_z": 2330,
+     "bis_z": 2458,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf",
+    "https://www.planetmountain.com/it/notizie/interviste/rolando-larcher-on-sight-sulla-piussi-redaelli-torre-trieste.html",
+    "https://www.planetmountain.com/en/news/alpinism/ignazio-piussi.html",
+    "https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Daten, die Zahlen (750 m Wand, rund 450 m überhängend, vier Biwaks, rund 420 Haken davon 90 Bohrhaken, 45 Holzkeile, 17 Trittschlingen, rund 75 Haken blieben stecken, CAI Rivista mensile 1964), der Einstieg 40 m links der früheren Versuche von Aste und Livanos unter der gelben Platte, der Ablauf der acht Tage (drei Tage mit 60 m in rund 30 Stunden, Sitzbiwak, große Verschneidung und große Cengia am fünften Tag, überhängende Technik am sechsten und siebten Tag, Ausstieg durch den oberen Kamin der Carlesso-Route in rund zwei Stunden). Die Freikletterbegehung und Erstbegehung ohne Vorinstallation gelang Rolando Larcher mit Lino Celva am 16. und 17. Juni 2003, Grad 7b (planetmountain). Der Fels gilt als brüchig, Piussi riet später von der Wiederholung ab (planetmountain). Die Höhen der Abschnitte sind aus dem Bericht grob geschätzt, wo genau die große Cengia liegt, steht nicht in den gelesenen Seiten. Das Datum widerspricht sich im Bericht (Biwak am 5. September, Cengia am 6. September, Ausstieg am 9. September), die Datenblätter nennen den 6. bis 10. September. Der Rang 3 ist angenommen, die ersten Tage dienten der Vorbereitung der Wand, ob Fixseile hingen, steht nicht da. Der CAI-Artikel wurde nur zu etwa der Hälfte gelesen. In daten/routen.json heißen die Erstbegeher Ignazio Pivetti und Giorgio Redolfi, belegt sind Ignazio Piussi und Giorgio Redaelli.",
+   "gesucht": [
+    "Torre Trieste via Piussi Redaelli direttissima 1959 parete sud-ovest Boga Dell'Oro Giudici Longoni",
+    "Torre Trieste parete sud via Carlesso Sandri 1934 Tissi Andrich Castiglioni Kahn",
+    "Abruf https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_083_003_1964.pdf",
+    "Treffer https://www.planetmountain.com/it/notizie/interviste/rolando-larcher-on-sight-sulla-piussi-redaelli-torre-trieste.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/ignazio-piussi.html",
+    "Abruf https://archiv.oeav-events.at/service/Zeitungen/oegv-zeitung/2003_5/pdf/willi_end1.pdf",
+    "Abruf https://summitpost.org/torre-trieste/152549"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_SOUTHWEST_FACE_PATRICK_BERHAULT",
+   "name": "Patrick Berhault durch die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Mauro Bubu Bole, September 2004 (planetmountain), freie Begehung am 30. September 2004 mit Beppe Ballico",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a, 20 Längen, mehr als 900 m (planetmountain), summitpost nennt VII, VIII, IX und 700 m und September 2003",
+   "grad_uiaa": "UIAA IX- (aus 8a umgerechnet)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Piussi und Berhault (gemeinsamer Einstieg)",
+     "lat": 46.356,
+     "lon": 12.0441,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berhault, gemeinsamer Stand der sechsten Länge",
+     "lat": 46.35642,
+     "lon": 12.04458,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berhault, technische Crimp-Länge",
+     "lat": 46.35703,
+     "lon": 12.04501,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berhault, obere Wand",
+     "lat": 46.35752,
+     "lon": 12.04505,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Capanna Trieste durch den Zugang zur Südwand, wie bei der Piussi-Redaelli",
+     "von_z": 1714,
+     "bis_z": 1730,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/nuova-via-di-bubu-bole-sulla-torre-trieste.html"
+    },
+    {
+     "name": "Untere Wand bis zum gemeinsamen Stand der sechsten Länge mit der Piussi-Redaelli",
+     "von_z": 1730,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/nuova-via-di-bubu-bole-sulla-torre-trieste.html"
+    },
+    {
+     "name": "Mitte der Wand mit Bohrhaken von Hand, dazu die rund 50 m lange technische Crimp-Länge (8a)",
+     "von_z": 1900,
+     "bis_z": 2150,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/mauro-bubu-bole-fa-on-torre-trieste.html"
+    },
+    {
+     "name": "Weiter in der fast geraden Linie durch die Mitte der Wand",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/mauro-bubu-bole-fa-on-torre-trieste.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2350,
+     "bis_z": 2458,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/mauro-bubu-bole-fa-on-torre-trieste.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/news/alpinism/mauro-bubu-bole-fa-on-torre-trieste.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/nuova-via-di-bubu-bole-sulla-torre-trieste.html",
+    "https://www.planetmountain.com/it/notizie-aziendali/nuova-via-di-bubu-bole-sulla-torre-trieste.html",
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "offen": "Belegt sind der Erbauer (Bole), die Lage in der Südwestwand und die fast gerade Linie durch die Mitte der Wand, der gemeinsame Einstieg mit der Piussi-Redaelli und der gemeinsame Stand in der sechsten Länge, die Länge von 20 Längen und mehr als 900 m (planetmountain), die 8mm-Bohrhaken von Hand gesetzt, mit dem Hinweis auf zwei Seile von 50 m, Keile und Friends, die technische Crimp-Länge von rund 50 m als Schlüsselstelle, die freie Begehung an einem Tag am 30. September und die Widmung an Patrick Berhault (planetmountain). Das Jahr 2004 steht bei planetmountain (Ende des Sommers 2004), summitpost nennt September 2003 und 700 m und die Begleiter Figliolia, Ballico, Michelini und Meneghin, die Quellen widersprechen sich. Höhen der Abschnitte sind geschätzt, wo die Schlüssellänge liegt, steht nicht in den gelesenen Seiten. Die Planetmountain-Seite zur Route ist nur als Treffer gesehen.",
+   "gesucht": [
+    "Torre Trieste Patrick Berhault via Bole parete sud-ovest 8a",
+    "Torre Trieste via Piussi Redaelli direttissima 1959 parete sud-ovest Boga Dell'Oro Giudici Longoni",
+    "Abruf https://planetmountain.com/en/news/alpinism/mauro-bubu-bole-fa-on-torre-trieste.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/nuova-via-di-bubu-bole-sulla-torre-trieste.html",
+    "Treffer https://www.planetmountain.com/it/notizie-aziendali/nuova-via-di-bubu-bole-sulla-torre-trieste.html",
+    "Abruf https://summitpost.org/torre-trieste/152549",
+    "Treffer https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_TRIESTE_EAST_FACE_DONNAFUGATA",
+   "name": "Donnafugata durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2004,
+   "erstbegeher": "Christoph Hainz und Roger Schäli, Gipfel am 8. September 2004 nach acht Tagen, Simon Gietl im Crux, erste freie Begehung durch Mauro Bubu Bole und Gabriele Gorobey am 4. Juli (planetmountain) oder 4. August 2007 (alpinist)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a (obligatorisch 7a+), nach der Erstbegehung 7a mit A2, 23 Längen, 750 m (planetmountain, alpinist), Hainz nennt fast 800 m",
+   "grad_uiaa": "UIAA IX- (aus 8a umgerechnet), obligatorisch VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Mario Vazzoler",
+     "lat": 46.3542,
+     "lon": 12.0309,
+     "z": 1714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Donnafugata (35 Minuten von der Vazzolerhütte)",
+     "lat": 46.356,
+     "lon": 12.045,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Donnafugata, graue Platten",
+     "lat": 46.35643,
+     "lon": 12.04528,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Donnafugata, erstes Querband",
+     "lat": 46.35684,
+     "lon": 12.0454,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Donnafugata, zweites Querband",
+     "lat": 46.35709,
+     "lon": 12.04538,
+     "z": 2170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Donnafugata, Schlüssellänge am Pfeiler",
+     "lat": 46.35716,
+     "lon": 12.04536,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Donnafugata, Pfeiler",
+     "lat": 46.35754,
+     "lon": 12.04517,
+     "z": 2358,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Donnafugata, Querung zur Pfeilerkante",
+     "lat": 46.35764,
+     "lon": 12.0451,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre Trieste",
+     "lat": 46.35778,
+     "lon": 12.045,
+     "z": 2458,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Vazzolerhütte in rund 35 Minuten zum Wandfuß",
+     "von_z": 1714,
+     "bis_z": 1720,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/donnafugata-2004"
+    },
+    {
+     "name": "Längen 1 bis 11 über graue Platten (IV+ bis VI) zum ersten Band",
+     "von_z": 1720,
+     "bis_z": 1900,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf"
+    },
+    {
+     "name": "Erstes steiles gelbes Dachband bis zum breiten Schuttband (Höhe bis etwa 7b, überhängender Riss und Wulst)",
+     "von_z": 1900,
+     "bis_z": 2070,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf"
+    },
+    {
+     "name": "Zweite gelbe Wand (Längen 12 bis 14) bis zum zweiten Querband mit Fluchtmöglichkeit",
+     "von_z": 2070,
+     "bis_z": 2170,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf"
+    },
+    {
+     "name": "Glatte senkrechte Schlüssellänge am Pfeiler (etwa 8a)",
+     "von_z": 2170,
+     "bis_z": 2200,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf"
+    },
+    {
+     "name": "Fünf weitere Pfeilerlängen (VII- bis IX) bis rund 100 m unter dem Gipfel",
+     "von_z": 2200,
+     "bis_z": 2358,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf"
+    },
+    {
+     "name": "Splittrige Diagonale nach links zur Pfeilerkante (6c bis 7b)",
+     "von_z": 2358,
+     "bis_z": 2400,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf"
+    },
+    {
+     "name": "Leichteres Gelände (6a+ bis 6b) zum Gipfel der Torre Trieste",
+     "von_z": 2400,
+     "bis_z": 2458,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/donnafugata-2004",
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf",
+    "https://alpinist.com/newswire/new-school-dolomites-line-goes-free/",
+    "https://www.planetmountain.com/it/itinerari/donnafugata-torre-trieste.html",
+    "https://planetmountain.com/en/routes/donnafugata-torre-trieste.html",
+    "https://summitpost.org/torre-trieste/152549",
+    "https://www.summitpost.org/mountain/rock/152549/Torre-Trieste.html"
+   ],
+   "offen": "Belegt sind Erstbegeher, die Dauer (fünf Tage im Juli, Gietl am 22. und 23. August, Gipfel am 8. September), die Zahlen (23 Längen, 750 m, 8a, obligatorisch 7a+, rund 14 bis 18 Stunden, zwei Tage mit Biwak empfohlen), der Zustieg von 35 Minuten von der Vazzolerhütte, der Verlauf (graue Platten, gelbes Band, zweites gelbes Band mit Fluchtmöglichkeit, Schlüssellänge am Pfeiler, fünf Pfeilerlängen, splittrige Diagonale, leichtes Gelände), die Absicherung mit Bohrhaken und einzelnen Haken, der brüchige untere und feste obere Teil und der Abstieg über den Normalweg in zwei bis zweieinhalb Stunden (Hainz, planetmountain, alpinist). Die Route liegt nach allen Quellen an der Südwand (planetmountain: Südseite, Hainz: südliche Civetta), nicht an der Ostwand wie in daten/routen.json geführt. Die Höhen der Abschnitte sind aus den Längenzahlen (Längen 1 bis 11 und 12 bis 14 von 23) im Verhältnis zur Wandhöhe geschätzt. Das Datum der ersten freien Begehung wird verschieden angegeben (4. Juli, 4. August 2007), der Wandfuß bei 1720 m ist aus 750 m Wandhöhe gerechnet und liegt knapp über der Hütte. Die Seite von planetmountain zur Route ließ sich nicht öffnen. Das PDF mit der Skizze von Hainz wurde nicht gelesen.",
+   "gesucht": [
+    "Torre Trieste Donnafugata Hainz Schäli 2004 parete est",
+    "Torre Trieste Patrick Berhault via Bole parete sud-ovest 8a",
+    "Abruf https://christoph-hainz.com/nc/erstbegehungen/newsansicht/artikel/donnafugata-2004",
+    "Abruf https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-rondo-veneziano-donnafugata.pdf",
+    "Treffer https://alpinist.com/newswire/new-school-dolomites-line-goes-free/",
+    "Treffer https://www.planetmountain.com/it/itinerari/donnafugata-torre-trieste.html",
+    "Treffer https://planetmountain.com/en/routes/donnafugata-torre-trieste.html",
+    "Abruf https://summitpost.org/torre-trieste/152549"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
