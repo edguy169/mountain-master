@@ -161,8 +161,8 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Dent Blanche (4357 m), 10, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE.json`
 - [x] Dufourspitze (Monte Rosa) (4634 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA.json`
 - [x] Liskamm (4532 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LISKAMM.json`
-- [ ] Täschhorn (4491 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN.json`
-- [ ] Dom (4546 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM.json`
+- [x] Täschhorn (4491 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN.json`
+- [x] Dom (4546 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM.json`
 - [ ] Aiguille de la Tsa (3668 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_AIGUILLE_DE_LA_TSA.json`
 - [ ] Dent d'Hérens (4173 m), 6, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS.json`
 - [ ] La Ruinette (3875 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LA_RUINETTE.json`

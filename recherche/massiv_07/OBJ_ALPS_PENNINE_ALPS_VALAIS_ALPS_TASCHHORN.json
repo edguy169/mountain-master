@@ -1,0 +1,894 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN",
+ "name": "Täschhorn",
+ "hoehe": 4491,
+ "lat": 46.08361,
+ "lon": 7.85722,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "in den gelesenen Quellen nicht angegeben, Südgrat mit teils losem Fels",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/tasch-dom-traverse/737522"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Täschhorn",
+   "lat": 46.08361,
+   "lon": 7.85722,
+   "z": 4491,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/T%C3%A4schhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Domhütte",
+   "lat": 46.10278,
+   "lon": 7.81769,
+   "z": 2940,
+   "genau": "belegt",
+   "baujahr": 1890,
+   "lager": "CAMP_ALPS_DOMHUTTE",
+   "quelle": "https://www.refuges.info/point/2267/refuge-garde/Domhtte/"
+  },
+  {
+   "art": "huette",
+   "name": "Mischabeljoch-Biwak",
+   "lat": 46.077,
+   "lon": 7.867,
+   "z": 3851,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/t-schhorn/150704"
+  },
+  {
+   "art": "huette",
+   "name": "Kinhütte",
+   "lat": 46.0905,
+   "lon": 7.8085,
+   "z": 2584,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/t-schhorn/150704"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4491 m und Koordinaten nach der Massivliste und Wikipedia (46.08361 / 7.85722). Domhütte 2940 m nach refuges.info 46.10278 / 7.81769 (Luftbild), Festihütte seit 1890, Neubau 2013 (wikiwand). Mischabeljoch-Biwak 3851 m und Kinhütte 2584 m nach SummitPost, ihre Lage ist geschätzt, ebenso alle Zwischenpunkte.",
+ "bemerkung_fehlend": "Fehlt: Jahr und Begeher der ersten vollständigen Begehung des Mischabelgrats, Verlauf, Höhen und Erstbegeher der Nordwestflanke von der Domhütte, Zwischenhöhen aller Routen, die Lage von Kinlücke, Täschhütte-Zustieg und Mischabeljoch. Weitere Routen (Nordgrat AD, III, G 6, rund 5 Stunden ab dem Dom, Südwand TD+, Ostwand AD+, alle nur als Zeile bei SummitPost) sind nicht in den IDs und nicht eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_TAESCHHORN_MISCHABELGRAT",
+   "name": "Mischabelgrat (Südsüdostgrat) vom Mischabeljoch-Biwak",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III (SummitPost, Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabeljoch-Biwak",
+     "lat": 46.077,
+     "lon": 7.867,
+     "z": 3851,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 46.07931,
+     "lon": 7.86358,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratfelsen",
+     "lat": 46.08163,
+     "lon": 7.86015,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Täschhorn",
+     "lat": 46.08361,
+     "lon": 7.85722,
+     "z": 4491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat über Felsstufen und Platten, Kletterei bis III",
+     "von_z": 3851,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Grat im festen Fels, III",
+     "von_z": 4050,
+     "bis_z": 4280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Obere Gratfelsen mit Schnee und Eis zum Gipfel",
+     "von_z": 4280,
+     "bis_z": 4491,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "https://summitpost.org/t-schhorn/150704",
+    "https://zermatt.swiss/Media/Attraktionen/Taeschhorn",
+    "https://www.bergwelten.com/a/bergportrait-taeschhorn-4-491-m",
+    "https://www.bergwelten.com/t/b/39060"
+   ],
+   "offen": "Südsüdostgrat (Mischabelgrat), Normalweg vom Mischabeljoch-Biwak. Wikipedia: leichteste Route, AD; Bergwelten und zermatt.swiss: anspruchsvoller Normalweg; SummitPost (nach Waeber): AD, G 6, UIAA III, rund 5 Stunden vom Biwak, ein anderer Auszug AD, III, 4 bis 5 Stunden, Abstieg zum Mischabeljoch 3,5 bis 4 Stunden. Einen Versuch am Südostgrat machten 1876 J. Jackson mit Christian und Ulrich Almer (SummitPost), die erste vollständige Begehung ist in keiner gelesenen Quelle genannt, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1898). Wegen der Länge und Härte wird der Berg selten bestiegen (zermatt.swiss). Alle Zwischenpunkte und Zwischenhöhen sind geschätzt, nur Biwak (3851 m) und Gipfel sind in den Quellen. Die Lage des Mischabeljoch-Biwaks (3851 m bei SummitPost, an anderer Stelle 3861 m) ist geschätzt, keine gelesene Quelle nennt Koordinaten. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
+    "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
+    "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "Abruf https://summitpost.org/t-schhorn/150704"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TAESCHHORN_KINFLANKE",
+   "name": "Kinflanke (Nordwestflanke, Erstbesteigungsweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1862,
+   "erstbegeher": "John Llewelyn Davies und J. W. Hayward mit Stefan und Johann Zumtaugwald und Peter-Josef Summermatter, 30. Juli 1862",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+ (Wikipedia, Gletscherzunge), PD+ (SummitPost, Nordwestflanke)",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Kinhütte",
+     "lat": 46.0905,
+     "lon": 7.8085,
+     "z": 2584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kingletscher",
+     "lat": 46.08774,
+     "lon": 7.82799,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestflanke",
+     "lat": 46.08533,
+     "lon": 7.84504,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Täschhorn",
+     "lat": 46.08361,
+     "lon": 7.85722,
+     "z": 4491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Kingletscher",
+     "von_z": 2584,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/T%C3%A4schhorn"
+    },
+    {
+     "name": "Zungenförmiger Gletscher an der Nordwestflanke bis zum Fuß der Steilstufe",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/T%C3%A4schhorn"
+    },
+    {
+     "name": "Steile Gletscherzunge und Firnflanke zum Gipfel, klassische Schnee- und Eistour",
+     "von_z": 3700,
+     "bis_z": 4491,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/T%C3%A4schhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "https://www.bergwelten.com/a/bergportrait-taeschhorn-4-491-m",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/taeschhorn/reviews",
+    "https://zermatt.swiss/Media/Attraktionen/Taeschhorn",
+    "https://summitpost.org/t-schhorn/150704"
+   ],
+   "offen": "Kinflanke (Nordwestflanke), Weg der Erstbesteigung am 30. Juli 1862 durch John Llewelyn Davies und J. W. Hayward mit Stefan und Johann Zumtaugwald und Peter-Josef Summermatter, Start um Mitternacht in Randa (Wikipedia, Bergwelten, via-ferrata.de; zermatt.swiss nennt den 31. Juli). Wikipedia: die Gletscherzunge in der Nordwestwand (Kin Face), AD+, klassische Schnee- und Eistour; SummitPost: Nordwestflanke PD+, G 5, II+, rund 6 Stunden von der Domhütte, auch von der wiederaufgebauten Kinhütte (2584 m); Bergwelten: steile Kinflanke als Abstiegsalternative zur Domhütte. Weder Zwischenhöhen noch Neigungen sind gelesen, die Linie, die Lage der Kinhütte (geschätzt, Höhe nach SummitPost) und der Abschnitte sind geschätzt. Die Erstbesteiger starteten in Randa (1407 m), die Linie beginnt hier an der Kinhütte. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
+    "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
+    "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "Abruf https://summitpost.org/t-schhorn/150704"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAESCHHORN_NORTHWEST_SIDE_FROM_DOMHUETTE",
+   "name": "Nordwestflanke von der Domhütte",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+, II+ (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Domhütte",
+     "lat": 46.10278,
+     "lon": 7.81769,
+     "z": 2940,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestflanke",
+     "lat": 46.0932,
+     "lon": 7.83746,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwestflanke",
+     "lat": 46.08649,
+     "lon": 7.85129,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Täschhorn",
+     "lat": 46.08361,
+     "lon": 7.85722,
+     "z": 4491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Domhütte zum Gletscher, nur nach den Zeitangaben skizziert",
+     "von_z": 2940,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Nordwestflanke, Fels und Firn II+, nur skizziert",
+     "von_z": 3600,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Obere Flanke zum Gipfel, nur skizziert",
+     "von_z": 4200,
+     "bis_z": 4491,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/t-schhorn/150704",
+    "https://www.refuges.info/point/2267/refuge-garde/Domhtte/"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost (nach Waeber): Nordwestflanke PD+, G 5, UIAA II+, rund 6 Stunden von der Domhütte (2940 m). Die Quelle nennt weder Verlauf noch Höhen noch Erstbegeher, die Domhütte liegt nach refuges.info bei 46.10278 / 7.81769 (Luftbild), die Linie unten ist eine Skizze, alle Zwischenlagen, Höhen und Neigungen sind geschätzt. Die Platzhalterliste nennt 1905, das ist nicht bestätigt. Ob diese Route mit der Kinflanke dieselbe Linie meint, ist offen, beide laufen an der Nordwestflanke. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
+    "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
+    "Abruf https://summitpost.org/t-schhorn/150704",
+    "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TAESCHHORN_TEUFELSGRAT",
+   "name": "Teufelsgrat (Westsüdwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1887,
+   "erstbegeher": "Joseph Andermatten und E. Mummery",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+, IV (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kinhorn",
+     "lat": 46.0805,
+     "lon": 7.833,
+     "z": 3752,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Gratfelsen",
+     "lat": 46.08159,
+     "lon": 7.84148,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Gratturm",
+     "lat": 46.08252,
+     "lon": 7.84874,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Täschhorn",
+     "lat": 46.08361,
+     "lon": 7.85722,
+     "z": 4491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westsüdwestgrat vom Kinhorn über Türme und Scharten, Kletterei bis IV",
+     "von_z": 3752,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Langer Gratabschnitt, etwa 2 km Gesamtlänge, IV",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Obere Gratfelsen mit Schnee zum Gipfel",
+     "von_z": 4200,
+     "bis_z": 4491,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/t-schhorn/150704",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/taeschhorn",
+    "https://zermatt.swiss/Media/Attraktionen/Taeschhorn",
+    "https://en.wikipedia.org/wiki/T%C3%A4schhorn"
+   ],
+   "offen": "Teufelsgrat (Westsüdwestgrat). SummitPost (nach Waeber): AD+, G 9, UIAA IV, rund 8 bis 10 Stunden von der Kinlücke (nicht von der Täschhütte, wie saas-fee.ch den Ausgangspunkt nennt), rund 2 km lang, Kinhorn (3752 m) ist ein Nebengipfel am Grat. Erstbegehung 1887 durch Joseph Andermatten und E. Mummery (SummitPost, nur diese Quelle). Der Zustieg zur Kinlücke ist nicht eingetragen, die Linie beginnt am Kinhorn, Lage und Zwischenhöhen sind geschätzt, die Längenaufteilung der Abschnitte ist geschätzt. Der Teufelsgrat gilt als legendär und lang (zermatt.swiss). Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führer. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
+    "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
+    "Abruf https://summitpost.org/t-schhorn/150704",
+    "Abruf https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/taeschhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TAESCHHORN_TAESCHHORN_DOM_TRAVERSE",
+   "name": "Täschhorn-Dom-Überschreitung vom Mischabeljoch-Biwak",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1895,
+   "erstbegeher": "O. Jones und E. Furrer, 3. September 1895",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabeljoch-Biwak",
+     "lat": 46.077,
+     "lon": 7.867,
+     "z": 3851,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 46.07931,
+     "lon": 7.86358,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratfelsen",
+     "lat": 46.08163,
+     "lon": 7.86015,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Täschhorn Hauptgipfel",
+     "lat": 46.08361,
+     "lon": 7.85722,
+     "z": 4491,
+     "genau": "belegt"
+    },
+    {
+     "name": "Domjoch",
+     "lat": 46.08825,
+     "lon": 7.85796,
+     "z": 4278,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dom",
+     "lat": 46.09391,
+     "lon": 7.85886,
+     "z": 4545,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat über Felsstufen und Platten, Kletterei bis III",
+     "von_z": 3851,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Grat im festen Fels, III",
+     "von_z": 4050,
+     "bis_z": 4280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Obere Gratfelsen mit Schnee und Eis zum Gipfel",
+     "von_z": 4280,
+     "bis_z": 4491,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Vom Täschhorn hinunter zum Domjoch, steil und heikel, Fels mit Schnee und Eis, eine Felsstufe im Abstieg",
+     "von_z": 4491,
+     "bis_z": 4278,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tasch-dom-traverse/737522"
+    },
+    {
+     "name": "Domgrat vom Domjoch zum Dom, einige hundert Meter steil und gefährlich, lose Türme, keine sicheren Standplätze, oben fester Fels",
+     "von_z": 4278,
+     "bis_z": 4545,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tasch-dom-traverse/737522"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/tasch-dom-traverse/737522",
+    "https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "https://summitpost.org/t-schhorn/150704"
+   ],
+   "offen": "Täschhorn-Dom-Überschreitung (Domgrat von der Südseite). Erste Überschreitung am 3. September 1895 durch O. Jones und E. Furrer (SummitPost). SummitPost: AD, Fels III, 4 bis 6 Stunden nur für die Überschreitung (Täschhorn bis Domjoch 1 bis 2 Stunden, Domjoch bis Dom 3 bis 4 Stunden), dazu 4 bis 5 Stunden für den Südgrat des Täschhorns und 2 bis 3 Stunden Abstieg zur Domhütte; Grat über 1 km lang und ganz über 4000 m, Fels sehr lose, schwere Ausgesetztheit, zeitweise Wächten an der Westseite. Martin Moran: „eine der anspruchsvollsten Grandes Courses der Alpen“ (Wikipedia). Abstiegsmöglichkeiten: Normalweg über die Nordflanke zur Domhütte (leicht) oder Festigrat. Das Domjoch ist in den gelesenen Quellen ohne Höhe, 4278 m folgt aus 4491 m minus der Schartenhöhe 213 m (Wikipedia), die Lage ist geschätzt. Der Weg geht vom Täschhorn runter zum Domjoch. Die Platzhalterliste nennt 1903 (Täschhorn) und 1915 (Dom), beides ist nicht bestätigt. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führer. Die Lage des Mischabeljoch-Biwaks (3851 m bei SummitPost, an anderer Stelle 3861 m) ist geschätzt, keine gelesene Quelle nennt Koordinaten. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
+    "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
+    "Abruf https://summitpost.org/tasch-dom-traverse/737522",
+    "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAESCHHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Mischabelgrat vom Mischabeljoch-Biwak",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III (SummitPost, Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabeljoch-Biwak",
+     "lat": 46.077,
+     "lon": 7.867,
+     "z": 3851,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 46.07931,
+     "lon": 7.86358,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratfelsen",
+     "lat": 46.08163,
+     "lon": 7.86015,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Täschhorn",
+     "lat": 46.08361,
+     "lon": 7.85722,
+     "z": 4491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat über Felsstufen und Platten, Kletterei bis III",
+     "von_z": 3851,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Grat im festen Fels, III",
+     "von_z": 4050,
+     "bis_z": 4280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Obere Gratfelsen mit Schnee und Eis zum Gipfel",
+     "von_z": 4280,
+     "bis_z": 4491,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "https://summitpost.org/t-schhorn/150704",
+    "https://zermatt.swiss/Media/Attraktionen/Taeschhorn",
+    "https://www.bergwelten.com/a/bergportrait-taeschhorn-4-491-m",
+    "https://www.bergwelten.com/t/b/39060"
+   ],
+   "offen": "Wikipedia: leichteste Route ist der Südsüdostgrat mit AD. Gleiche Linie wie ROUTE_TAESCHHORN_MISCHABELGRAT.",
+   "gesucht": [
+    "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
+    "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
+    "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "Abruf https://summitpost.org/t-schhorn/150704"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_TAESCHHORN_MISCHABELGRAT"
+  },
+  {
+   "id": "MM_NEU_TAESCHHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Mischabelgrat zum Mischabeljoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III (SummitPost, Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabeljoch-Biwak",
+     "lat": 46.077,
+     "lon": 7.867,
+     "z": 3851,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 46.07931,
+     "lon": 7.86358,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratfelsen",
+     "lat": 46.08163,
+     "lon": 7.86015,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Täschhorn",
+     "lat": 46.08361,
+     "lon": 7.85722,
+     "z": 4491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostgrat über Felsstufen und Platten, Kletterei bis III",
+     "von_z": 3851,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Grat im festen Fels, III",
+     "von_z": 4050,
+     "bis_z": 4280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    },
+    {
+     "name": "Obere Gratfelsen mit Schnee und Eis zum Gipfel",
+     "von_z": 4280,
+     "bis_z": 4491,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/t-schhorn/150704"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "https://summitpost.org/t-schhorn/150704",
+    "https://zermatt.swiss/Media/Attraktionen/Taeschhorn",
+    "https://www.bergwelten.com/a/bergportrait-taeschhorn-4-491-m",
+    "https://www.bergwelten.com/t/b/39060"
+   ],
+   "offen": "Abstieg vom Gipfel zum Mischabeljoch 3,5 bis 4 Stunden (Wikipedia, runter). Eine Alternative ist früh im Jahr die steile Kinflanke zur Domhütte (Bergwelten). Gleiche Linie wie ROUTE_TAESCHHORN_MISCHABELGRAT.",
+   "gesucht": [
+    "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
+    "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
+    "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn",
+    "Abruf https://summitpost.org/t-schhorn/150704"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_TAESCHHORN_MISCHABELGRAT"
+  }
+ ]
+}
