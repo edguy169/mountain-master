@@ -1,11 +1,25 @@
 # Auftrag Routenrecherche Welle 1
 
-Nur Recherche, kein Bau. **Stand 20.12.2026 abends:** Der erste Durchgang war zu ungenau. Freigegeben ist nur Stück 1.1 Khumbu, neu und nach den Regeln vom Ende von `FORMAT_RECHERCHE.md`. Danach wird geprüft, dann kommt der Rest.
+Nur Recherche, kein Bau. **Stand 21.12.2026:** Stück 1.1 Khumbu ist neu gemacht und geprüft, so ist es richtig. Der Auftraggeber hat die nächste Runde freigegeben. Bis zu drei Chats arbeiten gleichzeitig, jeder nur an seinem Block. Die Dateien aus dem ersten Durchgang vom 20.12.2026 (Stücke 1.2, 2.1, 2.2) sind nicht brauchbar. Sie werden neu gemacht und überschrieben, nichts davon übernehmen.
+
+| Block | Stücke | Stand |
+|---|---|---|
+| A Himalaya | 1.2, 7.1, 8.1, 9.1 | freigegeben 21.12.2026 |
+| B Karakorum | 2.1, 2.2 | freigegeben 21.12.2026 |
+| C Dolomiten | 4.1, 4.2 | freigegeben 21.12.2026 |
+| Nacharbeit 3.2 | die 20 Nachbarberge um Eiger, Mönch und Jungfrau, dazu Nachbesserungen dort | wartet |
+| D Mont Blanc | 3.1 | wartet |
+| E Wallis und Berner Oberland | 3.3, 3.4, 3.5 | wartet |
+| F Patagonien | 6.1, 13.1 | wartet |
+| G Alaska | 10.1, 11.1, 12.1 | wartet |
+| H bis K | Rest des Grundspiels aus `recherche/LISTE_GRUNDSPIEL.md` | wartet |
+| L | die 21 Abenteuer (P331) | wartet |
+
+Weil mehrere Chats gleichzeitig arbeiten, ändern sie dieselben Dateien `recherche/LISTE_WELLE1.md` und `STAND.md`. Vor jedem Hochladen den neuen Stand holen (`git pull --rebase`). Gibt es einen Konflikt, den neuen Stand nehmen und nur die eigenen Häkchen und die eigene Zeile wieder eintragen.
 
 ## Was zu tun ist
 
-1. **Nacharbeit an Eiger, Mönch und Jungfrau** (`recherche/massiv_06/`). `python3 recherche/pruefen_recherche.py recherche/massiv_06/*.json` meldet Fehler. Alle beheben, `vor_1963` überall eintragen und an Mönch und Jungfrau die fehlenden Jahre und Erstbegeher nach den neuen Regeln noch einmal suchen.
-2. **`recherche/LISTE_WELLE1.md` von oben nach unten abarbeiten.** 18 Stücke, 241 Ziele, 1.089 Einträge. Je Ziel eine Datei an dem Ort, der in der Liste steht, nach `recherche/FORMAT_RECHERCHE.md` mit allen Ergänzungen am Ende.
+1. **Nur die Stücke des eigenen Blocks** aus `recherche/LISTE_WELLE1.md` abarbeiten, in der Reihenfolge der Liste. Je Ziel eine Datei an dem Ort, der in der Liste steht, nach `recherche/FORMAT_RECHERCHE.md` mit allen Ergänzungen am Ende.
 
 ## Je Ziel
 
