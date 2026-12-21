@@ -1,0 +1,600 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE",
+ "name": "Dômes de Miage",
+ "hoehe": 3673,
+ "lat": 45.81583,
+ "lon": 6.8,
+ "gestein": [
+  {
+   "was": "Dômes de Miage, Schneegrat mit Felsstellen",
+   "gestein": "Fels, Gesteinsart in den gelesenen Quellen nicht genannt",
+   "fest": null,
+   "quelle": "https://summitpost.org/mountain/151718"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hauptdom der Dômes de Miage",
+   "lat": 45.81583,
+   "lon": 6.8,
+   "z": 3673,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/D%C3%B4mes_de_Miage"
+  },
+  {
+   "art": "scharte",
+   "name": "Col des Dômes",
+   "lat": 45.81389,
+   "lon": 6.80028,
+   "z": 3564,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/151718"
+  },
+  {
+   "art": "markant",
+   "name": "Aiguille de la Bérangère",
+   "lat": 45.8034,
+   "lon": 6.7786,
+   "z": 3425,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/b-rang-re-aiguille-de-la/151726"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge des Conscrits",
+   "lat": 45.78706,
+   "lon": 6.76685,
+   "z": 2602,
+   "genau": "belegt",
+   "baujahr": 1997,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/338/refuge-garde/refuge-des-Conscrits/en/geo:45.78695,6.76605"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Durier",
+   "lat": 45.82778,
+   "lon": 6.81806,
+   "z": 3358,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.guides-mont-blanc.com/wp-content/uploads/2022/09/FT-EN-Dome-de-Miage-par-Durier-2023.pdf"
+  }
+ ],
+ "bemerkung_orte": "Refuge des Conscrits (2602 m, 1997 wieder aufgebaut, die alte Hütte lag höher und weiter östlich, nach refuges.info) und Refuge Durier (3358 m nach guides-mont-blanc, Baujahr nicht gefunden). Die alte Cabane des Conscrits (2730 m) ist zerstört und nicht eingetragen.",
+ "bemerkung_fehlend": "Nicht gefunden wurden das Baujahr der Durier-Hütte, die Linie von Colemans Erstbesteigung 1858 und das Datum der ersten Überschreitung. Die Nordwestseite mit mehreren Routen (Nordwestgrat AD, Bosviel und Estivin 19. September 1895, Nordwestcouloir AD, 400 m, Henry und Mussillon 3. Juni 1960, Nordwestseite IV Sonniers und Chappeland 5. Juli 1937, Nordnordwestseite IV Grillon und Denis 3. August 1957, Nordwestwand D+ Gabarrou und Colin 12. September 1974) steht nach SummitPost nur mit Grad und Datum da und ist nicht eingetragen, weil keine Linie gelesen wurde.",
+ "routen": [
+  {
+   "id": "ROUTE_DOMES_DE_MIAGE_NORMAL_ROUTE_VIA_COL_DES_DOMES_AND_AIGUILLE_DE_LA_BERANGERE",
+   "name": "Normalweg von der Conscrits-Hütte über den Col des Dômes zum Hauptdom",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1858,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Edmond Thomas Coleman mit Frédéric Mollard und Joseph Jacquemont am 2. September 1858 (Wikipedia, Erstbesteigung des Berges, Linie nicht belegt)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (Wikipedia, altituderando, i-trekkings)",
+   "grad_uiaa": "Fels I, Eis 32 Grad, geschätzt",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Conscrits",
+     "lat": 45.78706,
+     "lon": 6.76685,
+     "z": 2602,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Gletscher de Tré-la-Tête",
+     "lat": 45.79639,
+     "lon": 6.78806,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz unter dem Col Infranchissable",
+     "lat": 45.80778,
+     "lon": 6.8,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Dômes",
+     "lat": 45.81389,
+     "lon": 6.80028,
+     "z": 3564,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptdom der Dômes de Miage (Ostdôme)",
+     "lat": 45.81583,
+     "lon": 6.8,
+     "z": 3673,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Hüttenweg auf Moränenpfad zum Gletscher, Neigung geschätzt",
+     "von_z": 2602,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m"
+    },
+    {
+     "name": "Auf dem Gletscher de Tré-la-Tête hinauf, großen Séracs ausweichend, zum Absatz, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m"
+    },
+    {
+     "name": "Vom Absatz nach Nordwesten zum Col des Dômes, etwas steiler, Neigung geschätzt (Quelle nennt 35, ohne klare Einheit)",
+     "von_z": 3280,
+     "bis_z": 3564,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.i-trekkings.net/?p=11798"
+    },
+    {
+     "name": "Vom Col des Dômes auf dem Schneegrat östlich zum Hauptdom, Neigung geschätzt",
+     "von_z": 3564,
+     "bis_z": 3673,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151718"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/D%C3%B4mes_de_Miage",
+    "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m",
+    "https://www.i-trekkings.net/?p=11798",
+    "https://summitpost.org/mountain/151718",
+    "https://www.summitpost.org/view_object.php?object_id=151718",
+    "https://www.refuges.info/point/338/refuge-garde/refuge-des-Conscrits/en/geo:45.78695,6.76605",
+    "https://hautesavoiemontblanc-tourisme.com/offres/refuge-des-conscrits-les-contamines-montjoie-fr-5830150/"
+   ],
+   "gesucht": [
+    "Dômes de Miage traversée refuge des Conscrits Col des Dômes Durier PD arête description heures Dôme de Neige Tré-la-Tête",
+    "Refuge des Conscrits Dômes de Miage histoire construction année 2602 m Tré-la-Tête Contamines",
+    "Dômes de Miage première ascension 1858 Coleman Mollard Jacquemont Durier traversée AD arête Dôme principal"
+   ],
+   "offen": "Wikipedia beschreibt als Normalroute den Weg von der Hütte über den Gletscher zum Col des Dômes und weiter auf dem Grat bis zur Bérangère, SummitPost sagt, die übliche Überschreitung erreiche den Hauptdom nicht (der Ostdôme jenseits des Col ist 3 m höher als der Westdôme). Hier ist nur der Aufstieg zum Ostdôme (3673 m) eingetragen, die Überschreitung nach Westen über die Domes 3633 und 3670 bis zur Aiguille de la Bérangère (3425 m, Lage 45,8034 Nord 6,7786 Ost nach SummitPost) ist nicht modelliert, weil die Route am höchsten Punkt endet. Die Hütte liegt nach refuges.info auf 45,78695 Nord, 6,76605 Ost, Höhe 2602 m (FFCAM), 2595 m (Visorando), 2580 m (planetmountain). Die Mittelpunkte und Neigungen sind aus dem Höhengitter geschätzt, das auf den Graten bis zu 90 m zu tief liest. Das Jahr 1858 gilt für den Berg, die Linie von Coleman ist nicht gelesen."
+  },
+  {
+   "id": "ROUTE_DOMES_DE_MIAGE_COMPLETE_DOMES_DE_MIAGE_TRAVERSE_TO_REFUGE_DURIER",
+   "name": "Vollständige Überschreitung der Dômes, Ostende von der Durier-Hütte zum Hauptdom",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Wikipedia, Überschreitung von Ende zu Ende), Felsstelle II+ bis III (guides-mont-blanc)",
+   "grad_uiaa": "Fels III, Eis 32 Grad, geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Durier am Col de Miage",
+     "lat": 45.82778,
+     "lon": 6.81806,
+     "z": 3358,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3580 am Grat, hier treffen sich die Grate von Dômes, Durier und Tré-la-Tête",
+     "lat": 45.81694,
+     "lon": 6.80667,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Ostdôme",
+     "lat": 45.8164,
+     "lon": 6.8035,
+     "z": 3672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptdom der Dômes de Miage (Ostdôme)",
+     "lat": 45.81583,
+     "lon": 6.8,
+     "z": 3673,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Durier-Gebäude auf dem Grat des Col de Miage, kurze Felspassage, II+ bis III",
+     "von_z": 3358,
+     "bis_z": 3450,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.guides-mont-blanc.com/wp-content/uploads/2022/09/FT-EN-Dome-de-Miage-par-Durier-2023.pdf"
+    },
+    {
+     "name": "Auf dem Schneegrat zum Punkt 3580, Neigung geschätzt",
+     "von_z": 3450,
+     "bis_z": 3580,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides-mont-blanc.com/en/?p=30054"
+    },
+    {
+     "name": "Schnee- und Mischgrat zum fünften Dôme (3672 m) und zum Ostdôme (3673 m), Neigung geschätzt",
+     "von_z": 3580,
+     "bis_z": 3673,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides-mont-blanc.com/en/?p=30054"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/D%C3%B4mes_de_Miage",
+    "https://www.guides-mont-blanc.com/wp-content/uploads/2022/09/FT-EN-Dome-de-Miage-par-Durier-2023.pdf",
+    "https://guides-mont-blanc.com/en/?p=30054",
+    "https://www.guides-mont-blanc.com/en/excursions-voyages/domes-de-miage-by-durier/",
+    "https://summitpost.org/mountain/151718"
+   ],
+   "gesucht": [
+    "Dômes de Miage traversée refuge des Conscrits Col des Dômes Durier PD arête description heures Dôme de Neige Tré-la-Tête",
+    "Refuge des Conscrits Dômes de Miage histoire construction année 2602 m Tré-la-Tête Contamines",
+    "Dômes de Miage première ascension 1858 Coleman Mollard Jacquemont Durier traversée AD arête Dôme principal"
+   ],
+   "offen": "Die Überschreitung von der Conscrits-Hütte zur Durier-Hütte läuft nach Wikipedia von West nach Ost, hier ist nur der Teil von der Durier-Hütte (3358 m nach guides-mont-blanc) zum Hauptdom (3673 m) eingetragen, also die Gegenrichtung des letzten Stücks. Datum und Erstbegeher der Überschreitung sind nicht gefunden. Die Felspassage am Anfang (II+ nach der Tourenbeschreibung, III nach der Webseite) ist als kurzer Abschnitt von 3358 bis 3450 m geschätzt. Die Lage des Punkts 3580 ist aus dem Höhengitter geschätzt (Summitpost nennt ihn als Treffpunkt der Grate). Die Hütte liegt etwas höher als der Col de Miage (3342 m, Freytag und Berndt)."
+  },
+  {
+   "id": "MM_NEU_DOMES_DE_MIAGE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg über den Col des Dômes zum Hauptdom",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1858,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (Wikipedia, altituderando, i-trekkings)",
+   "grad_uiaa": "Fels I, Eis 32 Grad, geschätzt",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Conscrits",
+     "lat": 45.78706,
+     "lon": 6.76685,
+     "z": 2602,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Gletscher de Tré-la-Tête",
+     "lat": 45.79639,
+     "lon": 6.78806,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz unter dem Col Infranchissable",
+     "lat": 45.80778,
+     "lon": 6.8,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Dômes",
+     "lat": 45.81389,
+     "lon": 6.80028,
+     "z": 3564,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptdom der Dômes de Miage (Ostdôme)",
+     "lat": 45.81583,
+     "lon": 6.8,
+     "z": 3673,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Hüttenweg auf Moränenpfad zum Gletscher, Neigung geschätzt",
+     "von_z": 2602,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m"
+    },
+    {
+     "name": "Auf dem Gletscher de Tré-la-Tête hinauf, großen Séracs ausweichend, zum Absatz, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m"
+    },
+    {
+     "name": "Vom Absatz nach Nordwesten zum Col des Dômes, etwas steiler, Neigung geschätzt (Quelle nennt 35, ohne klare Einheit)",
+     "von_z": 3280,
+     "bis_z": 3564,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.i-trekkings.net/?p=11798"
+    },
+    {
+     "name": "Vom Col des Dômes auf dem Schneegrat östlich zum Hauptdom, Neigung geschätzt",
+     "von_z": 3564,
+     "bis_z": 3673,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151718"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/D%C3%B4mes_de_Miage",
+    "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m",
+    "https://www.i-trekkings.net/?p=11798",
+    "https://summitpost.org/mountain/151718",
+    "https://www.summitpost.org/view_object.php?object_id=151718",
+    "https://www.refuges.info/point/338/refuge-garde/refuge-des-Conscrits/en/geo:45.78695,6.76605",
+    "https://hautesavoiemontblanc-tourisme.com/offres/refuge-des-conscrits-les-contamines-montjoie-fr-5830150/"
+   ],
+   "gesucht": [
+    "Dômes de Miage traversée refuge des Conscrits Col des Dômes Durier PD arête description heures Dôme de Neige Tré-la-Tête",
+    "Refuge des Conscrits Dômes de Miage histoire construction année 2602 m Tré-la-Tête Contamines",
+    "Dômes de Miage première ascension 1858 Coleman Mollard Jacquemont Durier traversée AD arête Dôme principal"
+   ],
+   "offen": "Wikipedia beschreibt als Normalroute den Weg von der Hütte über den Gletscher zum Col des Dômes und weiter auf dem Grat bis zur Bérangère, SummitPost sagt, die übliche Überschreitung erreiche den Hauptdom nicht (der Ostdôme jenseits des Col ist 3 m höher als der Westdôme). Hier ist nur der Aufstieg zum Ostdôme (3673 m) eingetragen, die Überschreitung nach Westen über die Domes 3633 und 3670 bis zur Aiguille de la Bérangère (3425 m, Lage 45,8034 Nord 6,7786 Ost nach SummitPost) ist nicht modelliert, weil die Route am höchsten Punkt endet. Die Hütte liegt nach refuges.info auf 45,78695 Nord, 6,76605 Ost, Höhe 2602 m (FFCAM), 2595 m (Visorando), 2580 m (planetmountain). Die Mittelpunkte und Neigungen sind aus dem Höhengitter geschätzt, das auf den Graten bis zu 90 m zu tief liest. Das Jahr 1858 gilt für den Berg, die Linie von Coleman ist nicht gelesen.",
+   "gleich_wie": "ROUTE_DOMES_DE_MIAGE_NORMAL_ROUTE_VIA_COL_DES_DOMES_AND_AIGUILLE_DE_LA_BERANGERE"
+  },
+  {
+   "id": "MM_NEU_DOMES_DE_MIAGE_ABSTIEG",
+   "name": "Abstieg: Normalweg über den Col des Dômes zur Conscrits-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (Wikipedia, altituderando, i-trekkings)",
+   "grad_uiaa": "Fels I, Eis 32 Grad, geschätzt",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Conscrits",
+     "lat": 45.78706,
+     "lon": 6.76685,
+     "z": 2602,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Gletscher de Tré-la-Tête",
+     "lat": 45.79639,
+     "lon": 6.78806,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz unter dem Col Infranchissable",
+     "lat": 45.80778,
+     "lon": 6.8,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Dômes",
+     "lat": 45.81389,
+     "lon": 6.80028,
+     "z": 3564,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptdom der Dômes de Miage (Ostdôme)",
+     "lat": 45.81583,
+     "lon": 6.8,
+     "z": 3673,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Hüttenweg auf Moränenpfad zum Gletscher, Neigung geschätzt",
+     "von_z": 2602,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m"
+    },
+    {
+     "name": "Auf dem Gletscher de Tré-la-Tête hinauf, großen Séracs ausweichend, zum Absatz, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m"
+    },
+    {
+     "name": "Vom Absatz nach Nordwesten zum Col des Dômes, etwas steiler, Neigung geschätzt (Quelle nennt 35, ohne klare Einheit)",
+     "von_z": 3280,
+     "bis_z": 3564,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.i-trekkings.net/?p=11798"
+    },
+    {
+     "name": "Vom Col des Dômes auf dem Schneegrat östlich zum Hauptdom, Neigung geschätzt",
+     "von_z": 3564,
+     "bis_z": 3673,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151718"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/D%C3%B4mes_de_Miage",
+    "https://www.altituderando.com/Domes-de-Miage-Dome-Central-3633m-et-Dome-Occidental-3670m",
+    "https://www.i-trekkings.net/?p=11798",
+    "https://summitpost.org/mountain/151718",
+    "https://www.summitpost.org/view_object.php?object_id=151718",
+    "https://www.refuges.info/point/338/refuge-garde/refuge-des-Conscrits/en/geo:45.78695,6.76605",
+    "https://hautesavoiemontblanc-tourisme.com/offres/refuge-des-conscrits-les-contamines-montjoie-fr-5830150/"
+   ],
+   "gesucht": [
+    "Dômes de Miage traversée refuge des Conscrits Col des Dômes Durier PD arête description heures Dôme de Neige Tré-la-Tête",
+    "Refuge des Conscrits Dômes de Miage histoire construction année 2602 m Tré-la-Tête Contamines",
+    "Dômes de Miage première ascension 1858 Coleman Mollard Jacquemont Durier traversée AD arête Dôme principal"
+   ],
+   "offen": "Wikipedia beschreibt als Normalroute den Weg von der Hütte über den Gletscher zum Col des Dômes und weiter auf dem Grat bis zur Bérangère, SummitPost sagt, die übliche Überschreitung erreiche den Hauptdom nicht (der Ostdôme jenseits des Col ist 3 m höher als der Westdôme). Hier ist nur der Aufstieg zum Ostdôme (3673 m) eingetragen, die Überschreitung nach Westen über die Domes 3633 und 3670 bis zur Aiguille de la Bérangère (3425 m, Lage 45,8034 Nord 6,7786 Ost nach SummitPost) ist nicht modelliert, weil die Route am höchsten Punkt endet. Die Hütte liegt nach refuges.info auf 45,78695 Nord, 6,76605 Ost, Höhe 2602 m (FFCAM), 2595 m (Visorando), 2580 m (planetmountain). Die Mittelpunkte und Neigungen sind aus dem Höhengitter geschätzt, das auf den Graten bis zu 90 m zu tief liest. Das Jahr 1858 gilt für den Berg, die Linie von Coleman ist nicht gelesen.",
+   "gleich_wie": "ROUTE_DOMES_DE_MIAGE_NORMAL_ROUTE_VIA_COL_DES_DOMES_AND_AIGUILLE_DE_LA_BERANGERE"
+  }
+ ]
+}
