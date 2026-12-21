@@ -2,9 +2,9 @@
 
 Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/massivliste.json`. Das sind die 27 Karten des Grundspiels (P329), die nicht in Welle 1 sind: 27 Stücke, 119 Ziele, 448 Einträge. Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUFTRAG_WELLE1.md`, `recherche/FORMAT_RECHERCHE.md` mit allen Ergänzungen am Ende). Bearbeitet wird nur der Block, der freigegeben ist. Ist ein Ziel fertig und hochgeladen, aus `[ ]` ein `[x]` machen. Die Zahl ist die Zahl der Einträge in `daten/routen.json`. Bei 0 alle echten Routen selbst suchen.
 
-**Was recherchiert wird (P319).** In den Achttausender-Stücken alle echten Routen, dazu leichtester Weg und Abstieg. In den Alpen und in den USA alle Routen, die eine große Wand ab rund 300 m ganz durchsteigen und deren Verlauf bekannt ist, dazu leichtester Weg und Abstieg, und alle Einträge aus `daten/routen.json`.
+**Was recherchiert wird (P319).** Jedes Ziel auf der Liste bekommt echte Routen. In den Achttausender-Stücken alle echten Routen, dazu leichtester Weg und Abstieg. In den Alpen und in den USA alle Routen, die eine große Wand ab rund 300 m ganz durchsteigen und deren Verlauf bekannt ist, dazu leichtester Weg und Abstieg, und alle Einträge aus `daten/routen.json`.
 
-**Klettergärten (P319).** In den Stücken 39.1, 183.1 und 187.1 kommen je Fels die bekanntesten Routen hinein, höchstens zehn, jede mit Verlauf, Grad, Jahr und Erstbegehern wie sonst auch. Ein Ziel mit `NEU|` im Namen ist ein Fels oder eine Felsgruppe, die noch keinen Eintrag hat. Die Felsen dort, die eigene Ziele sein sollten, kommen als eigene Datei dazu und stehen am Ende unter `neue_ziele` in der Datei des Ziels, zu dem sie gehören.
+**Klettergärten (P319).** In den Stücken 39.1, 183.1 und 187.1 und überall, wo es keine Wand ab rund 300 m gibt (zum Beispiel 23.1 Rax, 26.1 Alpstein, 28.1 und 29.1 Vercors und Chartreuse, 32.1 Grigna), kommen je Fels die bekanntesten Routen hinein, höchstens zehn, jede mit Verlauf, Grad, Jahr und Erstbegehern wie sonst auch. Ein Ziel mit `NEU|` im Namen ist ein Fels oder eine Felsgruppe, die noch keinen Eintrag hat. Die Felsen dort, die eigene Ziele sein sollten, kommen als eigene Datei dazu und stehen am Ende unter `neue_ziele` in der Datei des Ziels, zu dem sie gehören.
 
 # Block Achttausender
 

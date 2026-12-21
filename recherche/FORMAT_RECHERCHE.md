@@ -74,3 +74,7 @@ Die Stücke 1.1 bis 2.2 waren in rund 25 Minuten fertig und sind so nicht brauch
 - **Wegpunkte haben den Namen des Orts, an dem sie liegen, und dessen echte Höhe.** Der Gipfel ist immer der letzte. Endet eine Route vorher, steht `"endet_unter_gipfel":true` dabei. Dieselbe Stelle hat an allen Routen des Bergs dieselbe Höhe.
 - **Abschnitte beschreiben diese eine Route** mit echten Namen oder in Worten, was dort ist („Couloir unter dem Felsband“). Durchnummerierte Abschnitte sind verboten.
 - **Am Ende jedes Bergs** drei Angaben selbst noch einmal gegen die Quelle halten und das Ergebnis ins Commit schreiben.
+
+## Jedes Ziel bekommt Routen (21.12.2026, P319)
+
+Jedes Ziel auf einer Liste bekommt echte Routen, auch wenn in `daten/routen.json` dafür 0 steht. Hat ein Gebiet keine Wand ab rund 300 m, gilt dort die Regel der Klettergärten. Dann kommen die bekanntesten Routen je Wand hinein, höchstens zehn, jede mit Verlauf, Grad, Jahr und Erstbegehern.
