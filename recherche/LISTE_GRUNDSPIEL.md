@@ -1,0 +1,215 @@
+# Liste der Recherche für den Rest des Grundspiels
+
+Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/massivliste.json`. Das sind die 27 Karten des Grundspiels (P329), die nicht in Welle 1 sind: 27 Stücke, 119 Ziele, 448 Einträge. Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUFTRAG_WELLE1.md`, `recherche/FORMAT_RECHERCHE.md` mit allen Ergänzungen am Ende). Bearbeitet wird nur der Block, der freigegeben ist. Ist ein Ziel fertig und hochgeladen, aus `[ ]` ein `[x]` machen. Die Zahl ist die Zahl der Einträge in `daten/routen.json`. Bei 0 alle echten Routen selbst suchen.
+
+**Was recherchiert wird (P319).** Jedes Ziel auf der Liste bekommt echte Routen. In den Achttausender-Stücken alle echten Routen, dazu leichtester Weg und Abstieg. In den Alpen und in den USA alle Routen, die eine große Wand ab rund 300 m ganz durchsteigen und deren Verlauf bekannt ist, dazu leichtester Weg und Abstieg, und alle Einträge aus `daten/routen.json`.
+
+**Klettergärten (P319).** In den Stücken 39.1, 183.1 und 187.1 und überall, wo es keine Wand ab rund 300 m gibt (zum Beispiel 23.1 Rax, 26.1 Alpstein, 28.1 und 29.1 Vercors und Chartreuse, 32.1 Grigna), kommen je Fels die bekanntesten Routen hinein, höchstens zehn, jede mit Verlauf, Grad, Jahr und Erstbegehern wie sonst auch. Ein Ziel mit `NEU|` im Namen ist ein Fels oder eine Felsgruppe, die noch keinen Eintrag hat. Die Felsen dort, die eigene Ziele sein sollten, kommen als eigene Datei dazu und stehen am Ende unter `neue_ziele` in der Datei des Ziels, zu dem sie gehören.
+
+# Block Achttausender
+
+## Stück 108.1 Kangchenjunga und Janak (12 Ziele, 36 Einträge)
+
+- [ ] Jannu (7710 m), 11, `recherche/massiv_95/OBJ_HIMALAYA_KANCHENJUNGA_HIMAL_JANNU.json`
+- [ ] Kangchenjunga (8586 m), 7, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA.json`
+- [ ] Yalung Kang (8505 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG.json`
+- [ ] Kabru South (7318 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU_SOUTH.json`
+- [ ] Siniolchu (6888 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU.json`
+- [ ] Kangchenjunga South (8476 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_SOUTH.json`
+- [ ] Kangchenjunga Central (8473 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL.json`
+- [ ] Kabru (7412 m), 3, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU.json`
+- [ ] Jongsang (7462 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_JONGSANG.json`
+- [ ] Domo (7447 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO.json`
+- [ ] Nepal Peak (7177 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_NEPAL_PEAK.json`
+- [ ] Pandim (6691 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_PANDIM.json`
+
+## Stück 127.1 Manaslu Himal (4 Ziele, 14 Einträge)
+
+- [ ] Manaslu (8163 m), 7, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU.json`
+- [ ] Himalchuli (7893 m), 3, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_HIMALCHULI.json`
+- [ ] Ngadi Chuli (7871 m), 2, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_NGADI_CHULI.json`
+- [ ] Baudha (6672 m), 2, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_BAUDHA.json`
+
+## Stück 137.1 Langtang und Jugal (4 Ziele, 14 Einträge)
+
+- [ ] Shishapangma (8027 m), 5, `recherche/massiv_174/OBJ_HIMALAYA_JUGAL_HIMAL_SHISHAPANGMA.json`
+- [ ] Langtang Lirung (7227 m), 5, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_LANGTANG_LIRUNG.json`
+- [ ] Dorje Lakpa (6966 m), 2, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_DORJE_LAKPA.json`
+- [ ] Yala Peak (5500 m), 2, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_YALA_PEAK.json`
+
+# Block Ostalpen
+
+## Stück 14.1 Wetterstein und Karwendel (9 Ziele, 41 Einträge)
+
+- [ ] Birkkarspitze (2749 m), 0, `recherche/massiv_17/NEU|Karwendel|Birkkarspitze.json`
+- [ ] Grubenkarspitze (2663 m), 0, `recherche/massiv_17/NEU|Karwendel|Grubenkarspitze.json`
+- [ ] Lamsenspitze (2508 m), 0, `recherche/massiv_17/NEU|Karwendel|Lamsenspitze.json`
+- [ ] Schüsselkarspitze (2553 m), 15, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_SCHUSSELKARSPITZE.json`
+- [ ] Laliderer Spitze (2588 m), 8, `recherche/massiv_17/OBJ_ALPS_KARWENDEL_LALIDERER_SPITZE.json`
+- [ ] Zugspitze (2962 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ZUGSPITZE.json`
+- [ ] Oberreintalturm (2014 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_OBERREINTALTURM.json`
+- [ ] Hochwanner (2744 m), 3, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_HOCHWANNER.json`
+- [ ] Alpspitze (2628 m), 3, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ALPSPITZE.json`
+
+## Stück 15.1 Kaisergebirge (5 Ziele, 54 Einträge)
+
+- [ ] Bauernpredigtstuhl (2119 m), 4, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_BAUERNPREDIGTSTUHL.json`
+- [ ] Fleischbank (2186 m), 23, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_FLEISCHBANK.json`
+- [ ] Predigtstuhl (2116 m), 12, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_PREDIGTSTUHL.json`
+- [ ] Kleine Halt (2116 m), 9, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_KLEINE_HALT.json`
+- [ ] Totenkirchl (2190 m), 6, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_TOTENKIRCHL.json`
+
+## Stück 16.1 Berchtesgadener Alpen (3 Ziele, 15 Einträge)
+
+- [ ] Watzmann (2713 m), 6, `recherche/massiv_19/OBJ_ALPS_BERCHTESGADEN_ALPS_WATZMANN.json`
+- [ ] Hochkönig (2941 m), 5, `recherche/massiv_19/OBJ_ALPS_BERCHTESGADEN_ALPS_HOCHKONIG.json`
+- [ ] Hochkalter (2607 m), 4, `recherche/massiv_19/OBJ_ALPS_BERCHTESGADEN_ALPS_HOCHKALTER.json`
+
+## Stück 18.1 Stubaier Alpen, Wildspitze (7 Ziele, 9 Einträge)
+
+- [ ] Wilder Freiger (3418 m), 0, `recherche/massiv_21/NEU|Stubaier Alpen|Wilder Freiger.json`
+- [ ] Pflerscher Tribulaun (3097 m), 0, `recherche/massiv_21/NEU|Stubaier Alpen|Pflerscher Tribulaun.json`
+- [ ] Schlicker Seespitze (2804 m), 0, `recherche/massiv_21/NEU|Stubaier Alpen|Schlicker Seespitze.json`
+- [ ] Wildspitze (3768 m), 3, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WILDSPITZE.json`
+- [ ] Weißkugel (3738 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WEISSKUGEL.json`
+- [ ] Similaun (3606 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_SIMILAUN.json`
+- [ ] Zuckerhütl (3507 m), 2, `recherche/massiv_21/OBJ_ALPS_STUBAI_ALPS_ZUCKERHUTL.json`
+
+## Stück 18.2 Zillertaler Alpen, Großglockner (8 Ziele, 22 Einträge)
+
+- [ ] Großglockner (3798 m), 5, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSGLOCKNER.json`
+- [ ] Großvenediger (3657 m), 5, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSVENEDIGER.json`
+- [ ] Kleinglockner (3770 m), 2, `recherche/massiv_24/OBJ_ALPS_EASTERN_ALPS_GLOCKNER_GROUP_KLEINGLOCKNER.json`
+- [ ] Großes Wiesbachhorn (3564 m), 2, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSES_WIESBACHHORN.json`
+- [ ] Hochfeiler (3509 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_HOCHFEILER.json`
+- [ ] Großer Möseler (3480 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_GROSSER_MOSELER.json`
+- [ ] Olperer (3476 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_OLPERER.json`
+- [ ] Hochgall (3436 m), 2, `recherche/massiv_44/OBJ_ALPS_RIESERFERNER_GROUP_HOCHGALL.json`
+
+## Stück 20.1 Dachstein (4 Ziele, 14 Einträge)
+
+- [ ] Hoher Dachstein (2995 m), 7, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_HOHER_DACHSTEIN.json`
+- [ ] Großer Donnerkogel (2054 m), 3, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_GROSSER_DONNERKOGEL.json`
+- [ ] Strichkogel (2034 m), 2, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_STRICHKOGEL.json`
+- [ ] Gosauer Mandl (2011 m), 2, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_GOSAUER_MANDL.json`
+
+## Stück 21.1 Gesäuse und Hochschwab, Planspitze (2 Ziele, 7 Einträge)
+
+- [ ] Hochtor (2369 m), 0, `recherche/massiv_26/NEU|Gesäuse und Hochschwab|Hochtor.json`
+- [ ] Planspitze (2117 m), 7, `recherche/massiv_26/OBJ_ALPS_ENNSTAL_ALPS_PLANSPITZE.json`
+
+## Stück 23.1 Gesäuse und Hochschwab, Heukuppe (Rax) (1 Ziele, 0 Einträge)
+
+- [ ] Heukuppe (Rax) (2007 m), 0, `recherche/massiv_26/NEU|Gesäuse und Hochschwab|Heukuppe (Rax).json`
+
+# Block Westalpen und Südalpen
+
+## Stück 24.1 Ortler, Adamello und Brenta (8 Ziele, 48 Einträge)
+
+- [ ] Campanile Basso (2883 m), 14, `recherche/massiv_28/OBJ_ALPS_BRENTA_DOLOMITES_CAMPANILE_BASSO.json`
+- [ ] Ortler (3905 m), 11, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_ORTLER.json`
+- [ ] Crozzon di Brenta (3135 m), 8, `recherche/massiv_28/OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA.json`
+- [ ] Königspitze (3851 m), 5, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE.json`
+- [ ] Monte Zebrù (3735 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_ZEBRU.json`
+- [ ] Thurwieserspitze (3652 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_THURWIESERSPITZE.json`
+- [ ] Monte Cevedale (3769 m), 2, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_CEVEDALE.json`
+- [ ] Cima Presanella (3558 m), 2, `recherche/massiv_46/OBJ_ALPS_ADAMELLO_PRESANELLA_ALPS_CIMA_PRESANELLA.json`
+
+## Stück 25.1 Bernina und Bergell (11 Ziele, 55 Einträge)
+
+- [ ] Piz Badile (3308 m), 23, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE.json`
+- [ ] Piz Bernina (4048 m), 5, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_BERNINA.json`
+- [ ] Piz Palü (3899 m), 6, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_PALU.json`
+- [ ] Piz Cengalo (3369 m), 5, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_CENGALO.json`
+- [ ] Piz Scerscen (3971 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_SCERSCEN.json`
+- [ ] Piz Roseg (3937 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_ROSEG.json`
+- [ ] Crast' Agüzza (3870 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_CRAST_AGUZZA.json`
+- [ ] Piz Zupò (3996 m), 2, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_ZUPO.json`
+- [ ] Piz Morteratsch (3751 m), 2, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_MORTERATSCH.json`
+- [ ] Monte Disgrazia (3678 m), 2, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_MONTE_DISGRAZIA.json`
+- [ ] Bellavista (3922 m), 1, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_BELLAVISTA.json`
+
+## Stück 26.1 Alpstein (4 Ziele, 0 Einträge)
+
+- [ ] Säntis (2502 m), 0, `recherche/massiv_32/NEU|Alpstein|Säntis.json`
+- [ ] Altmann (2435 m), 0, `recherche/massiv_32/NEU|Alpstein|Altmann.json`
+- [ ] Hundstein (2157 m), 0, `recherche/massiv_32/NEU|Alpstein|Hundstein.json`
+- [ ] Kreuzberge (2065 m), 0, `recherche/massiv_32/NEU|Alpstein|Kreuzberge.json`
+
+## Stück 27.1 Écrins (7 Ziele, 37 Einträge)
+
+- [ ] Dôme de Neige des Écrins (4015 m), 0, `recherche/massiv_33/NEU|Écrins|Dôme de Neige des Écrins.json`
+- [ ] Ailefroide (3954 m), 0, `recherche/massiv_33/NEU|Écrins|Ailefroide.json`
+- [ ] Mont Pelvoux (3946 m), 0, `recherche/massiv_33/NEU|Écrins|Mont Pelvoux.json`
+- [ ] Les Bans (3669 m), 0, `recherche/massiv_33/NEU|Écrins|Les Bans.json`
+- [ ] Aiguille Dibona (3131 m), 0, `recherche/massiv_33/NEU|Écrins|Aiguille Dibona.json`
+- [ ] La Meije (3984 m), 24, `recherche/massiv_33/OBJ_ALPS_CRINS_MASSIF_LA_MEIJE.json`
+- [ ] Barre des Écrins (4102 m), 13, `recherche/massiv_33/OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS.json`
+
+## Stück 28.1 Vercors und Chartreuse, Grand Veymont (2 Ziele, 0 Einträge)
+
+- [ ] Grand Veymont (2341 m), 0, `recherche/massiv_34/NEU|Vercors und Chartreuse|Grand Veymont.json`
+- [ ] Mont Aiguille (2085 m), 0, `recherche/massiv_34/NEU|Vercors und Chartreuse|Mont Aiguille.json`
+
+## Stück 29.1 Vercors und Chartreuse, Dent de Crolles (1 Ziele, 0 Einträge)
+
+- [ ] Dent de Crolles (2062 m), 0, `recherche/massiv_34/NEU|Vercors und Chartreuse|Dent de Crolles.json`
+
+## Stück 30.1 Grajische Alpen (1 Ziele, 12 Einträge)
+
+- [ ] Gran Paradiso (4061 m), 12, `recherche/massiv_35/OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO.json`
+
+## Stück 32.1 Grigna und Resegone (3 Ziele, 0 Einträge)
+
+- [ ] Grigna Settentrionale (2409 m), 0, `recherche/massiv_37/NEU|Grigna und Resegone|Grigna Settentrionale.json`
+- [ ] Grignetta (2177 m), 0, `recherche/massiv_37/NEU|Grigna und Resegone|Grignetta.json`
+- [ ] Resegone (1875 m), 0, `recherche/massiv_37/NEU|Grigna und Resegone|Resegone.json`
+
+# Block Klettergärten und USA
+
+## Stück 39.1 Fränkische Schweiz (5 Ziele, 3 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
+
+- [ ] Weißenstein, 0, `recherche/massiv_48/NEU|Fränkische Schweiz|Weißenstein.json`
+- [ ] Rodenstein, 0, `recherche/massiv_48/NEU|Fränkische Schweiz|Rodenstein.json`
+- [ ] Röthelfels, 0, `recherche/massiv_48/NEU|Fränkische Schweiz|Röthelfels.json`
+- [ ] Krottenseer Turm, 2, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_KROTTENSEER_TURM.json`
+- [ ] Waldkopf, 1, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_WALDKOPF.json`
+
+## Stück 5.2 Tuolumne, The Incredible Hulk (5 Ziele, 16 Einträge)
+
+- [ ] The Incredible Hulk (3444 m), 5, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THE_INCREDIBLE_HULK.json`
+- [ ] Mount Conness (3837 m), 4, `recherche/massiv_39/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS.json`
+- [ ] Mount Ritter (4006 m), 3, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RITTER.json`
+- [ ] Cathedral Peak (3326 m), 3, `recherche/massiv_39/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_CATHEDRAL_PEAK.json`
+- [ ] Matthes Crest (3201 m), 1, `recherche/massiv_39/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MATTHES_CREST.json`
+
+## Stück 33.1 High Sierra, Temple Crag (4 Ziele, 20 Einträge)
+
+- [ ] Temple Crag (3957 m), 7, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_TEMPLE_CRAG.json`
+- [ ] Mount Sill (4316 m), 6, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_SILL.json`
+- [ ] North Palisade (4343 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_NORTH_PALISADE.json`
+- [ ] Thunderbolt Peak (4268 m), 3, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THUNDERBOLT_PEAK.json`
+
+## Stück 34.1 High Sierra, Mount Whitney (3 Ziele, 11 Einträge)
+
+- [ ] Mount Whitney (4421 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WHITNEY.json`
+- [ ] Mount Russell (4296 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RUSSELL.json`
+- [ ] Mount Williamson (4383 m), 3, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WILLIAMSON.json`
+
+## Stück 77.1 Front Range (2 Ziele, 10 Einträge)
+
+- [ ] Longs Peak (4346 m), 7, `recherche/massiv_76/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK.json`
+- [ ] Petit Grepon (3658 m), 3, `recherche/massiv_76/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PETIT_GREPON.json`
+
+## Stück 166.1 Tahquitz (1 Ziele, 10 Einträge)
+
+- [ ] Tahquitz Rock (2351 m), 10, `recherche/massiv_132/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK.json`
+
+## Stück 183.1 Eldorado Canyon und Flatirons (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
+
+- [ ] Flatirons, 0, `recherche/massiv_148/NEU|Eldorado Canyon und Flatirons|Flatirons.json`
+- [ ] Redgarden Wall, 0, `recherche/massiv_148/NEU|Eldorado Canyon und Flatirons|Redgarden Wall.json`
+
+## Stück 187.1 Joshua Tree (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
+
+- [ ] Hidden Valley und Saddle Rocks, 0, `recherche/massiv_152/NEU|Joshua Tree|Hidden Valley und Saddle Rocks.json`

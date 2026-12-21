@@ -1,6 +1,6 @@
 # Auftrag S0: Grundgerüst für den Prototyp
 
-Stand 21.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v2.md`) und das Konzept, vor allem P313, P324 und P325. Bei Widerspruch gilt `konzept/`.
+Stand 21.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v3.md`) und das Konzept, vor allem P313, P324 und P325. Bei Widerspruch gilt `konzept/`.
 
 ## Regeln für diesen Chat
 
@@ -30,7 +30,7 @@ spiel/
 | Nr. | Paket | Fertig heißt |
 |---|---|---|
 | S0.1 | Gerüst | Lösung mit den vier Projekten. `start.bat` baut alles und öffnet ein Fenster mit einer leeren Seite im Stil der Entwürfe (Schiefer, Schrift Barlow). Läuft ohne Internet, Schriften liegen im Repo |
-| S0.2 | Brücke | Kern und Oberfläche reden nur über Nachrichten in JSON. Eine Nachricht hat Seite, Art und Daten. Klicks gehen nur als Auswahl an den Kern, der Kern schickt fertige Werte zurück. Beispiel: ein Knopf auf der leeren Seite fragt den Kern nach einem Wurf, der Kern antwortet. Die Liste je Seite steht in `spiel/BRUECKE.md` und wird mit jeder Seite länger |
+| S0.2 | Brücke | Kern und Oberfläche reden nur über Nachrichten in JSON. Eine Nachricht hat Seite, Art und Daten. Klicks gehen nur als Auswahl an den Kern, der Kern schickt fertige Werte zurück. Beispiel: ein Knopf auf der leeren Seite fragt den Kern nach einem Wurf, der Kern antwortet. Die Liste je Seite steht in `spiel/BRUECKE.md` und wird mit jeder Seite länger. Kein Text steht im Code: alle Texte kommen aus Sprachdateien (`spiel/texte/en.json`, `spiel/texte/de.json`), umschaltbar in den Einstellungen (P330). Deutsch darf vorerst leer sein, dann gilt Englisch |
 | S0.3 | Würfel | Ein eigener Würfel, der in Python und C# bei gleicher Startzahl genau dieselben Zahlen liefert. In Python als `verfahren/spiel/zufall.py` mit denselben Aufrufen wie Pythons `random.Random` (random, uniform, randint, gauss, choice, choices mit Gewichten, sample, shuffle). In C# dieselbe Klasse im Kern. Probe: 100.000 Würfe je Aufruf, alle gleich. Danach diese 26 Proben auf den eigenen Würfel umstellen: karten_probe, erfolge_bis_1962, wetter, karte, karte_probe, wissen_lernen, eigenschaften_probe, namen, gesichter, entscheiden, entscheiden_probe, etappen_probe, nicht_allein, akklimatisieren_probe, packliste, planen_probe, leiten, leiten_probe, gruppe_probe, umplanen_probe, route_waehlen_probe, verschollen, heimweg_probe, ueberschreitung, ansehen_probe, am_selben_berg_probe. Ändern sich dadurch Ergebnisse einer Probe, ist das in Ordnung, solange ihre Prüfungen weiter bestehen. Jede Änderung kommt in den Bericht, Regeln werden dabei nicht angepasst |
 | S0.4 | Daten laden | Der Kern liest beim Start alle JSON aus `daten/` und ein Massiv aus `massive/` (zuerst Yosemite). Fehlende oder kaputte Dateien werden beim Start klar gemeldet. Eine Gegend lädt in höchstens 5 Sekunden (P324) |
 | S0.5 | Spielstand | Speichern und Laden mit Versionsnummer und dem Stand des Würfels. Laden ergibt genau denselben Stand. Vor dem Laden eines älteren Stands eine Sicherung, dann Schritt für Schritt auf die neue Version bringen (P313). Gespeichert wird nur, was später jemand ausliest. Ein Spielstand lädt in höchstens 10 Sekunden |

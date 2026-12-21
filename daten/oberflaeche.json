@@ -1,6 +1,7 @@
 {
  "quelle": "P304, Startwerte. Seiten und Stil der Oberfläche, Bilder in oberflaeche/",
  "sprache": "Englisch (P40), alle Texte in einer eigenen Datei, damit später eine deutsche Fassung möglich ist",
+ "einstellungen": {"sprache": ["English", "Deutsch"], "einheiten": ["Meter und Celsius", "Fuß und Fahrenheit"], "anzeige": ["Vollbild", "Fenster"], "quelle": "P330"},
  "einheiten": {"standard": ["Meter", "Celsius"], "umschaltbar": ["Fuß", "Fahrenheit"], "quelle": "P324"},
  "wartezeiten_s": {"klick": 0.2, "naechste_szene": 1, "neuer_kopf": 0.5, "gegend_laden": 5, "spielstand_laden": 10, "quelle": "P324"},
  "skalieren": "ganze Seite im Verhältnis 16 zu 9, Rand Schiefer, kleinste Schrift gilt bei 1600 Breite (P325)",

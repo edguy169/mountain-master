@@ -136,3 +136,25 @@ bericht=f'''{kopfzeile("Report")}
 </section></main>'''
 speichern('Report','Report',bericht)
 print('ok')
+
+# ---------- 10 Menü (Zeichen oben rechts, P325) ----------
+RAD='<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/>'
+def mit_zeichen(kopf_html):
+    return kopf_html.replace('</header>',f'<button type="button" aria-label="Menu" style="margin-left: {"34px" if "margin-left: auto" in kopf_html else "auto"}; width: 48px; height: 48px; border-radius: 4px; border: 1px solid #55626B; background: #2C343A; color: #F3F1EA; display: grid; place-items: center; padding: 0">{ic(RAD,24)}</button></header>',1)
+X='<path d="M6 6l12 12M18 6 6 18"/>'
+menue=wo.replace(kopfzeile("Single climb",FLUSS,0),mit_zeichen(kopfzeile("Single climb",FLUSS,0)))+f'''<div style="position: absolute; inset: 0; background: rgba(10,13,15,0.66); display: grid; place-items: center">
+<div style="{KASTEN}; width: 420px; gap: 14px; padding: 26px 28px; background: #252C31">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px"><span style="{BC}; font-size: 30px; font-weight: 700">Menu</span><button type="button" aria-label="Close" style="width: 44px; height: 44px; border-radius: 4px; border: 1px solid #55626B; background: none; color: #F3F1EA; display: grid; place-items: center; padding: 0">{ic(X,22)}</button></div>
+{"".join(f'<div style="display: flex">{gross(t,i==0)}</div>'.replace("display: inline-flex","display: flex; flex: 1") for i,t in enumerate(["Save","Load","Settings","Quit"]))}
+</div></div>'''
+speichern('Menu','Menu',menue)
+
+# ---------- 11 Einstellungen (P324, P330) ----------
+einst=f'''{mit_zeichen(kopfzeile("Settings"))}
+<main style="flex: 1; min-height: 0; padding: 32px 56px 34px; display: flex; flex-direction: column; gap: 14px">
+<div style="{KASTEN}; width: 900px; gap: 18px; padding: 24px 26px">{"".join(zeile_(*z) for z in [("Language","English"),("Units","Metres and Celsius"),("Display","Full screen")])}</div>
+<div style="flex: 1"></div>
+{fuss("<span></span>",gross("Back",True))}
+</main>'''
+speichern('Settings','Settings',einst)
+print('ok2')
