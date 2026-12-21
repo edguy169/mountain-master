@@ -1,0 +1,965 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LA_RUINETTE",
+ "name": "La Ruinette",
+ "hoehe": 3875,
+ "lat": 45.97911,
+ "lon": 7.40036,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "in den gelesenen Quellen nicht angegeben, Grat mit rotem Zacken",
+   "fest": "normal",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel La Ruinette",
+   "lat": 45.97911,
+   "lon": 7.40036,
+   "z": 3875,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane de Chanrion",
+   "lat": 45.93917,
+   "lon": 7.38095,
+   "z": 2462,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_CHANRION",
+   "quelle": "https://www.refuges.info/point/1556/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (3875 m, SummitPost 45.98 / 7.40). Cabane de Chanrion 2462 m, Lage 45.93917 / 7.38095 (refuges.info, Luftbild). Alle Zwischenpunkte sind in der Lage geschätzt.",
+ "bemerkung_fehlend": "Fehlt: jede Angabe zu Westroute, Südostgrat, Nordostgrat und Nordwest-Eiswand (Namen aus der ID, keine Quelle), Lage von Col de Tsofeiret und Lire Rose, Kartenlage des Col du Mont Rouge.",
+ "routen": [
+  {
+   "id": "ROUTE_LA_RUINETTE_SOUTH_AND_SOUTHWEST_RIDGE_FROM_CABANE_DE_CHANRION",
+   "name": "Süd- und Südwestgrat von der Cabane de Chanrion (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edward Whymper mit Almer und Biner, 6. Juli 1865",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3a (SAC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Chanrion",
+     "lat": 45.93917,
+     "lon": 7.38095,
+     "z": 2462,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Tsofeiret",
+     "lat": 45.94396,
+     "lon": 7.38328,
+     "z": 2628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Lire Rose",
+     "lat": 45.95315,
+     "lon": 7.38774,
+     "z": 3114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3386",
+     "lat": 45.96114,
+     "lon": 7.39163,
+     "z": 3386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3470",
+     "lat": 45.96513,
+     "lon": 7.39357,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3711",
+     "lat": 45.97312,
+     "lon": 7.39745,
+     "z": 3711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Ruinette",
+     "lat": 45.97911,
+     "lon": 7.40036,
+     "z": 3875,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg nach Norden, Brücke über die Dyure du Brenay bei 2521 m, leicht zum Col de Tsofeiret",
+     "von_z": 2462,
+     "bis_z": 2628,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Zur alten Seitenmoräne des Glacier du Brenay, See bei 2722 m, P. 2838, steile Schutthalde zum Col de Lire Rose",
+     "von_z": 2628,
+     "bis_z": 3114,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Grat bis P. 3386",
+     "von_z": 3114,
+     "bis_z": 3386,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Südgrat zu P. 3470, höchstens Grad 3",
+     "von_z": 3386,
+     "bis_z": 3470,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Gratüberschreitung zu P. 3711, nicht auf den Gletscher ausweichen, Firnrückgang",
+     "von_z": 3470,
+     "bis_z": 3711,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Südwestgrat, leichte Kletterei, Schlüsselstelle 3a am roten Zacken, im Norden umgehbar",
+     "von_z": 3711,
+     "bis_z": 3875,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1600/archive/",
+    "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "https://www.gulliver.it/?p=395252",
+    "https://www.refuges.info/point/1556/"
+   ],
+   "offen": "Normalweg von der Cabane de Chanrion (SAC-Routenportal: PD, 3a, 5:15 bis 6 h, 1450 m Aufstieg; Lire Rose bis Gipfel etwa 3 h; Schlüsselstelle 3a am roten Zacken, im Norden ausgesetzt umgehbar). Alternative laut SAC: bei etwa 3500 m über den Glacier de la Ruinette (bei gutem Firn, besonders im Abstieg) und mittig zwischen P. 3711 und Gipfel auf den Grat; bei zurückgegangenem Gletscher Randspalten und lockerer Schutt. Erstbesteigung am 6. Juli 1865 durch Edward Whymper mit Almer und Biner über den Glacier de la Ruinette (SAC), die Platzhalterliste nennt 1865 mit anderem Namen. Die Zuordnung dieser Erstbesteigung zur Linie des Normalwegs ist eine Annahme, ebenso Rang 4 und frei true. Col de Lire Rose 3114 m im Text, 3064 m in der Wegpunktliste des SAC (hier 3114 m). Gipfel 3875 m (Massivliste, SummitPost), SAC schreibt 3874 m. Chanrion 2462 m, Lage 45.93917 / 7.38095 (refuges.info, Luftbild). Neigungen und Lagen der Zwischenpunkte sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "La Ruinette 3875 Normalweg Cabane de Chanrion Cabane de Panossière Erstbesteigung Route Grad",
+    "La Ruinette Arlettaz Fellay north west face ice route first ascent Mont Rouge Ruinette ridge Cheilon traverse",
+    "refuges.info Cabane de Chanrion 2462 coordonnées",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802",
+    "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LA_RUINETTE_WEST_ROUTE_VIA_COL_DU_MONT_ROUGE",
+   "name": "Westroute über den Col du Mont Rouge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westseite",
+     "lat": 45.95914,
+     "lon": 7.39066,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Mont Rouge",
+     "lat": 45.96713,
+     "lon": 7.39454,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Ruinette",
+     "lat": 45.97911,
+     "lon": 7.40036,
+     "z": 3875,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang zur Westseite, nur skizziert",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    },
+    {
+     "name": "Obere Westseite zum Gipfel, nur skizziert",
+     "von_z": 3500,
+     "bis_z": 3875,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht diese Route. Auch die Lage des Col du Mont Rouge ist nicht belegt. Die ID nennt das Jahr 1905, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "La Ruinette 3875 Normalweg Cabane de Chanrion Cabane de Panossière Erstbesteigung Route Grad",
+    "La Ruinette Arlettaz Fellay north west face ice route first ascent Mont Rouge Ruinette ridge Cheilon traverse",
+    "refuges.info Cabane de Chanrion 2462 coordonnées",
+    "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_LA_RUINETTE_SOUTHEAST_RIDGE",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Chanrion",
+     "lat": 45.93917,
+     "lon": 7.38095,
+     "z": 2462,
+     "genau": "belegt"
+    },
+    {
+     "name": "Glacier de la Ruinette",
+     "lat": 45.96313,
+     "lon": 7.3926,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Mitte",
+     "lat": 45.97312,
+     "lon": 7.39745,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Ruinette",
+     "lat": 45.97911,
+     "lon": 7.40036,
+     "z": 3875,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Gletscher, nur skizziert",
+     "von_z": 2462,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    },
+    {
+     "name": "Südostgrat, nur skizziert",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    },
+    {
+     "name": "Obere Gratstrecke, nur skizziert",
+     "von_z": 3650,
+     "bis_z": 3875,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt den Südostgrat über den Brenay- und den Ruinette-Gletscher nur als Abstiegsroute bei gutem Schnee, ohne Grad, Begeher oder Verlauf. Die ID nennt das Jahr 1915, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "La Ruinette 3875 Normalweg Cabane de Chanrion Cabane de Panossière Erstbesteigung Route Grad",
+    "La Ruinette Arlettaz Fellay north west face ice route first ascent Mont Rouge Ruinette ridge Cheilon traverse",
+    "refuges.info Cabane de Chanrion 2462 coordonnées",
+    "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_LA_RUINETTE_NORTHEAST_RIDGE_FROM_MONT_BLANC_DE_CHEILON",
+   "name": "Nordostgrat vom Mont Blanc de Cheilon",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mont Blanc de Cheilon Nordostgrat Ansatz",
+     "lat": 45.97942,
+     "lon": 7.41447,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 45.97925,
+     "lon": 7.40653,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Ruinette",
+     "lat": 45.97911,
+     "lon": 7.40036,
+     "z": 3875,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratstrecke vom Nachbargipfel her, nur skizziert",
+     "von_z": 3700,
+     "bis_z": 3750,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    },
+    {
+     "name": "Nordostgrat zum Gipfel, nur skizziert",
+     "von_z": 3750,
+     "bis_z": 3875,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost listet die Überschreitung Ruinette und Mont Blanc de Cheilon nur als Stichwort ohne Verlauf, Grad oder Begeher. Die Lage des Nachbargipfels ist geschätzt, Höhe und Sattelhöhe nicht belegt. Die ID nennt das Jahr 1905, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "La Ruinette 3875 Normalweg Cabane de Chanrion Cabane de Panossière Erstbesteigung Route Grad",
+    "La Ruinette Arlettaz Fellay north west face ice route first ascent Mont Rouge Ruinette ridge Cheilon traverse",
+    "refuges.info Cabane de Chanrion 2462 coordonnées",
+    "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_LA_RUINETTE_NORTHWEST_ICE_FACE_ARLETTAZ_FELLAY",
+   "name": "Nordwest-Eiswand (Arlettaz-Fellay)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 45.97112,
+     "lon": 7.39648,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Eiswand",
+     "lat": 45.97512,
+     "lon": 7.39842,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Ruinette",
+     "lat": 45.97911,
+     "lon": 7.40036,
+     "z": 3875,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Eiswand, nur skizziert",
+     "von_z": 3350,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    },
+    {
+     "name": "Obere Eiswand, nur skizziert",
+     "von_z": 3600,
+     "bis_z": 3875,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "offen": "Nur der Name ist belegt. Die ID nennt die Namen Arlettaz und Fellay, in keiner gelesenen Quelle steht die Route, ihr Jahr oder ihr Grad (auch eine gezielte Suche nach Arlettaz Fellay blieb leer). Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "La Ruinette 3875 Normalweg Cabane de Chanrion Cabane de Panossière Erstbesteigung Route Grad",
+    "La Ruinette Arlettaz Fellay north west face ice route first ascent Mont Rouge Ruinette ridge Cheilon traverse",
+    "refuges.info Cabane de Chanrion 2462 coordonnées",
+    "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_LA_RUINETTE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestgrat von der Cabane de Chanrion",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edward Whymper mit Almer und Biner, 6. Juli 1865",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3a (SAC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Chanrion",
+     "lat": 45.93917,
+     "lon": 7.38095,
+     "z": 2462,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Tsofeiret",
+     "lat": 45.94396,
+     "lon": 7.38328,
+     "z": 2628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Lire Rose",
+     "lat": 45.95315,
+     "lon": 7.38774,
+     "z": 3114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3386",
+     "lat": 45.96114,
+     "lon": 7.39163,
+     "z": 3386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3470",
+     "lat": 45.96513,
+     "lon": 7.39357,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3711",
+     "lat": 45.97312,
+     "lon": 7.39745,
+     "z": 3711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Ruinette",
+     "lat": 45.97911,
+     "lon": 7.40036,
+     "z": 3875,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg nach Norden, Brücke über die Dyure du Brenay bei 2521 m, leicht zum Col de Tsofeiret",
+     "von_z": 2462,
+     "bis_z": 2628,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Zur alten Seitenmoräne des Glacier du Brenay, See bei 2722 m, P. 2838, steile Schutthalde zum Col de Lire Rose",
+     "von_z": 2628,
+     "bis_z": 3114,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Grat bis P. 3386",
+     "von_z": 3114,
+     "bis_z": 3386,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Südgrat zu P. 3470, höchstens Grad 3",
+     "von_z": 3386,
+     "bis_z": 3470,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Gratüberschreitung zu P. 3711, nicht auf den Gletscher ausweichen, Firnrückgang",
+     "von_z": 3470,
+     "bis_z": 3711,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Südwestgrat, leichte Kletterei, Schlüsselstelle 3a am roten Zacken, im Norden umgehbar",
+     "von_z": 3711,
+     "bis_z": 3875,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1600/archive/",
+    "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "https://www.gulliver.it/?p=395252",
+    "https://www.refuges.info/point/1556/"
+   ],
+   "offen": "SAC: Normalweg PD, Lire Rose bis Gipfel etwa 3 h. Gleiche Linie wie ROUTE_LA_RUINETTE_SOUTH_AND_SOUTHWEST_RIDGE_FROM_CABANE_DE_CHANRION.",
+   "gesucht": [
+    "La Ruinette 3875 Normalweg Cabane de Chanrion Cabane de Panossière Erstbesteigung Route Grad",
+    "La Ruinette Arlettaz Fellay north west face ice route first ascent Mont Rouge Ruinette ridge Cheilon traverse",
+    "refuges.info Cabane de Chanrion 2462 coordonnées",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802",
+    "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LA_RUINETTE_SOUTH_AND_SOUTHWEST_RIDGE_FROM_CABANE_DE_CHANRION"
+  },
+  {
+   "id": "MM_NEU_LA_RUINETTE_ABSTIEG",
+   "name": "Üblicher Abstieg: Aufstiegsroute zurück, oder von Tsofeiret nach Mauvoisin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edward Whymper mit Almer und Biner, 6. Juli 1865",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3a (SAC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Chanrion",
+     "lat": 45.93917,
+     "lon": 7.38095,
+     "z": 2462,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Tsofeiret",
+     "lat": 45.94396,
+     "lon": 7.38328,
+     "z": 2628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Lire Rose",
+     "lat": 45.95315,
+     "lon": 7.38774,
+     "z": 3114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3386",
+     "lat": 45.96114,
+     "lon": 7.39163,
+     "z": 3386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3470",
+     "lat": 45.96513,
+     "lon": 7.39357,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3711",
+     "lat": 45.97312,
+     "lon": 7.39745,
+     "z": 3711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Ruinette",
+     "lat": 45.97911,
+     "lon": 7.40036,
+     "z": 3875,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg nach Norden, Brücke über die Dyure du Brenay bei 2521 m, leicht zum Col de Tsofeiret",
+     "von_z": 2462,
+     "bis_z": 2628,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Zur alten Seitenmoräne des Glacier du Brenay, See bei 2722 m, P. 2838, steile Schutthalde zum Col de Lire Rose",
+     "von_z": 2628,
+     "bis_z": 3114,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Grat bis P. 3386",
+     "von_z": 3114,
+     "bis_z": 3386,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Südgrat zu P. 3470, höchstens Grad 3",
+     "von_z": 3386,
+     "bis_z": 3470,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Gratüberschreitung zu P. 3711, nicht auf den Gletscher ausweichen, Firnrückgang",
+     "von_z": 3470,
+     "bis_z": 3711,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    },
+    {
+     "name": "Südwestgrat, leichte Kletterei, Schlüsselstelle 3a am roten Zacken, im Norden umgehbar",
+     "von_z": 3711,
+     "bis_z": 3875,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1600/archive/",
+    "https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
+    "https://www.gulliver.it/?p=395252",
+    "https://www.refuges.info/point/1556/"
+   ],
+   "offen": "SAC: Abstieg über die Aufstiegsroute oder von Tsofeiret direkt nach Mauvoisin auf markiertem Bergweg, ohne Zeitangabe; runter bis zur Hütte. Gleiche Linie wie ROUTE_LA_RUINETTE_SOUTH_AND_SOUTHWEST_RIDGE_FROM_CABANE_DE_CHANRION.",
+   "gesucht": [
+    "La Ruinette 3875 Normalweg Cabane de Chanrion Cabane de Panossière Erstbesteigung Route Grad",
+    "La Ruinette Arlettaz Fellay north west face ice route first ascent Mont Rouge Ruinette ridge Cheilon traverse",
+    "refuges.info Cabane de Chanrion 2462 coordonnées",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802",
+    "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LA_RUINETTE_SOUTH_AND_SOUTHWEST_RIDGE_FROM_CABANE_DE_CHANRION"
+  }
+ ]
+}

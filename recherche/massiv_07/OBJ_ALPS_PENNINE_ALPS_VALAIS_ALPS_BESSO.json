@@ -1,0 +1,843 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO",
+ "name": "Besso",
+ "hoehe": 3667,
+ "lat": 46.07836,
+ "lon": 7.65944,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "ausgezeichneter Fels, viel loses Gestein weiter unten und in den Zustiegsrinnen",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Besso",
+   "lat": 46.07836,
+   "lon": 7.65944,
+   "z": 3668,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Besso_(mountain)"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane du Mountet",
+   "lat": 46.06,
+   "lon": 7.65351,
+   "z": 2886,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GRAND_MOUNTAET",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000184/mountain_hiking/252/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (3667 m, Wikipedia 3668 oder 3669 m je nach Fassung, 46.0776 / 7.65875). Cabane du Mountet 2886 m, Lage 46.06 / 7.65351 (refuges.info), alle Zwischenpunkte sind in der Lage geschätzt.",
+ "bemerkung_fehlend": "Fehlt: jede Angabe zu Nordwestcouloir, Nordwestpfeiler und Nordnordwestgrat (Namen aus der ID, keine Quelle), Verlauf und Zeiten der Voie des Dames, Lage und Höhe des Besso-Gletschers, die Nordflanken-Normalroute des Alpenvereins (T6-, über P. 2862) ist nicht in den IDs.",
+ "routen": [
+  {
+   "id": "ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE",
+   "name": "Voie des Dames, Südflanke und Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (Wikipedia, leichteste Route)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Mountet",
+     "lat": 46.06,
+     "lon": 7.65351,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col bei 3188 m",
+     "lat": 46.06643,
+     "lon": 7.65559,
+     "z": 3188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 46.07285,
+     "lon": 7.65766,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Besso",
+     "lat": 46.07836,
+     "lon": 7.65944,
+     "z": 3668,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg Richtung Zinalrothorn, hinauf zum Col bei 3188 m",
+     "von_z": 2886,
+     "bis_z": 3188,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Südflanke aufwärts, leichter Fels",
+     "von_z": 3188,
+     "bis_z": 3450,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, etwa zwei Seillängen leichtes III",
+     "von_z": 3450,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "https://wikipedia.com/wiki/Besso,_Valais",
+    "https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "https://www.summitpost.org/route/160660/south-west-ridge.html",
+    "https://summitpost.org/besso/climbers-log/152121",
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1"
+   ],
+   "offen": "Südflanke und Südostgrat (Voie des Dames, Damenweg) von der Cabane du Mountet. Wikipedia: leichteste Route Südflanke und Südostgrat, F; die Hütte Mountet (2886 m) für den Normalweg, bekannt als Ladies Route. SummitPost: die beiden Normalrouten folgen dem Südostgrat, die eine direkt, die andere tiefer und weniger ausgesetzt; viel loses Gestein weiter unten und in den Zustiegsrinnen, sonst ausgezeichneter Fels. Das Logbuch nennt den Abstieg des Südwestgrats über Südostgrat und Südflanke als „Chemin des Dames“, mit etwas Abklettern und einigen Abseilstellen. Der Alpenverein-Artikel nennt als Normalweg dagegen die Nordflanke ohne Gletscher (T6-, Kraxelgelände, Stellen bis II, über P. 2862, 8 bis 9 h hin und zurück nach Zinal). Dieser Widerspruch ist offen, hier ist die Linie der Wikipedia-Beschreibung. Erstbesteigung des Berges vermutlich um 1862 durch die Führer J. B. Épinay und J. Vianin (Wikipedia, SummitPost, mit Hinweisen auf frühere Besteigungen), keiner Linie zugeordnet, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1906 mit anderem Namen). Der Col bei 3188 m stammt vom Zustieg des SummitPost-Südwestgrats, Südflanke und Zwischenhöhe 3450 m sind geschätzt. Mountet 2886 m, Lage 46.06 / 7.65351 (refuges.info). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
+    "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
+    "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_BESSO_SOUTHWEST_RIDGE_BLANC_DE_MOMING_TRAVERSE",
+   "name": "Südwestgrat (mit Überschreitung zum Blanc de Moming)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "erstbegeher": "R. L. G. Irving und Begleiter (möglicherweise)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+ (Wikipedia), AD (SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Mountet",
+     "lat": 46.06,
+     "lon": 7.65351,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col bei 3188 m",
+     "lat": 46.06643,
+     "lon": 7.65559,
+     "z": 3188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Besso-Gletscher",
+     "lat": 46.06826,
+     "lon": 7.65618,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne",
+     "lat": 46.06918,
+     "lon": 7.65648,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratkopf des Südwestgrats",
+     "lat": 46.07377,
+     "lon": 7.65796,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Stufe",
+     "lat": 46.07616,
+     "lon": 7.65873,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Besso",
+     "lat": 46.07836,
+     "lon": 7.65944,
+     "z": 3668,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg zum Col bei 3188 m",
+     "von_z": 2886,
+     "bis_z": 3188,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Hinunter über den kleinen Besso-Gletscher, manchmal vereist, zum Schutt- und Firnhaufen",
+     "von_z": 3188,
+     "bis_z": 3160,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Schutt und Firn bis zur breiten Kaminrinne links, Steinmann am Einstieg",
+     "von_z": 3160,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Kaminrinne, lockerer aber leichter Fels, einzelne Stufen, Steinschlag von Seilschaften darüber",
+     "von_z": 3300,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Südwestgrat, viele Stellen III und IV, Gendarmen rechts umgehbar, Fels ausgezeichnet",
+     "von_z": 3450,
+     "bis_z": 3580,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Schlussstufe IV+ bis V direkt, oder tiefer leicht ab und etwa 50 m rechts zur meist schneegefüllten Rinne",
+     "von_z": 3580,
+     "bis_z": 3600,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, etwa zwei Seillängen leichtes III",
+     "von_z": 3600,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "https://www.summitpost.org/route/160660/south-west-ridge.html",
+    "https://summitpost.org/besso/climbers-log/152121",
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1",
+    "https://eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/BessoBlancdeMoming-Hochtour.724.pdf"
+   ],
+   "offen": "Südwestgrat von der Cabane du Mountet (SummitPost: AD, UIAA IV bis V, meist III, 5.4 YDS, Grad III, den größten Teil eines Tages, Helm, Seil, Keile und viele Schlingen, Steigeisen je nach Bedingungen; Abstieg durch denselben Ausstiegskamin, nicht mit den anderen Rinnen verwechseln). Wikipedia: klassische Route, PD+, laut Collomb „möglicherweise“ 1906 von R. L. G. Irving und Begleitern erstbegangen, daher Jahr nur wahrscheinlich. Rang 4 und frei true sind eine Annahme. Das Logbuch nennt die längere Variante durch die Rinne östlich von P. 3217 (Führerbeschreibung SAC 630a) und den großen Gendarmen mit einigen Bohrhaken; die Überschreitung zum Blanc de Moming (ZS+, III nach dem Alpenverein, Rundgang vom Mountet 22./23. Juli 2024 beim EUI-Bericht) schließt an. Der Weg geht nach dem Col runter auf den Besso-Gletscher, dessen Höhe (3160 m) und alle Zwischenhöhen bis auf den Col (3188 m) und Gipfel geschätzt sind. Die Schlussstufe ist als 20-m-Stück gesetzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
+    "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
+    "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "Abruf https://www.summitpost.org/route/160660/south-west-ridge.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_BESSO_NORTHWEST_COULOIR",
+   "name": "Nordwestcouloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestflanke",
+     "lat": 46.0704,
+     "lon": 7.65291,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Mitte",
+     "lat": 46.07652,
+     "lon": 7.65885,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Besso",
+     "lat": 46.07836,
+     "lon": 7.65944,
+     "z": 3668,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil, nur nach dem Namen skizziert",
+     "von_z": 3100,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    },
+    {
+     "name": "Oberer Teil, nur skizziert",
+     "von_z": 3450,
+     "bis_z": 3668,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (zwei Suchen, Wikipedia, SummitPost, Alpenverein) steht diese Route mit Begehern, Grad oder Verlauf; SummitPost erwähnt nur einige gute alpine Felsrouten in der Nordwestflanke. Die ID nennt das Jahr 1915, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
+    "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
+    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_BESSO_NORTHWEST_PILLAR",
+   "name": "Nordwestpfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordwestpfeilers",
+     "lat": 46.0704,
+     "lon": 7.65291,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 46.07652,
+     "lon": 7.65885,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Besso",
+     "lat": 46.07836,
+     "lon": 7.65944,
+     "z": 3668,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler, nur nach dem Namen skizziert",
+     "von_z": 3100,
+     "bis_z": 3450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    },
+    {
+     "name": "Oberer Pfeiler, nur skizziert",
+     "von_z": 3450,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (zwei Suchen, Wikipedia, SummitPost, Alpenverein) steht diese Route mit Begehern, Grad oder Verlauf; SummitPost erwähnt nur einige gute alpine Felsrouten in der Nordwestflanke. Die ID nennt das Jahr 1911, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
+    "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
+    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_BESSO_NORTH_NORTHWEST_RIDGE",
+   "name": "Nordnordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordnordwestgrats",
+     "lat": 46.0704,
+     "lon": 7.65291,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 46.07652,
+     "lon": 7.65885,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Besso",
+     "lat": 46.07836,
+     "lon": 7.65944,
+     "z": 3668,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat, nur nach dem Namen skizziert",
+     "von_z": 3100,
+     "bis_z": 3450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    },
+    {
+     "name": "Oberer Grat, nur skizziert",
+     "von_z": 3450,
+     "bis_z": 3668,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (zwei Suchen, Wikipedia, SummitPost, Alpenverein) steht diese Route mit Begehern, Grad oder Verlauf; SummitPost erwähnt nur einige gute alpine Felsrouten in der Nordwestflanke. Die ID nennt das Jahr 1911, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
+    "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
+    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_BESSO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südflanke und Südostgrat von der Cabane du Mountet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (Wikipedia, leichteste Route)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Mountet",
+     "lat": 46.06,
+     "lon": 7.65351,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col bei 3188 m",
+     "lat": 46.06643,
+     "lon": 7.65559,
+     "z": 3188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 46.07285,
+     "lon": 7.65766,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Besso",
+     "lat": 46.07836,
+     "lon": 7.65944,
+     "z": 3668,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg Richtung Zinalrothorn, hinauf zum Col bei 3188 m",
+     "von_z": 2886,
+     "bis_z": 3188,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Südflanke aufwärts, leichter Fels",
+     "von_z": 3188,
+     "bis_z": 3450,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, etwa zwei Seillängen leichtes III",
+     "von_z": 3450,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "https://wikipedia.com/wiki/Besso,_Valais",
+    "https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "https://www.summitpost.org/route/160660/south-west-ridge.html",
+    "https://summitpost.org/besso/climbers-log/152121",
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1"
+   ],
+   "offen": "Wikipedia: leichteste Route, F. Gleiche Linie wie ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE, der Hinweis auf die Nordflanke (Alpenverein) bleibt dort offen.",
+   "gesucht": [
+    "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
+    "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
+    "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_BESSO_ABSTIEG",
+   "name": "Üblicher Abstieg: Südostgrat und Südflanke zur Cabane du Mountet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (Wikipedia, leichteste Route)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Mountet",
+     "lat": 46.06,
+     "lon": 7.65351,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col bei 3188 m",
+     "lat": 46.06643,
+     "lon": 7.65559,
+     "z": 3188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 46.07285,
+     "lon": 7.65766,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Besso",
+     "lat": 46.07836,
+     "lon": 7.65944,
+     "z": 3668,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg Richtung Zinalrothorn, hinauf zum Col bei 3188 m",
+     "von_z": 2886,
+     "bis_z": 3188,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    },
+    {
+     "name": "Südflanke aufwärts, leichter Fels",
+     "von_z": 3188,
+     "bis_z": 3450,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152121/besso.html"
+    },
+    {
+     "name": "Südostgrat zum Gipfel, etwa zwei Seillängen leichtes III",
+     "von_z": 3450,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160660/south-west-ridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "https://wikipedia.com/wiki/Besso,_Valais",
+    "https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "https://www.summitpost.org/route/160660/south-west-ridge.html",
+    "https://summitpost.org/besso/climbers-log/152121",
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1"
+   ],
+   "offen": "SummitPost-Logbuch: Abstieg über Südostgrat und Südflanke (Chemin des Dames) mit etwas Abklettern und einigen Abseilstellen, runter zum Mountet. Gleiche Linie wie ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE.",
+   "gesucht": [
+    "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
+    "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
+    "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)",
+    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE"
+  }
+ ]
+}
