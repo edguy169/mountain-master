@@ -24,13 +24,13 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 1.2 Rolwaling Himal, Cho Oyu (7 Ziele, 21 Einträge)
 
-- [ ] Cho Oyu (8188 m), 8, `recherche/massiv_02/OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU.json`
-- [ ] Gaurishankar (7134 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR.json`
-- [ ] Kang Nachugo (6735 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_KANG_NACHUGO.json`
-- [ ] Chobutse (6686 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_CHOBUTSE.json`
-- [ ] Gyachung Kang (7952 m), 2, `recherche/massiv_02/OBJ_HIMALAYA_TIBET_HIMALAYA_GYACHUNG_KANG.json`
-- [ ] Melungtse (7181 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_MELUNGTSE.json`
-- [ ] Tseringma (6333 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_TSERINGMA.json`
+- [x] Cho Oyu (8188 m), 8, `recherche/massiv_02/OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU.json`
+- [x] Gaurishankar (7134 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR.json`
+- [x] Kang Nachugo (6735 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_KANG_NACHUGO.json`
+- [x] Chobutse (6686 m), 3, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_CHOBUTSE.json`
+- [x] Gyachung Kang (7952 m), 2, `recherche/massiv_02/OBJ_HIMALAYA_TIBET_HIMALAYA_GYACHUNG_KANG.json`
+- [x] Melungtse (7181 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_MELUNGTSE.json`
+- [x] Tseringma (6333 m), 1, `recherche/massiv_190/OBJ_HIMALAYA_ROLWALING_HIMAL_TSERINGMA.json`
 
 ## Stück 2.1 Baltoro mit K2, Broad Peak (13 Ziele, 48 Einträge)
 
