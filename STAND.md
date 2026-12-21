@@ -123,8 +123,8 @@ Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Kla
 | Teil | Stand |
 |---|---|
 | 1 Bauen | fertig. `massive/massiv_06_eiger_moench_jungfrau/`, 1.481 km², 748.514 Felder, 5.835 Wandnetze, 246 Nebengipfel, Randlinie mit 4.208 Randfeldern. Bauzeit 50 Minuten in 18 Einheiten, 318 MB. `pruefen.py 6` meldet `FERTIG: ja`, `widerspruch.py 6` meldet `WIDERSPRUCHSFREI: ja` |
-| 2 Probe für neue Linien | siehe unten |
-| 3 Blindprobe | siehe unten |
+| 2 Probe für neue Linien | fertig mit Stand 3a17d00. 59 Linien an Eiger, Mönch und Jungfrau, 2 echte Routen wiedergefunden, 57 neu, davon 42 realistisch. Zwei der neuen gibt es in echt (früherer direkter Normalweg der Jungfrau, Eiger über den Westgrat). Bericht in `recherche/massiv_06/neue_linien.md` |
+| 3 Blindprobe | fertig und hochgeladen mit Stand 4f51f45, bevor jemand die echten Routen der 20 Berge nachgelesen hat. 151 Linien an 20 Bergen in `recherche/massiv_06/blindprobe.json`, je Berg 4 bis 8, die leichteste zuerst. Der Vergleich mit den 84 echten Routen steht aus und ist Sache der Recherche |
 | 4 Nachtrag Yosemite-Tal | fertig mit Stand a76e02a. 15 Nebengipfel, Randlinie ist der Rand des gebauten Rechtecks, beide Prüfungen ja |
 
 - **Neu im Verfahren.** Große Stücke werden in Einheiten entlang der Täler gebaut und zusammengesetzt (`stueck.py`), Gefahren einmal für das ganze Stück (`gefahren.py`), Grenze im Tal (`grenze.py`), Nebengipfel (`nebengipfel.py`), Nachtrag ohne Neubau (`nachtrag.py`). Beschrieben in `verfahren/BAUPLAN.md` und `FORMAT.md` (jeweils am Ende).
