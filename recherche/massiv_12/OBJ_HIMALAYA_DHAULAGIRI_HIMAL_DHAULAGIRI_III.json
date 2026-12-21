@@ -1,0 +1,1229 @@
+{
+ "ziel": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_III",
+ "name": "Dhaulagiri III",
+ "hoehe": 7715,
+ "lat": 28.75403,
+ "lon": 83.37714,
+ "gestein": [
+  {
+   "was": "Dhaulagiri-Massiv, oberer Teil der Himalaya-Kette nördlich der Hauptüberschiebung",
+   "gestein": "unmetamorphe bis schwach metamorphe Meeresablagerungen der Tethys (Kalkstein und Schiefer); die Quelle sagt nicht, welche Teile der Dhaulagiri III darin liegen",
+   "fest": null,
+   "quelle": "https://virtualexplorer.com.au/article/2014/337/the-deepest-canyon-of-the-earth/tethyan.sedimentary.html"
+  },
+  {
+   "was": "Grenze zwischen Gneis unten und Tethys-Gesteinen oben im Himalaya",
+   "gestein": "flach nach Norden fallende Störung (Detachment), unten Gneis und Marmor, oben unmetamorphe Gesteine; die Quelle ordnet keine Route zu",
+   "fest": null,
+   "quelle": "https://earth.web.ox.ac.uk/node/3827661"
+  },
+  {
+   "was": "Chorten-Grat, Zustieg von Norden 1973",
+   "gestein": "steile rutschige Grashänge und Felsquerungen, danach steile Felsen und Eisrinnen bis zur Scharte, Gesteinsart nicht genannt",
+   "fest": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+  },
+  {
+   "was": "Südwestwand unterhalb des Gipfels, Aufstieg der ersten Gruppe am 20. Oktober 1973",
+   "gestein": "felsige Wand, Gesteinsart nicht genannt",
+   "fest": null,
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dhaulagiri III",
+   "lat": 28.75403,
+   "lon": 83.37714,
+   "z": 7715,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/DHA3"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte im Chorten-Grat (1963 auf 18.400 Fuß, 1973 auf 5650 m)",
+   "lat": 28.77917,
+   "lon": 83.40028,
+   "z": 5630,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1973 nahe dem Dorf Mukut",
+   "lat": 28.82167,
+   "lon": 83.40028,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": 1973,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 1973 südlich des Chorten-Grats",
+   "lat": 28.77056,
+   "lon": 83.415,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": 1973,
+   "lager": "Lager 2",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 1973 (Schneehöhle am Fuß des Westgrats)",
+   "lat": 28.74778,
+   "lon": 83.36056,
+   "z": 6950,
+   "genau": "geschätzt",
+   "baujahr": 1973,
+   "lager": "Lager 4",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Dhaulagiri II und III, Lager 1979 (7550 m)",
+   "lat": 28.75722,
+   "lon": 83.38111,
+   "z": 7550,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": "Sattellager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Dhaulagiri III und V, Lager 1979 (7200 m)",
+   "lat": 28.74278,
+   "lon": 83.36806,
+   "z": 7200,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": "Sattellager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979"
+  }
+ ],
+ "bemerkung_orte": "Höhen nach dem Alpine Journal, dem Himalayan Journal (1963 in Fuß, umgerechnet) und der Himalayan Database. Lagen im Copernicus-Gitter an die Höhe angepasst und geschätzt, nur der Gipfel hat feste Koordinaten (Massivliste). Das Gitter liest an steilen Wänden sehr niedrig, der Gipfel selbst liest rund 7400 bis 7600 m. Die Lage der Zugänge (Mukut im Norden, Chorten-Grat, Südseite von Dhaulagiri II) ist nur ungefähr.",
+ "bemerkung_fehlend": "Nicht gefunden ist eine Beschreibung der Überschreitung von 1979 mit Graten und Schwierigkeiten, die Seite der Datenbank zu Dhaulagiri III hat dafür keine Notizen. Die Seite der Datenbank zu Dhaulagiri II (Expedition von 1979) habe ich nur in den ersten 100000 von 306844 Zeichen gelesen. Die Seiten des American Alpine Journal (Adressen der Art publications.americanalpineclub.org) konnten nicht geöffnet werden, der Bericht von 1974 ist nur als Suchtreffer gesehen. Die Notiz der Datenbank zur Expedition von 1973 ist sehr lang und wurde nur als Auszug gelesen. Der Punkt 6181 m und die genaue Lage der Lager 3 und 4 von 1973 stehen in keiner gelesenen Quelle.",
+ "routen": [
+  {
+   "id": "ROUTE_DHAULAGIRI_III_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Von Norden über den Chorten-Grat und die Südwestwand, Erstbesteigung (Deutsche Himalaya-Expedition München, 20. Oktober 1973)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Klaus Schreckenbach, Gerhard Haberl und Hans Saler am 20. Oktober 1973 (Leiter Klaus Schreckenbach, Deutsche Himalaya-Expedition der Sektion München des Deutschen Alpenvereins, sieben bis acht Mitglieder, ohne Sauerstoff)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 3 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1973 nahe Mukut (21. September)",
+     "lat": 28.82167,
+     "lon": 83.40028,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1973 nördlich des Chorten-Grats (24. September)",
+     "lat": 28.78972,
+     "lon": 83.40611,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1973 südlich des Chorten-Grats (27. September)",
+     "lat": 28.77056,
+     "lon": 83.415,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1973 (Schneehöhle, 12. Oktober)",
+     "lat": 28.7675,
+     "lon": 83.34472,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1973 (Schneehöhle am Fuß des Westgrats, 17. oder 18. Oktober)",
+     "lat": 28.74778,
+     "lon": 83.36056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri III",
+     "lat": 28.75403,
+     "lon": 83.37714,
+     "z": 7715,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch Pokhara, Jomson, Mu La (5800 bis 5850 m), Basislager am 21. September, Lager 1 am 24. September, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Chorten-Grat, nach dem Alpine Journal der technisch schwierigste Teil, steile rutschige Grashänge und Felsquerungen mit Fixseilen, dann steile Felsen und Eisrinnen bis zur Scharte auf 5650 m und rund 350 m Abstieg, Lager 2 am 27. September (die Datenbank nennt 0 m Fixseil), Neigung und Grad geschätzt",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Querweg unter Dhaulagiri II und III mit Gefahr durch Eislawinen, zehn Tage Schneefall mit mehr als zwei Metern Neuschnee, am 1. Oktober eine Lawine, die drei Teilnehmer in Lager 2 verschüttete, Lager 3 als Schneehöhle am 12. Oktober (Journal: 15. Oktober für die Dreiergruppe), Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Hänge zum Lager 4, einer Schneehöhle am Fuß des Westgrats (17. Oktober nach dem Alpine Journal, 18. Oktober nach der Datenbank), Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 5850,
+     "bis_z": 6950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Südwestwand (nach Alpine Journal Südwestflanke) am 20. Oktober, der geplante Westgrat wurde wegen des Sturms aufgegeben, Aufbruch von Lager 4, Gipfel nach Journal gegen 12.30 Uhr (Datenbank 12.50 Uhr) nach rund zehn Minuten im Sturm, Neigung und Grad geschätzt",
+     "von_z": 6950,
+     "bis_z": 7715,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "https://himalayan-database.climbing-history.org/peak/DHA3",
+    "https://publications.americanalpineclub.org/articles/12197420801/Asia-Nepal-Dhaulagiri-III",
+    "https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "offen": "Der Name in der Liste (Nordostgrat) passt nicht zur Quelle. Die Erstbesteigung lief nach Alpine Journal, Himalayan Journal und Himalayan Database über die Südwestwand (SW Face-W Ridge), der Zustieg führte von Norden über den Chorten-Grat, einen Nordostgrat erwähnt keine gelesene Quelle für 1973. Die Himalayan Database nennt Basislager 21. September, Lager 1 5000 m (24. September), Lager 2 5300 m (27. September), Lager 3 5900 m (12. Oktober), Lager 4 6950 m (18. Oktober), das Alpine Journal Lager 3 auf 5850 m (12. Oktober) und Lager 4 auf 6950 m (17. Oktober, an anderer Stelle 7000 m), das Himalayan Journal Lager 3 am 15. Oktober für die Dreiergruppe. Das Alpine Journal sagt, der Westgrat sei nicht begehbar gewesen, das Himalayan Journal sagt, er sei wegen des Sturms aufgegeben worden (die Texte habe ich über Auszüge des Abrufwerkzeugs gelesen, nicht im vollen Wortlaut). Das Alpine Journal nennt keine Erfrierungen, die Datenbank erwähnt in den Notizen Erfrierungen bei Schreckenbach und Saler und einen kleinen Lawinenunfall von Haberl am 1. Oktober. Eine Notiz der Datenbank vom 2. September 1973 beschreibt nur die Planung (von Mukut nach Süden über einen Gletscher am Punkt 6181 m, von Westen auf den Westgrat), sie war nicht die Route der Besteigung. Neigungen, Grade und die Lage der Lager 3 und 4 sind geschätzt.",
+   "gesucht": [
+    "Dhaulagiri III 7715 m first ascent 1973 Swiss Schreckenbach northeast ridge",
+    "himalayan-database.climbing-history.org peak DHA3 Dhaulagiri III expeditions",
+    "Dhaulagiri III south face attempt expedition 7715 m",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "Abruf https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/DHA3",
+    "Treffer https://publications.americanalpineclub.org/articles/12197420801/Asia-Nepal-Dhaulagiri-III",
+    "Treffer https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_III_WESTGRAT_ZWEITE_GRUPPE_1973",
+   "name": "Westgrat zum Gipfel, zweite Gruppe am 23. Oktober 1973",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Peter von Gizycki, Karl Hiller, Klaus Süssmilch und Sirdar Norbu am 23. Oktober 1973 (dieselbe Expedition wie am 20. Oktober)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 3, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1973 nahe Mukut (21. September)",
+     "lat": 28.82167,
+     "lon": 83.40028,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1973 nördlich des Chorten-Grats (24. September)",
+     "lat": 28.78972,
+     "lon": 83.40611,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1973 südlich des Chorten-Grats (27. September)",
+     "lat": 28.77056,
+     "lon": 83.415,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1973 (Schneehöhle, 12. Oktober)",
+     "lat": 28.7675,
+     "lon": 83.34472,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1973 (Schneehöhle am Fuß des Westgrats, 17. oder 18. Oktober)",
+     "lat": 28.74778,
+     "lon": 83.36056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri III",
+     "lat": 28.75403,
+     "lon": 83.37714,
+     "z": 7715,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch Pokhara, Jomson, Mu La (5800 bis 5850 m), Basislager am 21. September, Lager 1 am 24. September, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Chorten-Grat, nach dem Alpine Journal der technisch schwierigste Teil, steile rutschige Grashänge und Felsquerungen mit Fixseilen, dann steile Felsen und Eisrinnen bis zur Scharte auf 5650 m und rund 350 m Abstieg, Lager 2 am 27. September (die Datenbank nennt 0 m Fixseil), Neigung und Grad geschätzt",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Querweg unter Dhaulagiri II und III mit Gefahr durch Eislawinen, zehn Tage Schneefall mit mehr als zwei Metern Neuschnee, am 1. Oktober eine Lawine, die drei Teilnehmer in Lager 2 verschüttete, Lager 3 als Schneehöhle am 12. Oktober (Journal: 15. Oktober für die Dreiergruppe), Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Hänge zum Lager 4, einer Schneehöhle am Fuß des Westgrats (17. Oktober nach dem Alpine Journal, 18. Oktober nach der Datenbank), Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 5850,
+     "bis_z": 6950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Westgrat am 23. Oktober bei klarem windstillem Wetter, vom Lager 4 am Fuß des Grats zum Gipfel, nichts weiter beschrieben (Höhen, Gelände und Neigung frei geschätzt)",
+     "von_z": 6950,
+     "bis_z": 7715,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "https://himalayan-database.climbing-history.org/peak/DHA3"
+   ],
+   "offen": "Das Alpine Journal und das Himalayan Journal nennen für die zweite Gruppe den Westgrat bei klarem windstillem Wetter, die Datenbank führt die Expedition als SW Face-W Ridge und nennt sechs Gipfelleute ohne Sherpa und einen gemieteten (am 23. Oktober Süssmilch, von Gizycki, Hiller und Sirdar Dawa Norbu). Die Linie auf dem Grat, die Höhen darauf und die Neigungen sind in keiner gelesenen Quelle beschrieben und frei geschätzt, der Unterteil bis Lager 4 ist derselbe wie am 20. Oktober. Das Alpine Journal sagt für die erste Gruppe, der Westgrat sei nicht begehbar gewesen, das Himalayan Journal nennt als Grund den Sturm, die zweite Gruppe stieg ihn dann hinauf.",
+   "gesucht": [
+    "Dhaulagiri III 7715 m first ascent 1973 Swiss Schreckenbach northeast ridge",
+    "himalayan-database.climbing-history.org peak DHA3 Dhaulagiri III expeditions",
+    "Dhaulagiri III south face attempt expedition 7715 m",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "Abruf https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "Abruf https://himalayan-database.climbing-history.org/peak/DHA3"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_III_NORDSEITE_OESTERREICHER_VERSUCH_1963",
+   "name": "Von Norden über den Chorten-Grat, Versuch der Österreicher 1963 (bis Lager 5 auf 6500 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1963,
+   "erstbegeher": "Österreichische Dhaula-Himal-Expedition unter Egbert Eidher (Gstrein, Huber, Kulhavy, Weissensteiner, Fischer, Fuchs, Kubenia, Sirdar Sonam Girmi), ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 3, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1963 bei Mukut (19. April)",
+     "lat": 28.82167,
+     "lon": 83.40028,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1963 in der großen Mulde unter dem hängenden Gletscher",
+     "lat": 28.78361,
+     "lon": 83.40861,
+     "z": 4999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1963 hinter dem Chorten-Grat",
+     "lat": 28.76972,
+     "lon": 83.41222,
+     "z": 5304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1963",
+     "lat": 28.76639,
+     "lon": 83.405,
+     "z": 5898,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1963",
+     "lat": 28.76667,
+     "lon": 83.40083,
+     "z": 6187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 1963 am 18. Mai errichtet, höchster Punkt nach der Datenbank",
+     "lat": 28.76722,
+     "lon": 83.39889,
+     "z": 6492,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Basislager bei Mukut zum Fuß des Chorten-Grats, 4000 m von den Versuchen 1971 und 1973 übernommen, Neigung geschätzt",
+     "von_z": 4000,
+     "bis_z": 4999,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/"
+    },
+    {
+     "name": "Chorten-Grat, plattiger Hang mit Absätzen, knietiefer Schnee, etwa 2000 Fuß Fixseil, Scharte auf 18.400 Fuß (5608 m), Lager 2 auf 17.400 Fuß dahinter, die Höhen sind hier nur die der Lager, Grad geschätzt",
+     "von_z": 4999,
+     "bis_z": 5304,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/"
+    },
+    {
+     "name": "Becken mit hängendem Gletscher bis Lager 3 auf 19.350 Fuß, Neigung geschätzt",
+     "von_z": 5304,
+     "bis_z": 5898,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/"
+    },
+    {
+     "name": "Hänge zu Lager 4 auf 20.300 Fuß, einige Tage nach Lager 3, Neigung geschätzt",
+     "von_z": 5898,
+     "bis_z": 6187,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/"
+    },
+    {
+     "name": "Hänge zu Lager 5 auf 21.300 Fuß, am 18. Mai von Kulhavy, Sirdar Sonam Girmi und Dorje errichtet, Neigung geschätzt",
+     "von_z": 6187,
+     "bis_z": 6492,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/",
+    "https://himalayan-database.climbing-history.org/expedition/DHA363101/1963",
+    "https://himalayan-database.climbing-history.org/peak/DHA3"
+   ],
+   "offen": "Die Himalayan Database führt die Expedition unter Dhaulagiri III (Route N side, Basislager 19. April, Lager 1 5000 m, Lager 2 5300 m, Lager 3 5900 m, Lager 4 6200 m, Lager 5 6500 m am 18. Mai, höchster Punkt 6500 m) und nennt außerdem einen Versuch an Dhaulagiri II. Das Himalayan Journal beschreibt dieselben Lager für beide Ziele (Genehmigung für Dhaulagiri II und III), der höchste Punkt lag nach dem Bericht bei etwa 23.000 Fuß (rund 7000 m), der Bericht sagt nicht, an welchem Gipfel. Dieselbe Besteigung steht darum auch in der Datei zu Dhaulagiri II (dort mit dem Punkt von 7010 m). Die Datenbank hat für den 18. Mai 1963 ein Gipfeldatum eingetragen, alle Erfolgsfelder stehen auf nein und das Journal nennt keinen Gipfel, hier gilt der Versuch als ohne Gipfel. Die Lage der Lager ist geschätzt und stammt aus der Datei zu Dhaulagiri II. Das Journal nennt die Höhen in Fuß, hier umgerechnet.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA3 Dhaulagiri III expeditions",
+    "Dhaulagiri III 7715 m first ascent 1973 Swiss Schreckenbach northeast ridge",
+    "Dhaulagiri III south face attempt expedition 7715 m",
+    "Abruf https://www.himalayanclub.org/hj/25/6/the-1963-austrian-dhaula-himal-expedition/",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA363101/1963",
+    "Abruf https://himalayan-database.climbing-history.org/peak/DHA3"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_III_NORDOSTGRAT_JAPANER_UEBERSCHREITUNG_1979",
+   "name": "Nordostgrat vom Sattel zu Dhaulagiri II, Überschreitung von Dhaulagiri II über III nach V (Japaner, Oktober 1979)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Kozo Komatsu, Araki, Chiba, Koga und Nezu am 15. Oktober 1979 um 10.08 Uhr (Ogura und Okura gingen die Überschreitung in Gegenrichtung von Dhaulagiri V und standen um 17 Uhr auf dem Gipfel, Leitung Michiko Takahashi, Japan Dhaulagiri Traverse Expedition, 20 Mitglieder und 23 Hochträger, mit Sauerstoff zum Schlafen, ohne Fixseil nach der Datenbank)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 5, Eis 4 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1979 an der Südseite (2. September)",
+     "lat": 28.72944,
+     "lon": 83.45444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1979 (8. September)",
+     "lat": 28.74833,
+     "lon": 83.43333,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1979 (15. September)",
+     "lat": 28.75528,
+     "lon": 83.4125,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1979 (29. September)",
+     "lat": 28.75306,
+     "lon": 83.39,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1979 (5. Oktober)",
+     "lat": 28.76167,
+     "lon": 83.39083,
+     "z": 7450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattellager 1979 zwischen Dhaulagiri II und III",
+     "lat": 28.75722,
+     "lon": 83.38111,
+     "z": 7550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri III",
+     "lat": 28.75403,
+     "lon": 83.37714,
+     "z": 7715,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südseite des Ostgrats von Dhaulagiri II, Basislager am 2. September, Lager 1 am 8. September, die Quellen beschreiben das Gelände nicht, Grad und Neigung geschätzt",
+     "von_z": 4900,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979"
+    },
+    {
+     "name": "Lager 2 am 15. September, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 5800,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979"
+    },
+    {
+     "name": "Lager 3 am 29. September, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 6500,
+     "bis_z": 6800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979"
+    },
+    {
+     "name": "Lager 4 am 5. Oktober (die Notizen nennen für Lager 4 die Höhen 7150, 7300, 7450 und 7800 m), Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 6800,
+     "bis_z": 7450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979"
+    },
+    {
+     "name": "Gipfel von Dhaulagiri II (7751 m) am 8. bis 10. Oktober und Abstieg in den Sattel zwischen Dhaulagiri II und III mit Lager auf 7550 m (der Abstieg lässt sich hier nicht darstellen), Schlafen mit Sauerstoff, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 7450,
+     "bis_z": 7550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979"
+    },
+    {
+     "name": "Nordostgrat von Dhaulagiri III vom Sattel zum Gipfel am 15. Oktober gegen 10.08 Uhr (Komatsu, Araki, Chiba, Koga, Nezu), ein Eintrag der Notizen nennt eine rund 60 Grad steile Felswand als schwierigsten Teil der Überschreitung, ihre Lage ist nicht angegeben, Grad geschätzt",
+     "von_z": 7550,
+     "bis_z": 7715,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA379301/1979"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA379301/1979",
+    "https://himalayan-database.climbing-history.org/expedition/DHA279301/1979",
+    "https://himalayan-database.climbing-history.org/peak/DHA3"
+   ],
+   "offen": "Die Himalayan Database führt die Überschreitung unter Dhaulagiri III als NE Ridge up und SW Ridge down (von Dhaulagiri II nach V) und unter Dhaulagiri II als S side of E Ridge, beide Seiten ohne Routenbeschreibung. Die Lager (Basislager 4900 m, Lager 1 bis 4 mit Daten) und die Sättel auf 7550 m (zwischen Dhaulagiri II und III) und 7200 m (zwischen III und V) stammen aus den Notizen der Seite zu Dhaulagiri II, die Seite zu Dhaulagiri III hat keine Lagerliste. Die Seite zu Dhaulagiri II habe ich nur in den ersten 100000 von 306844 Zeichen gelesen. Die Daten sind uneinheitlich (Gipfeldatum auf Dhaulagiri III am 15. Oktober, auf Dhaulagiri II am 16. Oktober, Lager 4 mit vier verschiedenen Höhen). Der Abstieg über den Südwestgrat zum Sattel auf 7200 m und weiter nach Dhaulagiri V ist hier nicht als Teil dieser Route dargestellt. Alle Höhen zwischen den Lagern, Grade und Neigungen sind geschätzt, nur Lager und Gipfeltage sind belegt.",
+   "gesucht": [
+    "Dhaulagiri III 7715 m first ascent 1973 Swiss Schreckenbach northeast ridge",
+    "himalayan-database.climbing-history.org peak DHA3 Dhaulagiri III expeditions",
+    "Dhaulagiri III south face attempt expedition 7715 m",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA379301/1979",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA279301/1979",
+    "Abruf https://himalayan-database.climbing-history.org/peak/DHA3"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DHAULAGIRI_III_SOUTH_FACE",
+   "name": "Südwand (nur der Name ist belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "Fels 5, Eis 3 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 28.71472,
+     "lon": 83.38722,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": 28.72889,
+     "lon": 83.37028,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": 28.74222,
+     "lon": 83.37,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri III",
+     "lat": 28.75403,
+     "lon": 83.37714,
+     "z": 7715,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Südwand, Höhe und Gelände nicht belegt, geschätzt",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/DHA3"
+    },
+    {
+     "name": "Mittlerer Wandteil, nicht belegt, geschätzt",
+     "von_z": 6200,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/DHA3"
+    },
+    {
+     "name": "Obere Wand und Gipfelhänge, nicht belegt, geschätzt",
+     "von_z": 6900,
+     "bis_z": 7715,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/DHA3"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/DHA3",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "offen": "Nur der Name ist belegt. Die Himalayan Database führt für Dhaulagiri III nur drei Expeditionen (1963 Nordseite, 1973 Südwestwand und Westgrat, 1979 Überschreitung), eine Südwand kommt in den gelesenen Quellen nicht vor. Die gefundenen Berichte über Südwandversuche gelten Dhaulagiri I (AAJ 1978 und 1987, nur als Suchtreffer gesehen). Der Name der Liste könnte die Südwestwand von 1973 meinen, die Besteigung dort ist oben als eigener Eintrag beschrieben. Linie, Höhen und Neigungen dieses Eintrags sind frei geschätzt und bilden keine belegte Begehung.",
+   "gesucht": [
+    "Dhaulagiri III south face attempt expedition 7715 m",
+    "himalayan-database.climbing-history.org peak DHA3 Dhaulagiri III expeditions",
+    "Dhaulagiri III 7715 m first ascent 1973 Swiss Schreckenbach northeast ridge",
+    "Abruf https://himalayan-database.climbing-history.org/peak/DHA3",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "Treffer https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_III_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Chorten-Grat und Südwestwand, Linie der Erstbesteigung von 1973)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Klaus Schreckenbach, Gerhard Haberl und Hans Saler am 20. Oktober 1973 (Leiter Klaus Schreckenbach, Deutsche Himalaya-Expedition der Sektion München des Deutschen Alpenvereins, sieben bis acht Mitglieder, ohne Sauerstoff)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 3 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1973 nahe Mukut (21. September)",
+     "lat": 28.82167,
+     "lon": 83.40028,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1973 nördlich des Chorten-Grats (24. September)",
+     "lat": 28.78972,
+     "lon": 83.40611,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1973 südlich des Chorten-Grats (27. September)",
+     "lat": 28.77056,
+     "lon": 83.415,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1973 (Schneehöhle, 12. Oktober)",
+     "lat": 28.7675,
+     "lon": 83.34472,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1973 (Schneehöhle am Fuß des Westgrats, 17. oder 18. Oktober)",
+     "lat": 28.74778,
+     "lon": 83.36056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri III",
+     "lat": 28.75403,
+     "lon": 83.37714,
+     "z": 7715,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch Pokhara, Jomson, Mu La (5800 bis 5850 m), Basislager am 21. September, Lager 1 am 24. September, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Chorten-Grat, nach dem Alpine Journal der technisch schwierigste Teil, steile rutschige Grashänge und Felsquerungen mit Fixseilen, dann steile Felsen und Eisrinnen bis zur Scharte auf 5650 m und rund 350 m Abstieg, Lager 2 am 27. September (die Datenbank nennt 0 m Fixseil), Neigung und Grad geschätzt",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Querweg unter Dhaulagiri II und III mit Gefahr durch Eislawinen, zehn Tage Schneefall mit mehr als zwei Metern Neuschnee, am 1. Oktober eine Lawine, die drei Teilnehmer in Lager 2 verschüttete, Lager 3 als Schneehöhle am 12. Oktober (Journal: 15. Oktober für die Dreiergruppe), Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Hänge zum Lager 4, einer Schneehöhle am Fuß des Westgrats (17. Oktober nach dem Alpine Journal, 18. Oktober nach der Datenbank), Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 5850,
+     "bis_z": 6950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Südwestwand (nach Alpine Journal Südwestflanke) am 20. Oktober, der geplante Westgrat wurde wegen des Sturms aufgegeben, Aufbruch von Lager 4, Gipfel nach Journal gegen 12.30 Uhr (Datenbank 12.50 Uhr) nach rund zehn Minuten im Sturm, Neigung und Grad geschätzt",
+     "von_z": 6950,
+     "bis_z": 7715,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "https://himalayan-database.climbing-history.org/peak/DHA3",
+    "https://publications.americanalpineclub.org/articles/12197420801/Asia-Nepal-Dhaulagiri-III",
+    "https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "offen": "Keine der gelesenen Quellen nennt einen leichtesten Weg. Die Linie der Erstbesteigung von 1973 ist die einzige Route mit belegten Lagern bis zum Gipfel und die Datenbank führt sie als einzige Route des Gipfels, darum wird sie als leichtester Weg geführt (Annahme, der Westgrat der zweiten Gruppe bei Windstille ist gleich gut möglich). Der Name in der Liste (Nordostgrat) passt nicht zur Quelle. Die Erstbesteigung lief nach Alpine Journal, Himalayan Journal und Himalayan Database über die Südwestwand (SW Face-W Ridge), der Zustieg führte von Norden über den Chorten-Grat, einen Nordostgrat erwähnt keine gelesene Quelle für 1973. Die Himalayan Database nennt Basislager 21. September, Lager 1 5000 m (24. September), Lager 2 5300 m (27. September), Lager 3 5900 m (12. Oktober), Lager 4 6950 m (18. Oktober), das Alpine Journal Lager 3 auf 5850 m (12. Oktober) und Lager 4 auf 6950 m (17. Oktober, an anderer Stelle 7000 m), das Himalayan Journal Lager 3 am 15. Oktober für die Dreiergruppe. Das Alpine Journal sagt, der Westgrat sei nicht begehbar gewesen, das Himalayan Journal sagt, er sei wegen des Sturms aufgegeben worden (die Texte habe ich über Auszüge des Abrufwerkzeugs gelesen, nicht im vollen Wortlaut). Das Alpine Journal nennt keine Erfrierungen, die Datenbank erwähnt in den Notizen Erfrierungen bei Schreckenbach und Saler und einen kleinen Lawinenunfall von Haberl am 1. Oktober. Eine Notiz der Datenbank vom 2. September 1973 beschreibt nur die Planung (von Mukut nach Süden über einen Gletscher am Punkt 6181 m, von Westen auf den Westgrat), sie war nicht die Route der Besteigung. Neigungen, Grade und die Lage der Lager 3 und 4 sind geschätzt.",
+   "gesucht": [
+    "Dhaulagiri III 7715 m first ascent 1973 Swiss Schreckenbach northeast ridge",
+    "himalayan-database.climbing-history.org peak DHA3 Dhaulagiri III expeditions",
+    "Dhaulagiri III south face attempt expedition 7715 m",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "Abruf https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/DHA3",
+    "Treffer https://publications.americanalpineclub.org/articles/12197420801/Asia-Nepal-Dhaulagiri-III",
+    "Treffer https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_DHAULAGIRI_III_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_III_ABSTIEG",
+   "name": "Üblicher Abstieg (Südwestwand zu Lager 4, dann über den Chorten-Grat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Klaus Schreckenbach, Gerhard Haberl und Hans Saler am 20. Oktober 1973 (Leiter Klaus Schreckenbach, Deutsche Himalaya-Expedition der Sektion München des Deutschen Alpenvereins, sieben bis acht Mitglieder, ohne Sauerstoff)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 3 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1973 nahe Mukut (21. September)",
+     "lat": 28.82167,
+     "lon": 83.40028,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1973 nördlich des Chorten-Grats (24. September)",
+     "lat": 28.78972,
+     "lon": 83.40611,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1973 südlich des Chorten-Grats (27. September)",
+     "lat": 28.77056,
+     "lon": 83.415,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1973 (Schneehöhle, 12. Oktober)",
+     "lat": 28.7675,
+     "lon": 83.34472,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1973 (Schneehöhle am Fuß des Westgrats, 17. oder 18. Oktober)",
+     "lat": 28.74778,
+     "lon": 83.36056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri III",
+     "lat": 28.75403,
+     "lon": 83.37714,
+     "z": 7715,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch Pokhara, Jomson, Mu La (5800 bis 5850 m), Basislager am 21. September, Lager 1 am 24. September, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Chorten-Grat, nach dem Alpine Journal der technisch schwierigste Teil, steile rutschige Grashänge und Felsquerungen mit Fixseilen, dann steile Felsen und Eisrinnen bis zur Scharte auf 5650 m und rund 350 m Abstieg, Lager 2 am 27. September (die Datenbank nennt 0 m Fixseil), Neigung und Grad geschätzt",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Querweg unter Dhaulagiri II und III mit Gefahr durch Eislawinen, zehn Tage Schneefall mit mehr als zwei Metern Neuschnee, am 1. Oktober eine Lawine, die drei Teilnehmer in Lager 2 verschüttete, Lager 3 als Schneehöhle am 12. Oktober (Journal: 15. Oktober für die Dreiergruppe), Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Hänge zum Lager 4, einer Schneehöhle am Fuß des Westgrats (17. Oktober nach dem Alpine Journal, 18. Oktober nach der Datenbank), Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 5850,
+     "bis_z": 6950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf"
+    },
+    {
+     "name": "Südwestwand (nach Alpine Journal Südwestflanke) am 20. Oktober, der geplante Westgrat wurde wegen des Sturms aufgegeben, Aufbruch von Lager 4, Gipfel nach Journal gegen 12.30 Uhr (Datenbank 12.50 Uhr) nach rund zehn Minuten im Sturm, Neigung und Grad geschätzt",
+     "von_z": 6950,
+     "bis_z": 7715,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "https://himalayan-database.climbing-history.org/peak/DHA3",
+    "https://publications.americanalpineclub.org/articles/12197420801/Asia-Nepal-Dhaulagiri-III",
+    "https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "offen": "Die erste Gruppe verbrachte nach dem Himalayan Journal eine Nacht ohne Essen und Trinken in Lager 4 und stieg am nächsten Tag nach Lager 2 ab, am 1. November waren alle Lager geräumt, der Rückweg ging über Tarang, Tarakot, den Jangla-Bhanjyang-Pass und Beni nach Pokhara (Alpine Journal). Der Abstieg über den Chorten-Grat selbst ist nicht beschrieben. Keine der gelesenen Quellen nennt einen leichtesten Weg. Die Linie der Erstbesteigung von 1973 ist die einzige Route mit belegten Lagern bis zum Gipfel und die Datenbank führt sie als einzige Route des Gipfels, darum wird sie als leichtester Weg geführt (Annahme, der Westgrat der zweiten Gruppe bei Windstille ist gleich gut möglich). Der Name in der Liste (Nordostgrat) passt nicht zur Quelle. Die Erstbesteigung lief nach Alpine Journal, Himalayan Journal und Himalayan Database über die Südwestwand (SW Face-W Ridge), der Zustieg führte von Norden über den Chorten-Grat, einen Nordostgrat erwähnt keine gelesene Quelle für 1973. Die Himalayan Database nennt Basislager 21. September, Lager 1 5000 m (24. September), Lager 2 5300 m (27. September), Lager 3 5900 m (12. Oktober), Lager 4 6950 m (18. Oktober), das Alpine Journal Lager 3 auf 5850 m (12. Oktober) und Lager 4 auf 6950 m (17. Oktober, an anderer Stelle 7000 m), das Himalayan Journal Lager 3 am 15. Oktober für die Dreiergruppe. Das Alpine Journal sagt, der Westgrat sei nicht begehbar gewesen, das Himalayan Journal sagt, er sei wegen des Sturms aufgegeben worden (die Texte habe ich über Auszüge des Abrufwerkzeugs gelesen, nicht im vollen Wortlaut). Das Alpine Journal nennt keine Erfrierungen, die Datenbank erwähnt in den Notizen Erfrierungen bei Schreckenbach und Saler und einen kleinen Lawinenunfall von Haberl am 1. Oktober. Eine Notiz der Datenbank vom 2. September 1973 beschreibt nur die Planung (von Mukut nach Süden über einen Gletscher am Punkt 6181 m, von Westen auf den Westgrat), sie war nicht die Route der Besteigung. Neigungen, Grade und die Lage der Lager 3 und 4 sind geschätzt.",
+   "gesucht": [
+    "Dhaulagiri III 7715 m first ascent 1973 Swiss Schreckenbach northeast ridge",
+    "himalayan-database.climbing-history.org peak DHA3 Dhaulagiri III expeditions",
+    "Dhaulagiri III south face attempt expedition 7715 m",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20198-201%20Schreckenbach%20Dhaul3.pdf",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA373301/1973",
+    "Abruf https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/DHA3",
+    "Treffer https://publications.americanalpineclub.org/articles/12197420801/Asia-Nepal-Dhaulagiri-III",
+    "Treffer https://Www.Wikipedia.org/wiki/Dhaulagiri_V"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_DHAULAGIRI_III_LEICHTESTER_WEG"
+  }
+ ]
+}

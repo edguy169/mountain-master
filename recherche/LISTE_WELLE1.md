@@ -270,7 +270,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Dhaulagiri I (8167 m), 9, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I.json`
 - [x] Dhaulagiri II (7751 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_II.json`
 - [x] Dhaulagiri IV (7661 m), 3, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_IV.json`
-- [ ] Dhaulagiri III (7715 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_III.json`
+- [x] Dhaulagiri III (7715 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_III.json`
 - [ ] Dhaulagiri V (7618 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_V.json`
 - [ ] Dhaulagiri VI (7268 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_VI.json`
 - [ ] Gurja Himal (7193 m), 2, `recherche/massiv_12/OBJ_HIMALAYA_DHAULAGIRI_HIMAL_GURJA_HIMAL.json`
