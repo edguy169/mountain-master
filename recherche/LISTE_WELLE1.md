@@ -169,8 +169,8 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Besso (3667 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO.json`
 - [x] Signalkuppe / Punta Gnifetti (4554 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_SIGNALKUPPE_PUNTA_GNIFETTI.json`
 - [x] Mont Collon (3637 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_COLLON.json`
-- [ ] Lenzspitze (4294 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE.json`
-- [ ] Zinalrothorn (4221 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZINALROTHORN.json`
+- [x] Lenzspitze (4294 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE.json`
+- [x] Zinalrothorn (4221 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZINALROTHORN.json`
 - [ ] Alphubel (4206 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL.json`
 - [ ] Strahlhorn (4190 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STRAHLHORN.json`
 - [ ] Bishorn (4151 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BISHORN.json`

@@ -1,0 +1,665 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE",
+ "name": "Lenzspitze",
+ "hoehe": 4294,
+ "lat": 46.10464,
+ "lon": 7.86844,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gneis, oft sehr brüchig",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/lenzspitze/150653"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lenzspitze",
+   "lat": 46.10464,
+   "lon": 7.86844,
+   "z": 4294,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lenzspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Domhütte",
+   "lat": 46.10278,
+   "lon": 7.81769,
+   "z": 2940,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_DOMHUTTE",
+   "quelle": "https://summitpost.org/lenzspitze/150653"
+  },
+  {
+   "art": "huette",
+   "name": "Mischabelhütte",
+   "lat": 46.1085,
+   "lon": 7.8905,
+   "z": 3329,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_MISCHABELHUTTE",
+   "quelle": "https://summitpost.org/ene-ridge/532753"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste und Wikipedia (46.104639 / 7.868444; Höhe 4294 m, Wikipedia 4293 m). Domhütte 2940 m (Luftbild). Die Lage der Mischabelhütte (3329 m SummitPost, 3340 m Lagerliste) ist geschätzt, alle Zwischenpunkte ebenfalls.",
+ "bemerkung_fehlend": "Fehlt: Begeher und Jahr der Südgrat-Begehung, Zeiten des Südgrats, die Lage der Mischabelhütte, Bestätigung des Namens Dreieselswand bei der Nordostwand, die erste Überschreitung des Nadelgrats im Einzelnen (nur 1894 genannt).",
+ "routen": [
+  {
+   "id": "ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE",
+   "name": "Südgrat von der Domhütte (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost), ZS- (saas-fee.ch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Domhütte",
+     "lat": 46.10278,
+     "lon": 7.81769,
+     "z": 2940,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 46.10362,
+     "lon": 7.84053,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lenzjoch",
+     "lat": 46.10436,
+     "lon": 7.86083,
+     "z": 4121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lenzspitze",
+     "lat": 46.10464,
+     "lon": 7.86844,
+     "z": 4294,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Domhütte über Moränen und Gletscher aufwärts",
+     "von_z": 2940,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Gletscher zum Lenzjoch unter der Wand, Eispassagen möglich",
+     "von_z": 3400,
+     "bis_z": 4121,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Südgrat zum Gipfel, meist PD+ mit zwei Stellen III, Gneis oft brüchig, ausgesetzt und windig",
+     "von_z": 4121,
+     "bis_z": 4294,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lenzspitze",
+    "https://summitpost.org/lenzspitze/150653",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lenzspitze",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/lenzspitze?tab=reviews",
+    "https://zermatt.swiss/p/lenzspitze-01tVj000005DpUzIAK"
+   ],
+   "offen": "Südgrat (Normalweg) von der Domhütte. SummitPost: von der Domhütte meist PD+ mit zwei Stellen III, vom Dom her meist AD mit Stellen III+; Gneis oft brüchig, ausgesetzt und windig, Eispassagen möglich; Lenzjoch 4121 m liegt auf dem Zustieg unter der Wand. saas-fee.ch: ZS-. Wikipedia: leichteste Route Südwestgrat über die Westflanke, gemischt, PD. via-ferrata.de: einfacher als der Ostnordost-Anstieg, Schwierigkeit II. Die Erstbesteigung 1870 durch Clinton Thomas Dent mit Alexander Burgener und Franz Burgener (Träger) ging nach Wikipedia und zermatt.swiss durch die Nordostflanke zum Nadeljoch und über den Nordwestgrat, diese Route wird heute kaum begangen. Wer den Südgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1870 mit anderem Namen). Der Gipfel liegt bei 4294 m (4293 m bei Wikipedia). Die Höhe 3400 m und die Lage der Zwischenpunkte sind geschätzt, ein Gegenanstieg zwischen Lenzjoch und Hütte ist nicht belegt. Domhütte 2940 m, Lage 46.10278 / 7.81769 (Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Lenzspitze 4294 Südgrat Domhütte Normalweg Erstbesteigung 1870 Nordostgrat Dreieselswand Nadelhorn Überschreitung",
+    "Abruf https://en.wikipedia.org/wiki/Lenzspitze",
+    "Abruf https://summitpost.org/lenzspitze/150653"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_LENZSPITZE_ENE_RIDGE_AND_TRAVERSE_TO_NADELHORN",
+   "name": "Ostnordost-Grat von der Mischabelhütte (mit Überschreitung zum Nadelhorn)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1882,
+   "erstbegeher": "William Woodman Graham mit Theodor Andenmatten und Ambros Supersaxo, 3. August 1882",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS, IV- (SummitPost), D- (zweite Seite)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabelhütte",
+     "lat": 46.1085,
+     "lon": 7.8905,
+     "z": 3329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostnordostgrats",
+     "lat": 46.10734,
+     "lon": 7.88388,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel auf dem Grat",
+     "lat": 46.10599,
+     "lon": 7.87616,
+     "z": 3814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Gendarm",
+     "lat": 46.1051,
+     "lon": 7.87109,
+     "z": 4091,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lenzspitze",
+     "lat": 46.10464,
+     "lon": 7.86844,
+     "z": 4294,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg über den Rücken hinter der Hütte, Hohbalmgletscher nach Südwesten queren, etwa 1 h",
+     "von_z": 3329,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ene-ridge/532753"
+    },
+    {
+     "name": "Unterer Grat, leichte Kletterei, dann steiler, sehr brüchiger Gneis",
+     "von_z": 3450,
+     "bis_z": 3814,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Hinter dem Schneesattel einige Meter links in ein kurzes Couloir zum Plateau unter dem Großen Gendarm",
+     "von_z": 3814,
+     "bis_z": 4000,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ene-ridge/532753"
+    },
+    {
+     "name": "Großer Gendarm direkt, IV-, ausgesetzt",
+     "von_z": 4000,
+     "bis_z": 4091,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ene-ridge/532753"
+    },
+    {
+     "name": "Obergrat direkt, dann leicht rechts, letzte Felsstufe III",
+     "von_z": 4091,
+     "bis_z": 4230,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ene-ridge/532753"
+    },
+    {
+     "name": "Schmaler Schneegrat zum Gipfel",
+     "von_z": 4230,
+     "bis_z": 4294,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ene-ridge/532753"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/ene-ridge/532753",
+    "https://summitpost.org/lenzspitze/150653",
+    "https://www.wikiwand.com/de/Lenzspitze",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lenzspitze"
+   ],
+   "offen": "Ostnordost-Grat von der Mischabelhütte (SummitPost: ZS, IV-, Normalweg, nicht unterschätzen; Hütte 3329 m, Hohbalmgletscher etwa 1 h, Großer Gendarm 4091 m, nach einer 4-m-Abseilstelle zum Frühstücksplatz etwa 1,5 h, dann etwa 1,5 h bis zum Gipfel; zweite SummitPost-Seite: D-, Stellen IV, steil, sehr ausgesetzt, sehr brüchiger Gneis, Eispassagen, Schneesattel bei 3814 m am Fuß des Großen Gendarms). Der Abstieg führt über die Überschreitung des Nadelgrats zum Nadelhorn (ZS, III+, 2 bis 2,5 h, einige Türme mit Abseilständen) und über dessen Nordostgrat in 1,5 bis 2 h zur Hütte; die erste Überschreitung Lenzspitze-Nadelhorn gelang M. von Kuffner und A. Burgener im Juli 1894 (SummitPost). Der deutsche Wikipedia-Text (wikiwand) nennt den Nordostanstieg, der am 3. August 1882 von William Woodman Graham mit Theodor Andenmatten und Ambros Supersaxo erstmals begangen wurde (IV-, Stellen III, AD) und heute ein üblicher Anstieg von der Mischabelhütte ist; die Gleichsetzung mit dem Ostnordost-Grat ist eine Annahme, deshalb Jahr nur wahrscheinlich, Rang 4 und frei true ebenso. Der Frühstücksplatz liegt nach dem Abseilen etwas tiefer als der Gendarm und ist nicht als eigener Punkt gesetzt. Die Mischabelhütte liegt bei 3329 m nach SummitPost (3340 m Lagerliste), ihre Lage ist geschätzt. Höhen 3450 m, 4000 m, 4230 m sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Lenzspitze 4294 Südgrat Domhütte Normalweg Erstbesteigung 1870 Nordostgrat Dreieselswand Nadelhorn Überschreitung",
+    "Abruf https://summitpost.org/ene-ridge/532753",
+    "Abruf https://summitpost.org/lenzspitze/150653"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_LENZSPITZE_NNE_FACE_DREIESELSWAND",
+   "name": "Nordostwand (Dreieselswand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "erstbegeher": "O. und O. Supersaxo und D. von Bethmann-Hollweg, 7. Juli 1911",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D/D+ (SummitPost), S (saas-fee.ch)",
+   "grad_uiaa": "V",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mischabelhütte",
+     "lat": 46.1085,
+     "lon": 7.8905,
+     "z": 3329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 46.10638,
+     "lon": 7.87837,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.10522,
+     "lon": 7.87175,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lenzspitze",
+     "lat": 46.10464,
+     "lon": 7.86844,
+     "z": 4294,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Wandfuß, Spalten",
+     "von_z": 3329,
+     "bis_z": 3800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Untere Wand, vereist, Neigung bis 56 Grad",
+     "von_z": 3800,
+     "bis_z": 4050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Obere Wand, vereist, mit Schneestellen, Ausgesetztheit an der Ostkante",
+     "von_z": 4050,
+     "bis_z": 4294,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/lenzspitze/150653",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lenzspitze",
+    "https://zermatt.swiss/p/lenzspitze-01tVj000005DpUzIAK"
+   ],
+   "offen": "Nordostwand (saas-fee.ch: Nordnordostwand, Dreieselwand, S, über 500 m hohe Eiswand, von der Mischabelhütte; SummitPost: D/D+, Neigung bis 56 Grad, vollständig vereist mit Schneestellen, Spalten, ausgesetzt an der Ostkante; der Name „Dreieselswand“ steht auf der SummitPost-Seite nicht). Erstbegehung am 7. Juli 1911 durch O. und O. Supersaxo und D. von Bethmann-Hollweg (SummitPost); die Platzhalterliste nennt 1905 mit anderem Namen. Gleichsetzung von Nordostwand und Nordnordostwand ist eine Annahme, ebenso Rang 4 (mit Führern) und frei true. Der Wandfuß (3800 m) ist aus der Wandhöhe von über 500 m unter dem Gipfel abgeleitet, Zwischenhöhen und Lagen sind geschätzt; die Hütte liegt bei 3329 m nach SummitPost, ihre Lage ist geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Lenzspitze 4294 Südgrat Domhütte Normalweg Erstbesteigung 1870 Nordostgrat Dreieselswand Nadelhorn Überschreitung",
+    "Abruf https://summitpost.org/lenzspitze/150653",
+    "Abruf https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lenzspitze"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENZSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat von der Domhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost), ZS- (saas-fee.ch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Domhütte",
+     "lat": 46.10278,
+     "lon": 7.81769,
+     "z": 2940,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 46.10362,
+     "lon": 7.84053,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lenzjoch",
+     "lat": 46.10436,
+     "lon": 7.86083,
+     "z": 4121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lenzspitze",
+     "lat": 46.10464,
+     "lon": 7.86844,
+     "z": 4294,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Domhütte über Moränen und Gletscher aufwärts",
+     "von_z": 2940,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Gletscher zum Lenzjoch unter der Wand, Eispassagen möglich",
+     "von_z": 3400,
+     "bis_z": 4121,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Südgrat zum Gipfel, meist PD+ mit zwei Stellen III, Gneis oft brüchig, ausgesetzt und windig",
+     "von_z": 4121,
+     "bis_z": 4294,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lenzspitze",
+    "https://summitpost.org/lenzspitze/150653",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lenzspitze",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/lenzspitze?tab=reviews",
+    "https://zermatt.swiss/p/lenzspitze-01tVj000005DpUzIAK"
+   ],
+   "offen": "Wikipedia: leichteste Route Südwestgrat (Westflanke), gemischt PD. Gleiche Linie wie ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE.",
+   "gesucht": [
+    "Lenzspitze 4294 Südgrat Domhütte Normalweg Erstbesteigung 1870 Nordostgrat Dreieselswand Nadelhorn Überschreitung",
+    "Abruf https://en.wikipedia.org/wiki/Lenzspitze",
+    "Abruf https://summitpost.org/lenzspitze/150653"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE"
+  },
+  {
+   "id": "MM_NEU_LENZSPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg: Südgrat zur Domhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost), ZS- (saas-fee.ch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Domhütte",
+     "lat": 46.10278,
+     "lon": 7.81769,
+     "z": 2940,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 46.10362,
+     "lon": 7.84053,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lenzjoch",
+     "lat": 46.10436,
+     "lon": 7.86083,
+     "z": 4121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lenzspitze",
+     "lat": 46.10464,
+     "lon": 7.86844,
+     "z": 4294,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Domhütte über Moränen und Gletscher aufwärts",
+     "von_z": 2940,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Gletscher zum Lenzjoch unter der Wand, Eispassagen möglich",
+     "von_z": 3400,
+     "bis_z": 4121,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    },
+    {
+     "name": "Südgrat zum Gipfel, meist PD+ mit zwei Stellen III, Gneis oft brüchig, ausgesetzt und windig",
+     "von_z": 4121,
+     "bis_z": 4294,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lenzspitze/150653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Lenzspitze",
+    "https://summitpost.org/lenzspitze/150653",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lenzspitze",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/lenzspitze?tab=reviews",
+    "https://zermatt.swiss/p/lenzspitze-01tVj000005DpUzIAK"
+   ],
+   "offen": "SummitPost: der Südgrat ist als Abstieg vom Ostnordost-Grat möglich, wird wegen losen Gesteins nicht empfohlen; üblicher Abstieg vom Ostnordost-Grat ist die Überschreitung zum Nadelhorn. Hier die Gegenrichtung der Südgrat-Route zur Domhütte, runter. Gleiche Linie wie ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE.",
+   "gesucht": [
+    "Lenzspitze 4294 Südgrat Domhütte Normalweg Erstbesteigung 1870 Nordostgrat Dreieselswand Nadelhorn Überschreitung",
+    "Abruf https://en.wikipedia.org/wiki/Lenzspitze",
+    "Abruf https://summitpost.org/lenzspitze/150653"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE"
+  }
+ ]
+}

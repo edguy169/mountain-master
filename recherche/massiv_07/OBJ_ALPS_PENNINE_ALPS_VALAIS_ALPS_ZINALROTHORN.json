@@ -1,0 +1,786 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZINALROTHORN",
+ "name": "Zinalrothorn",
+ "hoehe": 4221,
+ "lat": 46.06472,
+ "lon": 7.69,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gneis von sehr guter Qualität (zermatt.swiss), Couloir unter der Gabel locker",
+   "fest": "fest",
+   "quelle": "https://zermatt.swiss/Media/Attraktionen/Zinalrothorn"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Zinalrothorn",
+   "lat": 46.06472,
+   "lon": 7.69,
+   "z": 4221,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Zinalrothorn"
+  },
+  {
+   "art": "huette",
+   "name": "Rothornhütte",
+   "lat": 46.04817,
+   "lon": 7.69729,
+   "z": 3198,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane du Mountet",
+   "lat": 46.06,
+   "lon": 7.65351,
+   "z": 2886,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GRAND_MOUNTAET",
+   "quelle": "https://www.summitpost.org/route/156190/north-ridge.html"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4221 m, 46.06472 / 7.69). Rothornhütte 3198 m, Lage 46.04817 / 7.69729 (refuges.info, Luftbild), Mountethütte 2886 m, Lage 46.06 / 7.65351. Alle Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Begeher, Jahr und Wegverlauf des Rothorngrats (Südwestgrat), die genauen Höhen von Schneegrat, Couloir und Randkluft, die Zeiten des Nordgrats im Einzelnen, die Ostwand und weitere Winterrouten (nicht in den IDs).",
+ "routen": [
+  {
+   "id": "ROUTE_ZINALROTHORN_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Südostgrat (Normalweg) von der Rothornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1872,
+   "erstbegeher": "Clinton Thomas Dent mit Alexander Burgener und George Augustus Passingham mit Ferdinand Imseng und Franz Andermatten, 5. September 1872",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (Wikipedia), ZS, III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneegrat unter dem Felsgrat",
+     "lat": 46.05396,
+     "lon": 7.69474,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsrinne",
+     "lat": 46.05893,
+     "lon": 7.69255,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabel",
+     "lat": 46.06273,
+     "lon": 7.69087,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biner-Platte",
+     "lat": 46.06356,
+     "lon": 7.69051,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zinalrothorn",
+     "lat": 46.06472,
+     "lon": 7.69,
+     "z": 4221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Kamin im Dunkeln, dann Schmelzwasser, Schutt und Blöcke, hinauf zum Schneefeld und Schneegrat",
+     "von_z": 3198,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    },
+    {
+     "name": "Steiles Schlussschneefeld zu den Felsen",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    },
+    {
+     "name": "Steile Felswand, dann Couloir mit lockeren Blöcken zur Gabel",
+     "von_z": 3950,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+    },
+    {
+     "name": "Von der Gabel Felswand rechts (III-, 50 m), dann die oft vereiste Biner-Platte (III) mit Haken",
+     "von_z": 4100,
+     "bis_z": 4150,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+    },
+    {
+     "name": "Aufstieg über die Felsstufe mit fester Schnur zum Grat, dann etwa 120 m steile, ausgesetzte Kletterei am Kamm zum Gipfel",
+     "von_z": 4150,
+     "bis_z": 4221,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Zinalrothorn",
+    "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html",
+    "https://summitpost.org/se-ridge-normal-route/158678",
+    "https://summitpost.org/zinalrothorn/150307",
+    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf",
+    "https://summitpost.org/zinalrothorn/climbers-log/150307",
+    "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+   ],
+   "offen": "Südostgrat (Normalweg) von der Rothornhütte (Wikipedia: AD-, Fels und Schnee; SummitPost: ZS (AD) / III, 4 bis 5 h Aufstieg, 1050 m ab der Hütte; EUI-Bericht: Start 4:00, Gabel 4100 m um 6:50, Gipfel 7:25, 3 h 25 min von der Hütte; Gabel III-, Biner-Platte III, oft vereist, mit Haken und Eisenpfosten). SummitPost: der Südostgrat führt nicht direkt zum Gipfel, sondern auf den Südwestgrat; der Abstieg erfolgt meist hier mit fünf bis sechs Abseilstellen von der Gabel. Erste Begehung des Südostgrats am 5. September 1872 durch die vereinigten Partien von Clinton Thomas Dent mit Alexander Burgener und George Augustus Passingham mit Ferdinand Imseng und Franz Andermatten (Wikipedia); die Platzhalterliste nennt 1864 mit anderem Namen. Rang 4 und frei true sind eine Annahme. Rothornhütte 3198 m (SAC nennt 3180 m für den Neubau 2023/24), Lage 46.04817 / 7.69729 (refuges.info, Luftbild). Die Höhen 3700 m, 3950 m und 4150 m sind geschätzt, die Gabel bei 4100 m stammt vom EUI-Bericht. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Zinalrothorn 4221 Rothorngrat southwest ridge Rothornhütte normal route first ascent 1864 north ridge Cabane du Mountet SAC route",
+    "refuges.info Rothornhütte 3198 Zermatt coordonnées refuge",
+    "Abruf https://en.wikipedia.org/wiki/Zinalrothorn",
+    "Abruf https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ZINALROTHORN_ROTHORNGRAT",
+   "name": "Rothorngrat (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS+ (via-ferrata.de), D (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": 46.05644,
+     "lon": 7.69365,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zinalrothorn",
+     "lat": 46.06472,
+     "lon": 7.69,
+     "z": 4221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Südwestgrat, nur nach dem Namen skizziert",
+     "von_z": 3198,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/zinalrothorn?tab=reviews"
+    },
+    {
+     "name": "Südwestgrat (Rothorngrat) zum Gipfel, ausgezeichneter Fels, nur skizziert",
+     "von_z": 3800,
+     "bis_z": 4221,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/zinalrothorn?tab=reviews"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://zermatt.swiss/Media/Attraktionen/Zinalrothorn",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/zinalrothorn?tab=reviews",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2259/archive/",
+    "https://Summitpost.org/rothorn-hut/278176"
+   ],
+   "offen": "Nur der Name ist belegt. zermatt.swiss: der Rothorngrat gilt als einer der schönsten Felsanstiege bei Zermatt, der Fels ist von sehr guter Qualität. via-ferrata.de: ZS+, kurze Stelle IV, sonst III+, erreichbar von der Rothorn- oder der Mountethütte. SummitPost (Rothornhütte-Seite): D, etwa 7 h. Begeher, Jahr und Wegverlauf stehen in keiner gelesenen Quelle. Der SAC nennt viele benannte Punkte an Zustiegen und Graten des Berges (Gendarme du Déjeuner, Le Sphinx, La Bosse, Le Rasoir, Bourrique, Wasserloch, Eisloch), ohne Höhen und ohne Zuordnung zu einem Grat. Die ID nennt das Jahr 1905, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Zinalrothorn 4221 Rothorngrat southwest ridge Rothornhütte normal route first ascent 1864 north ridge Cabane du Mountet SAC route",
+    "Zinalrothorn Rothorngrat südwestgrat Erstbegehung Gabel Biner-Platte Kanzel Grad D Schwierigkeit Rothornhütte",
+    "Abruf https://en.wikipedia.org/wiki/Zinalrothorn",
+    "Abruf https://www.via-ferrata.de/gipfeldatenbank/bergtour/zinalrothorn?tab=reviews"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_ZINALROTHORN_NORTH_RIDGE",
+   "name": "Nordgrat von der Cabane du Mountet",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "erstbegeher": "Leslie Stephen und Florence Crauford Grove mit Jakob und Melchior Anderegg, 22. August 1864",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (Wikipedia), III+ (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Mountet",
+     "lat": 46.06,
+     "lon": 7.65351,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col bei 3188 m",
+     "lat": 46.06094,
+     "lon": 7.66081,
+     "z": 3188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 46.06307,
+     "lon": 7.67723,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "L’Epaule",
+     "lat": 46.06378,
+     "lon": 7.6827,
+     "z": 4017,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Le Rasoir",
+     "lat": 46.06434,
+     "lon": 7.68708,
+     "z": 4121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zinalrothorn",
+     "lat": 46.06472,
+     "lon": 7.69,
+     "z": 4221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg des Mountet-Gletschers bis unter den Col bei 3188 m",
+     "von_z": 2886,
+     "bis_z": 3188,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156190/north-ridge.html"
+    },
+    {
+     "name": "Auf den Gletscher, nahe am Grat bleiben, aufwärts zur Randkluft",
+     "von_z": 3188,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/156190"
+    },
+    {
+     "name": "Randkluft queren und die Schulter L’Epaule (4017 m) erreichen",
+     "von_z": 3900,
+     "bis_z": 4017,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/156190"
+    },
+    {
+     "name": "Leichter Gang auf dem Nordgrat, erster Gendarm rechts umgehen",
+     "von_z": 4017,
+     "bis_z": 4121,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/156190"
+    },
+    {
+     "name": "Der Grat wird schmal bis zum Rasiermesser (Le Rasoir), darüber oder rechts herum, dann der Gipfelgrat, III+ wenn trocken",
+     "von_z": 4121,
+     "bis_z": 4221,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156190/north-ridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Zinalrothorn",
+    "https://www.summitpost.org/route/156190/north-ridge.html",
+    "https://summitpost.org/north-ridge/156190",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2259/archive/",
+    "https://summitpost.org/zinalrothorn/climbers-log/150307"
+   ],
+   "offen": "Nordgrat von der Cabane du Mountet (SummitPost: III+ wenn ganz trocken, bei Schnee und Eis sehr schwierig, 5 h von der Hütte, Gneis, Gletscher; Hütte dort 2868 m, hier 2886 m wie sonst; Col bei 3188 m, L’Epaule 4017 m, SAC nennt 4016 m). Erstbesteigung des Berges am 22. August 1864 durch Leslie Stephen und Florence Crauford Grove mit Jakob und Melchior Anderegg über den Nordgrat (Wikipedia: AD), von Zinal aus mit Aufbruch um 1 Uhr über den Zinalgletscher; die Platzhalterliste nennt 1895 mit anderem Namen. Rang 4 und frei true sind eine Annahme. Die Linie hier ist die heutige Zustiegsvariante von der Mountethütte, die Höhen 3900 m (Randkluft) und 4121 m sind geschätzt, die Lage ebenfalls. Ein SummitPost-Logbucheintrag nennt den Abstieg über den Normalweg zur Rothornhütte. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Zinalrothorn 4221 Rothorngrat southwest ridge Rothornhütte normal route first ascent 1864 north ridge Cabane du Mountet SAC route",
+    "Zinalrothorn north ridge route summitpost Mountet hut Nordgrat Epaule du Rothorn grade AD+ details",
+    "Abruf https://en.wikipedia.org/wiki/Zinalrothorn",
+    "Abruf https://www.summitpost.org/route/156190/north-ridge.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ZINALROTHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat von der Rothornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1872,
+   "erstbegeher": "Clinton Thomas Dent mit Alexander Burgener und George Augustus Passingham mit Ferdinand Imseng und Franz Andermatten, 5. September 1872",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (Wikipedia), ZS, III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneegrat unter dem Felsgrat",
+     "lat": 46.05396,
+     "lon": 7.69474,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsrinne",
+     "lat": 46.05893,
+     "lon": 7.69255,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabel",
+     "lat": 46.06273,
+     "lon": 7.69087,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biner-Platte",
+     "lat": 46.06356,
+     "lon": 7.69051,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zinalrothorn",
+     "lat": 46.06472,
+     "lon": 7.69,
+     "z": 4221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Kamin im Dunkeln, dann Schmelzwasser, Schutt und Blöcke, hinauf zum Schneefeld und Schneegrat",
+     "von_z": 3198,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    },
+    {
+     "name": "Steiles Schlussschneefeld zu den Felsen",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    },
+    {
+     "name": "Steile Felswand, dann Couloir mit lockeren Blöcken zur Gabel",
+     "von_z": 3950,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+    },
+    {
+     "name": "Von der Gabel Felswand rechts (III-, 50 m), dann die oft vereiste Biner-Platte (III) mit Haken",
+     "von_z": 4100,
+     "bis_z": 4150,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+    },
+    {
+     "name": "Aufstieg über die Felsstufe mit fester Schnur zum Grat, dann etwa 120 m steile, ausgesetzte Kletterei am Kamm zum Gipfel",
+     "von_z": 4150,
+     "bis_z": 4221,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Zinalrothorn",
+    "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html",
+    "https://summitpost.org/se-ridge-normal-route/158678",
+    "https://summitpost.org/zinalrothorn/150307",
+    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf",
+    "https://summitpost.org/zinalrothorn/climbers-log/150307",
+    "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+   ],
+   "offen": "Wikipedia: leichteste Route Südostgrat und Gabelscharte, AD-. Gleiche Linie wie ROUTE_ZINALROTHORN_SOUTHEAST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Zinalrothorn 4221 Rothorngrat southwest ridge Rothornhütte normal route first ascent 1864 north ridge Cabane du Mountet SAC route",
+    "refuges.info Rothornhütte 3198 Zermatt coordonnées refuge",
+    "Abruf https://en.wikipedia.org/wiki/Zinalrothorn",
+    "Abruf https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ZINALROTHORN_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ZINALROTHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Südostgrat zur Rothornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1872,
+   "erstbegeher": "Clinton Thomas Dent mit Alexander Burgener und George Augustus Passingham mit Ferdinand Imseng und Franz Andermatten, 5. September 1872",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- (Wikipedia), ZS, III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneegrat unter dem Felsgrat",
+     "lat": 46.05396,
+     "lon": 7.69474,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsrinne",
+     "lat": 46.05893,
+     "lon": 7.69255,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabel",
+     "lat": 46.06273,
+     "lon": 7.69087,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biner-Platte",
+     "lat": 46.06356,
+     "lon": 7.69051,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zinalrothorn",
+     "lat": 46.06472,
+     "lon": 7.69,
+     "z": 4221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Kamin im Dunkeln, dann Schmelzwasser, Schutt und Blöcke, hinauf zum Schneefeld und Schneegrat",
+     "von_z": 3198,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    },
+    {
+     "name": "Steiles Schlussschneefeld zu den Felsen",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    },
+    {
+     "name": "Steile Felswand, dann Couloir mit lockeren Blöcken zur Gabel",
+     "von_z": 3950,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+    },
+    {
+     "name": "Von der Gabel Felswand rechts (III-, 50 m), dann die oft vereiste Biner-Platte (III) mit Haken",
+     "von_z": 4100,
+     "bis_z": 4150,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+    },
+    {
+     "name": "Aufstieg über die Felsstufe mit fester Schnur zum Grat, dann etwa 120 m steile, ausgesetzte Kletterei am Kamm zum Gipfel",
+     "von_z": 4150,
+     "bis_z": 4221,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Zinalrothorn",
+    "https://www.summitpost.org/route/158678/se-ridge-normal-route-.html",
+    "https://summitpost.org/se-ridge-normal-route/158678",
+    "https://summitpost.org/zinalrothorn/150307",
+    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/ZinalRothornNormalweg-Hochtour.722.pdf",
+    "https://summitpost.org/zinalrothorn/climbers-log/150307",
+    "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+   ],
+   "offen": "SummitPost: der Südostgrat ist der beste Abstieg; Abseilen von der Gabel (fünf bis sechs Längen mit 60-m-Seil laut Logbuch), danach das Couloir (EUI: etwa 40 min, Steinschlag) runter zum Schneegrat und zur Hütte. Gleiche Linie wie ROUTE_ZINALROTHORN_SOUTHEAST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Zinalrothorn 4221 Rothorngrat southwest ridge Rothornhütte normal route first ascent 1864 north ridge Cabane du Mountet SAC route",
+    "refuges.info Rothornhütte 3198 Zermatt coordonnées refuge",
+    "Abruf https://en.wikipedia.org/wiki/Zinalrothorn",
+    "Abruf https://www.summitpost.org/route/158678/se-ridge-normal-route-.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ZINALROTHORN_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
