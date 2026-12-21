@@ -74,7 +74,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Uli Biaho Tower (6109 m), 5, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_ULI_BIAHO_TOWER.json`
 - [x] Laila Peak (6096 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_LAILA_PEAK.json`
 - [x] Skyang Kangri (7545 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKYANG_KANGRI.json`
-- [ ] Skil Brum (7410 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKIL_BRUM.json`
+- [x] Skil Brum (7410 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKIL_BRUM.json`
 
 ## Stück 3.1 Mont Blanc (62 Ziele, 292 Einträge)
 
