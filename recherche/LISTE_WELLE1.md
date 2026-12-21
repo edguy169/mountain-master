@@ -84,7 +84,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Grand Capucin (3838 m), 19, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN.json`
 - [x] Aiguille du Dru (3754 m), 18, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU.json`
 - [x] Aiguille du Midi (3842 m), 17, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI.json`
-- [ ] Grand Combin (4309 m), 8, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN.json`
+- [x] Grand Combin (4309 m), 8, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN.json`
 - [ ] Aiguille du Plan (3673 m), 8, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PLAN.json`
 - [ ] Aiguille des Grands Charmoz (3445 m), 8, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GRANDS_CHARMOZ.json`
 - [ ] Grand Pilier d'Angle (4243 m), 5, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE.json`

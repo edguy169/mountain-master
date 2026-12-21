@@ -1,0 +1,1598 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN",
+ "name": "Grand Combin",
+ "hoehe": 4309,
+ "lat": 45.9375,
+ "lon": 7.29917,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Combin de Grafeneire (Grand Combin)",
+   "lat": 45.9375,
+   "lon": 7.29917,
+   "z": 4309,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "gipfel",
+   "name": "Combin de Valsorey",
+   "lat": 45.93736,
+   "lon": 7.29514,
+   "z": 4184,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/grand-combin/150670"
+  },
+  {
+   "art": "gipfel",
+   "name": "Combin de la Tsessette",
+   "lat": 45.94278,
+   "lon": 7.31083,
+   "z": 4132,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Combin_de_la_Tsessette"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Meitin",
+   "lat": 45.93347,
+   "lon": 7.28514,
+   "z": 3611,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491"
+  },
+  {
+   "art": "scharte",
+   "name": "Col d’Amiante",
+   "lat": 45.91597,
+   "lon": 7.31792,
+   "z": 3307,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane de Panossière",
+   "lat": 45.9884,
+   "lon": 7.293,
+   "z": 2641,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_PANOSSIERE_1963",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane de Valsorey",
+   "lat": 45.93208,
+   "lon": 7.26181,
+   "z": 3032,
+   "genau": "geschätzt",
+   "baujahr": 1901,
+   "lager": "CAMP_ALPS_VALSOREY",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Amiante",
+   "lat": 45.90931,
+   "lon": 7.31792,
+   "z": 2979,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 4.309 m aus daten/massivliste.json und Wikipedia, SAC und SummitPost nennen 4.314 m. Die Koordinaten der Massivliste (45,9375 N, 7,29917 E, wie Wikipedia) liegen im 30-m-Höhengitter bei 4.266 m, das Gittermaximum (4.297 m) liegt bei 45,9381 N, 7,29917 E, der Gipfel bleibt auf der Massivlistenkoordinate. Tsessette 4.132 m (Wikipedia, SAC nennt 4.135 m) mit der Wikipedia-Lage, Gitter 4.120 m. Das Gitter zeigt westlich des Hauptgipfels keine eigene Spitze mit 4.184 m, der Combin de Valsorey wurde auf dem Gitterpunkt 4.183 m bei 45,93736 N, 7,29514 E gesetzt, seine Lage ist unsicher. Hütten, Col du Meitin 3.611 m (SummitPost), Col d’Amiante 3.307 m und Punkt 3.386 m aus SAC und SummitPost, die Lage ist aus dem Gitter genommen (Gitter 2.633 m, 3.027 m, 2.988 m, 3.612 m, 3.302 m, 3.375 m). Die Panossière-Hütte liegt im Gitter erst nach einer Suche ohne sichere Zuordnung, die Lage ist nur eine Annahme nördlich des Gipfels. In daten/lager_und_huetten.json haben Panossière und Valsorey keine Höhe, die Hütten stehen dort als 1963 vorhanden (Valsorey eingeweiht 1901). Plateau des Maisons Blanches 3.320 m, Plateau du Déjeuner 3.500 m, Seraczone 3.900 m und Col 4.128 m nach SAC, Lage aus dem Gitter. Alle Zwischenpunkte der Namenrouten liegen auf Linien zum Gipfel (nur Hinweis).",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Erstbegeher, Verlauf, Grad und Länge der beiden Sporne der Nordostwand (1974 und 1976), keine gelesene Seite führt sie, die Suchen auf Englisch und Französisch brachten nichts. Die Erstbegeher der Überschreitung (1963 nach daten/routen.json) sind nirgends genannt. Die Jahre aus daten/routen.json weichen bei Gardien (1918 gegen 1958), Amiante (1898 gegen 1891), Meitin (1898 gegen 1884), Valsorey-Nordwestwand (1918 gegen 1958) und Corridor (1963 gegen 1859) von den Quellen ab. Die Gesteinsart ist in keiner gelesenen Quelle genannt, die Liste ist leer. Nicht aufgenommen wurden die Südwestwand des Combin de Valsorey (Isler und Gillioz 1872, PD) und die Südwestflanke von der Biwak-Musso-Schulter (PD), sie sind Flanken ohne Wand von 300 m, und die Nord-Nordostwand (Blanchet und Mooser 1933) ohne Verlauf. Die Verteilung der Schwierigkeiten auf die Abschnitte ist bei allen Routen aus den Winkeln der Beschreibungen geschätzt.",
+ "routen": [
+  {
+   "id": "ROUTE_GRAND_COMBIN_NORTHWEST_FLANK_GARDIEN_ROUTE",
+   "name": "Nordwestflanke, Voie du Gardien (von der Cabane de Panossière)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henry Bruchez, Hilaire Dumoulin, Louis Maret und René Michaud, 8. September 1958",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC), WS (deutsche Führer)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Cabane de Panossière",
+     "lat": 45.9884,
+     "lon": 7.293,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau des Maisons Blanches",
+     "lat": 45.95153,
+     "lon": 7.28292,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau du Déjeuner",
+     "lat": 45.94764,
+     "lon": 7.28681,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Seraczone",
+     "lat": 45.94347,
+     "lon": 7.29153,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col auf dem Gipfelplateau",
+     "lat": 45.94069,
+     "lon": 7.29792,
+     "z": 4128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Combin (Combin de Grafeneire)",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne vom Hüttenweg zum Gletscher, ein kurzes Stück geht es runter",
+     "von_z": 2641,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Glacier de Corbassière bis zum Plateau des Maisons Blanches",
+     "von_z": 2600,
+     "bis_z": 3320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Hänge nach Ostsüdost zum Plateau du Déjeuner",
+     "von_z": 3320,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Nordwestflanke bis unter die Seraczone, 35 bis 45 Grad",
+     "von_z": 3500,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Umgehung der Séracs, meist ein Eiscouloir von 45 Grad",
+     "von_z": 3900,
+     "bis_z": 4128,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Gipfelplateau zum Gipfel",
+     "von_z": 4128,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575",
+    "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491",
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin",
+    "https://en.wikipedia.org/wiki/Grand_Combin"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575",
+    "Abruf https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin"
+   ],
+   "offen": "Erstbegehung am 8. September 1958 durch Henry Bruchez, Hilaire Dumoulin (Führer), Louis Maret und René Michaud (SAC, SummitPost). Der Weg wurde nach 1980 wegen der Eisschläge im Corridor zum Normalweg von Norden (SAC). PD, 7 bis 8 Stunden, 1.688 m Aufstieg, Abstieg auf demselben Weg (SAC). Hütte 2.641 m und Höhen der Punkte aus der SAC-Beschreibung, SummitPost nennt die Hütte mit 2.669 m und das Plateau du Déjeuner mit 3.500 m. Das Eis fällt von den Séracs jederzeit (SAC). Das Jahr 1918 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1958 geführt. Die Hütte Panossière stand 1963 schon, die heutige Hütte ist jünger (daten/lager_und_huetten.json). Die Verteilung der Schwierigkeiten ist aus den Winkeln der Beschreibung geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_COMBIN_SOUTHEAST_RIDGE_AR_TE_DE_L_AMIANTE",
+   "name": "Südostgrat, Arête de l’Amiante (vom Refuge Amiante)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "jahr_genau": "belegt",
+   "erstbegeher": "O. G. Jones mit Antoine Bovier und Pierre Gaspoz, 10. September 1891",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC), Fels 2 bis 3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Amiante",
+     "lat": 45.90931,
+     "lon": 7.31792,
+     "z": 2979,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col d’Amiante",
+     "lat": 45.91597,
+     "lon": 7.31792,
+     "z": 3307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3.386",
+     "lat": 45.91736,
+     "lon": 7.31625,
+     "z": 3386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat bei 4.000 m (Lage geschätzt)",
+     "lat": 45.93076,
+     "lon": 7.30489,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe im Südostgrat (Lage geschätzt)",
+     "lat": 45.93512,
+     "lon": 7.30119,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Combin (Combin de Grafeneire)",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Firnflanke zum Col d’Amiante, am Schluss eine kurze Felsstufe",
+     "von_z": 2979,
+     "bis_z": 3307,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+    },
+    {
+     "name": "Abstieg auf die Schweizer Seite bis das Eis flach wird (Höhe geschätzt)",
+     "von_z": 3307,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+    },
+    {
+     "name": "Spaltenzone, Querung zum Beginn des Grats am Punkt 3.386",
+     "von_z": 3250,
+     "bis_z": 3386,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+    },
+    {
+     "name": "Schutt und Blöcke bis zum Südostgrat, oben rötliche Platten",
+     "von_z": 3386,
+     "bis_z": 4000,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+    },
+    {
+     "name": "Grat über Firn, ein Gendarm wird links umgangen",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+    },
+    {
+     "name": "Felsstufe im Kamin links der Schneide, Fels 2 bis 3, eine heikle Stelle",
+     "von_z": 4200,
+     "bis_z": 4230,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+    },
+    {
+     "name": "Grat über Fels und Firn, große Wechte, Ausweichen nach links zum Gipfelhang",
+     "von_z": 4230,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/combin-de-grafeneire-se-ridge-from-refuge-amiante-571",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/"
+   ],
+   "offen": "Erstbegehung am 10. September 1891 durch O. G. Jones mit Antoine Bovier und Pierre Gaspoz, die Variante am Fuß des Grats (ZS+) machten Nina Alschwang und Adrien Morend am 25. Juli 1944 (SAC). PD+, 6 bis 7 Stunden, 1.400 m Aufstieg, Abstieg auf demselben Weg (SAC). Refuge Amiante Chiarella 2.979 m (die Karte nennt 2.982 m). Der Weg geht nach dem Col d’Amiante zuerst runter auf die Schweizer Seite. Die Höhen 3.250 m (Gletscher wird flach), 4.000 m, 4.200 m und 4.230 m sind aus der Beschreibung abgeleitet oder geschätzt, die Quelle nennt sie nur als ungefähre Werte. Das Jahr 1898 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1891 geführt. Wann das Refuge Amiante gebaut wurde, steht in keiner gelesenen Quelle."
+  },
+  {
+   "id": "ROUTE_GRAND_COMBIN_WEST_RIDGE_AR_TE_DU_MEITIN",
+   "name": "Westgrat, Arête du Meitin (von der Cabane de Valsorey über den Combin de Valsorey)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1884,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Charles Boisviel, Daniel Balleys und Séraphin Henry, 1884",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III (SummitPost), AD/3 (SAC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Cabane de Valsorey",
+     "lat": 45.93208,
+     "lon": 7.26181,
+     "z": 3032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Meitin",
+     "lat": 45.93347,
+     "lon": 7.28514,
+     "z": 3611,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Combin de Valsorey",
+     "lat": 45.93736,
+     "lon": 7.29514,
+     "z": 4184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Valsorey und Grafeneire (Höhe nach Wegzeit)",
+     "lat": 45.93742,
+     "lon": 7.296,
+     "z": 4134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Combin (Combin de Grafeneire)",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier du Meitin nach Nordosten (Höhe des Gletscherendes geschätzt)",
+     "von_z": 3032,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491"
+    },
+    {
+     "name": "Wand mit 40 bis 45 Grad bis zum Col du Meitin",
+     "von_z": 3450,
+     "bis_z": 3611,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491"
+    },
+    {
+     "name": "Westgrat des Combin de Valsorey, rund 40 Sicherungspunkte, Fels bis III",
+     "von_z": 3611,
+     "bis_z": 4184,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-combin/150670"
+    },
+    {
+     "name": "Abstieg vom Valsorey über den Grat, rund 50 m",
+     "von_z": 4184,
+     "bis_z": 4134,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/gdcombine.htm"
+    },
+    {
+     "name": "Schneegrat zum Hauptgipfel, rund 180 m Aufstieg",
+     "von_z": 4134,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/gdcombine.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "https://www.bielefeldt.de/gdcombine.htm",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism"
+   ],
+   "offen": "Erstbegehung 1884 durch Charles Boisviel, Daniel Balleys und Séraphin Henry (SummitPost, nur diese Quelle). SummitPost gibt AD, III, 5 Stunden von der Hütte und rund 40 Sicherungspunkte, SAC AD/3 (französische Führer) und ZS/3 (deutsche), der Weg ist nach SAC heute der empfohlene Normalweg. Cabane de Valsorey 3.030 m (SummitPost, SAC 3.032 m), Col du Meitin 3.611 m. Von Valsorey 4.184 m geht es etwa 50 m runter und dann etwa 180 m hoch zum Hauptgipfel (Bielefeldt). Die Höhe des Gletscherendes (3.450 m) und des Sattels (4.134 m) sind nach diesen Angaben geschätzt, die Lage des Combin de Valsorey im Höhengitter ist unsicher. Das Jahr 1898 aus daten/routen.json passt nicht zu SummitPost, die Route wird mit 1884 geführt."
+  },
+  {
+   "id": "ROUTE_GRAND_COMBIN_NORTH_CORRIDOR_ROUTE",
+   "name": "Nordflanke, Corridor und Mur de la Côte (von der Cabane de Panossière)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1859,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Charles Sainte-Claire Deville mit Daniel, Emmanuel und Gaspard Balleys und Basile Dorsaz, 30. Juli 1859",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC), WS (deutsche Führer)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Cabane de Panossière",
+     "lat": 45.9884,
+     "lon": 7.293,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau des Maisons Blanches",
+     "lat": 45.95153,
+     "lon": 7.28292,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau du Déjeuner",
+     "lat": 45.94764,
+     "lon": 7.28681,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß Mur de la Côte (Höhe geschätzt)",
+     "lat": 45.94514,
+     "lon": 7.30264,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col auf dem Gipfelplateau",
+     "lat": 45.94069,
+     "lon": 7.29792,
+     "z": 4128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Combin (Combin de Grafeneire)",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne vom Hüttenweg zum Gletscher, ein kurzes Stück geht es runter",
+     "von_z": 2641,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Glacier de Corbassière bis zum Plateau des Maisons Blanches",
+     "von_z": 2600,
+     "bis_z": 3320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Hänge nach Ostsüdost zum Plateau du Déjeuner",
+     "von_z": 3320,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Corridor, breite Rampe nach links unter dem langen Serac-Band (nach SummitPost 800 m lang)",
+     "von_z": 3500,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491"
+    },
+    {
+     "name": "Mur de la Côte, steile Wand zum oberen Plateau (Winkel geschätzt)",
+     "von_z": 3950,
+     "bis_z": 4128,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491"
+    },
+    {
+     "name": "Gipfelplateau zum Gipfel",
+     "von_z": 4128,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin",
+    "https://en.wikipedia.org/wiki/Grand_Combin"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491",
+    "Abruf https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/"
+   ],
+   "offen": "Weg der ersten Besteiger (SummitPost). Am 20. Juli 1857 erreichten Jouvence Bruchez und die Brüder Benjamin und Maurice Felley von der Panossière über den Corridor die Aiguille du Croissant, aber nicht den Hauptgipfel, die erste Besteigung des Hauptgipfels gelang am 30. Juli 1859 Charles Sainte-Claire Deville mit Daniel, Emmanuel und Gaspard Balleys und Basile Dorsaz über den Col des Maisons Blanches (Crauwels, Wikipedia). Ob der Weg von 1859 dem Corridor entspricht, sagen die Quellen nicht ganz einheitlich, SummitPost nennt den Corridor den Weg der ersten Besteiger. SAC nennt PD (französische Führer) und WS (deutsche). Der Weg liegt unter einem etwa 800 m langen Serac-Band und gilt wegen der Eisschläge als gefährlich, seit den 1980er Jahren geht man die Voie du Gardien (SAC, SummitPost). Die Höhen von Corridor und Mur de la Côte (3.950 m) und die Winkel sind geschätzt. Das Jahr 1963 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1859 geführt."
+  },
+  {
+   "id": "ROUTE_GRAND_COMBIN_NORTHWEST_FACE_AND_FLANK_FROM_VALSOREY",
+   "name": "Nordwestwand des Combin de Valsorey und Weiterweg zum Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Egbert Eigher und Erich Vanis, 21. Mai 1958",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D (SAC, UKC), D- III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Cabane de Valsorey",
+     "lat": 45.93208,
+     "lon": 7.26181,
+     "z": 3032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand Combin de Valsorey (Lage geschätzt)",
+     "lat": 45.93438,
+     "lon": 7.27633,
+     "z": 3534,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Combin de Valsorey",
+     "lat": 45.93736,
+     "lon": 7.29514,
+     "z": 4184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Valsorey und Grafeneire (Höhe nach Wegzeit)",
+     "lat": 45.93742,
+     "lon": 7.296,
+     "z": 4134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Combin (Combin de Grafeneire)",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier du Meitin zum Fuß der Nordwestwand (Höhe des Wandfußes aus 650 m Wandhöhe)",
+     "von_z": 3032,
+     "bis_z": 3534,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism"
+    },
+    {
+     "name": "Nordwestwand des Combin de Valsorey, breite Schnee- und Eisfläche von 45 bis 60 Grad",
+     "von_z": 3534,
+     "bis_z": 4184,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8345"
+    },
+    {
+     "name": "Abstieg vom Valsorey über den Grat, rund 50 m",
+     "von_z": 4184,
+     "bis_z": 4134,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/gdcombine.htm"
+    },
+    {
+     "name": "Schneegrat zum Hauptgipfel, rund 180 m Aufstieg",
+     "von_z": 4134,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/gdcombine.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=8345",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://www.bielefeldt.de/gdcombine.htm"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=8345",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/"
+   ],
+   "offen": "Nordwestwand des Combin de Valsorey, erste Begehung am 21. Mai 1958 durch Egbert Eigher und Erich Vanis (SummitPost, ob die Route mit diesem Eintrag gemeint ist, steht nicht dort). UKC nennt 650 m, D, eine breite Fläche von 50 Grad, die direkt zum Gipfel des Valsorey führt, SummitPost D- und III und Eis von 45 bis 60 Grad, SAC D (direkt, 6:30 bis 8:30 Stunden, 1.270 m Aufstieg von der Hütte 3.032 m) und D- für die Nordwestwand mit Nordostflanke. Die Quellen führen den Weg über den Valsorey, den Weiterweg zum Hauptgipfel nach 50 m Abstieg und 180 m Aufstieg nennt nur Bielefeldt für den Grat. Die Höhe des Wandfußes (3.534 m) folgt aus 650 m Wandhöhe, die Lage ist geschätzt, die Höhe des Sattels (4.134 m) ebenso. Das Jahr 1918 aus daten/routen.json passt nicht zur Quelle, die Route wird mit 1958 geführt. Der Weg geht zwischen Wegpunkten runter."
+  },
+  {
+   "id": "ROUTE_GRAND_COMBIN_WEST_EAST_THREE_SUMMIT_TRAVERSE",
+   "name": "Überschreitung West nach Ost, Valsorey, Hauptgipfel und Tsessette",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D/4b (SAC), D- (SAC Valsorey)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Cabane de Valsorey",
+     "lat": 45.93208,
+     "lon": 7.26181,
+     "z": 3032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Meitin",
+     "lat": 45.93347,
+     "lon": 7.28514,
+     "z": 3611,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Combin de Valsorey",
+     "lat": 45.93736,
+     "lon": 7.29514,
+     "z": 4184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Valsorey und Grafeneire (Höhe nach Wegzeit)",
+     "lat": 45.93742,
+     "lon": 7.296,
+     "z": 4134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel Combin de Grafeneire",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Combin de la Tsessette",
+     "lat": 45.94278,
+     "lon": 7.31083,
+     "z": 4132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier du Meitin nach Nordosten (Höhe des Gletscherendes geschätzt)",
+     "von_z": 3032,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491"
+    },
+    {
+     "name": "Wand mit 40 bis 45 Grad bis zum Col du Meitin",
+     "von_z": 3450,
+     "bis_z": 3611,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491"
+    },
+    {
+     "name": "Westgrat des Combin de Valsorey, rund 40 Sicherungspunkte, Fels bis III",
+     "von_z": 3611,
+     "bis_z": 4184,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-combin/150670"
+    },
+    {
+     "name": "Abstieg vom Valsorey über den Grat, rund 50 m",
+     "von_z": 4184,
+     "bis_z": 4134,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/gdcombine.htm"
+    },
+    {
+     "name": "Schneegrat zum Hauptgipfel, rund 180 m Aufstieg",
+     "von_z": 4134,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bielefeldt.de/gdcombine.htm"
+    },
+    {
+     "name": "Ostgrat über die Aiguille du Croissant zur Tsessette, Fels bis 4b, Zwischenhöhen unbekannt",
+     "von_z": 4309,
+     "bis_z": 4132,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism",
+    "https://www.gulliver.it/?p=376717",
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://www.bielefeldt.de/gdcombine.htm"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism"
+   ],
+   "offen": "Überschreitung der drei höchsten Gipfel von der Cabane de Valsorey zum Combin de la Tsessette (4.132 m, Wikipedia), der Weg endet damit unter dem Hauptgipfel. SAC nennt D/4b (französische Führer) und S/4b (deutsche), die Seite des Combin de Valsorey D-, 7 bis 9 Stunden, 1.600 m Aufstieg und danach 5 bis 7 Stunden, 2.800 m Abstieg nach Mauvoisin (Normalweg der Überschreitung). Gulliver beschreibt den Weg mit der Möglichkeit, mit einigen Abseilstellen vom Tsessette zur Cabane de Chanrion abzusteigen. Der Weg geht zwischen Wegpunkten runter, am Ende vom Hauptgipfel zur Tsessette. Erstbegeher und Jahr stehen in keiner Quelle, das Jahr 1963 stammt aus daten/routen.json. Die Höhen der Zwischenscharten und der Aiguille du Croissant (4.260 m) sind nicht belegt, deshalb ist der letzte Abschnitt ein einziger Abstieg, die Lage der Tsessette stammt aus Wikipedia."
+  },
+  {
+   "id": "ROUTE_GRAND_COMBIN_NORTHEAST_FACE_CENTRAL_SPUR_1974",
+   "name": "Nordostwand, Mittlerer Sporn (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordostwand, Mittlerer Sporn (nur vermutet)",
+     "lat": 45.94647,
+     "lon": 7.31723,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordostwand, Mittlerer Sporn (nur vermutet)",
+     "lat": 45.94217,
+     "lon": 7.30857,
+     "z": 3784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordostwand, Mittlerer Sporn (Lage nur vermutet)",
+     "lat": 45.9373,
+     "lon": 7.29907,
+     "z": 4269,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3300,
+     "bis_z": 4269,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin",
+    "https://www.summitpost.org/grand-combin/150670"
+   ],
+   "gesucht": [
+    "Grand Combin northeast face Combin de Tsessette Combin de Grafeneire NE face spur 1974 1976 first ascent Mauvoisin Chanrion",
+    "Grand Combin face nord-est éperon central éperon droit 1974 1976 Combin de Grafeneire Corbassière première",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "Abruf https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Lage, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. SummitPost führt für die Nord-Nordostwand nur E. R. Blanchet und K. Mooser (1933), eine Zuordnung zu dieser Route ist nicht möglich. Die SAC-Seite kennt keine Sporne der Nordostwand. Das Jahr 1974 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_GRAND_COMBIN_NORTHEAST_FACE_RIGHT_SPUR_1976",
+   "name": "Nordostwand, Rechter Sporn (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordostwand, Rechter Sporn (nur vermutet)",
+     "lat": 45.94647,
+     "lon": 7.31723,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordostwand, Rechter Sporn (nur vermutet)",
+     "lat": 45.94217,
+     "lon": 7.30857,
+     "z": 3784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordostwand, Rechter Sporn (Lage nur vermutet)",
+     "lat": 45.9373,
+     "lon": 7.29907,
+     "z": 4269,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3300,
+     "bis_z": 4269,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin",
+    "https://www.summitpost.org/grand-combin/150670"
+   ],
+   "gesucht": [
+    "Grand Combin northeast face Combin de Tsessette Combin de Grafeneire NE face spur 1974 1976 first ascent Mauvoisin Chanrion",
+    "Grand Combin face nord-est éperon central éperon droit 1974 1976 Combin de Grafeneire Corbassière première",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/820/archive/",
+    "Abruf https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Lage, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. SummitPost führt für die Nord-Nordostwand nur E. R. Blanchet und K. Mooser (1933), eine Zuordnung zu dieser Route ist nicht möglich. Die SAC-Seite kennt keine Sporne der Nordostwand. Das Jahr 1976 stammt aus daten/routen.json."
+  },
+  {
+   "id": "MM_NEU_GRAND_COMBIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Voie du Gardien",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henry Bruchez, Hilaire Dumoulin, Louis Maret und René Michaud, 8. September 1958",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC), WS (deutsche Führer)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Cabane de Panossière",
+     "lat": 45.9884,
+     "lon": 7.293,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau des Maisons Blanches",
+     "lat": 45.95153,
+     "lon": 7.28292,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau du Déjeuner",
+     "lat": 45.94764,
+     "lon": 7.28681,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Seraczone",
+     "lat": 45.94347,
+     "lon": 7.29153,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col auf dem Gipfelplateau",
+     "lat": 45.94069,
+     "lon": 7.29792,
+     "z": 4128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Combin (Combin de Grafeneire)",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne vom Hüttenweg zum Gletscher, ein kurzes Stück geht es runter",
+     "von_z": 2641,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Glacier de Corbassière bis zum Plateau des Maisons Blanches",
+     "von_z": 2600,
+     "bis_z": 3320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Hänge nach Ostsüdost zum Plateau du Déjeuner",
+     "von_z": 3320,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Nordwestflanke bis unter die Seraczone, 35 bis 45 Grad",
+     "von_z": 3500,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Umgehung der Séracs, meist ein Eiscouloir von 45 Grad",
+     "von_z": 3900,
+     "bis_z": 4128,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Gipfelplateau zum Gipfel",
+     "von_z": 4128,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575",
+    "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491",
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin",
+    "https://en.wikipedia.org/wiki/Grand_Combin"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575",
+    "Abruf https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin"
+   ],
+   "offen": "Erstbegehung am 8. September 1958 durch Henry Bruchez, Hilaire Dumoulin (Führer), Louis Maret und René Michaud (SAC, SummitPost). Der Weg wurde nach 1980 wegen der Eisschläge im Corridor zum Normalweg von Norden (SAC). PD, 7 bis 8 Stunden, 1.688 m Aufstieg, Abstieg auf demselben Weg (SAC). Hütte 2.641 m und Höhen der Punkte aus der SAC-Beschreibung, SummitPost nennt die Hütte mit 2.669 m und das Plateau du Déjeuner mit 3.500 m. Das Eis fällt von den Séracs jederzeit (SAC). Das Jahr 1918 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1958 geführt. Die Hütte Panossière stand 1963 schon, die heutige Hütte ist jünger (daten/lager_und_huetten.json). Die Verteilung der Schwierigkeiten ist aus den Winkeln der Beschreibung geschätzt.",
+   "gleich_wie": "ROUTE_GRAND_COMBIN_NORTHWEST_FLANK_GARDIEN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GRAND_COMBIN_ABSTIEG",
+   "name": "Üblicher Abstieg: Voie du Gardien rückwärts",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Voie du Gardien",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC), WS (deutsche Führer)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Cabane de Panossière",
+     "lat": 45.9884,
+     "lon": 7.293,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau des Maisons Blanches",
+     "lat": 45.95153,
+     "lon": 7.28292,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau du Déjeuner",
+     "lat": 45.94764,
+     "lon": 7.28681,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Seraczone",
+     "lat": 45.94347,
+     "lon": 7.29153,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col auf dem Gipfelplateau",
+     "lat": 45.94069,
+     "lon": 7.29792,
+     "z": 4128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Combin (Combin de Grafeneire)",
+     "lat": 45.9375,
+     "lon": 7.29917,
+     "z": 4309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne vom Hüttenweg zum Gletscher, ein kurzes Stück geht es runter",
+     "von_z": 2641,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Glacier de Corbassière bis zum Plateau des Maisons Blanches",
+     "von_z": 2600,
+     "bis_z": 3320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Hänge nach Ostsüdost zum Plateau du Déjeuner",
+     "von_z": 3320,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Nordwestflanke bis unter die Seraczone, 35 bis 45 Grad",
+     "von_z": 3500,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Umgehung der Séracs, meist ein Eiscouloir von 45 Grad",
+     "von_z": 3900,
+     "bis_z": 4128,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    },
+    {
+     "name": "Gipfelplateau zum Gipfel",
+     "von_z": 4128,
+     "bis_z": 4309,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575",
+    "https://summitpost.org/nw-flank-of-combin-de-grafeneire-couloir-du-gardien/522491",
+    "https://www.summitpost.org/grand-combin/150670",
+    "https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin",
+    "https://en.wikipedia.org/wiki/Grand_Combin"
+   ],
+   "gesucht": [
+    "Grand Combin routes Gardien Meitin Amiante Corridor Valsorey first ascent Combin de Grafeneire Combin de Valsorey Tsessette",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-grafeneire-820/alpinism/nw-flank-voie-du-gardien-575",
+    "Abruf https://thomascrauwels.ch/en/blog/portrait-sommet-grand-combin"
+   ],
+   "offen": "Der Abstieg ist nach SAC der Aufstiegsweg rückwärts, der Eintrag wiederholt die Voie du Gardien als Weg. Erstbegehung am 8. September 1958 durch Henry Bruchez, Hilaire Dumoulin (Führer), Louis Maret und René Michaud (SAC, SummitPost). Der Weg wurde nach 1980 wegen der Eisschläge im Corridor zum Normalweg von Norden (SAC). PD, 7 bis 8 Stunden, 1.688 m Aufstieg, Abstieg auf demselben Weg (SAC). Hütte 2.641 m und Höhen der Punkte aus der SAC-Beschreibung, SummitPost nennt die Hütte mit 2.669 m und das Plateau du Déjeuner mit 3.500 m. Das Eis fällt von den Séracs jederzeit (SAC). Das Jahr 1918 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1958 geführt. Die Hütte Panossière stand 1963 schon, die heutige Hütte ist jünger (daten/lager_und_huetten.json). Die Verteilung der Schwierigkeiten ist aus den Winkeln der Beschreibung geschätzt.",
+   "gleich_wie": "ROUTE_GRAND_COMBIN_NORTHWEST_FLANK_GARDIEN_ROUTE"
+  }
+ ]
+}
