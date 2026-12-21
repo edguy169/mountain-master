@@ -153,7 +153,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 3.4 Walliser Alpen, Matterhorn (44 Ziele, 145 Einträge)
 
-- [ ] Matterhorn (4478 m), 26, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN.json`
+- [x] Matterhorn (4478 m), 26, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN.json`
 - [ ] Weisshorn (4505 m), 7, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN.json`
 - [ ] Breithorn (4160 m), 6, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN.json`
 - [ ] Castor (4225 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR.json`

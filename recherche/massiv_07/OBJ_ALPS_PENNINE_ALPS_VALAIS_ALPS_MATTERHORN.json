@@ -1,0 +1,3329 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN",
+ "name": "Matterhorn",
+ "hoehe": 4478,
+ "lat": 45.97639,
+ "lon": 7.65861,
+ "gestein": [
+  {
+   "was": "Hörnligrat, Linie",
+   "gestein": "nicht angegeben",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+  },
+  {
+   "was": "Hörnligrat, Gelände neben der Linie",
+   "gestein": "nicht angegeben",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+  },
+  {
+   "was": "Ostwand",
+   "gestein": "nicht angegeben",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+  },
+  {
+   "was": "Südwand",
+   "gestein": "nicht angegeben",
+   "fest": "brüchig",
+   "quelle": "https://alpinist.com/?p=56752"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Matterhorn",
+   "lat": 45.97639,
+   "lon": 7.65861,
+   "z": 4478,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Hörnlihütte SAC",
+   "lat": 45.98333,
+   "lon": 7.66806,
+   "z": 3260,
+   "genau": "geschätzt",
+   "baujahr": 1880,
+   "lager": "CAMP_ALPS_HORNLI",
+   "quelle": "https://Www.Wikipedia.org/wiki/Hornli_Hut"
+  },
+  {
+   "art": "huette",
+   "name": "Solvayhütte (Notbiwak)",
+   "lat": 45.97778,
+   "lon": 7.66139,
+   "z": 4003,
+   "genau": "geschätzt",
+   "baujahr": 1917,
+   "lager": "CAMP_ALPS_SOLVAY",
+   "quelle": "https://en.wikipedia.org/wiki/Solvay_Hut"
+  },
+  {
+   "art": "huette",
+   "name": "Schönbielhütte SAC",
+   "lat": 46.002,
+   "lon": 7.629,
+   "z": 2694,
+   "genau": "belegt",
+   "baujahr": 1955,
+   "lager": "CAMP_ALPS_SCHONBIEL",
+   "quelle": "https://www.refuges.info/point/2239/refuge-garde/schonbielhtte/en/geo:46.002,7.629"
+  },
+  {
+   "art": "huette",
+   "name": "Lonza-Biwak",
+   "lat": 45.98629,
+   "lon": 7.63475,
+   "z": 2970,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2265/gite-d-etape/lonza-Biwak-Zmuttgrat/en/geo:45.98629,7.63475"
+  },
+  {
+   "art": "huette",
+   "name": "Carrelhütte (Capanna Jean-Antoine Carrel)",
+   "lat": 45.97304,
+   "lon": 7.64761,
+   "z": 3830,
+   "genau": "belegt",
+   "baujahr": 1968,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2388/cabane-non-gardee/refuge-Jean-Antoine-Carrel/en/geo:45.97304,7.64761"
+  },
+  {
+   "art": "huette",
+   "name": "Bossi-Biwak",
+   "lat": 45.97444,
+   "lon": 7.67278,
+   "z": 3300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/new-speed-linkup-on-the-matterhorn-in-winter"
+  },
+  {
+   "art": "markant",
+   "name": "Pic Tyndall",
+   "lat": 45.97556,
+   "lon": 7.655,
+   "z": 4248,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+  },
+  {
+   "art": "markant",
+   "name": "Picco Muzio",
+   "lat": 45.9728,
+   "lon": 7.6648,
+   "z": 4187,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4478 m und Koordinaten nach der Massivliste. Hörnlihütte 3260 m (Wikipedia, erste Hütte 1880 nach SAC und Wikipedia) und Solvayhütte 4003 m (Wikipedia, gebaut 1917) stehen mit Höhe in den Quellen, ihre Lagen sind aus dem Höhengitter an diese Höhen angepasst und nicht gemessen. Schönbielhütte 2694 m (46,002 N, 7,629 E nach refuges.info, eingeweiht 1955 nach Blick), Lonza-Biwak 2970 m (refuges.info, Lage von der Karte gelesen, der Unterstand wurde durch eine Lawine zerstört und im Oktober 2022 neu eingeweiht) und Carrelhütte 3830 m (refuges.info 3825, SummitPost 3835, lovevda 3830, Lage aus Luftbild, gebaut 1968 nach SummitPost) haben Lage und Höhe aus den Quellen. Das Bossi-Biwak (3300 m nach BMC, wenig über dem Breuiljoch) hat keine gelesene Lage, die Lage ist geschätzt, das Höhengitter liest dort nur etwa 3180 m. Pic Tyndall 4248 m nach Wikipedia, Picco Muzio 4187 m nach Explorersweb, beide Lagen geschätzt. Das Rifugio Duca degli Abruzzi (Oriondé, 2802 m, refuges.info) ist der Anmarsch zur Carrelhütte, es ist hier nicht als Ort eingetragen, weil keine Route dort beginnt.",
+ "bemerkung_fehlend": "Fehlt: Grad, Länge und Verlauf von Japanischer Route, beiden tschechoslowakischen Routen, Trije Musketirji, Lanfranconi-Zucchi, Machetto, Anthamatten-Route, dazu Namen und Jahre dieser Routen (die alte Liste hatte sie, gelesen ist keine Quelle). Fehlt außerdem Grad und Länge der Schweizernase, von Aux Amis Disparus, Free Tibet und Piola-Steiner, die Vornamen von Piola und Steiner, Lanfranconi, Zucchi und Machetto, und der Name der Route des Picco Muzio von 2011. Das SAC-Routenportal gab für die Nordwand-Routen nur die Kopfzeile, nicht den Text (kostenpflichtig). Alle Abschnittsteilungen der Wandrouten sind aus Wandhöhe, Grad und Lage geschätzt, nicht aus einer Beschreibung. Die Suche nach dem Furggengrat 1941 zeigt Perino, Carrel und Chiara (Wikipedia, BMC).",
+ "routen": [
+  {
+   "id": "ROUTE_MATTERHORN_H_RNLI_RIDGE",
+   "name": "Hörnligrat (Nordostgrat) von der Hörnlihütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edward Whymper, Lord Francis Douglas, Charles Hudson, Douglas Hadow, Michel Croz, Peter Taugwalder Vater und Sohn, 14. Juli 1865",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- mit Stellen III- (SummitPost), AD+ (SAC), AD und III (Wikipedia)",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hörnlihütte",
+     "lat": 45.98333,
+     "lon": 7.66806,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Gratstufe mit Fixseil",
+     "lat": 45.98266,
+     "lon": 7.66726,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm bei den Resten der alten Hütte",
+     "lat": 45.98028,
+     "lon": 7.66439,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Moseley-Platte",
+     "lat": 45.97822,
+     "lon": 7.66192,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solvayhütte",
+     "lat": 45.97778,
+     "lon": 7.66139,
+     "z": 4003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter mit den Fixseilen",
+     "lat": 45.97715,
+     "lon": 7.66014,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte waagrecht zur ersten Stufe, links aufwärts mit Fixseil oder Kette",
+     "von_z": 3260,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Kleine Schulter, Ostflanke, zweites Couloir, Rippe zurück zum Grat, etwa 100 m Grat und Band im gelblichen Fels",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Unter dem Turm mit den Resten der alten Hütte durch, zurück in die Ostflanke unter der Solvayhütte, steilerer Fels",
+     "von_z": 3800,
+     "bis_z": 3980,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Untere Moseley-Platte (III-) fast bis zum Balkon der Solvayhütte",
+     "von_z": 3980,
+     "bis_z": 4003,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Obere Moseley-Platte zurück auf den Grat, Grat bis zur Schulter",
+     "von_z": 4003,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Fixseile und die steilen Schlusshänge bis zum Gipfel, im oberen Teil Schnee und Eis, Steigeisen",
+     "von_z": 4250,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/159962/h-rnligrat.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism",
+    "https://en.wikipedia.org/wiki/Matterhorn",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://en.wikipedia.org/wiki/Solvay_Hut"
+   ],
+   "offen": "Erstbesteigung am 14. Juli 1865 durch Whymper, Douglas, Hudson, Hadow, Croz und die beiden Taugwalder (SAC, Wikipedia, SummitPost). Verlauf nach SummitPost (Fixseil an der ersten Stufe, zweites Couloir, Turm mit den Resten der alten Hütte, untere und obere Moseley-Platte, Solvayhütte 4003 m, Schulter, Fixseile). Grad nach SummitPost AD- mit Stellen III-, nach SAC AD+ (Normalroute, 4 bis 5 Stunden und 1200 m von der Hütte), nach Wikipedia AD und III. Die Höhen von Turm bei der alten Hütte (3800 m), unterer Moseley-Platte (3980 m) und ersten Gratstufe (3350 m) nennt keine gelesene Quelle, sie sind geschätzt. Die Schulter mit den Fixseilen liegt nach einer Angabe bei Alpinist bei etwa 4250 m, SummitPost nennt keine Höhe. Hörnlihütte 3260 m und Solvayhütte 4003 m stehen in den Quellen, ihre Lagen sind aus dem Höhengitter an diese Höhen angepasst. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für die klassische Route mit Führern. Der Abstieg erfolgt über dieselbe Route (SAC).",
+   "gesucht": [
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Furggengrat komplette Begehung 1941 Erstbegeher direkt über Überhang Bivacco Bossi Furggen ridge direct",
+    "Abruf https://www.summitpost.org/route/159962/h-rnligrat.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MATTERHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Hörnligrat von der Hörnlihütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edward Whymper, Lord Francis Douglas, Charles Hudson, Douglas Hadow, Michel Croz, Peter Taugwalder Vater und Sohn, 14. Juli 1865",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD- mit Stellen III- (SummitPost), AD+ (SAC), AD und III (Wikipedia)",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hörnlihütte",
+     "lat": 45.98333,
+     "lon": 7.66806,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Gratstufe mit Fixseil",
+     "lat": 45.98266,
+     "lon": 7.66726,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm bei den Resten der alten Hütte",
+     "lat": 45.98028,
+     "lon": 7.66439,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Moseley-Platte",
+     "lat": 45.97822,
+     "lon": 7.66192,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solvayhütte",
+     "lat": 45.97778,
+     "lon": 7.66139,
+     "z": 4003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter mit den Fixseilen",
+     "lat": 45.97715,
+     "lon": 7.66014,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte waagrecht zur ersten Stufe, links aufwärts mit Fixseil oder Kette",
+     "von_z": 3260,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Kleine Schulter, Ostflanke, zweites Couloir, Rippe zurück zum Grat, etwa 100 m Grat und Band im gelblichen Fels",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Unter dem Turm mit den Resten der alten Hütte durch, zurück in die Ostflanke unter der Solvayhütte, steilerer Fels",
+     "von_z": 3800,
+     "bis_z": 3980,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Untere Moseley-Platte (III-) fast bis zum Balkon der Solvayhütte",
+     "von_z": 3980,
+     "bis_z": 4003,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Obere Moseley-Platte zurück auf den Grat, Grat bis zur Schulter",
+     "von_z": 4003,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Fixseile und die steilen Schlusshänge bis zum Gipfel, im oberen Teil Schnee und Eis, Steigeisen",
+     "von_z": 4250,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/159962/h-rnligrat.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism",
+    "https://en.wikipedia.org/wiki/Matterhorn",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://en.wikipedia.org/wiki/Solvay_Hut"
+   ],
+   "offen": "Wikipedia nennt den Hörnligrat die leichteste Route (Easiest route AD). Gleiche Linie wie ROUTE_MATTERHORN_H_RNLI_RIDGE.",
+   "gesucht": [
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Furggengrat komplette Begehung 1941 Erstbegeher direkt über Überhang Bivacco Bossi Furggen ridge direct",
+    "Abruf https://www.summitpost.org/route/159962/h-rnligrat.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MATTERHORN_H_RNLI_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MATTERHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Hörnligrat zur Hörnlihütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- mit Stellen III- (SummitPost), AD+ (SAC), AD und III (Wikipedia)",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hörnlihütte",
+     "lat": 45.98333,
+     "lon": 7.66806,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Gratstufe mit Fixseil",
+     "lat": 45.98266,
+     "lon": 7.66726,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm bei den Resten der alten Hütte",
+     "lat": 45.98028,
+     "lon": 7.66439,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Moseley-Platte",
+     "lat": 45.97822,
+     "lon": 7.66192,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solvayhütte",
+     "lat": 45.97778,
+     "lon": 7.66139,
+     "z": 4003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter mit den Fixseilen",
+     "lat": 45.97715,
+     "lon": 7.66014,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte waagrecht zur ersten Stufe, links aufwärts mit Fixseil oder Kette",
+     "von_z": 3260,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Kleine Schulter, Ostflanke, zweites Couloir, Rippe zurück zum Grat, etwa 100 m Grat und Band im gelblichen Fels",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Unter dem Turm mit den Resten der alten Hütte durch, zurück in die Ostflanke unter der Solvayhütte, steilerer Fels",
+     "von_z": 3800,
+     "bis_z": 3980,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Untere Moseley-Platte (III-) fast bis zum Balkon der Solvayhütte",
+     "von_z": 3980,
+     "bis_z": 4003,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Obere Moseley-Platte zurück auf den Grat, Grat bis zur Schulter",
+     "von_z": 4003,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    },
+    {
+     "name": "Fixseile und die steilen Schlusshänge bis zum Gipfel, im oberen Teil Schnee und Eis, Steigeisen",
+     "von_z": 4250,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/159962/h-rnligrat.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/159962/h-rnligrat.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism",
+    "https://en.wikipedia.org/wiki/Matterhorn",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://en.wikipedia.org/wiki/Solvay_Hut"
+   ],
+   "offen": "Abstieg nach SAC über den Hörnligrat (4 bis 5 Stunden, 1200 m). Der Liongrat dient als italienischer Abstieg (SAC, 3:45 bis 6 Stunden, 1700 m). Gleiche Linie wie ROUTE_MATTERHORN_H_RNLI_RIDGE.",
+   "gesucht": [
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Furggengrat komplette Begehung 1941 Erstbegeher direkt über Überhang Bivacco Bossi Furggen ridge direct",
+    "Abruf https://www.summitpost.org/route/159962/h-rnligrat.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MATTERHORN_H_RNLI_RIDGE"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_LION_RIDGE",
+   "name": "Liongrat (Südwestgrat) vom Rifugio Carrel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Jean-Antoine Carrel und Jean-Baptiste Bich, 17. Juli 1865 (zweite Besteigung des Berges); die heutige direkte Linie Jean-Joseph und Jean-Pierre Maquignaz (13. September, Jahr steht dort nicht)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+ (SAC), AD+ und III (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Carrelhütte",
+     "lat": 45.97304,
+     "lon": 7.64761,
+     "z": 3830,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zwischenpunkt Liongrat",
+     "lat": 45.9743,
+     "lon": 7.65131,
+     "z": 4040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pic Tyndall",
+     "lat": 45.97556,
+     "lon": 7.655,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratstufen mit Fixseilen",
+     "lat": 45.97602,
+     "lon": 7.65699,
+     "z": 4380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Carrel den Felsgrat hinauf, viele Fixseile",
+     "von_z": 3830,
+     "bis_z": 4040,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+    },
+    {
+     "name": "Weiter über den Grat zum Pic Tyndall (Schulter, 4248 m)",
+     "von_z": 4040,
+     "bis_z": 4248,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+    },
+    {
+     "name": "Vom Pic Tyndall über die steileren Gratstufen mit Fixseilen",
+     "von_z": 4248,
+     "bis_z": 4380,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+    },
+    {
+     "name": "Letzter Gratteil und Gipfelgrat zum Hauptgipfel, im oberen Teil Schnee",
+     "von_z": 4380,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism",
+    "https://en.wikipedia.org/wiki/Matterhorn",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn",
+    "https://www.summitpost.org/hut/campground/320450/carrel-hut.html",
+    "https://www.refuges.info/point/2388/cabane-non-gardee/refuge-Jean-Antoine-Carrel/en/geo:45.97304,7.64761",
+    "https://www.lovevda.it/en/database/7/bivouacs/breuil-cervinia/jean-antoine-carrel-bivouac/2514"
+   ],
+   "offen": "Die zweite Besteigung am 17. Juli (Carrel und Bich, erste von Italien aus) steht im Zeitstrahl bei Wikipedia ohne Jahr, 1865 ist aus der Reihenfolge (drei Tage nach der Erstbesteigung) abgeleitet. Die heutige Linie am Grat stieg Jean-Joseph Maquignaz mit Jean-Pierre Maquignaz an einem 13. September, das Jahr nennt die gelesene Seite nicht. Grad AD+ nach SAC (Normalroute, 5 bis 6 Stunden und 600 m vom Rifugio Carrel) und Wikipedia (AD+ und III, viele Fixseile, Pic Tyndall 4248 m). Die Carrelhütte (Capanna Jean-Antoine Carrel) liegt auf 3825 bis 3835 m (refuges.info 3825, SummitPost 3835, lovevda 3830), gebaut 1968 nach SummitPost. Der Zwischenpunkt bei 4040 m und die Gratstufen oben (4380 m) sind geschätzt, keine gelesene Quelle nennt Höhen für Echelle Jordan, Grande Corde oder Cheminée, deshalb stehen sie nicht als eigene Abschnitte. Fels und Eis in den Abschnitten sind aus III als schwierigster Stelle geschätzt. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für eine klassische Route mit Führern. Abstieg über den Hörnligrat oder über denselben Grat (SAC).",
+   "gesucht": [
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "refuges.info Capanna Carrel Cervino 3830 Rifugio Duca degli Abruzzi Oriondé coordonnées",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_ZMUTT_RIDGE",
+   "name": "Zmuttgrat (Nordwestgrat) vom Lonza-Biwak",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1879,
+   "erstbegeher": "Albert F. Mummery, Alexander Burgener, Johann Petrus und Augustin Gentinetta, 3. September 1879",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (SAC), D und IV (Wikipedia)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lonza-Biwak",
+     "lat": 45.98629,
+     "lon": 7.63475,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Zmuttgrats",
+     "lat": 45.98183,
+     "lon": 7.64549,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zmuttgrat, oberer Felsgrat",
+     "lat": 45.97837,
+     "lon": 7.65384,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lonza-Biwak über Moräne und Gletscher zum Fuß des Grats",
+     "von_z": 2970,
+     "bis_z": 3550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism"
+    },
+    {
+     "name": "Zmuttgrat, Felsgrat im unteren und mittleren Teil, langer und anhaltender Anstieg",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+    },
+    {
+     "name": "Oberer Teil des Grats bis zum Gipfel mit Schnee und Eis",
+     "von_z": 4150,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism",
+    "https://en.wikipedia.org/wiki/Matterhorn",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn",
+    "https://www.refuges.info/point/2265/gite-d-etape/lonza-Biwak-Zmuttgrat/en/geo:45.98629,7.63475",
+    "https://www.refuges.info/point/2239/refuge-garde/schonbielhtte/en/geo:46.002,7.629",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+   ],
+   "offen": "Erstbegehung am 3. September 1879 (Zeitstrahl und Wikipedia). Der SAC führt die Route mit D und gibt von der Hörnlihütte 6 Stunden, 1380 m Aufstieg und 160 m Abstieg an, vom Lonza-Biwak 5 bis 6 Stunden und 1500 m. Wikipedia nennt D und IV, 7 Stunden von der Hörnlihütte oder 10 Stunden von der Schönbielhütte. Das Lonza-Biwak liegt nach refuges.info auf 2970 m (der alte Unterstand wurde durch eine Lawine zerstört, die neue Hütte wurde im Oktober 2022 eingeweiht). Welche Stellen am Grat welche Höhe haben, steht in keiner gelesenen Quelle. Die Abschnitte teilen den Grat deshalb nur grob in Zustieg, unteren und oberen Teil, die Höhen 3550 und 4150 m sind geschätzt. Die Werte fels 4 sind aus IV abgeleitet. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme (erste Winterbegehung am 25. März 1948 nach Wikipedia).",
+   "gesucht": [
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes",
+    "refuges.info Cabane de Schönbiel 2694 Zermatt coordonnées",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism",
+    "Abruf https://en.wikipedia.org/wiki/Matterhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_FURGGEN_RIDGE",
+   "name": "Furggengrat (Südostgrat) komplett über die Überhänge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "erstbegeher": "Alfredo Perino mit Louis Carrel und Giacomo Chiara, 23. September 1941",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD und V+ (Wikipedia); im SAC-Archiv TD und 5b (direkt), D+ und 4a (Bossi), TD+ und 5c (Mittelvariante)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bossi-Biwak",
+     "lat": 45.97444,
+     "lon": 7.67278,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furggengrat bis zur Schulter",
+     "lat": 45.97561,
+     "lon": 7.66428,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furggen-Überhänge, Fuß",
+     "lat": 45.9761,
+     "lon": 7.66074,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Bossi-Biwak über den Grat zur Furggen-Schulter",
+     "von_z": 3300,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+    },
+    {
+     "name": "Weiter zum Fuß der Überhänge am Gipfel",
+     "von_z": 4000,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+    },
+    {
+     "name": "Die Überhänge direkt bis zum Gipfel, anhaltende Kletterei bis V+",
+     "von_z": 4250,
+     "bis_z": 4478,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Matterhorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://thebmc.co.uk/new-speed-linkup-on-the-matterhorn-in-winter",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn"
+   ],
+   "offen": "Mario Piacenza stieg mit den Führern Jean-Joseph Carrel und Joseph Gaspard am 9. September 1911 fast die ganze Gratlinie, umging aber die Überhänge am Gipfel südlich. Die komplette Begehung mit den Überhängen gelang am 23. September 1941 Alfredo Perino mit Louis Carrel und Giacomo Chiara (Wikipedia, BMC nennt dieselbe Seilschaft und das Jahr 1941). Start am Bossi-Biwak auf 3300 m, wenig über dem Breuiljoch (BMC), 1150 m, D- bis D (BMC). Die Höhen 4000 und 4250 m sind geschätzt, keine gelesene Quelle nennt die Höhe der Furggen-Schulter oder des Überhang-Fußes. Fels 5 aus V+ und 5b, Steilheit und Festigkeit (nach Wikipedia brüchiger Fels an der Ostseite des Bergs) geschätzt. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme, ob die Überhänge 1941 frei geklettert wurden, sagt keine Quelle.",
+   "gesucht": [
+    "Matterhorn Furggengrat komplette Begehung 1941 Erstbegeher direkt über Überhang Bivacco Bossi Furggen ridge direct",
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "refuges.info Cabane de Schönbiel 2694 Zermatt coordonnées",
+    "Abruf https://en.wikipedia.org/wiki/Matterhorn",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/matterhorn-1138/alpinism"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE",
+   "name": "Nordwand, Schmid-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Franz und Toni Schmid, 31. Juli bis 1. August 1931 (ein Biwak)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD und V (Wikipedia), SS und 5a (SAC-Archiv), 80 Grad, WI4+, M4 (bergsteigen.com)",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schmid-Route (Randkluft)",
+     "lat": 45.9852,
+     "lon": 7.66,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmid-Route, untere Wand",
+     "lat": 45.98212,
+     "lon": 7.65951,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmid-Route, mittlere Wand",
+     "lat": 45.97947,
+     "lon": 7.6591,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmid-Route, Gipfelhänge",
+     "lat": 45.97745,
+     "lon": 7.65878,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und untere Eis- und Felsstufe",
+     "von_z": 3250,
+     "bis_z": 3750,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/matterhorn-nordwand-schmid-route/"
+    },
+    {
+     "name": "Mittlere Wand, Mixed zwischen Eisfeldern und Fels, 80 Grad im Schlüsselteil",
+     "von_z": 3750,
+     "bis_z": 4050,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/matterhorn-nordwand-schmid-route/"
+    },
+    {
+     "name": "Obere Wand mit Mixed-Kletterei",
+     "von_z": 4050,
+     "bis_z": 4300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/matterhorn-nordwand-schmid-route/"
+    },
+    {
+     "name": "Gipfelhänge bis zum Gipfel",
+     "von_z": 4300,
+     "bis_z": 4478,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/matterhorn-nordwand-schmid-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Matterhorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://www.bergsteigen.com/touren/eisklettern/matterhorn-nordwand-schmid-route/",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn",
+    "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not",
+    "https://www.lacrux.com/?p=77500"
+   ],
+   "offen": "Erstbegehung am 31. Juli und 1. August 1931 durch die Brüder Franz und Toni Schmid mit einem Biwak (Wikipedia, Zeitstrahl nennt 1. August). 1200 m (Wikipedia), Einstieg auf 3250 m und 100 Höhenmeter nach den Schwierigkeiten bis zum Gipfel (bergsteigen.com), Abstieg über den Hörnligrat oder den Liongrat. Erste Winterbegehung am 4. Februar 1962 durch Hilti von Allmen und Paul Etter (Wikipedia). Die Teilung der Wand in vier Abschnitte und die Höhen 3750, 4050 und 4300 m sind geschätzt, keine gelesene Quelle beschreibt die Wand Stück für Stück. Die Werte fels 4 und 5, eis 4 und 5 sind aus 80 Grad, WI4+, M4 und 5a abgeleitet. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme. Die Steinschlaggefahr der Nordwand wird in mehreren Quellen genannt (Wikipedia).",
+   "gesucht": [
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji",
+    "Abruf https://www.bergsteigen.com/touren/eisklettern/matterhorn-nordwand-schmid-route/",
+    "Abruf https://en.wikipedia.org/wiki/Matterhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_BONATTI_DIRECT",
+   "name": "Nordwand, Bonatti-Direkte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Walter Bonatti, allein im Winter, 18. bis 22. Februar 1965 (fünf Tage)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED und 5c (SAC-Archiv), ED3 und etwa M6 frei (BMC)",
+   "grad_uiaa": "V+ (5c)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Bonatti-Direkte (Randkluft)",
+     "lat": 45.98502,
+     "lon": 7.65997,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bonatti-Direkte, untere Wand",
+     "lat": 45.98229,
+     "lon": 7.65954,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bonatti-Direkte, Engelsquergang (Höhe nicht belegt)",
+     "lat": 45.98035,
+     "lon": 7.65924,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bonatti-Direkte, obere Wand",
+     "lat": 45.97815,
+     "lon": 7.65889,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und untere Wand, diese Linie nimmt den größten Teil des Steinschlags der Nordwand auf",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Randkluft",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/speed-record-ascent-on-the-matterhorn"
+    },
+    {
+     "name": "Wand bis zum Engelsquergang, schwierige Mixed-Kletterei",
+     "von_z": 3750,
+     "bis_z": 3950,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/DE/de/Sport/Neuigkeit/2015-3-11/Bonatti-Fuhre-in-der-Matterhorn-Nordwand-wiederholt"
+    },
+    {
+     "name": "Engelsquergang, abdrängend, danach eine kurze senkrechte Seillänge in flacheres Mixed",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/DE/de/Sport/Neuigkeit/2015-3-11/Bonatti-Fuhre-in-der-Matterhorn-Nordwand-wiederholt"
+    },
+    {
+     "name": "Obere Wand, Mixed zum Gipfel",
+     "von_z": 4200,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/speed-record-ascent-on-the-matterhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://thebmc.co.uk/speed-record-ascent-on-the-matterhorn",
+    "https://www.petzl.com/DE/de/Sport/Neuigkeit/2015-3-11/Bonatti-Fuhre-in-der-Matterhorn-Nordwand-wiederholt",
+    "https://www.lacrux.com/?p=77500",
+    "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn"
+   ],
+   "offen": "Bonatti stieg im Februar 1965 allein in fünf Tagen durch die Nordwand, die Linie versuchten 1928 Victor Imboden und Kasper Mooser, die 450 m über der Randkluft umkehrten (BMC). 1200 m, ED3. Die Wiederholung im Februar 2015 (Petzl) beschreibt den Engelsquergang und eine kurze senkrechte Seillänge in flacheres Mixed-Gelände, eine Höhe nennt sie nicht. Das Jahr stammt aus lacrux (1965); der Zeitstrahl bei Wikipedia nennt nur den 22. Februar. Die Höhen 3750, 3950 und 4200 m sind geschätzt, der Engelsquergang hat keine belegte Höhe. Werte aus 5c (SAC) und M6 (BMC) abgeleitet, Eisneigung geschätzt. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Abruf https://thebmc.co.uk/speed-record-ascent-on-the-matterhorn",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_ZMUTT_NOSE_GOGNA_CERRUTI_1969",
+   "name": "Zmuttnase, Gogna-Cerruti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Alessandro Gogna und Leo Cerruti (Cerutti), 14. bis 17. Juli 1969",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AS+ und 6a (\"über die Zmuttnase\", SAC-Archiv), ED+ und 5.10 A3, 1100 m (Alpinist)",
+   "grad_uiaa": "VI (6a), A3",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gogna-Cerruti, westlicher Teil der Nordwand",
+     "lat": 45.9845,
+     "lon": 7.651,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gogna-Cerruti, untere Wand",
+     "lat": 45.98207,
+     "lon": 7.65328,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gogna-Cerruti, Fuß der Zmuttnase",
+     "lat": 45.98004,
+     "lon": 7.65519,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gogna-Cerruti, Zmuttnase oben",
+     "lat": 45.97761,
+     "lon": 7.65747,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, Mixed",
+     "von_z": 3380,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+    },
+    {
+     "name": "Steile Wand bis zum Fuß der Zmuttnase",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+    },
+    {
+     "name": "Zmuttnase, überhängend, schwierigster, kältester und am meisten ausgesetzter Teil, A3",
+     "von_z": 4000,
+     "bis_z": 4250,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-zmutt-nose-winter-ascent-matteo-della-bordella-giacomo-mauri.html"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel",
+     "von_z": 4250,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-zmutt-nose-winter-ascent-matteo-della-bordella-giacomo-mauri.html",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/",
+    "https://alpinist.com/?p=50487",
+    "https://en.daniarnold.ch/news/2017/4/9/schweizernase-matterhorn-nordwand-erstbegehung14-17-mrz-2017",
+    "https://thebmc.co.uk/robert-jasper-completes-free-trilogy"
+   ],
+   "offen": "Erstbegehung vom 14. bis 17. Juli 1969 durch Alessandro Gogna und Leo Cerruti (Planetmountain). Die Route führt durch die Zmuttnase, den überhängenden Teil der Nordwand über 4000 m. Alpinist nennt ED+ 5.10 A3 und 1100 m, das SAC-Archiv führt \"über die Zmuttnase\" mit AS+ und 6a. Die Wiederholung im März 2026 erreichte nach 800 m Seillänge einen engen Biwakplatz. Die vier Abschnitte und die Höhen 3800, 4000 und 4250 m sind geschätzt, der Einstieg auf 3380 m ist Gipfelhöhe minus 1100 m. Werte aus 6a und A3 abgeleitet. Die Schweizernase verlässt die Gogna-Cerruti dort, wo diese nach rechts abzweigt (Planetmountain). Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/matterhorn-zmutt-nose-winter-ascent-matteo-della-bordella-giacomo-mauri.html",
+    "Abruf https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_ZMUTT_NOSE_DIRECT_PIOLA_STEINER",
+   "name": "Zmuttnase direkt, Piola-Steiner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Piola und Steiner (Vornamen nicht gelesen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben (das SAC-Archiv führt eine \"Direttissima über die Zmuttnase\" mit AS und 5c+, ohne Namen)",
+   "grad_uiaa": "V+ (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Piola-Steiner (Nordwand)",
+     "lat": 45.9845,
+     "lon": 7.651,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piola-Steiner, untere Wand",
+     "lat": 45.98085,
+     "lon": 7.65442,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piola-Steiner, Zmuttnase",
+     "lat": 45.97882,
+     "lon": 7.65633,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/"
+    },
+    {
+     "name": "Zmuttnase links des großen Überhangs (Platzhalter)",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/"
+    },
+    {
+     "name": "Obere Wand (Platzhalter)",
+     "von_z": 4300,
+     "bis_z": 4478,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/",
+    "https://alpinist.com/?p=50487",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Alpinist nennt Piola-Steiner 1981 als eine der ersten Linien an der Zmuttnase, die den großen Überhang unberührt ließ (Cerruti-Gogna 1969, Piola-Steiner 1981). Welcher Eintrag des SAC-Archivs (Direttissima über die Zmuttnase, AS und 5c+) dazu gehört, steht dort nicht, deshalb ist der Grad nicht übernommen. Erstbegeher nur mit Nachnamen belegt. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_ZMUTT_NOSE_AUX_AMIS_DISPARUS_1992",
+   "name": "Zmuttnase, Aux Amis Disparus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Pierre Gourdin und Lionel Daudet",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "VII (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Aux Amis Disparus",
+     "lat": 45.9845,
+     "lon": 7.651,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aux Amis Disparus, unter dem Überhang",
+     "lat": 45.98126,
+     "lon": 7.65404,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aux Amis Disparus, über dem Überhang",
+     "lat": 45.97817,
+     "lon": 7.65694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50487"
+    },
+    {
+     "name": "Direkt durch den großen Überhang der Zmuttnase (Platzhalter)",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50487"
+    },
+    {
+     "name": "Obere Wand (Platzhalter)",
+     "von_z": 4200,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50487"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=50487",
+    "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Alpinist (Pierre Gourdin) nennt die Route mit Lionel Daudet, 1992, geradeaus durch den großen Überhang der Zmuttnase. Grad und Länge stehen dort nicht. Der Wert fels 7 ist eine Annahme für einen Überhang. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_ZMUTT_NOSE_FREE_TIBET_2001",
+   "name": "Zmuttnase, Free Tibet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Pierre Gourdin und Cesare Ravaschietto",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "VIII (geschätzt)",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Free Tibet",
+     "lat": 45.9845,
+     "lon": 7.651,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Free Tibet, unter dem Überhang",
+     "lat": 45.98109,
+     "lon": 7.6542,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Free Tibet, über dem Überhang",
+     "lat": 45.97801,
+     "lon": 7.65709,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50487"
+    },
+    {
+     "name": "Durch den großen Überhang der Zmuttnase (Platzhalter)",
+     "von_z": 3950,
+     "bis_z": 4250,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50487"
+    },
+    {
+     "name": "Obere Wand (Platzhalter)",
+     "von_z": 4250,
+     "bis_z": 4478,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=50487"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=50487",
+    "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Alpinist nennt Free Tibet mit Cesare Ravaschietto und dem Jahr 2000. Die alte Liste (und die Kennung) hat 2001, das ist nicht gelesen. Grad und Länge stehen nicht dort. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_FREEDOM_2001",
+   "name": "Nordwand, Freedom",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2001,
+   "erstbegeher": "Robert Jasper und Rainer Treppte, Ende August 2001 (fünf Tage)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII-, A2, M5+, 30 Seillängen (Planetmountain)",
+   "grad_uiaa": "VIII-, A2, M5+",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Freedom",
+     "lat": 45.9845,
+     "lon": 7.651,
+     "z": 3378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Freedom, Ende des ersten Abschnitts",
+     "lat": 45.98166,
+     "lon": 7.65366,
+     "z": 3778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Freedom, Ende des überhängenden Abschnitts",
+     "lat": 45.97882,
+     "lon": 7.65633,
+     "z": 4178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere 400 m, gemischtes Fels- und Eisgelände",
+     "von_z": 3378,
+     "bis_z": 3778,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-freedom-robert-jasper-rainer-treppte.html"
+    },
+    {
+     "name": "Brüchiger, steiler und überhängender Fels, A2, VIII-",
+     "von_z": 3778,
+     "bis_z": 4178,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-freedom-robert-jasper-rainer-treppte.html"
+    },
+    {
+     "name": "Etwa 300 m gemischtes Gelände bis zum Gipfel, M5+",
+     "von_z": 4178,
+     "bis_z": 4478,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-freedom-robert-jasper-rainer-treppte.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-freedom-robert-jasper-rainer-treppte.html",
+    "https://thebmc.co.uk/robert-jasper-completes-free-trilogy",
+    "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+   ],
+   "offen": "Erstbegehung Ende August 2001 durch Robert Jasper und Rainer Treppte, fünf Tage, 30 Seillängen, 1100 m, VIII-, A2 und M5+ (Planetmountain). Die Linie führt über die westliche Flanke der Nordwand durch die Zmuttnase und gliedert sich in rund 400 m gemischtes Gelände, brüchigen, steilen und überhängenden Fels und etwa 300 m gemischtes Gelände zum Gipfel. Die erste freie Begehung der Wand kam später (Voie Sébastien Gay, BMC). Der Einstieg auf 3378 m ist Gipfelhöhe minus 1100 m, die Mitte hat 400 und 400 m aus der Dreiteilung, die Höhen sind rechnerisch, nicht gemessen. Steilheiten und Eiswerte geschätzt. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/matterhorn-freedom-robert-jasper-rainer-treppte.html",
+    "Abruf https://thebmc.co.uk/robert-jasper-completes-free-trilogy"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_SCHWEIZERNASE_2017",
+   "name": "Nordwand, Schweizernase",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Alexander Huber, Dani Arnold und Thomas Senf, März 2017 (14. bis 17. März nach Dani Arnold, 15. und 16. März nach Planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht gelesen",
+   "grad_uiaa": "VII (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schweizernase",
+     "lat": 45.9845,
+     "lon": 7.651,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schweizernase, unter den Überhängen",
+     "lat": 45.98126,
+     "lon": 7.65404,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schweizernase, über den Überhängen",
+     "lat": 45.97842,
+     "lon": 7.65671,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-north-face-alexander-huber-dani-arnold-thomas-senf-forge-new-climb.html"
+    },
+    {
+     "name": "Direkt durch die Überhänge, wo die Gogna-Cerruti nach rechts abzweigt",
+     "von_z": 3850,
+     "bis_z": 4200,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-north-face-alexander-huber-dani-arnold-thomas-senf-forge-new-climb.html"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel (Platzhalter)",
+     "von_z": 4200,
+     "bis_z": 4478,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-north-face-alexander-huber-dani-arnold-thomas-senf-forge-new-climb.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-north-face-alexander-huber-dani-arnold-thomas-senf-forge-new-climb.html",
+    "https://en.daniarnold.ch/news/2017/4/9/schweizernase-matterhorn-nordwand-erstbegehung14-17-mrz-2017",
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "https://thebmc.co.uk/robert-jasper-completes-free-trilogy"
+   ],
+   "offen": "Neue Route durch die Nordwand im März 2017 (Dani Arnold: 14. bis 17. März, Planetmountain: 15. und 16. März, die Bildbeschreibung dort 14. und 15. März). Die Schweizernase nimmt die direkte Linie durch die Überhänge, wo die Gogna-Cerruti von 1969 nach rechts abzweigt. Grad, Länge, Seillängen und Einstieg stehen in keiner gelesenen Quelle. Alle Höhen und Werte sind Platzhalter, die Überhänge liegen an der Zmuttnase etwa zwischen 3850 und 4200 m. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Schweizernase Matterhorn Nordwand Alexander Huber Dani Arnold Thomas Senf Erstbegehung Jahr",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/matterhorn-north-face-alexander-huber-dani-arnold-thomas-senf-forge-new-climb.html",
+    "Abruf https://en.daniarnold.ch/news/2017/4/9/schweizernase-matterhorn-nordwand-erstbegehung14-17-mrz-2017"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_ANTHAMATTEN_ROUTE_2008",
+   "name": "Nordwand, Anthamatten-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Sam Anthamatten (Partner nicht gelesen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Anthamatten-Route",
+     "lat": 45.9852,
+     "lon": 7.66,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anthamatten-Route, Wandmitte",
+     "lat": 45.9808,
+     "lon": 7.6593,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thenorthface.com/de-de/athletes/sam-anthamatten"
+    },
+    {
+     "name": "Mittlere und obere Wand (Platzhalter)",
+     "von_z": 3900,
+     "bis_z": 4478,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thenorthface.com/de-de/athletes/sam-anthamatten"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thenorthface.com/de-de/athletes/sam-anthamatten",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Die Athletenseite von The North Face nennt bei Sam Anthamatten die Erstbegehung der Anthamatten-Route an der Matterhorn-Nordwand. Das Jahr 2008 der alten Liste steht dort nicht, deshalb bleibt es leer. Ob es dieselbe Linie ist wie die Route von Troillet, Dumas und Fredricksen (2009, BMC), ist nicht gelesen. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji",
+    "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_JAPANESE_ROUTE_1972",
+   "name": "Nordwand, Japanische Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Japanische Route",
+     "lat": 45.9852,
+     "lon": 7.66,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Japanische Route, Wandmitte",
+     "lat": 45.9808,
+     "lon": 7.6593,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 3800,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    },
+    {
+     "name": "Wand bis zum Gipfel (Platzhalter)",
+     "von_z": 3800,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/",
+    "https://thebmc.co.uk/robert-jasper-completes-free-trilogy"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Keine gelesene Quelle nennt diese Route, auch Jahr und Begeher fehlen. Die Angabe 1972 der alten Liste ist nicht übernommen. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji",
+    "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_CZECHOSLOVAKIAN_DIRECT_1972",
+   "name": "Nordwand, Tschechoslowakische Direkte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "tschechoslowakische Seilschaft (Namen nicht gelesen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg tschechoslowakische Route 1972",
+     "lat": 45.9852,
+     "lon": 7.66,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschechoslowakische Route 1972, Vereinigung mit der Schmid-Route",
+     "lat": 45.98124,
+     "lon": 7.65937,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand bis zur Schmid-Route (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 3750,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    },
+    {
+     "name": "Gemeinsam mit der Schmid-Route weiter (BMC: nach etwa 500 m vereint)",
+     "von_z": 3750,
+     "bis_z": 4478,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not",
+    "https://thebmc.co.uk/robert-jasper-completes-free-trilogy",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. BMC schreibt, die zweite der 2009 beschriebenen Linien von Troillet, Dumas und Fredricksen beginne weiter rechts, treffe nach etwa 500 m auf die Schmid-Route und sei mehr oder weniger gleich einer wenig bekannten tschechoslowakischen Route von 1972. Das SAC-Archiv führt sie nicht. Ob diese Route zur Kennung Direkte 1972 oder zur Kennung Route 1983 gehört, steht nirgends, das Jahr 1972 ist hier deshalb nur wahrscheinlich. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji",
+    "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_NORTH_FACE_CZECHOSLOVAKIAN_ROUTE_1983",
+   "name": "Nordwand, Tschechoslowakische Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "tschechoslowakische Seilschaft (Namen nicht gelesen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg tschechoslowakische Route 1983",
+     "lat": 45.9852,
+     "lon": 7.66,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschechoslowakische Route 1983, Wandmitte",
+     "lat": 45.9808,
+     "lon": 7.6593,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand (Platzhalter)",
+     "von_z": 3380,
+     "bis_z": 3850,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel (Platzhalter)",
+     "von_z": 3850,
+     "bis_z": 4478,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not",
+    "https://thebmc.co.uk/robert-jasper-completes-free-trilogy",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1138/archive/"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Eine tschechoslowakische Route von 1983 nennt keine gelesene Quelle, nur die von 1972 (BMC). Das Jahr 1983 der alten Liste ist nicht übernommen. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji",
+    "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
+    "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SOUTH_FACE_CASAROTTO_GRASSI_1983",
+   "name": "Südwand, Casarotto-Grassi",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Renato Casarotto und Giancarlo Grassi, 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1 und 5.8 (Alpinist)",
+   "grad_uiaa": "V+ (5.8, geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Casarotto-Grassi",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Casarotto-Grassi, Mitte des Dreiecks",
+     "lat": 45.97261,
+     "lon": 7.65613,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pic Tyndall",
+     "lat": 45.97556,
+     "lon": 7.655,
+     "z": 4248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südwand (Platzhalter)",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-casarotto-grassi-al-pic-tyndall-per-farina-cazzanelli-e-ferraris.html"
+    },
+    {
+     "name": "Dreieck, das Pic Tyndall wie ein Schild schützt, bis zum Ausstieg am Pic Tyndall, ED1 (5.8)",
+     "von_z": 3950,
+     "bis_z": 4248,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-casarotto-grassi-al-pic-tyndall-per-farina-cazzanelli-e-ferraris.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-casarotto-grassi-al-pic-tyndall-per-farina-cazzanelli-e-ferraris.html",
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "https://alpinist.com/?p=56752",
+    "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/"
+   ],
+   "offen": "Route von Renato Casarotto und Giancarlo Grassi, 1983, durch das Dreieck unter dem Pic Tyndall, mit Ausstieg am Pic Tyndall (Planetmountain). Alpinist gibt ED1 und 5.8. Hervé Barmasse stieg sie 2002 als Erster allein, Farina, Cazzanelli und Ferraris wiederholten sie am 17. und 18. November 2012. Länge und Einstieg stehen nicht in den gelesenen Quellen, der Einstieg auf 3700 m ist geschätzt. Endet am Pic Tyndall (4248 m), der Weiterweg zum Gipfel folgt dem Liongrat. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-casarotto-grassi-al-pic-tyndall-per-farina-cazzanelli-e-ferraris.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SOUTH_FACE_DIRETTISSIMA_1983",
+   "name": "Südwand, Direttissima",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Marco Barmasse, Walter Cazzanelli und Vittorio De Tuoni, 13. Dezember 1983 (zwei Tage)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, nach Montagna.tv so schwer wie eine klassische Nordwand, aber gefährlicher",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direttissima",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direttissima, untere Südwand",
+     "lat": 45.97196,
+     "lon": 7.65794,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direttissima, obere Südwand",
+     "lat": 45.97454,
+     "lon": 7.65833,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand von unten (Platzhalter)",
+     "von_z": 3200,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/"
+    },
+    {
+     "name": "Mittlere Südwand, anhaltend (Platzhalter)",
+     "von_z": 3700,
+     "bis_z": 4150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel (Platzhalter)",
+     "von_z": 4150,
+     "bis_z": 4478,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/",
+    "https://alpinist.com/?p=56752",
+    "https://thebmc.co.uk/family-new-route-on-the-matterhorn"
+   ],
+   "offen": "Die Direttissima folgt einer senkrechten Linie vom Wandfuß zum Gipfel. Erstbegehung am 13. Dezember 1983 durch Marco Barmasse, Walter Cazzanelli und Vittorio De Tuoni (Planetmountain, nach Montagna.tv in zwei Tagen), die erste Wiederholung und erste Alleinbegehung gelang Hervé Barmasse am 16. April 2007. Ein Grad steht in keiner gelesenen Quelle. Einstieg 3200 m und die Höhen 3700 und 4150 m sind geschätzt (der Wandfuß liegt nach der Barmasse-Rinne nahe 3230 m). Werte Platzhalter. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Matterhorn Furggengrat komplette Begehung 1941 Erstbegeher direkt über Überhang Bivacco Bossi Furggen ridge direct",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "Abruf https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SOUTH_FACE_TRIJE_MUSKETIRJI_1983",
+   "name": "Südwand, Trije Musketirji",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "nicht gelesen (der Name ist slowenisch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Trije Musketirji",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trije Musketirji, Wandmitte",
+     "lat": 45.97306,
+     "lon": 7.65811,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Matterhorn",
+     "lat": 45.97639,
+     "lon": 7.65861,
+     "z": 4478,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand (Platzhalter)",
+     "von_z": 3200,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    },
+    {
+     "name": "Obere Südwand (Platzhalter)",
+     "von_z": 3900,
+     "bis_z": 4478,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/",
+    "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Keine gelesene Quelle nennt diese Route. Die Suche nach Trije Musketirji brachte keinen Treffer. Jahr 1983 und Begeher der alten Liste sind nicht übernommen. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji",
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SOUTH_FACE_PER_NIO_2000",
+   "name": "Südwand, Per Nio (Innocenzo Menabreaz)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Hervé Barmasse und Patrick Poletto, 14. August 2000",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10c (Alpinist)",
+   "grad_uiaa": "VII- (5.10c, geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Per Nio",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Per Nio, unterer Teil der Scudo",
+     "lat": 45.97228,
+     "lon": 7.65625,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scudo, Ausstieg",
+     "lat": 45.9749,
+     "lon": 7.65525,
+     "z": 4200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südwand (Platzhalter)",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-per-nio-ripetuta-michele-cazzanelli-jerome-perruquet-stefano-stradelli.html"
+    },
+    {
+     "name": "Dreieck der Scudo, 400 m, 5.10c",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-per-nio-ripetuta-michele-cazzanelli-jerome-perruquet-stefano-stradelli.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-per-nio-ripetuta-michele-cazzanelli-jerome-perruquet-stefano-stradelli.html",
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "https://alpinist.com/?p=56752",
+    "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-casarotto-grassi-al-pic-tyndall-per-farina-cazzanelli-e-ferraris.html"
+   ],
+   "offen": "Route von Hervé Barmasse und Patrick Poletto (Alpinist schreibt Paletto), eröffnet am 14. August 2000, benannt nach Innocenzo Menabreaz, der 1994 starb (Planetmountain). Sie steigt durch die Scudo, das 400 m hohe Dreieck zwischen der Route De Amicis und der Casarotto-Grassi. Die zweite Wiederholung gelang im September 2020. Wo die Route endet, steht in den gelesenen Quellen nicht, der Ausstieg unter dem Pic Tyndall bei etwa 4200 m ist eine Annahme (Scudo, 400 m über dem geschätzten Einstieg bei 3800 m). Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "refuges.info Capanna Carrel Cervino 3830 Rifugio Duca degli Abruzzi Oriondé coordonnées",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-per-nio-ripetuta-michele-cazzanelli-jerome-perruquet-stefano-stradelli.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SOUTH_FACE_PADRE_PIO_2002",
+   "name": "Südwand, Padre Pio (Une Echelle Vers le Ciel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Patrick Gabarrou, Nicolae Morar, Maxime Lopez und Cesare Ravaschietto",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F6c+ und 7a (Alpinist), Verlängerung bis F7a",
+   "grad_uiaa": "VII (6c+, geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Padre Pio",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Padre Pio, Fuß des Pilastro dei Fiori",
+     "lat": 45.97128,
+     "lon": 7.66188,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilastro dei Fiori",
+     "lat": 45.97261,
+     "lon": 7.66443,
+     "z": 4000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand bis zum Pilastro dei Fiori (Platzhalter)",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/"
+    },
+    {
+     "name": "Pilastro dei Fiori, 700 m, bis 6c+ und 7a",
+     "von_z": 3700,
+     "bis_z": 4000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/",
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "https://alpinist.com/?p=56752",
+    "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/"
+   ],
+   "offen": "Alpinist: Padre Pio, Une Echelle Vers le Ciel, 2002, 700 m, F6c+ und 7a, links von Picco Muzio, mündet beim Pilastro dei Fiori (4000 m nach lacrux), die Verlängerung von Gabarrou macht sie auf 1300 m und ist bisher nicht integral begangen. Hervé Barmasse stieg im Februar 2004 mit Massimo Farina die erste Winterwiederholung (Wikipedia). Einstieg 3300 m ist 4000 minus 700 m. Die Quellen nennen die Route teils Padre Pio Prega per Noi oder per Tutti, hier gilt der Name der alten Liste. Die Verlängerung bis zum Gipfel ist nicht beschrieben. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Abruf https://alpinist.com/features/a-stairway-to-heaven-on-the-matterhorn/",
+    "Abruf https://alpinist.com/?p=56752"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SOUTH_FACE_BARMASSE_COULOIR_2010",
+   "name": "Südwand, Couloir dell'Enjambée (Barmasse-Rinne)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Marco und Hervé Barmasse, 17. März 2010 (Planetmountain), BMC schreibt \"last month\" in einem Bericht vom April 2010",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet, sehr schwierig (BMC)",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Barmasse-Rinne",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barmasse-Rinne, schwere Stelle",
+     "lat": 45.9713,
+     "lon": 7.65663,
+     "z": 3630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barmasse-Rinne, Beginn der letzten 400 m",
+     "lat": 45.97346,
+     "lon": 7.6558,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enjambée (Scharte am Liongrat)",
+     "lat": 45.97443,
+     "lon": 7.65167,
+     "z": 4230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir zu Beginn, erste Linie der Südwand (Benedetti, 1931, TD-)",
+     "von_z": 3230,
+     "bis_z": 3630,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/family-new-route-on-the-matterhorn"
+    },
+    {
+     "name": "Eigene Linie links der Direttissima durch die enge Rinne, schwere Stelle nach etwa 250 m",
+     "von_z": 3630,
+     "bis_z": 3830,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/family-new-route-on-the-matterhorn"
+    },
+    {
+     "name": "Letzte 400 m der engen Rinne bis zur Enjambée, Schlüssel, sehr schwierig",
+     "von_z": 3830,
+     "bis_z": 4230,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/family-new-route-on-the-matterhorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/family-new-route-on-the-matterhorn",
+    "https://www.planetmountain.com/it/notizie/alpinismo/marco-ed-herve-barmasse-nuova-via-sulla-sud-del-cervino.html",
+    "https://alpinist.com/?p=56752",
+    "https://www.montagna.tv/130804/dopo-il-record-francois-cazzanelli-torna-sul-cervino-e-apre-diretta-allo-scudo/amp/"
+   ],
+   "offen": "Neue Route durch das Couloir dell'Enjambée, ungefähr 1000 m (BMC) bzw. 1220 m (Planetmountain), am 17. März 2010 von Marco und Hervé Barmasse. Sie beginnt auf der Originalroute der Südwand (Benedetti, Bich und Carrel, 1931, TD-) und verläuft links der Direttissima. Die letzten 400 m der engen Rinne bis zur Enjambée waren die Schlüsselstelle. Ausstieg ist die Enjambée am Liongrat, von dort 400 m zurück zur Carrelhütte (BMC). Wegen der 400 m Abstieg zur Carrelhütte (3830 m) ist die Enjambée auf etwa 4230 m geschätzt. Ein Grad steht nirgends. Der Einstieg 3230 m ist 4230 minus 1000 m, die Höhen 3630 und 3830 m sind geschätzt. Der Liongrat führt weiter zum Gipfel. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Matterhorn Furggengrat komplette Begehung 1941 Erstbegeher direkt über Überhang Bivacco Bossi Furggen ridge direct",
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Abruf https://thebmc.co.uk/family-new-route-on-the-matterhorn",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/marco-ed-herve-barmasse-nuova-via-sulla-sud-del-cervino.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MATTERHORN_PIC_MUZIO_SOUTH_FACE_BARMASSE_2011",
+   "name": "Picco Muzio, Südwand, Barmasse-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Hervé Barmasse, allein, 9. April 2011 (Gipfel erreicht)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Barmasse-Route am Picco Muzio",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barmasse-Route, Mitte des Pfeilers",
+     "lat": 45.9709,
+     "lon": 7.66115,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Picco Muzio",
+     "lat": 45.9728,
+     "lon": 7.6648,
+     "z": 4187,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand unter Picco Muzio (Platzhalter)",
+     "von_z": 3490,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/herve-barmasse-la-nuova-via-sul-cervino-e-lesplorazione-sulle-alpi.html"
+    },
+    {
+     "name": "Der große Pfeiler der Südwand von Picco Muzio, 700 m, vier Tage und drei Biwaks, allein",
+     "von_z": 3850,
+     "bis_z": 4187,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/herve-barmasse-la-nuova-via-sul-cervino-e-lesplorazione-sulle-alpi.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/herve-barmasse-la-nuova-via-sul-cervino-e-lesplorazione-sulle-alpi.html",
+    "https://alpinist.com/?p=56752",
+    "https://www.montagna.tv/4791/cervino-capolavoro-di-barmasse/amp/",
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html"
+   ],
+   "offen": "Neue Linie über die 700 m des großen Pfeilers der Südwand von Picco Muzio, vier Tage in der Wand mit drei Biwaks, allein, am 9. April 2011 am Gipfel von Picco Muzio (4187 m laut Explorersweb) (Planetmountain). Name und Grad der Route stehen nicht in den gelesenen Texten. Der Einstieg 3490 m ist 4187 minus 700 m. Die Route endet am Picco Muzio, nicht am Hauptgipfel. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/herve-barmasse-la-nuova-via-sul-cervino-e-lesplorazione-sulle-alpi.html",
+    "Abruf https://alpinist.com/?p=56752"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SSE_FACE_PIC_MUZIO_LANFRANCONI_ZUCCHI_1965",
+   "name": "Pic Muzio, Süd-Südostwand, Lanfranconi-Zucchi",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Lanfranconi und Zucchi (Vornamen nicht gelesen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lanfranconi-Zucchi",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lanfranconi-Zucchi, Wandmitte",
+     "lat": 45.9709,
+     "lon": 7.66115,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Picco Muzio",
+     "lat": 45.9728,
+     "lon": 7.6648,
+     "z": 4187,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand zum Pic Muzio (Platzhalter)",
+     "von_z": 3490,
+     "bis_z": 3900,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    },
+    {
+     "name": "Obere Südostwand zum Pic Muzio (Platzhalter)",
+     "von_z": 3900,
+     "bis_z": 4187,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/matterhorn-north-face-new-route-or-not"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/herve-barmasse-la-nuova-via-sul-cervino-e-lesplorazione-sulle-alpi.html",
+    "https://www.gulliver.it/itinerari/cervino-spigolo-dei-fiori/",
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Keine gelesene Quelle nennt diese Route, die Suche nach Lanfranconi und Zucchi und nach Machetto am Pic Muzio brachte nur andere Routen. Das Jahr 1965 der alten Liste ist nicht übernommen. Die Route endet am Pic Muzio (4187 m). Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SE_PILLAR_PIC_MUZIO_MACHETTO_1970",
+   "name": "Pic Muzio, Südostpfeiler, Machetto-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Machetto (Vorname nicht gelesen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "nicht angegeben",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Machetto-Route",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Machetto-Route, Pfeilermitte",
+     "lat": 45.9709,
+     "lon": 7.66115,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Picco Muzio",
+     "lat": 45.9728,
+     "lon": 7.6648,
+     "z": 4187,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler (Platzhalter)",
+     "von_z": 3650,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cervino-spigolo-dei-fiori/"
+    },
+    {
+     "name": "Südostpfeiler zum Pic Muzio (Platzhalter)",
+     "von_z": 3950,
+     "bis_z": 4187,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cervino-spigolo-dei-fiori/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/cervino-spigolo-dei-fiori/",
+    "https://www.planetmountain.com/it/notizie/alpinismo/herve-barmasse-la-nuova-via-sul-cervino-e-lesplorazione-sulle-alpi.html",
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html"
+   ],
+   "offen": "Belegt sind nur Name und, wo angegeben, Jahr und Begeher. Alle Zwischenhöhen, die Teilung in Abschnitte und die Werte sind Platzhalter aus Wandhöhe und Lage, keine gelesene Quelle beschreibt die Linie. Gulliver beschreibt den Südostgrat der Spigolo dei Fiori mit Beginn auf 3650 m, ob das diese Route ist, steht nicht dort. Keine gelesene Quelle nennt die Machetto-Route am Pic Muzio, das Jahr 1970 der alten Liste ist nicht übernommen. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten",
+    "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
+    "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MATTERHORN_SOUTH_FACE_DIRETTA_ALLO_SCUDO_2018",
+   "name": "Südwand, Diretta allo Scudo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "François Cazzanelli, Roberto Ferraris, Francesco Ratti, Emrik Favre und Marco Farina, abgeschlossen am 21. September 2018 (begonnen 2012, sechs Versuche)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "geschätzt max. 7a und 7a+, Pflicht etwa 6b+ und 6c (Planetmountain)",
+   "grad_uiaa": "VIII (7a, geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Diretta allo Scudo",
+     "lat": 45.969,
+     "lon": 7.6575,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diretta allo Scudo, Mitte des Schilds",
+     "lat": 45.97228,
+     "lon": 7.65625,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Kante der Schulter unter Pic Tyndall",
+     "lat": 45.9749,
+     "lon": 7.65525,
+     "z": 4200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Schulter unter dem Pic Tyndall (Platzhalter)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html"
+    },
+    {
+     "name": "Diretta allo Scudo, zehn Seillängen am Schild, geschätzt 7a und 7a+, Pflicht etwa 6b+ und 6c",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "https://www.meteoweb.eu/2018/09/alpinista-francois-cazzanelli-cervino/1154132/",
+    "https://www.montagna.tv/130804/dopo-il-record-francois-cazzanelli-torna-sul-cervino-e-apre-diretta-allo-scudo/amp/",
+    "https://www.planetmountain.com/it/notizie/alpinismo/cervino-via-per-nio-ripetuta-michele-cazzanelli-jerome-perruquet-stefano-stradelli.html"
+   ],
+   "offen": "Von unten eröffnete Route durch den steilsten Teil des Schilds der Südwand, zehn Seillängen, etwa 350 m, Bohrhaken an Ständen und wo Klemmgeräte fehlen, zwischen Per Nio und Casarotto-Grassi, ohne sie zu berühren. Abgeschlossen am Freitag, 21. September 2018 (Meteoweb), kurz nach der Viergratüberschreitung mit Andreas Steindl. Erste Wiederholung und erste Winterbegehung im Februar durch Jerome Perruquet und Stefano Stradelli. Einstieg und Ausstieg nennen die Quellen nicht, die Route endet am oberen Rand der Schulter unter dem Pic Tyndall (Planetmountain). Die Höhen 3850 und 4200 m sind aus 350 m und der Lage des Schilds geschätzt, der Zwischenpunkt bei 4000 m ist Platzhalter. Die Lagen der Zwischenpunkte sind entlang der Falllinie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat und in den Wänden zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Cervino parete sud vie Casarotto Grassi Direttissima Trije Musketirji Per Nio Padre Pio Barmasse Diretta allo Scudo",
+    "Diretta allo Scudo Cervino Cazzanelli completata data apertura",
+    "Cervino Pic Muzio via Lanfranconi Zucchi 1965 spigolo Machetto 1970 parete sud-sud-est",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/matterhorn-new-rock-climb-diretta-allo-scudo-by-francois-cazzanelli-co.html",
+    "Abruf https://www.meteoweb.eu/2018/09/alpinista-francois-cazzanelli-cervino/1154132/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
