@@ -91,7 +91,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aiguille Noire de Peuterey (3773 m), 5, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_NOIRE_DE_PEUTEREY.json`
 - [x] Petites Jorasses (3649 m), 5, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_PETITES_JORASSES.json`
 - [x] Aiguille Blanche de Peuterey (4112 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_BLANCHE_DE_PEUTEREY.json`
-- [ ] Aiguille du Chardonnet (3824 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_CHARDONNET.json`
+- [x] Aiguille du Chardonnet (3824 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_CHARDONNET.json`
 - [ ] Aiguille de Blaitière (3522 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BLAITIERE.json`
 - [ ] Aiguille du Fou (3501 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_FOU.json`
 - [ ] Dent du Géant (4013 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_GEANT.json`

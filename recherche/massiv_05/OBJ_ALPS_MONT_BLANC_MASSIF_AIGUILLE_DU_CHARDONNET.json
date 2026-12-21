@@ -1,0 +1,1204 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_CHARDONNET",
+ "name": "Aiguille du Chardonnet",
+ "hoehe": 3824,
+ "lat": 45.96899,
+ "lon": 7.00143,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://UKClimbing.com/logbook/crag.php?id=1996"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille du Chardonnet",
+   "lat": 45.96899,
+   "lon": 7.00143,
+   "z": 3824,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Albert 1er",
+   "lat": 45.97681,
+   "lon": 6.97542,
+   "z": 2702,
+   "genau": "geschätzt",
+   "baujahr": 1930,
+   "lager": "CAMP_ALPS_ALBERT_1ER",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "markant",
+   "name": "Punkt 3.238 m auf dem Zustieg",
+   "lat": 45.97486,
+   "lon": 6.99042,
+   "z": 3238,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+  },
+  {
+   "art": "markant",
+   "name": "Zacken am Beginn der Gratkletterei der Forbes-Kante",
+   "lat": 45.96903,
+   "lon": 7.00347,
+   "z": 3703,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.824 m und Lage aus daten/massivliste.json (Wikipedia nennt 45°58′08″ N, 7°00′05″ E, ebenfalls 3.824 m), im 30-m-Höhengitter liegt die Massivlistenkoordinate bei 3.744 m, das Gitter schleift die Gipfelspitze, der Gipfel bleibt auf der Massivlistenkoordinate. Refuge Albert 1er 2.702 m nach der Hüttenliste und SummitPost, Lage aus dem Gitter, nach der Hüttenliste 1930 eingeweiht und 1959 durch ein Steinhaus ersetzt. Der Punkt 3.238 m und der Zacken bei 3.703 m stehen bei SummitPost, die Lage kommt aus dem Gitter. Wandfüße (3.374 m, 3.424 m) sind aus den Wandhöhen der Quellen gerechnet, die Lage aus dem Gitter, der Sattel am Westgrat (3.540 m) ist geschätzt. Trient- und Saleinahütte werden von Wikipedia als weitere Zugänge genannt, sie stehen nicht in der Hüttenliste für diesen Gipfel und fehlen hier.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Lage, Erstbegeher, Grad und Länge der Route Debruyne-Manu (nur ein Hinweis auf eine Manu-Route in einem UKC-Eintrag), der Rinne von Charlet und Bettembourg (SummitPost nennt sie nur als Rinne mit etwa 75 Grad Wassereis, die UKC-Seite wurde nicht gelesen), der Nordkante (D-), der Nordrinne (TD-) und der Nordwestrinne (TD-) laut Wikipedia ohne Linie, der Capucins-Pfeiler direkt an der Südwestwand (D+, Wikipedia, ohne Linie), Seillängen und Teilhöhen aller Routen (geschätzt). Die Jahre aus daten/routen.json weichen beim Normalweg (1935 gegen 1879), bei der Forbes-Kante (1901 gegen 1899) und beim Migot-Sporn (1930 gegen 1929) ab. Für die Erstbesteigung des Gipfels nennt Wikipedia den 20. September 1865, SummitPost den Westgrat 1879. Die UKC-Seite der Wand (crag.php) war nicht abrufbar, nur ihre Suchtreffer wurden verwendet.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_CHARDONNET_NORTH_FLANK_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat, Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1879,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Percy W. Thomas mit Joseph Imboden und Jean-Marie Lochmatter, 1. August 1879",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost, Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3.238 m auf dem Zustieg (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.97486,
+     "lon": 6.99042,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Westgrat (Höhe und Lage geschätzt)",
+     "lat": 45.96847,
+     "lon": 6.99708,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte (Lage geschätzt)",
+     "lat": 45.96873,
+     "lon": 6.99922,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Albert 1er über den Glacier du Tour zum Punkt 3.238 m (Spur Richtung Col du Tour)",
+     "von_z": 2702,
+     "bis_z": 3238,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Schneehang im Bassin du Tour zum Sattel (Höhen geschätzt, Weg ist die Umkehr des Abstiegs)",
+     "von_z": 3238,
+     "bis_z": 3540,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Steiler felsiger Abschnitt, im Abstieg mit mehreren festen Abseilständen (Höhen geschätzt)",
+     "von_z": 3540,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Schmaler Westgrat zum Gipfel, III- (Höhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 3824,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chardonnet-aiguille-du/150680"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+    "https://summitpost.org/chardonnet-aiguille-du/150680",
+    "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet routes north face Forbes arête Migot spur Albert 1er hut Fenêtre d'Argentière first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+    "Abruf https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+   ],
+   "offen": "Erstbegehung des Westgrats am 1. August 1879 durch Percy W. Thomas mit Joseph Imboden und Jean-Marie Lochmatter (Wikipedia und SummitPost), AD-, III- (SummitPost), heute meist als Abstieg genutzt. Wikipedia nennt für den Gipfel selbst den 20. September 1865 (R. Fowler, M. Balmat, M. Ducroz), SummitPost nennt 1879 als Erstbesteigung über den Westgrat, die beiden Angaben widersprechen sich. SummitPost beschreibt den Weg nur als Abstieg von der Forbes-Kante (schmaler Westgrat zu einem Felssattel, große Schneerinne rechts mit 40 bis 45 Grad, schräg zum Bassin du Tour, Sattel, steiler Felsabschnitt mit mehreren Abseilstellen zum Glacier du Tour, rund drei Stunden), der Aufstieg ist als Umkehr eingetragen. Als Ausgangspunkt gilt hier die Hütte Albert 1er, SummitPost nennt für den Westgrat 5 Stunden von der Trienthütte, Wikipedia nennt als Zugänge auch die Trient- und die Saleinahütte. Das Jahr 1935 aus daten/routen.json passt nicht zu den Quellen. Der Sattel und die Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_CHARDONNET_FORBES_EAST_RIDGE",
+   "name": "Ostgrat, Forbes-Kante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1899,
+   "jahr_genau": "belegt",
+   "erstbegeher": "L., H. und T. Aubert mit M. Crettez, 30. Juli 1899 (Wikipedia), Paul Sisley mit Joseph und Maurice Crettez, 10. August 1899 (SummitPost)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD, IV (SummitPost), AD (Wikipedia)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3.238 m auf dem Zustieg (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.97486,
+     "lon": 6.99042,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Bosse (Lage geschätzt)",
+     "lat": 45.97082,
+     "lon": 6.99946,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zacken am Beginn der Gratkletterei der Forbes-Kante (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.96903,
+     "lon": 7.00347,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Albert 1er über den Glacier du Tour zum Punkt 3.238 m (Spur Richtung Col du Tour)",
+     "von_z": 2702,
+     "bis_z": 3238,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Rinne mit Nordwestlage zum Fuß der Bosse, links Spalten und Seracs (Höhen geschätzt)",
+     "von_z": 3238,
+     "bis_z": 3560,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "La Bosse, vergletscherter Buckel mit rund 50 Grad, kann vereist sein",
+     "von_z": 3560,
+     "bis_z": 3703,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Grat ab dem Zacken, schwere Stellen meist nördlich umgangen, IV mit Schlingen und Haken (Höhen geschätzt)",
+     "von_z": 3703,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Schlüsselstelle rund 50 m unter dem Gipfel, etwa 10 m V- mit einem Haken, bei Schnee nördlich umgehbar (Höhen geschätzt)",
+     "von_z": 3770,
+     "bis_z": 3780,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Gratschneide bis zum Gipfel (Höhen geschätzt)",
+     "von_z": 3780,
+     "bis_z": 3824,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/ar-te-forbes-forbes-ridge/538671",
+    "https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+    "https://summitpost.org/chardonnet-aiguille-du/150680"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet routes north face Forbes arête Migot spur Albert 1er hut Fenêtre d'Argentière first ascent",
+    "Abruf https://summitpost.org/ar-te-forbes-forbes-ridge/538671",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet"
+   ],
+   "offen": "Erstbegehung 1899, Wikipedia nennt den 30. Juli 1899 durch L., H. und T. Aubert und M. Crettez, SummitPost nennt den 10. August 1899 durch Paul Sisley mit Joseph und Maurice Crettez, die Daten und Namen widersprechen sich, nur das Jahr stimmt, und das Jahr 1901 aus daten/routen.json passt nicht. AD, Grad IV (SummitPost, Wikipedia AD), die Seite nennt für den Autor einen höheren Eindruck von 2009. Weg nach SummitPost von der Hütte Albert 1er (2.702 m), etwa 1,5 Stunden auf der Spur Richtung Col du Tour am Felspunkt 3.238 m vorbei, dann etwa 1,5 Stunden durch eine Rinne nach Nordwesten und über La Bosse (rund 50 Grad) zum Grat, ab einem Zacken bei 3.703 m rund 5 Stunden Gratkletterei. Start spätestens um 3 Uhr, weil die Route nach Osten liegt. Abstieg über den Westgrat, rund drei Stunden. Die Höhen der Rinne und der Schlüsselstelle sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_CHARDONNET_MIGOT_NORTH_SPUR",
+   "name": "Nordsporn, Éperon Migot",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "erstbegeher": "A. Migot mit Camille Devouassoux, 28. Juli 1929",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- (SummitPost), IV (Rockfax), AD+ (Mountain Project)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Migot-Sporns (Höhe aus 450 m Wandhöhe, Lage aus dem Gitter)",
+     "lat": 45.97097,
+     "lon": 6.99653,
+     "z": 3374,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel am Grat (Lage geschätzt)",
+     "lat": 45.96989,
+     "lon": 6.99921,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Felsbands (Lage geschätzt)",
+     "lat": 45.9694,
+     "lon": 7.00041,
+     "z": 3730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über den Glacier du Tour an der Forbes-Spur vorbei zum Fuß des Sporns, Spalten und Druckwellen im Gletscher",
+     "von_z": 2702,
+     "bis_z": 3374,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/esperon-migot-north-spur/161426"
+    },
+    {
+     "name": "Randkluft und Bucht rechts am Fuß des Sporns (Höhen geschätzt)",
+     "von_z": 3374,
+     "bis_z": 3395,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/esperon-migot-north-spur/161426"
+    },
+    {
+     "name": "Schneeplatten und Ecken nach links oben, kurze luftige Mischstelle (Scottish III), dann nach rechts zum Schneesattel am Grat (Höhen geschätzt)",
+     "von_z": 3395,
+     "bis_z": 3620,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/esperon-migot-north-spur/161426"
+    },
+    {
+     "name": "Felsband am Grat mit Kaminlinien, ein Kamin nahe dem Ende kann lose sein (Höhen geschätzt)",
+     "von_z": 3620,
+     "bis_z": 3730,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/esperon-migot-north-spur/161426"
+    },
+    {
+     "name": "Zweiter Schneegrat zur Wand unter dem Gipfel, links vorbei zur Forbes-Kante, obere Teile vereist (Höhen geschätzt)",
+     "von_z": 3730,
+     "bis_z": 3810,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/esperon-migot-north-spur/161426"
+    },
+    {
+     "name": "Querung nach Süden zu einem Kamin zum kleinen Gipfel (Höhen geschätzt)",
+     "von_z": 3810,
+     "bis_z": 3824,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/esperon-migot-north-spur/161426"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/esperon-migot-north-spur/161426",
+    "https://www.ukclimbing.com/logbook/c.php?i=41750",
+    "https://www.mountainproject.com/viewer-old/112049724",
+    "https://summitpost.org/chardonnet-aiguille-du/150680"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet routes north face Forbes arête Migot spur Albert 1er hut Fenêtre d'Argentière first ascent",
+    "Aiguille du Chardonnet north face Debruyne Manu route 2001 first ascent Escarra Gabarrou couloir north-west face",
+    "Abruf https://www.summitpost.org/esperon-migot-north-spur/161426"
+   ],
+   "offen": "Erstbegehung am 28. Juli 1929 durch A. Migot mit Camille Devouassoux (SummitPost, Bergseite), das Jahr 1930 aus daten/routen.json passt nicht. D- (SummitPost), Rockfax IV, 450 m, 4 bis 5 Stunden, Mountain Project nennt AD+ über die Westhänge und D direkt über den Felssockel. Weg nach SummitPost von der Hütte Albert 1er über den Glacier du Tour in Spuren Richtung Aiguille du Tour und an der Forbes-Kante vorbei zum Fuß, nach dem Führer rund 6 Stunden von der Hütte. Abstieg über den Westgrat, rund drei Stunden, bei weichem Schnee schwierig. Ein UKC-Logbucheintrag warnt vor einem großen losen Block auf der Schneerampe. Nach Mountain Project ist der Sporn der mittlere Pfeiler der Nordwand und führt direkt zum Gipfel. Die Teilhöhen und Werte sind aus der Beschreibung geschätzt, Seillängen stehen nicht dort."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_CHARDONNET_NORTH_FACE_VOIE_DEBRUYNEMANU",
+   "name": "Nordwand, Voie Debruyne-Manu (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwand, Voie Debruyne-Manu (nur vermutet)",
+     "lat": 45.97097,
+     "lon": 6.99903,
+     "z": 3424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Voie Debruyne-Manu (nur vermutet)",
+     "lat": 45.96998,
+     "lon": 7.00023,
+     "z": 3624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte zum Wandfuß (Weg nicht belegt, Werte geschätzt)",
+     "von_z": 2702,
+     "bis_z": 3424,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=45477"
+    },
+    {
+     "name": "Nordwand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3424,
+     "bis_z": 3824,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=45477"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=45477",
+    "https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet north face Debruyne Manu route 2001 first ascent Escarra Gabarrou couloir north-west face",
+    "Chardonnet face nord voie Manu Debruyne ouverture 2001 goulotte Aiguille du Chardonnet",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=45477",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Lage, Erstbegeher, Grad oder Länge einer Route Debruyne-Manu. Ein UKC-Eintrag bei der Escarra-Rinne erwähnt eine Manu-Route an der Nordwand, deren erste Hälfte ein Kletterer ging, bevor er auf den oberen Teil der Escarra-Rinne wechselte, weitere Angaben fehlen. Das Jahr 2001 stammt aus daten/routen.json. Lage und Werte sind geschätzt, der Beginn am Wandfuß ist nur angenommen."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_CHARDONNET_NORTH_FACE_ESCARRA_GULLY",
+   "name": "Nordwand, Escarra-Rinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean Escarra, Etienne Payot und Emile Borgeat, 29. August 1929",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III, 4 (UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 6,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Escarra-Rinne (Höhe aus 400 m Wandhöhe, Lage aus dem Gitter)",
+     "lat": 45.97097,
+     "lon": 6.99903,
+     "z": 3424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der vereisten Rinne (Lage geschätzt)",
+     "lat": 45.97047,
+     "lon": 6.99964,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte über der Nordostwand (Lage geschätzt)",
+     "lat": 45.96953,
+     "lon": 7.00078,
+     "z": 3715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über den Glacier du Tour zum Fuß der Rinne (Höhen und Zeit geschätzt)",
+     "von_z": 2702,
+     "bis_z": 3424,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=45477"
+    },
+    {
+     "name": "Randkluft und 50 Grad Schnee zur Rinne, am Beginn kurze leichte Mischstelle möglich (Höhen geschätzt)",
+     "von_z": 3424,
+     "bis_z": 3525,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=45477"
+    },
+    {
+     "name": "Steile vereiste Rinne mit mindestens 80 Grad, heikel (Höhen geschätzt)",
+     "von_z": 3525,
+     "bis_z": 3565,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=45477"
+    },
+    {
+     "name": "Rund 150 m Schnee und Eis mit 50 bis 55 Grad bis zu einer Scharte über der Nordostwand (Höhen geschätzt)",
+     "von_z": 3565,
+     "bis_z": 3715,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 53,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=45477"
+    },
+    {
+     "name": "Nach 15 m Quergang links eine Rinne mit 60 Grad zum Gipfel (Höhen geschätzt)",
+     "von_z": 3715,
+     "bis_z": 3824,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=45477"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=45477",
+    "https://summitpost.org/chardonnet-aiguille-du/150680"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet north face Debruyne Manu route 2001 first ascent Escarra Gabarrou couloir north-west face",
+    "Chardonnet face nord voie Manu Debruyne ouverture 2001 goulotte Aiguille du Chardonnet",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=45477"
+   ],
+   "offen": "Erstbegehung am 29. August 1929 durch Jean Escarra, Etienne Payot und Emile Borgeat, III, 4, rund 400 m, 4 bis 5 Stunden (UKC, Rockfax). Linie nach Rockfax mit Randkluft, 50 Grad Schnee zur Rinne, einer steilen vereisten Rinne mit mindestens 80 Grad, rund 150 m Schnee und Eis mit 50 bis 55 Grad bis zu einer Scharte über der Nordostwand, 15 m Quergang links und einer 60-Grad-Rinne zum Gipfel. Abstieg über den Südwestgrat 20 m, dann die breite Schneerinne rechts, abseilen von Zacken bei schlechten Verhältnissen. Der Wandfuß bei 3.424 m folgt aus 400 m Wandhöhe, die Lage kommt aus dem Gitter, die Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_CHARDONNET_NORTH_FACE_AUREILLE_FEUTREN_GULLY",
+   "name": "Nordwand, Rinne von Aureille und Feutren",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1942,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean Aureille und Y. Feutren, Juli 1942",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III (Rockfax), III AI4+ (UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Aureille-Feutren-Rinne (Höhe aus 400 m Wandhöhe, Lage nur vermutet)",
+     "lat": 45.97097,
+     "lon": 6.9982,
+     "z": 3424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Felsband (Lage geschätzt)",
+     "lat": 45.97064,
+     "lon": 6.99873,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schneehänge (Lage geschätzt)",
+     "lat": 45.96987,
+     "lon": 7.0,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über den Glacier du Tour zum Fuß der Rinne, bei Spalten Weg über die Forbes-Spur bis Punkt 3.238 m (Höhen und Zeit geschätzt)",
+     "von_z": 2702,
+     "bis_z": 3424,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=107740"
+    },
+    {
+     "name": "Rund 80 m Schnee bis zum Stand unter der Rinne (Höhen geschätzt)",
+     "von_z": 3424,
+     "bis_z": 3490,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=107740"
+    },
+    {
+     "name": "Zwei Mischlängen mit 80 bis 85 Grad durch das untere Felsband (Höhen geschätzt)",
+     "von_z": 3490,
+     "bis_z": 3560,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=107740"
+    },
+    {
+     "name": "Rund 100 m Schnee und Eis mit 60 Grad (Höhen geschätzt)",
+     "von_z": 3560,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=107740"
+    },
+    {
+     "name": "Schneehänge zum oberen Ende des Migot-Sporns (Höhen geschätzt)",
+     "von_z": 3647,
+     "bis_z": 3740,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=107740"
+    },
+    {
+     "name": "Weiter über den Migot-Sporn zum Gipfel, oben vereist (Höhen geschätzt)",
+     "von_z": 3740,
+     "bis_z": 3824,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/esperon-migot-north-spur/161426"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=107740",
+    "https://summitx.info/en/articles/64803930",
+    "https://www.summitpost.org/esperon-migot-north-spur/161426"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet north face Debruyne Manu route 2001 first ascent Escarra Gabarrou couloir north-west face",
+    "Chardonnet face nord voie Manu Debruyne ouverture 2001 goulotte Aiguille du Chardonnet",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=107740"
+   ],
+   "offen": "Erstbegehung im Juli 1942 durch Jean Aureille und Y. Feutren (UKC, ein weiterer Bericht nennt 1942 und die Nordwestwand), III, 400 m, 4 bis 5 Stunden (Rockfax), UKC III AI4+. Linie nach Rockfax mit 80 m Schnee bis zum Stand unter der Rinne, zwei Mischlängen mit 80 bis 85 Grad durch das untere Felsband, 100 m Schnee und Eis mit 60 Grad, Schneehängen zum oberen Ende des Migot-Sporns und diesem bis zum Gipfel. Der Wandfuß folgt aus 400 m Wandhöhe, seine Lage ist nur vermutet, die Teilhöhen und der Fels sind geschätzt. Abstieg über den Südwestgrat und die Schneerinne rechts, mit Abseilen von Zacken bei schlechten Verhältnissen."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_CHARDONNET_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1879,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Percy W. Thomas mit Joseph Imboden und Jean-Marie Lochmatter, 1. August 1879",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost, Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3.238 m auf dem Zustieg (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.97486,
+     "lon": 6.99042,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Westgrat (Höhe und Lage geschätzt)",
+     "lat": 45.96847,
+     "lon": 6.99708,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte (Lage geschätzt)",
+     "lat": 45.96873,
+     "lon": 6.99922,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Albert 1er über den Glacier du Tour zum Punkt 3.238 m (Spur Richtung Col du Tour)",
+     "von_z": 2702,
+     "bis_z": 3238,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Schneehang im Bassin du Tour zum Sattel (Höhen geschätzt, Weg ist die Umkehr des Abstiegs)",
+     "von_z": 3238,
+     "bis_z": 3540,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Steiler felsiger Abschnitt, im Abstieg mit mehreren festen Abseilständen (Höhen geschätzt)",
+     "von_z": 3540,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Schmaler Westgrat zum Gipfel, III- (Höhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 3824,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chardonnet-aiguille-du/150680"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+    "https://summitpost.org/chardonnet-aiguille-du/150680",
+    "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet routes north face Forbes arête Migot spur Albert 1er hut Fenêtre d'Argentière first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+    "Abruf https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+   ],
+   "offen": "Erstbegehung des Westgrats am 1. August 1879 durch Percy W. Thomas mit Joseph Imboden und Jean-Marie Lochmatter (Wikipedia und SummitPost), AD-, III- (SummitPost), heute meist als Abstieg genutzt. Wikipedia nennt für den Gipfel selbst den 20. September 1865 (R. Fowler, M. Balmat, M. Ducroz), SummitPost nennt 1879 als Erstbesteigung über den Westgrat, die beiden Angaben widersprechen sich. SummitPost beschreibt den Weg nur als Abstieg von der Forbes-Kante (schmaler Westgrat zu einem Felssattel, große Schneerinne rechts mit 40 bis 45 Grad, schräg zum Bassin du Tour, Sattel, steiler Felsabschnitt mit mehreren Abseilstellen zum Glacier du Tour, rund drei Stunden), der Aufstieg ist als Umkehr eingetragen. Als Ausgangspunkt gilt hier die Hütte Albert 1er, SummitPost nennt für den Westgrat 5 Stunden von der Trienthütte, Wikipedia nennt als Zugänge auch die Trient- und die Saleinahütte. Das Jahr 1935 aus daten/routen.json passt nicht zu den Quellen. Der Sattel und die Teilhöhen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_CHARDONNET_NORTH_FLANK_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_CHARDONNET_ABSTIEG",
+   "name": "Üblicher Abstieg über den Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Westgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost, Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert 1er (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.97681,
+     "lon": 6.97542,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3.238 m auf dem Zustieg (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.97486,
+     "lon": 6.99042,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Westgrat (Höhe und Lage geschätzt)",
+     "lat": 45.96847,
+     "lon": 6.99708,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte (Lage geschätzt)",
+     "lat": 45.96873,
+     "lon": 6.99922,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Chardonnet",
+     "lat": 45.96899,
+     "lon": 7.00143,
+     "z": 3824,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Albert 1er über den Glacier du Tour zum Punkt 3.238 m (Spur Richtung Col du Tour)",
+     "von_z": 2702,
+     "bis_z": 3238,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Schneehang im Bassin du Tour zum Sattel (Höhen geschätzt, Weg ist die Umkehr des Abstiegs)",
+     "von_z": 3238,
+     "bis_z": 3540,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Steiler felsiger Abschnitt, im Abstieg mit mehreren festen Abseilständen (Höhen geschätzt)",
+     "von_z": 3540,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+    },
+    {
+     "name": "Schmaler Westgrat zum Gipfel, III- (Höhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 3824,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chardonnet-aiguille-du/150680"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+    "https://summitpost.org/chardonnet-aiguille-du/150680",
+    "https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+   ],
+   "gesucht": [
+    "Aiguille du Chardonnet routes north face Forbes arête Migot spur Albert 1er hut Fenêtre d'Argentière first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+    "Abruf https://summitpost.org/ar-te-forbes-forbes-ridge/538671"
+   ],
+   "offen": "Der Westgrat ist der übliche Abstieg von der Forbes-Kante und vom Migot-Sporn, nach SummitPost rund drei Stunden mit mehreren Abseilstellen an festen Ständen und einer Spaltenzone vor der Hütte, der Eintrag wiederholt den Aufstieg als Weg. Erstbegehung des Westgrats am 1. August 1879 durch Percy W. Thomas mit Joseph Imboden und Jean-Marie Lochmatter (Wikipedia und SummitPost), AD-, III- (SummitPost), heute meist als Abstieg genutzt. Wikipedia nennt für den Gipfel selbst den 20. September 1865 (R. Fowler, M. Balmat, M. Ducroz), SummitPost nennt 1879 als Erstbesteigung über den Westgrat, die beiden Angaben widersprechen sich. SummitPost beschreibt den Weg nur als Abstieg von der Forbes-Kante (schmaler Westgrat zu einem Felssattel, große Schneerinne rechts mit 40 bis 45 Grad, schräg zum Bassin du Tour, Sattel, steiler Felsabschnitt mit mehreren Abseilstellen zum Glacier du Tour, rund drei Stunden), der Aufstieg ist als Umkehr eingetragen. Als Ausgangspunkt gilt hier die Hütte Albert 1er, SummitPost nennt für den Westgrat 5 Stunden von der Trienthütte, Wikipedia nennt als Zugänge auch die Trient- und die Saleinahütte. Das Jahr 1935 aus daten/routen.json passt nicht zu den Quellen. Der Sattel und die Teilhöhen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_CHARDONNET_NORTH_FLANK_WEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
