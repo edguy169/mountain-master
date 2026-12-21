@@ -1,0 +1,1013 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_DOLDENHORN",
+ "name": "Doldenhorn",
+ "hoehe": 3638,
+ "lat": 46.46861,
+ "lon": 7.735,
+ "gestein": [
+  {
+   "was": "Doldenhorn, Gipfelaufbau und Wände",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=3299"
+  },
+  {
+   "was": "Südwand und Südostwand zum Gasterntal",
+   "gestein": "Kalk, durchfurcht",
+   "fest": "brüchig",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Doldenhorn",
+   "lat": 46.46861,
+   "lon": 7.735,
+   "z": 3638,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Doldenhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Doldenhornhütte SAC",
+   "lat": 46.48689,
+   "lon": 7.69742,
+   "z": 1915,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_DOLDENHORN",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhornhuette-sac-2147000079/"
+  },
+  {
+   "art": "huette",
+   "name": "Fründenhütte SAC",
+   "lat": 46.48363,
+   "lon": 7.74181,
+   "z": 2562,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/doldenhorn/150727"
+  },
+  {
+   "art": "scharte",
+   "name": "Fründenjoch",
+   "lat": 46.46917,
+   "lon": 7.74528,
+   "z": 2983,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Doldenhorn"
+  },
+  {
+   "art": "markant",
+   "name": "Spitzer Stein (Punkt 2829)",
+   "lat": 46.47417,
+   "lon": 7.71611,
+   "z": 2829,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/nw-flank/165410"
+  },
+  {
+   "art": "markant",
+   "name": "Punkt 3484 am Ostgrat",
+   "lat": 46.46861,
+   "lon": 7.73639,
+   "z": 3484,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/doldenhorn/150727"
+  }
+ ],
+ "bemerkung_orte": "Hütten: Doldenhornhütte 1915 m und Fründenhütte 2562 m nach SummitPost und SAC, die Koordinaten stammen aus den Swissgrid-Angaben von SummitPost (619.870 und 148.430, 623.280 und 148.080), umgerechnet, und passen zum Höhengitter (1895 und 2538 m). Ein Baujahr der Hütten fand keine Suche (die Hüttenliste des Spiels nennt für die Doldenhornhütte 1899 und 1926, das ist hier nicht gelesen). Für die Fründenhütte gibt es keine Lagerkennung in der Liste. Fründenjoch 2983 m nach Wikipedia und SummitPost. Gipfelhöhe 3638 m nach der Massivliste, SummitPost nennt 3643 m, das Höhengitter liest am Gipfel nur etwa 3590 m. Die Lagen der übrigen Punkte sind aus dem Höhengitter an die gewollten Höhen angepasst und geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Jahr und Erstbegeher des Ostgrats, Erstbegeher und Verlauf der Südostwand Doldorphin (die Seite obsig.ch stand in keinem Suchergebnis), Grad und Neigung der Nordwand, Name der Führer von J. Gallet. Das SAC-Routenportal gab für Galletgrat, Ostgrat und Nordwand nur den Einleitungstext, die Führer Berner Alpen (SAC) und von Hans Grossen waren nicht lesbar. Die Höhe des Sattels zwischen Doldenhorn und Klein Doldenhorn ist keine Quellenzahl.",
+ "routen": [
+  {
+   "id": "ROUTE_DOLDENHORN_GALLETGRAT_NORTHWEST_RIDGE",
+   "name": "Galletgrat (Nordostgrat von der Fründenhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1899,
+   "erstbegeher": "J. Gallet mit zwei einheimischen Führern, 19. Juli 1899",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (SummitPost, Skala dort nicht erklärt); Schnee oder Eis je nach Lage (SummitPost, SAC)",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fründenhütte SAC",
+     "lat": 46.48363,
+     "lon": 7.74181,
+     "z": 2562,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn des Galletgrats am Fründengletscher (Fixseile)",
+     "lat": 46.47833,
+     "lon": 7.73806,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm im Galletgrat (Umgehung links mit festen Hilfen)",
+     "lat": 46.47139,
+     "lon": 7.73778,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Schneegrats in den Ostgrat (Punkt 3430)",
+     "lat": 46.47028,
+     "lon": 7.73611,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Doldenhorn",
+     "lat": 46.46861,
+     "lon": 7.735,
+     "z": 3638,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fründengletscher queren zum Grat an seiner Westseite",
+     "von_z": 2562,
+     "bis_z": 2850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galletgrat/156082"
+    },
+    {
+     "name": "Fixseile zum Grat, dann Galletgrat nach Süden ohne Schwierigkeiten bis zum Turm",
+     "von_z": 2850,
+     "bis_z": 3300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galletgrat/156082"
+    },
+    {
+     "name": "Turm links umgangen, oberhalb des Couloirs mit festen Hilfen (Fixpunkte) bis hinter den Turm",
+     "von_z": 3300,
+     "bis_z": 3340,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galletgrat/156082"
+    },
+    {
+     "name": "Breiter Schneegrat bis zum Ostgrat",
+     "von_z": 3340,
+     "bis_z": 3430,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galletgrat/156082"
+    },
+    {
+     "name": "Ostgrat, einer der schönsten Schnee- und Eisgrate des Berner Oberlands, weit innerhalb der Wechte, je nach Lage Schnee oder schwieriges Eis",
+     "von_z": 3430,
+     "bis_z": 3638,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galletgrat/156082"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/galletgrat/156082",
+    "https://www.summitpost.org/doldenhorn/150727",
+    "https://www.ukclimbing.com/logbook/crag.php?id=3299",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism"
+   ],
+   "offen": "Die Kennung der alten Liste nennt Nordwestgrat und trug das Jahr 1862 mit Norman Baker. Das ist der Normalweg von Nordwesten, nicht der Galletgrat, und das Jahr samt Namen war gewürfelt. Der Galletgrat ist nach SummitPost der Grat von der Fründenhütte, den die Hauptseite auch als Nordostgrat nennt, erstmals begangen von J. Gallet am 19. Juli 1899. Den Normalweg führt hier der Eintrag MM_NEU_DOLDENHORN_LEICHTESTER_WEG. Der Name des Führers steht in keiner gelesenen Quelle. Den Grad D nennt nur SummitPost ohne Erklärung, die Turmstelle (feste Hilfen) und die Eisneigung am Schluss sind geschätzt, das SAC sagt nur, Galletgrat und Nordwand brauchen gute Firn- und Schneeverhältnisse. Der Gratpunkt steht auf der Routenseite mit 3430 m, auf der Hauptseite von SummitPost heißt der Punkt am Ostgrat 3484 m, die Quellen widersprechen sich. Beginn des Grats und die Höhen am Fundament sind geschätzt, der Turm bei 3300 m steht in der Quelle. Rang 4 und frei true sind eine Annahme. Abstieg über den Normalweg (SummitPost). Zeit 6 Stunden und mehr von der Fründenhütte (2562 m).",
+   "gesucht": [
+    "Doldenhorn Galletgrat Nordwestgrat Doldenhornhütte Erstbesteigung 1862 Route Beschreibung",
+    "Doldenhorn Ostgrat Fründenjoch Doldenhorn East Ridge route difficulty first ascent",
+    "Doldenhorn Ostgrat Erstbegehung Fründenjoch Punkt 3484 Wikipedia Doldenhorn Besteigungsgeschichte",
+    "Abruf https://summitpost.org/galletgrat/156082",
+    "Abruf https://www.summitpost.org/doldenhorn/150727",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DOLDENHORN_EAST_RIDGE",
+   "name": "Ostgrat vom Fründenjoch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, schwierige Felskletterei bis Punkt 3484, danach Schnee und Eis (SummitPost); technisch deutlich anspruchsvoller als die klassischen Routen, selten begangen (SAC)",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fründenhütte SAC",
+     "lat": 46.48363,
+     "lon": 7.74181,
+     "z": 2562,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fründenjoch",
+     "lat": 46.46917,
+     "lon": 7.74528,
+     "z": 2983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3484 am Ostgrat",
+     "lat": 46.46861,
+     "lon": 7.73639,
+     "z": 3484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Doldenhorn",
+     "lat": 46.46861,
+     "lon": 7.735,
+     "z": 3638,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fründengletscher bis zum Fründenjoch, im Osten halten, um die Spalten zu meiden",
+     "von_z": 2562,
+     "bis_z": 2983,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/doldenhorn/150727"
+    },
+    {
+     "name": "Ostgrat, schwierige Felskletterei bis Punkt 3484",
+     "von_z": 2983,
+     "bis_z": 3484,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/doldenhorn/150727"
+    },
+    {
+     "name": "Schnee- oder Eisgrat bis zum Gipfel",
+     "von_z": 3484,
+     "bis_z": 3638,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/doldenhorn/150727"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/doldenhorn/150727",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
+    "https://www.ukclimbing.com/logbook/crag.php?id=3299",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism"
+   ],
+   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930 oder 1905, Christian Petit) war gewürfelt und wird nicht übernommen. SummitPost beschreibt die Linie (von der Fründenhütte über das Fründenjoch, 2983 m, über den felsigen Ostgrat zu Punkt 3484, dann Schnee- oder Eisgrat zum Gipfel, 8 bis 10 Stunden), UKC nennt ihn einen schwierigen Ostgrat mit Fels zu Beginn und Eis zum Schluss. Einen Grad nennt keine Quelle, der Wert V für den Fels ist aus den Worten schwierig und deutlich anspruchsvoller geschätzt, die Lagen und die Höhe des Joches (2983 m, Wikipedia und SummitPost) sind aus dem Höhengitter angepasst. Punkt 3484 liegt dicht am Gipfel. Der Name des Punkts heißt auf der Galletgrat-Seite 3430 m, siehe dort. Abstieg über den Normalweg. vor_1963 ist offen.",
+   "gesucht": [
+    "Doldenhorn Ostgrat Fründenjoch Doldenhorn East Ridge route difficulty first ascent",
+    "Doldenhorn Ostgrat Erstbegehung Fründenjoch Punkt 3484 Wikipedia Doldenhorn Besteigungsgeschichte",
+    "Doldenhorn Nordwand Neigung Grad Eiswand Fründenhütte Bachmann Plietz 1934 Tourenbericht",
+    "Abruf https://www.summitpost.org/doldenhorn/150727",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=3299",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_DOLDENHORN_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "erstbegeher": "Max Bachmann und Samuel Plietz, 8. Juli 1934",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD- (SummitPost, mit Fragezeichen angegeben), Eiswand, die nur kurz im Frühsommer gut zu begehen ist (SAC)",
+   "grad_uiaa": "Eis 4",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fründenhütte SAC",
+     "lat": 46.48363,
+     "lon": 7.74181,
+     "z": 2562,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felsstufe mit Drahtseilen unter der Wand",
+     "lat": 46.47889,
+     "lon": 7.73944,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.47639,
+     "lon": 7.73944,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand, Eis",
+     "lat": 46.47139,
+     "lon": 7.73778,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Nordwand zum Gipfelgrat",
+     "lat": 46.46944,
+     "lon": 7.735,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Doldenhorn",
+     "lat": 46.46861,
+     "lon": 7.735,
+     "z": 3638,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Felsstufe, den oberen von zwei Absätzen nehmen und die Drahtseile suchen, 1 bis 2 Stunden ab der Hütte",
+     "von_z": 2562,
+     "bis_z": 2750,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156050"
+    },
+    {
+     "name": "Schneehänge zum Wandfuß",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156050"
+    },
+    {
+     "name": "Nordwand, gleichmäßig geneigt, Eistechnik, Eisschrauben nahe dem Gipfel hilfreich",
+     "von_z": 3000,
+     "bis_z": 3560,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156050"
+    },
+    {
+     "name": "Letzter Schneegrat zum Gipfel",
+     "von_z": 3560,
+     "bis_z": 3638,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156050"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/north-face/156050",
+    "https://www.summitpost.org/doldenhorn/150727",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism"
+   ],
+   "offen": "Erstbegehung am 8. Juli 1934 durch Max Bachmann und Samuel Plietz (SummitPost, Routenseite, Führer SAC Berner Alpen 2). Die Angaben der alten Liste (1930 oder 1915, Peter Ammann) waren gewürfelt. SummitPost nennt TD- mit Fragezeichen und Moderate Ice-Climb, 4 bis 7 Stunden. Die Neigung und die Wandhöhe stehen in keiner gelesenen Quelle, 55 Grad und der Wandfuß bei 3000 m sind geschätzt (der Wandfuß aus dem Höhengitter). Ein Benutzer berichtet von gleichmäßiger Neigung bei guten Verhältnissen im Juni 2001. Der Ausgang ist die Fründenhütte (SummitPost, Routenseite), die alte Liste verband die Wand mit der Doldenhornhütte, der Abstieg führt dorthin. Rang 4 und frei true sind eine Annahme. Der Grad bei den Werten ist aus der Neigung geschätzt.",
+   "gesucht": [
+    "Doldenhorn Nordwand Erstbegehung Eiswand Route summitpost north face Doldenhorn",
+    "Doldenhorn Nordwand Neigung Grad Eiswand Fründenhütte Bachmann Plietz 1934 Tourenbericht",
+    "Doldenhorn Ostgrat Fründenjoch Doldenhorn East Ridge route difficulty first ascent",
+    "Abruf https://summitpost.org/north-face/156050",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
+    "Abruf https://www.summitpost.org/doldenhorn/150727"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DOLDENHORN_SOUTHEAST_WALL_DOLDORPHIN_2008",
+   "name": "Südostwand Doldorphin",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2008,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b (adelboden-lenk-kandersteg.ch, UKC-Logbuch), 6c+ und 7a verpflichtend nach der alten Liste",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 46.46611,
+     "lon": 7.73889,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der drei brüchigen Einstiegsseillängen",
+     "lat": 46.46722,
+     "lon": 7.73861,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand, obere Hälfte",
+     "lat": 46.4675,
+     "lon": 7.735,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Doldenhorn",
+     "lat": 46.46861,
+     "lon": 7.735,
+     "z": 3638,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei brüchige, aber leichte Einstiegsseillängen",
+     "von_z": 3190,
+     "bis_z": 3275,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://adelboden-lenk-kandersteg.ch/en/places/poi/detail/doldenhorn-4"
+    },
+    {
+     "name": "Südostwand, lange alpine Sportkletterei, der Fels wird nach den ersten Seillängen deutlich besser, Schlüssel 7b",
+     "von_z": 3275,
+     "bis_z": 3638,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://adelboden-lenk-kandersteg.ch/en/places/poi/detail/doldenhorn-4"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
+    "https://adelboden-lenk-kandersteg.ch/en/places/poi/detail/doldenhorn-4",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism",
+    "https://www.ukhillwalking.com/logbook/hills/wilderswil-10605/guggurugu-171665"
+   ],
+   "offen": "Das Jahr 2008 steht beim SAC (sehr anspruchsvolle Route, die den besten des schlechten Felses folgt). Die Angabe der alten Liste (Peter von Känel und Bernd Rathmayr, Sommer 2008, 450 Höhenmeter, 16 Seillängen, 7b mit 6c+ und 7a verpflichtend, Quelle obsig.ch) konnte ich nicht lesen, die Seite stand in keinem Suchergebnis. Deshalb bleibt der Erstbegeher leer und die Länge ist geschätzt. Gelesen sind nur 7b, die drei brüchigen leichten Einstiegsseillängen, der danach deutlich bessere Fels, die Steinschlaggefahr nach Gewittern und die Zeit von Juli bis Oktober (Tourismusseite Adelboden Lenk Kandersteg), Führer Schweiz extrem West. Wandfuß bei 3190 m ist aus den 450 Metern der alten Liste geschätzt, Zustieg und Ausstieg zum Gipfel sind nicht belegt, der Gipfel steht als Ziel der Wand angenommen. Die Wand liegt auf der Südseite zum Gasterntal (SAC). Der Wert 8 im Abschnitt der Steilwand gilt für die Schlüsselstelle 7b, die übrigen Seillängen sind leichter. Der Grad VIII+ ist die Umrechnung von 7b. Der Eintrag liegt nach 1962 und gehört nicht zum Spielstart.",
+   "gesucht": [
+    "Doldorphin Doldenhorn Südostwand von Känel Rathmayr 2008 7b",
+    "obsig Doldorphin Doldenhorn Topo Seillängen Känel Rathmayr",
+    "\"Doldorphin\" Doldenhorn first ascent 2008",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
+    "Abruf https://adelboden-lenk-kandersteg.ch/en/places/poi/detail/doldenhorn-4",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=3299"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DOLDENHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestflanke (Normalweg) von der Doldenhornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1862,
+   "erstbegeher": "E. von Fellenberg und A. Roth mit J. Bischof, K. Blatter, Ch. und P. Lauener, Ch. Ogi und G. Reichen, 30. Juni 1862",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC), PD mit Hängen bis 45 Grad und ohne Klettern (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Doldenhornhütte SAC",
+     "lat": 46.48689,
+     "lon": 7.69742,
+     "z": 1915,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punkt 2202 oberhalb von Obere Biberg",
+     "lat": 46.47972,
+     "lon": 7.70194,
+     "z": 2202,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 2406 am Ende der Moräne",
+     "lat": 46.47889,
+     "lon": 7.70667,
+     "z": 2406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitzer Stein (Punkt 2829)",
+     "lat": 46.47417,
+     "lon": 7.71611,
+     "z": 2829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherplateau (Punkt 2973)",
+     "lat": 46.4725,
+     "lon": 7.71944,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone im Gletscher",
+     "lat": 46.47,
+     "lon": 7.72667,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Doldenhorn und Klein Doldenhorn",
+     "lat": 46.46917,
+     "lon": 7.73083,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Doldenhorn",
+     "lat": 46.46861,
+     "lon": 7.735,
+     "z": 3638,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg ab der Hütte über die sanften Hänge von Obere Biberg, markiert",
+     "von_z": 1915,
+     "bis_z": 2202,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Steil über eine ausgeprägte Moräne",
+     "von_z": 2202,
+     "bis_z": 2406,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Weg und Blockgrat, im Frühjahr schneebedeckt, hinauf zum Spitzer Stein",
+     "von_z": 2406,
+     "bis_z": 2829,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank/165410"
+    },
+    {
+     "name": "Schneerampe zum Gletscherplateau",
+     "von_z": 2829,
+     "bis_z": 2973,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank/165410"
+    },
+    {
+     "name": "Gletscher hinauf zur Spaltenzone",
+     "von_z": 2973,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Große Spaltenzone, meist am östlichen Rand oder mitten hindurch, Hauptschwierigkeit der Route",
+     "von_z": 3400,
+     "bis_z": 3450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Steiler, oft vereister Endhang, der sich zu einem Schneegrat verengt (bis etwa 45 Grad)",
+     "von_z": 3450,
+     "bis_z": 3638,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank/165410"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60",
+    "https://summitpost.org/nw-flank/165410",
+    "https://www.summitpost.org/doldenhorn/150727",
+    "https://en.wikipedia.org/wiki/Doldenhorn"
+   ],
+   "offen": "Erstbesteigung am 30. Juni 1862 (SAC-Routenportal, Wikipedia). Ein früherer Versuch am 27. Mai 1862 endete auf dem niedrigeren Westgipfel, dem Klein Doldenhorn (American Alpine Journal 1937). Die Linie folgt der Beschreibung des SAC (Punkte 2202, 2406 und 2973, Spaltenzone um 3400 m) und der von SummitPost (Spitzer Stein bei 2829 m, Schneerampe, Sattel zwischen Gross und Klein Doldenhorn). Die Höhe des Sattels nennt keine Quelle, 3450 m sind geschätzt und liegen über der Spaltenzone, die der SAC bei 3400 m angibt. Die Lagen der Wegpunkte sind aus dem Höhengitter an die Höhen angepasst und geschätzt, nur die Hütte steht nach den Koordinaten von SummitPost. Der Spitzer Stein steht bei SummitPost mit 2829 m (Routenseite) und 2827 m (Hauptseite). Rang 4 und frei true sind eine Annahme für eine klassische Gletscherroute mit Führern. Zeit nach SAC 5 bis 6 Stunden und 1730 m Aufstieg. Im Spätsommer kann die Spaltenzone erhebliche Schwierigkeiten machen (SAC).",
+   "gesucht": [
+    "Doldenhorn Galletgrat Nordwestgrat Doldenhornhütte Erstbesteigung 1862 Route Beschreibung",
+    "Doldenhorn Ostgrat Fründenjoch Doldenhorn East Ridge route difficulty first ascent",
+    "Doldenhornhütte SAC Baujahr Geschichte Hütte Kandersteg 1915 m Biberg",
+    "Abruf https://www.summitpost.org/doldenhorn/150727",
+    "Abruf https://summitpost.org/nw-flank/165410"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DOLDENHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordwestflanke zur Doldenhornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SAC), PD mit Hängen bis 45 Grad und ohne Klettern (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Doldenhornhütte SAC",
+     "lat": 46.48689,
+     "lon": 7.69742,
+     "z": 1915,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punkt 2202 oberhalb von Obere Biberg",
+     "lat": 46.47972,
+     "lon": 7.70194,
+     "z": 2202,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 2406 am Ende der Moräne",
+     "lat": 46.47889,
+     "lon": 7.70667,
+     "z": 2406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitzer Stein (Punkt 2829)",
+     "lat": 46.47417,
+     "lon": 7.71611,
+     "z": 2829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherplateau (Punkt 2973)",
+     "lat": 46.4725,
+     "lon": 7.71944,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone im Gletscher",
+     "lat": 46.47,
+     "lon": 7.72667,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Doldenhorn und Klein Doldenhorn",
+     "lat": 46.46917,
+     "lon": 7.73083,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Doldenhorn",
+     "lat": 46.46861,
+     "lon": 7.735,
+     "z": 3638,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg ab der Hütte über die sanften Hänge von Obere Biberg, markiert",
+     "von_z": 1915,
+     "bis_z": 2202,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Steil über eine ausgeprägte Moräne",
+     "von_z": 2202,
+     "bis_z": 2406,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Weg und Blockgrat, im Frühjahr schneebedeckt, hinauf zum Spitzer Stein",
+     "von_z": 2406,
+     "bis_z": 2829,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank/165410"
+    },
+    {
+     "name": "Schneerampe zum Gletscherplateau",
+     "von_z": 2829,
+     "bis_z": 2973,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank/165410"
+    },
+    {
+     "name": "Gletscher hinauf zur Spaltenzone",
+     "von_z": 2973,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Große Spaltenzone, meist am östlichen Rand oder mitten hindurch, Hauptschwierigkeit der Route",
+     "von_z": 3400,
+     "bis_z": 3450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60"
+    },
+    {
+     "name": "Steiler, oft vereister Endhang, der sich zu einem Schneegrat verengt (bis etwa 45 Grad)",
+     "von_z": 3450,
+     "bis_z": 3638,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nw-flank/165410"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism/from-north-west-60",
+    "https://summitpost.org/nw-flank/165410",
+    "https://www.summitpost.org/doldenhorn/150727",
+    "https://en.wikipedia.org/wiki/Doldenhorn"
+   ],
+   "offen": "Der Abstieg folgt dem Aufstieg (SAC: Abstieg wie Aufstieg). Auch von Galletgrat, Ostgrat und Nordwand geht es über diese Linie zurück (SummitPost, Nordwand: über den Gletscher rechts Richtung Doldenhornhütte). Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Doldenhorn Galletgrat Nordwestgrat Doldenhornhütte Erstbesteigung 1862 Route Beschreibung",
+    "Doldenhorn Ostgrat Fründenjoch Doldenhorn East Ridge route difficulty first ascent",
+    "Doldenhornhütte SAC Baujahr Geschichte Hütte Kandersteg 1915 m Biberg",
+    "Abruf https://www.summitpost.org/doldenhorn/150727",
+    "Abruf https://summitpost.org/nw-flank/165410"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_DOLDENHORN_LEICHTESTER_WEG"
+  }
+ ]
+}

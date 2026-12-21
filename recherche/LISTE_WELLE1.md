@@ -144,7 +144,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 3.3 Berner Alpen, Blüemlisalphorn (7 Ziele, 21 Einträge)
 
 - [x] Blüemlisalphorn (3660 m), 5, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN.json`
-- [ ] Doldenhorn (3638 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_DOLDENHORN.json`
+- [x] Doldenhorn (3638 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_DOLDENHORN.json`
 - [ ] Altels (3630 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALTELS.json`
 - [ ] Rinderhorn (3449 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_RINDERHORN.json`
 - [ ] Balmhorn (3697 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BALMHORN.json`
