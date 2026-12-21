@@ -1,0 +1,623 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_DOLENT",
+ "name": "Mont Dolent",
+ "hoehe": 3820,
+ "lat": 45.92197,
+ "lon": 7.04614,
+ "gestein": [
+  {
+   "was": "Mont Dolent und Umgebung am Argentière-Gletscher",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=2820"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mont Dolent",
+   "lat": 45.92197,
+   "lon": 7.04614,
+   "z": 3820,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Fiorio",
+   "lat": 45.90222,
+   "lon": 7.04861,
+   "z": 2729,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+  },
+  {
+   "art": "huette",
+   "name": "Bivouac du Dolent (La Maye)",
+   "lat": 45.91861,
+   "lon": 7.06694,
+   "z": 2667,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/col-du-chardonnet-4803/archive/"
+  }
+ ],
+ "bemerkung_orte": "Bivacco Fiorio (2729 m nach SAC) und Bivouac du Dolent La Maye (2667 m, 12 Plätze nach SAC). Lagen aus dem Höhengitter geschätzt, Baujahre nicht gefunden. Genannt, aber nicht eingetragen: Cabane de l'A Neuve (2735 m), Refuge d'Argentière (2771 m), Pré-de-Bar-Hütte.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Baujahre der Hütten, die Linien der Nordwestwand (Charlet-Couturier, TD, M. Couturier mit A. Charlet und A. Simond am 10. Juni 1934), der Nordgrat (D, Bolaffio und Kugy mit J. Croux und C. Savoye am 25. Juli 1904), der Nordwand direkt (TD, Dubost und Gevril 16. Juli 1950), der Nordwand und Nordostgrat (D, Belleville und Devouassoux 4. Juni 1974) und des Nordcouloirs zum Col du Dolent (350 m, rund 57 Grad, D-). Sie sind nicht eingetragen, weil keine Linie mit Höhen gelesen wurde.",
+ "routen": [
+  {
+   "id": "ROUTE_MONT_DOLENT_SOUTH_NORMAL_ROUTE",
+   "name": "Südflanke und Südostgrat vom Bivacco Fiorio (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Adams Reilly und Edward Whymper mit Michel Croz, Henri Charlet und Michel Payot am 9. Juli 1864 (SAC, Wikipedia, SummitPost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 2a (SAC), PD (Wikipedia, SummitPost), 4 bis 5 Stunden, 1183 m Aufstieg und 96 m Abstieg (SAC)",
+   "grad_uiaa": "Fels II, Eis 30 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Fiorio",
+     "lat": 45.90222,
+     "lon": 7.04861,
+     "z": 2729,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den östlichen Ast des Glacier de Pré de Bar",
+     "lat": 45.91194,
+     "lon": 7.04194,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel bei P. 3336",
+     "lat": 45.91528,
+     "lon": 7.04667,
+     "z": 3336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel nordwestlich P. 3627, westlich der großen Spalte",
+     "lat": 45.91972,
+     "lon": 7.04667,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südostgrat",
+     "lat": 45.9212,
+     "lon": 7.0463,
+     "z": 3774,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Dolent",
+     "lat": 45.92197,
+     "lon": 7.04614,
+     "z": 3820,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak über Schutt auf schwachen Pfaden nach Nordnordwest zum Gletscher, 1 Stunde 15 Minuten",
+     "von_z": 2729,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Über den Gletscher nach links zwischen den Felsinseln (3188 und 3336 m) und westlich der großen Spalte bei P. 3579 hinauf, etwa 3 Stunden, Neigung geschätzt",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Südostgrat im Firn, dann Rinne mit leichtem, oft losem Fels bis zur Schulter",
+     "von_z": 3600,
+     "bis_z": 3774,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Auf dem Südostgrat direkt zum Gipfel, Blockkletterei oder Firn, rund 1 Stunde",
+     "von_z": 3774,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576",
+    "https://en.wikipedia.org/wiki/Mont_Dolent",
+    "https://summitpost.org/mountain/151018",
+    "https://thebmc.co.uk/cy/alpine-gems-summiting-mont-dolent-via-the-arete-gallet-ene",
+    "https://www.summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969377",
+    "https://www.inalto.org/en/points-of-interest/mont-dolent"
+   ],
+   "gesucht": [
+    "Mont Dolent normal route Arête Gallet Fiorio bivouac Saleinaz Col de Dolent PD AD route description height gain",
+    "Mont Dolent north face route Charlet Glacier d'Argentière Cabane de l'A Neuve first ascent grade TD",
+    "Mont Dolent Whymper Reilly 1864 first ascent route Glacier de Pré de Bar Fiorio Gallet 1901 Dolent glacier history"
+   ],
+   "offen": "Die Linie von 1864 ist nach SAC und BMC die heutige Normalroute. Die Neigungen und Mittelpunkte sind aus dem 30-m-Höhengitter geschätzt, das am Gipfel rund 100 m zu tief liest. Die Höhe des Biwaks wird mit 2729 m (SAC), 2724 m (Wikipedia) und 2800 m (SummitPost) angegeben. Die Gipfelhöhe ist 3819 m (SAC-Titel), 3820 m (SAC-Text) und 3823 m (Wikipedia). SAC warnt vor einer großen Spalte um 3500 m, die in der Hochsaison große Schwierigkeiten macht."
+  },
+  {
+   "id": "ROUTE_MONT_DOLENT_GALLET_RIDGE",
+   "name": "Gallet-Grat (Ostnordostgrat) vom Bivouac du Dolent",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Julien Gallet mit Abraham Muller und Jules Balley 1901, nach SummitPost am 21. August (BMC, SummitPost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (Wikipedia, SAC), AD+ (SummitPost, UKC), 4,5 bis 5 Stunden, rund 1200 m (SAC, globalsummitguide)",
+   "grad_uiaa": "Fels IV, Eis 45 Grad, geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivouac du Dolent (La Maye)",
+     "lat": 45.91861,
+     "lon": 7.06694,
+     "z": 2667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linkes Ufer des Dolent-Gletschers unter den großen Séracs",
+     "lat": 45.92278,
+     "lon": 7.05917,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Gallet-Grat",
+     "lat": 45.92278,
+     "lon": 7.05472,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gallet-Grat, Felstürme und Firn",
+     "lat": 45.9225,
+     "lon": 7.04917,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Dolent",
+     "lat": 45.92197,
+     "lon": 7.04614,
+     "z": 3820,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak auf dem linken Ufer des Dolent-Gletschers nach Westen, Spaltenzone auf 2800 m, etwa 3000 m vor den großen Séracs, Neigung geschätzt",
+     "von_z": 2667,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://d7fqlga2zkkwg.cloudfront.net/tours/mont-dolent-arete-gallet-en-traversee"
+    },
+    {
+     "name": "Rechts hinauf zum Grat bei 3160 m, mehrere Wege möglich, Neigung geschätzt",
+     "von_z": 3000,
+     "bis_z": 3160,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://d7fqlga2zkkwg.cloudfront.net/tours/mont-dolent-arete-gallet-en-traversee"
+    },
+    {
+     "name": "Mischklettern über Felstürme und steile Firn- und Eisstellen auf dem Grat, Fels bis AD, Neigung geschätzt",
+     "von_z": 3160,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/en/alpine-gems-summiting-mont-dolent-via-the-arete-gallet-ene"
+    },
+    {
+     "name": "Obere Schneide des Grats zum Gipfel, Neigung geschätzt",
+     "von_z": 3500,
+     "bis_z": 3820,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://d7fqlga2zkkwg.cloudfront.net/tours/mont-dolent-arete-gallet-en-traversee"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/en/alpine-gems-summiting-mont-dolent-via-the-arete-gallet-ene",
+    "https://thebmc.co.uk/cy/alpine-gems-summiting-mont-dolent-via-the-arete-gallet-ene",
+    "https://d7fqlga2zkkwg.cloudfront.net/tours/mont-dolent-arete-gallet-en-traversee",
+    "https://www.summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969377",
+    "https://www.ukclimbing.com/logbook/crag.php?id=2820",
+    "https://globalsummitguide.com/mountains-mont-dolent-france-italy-switzerland/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/col-du-chardonnet-4803/archive/",
+    "https://www.volopress.net/volo/IMG/pdf/6MBL_E14-15.pdf"
+   ],
+   "gesucht": [
+    "Mont Dolent normal route Arête Gallet Fiorio bivouac Saleinaz Col de Dolent PD AD route description height gain",
+    "Mont Dolent north face route Charlet Glacier d'Argentière Cabane de l'A Neuve first ascent grade TD",
+    "Mont Dolent Whymper Reilly 1864 first ascent route Glacier de Pré de Bar Fiorio Gallet 1901 Dolent glacier history"
+   ],
+   "offen": "Linie nach der Tourenbeschreibung (Westen am linken Gletscherufer, Spaltenzone auf 2800 m, vor den Séracs auf 3000 m nach rechts zum Grat auf 3160 m). Die Volo-Beschreibung nennt den Aufstieg zum Grat ab 3200 m. SummitPost nennt außerdem einen Ostgrat (AD, 4,5 Stunden von La Maye), erstbegangen von Jacquerod und Kurz mit Gabiou am 2. August 1907. Ob das dieselbe Linie wie der Gallet-Grat ist, wurde nicht geklärt, Wikipedia und globalsummitguide führen nur den Ostgrat (AD) von der Maye-Hütte. Neigungen und Mittelpunkte sind aus dem Höhengitter geschätzt. Die Höhe des Biwaks ist 2667 m (SAC), 2657 m (Tourenbeschreibung)."
+  },
+  {
+   "id": "MM_NEU_MONT_DOLENT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südflanke und Südostgrat vom Bivacco Fiorio",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 2a (SAC), PD (Wikipedia, SummitPost), 4 bis 5 Stunden, 1183 m Aufstieg und 96 m Abstieg (SAC)",
+   "grad_uiaa": "Fels II, Eis 30 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Fiorio",
+     "lat": 45.90222,
+     "lon": 7.04861,
+     "z": 2729,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den östlichen Ast des Glacier de Pré de Bar",
+     "lat": 45.91194,
+     "lon": 7.04194,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel bei P. 3336",
+     "lat": 45.91528,
+     "lon": 7.04667,
+     "z": 3336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel nordwestlich P. 3627, westlich der großen Spalte",
+     "lat": 45.91972,
+     "lon": 7.04667,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südostgrat",
+     "lat": 45.9212,
+     "lon": 7.0463,
+     "z": 3774,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Dolent",
+     "lat": 45.92197,
+     "lon": 7.04614,
+     "z": 3820,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak über Schutt auf schwachen Pfaden nach Nordnordwest zum Gletscher, 1 Stunde 15 Minuten",
+     "von_z": 2729,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Über den Gletscher nach links zwischen den Felsinseln (3188 und 3336 m) und westlich der großen Spalte bei P. 3579 hinauf, etwa 3 Stunden, Neigung geschätzt",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Südostgrat im Firn, dann Rinne mit leichtem, oft losem Fels bis zur Schulter",
+     "von_z": 3600,
+     "bis_z": 3774,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Auf dem Südostgrat direkt zum Gipfel, Blockkletterei oder Firn, rund 1 Stunde",
+     "von_z": 3774,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576",
+    "https://en.wikipedia.org/wiki/Mont_Dolent",
+    "https://summitpost.org/mountain/151018",
+    "https://thebmc.co.uk/cy/alpine-gems-summiting-mont-dolent-via-the-arete-gallet-ene",
+    "https://www.summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969377",
+    "https://www.inalto.org/en/points-of-interest/mont-dolent"
+   ],
+   "gesucht": [
+    "Mont Dolent normal route Arête Gallet Fiorio bivouac Saleinaz Col de Dolent PD AD route description height gain",
+    "Mont Dolent north face route Charlet Glacier d'Argentière Cabane de l'A Neuve first ascent grade TD",
+    "Mont Dolent Whymper Reilly 1864 first ascent route Glacier de Pré de Bar Fiorio Gallet 1901 Dolent glacier history"
+   ],
+   "offen": "Die Linie von 1864 ist nach SAC und BMC die heutige Normalroute. Die Neigungen und Mittelpunkte sind aus dem 30-m-Höhengitter geschätzt, das am Gipfel rund 100 m zu tief liest. Die Höhe des Biwaks wird mit 2729 m (SAC), 2724 m (Wikipedia) und 2800 m (SummitPost) angegeben. Die Gipfelhöhe ist 3819 m (SAC-Titel), 3820 m (SAC-Text) und 3823 m (Wikipedia). SAC warnt vor einer großen Spalte um 3500 m, die in der Hochsaison große Schwierigkeiten macht.",
+   "gleich_wie": "ROUTE_MONT_DOLENT_SOUTH_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_DOLENT_ABSTIEG",
+   "name": "Abstieg: Südflanke und Südostgrat zurück zum Bivacco Fiorio",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 2a (SAC), PD (Wikipedia, SummitPost), 4 bis 5 Stunden, 1183 m Aufstieg und 96 m Abstieg (SAC)",
+   "grad_uiaa": "Fels II, Eis 30 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Fiorio",
+     "lat": 45.90222,
+     "lon": 7.04861,
+     "z": 2729,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den östlichen Ast des Glacier de Pré de Bar",
+     "lat": 45.91194,
+     "lon": 7.04194,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel bei P. 3336",
+     "lat": 45.91528,
+     "lon": 7.04667,
+     "z": 3336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel nordwestlich P. 3627, westlich der großen Spalte",
+     "lat": 45.91972,
+     "lon": 7.04667,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südostgrat",
+     "lat": 45.9212,
+     "lon": 7.0463,
+     "z": 3774,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Dolent",
+     "lat": 45.92197,
+     "lon": 7.04614,
+     "z": 3820,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak über Schutt auf schwachen Pfaden nach Nordnordwest zum Gletscher, 1 Stunde 15 Minuten",
+     "von_z": 2729,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Über den Gletscher nach links zwischen den Felsinseln (3188 und 3336 m) und westlich der großen Spalte bei P. 3579 hinauf, etwa 3 Stunden, Neigung geschätzt",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Südostgrat im Firn, dann Rinne mit leichtem, oft losem Fels bis zur Schulter",
+     "von_z": 3600,
+     "bis_z": 3774,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    },
+    {
+     "name": "Auf dem Südostgrat direkt zum Gipfel, Blockkletterei oder Firn, rund 1 Stunde",
+     "von_z": 3774,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-dolent-506/alpinism/vom-bivouac-fiorio-s-flank-und-se-ridge-576",
+    "https://en.wikipedia.org/wiki/Mont_Dolent",
+    "https://summitpost.org/mountain/151018",
+    "https://thebmc.co.uk/cy/alpine-gems-summiting-mont-dolent-via-the-arete-gallet-ene",
+    "https://www.summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969377",
+    "https://www.inalto.org/en/points-of-interest/mont-dolent"
+   ],
+   "gesucht": [
+    "Mont Dolent normal route Arête Gallet Fiorio bivouac Saleinaz Col de Dolent PD AD route description height gain",
+    "Mont Dolent north face route Charlet Glacier d'Argentière Cabane de l'A Neuve first ascent grade TD",
+    "Mont Dolent Whymper Reilly 1864 first ascent route Glacier de Pré de Bar Fiorio Gallet 1901 Dolent glacier history"
+   ],
+   "offen": "Die Linie von 1864 ist nach SAC und BMC die heutige Normalroute. Die Neigungen und Mittelpunkte sind aus dem 30-m-Höhengitter geschätzt, das am Gipfel rund 100 m zu tief liest. Die Höhe des Biwaks wird mit 2729 m (SAC), 2724 m (Wikipedia) und 2800 m (SummitPost) angegeben. Die Gipfelhöhe ist 3819 m (SAC-Titel), 3820 m (SAC-Text) und 3823 m (Wikipedia). SAC warnt vor einer großen Spalte um 3500 m, die in der Hochsaison große Schwierigkeiten macht.",
+   "gleich_wie": "ROUTE_MONT_DOLENT_SOUTH_NORMAL_ROUTE"
+  }
+ ]
+}

@@ -117,7 +117,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aiguille du Tour (3544 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_TOUR.json`
 - [x] Mont Brouillard (4069 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BROUILLARD.json`
 - [x] Aiguille de Bionnassay (4052 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BIONNASSAY.json`
-- [ ] Mont Dolent (3820 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_DOLENT.json`
+- [x] Mont Dolent (3820 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_DOLENT.json`
 - [ ] Mont Vélan (3765 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_VELAN.json`
 - [ ] Dômes de Miage (3673 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE.json`
 - [ ] Mont Blanc de Courmayeur (4748 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DE_COURMAYEUR.json`
