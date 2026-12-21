@@ -1,0 +1,320 @@
+######## p01_vollstaendig
+Eintraege je Liste Counter({'WELT': 578, 'WELLE1': 241, 'GRUNDSPIEL': 119})
+nicht lesbare Zeilen 0 []
+Stuecke in keiner Liste: ['3.2', '5.1']
+Stuecke in mehreren Listen/mehrfach: {}
+Stuecke in Liste aber nicht in karten.json: []
+Doppelte (Stueck,Ziel): []
+Ziele in mehreren Stuecken: {}
+######## p02_abenteuer
+Abenteuer-Ziele in massivliste: 27 ; gestrichen: ['Transglobe Expedition', 'Nansen Fram / Arctic Drift Expedition']
+ohne gestrichene: 25 ; Soll nach P331: 21; also zu viel: 4
+mit doppelt_von markiert: []
+in karten.json (Stuecke): 0
+in einer der drei Listen: []
+Dateien/Listen fuer Block L: ['/home/claude/mountain-master/recherche/LISTE_WELLE1.md', '/home/claude/mountain-master/recherche/LISTE_GRUNDSPIEL.md', '/home/claude/mountain-master/recherche/LISTE_WELT.md'] []
+252 Ski to the South Pole | Eintraege 1 | ['Hercules Inlet to South Pole'] 
+252 Solo Unsupported South Pole | Eintraege 1 | ['Solo Unsupported South Pole Route'] 
+253 Southern Patagonian Icefield Crossing | Eintraege 1 | ['Southern Patagonian Icefield Longitudinal Crossing'] 
+253 Full North-South Patagonian Icefield Traverse | Eintraege 1 | ['Full North–South Southern Patagonian Icefield Traverse'] 
+254 Alaska-Yukon Wilderness Traverse | Eintraege 1 | ['Alaska–Yukon Wilderness Traverse Objective'] 
+255 Ski to the North Pole | Eintraege 1 | ['Ski Expedition to Geographic North Pole'] 
+255 Solo Unsupported North Pole | Eintraege 1 | ['Solo Unsupported North Pole Expedition'] 
+255 Unsupported North Pole Expedition | Eintraege 1 | ['Unsupported North Pole Expedition'] 
+256 Sahara Desert Traverse | Eintraege 2 | ['Trans-Sahara North–South Crossing', 'Camel / Foot Expedition Variant'] 
+256 Sahara West-East Crossing | Eintraege 1 | ['Atlantic–Red Sea West–East Sahara Crossing'] 
+257 Amazon Jungle Traverse | Eintraege 1 | ['Trans-Amazon Jungle Crossing'] 
+257 Amazon Source-to-Sea Expedition | Eintraege 1 | ['Amazon Source-to-Sea Expedition'] 
+258 Grand Canyon Rim-to-Rim-to-Rim | Eintraege 2 | ['South Kaibab–North Kaibab R2R2R', 'Bright Angel–North Kaibab R2R2R'] 
+259 Greenland East-West Crossing | Eintraege 1 | ['Nansen East–West Greenland Crossing'] 
+259 Greenland Longitudinal Crossing | Eintraege 1 | ['North–South Greenland Ice Sheet Traverse'] 
+260 Jostedalsbreen Traverse | Eintraege 2 | ['Classic North–South Jostedalsbreen Crossing', 'East–West Glacier Crossing'] 
+261 Northern Patagonian Icefield Crossing | Eintraege 2 | ['North–South Icefield Crossing', 'East–West Icefield Crossing'] 
+262 Antarctica Transcontinental Crossing | Eintraege 1 | ['Commonwealth Trans-Antarctic Expedition Route'] 
+262 Solo Unsupported Antarctica Crossing | Eintraege 1 | ['Solo Unsupported Continental Crossing'] 
+264 Gobi Longitudinal Crossing | Eintraege 1 | ['Longitudinal Gobi Crossing'] 
+265 Shackleton Endurance Escape Recreation | Eintraege 1 | ['Endurance–Elephant Island–South Georgia Recreation'] | nur:Überquerung von Südgeorgien zu Fuß, die Bootsfahrt ist die Anreise (P331)
+267 South Island Alpine Traverse | Eintraege 1 | ['South Island Main Divide Alpine Traverse'] 
+268 Taklamakan Desert Crossing | Eintraege 1 | ['West–East Taklamakan Crossing'] 
+269 Thar Desert Crossing | Eintraege 1 | ['India–Pakistan Thar Crossing'] 
+270 Ténéré Crossing | Eintraege 1 | ['Agadez–Bilma Ténéré Crossing'] 
+######## p03_grundspiel
+Welle 1 in karten.json 20 ['1.1', '1.2', '2.1', '2.2', '3.1', '3.2', '3.3', '3.4', '3.5', '4.1', '4.2', '5.1', '6.1', '7.1', '8.1', '9.1', '10.1', '11.1', '12.1', '13.1']
+Welle1-Stuecke nicht in LISTE_WELLE1 (ausser 3.2, 5.1): ['3.2', '5.1']
+in LISTE_WELLE1 aber nicht Welle 1: []
+Karten gesamt 47
+km2 Welle1 (20) 15438 soll 15438
+km2 Achtt. 2236 soll 2236
+km2 None: ['39.1', '183.1', '187.1']
+Hausberge 21 5969 soll 5969
+Glockner/Ortler/Bernina 2854 soll 2854
+GS-Liste ohne die genannten: set()
+Welle in karten fuer GS-Stuecke {'108.1': 3, '127.1': 3, '137.1': 3, '14.1': 2, '15.1': 2, '16.1': 2, '18.1': 2, '18.2': 2, '20.1': 2, '21.1': 2, '23.1': 2, '24.1': 2, '25.1': 2, '26.1': 2, '27.1': 2, '28.1': 2, '29.1': 2, '30.1': 2, '32.1': 2, '39.1': 2, '5.2
+######## p04_pfade
+Ziele je Liste {'WELLE1': 241, 'GRUNDSPIEL': 119, 'WELT': 578}
+WELLE1 Eintraege 1089 Stuecke 18
+GRUNDSPIEL Eintraege 448 Stuecke 27
+WELT Eintraege 1633 Stuecke 273
+('gruen', 'GRUNDSPIEL', '24.1', 'OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE: massivliste.routen 4 != routen.json 5')
+('gruen', 'GRUNDSPIEL', '77.1', 'OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK: massivliste.routen 6 != routen.json 7')
+('gruen', 'WELLE1', '3.1', 'OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI: massivliste.routen 16 != routen.json 17')
+('gruen', 'WELLE1', '3.1', 'OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES: massivliste.routen 32 != routen.json 33')
+('gruen', 'WELLE1', '3.1', 'OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE: massivliste.routen 4 != routen.json 5')
+('gruen', 'WELLE1', '3.1', 'OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC: massivliste.routen 27 != routen.json 28')
+('gruen', 'WELLE1', '4.1', 'OBJ_ALPS_DOLOMITES_MARMOLADA: massivliste.routen 21 != routen.json 22')
+('gruen', 'WELLE1', '4.2', 'OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO: massivliste.routen 34 != routen.json 35')
+('gruen', 'WELT', '95.1', 'OBJ_ANDES_CORDILLERA_BLANCA_ALPAMAYO: massivliste.routen 5 != routen.json 6')
+('gruen', 'WELT', '95.1', 'OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU: massivliste.routen 4 != routen.json 6')
+('pruef', 'GRUNDSPIEL', '108.1', 'OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL hat nebengipfel_von=Kangchenjunga und steht trotzdem in der Liste (n=1)')
+('pruef', 'GRUNDSPIEL', '108.1', 'OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_SOUTH hat nebengipfel_von=Kangchenjunga und steht trotzdem in der Liste (n=1)')
+('pruef', 'GRUNDSPIEL', '108.1', 'OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG hat nebengipfel_von=Kangchenjunga und steht trotzdem in der Liste (n=1)')
+('pruef', 'GRUNDSPIEL', '27.1', 'NEU|Écrins|Dôme de Neige des Écrins hat nebengipfel_von=Barre des Écrins und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '1.1', 'OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_MIDDLE hat nebengipfel_von=Lhotse und steht trotzdem in der Liste (n=4)')
+('pruef', 'WELLE1', '1.1', 'OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_SHAR hat nebengipfel_von=Lhotse und steht trotzdem in der Liste (n=2)')
+('pruef', 'WELLE1', '2.1', 'OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_BROAD_PEAK_CENTRAL hat nebengipfel_von=Broad Peak und steht trotzdem in der Liste (n=2)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Aiguilles du Diable, Corne du Diable hat nebengipfel_von=Aiguilles du Diable und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Aiguilles du Diable, Pointe Carmen hat nebengipfel_von=Aiguilles du Diable und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Aiguilles du Diable, Pointe Chaubert hat nebengipfel_von=Aiguilles du Diable und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Aiguilles du Diable, Pointe Médiane hat nebengipfel_von=Aiguilles du Diable und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Grandes Jorasses, Pointe Croz hat nebengipfel_von=Grandes Jorasses und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Grandes Jorasses, Pointe Elena hat nebengipfel_von=Grandes Jorasses und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Grandes Jorasses, Pointe Marguerite hat nebengipfel_von=Grandes Jorasses und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Grandes Jorasses, Pointe Whymper hat nebengipfel_von=Grandes Jorasses und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Mont Blanc|Punta Baretti hat nebengipfel_von=Mont Brouillard und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Walliser Alpen|Combin de Valsorey hat nebengipfel_von=Grand Combin und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.1', 'NEU|Walliser Alpen|Combin de la Tsessette hat nebengipfel_von=Grand Combin und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.4', 'NEU|Walliser Alpen|Breithorn Mittelgipfel hat nebengipfel_von=Breithorn und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.4', 'NEU|Walliser Alpen|Breithorn, Gendarm hat nebengipfel_von=Breithorn und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.4', 'NEU|Walliser Alpen|Breithorn, Roccia Nera hat nebengipfel_von=Breithorn und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.4', 'NEU|Walliser Alpen|Liskamm Westgipfel hat nebengipfel_von=Liskamm und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.4', 'NEU|Walliser Alpen|Punta Giordani hat nebengipfel_von=Vincent Pyramid und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.4', 'NEU|Walliser Alpen|Schwarzhorn (Corno Nero) hat nebengipfel_von=Ludwigshöhe und steht trotzdem in der Liste (n=0)')
+('pruef', 'WELLE1', '3.4', 'NEU|Walliser Alpen|Östliches Breithorn hat nebengipfel_von=Breithorn und steht trotzdem in der Liste (n=0)')
+35
+Pfad-Ordner nicht in massivliste des Stuecks: 0
+######## p04b_dateinamen
+verbotene Zeichen unter Windows: {'|': 131} {'|': 'NEU|Mont Blanc|Grandes Jorasses, Pointe Whymper.json'}
+NEU-Dateien 131 je Liste Counter({'WELT': 84, 'GRUNDSPIEL': 29, 'WELLE1': 18})
+Pfade die sich nur in Gross/Klein/Unicode unterscheiden: []
+nicht NFC: []
+laengster Dateiname 81 laengster Pfad 102
+Listenname mit Komma: 10
+gleiche Anzeigenamen mehrfach: {'Mitre Peak': 2, 'Mount Russell': 2, 'Mount Baker': 2, 'Mount Olympus': 2}
+######## p06_regeln
+WELLE1 | P319 im Kopf: False | "Jedes Ziel ... Routen": False | "höchstens zehn": False | "alle Einträge aus daten/routen.json": False | "Bei 0 alle echten Routen selbst suchen": True
+GRUNDSPIEL | P319 im Kopf: True | "Jedes Ziel ... Routen": True | "höchstens zehn": True | "alle Einträge aus daten/routen.json": True | "Bei 0 alle echten Routen selbst suchen": True
+WELT | P319 im Kopf: True | "Jedes Ziel ... Routen": True | "höchstens zehn": True | "alle Einträge aus daten/routen.json": False | "Bei 0 alle echten Routen selbst suchen": True
+
+GRUNDSPIEL 23.1 Gesäuse und Hochschwab, Heukuppe (Rax) (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+GRUNDSPIEL 26.1 Alpstein (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+GRUNDSPIEL 28.1 Vercors und Chartreuse, Grand Veymont (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+GRUNDSPIEL 29.1 Vercors und Chartreuse, Dent de Crolles (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+GRUNDSPIEL 32.1 Grigna und Resegone (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 22.1 Hochschwab (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 31.1 Cottische Alpen (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 102.1 Cederberg, Sneeuberg (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 103.1 Cederberg, Tafelberg (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 88.1 Transili-Alatau (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 157.1 Chibinen (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 158.1 Krimgebirge (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 63.1 Steiner Alpen (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 67.1 Katalonische Berge, Pedraforca (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 68.1 Katalonische Berge, Montserrat (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 45.1 Übrige Berge in Japan, Daisen (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 46.1 Übrige Berge in Japan, Rishiri (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 47.1 Übrige Berge in Japan, Myōgi (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 185.1 Franconia Notch (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 85.1 White Mountains und Maine, Mount Washington (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 86.1 White Mountains und Maine, Katahdin (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 159.1 Tasmanien, Cradle Mountain (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 160.1 Tasmanien, Frenchmans Cap (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 52.1 Neuseeländische Alpen, Mount Earnslaw (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 53.1 Arthur’s Pass (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 54.1 Vulkane der Nordinsel, Ruapehu (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 55.1 Vulkane der Nordinsel, Taranaki (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 91.1 Bariloche mit Frey, Cerro Catedral (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 92.1 Bariloche mit Frey, Tronador (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 93.1 Cordón del Plata (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+WELT 94.1 Cajón del Maipo (Massiv, alle Ziele 0 Einträge, ohne Klettergarten-Vermerk in der Zeile) 
+
+WELLE1 Klettergarten-Ziele mit mehr als 10 Einträgen: []
+   Vermerk "Klettergarten" in Stückzeile fehlt bei Art Klettergarten: []
+GRUNDSPIEL Klettergarten-Ziele mit mehr als 10 Einträgen: []
+   Vermerk "Klettergarten" in Stückzeile fehlt bei Art Klettergarten: []
+WELT Klettergarten-Ziele mit mehr als 10 Einträgen: [('38.1', 'Falkenstein (381 m)', 12)]
+   Vermerk "Klettergarten" in Stückzeile fehlt bei Art Klettergarten: []
+######## p07_bloecke
+Block                         St   Z Eintr Arbeit Klettergarten-Ziele
+W1 A                           4  23    76     76      0
+W1 B                           2  23   101    101      0
+W1 C                           2  24   146    146      0
+W1 D                           1  62   292    347      0
+W1 E                           3  54   177    212      0
+W1 F                           2  24   147    147      0
+W1 G                           3  14    71     71      0
+GS Achttausender               3  20    64     64      0
+GS Ostalpen                    8  39   162    202      0
+GS Westalpen und Südalpen      8  37   152    227      0
+GS Klettergärten und USA       8  23    70    147      8
+M1                             8  20    54    114      0
+M2                             1   8    18     82      8
+M3                             9  13    51     61      0
+M4                             4  27   105    105      0
+M5                             7  27    53     53      0
+M6                             3  12    20     30      0
+M7                            17  24   119    129      0
+M8                             7  27   100    115      0
+M9                             5   8    45     55      0
+M10                            8  18    22     67      0
+M11                            5  11    50     50      0
+M12                           12  15    27    150     15
+M13                           11  16     0    160     16
+M14                            2   2     0     20      2
+M15                           15  24   126    131      0
+M16                            8  19    65     80      0
+M17                           14  26    53     93      0
+M18                           19  31    79     79      0
+M19                            6  21    57     92      0
+M20                           14  22    59     59      0
+M21                           11  21    34     34      0
+M22                            6  22    85     85      0
+M23                            2  22    38     38      0
+M24                           10  32    64     64      0
+M25                           13  16    36     36      0
+M26                            3   5    13     13      0
+M27                           16  29   111    111      0
+M28                           18  29    57     57      0
+M29                            4   5     8      8      0
+M30                           15  26    84     84      0
+WELT Median 73.0 min 8 max 160
+W1+GS Median 147 min 64 max 347
+######## p08_neben
+DOPPELT OBJ_PATAGONIA_FITZ_ROY_MASSIF_CERRO_POINCENOT -> OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT | selbst in Liste: False | Haupt in Liste: True | routen eigen 4 Haupt 17 Haupt-Listenzahl 17
+   gleiche Routen-IDs set() ['Whillans–Cochrane / East Face–Southeast Shoulder', 'Fonrouge Route', 'East Face / Potter–Davis Line', 'Poincenot–Fitz Roy Linkup']
+DOPPELT OBJ_HIMALAYA_JUGAL_HIMAL_DORJE_LHAKPA -> OBJ_HIMALAYA_LANGTANG_HIMAL_DORJE_LAKPA | selbst in Liste: False | Haupt in Liste: True | routen eigen 2 Haupt 2 Haupt-Listenzahl 2
+   gleiche Routen-IDs set() ['West Ridge / Normal Route', 'East Face']
+DOPPELT OBJ_HIMALAYA_JANAK_HIMAL_DOME_KANG -> OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO | selbst in Liste: False | Haupt in Liste: True | routen eigen 3 Haupt 2 Haupt-Listenzahl 2
+   gleiche Routen-IDs set() ['South Corridor to East', 'East-Southeast Ridge', 'South Face–Southeast Ridge']
+Routen-IDs unter mehreren Zielen: {}
+Ziele mit routen.json-Eintraegen und ohne Listenplatz:
+   OBJ_ALPS_BERNESE_ALPS_EIGER 38 massiv 6 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN 25 massiv 9 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME 15 massiv 9 {}
+   OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN 8 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN 9 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN 8 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_JUNGFRAU 9 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_MONCH 9 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN 7 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_WETTERHORN 7 massiv 6 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_LOST_ARROW_SPIRE 3 massiv 9 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WATKINS 3 massiv 9 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_SENTINEL_ROCK 3 massiv 9 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_WASHINGTON_COLUMN 4 massiv 9 {}
+   OBJ_PATAGONIA_FITZ_ROY_MASSIF_CERRO_POINCENOT 4 massiv 10 {'doppelt_von': 'OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT'}
+   ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING 2 massiv 261 {}
+   ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE 1 massiv 253 {}
+   ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE 2 massiv 260 {}
+   ADV_AFRICA_SAHARA_SAHARA_DESERT_TRAVERSE 2 massiv 256 {}
+   ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING 1 massiv 256 {}
+   ADV_AFRICA_TENERE_TENERE_CROSSING 1 massiv 270 {}
+   ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING 1 massiv 262 {}
+   ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_SOLO_UNSUPPORTED_ANTARCTICA_CROSSING 1 massiv 262 {}
+   ADV_ANTARCTICA_SOUTH_POLE_SOLO_UNSUPPORTED_SOUTH_POLE 1 massiv 252 {}
+   ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING 1 massiv 259 {}
+   ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING 1 massiv 259 {}
+   ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE 1 massiv 255 {}
+   ADV_ARCTIC_NORTH_POLE_SOLO_UNSUPPORTED_NORTH_POLE 1 massiv 255 {}
+   ADV_ARCTIC_NORTH_POLE_UNSUPPORTED_NORTH_POLE_EXPEDITION 1 massiv 255 {}
+   ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING 1 massiv 264 {}
+   ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING 1 massiv 268 {}
+   ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING 1 massiv 269 {}
+   ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_NANSEN_FRAM_ARCTIC_DRIFT_EXPEDITION 1 massiv 266 {'gestrichen': 'P331'}
+   ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION 1 massiv 265 {}
+   ADV_GLOBAL_POLAR_CIRCUMNAVIGATION_TRANSGLOBE_EXPEDITION 1 massiv 263 {'gestrichen': 'P331'}
+   ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM 2 massiv 258 {}
+   ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_JUNGLE_TRAVERSE 1 massiv 257 {}
+   ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_SOURCE_TO_SEA_EXPEDITION 1 massiv 257 {}
+   ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE 1 massiv 267 {}
+   OBJ_HIMALAYA_JUGAL_HIMAL_DORJE_LHAKPA 2 massiv 174 {'doppelt_von': 'OBJ_HIMALAYA_LANGTANG_HIMAL_DORJE_LAKPA'}
+   OBJ_HIMALAYA_JANAK_HIMAL_DOME_KANG 3 massiv 221 {'doppelt_von': 'OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO'}
+   OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN 3 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN 3 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN 4 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_GSPALTENHORN 3 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN 2 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH 2 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_OBERAARHORN 4 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_ROSENHORN 2 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_NESTHORN 3 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_GROSS_WANNENHORN 3 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_TRUGBERG 3 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_GRUNHORN 4 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_LAUTERBRUNNER_BREITHORN 3 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_MITTELHORN 4 massiv 6 {}
+   OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN 2 massiv 6 {}
+   ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE 1 massiv 252 {}
+   ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE 1 massiv 254 {}
+   ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING 1 massiv 253 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_LEANING_TOWER 3 massiv 9 {}
+   OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK 6 massiv 9 {}
+routen.json-Schluessel nicht in massivliste: []
+Ziele der massivliste ohne Listenplatz: 322
+Counter({'neben': 261, 'sonst': 56, 'doppelt': 3, 'gestr': 2})
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_EIGER
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_JUNGFRAU
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_MONCH
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_WETTERHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_OBERAARHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_GRUNHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_MITTELHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_GSPALTENHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_NESTHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_GROSS_WANNENHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_TRUGBERG
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_LAUTERBRUNNER_BREITHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_ROSENHORN
+   OHNE Marke 6 OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_WASHINGTON_COLUMN
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_LOST_ARROW_SPIRE
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WATKINS
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_SENTINEL_ROCK
+   OHNE Marke 9 OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_LEANING_TOWER
+   OHNE Marke 252 ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE
+   OHNE Marke 252 ADV_ANTARCTICA_SOUTH_POLE_SOLO_UNSUPPORTED_SOUTH_POLE
+   OHNE Marke 253 ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING
+   OHNE Marke 253 ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE
+   OHNE Marke 254 ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE
+   OHNE Marke 255 ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE
+   OHNE Marke 255 ADV_ARCTIC_NORTH_POLE_SOLO_UNSUPPORTED_NORTH_POLE
+   OHNE Marke 255 ADV_ARCTIC_NORTH_POLE_UNSUPPORTED_NORTH_POLE_EXPEDITION
+   OHNE Marke 256 ADV_AFRICA_SAHARA_SAHARA_DESERT_TRAVERSE
+   OHNE Marke 256 ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING
+   OHNE Marke 257 ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_JUNGLE_TRAVERSE
+   OHNE Marke 257 ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_SOURCE_TO_SEA_EXPEDITION
+   OHNE Marke 258 ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM
+   OHNE Marke 259 ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING
+   OHNE Marke 259 ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING
+   OHNE Marke 260 ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE
+   OHNE Marke 261 ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING
+   OHNE Marke 262 ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING
+   OHNE Marke 262 ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_SOLO_UNSUPPORTED_ANTARCTICA_CROSSING
+   OHNE Marke 264 ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING
+   OHNE Marke 265 ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION
+   OHNE Marke 267 ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE
+   OHNE Marke 268 ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING
+   OHNE Marke 269 ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING
+   OHNE Marke 270 ADV_AFRICA_TENERE_TENERE_CROSSING
+Counter({'NEBEN': 261, 'OBJ': 34, 'ADV': 27})
