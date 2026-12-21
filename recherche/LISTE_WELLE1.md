@@ -191,7 +191,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 4.1 Dolomiten, Marmolada (13 Ziele, 62 Einträge)
 
-- [ ] Marmolada (3343 m), 22, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MARMOLADA.json`
+- [x] Marmolada (3343 m), 22, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MARMOLADA.json`
 - [ ] Fünffingerspitze (2996 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_FUENFFINGERSPITZE.json`
 - [ ] Grohmannspitze (3114 m), 7, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_GROHMANNSPITZE.json`
 - [ ] Vajolet Towers (2821 m), 6, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_VAJOLET_TOWERS.json`

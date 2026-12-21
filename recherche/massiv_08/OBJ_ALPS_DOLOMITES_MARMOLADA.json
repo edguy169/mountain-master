@@ -1,0 +1,3576 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_MARMOLADA",
+ "name": "Marmolada",
+ "hoehe": 3343,
+ "lat": 46.43459,
+ "lon": 11.8509,
+ "gestein": [
+  {
+   "was": "Südwand und Südwestwand der Punta Penia, Punta Rocca und Punta Ombretta",
+   "gestein": "Kalkstein, grau, kompakt, in den Platten glatt geschliffen mit Löchern und Taschen",
+   "fest": "fest",
+   "quelle": "https://www.planetmountain.com/en/routes/schwalbenschwanz-marmolada-d-ombretta.html"
+  },
+  {
+   "was": "Südpfeiler der Punta Penia (Soldà-Weg)",
+   "gestein": "Kalkstein, an der Soldà-Route nach einem Wiederholer von 2009 weniger gut als an der Parete d'Argento, die schweren Seillängen meist nass",
+   "fest": "normal",
+   "quelle": "https://www.planetmountain.com/en/routes/solda-conforto-marmolada-punta-penia.html"
+  },
+  {
+   "was": "obere Hälfte der Gogna-Route an der Punta Rocca",
+   "gestein": "Kalkstein, in der oberen Hälfte lockerer, besonders vor den Ausstiegsplatten nahe der Seilbahn",
+   "fest": "brüchig",
+   "quelle": "https://www.planetmountain.com/en/routes/via-del-cinquantenario-f-i-s-i-gogna-marmolada-punta-rocca.html"
+  },
+  {
+   "was": "Sasso delle Undici (Nordseite am Passo Fedaia)",
+   "gestein": "Kalkstein mit löchrigen Platten und Wülsten, an manchen Stellen locker, besonders in den ersten beiden Seillängen",
+   "fest": "normal",
+   "quelle": "https://www.planetmountain.com/en/routes/tempi-modernissimi-sasso-delle-undici.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Punta Penia (Marmolada, höchster Punkt)",
+   "lat": 46.43459,
+   "lon": 11.8509,
+   "z": 3343,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Marmolada"
+  },
+  {
+   "art": "gipfel",
+   "name": "Punta Rocca",
+   "lat": 46.4347,
+   "lon": 11.8558,
+   "z": 3309,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Marmolata",
+   "bemerkung": "Lage aus dem Höhenraster (Copernicus 30 m) gelesen, die Seite nennt nur die Höhe"
+  },
+  {
+   "art": "gipfel",
+   "name": "Punta Ombretta (Marmolada d'Ombretta)",
+   "lat": 46.4339,
+   "lon": 11.8683,
+   "z": 3230,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Marmolata",
+   "bemerkung": "planetmountain nennt für die Routen an der Punta Ombretta 3247 m als Höhe"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Punta Penia",
+   "lat": 46.4346,
+   "lon": 11.8507,
+   "z": 3340,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://it.wikipedia.org/wiki/Capanna_Punta_Penia",
+   "bemerkung": "Gebaut gegen Ende der 1940er Jahre von einem Bergführer aus Alba di Canazei aus Holz mit Aluminium und Resten einer österreichisch-ungarischen Stellung, bis in die 1980er Jahre ohne Betten"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Onorio Falier (bis 1939 Rifugio Ombretta)",
+   "lat": 46.421,
+   "lon": 11.8645,
+   "z": 2074,
+   "genau": "geschätzt",
+   "baujahr": 1911,
+   "lager": 3,
+   "quelle": "https://it.wikipedia.org/wiki/Rifugio_Onorio_Falier",
+   "bemerkung": "Eröffnet am 15. August 1911 als Rifugio Ombretta, im April 1917 durch Beschuss zerstört, 1939 wieder aufgebaut. Planetmountain nennt 2080 m. Lage aus dem Höhenraster geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Contrin",
+   "lat": 46.4258,
+   "lon": 11.8118,
+   "z": 2016,
+   "genau": "geschätzt",
+   "baujahr": 1897,
+   "lager": 3,
+   "quelle": "https://it.wikipedia.org/wiki/Rifugio_Contrin",
+   "bemerkung": "1897 von der Sektion Nürnberg des Deutschen und Österreichischen Alpenvereins gebaut, am 6. September 1915 durch Artillerie zerstört, am 15. Juli 1923 wiedereröffnet"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Marco Dal Bianco am Passo Ombretta",
+   "lat": 46.429,
+   "lon": 11.8397,
+   "z": 2727,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://de.wikipedia.org/wiki/Marmolata",
+   "bemerkung": "Höhe 2727 m laut de.wikipedia, Baujahr nicht gefunden. Das Foto auf planetmountain zeigt das Biwak am Passo Ombretta"
+  },
+  {
+   "art": "scharte",
+   "name": "Passo Ombretta",
+   "lat": 46.42889,
+   "lon": 11.83972,
+   "z": 2702,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://it.wikipedia.org/wiki/Rifugio_Onorio_Falier",
+   "bemerkung": "Höhe aus it.wikipedia (Rifugio Falier), Lage aus dem Höhenraster"
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella Marmolada (Beginn des Westgrat-Klettersteigs)",
+   "lat": 46.4358,
+   "lon": 11.8444,
+   "z": 2900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://it.wikipedia.org/wiki/Marmolada",
+   "bemerkung": "Höhe und Lage nur aus dem Höhenraster geschätzt, keine Quelle nennt die Höhe"
+  },
+  {
+   "art": "ort",
+   "name": "Passo Fedaia",
+   "lat": 46.45694,
+   "lon": 11.87028,
+   "z": 2057,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://it.wikipedia.org/wiki/Marmolada",
+   "bemerkung": "Höhe aus dem Höhenraster, der See liegt nach it.wikipedia auf rund 2030 m"
+  },
+  {
+   "art": "ort",
+   "name": "Pian dei Fiacconi (Station der alten Seilbahn)",
+   "lat": 46.4453,
+   "lon": 11.858,
+   "z": 2626,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/",
+   "bemerkung": "Höhe und Lage nur aus dem Höhenraster geschätzt, bergsteigen.com nennt keine Höhe"
+  },
+  {
+   "art": "markant",
+   "name": "Große Terrasse (Cengia mediana) der Südwand",
+   "lat": 46.4331,
+   "lon": 11.8553,
+   "z": 2950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html",
+   "bemerkung": "Breites Band auf halber Wandhöhe, die Höhe ist die Mitte zwischen Wandfuß und Gipfel der Punta Rocca"
+  },
+  {
+   "art": "lager",
+   "name": "Gutes Biwak am zweiten Band der Fisch-Route (nach rund 20 Seillängen)",
+   "lat": 46.4328,
+   "lon": 11.859,
+   "z": 2900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/",
+   "bemerkung": "bergsteigen.com nennt ein gutes Biwak am zweiten Band bei der 20. Seillänge, die Höhe ist geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Alle Orte außer den Gipfeln und den Hütten mit Höhe sind aus dem Höhenraster (Copernicus 30 m) geschätzt. Das Raster liest die Wand der Südseite bis zu 100 m zu tief und die Gipfel 20 bis 100 m zu niedrig, deshalb sind die Wandhöhen aus den Längenangaben der Quellen gewählt und der Wandfuß aus dem Raster. Die Punta Penia hat 3343 m (en.wikipedia, bergsteigen.com), die Hütte 3340 m. Rifugio Falier nennt it.wikipedia mit 2074 m, planetmountain mit 2080 m. Die Höhe der Punta Ombretta nennt der Blog Bergwelten mit 3230 m, planetmountain mit 3247 m.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar. Die Seite von planetmountain zur Route Tempi Moderni (Moderne Zeiten) war nicht lesbar, ebenso die Seiten zu Bettega-Tomasson und Soldà-Conforto in englischer Fassung (die Soldà-Seite kam über die Suche). Das Führerwerk von Mariacher (Alpenverein, 1983) und der Führer von Giordani (Versante Sud, 2007) liegen mir nicht vor. Zu Harlekin, Hatschi Bratschi, Vogelwild, Zulum Babalù, Abrakadabra und La Mancha fand ich nur Jahr, Partner und Grad (alpinwiki, montagna.tv). Weitere Routen der Südwand, die ich nicht aufgenommen habe, weil sie meist erst nach 1963 entstanden und nicht in der Liste standen, sind unter anderem Gran Diedro, Estasi, Olimpo, Cattedrale, Canna d'organo, Fortuna, Fant Acqua Sia, Sudtirolesi (1984), Senkrecht ins Tao (1995), Colpo di Coda (2006), Madre Roccia (2023). Der Nordgletscher-Weg ist seit dem Sommer 2022 wegen des Gletscherabbruchs gesperrt (it.wikipedia).",
+ "routen": [
+  {
+   "id": "ROUTE_MARMOLADA_NORTH_GLACIER_NORMAL_ROUTE",
+   "name": "Normalweg über den Nordgletscher und den Klettersteig zur Punta Penia (Erstbesteigung 1864)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann mit den Bergführern Angelo und Fulgenzio Dimai aus Cortina am 28. September 1864 (en.wikipedia, bergsteigen.com, summitpost). Die Punta Rocca hatte Grohmann schon im Juli 1862 über die Nordroute bestiegen (de.wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (bergsteigen.com), bei Blankeis AD, Klettersteigteil A bis B mit einer Stelle B/C, im Fels erster Grad (it.wikipedia)",
+   "grad_uiaa": "Fels 1, Eis 2 (geschätzt aus PD und der Steilheit)",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Passo Fedaia",
+     "lat": 46.45694,
+     "lon": 11.87028,
+     "z": 2057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pian dei Fiacconi",
+     "lat": 46.4453,
+     "lon": 11.858,
+     "z": 2626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherkessel unter der Westflanke",
+     "lat": 46.44,
+     "lon": 11.85,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Normalweg-Klettersteigs",
+     "lat": 46.4372,
+     "lon": 11.8488,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Capanna Punta Penia",
+     "lat": 46.4346,
+     "lon": 11.8507,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg und Pfad 606 vom Passo Fedaia zur Station Pian dei Fiacconi",
+     "von_z": 2057,
+     "bis_z": 2626,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    },
+    {
+     "name": "Marmolada-Gletscher bis zum Gletscherkessel, am Anfang eine steilere Stufe, danach im Bogen in die rechte Hälfte des Kessels, einige Spalten",
+     "von_z": 2626,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    },
+    {
+     "name": "Steilerer Gletscher unter dem Gipfelaufbau, bei Blankeis deutlich schwerer",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    },
+    {
+     "name": "Normalweg-Klettersteig an Eisen und Seil, Stufen A und B, an einem kleinen Überhang B/C, im Fels erster Grad",
+     "von_z": 3200,
+     "bis_z": 3330,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    },
+    {
+     "name": "Pfad zur Hütte und zum Gipfel, oft Schnee",
+     "von_z": 3330,
+     "bis_z": 3343,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://en.wikipedia.org/wiki/Marmolada",
+    "https://en.wikipedia.org/wiki/Paul_Grohmann",
+    "https://www.summitpost.org/view_object.php?object_id=150474"
+   ],
+   "offen": "Verlauf der Route von 1864 selbst ist nirgends beschrieben, sie ging nach den Quellen über die Nordroute, also über den Gletscher von Norden. Die Eisen des Klettersteigs gab es 1864 nicht, sie sind der heutige Weg. Höhe und Lage der Station Pian dei Fiacconi sowie des Gletscherkessels sind aus dem Höhenraster geschätzt. Die Eisverhältnisse und Spalten haben sich seit 1963 stark verändert, der Gletscher ist kleiner geworden. Seit dem Sommer 2022 ist der Weg nach dem Gletscherabbruch gesperrt (it.wikipedia). Rang 4 weil zwei Bergführer und ein Kunde ohne Fixseile in einem Zug aufstiegen",
+   "gesucht": [
+    "Marmolada Grohmann 1864 Dimai erste Besteigung Punta Penia Route Gletscher",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/",
+    "Abruf https://en.wikipedia.org/wiki/Marmolada",
+    "Treffer https://en.wikipedia.org/wiki/Paul_Grohmann",
+    "Treffer https://www.summitpost.org/view_object.php?object_id=150474"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_TOMASSON_ROUTE",
+   "name": "Alte Südwand, Weg Bettega-Tomasson (Via classica) zur Punta Penia",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "erstbegeher": "Michele Bettega und Bortolo Zagonel (Bergführer) mit der Engländerin Beatrice Tomasson am 1. Juli 1901 (blog, montagna.tv, en.wikipedia). de.wikipedia nennt den 1. Juni 1901",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV+ (planetmountain, it.wikipedia, blog), 650 m, 5 bis 7 Stunden für eine Zweierseilschaft; SummitPost nennt D sup (5.6)",
+   "grad_uiaa": "IV+ (Fels 4, die Stelle ist das schwerste Stück)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Alten Südwand rechts der zentralen Rinne",
+     "lat": 46.4322,
+     "lon": 11.8528,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der unteren Kamine",
+     "lat": 46.43274,
+     "lon": 11.85243,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse unter der oberen Wand",
+     "lat": 46.43341,
+     "lon": 11.85197,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsplatten unter dem Grat",
+     "lat": 46.43409,
+     "lon": 11.85151,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, Rinnen und Kamine rechts der zentralen Rinne",
+     "von_z": 2690,
+     "bis_z": 2900,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+    },
+    {
+     "name": "Plattenzone bis zur Terrasse",
+     "von_z": 2900,
+     "bis_z": 3050,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150474"
+    },
+    {
+     "name": "Obere Wand, Kamine und Verschneidung, hier der schwerste Zug IV+",
+     "von_z": 3050,
+     "bis_z": 3250,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://it.wikipedia.org/wiki/Marmolada"
+    },
+    {
+     "name": "Ausstiegsplatten zum Gipfelgrat und zur Hütte",
+     "von_z": 3250,
+     "bis_z": 3343,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://www.montagna.tv/231914/beatrice-tomasson-che-nel-1901-sali-per-prima-la-parete-sud-della-marmolada/amp/",
+    "https://en.wikipedia.org/wiki/Beatrice_Tomasson",
+    "https://www.summitpost.org/view_object.php?object_id=150474",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Die Linie ist nur grob beschrieben (rechts der zentralen Rinne, Kamine, Terrasse, Ausstiegsplatten). Lage der Wegpunkte aus Wandfuß, Gipfel und Höhe geschätzt, die Höhe des Einstiegs ist aus dem Höhenraster gelesen. Der Abstieg geht über den Westgrat-Klettersteig. Der Termin schwankt zwischen 1. Juni und 1. Juli, drei Quellen nennen den Juli. Wert 4, weil IV+ unter V bleibt",
+   "gesucht": [
+    "Marmolada Südwand Tomasson Weg 1901 Bettega Zagonel Beatrice Tomasson Schwierigkeit Verlauf",
+    "via Bettega-Tomasson Marmolada Punta Penia descrizione tiri camino cengia 650 m IV+ Soldà Conforto parete sud-ovest 1936",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada",
+    "Abruf https://en.wikipedia.org/wiki/Marmolada",
+    "Treffer https://www.montagna.tv/231914/beatrice-tomasson-che-nel-1901-sali-per-prima-la-parete-sud-della-marmolada/amp/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_VINATZER_MESSNER",
+   "name": "Vinatzer-Route mit direktem Messner-Ausstieg zur Punta Rocca",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Unterer Teil Battista Vinatzer und Ettore Castiglioni am 2. und 3. September 1936. Der direkte Ausstieg stammt von Reinhold Messner, der ihn am 16. und 17. August 1969 allein ging (ukclimbing/Rockfax, planetmountain). Die Verbindung beider Teile ist die heutige Kombination",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, verlangt VI und A1 (planetmountain), 800 m, 28 Seillängen; frei VII- (Blog)",
+   "grad_uiaa": "Fels 6 (VI+, die Quellen nennen keine Stelle über VI+ im freien Klettern)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Vinatzer-Route am Kamin links des Wandfußes (Rif. Falier rund 1 Stunde)",
+     "lat": 46.432,
+     "lon": 11.8552,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonale Schwäche unter der Großen Terrasse",
+     "lat": 46.43283,
+     "lon": 11.85565,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse (Cengia mediana)",
+     "lat": 46.43335,
+     "lon": 11.85581,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Start des Messner-Ausstiegs, östlich der Terrasse",
+     "lat": 46.43349,
+     "lon": 11.85584,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem Messner-Ausstieg",
+     "lat": 46.4344,
+     "lon": 11.85583,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Diagonale Schwäche der Vinatzer-Route mit kleinen Überhängen, Verschneidungen und nassen Kaminen bis zur Terrasse",
+     "von_z": 2560,
+     "bis_z": 2950,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+    },
+    {
+     "name": "Gehen auf der bequemen Terrasse nach Osten bis zum Messner-Ausstieg",
+     "von_z": 2950,
+     "bis_z": 2990,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+    },
+    {
+     "name": "Messner-Ausstieg, zwölf Seillängen anspruchsvoller Plattenkletterei im grauen Fels bis zum Grat, verlangt VI und A1 nach planetmountain",
+     "von_z": 2990,
+     "bis_z": 3250,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+    },
+    {
+     "name": "Grat nach Südosten zum Gipfel der Punta Rocca",
+     "von_z": 3250,
+     "bis_z": 3309,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://www.ukclimbing.com/logbook/c.php?i=187788",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Der Eintrag der Liste heißt Vinatzer-Messner und trägt das Jahr 1968. Alle Quellen nennen 1969 für den Messner-Ausstieg und 1936 für die Vinatzer-Route, 1968 steht nirgends. Der Teil bis zur Terrasse ist 1936 belegt, siehe MM_NEU_MARMOLADA_VINATZER_1936. Die Höhe der Terrasse ist geschätzt, die Quellen nennen keine. Die Rockfax-Beschreibung auf ukclimbing nennt den 16. und 17. August 1969, das Blog nur den 17. August. Gogna nennt die Terrasse die Cengia mediana. Der Abstieg geht mit der Seilbahn oder über den Gletscher",
+   "gesucht": [
+    "Marmolada Via Vinatzer Messner Punta Rocca 1969 Messner Solo Südwand Verlauf große Terrasse",
+    "Abruf https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html",
+    "Treffer https://www.ukclimbing.com/logbook/c.php?i=187788",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MARMOLADA_VINATZER_1936",
+   "name": "Vinatzer-Castiglioni, Südwand der Punta Rocca (Erstbegehung 1936)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "Battista Vinatzer und Ettore Castiglioni am 2. und 3. September 1936 (Blog, planetmountain). gulliver.it nennt dasselbe Datum, aber mit der Jahreszahl 1937",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI+ mit Stellen VI und VII, Höhenunterschied 1110 m (it.wikipedia), 800 m und 28 Seillängen (planetmountain)",
+   "grad_uiaa": "Fels 6 (VI+ als Stelle; die Quellen nennen eine A1-Stelle)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Vinatzer-Route (Rif. Falier rund 1 Stunde)",
+     "lat": 46.432,
+     "lon": 11.8552,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonale Schwäche unter der Großen Terrasse",
+     "lat": 46.43283,
+     "lon": 11.85514,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse (Cengia mediana)",
+     "lat": 46.43335,
+     "lon": 11.85521,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand der Vinatzer-Route links des Messner-Ausstiegs",
+     "lat": 46.43405,
+     "lon": 11.85549,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Diagonale Schwäche der Vinatzer-Route, kleine Überhänge, Verschneidungen und Kamine bis zur Terrasse",
+     "von_z": 2560,
+     "bis_z": 2950,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+    },
+    {
+     "name": "Terrasse",
+     "von_z": 2950,
+     "bis_z": 2970,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+    },
+    {
+     "name": "Obere Wand der Vinatzer-Route nach der Terrasse, nur grob belegt, die Quellen nennen VI+ mit Stellen VI und VII",
+     "von_z": 2970,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://it.wikipedia.org/wiki/Marmolada"
+    },
+    {
+     "name": "Gratstück zum Gipfel der Punta Rocca",
+     "von_z": 3250,
+     "bis_z": 3309,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html",
+    "https://www.summitpost.org/view_object.php?object_id=150474"
+   ],
+   "offen": "Der obere Teil nach der Terrasse ist nicht beschrieben, die Linie dort ist nach dem Text (Vinatzer-Route links des heutigen Messner-Ausstiegs) geschätzt. Das Blog sagt, spätere Haken hätten die Route entwertet. Es kam am 3. September 1936 zum Gipfel, das Datum in gulliver.it mit 1937 gilt als Schreibfehler, weil Blog, planetmountain und it.wikipedia 1936 nennen",
+   "gesucht": [
+    "Marmolada Via Vinatzer Messner Punta Rocca 1969 Messner Solo Südwand Verlauf große Terrasse",
+    "via Bettega-Tomasson Marmolada Punta Penia descrizione tiri camino cengia 650 m IV+ Soldà Conforto parete sud-ovest 1936",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada",
+    "Abruf https://www.planetmountain.com/en/routes/vinatzer-exit-messner-direct-marmolada-punta-rocca.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_MODERNE_ZEITEN",
+   "name": "Moderne Zeiten (Tempi Moderni), Südwand der Punta Rocca",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Heinz Mariacher und Luisa Iovane 1982, frei geklettert nur mit normalen Haken und Klemmkeilen, alle Längen im Vorstieg auf Sicht außer dem Anfangsriss, der im zweiten Versuch rotpunkt ging (planetmountain). Mariacher nennt sie seine letzte neue Route an der Marmolada (heinzmariacher.com)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII+, verlangt VII+ (planetmountain), 850 m und 27 Seillängen (planetmountain it), UKC zählt 28 Längen; it.wikipedia VII+ am Anfang, VI+ und VII oben; alpinwiki VII/VII+",
+   "grad_uiaa": "Fels 7 (VII+)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am schwarzen Rissplattenstück links der Vinatzer-Route (rund 1 Stunde vom Rif. Falier)",
+     "lat": 46.4318,
+     "lon": 11.8546,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Anfangsrisses und heikler Quergang nach rechts",
+     "lat": 46.43209,
+     "lon": 11.8547,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platte mit der Rinne (Rigola)",
+     "lat": 46.43267,
+     "lon": 11.85491,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Terrasse (Cengia mediana)",
+     "lat": 46.43329,
+     "lon": 11.85513,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Immer steilere Platten vor den Endlängen",
+     "lat": 46.43391,
+     "lon": 11.85535,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel",
+     "lat": 46.43446,
+     "lon": 11.85555,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anfangsriss in der schwarzen Platte (am zweiten Versuch rotpunkt) und heikler Quergang nach rechts",
+     "von_z": 2540,
+     "bis_z": 2620,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/tempi-moderni-punta-rocca.html"
+    },
+    {
+     "name": "Leichter weiter bis zur steilen senkrechten Zone",
+     "von_z": 2620,
+     "bis_z": 2780,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/tempi-moderni-punta-rocca.html"
+    },
+    {
+     "name": "Steile senkrechte Zone, beginnt mit einer Platte mit Rinne (Rigola-Länge), mit Friend 3 bis 3,5 absicherbar",
+     "von_z": 2780,
+     "bis_z": 2950,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/tempi-moderni-punta-rocca.html"
+    },
+    {
+     "name": "Über die mittlere Terrasse und immer steilere Platten bis zu den schweren Endlängen, obere Quergänge um 6b+, Wegfindung schwierig",
+     "von_z": 2950,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/tempi-moderni-punta-rocca.html"
+    },
+    {
+     "name": "Leichtes Gratstück zum Gipfel der Punta Rocca (zweiter Grad, 30 m)",
+     "von_z": 3250,
+     "bis_z": 3309,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=130783"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/tempi-moderni-punta-rocca.html",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/",
+    "https://www.heinzmariacher.com/marmolada.html",
+    "https://www.ukclimbing.com/logbook/c.php?i=130783"
+   ],
+   "offen": "Die englische Seite von planetmountain war nicht lesbar, die italienische Fassung ging. Lage und Höhen der Wegpunkte sind aus Wandfuß und Gipfel geschätzt, die Höhen der Schlüsselstellen nennt keine Quelle. Die Route liegt links der Vinatzer-Route, wer rechts bleibt, vermeidet einen Übergang auf die Gogna-Route (planetmountain). Abstieg mit der Seilbahn nach Malga Ciapela oder über den Gletscher zum Rif. Pian dei Fiacconi und zum Passo Fedaia. Haken auf 1 und 2 gesetzt, weil die Route mit normalen Haken frei eröffnet wurde",
+   "gesucht": [
+    "Marmolada Via Vinatzer Messner Punta Rocca 1969 Messner Solo Südwand Verlauf große Terrasse",
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Treffer https://www.planetmountain.com/it/itinerari/tempi-moderni-punta-rocca.html",
+    "Abruf https://www.planetmountain.com/it/itinerari/tempi-moderni-punta-rocca.html",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.heinzmariacher.com/marmolada.html",
+    "Treffer https://www.ukclimbing.com/logbook/c.php?i=130783"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_WEG_DURCH_DEN_FISCH",
+   "name": "Weg durch den Fisch (Attraverso il Pesce), Südwand zur Punta Rocca",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Igor Koller und Jindřich Šustr am 2. bis 4. August 1981 mit Haken und Technik (bergsteigen.com). Mariacher hatte es 1980 zweimal versucht (heinzmariacher.com). Wiederholungen H. Mariacher, Luisa Iovane, B. Pederiva, M. Zanolla 1984 und Wolfgang Güllich, Kurt Albert, Chr. Stiegler im September 1984, erste Rotpunktbegehung Mariacher und Pederiva 1987, Free Solo Hansjörg Auer am 29. April 2007",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8+/9- (UIAA IX- frei), verlangt 7+/8- (bergsteigen.com); it.wikipedia VIII+ (7b) mit Stellen IX-; technisch A2 bis A4 je nach Lage; 35 Seillängen",
+   "grad_uiaa": "Fels 8 (IX- nach UIAA liegt im Bereich VIII bis X)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Fisch-Route unter einem 2,5 m Überhang (rund 1 Stunde über Schutt vom Rif. Falier)",
+     "lat": 46.4298,
+     "lon": 11.86,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische unter dem Fisch (nach der 11. Seillänge)",
+     "lat": 46.43167,
+     "lon": 11.85829,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Fisch (15. Seillänge)",
+     "lat": 46.43242,
+     "lon": 11.85759,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Band mit gutem Biwak (20. Seillänge)",
+     "lat": 46.43278,
+     "lon": 11.85727,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand über dem Fisch",
+     "lat": 46.43389,
+     "lon": 11.85625,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg über dem Dach der Seilbahnstation",
+     "lat": 46.43456,
+     "lon": 11.85564,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten bis zur Nische unter dem Fisch (11 Seillängen)",
+     "von_z": 2230,
+     "bis_z": 2650,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/"
+    },
+    {
+     "name": "Zur Fisch-Nische, 12. Seillänge die erste schwerere, 14. Seillänge die angebliche Schlüssellänge",
+     "von_z": 2650,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/"
+    },
+    {
+     "name": "Fisch-Nische und ausgebrochene Verschneidung bis zum zweiten Band",
+     "von_z": 2820,
+     "bis_z": 2900,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/"
+    },
+    {
+     "name": "Obere Wand über dem zweiten Band",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/"
+    },
+    {
+     "name": "Ausstieg über dem Dach der Seilbahnstation zum Gipfel",
+     "von_z": 3300,
+     "bis_z": 3309,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://www.heinzmariacher.com/marmolada.html",
+    "https://de.wikipedia.org/wiki/Marmolata"
+   ],
+   "offen": "Länge widersprüchlich. bergsteigen.com 1200 m Kletterlänge und 35 Seillängen, de.wikipedia 1220 m, it.wikipedia 1280 m Höhenunterschied, das Blog 850 m. Die Höhe des Einstiegs ist deshalb nur geschätzt (aus 1200 m Kletterlänge unter 3309 m und dem Höhenraster, das den Wandfuß der Ombretta-Wand weiter oben zeigt). Jahr 1981 laut bergsteigen.com, it.wikipedia, wiki, Mariacher; das Blog gibt im Text 1982 an. Die Quellen führen sie unter Punta Rocca, die Liste unter Ombretta. Gipfel nach bergsteigen.com die Punta Rocca (Ausstieg über der Seilbahn-Station)",
+   "gesucht": [
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Abruf https://www.bergsteigen.com/touren/klettern/der-weg-durch-den-fisch-marmolada-suedwand/",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada",
+    "Abruf https://www.heinzmariacher.com/marmolada.html",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_DON_QUIXOTE",
+   "name": "Don Quixote, Südwand der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Heinz Mariacher und Reinhard Schiestl am 24. Juni 1979 (planetmountain, alpinwiki, Blog, en.wikipedia)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (planetmountain, alpinwiki), eine Länge VI+, sonst VI und VI-, 750 m, 20 Seillängen",
+   "grad_uiaa": "Fels 6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter einer schrägen kleinen Rinne (rund 1 Stunde vom Rif. Falier)",
+     "lat": 46.4305,
+     "lon": 11.867,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band (Cengia mediana)",
+     "lat": 46.43218,
+     "lon": 11.86764,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Graue Platten im oberen Teil",
+     "lat": 46.43308,
+     "lon": 11.86799,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, Rinnen, leichte Stufen und graue Platten",
+     "von_z": 2480,
+     "bis_z": 2850,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/don-quixote-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Über dem mittleren Band, kompakter Kalk, hier die interessanteren Längen mit einer Länge VI+",
+     "von_z": 2850,
+     "bis_z": 3050,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/don-quixote-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Obere graue Platten bis zum Ausstieg",
+     "von_z": 3050,
+     "bis_z": 3230,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/don-quixote-marmolada-d-ombretta.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/don-quixote-marmolada-d-ombretta.html",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://en.wikipedia.org/wiki/Marmolada",
+    "https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "offen": "Verlauf nach planetmountain (gerundeter Pfeiler rechts von Conforto-Bertoldi und Philipp-Henger). Höhen der Wegpunkte aus dem Höhenraster geschätzt, das mittlere Band ist nur als Höhe geschätzt. Abstieg mit zwei Abseilen über 50 m auf den Gletscher und dann über die Piste zur Mittelstation der Seilbahn von Malga Ciapela Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Abruf https://www.planetmountain.com/en/routes/don-quixote-marmolada-d-ombretta.html",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_AL_BAB",
+   "name": "Alì Babà, Südwand der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "M. Giordani, F. Zenatti und P. Cipriani (en.wikipedia, Jahr 1983)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad gefunden",
+   "grad_uiaa": "Fels 6 (geschätzt, kein Grad gefunden)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Alì-Babà-Route östlich der Don-Quixote-Linie",
+     "lat": 46.4306,
+     "lon": 11.8725,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand (Alì Babà)",
+     "lat": 46.4316,
+     "lon": 11.87177,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Alì Babà)",
+     "lat": 46.43296,
+     "lon": 11.87077,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand der Alì-Babà-Route, nicht beschrieben",
+     "von_z": 2480,
+     "bis_z": 2700,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Marmolada"
+    },
+    {
+     "name": "Mittlere Wand, nicht beschrieben, die Route zählt zu den schweren Linien der Ombretta-Wand",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/46655"
+    },
+    {
+     "name": "Obere Wand bis zum Ausstieg",
+     "von_z": 3000,
+     "bis_z": 3230,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Marmolada"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Marmolada",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr und Erstbegeher nur aus en.wikipedia, die Liste nennt 1985. Kein Grad, keine Länge und kein Verlauf gefunden, die Route steht auf dem Topo-Foto von planetmountain unter Nummer 30. Die Lage rechts der Schwalbenschwanz-Linie ist aus der Reihenfolge der Topo geschätzt. Die gulliver.it-Seite zu Alì Babà gehört zu einer anderen Wand Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada d'Ombretta Alì Babà Giordani Zenatti Cipriani Hatschi Bratschi Harlekin Vogelwild Zulum Babalù La Mancha Abrakadabra",
+    "Alì Babà via Marmolada Giordani Zenatti Cipriani 1983 difficoltà lunghezza",
+    "Abruf https://en.wikipedia.org/wiki/Marmolada"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTHWEST_FACE_ALEXANNA",
+   "name": "AlexAnna, Südwestwand der Punta Penia",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "Rolando Larcher mit Michele Cagol, Michele Paissan, Francesco Mich und Roberto Pedrotti, aufgebaut in sechs Tagen, vier im Jahr 2007 und zwei 2008, fertig Ende August 2008; erste freie Begehung Rolando Larcher am 14. Juli 2010 mit Tiziano Buccella in 12 Stunden (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a+ max, 7a+ verlangt (planetmountain it); die Nachricht von 2008 nennt 8a+/8b und 7b verlangt",
+   "grad_uiaa": "Fels 8 (8a+ französisch liegt bei X-)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg wie die Soldà-Route, nahe der Gedenktafel für Giulio Gabrielli (10 Minuten vom Passo Ombretta)",
+     "lat": 46.4326,
+     "lon": 11.8481,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verlassen der Soldà-Route nach der 3. Seillänge",
+     "lat": 46.43277,
+     "lon": 11.84831,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand mit Verschneidungen am Pilastro Lindo",
+     "lat": 46.43335,
+     "lon": 11.84904,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten unter dem Ausstieg",
+     "lat": 46.43402,
+     "lon": 11.8499,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Die ersten drei Seillängen der Soldà-Route, um die Anfangsüberhänge zu umgehen, Rinne und Rampe",
+     "von_z": 2780,
+     "bis_z": 2830,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/alexanna-punta-penia.html"
+    },
+    {
+     "name": "Risse und Verschneidungen vom Fuß des Pilastro Cristina bis zum mittleren Band, danach Platten",
+     "von_z": 2830,
+     "bis_z": 3000,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/alexanna-punta-penia.html"
+    },
+    {
+     "name": "Pilastro Lindo, steile Wand mit den schwersten Längen (8a+ frei)",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/alexanna-new-route-by-rolando-larcher-on-marmolada-dolomites.html"
+    },
+    {
+     "name": "Platten direkt zum Gipfel, die letzte Länge 5c, 45 m",
+     "von_z": 3200,
+     "bis_z": 3343,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/alexanna-punta-penia.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/alexanna-punta-penia.html",
+    "https://www.planetmountain.com/en/news/climbing/alexanna-new-route-by-rolando-larcher-on-marmolada-dolomites.html",
+    "https://alpinist.com/?p=54694",
+    "https://en.wikipedia.org/wiki/Marmolada"
+   ],
+   "offen": "Länge widersprüchlich (740 m planetmountain it, 700 m Nachricht 2008, 550 m und 17 Seillängen bei alpinist). Die Liste nennt das Jahr 2004, alle Quellen 2007 und 2008. Die Quellen sehen die Route am Pilastro Lindo, links der Larcher-Vigiani-Route und rechts der Soldà-Route. Ausstieg zwei Minuten von der Hütte Capanna Punta Penia. Lage der Wegpunkte aus dem Höhenraster geschätzt. Abstieg über den Klettersteig oder abseilen",
+   "gesucht": [
+    "AlexAnna Larcher Lindo 2008 Punta Penia sud-ovest; Bruderliebe Hansjörg Auer Vitus Auer 2011 Marmolada",
+    "via Bettega-Tomasson Marmolada Punta Penia descrizione tiri camino cengia 650 m IV+ Soldà Conforto parete sud-ovest 1936",
+    "Treffer https://www.planetmountain.com/it/itinerari/alexanna-punta-penia.html",
+    "Treffer https://www.planetmountain.com/en/news/climbing/alexanna-new-route-by-rolando-larcher-on-marmolada-dolomites.html",
+    "Treffer https://alpinist.com/?p=54694",
+    "Abruf https://en.wikipedia.org/wiki/Marmolada"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_INVISIBILIS",
+   "name": "Invisibilis, Variante und Fortsetzung zu Specchio di Sara an der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2012,
+   "erstbegeher": "Rolando Larcher und Geremia Vergoni, Haken gesetzt und geklettert am 7. Oktober 2009, 22. und 26. August 2010, 27. Oktober 2010 und 9. Juli 2011; erste freie Begehung Geremia Vergoni am 26. Juni 2012, zweite Larcher am 11. September 2012 (planetmountain). en.wikipedia nennt 2009 und 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+ max, 7a+ verlangt (planetmountain), 405 m",
+   "grad_uiaa": "Fels 8 (7c+ französisch liegt bei IX-)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an Specchio di Sara, die ersten zwei Seillängen sind gemeinsam",
+     "lat": 46.4306,
+     "lon": 11.869,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trennung von Specchio di Sara, direkt nach oben",
+     "lat": 46.43138,
+     "lon": 11.869,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten rechts von Specchio di Sara",
+     "lat": 46.43236,
+     "lon": 11.869,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route an einer Plattenwand (Ende nicht genauer beschrieben)",
+     "lat": 46.4332,
+     "lon": 11.869,
+     "z": 2880,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsame Anfangslängen mit Specchio di Sara",
+     "von_z": 2480,
+     "bis_z": 2600,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/invisibilis-on-marmolada-the-long-history-of-a-new-route-by-larcher-and-vergoni.html"
+    },
+    {
+     "name": "Variante 120 m, 7c+ und 8a",
+     "von_z": 2600,
+     "bis_z": 2720,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/invisibilis-on-marmolada-the-long-history-of-a-new-route-by-larcher-and-vergoni.html"
+    },
+    {
+     "name": "Prachtvolle Platten, erst links, dann rechts von Specchio di Sara",
+     "von_z": 2720,
+     "bis_z": 2880,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/invisibilis-on-marmolada-the-long-history-of-a-new-route-by-larcher-and-vergoni.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/invisibilis-on-marmolada-the-long-history-of-a-new-route-by-larcher-and-vergoni.html",
+    "https://en.wikipedia.org/wiki/Marmolada",
+    "https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html"
+   ],
+   "offen": "Jahr der Eröffnung ist nicht eindeutig. Die Liste nennt 2009 (Beginn), die Route war aber erst 2011 eingerichtet und 2012 zum ersten Mal frei geklettert. Hier steht 2012 als Jahr der ersten freien Begehung. Die Quelle sagt nicht, wo die Route endet (nur dass sie oben an einer Wand endet), die Wegpunkthöhen sind aus der Länge von 405 m über dem Einstieg an Specchio di Sara geschätzt. Sie endet nicht am Gipfel, der Eintrag trägt endet_unter_gipfel. Abstieg nicht beschrieben",
+   "gesucht": [
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "AlexAnna Larcher Lindo 2008 Punta Penia sud-ovest; Bruderliebe Hansjörg Auer Vitus Auer 2011 Marmolada",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/invisibilis-on-marmolada-the-long-history-of-a-new-route-by-larcher-and-vergoni.html",
+    "Abruf https://en.wikipedia.org/wiki/Marmolada"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_BRUDERLIEBE",
+   "name": "Bruderliebe, Südwand der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2011,
+   "erstbegeher": "Hansjörg Auer und sein Bruder Vitus Auer im Sommer 2011, in acht Tagen von unten eingerichtet, erste freie Begehung Hansjörg Auer am 21. August 2011 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8b/8b+, 19 Seillängen, 800 m (planetmountain); Hansjörg Auer nannte die Route später als verlangend bis 8b/8b+",
+   "grad_uiaa": "Fels 8 (8b französisch liegt bei X)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Bruderliebe (Zustieg von Rif. Falier über Wiesen und eine Rampe)",
+     "lat": 46.4304,
+     "lon": 11.8665,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Schlüsselstelle im Freiklettern",
+     "lat": 46.4313,
+     "lon": 11.86696,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand, alpines Gelände",
+     "lat": 46.43242,
+     "lon": 11.86754,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Bruderliebe)",
+     "lat": 46.43332,
+     "lon": 11.868,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten mit der schwersten freien Stelle",
+     "von_z": 2450,
+     "bis_z": 2650,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/bruderliebe-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Mittlere Wand, leichter alpiner Teil",
+     "von_z": 2650,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/bruderliebe-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Obere Wand bis zum Ausstieg an der Punta Ombretta",
+     "von_z": 2900,
+     "bis_z": 3230,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/bruderliebe-marmolada-d-ombretta.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/bruderliebe-marmolada-d-ombretta.html",
+    "https://en.wikipedia.org/wiki/Marmolada",
+    "https://www.planetmountain.com/en/news/alpinism/hansjorg-auer-new-route-bruderliebe-on-the-marmolada-dolomites.html"
+   ],
+   "offen": "Die Liste nennt 2006, alle Quellen 2011. Verlauf der Route nur als Linie über die Südwand bekannt (nach Auer ein Unterteil mit sehr schwierigem Freiklettern und ein leichterer alpiner Mittelteil), die Höhen der Wegpunkte sind geschätzt. Die Höhe 3247 m ist die Wandhöhe in der Beschreibung Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "AlexAnna Larcher Lindo 2008 Punta Penia sud-ovest; Bruderliebe Hansjörg Auer Vitus Auer 2011 Marmolada",
+    "Treffer https://planetmountain.com/en/routes/bruderliebe-marmolada-d-ombretta.html",
+    "Abruf https://en.wikipedia.org/wiki/Marmolada",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/hansjorg-auer-new-route-bruderliebe-on-the-marmolada-dolomites.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_LARCHERVIGIANI",
+   "name": "Larcher-Vigiani, Südwestwand der Punta Penia",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Rolando Larcher und Roberto Vigiani, im Sommer 2000 von unten in vier Tagen eingerichtet, erste freie Begehung 12. August 2001 (planetmountain, alpinist.com)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a, verlangt 7b (planetmountain), 660 m; alpinist nennt 550 m",
+   "grad_uiaa": "Fels 8 (8a französisch liegt bei IX)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Rand des Pilastro Cristina",
+     "lat": 46.433,
+     "lon": 11.8478,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Pilastro Cristina",
+     "lat": 46.43336,
+     "lon": 11.84845,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pilastro Lindo",
+     "lat": 46.43384,
+     "lon": 11.84931,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Platten (Larcher-Vigiani)",
+     "lat": 46.43421,
+     "lon": 11.84996,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Platten und überhängende Wülste an der Kante des Pilastro Cristina",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/larcher-vigiani-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Mitte des Pilastro Lindo, steile Platten und überhängende Wülste in rauem Kalk mit Löchern",
+     "von_z": 2900,
+     "bis_z": 3150,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/larcher-vigiani-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Obere Platten zum Grat",
+     "von_z": 3150,
+     "bis_z": 3343,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/larcher-vigiani-marmolada-d-ombretta.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/larcher-vigiani-marmolada-d-ombretta.html",
+    "https://alpinist.com/?p=54694",
+    "https://www.planetmountain.com/en/news/climbing/alexanna-new-route-by-rolando-larcher-on-marmolada-dolomites.html"
+   ],
+   "offen": "Planetmountain führt sie unter Marmolada d'Ombretta und nennt als Höhe 3247 m, alpinist beschreibt sie an der Südwestwand der Marmolada di Penia. Wegpunkte folgen alpinist, nach dem Text geht die Linie zwischen Soldà-Route (links) und Larcher-Vigiani (rechts) beziehungsweise rechts der Soldà-Route. Das Datum des Kopfes (12.8.2001) ist die freie Begehung. Abstieg in zwei Abseilen und über die Piste",
+   "gesucht": [
+    "AlexAnna Larcher Lindo 2008 Punta Penia sud-ovest; Bruderliebe Hansjörg Auer Vitus Auer 2011 Marmolada",
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Abruf https://www.planetmountain.com/en/routes/larcher-vigiani-marmolada-d-ombretta.html",
+    "Treffer https://alpinist.com/?p=54694",
+    "Treffer https://www.planetmountain.com/en/news/climbing/alexanna-new-route-by-rolando-larcher-on-marmolada-dolomites.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_SPECCHIO_DI_SARA",
+   "name": "Specchio di Sara, Südwand der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Maurizio Giordani und Rosanna Manfrini im August 1988 (planetmountain). Eine Nachricht von planetmountain zur Route Invisibilis nennt dieselben Namen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "9. Grad (Alessandro Beber, 2020: 500 m, 9°) und 7c+/8a bei Teilstücken der Variante Invisibilis",
+   "grad_uiaa": "Fels 8 (nach UIAA liegt der 9. Grad bei 8)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg von Specchio di Sara am Fuß der Platte",
+     "lat": 46.4306,
+     "lon": 11.8695,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenspiegel",
+     "lat": 46.43157,
+     "lon": 11.86915,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band (Specchio di Sara)",
+     "lat": 46.43245,
+     "lon": 11.86883,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Specchio di Sara)",
+     "lat": 46.43324,
+     "lon": 11.86854,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten bis zum Plattenspiegel",
+     "von_z": 2480,
+     "bis_z": 2700,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html"
+    },
+    {
+     "name": "Plattenspiegel und anhaltend schwere Wand, 9. Grad im Original",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3230,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html",
+    "https://www.planetmountain.com/en/news/alpinism/invisibilis-on-marmolada-the-long-history-of-a-new-route-by-larcher-and-vergoni.html",
+    "https://www.planetmountain.com/en/photos/46655",
+    "https://planetmountain.com/en/news/alpinism/big-new-route-marmolada-dolomites-established-iris-bielli-matteo-della-bordella-massimo-faletti-maurizio-giordani.html"
+   ],
+   "offen": "Im Kopf der Liste 500 m, der Grad stammt von einer Beschreibung von 2020. Verlauf und Höhen sind geschätzt. Sie führt wie nur wenige der Routen dieses Pfeilers bis zum Gipfel (planetmountain zur Route Madre Roccia 2023) Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "AlexAnna Larcher Lindo 2008 Punta Penia sud-ovest; Bruderliebe Hansjörg Auer Vitus Auer 2011 Marmolada",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/invisibilis-on-marmolada-the-long-history-of-a-new-route-by-larcher-and-vergoni.html",
+    "Treffer https://www.planetmountain.com/en/photos/46655"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SASSO_DELLE_UNDICI_TEMPI_MODERNISSIMI",
+   "name": "Tempi Modernissimi, Sasso delle Undici (Nordseite der Marmolada)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "erstbegeher": "Heinz Mariacher und Luisa Iovane 1986 (planetmountain nennt Ende der achtziger Jahre und im Kopf 1986)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+, verlangt 7a+, ein Leser nennt 6c/7a, ein anderer 7a bis 7a+ (planetmountain), 300 m",
+   "grad_uiaa": "Fels 8 (7c+ französisch liegt bei IX-)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Passo Fedaia, Beginn der Piste",
+     "lat": 46.45694,
+     "lon": 11.87028,
+     "z": 2057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß am Sasso delle Undici (Piste, Geröll und Platten)",
+     "lat": 46.4605,
+     "lon": 11.864,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg an einem offenen V mit zwei kleinen Höhlen",
+     "lat": 46.46,
+     "lon": 11.865,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Platten der Wand",
+     "lat": 46.459,
+     "lon": 11.866,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Wand",
+     "lat": 46.4585,
+     "lon": 11.8665,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Piste, Geröll und Kalkplatten",
+     "von_z": 2057,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/tempi-modernissimi-sasso-delle-undici.html"
+    },
+    {
+     "name": "Untere Platten mit löchrigem Kalk, erste Länge mit Bohrhaken alle 5 m, die ersten beiden Längen mit etwas losen Griffen",
+     "von_z": 2320,
+     "bis_z": 2420,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/tempi-modernissimi-sasso-delle-undici.html"
+    },
+    {
+     "name": "Obere Platten und Wülste, die schwerste Länge im Freiklettern 7c+",
+     "von_z": 2420,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/tempi-modernissimi-sasso-delle-undici.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/tempi-modernissimi-sasso-delle-undici.html",
+    "https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html",
+    "https://www.ukclimbing.com/logbook/crag.php?id=22149"
+   ],
+   "offen": "Die Route liegt nicht an der Südwand, sondern am Sasso delle Undici an der Nordseite bei Passo Fedaia (Ostseite, 300 m). Die Höhe des Wandfußes und der Wandkante ist nicht genannt und aus den 300 m Wandhöhe geschätzt, die Lage der Wand aus der Beschreibung (Piste verlassen, Geröll, Sockel von links). Der Berg ist hier nicht der Gipfel der Marmolada. Der Eintrag trägt endet_unter_gipfel. Abstieg abseilen auf der Route, alle Stände sind eingerichtet. Haken 4 weil die Route von unten mit Bohrhaken eingerichtet wurde",
+   "gesucht": [
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Tempi Modernissimi Sasso delle Undici Mariacher Iovane via Fedaia descrizione",
+    "Sasso delle Undici Marmolada Passo Fedaia Kletterrouten Tempi Modernissimi gulliver thecrag",
+    "Abruf https://www.planetmountain.com/en/routes/tempi-modernissimi-sasso-delle-undici.html",
+    "Treffer https://www.ukclimbing.com/logbook/crag.php?id=22149",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/dolomitiche-the-dolomites-climbing-trip-by-alessandro-beber.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_HARLEKIN",
+   "name": "Harlekin, Südwand der Punta Rocca",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "erstbegeher": "Heinz Mariacher und Reinhard Schiestl am 11. Juli 1977 (alpinwiki, montagna.tv)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (alpinwiki)",
+   "grad_uiaa": "Fels 6 (VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südwand der Punta Rocca",
+     "lat": 46.4318,
+     "lon": 11.856,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (Harlekin)",
+     "lat": 46.43311,
+     "lon": 11.85591,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Harlekin)",
+     "lat": 46.43402,
+     "lon": 11.85584,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nicht beschrieben",
+     "von_z": 2540,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    },
+    {
+     "name": "Obere Wand, nicht beschrieben",
+     "von_z": 2900,
+     "bis_z": 3309,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "offen": "Nur der Name ist belegt. Kein Verlauf und keine Länge gefunden, die beiden Seiten nennen nur Jahr, Partner und Grad. Alpinwiki ordnet die Route der Marmolada di Rocca zu, die Linie in dieser Datei ist ein Platzhalter über die Wand der Punta Rocca und deshalb nur geschätzt",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada d'Ombretta Alì Babà Giordani Zenatti Cipriani Hatschi Bratschi Harlekin Vogelwild Zulum Babalù La Mancha Abrakadabra",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_HATSCHI_BRATSCHI",
+   "name": "Hatschi Bratschi, Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": "Heinz Mariacher mit Luggi Rieser und Reinhard Schiestl am 25. November 1978 (alpinwiki, montagna.tv)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (alpinwiki)",
+   "grad_uiaa": "Fels 6 (VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südwand östlich der Don-Quixote-Linie",
+     "lat": 46.431,
+     "lon": 11.873,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (Hatschi Bratschi)",
+     "lat": 46.43238,
+     "lon": 11.87152,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nicht beschrieben",
+     "von_z": 2480,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    },
+    {
+     "name": "Obere Wand, nicht beschrieben, höchster Grad VI",
+     "von_z": 2850,
+     "bis_z": 3230,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Nur der Name ist belegt. Alpinwiki nennt die Marmolada di Penia, die Reihenfolge der Routen auf dem Topo-Bild von planetmountain (Nummer 24) legt sie zwischen Pisoni-Castiglioni und Specchio di Sara in die Ombretta-Wand. Welche stimmt, ist nicht geklärt. Verlauf und Länge nicht gefunden, die Linie hier ist ein Platzhalter über die Wand der Punta Ombretta Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada d'Ombretta Alì Babà Giordani Zenatti Cipriani Hatschi Bratschi Harlekin Vogelwild Zulum Babalù La Mancha Abrakadabra",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_SCHWALBENSCHWANZ",
+   "name": "Schwalbenschwanz (Coda di rondine), Südwand der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Reinhard Schiestl und Ludwig (Luggi) Rieser am 19. November 1978 laut Blog und 1978 laut planetmountain. Mariacher fügte 1979 und 1980 Varianten in der oberen Wand hinzu (alpinwiki), der Blog nennt im Text den 20. November 1979",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (Originalweg VII-, übliche Variante VI), verlangt VI (planetmountain), 750 m, 19 Seillängen; Blog VII-",
+   "grad_uiaa": "Fels 6 (VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts der Don-Quixote-Linie, unter einer schrägen kleinen Rinne (rund 1 Stunde vom Rif. Falier)",
+     "lat": 46.4306,
+     "lon": 11.87,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch durch die Dachzone unter dem mittleren Band",
+     "lat": 46.43133,
+     "lon": 11.86989,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band (Cengia mediana)",
+     "lat": 46.43218,
+     "lon": 11.86975,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Wasserstreifen und Rampe",
+     "lat": 46.43282,
+     "lon": 11.86965,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange schräge Rinne rechts des Pfeilers",
+     "lat": 46.43346,
+     "lon": 11.86955,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Raue graue Platten, 3. Seillänge Beginn der unteren Variante",
+     "von_z": 2480,
+     "bis_z": 2650,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/schwalbenschwanz-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Dachzone unter dem Band mit dem charakteristischen Loch, Umgehung 6+",
+     "von_z": 2650,
+     "bis_z": 2850,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/schwalbenschwanz-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Obere Wand beiderseits eines schwarzen Streifens, Tendenz zu Kaminen",
+     "von_z": 2850,
+     "bis_z": 3150,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/schwalbenschwanz-marmolada-d-ombretta.html"
+    },
+    {
+     "name": "Lange schräge Rinne rechts des Pfeilers bis zum Ausstieg",
+     "von_z": 3150,
+     "bis_z": 3230,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/schwalbenschwanz-marmolada-d-ombretta.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/schwalbenschwanz-marmolada-d-ombretta.html",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.heinzmariacher.com/marmolada.html"
+   ],
+   "offen": "Jahr schwankt (1978 planetmountain und Blog-Liste, 1979 im Blog-Text, Varianten 1979 und 1980 bei alpinwiki). Der Blog nennt den Originalweg VII-, planetmountain VI als verlangt. Planetmountain nennt eine Umgehung 6+ am Dach. Abstieg in zwei Abseilen zu je 50 m auf den Gletscher und dann über die Piste. Das Loch durch die Dachzone ist am Anfang des Sommers manchmal mit Eis verstopft (Kommentar auf planetmountain) Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Abruf https://www.planetmountain.com/en/routes/schwalbenschwanz-marmolada-d-ombretta.html",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_SOUTHEAST_PILLAR_VOGELWILD",
+   "name": "Vogelwild, Südostpfeiler der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Heinz Mariacher mit Luggi Rieser und Luisa Iovane am 7. Juli 1979 (alpinwiki, montagna.tv). Die Topo-Bildunterschrift von planetmountain nennt sie Vogelwind",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII- (alpinwiki)",
+   "grad_uiaa": "Fels 7 (VII-)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Südostpfeiler der Marmolada d'Ombretta",
+     "lat": 46.4306,
+     "lon": 11.876,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte (Vogelwild)",
+     "lat": 46.43218,
+     "lon": 11.87304,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler, nicht beschrieben",
+     "von_z": 2480,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    },
+    {
+     "name": "Oberer Pfeiler und Ausstieg, nicht beschrieben, Grad VII-",
+     "von_z": 2850,
+     "bis_z": 3230,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Nur der Name ist belegt. Verlauf und Länge nicht gefunden. Die Linie ist ein Platzhalter über den Südostpfeiler. Der Name steht auf dem Topo-Bild als Vogelwind (Nummer 32), montagna.tv schreibt Vogelwield Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada d'Ombretta Alì Babà Giordani Zenatti Cipriani Hatschi Bratschi Harlekin Vogelwild Zulum Babalù La Mancha Abrakadabra",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_ZULUM_BABALU",
+   "name": "Zulum Babalù, Südwand der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Heinz Mariacher am 28. Juli 1979, nach montagna.tv mit Egon Wurm (alpinwiki, montagna.tv)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI- (alpinwiki)",
+   "grad_uiaa": "Fels 5 (VI- liegt knapp unter VI)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südwand der Marmolada d'Ombretta",
+     "lat": 46.4306,
+     "lon": 11.871,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (Zulum Babalù)",
+     "lat": 46.43223,
+     "lon": 11.87001,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nicht beschrieben",
+     "von_z": 2480,
+     "bis_z": 2850,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    },
+    {
+     "name": "Obere Wand, nicht beschrieben, Grad VI-",
+     "von_z": 2850,
+     "bis_z": 3230,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "offen": "Nur der Name ist belegt. Verlauf und Länge nicht gefunden, die Linie ist ein Platzhalter über die Ombretta-Wand. VI- ist hier Wert 5 gesetzt, weil die Umrechnung für VI- einen Grad unter VI vorsieht Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada d'Ombretta Alì Babà Giordani Zenatti Cipriani Hatschi Bratschi Harlekin Vogelwild Zulum Babalù La Mancha Abrakadabra",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_ABRAKADABRA",
+   "name": "Abrakadabra, Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Heinz Mariacher, nach montagna.tv mit Luisa Iovane, 1980 (alpinwiki, montagna.tv). Mariacher selbst nennt in seinem Text das Jahr 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII (alpinwiki)",
+   "grad_uiaa": "Fels 7 (VII)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südwand zwischen Punta Rocca und Punta Ombretta",
+     "lat": 46.4318,
+     "lon": 11.859,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (Abrakadabra)",
+     "lat": 46.43318,
+     "lon": 11.85732,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nicht beschrieben",
+     "von_z": 2500,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    },
+    {
+     "name": "Obere Wand, nicht beschrieben, Grad VII",
+     "von_z": 2900,
+     "bis_z": 3309,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/",
+    "https://www.heinzmariacher.com/marmolada.html",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr widersprüchlich, alpinwiki und montagna.tv nennen 1980, Mariachers eigener Text 1981 (hier steht 1980). Verlauf und Länge nicht gefunden, die Wandlage ist aus der Reihenfolge des Topo-Bildes (Nummer 14, zwischen Gran Diedro und Ideale) geschätzt",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada d'Ombretta Alì Babà Giordani Zenatti Cipriani Hatschi Bratschi Harlekin Vogelwild Zulum Babalù La Mancha Abrakadabra",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.heinzmariacher.com/marmolada.html",
+    "Abruf https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_LA_MANCHA",
+   "name": "La Mancha, Südwand der Punta Ombretta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Heinz Mariacher mit Luisa Iovane am 23. August 1981, nach montagna.tv auch mit Reinhard Schiestl und Manfred Ruf (alpinwiki, montagna.tv)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (alpinwiki)",
+   "grad_uiaa": "Fels 6 (VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südwand der Marmolada d'Ombretta",
+     "lat": 46.4306,
+     "lon": 11.868,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (La Mancha)",
+     "lat": 46.43223,
+     "lon": 11.86815,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Ombretta",
+     "lat": 46.4339,
+     "lon": 11.8683,
+     "z": 3230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nicht beschrieben",
+     "von_z": 2480,
+     "bis_z": 2850,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    },
+    {
+     "name": "Obere Wand, nicht beschrieben, höchster Grad VI",
+     "von_z": 2850,
+     "bis_z": 3230,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "offen": "Nur der Name ist belegt. Verlauf und Länge nicht gefunden, die Linie ist ein Platzhalter über die Ombretta-Wand. Der Name erinnert an Don Quixote, ob die Route in dessen Nähe liegt, ist nicht belegt Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada d'Ombretta Alì Babà Giordani Zenatti Cipriani Hatschi Bratschi Harlekin Vogelwild Zulum Babalù La Mancha Abrakadabra",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.montagna.tv/244339/heinz-mariacher/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTH_FACE_VIA_OMBRELLO",
+   "name": "Via Ombrello, Südwand der Punta Penia",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": "Heinz Mariacher mit Luggi Rieser (Ludwig Rieser) am 13. Februar 1982, im Winter (alpinwiki, montagna.tv, planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6° (planetmountain Topo-Liste, Italienische Skala), alpinwiki nennt keinen Grad",
+   "grad_uiaa": "Fels 6 (6. Grad, nach UIAA VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südwand der Punta Penia rechts der Micheluzzi-Linie",
+     "lat": 46.432,
+     "lon": 11.8515,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand (Via Ombrello)",
+     "lat": 46.4331,
+     "lon": 11.85128,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Via Ombrello)",
+     "lat": 46.43399,
+     "lon": 11.8511,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nicht beschrieben",
+     "von_z": 2640,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel, nicht beschrieben, Grad 6 (Italienische Skala)",
+     "von_z": 2950,
+     "bis_z": 3343,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/46655"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "https://www.montagna.tv/244339/heinz-mariacher/",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Alpinwiki führt zwei Daten (13.02.1982 als Erstbegehung und 13.01.1982 als Winterbegehung), das erste wird übernommen. Verlauf nicht gefunden, die Lage zwischen der Micheluzzi- und der Tomasson-Linie ist aus der Reihenfolge des Topo-Bildes (Nummer 3) geschätzt",
+   "gesucht": [
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=6903",
+    "Abruf https://www.montagna.tv/244339/heinz-mariacher/",
+    "Treffer https://www.planetmountain.com/en/photos/46655"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MARMOLADA_SOUTHWEST_FACE_SOLDA_ROUTE",
+   "name": "Soldà-Conforto, Südpfeiler und Südwestwand der Punta Penia",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Gino Soldà und Umberto Conforto am 29. bis 31. August 1936 (Blog, planetmountain, it.wikipedia). In der Liste steht Franco Soldati, die Quellen nennen Gino Soldà",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VII- frei oder VI mit A1 (Blog, planetmountain), verlangt 6 und A1; 550 m, 15 bis 17 Seillängen (planetmountain), 700 m Entwicklung (it.wikipedia)",
+   "grad_uiaa": "Fels 7 (VII- frei)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Kamin links der Gabrielli-Tafel (10 Minuten vom Passo Ombretta)",
+     "lat": 46.4329,
+     "lon": 11.848,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräger Kamin und erste Überhangzone",
+     "lat": 46.4331,
+     "lon": 11.84834,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand des Südpfeilers",
+     "lat": 46.43367,
+     "lon": 11.84929,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand mit Eis in der Rinne",
+     "lat": 46.43415,
+     "lon": 11.85011,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräger Kamin und Rampe zur ersten Überhangzone",
+     "von_z": 2780,
+     "bis_z": 2850,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solda-conforto-marmolada-punta-penia.html"
+    },
+    {
+     "name": "Mittlere Wand des Südpfeilers über dem Passo Ombretta, schwere Längen oft nass",
+     "von_z": 2850,
+     "bis_z": 3050,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solda-conforto-marmolada-punta-penia.html"
+    },
+    {
+     "name": "Obere Wand mit Verschneidungen, im Spätsommer wegen Eis in der Rinne",
+     "von_z": 3050,
+     "bis_z": 3220,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+    },
+    {
+     "name": "Gratstück zum Gipfel",
+     "von_z": 3220,
+     "bis_z": 3343,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solda-conforto-marmolada-punta-penia.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/solda-conforto-marmolada-punta-penia.html",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://alpinist.com/?p=54694",
+    "https://www.summitpost.org/view_object.php?object_id=150474"
+   ],
+   "offen": "Der Name in der Liste (Franco Soldati) passt zu keiner Quelle. Der Blog nennt den 29. bis 31. August 1936. Alpinist nennt sie eine der schwersten Vorkriegsrouten der Dolomiten. Abstieg über den Westgrat-Klettersteig bis zur Forcella Marmolada und zum Rifugio Contrin (planetmountain). Haken 1 weil der Weg Risse und Verschneidungen folgt. Rang 4, weil zwei Kletterer in einem Zug aufstiegen",
+   "gesucht": [
+    "via Bettega-Tomasson Marmolada Punta Penia descrizione tiri camino cengia 650 m IV+ Soldà Conforto parete sud-ovest 1936",
+    "Marmolada Südwand Tomasson Weg 1901 Bettega Zagonel Beatrice Tomasson Schwierigkeit Verlauf",
+    "Treffer https://www.planetmountain.com/en/routes/solda-conforto-marmolada-punta-penia.html",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MARMOLADA_MICHELUZZI_1929",
+   "name": "Micheluzzi-Südpfeiler der Punta Penia (Erstbegehung 1929)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "erstbegeher": "Luigi Micheluzzi, Roberto Perathoner und Demetrio Christomannos am 6. und 7. September 1929 laut Blog, am 8. und 9. September laut de.wikipedia. Erste vollständige Wiederholung 1932 durch Walter Stösser und Fritz Kast (Blog). de.wikipedia nennt die Erstbegehung umstritten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI- mit A0 oder VI+ (Blog), VI- mit Stellen VI (it.wikipedia), 550 m Höhenunterschied und 700 m Entwicklung, 8 bis 14 Stunden",
+   "grad_uiaa": "Fels 6 (VI-/VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Südpfeiler der Punta Penia über dem Passo Ombretta",
+     "lat": 46.4318,
+     "lon": 11.8497,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": 46.43288,
+     "lon": 11.85005,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Pfeilerwand",
+     "lat": 46.43385,
+     "lon": 11.85036,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Südpfeiler",
+     "von_z": 2620,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+    },
+    {
+     "name": "Mitte des Pfeilers, schwerste Länge VI-",
+     "von_z": 2900,
+     "bis_z": 3150,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+    },
+    {
+     "name": "Obere Pfeilerwand zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3343,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://it.wikipedia.org/wiki/Marmolada"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://de.wikipedia.org/wiki/Marmolata",
+    "https://www.summitpost.org/view_object.php?object_id=150474"
+   ],
+   "offen": "Die Datumsangaben von Blog und de.wikipedia unterscheiden sich um zwei Tage. Die Wiederholung von 1932 gilt als erste vollständige Wiederholung, die Erstbegehung ist umstritten (de.wikipedia). Lage und Höhen der Wegpunkte aus dem Höhenraster geschätzt. Rang 4 weil ein kleines Team in einem Zug aufstieg",
+   "gesucht": [
+    "Marmolada Südwand Tomasson Weg 1901 Bettega Zagonel Beatrice Tomasson Schwierigkeit Verlauf",
+    "via Bettega-Tomasson Marmolada Punta Penia descrizione tiri camino cengia 650 m IV+ Soldà Conforto parete sud-ovest 1936",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada",
+    "Abruf https://de.wikipedia.org/wiki/Marmolata"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MARMOLADA_IDEALE_1964",
+   "name": "Via dell'Ideale (Parete d'Argento) zur Punta Rocca (1964)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": "Armando Aste und Francesco Solina, 24. bis 29. August 1964 (Blog, it.wikipedia)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI mit VII in der Länge der Spreizdübel (it.wikipedia), VII-/A0 oder VII (Blog), 850 m (Blog) bis über 1000 m Höhenunterschied (it.wikipedia)",
+   "grad_uiaa": "Fels 7 (VII)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Via dell'Ideale am Fuß der Silberwand (Parete d'Argento)",
+     "lat": 46.431,
+     "lon": 11.86,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenzone unter den Bohrhaken-Längen",
+     "lat": 46.43243,
+     "lon": 11.85826,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse (Cengia mediana)",
+     "lat": 46.43332,
+     "lon": 11.85717,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Via dell'Ideale)",
+     "lat": 46.43403,
+     "lon": 11.85629,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Silberwand",
+     "von_z": 2300,
+     "bis_z": 2700,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://it.wikipedia.org/wiki/Marmolada"
+    },
+    {
+     "name": "Plattenzone mit den Längen an Spreizdübeln, im Original VII",
+     "von_z": 2700,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://it.wikipedia.org/wiki/Marmolada"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3309,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://it.wikipedia.org/wiki/Marmolada",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://www.planetmountain.com/en/photos/46655"
+   ],
+   "offen": "Nur der Name, das Jahr und die Erstbegeher sind belegt. Die Quellen widersprechen sich bei der Länge (850 m und über 1000 m). Der Gipfel (Punta Rocca) ist aus der Lage der Route in der Topo-Liste (Nummer 15, rechts von Abrakadabra) geschätzt. Das Jahr 1964 liegt nach dem Spielbeginn. Die Route kam erst nach dem Start im Januar 1963 hinzu",
+   "gesucht": [
+    "via Bettega-Tomasson Marmolada Punta Penia descrizione tiri camino cengia 650 m IV+ Soldà Conforto parete sud-ovest 1936",
+    "Marmolada via Specchio di Sara Tempi Modernissimi Sasso delle Undici Larcher Vigiani Zulum Babalù",
+    "Abruf https://it.wikipedia.org/wiki/Marmolada",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MARMOLADA_GOGNA_1970",
+   "name": "Via del Cinquantenario FISI (Gogna), linke Kante der Punta Rocca (1970)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": "Alessandro Gogna, A. Dorigatti, A. Giambisi und B. Allemand im Jahr 1970 (planetmountain, Blog)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schwierigkeit 7, verlangt 6 und A2 (planetmountain), frei bis 6b; Blog VI/A0 oder VII; 800 m, 29 Seillängen",
+   "grad_uiaa": "Fels 6 (6b französisch, frei, Stufe VI)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Gogna-Route links der Tempi Moderni (rund 1 Stunde vom Rif. Falier, nach Westen zur Ecke)",
+     "lat": 46.4318,
+     "lon": 11.854,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Kante der Punta Rocca",
+     "lat": 46.43275,
+     "lon": 11.85454,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse (Cengia mediana)",
+     "lat": 46.43329,
+     "lon": 11.85485,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Kante, lockerer",
+     "lat": 46.43402,
+     "lon": 11.85527,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsplatten nahe der Seilbahn",
+     "lat": 46.43449,
+     "lon": 11.85554,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Rocca",
+     "lat": 46.4347,
+     "lon": 11.8558,
+     "z": 3309,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Folge von Platten, Verschneidungen, Kaminen und Rissen an der linken Kante der Punta Rocca",
+     "von_z": 2540,
+     "bis_z": 2950,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/via-del-cinquantenario-f-i-s-i-gogna-marmolada-punta-rocca.html"
+    },
+    {
+     "name": "Obere Kante mit lockerem Fels",
+     "von_z": 2950,
+     "bis_z": 3250,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/via-del-cinquantenario-f-i-s-i-gogna-marmolada-punta-rocca.html"
+    },
+    {
+     "name": "Ausstiegsplatten nahe der Seilbahn",
+     "von_z": 3250,
+     "bis_z": 3309,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/via-del-cinquantenario-f-i-s-i-gogna-marmolada-punta-rocca.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/via-del-cinquantenario-f-i-s-i-gogna-marmolada-punta-rocca.html",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+   ],
+   "offen": "Das Jahr liegt nach dem Spielbeginn. Die Seite nennt weder Einstieg noch Terrasse klar, eine Leserbemerkung nennt ein Band. Die Seilbahn endet an der Punta Rocca. Wert 6, weil die Seite 6b frei nennt und VI/A0 für die verlangte Stelle. Lage der Wegpunkte aus dem Höhenraster geschätzt",
+   "gesucht": [
+    "Marmolada Via Vinatzer Messner Punta Rocca 1969 Messner Solo Südwand Verlauf große Terrasse",
+    "Marmolada Mariacher Rieser Via Ombrello Punta Penia 1982 Hatschi Bratschi Harlekin Abrakadabra La Mancha Vogelwild",
+    "Abruf https://www.planetmountain.com/en/routes/via-del-cinquantenario-f-i-s-i-gogna-marmolada-punta-rocca.html",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MARMOLADA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Westgrat-Klettersteig (Hans-Seyffert-Weg) von der Forcella Marmolada",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1898,
+   "erstbegeher": "Hans Seyffert und Eugen Dittmann mit dem Führer Luigi Rizzi am 21. Juli 1898 (de.wikipedia). Die Eisen wurden am 5. August 1903 eröffnet (de.wikipedia, Blog)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klettersteig Stufe B, am Einstieg C (de.wikipedia, bergsteigen.com), Fels erster Grad (Blog), 2 Stunden von der Forcella (Blog)",
+   "grad_uiaa": "Fels 2 (am Klettersteig nach den Eisen und Stufen, geschätzt, erster Grad nach der Quelle)",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Contrin",
+     "lat": 46.4258,
+     "lon": 11.8118,
+     "z": 2016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Marmolada, Beginn des Klettersteigs",
+     "lat": 46.4358,
+     "lon": 11.8444,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfelaufbau",
+     "lat": 46.4352,
+     "lon": 11.848,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Capanna Punta Penia",
+     "lat": 46.4346,
+     "lon": 11.8507,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Contrinhaus zur Forcella Marmolada",
+     "von_z": 2016,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Marmolata"
+    },
+    {
+     "name": "Westgrat-Klettersteig (Hans-Seyffert-Weg) an Eisen und Stiften, Stufe B, Einstieg C",
+     "von_z": 2900,
+     "bis_z": 3320,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    },
+    {
+     "name": "Pfad zur Hütte und Gipfel",
+     "von_z": 3320,
+     "bis_z": 3343,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Marmolata",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/",
+    "https://it.wikipedia.org/wiki/Marmolada"
+   ],
+   "offen": "Der leichteste Weg ist wegen der Spalten am Gletscher der Westgrat. Der Weg begann 1898 ohne Eisen, die heutigen Sicherungen sind von 1903, der Eintrag gilt als Klettersteig. Die Lage der Forcella und des Gratpunkts ist geschätzt. Die Höhe der Forcella Marmolada nennt keine Quelle, sie ist aus dem Höhenraster gelesen. Der erste Grad nach der Quelle ist für Wert 2 etwas zu leicht, 2 entspricht den Stufen B und C mit Eisen. Rang 4 für die Erstbegehung von 1898 (Gruppe mit Führer ohne Fixseile)",
+   "gesucht": [
+    "Marmolada Grohmann 1864 Dimai erste Besteigung Punta Penia Route Gletscher",
+    "Marmolada Südwand Tomasson Weg 1901 Bettega Zagonel Beatrice Tomasson Schwierigkeit Verlauf",
+    "Abruf https://de.wikipedia.org/wiki/Marmolata",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/",
+    "Abruf https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MARMOLADA_ABSTIEG",
+   "name": "Üblicher Abstieg über den Westgrat-Klettersteig zur Forcella Marmolada und zum Rifugio Contrin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1898,
+   "erstbegeher": "Hans Seyffert und Eugen Dittmann mit dem Führer Luigi Rizzi am 21. Juli 1898 (de.wikipedia). Die Eisen wurden am 5. August 1903 eröffnet (de.wikipedia, Blog)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klettersteig Stufe B, am Einstieg C (de.wikipedia, bergsteigen.com), Fels erster Grad (Blog), 2 Stunden von der Forcella (Blog)",
+   "grad_uiaa": "Fels 2 (am Klettersteig nach den Eisen und Stufen, geschätzt, erster Grad nach der Quelle)",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Contrin",
+     "lat": 46.4258,
+     "lon": 11.8118,
+     "z": 2016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Marmolada, Beginn des Klettersteigs",
+     "lat": 46.4358,
+     "lon": 11.8444,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfelaufbau",
+     "lat": 46.4352,
+     "lon": 11.848,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Capanna Punta Penia",
+     "lat": 46.4346,
+     "lon": 11.8507,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Penia",
+     "lat": 46.43459,
+     "lon": 11.8509,
+     "z": 3343,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Contrinhaus zur Forcella Marmolada",
+     "von_z": 2016,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Marmolata"
+    },
+    {
+     "name": "Westgrat-Klettersteig (Hans-Seyffert-Weg) an Eisen und Stiften, Stufe B, Einstieg C",
+     "von_z": 2900,
+     "bis_z": 3320,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    },
+    {
+     "name": "Pfad zur Hütte und Gipfel",
+     "von_z": 3320,
+     "bis_z": 3343,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Marmolata",
+    "https://marmolata.wordpress.com/2015/03/31/100-jahre-marmolada-sudwand/",
+    "https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/",
+    "https://it.wikipedia.org/wiki/Marmolada"
+   ],
+   "offen": "Gleiche Linie wie MM_NEU_MARMOLADA_LEICHTESTER_WEG, im Abstieg. Planetmountain nennt für Südwandrouten der Punta Penia diesen Abstieg (Westgrat bis Forcella Marmolada, dann Pfad zum Rif. Contrin). Für die Routen der Punta Rocca und Ombretta gehen die Gruppen mit der Seilbahn von Malga Ciapela oder über den Gletscher",
+   "gesucht": [
+    "via Bettega-Tomasson Marmolada Punta Penia descrizione tiri camino cengia 650 m IV+ Soldà Conforto parete sud-ovest 1936",
+    "Treffer https://www.planetmountain.com/en/routes/solda-conforto-marmolada-punta-penia.html",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/marmolada-normalweg-punta-penia/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_MARMOLADA_LEICHTESTER_WEG"
+  }
+ ]
+}
