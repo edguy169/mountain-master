@@ -1,4 +1,4 @@
-Mountain Master Konzept v442
+Mountain Master Konzept v443
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P331. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P332. Bei der Ansicht (P24) steht
 der Berg in 3D (P106, P303), die übrigen Seiten sind gezeichnet (P304). Was aus dem alten Regelwerk
 schon übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -16799,7 +16799,7 @@ Bei der Route zählt, wie schwer die Tour wirklich war. Ausgangspunkt ist die sc
 
  Gefahr ab 6 %                                             3
 
- Im Winter über 8.000 m                                    2
+ Im Winter (P332)                                          1, über 8.000 m 2
 
 
 
@@ -16810,11 +16810,14 @@ Bei der Route zählt, wie schwer die Tour wirklich war. Ausgangspunkt ist die sc
  Schon mehrere sind daran gescheitert, bis es             1
  jemand schafft
 
-Aus jeder Gruppe zählt nur die höchste Zeile, bei der Höhe also nie 1 und 2 zusammen. Die Gefahr
-rechnet das Spiel mit einem Kletterer, der die Lawinen, Eis, Steine und Spalten kennt und ausweicht.
-Ohne Seil zählt auch der Absturz mit. Gescheitert gilt auch für eine Bedingung, etwa wenn es im Winter
-noch niemand geschafft hat, obwohl es mehrere versucht haben. Ein Berg ab 7.000 m hat mindestens
-den Bergwert 25, die 14 Achttausender mindestens 50. Fürs Ansehen sind das 50 und 100 (P317).
+Aus jeder Gruppe zählt nur die höchste Zeile, bei der Höhe also nie 1 und 2 zusammen. Beim Winter
+genauso, über 8.000 m sind es 2 und nicht 3. Der Winter ist auch unter 8.000 m echt schwerer, wegen
+Kälte, kurzer Tage und Stürmen, und das gilt für jeden, nicht nur für den Ersten. Der Rekord für den
+Ersten im Winter kommt wie bisher dazu (P332). Die Gefahr rechnet das Spiel mit einem Kletterer, der
+die Lawinen, Eis, Steine und Spalten kennt und ausweicht. Ohne Seil zählt auch der Absturz mit.
+Gescheitert gilt auch für eine Bedingung, etwa wenn es im Winter noch niemand geschafft hat, obwohl
+es mehrere versucht haben. Ein Berg ab 7.000 m hat mindestens den Bergwert 25, die 14 Achttausender
+mindestens 50. Fürs Ansehen sind das 50 und 100 (P317).
 
 Wer an fremden Fixseilen hochgeht, bekommt eine Stufe weniger.
 
@@ -16859,12 +16862,12 @@ Die Stufe gilt nur für diese Rechnung. Die Schwierigkeit einer Stelle am Berg �
  Frei auf der Route, wo es vorher nur mit Haken       1,25 bis 2        1,1 bis 1,5             1
  ging
 
- Frei auf dem Berg, wo vorher alle Haken              1,5 bis 2,25      1,35 bis 1,75           1
- brauchten (P126)
-
 
                                                                                                     301 / 375
  Rekord                                               Erster              Erste Wiederholung     Danach
+
+ Frei auf dem Berg, wo vorher alle Haken              1,5 bis 2,25        1,35 bis 1,75          1
+ brauchten (P126)
 
  Höherer Rang der Expedition als je zuvor auf dem     2                   1,5                    1
  Berg (P126)
@@ -16914,8 +16917,6 @@ wie viele Ende 1962 schon oben waren, stehen in daten/achttausender_zuschlag.jso
 
 Direttissima (P193). Die erste direkte Linie durch eine Wand ist mehr wert als eine normale neue Route.
 Sie zählt mal 1,5 obendrauf, zusammen also mal 4,5.
-
-
 
 
                                                                                                      302 / 375
