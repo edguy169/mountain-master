@@ -1,0 +1,2868 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN",
+ "name": "Grand Capucin",
+ "hoehe": 3838,
+ "lat": 45.85208,
+ "lon": 6.89833,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit (roter Mont-Blanc-Granit)",
+   "fest": "fest",
+   "quelle": "https://www.petzl.com/ca/en/sport/we-are-petzl/mountaineering/in-the-footsteps-of-walter-bonatti-on-the-summit-of-the-grand-capucin/PETZL-LEGEND-TOUR--IN-VETTA-AL-GRAND-CAPUCIN-SULLE_SPO_a7CTx000000048TMAQ.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Grand Capucin",
+   "lat": 45.8541,
+   "lon": 6.8943,
+   "z": 3838,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Torino",
+   "lat": 45.8521,
+   "lon": 6.929,
+   "z": 3375,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_TORINO",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "scharte",
+   "name": "Col des Flambeaux",
+   "lat": 45.849,
+   "lon": 6.921,
+   "z": 3400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://planetmountain.com/en/routes/voyage-selon-gulliver-grand-capucin.html"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.838 m aus der Massivliste. Die Koordinaten der Massivliste (45,85208 N, 6,89833 E) liegen im 30-m-Höhengitter etwa 350 m östlich der Gipfelhöhe (Gitter dort 3.557 bis 3.625 m), der Gipfel wurde deshalb auf dem Gitterhöchstpunkt bei 45,8541 N, 6,8943 E (Gitter 3.820 m) gesetzt, die Lage ist geschätzt. Hütte Torino 3.375 m aus daten/lager_und_huetten.json, ihre Lage ist aus der Gitterhöhe geschätzt, der Col des Flambeaux nur aus Gitter und Wegbeschreibung (Planetmountain, Höhe nicht belegt). Die Wandfüße der Ost-, Südost- und Südwand sind aus den Wandhöhen der Quellen abgeleitet und auf einer Linie zum Gipfel angeordnet, das Gitter glättet den Turm stark, die Zwischenpunkte weichen deshalb teils um mehrere hundert Meter vom Gitter ab (nur Hinweis).",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Erstbegeher, Jahr und Verlauf von Triple Directe und Alta Tension (nur Name, Suchen ohne Treffer). Tabou, Week-End in Transylvania und Bonne Éthique führen die gelesenen Quellen (Gulliver, Alpine Journal 1993) an der Chandelle du Tacul und am Trident du Tacul, nicht am Grand Capucin, daten/routen.json ordnet sie der Ostwand zu, die Einträge bleiben deshalb nur mit dem Namen. Écho des Alpages ohne Erstbegeher und Jahr. Die Erstbesteigung des Berges am 24. Juli 1924 durch Adolphe und Henry Rey mit Louis Lanier (SummitPost), die Zweitbesteigung 1929, die Gervasutti-Salomone-Route von 1946, die Nordwand von 1955 (Berardini, Paragot) und die Variante Panoramix (SummitPost, Sommer 1962 mit Dalphin und anderen, VII/A2) wurden nicht als Routen aufgenommen, weil ihr Verlauf in den gelesenen Quellen nicht steht. Die Verteilung der Schwierigkeiten auf die Abschnitte ist bei allen Routen geschätzt, die Quellen nennen nur die Höchstwerte. Camptocamp und Mont Blanc Lines waren nicht abrufbar, weil ihre Adressen in keinem Suchergebnis standen.",
+ "routen": [
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_VOIE_DES_SUISSES_SWISS_ROUTE",
+   "name": "Voie des Suisses (Südwand, Swiss Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Claude Asper, Marcel Bron, Mario Grossi und Marcel Morel, 24. bis 26. Juli 1956",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, III/IV/V/VI/A1/A2 (SummitPost)",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Voie des Suisses",
+     "lat": 45.853,
+     "lon": 6.8993,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voie des Suisses",
+     "lat": 45.85355,
+     "lon": 6.8968,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3538,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Platten und Verschneidung, III bis V",
+     "von_z": 3538,
+     "bis_z": 3640,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Verschneidung, VI und A1",
+     "von_z": 3640,
+     "bis_z": 3740,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Risse mit künstlicher Kletterei, A2",
+     "von_z": 3740,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152",
+    "https://www.gulliver.it/?p=494059",
+    "https://mountainproject.com/route/115457857/le-voyage-selon-gulliver-4-pitches-of-elixir-dastaroth",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770",
+    "Abruf https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152"
+   ],
+   "offen": "Erstbegehung vom 24. bis 26. Juli 1956 durch Claude Asper, Marcel Bron, Mario Grossi und Marcel Morel (SummitPost, Bewertung III/IV/V/VI/A1/A2/TD+, 300 m, drei Tage). Heute frei geklettert 6a+, obligatorisch 5c (Gulliver). Die Route teilt den Zustieg mit der Voyage selon Gulliver und steht am Standplatz unter der Südwand (Mountain Project). Die Verteilung der Schwierigkeiten auf die Abschnitte ist geschätzt, die Quellen nennen nur die Höchstwerte der ganzen Route. Der Wandfuß liegt aus der Wandhöhe von 300 m bei 3.538 m, Lage der Punkte geschätzt. Der Zustieg über den Col des Flambeaux geht zwischen Hütte und Gletscher ein Stück runter."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_BONATTI_GHIGO_ROUTE",
+   "name": "Bonatti-Ghigo (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Walter Bonatti und Luciano Ghigo, 20. bis 23. Juli 1951",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, IV/V+/VII/A1/A2/A3 (SummitPost)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Bonatti-Ghigo",
+     "lat": 45.8541,
+     "lon": 6.90144,
+     "z": 3438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Bonatti-Ghigo",
+     "lat": 45.8541,
+     "lon": 6.89787,
+     "z": 3638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3438,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Zentraler Riss, V+ und A1",
+     "von_z": 3438,
+     "bis_z": 3540,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Großes Dach und überhängende Passagen, A3",
+     "von_z": 3540,
+     "bis_z": 3640,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Große Bänder (Cengia), Gehgelände",
+     "von_z": 3640,
+     "bis_z": 3700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Rissfolge, VII und A2",
+     "von_z": 3700,
+     "bis_z": 3800,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 3800,
+     "bis_z": 3838,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152",
+    "https://www.montagna.tv/164371/walter-bonatti-e-luciano-ghigo-sul-grand-capucin-un-incontro-tra-estremi/",
+    "https://www.wikipedia.org/wiki/Walter_Bonatti",
+    "https://www.petzl.com/ca/en/sport/we-are-petzl/mountaineering/in-the-footsteps-of-walter-bonatti-on-the-summit-of-the-grand-capucin/PETZL-LEGEND-TOUR--IN-VETTA-AL-GRAND-CAPUCIN-SULLE_SPO_a7CTx000000048TMAQ.html",
+    "https://www.mountainproject.com/route/115452902/bonatti-ghigo?print=1",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Via Bonatti-Ghigo Grand Capucin 1950 tentativo Bonatti Ghigo parete est storia",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770",
+    "Abruf https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152",
+    "Abruf https://www.montagna.tv/164371/walter-bonatti-e-luciano-ghigo-sul-grand-capucin-un-incontro-tra-estremi/"
+   ],
+   "offen": "Erstbegehung vom 20. bis 23. Juli 1951 durch Walter Bonatti und Luciano Ghigo (SummitPost, montagna.tv, Wikipedia), Petzl nennt den 21. bis 23. Juli, der Gipfel wurde am 23. Juli um 14.30 Uhr erreicht (montagna.tv). Bewertung IV/V+/VII/A1/A2/A3/TD+, 400 m (SummitPost), Mountain Project nennt 273 m und 15 Seillängen, IV, frei 5.12a/b. Wichtige Stellen sind das große Dach, ein Band, eine Rissfolge und ein überhängender Teil (montagna.tv). Am 22. Juli riss ein Haken, Bonatti stürzte und fing sich an einem Granitvorsprung, die Nacht danach verbrachten die beiden im Biwak in Schnee. Frühere Versuche siehe ATTEMPT_GRAND_CAPUCIN_1950_010. Die Verteilung der Schwierigkeiten auf die Abschnitte und die Höhen der Stellen sind geschätzt, nur die Höchstwerte stammen aus den Quellen. Der Zustieg geht über den Col des Flambeaux ein Stück runter."
+  },
+  {
+   "id": "ATTEMPT_GRAND_CAPUCIN_1950_010",
+   "name": "Versuch 1950 an der Ostwand (Bonatti, Barzaghi)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1950,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Walter Bonatti und Camillo Barzaghi, 24. Juli 1950",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Versuch 1950",
+     "lat": 45.8541,
+     "lon": 6.90141,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt Versuch 1950 (geschätzt, nur einige zehn Meter)",
+     "lat": 45.8541,
+     "lon": 6.90069,
+     "z": 3480,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/164371/walter-bonatti-e-luciano-ghigo-sul-grand-capucin-un-incontro-tra-estremi/"
+    },
+    {
+     "name": "Mittlerer Riss, wenige Dutzend Meter bis zum Sturm",
+     "von_z": 3440,
+     "bis_z": 3480,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/164371/walter-bonatti-e-luciano-ghigo-sul-grand-capucin-un-incontro-tra-estremi/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montagna.tv/164371/walter-bonatti-e-luciano-ghigo-sul-grand-capucin-un-incontro-tra-estremi/",
+    "https://www.wikipedia.org/wiki/Walter_Bonatti",
+    "https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Via Bonatti-Ghigo Grand Capucin 1950 tentativo Bonatti Ghigo parete est storia",
+    "Abruf https://www.montagna.tv/164371/walter-bonatti-e-luciano-ghigo-sul-grand-capucin-un-incontro-tra-estremi/",
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth"
+   ],
+   "offen": "Montagna.tv nennt den 24. Juli 1950, Bonatti stieg mit einem Freund über die Randspalte und gerade in den mittleren Riss, nach wenigen Dutzend Metern kam ein Sturm, die Gruppe stieg ab und biwakierte am Col des Flambeaux nahe der Hütte Torino, Bonatti stürzte auf der Nordseite im Schnee. Wikipedia nennt als Partner Camillo Barzaghi, die beiden kamen nach einigen Seillängen nicht weiter, danach folgte drei Wochen später ein zweiter Versuch (der Wortlaut war nur als Ausschnitt lesbar). Die Höhe des Umkehrpunkts ist aus Wortlaut geschätzt. SummitPost kennt vor 1951 keine Versuche an der Ostwand, die Bildunterschrift dort nennt 1950 für die Bonatti-Route."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_O_SOLE_MIO",
+   "name": "O Sole Mio (Südsüdwestpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Michel Piola und Pierre-Alain Steiner, 21. und 22. April 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, VI/A0 (SummitPost), 6c, 6a+ obligatorisch (Gulliver)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß O Sole Mio",
+     "lat": 45.8531,
+     "lon": 6.8983,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte O Sole Mio",
+     "lat": 45.85342,
+     "lon": 6.897,
+     "z": 3669,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Seillängen 1 und 2, 4+ und 5+",
+     "von_z": 3500,
+     "bis_z": 3560,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Seillängen 3 bis 5, 6b+ und 6b",
+     "von_z": 3560,
+     "bis_z": 3620,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Seillängen 6 und 7, 6c mit Dach und Riss",
+     "von_z": 3620,
+     "bis_z": 3720,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Seillängen 8 bis 11, 6a bis 4",
+     "von_z": 3720,
+     "bis_z": 3838,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://www.gulliver.it/?p=240739",
+    "https://www.gulliver.it/?p=494059",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.gulliver.it/?p=240739",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung am 21. und 22. April 1984 durch Michel Piola und Pierre-Alain Steiner (SummitPost, thecrag nennt 1984 Piola und Steiner), VI/A0/ED. SummitPost gibt 250 m am Südsüdwestpfeiler, Gulliver gibt 350 m Kletterlänge in 11 Seillängen, Basis auf 3.500 m, Südseite, 6c im Maximum und 6a+ obligatorisch, Seillängen 4+, 5+, 6b+, 5+, 6b, 5+, 6c, 6a, 6a, 4, 4. Der Einstieg liegt links im Schneecouloir zwischen Grand Capucin und Trident, etwas links der großen Verschneidung am Einstieg der Voie des Suisses, die Route endet am Gipfel (Gulliver). Der obere Teil dient der Voie des Suisses oft als Ausstieg (Mountain Project). Als Wandfuß ist 3.500 m nach Gulliver gesetzt, die Lage der Punkte ist geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_VOYAGE_SELON_GULLIVER",
+   "name": "Voyage selon Gulliver (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pierre-Alain Steiner und Michel Piola, 18. und 19. Juli 1982",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI/A0 (SummitPost), ED, 7a+ (Planetmountain)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Voyage selon Gulliver",
+     "lat": 45.853,
+     "lon": 6.8993,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voyage selon Gulliver",
+     "lat": 45.85355,
+     "lon": 6.8968,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3538,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/voyage-selon-gulliver-grand-capucin.html"
+    },
+    {
+     "name": "Plattenzone",
+     "von_z": 3538,
+     "bis_z": 3680,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/voyage-selon-gulliver-grand-capucin.html"
+    },
+    {
+     "name": "Schlüsselseillängen, 7a+",
+     "von_z": 3680,
+     "bis_z": 3770,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/voyage-selon-gulliver-grand-capucin.html"
+    },
+    {
+     "name": "Kamin und Gipfelseillängen, V",
+     "von_z": 3770,
+     "bis_z": 3838,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/voyage-selon-gulliver-grand-capucin.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/voyage-selon-gulliver-grand-capucin.html",
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://mountainproject.com/route/115457857/le-voyage-selon-gulliver-4-pitches-of-elixir-dastaroth",
+    "https://www.gulliver.it/?p=494059",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung am 18. und 19. Juli 1982 durch Pierre-Alain Steiner und Michel Piola (SummitPost), Planetmountain nennt Michel Piola und Patrick Steiner im Juli 1982, VI/A0/ED+, 300 m. Planetmountain gibt ED und 7a+ im Maximum, Mountain Project nennt 7b. Der Einstieg liegt über einen Stand der Voie des Suisses und ein Band zum Rand der Ostwand, die Route endet in einem Kamin und zwei leichten Seillängen zum Gipfel (Mountain Project). Die Verteilung der Schwierigkeiten ist geschätzt, Gulliver nennt als Seite Süd, Mountain Project die Ostwand."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_ELIXIR_D_ASTAROTH",
+   "name": "Elixir d’Astaroth (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Michel Piola, Pierre-Alain Steiner und Romain Vogler, 18. bis 20. August 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI/A2 (SummitPost), 7a+ (Planetmountain)",
+   "grad_uiaa": "VIII, A2",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Elixir d’Astaroth",
+     "lat": 45.85338,
+     "lon": 6.90107,
+     "z": 3438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Elixir d’Astaroth",
+     "lat": 45.85374,
+     "lon": 6.89769,
+     "z": 3638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3438,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Untere Risse mit Abseilstand, A2",
+     "von_z": 3438,
+     "bis_z": 3560,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Dächer und Bänder, A2",
+     "von_z": 3560,
+     "bis_z": 3690,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Durchgehende Rissfolge, 7a+",
+     "von_z": 3690,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://www.summitpost.org/view_object.php?object_id=150273",
+    "https://planetmountain.com/en/routes/voyage-selon-gulliver-grand-capucin.html",
+    "https://www.gulliver.it/?p=492713",
+    "https://www.gulliver.it/?p=494059",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung vom 18. bis 20. August 1981 durch Michel Piola, Pierre-Alain Steiner und Romain Vogler (SummitPost), VI/A2/ED+, 400 m. Planetmountain nennt ED+ und 7a+ im Maximum mit A2, die direkteste Linie an der senkrechten Wand. Gulliver nennt die Verbindung von Teilen mehrerer Routen als ursprünglich und beschreibt die Écho des Alpages 20 bis 30 m rechts. Die Verteilung der Schwierigkeiten auf die Abschnitte und die Höhen sind geschätzt. SummitPost nennt in einer älteren Fassung den Namen Blue Route und die Bewertung ED+/6A/A2."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_DIRECTE_DES_CAPUCINES",
+   "name": "Directe des Capucins (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Eric Belin, Jean-Marc Boivin und Martial Moioli, 9. und 10. Juli 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, VI/A0 (SummitPost)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Directe des Capucins",
+     "lat": 45.8541,
+     "lon": 6.90144,
+     "z": 3438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Directe des Capucins",
+     "lat": 45.8541,
+     "lon": 6.89787,
+     "z": 3638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3438,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Untere Risse",
+     "von_z": 3438,
+     "bis_z": 3560,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Mittlere Verschneidung",
+     "von_z": 3560,
+     "bis_z": 3700,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Breite Risse bis zum Gipfel",
+     "von_z": 3700,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 231-247 Alps.pdf",
+    "https://www.planetmountain.com/en/routes/eau-et-gaz-a-toutes-les-etages-grand-capucin.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung am 9. und 10. Juli 1983 durch Eric Belin, Jean-Marc Boivin und Martial Moioli (SummitPost), VI/A0/ED, 400 m, SummitPost schreibt den Namen Directe des Capucins. Das Alpine Journal 1993 nennt 14 Seillängen, breite Risse und wenig feste Sicherung, Planetmountain warnt bei Eau et gaz vor dem Ausstieg der Directe, dessen Risse oft von Schnee und Eis gefüllt sind. Die Verteilung der Schwierigkeiten ist geschätzt, die Quellen nennen kein freies Grad."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_TRIPLE_DIRECTE",
+   "name": "Triple Directe (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Triple Directe (nur vermutet)",
+     "lat": 45.8541,
+     "lon": 6.90123,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Triple Directe (Lage nur vermutet)",
+     "lat": 45.8539,
+     "lon": 6.8944,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150273"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150273"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150273",
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Grand Capucin \"Triple Directe\" OR \"Alta Tension\" OR \"Voie Petit\" Bodet 1997 face est",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt sie nur als Beispiel für die anspruchsvollen Routen nach 1981, die Seite SummitPost-Gesamtübersicht gibt weder Wand noch Erstbegeher noch Grad. Die Suchen nach dem Namen brachten nichts, Lage und Werte sind geschätzt, das Jahr 1980 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_SOURIRE_DE_L_T",
+   "name": "Sourire de l’été (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gaetano und Romain Vogler, 24. und 25. August 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI/A2 (SummitPost)",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Sourire de l’été",
+     "lat": 45.853,
+     "lon": 6.8993,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Sourire de l’été",
+     "lat": 45.85355,
+     "lon": 6.8968,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3538,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Platten",
+     "von_z": 3538,
+     "bis_z": 3680,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Überhang, A2",
+     "von_z": 3680,
+     "bis_z": 3770,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Risse zum Gipfel",
+     "von_z": 3770,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://www.gulliver.it/?p=494059",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung am 24. und 25. August 1981 durch Gaetano und Romain Vogler (SummitPost), VI/A2/ED+, 300 m. Die Quellen nennen kein freies Grad. Sie teilt den Zustieg mit Voie des Suisses, De fil en aiguille und Voyage selon Gulliver (thecrag). Die Verteilung der Schwierigkeiten ist geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_DIRECT",
+   "name": "Via Lecco (Ragni-Route, Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Aldo Anghileri, Pino Negri, Guerrino Cariboni, Casimiro Ferrari und Carlo Mauri, 29. Juni bis 1. Juli 1968",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, V+/VI/VII/A1/A2 (SummitPost), 7a (Gulliver)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Via Lecco",
+     "lat": 45.85356,
+     "lon": 6.89938,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Via Lecco",
+     "lat": 45.85383,
+     "lon": 6.89684,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3538,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Untere Risse, V+ und A1",
+     "von_z": 3538,
+     "bis_z": 3600,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Überhänge und Dächer, A2",
+     "von_z": 3600,
+     "bis_z": 3720,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Verschneidung, VII",
+     "von_z": 3720,
+     "bis_z": 3838,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://planetmountain.com/en/routes/l-or-du-temps-grand-capucin.html",
+    "https://www.gulliver.it/?p=494059",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung vom 29. Juni bis 1. Juli 1968 durch Aldo Anghileri und Pino Negri, die Gruppe mit Guerrino Cariboni, Casimiro Ferrari und Carlo Mauri stieg am 30. Juni bis 1. Juli auf (SummitPost), V+/VI/VII/A1/A2/ED, 300 m, als Parete SE geführt. Planetmountain und Gulliver nennen sie die Ragni-Route, Gulliver Via dei Ragni, 7a, 6b obligatorisch. Die Verteilung der Schwierigkeiten ist geschätzt. daten/routen.json führt sie unter East Face Direct."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_VOIE_PETIT",
+   "name": "Voie Petit (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Arnaud Petit, Stéphanie Bodet, Pascal Gaudin und Jean-Paul Petit, 1997",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8b, 7b obligatorisch (Planetmountain, daten)",
+   "grad_uiaa": "XI-",
+   "wert_fels": 9,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Voie Petit",
+     "lat": 45.8541,
+     "lon": 6.9023,
+     "z": 3388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voie Petit",
+     "lat": 45.8541,
+     "lon": 6.89832,
+     "z": 3613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3388,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/voie-petit-grand-capucin-monte-bianco.html"
+    },
+    {
+     "name": "Untere Seillängen, 7b",
+     "von_z": 3388,
+     "bis_z": 3560,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/voie-petit-grand-capucin-monte-bianco.html"
+    },
+    {
+     "name": "Schlüsselseillänge 8a+/8b",
+     "von_z": 3560,
+     "bis_z": 3680,
+     "baustein": "Riss",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/voie-petit-grand-capucin-monte-bianco.html"
+    },
+    {
+     "name": "Obere Seillängen, 7c+ und 8a",
+     "von_z": 3680,
+     "bis_z": 3800,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/voie-petit-grand-capucin-monte-bianco.html"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 3800,
+     "bis_z": 3838,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/voie-petit-grand-capucin-monte-bianco.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/voie-petit-grand-capucin-monte-bianco.html",
+    "https://gripped.com/?p=54697",
+    "https://alpinist.com/?p=57621",
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Grand Capucin \"Triple Directe\" OR \"Alta Tension\" OR \"Voie Petit\" Bodet 1997 face est",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung 1997 durch Arnaud Petit, Stéphanie Bodet, Pascal Gaudin und Jean-Paul Petit mit Hilfe von künstlicher Kletterei an den steilsten Stellen (Gripped, Planetmountain, Alpinist), 450 m, links der Bonatti-Route. Erste freie Begehung am 17. Juli 2005 durch Alexander Huber (Planetmountain, Alpinist), 8b mit 7b obligatorisch (daten). Planetmountain führt 14 Seillängen von 6a bis 8a+/8b, Gripped und Huber nennen 16. Erste Solobegehung am 24. und 25. Juni 2025 durch Siebe Vanhee (Planetmountain). Die Verteilung der Schwierigkeiten auf die Abschnitte ist aus der Seillängenliste grob geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_TABOU",
+   "name": "Tabou (nur Name, Chandelle du Tacul)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Tabou (nur vermutet)",
+     "lat": 45.8541,
+     "lon": 6.90123,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Tabou (Lage nur vermutet)",
+     "lat": 45.8539,
+     "lon": 6.8944,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=198785"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=198785"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/?p=198785",
+    "https://www.gulliver.it/?p=494059",
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Nur der Name ist belegt. Gulliver führt eine Via Bonatti-Tabou an der Chandelle du Tacul (Südseite, 6b, obligatorisch 6a, 150 m), nicht am Grand Capucin, daten/routen.json ordnet Tabou der Ostwand des Grand Capucin zu, die Quellen belegen das nicht. Lage und Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_WEEK_END_IN_TRANSYLVANIA",
+   "name": "Week-End in Transylvania (nur Name, Trident du Tacul)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Week-End in Transylvania (nur vermutet)",
+     "lat": 45.8541,
+     "lon": 6.90123,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Week-End in Transylvania (Lage nur vermutet)",
+     "lat": 45.8539,
+     "lon": 6.8944,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=494059"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=494059"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/?p=494059",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 231-247 Alps.pdf",
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Nur der Name ist belegt. Gulliver und das Alpine Journal 1993 führen Week-end in Transylvania an der Südostwand des Trident du Tacul (6b, obligatorisch 6a, 150 m, Winter-Solo durch Jean-Christophe Lafaille am 9. Februar in drei Stunden), nicht am Grand Capucin, daten/routen.json ordnet sie der Ostwand des Grand Capucin zu. Lage und Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_BONNE_ETHIQUE",
+   "name": "Bonne Éthique (nur Name, Trident du Tacul)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Vogler und Amstutz (nach Gulliver, an anderem Berg)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Bonne Éthique (nur vermutet)",
+     "lat": 45.8541,
+     "lon": 6.90123,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Bonne Éthique (Lage nur vermutet)",
+     "lat": 45.8539,
+     "lon": 6.8944,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/tacul-trident-du-bonne-etique"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/tacul-trident-du-bonne-etique"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mono.gulliver.it/itinerari/tacul-trident-du-bonne-etique",
+    "https://www.gulliver.it/?p=268994",
+    "https://www.gulliver.it/?p=494059",
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Nur der Name ist belegt. Gulliver führt Bonne Etique am Trident du Tacul (Südost, 7a, obligatorisch 6a+, 150 m, Erstbegehung durch Vogler und Amstutz 1988, der Trident liegt etwa eine Stunde links des Grand Capucin), nicht am Grand Capucin, daten/routen.json ordnet die Route der Ostwand des Grand Capucin zu. Lage und Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_LECHO_DES_ALPAGES",
+   "name": "Écho des Alpages (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+, 6b obligatorisch (Gulliver)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Écho des Alpages",
+     "lat": 45.85338,
+     "lon": 6.90107,
+     "z": 3438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Écho des Alpages",
+     "lat": 45.85374,
+     "lon": 6.89769,
+     "z": 3638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3438,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=492713"
+    },
+    {
+     "name": "Untere Risse, 7a",
+     "von_z": 3438,
+     "bis_z": 3580,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=492713"
+    },
+    {
+     "name": "Drei Seillängen 7a und 7a+, wie in Voyage",
+     "von_z": 3580,
+     "bis_z": 3720,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=492713"
+    },
+    {
+     "name": "Obere Risse, Abseilstände am Gipfel",
+     "von_z": 3720,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=492713"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/?p=492713",
+    "https://www.gulliver.it/?p=494059",
+    "https://mountainproject.com/route/115457857/le-voyage-selon-gulliver-4-pitches-of-elixir-dastaroth",
+    "https://www.planetmountain.com/en/news/alpinism/lor-du-temps-new-climb-up-grand-capucin-by-arnaud-petit-and-nina-caprez.html",
+    "https://www.petzl.com/FR/fr/Sport/Actu/2015-9-15/Vanessa-Francois%C2%A0--de-El-Cap-a-bout-de-bras-au-Grand-Cap--",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Gulliver beschreibt sie als die erste Spalte rechts der Elixir, 20 bis 30 m rechts, 7a+, obligatorisch 6b, Südost. Mountain Project nennt die Abseillinie der Écho des Alpages als Abstieg vom Gipfel. Erstbegeher und Jahr (1988 nach daten/routen.json) stehen in den gelesenen Quellen nicht, die Suche danach brachte nichts. Planetmountain nennt eine Biwakstelle auf der Route, 2015 stieg Vanessa François mit Liv Sansoz und anderen auf dieser Route auf den Gipfel (Petzl). Die Verteilung der Schwierigkeiten und die Länge (nach Elixir) sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_LOR_DU_TEMPS",
+   "name": "L’Or du Temps (Südwand, Start an der Bonatti-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Nina Caprez und Arnaud Petit, 13. bis 15. August 2017",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a (Seillängenliste Planetmountain), 7c+ (Photo-Seite)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß L’Or du Temps",
+     "lat": 45.8541,
+     "lon": 6.9023,
+     "z": 3368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte L’Or du Temps",
+     "lat": 45.8541,
+     "lon": 6.8985,
+     "z": 3603,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3368,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/l-or-du-temps-grand-capucin.html"
+    },
+    {
+     "name": "Gemeinsamer Beginn mit der Bonatti-Route, 6a",
+     "von_z": 3368,
+     "bis_z": 3480,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/l-or-du-temps-grand-capucin.html"
+    },
+    {
+     "name": "Linkshaltend in der Wand, 7a und 8a",
+     "von_z": 3480,
+     "bis_z": 3600,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/l-or-du-temps-grand-capucin.html"
+    },
+    {
+     "name": "Mittlere Seillängen, 7b und 7c+",
+     "von_z": 3600,
+     "bis_z": 3740,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/l-or-du-temps-grand-capucin.html"
+    },
+    {
+     "name": "Obere Seillängen, 6c+ bis 6a+, Biwakplatz auf der Écho des Alpages",
+     "von_z": 3740,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/l-or-du-temps-grand-capucin.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/l-or-du-temps-grand-capucin.html",
+    "https://www.planetmountain.com/en/news/alpinism/lor-du-temps-new-climb-up-grand-capucin-by-arnaud-petit-and-nina-caprez.html",
+    "https://www.planetmountain.com/it/itinerari/voie-petit-grand-capucin-monte-bianco.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Grand Capucin \"Triple Directe\" OR \"Alta Tension\" OR \"Voie Petit\" Bodet 1997 face est",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung vom 13. bis 15. August 2017 durch Nina Caprez und Arnaud Petit, 470 m, 12 Seillängen mit 6a, 6a, 7a, 6c, 8a, 7b, 6b+, 7c+, 6c+, 7a+, 6c+, 6a+ (Planetmountain), erste freie Begehung am 27. August 2017 durch Pavel Kratochvíl, Róbert Luby und Martin Krasňanský. Die Route teilt den Beginn mit der Bonatti-Route und hält dann nach links, die obere Wand wurde von unten nach oben geklettert und die Nacht auf einem Band der Écho des Alpages verbracht. Planetmountain und UKClimbing nennen die Südwand, daten/routen.json die Ostwand. 27 Bohrhaken, sonst mobile Sicherung. Die Verteilung auf die Abschnitte ist aus der Seillängenliste grob geschätzt, der Wandfuß liegt aus den 470 m bei rund 3.368 m, gesetzt ist der Wandfuß der Ostwand bei 3.368 m. Der Weg geht zwischen Wegpunkten runter."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_PO_ETICOMANIA",
+   "name": "Po-Eticomania (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Fabio Delisi und Enrico Jovane, 1. und 2. August 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII/A2 (SummitPost)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Po-Eticomania",
+     "lat": 45.8541,
+     "lon": 6.90144,
+     "z": 3438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Po-Eticomania",
+     "lat": 45.8541,
+     "lon": 6.89787,
+     "z": 3638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3438,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Untere Risse",
+     "von_z": 3438,
+     "bis_z": 3560,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Mittlere Wand, VII und A2",
+     "von_z": 3560,
+     "bis_z": 3700,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "von_z": 3700,
+     "bis_z": 3838,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Grand Capucin \"Triple Directe\" OR \"Alta Tension\" OR \"Voie Petit\" Bodet 1997 face est",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Po-Eticomania Grand Capucin Delisi Jovane parete est 1986",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung am 1. und 2. August 1986 durch Fabio Delisi und Enrico Jovane (SummitPost), VII/A2, 400 m, Ostwand. daten/routen.json nennt 1989, SummitPost 1986, das Jahr 1986 ist als wahrscheinlich gesetzt, weil die Seite die Daten der Erstbegeher angibt. Die Verteilung der Schwierigkeiten ist geschätzt, die Quellen nennen nur die Höchstwerte. Die Suchen nach dem Namen fanden keine weitere Seite mit Angaben zur Route."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_ALTA_TENSION",
+   "name": "Alta Tension (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Alta Tension (nur vermutet)",
+     "lat": 45.8541,
+     "lon": 6.90105,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Alta Tension (Lage nur vermutet)",
+     "lat": 45.8539,
+     "lon": 6.8944,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3460,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://issuu.com/edizioni_versante_sud/docs/bianco_issuu_eng/s/10700736"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3460,
+     "bis_z": 3800,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://issuu.com/edizioni_versante_sud/docs/bianco_issuu_eng/s/10700736"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://issuu.com/edizioni_versante_sud/docs/bianco_issuu_eng/s/10700736",
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Écho des Alpages Grand Capucin première ouverture 1988 voie face est Alta Tension Triple Directe 1980",
+    "Abruf https://issuu.com/edizioni_versante_sud/docs/bianco_issuu_eng/s/10700736",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Nur der Name ist belegt. Die Versante-Sud-Seite (Issuu) nennt sie nur als Route, mit deren Start eine 14-Seillängen-Route (6a bis 7c, Abstieg durch Abseilen über die Écho des Alpages) beginnt, ohne Wand, Jahr, Erstbegeher oder Grad. Die Suchen danach brachten nichts. Lage und Werte sind geschätzt, das Jahr 1983 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_GRAND_CAPUCIN_EAST_FACE_EAU_ET_GAZ_A_TOUS_LES_ETAGES",
+   "name": "Eau et Gaz à tous les étages (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Marc Boivin, F. Diaferia und Martial Moioli, 28. und 29. Juli 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI+/A3 (SummitPost), 7c, 6b obligatorisch (Planetmountain)",
+   "grad_uiaa": "IX, A3",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Eau et Gaz à tous les étages",
+     "lat": 45.8541,
+     "lon": 6.90144,
+     "z": 3438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Eau et Gaz à tous les étages",
+     "lat": 45.8541,
+     "lon": 6.89787,
+     "z": 3638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3438,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Gemeinsame Seillänge mit der Bonatti-Route, 40 m Wand",
+     "von_z": 3438,
+     "bis_z": 3500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Mittlere Wand, A3 und 7c",
+     "von_z": 3500,
+     "bis_z": 3640,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Obere Risse, 6b obligatorisch",
+     "von_z": 3640,
+     "bis_z": 3760,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Ausstieg nicht über die Directe des Capucins, Risse sind oft verschneit",
+     "von_z": 3760,
+     "bis_z": 3838,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://www.planetmountain.com/en/routes/eau-et-gaz-a-toutes-les-etages-grand-capucin.html",
+    "https://www.gulliver.it/?p=494059",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Erstbegehung am 28. und 29. Juli 1984 durch Jean-Marc Boivin, F. Diaferia und Martial Moioli (SummitPost), VI+/A3/ED+, 400 m. Planetmountain nennt ED+, 7c im Maximum, obligatorisch 6b, Ostseite, 400 m, die Route teilt eine 40 m Seillänge mit der Bonatti-Route, der Ausstieg geht nicht nach links in die Directe des Capucins, weil deren Risse oft mit Schnee und Eis gefüllt sind. Gulliver nennt 7a und 6b obligatorisch mit einem A1. Die Verteilung der Schwierigkeiten ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRAND_CAPUCIN_FRAGRANT_DELIRE",
+   "name": "Fragrant Délire (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Marc Boivin und Michel Piola, 13. und 14. August 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI/A3 (SummitPost)",
+   "grad_uiaa": "VI, A3",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Fragrant Délire",
+     "lat": 45.85338,
+     "lon": 6.90107,
+     "z": 3438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Fragrant Délire",
+     "lat": 45.85374,
+     "lon": 6.89769,
+     "z": 3638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3438,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Untere Risse",
+     "von_z": 3438,
+     "bis_z": 3560,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Dächer, A3",
+     "von_z": 3560,
+     "bis_z": 3700,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 12,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Obere Risse",
+     "von_z": 3700,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://www.gulliver.it/?p=492713",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Neu gefunden. Erstbegehung am 13. und 14. August 1983 durch Jean-Marc Boivin und Michel Piola (SummitPost schreibt Fragrant délire, Gulliver nennt Flagrant Delire), VI/A3/ED+, 400 m, Südostwand. Gulliver nennt sie als einen der Teile, aus denen Elixir d’Astaroth zusammengesetzt ist. Aufgenommen, weil die Wand 400 m ganz durchstiegen wird. Die Verteilung der Schwierigkeiten ist geschätzt, die Quellen nennen kein freies Grad."
+  },
+  {
+   "id": "MM_NEU_GRAND_CAPUCIN_DE_FIL_EN_AIGUILLE",
+   "name": "De fil en aiguille (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Luc Amstutz, Vincent Banderet und Romain Vogler, 31. Juli 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI/VII/A1, EX- (SummitPost)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß De fil en aiguille",
+     "lat": 45.853,
+     "lon": 6.8993,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte De fil en aiguille",
+     "lat": 45.85355,
+     "lon": 6.8968,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3538,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Platten",
+     "von_z": 3538,
+     "bis_z": 3660,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Verschneidung, VII und A1",
+     "von_z": 3660,
+     "bis_z": 3760,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 3760,
+     "bis_z": 3838,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://www.thecrag.com/es/escalar/france/alps/chamonix-area/area/945060183",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770"
+   ],
+   "offen": "Neu gefunden. Erstbegehung am 31. Juli 1991 durch Jean-Luc Amstutz, Vincent Banderet und Romain Vogler (SummitPost), VI/VII/A1/EX-, 300 m, Südwand, Zustieg wie bei O Sole Mio, Voie des Suisses, Sourire de l’été und Voyage selon Gulliver (thecrag). Aufgenommen, weil die Wand 300 m ganz durchstiegen wird. Die Verteilung der Schwierigkeiten ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRAND_CAPUCIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Voie des Suisses",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Claude Asper, Marcel Bron, Mario Grossi und Marcel Morel, 24. bis 26. Juli 1956",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, III/IV/V/VI/A1/A2 (SummitPost)",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Voie des Suisses",
+     "lat": 45.853,
+     "lon": 6.8993,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voie des Suisses",
+     "lat": 45.85355,
+     "lon": 6.8968,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3538,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Platten und Verschneidung, III bis V",
+     "von_z": 3538,
+     "bis_z": 3640,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Verschneidung, VI und A1",
+     "von_z": 3640,
+     "bis_z": 3740,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Risse mit künstlicher Kletterei, A2",
+     "von_z": 3740,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152",
+    "https://www.gulliver.it/?p=494059",
+    "https://mountainproject.com/route/115457857/le-voyage-selon-gulliver-4-pitches-of-elixir-dastaroth",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770",
+    "Abruf https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152"
+   ],
+   "offen": "Erstbegehung vom 24. bis 26. Juli 1956 durch Claude Asper, Marcel Bron, Mario Grossi und Marcel Morel (SummitPost, Bewertung III/IV/V/VI/A1/A2/TD+, 300 m, drei Tage). Heute frei geklettert 6a+, obligatorisch 5c (Gulliver). Die Route teilt den Zustieg mit der Voyage selon Gulliver und steht am Standplatz unter der Südwand (Mountain Project). Die Verteilung der Schwierigkeiten auf die Abschnitte ist geschätzt, die Quellen nennen nur die Höchstwerte der ganzen Route. Der Wandfuß liegt aus der Wandhöhe von 300 m bei 3.538 m, Lage der Punkte geschätzt. Der Zustieg über den Col des Flambeaux geht zwischen Hütte und Gletscher ein Stück runter.",
+   "gleich_wie": "ROUTE_GRAND_CAPUCIN_VOIE_DES_SUISSES_SWISS_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GRAND_CAPUCIN_ABSTIEG",
+   "name": "Üblicher Abstieg: Abseilen über die Écho des Alpages",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Voie des Suisses",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, III/IV/V/VI/A1/A2 (SummitPost)",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8521,
+     "lon": 6.929,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Voie des Suisses",
+     "lat": 45.853,
+     "lon": 6.8993,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voie des Suisses",
+     "lat": 45.85355,
+     "lon": 6.8968,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Capucin",
+     "lat": 45.8541,
+     "lon": 6.8943,
+     "z": 3838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Torino über den Col des Flambeaux zum Wandfuß, Gletscher und Schutt",
+     "von_z": 3375,
+     "bis_z": 3538,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Platten und Verschneidung, III bis V",
+     "von_z": 3538,
+     "bis_z": 3640,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Verschneidung, VI und A1",
+     "von_z": 3640,
+     "bis_z": 3740,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    },
+    {
+     "name": "Risse mit künstlicher Kletterei, A2",
+     "von_z": 3740,
+     "bis_z": 3838,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/b-grand-capucin-b/349770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/b-grand-capucin-b/349770",
+    "https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152",
+    "https://www.gulliver.it/?p=494059",
+    "https://mountainproject.com/route/115457857/le-voyage-selon-gulliver-4-pitches-of-elixir-dastaroth",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Capucin east face routes Bonatti Ghigo 1951 Voie des Suisses Via Lecco Triple Directe Voyage selon Gulliver Elixir d'Astaroth",
+    "Grand Capucin face est Tabou Écho des Alpages Bonne Éthique Alta Tension Week-End in Transylvania Voie Petit Or du Temps Triple Directe",
+    "Abruf https://www.summitpost.org/b-grand-capucin-b/349770",
+    "Abruf https://summitpost.org/sixties-with-style-thirty-east-of-the-petit-capucin/906152"
+   ],
+   "offen": "Der Abstieg erfolgt durch Abseilen über die Linie der Écho des Alpages mit 50 m und 60 m Seilen (Mountain Project, Versante Sud), der Eintrag wiederholt die Voie des Suisses als Weg, weil die Abseilstellen in den Quellen nicht einzeln beschrieben sind. Erstbegehung vom 24. bis 26. Juli 1956 durch Claude Asper, Marcel Bron, Mario Grossi und Marcel Morel (SummitPost, Bewertung III/IV/V/VI/A1/A2/TD+, 300 m, drei Tage). Heute frei geklettert 6a+, obligatorisch 5c (Gulliver). Die Route teilt den Zustieg mit der Voyage selon Gulliver und steht am Standplatz unter der Südwand (Mountain Project). Die Verteilung der Schwierigkeiten auf die Abschnitte ist geschätzt, die Quellen nennen nur die Höchstwerte der ganzen Route. Der Wandfuß liegt aus der Wandhöhe von 300 m bei 3.538 m, Lage der Punkte geschätzt. Der Zustieg über den Col des Flambeaux geht zwischen Hütte und Gletscher ein Stück runter.",
+   "gleich_wie": "ROUTE_GRAND_CAPUCIN_VOIE_DES_SUISSES_SWISS_ROUTE"
+  }
+ ]
+}
