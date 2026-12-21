@@ -4,525 +4,714 @@
  "hoehe": 6979,
  "lat": 35.70833,
  "lon": 76.63083,
- "gestein": [],
+ "gestein": [
+  {
+   "was": "Felsbarriere am Südwestgrat unter den steilen Schneehängen",
+   "gestein": "Marmor, kompakt und steil, mit wenigen Zentimetern Zuckerschnee",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
+  }
+ ],
  "orte": [
   {
    "art": "gipfel",
-   "name": "Gipfel Gasherbrum VI",
+   "name": "Gipfel Gasherbrum VI (Chochordin Peak), unbestiegen",
    "lat": 35.70833,
    "lon": 76.63083,
    "z": 6979,
    "genau": "belegt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+   "quelle": "https://wikipedia.com/wiki/Gasherbrum"
+  },
+  {
+   "art": "scharte",
+   "name": "Südwestcol (6200 m), Hochlager 2016",
+   "lat": 35.70333,
+   "lon": 76.62889,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": 2016,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Nordwestschulter (6839 m)",
+   "lat": 35.70889,
+   "lon": 76.63056,
+   "z": 6839,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 2016 auf dem Baltoro-Gletscher südwestlich des Berges (4800 m)",
+   "lat": 35.67528,
+   "lon": 76.59694,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": 2016,
+   "lager": 0,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager im Tal südwestlich des Berges (5300 m)",
+   "lat": 35.68611,
+   "lon": 76.61917,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": 2016,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
   }
  ],
- "bemerkung_orte": "Wikipedia nennt weder Basislager noch Gestein. Der Berg liegt auf einem Grat südlich des Hauptkamms.",
+ "bemerkung_orte": "Gipfelhöhe 6979 m aus der Liste (Quellen 6973 bis 7004 m; im Höhengitter 6863 m). Alle Punkte aus dem Höhengitter (Copernicus 30 m) auf die genannte Höhe gelegt und deshalb geschätzt. Der Berg ist unbestiegen; alle Einträge außer Leichtester Weg und Abstieg sind Versuche, die Namen der Versuche stammen von mir.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar. Der Versuch 1985 von Maria Luisa Ercalini (Solobesteigung über die Südostwand gemeldet, weitgehend widerlegt) und der dänische Versuch bis 6200 m (Christensen, Granlien, Mathorne, ohne Jahr) sind nur als Satz belegt. Die Polen unter Jacek Czech (Südostwand bis 5605 m, später eine zweite Linie, ohne Daten und Höhen im lesbaren Teil) sind nicht aufgenommen. Seyfferth hat keine Seite zum Gasherbrum VI gefunden. Die Eintragung „1986“ und „1990“ aus der Liste ließ sich nicht belegen.",
  "routen": [
   {
    "id": "ROUTE_GASHERBRUM_VI_SOUTHWEST_RIDGE_MAIN_HISTORICAL_ATTEMPT_LINE",
-   "name": "Südwestgrat (Versuchslinie)",
+   "name": "Südwestgrat: Versuch 2016 über das Couloir zum Südwestcol, Umkehr an der Felsbarriere",
    "art": "ATTEMPT",
-   "wichtig": "C",
-   "jahr": null,
-   "erstbegeher": null,
+   "wichtig": "B",
+   "jahr": 2016,
+   "erstbegeher": "Nancy Hansen (Kanada) und Ralf Dujmovits (Deutschland), Versuch im Juni und Juli 2016",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "keine Angabe",
-   "grad_uiaa": null,
+   "grad_original": "Kein Grad genannt (kompakter, steiler Marmor unter Zuckerschnee an der Felsbarriere)",
+   "grad_uiaa": "Eis um 45 Grad (geschätzt)",
    "wert_fels": 0,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": false,
    "wegpunkte": [
     {
-     "name": "Zugang",
-     "lat": 35.68694,
-     "lon": 76.64778,
-     "z": 5000,
+     "name": "Basislager 2016 auf dem Baltoro-Gletscher südwestlich des Berges (4800 m)",
+     "lat": 35.67528,
+     "lon": 76.59694,
+     "z": 4800,
      "genau": "geschätzt"
     },
     {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 35.695,
-     "lon": 76.65,
-     "z": 5375,
+     "name": "Lager im Tal südwestlich des Berges (5300 m)",
+     "lat": 35.68611,
+     "lon": 76.61917,
+     "z": 5300,
      "genau": "geschätzt"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 35.69889,
-     "lon": 76.64694,
-     "z": 5750,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3), oberes Ende",
-     "lat": 35.70306,
-     "lon": 76.63806,
-     "z": 6125,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4), oberes Ende",
-     "lat": 35.71167,
-     "lon": 76.6325,
-     "z": 6500,
+     "name": "Hochlager am Südwestcol (6200 m)",
+     "lat": 35.70333,
+     "lon": 76.62889,
+     "z": 6200,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5000,
-     "bis_z": 5375,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 15,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
-    },
-    {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5375,
-     "bis_z": 5750,
+     "name": "Durch den chaotischen unteren Eisbruch ins Tal südwestlich des Berges, zwei Nächte auf 5300 m",
+     "von_z": 4800,
+     "bis_z": 5300,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3)",
-     "von_z": 5750,
-     "bis_z": 6125,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
      "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
     },
     {
-     "name": "Firnhang (Abschnitt 4)",
-     "von_z": 6125,
-     "bis_z": 6500,
-     "baustein": "Firnhang",
+     "name": "Rechte Seite des breiten Schnee- und Eiscouloirs zum Südwestcol und Hochlager auf dem Südwestgrat (Steilheit nicht genannt, geschätzt)",
+     "von_z": 5300,
+     "bis_z": 6200,
+     "baustein": "Rinne",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "https://wikipedia.com/wiki/Gasherbrum"
+   ],
+   "offen": "Der Eintrag in `daten/routen.json` („Southwest Ridge / Main Historical Attempt Line“) nennt 1986. Für 1986 fand ich keinen Versuch auf dem Südwestgrat; das AAJ 1986 nennt nur eine Expedition unter Maria Luisa Ercalani, „von der wir keine Einzelheiten bekommen konnten“. Ich lege den Eintrag auf den am besten belegten Versuch am Südwestgrat, den von 2016 (Zuordnung ist meine). Belegt (AAJ 2017): Basislager 4800 m auf dem Baltoro-Gletscher südwestlich des Berges; Weg durch den „chaotischen unteren Eisbruch“ ins Tal südwestlich des Gipfels, zwei Nächte auf 5300 m; im zweiten Anlauf rechts im breiten Couloir zu einem Hochlager auf 6200 m auf dem Südwestgrat (Bildunterschrift: Südwestcol 6200 m); der höchste erreichte Punkt ist das Hochlager; eine Felsbarriere (Höhe nicht genannt) sperrte den Zugang zu steilen Schneehängen und Mischgelände, darunter kompakter steiler Marmor mit wenigen Zentimetern Zuckerschnee; zwei mögliche Wege scheiterten am selben Problem. Gipfelhöhe laut den Autoren 7004 m, nach der Liste 6979 m, andere Quellen 6973 m. Die Steilheit des Couloirs ist geschätzt, alle Punkte aus dem Höhengitter.",
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "Suchtreffer zur Suche Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col: AAJ 1986 Gasherbrum VI (https://publications.americanalpineclub.org/articles/12198627502) und Wikipedia (https://wikipedia.com/wiki/Gasherbrum)",
+    "Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_GASHERBRUM_VI_NORTHWEST_FACE_RIDGE_LINE",
+   "name": "Nordwestwand und Grat zur Nordwestschulter (nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht genannt",
+   "grad_uiaa": "Eis um 55 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager (Höhe geschätzt nach 2016, 4800 m)",
+     "lat": 35.67528,
+     "lon": 76.59694,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand (geschätzt, 5400 m)",
+     "lat": 35.70472,
+     "lon": 76.61694,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter (6839 m, Bildunterschrift)",
+     "lat": 35.70889,
+     "lon": 76.63056,
+     "z": 6839,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Fuß der Nordwestwand; nur geschätzt",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
+    },
+    {
+     "name": "Nordwestwand und Grat zur Nordwestschulter; nur geschätzt",
+     "von_z": 5400,
+     "bis_z": 6839,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+    "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "https://publications.americanalpineclub.org/articles/13201213884.pdf"
    ],
-   "offen": "Nur der Name ist belegt. Das Jahr 1986 im Altbestand ist nicht bestätigt. Wikipedia nennt den Berg als unbestiegen und einen abgebrochenen Versuch von Dujmovits und Hansen (DW, 29. Juni 2016) ohne Linie. Die Höhe 6500 m der Wegpunkte ist geschätzt. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6979 m nach daten/massivliste.json. "
+   "offen": "Nur der Name ist belegt. Der Eintrag in `daten/routen.json` nennt 1990. In keiner gelesenen Quelle steht ein Versuch an der Nordwestwand oder am Nordwestgrat; explorersweb schreibt in der Bildunterschrift, die Nordwestwand sei nie versucht worden und lawinengefährdet, und nennt die Nordwestschulter mit 6839 m. Alle Punkte und Abschnitte sind geschätzt.",
+   "gesucht": [
+    "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "Suchtreffer zur Suche Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col: AAJ 2010 und Wikipedia",
+    "Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
   },
   {
-   "id": "ROUTE_GASHERBRUM_VI_NORTHWEST_FACE_RIDGE_LINE",
-   "name": "Nordwestwand und Grat",
+   "id": "MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1993",
+   "name": "Südostwand allein: Versuch 1993 von Walter Hölzler, rund 200 m unter dem Gipfelüberhang umgekehrt",
    "art": "ATTEMPT",
    "wichtig": "C",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1993,
+   "erstbegeher": "Walter Hölzler, allein, Versuch 1993",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "keine Angabe",
-   "grad_uiaa": null,
+   "grad_original": "Nicht genannt",
+   "grad_uiaa": "Eis um 55 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gasherbrum-Basislager auf dem Süd-Gasherbrum-Gletscher (Höhe geschätzt, 5100 m)",
+     "lat": 35.69278,
+     "lon": 76.65611,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand (geschätzt, 5600 m)",
+     "lat": 35.70556,
+     "lon": 76.65194,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Hölzler 1993 (rund 200 m unter dem Gipfelüberhang, geschätzt 6780 m)",
+     "lat": 35.70833,
+     "lon": 76.63333,
+     "z": 6780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gasherbrum-Basislager über den Gletscher zum Fuß der Südostwand; nur geschätzt",
+     "von_z": 5100,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
+    },
+    {
+     "name": "Südostwand, sehr steil mit viel Neuschnee, Lawinengefahr, Schnee gleitet auf Felsplatten; Gelände nur geschätzt",
+     "von_z": 5600,
+     "bis_z": 6780,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213884.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "https://explorersweb.com/?p=116994"
+   ],
+   "offen": "Belegt (AAJ 2017): Walter Hölzler, solo, Südostwand, etwa 200 m unter dem Gipfelüberhang, Umkehr wegen Lawinengefahr. Die Höhe 6780 m ist aus „200 m unter dem Gipfel“ abgeleitet, Lager und Gelände sind nicht genannt, die Punkte geschätzt. Eine Besteigung 1985 durch Maria Luisa Ercalini solo über die Südostwand gilt als weitgehend widerlegt und ist nicht aufgenommen. Das AAJ 2010 nennt „zwei oder drei Versuche, alle über die Südwand“.",
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1998",
+   "name": "Südostwand: Versuch der Franzosen 1998 bis 6900 m, Bonhomme starb in einer Lawine",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Nicolas Bonhomme, Jean-Paul Cache und Jean-Noël Urban (Frankreich), Versuch 1998",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht genannt",
+   "grad_uiaa": "Eis um 55 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gasherbrum-Basislager auf dem Süd-Gasherbrum-Gletscher (Höhe geschätzt, 5100 m)",
+     "lat": 35.69278,
+     "lon": 76.65611,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand (geschätzt, 5600 m)",
+     "lat": 35.70556,
+     "lon": 76.65194,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt der Franzosen 1998 (6900 m)",
+     "lat": 35.70861,
+     "lon": 76.63222,
+     "z": 6900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gasherbrum-Basislager über den Gletscher zum Fuß der Südostwand; nur geschätzt",
+     "von_z": 5100,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
+    },
+    {
+     "name": "Südostwand, sehr steil mit viel Neuschnee, Lawinengefahr, Schnee gleitet auf Felsplatten; Gelände nur geschätzt",
+     "von_z": 5600,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "https://publications.americanalpineclub.org/articles/13201212941",
+    "https://wikipedia.com/wiki/Gasherbrum"
+   ],
+   "offen": "Belegt: Höhe rund 6900 m (explorersweb, AAJ 2017), Bonhomme starb beim Abstieg in einer Lawine (explorersweb, AAJ 2017); das AAJ 2010 schreibt nur, einer sei von einer kleinen Lawine erfasst worden und sie seien sehr hoch am Berg umgekehrt, und nennt „Urban und zwei Freunde“; Wikipedia spricht von zwei Toten und nennt zusätzlich einen dänischen Versuch (Christensen, Granlien, Mathorne bis 6200 m, ohne Jahr). Das AAJ 2017 sagt, die Linie sei dieselbe wie bei Hölzler (Südostwand), das AAJ 2010 und explorersweb sprechen von der Südwand. Das Basislager lag laut AAJ 2010 „direkt unter“ der Wand; die Höhen 5100 m und 5600 m sind geschätzt.",
+   "gesucht": [
+    "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212941",
+    "Suchtreffer zur Suche Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col: Wikipedia (https://wikipedia.com/wiki/Gasherbrum)",
+    "Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GASHERBRUM_VI_NORDOSTWAND_OSTGRAT_VERSUCH_2009",
+   "name": "Nordostwand zum Ostgrat: Versuch 2009 von Daniela Teixeira und Paulo Roxo, 60 m unter dem Grat umgekehrt",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Daniela Teixeira und Paulo Roxo (Portugal), Alpinstil, am 12. Juli 2009",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt (Eis von 70 Grad, senkrechter brüchiger Fels)",
+   "grad_uiaa": "Eis um 70 Grad, Fels V (geschätzt)",
    "wert_fels": 5,
    "wert_eis": 5,
    "mixed": null,
    "linie_art": "wand",
-   "vor_1963": false,
    "wegpunkte": [
     {
-     "name": "Zugang",
-     "lat": 35.69111,
-     "lon": 76.66389,
-     "z": 5000,
+     "name": "Zelt auf dem Gletscher (Höhe geschätzt, 5300 m)",
+     "lat": 35.69972,
+     "lon": 76.65778,
+     "z": 5300,
      "genau": "geschätzt"
     },
     {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 35.70111,
-     "lon": 76.65722,
-     "z": 5375,
+     "name": "Wandmitte 2009 (geschätzt, 6000 m)",
+     "lat": 35.71333,
+     "lon": 76.63917,
+     "z": 6000,
      "genau": "geschätzt"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 35.70583,
-     "lon": 76.65056,
-     "z": 5750,
+     "name": "Fuß der Eisrinne (geschätzt, 6350 m)",
+     "lat": 35.71139,
+     "lon": 76.63639,
+     "z": 6350,
      "genau": "geschätzt"
     },
     {
-     "name": "Eiswand (Abschnitt 3), oberes Ende",
-     "lat": 35.70806,
-     "lon": 76.64472,
-     "z": 6125,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Fels mit Schnee und Eis (Abschnitt 4), oberes Ende",
-     "lat": 35.71167,
-     "lon": 76.6325,
-     "z": 6500,
+     "name": "Höchster Punkt 2009, rund 60 m unter dem Ostgrat (geschätzt, 6600 m)",
+     "lat": 35.71,
+     "lon": 76.63472,
+     "z": 6600,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5000,
-     "bis_z": 5375,
-     "baustein": "Flacher Gletscher",
+     "name": "Hänge von 55 bis 60 Grad, die steiler wurden, im Simulklettern, Start um 2 Uhr am 12. Juli; Höhen geschätzt",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 15,
+     "eis": 4,
+     "steil_grad": 58,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212941"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5375,
-     "bis_z": 5750,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
-    },
-    {
-     "name": "Eiswand (Abschnitt 3)",
-     "von_z": 5750,
-     "bis_z": 6125,
-     "baustein": "Eiswand",
+     "name": "Eis von 70 Grad und enge Eisrinne; Höhen geschätzt",
+     "von_z": 6000,
+     "bis_z": 6350,
+     "baustein": "Rinne",
      "fels": 0,
      "eis": 5,
-     "steil_grad": 65,
+     "steil_grad": 70,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212941"
     },
     {
-     "name": "Fels mit Schnee und Eis (Abschnitt 4)",
-     "von_z": 6125,
-     "bis_z": 6500,
+     "name": "Senkrechter, brüchiger Fels und Mixed, loser Pulverschnee, Umkehr 60 m unter dem Ostgrat mit großen überhängenden Wechten; Höhen geschätzt",
+     "von_z": 6350,
+     "bis_z": 6600,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 5,
-     "steil_grad": 60,
+     "steil_grad": 85,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "brüchig",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212941"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+    "https://publications.americanalpineclub.org/articles/13201212941",
+    "https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
    ],
-   "offen": "Nur der Name ist belegt. Das Jahr 1990 im Altbestand ist nicht bestätigt. Wikipedia: der Berg ist bislang unbestiegen, deshalb als Versuch eingetragen. Höhe 6500 m geschätzt. vor_1963 false ist eine Annahme. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6979 m nach daten/massivliste.json. "
+   "offen": "Belegt (AAJ 2010): Start um 2 Uhr nachts am 12. Juli 2009 im Alpinstil, meist Simulklettern, an manchen Stellen Standplätze mit Haken und Eisschrauben; Hänge von 55 bis 60 Grad, später Eis von 70 Grad, enge Eisrinne, senkrechter brüchiger Fels, Mixed, loser Pulverschnee; Steinschlag bei Sonne, Lawinengefahr bei schlechten Bedingungen; viele große überhängende Wechten am Ostgrat; höchster Punkt rund 60 m unter dem Grat; Abstieg ab 12.30 Uhr, Zelt auf dem Gletscher gegen 21 Uhr, Abseilen an doppelten Abalakovs und einzelnen Haken. Keine Höhen genannt: alle Höhen und Abschnittsgrenzen sind geschätzt. Das AAJ 2010 nennt den Gipfel mit 7004 m.",
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201212941",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_GASHERBRUM_VI_LEICHTESTER_WEG",
-   "name": "Leichtester Weg (Normalweg): Südwestgrat (Versuchslinie)",
-   "art": "ATTEMPT",
-   "wichtig": "C",
+   "name": "Leichtester Weg (Berg unbestiegen): Südostwand bis zum höchsten belegten Punkt 1998",
+   "art": "ROUTE",
+   "wichtig": "A",
    "jahr": null,
-   "erstbegeher": null,
+   "erstbegeher": "Unbestiegen, kein Begeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "keine Angabe",
-   "grad_uiaa": null,
-   "wert_fels": 0,
-   "wert_eis": 3,
+   "grad_original": "Nicht genannt",
+   "grad_uiaa": "Eis um 55 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
    "mixed": null,
-   "linie_art": "grat",
-   "vor_1963": false,
+   "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Zugang",
-     "lat": 35.68694,
-     "lon": 76.64778,
-     "z": 5000,
+     "name": "Gasherbrum-Basislager auf dem Süd-Gasherbrum-Gletscher (Höhe geschätzt, 5100 m)",
+     "lat": 35.69278,
+     "lon": 76.65611,
+     "z": 5100,
      "genau": "geschätzt"
     },
     {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 35.695,
-     "lon": 76.65,
-     "z": 5375,
+     "name": "Fuß der Südostwand (geschätzt, 5600 m)",
+     "lat": 35.70556,
+     "lon": 76.65194,
+     "z": 5600,
      "genau": "geschätzt"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 35.69889,
-     "lon": 76.64694,
-     "z": 5750,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3), oberes Ende",
-     "lat": 35.70306,
-     "lon": 76.63806,
-     "z": 6125,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4), oberes Ende",
-     "lat": 35.71167,
-     "lon": 76.6325,
-     "z": 6500,
+     "name": "Höchster Punkt der Franzosen 1998 (6900 m)",
+     "lat": 35.70861,
+     "lon": 76.63222,
+     "z": 6900,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5000,
-     "bis_z": 5375,
+     "name": "Vom Gasherbrum-Basislager über den Gletscher zum Fuß der Südostwand; nur geschätzt",
+     "von_z": 5100,
+     "bis_z": 5600,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 15,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5375,
-     "bis_z": 5750,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3)",
-     "von_z": 5750,
-     "bis_z": 6125,
+     "name": "Südostwand, sehr steil mit viel Neuschnee, Lawinengefahr, Schnee gleitet auf Felsplatten; Gelände nur geschätzt",
+     "von_z": 5600,
+     "bis_z": 6900,
      "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
+     "fest": null,
+     "markant": true,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4)",
-     "von_z": 6125,
-     "bis_z": 6500,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+    "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "https://publications.americanalpineclub.org/articles/13201213884.pdf"
    ],
-   "offen": "Dieselbe Linie wie ROUTE_GASHERBRUM_VI_SOUTHWEST_RIDGE_MAIN_HISTORICAL_ATTEMPT_LINE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6979 m nach daten/massivliste.json. ",
-   "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_GASHERBRUM_VI_SOUTHWEST_RIDGE_MAIN_HISTORICAL_ATTEMPT_LINE"
+   "offen": "Der Berg ist unbestiegen. Dieser Eintrag nimmt die Linie, die am höchsten kam (Südostwand, 6900 m, 1998); gleiche Linie wie MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1998. Hansen und Dujmovits halten alle Linien am Berg für lawinengefährdet oder durch die Felsbarriere am Südwestgrat gesperrt (AAJ 2017, explorersweb).",
+   "gesucht": [
+    "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",
+    "Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1998",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_GASHERBRUM_VI_ABSTIEG",
-   "name": "Üblicher Abstieg (Normalweg): Südwestgrat (Versuchslinie)",
-   "art": "ATTEMPT",
-   "wichtig": "C",
+   "name": "Abstieg (Berg unbestiegen): gleiche Linie wie der Versuch 1998",
+   "art": "ROUTE",
+   "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "keine Angabe",
-   "grad_uiaa": null,
-   "wert_fels": 0,
-   "wert_eis": 3,
+   "grad_original": "Nicht genannt",
+   "grad_uiaa": "Eis um 55 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
    "mixed": null,
-   "linie_art": "grat",
-   "vor_1963": false,
+   "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Zugang",
-     "lat": 35.68694,
-     "lon": 76.64778,
-     "z": 5000,
+     "name": "Gasherbrum-Basislager auf dem Süd-Gasherbrum-Gletscher (Höhe geschätzt, 5100 m)",
+     "lat": 35.69278,
+     "lon": 76.65611,
+     "z": 5100,
      "genau": "geschätzt"
     },
     {
-     "name": "Flacher Gletscher (Abschnitt 1), oberes Ende",
-     "lat": 35.695,
-     "lon": 76.65,
-     "z": 5375,
+     "name": "Fuß der Südostwand (geschätzt, 5600 m)",
+     "lat": 35.70556,
+     "lon": 76.65194,
+     "z": 5600,
      "genau": "geschätzt"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2), oberes Ende",
-     "lat": 35.69889,
-     "lon": 76.64694,
-     "z": 5750,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3), oberes Ende",
-     "lat": 35.70306,
-     "lon": 76.63806,
-     "z": 6125,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4), oberes Ende",
-     "lat": 35.71167,
-     "lon": 76.6325,
-     "z": 6500,
+     "name": "Höchster Punkt der Franzosen 1998 (6900 m)",
+     "lat": 35.70861,
+     "lon": 76.63222,
+     "z": 6900,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher (Abschnitt 1)",
-     "von_z": 5000,
-     "bis_z": 5375,
+     "name": "Vom Gasherbrum-Basislager über den Gletscher zum Fuß der Südostwand; nur geschätzt",
+     "von_z": 5100,
+     "bis_z": 5600,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 15,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
     },
     {
-     "name": "Gletscherbruch (Abschnitt 2)",
-     "von_z": 5375,
-     "bis_z": 5750,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
-    },
-    {
-     "name": "Firnhang (Abschnitt 3)",
-     "von_z": 5750,
-     "bis_z": 6125,
+     "name": "Südostwand, sehr steil mit viel Neuschnee, Lawinengefahr, Schnee gleitet auf Felsplatten; Gelände nur geschätzt",
+     "von_z": 5600,
+     "bis_z": 6900,
      "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
+     "fest": null,
+     "markant": true,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
-    },
-    {
-     "name": "Firnhang (Abschnitt 4)",
-     "von_z": 6125,
-     "bis_z": 6500,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+     "quelle": "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+    "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/"
    ],
-   "offen": "Dieselbe Linie wie ROUTE_GASHERBRUM_VI_SOUTHWEST_RIDGE_MAIN_HISTORICAL_ATTEMPT_LINE, die Daten sind dort begründet. Alle Wegpunkt-Koordinaten sind geschätzt (Linie zwischen Zugang und Gipfel, Höhe aus dem Raster angepasst). Der Altbestand hat für diesen Berg keine Abschnitte, Höhen, Werte, Steilheit und Gefahren sind aus der Art der Linie geschätzt, alle_tage bleibt leer. Gipfelhöhe 6979 m nach daten/massivliste.json. ",
-   "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_GASHERBRUM_VI_SOUTHWEST_RIDGE_MAIN_HISTORICAL_ATTEMPT_LINE"
+   "offen": "Gleiche Linie wie MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1998. Über den Abstieg der Franzosen ist nur der Tod von Bonhomme in einer Lawine beim Abstieg bekannt (explorersweb); 2009 wurde an der Nordostwand mit doppelten Abalakovs abgeseilt (AAJ 2010).",
+   "gesucht": [
+    "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
+    "Gasherbrum VI 6979 unclimbed attempts history 1986 1990 southwest ridge northwest face Bonhomme avalanche Dujmovits Hansen 2016 col"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1998",
+   "endet_unter_gipfel": true
   }
  ]
 }
