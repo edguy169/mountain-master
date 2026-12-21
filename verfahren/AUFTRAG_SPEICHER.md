@@ -1,6 +1,6 @@
 # Auftrag Schritt 4c: Karten kleiner machen
 
-Stand 21.12.2026. Zwischenschritt nach Schritt 4. Beginnt erst, wenn Schritt 4 fertig ist (beide Prüfungen ja, neue Linien und Blindprobe ausgewertet) und der Auftraggeber ihn freigibt.
+Stand 21.12.2026. Zwischenschritt nach Schritt 4. Schritt 4 ist fertig, der Auftraggeber hat 4c am 21.12.2026 freigegeben. Gemacht wird es von einem Opus-Chat, nicht von dem Chat, der die Karten gebaut hat. Deshalb zuerst das Vorhandene lesen (`REGELN.md`, die Programme in `verfahren/` und `werkzeug/`, `massive/massiv_06_eiger_moench_jungfrau/offen.md`) und darauf aufbauen, nichts neu erfinden.
 
 ## Warum
 
@@ -19,6 +19,9 @@ Hochgerechnet aus Yosemite (34 MB für 87 km²) und Eiger (rund 300 MB für 1.48
 3. **Felder und Nachbarn gepackt speichern.** Im Yosemite-Tal werden aus 8,4 MB so rund 3 MB. Das Spiel entpackt beim Laden. Die Ladezeit einer Gegend bleibt unter 5 Sekunden (P324).
 4. **Vergleich der Wandnetze.** Am El Capitan ein Bild derselben Wand mit dem heutigen Punktabstand (rund 2 m) und mit 4 m, gleicher Blick, gleiche Felder. Der Auftraggeber entscheidet danach, welcher Abstand gilt. Bis dahin bleibt es bei 2 m.
 5. **Neu bauen und messen.** Yosemite und Eiger mit dem neuen Verfahren bauen, beide Prüfungen müssen wieder ja sagen. Größe vorher und nachher je Teil, MB je km², Bauzeit, Ladezeit.
+
+6. **Lawinen eichen (A18).** Am Eiger haben 65 % aller Felder die höchste Stufe der Anzeige, auch Talböden, und die Ausläufe reichen schon bei Stufe 1 über drei Viertel der Fläche. Nach A18 werden die Gefahren beim Bauen jeder Region gegen die echten Routen gehalten, also jetzt hier und nicht erst am Everest. Ziel: flache Talböden, Almen und Wald ohne Lawinenstufe, die höchste Stufe nur in Hängen und Rinnen, die echte Routen als lawinengefährlich nennen, die üblichen Normalwege meist niedrig. Die Zahlen vorher und nachher kommen in den Bericht. Beim Yosemite genauso prüfen.
+7. **Entschieden zu `massiv_06/offen.md`.** Die Grenze im Tal bleibt, also 1.481 km². Die 13 Felsrouten über Eis bleiben vorerst so. Die drei Routen mit unpassenden Wegpunkten bessert später die Recherche nach.
 
 ## Bericht
 
