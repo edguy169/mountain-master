@@ -238,7 +238,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 - [x] Fitz Roy (3405 m), 32, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY.json`
 - [x] Cerro Torre (3128 m), 19, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_TORRE.json`
-- [ ] Aguja Poincenot (3002 m), 17, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT.json`
+- [x] Aguja Poincenot (3002 m), 17, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT.json`
 - [x] Aguja Standhardt (2730 m), 13, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_STANDHARDT.json`
 - [x] Torre Egger (2685 m), 9, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_TORRE_EGGER.json`
 - [ ] Aguja Guillaumet (2574 m), 4, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_GUILLAUMET.json`
