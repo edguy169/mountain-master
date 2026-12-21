@@ -1,0 +1,458 @@
+{
+ "ziel": "NEU|Mont Blanc|Grandes Jorasses, Pointe Marguerite",
+ "name": "Grandes Jorasses, Pointe Marguerite",
+ "hoehe": 4065,
+ "lat": 45.86857,
+ "lon": 6.97786,
+ "gestein": [
+  {
+   "was": "Westgrat und Pointe-Young-Sporn der Grandes Jorasses",
+   "gestein": "Fels, Art nicht genannt, Pointe-Young-Sporn überraschend fest",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pointe Marguerite",
+   "lat": 45.86857,
+   "lon": 6.97786,
+   "z": 4065,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Ettore Canzio",
+   "lat": 45.86748,
+   "lon": 6.97445,
+   "z": 3818,
+   "genau": "belegt",
+   "baujahr": 1961,
+   "lager": 6,
+   "quelle": "https://www.refuges.info/point/373/"
+  },
+  {
+   "art": "markant",
+   "name": "Pointe Young",
+   "lat": 45.868,
+   "lon": 6.976,
+   "z": 3996,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+  }
+ ],
+ "bemerkung_orte": "Biwak Ettore Canzio am Col des Grandes Jorasses (3818 m nach planetmountain, 3870 m nach refuges.info, gebaut 1961, 6 Matratzen). Die Boccalatte-Hütte (2806 m, refuges.info) liegt auf der Südseite und gehört zum Zugang der Normalroute zur Pointe Whymper.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Erstbesteiger und Jahr der Pointe Marguerite selbst (nur die Überschreitung von 1911 steht fest) und die Linie der Nordwand Marguerite direkt (Christian Appertet und Patrick Gabarrou, 19. bis 21. Juli 1992, VI/VII-, 850 m, nur Name und Zahlen bei SummitPost). Die Bergnamen bei Wikipedia (Hélène) und SummitPost (Elena, Margherita) weichen leicht ab, die Höhe der Marguerite steht mit 4065 m (Wikipedia) und 4066 m (SummitPost).",
+ "routen": [
+  {
+   "id": "MM_NEU_GRANDES_JORASSES_POINTE_MARGUERITE_WESTGRAT_VOM_COL_DES_GRANDES_JORASSES",
+   "name": "Westgrat vom Col des Grandes Jorasses (Biwak Canzio)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Humphrey Owen Jones und Geoffrey Winthrop Young mit Joseph Knubel 1911 (SummitPost, AJ 1931)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D, IV nach SummitPost, IV, 850 m, 2 Tage nach Rockfax (Überschreitung bis zur Pointe Walker)",
+   "grad_uiaa": "Fels IV, Eis 50 Grad, geschätzt",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Canzio am Col des Grandes Jorasses",
+     "lat": 45.86748,
+     "lon": 6.97445,
+     "z": 3818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Young",
+     "lat": 45.868,
+     "lon": 6.976,
+     "z": 3996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter nach der Pointe Young",
+     "lat": 45.86835,
+     "lon": 6.9768,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Marguerite",
+     "lat": 45.86857,
+     "lon": 6.97786,
+     "z": 4065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak über den Grat zur Pointe Young, anfangs links, dann auf der Schneide, etwa 2 Stunden, solider Fels, Neigung geschätzt",
+     "von_z": 3818,
+     "bis_z": 3996,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Von der Pointe Young links des Grats zu einer Schulter, Neigung geschätzt",
+     "von_z": 3996,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Abklettern oder Abseilen zum Fuß eines gemischten Couloirs, Höhe der Stelle geschätzt",
+     "von_z": 3950,
+     "bis_z": 3935,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580",
+     "abseilen": true,
+     "hoehe_m": 15
+    },
+    {
+     "name": "Gemischtes Couloir zum Südwestgrat der Pointe Marguerite und auf ihm zum Gipfel, einige Haken, Neigung geschätzt",
+     "von_z": 3935,
+     "bis_z": 4065,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=32580",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://EN.wikipedia.com/wiki/Pointe_Walker",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43%201931%2063-69%20Fitzgerald%20Grand%20Jorasses.pdf",
+    "https://fatmap.com/routeid/1729649/Traverse_of_the_Grandes_Jorasses,_Day_2",
+    "https://www.refuges.info/point/373/",
+    "https://www.planetmountain.com/en/mountain-huts/bivacco-ettore-canzio-al-col-des-grandes-jorasses-val-ferret.html"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Pointe Whymper first ascent Whymper spur route Pointe Croz Pointe Marguerite Pointe Hélène first ascent summit ridge traverse",
+    "Grandes Jorasses Pointe Croz Pointe Whymper Pointe Marguerite Pointe Hélène traverse Canzio bivouac Col des Hirondelles summit ridge grade IV Pointe Young",
+    "refuges.info Bivacco Ettore Canzio Col des Grandes Jorasses 3825 coordonnées Lon Lat",
+    "Croz Spur Grandes Jorasses route description first tower mixed ramp upper icefield pitches Peters Maier 1935 Leschaux hut approach"
+   ],
+   "offen": "Die Höhen der Zwischenpunkte (Schulter 3950 m, Abseilstelle 3935 m, Fuß der Hélène 3975 m, Scharte 3990 m) sind geschätzt, die Quelle (Rockfax bei ukclimbing) nennt keine Zahlen außer Zeit und Länge. Die Höhen der Gipfel stehen bei Wikipedia (Whymper 4184 m, Croz 4110 m, Marguerite 4065 m, Hélène 4045 m) und SummitPost (Young 3996 m, Biwak 3818 m). Das Biwak hat bei refuges.info 3870 m, bei planetmountain 3818 m, bei inalto 3810 m, bei Chamex 3825 m. Die Koordinaten des Biwaks stammen von refuges.info, die Gipfelkoordinaten aus der Massivliste, die Lage der Pointe Young und der Zwischenpunkte ist geschätzt. Das Höhengitter liest an den Gipfeln 80 bis 280 m zu tief. Der Weg geht teils runter, daher läuft die Höhe nicht nur aufwärts. Die Erstüberschreitung von 1911 (Jones, Young, Knubel) nach SummitPost, die Männer gingen nach der AJ-Beschreibung von 1931 von der Pointe Young zur Marguerite. Ein Grad IV über die ganze Schneide steht bei Rockfax (850 m, 2 Tage) und SummitPost (D, IV, 300 m Höhengewinn)."
+  },
+  {
+   "id": "MM_NEU_GRANDES_JORASSES_POINTE_MARGUERITE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat vom Biwak Canzio",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Westgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D, IV nach SummitPost, IV, 850 m, 2 Tage nach Rockfax (Überschreitung bis zur Pointe Walker)",
+   "grad_uiaa": "Fels IV, Eis 50 Grad, geschätzt",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Canzio am Col des Grandes Jorasses",
+     "lat": 45.86748,
+     "lon": 6.97445,
+     "z": 3818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Young",
+     "lat": 45.868,
+     "lon": 6.976,
+     "z": 3996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter nach der Pointe Young",
+     "lat": 45.86835,
+     "lon": 6.9768,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Marguerite",
+     "lat": 45.86857,
+     "lon": 6.97786,
+     "z": 4065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak über den Grat zur Pointe Young, anfangs links, dann auf der Schneide, etwa 2 Stunden, solider Fels, Neigung geschätzt",
+     "von_z": 3818,
+     "bis_z": 3996,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Von der Pointe Young links des Grats zu einer Schulter, Neigung geschätzt",
+     "von_z": 3996,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Abklettern oder Abseilen zum Fuß eines gemischten Couloirs, Höhe der Stelle geschätzt",
+     "von_z": 3950,
+     "bis_z": 3935,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580",
+     "abseilen": true,
+     "hoehe_m": 15
+    },
+    {
+     "name": "Gemischtes Couloir zum Südwestgrat der Pointe Marguerite und auf ihm zum Gipfel, einige Haken, Neigung geschätzt",
+     "von_z": 3935,
+     "bis_z": 4065,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=32580",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://EN.wikipedia.com/wiki/Pointe_Walker",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43%201931%2063-69%20Fitzgerald%20Grand%20Jorasses.pdf",
+    "https://fatmap.com/routeid/1729649/Traverse_of_the_Grandes_Jorasses,_Day_2",
+    "https://www.refuges.info/point/373/",
+    "https://www.planetmountain.com/en/mountain-huts/bivacco-ettore-canzio-al-col-des-grandes-jorasses-val-ferret.html"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Pointe Whymper first ascent Whymper spur route Pointe Croz Pointe Marguerite Pointe Hélène first ascent summit ridge traverse",
+    "Grandes Jorasses Pointe Croz Pointe Whymper Pointe Marguerite Pointe Hélène traverse Canzio bivouac Col des Hirondelles summit ridge grade IV Pointe Young",
+    "refuges.info Bivacco Ettore Canzio Col des Grandes Jorasses 3825 coordonnées Lon Lat",
+    "Croz Spur Grandes Jorasses route description first tower mixed ramp upper icefield pitches Peters Maier 1935 Leschaux hut approach"
+   ],
+   "offen": "Die Höhen der Zwischenpunkte (Schulter 3950 m, Abseilstelle 3935 m, Fuß der Hélène 3975 m, Scharte 3990 m) sind geschätzt, die Quelle (Rockfax bei ukclimbing) nennt keine Zahlen außer Zeit und Länge. Die Höhen der Gipfel stehen bei Wikipedia (Whymper 4184 m, Croz 4110 m, Marguerite 4065 m, Hélène 4045 m) und SummitPost (Young 3996 m, Biwak 3818 m). Das Biwak hat bei refuges.info 3870 m, bei planetmountain 3818 m, bei inalto 3810 m, bei Chamex 3825 m. Die Koordinaten des Biwaks stammen von refuges.info, die Gipfelkoordinaten aus der Massivliste, die Lage der Pointe Young und der Zwischenpunkte ist geschätzt. Das Höhengitter liest an den Gipfeln 80 bis 280 m zu tief. Der Weg geht teils runter, daher läuft die Höhe nicht nur aufwärts. Die Erstüberschreitung von 1911 (Jones, Young, Knubel) nach SummitPost, die Männer gingen nach der AJ-Beschreibung von 1931 von der Pointe Young zur Marguerite. Ein Grad IV über die ganze Schneide steht bei Rockfax (850 m, 2 Tage) und SummitPost (D, IV, 300 m Höhengewinn).",
+   "gleich_wie": "MM_NEU_GRANDES_JORASSES_POINTE_MARGUERITE_WESTGRAT_VOM_COL_DES_GRANDES_JORASSES"
+  },
+  {
+   "id": "MM_NEU_GRANDES_JORASSES_POINTE_MARGUERITE_ABSTIEG",
+   "name": "Abstieg: Westgrat zurück zum Biwak Canzio",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Westgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D, IV nach SummitPost, IV, 850 m, 2 Tage nach Rockfax (Überschreitung bis zur Pointe Walker)",
+   "grad_uiaa": "Fels IV, Eis 50 Grad, geschätzt",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Canzio am Col des Grandes Jorasses",
+     "lat": 45.86748,
+     "lon": 6.97445,
+     "z": 3818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Young",
+     "lat": 45.868,
+     "lon": 6.976,
+     "z": 3996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter nach der Pointe Young",
+     "lat": 45.86835,
+     "lon": 6.9768,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Marguerite",
+     "lat": 45.86857,
+     "lon": 6.97786,
+     "z": 4065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak über den Grat zur Pointe Young, anfangs links, dann auf der Schneide, etwa 2 Stunden, solider Fels, Neigung geschätzt",
+     "von_z": 3818,
+     "bis_z": 3996,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Von der Pointe Young links des Grats zu einer Schulter, Neigung geschätzt",
+     "von_z": 3996,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Abklettern oder Abseilen zum Fuß eines gemischten Couloirs, Höhe der Stelle geschätzt",
+     "von_z": 3950,
+     "bis_z": 3935,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580",
+     "abseilen": true,
+     "hoehe_m": 15
+    },
+    {
+     "name": "Gemischtes Couloir zum Südwestgrat der Pointe Marguerite und auf ihm zum Gipfel, einige Haken, Neigung geschätzt",
+     "von_z": 3935,
+     "bis_z": 4065,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=32580",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://EN.wikipedia.com/wiki/Pointe_Walker",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43%201931%2063-69%20Fitzgerald%20Grand%20Jorasses.pdf",
+    "https://fatmap.com/routeid/1729649/Traverse_of_the_Grandes_Jorasses,_Day_2",
+    "https://www.refuges.info/point/373/",
+    "https://www.planetmountain.com/en/mountain-huts/bivacco-ettore-canzio-al-col-des-grandes-jorasses-val-ferret.html"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Pointe Whymper first ascent Whymper spur route Pointe Croz Pointe Marguerite Pointe Hélène first ascent summit ridge traverse",
+    "Grandes Jorasses Pointe Croz Pointe Whymper Pointe Marguerite Pointe Hélène traverse Canzio bivouac Col des Hirondelles summit ridge grade IV Pointe Young",
+    "refuges.info Bivacco Ettore Canzio Col des Grandes Jorasses 3825 coordonnées Lon Lat",
+    "Croz Spur Grandes Jorasses route description first tower mixed ramp upper icefield pitches Peters Maier 1935 Leschaux hut approach"
+   ],
+   "offen": "Die Höhen der Zwischenpunkte (Schulter 3950 m, Abseilstelle 3935 m, Fuß der Hélène 3975 m, Scharte 3990 m) sind geschätzt, die Quelle (Rockfax bei ukclimbing) nennt keine Zahlen außer Zeit und Länge. Die Höhen der Gipfel stehen bei Wikipedia (Whymper 4184 m, Croz 4110 m, Marguerite 4065 m, Hélène 4045 m) und SummitPost (Young 3996 m, Biwak 3818 m). Das Biwak hat bei refuges.info 3870 m, bei planetmountain 3818 m, bei inalto 3810 m, bei Chamex 3825 m. Die Koordinaten des Biwaks stammen von refuges.info, die Gipfelkoordinaten aus der Massivliste, die Lage der Pointe Young und der Zwischenpunkte ist geschätzt. Das Höhengitter liest an den Gipfeln 80 bis 280 m zu tief. Der Weg geht teils runter, daher läuft die Höhe nicht nur aufwärts. Die Erstüberschreitung von 1911 (Jones, Young, Knubel) nach SummitPost, die Männer gingen nach der AJ-Beschreibung von 1931 von der Pointe Young zur Marguerite. Ein Grad IV über die ganze Schneide steht bei Rockfax (850 m, 2 Tage) und SummitPost (D, IV, 300 m Höhengewinn).",
+   "gleich_wie": "MM_NEU_GRANDES_JORASSES_POINTE_MARGUERITE_WESTGRAT_VOM_COL_DES_GRANDES_JORASSES"
+  }
+ ]
+}

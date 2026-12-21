@@ -136,9 +136,9 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [ ] Aiguilles du Diable, Pointe Carmen (4109 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Pointe Carmen.json`
 - [ ] Aiguilles du Diable, Pointe Médiane (4097 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Pointe Médiane.json`
 - [ ] Aiguilles du Diable, Pointe Chaubert (4074 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Pointe Chaubert.json`
-- [ ] Grandes Jorasses, Pointe Marguerite (4065 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Marguerite.json`
+- [x] Grandes Jorasses, Pointe Marguerite (4065 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Marguerite.json`
 - [ ] Aiguilles du Diable, Corne du Diable (4064 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Corne du Diable.json`
-- [ ] Grandes Jorasses, Pointe Elena (4045 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Elena.json`
+- [x] Grandes Jorasses, Pointe Elena (4045 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Elena.json`
 - [ ] Punta Baretti (4013 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Punta Baretti.json`
 
 ## Stück 3.3 Berner Alpen, Blüemlisalphorn (7 Ziele, 21 Einträge)
