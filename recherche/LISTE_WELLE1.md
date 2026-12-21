@@ -113,7 +113,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aiguille de Tré-la-Tête (3920 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE.json`
 - [x] Aiguille de Triolet (3870 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRIOLET.json`
 - [x] Aiguille des Glaciers (3817 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GLACIERS.json`
-- [ ] Tour Ronde (3792 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_TOUR_RONDE.json`
+- [x] Tour Ronde (3792 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_TOUR_RONDE.json`
 - [ ] Aiguille du Tour (3544 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_TOUR.json`
 - [ ] Mont Brouillard (4069 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BROUILLARD.json`
 - [ ] Aiguille de Bionnassay (4052 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BIONNASSAY.json`

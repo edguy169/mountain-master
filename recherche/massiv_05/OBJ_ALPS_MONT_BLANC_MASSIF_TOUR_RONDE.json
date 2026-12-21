@@ -1,0 +1,630 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_TOUR_RONDE",
+ "name": "Tour Ronde",
+ "hoehe": 3792,
+ "lat": 45.84514,
+ "lon": 6.90639,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Gesteinsart nicht belegt, Schnee, Eis und gemischtes Gelände",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/tour-ronde/150209"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Tour Ronde",
+   "lat": 45.84514,
+   "lon": 6.90639,
+   "z": 3792,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Tour_Ronde"
+  },
+  {
+   "art": "scharte",
+   "name": "Col d'Entrèves",
+   "lat": 45.845,
+   "lon": 6.91722,
+   "z": 3517,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tour-ronde-east-side-normal-route/802404"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Freshfield",
+   "lat": 45.84417,
+   "lon": 6.90889,
+   "z": 3650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/tour-ronde/150209"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Torino (oberes Haus, unteres 3322 m)",
+   "lat": 45.85056,
+   "lon": 6.92889,
+   "z": 3375,
+   "genau": "geschätzt",
+   "baujahr": 1952,
+   "lager": null,
+   "quelle": "https://fr.wikipedia.org/wiki/Refuge_Torino"
+  }
+ ],
+ "bemerkung_orte": "Rifugio Torino wurde 1952 eingeweiht (fr.wikipedia), das obere Haus liegt auf 3375 m. Die Lagen sind aus dem 30-m-Höhengitter geschätzt, das am Gipfel gut 80 m zu tief liest. Die Höhen von Col d'Entrèves und Col Freshfield sind nicht belegt, der Col des Flambeaux liegt nach SummitPost auf 3407 m.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Jahre und Linien der Rébuffat-Rinne, des Nordostgrats Rey-Cunningham (PD sup) und der Nordostkante Collomb-Berzonat (TD inf). Die Buscaini-Route (D, II, 350 m, Gino Buscaini am 19. August 1959, SummitPost Nordwand-Seite) hat keine beschriebene Linie und ist nicht eingetragen. Gabarrou-Ponti (1978) und Decorps-Perroux (1978) sind nach 1963 entstanden.",
+ "routen": [
+  {
+   "id": "ROUTE_TOUR_RONDE_NORMAL_ROUTE_VIA_COL_FRESHFIELD",
+   "name": "Normalweg über Col d'Entrèves und Col Freshfield zum Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1867,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "J. H. Backhouse, T. H. Carson, D. W. Freshfield und C. C. Tucker mit D. Balley und M. Payot am 22. Juli 1867 (SummitPost, Wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD inf (SummitPost), Südostgrat PD gemischt, rund 250 m ab dem Col d'Entrèves",
+   "grad_uiaa": "Fels II, Eis 35 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.85056,
+     "lon": 6.92889,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col d'Entrèves",
+     "lat": 45.845,
+     "lon": 6.91722,
+     "z": 3517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Freshfield",
+     "lat": 45.84417,
+     "lon": 6.90889,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tour Ronde",
+     "lat": 45.84514,
+     "lon": 6.90639,
+     "z": 3792,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Col d'Entrèves, Steilheit geschätzt",
+     "von_z": 3375,
+     "bis_z": 3517,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tour-ronde-east-side-normal-route/802404"
+    },
+    {
+     "name": "Weiter zum Col Freshfield, der untere Teil quert eine Bahn von Eis- und Schneeabgängen, Steilheit geschätzt",
+     "von_z": 3517,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde/150209"
+    },
+    {
+     "name": "Südostgrat vom Col Freshfield zum Gipfel, gemischt, rund 250 m ab Col d'Entrèves, PD",
+     "von_z": 3650,
+     "bis_z": 3792,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde/150209"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/tour-ronde/150209",
+    "https://summitpost.org/tour-ronde-east-side-normal-route/802404",
+    "https://mono.gulliver.it/itinerari/tour-ronde-via-normale-per-la-cresta-se",
+    "https://en.wikipedia.org/wiki/Tour_Ronde",
+    "https://fr.wikipedia.org/wiki/Refuge_Torino"
+   ],
+   "gesucht": [
+    "Tour Ronde first ascent 1867 Freshfield Backhouse Carson Tucker normal route",
+    "Tour Ronde north face Gonella Berthod 1886 route description",
+    "Tour Ronde couloir Gervasutti Chabod 1934 route description",
+    "Tour Ronde via normale cresta SE Col Freshfield Col d'Entrèves rifugio Torino"
+   ],
+   "offen": "Linie. Die Erstbesteigung am 22. Juli 1867 ist belegt, dass sie über den Col Freshfield und den Südostgrat lief, ist nicht belegt, der Col trägt aber den Namen eines der Erstbesteiger, deshalb wahrscheinlich. Höhen von Col d'Entrèves und Col Freshfield stehen nicht bei SummitPost, Gulliver nennt 3517 m für den Col d'Entrèves und 3640 bis 3655 m für den Col Freshfield (genommen 3650), die Lagen sind aus dem Höhengitter geschätzt. SummitPost nennt zwei Hüttenhöhen für Torino, 3322 m unten und 3375 m oben, durch einen Tunnel verbunden, hier ist die obere Hütte genommen. Das 30-m-Höhengitter liest am Gipfel rund 80 m zu tief, die Lagen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_TOUR_RONDE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg über Col Freshfield zum Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1867,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD inf (SummitPost), Südostgrat PD gemischt, rund 250 m ab dem Col d'Entrèves",
+   "grad_uiaa": "Fels II, Eis 35 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.85056,
+     "lon": 6.92889,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col d'Entrèves",
+     "lat": 45.845,
+     "lon": 6.91722,
+     "z": 3517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Freshfield",
+     "lat": 45.84417,
+     "lon": 6.90889,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tour Ronde",
+     "lat": 45.84514,
+     "lon": 6.90639,
+     "z": 3792,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Col d'Entrèves, Steilheit geschätzt",
+     "von_z": 3375,
+     "bis_z": 3517,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tour-ronde-east-side-normal-route/802404"
+    },
+    {
+     "name": "Weiter zum Col Freshfield, der untere Teil quert eine Bahn von Eis- und Schneeabgängen, Steilheit geschätzt",
+     "von_z": 3517,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde/150209"
+    },
+    {
+     "name": "Südostgrat vom Col Freshfield zum Gipfel, gemischt, rund 250 m ab Col d'Entrèves, PD",
+     "von_z": 3650,
+     "bis_z": 3792,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde/150209"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/tour-ronde/150209",
+    "https://summitpost.org/tour-ronde-east-side-normal-route/802404",
+    "https://mono.gulliver.it/itinerari/tour-ronde-via-normale-per-la-cresta-se",
+    "https://en.wikipedia.org/wiki/Tour_Ronde",
+    "https://fr.wikipedia.org/wiki/Refuge_Torino"
+   ],
+   "gesucht": [
+    "Tour Ronde first ascent 1867 Freshfield Backhouse Carson Tucker normal route",
+    "Tour Ronde north face Gonella Berthod 1886 route description",
+    "Tour Ronde couloir Gervasutti Chabod 1934 route description",
+    "Tour Ronde via normale cresta SE Col Freshfield Col d'Entrèves rifugio Torino"
+   ],
+   "offen": "Linie. Die Erstbesteigung am 22. Juli 1867 ist belegt, dass sie über den Col Freshfield und den Südostgrat lief, ist nicht belegt, der Col trägt aber den Namen eines der Erstbesteiger, deshalb wahrscheinlich. Höhen von Col d'Entrèves und Col Freshfield stehen nicht bei SummitPost, Gulliver nennt 3517 m für den Col d'Entrèves und 3640 bis 3655 m für den Col Freshfield (genommen 3650), die Lagen sind aus dem Höhengitter geschätzt. SummitPost nennt zwei Hüttenhöhen für Torino, 3322 m unten und 3375 m oben, durch einen Tunnel verbunden, hier ist die obere Hütte genommen. Das 30-m-Höhengitter liest am Gipfel rund 80 m zu tief, die Lagen sind geschätzt.",
+   "gleich_wie": "ROUTE_TOUR_RONDE_NORMAL_ROUTE_VIA_COL_FRESHFIELD"
+  },
+  {
+   "id": "MM_NEU_TOUR_RONDE_ABSTIEG",
+   "name": "Abstieg: auf dem Normalweg über den Col Freshfield zum Rifugio Torino",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD inf (SummitPost), Südostgrat PD gemischt, rund 250 m ab dem Col d'Entrèves",
+   "grad_uiaa": "Fels II, Eis 35 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.85056,
+     "lon": 6.92889,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col d'Entrèves",
+     "lat": 45.845,
+     "lon": 6.91722,
+     "z": 3517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Freshfield",
+     "lat": 45.84417,
+     "lon": 6.90889,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tour Ronde",
+     "lat": 45.84514,
+     "lon": 6.90639,
+     "z": 3792,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Col d'Entrèves, Steilheit geschätzt",
+     "von_z": 3375,
+     "bis_z": 3517,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tour-ronde-east-side-normal-route/802404"
+    },
+    {
+     "name": "Weiter zum Col Freshfield, der untere Teil quert eine Bahn von Eis- und Schneeabgängen, Steilheit geschätzt",
+     "von_z": 3517,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde/150209"
+    },
+    {
+     "name": "Südostgrat vom Col Freshfield zum Gipfel, gemischt, rund 250 m ab Col d'Entrèves, PD",
+     "von_z": 3650,
+     "bis_z": 3792,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde/150209"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/tour-ronde/150209",
+    "https://summitpost.org/tour-ronde-east-side-normal-route/802404",
+    "https://mono.gulliver.it/itinerari/tour-ronde-via-normale-per-la-cresta-se",
+    "https://en.wikipedia.org/wiki/Tour_Ronde",
+    "https://fr.wikipedia.org/wiki/Refuge_Torino"
+   ],
+   "gesucht": [
+    "Tour Ronde first ascent 1867 Freshfield Backhouse Carson Tucker normal route",
+    "Tour Ronde north face Gonella Berthod 1886 route description",
+    "Tour Ronde couloir Gervasutti Chabod 1934 route description",
+    "Tour Ronde via normale cresta SE Col Freshfield Col d'Entrèves rifugio Torino"
+   ],
+   "offen": "Linie. Die Erstbesteigung am 22. Juli 1867 ist belegt, dass sie über den Col Freshfield und den Südostgrat lief, ist nicht belegt, der Col trägt aber den Namen eines der Erstbesteiger, deshalb wahrscheinlich. Höhen von Col d'Entrèves und Col Freshfield stehen nicht bei SummitPost, Gulliver nennt 3517 m für den Col d'Entrèves und 3640 bis 3655 m für den Col Freshfield (genommen 3650), die Lagen sind aus dem Höhengitter geschätzt. SummitPost nennt zwei Hüttenhöhen für Torino, 3322 m unten und 3375 m oben, durch einen Tunnel verbunden, hier ist die obere Hütte genommen. Das 30-m-Höhengitter liest am Gipfel rund 80 m zu tief, die Lagen sind geschätzt.",
+   "gleich_wie": "ROUTE_TOUR_RONDE_NORMAL_ROUTE_VIA_COL_FRESHFIELD"
+  },
+  {
+   "id": "ROUTE_TOUR_RONDE_NORTH_FACE",
+   "name": "Nordwand, klassische Route Gonella-Berthod",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1886,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "F. Gonella und A. Berthod am 23. August 1886 (Wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, Eis bis 60 Grad, im Mittel 52 Grad, rund 400 m, 10 bis 12 Längen, Ausstieg IV (SummitPost Nordwand-Seite)",
+   "grad_uiaa": "Fels IV, Eis 60 Grad",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 45.84667,
+     "lon": 6.9075,
+     "z": 3392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand Mitte",
+     "lat": 45.84528,
+     "lon": 6.90806,
+     "z": 3591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tour Ronde",
+     "lat": 45.84514,
+     "lon": 6.90639,
+     "z": 3792,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teil I der Nordwand nach der Randkluft in Firn und Eis, rund 50 Grad, Aufteilung der Teile nach Höhe geschätzt",
+     "von_z": 3392,
+     "bis_z": 3530,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde-north-face/155942"
+    },
+    {
+     "name": "Teil II, der schmale vereiste Canalino, bis 60 Grad",
+     "von_z": 3530,
+     "bis_z": 3640,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde-north-face/155942"
+    },
+    {
+     "name": "Teil III, obere Hänge mit rund 55 Grad",
+     "von_z": 3640,
+     "bis_z": 3762,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde-north-face/155942"
+    },
+    {
+     "name": "Felsausstieg von 30 m im Grad IV direkt zum Gipfel (oder links auf den Südostgrat)",
+     "von_z": 3762,
+     "bis_z": 3792,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tour-ronde-north-face/155942"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/tour-ronde-north-face/155942",
+    "https://www.summitpost.org/tour-ronde/150209",
+    "https://en.wikipedia.org/wiki/Tour_Ronde"
+   ],
+   "gesucht": [
+    "Tour Ronde first ascent 1867 Freshfield Backhouse Carson Tucker normal route",
+    "Tour Ronde north face Gonella Berthod 1886 route description",
+    "Tour Ronde couloir Gervasutti Chabod 1934 route description",
+    "Tour Ronde via normale cresta SE Col Freshfield Col d'Entrèves rifugio Torino"
+   ],
+   "offen": "Die Aufteilung der Höhen auf die drei Teile der Wand ist geschätzt, die Quelle nennt nur die Neigungen 50, 60 und 55 Grad und rund 400 m Länge (Hauptseite von SummitPost: D inf, 55 Grad, 350 m). Zustieg nach SummitPost vom Rifugio Torino nach Nordwest über den Glacier du Géant und den Col des Flambeaux zur Mündung der Combe Maudit, er fehlt hier. Die Lagen sind aus dem Höhengitter geschätzt, die Wand liegt dort fast senkrecht über dem Gipfelpunkt."
+  },
+  {
+   "id": "ROUTE_TOUR_RONDE_GERVASUTTI_COULOIR",
+   "name": "Westrinne, Gervasutti-Rinne",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Renato Chabod und Giusto Gervasutti am 27. Juli 1934 (SummitPost, Wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, höchstens 55 Grad, Kletterlänge 350 m, Rinnenhöhe 300 m, 3 bis 4 Stunden (SummitPost)",
+   "grad_uiaa": "Fels IV, Eis 55 Grad",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westrinne",
+     "lat": 45.84361,
+     "lon": 6.90361,
+     "z": 3494,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne oben",
+     "lat": 45.84417,
+     "lon": 6.90611,
+     "z": 3631,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tour Ronde",
+     "lat": 45.84514,
+     "lon": 6.90639,
+     "z": 3792,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westrinne in Eis mit Randkluft, Neigung 45 bis 55 Grad, die Randkluft rund 50 Grad, Rinnenhöhe rund 300 m",
+     "von_z": 3494,
+     "bis_z": 3650,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gervasutti-couloir/155944"
+    },
+    {
+     "name": "Ausstieg auf die Nordwestschulter, einige Meter abklettern und nach links queren (II) zum Fuß des Gipfelfelsens",
+     "von_z": 3650,
+     "bis_z": 3700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gervasutti-couloir/155944"
+    },
+    {
+     "name": "Gipfelfelsen über einen Kamin im Grad IV mit Fixseil (zwei Längen) oder auf Schnee herum zum Südostgrat",
+     "von_z": 3700,
+     "bis_z": 3792,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gervasutti-couloir/155944"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/gervasutti-couloir/155944",
+    "https://www.summitpost.org/tour-ronde/150209",
+    "https://en.wikipedia.org/wiki/Tour_Ronde"
+   ],
+   "gesucht": [
+    "Tour Ronde first ascent 1867 Freshfield Backhouse Carson Tucker normal route",
+    "Tour Ronde north face Gonella Berthod 1886 route description",
+    "Tour Ronde couloir Gervasutti Chabod 1934 route description",
+    "Tour Ronde via normale cresta SE Col Freshfield Col d'Entrèves rifugio Torino"
+   ],
+   "offen": "Die Datei routen.json hatte 1940, das ist gewürfelt, belegt ist der 27. Juli 1934. Die Aufteilung der Höhen ist geschätzt. Der Fixseil-Haken-Wert 1 steht für das Fixseil der Quelle. Zustieg nach SummitPost vom Rifugio Torino über den Col des Flambeaux (3407 m), nach Westen bis rund 3230 m, unter der Nordseite der Aiguille des Toules durch und um die Nordwand der Tour Ronde zur Westseite, er fehlt hier. Lagen aus dem Höhengitter geschätzt."
+  }
+ ]
+}
