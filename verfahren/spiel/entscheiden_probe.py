@@ -1,5 +1,5 @@
 # Proben zu entscheiden.py (P170)
-import random
+from zufall import Zufall
 from collections import Counter
 from entscheiden import *
 M=Moeglichkeit
@@ -35,7 +35,7 @@ PAARE=[('waghalsig','vorsichtig'),('furchtlos','aengstlich'),('stur',),('geduldi
 def zufall(r,name='x',**k):
     n=r.choices((3,4,5,6),(15,35,35,15))[0];e=[r.choice(p) for p in r.sample(PAARE,n)]
     kk={x:max(1,min(10,round(r.gauss(5.5,1.6)))) for x in KOENNEN};kk.update(k);return Person(name,e,**kk)
-r=random.Random(7);N=20000
+r=Zufall(7);N=20000
 print('\nVon 100 zufälligen Leuten am Everest auf 8.500 m')
 for t,kw in(('11 Uhr',dict(rueckweg=1.6)),('13 Uhr',dict(rueckweg=1.3)),('15 Uhr',dict(rueckweg=1.1,nacht=True)),('15 Uhr, Schnee und Wind',dict(rueckweg=.95,nacht=True,wetter='wind_schnee'))):
     c=Counter()

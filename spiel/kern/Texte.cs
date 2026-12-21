@@ -1,0 +1,148 @@
+using System.Globalization;
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using System.Text.RegularExpressions;
+
+namespace MountainMaster.Kern;
+
+/// <summary>Ein Text, der noch nicht in eine Sprache gebracht ist: sein Schlüssel und die Werte für die Lücken wie {datei}.</summary>
+public sealed record TextRef(string Schluessel, IReadOnlyDictionary<string, string> Werte)
+{
+    public static TextRef Von(string schluessel, params (string Name, object Wert)[] werte) => new(schluessel, Texte.Werte(werte));
+    public override string ToString() => Werte.Count == 0 ? Schluessel : $"{Schluessel} ({string.Join(", ", Werte.Select(w => $"{w.Key}={w.Value}"))})";
+}
+
+/// <summary>
+/// Alle Texte, die man im Spiel sieht, stehen in Sprachdateien (spiel/texte/en.json und de.json, P330), nie im Code.
+/// Englisch ist die Grundsprache (P40) und muss vollständig sein. Fehlt in der anderen Sprache ein Text oder ist er leer, gilt der englische.
+/// Ein Schlüssel hat die Form seite.name, die Seite vorn sagt, zu welcher Seite der Oberfläche der Text gehört (allgemein gilt für alle).
+/// </summary>
+public sealed class Texte
+{
+    public const string Grundsprache = "en";
+    public const string Allgemein = "allgemein";
+    public static readonly IReadOnlyList<string> Sprachen = new[] { "en", "de" };
+
+    private static readonly Regex Luecke = new(@"\{([a-z_0-9]+)\}", RegexOptions.Compiled);
+
+    private Dictionary<string, string> _en = new(StringComparer.Ordinal);
+    private Dictionary<string, string> _de = new(StringComparer.Ordinal);
+    private readonly List<string> _fehlend = new();
+
+    public string Sprache { get; private set; } = Grundsprache;
+
+    /// <summary>Schlüssel, nach denen gefragt wurde, die es auf Englisch nicht gibt. Im Spiel erscheint dann [schlüssel], die Tests schlagen an.</summary>
+    public IReadOnlyList<string> Fehlende => _fehlend;
+
+    public IReadOnlyCollection<string> Schluessel => _en.Keys;
+
+    /// <summary>Gibt es den Schlüssel auf Englisch?</summary>
+    public bool Gibt(string schluessel) => _en.ContainsKey(schluessel);
+
+    public static IReadOnlyDictionary<string, string> Werte(params (string Name, object Wert)[] werte) =>
+        werte.ToDictionary(w => w.Name, w => Convert.ToString(w.Wert, CultureInfo.InvariantCulture) ?? "");
+
+    /// <summary>Liest en.json und de.json. Probleme kommen mit Dateiname in den Bericht, der Kern läuft trotzdem.</summary>
+    public static Texte Lade(string ordner, LadeBericht bericht)
+    {
+        var t = new Texte();
+        t._en = LeseDatei(ordner, "en", bericht, fehlendIstFehler: true);
+        t._de = LeseDatei(ordner, "de", bericht, fehlendIstFehler: false);
+        foreach (var (schluessel, text) in t._de.ToList())
+        {
+            if (text.Length == 0) { t._de.Remove(schluessel); continue; }   // leer heißt: noch nicht übersetzt
+            if (!t._en.TryGetValue(schluessel, out var en))
+            {
+                bericht.Hinweis("texte/de.json", "texte.unbekannter_schluessel", ("schluessel", schluessel));
+                t._de.Remove(schluessel);
+            }
+            else if (!Luecken(en).SetEquals(Luecken(text)))
+            {
+                bericht.Hinweis("texte/de.json", "texte.luecken", ("schluessel", schluessel));
+                t._de.Remove(schluessel);
+            }
+        }
+        return t;
+    }
+
+    /// <summary>Texte aus dem Speicher, für Tests.</summary>
+    public static Texte Aus(IDictionary<string, string> en, IDictionary<string, string>? de = null)
+    {
+        var t = new Texte { _en = new(en, StringComparer.Ordinal) };
+        if (de is not null) t._de = new(de.Where(p => p.Value.Length > 0), StringComparer.Ordinal);
+        return t;
+    }
+
+    private static Dictionary<string, string> LeseDatei(string ordner, string kuerzel, LadeBericht b, bool fehlendIstFehler)
+    {
+        string anzeige = $"texte/{kuerzel}.json";
+        var leer = new Dictionary<string, string>(StringComparer.Ordinal);
+        string pfad = Path.Combine(ordner, kuerzel + ".json");
+        void Melde(string schluessel, params (string, object)[] w) { if (fehlendIstFehler) b.Fehler(anzeige, schluessel, w); else b.Hinweis(anzeige, schluessel, w); }
+        if (!File.Exists(pfad)) { Melde("laden.fehlt"); return leer; }
+        byte[] roh;
+        try { roh = File.ReadAllBytes(pfad); }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Melde("laden.nicht_lesbar", ("grund", e.Message)); return leer; }
+        b.DateienGelesen++;
+        b.BytesGelesen += roh.Length;
+        if (roh.Length == 0) return leer;   // eine ganz leere Datei ist für Deutsch erlaubt, für Englisch fällt es bei den Schlüsseln auf
+        try
+        {
+            using var doc = JsonDocument.Parse(roh);
+            if (doc.RootElement.ValueKind != JsonValueKind.Object) { Melde("laden.falsche_form_objekt"); return leer; }
+            var d = new Dictionary<string, string>(StringComparer.Ordinal);
+            foreach (var p in doc.RootElement.EnumerateObject())
+            {
+                if (p.Value.ValueKind == JsonValueKind.String) d[p.Name] = p.Value.GetString() ?? "";
+                else b.Hinweis(anzeige, "texte.kein_text", ("schluessel", p.Name));
+            }
+            return d;
+        }
+        catch (JsonException e)
+        {
+            var (schluessel, werte) = KaputtArt("laden.kaputt", "laden.kaputt_stelle", e);
+            Melde(schluessel, werte);
+            return leer;
+        }
+    }
+
+    /// <summary>Welcher Schlüssel und welche Werte zu einem kaputten JSON passen: mit Zeile und Stelle, wenn bekannt.</summary>
+    internal static (string Schluessel, (string, object)[] Werte) KaputtArt(string ohneStelle, string mitStelle, JsonException e) =>
+        e.LineNumber is long z && e.BytePositionInLine is long s
+            ? (mitStelle, new (string, object)[] { ("zeile", z + 1), ("stelle", s + 1), ("grund", e.Message) })
+            : (ohneStelle, new (string, object)[] { ("grund", e.Message) });
+
+    /// <summary>Stellt die Sprache ein. Unbekannte Kürzel gelten nicht, es bleibt bei der bisherigen.</summary>
+    public bool WaehleSprache(string kuerzel)
+    {
+        if (!Sprachen.Contains(kuerzel)) return false;
+        Sprache = kuerzel;
+        return true;
+    }
+
+    public string Hole(string schluessel, params (string Name, object Wert)[] werte) => Hole(schluessel, Werte(werte));
+
+    public string Hole(string schluessel, IReadOnlyDictionary<string, string> werte)
+    {
+        if (!_en.TryGetValue(schluessel, out var englisch))
+        {
+            if (!_fehlend.Contains(schluessel)) _fehlend.Add(schluessel);
+            return "[" + schluessel + "]";
+        }
+        string text = Sprache != Grundsprache && _de.TryGetValue(schluessel, out var de) ? de : englisch;
+        return Luecke.Replace(text, m => werte.TryGetValue(m.Groups[1].Value, out var w) ? w : m.Value);
+    }
+
+    public string Hole(TextRef t) => Hole(t.Schluessel, t.Werte);
+
+    /// <summary>Alle Texte einer Seite (Schlüssel mit ihrem Namen vorn) und die allgemeinen, in der gewählten Sprache. Das schickt der Kern der Oberfläche.</summary>
+    public JsonObject FuerSeite(string seite)
+    {
+        var o = new JsonObject();
+        foreach (var k in _en.Keys.Where(k => k.StartsWith(seite + ".", StringComparison.Ordinal) || k.StartsWith(Allgemein + ".", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal))
+            o[k] = Hole(k, new Dictionary<string, string>());
+        return o;
+    }
+
+    private static HashSet<string> Luecken(string text) => Luecke.Matches(text).Select(m => m.Groups[1].Value).ToHashSet();
+}

@@ -1,5 +1,5 @@
 # Probe: Wie hoch, wie viele Nächte und wie oft soll man zum Anpassen hoch? (P60, P64, Vorschlag zu P172)
-import random
+from zufall import Zufall
 def zw(tab,x):
     k=sorted(tab)
     if x<=k[0]:return tab[k[0]]
@@ -56,7 +56,7 @@ def plan(h,ziel,anteil,naechte,pause,r,regel=True,wartet=0,pech=1.15):
 if __name__=='__main__':
     N=2000
     def zeile(h,z,an,na,pa,pech):
-        r=random.Random(1);R=[plan(h,z,an,na,pa,r,pech=pech) for _ in range(N)];m=lambda i:sum(x[i] for x in R)/N
+        r=Zufall(1);R=[plan(h,z,an,na,pa,r,pech=pech) for _ in range(N)];m=lambda i:sum(x[i] for x in R)/N
         return '%4.0f Tage, %.1f Runden, krank beim Anpassen %2.0f %%, beim Gipfelgang %2.0f %%, angepasst %5.0f m, Obergrenze %3.0f'%(m(0),m(1),100*sum(x[2]>=46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N,m(4),m(5))
     print('Everest. Runde so hoch wie 0,9 mal das verträgliche Stück. Nächte oben und Tage unten, dazu wie vorsichtig der Leiter rechnet')
     for h in(3,4,5,6,8):
@@ -69,7 +69,7 @@ if __name__=='__main__':
         for h in(3,5,8):print('  %s Höhe %d'%(z,h),zeile(h,z,.9,3,3,1.15))
     print('Nur im Basislager warten, Höhe 5')
     for w in(7,21,42):
-        r=random.Random(1);R=[plan(5,'Everest',0,0,0,r,False,w) for _ in range(N)]
+        r=Zufall(1);R=[plan(5,'Everest',0,0,0,r,False,w) for _ in range(N)]
         print('  %d Tage: krank beim Gipfelgang %2.0f %%'%(w,100*sum(x[3]>=46 for x in R)/N))
 
 def stufen(h,ziel,naechte,pause,runden,r,arzt=True):
@@ -92,7 +92,7 @@ if __name__=='__main__':
     for h in(3,4,5,6,8):
         for na in(1,2):
             for ru in(1,2,3):
-                r=random.Random(1);R=[stufen(h,'Everest',na,3,ru,r) for _ in range(N)];m=lambda i:sum(x[i] for x in R)/N
+                r=Zufall(1);R=[stufen(h,'Everest',na,3,ru,r) for _ in range(N)];m=lambda i:sum(x[i] for x in R)/N
                 print('  Höhe %d, %d Nächte, bis Lager %d: %4.1f Tage, abgebrochen %.1f, krank beim Anpassen %2.0f %%, beim Gipfelgang leicht %2.0f %% ernst %2.0f %%, angepasst %.0f m, Obergrenze %3.0f'%(h,na,ru,m(0),m(1),100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N,m(4),m(5)))
 
 def ablauf(h,ziel,folge,naechte,r,gipfel,warm=0,pause=3):
@@ -110,7 +110,7 @@ def ablauf(h,ziel,folge,naechte,r,gipfel,warm=0,pause=3):
     return t-len(gipfel)-1,0,vor,p.max,p.a,p.deckel
 if __name__=='__main__':
     def z(name,h,*a,**k):
-        r=random.Random(1);R=[ablauf(h,*a[:3],r,*a[3:],**k) for _ in range(N)]
+        r=Zufall(1);R=[ablauf(h,*a[:3],r,*a[3:],**k) for _ in range(N)]
         print('  Höhe %d %-44s %4.1f Tage, krank beim Anpassen %2.0f %%, beim Gipfelgang leicht %2.0f %% ernst %2.0f %%, Ödemgefahr (ab 72) %2.0f %%'%(h,name,sum(x[0] for x in R)/N,100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N,100*sum(x[3]>=72 for x in R)/N))
     G=LAGER['Everest'][1]+[7900]
     print('\nSchwächere brauchen mehr Runden, das letzte Lager wird wiederholt')
@@ -152,7 +152,7 @@ if __name__=='__main__':
     for n,(v,g) in ECHT.items():
         for o2 in(False,True):
             for h in(3,4,5,6,8):
-                r=random.Random(1);R=[echt(h,v,g,r,o2) for _ in range(N)]
+                r=Zufall(1);R=[echt(h,v,g,r,o2) for _ in range(N)]
                 print('  %-26s %-12s Höhe %d, %d Tage vorher, angepasst %.0f m, beim Anpassen ernst %2.0f %%, beim Gipfelgang leicht %2.0f %% ernst %2.0f %%, Obergrenze %3.0f'%(n,'mit Flasche' if o2 else 'ohne',h,len(v),sum(x[2] for x in R)/N,100*sum(x[0]>=46 for x in R)/N,100*sum(24<=x[1]<46 for x in R)/N,100*sum(x[1]>=46 for x in R)/N,sum(x[3] for x in R)/N))
 
 def p173(h,ziel,extra,r,gipfel):
@@ -181,7 +181,7 @@ if __name__=='__main__':
         L=LAGER[z][1]
         for h in(3,4,5,6,8):
             for e in(0,1,2):
-                r=random.Random(1);R=[p173(h,z,e,r,L+[L[-1]]) for _ in range(N)]
+                r=Zufall(1);R=[p173(h,z,e,r,L+[L[-1]]) for _ in range(N)]
                 print('  %-8s Höhe %d, %d Zusatzrunden: %4.1f Tage, wiederholt %.1f, beim Anpassen ernst %2.0f %%, Gipfelgang leicht %2.0f %% ernst %2.0f %%'%(z,h,e,sum(x[0] for x in R)/N,sum(x[1] for x in R)/N,100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N))
 
 def nach_hoehe(h,bl,L,extra,r,schritt=900,top=7300,start=14):
@@ -217,13 +217,13 @@ if __name__=='__main__':
         'Everest mit drei Lagern':(5364,[6400,7200,7900]),'Everest mit zwei Lagern':(5364,[6400,7900]),'7.000er mit fünf Lagern':(4600,[5000,5400,5800,6200,6600]),'7.000er mit zwei Lagern':(4600,[5500,6400])}
     for n,(b,L) in PL.items():
         for h in(4,5,6,8):
-            r=random.Random(1);R=[nach_hoehe(h,b,L,0,r) for _ in range(N)]
+            r=Zufall(1);R=[nach_hoehe(h,b,L,0,r) for _ in range(N)]
             print('  %-26s Höhe %d, Runden bis %s: %4.1f Tage, beim Anpassen ernst %2.0f %%, Gipfelgang leicht %2.0f %% ernst %2.0f %%'%(n,h,R[0][1],sum(x[0] for x in R)/N,100*sum(x[2]>=46 for x in R)/N,100*sum(24<=x[3]<46 for x in R)/N,100*sum(x[3]>=46 for x in R)/N))
     print('\nHöhe 5: so viele Zusatzrunden, bis höchstens 10 % ernst krank werden')
     for n,(b,L) in PL.items():
         for h in(4,5,6):
             for e in range(8):
-                r=random.Random(1);R=[nach_hoehe(h,b,L,e,r) for _ in range(800)]
+                r=Zufall(1);R=[nach_hoehe(h,b,L,e,r) for _ in range(800)]
                 q=100*sum(x[3]>=46 for x in R)/800
                 if q<=10:break
             print('  %-26s Höhe %d: %d Runden %s, %3.0f Tage, ernst %2.0f %%'%(n,h,len(R[0][1]),R[0][1],sum(x[0] for x in R)/800,q))

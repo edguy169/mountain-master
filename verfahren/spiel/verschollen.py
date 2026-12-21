@@ -1,5 +1,6 @@
 """P308: Was man über einen Toten weiß, wo er liegt, und wer ihn findet."""
-import json,os,random
+import json,os
+from zufall import Zufall
 V=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','daten','verschollen.json'),encoding='utf8'));F=V['spaeter_gefunden']
 def todesart(ursache,gesehen,gefunden):return ursache if gesehen or gefunden else 'verschwunden'
 class Toter:
@@ -17,7 +18,7 @@ def fern(r,jahr,toter):
     """Eine Gruppe weit weg auf derselben Route"""
     w=F['gruppen_weit_weg_auf_derselben_route'];return toter.offen(jahr) and r.random()<(w['liegt auf der Route'] if toter.auf_route else w['liegt daneben'])
 if __name__=='__main__':
-    r=random.Random(4);assert todesart('Lawine',False,False)=='verschwunden'
+    r=Zufall(4);assert todesart('Lawine',False,False)=='verschwunden'
     for n,je in(('Normalweg, 20 Gruppen im Jahr',20),('große Wand, 1 Gruppe im Jahr',1),('abgelegen, alle 10 Jahre eine',.1)):
         Z={}
         for u in('abgestürzt','erschöpft','Spalte'):

@@ -1,0 +1,45 @@
+/* Stil der Entwürfe (P304, P325): Schiefer, Barlow. Gezeichnet für 1600 mal 900, die Seite wird im Verhältnis 16 zu 9 skaliert. */
+@font-face { font-family: "Barlow"; font-weight: 400; src: url("schrift/barlow-latin-400-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Barlow"; font-weight: 500; src: url("schrift/barlow-latin-500-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Barlow"; font-weight: 600; src: url("schrift/barlow-latin-600-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Barlow"; font-weight: 700; src: url("schrift/barlow-latin-700-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("schrift/barlow-condensed-latin-600-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("schrift/barlow-condensed-latin-700-normal.woff2") format("woff2"); font-display: block; }
+
+:root { --schiefer: #1D2327; --sand: #E6DCC6; --weiss: #F3F1EA; --blau: #7FA0B0; --flaeche: #2C343A; --rand: #55626B; --hell: #C3CBCF; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--schiefer) url("bild/schiefer.jpg") center / cover; color: var(--weiss); font-family: "Barlow", sans-serif; font-size: 19px; }
+
+#buehne { position: absolute; left: 50%; top: 50%; width: 1600px; height: 900px; transform-origin: center center; background: var(--schiefer) url("bild/schiefer.jpg") center / cover; box-shadow: 0 0 40px rgba(0, 0, 0, 0.5); overflow: hidden; }
+
+.seite { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.seite[hidden] { display: none; }
+
+.kopf { height: 96px; flex: none; padding: 0 56px; display: flex; align-items: center; gap: 24px; border-bottom: 1px solid #3A444B; background: rgba(18, 22, 25, 0.45); }
+.kopf h1 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-size: 34px; font-weight: 700; }
+.kopf .klein { color: #A9B4BB; font-size: 17px; }
+
+.inhalt { flex: 1; min-height: 0; padding: 32px 56px 34px; display: flex; flex-direction: column; gap: 14px; }
+.inhalt p { margin: 0; }
+
+.logo { width: 190px; height: 196px; margin-bottom: 14px; }
+.kasten { width: 900px; display: flex; flex-direction: column; gap: 18px; padding: 24px 26px; background: #252C31; border: 1px solid #3A444B; border-radius: 4px; }
+.fuss { margin-top: auto; display: flex; justify-content: flex-end; }
+
+button { font-family: inherit; color: var(--weiss); cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--blau); outline-offset: 2px; }
+.gross { height: 54px; padding: 0 26px; border-radius: 4px; font-size: 18px; font-weight: 600; background: var(--flaeche); border: 1px solid var(--blau); }
+.gross.haupt { background: var(--sand); border-color: var(--sand); color: var(--schiefer); }
+.zeichen { margin-left: auto; width: 48px; height: 48px; border-radius: 4px; border: 1px solid var(--rand); background: var(--flaeche); display: grid; place-items: center; padding: 0; }
+.pfeil { width: 52px; height: 48px; border-radius: 4px; border: 1px solid var(--rand); background: var(--flaeche); display: grid; place-items: center; padding: 0; }
+
+.zeile { display: flex; align-items: center; gap: 10px; }
+.zeile .name { width: 150px; flex: none; color: var(--hell); }
+.zeile .wert { flex: 1; height: 48px; border-radius: 4px; background: #20262B; display: grid; place-items: center; font-weight: 600; }
+
+#bereit { font-size: 20px; }
+#meldungen { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; color: #E9B4A6; }
+#meldungen li.hinweis { color: var(--hell); }
+#wurf { font-size: 26px; font-weight: 600; min-height: 34px; }
+.knoepfe { display: flex; gap: 12px; align-items: center; }

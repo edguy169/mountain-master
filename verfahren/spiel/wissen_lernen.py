@@ -3,6 +3,7 @@ Genau: Feld für Feld mit festen Würfeln (Kletterer, Feld, Tour). Schnell: ein 
 Aufruf: python3 wissen_lernen.py   vergleicht beides am fertigen Massiv Yosemite."""
 import json,gzip,struct,os,time
 import numpy as np
+from zufall import Zufall
 HIER=os.path.dirname(os.path.abspath(__file__));W=json.load(open(os.path.join(HIER,'../../daten/wissen_lernen.json'),encoding='utf8'))
 def zwischen(tab,x):
     k=sorted((float(a),b) for a,b in tab.items() if a!='_');return float(np.interp(x,[a for a,_ in k],[b for _,b in k]))
@@ -84,18 +85,18 @@ def zuschauen(tage):return [b for a,b in sorted((int(k),v) for k,v in W['zuschau
 def genau(si,foto_anteil,chronik_liste,art,wurf,freunde=()):
     """Feld für Feld. wurf muss aus (Kletterer, Feld, Tour) kommen, dann ergibt dieselbe Chronik immer dieselben Felder."""
     w=si.foto(foto_anteil).copy();a=W['nebenbei_schwierigkeit'][art]
-    for k in chronik_liste:w|=si.neben[k]|(si.sieht[k]&(wurf.random(len(w))<a))
+    for k in chronik_liste:w|=si.neben[k]|(si.sieht[k]&(np.array(wurf.zahlen(len(w)))<a))
     for k in freunde:w|=si.neben[k]|si.sieht[k]
     return w
 
 if __name__=='__main__':
     t=time.time();si=Sicht(os.path.join(HIER,'../../massive/massiv_09_yosemite'));print('Sicht für %d Routen beim Bauen %.1f s'%(len(si.linien),time.time()-t))
-    r=np.random.default_rng(5);nR=len(si.linien)
+    r=Zufall(5);nR=len(si.linien)
     for fa,nm in((.8,'Fotos wie Alpen 1963, 80 %'),(.4,'wie Himalaya 1963, 40 %'),(.2,'wie überall sonst 1963, 20 %')):
         V=Vorrat(si,fa);X={k:[] for k in W['nebenbei_schwierigkeit'] if k!='_'}
         for i in range(4500):
-            art=list(X)[i%3];geh=r.integers(0,nR,r.integers(0,9));ch=dict(zip(*map(list,np.unique(geh,return_counts=True))));gr=r.choice([.05,.15,.15,.15,.3]);fr=list(r.integers(0,nR,r.choice([0,0,0,1,2])));w=genau(si,fa,geh,art,np.random.default_rng(i),fr)
-            for j in r.integers(0,nR,6):
+            art=list(X)[i%3];geh=np.array(r.ganze(0,nR-1,r.randint(0,8)),int);ch=dict(zip(*map(list,np.unique(geh,return_counts=True))));gr=r.choice([.05,.15,.15,.15,.3]);fr=r.ganze(0,nR-1,r.choice([0,0,0,1,2]));w=genau(si,fa,geh,art,Zufall(i),fr)
+            for j in r.ganze(0,nR-1,6):
                 if j not in geh and j not in fr:X[art].append((1-w[si.linien[j]].mean(),V.unbekannt(j,ch,art,freunde=fr),gr))
         for art,x in X.items():
             x=np.array(x);g,s=(x[:,0]<=x[:,2]+1e-9).mean(),(x[:,1]<=x[:,2]+1e-9).mean();print('%-30s %-16s traut sich genau %.1f %%, schnell %.1f %%, unbekannt %.1f und %.1f %%'%(nm,art,100*g,100*s,100*x[:,0].mean(),100*x[:,1].mean()));assert abs(g-s)<=.05*g
@@ -108,13 +109,13 @@ if __name__=='__main__':
     for ri in(3,5,8):
         a=gefahr_chance(ri);G=[];S=[]
         for i in range(1500):
-            geh=r.integers(0,nR,r.integers(0,9));k=si.zahl[geh][:,st].sum(0) if len(geh) else np.zeros(len(st),int);G.append((r.random((len(st),)+(max(1,k.max()),))<a)[np.arange(len(st))[:,None],np.arange(max(1,k.max()))[None]][:, :].__and__(np.arange(max(1,k.max()))[None]<k[:,None]).any(1).mean());S.append((1-(1-a)**k).mean())
+            geh=np.array(r.ganze(0,nR-1,r.randint(0,8)),int);k=si.zahl[geh][:,st].sum(0) if len(geh) else np.zeros(len(st),int);G.append((np.array(r.zahlen(len(st)*max(1,k.max()))).reshape(len(st),max(1,k.max()))<a)[np.arange(len(st))[:,None],np.arange(max(1,k.max()))[None]][:, :].__and__(np.arange(max(1,k.max()))[None]<k[:,None]).any(1).mean());S.append((1-(1-a)**k).mean())
         print('Risikoeinschätzung',ri,'Chance je Abschnitt %.0f %%, erkannt genau %.1f %%, schnell %.1f %%'%(100*a,100*np.mean(G),100*np.mean(S)));assert abs(np.mean(G)-np.mean(S))<=.05*np.mean(G)
     # Beispiel: eine Linie und der beste Ort, um sie zu sehen
     V=Vorrat(si,.4);j=int(np.argmax([V.offen[j]*V.sichtbar[:,j].max() for j in range(nR)]));o=int(V.sichtbar[:,j].argmax());print('Beispiel',si.namen[j],'gesehen von',si.namen[o],'sichtbar %.0f %%'%(100*V.sichtbar[o,j]))
     for art in X:print('  ',art,[round(100*V.unbekannt(j,{o:n},art)) for n in range(5)])
     t=time.time();n=0
-    for _ in range(20000):V.unbekannt(int(r.integers(nR)),{1:2,5:1,9:3,20:1},'sucher');n+=1
+    for _ in range(20000):V.unbekannt(r.randint(0,nR-1),{1:2,5:1,9:3,20:1},'sucher');n+=1
     print('Eine Linie kostet %.1f Millionstel Sekunden'%((time.time()-t)/n*1e6));print('Spanne Foto bei Orientierung 1, 5, 10',[round(spanne(1,x),2) for x in(1,5,10)],'Zuschauen nach 0, 2, 14 Tagen',[zuschauen(x) for x in(0,2,14)])
     for x in(3,5,8,10):print('Bild bei Können',x,'Schwierigkeit bis zu %.1f daneben, %.0f %% der Gefahrenstellen, Häufigkeit bis zu %.1f Stufen daneben'%(vom_bild(x,x)[0],100*vom_bild(x,x)[1],vom_bild(x,x)[2]))
     # Griffe und Risse an den schweren Feldern der echten Routen

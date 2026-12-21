@@ -1,0 +1,68 @@
+using System.Security.Cryptography;
+using MountainMaster.Kern.Seiten;
+
+namespace MountainMaster.Kern;
+
+/// <summary>
+/// Der Rechenkern (P313): hält den Würfel, die geladenen Daten und die Brücke zur Oberfläche. Alle Regeln kommen später hierher, die Oberfläche rechnet nichts.
+/// </summary>
+public sealed class Spielkern : IDisposable
+{
+    /// <summary>Name und Stand, den der Kern der Oberfläche meldet.</summary>
+    public const string Name = "MountainMaster.Kern.S0";
+
+    public string Wurzel { get; }
+    public Bruecke Bruecke { get; } = new();
+    public Zufall Wuerfel { get; private set; }
+    public Datenbestand? Daten { get; private set; }
+    public Massiv? Massiv { get; private set; }
+    public LadeBericht Bericht { get; private set; } = new();
+    public LeereSeite Leer { get; }
+    public EinstellungenSeite EinstellungenSeite { get; }
+    public Texte Texte { get; private set; } = new();
+    public Einstellungen Einstellungen { get; private set; } = Einstellungen.Lade(null, new LadeBericht());
+
+    /// <param name="wurzel">Ordner mit daten/ und massive/ (das Repo, später der Ordner des Spiels).</param>
+    /// <param name="texteOrdner">Ordner mit en.json und de.json, ohne Angabe spiel/texte unter der Wurzel.</param>
+    /// <param name="einstellungenOrdner">Ordner, in dem die Einstellungen des Spielers liegen, ohne Angabe werden sie nicht gespeichert.</param>
+    /// <param name="startzahl">Startzahl des Würfels. Ohne Angabe wird sie ausgewürfelt (neues Spiel).</param>
+    public Spielkern(string wurzel, long? startzahl = null, string? texteOrdner = null, string? einstellungenOrdner = null)
+    {
+        Wurzel = wurzel;
+        _texteOrdner = texteOrdner ?? Path.Combine(wurzel, "spiel", "texte");
+        _einstellungenOrdner = einstellungenOrdner;
+        Wuerfel = new Zufall(startzahl ?? NeueStartzahl());
+        Leer = new LeereSeite(this);
+        Bruecke.Registriere(Leer);
+        EinstellungenSeite = new EinstellungenSeite(this);
+        Bruecke.Registriere(EinstellungenSeite);
+    }
+
+    private readonly string _texteOrdner;
+    private readonly string? _einstellungenOrdner;
+
+    private static long NeueStartzahl() => RandomNumberGenerator.GetInt32(int.MaxValue) * 2147483648L + RandomNumberGenerator.GetInt32(int.MaxValue);
+
+    /// <summary>Liest daten/ und das Massiv. Fehler stehen im <see cref="Bericht"/>, der Kern läuft trotzdem und meldet sie der Oberfläche.</summary>
+    public LadeBericht Starte(string? massivOrdner = null)
+    {
+        Daten?.Dispose();
+        Massiv?.Dispose();
+        (Daten, Massiv, Bericht) = DatenLader.LadeGegend(Wurzel, massivOrdner);
+        Texte = Texte.Lade(_texteOrdner, Bericht);
+        Einstellungen = Einstellungen.Lade(_einstellungenOrdner, Bericht);
+        Texte.WaehleSprache(Einstellungen.Sprache);
+        return Bericht;
+    }
+
+    /// <summary>Spielstand aus dem Kern: Würfel und, was die späteren Pakete dazulegen.</summary>
+    public Spielstand Speicherstand() => Spielstand.Von(Wuerfel);
+
+    public void Uebernehme(Spielstand s) => Wuerfel = s.WuerfelWiederherstellen();
+
+    public void Dispose()
+    {
+        Daten?.Dispose();
+        Massiv?.Dispose();
+    }
+}
