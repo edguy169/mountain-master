@@ -1,0 +1,521 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE",
+ "name": "Grande Rocheuse",
+ "hoehe": 4102,
+ "lat": 45.93444,
+ "lon": 6.97278,
+ "gestein": [
+  {
+   "was": "Grande Rocheuse und Jardin-Grat",
+   "gestein": "Granit des Mont-Blanc-Massivs",
+   "fest": null,
+   "quelle": "https://fr.slideshare.net/IdeaMontagna/mont-blanc-classic-plaisir-ed-2"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Grande Rocheuse",
+   "lat": 45.93444,
+   "lon": 6.97278,
+   "z": 4102,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Grande_Rocheuse"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de la Grande Rocheuse",
+   "lat": 45.93417,
+   "lon": 6.97028,
+   "z": 4051,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/709886"
+  },
+  {
+   "art": "markant",
+   "name": "Aiguille du Jardin",
+   "lat": 45.93389,
+   "lon": 6.97583,
+   "z": 4035,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fatmap.com/routeid/33577"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Couvercle",
+   "lat": 45.91023,
+   "lon": 6.96533,
+   "z": 2687,
+   "genau": "belegt",
+   "baujahr": 1904,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/143/"
+  }
+ ],
+ "bemerkung_orte": "Refuge du Couvercle (2687 m, Koordinaten von refuges.info; 1904 als Holzunterstand gegründet, 1911 erweitert nach audiala, 1952 großer Neubau nach SummitPost, später ein neues Haus, genaue Jahre der Gebäude nicht belegt). Das Refuge d'Argentière für die Nordostwände ist genannt (Höhe in den Quellen widersprüchlich, 2771 m und 3870 m), aber nicht eingetragen.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Linien und Datum der Nordostwand-Routen (Vivagel TD 1000 m, Nordostwand direkt TD 1000 m, Late to say I am sorry ED+ 1000 m, Bettembourg-Thivierge D+ 1000 m), des Nordostsporns (Azéma und Fraissinet, 12. bis 14. Juli 1946, TD-, 15 Stunden vom Argentière-Haus) und des Südpfeilers (George Charlet, Anatole Bozon, Mrs. Charmichael (so geschrieben) und Tochter Eveline, 8. September 1926), alle nur mit Grad oder Namen bei SummitPost. Die Voie Originale an der Südwand ist bei planetmountain nur als Skiabfahrt beschrieben. Die Erstbegehung des Col de la Grande Rocheuse (Bettembourg und Thivierge, 19. Mai 1975) ist nicht als Route eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_GRANDE_ROCHEUSE_AIGUILLE_VERTEGRANDE_ROCHEUSE_TRAVERSE",
+   "name": "Jardin-Grat (Ostgrat) über die Aiguille du Jardin zur Grande Rocheuse",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D- (SummitPost), IV an 2 Stellen, meist III und II, 8 bis 10 Stunden",
+   "grad_uiaa": "Fels IV, Eis 35 Grad, geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Jardin-Ostgrats",
+     "lat": 45.93278,
+     "lon": 6.97944,
+     "z": 3578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jardin-Grat, Mitte",
+     "lat": 45.9332,
+     "lon": 6.9777,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille du Jardin",
+     "lat": 45.93389,
+     "lon": 6.97583,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Rocheuse",
+     "lat": 45.93444,
+     "lon": 6.97278,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Jardin-Grat, erster Teil mit zwei Stellen im Grad IV, Neigung geschätzt",
+     "von_z": 3578,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/709886"
+    },
+    {
+     "name": "Weiter auf dem Grat, meist III und II, zur Aiguille du Jardin, Neigung geschätzt",
+     "von_z": 3800,
+     "bis_z": 4035,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/709886"
+    },
+    {
+     "name": "Vom Jardin zur Grande Rocheuse, Neigung geschätzt",
+     "von_z": 4035,
+     "bis_z": 4102,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/33577"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/709886",
+    "https://fatmap.com/routeid/33577",
+    "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/les_courtes_traverse-62347"
+   ],
+   "gesucht": [
+    "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
+    "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+   ],
+   "offen": "Der Dateneintrag nennt 1895 und eine Überschreitung Aiguille Verte, Grande Rocheuse, das ist nicht belegt. SummitPost nennt als Sommerroute den Jardin-Grat (Ostgrat), IV an zwei Stellen, 450 Höhenmeter bis zur Aiguille du Jardin und von dort 300 Höhenmeter (was damit gemeint ist, bleibt unklar, weil die Grande Rocheuse nur etwa 70 m höher liegt). Die Linie und der Beginn des Grats sind aus dem Höhengitter geschätzt (Fuß auf 3578 m aus 4035 minus 450), das Gitter liest hier bis 250 m zu tief. Datum und Erstbegeher des Grats sind nicht gefunden, der Gipfel selbst wurde nach SummitPost am 17. September 1865 erstbestiegen. Fatmap nennt für Jardin und zurück zur Rocheuse etwa 1,5 Stunden."
+  },
+  {
+   "id": "MM_NEU_GRANDE_ROCHEUSE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Whymper-Couloir zum Col de la Grande Rocheuse und zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Robert Fowler mit Michel Ducroz und Michel Balmat am 17. September 1865 (SummitPost, Linie der Erstbesteigung nicht gelesen); der Whymper-Couloir selbst von Edward Whymper mit Christian Almer und F. Biner am 29. Juni 1865 (UKC)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SummitPost), III, 700 m, 4 bis 5 Stunden (Rockfax, UKC), 5 bis 7 Stunden ab der Couvercle-Hütte (SummitPost)",
+   "grad_uiaa": "Fels I, Eis 55 Grad",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91023,
+     "lon": 6.96533,
+     "z": 2687,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher de Talèfre, unterer Teil",
+     "lat": 45.919,
+     "lon": 6.9675,
+     "z": 2917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher de Talèfre, oberer Teil",
+     "lat": 45.9262,
+     "lon": 6.97,
+     "z": 3257,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Whymper-Couloirs",
+     "lat": 45.93028,
+     "lon": 6.97111,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whymper-Couloir, Mitte",
+     "lat": 45.93139,
+     "lon": 6.97083,
+     "z": 3695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whymper-Couloir, oberer Teil",
+     "lat": 45.93278,
+     "lon": 6.96972,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Grande Rocheuse",
+     "lat": 45.93417,
+     "lon": 6.97028,
+     "z": 4051,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Rocheuse",
+     "lat": 45.93444,
+     "lon": 6.97278,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Schutt, Platten und Schnee Richtung Jardin de Talèfre, Neigung geschätzt",
+     "von_z": 2687,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/les_courtes_traverse-62347"
+    },
+    {
+     "name": "Auf dem Talèfre-Gletscher nach Norden bis zum Fuß des Couloirs, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whymper-couloir/155428"
+    },
+    {
+     "name": "Whymper-Couloir, im Mittel etwa 47 bis 48 Grad, Steinschlag",
+     "von_z": 3520,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 47,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/709886"
+    },
+    {
+     "name": "Oberer Teil des Couloirs, bis zu 55 Grad, zum Col de la Grande Rocheuse",
+     "von_z": 3950,
+     "bis_z": 4051,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37919"
+    },
+    {
+     "name": "Vom Col auf dem Grat zum Gipfel, Neigung geschätzt",
+     "von_z": 4051,
+     "bis_z": 4102,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/33577"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/709886",
+    "https://www.ukclimbing.com/logbook/c.php?i=37919",
+    "https://summitpost.org/whymper-couloir/155428",
+    "https://fatmap.com/routeid/33577",
+    "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/les_courtes_traverse-62347",
+    "https://www.refuges.info/point/143/"
+   ],
+   "gesucht": [
+    "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
+    "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+   ],
+   "offen": "Der Whymper-Couloir führt zum Col de la Grande Rocheuse (4051 m), von dort zum Gipfel (4102 m) und in der anderen Richtung zur Aiguille Verte. SummitPost nennt ihn als üblichen Abstieg von der Grande Rocheuse und gibt 530 Höhenmeter an, Rockfax nennt 700 m, das Stück vom Col zum Gipfel ist nicht beschrieben und deshalb geschätzt. Die Lagen der Zwischenpunkte und des Col sind aus dem Höhengitter geschätzt, das am Gipfel rund 200 m zu tief liest (3905 statt 4102). Ob die Erstbesteigung von 1865 hier lief, steht nicht in den gelesenen Quellen."
+  },
+  {
+   "id": "MM_NEU_GRANDE_ROCHEUSE_ABSTIEG",
+   "name": "Abstieg: Whymper-Couloir zum Talèfre-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe leichtester Weg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SummitPost), III, 700 m, 4 bis 5 Stunden (Rockfax, UKC), 5 bis 7 Stunden ab der Couvercle-Hütte (SummitPost)",
+   "grad_uiaa": "Fels I, Eis 55 Grad",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91023,
+     "lon": 6.96533,
+     "z": 2687,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher de Talèfre, unterer Teil",
+     "lat": 45.919,
+     "lon": 6.9675,
+     "z": 2917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher de Talèfre, oberer Teil",
+     "lat": 45.9262,
+     "lon": 6.97,
+     "z": 3257,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Whymper-Couloirs",
+     "lat": 45.93028,
+     "lon": 6.97111,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whymper-Couloir, Mitte",
+     "lat": 45.93139,
+     "lon": 6.97083,
+     "z": 3695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whymper-Couloir, oberer Teil",
+     "lat": 45.93278,
+     "lon": 6.96972,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Grande Rocheuse",
+     "lat": 45.93417,
+     "lon": 6.97028,
+     "z": 4051,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Rocheuse",
+     "lat": 45.93444,
+     "lon": 6.97278,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Schutt, Platten und Schnee Richtung Jardin de Talèfre, Neigung geschätzt",
+     "von_z": 2687,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/les_courtes_traverse-62347"
+    },
+    {
+     "name": "Auf dem Talèfre-Gletscher nach Norden bis zum Fuß des Couloirs, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whymper-couloir/155428"
+    },
+    {
+     "name": "Whymper-Couloir, im Mittel etwa 47 bis 48 Grad, Steinschlag",
+     "von_z": 3520,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 47,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/709886"
+    },
+    {
+     "name": "Oberer Teil des Couloirs, bis zu 55 Grad, zum Col de la Grande Rocheuse",
+     "von_z": 3950,
+     "bis_z": 4051,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37919"
+    },
+    {
+     "name": "Vom Col auf dem Grat zum Gipfel, Neigung geschätzt",
+     "von_z": 4051,
+     "bis_z": 4102,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/33577"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/709886",
+    "https://www.ukclimbing.com/logbook/c.php?i=37919",
+    "https://summitpost.org/whymper-couloir/155428",
+    "https://fatmap.com/routeid/33577",
+    "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/les_courtes_traverse-62347",
+    "https://www.refuges.info/point/143/"
+   ],
+   "gesucht": [
+    "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
+    "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+   ],
+   "offen": "Der Whymper-Couloir führt zum Col de la Grande Rocheuse (4051 m), von dort zum Gipfel (4102 m) und in der anderen Richtung zur Aiguille Verte. SummitPost nennt ihn als üblichen Abstieg von der Grande Rocheuse und gibt 530 Höhenmeter an, Rockfax nennt 700 m, das Stück vom Col zum Gipfel ist nicht beschrieben und deshalb geschätzt. Die Lagen der Zwischenpunkte und des Col sind aus dem Höhengitter geschätzt, das am Gipfel rund 200 m zu tief liest (3905 statt 4102). Ob die Erstbesteigung von 1865 hier lief, steht nicht in den gelesenen Quellen.",
+   "gleich_wie": "MM_NEU_GRANDE_ROCHEUSE_LEICHTESTER_WEG"
+  }
+ ]
+}
