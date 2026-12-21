@@ -1,0 +1,1377 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN",
+ "name": "Weisshorn",
+ "hoehe": 4505,
+ "lat": 46.10167,
+ "lon": 7.71611,
+ "gestein": [
+  {
+   "was": "Schaligrat und Südwest-Seite",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/route/156098/schali.html"
+  },
+  {
+   "was": "Südostwand",
+   "gestein": "nicht angegeben",
+   "fest": "fest",
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf"
+  },
+  {
+   "was": "Nordgrat und Westseite",
+   "gestein": "nicht angegeben",
+   "fest": "normal",
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/gruss-vom-weisshorn-12413/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Weisshorn",
+   "lat": 46.10167,
+   "lon": 7.71611,
+   "z": 4505,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Www.Wikipedia.org/wiki/Weisshorn"
+  },
+  {
+   "art": "huette",
+   "name": "Weisshornhütte SAC",
+   "lat": 46.08595,
+   "lon": 7.74354,
+   "z": 2932,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_WEISSHORN",
+   "quelle": "http://www.refuges.info/point/2268/refuge-garde/weisshornhtte/"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane de Tracuit CAS",
+   "lat": 46.13025,
+   "lon": 7.67955,
+   "z": 3256,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_TRACUIT",
+   "quelle": "http://www.refuges.info/point/1950/refuge-garde/cabane-de-Tracuit/"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane d'Arpitettaz CAS",
+   "lat": 46.10084,
+   "lon": 7.6793,
+   "z": 2786,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_ARPITETTAZ",
+   "quelle": "https://www.refuges.info/point/2467"
+  },
+  {
+   "art": "huette",
+   "name": "Schalijoch-Biwak SAC",
+   "lat": 46.09331,
+   "lon": 7.70953,
+   "z": 3780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://www.refuges.info/point/2465/cabane-non-gardee/refuge-bivouac-Schalijoch-Schalijoch-Biwak/"
+  },
+  {
+   "art": "markant",
+   "name": "Grand Gendarme",
+   "lat": 46.1052,
+   "lon": 7.7146,
+   "z": 4329,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4505 m und Koordinaten nach der Massivliste (SAC und Wikipedia nennen 4506 m). Weisshornhütte 2932 m, Cabane de Tracuit 3256 m, Cabane d'Arpitettaz 2786 m und Schalijoch-Biwak 3780 m haben Lage und Höhe von refuges.info (Koordinaten aus Luftbildern gesetzt, deshalb als geschätzt geführt). Die Höhe des Biwaks ist nicht einheitlich (SAC 3786, SummitPost 3765). Der Grand Gendarme (4329 m, SAC) hat keine gelesene Lage, sie ist auf dem Nordgrat geschätzt. In der Gegend liegen weitere Hütten (laut SAC-Seite) (Topalihütte 2674 m, Turtmannhütte 2519 m, Rothornhütte 3180 m), sie sind nicht eingetragen, weil keine hier beschriebene Route dort beginnt.",
+ "bemerkung_fehlend": "Fehlt: Jahr und Begeher der Westwand Theytaz (die alte Liste nannte 1883, keine gelesene Quelle bestätigt es), Linie und Abschnitte der Westwand, der Südostwand (nur der Bericht von 1905, Höhen nicht genannt) und des Nordost-Sporns (Ausgangshütte unbekannt). Der Abstieg von 120 m auf dem Nordgrat (SAC) hat keine gelesene Stelle. Das SAC-Routenportal gab nur die Tabellenköpfe der Routen, keine ausführlichen Beschreibungen. Die englische Wikipedia nennt für den Younggrat 1890 und für die Südostwand 1906, die gelesenen Quellen SummitPost und Alpine Journal sagen 1900 und 1905.",
+ "routen": [
+  {
+   "id": "ROUTE_WEISSHORN_EAST_RIDGE_NORMAL_ROUTE",
+   "name": "Ostgrat von der Weisshornhütte (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "John Tyndall mit Johann Joseph Bennen und Ulrich Wenger, 19. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), AD+/D- (SummitPost), III- stellenweise",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weisshornhütte",
+     "lat": 46.08595,
+     "lon": 7.74354,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Ostgrats",
+     "lat": 46.08878,
+     "lon": 7.7386,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatz",
+     "lat": 46.09302,
+     "lon": 7.7312,
+     "z": 3916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Felsstufen",
+     "lat": 46.09821,
+     "lon": 7.72214,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte über Moräne und Geröll zum Fuß des Grats",
+     "von_z": 2932,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Felsgrat im unteren Teil, Stufen II und I",
+     "von_z": 3500,
+     "bis_z": 3916,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Felsgrat mit einzelnen Stellen III-",
+     "von_z": 3916,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Schnee- und Eisgrat zum Gipfel, am Ende etwa 45 Grad",
+     "von_z": 4250,
+     "bis_z": 4505,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "https://www.summitpost.org/weisshorn/150253",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "https://de.wikipedia.org/wiki/Weisshorn_(Wallis)",
+    "https://mountainproject.com/route/119514425/east-ridge-ostgrat",
+    "http://www.refuges.info/point/2268/refuge-garde/weisshornhtte/"
+   ],
+   "offen": "Erstbesteigung am 19. August 1861 durch John Tyndall mit den Führern Johann Joseph Bennen und Ulrich Wenger, Start am 18. August 13 Uhr in Randa, Biwak, Aufbruch 3.35 Uhr (Wikipedia, de.wikipedia, zermatt.ch). Der Ostgrat ist der heutige Normalweg von der Weisshornhütte 2932 m (SAC: AD, 7 bis 8 Stunden, 1570 m; SummitPost: AD, III- stellenweise, sonst II und I, Fels und Schnee, am Ende 45 Grad, 1600 Hm). Grad nach SAC AD, nach SummitPost AD+/D-, nach Mountainproject Grad IV (amerikanisch). Die Höhe 3916 m (Frühstücksplatz) steht in einem SummitPost-Tourenbericht, Beginn des Grats (3500 m) und obere Felsstufen (4250 m) sind geschätzt, keine gelesene Quelle gibt Zwischenhöhen oder Gratnamen an. Die Weisshornhütte liegt nach refuges.info auf 2932 m (Lage aus Luftbild). Abstieg über dieselbe Route (SAC). Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind entlang der Linie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern und Biwak.",
+   "gesucht": [
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "refuges.info Weisshornhütte 2932 Randa cabane Weisshorn coordonnées",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "Abruf https://www.summitpost.org/weisshorn/150253",
+    "Abruf https://Www.Wikipedia.org/wiki/Weisshorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ostgrat von der Weisshornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "John Tyndall mit Johann Joseph Bennen und Ulrich Wenger, 19. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), AD+/D- (SummitPost), III- stellenweise",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weisshornhütte",
+     "lat": 46.08595,
+     "lon": 7.74354,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Ostgrats",
+     "lat": 46.08878,
+     "lon": 7.7386,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatz",
+     "lat": 46.09302,
+     "lon": 7.7312,
+     "z": 3916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Felsstufen",
+     "lat": 46.09821,
+     "lon": 7.72214,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte über Moräne und Geröll zum Fuß des Grats",
+     "von_z": 2932,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Felsgrat im unteren Teil, Stufen II und I",
+     "von_z": 3500,
+     "bis_z": 3916,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Felsgrat mit einzelnen Stellen III-",
+     "von_z": 3916,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Schnee- und Eisgrat zum Gipfel, am Ende etwa 45 Grad",
+     "von_z": 4250,
+     "bis_z": 4505,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "https://www.summitpost.org/weisshorn/150253",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "https://de.wikipedia.org/wiki/Weisshorn_(Wallis)",
+    "https://mountainproject.com/route/119514425/east-ridge-ostgrat",
+    "http://www.refuges.info/point/2268/refuge-garde/weisshornhtte/"
+   ],
+   "offen": "SAC nennt den Ostgrat die Normalroute (AD), den leichtesten der drei Grate (SAC Die Alpen, Trilogie in Fels, Schnee und Eis). Gleiche Linie wie ROUTE_WEISSHORN_EAST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "refuges.info Weisshornhütte 2932 Randa cabane Weisshorn coordonnées",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "Abruf https://www.summitpost.org/weisshorn/150253",
+    "Abruf https://Www.Wikipedia.org/wiki/Weisshorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_WEISSHORN_EAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_WEISSHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Ostgrat zur Weisshornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SAC), AD+/D- (SummitPost), III- stellenweise",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weisshornhütte",
+     "lat": 46.08595,
+     "lon": 7.74354,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Ostgrats",
+     "lat": 46.08878,
+     "lon": 7.7386,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatz",
+     "lat": 46.09302,
+     "lon": 7.7312,
+     "z": 3916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Felsstufen",
+     "lat": 46.09821,
+     "lon": 7.72214,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte über Moräne und Geröll zum Fuß des Grats",
+     "von_z": 2932,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Felsgrat im unteren Teil, Stufen II und I",
+     "von_z": 3500,
+     "bis_z": 3916,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Felsgrat mit einzelnen Stellen III-",
+     "von_z": 3916,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Schnee- und Eisgrat zum Gipfel, am Ende etwa 45 Grad",
+     "von_z": 4250,
+     "bis_z": 4505,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "https://www.summitpost.org/weisshorn/150253",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "https://de.wikipedia.org/wiki/Weisshorn_(Wallis)",
+    "https://mountainproject.com/route/119514425/east-ridge-ostgrat",
+    "http://www.refuges.info/point/2268/refuge-garde/weisshornhtte/"
+   ],
+   "offen": "Der Abstieg erfolgt nach SAC und Tourenberichten über den Ostgrat (5 bis 6 Stunden nach SummitPost). Die Weisshornhütte ist nach den Tourenberichten der übliche Rückweg, auch nach Überschreitungen über Schaligrat oder Nordgrat (SAC Die Alpen). Gleiche Linie wie ROUTE_WEISSHORN_EAST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "refuges.info Weisshornhütte 2932 Randa cabane Weisshorn coordonnées",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "Abruf https://www.summitpost.org/weisshorn/150253",
+    "Abruf https://Www.Wikipedia.org/wiki/Weisshorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_WEISSHORN_EAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_WEISSHORN_NORTH_RIDGE",
+   "name": "Nordgrat von der Cabane de Tracuit",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1898,
+   "erstbegeher": "Hans Biehly und Heinrich Burgener, 21. September 1898 (erste vollständige Begehung)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+ (SAC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Tracuit",
+     "lat": 46.13025,
+     "lon": 7.67955,
+     "z": 3256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bishorn-Gletscher",
+     "lat": 46.1202,
+     "lon": 7.69932,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 46.1135,
+     "lon": 7.7125,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat unter dem Grand Gendarme",
+     "lat": 46.10935,
+     "lon": 7.71355,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.1052,
+     "lon": 7.7146,
+     "z": 4329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Gletscher und Schutt, dann Gletscher zum Fuß des Grats",
+     "von_z": 3256,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    },
+    {
+     "name": "Gletscher und Firn zum Beginn des Nordgrats",
+     "von_z": 3700,
+     "bis_z": 3830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    },
+    {
+     "name": "Messerscharfer Schneegrat, dann Felsgrat bis zum Gendarm, unschwierige Kletterei",
+     "von_z": 3830,
+     "bis_z": 4100,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/gruss-vom-weisshorn-12413/"
+    },
+    {
+     "name": "Felsgrat zum Grand Gendarme, die Schlüsselstelle der Route",
+     "von_z": 4100,
+     "bis_z": 4329,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    },
+    {
+     "name": "Letzter Teil des Grats zum Gipfel",
+     "von_z": 4329,
+     "bis_z": 4505,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/weisshorn-vs-2191/hochtouren/",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "https://de.wikipedia.org/wiki/Weisshorn_(Wallis)",
+    "https://www.thomascrauwels.ch/en/blog/portrait-sommet-weisshorn/",
+    "https://www.sac-cas.ch/de/die-alpen/gruss-vom-weisshorn-12413/",
+    "https://www.sac-cas.ch/de/die-alpen/zur-traversierung-des-weisshorns-5970/",
+    "http://www.refuges.info/point/1950/refuge-garde/cabane-de-Tracuit/"
+   ],
+   "offen": "Erste vollständige Begehung des Nordgrats am 21. September 1898 durch H. Biehly und H. Burgener, Aufbruch vom Bishorn (Wikipedia, Crauwels). Den Grand Gendarme (4329 m) hatten sie einen Monat zuvor 1898 erreicht (Wikipedia). SAC: Normalroute von der Cabane de Tracuit, AD+, 8 bis 9 Stunden, 1370 m Aufstieg und 120 m Abstieg (SAC). Der Abstieg von 120 m liegt auf dem Weg vom Bishorn oder der Schulter ins Weisshornjoch, die Quelle nennt keine Stelle und keine Höhe, er ist hier nicht als eigener Abschnitt eingetragen, die Höhen steigen durchgehend. Nur die Höhe des Grand Gendarme (4329 m) und der Hüttenhöhe (3256 m) stehen in den gelesenen Quellen, Gletscherhöhe (3700 m), Fuß des Grats (3830 m) und Mittelpunkt (4100 m) sind geschätzt. Die Überschreitung Nordgrat und Abstieg über den Schaligrat gelang 1929 Zürcher und Brown mit Knubel und Lochmatter von der Topalihütte (SAC Die Alpen). Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind entlang der Linie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für die klassische Route mit Führer.",
+   "gesucht": [
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "refuges.info Cabane de Tracuit 3256 Cabane d'Arpitettaz 2786 Schalijochbiwak Schalijoch",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "Abruf https://Www.Wikipedia.org/wiki/Weisshorn",
+    "Abruf https://www.thomascrauwels.ch/en/blog/portrait-sommet-weisshorn/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "ROUTE_WEISSHORN_SCHALIGRAT_SOUTHWEST_RIDGE",
+   "name": "Schaligrat (Südwestgrat) vom Schalijoch-Biwak",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "Josef Marie Biner, Ambros Imboden und Edward Broome, 2. September 1895",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (SAC), 4a (SAC), D, IV stellenweise (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schalijoch-Biwak",
+     "lat": 46.09331,
+     "lon": 7.70953,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarmen am unteren Grat",
+     "lat": 46.09665,
+     "lon": 7.71216,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte mit Couloir zum Weisshorngletscher",
+     "lat": 46.09933,
+     "lon": 7.71427,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Turm und obere Gendarmen",
+     "lat": 46.10067,
+     "lon": 7.71532,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsgrat vom Biwak, die Gendarmen rechts auf der Westseite umgangen",
+     "von_z": 3780,
+     "bis_z": 4050,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156098/schali.html"
+    },
+    {
+     "name": "Weiter über den Grat bis zu einer Scharte auf etwa 4300 m",
+     "von_z": 4050,
+     "bis_z": 4300,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156098/schali.html"
+    },
+    {
+     "name": "Couloir queren, auf den neu gebildeten Grat, roter Turm an der Südostflanke",
+     "von_z": 4300,
+     "bis_z": 4420,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156098/schali.html"
+    },
+    {
+     "name": "Fünf weitere Gendarmen auf dem Grat überklettert, dann Gipfelgrat",
+     "von_z": 4420,
+     "bis_z": 4505,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156098/schali.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/weisshorn-vs-2191/hochtouren/",
+    "https://www.summitpost.org/weisshorn/150253",
+    "https://www.summitpost.org/route/156098/schali.html",
+    "https://de.wikipedia.org/wiki/Weisshorn_(Wallis)",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "http://www.refuges.info/point/2465/cabane-non-gardee/refuge-bivouac-Schalijoch-Schalijoch-Biwak/"
+   ],
+   "offen": "Erste Begehung des Schaligrats am 2. September 1895 durch Josef Marie Biner und Ambros Imboden mit dem Engländer Edward Broome (Wikipedia, SummitPost). Wikipedia nennt die vollständige Begehung (der untere Teil galt als zu schwierig und gefährlich). SAC: Schaligrat vom Schalijochbiwak, D, 4a, 5 bis 6 Stunden, 730 m. SummitPost (alpenkalb): D, IV stellenweise, III, II, 6 Stunden ab Schalijoch, Granit. Routenbeschreibung nach SummitPost-Bericht (Gendarmen rechts umgangen, Scharte auf etwa 4300 m, Couloir queren, roter Turm an der Südostflanke, fünf weitere Gendarmen). Die Höhe des Biwaks (3780 m refuges.info, 3786 m SAC, 3765 m SummitPost) ist nicht einheitlich, es gilt 3780 m. Der Zustieg vom Biwak zum Joch ist nicht eingetragen, die Route beginnt am Biwak. Die Zwischenhöhen 4050 und 4420 m und die Teilung in Abschnitte sind geschätzt, nur 4300 m (Scharte) steht in der Quelle. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind entlang der Linie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führern.",
+   "gesucht": [
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "refuges.info Cabane de Tracuit 3256 Cabane d'Arpitettaz 2786 Schalijochbiwak Schalijoch",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "Abruf https://www.summitpost.org/route/156098/schali.html",
+    "Abruf https://de.wikipedia.org/wiki/Weisshorn_(Wallis)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WEISSHORN_YOUNGGRAT",
+   "name": "Younggrat (Westrippe) von der Cabane d'Arpitettaz",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1900,
+   "erstbegeher": "Geoffrey Winthrop Young mit Louis und Benedikt Theytaz, 9. Juli 1900",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD- (SAC), D-, IV- stellenweise (SummitPost)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane d'Arpitettaz",
+     "lat": 46.10084,
+     "lon": 7.6793,
+     "z": 2786,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westrippe am Weisshorngletscher",
+     "lat": 46.10215,
+     "lon": 7.68989,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe mit Haken und Fixseilen",
+     "lat": 46.10367,
+     "lon": 7.70224,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.1052,
+     "lon": 7.7146,
+     "z": 4329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "lat": 46.10308,
+     "lon": 7.71551,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über Moräne und Weisshorngletscher zum Fuß der Rippe",
+     "von_z": 2786,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    },
+    {
+     "name": "Westrippe, Felsklettern, viele Haken und Fixseile (im Abstieg üblich)",
+     "von_z": 3300,
+     "bis_z": 3850,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156098/schali.html"
+    },
+    {
+     "name": "Obere Westrippe zum Grand Gendarme auf dem Nordgrat",
+     "von_z": 3850,
+     "bis_z": 4329,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Nordgrat vom Grand Gendarme zum Gipfel",
+     "von_z": 4329,
+     "bis_z": 4505,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/weisshorn-vs-2191/hochtouren/",
+    "https://www.summitpost.org/weisshorn/150253",
+    "https://www.summitpost.org/route/156098/schali.html",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "https://www.refuges.info/point/2467"
+   ],
+   "offen": "Erstbegehung des Younggrats am 9. Juli 1900 durch Geoffrey Winthrop Young mit Louis und Benedikt Theytaz (SummitPost, Weisshorn-Seite). Die englische Wikipedia nennt 1890, die Quelle steht im Widerspruch zu SummitPost, Young (geboren 1876) war 1890 14 Jahre alt, es gilt 1900 (wahrscheinlich). SAC: Young-Grat von der Cabane d'Arpitettaz, TD-, 7 bis 8 Stunden, 1750 m. SummitPost: D-, IV- stellenweise, III, II, 8 Stunden von der Hütte bis zum Grand Gendarme, 1550 Hm, Felsklettern, auch im Abstieg möglich. Ein SummitPost-Bericht nennt viele Haken und Fixseile am Grat. Die Linie führt über die Westrippe zum Grand Gendarme (4329 m) und weiter über den Nordgrat zum Gipfel. Die Höhen 3300 und 3850 m sind geschätzt, keine gelesene Quelle beschreibt Abschnitte oder Höhen der Rippe. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind entlang der Linie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führern.",
+   "gesucht": [
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "refuges.info Cabane de Tracuit 3256 Cabane d'Arpitettaz 2786 Schalijochbiwak Schalijoch",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "Abruf https://www.summitpost.org/weisshorn/150253",
+    "Abruf https://www.summitpost.org/route/156098/schali.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_WEISSHORN_WEST_FACE_THEYTAZ_ROUTE",
+   "name": "Westwand, Route Theytaz",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD (SAC)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Cabane d'Arpitettaz",
+     "lat": 46.10084,
+     "lon": 7.6793,
+     "z": 2786,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 46.10111,
+     "lon": 7.69145,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westwand",
+     "lat": 46.10139,
+     "lon": 7.70359,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westwand",
+     "lat": 46.10159,
+     "lon": 7.71243,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Weisshorngletscher und zum Fuß der Wand",
+     "von_z": 2786,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    },
+    {
+     "name": "Untere Westwand, Fels und Eis (Platzhalter)",
+     "von_z": 3350,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    },
+    {
+     "name": "Obere Westwand (Platzhalter)",
+     "von_z": 3950,
+     "bis_z": 4300,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    },
+    {
+     "name": "Ausstieg zum Gipfelgrat (Platzhalter)",
+     "von_z": 4300,
+     "bis_z": 4505,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/weisshorn-vs-2191/hochtouren/",
+    "https://www.ukhillwalking.com/forums/expedition+alpine/west_face_of_the_weisshorn-751060",
+    "https://www.summitpost.org/weisshorn/150253"
+   ],
+   "offen": "Belegt sind nur Name, Grad und Zeit (SAC: W-Wand, Route Theytaz, TD, 10 bis 15 Stunden, 1760 m von der Cabane d'Arpitettaz) und dass sie nach einem Forumsbeitrag als einzige Westwandroute noch empfohlen wird, weil die Gletscher zurückgehen (UKHillwalking, nennt das als Angabe eines Führers). Das Jahr 1883 der alten Liste ist nicht übernommen, keine gelesene Quelle nennt Jahr oder Begeher. Alle Zwischenhöhen und die Teilung in Abschnitte sind Platzhalter aus Wandhöhe 1760 m und Lage, keine gelesene Quelle beschreibt die Linie. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind entlang der Linie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "Weisshorn Westwand Theytaz Route Erstbegehung Jahr Arpitettaz Wand",
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
+    "Abruf https://www.ukhillwalking.com/forums/expedition+alpine/west_face_of_the_weisshorn-751060"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_WEISSHORN_SOUTHEAST_FACE",
+   "name": "Südostwand (Young-Ryan-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1905,
+   "erstbegeher": "Geoffrey Winthrop Young mit Joseph Knubel und G. E. Ryan mit Joseph und Gabriel Lochmatter, 28. August 1905",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben (Alpine Journal: interessant, aber weniger steil als die Nordwestwand)",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Weisshornhütte",
+     "lat": 46.08595,
+     "lon": 7.74354,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Gletscherfeld und Felsrippe",
+     "lat": 46.08909,
+     "lon": 7.73805,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Gletscher, diagonal nach Nordwest",
+     "lat": 46.09302,
+     "lon": 7.7312,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Schneerinne mit Bergschrund",
+     "lat": 46.0957,
+     "lon": 7.72653,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe der Rinne und vereiste Platten",
+     "lat": 46.09931,
+     "lon": 7.72022,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie der Ostgrat über den ersten Gletscher und die Felsrippe",
+     "von_z": 2932,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf"
+    },
+    {
+     "name": "Diagonal nach Nordwest über den zweiten Gletscher",
+     "von_z": 3350,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf"
+    },
+    {
+     "name": "Zum Fuß der großen Schneerinne, Bergschrund queren",
+     "von_z": 3750,
+     "bis_z": 3950,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf"
+    },
+    {
+     "name": "Westrippe der Rinne, dann Quergänge nach Westen über vereiste Platten, am Seil",
+     "von_z": 3950,
+     "bis_z": 4300,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf"
+    },
+    {
+     "name": "Obere Quergänge zum Gipfel, fünf Fuß westlich des höchsten Punktes",
+     "von_z": 4300,
+     "bis_z": 4505,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "https://www.summitpost.org/weisshorn/150253",
+    "http://www.refuges.info/point/2268/refuge-garde/weisshornhtte/"
+   ],
+   "offen": "Südostwand direkt zum Gipfel am Montag, 28. August 1905 durch Geoffrey Winthrop Young mit Joseph Knubel und G. E. Ryan mit Joseph und Gabriel Lochmatter, zwei Seilschaften, Aufbruch 4.45 Uhr, Gipfel 11.10 Uhr (Alpine Journal 1905). Die englische Wikipedia nennt 1906 durch Young und R. G. Mayor mit Knubel, die alte Liste ebenfalls 1906. Der Journalbericht von 1905 ist die frühere und genauere Quelle, es gilt 1905 (wahrscheinlich). Beschreibung nach dem Journal: Ostgrat-Weg über den ersten Gletscher und die Felsrippe, dann diagonal nach Nordwest über den zweiten Gletscher auf den Hauptgrat, zum Fuß der großen Schneerinne, Bergschrund, Westrippe der Rinne, vereiste Platten, Quergänge nach Westen. Gestein sehr fest, Steinschlag nicht beobachtet, Rückweg über den Ostgrat nach Randa, Hütte und Randa zusammen etwa 8,5 Stunden im Abstieg. Der Name der Hütte steht nicht im Text, die Weisshornhütte ist wegen des Ostgrat-Wegs und der Rückkehr nach Randa angenommen. Alle Höhen der Zwischenpunkte sind geschätzt, der Bericht nennt keine. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind entlang der Linie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führern.",
+   "gesucht": [
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "Weisshorn Ostgrat Schaligrat Younggrat Nordgrat Route Weisshornhütte Erstbesteigung",
+    "Weisshorn Nordostwand Zentralsporn Route Topalihütte Bisgletscher D+ 1100 m Perry-Smith Young Knubel 1909",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1905_files/AJ%201905%20Vol%2022%20615-620%20New%20Expeditions.pdf",
+    "Abruf https://Www.Wikipedia.org/wiki/Weisshorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_WEISSHORN_NORTHEAST_FACE_CENTRAL_SPUR",
+   "name": "Nordostwand, Zentralsporn (Perry-Smith-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1909,
+   "erstbegeher": "Oliver Perry-Smith, Geoffrey Winthrop Young und Josef Knubel, 31. August 1909",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+, 55 Grad (SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordost-Sporns",
+     "lat": 46.1115,
+     "lon": 7.727,
+     "z": 3405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisflanke",
+     "lat": 46.10806,
+     "lon": 7.72319,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, steiler Mittelteil",
+     "lat": 46.10462,
+     "lon": 7.71938,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weisshorn",
+     "lat": 46.10167,
+     "lon": 7.71611,
+     "z": 4505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisflanke am Fuß des Sporns (Platzhalter)",
+     "von_z": 3405,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Schnee- und Eisrippe in der Mitte der Wand, 55 Grad",
+     "von_z": 3800,
+     "bis_z": 4200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    },
+    {
+     "name": "Oberer Teil zum Gipfel (Platzhalter)",
+     "von_z": 4200,
+     "bis_z": 4505,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/weisshorn/150253"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/weisshorn/150253",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20236-244%20Russell%20100YrsAgo.pdf",
+    "https://alpinejournal.org.uk/Contents/Contents_1872_files/AJ%201872%20Vol%205%20305-309%20Kitson%20Weisshorn.pdf",
+    "https://Www.Wikipedia.org/wiki/Weisshorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/archive/"
+   ],
+   "offen": "Neue Route auf der Nordostwand am 31. August 1909 durch Oliver Perry-Smith, Geoffrey Winthrop Young und Josef Knubel (Alpine Journal, hundert Jahre zuvor; SummitPost nennt 1909 und die freistehende große Rippe in der Mitte der Wand). SummitPost: NE-Sporn, D+, 55 Grad, 1100 Hm, Schnee und Eis, schwieriger Zugang über den Gletscher, 6 Stunden. Die Nordostwand selbst war am 11. August 1871 durch John Hawthorn Kitson mit Christian und Ulrich Almer erstiegen worden (Wikipedia, SummitPost, Alpine Journal 1872: Bis-Gletscher, Eisflanke, Ostgrat), das ist eine andere Linie und hier nicht eingetragen. Von welcher Hütte aus die Route von 1909 begann, nennt keine gelesene Quelle (Topalihütte 2674 m und Biwak am Bisjoch kommen in den Quellen für die Nordostseite vor). Der Wandfuß (3405 m) ist aus den 1100 Hm geschätzt, seine Lage ist geschätzt aus der Lage des Bis-Gletschers zwischen Nord- und Ostgrat (Wikipedia). Die Teilung in Abschnitte ist aus Grad und Wandhöhe geschätzt. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind entlang der Linie zwischen belegten Punkten geschätzt, das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führern.",
+   "gesucht": [
+    "Weisshorn Nordostwand Zentralsporn Südostwand Westwand Theytaz first ascent",
+    "Weisshorn Nordostwand Zentralsporn Route Topalihütte Bisgletscher D+ 1100 m Perry-Smith Young Knubel 1909",
+    "summitpost Weisshorn NE face route Bisgletscher spur Perry-Smith Knubel 1909 D+ Topali hut",
+    "Abruf https://www.summitpost.org/weisshorn/150253",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20236-244%20Russell%20100YrsAgo.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
