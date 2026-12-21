@@ -12,7 +12,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | 4b | Zweiter Test am El Capitan (P319). Das Spiel sucht dort selbst Linien und speichert sie, danach werden die rund 85 fehlenden großen Routen recherchiert, verglichen und eingebaut. Nur große Wände ab rund 300 m mit bekanntem Verlauf | wartet, bis Schritt 4c fertig ist |
 | 4c | Karten kleiner machen, Auftrag in `verfahren/AUFTRAG_SPEICHER.md`: Gelände in Stufen, Felder gepackt, Vergleich der Wandnetze 2 m und 4 m, Yosemite und Eiger neu bauen | Zwischenschritt nach Schritt 4, wartet auf dessen Ende. Der Auftrag kommt erst dann |
 | 5 | Khumbu-Gegend (Nr. 1). Erst alle 79 Routen der 17 Berge recherchieren, nicht nur den Everest, dann bauen | Recherche läuft in Schritt R. Der Bau ist freigegeben, sobald Schritt 4c fertig und die Recherche geprüft ist |
-| S0 | Programmieren, Grundgerüst für den Prototyp (Coding-Plan `konzept/Codingplan_Prototyp_v2.md`). Auftrag in `spiel/AUFTRAG_S0.md`. Macht ein eigener Chat, unabhängig vom Kartenbau | freigegeben am 21.12.2026 |
+| S0 | Programmieren, Grundgerüst für den Prototyp (Coding-Plan `konzept/Codingplan_Prototyp_v3.md`). Auftrag in `spiel/AUFTRAG_S0.md`. Macht ein eigener Chat, unabhängig vom Kartenbau | freigegeben am 21.12.2026 |
 | 6 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 
 Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).

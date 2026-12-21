@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan Prototyp v2
+# Mountain Master Coding-Plan Prototyp v3
 
 Dec 21, 2026 · @Pascal
 
@@ -34,12 +34,12 @@ Der Aufbau steht in P313 und ist derselbe wie bei All From Nothing. Neu festgele
 
 ## Pakete in Reihenfolge
 
-Der Prototyp hat 33 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1, S2 und S6 nebeneinander, S3 bis S5 bauen aufeinander auf, S7 ist die Abnahme. Ein Paket ist so geschnitten, dass ein Auftrag es in einem Lauf fertig bekommt.
+Der Prototyp hat 34 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1, S2 und S6 nebeneinander, S3 bis S5 bauen aufeinander auf, S7 ist die Abnahme. Ein Paket ist so geschnitten, dass ein Auftrag es in einem Lauf fertig bekommt.
 
 | Nr. | Paket | Was es kann | Konzept | Vorlage in verfahren/spiel | Braucht |
 | --- | --- | --- | --- | --- | --- |
 | S0.1 | Gerüst | Lösung in .NET 10, Fenster mit WebView2, eine leere Seite | P313 | keine | nichts |
-| S0.2 | Brücke | Nachrichten in JSON zwischen Kern und Oberfläche, je Seite eine feste Liste | P325 | keine | S0.1 |
+| S0.2 | Brücke | Nachrichten in JSON zwischen Kern und Oberfläche, je Seite eine feste Liste. Alle Texte kommen aus Sprachdateien, English und Deutsch umschaltbar | P325 | keine | S0.1 |
 | S0.3 | Würfel | Eigener Würfel, gleich in Python und C#. Die Python-Proben werden darauf umgestellt | P325 | alle Proben | S0.1 |
 | S0.4 | Daten laden | Alle JSON aus daten/ und ein Massiv einlesen, Fehler beim Start melden | P313 | karten\_probe | S0.1 |
 | S0.5 | Spielstand | Speichern und Laden mit Version und Würfelstand, Sicherung vor Update | P313, P325 | keine | S0.3 |
@@ -66,11 +66,12 @@ Der Prototyp hat 33 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1,
 | S4.6 | Andere Teams | Hobbygruppen nach dem Andrang von Region, Jahr und Monat, selbst angelegte Teams, alle mit denselben Regeln am Berg | P80, P93, P116, P328 | am\_selben\_berg\_probe, begegnung\_probe | S4.1, S4.2 |
 | S5.1 | Szenen | Ablauf am Berg, wann eine Szene kommt, Überspringen, Tagebuch | P303, P325 | keine | S4.1 |
 | S5.2 | Texte | Ereignisse am Berg auf Englisch, die Bausteine aus Kapitel 4 | A13, A49 | keine | S5.1 |
-| S6.1 | Seiten vor der Tour | Start, Single climb, Team mit weiteren Teams, New climber, Packliste nach den Entwürfen | P323, P325 | Entwürfe | S0.2 |
+| S6.1 | Seiten vor der Tour | Start, Single climb, Team mit weiteren Teams, New climber, Packliste, Menü und Einstellungen nach den Entwürfen | P323, P325 | Entwürfe | S0.2 |
 | S6.2 | Seiten auf Tour | Expedition, Am Berg, Notfall, Bericht | P303, P304, P325 | Entwürfe | S0.2 |
 | S6.3 | 3D-Ansicht im Spiel | ansicht/ an die Brücke hängen, Werte je Feld vom Kern, Bauliste aus STAND.md | P106, P107, P325 | ansicht/app.js | S0.2, S1.1 |
 | S7.1 | Probetouren | Je Gebiet eine Tour von unten bis oben, dazu feste Szenarien für jede Regel | P135 | alle | alles |
 | S7.2 | Paket für itch.io | Installer, Einstellungen, Beenden, Testversion | P313, P324 | keine | S7.1 |
+| S7.3 | Deutsche Texte | Alle Texte auf Deutsch, wenn die englischen nach den Probetouren feststehen | P330 | keine | S7.1 |
 
 Die Seiten in S6 werden zuerst mit festen Beispielwerten gebaut und hängen sich an den Kern, sobald das passende Paket fertig ist.
 

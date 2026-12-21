@@ -1,6 +1,6 @@
 # Auftrag S0: Grundgerüst für den Prototyp
 
-Stand 21.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v2.md`) und das Konzept, vor allem P313, P324 und P325. Bei Widerspruch gilt `konzept/`.
+Stand 21.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v3.md`) und das Konzept, vor allem P313, P324 und P325. Bei Widerspruch gilt `konzept/`.
 
 ## Regeln für diesen Chat
 
