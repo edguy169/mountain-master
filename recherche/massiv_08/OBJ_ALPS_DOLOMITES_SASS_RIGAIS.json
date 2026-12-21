@@ -1,0 +1,1058 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_SASS_RIGAIS",
+ "name": "Sass Rigais",
+ "hoehe": 3025,
+ "lat": 46.60887,
+ "lon": 11.76702,
+ "gestein": [
+  {
+   "was": "Sass Rigais, Wege und Wände",
+   "gestein": "Dolomit der Geisler, die Quellen nennen die Art nicht. Der Fels ist am Normalweg schottrig, brüchig und bröselig, mit hoher Steinschlaggefahr (hoehenrausch), summitpost nennt die Nordwand brüchig, planetmountain die NW-Wand unten und oben locker, in der Mitte fest",
+   "fest": "brüchig",
+   "quelle": "https://www.hoehenrausch.de/berge/sass-rigais/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Sass Rigais",
+   "lat": 46.60887,
+   "lon": 11.76702,
+   "z": 3025,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/a/bergportrait-sass-rigais-3-025-m",
+   "bemerkung": "Höhe 3025 m nach bergwelten, tourentipp, val-gardena.com. Mit der Furchetta gleich hoch und Hauptgipfel der Geislergruppe. Erstbesteigung 1878 über die Westseite durch Giorgio und Giovanni Bernard, Bruno Wagner und Eduard Niglutsch (valgardena-groeden.com), bergwelten nennt den 4. Juli 1878"
+  },
+  {
+   "art": "huette",
+   "name": "Regensburger Hütte (Rifugio Firenze)",
+   "lat": 46.6,
+   "lon": 11.7544,
+   "z": 2040,
+   "genau": "geschätzt",
+   "baujahr": 1889,
+   "lager": 90,
+   "quelle": "https://www.hoehenrausch.de/huetten/regensburger-huette/",
+   "bemerkung": "Höhe 2040 m nach bergwelten und tourentipp, hoehenrausch nennt 2037 m. 1889 von der Sektion Regensburg des Alpenvereins gebaut, nach dem Ersten Weltkrieg an Italien gefallen, später bei der Sektion Florenz, 90 Schlafplätze, offen von Juni bis Mitte Oktober (hoehenrausch, dort nur das Suchergebnis gelesen). Lage nur grob geschätzt, 1 Stunde 15 von St. Christina"
+  },
+  {
+   "art": "scharte",
+   "name": "Mittagsscharte",
+   "lat": 46.605,
+   "lon": 11.76,
+   "z": 2597,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get",
+   "bemerkung": "Höhe 2597 m nach tourentipp und alta-badia.org, val-gardena.com nennt 2615 m. Lage geschätzt, südwestlich vom Gipfel"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen Sass Rigais und Furchetta (Salieresscharte)",
+   "lat": 46.6095,
+   "lon": 11.771,
+   "z": 2804,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+   "bemerkung": "Höhe 2804 m nach val-gardena.com und etwa 2800 m nach via-ferrata.de, hoehenrausch nennt 2696 m, tourentipp (Überschreitung) nennt für die Forcella Salieries 2290 m. Die Angaben widersprechen sich, hier gilt 2804 m, der Einstieg des Ostgrat-Klettersteigs liegt leicht westlich der Scharte. Lage geschätzt"
+  },
+  {
+   "art": "ort",
+   "name": "Col Raiser (Bergstation der Seilbahn von St. Christina)",
+   "lat": 46.5885,
+   "lon": 11.73,
+   "z": 2125,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get",
+   "bemerkung": "Höhe 2125 m nach tourentipp. Lage nur grob geschätzt, ein Weg führt in rund 20 Minuten hinunter zur Regensburger Hütte"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3025 m nach bergwelten, tourentipp, val-gardena.com und summitpost. Regensburger Hütte 2040 m (bergwelten, tourentipp), Col Raiser 2125 m, Mittagsscharte 2597 m (tourentipp, alta-badia.org, val-gardena.com nennt 2615 m), Scharte zwischen Sass Rigais und Furchetta 2804 m (val-gardena.com, die Quellen widersprechen sich). Die Lage der Hütte und der Scharten ist nur grob geschätzt, kein gelesener Quellentext nannte Koordinaten außer der Liste für den Gipfel. Das Höhenraster ist an den steilen Wänden unbrauchbar.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Zur Nordwestwand mit Glanvell und von Saar fand keine Suche eine Quelle. Zum Baujahr der Sicherungen beider Klettersteige nennt keine gelesene Seite etwas. Summitpost nennt drei Klettersteige auf den Gipfel, der dritte und der zweite Zugang von der Forca de Mesdì im Westen sind in keiner gelesenen Quelle mit Verlauf beschrieben und fehlen. Länge und Verlauf von L Pilaster Desmincià fehlen. Die Nordwand des Sass Rigais hat nach den gelesenen Quellen keine weitere klassische Kletterroute mit belegtem Verlauf, die Furchetta (Weg der Zeit) ist ein anderes Ziel.",
+ "routen": [
+  {
+   "id": "ROUTE_SASS_RIGAIS_WEST_SOUTH_VIA_FERRATA_NORMAL_ROUTE",
+   "name": "Normalweg über die Mittagsscharte und die Südwestflanke (Klettersteig)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "erstbegeher": "Giorgio und Giovanni Bernard, Bruno Wagner und Eduard Niglutsch, Erstbesteigung 1878 über die Westseite (valgardena-groeden.com)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klettersteig B bis B/C (tourentipp), Gesamtwertung 3 von 6, rund 3,5 Stunden Abstieg und 4,5 Stunden Aufstieg, 1500 Höhenmeter von der Zanseralm",
+   "grad_uiaa": "Fels 3 (B)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Regensburger Hütte",
+     "lat": 46.6,
+     "lon": 11.7544,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plan Ciautier",
+     "lat": 46.6009,
+     "lon": 11.75541,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter der Mittagsscharte",
+     "lat": 46.60323,
+     "lon": 11.75802,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittagsscharte",
+     "lat": 46.605,
+     "lon": 11.76,
+     "z": 2597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des gesicherten Steigs in der Südwestflanke",
+     "lat": 46.60548,
+     "lon": 11.76087,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwestflanke",
+     "lat": 46.60684,
+     "lon": 11.76333,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, ausgesetzter Abschnitt",
+     "lat": 46.60774,
+     "lon": 11.76497,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Gipfel",
+     "lat": 46.60855,
+     "lon": 11.76645,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sass Rigais",
+     "lat": 46.60887,
+     "lon": 11.76702,
+     "z": 3025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 13 über die Cislesalpe zum Plan Ciautier",
+     "von_z": 2040,
+     "bis_z": 2140,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/2072/pdf/get"
+    },
+    {
+     "name": "Pfad und Schutt im Kar zur Mittagsscharte",
+     "von_z": 2140,
+     "bis_z": 2597,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Markierter und gesicherter Steig über die Südwestflanke, B bis B/C",
+     "von_z": 2597,
+     "bis_z": 2800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Steilere Stufe der Flanke mit Drahtseil, B",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Ausgesetzter Südwestgrat, teils ungesichert, dann nach Norden zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3025,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/sass-rigais/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/70/pdf/get",
+    "https://www.tourentipp.com/portal/touren/2072/pdf/get",
+    "https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+    "https://www.hoehenrausch.de/berge/sass-rigais/",
+    "https://www.valgardena-groeden.com/de/highlights/die-dolomiten/geislergruppe/sass-rigais/",
+    "https://www.alta-badia.org/de/highlights/natur-landschaft/dolomiten/puez-geisler-gardenaccia/sass-rigais/"
+   ],
+   "offen": "Der Verlauf stammt von tourentipp (Zustieg von der Zanseralm, hier ab der Regensburger Hütte verkürzt), val-gardena.com und hoehenrausch. Die Höhen zwischen Hütte, Mittagsscharte und Gipfel sind verteilt, die Lage der Punkte ist geschätzt. Das Jahr 1878 gilt für die Erstbesteigung über die Westseite, ob sie genau über die Südwestflanke lief, nennt keine gelesene Quelle, das ist wahrscheinlich, nicht belegt. Die Sicherungen des Klettersteigs sind jünger, ihr Baujahr nennt keine gelesene Quelle. Der Eintrag der Liste nennt 1910. Der Fels ist schottrig und brüchig, das Steinschlagrisiko ist wegen des starken Betriebs hoch (hoehenrausch). Alle gelesenen Seiten nennen für die Hütte keine Zeiten bis zur Mittagsscharte, deshalb sind die Gehzeiten nicht übernommen",
+   "gesucht": [
+    "Sass Rigais Normalweg Geisler Gruppe Klettersteig Erstbesteigung Schwierigkeit Rifugio Firenze Regensburger Hütte",
+    "Sass Rigais Nordwand Südwand Kletterroute Erstbegeher Seillängen Grad Furchetta Sass Rigais Wände",
+    "Sass Rigais Erstbesteigung 1878 Erstbesteiger Wikipedia Geislergruppe Normalweg Nordwestwand Glanvell",
+    "Abruf https://www.tourentipp.com/portal/touren/70/pdf/get",
+    "Abruf https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+    "Abruf https://www.hoehenrausch.de/berge/sass-rigais/",
+    "Treffer https://www.valgardena-groeden.com/de/highlights/die-dolomiten/geislergruppe/sass-rigais/",
+    "Treffer https://www.alta-badia.org/de/highlights/natur-landschaft/dolomiten/puez-geisler-gardenaccia/sass-rigais/",
+    "Treffer https://www.tourentipp.com/portal/touren/2072/pdf/get"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_SASS_RIGAIS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über die Mittagsscharte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "erstbegeher": "Giorgio und Giovanni Bernard, Bruno Wagner und Eduard Niglutsch, Erstbesteigung 1878 über die Westseite (valgardena-groeden.com)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klettersteig B bis B/C (tourentipp), Gesamtwertung 3 von 6, rund 3,5 Stunden Abstieg und 4,5 Stunden Aufstieg, 1500 Höhenmeter von der Zanseralm",
+   "grad_uiaa": "Fels 3 (B)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Regensburger Hütte",
+     "lat": 46.6,
+     "lon": 11.7544,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plan Ciautier",
+     "lat": 46.6009,
+     "lon": 11.75541,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter der Mittagsscharte",
+     "lat": 46.60323,
+     "lon": 11.75802,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittagsscharte",
+     "lat": 46.605,
+     "lon": 11.76,
+     "z": 2597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des gesicherten Steigs in der Südwestflanke",
+     "lat": 46.60548,
+     "lon": 11.76087,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwestflanke",
+     "lat": 46.60684,
+     "lon": 11.76333,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, ausgesetzter Abschnitt",
+     "lat": 46.60774,
+     "lon": 11.76497,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Gipfel",
+     "lat": 46.60855,
+     "lon": 11.76645,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sass Rigais",
+     "lat": 46.60887,
+     "lon": 11.76702,
+     "z": 3025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 13 über die Cislesalpe zum Plan Ciautier",
+     "von_z": 2040,
+     "bis_z": 2140,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/2072/pdf/get"
+    },
+    {
+     "name": "Pfad und Schutt im Kar zur Mittagsscharte",
+     "von_z": 2140,
+     "bis_z": 2597,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Markierter und gesicherter Steig über die Südwestflanke, B bis B/C",
+     "von_z": 2597,
+     "bis_z": 2800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Steilere Stufe der Flanke mit Drahtseil, B",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Ausgesetzter Südwestgrat, teils ungesichert, dann nach Norden zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3025,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/sass-rigais/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/70/pdf/get",
+    "https://www.tourentipp.com/portal/touren/2072/pdf/get",
+    "https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+    "https://www.hoehenrausch.de/berge/sass-rigais/",
+    "https://www.valgardena-groeden.com/de/highlights/die-dolomiten/geislergruppe/sass-rigais/",
+    "https://www.alta-badia.org/de/highlights/natur-landschaft/dolomiten/puez-geisler-gardenaccia/sass-rigais/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg über die Mittagsscharte und die Südwestflanke. Der Weg über die Südwestflanke ist nach hoehenrausch etwas leichter als der Ostgrat-Klettersteig (meist A/B mit einzelnen B-Stellen).",
+   "gesucht": [
+    "Sass Rigais Normalweg Geisler Gruppe Klettersteig Erstbesteigung Schwierigkeit Rifugio Firenze Regensburger Hütte",
+    "Sass Rigais Nordwand Südwand Kletterroute Erstbegeher Seillängen Grad Furchetta Sass Rigais Wände",
+    "Abruf https://www.hoehenrausch.de/berge/sass-rigais/",
+    "Abruf https://www.tourentipp.com/portal/touren/70/pdf/get"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_SASS_RIGAIS_WEST_SOUTH_VIA_FERRATA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SASS_RIGAIS_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "erstbegeher": "Giorgio und Giovanni Bernard, Bruno Wagner und Eduard Niglutsch, Erstbesteigung 1878 über die Westseite (valgardena-groeden.com)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klettersteig B bis B/C (tourentipp), Gesamtwertung 3 von 6, rund 3,5 Stunden Abstieg und 4,5 Stunden Aufstieg, 1500 Höhenmeter von der Zanseralm",
+   "grad_uiaa": "Fels 3 (B)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Regensburger Hütte",
+     "lat": 46.6,
+     "lon": 11.7544,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plan Ciautier",
+     "lat": 46.6009,
+     "lon": 11.75541,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter der Mittagsscharte",
+     "lat": 46.60323,
+     "lon": 11.75802,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittagsscharte",
+     "lat": 46.605,
+     "lon": 11.76,
+     "z": 2597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des gesicherten Steigs in der Südwestflanke",
+     "lat": 46.60548,
+     "lon": 11.76087,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwestflanke",
+     "lat": 46.60684,
+     "lon": 11.76333,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, ausgesetzter Abschnitt",
+     "lat": 46.60774,
+     "lon": 11.76497,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Gipfel",
+     "lat": 46.60855,
+     "lon": 11.76645,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sass Rigais",
+     "lat": 46.60887,
+     "lon": 11.76702,
+     "z": 3025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 13 über die Cislesalpe zum Plan Ciautier",
+     "von_z": 2040,
+     "bis_z": 2140,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/2072/pdf/get"
+    },
+    {
+     "name": "Pfad und Schutt im Kar zur Mittagsscharte",
+     "von_z": 2140,
+     "bis_z": 2597,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Markierter und gesicherter Steig über die Südwestflanke, B bis B/C",
+     "von_z": 2597,
+     "bis_z": 2800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Steilere Stufe der Flanke mit Drahtseil, B",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/70/pdf/get"
+    },
+    {
+     "name": "Ausgesetzter Südwestgrat, teils ungesichert, dann nach Norden zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3025,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/sass-rigais/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/70/pdf/get",
+    "https://www.tourentipp.com/portal/touren/2072/pdf/get",
+    "https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+    "https://www.hoehenrausch.de/berge/sass-rigais/",
+    "https://www.valgardena-groeden.com/de/highlights/die-dolomiten/geislergruppe/sass-rigais/",
+    "https://www.alta-badia.org/de/highlights/natur-landschaft/dolomiten/puez-geisler-gardenaccia/sass-rigais/"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben. Über den Südwestgrat meist A, kurz B, bis zum Geröll und gestuften Gehgelände, dann zur Mittagsscharte und zur Hütte, rund 3 bis 3,5 Stunden bis zum Ausgangspunkt (tourentipp, val-gardena.com). Es wird nicht abgeseilt.",
+   "gesucht": [
+    "Sass Rigais Normalweg Geisler Gruppe Klettersteig Erstbesteigung Schwierigkeit Rifugio Firenze Regensburger Hütte",
+    "Abruf https://www.tourentipp.com/portal/touren/2072/pdf/get",
+    "Abruf https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+    "Abruf https://www.tourentipp.com/portal/touren/70/pdf/get"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_SASS_RIGAIS_WEST_SOUTH_VIA_FERRATA_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_SASS_RIGAIS_EAST_VIA_FERRATA_EAST_RIDGE",
+   "name": "Ostgrat-Klettersteig über die Scharte zur Furchetta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "Erstbesteigung über die Ostflanke zehn Jahre nach 1878, Namen nennt keine gelesene Quelle (alta-badia.org)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klettersteig meist B, Schlüsselstelle B/C (hoehenrausch), etwas schwieriger als der Normalweg (tourentipp), B/C gesamt (bergwelten)",
+   "grad_uiaa": "Fels 3 (B/C)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Regensburger Hütte",
+     "lat": 46.6,
+     "lon": 11.7544,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cislesalpe, Weg zur Salieresrinne",
+     "lat": 46.60199,
+     "lon": 11.75788,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserrinnental, Geröllrinne",
+     "lat": 46.6051,
+     "lon": 11.76331,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter der Scharte",
+     "lat": 46.60759,
+     "lon": 11.76765,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Sass Rigais und Furchetta",
+     "lat": 46.6095,
+     "lon": 11.771,
+     "z": 2804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gestufte Felsen zu den Stahlseilen des Ostgrats",
+     "lat": 46.60943,
+     "lon": 11.77053,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senkrechte Schlüsselstelle mit Trittstiften",
+     "lat": 46.60923,
+     "lon": 11.76927,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Scharte im Ostgrat",
+     "lat": 46.60911,
+     "lon": 11.76855,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratstufe zum Gipfel",
+     "lat": 46.60898,
+     "lon": 11.76774,
+     "z": 2985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sass Rigais",
+     "lat": 46.60887,
+     "lon": 11.76702,
+     "z": 3025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Cislesalpe zur Salieresrinne",
+     "von_z": 2040,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/topo/via-ferrata-sass-rigais-wasserrinnental/reviews"
+    },
+    {
+     "name": "Geröllrinne im Wasserrinnental, rund 2,5 Stunden bis zur Scharte, ungesicherte Schrofen (I)",
+     "von_z": 2200,
+     "bis_z": 2804,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/topo/via-ferrata-sass-rigais-wasserrinnental/reviews"
+    },
+    {
+     "name": "Gestufte Felsen zu den Stahlseilen, links (westlich) der Scharte",
+     "von_z": 2804,
+     "bis_z": 2830,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/"
+    },
+    {
+     "name": "Ostgrat-Klettersteig, meist B, die Schlüsselstelle ist senkrecht und B/C, mit Trittstiften und Bügeln",
+     "von_z": 2830,
+     "bis_z": 2940,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/sass-rigais/"
+    },
+    {
+     "name": "Oberer Teil des Ostgrats, ausgesetzt, kurzes einfaches Gehgelände, dann zum Gipfel",
+     "von_z": 2940,
+     "bis_z": 3025,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.hoehenrausch.de/berge/sass-rigais/",
+    "https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+    "https://www.via-ferrata.de/klettersteige/topo/via-ferrata-sass-rigais-wasserrinnental/reviews",
+    "https://www.tourentipp.com/portal/touren/70/pdf/get",
+    "https://www.alta-badia.org/de/highlights/natur-landschaft/dolomiten/puez-geisler-gardenaccia/sass-rigais/"
+   ],
+   "offen": "Belegt sind Verlauf, die Scharte bei 2804 m, die Schlüsselstelle, die Art der Sicherungen und die Höhenmeter (rund 920 im Aufstieg, val-gardena.com). Die Zwischenhöhen und die Lage der Punkte sind geschätzt. Die Höhe der Scharte schwankt in den Quellen stark (2696 m hoehenrausch, 2804 m val-gardena.com, etwa 2800 m via-ferrata.de), hier gilt 2804 m. Das Jahr 1888 gilt für die Erstbesteigung der Ostflanke und ist wahrscheinlich, nicht belegt, das Jahr des Klettersteigs ist unbekannt. Der Eintrag der Liste nennt 1910. Hinter der Stahlseilstelle kommt nach 40 m eine kleine Scharte mit kurzem Abstieg und einer Querung (val-gardena.com), diese Stelle ist wegen des gleichmäßigen Anstiegs der Höhenfolge nicht eigens eingezeichnet. Die Seilbahn von St. Christina fährt erst ab 8.30 Uhr (val-gardena.com)",
+   "gesucht": [
+    "Sass Rigais Normalweg Geisler Gruppe Klettersteig Erstbesteigung Schwierigkeit Rifugio Firenze Regensburger Hütte",
+    "Sass Rigais Nordwand Südwand Kletterroute Erstbegeher Seillängen Grad Furchetta Sass Rigais Wände",
+    "Sass Rigais Erstbesteigung 1878 Erstbesteiger Wikipedia Geislergruppe Normalweg Nordwestwand Glanvell",
+    "Abruf https://www.hoehenrausch.de/berge/sass-rigais/",
+    "Abruf https://www.val-gardena.com/de/touren/detail/klettersteig-sas-rigais-dolomiten/",
+    "Treffer https://www.via-ferrata.de/klettersteige/topo/via-ferrata-sass-rigais-wasserrinnental/reviews",
+    "Treffer https://www.alta-badia.org/de/highlights/natur-landschaft/dolomiten/puez-geisler-gardenaccia/sass-rigais/",
+    "Treffer https://www.ukclimbing.com/logbook/c.php?i=222646"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_SASS_RIGAIS_NORTHWEST_FACE_GLANVELL_VON_SAAR",
+   "name": "Nordwestwand (Eintrag der Liste, Glanvell und von Saar)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1935,
+   "erstbegeher": "Die Liste nennt Glanvell und von Saar und das Jahr 1935, keine gelesene Quelle bestätigt Erstbegeher, Jahr oder Verlauf",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "Fels 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 46.612,
+     "lon": 11.764,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwestwand",
+     "lat": 46.61125,
+     "lon": 11.76472,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwestwand",
+     "lat": 46.61025,
+     "lon": 11.76569,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwestwand",
+     "lat": 46.6095,
+     "lon": 11.76642,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sass Rigais",
+     "lat": 46.60887,
+     "lon": 11.76702,
+     "z": 3025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwestwand",
+     "von_z": 2400,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sass-rigais/152399"
+    },
+    {
+     "name": "Mittlere Nordwestwand",
+     "von_z": 2550,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sass-rigais/152399"
+    },
+    {
+     "name": "Obere Nordwestwand zum Gipfel",
+     "von_z": 2750,
+     "bis_z": 3025,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sass-rigais/152399"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/sass-rigais/152399",
+    "https://www.planetmountain.com/en/news/alpinism/simon-messner-martin-sieberer-discover-l-pilaster-desmincia-sass-rigais-dolomites.html"
+   ],
+   "offen": "Nur der Name ist belegt, und zwar nur durch den Eintrag der Liste. Keine gelesene Quelle nennt Erstbegeher, Jahr, Länge, Grad oder Verlauf einer Nordwestwandroute am Sass Rigais mit diesen Namen. Das Jahr 1935 ist unsicher, weil Viktor Wolf von Glanvell schon 1904 im Jahrbuch des Alpenvereins schrieb (Treffer), die Namen und das Jahr passen deshalb vielleicht nicht zusammen. Dass es eine Nordwestwand gibt, belegen summitpost (die Nordwand ist eindrucksvoll, der Fels bröckelt) und planetmountain (NW-Wand). Fuß, Höhen, Lage und Grad sind geschätzt, die Wandhöhe nennt keine Quelle",
+   "gesucht": [
+    "Sass Rigais Nordwestwand Glanvell von Saar 1935 Erstbegehung Geislergruppe Route",
+    "Sass Rigais Nordwand Südwand Kletterroute Erstbegeher Seillängen Grad Furchetta Sass Rigais Wände",
+    "Sass Rigais Erstbesteigung 1878 Erstbesteiger Wikipedia Geislergruppe Normalweg Nordwestwand Glanvell",
+    "Abruf https://summitpost.org/sass-rigais/152399",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/simon-messner-martin-sieberer-discover-l-pilaster-desmincia-sass-rigais-dolomites.html",
+    "Treffer https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_035.1904-web.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_SASS_RIGAIS_L_PILASTER_DESMINCIA_2020",
+   "name": "Nordwestwand, L Pilaster Desmincià",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": "Simon Messner und Martin Sieberer am 29. Juli 2020 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII- (planetmountain), keine Länge genannt",
+   "grad_uiaa": "Fels 7 (VII-)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Pfeilers L Pilaster Desmincià",
+     "lat": 46.6112,
+     "lon": 11.7625,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Pfeilerzone",
+     "lat": 46.61064,
+     "lon": 11.76358,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Pfeiler",
+     "lat": 46.6099,
+     "lon": 11.76503,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Pfeilerzone",
+     "lat": 46.60934,
+     "lon": 11.76612,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sass Rigais",
+     "lat": 46.60887,
+     "lon": 11.76702,
+     "z": 3025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Pfeilerzone, eher lockerer Fels",
+     "von_z": 2400,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/l-pilaster-desmincia-sass-rigais.html"
+    },
+    {
+     "name": "Mittlerer Pfeiler, laut planetmountain Kletterfreude pur, Schlüsselstelle VII-",
+     "von_z": 2550,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/l-pilaster-desmincia-sass-rigais.html"
+    },
+    {
+     "name": "Obere Pfeilerzone, eher lockerer Fels",
+     "von_z": 2750,
+     "bis_z": 3025,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/l-pilaster-desmincia-sass-rigais.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/l-pilaster-desmincia-sass-rigais.html",
+    "https://www.planetmountain.com/en/news/alpinism/simon-messner-martin-sieberer-discover-l-pilaster-desmincia-sass-rigais-dolomites.html"
+   ],
+   "offen": "Belegt sind Grad, Erstbegeher, Datum, die Ausrichtung nach Nordwest, die linke Seite der NW-Wand, die Felsgüte (unten und oben locker, in der Mitte fest), die Ausrüstung (Keile, Friends bis Nr. 3, 2 bis 3 Haken, Schlingen, Standplätze meist eingerichtet) und dass die Route leichter war als erwartet (planetmountain). Länge, Seillängen, Verlauf und Abstieg nennt keine Quelle. Die Wandhöhe, die Höhen und die Lage sind geschätzt. Nach 1963, die Route gibt es im Spiel nicht von Anfang an",
+   "gesucht": [
+    "Sass Rigais Nordwand Südwand Kletterroute Erstbegeher Seillängen Grad Furchetta Sass Rigais Wände",
+    "Sass Rigais Nordwestwand Glanvell von Saar 1935 Erstbegehung Geislergruppe Route",
+    "Abruf https://www.planetmountain.com/en/routes/l-pilaster-desmincia-sass-rigais.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/simon-messner-martin-sieberer-discover-l-pilaster-desmincia-sass-rigais-dolomites.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
