@@ -6,7 +6,7 @@ Erzeugt am 21.12.2026. Die Karte ist gebaut, die Blindprobe ist fertig (P136). J
 
 Alle Einträge aus `daten/routen.json`, dazu leichtester Weg und Abstieg und alle Routen durch große Wände ab rund 300 m mit bekanntem Verlauf (P319). Wegpunkte gleich am Höhenraster prüfen, damit sie zum Gelände passen.
 
-- [ ] Bietschhorn (3934 m), 9, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN.json`
+- [x] Bietschhorn (3934 m), 9, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN.json`
 - [ ] Aletschhorn (4194 m), 8, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN.json`
 - [ ] Finsteraarhorn (4274 m), 8, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN.json`
 - [ ] Schreckhorn (4078 m), 7, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN.json`
