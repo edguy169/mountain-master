@@ -1,0 +1,408 @@
+{
+ "ziel": "NEU|Walliser Alpen|Liskamm Westgipfel",
+ "name": "Liskamm Westgipfel",
+ "hoehe": 4479.0,
+ "lat": 45.9265,
+ "lon": 7.82323,
+ "gestein": [
+  {
+   "was": "Gratgipfel des Liskamm",
+   "gestein": "nicht angegeben",
+   "fest": "fest",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Liskamm Westgipfel",
+   "lat": 45.9265,
+   "lon": 7.82323,
+   "z": 4479,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Quintino Sella",
+   "lat": 45.90111,
+   "lon": 7.7929,
+   "z": 3585,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_QUINTINO_SELLA",
+   "quelle": "https://www.refuges.info/point/1490/refuge-garde/refuge-Quintino-Sella-a-Felik/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4479 m (SAC) und Koordinaten nach der Massivliste, Capanna Quintino Sella nach refuges.info. Nebengipfel des Liskamm, alle Zwischenlagen geschätzt.",
+ "bemerkung_fehlend": "Fehlt: eigene Routenbeschreibungen mit Zeiten und Erstbesteigungslinie, die SummitPost nennt keine Linie von 1864, weitere Routen (Nordostwand Nessi-Andreani, Südflanke) sind nicht eingetragen.",
+ "routen": [
+  {
+   "id": "MM_NEU_LISKAMM_WESTGIPFEL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestgrat von der Capanna Quintino Sella",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Leslie Stephen und Edward N. Buxton mit Jakob Anderegg und Franz Biner, 16. August 1864",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Quintino Sella",
+     "lat": 45.90111,
+     "lon": 7.7929,
+     "z": 3585,
+     "genau": "belegt"
+    },
+    {
+     "name": "Perazzispitz",
+     "lat": 45.91095,
+     "lon": 7.79736,
+     "z": 3906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikhorn",
+     "lat": 45.91757,
+     "lon": 7.80035,
+     "z": 4086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikjoch",
+     "lat": 45.919,
+     "lon": 7.801,
+     "z": 4066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 4210",
+     "lat": 45.92162,
+     "lon": 7.80878,
+     "z": 4210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Westflanke",
+     "lat": 45.9235,
+     "lon": 7.81434,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 45.92575,
+     "lon": 7.82101,
+     "z": 4448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Westgipfel",
+     "lat": 45.9265,
+     "lon": 7.82323,
+     "z": 4479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felikgletscher nach NNE, rechts am Perazzispitz und am Colle Perazzi vorbei",
+     "von_z": 3585,
+     "bis_z": 3906,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Steile Firnflanke unter dem Felikhorn, links hinüber zum Firnsattel",
+     "von_z": 3906,
+     "bis_z": 4086,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Kurz hinab zum Felikjoch",
+     "von_z": 4086,
+     "bis_z": 4066,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Südwestgrat, stellenweise schmal, zu P. 4210",
+     "von_z": 4066,
+     "bis_z": 4210,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Südwestgrat bis rund 4300 m und über die steile Westflanke",
+     "von_z": 4210,
+     "bis_z": 4448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Schneegrat vom Vorgipfel zum Westgipfel",
+     "von_z": 4448,
+     "bis_z": 4479,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588",
+    "https://summitpost.org/western-lyskamm-south-west-ridge/890620",
+    "https://summitpost.org/lyskamm/150274"
+   ],
+   "offen": "Südwestgrat vom Felikjoch zum Westgipfel (4479 m), von der Capanna Quintino Sella. SAC-Portal: PD, I, 4 bis 5 Stunden, 1094 m, Hütte bis Felikjoch rund 2 Stunden, Felikjoch bis Westgipfel rund 2 Stunden, Höhen Perazzispitz 3906 m, Colle Perazzi 3820 und 3880 m, Felikhorn 4086 m (wahlweise Gipfel), Felikjoch 4066 m, P. 4210, Vorgipfel 4448 m; SAC: der leichteste Weg auf den Liskamm, führt aber nicht zum höchsten Punkt. SummitPost: Felikjoch 4061 m, 420 m, G 4, 2 Stunden, andere Angabe PD, II, bis 40 Grad, 390 m. Abstieg über den Aufstieg. Erste Besteigung des Westgipfels am 16. August 1864 durch Leslie Stephen und Edward N. Buxton mit den Führern Jakob Anderegg und Franz Biner (SummitPost), die Linie ist dort nicht genannt, die SummitPost-Seite zum Südwestgrat sagt „Erstbesteigung unbekannt“, deshalb ist 1864 als wahrscheinlich eingetragen. Die Hütte liegt nach refuges.info bei 45.90111 / 7.7929 (Luftbild), alle anderen Lagen sind geschätzt. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern. Der Weg geht zwischen Felikhorn und Felikjoch kurz runter. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nebengipfel des Liskamm, keine eigene lange Suche (Auftrag P215). SAC nennt diesen Weg den leichtesten auf den Liskamm.",
+   "gesucht": [],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_LISKAMM_WESTGIPFEL_ABSTIEG",
+   "name": "Üblicher Abstieg: Südwestgrat zur Capanna Quintino Sella",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Leslie Stephen und Edward N. Buxton mit Jakob Anderegg und Franz Biner, 16. August 1864",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Quintino Sella",
+     "lat": 45.90111,
+     "lon": 7.7929,
+     "z": 3585,
+     "genau": "belegt"
+    },
+    {
+     "name": "Perazzispitz",
+     "lat": 45.91095,
+     "lon": 7.79736,
+     "z": 3906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikhorn",
+     "lat": 45.91757,
+     "lon": 7.80035,
+     "z": 4086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikjoch",
+     "lat": 45.919,
+     "lon": 7.801,
+     "z": 4066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 4210",
+     "lat": 45.92162,
+     "lon": 7.80878,
+     "z": 4210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Westflanke",
+     "lat": 45.9235,
+     "lon": 7.81434,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 45.92575,
+     "lon": 7.82101,
+     "z": 4448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Westgipfel",
+     "lat": 45.9265,
+     "lon": 7.82323,
+     "z": 4479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felikgletscher nach NNE, rechts am Perazzispitz und am Colle Perazzi vorbei",
+     "von_z": 3585,
+     "bis_z": 3906,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Steile Firnflanke unter dem Felikhorn, links hinüber zum Firnsattel",
+     "von_z": 3906,
+     "bis_z": 4086,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Kurz hinab zum Felikjoch",
+     "von_z": 4086,
+     "bis_z": 4066,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Südwestgrat, stellenweise schmal, zu P. 4210",
+     "von_z": 4066,
+     "bis_z": 4210,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Südwestgrat bis rund 4300 m und über die steile Westflanke",
+     "von_z": 4210,
+     "bis_z": 4448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Schneegrat vom Vorgipfel zum Westgipfel",
+     "von_z": 4448,
+     "bis_z": 4479,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588",
+    "https://summitpost.org/western-lyskamm-south-west-ridge/890620",
+    "https://summitpost.org/lyskamm/150274"
+   ],
+   "offen": "Abstieg über den Aufstieg, SAC nennt keine eigene Zeit (runter). Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_LISKAMM_WESTGIPFEL_LEICHTESTER_WEG"
+  }
+ ]
+}

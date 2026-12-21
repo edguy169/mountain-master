@@ -1,0 +1,1184 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LISKAMM",
+ "name": "Liskamm",
+ "hoehe": 4532,
+ "lat": 45.9225,
+ "lon": 7.83556,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "in den gelesenen Quellen nicht angegeben, überwiegend Eis und Firn",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/lyskamm/150274"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Liskamm Ostgipfel",
+   "lat": 45.9225,
+   "lon": 7.83556,
+   "z": 4527,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/lyskamm/150274"
+  },
+  {
+   "art": "gipfel",
+   "name": "Liskamm Westgipfel",
+   "lat": 45.9265,
+   "lon": 7.82323,
+   "z": 4479,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Quintino Sella",
+   "lat": 45.90111,
+   "lon": 7.7929,
+   "z": 3585,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_QUINTINO_SELLA",
+   "quelle": "https://www.refuges.info/point/1490/refuge-garde/refuge-Quintino-Sella-a-Felik/"
+  },
+  {
+   "art": "huette",
+   "name": "Monte-Rosa-Hütte",
+   "lat": 45.95698,
+   "lon": 7.81459,
+   "z": 2883,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_MONTE_ROSA_HUT",
+   "quelle": "https://www.refuges.info/point/2432/refuge-garde/Alpes-Pennines-Haut-Valais/Monte-Rosa-Htte-Cabane-Betemps/"
+  },
+  {
+   "art": "markant",
+   "name": "Lysjoch",
+   "lat": 45.919,
+   "lon": 7.847,
+   "z": 4152,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/hochtour/lyskamm-traverse/"
+  },
+  {
+   "art": "markant",
+   "name": "Felikjoch",
+   "lat": 45.919,
+   "lon": 7.801,
+   "z": 4066,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4532 m), die Quellen führen den Ostgipfel mit 4527 m, SAC den Westgipfel mit 4479 m. Capanna Quintino Sella 3585 m nach refuges.info 45.90111 / 7.7929 (Luftbild), Monte-Rosa-Hütte 2883 m nach refuges.info 45.95698 / 7.81459 (von der Karte). Lysjoch (4152 m, bergsteigen.com), Felikjoch (SAC 4066 m, SummitPost 4061 m) und alle Zwischenpunkte sind in der Lage geschätzt.",
+ "bemerkung_fehlend": "Fehlt: jede Angabe zur Directissima Gabarrou, Grassi, Stratta (1982), die Gnifetti-Hütte als Start des Ostgrats (keine Koordinate gelesen), die Südostwand und der Südgrat des Ostgipfels (AD+ und PD bis III, nur als Zeile bei SummitPost), die Variante Perazzi (1884), die Nessi-Andreani zum Westgipfel und die Frage, ob die ID „Nordwand / Canalone“ die Welzenbach-Rinne meint.",
+ "routen": [
+  {
+   "id": "ROUTE_LISKAMM_EAST_RIDGE",
+   "name": "Ostgrat vom Lysjoch (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "J. F. Hardy mit William Edward Hall, Franz Josef Lochmatter und Partie (14 Mann), 19. August 1861",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SummitPost, ab Hütte), G 4 ab Lysjoch, bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lysjoch",
+     "lat": 45.919,
+     "lon": 7.847,
+     "z": 4152,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 45.92057,
+     "lon": 7.84185,
+     "z": 4320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratwächten",
+     "lat": 45.92197,
+     "lon": 7.83728,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Ostgipfel",
+     "lat": 45.9225,
+     "lon": 7.83556,
+     "z": 4527,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lysjoch über den schmalen Schneegrat mit Wächten nach Westen, Neigung am Grat rund 36 Grad, die Hänge beidseits bis 52 Grad",
+     "von_z": 4152,
+     "bis_z": 4480,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    },
+    {
+     "name": "Schlusshang zum Ostgipfel",
+     "von_z": 4480,
+     "bis_z": 4527,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/lyskamm/150274",
+    "https://Summitpost.Org/eastern-lyskamm-normal-route-east-ridge/162278",
+    "https://Www.Wikipedia.org/wiki/Lyskamm",
+    "https://zermatt.swiss/p/liskamm-01tVj000005DiWkIAK",
+    "https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m",
+    "https://www.bergwelten.com/a/franz-josef-lochmatter-auf-dem-liskamm-4-527-m",
+    "https://www.bergsteigen.com/touren/hochtour/lyskamm-traverse/"
+   ],
+   "offen": "Ostgrat (Normalweg zum höchsten Punkt) vom Lysjoch. Erstbesteigung des Ostgipfels am 19. August 1861 über den Ostgrat durch eine Partie von 14 Mann (sieben Engländer, ein Schotte, sechs Schweizer Führer) unter J. F. Hardy, darunter William Edward Hall und Franz Josef Lochmatter (SummitPost, Wikipedia, zermatt.swiss, Bergwelten); die Platzhalterliste nennt 1898, das gilt nicht. SummitPost: ab Lysjoch G 4, Schnee bis 45 Grad, 1,5 bis 2 Stunden, 380 m (ZS 2 Stunden nach Biner); ab Gnifetti-Hütte AD, II, bis 45 Grad, 4 bis 5 Stunden, 890 m. Lysjoch 4152 m nach bergsteigen.com. Bergwelten (Lochmatter): am Grat wurden 36 Grad gemessen, die Schneehänge beidseits 52 Grad. Hauptgefahr sind die Wächten, tödliche Stürze 1877 (Lewis und Paterson) und 1896 (Günther mit den Führern Imboden und Ruppen), Beiname Menschenfresser (zermatt.swiss). Der Aufstieg beginnt hier am Lysjoch, der Zustieg von der Gnifetti-Hütte (3647 m) oder der Monte-Rosa-Hütte ist nicht eingetragen. Lage des Lysjochs und der Zwischenpunkte ist geschätzt. Der Gipfel ist 4527 m (SummitPost, Zermatt), die Massivliste führt 4532 m. Rang 2 (unterstützt) und frei true sind eine Annahme für die große Partei mit sechs Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Liskamm Ostgrat Westgrat Normalweg Quintino Sella Gnifetti Hütte Überschreitung Erstbesteigung 1861 Route Grad",
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Abruf https://summitpost.org/lyskamm/150274",
+    "Abruf https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LISKAMM_WEST_RIDGE",
+   "name": "Südwestgrat zum Westgipfel von der Capanna Quintino Sella",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "erstbegeher": "Leslie Stephen und Edward N. Buxton mit Jakob Anderegg und Franz Biner, 16. August 1864",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Quintino Sella",
+     "lat": 45.90111,
+     "lon": 7.7929,
+     "z": 3585,
+     "genau": "belegt"
+    },
+    {
+     "name": "Perazzispitz",
+     "lat": 45.91095,
+     "lon": 7.79736,
+     "z": 3906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikhorn",
+     "lat": 45.91757,
+     "lon": 7.80035,
+     "z": 4086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikjoch",
+     "lat": 45.919,
+     "lon": 7.801,
+     "z": 4066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 4210",
+     "lat": 45.92162,
+     "lon": 7.80878,
+     "z": 4210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Westflanke",
+     "lat": 45.9235,
+     "lon": 7.81434,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 45.92575,
+     "lon": 7.82101,
+     "z": 4448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Westgipfel",
+     "lat": 45.9265,
+     "lon": 7.82323,
+     "z": 4479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felikgletscher nach NNE, rechts am Perazzispitz und am Colle Perazzi vorbei",
+     "von_z": 3585,
+     "bis_z": 3906,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Steile Firnflanke unter dem Felikhorn, links hinüber zum Firnsattel",
+     "von_z": 3906,
+     "bis_z": 4086,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Kurz hinab zum Felikjoch",
+     "von_z": 4086,
+     "bis_z": 4066,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Südwestgrat, stellenweise schmal, zu P. 4210",
+     "von_z": 4066,
+     "bis_z": 4210,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Südwestgrat bis rund 4300 m und über die steile Westflanke",
+     "von_z": 4210,
+     "bis_z": 4448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    },
+    {
+     "name": "Schneegrat vom Vorgipfel zum Westgipfel",
+     "von_z": 4448,
+     "bis_z": 4479,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588",
+    "https://summitpost.org/western-lyskamm-south-west-ridge/890620",
+    "https://summitpost.org/lyskamm/150274",
+    "https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m",
+    "https://www.refuges.info/point/1490/refuge-garde/refuge-Quintino-Sella-a-Felik/"
+   ],
+   "offen": "Südwestgrat vom Felikjoch zum Westgipfel (4479 m), von der Capanna Quintino Sella. SAC-Portal: PD, I, 4 bis 5 Stunden, 1094 m, Hütte bis Felikjoch rund 2 Stunden, Felikjoch bis Westgipfel rund 2 Stunden, Höhen Perazzispitz 3906 m, Colle Perazzi 3820 und 3880 m, Felikhorn 4086 m (wahlweise Gipfel), Felikjoch 4066 m, P. 4210, Vorgipfel 4448 m; SAC: der leichteste Weg auf den Liskamm, führt aber nicht zum höchsten Punkt. SummitPost: Felikjoch 4061 m, 420 m, G 4, 2 Stunden, andere Angabe PD, II, bis 40 Grad, 390 m. Abstieg über den Aufstieg. Erste Besteigung des Westgipfels am 16. August 1864 durch Leslie Stephen und Edward N. Buxton mit den Führern Jakob Anderegg und Franz Biner (SummitPost), die Linie ist dort nicht genannt, die SummitPost-Seite zum Südwestgrat sagt „Erstbesteigung unbekannt“, deshalb ist 1864 als wahrscheinlich eingetragen. Die Hütte liegt nach refuges.info bei 45.90111 / 7.7929 (Luftbild), alle anderen Lagen sind geschätzt. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern. Der Weg geht zwischen Felikhorn und Felikjoch kurz runter. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Endet am Westgipfel, 48 m unter dem höchsten Punkt (Ostgipfel), die Gratverbindung ist die Ost-West-Überschreitung.",
+   "gesucht": [
+    "Liskamm Ostgrat Westgrat Normalweg Quintino Sella Gnifetti Hütte Überschreitung Erstbesteigung 1861 Route Grad",
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588",
+    "Abruf https://summitpost.org/western-lyskamm-south-west-ridge/890620"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LISKAMM_EAST_WEST_TRAVERSE",
+   "name": "Ost-West-Überschreitung (West nach Ost) von der Capanna Quintino Sella",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "erstbegeher": "Leslie Stephen und Edward N. Buxton mit Jakob Anderegg und Franz Biner, 1864",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS (AD), II bis III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Quintino Sella",
+     "lat": 45.90111,
+     "lon": 7.7929,
+     "z": 3585,
+     "genau": "belegt"
+    },
+    {
+     "name": "Perazzispitz",
+     "lat": 45.91095,
+     "lon": 7.79736,
+     "z": 3906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikhorn",
+     "lat": 45.91757,
+     "lon": 7.80035,
+     "z": 4086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikjoch",
+     "lat": 45.919,
+     "lon": 7.801,
+     "z": 4066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 4210",
+     "lat": 45.92162,
+     "lon": 7.80878,
+     "z": 4210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Westflanke",
+     "lat": 45.9235,
+     "lon": 7.81434,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 45.92575,
+     "lon": 7.82101,
+     "z": 4448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 45.9265,
+     "lon": 7.82323,
+     "z": 4479,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefster Punkt des Grats",
+     "lat": 45.9245,
+     "lon": 7.82939,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Ostgipfel",
+     "lat": 45.9225,
+     "lon": 7.83556,
+     "z": 4527,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felikgletscher nach NNE, rechts am Perazzispitz und am Colle Perazzi vorbei",
+     "von_z": 3585,
+     "bis_z": 3906,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    },
+    {
+     "name": "Steile Firnflanke unter dem Felikhorn, links hinüber zum Firnsattel",
+     "von_z": 3906,
+     "bis_z": 4086,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    },
+    {
+     "name": "Kurz hinab zum Felikjoch",
+     "von_z": 4086,
+     "bis_z": 4066,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    },
+    {
+     "name": "Südwestgrat, stellenweise schmal, zu P. 4210",
+     "von_z": 4066,
+     "bis_z": 4210,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    },
+    {
+     "name": "Südwestgrat bis rund 4300 m und über die steile Westflanke",
+     "von_z": 4210,
+     "bis_z": 4448,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    },
+    {
+     "name": "Schneegrat vom Vorgipfel zum Westgipfel",
+     "von_z": 4448,
+     "bis_z": 4479,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    },
+    {
+     "name": "Vom Westgipfel runter in die Scharte des Grats, schmaler Wächtengrat",
+     "von_z": 4479,
+     "bis_z": 4420,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    },
+    {
+     "name": "Messerscharfer Grat mit Wächten zum Ostgipfel, Gratlänge rund 2,5 km",
+     "von_z": 4420,
+     "bis_z": 4527,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html",
+    "https://summitpost.org/lyskamm/150274",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/liskamm-westgipfel-1055/alpinism/from-capanna-quintino-sella-via-the-southwest-ridge-588",
+    "https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m",
+    "https://www.bergsteigen.com/touren/hochtour/lyskamm-traverse/",
+    "https://zermatt.swiss/p/liskamm-01tVj000005DiWkIAK"
+   ],
+   "offen": "Überschreitung vom Westgipfel zum Ostgipfel, Zustieg von der Capanna Quintino Sella über Felikjoch und den Südwestgrat (wie beim Westgrat). SummitPost: ZS (AD), II bis III, 6 Stunden von der Hütte zum Lysjoch (nach Biner), 4 bis 6 Stunden nach Vaucher, Gratstück Westgipfel bis Lysjoch II, G 7, 1 bis 2 Stunden, rund 1 km. Zermatt: Gratlänge rund 2,5 km. Abstieg danach über den Ostgrat zum Lysjoch und weiter nach Gnifetti-Hütte oder Monte-Rosa-Hütte (bergsteigen.com), nicht eingetragen. Erste Überschreitung von Westen nach Osten drei Jahre nach 1861 unter Jakob Anderegg und Franz Biner (Bergwelten), das passt zur ersten Besteigung des Westgipfels am 16. August 1864 (SummitPost) mit Leslie Stephen und Edward N. Buxton. Die Platzhalterliste nennt 1905. Tiefe des Gratsattels (4420 m) ist geschätzt, keine gelesene Quelle gibt sie an. Der Weg geht vom Westgipfel runter. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Liskamm Ostgrat Westgrat Normalweg Quintino Sella Gnifetti Hütte Überschreitung Erstbesteigung 1861 Route Grad",
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Abruf https://www.summitpost.org/route/220120/lyskamm-traverse-w-e-.html",
+    "Abruf https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_LISKAMM_NORTH_FACE_CANALONE",
+   "name": "Nordostwand, Welzenbach-Rinne (Canalone)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "erstbegeher": "Willy Welzenbach und Rudolf Walter, 8. August 1925",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, bis 55 Grad (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Monte-Rosa-Hütte",
+     "lat": 45.95698,
+     "lon": 7.81459,
+     "z": 2883,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 45.9262,
+     "lon": 7.8395,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund",
+     "lat": 45.92601,
+     "lon": 7.8393,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canalone",
+     "lat": 45.92435,
+     "lon": 7.83753,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg links vom Gipfel",
+     "lat": 45.92287,
+     "lon": 7.83595,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Ostgipfel",
+     "lat": 45.9225,
+     "lon": 7.83556,
+     "z": 4527,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Monte-Rosa-Hütte über den Grenzgletscher zum Wandfuß, rund 3 Stunden",
+     "von_z": 2883,
+     "bis_z": 3780,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    },
+    {
+     "name": "Randkluft und Anstieg in den Canalone",
+     "von_z": 3780,
+     "bis_z": 3800,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=236536"
+    },
+    {
+     "name": "Canalone (Welzenbach-Rinne) links der mittleren Felsrippe, Neigung dauernd nahe 55 Grad",
+     "von_z": 3800,
+     "bis_z": 4450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=236536"
+    },
+    {
+     "name": "Ausstieg etwas links vom Gipfel zum Ostgipfel",
+     "von_z": 4450,
+     "bis_z": 4527,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-lyskamm-ne-face-welzenbach-route/931772"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/eastern-lyskamm-ne-face-welzenbach-route/931772",
+    "https://summitpost.org/lyskamm/150274",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20115-117%20Lyskamm.pdf",
+    "https://mono.gulliver.it/?p=236536"
+   ],
+   "offen": "Nordostwand über die Welzenbach-Rinne (Canalone), die ID „North Face / Canalone“ ist hier als diese Linie angenommen, die Quellen nennen keine Route dieses Namens. Erste Begehung 1925 durch Willy Welzenbach und Rudolf Walter (SummitPost, Alpine Journal 1928 nennt den 8. August 1925 und die Herren Welzenbach und Wolter), vierte Wiederholung der Norman-Neruda-Klucker-Route von 1890, dann neue Linie. SummitPost: D, bis 55 Grad, 7 Stunden vom Wandfuß, 750 m, sehr schwierig und gefährlich; gulliver: Wand lang, schön und selten in Bedingung, meist durch den Welzenbach-Kanal links der mittleren Rippe, Neigung im Kanal dauernd nahe 55 Grad, sonst 50 Grad. Eisschlag ist die Hauptgefahr (SummitPost). Die Wand fällt zum Grenzgletscher. Fußhöhe 3780 m ist aus 4527 m minus 750 m berechnet, Lage von Wandfuß und Zwischenpunkten geschätzt, die Monte-Rosa-Hütte liegt nach refuges.info bei 45.95698 / 7.81459. Die Platzhalterliste nennt 1918. Rang 4 und frei true sind eine Annahme für die Begehung ohne Führer im Alpinstil. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Liskamm Nordwand Canalone Gabarrou Grassi Stratta 1982 Nordwand Direttissima Liskamm north face first ascent",
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Abruf https://summitpost.org/eastern-lyskamm-ne-face-welzenbach-route/931772",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20115-117%20Lyskamm.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LISKAMM_NORTH_FACE_DIRECTISSIMA_GABARROU_GRASSI_STRATTA_1982",
+   "name": "Nordwand, Directissima Gabarrou, Grassi, Stratta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 45.9262,
+     "lon": 7.8395,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 45.92435,
+     "lon": 7.83753,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Ostgipfel",
+     "lat": 45.9225,
+     "lon": 7.83556,
+     "z": 4527,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nur nach dem Namen skizziert",
+     "von_z": 3780,
+     "bis_z": 4150,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    },
+    {
+     "name": "Obere Wand, nur skizziert",
+     "von_z": 4150,
+     "bis_z": 4527,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/lyskamm/150274",
+    "https://www.montagna.tv/273904/catena-dei-lyskamm-sono-due-sono-bellissimi/"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (zwei Suchen, SummitPost-Seiten, montagna.tv, Alpine Journal) steht eine Directissima von Gabarrou, Grassi und Stratta am Liskamm, weder Jahr noch Grad noch Verlauf. Die ID nennt 1982 und drei Namen, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze der Nordostwand, Lagen, Höhen und Neigungen sind geschätzt. Fußhöhe 3780 m ist aus der Wandhöhe der Welzenbach-Route abgeleitet. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Liskamm Nordwand Canalone Gabarrou Grassi Stratta 1982 Nordwand Direttissima Liskamm north face first ascent",
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Liskamm Ostgrat Westgrat Normalweg Quintino Sella Gnifetti Hütte Überschreitung Erstbesteigung 1861 Route Grad",
+    "Abruf https://summitpost.org/lyskamm/150274",
+    "Abruf https://www.montagna.tv/273904/catena-dei-lyskamm-sono-due-sono-bellissimi/"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_LISKAMM_NORDOSTWAND_NORMAN_NERUDA_KLUCKER",
+   "name": "Nordostwand, Norman-Neruda-Klucker-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1890,
+   "erstbegeher": "Ludwig Norman-Neruda mit Christian Klucker und Josef Reinstadler, 9. August 1890",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, 50 bis 55 Grad (SummitPost), SS IV+",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Monte-Rosa-Hütte",
+     "lat": 45.95698,
+     "lon": 7.81459,
+     "z": 2883,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 45.9262,
+     "lon": 7.8395,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund",
+     "lat": 45.92601,
+     "lon": 7.8393,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippen in der Wandmitte",
+     "lat": 45.92435,
+     "lon": 7.83753,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 45.92305,
+     "lon": 7.83615,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Ostgipfel",
+     "lat": 45.9225,
+     "lon": 7.83556,
+     "z": 4527,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Monte-Rosa-Hütte über den Grenzgletscher zum Wandfuß, rund 3 Stunden",
+     "von_z": 2883,
+     "bis_z": 3780,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 3780,
+     "bis_z": 3800,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-lyskamm-ne-face-welzenbach-route/931772"
+    },
+    {
+     "name": "Eishänge und die mittleren Felsrippen der Wand, 50 bis 55 Grad",
+     "von_z": 3800,
+     "bis_z": 4100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    },
+    {
+     "name": "Obere Wand im Eis zum Ostgipfel",
+     "von_z": 4100,
+     "bis_z": 4527,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/lyskamm/150274",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20115-117%20Lyskamm.pdf",
+    "https://Www.Wikipedia.org/wiki/Lyskamm",
+    "https://www.montagna.tv/273904/catena-dei-lyskamm-sono-due-sono-bellissimi/"
+   ],
+   "offen": "Nordostwand, Norman-Neruda-Klucker-Route, am 9. August 1890 durch Ludwig Norman-Neruda mit Christian Klucker und Josef Reinstadler erstbegangen (Alpine Journal 1928 mit einem Brief Kluckers, SummitPost, Wikipedia, montagna.tv). SummitPost: „die sicherste Route durch die Wand“, SS, IV+ (Biner), 4 Stunden für die Wand und 1 bis 3 Stunden Zustieg; D, 50 bis 55 Grad, 700 m, 5 bis 6 Stunden, 3 Stunden von der Monte-Rosa-Hütte (Vanis); 727 m, 6 bis 8 Stunden (Vaucher). Sie berührt die mittleren Felsrippen, die Welzenbach-Linie von 1925 umgeht sie (Nutzerkommentar auf ukclimbing.com, nicht als Quelle eingetragen). Die Route fehlt in den IDs, ist aber die klassische Nordostwand-Route. Wandfußhöhe 3780 m aus 4527 m minus 750 m, Lagen und Zwischenhöhen geschätzt. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führer. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Liskamm Ostgrat Westgrat Normalweg Quintino Sella Gnifetti Hütte Überschreitung Erstbesteigung 1861 Route Grad",
+    "Abruf https://summitpost.org/lyskamm/150274",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20115-117%20Lyskamm.pdf",
+    "Abruf https://www.montagna.tv/273904/catena-dei-lyskamm-sono-due-sono-bellissimi/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LISKAMM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ostgrat vom Lysjoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "J. F. Hardy mit William Edward Hall, Franz Josef Lochmatter und Partie (14 Mann), 19. August 1861",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SummitPost, ab Hütte), G 4 ab Lysjoch, bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lysjoch",
+     "lat": 45.919,
+     "lon": 7.847,
+     "z": 4152,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 45.92057,
+     "lon": 7.84185,
+     "z": 4320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratwächten",
+     "lat": 45.92197,
+     "lon": 7.83728,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Ostgipfel",
+     "lat": 45.9225,
+     "lon": 7.83556,
+     "z": 4527,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lysjoch über den schmalen Schneegrat mit Wächten nach Westen, Neigung am Grat rund 36 Grad, die Hänge beidseits bis 52 Grad",
+     "von_z": 4152,
+     "bis_z": 4480,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    },
+    {
+     "name": "Schlusshang zum Ostgipfel",
+     "von_z": 4480,
+     "bis_z": 4527,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/lyskamm/150274",
+    "https://Summitpost.Org/eastern-lyskamm-normal-route-east-ridge/162278",
+    "https://Www.Wikipedia.org/wiki/Lyskamm",
+    "https://zermatt.swiss/p/liskamm-01tVj000005DiWkIAK",
+    "https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m",
+    "https://www.bergwelten.com/a/franz-josef-lochmatter-auf-dem-liskamm-4-527-m",
+    "https://www.bergsteigen.com/touren/hochtour/lyskamm-traverse/"
+   ],
+   "offen": "Der Ostgrat ist der Normalweg zum höchsten Punkt (SummitPost, Bergwelten). Der leichteste Weg auf den Liskamm überhaupt ist nach SAC der Südwestgrat zum Westgipfel (PD, I), der aber nicht zum höchsten Punkt führt. Gleiche Linie wie ROUTE_LISKAMM_EAST_RIDGE.",
+   "gesucht": [
+    "Liskamm Ostgrat Westgrat Normalweg Quintino Sella Gnifetti Hütte Überschreitung Erstbesteigung 1861 Route Grad",
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Abruf https://summitpost.org/lyskamm/150274",
+    "Abruf https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LISKAMM_EAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_LISKAMM_ABSTIEG",
+   "name": "Üblicher Abstieg: Ostgrat zum Lysjoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "J. F. Hardy mit William Edward Hall, Franz Josef Lochmatter und Partie (14 Mann), 19. August 1861",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SummitPost, ab Hütte), G 4 ab Lysjoch, bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lysjoch",
+     "lat": 45.919,
+     "lon": 7.847,
+     "z": 4152,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 45.92057,
+     "lon": 7.84185,
+     "z": 4320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratwächten",
+     "lat": 45.92197,
+     "lon": 7.83728,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Liskamm Ostgipfel",
+     "lat": 45.9225,
+     "lon": 7.83556,
+     "z": 4527,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lysjoch über den schmalen Schneegrat mit Wächten nach Westen, Neigung am Grat rund 36 Grad, die Hänge beidseits bis 52 Grad",
+     "von_z": 4152,
+     "bis_z": 4480,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    },
+    {
+     "name": "Schlusshang zum Ostgipfel",
+     "von_z": 4480,
+     "bis_z": 4527,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lyskamm/150274"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/lyskamm/150274",
+    "https://Summitpost.Org/eastern-lyskamm-normal-route-east-ridge/162278",
+    "https://Www.Wikipedia.org/wiki/Lyskamm",
+    "https://zermatt.swiss/p/liskamm-01tVj000005DiWkIAK",
+    "https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m",
+    "https://www.bergwelten.com/a/franz-josef-lochmatter-auf-dem-liskamm-4-527-m",
+    "https://www.bergsteigen.com/touren/hochtour/lyskamm-traverse/"
+   ],
+   "offen": "Abstieg über den Ostgrat zum Lysjoch und weiter über den Lysgletscher zur Gnifetti-Hütte oder über den Grenzgletscher zur Monte-Rosa-Hütte (bergsteigen.com, SummitPost), runter. Gleiche Linie wie ROUTE_LISKAMM_EAST_RIDGE.",
+   "gesucht": [
+    "Liskamm Ostgrat Westgrat Normalweg Quintino Sella Gnifetti Hütte Überschreitung Erstbesteigung 1861 Route Grad",
+    "Lyskamm parete nord-est canalone via Neruda Klucker 1895 Welzenbach direttissima Gabarrou Grassi Stratta 1982 prima salita",
+    "Abruf https://summitpost.org/lyskamm/150274",
+    "Abruf https://www.bergwelten.com/a/bergportrait-liskamm-4-527-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LISKAMM_EAST_RIDGE"
+  }
+ ]
+}
