@@ -1,0 +1,615 @@
+{
+ "ziel": "NEU|Walliser Alpen|Östliches Breithorn",
+ "name": "Östliches Breithorn",
+ "hoehe": 4138.0,
+ "lat": 45.939,
+ "lon": 7.764,
+ "gestein": [
+  {
+   "was": "Gratgipfel der Breithorn-Kette",
+   "gestein": "nicht angegeben",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Östliches Breithorn",
+   "lat": 45.939,
+   "lon": 7.764,
+   "z": 4141,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Rossi e Volante",
+   "lat": 45.931,
+   "lon": 7.7775,
+   "z": 3780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+  },
+  {
+   "art": "huette",
+   "name": "Gandegghütte",
+   "lat": 45.96409,
+   "lon": 7.72539,
+   "z": 3029,
+   "genau": "belegt",
+   "baujahr": 1885,
+   "lager": "CAMP_ALPS_GANDEGG",
+   "quelle": "http://www.refuges.info/point/2360/gite-d-etape/Alpes-Pennines/Cabane-de-la-Gandegg-Gandegghtte"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4138 m (SAC, Massivliste), 4141 m (SummitPost), die Routen enden auf 4141 m beziehungsweise 4138 m. Biwak 3780 m, Gandegghütte 3029 m (refuges.info), Lage des Biwaks geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Erstbesteiger und Jahr, ein gelesener leichterer Zugang als der Gratweg von Osten.",
+ "routen": [
+  {
+   "id": "MM_NEU_BREITHORN_OESTLICHES_BREITHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Grat von der Roccia Nera über den Gendarm",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ bis AD (SummitPost, UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rossi e Volante",
+     "lat": 45.931,
+     "lon": 7.7775,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Roccia-Nera-Gipfelgrat",
+     "lat": 45.93227,
+     "lon": 7.77572,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roccia Nera",
+     "lat": 45.9327,
+     "lon": 7.77513,
+     "z": 4075,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Roccia Nera und Gendarm",
+     "lat": 45.93426,
+     "lon": 7.77274,
+     "z": 4010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm (Breithornzwilling Ost)",
+     "lat": 45.93583,
+     "lon": 7.77035,
+     "z": 4106,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel unter dem Östlichen Breithorn",
+     "lat": 45.93742,
+     "lon": 7.76717,
+     "z": 4055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Östliches Breithorn",
+     "lat": 45.939,
+     "lon": 7.764,
+     "z": 4141,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand der Roccia Nera, etwa 40 Grad, 350 m, zu einem Sattel",
+     "von_z": 3780,
+     "bis_z": 3960,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Gratgipfel der Roccia Nera mit Wächten",
+     "von_z": 3960,
+     "bis_z": 4075,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Zurück zum Sattel und weiter zum Gendarm",
+     "von_z": 4075,
+     "bis_z": 4010,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Breiter Schneegrat, dann gemischtes Gelände zum Gendarm (PD+)",
+     "von_z": 4010,
+     "bis_z": 4106,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Abseilen am senkrechten Fels zum Sattel 4055 m",
+     "von_z": 4106,
+     "bis_z": 4055,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980",
+     "abseilen": true,
+     "hoehe_m": 20
+    },
+    {
+     "name": "Schneegrat, dann gemischtes Gelände zum felsigen Gipfel des Östlichen Breithorns",
+     "von_z": 4055,
+     "bis_z": 4141,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/breithorn-traverse-e-w/156980",
+    "https://www.ukclimbing.com/articles/in_focus/the_finest_routes_in_the_alps_breithorn-8196",
+    "https://summitpost.org/roccia-nera-schwarzfluh/502961",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism"
+   ],
+   "offen": "Der Weg zum Östlichen Breithorn führt in den gelesenen Quellen als Teil der Überschreitung (SummitPost, UKC) von Osten über Roccia Nera und Gendarm: Südwand vom Biwak, Roccia Nera, Sattel, Gendarm (PD+), 20 m abseilen zum Sattel auf 4055 m, Schneegrat, gemischtes Gelände zum felsigen Gipfel. Das ist der einzige gelesene Zugang außer dem Younggrat (TD), eine leichtere Linie nennt keine gelesene Quelle, der Weg geht dabei zwischen den Gipfeln runter in die Sättel (runter, Abseilen). Gipfel 4141 m (SummitPost), 4138 m (SAC, Massivliste), 4139 m (UKC, Walkhighlands). Erster Besteiger nicht gelesen. Nebengipfel von Breithorn, keine eigene lange Suche (Auftrag P215), nur die Beschreibung aus den Quellen der Überschreitung. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_BREITHORN_OESTLICHES_BREITHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Grat zurück zum Bivacco Rossi e Volante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ bis AD (SummitPost, UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rossi e Volante",
+     "lat": 45.931,
+     "lon": 7.7775,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Roccia-Nera-Gipfelgrat",
+     "lat": 45.93227,
+     "lon": 7.77572,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roccia Nera",
+     "lat": 45.9327,
+     "lon": 7.77513,
+     "z": 4075,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Roccia Nera und Gendarm",
+     "lat": 45.93426,
+     "lon": 7.77274,
+     "z": 4010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm (Breithornzwilling Ost)",
+     "lat": 45.93583,
+     "lon": 7.77035,
+     "z": 4106,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel unter dem Östlichen Breithorn",
+     "lat": 45.93742,
+     "lon": 7.76717,
+     "z": 4055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Östliches Breithorn",
+     "lat": 45.939,
+     "lon": 7.764,
+     "z": 4141,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand der Roccia Nera, etwa 40 Grad, 350 m, zu einem Sattel",
+     "von_z": 3780,
+     "bis_z": 3960,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Gratgipfel der Roccia Nera mit Wächten",
+     "von_z": 3960,
+     "bis_z": 4075,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Zurück zum Sattel und weiter zum Gendarm",
+     "von_z": 4075,
+     "bis_z": 4010,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Breiter Schneegrat, dann gemischtes Gelände zum Gendarm (PD+)",
+     "von_z": 4010,
+     "bis_z": 4106,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    },
+    {
+     "name": "Abseilen am senkrechten Fels zum Sattel 4055 m",
+     "von_z": 4106,
+     "bis_z": 4055,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980",
+     "abseilen": true,
+     "hoehe_m": 20
+    },
+    {
+     "name": "Schneegrat, dann gemischtes Gelände zum felsigen Gipfel des Östlichen Breithorns",
+     "von_z": 4055,
+     "bis_z": 4141,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/breithorn-traverse-e-w/156980",
+    "https://www.ukclimbing.com/articles/in_focus/the_finest_routes_in_the_alps_breithorn-8196",
+    "https://summitpost.org/roccia-nera-schwarzfluh/502961",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism"
+   ],
+   "offen": "Rückweg über den Aufstieg (runter). Wird die Überschreitung nach Westen fortgesetzt, geht es von hier mit zwei Abseilstellen zum Sattel auf 4014 m (SummitPost). Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_BREITHORN_OESTLICHES_BREITHORN_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_BREITHORN_OESTLICHES_BREITHORN_YOUNGGRAT",
+   "name": "Younggrat (Klein Triftjigrat) von der Gandegghütte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, IV (SummitPost), TD/4a und SS/4a (SAC)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gandegghütte",
+     "lat": 45.96409,
+     "lon": 7.72539,
+     "z": 3029,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triftjigrat-Übergang",
+     "lat": 45.96108,
+     "lon": 7.73002,
+     "z": 3253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Klein Triftjisattel",
+     "lat": 45.95656,
+     "lon": 7.73697,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gendarm",
+     "lat": 45.95029,
+     "lon": 7.74663,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 45.94603,
+     "lon": 7.75319,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eis- und Firngrat nach dem Gendarm",
+     "lat": 45.94251,
+     "lon": 7.75859,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzte Rinne mit Schwarzeis",
+     "lat": 45.94151,
+     "lon": 7.76014,
+     "z": 4110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Östliches Breithorn",
+     "lat": 45.939,
+     "lon": 7.764,
+     "z": 4138,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den spaltenreichen Gletscher zum Triftjisattel",
+     "von_z": 3029,
+     "bis_z": 3253,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-younggrat/161948"
+    },
+    {
+     "name": "Leichte Rinne zum Breithorngletscher, über ihn zum Klein Triftjisattel",
+     "von_z": 3253,
+     "bis_z": 3355,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20322-336%20Various%20Expeditions.pdf"
+    },
+    {
+     "name": "Grat bis zum ersten Gendarmen, Kletterei und Firn",
+     "von_z": 3355,
+     "bis_z": 3700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20322-336%20Various%20Expeditions.pdf"
+    },
+    {
+     "name": "Grand Gendarme, direktes Klettern im vierten Grad",
+     "von_z": 3700,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/breithorn-younggrat/161948"
+    },
+    {
+     "name": "Sehr steiler Eis- und Firngrat von rund 190 m bis zur letzten Felswand",
+     "von_z": 3900,
+     "bis_z": 4050,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20322-336%20Various%20Expeditions.pdf"
+    },
+    {
+     "name": "Querung der letzten Rinne mit Schwarzeis, die schwerste Stelle nach 1930",
+     "von_z": 4050,
+     "bis_z": 4110,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20322-336%20Various%20Expeditions.pdf"
+    },
+    {
+     "name": "Letzte Felsen zum Gipfel",
+     "von_z": 4110,
+     "bis_z": 4138,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20322-336%20Various%20Expeditions.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/breithorn-younggrat/161948",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/227/archive/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20322-336%20Various%20Expeditions.pdf",
+    "https://planetoutdoor.de/touren/hochtouren/leichte-4000er-das-breithorn",
+    "https://www.thebmc.co.uk/how-to-climb-the-breithorn"
+   ],
+   "offen": "Gleiche Linie und gleiche Quellen wie ROUTE_BREITHORN_YOUNG_CHLI_TRIFTJIGRAT in der Datei des Hauptgipfels (dort wegen des Ziels Breithorn eingetragen, sie endet auf dem Östlichen Breithorn). SummitPost: Younggrat (Nordgrat zum Ostgipfel), D (Eis und schwierige Felsen), Grad IV, Start um 2 bis 3 Uhr, 6 bis 8 Stunden, Gandegghütte, Abstieg über die Normalroute, Eisschlaggefahr beim Queren unter der großen Wand. SAC: Young-Grat oder Chli Triftjigrat SS/4a (2015) und TD/4a (2017). Planet Outdoor: 1212 Hm, IV, bis 60 Grad. Alpine Journal 1930 beschreibt die Begehung vom 30. August 1930 (Zürcher, Graham Brown mit Knubel und Graven, Zeiten ab 3 Uhr bis Gipfel 11.35 Uhr, Gipfel dort als Punkt 4148 m geführt). Die zweite vollständige Begehung gelang nach demselben Bericht 1929 Dr. von Kehl, ein Versuch 1928 endete tödlich. Erstbegeher und Jahr der ersten Begehung nennt keine gelesene Quelle, das Jahr 1910 der alten Liste ist nicht übernommen, die Quellen geben ihm keinen Beleg. Die Höhen der Gendarmen (3700 und 3900 m), des Eisgrats und der Rinne sind aus den Zeiten und der Gesamthöhe geschätzt, der Bericht nennt nur die Punkte 3253 und 3355 m. Der Zustieg führt nach dem Triftji-Übergang kurz hinunter auf den Breithorngletscher (Alpine Journal), das ist ohne Höhe nicht eingetragen. Der Gipfel liegt nach SAC 4138 m, die Route endet am Östlichen Breithorn und nicht am Westgipfel. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Breithorn Younggrat first ascent 1910 Triftjigrat first ascent Geoffrey Winthrop Young Knubel Breithorn Nordwand Erstbegehung",
+    "Breithorn Triftjigrat first ascent year Triftjigrat 1865 OR 1906 OR 1910 Erstbegehung Breithorn Nordflanke",
+    "Breithorn Zermatt Normalroute Triftjigrat Younggrat Welzenbach Nordwand Erstbegehung Klein Matterhorn Kante",
+    "Abruf https://summitpost.org/breithorn-younggrat/161948",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20322-336%20Various%20Expeditions.pdf",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/227/archive/"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

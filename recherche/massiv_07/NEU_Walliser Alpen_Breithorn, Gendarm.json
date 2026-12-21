@@ -1,0 +1,256 @@
+{
+ "ziel": "NEU|Walliser Alpen|Breithorn, Gendarm",
+ "name": "Breithorn, Gendarm",
+ "hoehe": 4106.0,
+ "lat": 45.93583,
+ "lon": 7.77035,
+ "gestein": [
+  {
+   "was": "Gratgipfel der Breithorn-Kette",
+   "gestein": "nicht angegeben",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gendarm",
+   "lat": 45.93583,
+   "lon": 7.77035,
+   "z": 4106,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Rossi e Volante",
+   "lat": 45.931,
+   "lon": 7.7775,
+   "z": 3780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4106 m (Gendarm bei SAC und Swisstopo, Breithornzwilling Ost bei SummitPost), Koordinaten aus der Massivliste. Biwak 3780 m, Lage geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Erstbesteiger und Jahr, Name und Jahr der Nordroute von Molinari und Frachey, Neigungen.",
+ "routen": [
+  {
+   "id": "MM_NEU_BREITHORN_GENDARM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwand und Grat vom Bivacco Rossi e Volante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost), PD- Felsen (UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rossi e Volante",
+     "lat": 45.931,
+     "lon": 7.7775,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gratansatz",
+     "lat": 45.93236,
+     "lon": 7.7756,
+     "z": 3990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat nach Nordwest",
+     "lat": 45.93458,
+     "lon": 7.77226,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gendarm",
+     "lat": 45.93583,
+     "lon": 7.77035,
+     "z": 4106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand vom Biwak, gemeinsam mit dem Weg zur Roccia Nera",
+     "von_z": 3780,
+     "bis_z": 3990,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithornzwillinge-breithorn-twin/863454"
+    },
+    {
+     "name": "Schneegrat mit Wächten",
+     "von_z": 3990,
+     "bis_z": 4060,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/in_focus/the_finest_routes_in_the_alps_breithorn-8196"
+    },
+    {
+     "name": "Letzte Felsen zum Gipfel, am Ende links um den Schlussaufschwung",
+     "von_z": 4060,
+     "bis_z": 4106,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/breithorn_valais-2542/half_traverse_eastern_half-133304"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/breithornzwillinge-breithorn-twin/863454",
+    "https://summitpost.org/roccia-nera-schwarzfluh/502961",
+    "https://www.ukclimbing.com/articles/in_focus/the_finest_routes_in_the_alps_breithorn-8196",
+    "https://www.ukclimbing.com/logbook/crags/breithorn_valais-2542/half_traverse_eastern_half-133304"
+   ],
+   "offen": "SummitPost (Breithornzwillinge): der Weg ist bis zum Grat gemeinsam mit der Roccia Nera, am Grat links halten und um den letzten Aufschwung herum. UKC: nach der Roccia Nera dem Schneegrat nach Westen folgen und dann über Fels (PD-) zum Punkt 4106 (Östlicher Zwilling). SummitPost führt den Östlichen Zwilling mit PD+. Gipfel 4106 m (SAC, Massivliste). Erster Besteiger nicht gelesen, auch nicht, ob der SummitPost-Weg ohne den Roccia-Nera-Gipfel verläuft, es ist hier so angenommen. Die Zwischenhöhen 3990 und 4060 m sind geschätzt. Die Italiener Anna Molinari und Frachey haben nach SummitPost die erste Route auf der Nordseite zwischen Roccia Nera und Younggrat gemacht, Jahr und Name stehen nicht dort. Nebengipfel von Breithorn, keine eigene lange Suche (Auftrag P215), nur die Beschreibung aus den Quellen der Überschreitung. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_BREITHORN_GENDARM_ABSTIEG",
+   "name": "Üblicher Abstieg: zurück zum Bivacco Rossi e Volante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost), PD- Felsen (UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rossi e Volante",
+     "lat": 45.931,
+     "lon": 7.7775,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gratansatz",
+     "lat": 45.93236,
+     "lon": 7.7756,
+     "z": 3990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat nach Nordwest",
+     "lat": 45.93458,
+     "lon": 7.77226,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gendarm",
+     "lat": 45.93583,
+     "lon": 7.77035,
+     "z": 4106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand vom Biwak, gemeinsam mit dem Weg zur Roccia Nera",
+     "von_z": 3780,
+     "bis_z": 3990,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithornzwillinge-breithorn-twin/863454"
+    },
+    {
+     "name": "Schneegrat mit Wächten",
+     "von_z": 3990,
+     "bis_z": 4060,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/in_focus/the_finest_routes_in_the_alps_breithorn-8196"
+    },
+    {
+     "name": "Letzte Felsen zum Gipfel, am Ende links um den Schlussaufschwung",
+     "von_z": 4060,
+     "bis_z": 4106,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/breithorn_valais-2542/half_traverse_eastern_half-133304"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/breithornzwillinge-breithorn-twin/863454",
+    "https://summitpost.org/roccia-nera-schwarzfluh/502961",
+    "https://www.ukclimbing.com/articles/in_focus/the_finest_routes_in_the_alps_breithorn-8196",
+    "https://www.ukclimbing.com/logbook/crags/breithorn_valais-2542/half_traverse_eastern_half-133304"
+   ],
+   "offen": "Rückweg über den Aufstieg (runter). Im Verlauf der Überschreitung wird vom Gendarm 20 m zum Sattel auf 4055 m abgeseilt (SummitPost), das ist der Weg nach Westen, nicht der Rückweg zum Biwak. Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_BREITHORN_GENDARM_LEICHTESTER_WEG"
+  }
+ ]
+}

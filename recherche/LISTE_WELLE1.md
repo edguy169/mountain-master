@@ -155,7 +155,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 - [x] Matterhorn (4478 m), 26, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN.json`
 - [x] Weisshorn (4505 m), 7, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN.json`
-- [ ] Breithorn (4160 m), 6, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN.json`
+- [x] Breithorn (4160 m), 6, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN.json`
 - [ ] Castor (4225 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR.json`
 - [ ] Pollux (4089 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX.json`
 - [ ] Dent Blanche (4357 m), 10, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE.json`
@@ -192,10 +192,10 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [ ] Dürrenhorn / Dirruhorn (4035 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
 - [ ] Liskamm Westgipfel (4479 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Liskamm Westgipfel.json`
 - [ ] Schwarzhorn (Corno Nero) (4321 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Schwarzhorn (Corno Nero).json`
-- [ ] Breithorn Mittelgipfel (4154 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn Mittelgipfel.json`
-- [ ] Östliches Breithorn (4138 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
-- [ ] Breithorn, Gendarm (4106 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Gendarm.json`
-- [ ] Breithorn, Roccia Nera (4075 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Roccia Nera.json`
+- [x] Breithorn Mittelgipfel (4154 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn Mittelgipfel.json`
+- [x] Östliches Breithorn (4138 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
+- [x] Breithorn, Gendarm (4106 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Gendarm.json`
+- [x] Breithorn, Roccia Nera (4075 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Roccia Nera.json`
 - [ ] Punta Giordani (4046 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
 
 ## Stück 3.5 Walliser Alpen, Weissmies (3 Ziele, 11 Einträge)

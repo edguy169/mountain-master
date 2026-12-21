@@ -1,0 +1,302 @@
+{
+ "ziel": "NEU|Walliser Alpen|Breithorn Mittelgipfel",
+ "name": "Breithorn Mittelgipfel",
+ "hoehe": 4154.0,
+ "lat": 45.93877,
+ "lon": 7.75677,
+ "gestein": [
+  {
+   "was": "Gratgipfel der Breithorn-Kette",
+   "gestein": "nicht angegeben",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/breithorn-traverse-e-w/156980"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Breithorn Mittelgipfel",
+   "lat": 45.93877,
+   "lon": 7.75677,
+   "z": 4156,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/227/archive/"
+  },
+  {
+   "art": "huette",
+   "name": "Bergstation Klein Matterhorn",
+   "lat": 45.9365,
+   "lon": 7.7285,
+   "z": 3817,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach SAC 4156 m, Massivliste 4154 m, Koordinaten aus der Massivliste. Bergstation Klein Matterhorn 3817 m (SAC), Lage geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Erstbesteiger und Jahr, Neigung der Südflanke. Auf dem Mittelgipfel gibt es nach den gelesenen Quellen nur die Normalroute von Klein Matterhorn und die halbe Überschreitung (im Breithorn-Datensatz).",
+ "routen": [
+  {
+   "id": "MM_NEU_BREITHORN_MITTELGIPFEL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südflanke und Grat von der Bergstation Klein Matterhorn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F/PD (SAC, BMC), SummitPost Mittelgipfel F+",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel",
+     "lat": 45.93719,
+     "lon": 7.73131,
+     "z": 3793,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südflanke",
+     "lat": 45.93904,
+     "lon": 7.7388,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Mittelgipfel",
+     "lat": 45.93994,
+     "lon": 7.752,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Breithorn Mittelgipfel",
+     "lat": 45.93877,
+     "lon": 7.75677,
+     "z": 4156,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation durch den Tunnel zum Firnsattel, 24 m hinunter",
+     "von_z": 3817,
+     "bis_z": 3793,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582"
+    },
+    {
+     "name": "Über das Breithornplateau zum Fuß der Südflanke",
+     "von_z": 3793,
+     "bis_z": 3880,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582"
+    },
+    {
+     "name": "Schräg nach rechts hinauf zum Ostsüdostgrat knapp über dem Sattel auf 4085 m (Variante des Normalwegs)",
+     "von_z": 3880,
+     "bis_z": 4085,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582"
+    },
+    {
+     "name": "Vom Sattel über den Schneegrat mit Wächten zum Mittelgipfel",
+     "von_z": 4085,
+     "bis_z": 4156,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/how-to-climb-the-breithorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582",
+    "https://www.thebmc.co.uk/how-to-climb-the-breithorn",
+    "https://summitpost.org/roccia-nera-schwarzfluh/502961",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/227/archive/"
+   ],
+   "offen": "SAC: Variante des Normalwegs vom Fuß der Südflanke schräg rechts zum Ostsüdostgrat knapp über einem Sattel auf 4085 m, dann nach links über den flachen Grat zum höchsten Punkt, mit oft besseren Verhältnissen. BMC: die Normalroute führt zum Sattel zwischen West- und Mittelgipfel und über den Mittelgipfel (Wächten). SummitPost führt den Mittelgipfel als F+. Mittelgipfel 4156 m nach SAC, 4154 m nach Massivliste. Der erste Besteiger ist nicht gelesen, ebenso die Neigung. Die Lage der Bergstation ist geschätzt, runter nur 24 m zum Firnsattel. Nebengipfel von Breithorn, keine eigene lange Suche (Auftrag P215), nur die Beschreibung aus den Quellen der Überschreitung. Die Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_BREITHORN_MITTELGIPFEL_ABSTIEG",
+   "name": "Üblicher Abstieg: zurück zur Bergstation Klein Matterhorn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F/PD (SAC, BMC), SummitPost Mittelgipfel F+",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel",
+     "lat": 45.93719,
+     "lon": 7.73131,
+     "z": 3793,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südflanke",
+     "lat": 45.93904,
+     "lon": 7.7388,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Mittelgipfel",
+     "lat": 45.93994,
+     "lon": 7.752,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Breithorn Mittelgipfel",
+     "lat": 45.93877,
+     "lon": 7.75677,
+     "z": 4156,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation durch den Tunnel zum Firnsattel, 24 m hinunter",
+     "von_z": 3817,
+     "bis_z": 3793,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582"
+    },
+    {
+     "name": "Über das Breithornplateau zum Fuß der Südflanke",
+     "von_z": 3793,
+     "bis_z": 3880,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582"
+    },
+    {
+     "name": "Schräg nach rechts hinauf zum Ostsüdostgrat knapp über dem Sattel auf 4085 m (Variante des Normalwegs)",
+     "von_z": 3880,
+     "bis_z": 4085,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582"
+    },
+    {
+     "name": "Vom Sattel über den Schneegrat mit Wächten zum Mittelgipfel",
+     "von_z": 4085,
+     "bis_z": 4156,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/how-to-climb-the-breithorn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/breithorn-zermatt-westgipfel-hauptgipfel-227/alpinism/from-the-station-klein-matterhorn-w-summit-582",
+    "https://www.thebmc.co.uk/how-to-climb-the-breithorn",
+    "https://summitpost.org/roccia-nera-schwarzfluh/502961",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/227/archive/"
+   ],
+   "offen": "Rückweg über den Aufstieg, nach BMC zurück zur Seilbahn rechts der Piste (runter). Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_BREITHORN_MITTELGIPFEL_LEICHTESTER_WEG"
+  }
+ ]
+}
