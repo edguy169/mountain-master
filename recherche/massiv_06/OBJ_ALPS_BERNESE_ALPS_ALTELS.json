@@ -1,0 +1,730 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_ALTELS",
+ "name": "Altels",
+ "hoehe": 3630,
+ "lat": 46.42881,
+ "lon": 7.67833,
+ "gestein": [
+  {
+   "was": "Nordwestflanke des Altels",
+   "gestein": "Kalk, kleinsplittrige Platten",
+   "fest": "brüchig",
+   "quelle": "https://www.bergwelten.com/t/b/35353"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Altels",
+   "lat": 46.42881,
+   "lon": 7.67833,
+   "z": 3630,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Altels"
+  },
+  {
+   "art": "huette",
+   "name": "Berghotel Schwarenbach",
+   "lat": 46.43203,
+   "lon": 7.62502,
+   "z": 2061,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/5661/refuge-garde/berghotel-Schwarenbach/de/"
+  },
+  {
+   "art": "huette",
+   "name": "Balmhornhütte SAC",
+   "lat": 46.44861,
+   "lon": 7.68694,
+   "z": 1956,
+   "genau": "geschätzt",
+   "baujahr": 1902,
+   "lager": "CAMP_ALPS_BALMHORN",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000024/"
+  },
+  {
+   "art": "markant",
+   "name": "Punkt 3418 in der Nordwestflanke",
+   "lat": 46.42944,
+   "lon": 7.67361,
+   "z": 3418,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/35353"
+  },
+  {
+   "art": "markant",
+   "name": "Punkt 3528 am Grat zum Balmhorn",
+   "lat": 46.42778,
+   "lon": 7.68222,
+   "z": 3528,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/35353"
+  }
+ ],
+ "bemerkung_orte": "Berghotel Schwarenbach 2061 m (SummitPost, 2060 m bei refuges.info), die Koordinaten von refuges.info passen zum Höhengitter (2057 m), das Haus steht seit 1742 (mountain-forecast). Balmhornhütte 1956 m (SAC), 1955 m (Bergwelten), die Lage ist aus der Angabe von etwa 46.45 und 7.69 (mountain-forecast) an das Höhengitter angepasst und geschätzt, das Baujahr 1902 steht in der Hüttenliste des Spiels und nicht in einer gelesenen Seite. Gipfelhöhe 3630 m nach der Massivliste, die Koordinate nach Wikipedia, das Höhengitter liest am Gipfel 3570 m.",
+ "bemerkung_fehlend": "Fehlt: Jahr und Erstbegeher der Überschreitung vom Balmhorn und des Nordgrats, Verlauf und Ausgangspunkt des Nordgrats, Höhe des Sattels zwischen Balmhorn und Altels, die Linie der Erstbesteigung 1874. Das SAC-Routenportal gab für den Altels keine Seite her (nur für das Balmhorn und die Hütte), der Führer von Ueli Mosimann und der Topoführer waren nicht lesbar.",
+ "routen": [
+  {
+   "id": "ROUTE_ALTELS_NORTHWEST_FLANK_NORMAL_ROUTE",
+   "name": "Nordwestflanke vom Berghotel Schwarenbach (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "Hans Hari, Hermann Löhnert und Fritz Ogi, 8. Juli 1874",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "WS+ / ZS- (PD+ / AD-), auch nicht einfach (SummitPost)",
+   "grad_uiaa": "II bis III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2061,
+     "genau": "belegt"
+    },
+    {
+     "name": "Boden unter der Nordwestflanke (Hochfläche um 2200 m)",
+     "lat": 46.4325,
+     "lon": 7.63889,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3418 in der Nordwestflanke",
+     "lat": 46.42944,
+     "lon": 7.67361,
+     "z": 3418,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altels",
+     "lat": 46.42881,
+     "lon": 7.67833,
+     "z": 3630,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Wegspur vom Berghotel zum Hochboden unter dem Altels",
+     "von_z": 2061,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/altels-3629m/362615"
+    },
+    {
+     "name": "Breite, steile Nordwestflanke über kleinsplittrige Platten und Schnee, im Abstieg mit Stangen und Bohrhaken gesichert",
+     "von_z": 2200,
+     "bis_z": 3418,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Südwestgrat des Altels, leichte Kletterei über den Vorgipfel zum Gipfel, kurzer luftiger Grat",
+     "von_z": 3418,
+     "bis_z": 3630,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/altels-3629m/362615",
+    "https://www.bergwelten.com/t/b/35353",
+    "https://peakvisor.com/ski-touring/altels",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/obers-tatelishore-ober-tatelishorn-1939/mountain-hiking/north-west-ridge-and-face-657",
+    "https://mono.gulliver.it/?p=454117"
+   ],
+   "offen": "Die Erstbesteigung am 8. Juli 1874 steht auf der Altels-Seite von SummitPost, die Linie nennt sie nicht. Dass sie über die Nordwestflanke ging, ist eine Annahme, ebenso Rang 4 und frei true. Der Weg folgt SummitPost (Berghotel Schwarenbach, 2061 m, breite und abrupte Nordwestflanke, keine Gletscherstrecke) und dem Abstieg bei Bergwelten (Platten bis Punkt 3418, der Teil mit Stangen und Bohrhaken gesichert, dann Wegspuren). Der Hochboden bei 2200 m stammt aus dem Auszug einer Routenbeschreibung (Seite nicht geöffnet) und ist geschätzt. Die Grate und Platten sind grob nach den Wörtern der Quellen eingestuft, die Neigung stützt sich auf höchstens 42 Grad im Skiaufstieg (PeakVisor). Der Gletscher an der Flanke ist heute fast verschwunden (SAC), früher gab es hier einen Gletscher. Schwarenbach liegt im Höhengitter bei 2057 m. Der Gipfel steht bei 3630 m (Massivliste), SummitPost und Bergwelten nennen 3629 m.",
+   "gesucht": [
+    "Altels Nordwestflanke Normalroute Balmhornhütte SAC Routenportal Erstbesteigung 1834",
+    "Altels Nordwestflanke Schwarenbach Aufstieg Beschreibung Gletscher P. 3418 Gipfel Stangen Bohrhaken",
+    "Altels Wikipedia Erstbesteigung Eislawine 1895 Berg Berner Alpen Altels",
+    "Abruf https://summitpost.org/altels-3629m/362615",
+    "Abruf https://www.bergwelten.com/t/b/35353",
+    "Abruf https://en.wikipedia.org/wiki/Altels"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ALTELS_SOUTHEAST_RIDGE_FROM_BALMHORN",
+   "name": "Überschreitung vom Balmhorn zum Altels (Gratübergang von der Balmhornhütte über den Wildelsiggrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS (AD) von der Balmhornhütte über den Wildelsiggrat, ZS- (AD-) von Schwarenbach über den Zackengrat (SummitPost, Bergwelten ZS)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Balmhornhütte SAC",
+     "lat": 46.44861,
+     "lon": 7.68694,
+     "z": 1956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3008 am Wildelsiggrat",
+     "lat": 46.43333,
+     "lon": 7.70083,
+     "z": 3008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3402 am Wildelsiggrat",
+     "lat": 46.42944,
+     "lon": 7.69639,
+     "z": 3402,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balmhorn",
+     "lat": 46.42496,
+     "lon": 7.69356,
+     "z": 3697,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Balmhorn und Altels",
+     "lat": 46.42694,
+     "lon": 7.68528,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3528 am Grat zum Altels",
+     "lat": 46.42778,
+     "lon": 7.68222,
+     "z": 3528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altels",
+     "lat": 46.42881,
+     "lon": 7.67833,
+     "z": 3630,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spuren und Wegspuren nach Norden über den Gasterespitz zum Wildelsiggrat bis Punkt 3008",
+     "von_z": 1956,
+     "bis_z": 3008,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Querung auf die Ostseite und steiles Couloir zurück auf den Grat, Schlüsselstelle (30 m Seil reichen)",
+     "von_z": 3008,
+     "bis_z": 3200,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Grat aus Firn, Eis und schlechtem Fels mit Stellen III bis Punkt 3402",
+     "von_z": 3200,
+     "bis_z": 3402,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/balmhorn/151467"
+    },
+    {
+     "name": "Firngrat zum Balmhorn",
+     "von_z": 3402,
+     "bis_z": 3697,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Abstieg vom Balmhorn über den teils scharfen Firngrat zum Sattel",
+     "von_z": 3697,
+     "bis_z": 3470,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Grat zum Punkt 3528, kurze Felsen",
+     "von_z": 3470,
+     "bis_z": 3528,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Weiter zum Südwestgrat des Altels und in leichter Kletterei zum Gipfel",
+     "von_z": 3528,
+     "bis_z": 3630,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/altels-3629m/362615",
+    "https://www.bergwelten.com/t/b/35353",
+    "https://summitpost.org/balmhorn/151467",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/balmhorn-126/alpinism/southwest-ridge-zackengrat-47"
+   ],
+   "offen": "Jahr und Erstbegeher der Überschreitung fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930) war gewürfelt. SummitPost nennt die Linie Balmhornhütte, Wildelsiggrat, Balmhorn, Südostgrat zum Altels (ZS), Bergwelten spricht vom Übergang über den Firngrat und Felsen bei Punkt 3528 zum Südwestgrat des Altels (6 bis 7 Stunden bis zum Balmhorn, 1 bis 2 Stunden zum Altels, Abstieg 3 bis 4 Stunden). Südostgrat und Südwestgrat sind zwei Namen für dieselbe Linie, die Quellen widersprechen sich. Der Weg steigt zwischen den Gipfeln ab (runter vom Balmhorn in den Sattel), die Höhe des Sattels (3470 m) nennt keine Quelle und ist aus dem Höhengitter geschätzt (dort 3457 m). Punkt 3528 und 3008 und 3402 stehen bei Bergwelten. Die Strecke bis zum Balmhorn ist die des Wildelsiggrats (siehe Balmhorn). Abstieg über die Nordwestflanke des Altels (SAC, Bergwelten). vor_1963 ist offen, eine Quelle für die Zeit vor 1963 fehlt. Rang und frei bleiben leer.",
+   "gesucht": [
+    "Altels Südostgrat Balmhorn Überschreitung Altels Balmhorn traverse ridge",
+    "Altels Nordgrat Gasterntal Balmhornhütte Altelsgletscher Tour Hochtour Erstbegehung",
+    "Altels Wikipedia Erstbesteigung Eislawine 1895 Berg Berner Alpen Altels",
+    "Abruf https://summitpost.org/altels-3629m/362615",
+    "Abruf https://www.bergwelten.com/t/b/35353",
+    "Abruf https://summitpost.org/balmhorn/151467"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_ALTELS_NORTH_RIDGE_FROM_GASTERETAL",
+   "name": "Nordgrat ab Gasteretal",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS, 7 bis 9 Stunden (Bergwelten)",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Balmhornhütte SAC",
+     "lat": 46.44861,
+     "lon": 7.68694,
+     "z": 1956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Altelsgletscher unter dem Nordgrat",
+     "lat": 46.44083,
+     "lon": 7.68139,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat des Altels, mittlere Höhe",
+     "lat": 46.43472,
+     "lon": 7.6775,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altels",
+     "lat": 46.42881,
+     "lon": 7.67833,
+     "z": 3630,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg von der Balmhornhütte (Ausgang nur nach Bergwelten Gasteretal) zum Gletscherrand",
+     "von_z": 1956,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Gletscher und Firn zum Nordgrat, ideal bei gutem Firn und wenn der Gletscher nicht ausgeapert ist",
+     "von_z": 2700,
+     "bis_z": 3250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 3250,
+     "bis_z": 3630,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/35353",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/obers-tatelishore-ober-tatelishorn-1939/mountain-hiking/north-west-ridge-and-face-657"
+   ],
+   "offen": "Nur der Name ist belegt, dazu der Grad ZS und die Dauer von 7 bis 9 Stunden, ideal bei gutem Firn und wenn der Gletscher nicht ausgeapert ist (Bergwelten, Variante der Balmhorn-Tour). Jahr, Erstbegeher und Verlauf fanden mehrere Suchen nicht, die Angabe der alten Liste (1930) war gewürfelt. Als Ausgang ist die Balmhornhütte angenommen (sie liegt am Fuß der Wand, 2,6 km vom Gipfel), die Wegpunkte und Neigungen sind geschätzt und aus dem Höhengitter angepasst. vor_1963 ist offen.",
+   "gesucht": [
+    "Altels Nordgrat Gasterntal Balmhornhütte Altelsgletscher Tour Hochtour Erstbegehung",
+    "Altels Südostgrat Balmhorn Überschreitung Altels Balmhorn traverse ridge",
+    "Altels Wikipedia Erstbesteigung Eislawine 1895 Berg Berner Alpen Altels",
+    "Abruf https://www.bergwelten.com/t/b/35353"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ALTELS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestflanke vom Berghotel Schwarenbach (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "Hans Hari, Hermann Löhnert und Fritz Ogi, 8. Juli 1874",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "WS+ / ZS- (PD+ / AD-), auch nicht einfach (SummitPost)",
+   "grad_uiaa": "II bis III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2061,
+     "genau": "belegt"
+    },
+    {
+     "name": "Boden unter der Nordwestflanke (Hochfläche um 2200 m)",
+     "lat": 46.4325,
+     "lon": 7.63889,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3418 in der Nordwestflanke",
+     "lat": 46.42944,
+     "lon": 7.67361,
+     "z": 3418,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altels",
+     "lat": 46.42881,
+     "lon": 7.67833,
+     "z": 3630,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Wegspur vom Berghotel zum Hochboden unter dem Altels",
+     "von_z": 2061,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/altels-3629m/362615"
+    },
+    {
+     "name": "Breite, steile Nordwestflanke über kleinsplittrige Platten und Schnee, im Abstieg mit Stangen und Bohrhaken gesichert",
+     "von_z": 2200,
+     "bis_z": 3418,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Südwestgrat des Altels, leichte Kletterei über den Vorgipfel zum Gipfel, kurzer luftiger Grat",
+     "von_z": 3418,
+     "bis_z": 3630,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/altels-3629m/362615",
+    "https://www.bergwelten.com/t/b/35353",
+    "https://peakvisor.com/ski-touring/altels",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/obers-tatelishore-ober-tatelishorn-1939/mountain-hiking/north-west-ridge-and-face-657",
+    "https://mono.gulliver.it/?p=454117"
+   ],
+   "offen": "Die Erstbesteigung am 8. Juli 1874 steht auf der Altels-Seite von SummitPost, die Linie nennt sie nicht. Dass sie über die Nordwestflanke ging, ist eine Annahme, ebenso Rang 4 und frei true. Der Weg folgt SummitPost (Berghotel Schwarenbach, 2061 m, breite und abrupte Nordwestflanke, keine Gletscherstrecke) und dem Abstieg bei Bergwelten (Platten bis Punkt 3418, der Teil mit Stangen und Bohrhaken gesichert, dann Wegspuren). Der Hochboden bei 2200 m stammt aus dem Auszug einer Routenbeschreibung (Seite nicht geöffnet) und ist geschätzt. Die Grate und Platten sind grob nach den Wörtern der Quellen eingestuft, die Neigung stützt sich auf höchstens 42 Grad im Skiaufstieg (PeakVisor). Der Gletscher an der Flanke ist heute fast verschwunden (SAC), früher gab es hier einen Gletscher. Schwarenbach liegt im Höhengitter bei 2057 m. Der Gipfel steht bei 3630 m (Massivliste), SummitPost und Bergwelten nennen 3629 m. Gleiche Linie wie ROUTE_ALTELS_NORTHWEST_FLANK_NORMAL_ROUTE.",
+   "gesucht": [
+    "Altels Nordwestflanke Normalroute Balmhornhütte SAC Routenportal Erstbesteigung 1834",
+    "Altels Nordwestflanke Schwarenbach Aufstieg Beschreibung Gletscher P. 3418 Gipfel Stangen Bohrhaken",
+    "Altels Wikipedia Erstbesteigung Eislawine 1895 Berg Berner Alpen Altels",
+    "Abruf https://summitpost.org/altels-3629m/362615",
+    "Abruf https://www.bergwelten.com/t/b/35353",
+    "Abruf https://en.wikipedia.org/wiki/Altels"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ALTELS_NORTHWEST_FLANK_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ALTELS_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordwestflanke zum Berghotel Schwarenbach",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS+ / ZS- (PD+ / AD-), auch nicht einfach (SummitPost)",
+   "grad_uiaa": "II bis III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Berghotel Schwarenbach",
+     "lat": 46.43203,
+     "lon": 7.62502,
+     "z": 2061,
+     "genau": "belegt"
+    },
+    {
+     "name": "Boden unter der Nordwestflanke (Hochfläche um 2200 m)",
+     "lat": 46.4325,
+     "lon": 7.63889,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3418 in der Nordwestflanke",
+     "lat": 46.42944,
+     "lon": 7.67361,
+     "z": 3418,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altels",
+     "lat": 46.42881,
+     "lon": 7.67833,
+     "z": 3630,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Wegspur vom Berghotel zum Hochboden unter dem Altels",
+     "von_z": 2061,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/altels-3629m/362615"
+    },
+    {
+     "name": "Breite, steile Nordwestflanke über kleinsplittrige Platten und Schnee, im Abstieg mit Stangen und Bohrhaken gesichert",
+     "von_z": 2200,
+     "bis_z": 3418,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    },
+    {
+     "name": "Südwestgrat des Altels, leichte Kletterei über den Vorgipfel zum Gipfel, kurzer luftiger Grat",
+     "von_z": 3418,
+     "bis_z": 3630,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/35353"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/altels-3629m/362615",
+    "https://www.bergwelten.com/t/b/35353",
+    "https://peakvisor.com/ski-touring/altels",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/obers-tatelishore-ober-tatelishorn-1939/mountain-hiking/north-west-ridge-and-face-657",
+    "https://mono.gulliver.it/?p=454117"
+   ],
+   "offen": "Der Abstieg folgt der Nordwestflanke (SAC, Bergwelten: Abstieg über die Nordwestflanke, Platten bis Punkt 3418, dann Wegspuren). Bergwelten führt die Spur zum Sunnbüel, SummitPost nennt das Berghotel Schwarenbach als Ausgang des Normalwegs. Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Altels Nordwestflanke Normalroute Balmhornhütte SAC Routenportal Erstbesteigung 1834",
+    "Altels Nordwestflanke Schwarenbach Aufstieg Beschreibung Gletscher P. 3418 Gipfel Stangen Bohrhaken",
+    "Altels Wikipedia Erstbesteigung Eislawine 1895 Berg Berner Alpen Altels",
+    "Abruf https://summitpost.org/altels-3629m/362615",
+    "Abruf https://www.bergwelten.com/t/b/35353",
+    "Abruf https://en.wikipedia.org/wiki/Altels"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ALTELS_NORTHWEST_FLANK_NORMAL_ROUTE"
+  }
+ ]
+}
