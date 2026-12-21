@@ -1,0 +1,3673 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA",
+ "name": "Monte Civetta",
+ "hoehe": 3220,
+ "lat": 46.38,
+ "lon": 12.05333,
+ "gestein": [
+  {
+   "was": "Nordwestwand mit Solleder-Lettenbauer, Philipp-Flamm, Comici und den anderen großen Routen",
+   "gestein": "Dolomit, gelbe und dunklere Felsen (montagna.tv spricht am Einstieg der Solleder von einem gelben Turm und einem dunkleren Dolomitturm). Planetmountain nennt den Fels der Solleder im Ganzen fest, an den schweren Stellen durch viele Begehungen geputzt, die leichteren Teile können lose sein. Die Philipp-Flamm folgt einer gelb-schwarzen Verschneidung (summitpost), der letzte Pfeiler der Kein Rest von Sehnsucht hat gelbe, splittrige Überhänge und in den Kaminen sammelt sich bei Regen das Wasser (christoph-hainz.com). Steinschlag wird am Einstieg der Solleder beschrieben (montagna.tv)",
+   "fest": "normal",
+   "quelle": "https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html"
+  },
+  {
+   "was": "Normalweg an der Ostseite mit dem Sentiero Tivàn",
+   "gestein": "Schutt, kleine Wände, eine geneigte Platte, ein Kamin mit Rinne (Grad II), loser Kies und Geröll (summitpost). Der Sentiero Tivàn hat nach summitpost Steinschlaggefahr",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+  },
+  {
+   "was": "Nordwand der Piccola Civetta mit Argento Vivo",
+   "gestein": "Dolomit mit Eis in Rinnen und Kaminen, weiter oben nur eine dünne Eisschicht auf dem Fels (planetmountain)",
+   "fest": "normal",
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monte Civetta",
+   "lat": 46.38,
+   "lon": 12.05333,
+   "z": 3220,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+   "bemerkung": "Höhe 3220 m (summitpost, wikipedia), montagna.tv nennt in einer Biografie 3218 m. Koordinaten der Massivliste, summitpost nennt 46,38285 Nord und 12,05207 Ost. Erstbesteigung wahrscheinlich 1855 durch Simeone De Silvestro über den Sentiero Tivàn, Tuckett mit Melchior und Jakob Anderegg am 31. Mai 1867 (summitpost)"
+  },
+  {
+   "art": "gipfel",
+   "name": "Punta Tissi",
+   "lat": 46.3803,
+   "lon": 12.0578,
+   "z": 2992,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+   "bemerkung": "Höhe 2992 m nach summitpost und früher als Quote 2992 der Karte (Giovane Montagna). Lage aus dem Höhenmodell geschätzt, keine gelesene Seite nennt Koordinaten"
+  },
+  {
+   "art": "gipfel",
+   "name": "Punta Civetta",
+   "lat": 46.3843,
+   "lon": 12.0556,
+   "z": 2920,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+   "bemerkung": "Höhe 2920 m nach summitpost. Der Ostpfeiler trägt den Klettersteig Alleghesi (summitpost). Lage aus dem Höhenmodell geschätzt"
+  },
+  {
+   "art": "gipfel",
+   "name": "Piccola Civetta (Kleine Civetta)",
+   "lat": 46.37556,
+   "lon": 12.04917,
+   "z": 3207,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf",
+   "bemerkung": "Höhe 3207 m nur abgeleitet, christoph-hainz.com nennt sie 13 m niedriger als die Civetta. Liegt nach summitpost südwestlich des Hauptgipfels. Lage aus dem Höhenmodell geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Coldai (Sonino al Coldai)",
+   "lat": 46.3842,
+   "lon": 12.0675,
+   "z": 2132,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/civetta-normal-route/1048638",
+   "bemerkung": "Höhe 2132 m nach summitpost. Zustieg 1 Stunde 45 Minuten von der Forcella Staulanza und rund 2 Stunden von Pala Favèra. Ausgangspunkt für den Normalweg, den Klettersteig Alleghesi und die Nordwestwand. Baujahr und Betten nennt keine gelesene Seite. Lage am Lago Coldai aus dem Höhenmodell geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Tissi",
+   "lat": 46.388,
+   "lon": 12.0335,
+   "z": 2250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+   "bemerkung": "Höhe 2250 m nach summitpost, die Seite zur Philipp-Flamm nennt auch 2262 m. Westseite, Stützpunkt der Alta Via. In der Winterbegehung der Argento Vivo diente das Winterbiwak beim Tissi als Ausgangspunkt (planetmountain). Lage aus dem Höhenmodell geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Torrani (Pian della Tenda)",
+   "lat": 46.3778,
+   "lon": 12.0558,
+   "z": 2984,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 30,
+   "quelle": "https://summitpost.org/civetta-normal-route/1048638",
+   "bemerkung": "Höhe 2984 m, rund 250 m unter dem Gipfel (summitpost). Offen vom 1. Juli bis 30. September, 18 plus 12 Plätze und 4 im Winterraum (summitpost). Das Baujahr nennt keine gelesene Seite. Von hier zum Gipfel rund eine halbe Stunde (summitpost, planetmountain 20 Minuten bergab). Lage geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Porta del Masarè",
+   "lat": 46.3705,
+   "lon": 12.0705,
+   "z": 2325,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/civetta-normal-route/1048638",
+   "bemerkung": "Höhe 2325 m nach summitpost, der Sentiero Tivàn führt von der Coldaihütte nach Süden hierher. Lage aus dem Höhenmodell grob geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Hauptgipfel 3220 m (summitpost, wikipedia, Koordinaten der Massivliste), Punta Tissi 2992 m, Punta Civetta 2920 m, Piccola Civetta nur abgeleitet 3207 m (christoph-hainz.com, 13 m niedriger). Coldaihütte 2132 m, Tissihütte 2250 m (und 2262 m auf einer Seite), Torranihütte 2984 m, Vazzolerhütte 1714 m (summitpost, nicht eingetragen). Die Lage aller Gipfel außer dem Hauptgipfel und aller Hütten ist aus dem Höhenmodell geschätzt, keine gelesene Seite nennt Koordinaten. Die Wandfüße sind aus den Höhenunterschieden der Quellen gerechnet, Wandhöhen von 800 bis 1100 m.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Nur der Name belegt ist der Versuch von 1924. Ohne Verlauf sind alle Routen außer Solleder-Lettenbauer, Philipp-Flamm, Colonne d'Ercole, Captain Skyhook, Argento Vivo, Kein Rest von Sehnsucht und dem Normalweg, bei Comici, Weg der Freunde, Günther-Messner, Martini, Piussi, Haupt-Lompel und den älteren Routen (Inglesi, Agordini, Stewart, Italiani) ist nur Name, Jahr, Grad und Höhe belegt, die Abschnitte dieser Routen sind Platzhalter. Die planetmountain-Seiten zu Capitani di Ventura und der italienische Artikel zur Colonne d'Ercole ließen sich nicht öffnen, die Seite zur Winterbegehung von Kein Rest von Sehnsucht ebenfalls nicht, die Angaben dazu stammen aus Suchtreffern. Der Kubin-Führer der Civettagruppe von 1981 (bibliothek.alpenverein.de) und der Führer von Baù und Vallata (Idea Montagna 2025) wurden nicht gelesen, ein Topo der Solleder liegt bei planetmountain und wurde nicht geöffnet. Nicht eingetragen sind weitere Routen, die in den Treffern vorkommen, darunter Chimera Verticale, Pilastro Renato, Via degli Studenti, Nuvole Barocche, W Mejico Cabrones, Kein Rest und die Winterbegehungen, die Klettersteige Alleghesi und Tissi und die Nordgrat-, Ost- und Giazzer-Routen von summitpost. Hüttenbaujahre nennt keine gelesene Seite. Die Biwaks der Solleder werden in den Quellen verschieden beschrieben.",
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_SOLLEDER_LETTENBAUER",
+   "name": "Solleder-Lettenbauer durch die Nordwestwand der Civetta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1925,
+   "erstbegeher": "Emil Solleder und Gustav Lettenbauer, 7. August 1925, an einem Tag (planetmountain). Ein erster Versuch zu dritt mit Franz Göbel brachte sie etwa ein Drittel der Wand hoch, dann verletzte sich Göbel und es regnete (planetmountain)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "VI- (planetmountain, summitpost), VI- mit A0 (alpenverein.de), TD sup, 1100 m Länge (planetmountain), 970 m Höhenunterschied und 1250 m Länge (summitpost)",
+   "grad_uiaa": "UIAA VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Solleder-Lettenbauer)",
+     "lat": 46.3849,
+     "lon": 12.0482,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solleder, nach dem Lettenbauer-Riss",
+     "lat": 46.38414,
+     "lon": 12.04918,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solleder, Ende des ersten Teils am Cristallo",
+     "lat": 46.38263,
+     "lon": 12.05098,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solleder, Schuttband mit Biwakplatz",
+     "lat": 46.38101,
+     "lon": 12.05251,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß, Dauer nicht belegt",
+     "von_z": 2132,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Kurzer Sockel am Einstieg",
+     "von_z": 2250,
+     "bis_z": 2330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/260527/7-agosto-1925-il-sesto-grado-di-solleder-e-lettenbauer-sulla-civetta/"
+    },
+    {
+     "name": "Lettenbauer-Riss, die erste schwere Länge, kurz nach dem Sockel",
+     "von_z": 2330,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html"
+    },
+    {
+     "name": "Wand bis zum Cristallo, Ende des ersten Teils",
+     "von_z": 2400,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html"
+    },
+    {
+     "name": "Überhängendes, oft nasses Band, nach rechts umgangen",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html"
+    },
+    {
+     "name": "Wasserfalllänge im oberen Teil, fast immer nass",
+     "von_z": 2800,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html"
+    },
+    {
+     "name": "Schuttband, gute Biwakstelle",
+     "von_z": 2950,
+     "bis_z": 3020,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html"
+    },
+    {
+     "name": "Tiefe Schluchten und letzter überhängender Abschnitt zum Gipfel",
+     "von_z": 3020,
+     "bis_z": 3220,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/solleder-lettenbauer-civetta-celebrates-100th-anniversary.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html",
+    "https://www.planetmountain.com/en/news/alpinism/solleder-lettenbauer-civetta-celebrates-100th-anniversary.html",
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.planetmountain.com/it/itinerari/solleder-lettenbauer-civetta-dolomiti.html",
+    "https://www.montagna.tv/260527/7-agosto-1925-il-sesto-grado-di-solleder-e-lettenbauer-sulla-civetta/",
+    "https://www.montagna.tv/235757/emil-solleder-inventore-del-sesto-grado/",
+    "https://www.giovanemontagna.org//public/images/rivista/articoli/03 - 4-13 La Solledere alla N. della Civetta - pag. da 9 a 15.pdf",
+    "https://www.alpenverein.de/artikel/der-sechste-grad-und-die-grossen-nordwaende-erster-bis-zweiter-weltkrieg_21f610ca-cd04-43cd-804e-3ccaf556316c",
+    "https://www.planetmountain.com/en/news/alpinism/first-winter-solo-ascent-of-civettas-imposing-nw-face.html"
+   ],
+   "offen": "Belegt sind Erstbegeher, Datum, Jahr, der Grad VI- (planetmountain, summitpost, VI- mit A0 bei alpenverein.de), die Teilung in zwei Teile (der erste endet am Cristallo, der zweite führt zum Hauptgipfel), die Schlüsselstellen und der Abstieg (planetmountain). Die Längenangaben gehen auseinander, planetmountain nennt 1100 m, summitpost 970 m Höhenunterschied und 1250 m Länge, Wikipedia und alpenverein.de 1000 m. Der Wandfuß bei 2250 m ist aus den 970 m von summitpost gerechnet. Zum Biwak widersprechen sich die Quellen. Planetmountain schreibt von einer Begehung in einem Tag und nennt kein Biwak, die Biografie bei montagna.tv spricht von einem Gipfelsieg ohne Biwak, ein früherer Treffer von montagna.tv nannte ein Biwak nahe dem Gipfel. Planetmountain nennt 15 Haken, die in der Wand blieben. Der Name Solleder-Lettenbauer und die Rolle als erster Sechsergrad der Alpen werden bestritten, nach Giovane Montagna hätte die Route Lettenbauer heißen sollen und die Haupt-Lompel von 1910 gilt dort als erstes echtes Sechstgradwerk. Erste Wiederholung 1928, erste Alleinbegehung Cesare Maestri am 4. September 1952, erste Winterbegehung 1963, erste Winter-Solo durch Marco Anghileri im Januar 2000 in fünf Tagen (planetmountain). Die Namen Sollinger und Lettenmair in der Liste sind verfälscht. Die Zwischenhöhen und die Werte der einzelnen Abschnitte sind geschätzt, ein Topo wurde nicht gelesen. Die Höhe der Biwakstelle ist geschätzt.",
+   "gesucht": [
+    "Civetta Nordwestwand Solleder Lettenbauer 1925 Route Schwierigkeit Wandhöhe",
+    "Abruf https://www.planetmountain.com/en/routes/solleder-lettenbauer-civetta-dolomites.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/solleder-lettenbauer-civetta-celebrates-100th-anniversary.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/solleder-lettenbauer-civetta-dolomiti.html",
+    "Treffer https://www.montagna.tv/260527/7-agosto-1925-il-sesto-grado-di-solleder-e-lettenbauer-sulla-civetta/",
+    "Treffer https://www.montagna.tv/235757/emil-solleder-inventore-del-sesto-grado/",
+    "Treffer https://www.giovanemontagna.org//public/images/rivista/articoli/03 - 4-13 La Solledere alla N. della Civetta - pag. da 9 a 15.pdf",
+    "Treffer https://www.alpenverein.de/artikel/der-sechste-grad-und-die-grossen-nordwaende-erster-bis-zweiter-weltkrieg_21f610ca-cd04-43cd-804e-3ccaf556316c"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PHILIPP_FLAMM",
+   "name": "Philipp-Flamm durch die große Verschneidung zur Punta Tissi",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Walter Philipp und Dieter Flamm, 5. bis 7. September 1957, Biwak unter dem großen Dach in der 15. Seillänge (summitpost). Zweite Begehung Claude Barbier und Ernst Steger am 4. und 5. September 1961 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI+ mit A1 bis A2 (summitpost), 5.10a YDS (summitpost), 5.10c/d (alpinist.com), 40 Seillängen (summitpost, montagna.tv nennt 37), rund 1000 m Kletterei plus 150 m Gipfelgrat, Wandhöhe 900 m (summitpost)",
+   "grad_uiaa": "UIAA VI+, A1 bis A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Philipp-Flamm (große Höhle)",
+     "lat": 46.3858,
+     "lon": 12.0535,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Philipp-Flamm, Verschneidung unter dem großen Dach (Biwak der Erstbegeher)",
+     "lat": 46.38364,
+     "lon": 12.05556,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Philipp-Flamm, dünner Riss zur Nische",
+     "lat": 46.38325,
+     "lon": 12.05589,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Philipp-Flamm, tiefer Kamin im oberen Teil",
+     "lat": 46.38103,
+     "lon": 12.05739,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Philipp-Flamm, dünner Riss am Dach vor dem Gipfelgrat",
+     "lat": 46.38057,
+     "lon": 12.05765,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Tissi",
+     "lat": 46.3803,
+     "lon": 12.0578,
+     "z": 2992,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte über die Forcella Coldai, am Lago Coldai und der Forcella di Col Negro vorbei, durch Schutt und Rinne zu einer großen Höhle am Wandfuß, rund 1,5 Stunden",
+     "von_z": 2132,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733"
+    },
+    {
+     "name": "Risse an der rechten Wand der Hauptverschneidung bis unter das große Dach",
+     "von_z": 2150,
+     "bis_z": 2480,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733"
+    },
+    {
+     "name": "Dach, Kamin und dünner Riss in der Aufbauhöhe der Seillängen 15 bis 17 (VI, VI, A2)",
+     "von_z": 2480,
+     "bis_z": 2540,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733"
+    },
+    {
+     "name": "Boden der breiten Verschneidung",
+     "von_z": 2540,
+     "bis_z": 2880,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733"
+    },
+    {
+     "name": "Tiefer Kamin nahe dem Gipfel",
+     "von_z": 2880,
+     "bis_z": 2950,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733"
+    },
+    {
+     "name": "Dünner Riss am Dach um die 38. Länge (A1 oder A2)",
+     "von_z": 2950,
+     "bis_z": 2975,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733"
+    },
+    {
+     "name": "Gipfelaufbau zur Punta Tissi",
+     "von_z": 2975,
+     "bis_z": 2992,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733",
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://giovanemontagna.org//public/images/rivista/articoli/0704 02 Compie 50 anni.pdf",
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+   ],
+   "offen": "Belegt sind Erstbegeher, Datum (5. bis 7. September 1957), die gelb-schwarze Verschneidung links der Messner-Route, die Dreiteilung der Linie (Risse an der rechten Wand der Hauptverschneidung, Boden der breiten Verschneidung, tiefer Kamin nahe dem Gipfel), die Schlüssellängen 15 bis 17 und 38, der Zustieg und der Abstieg über den Klettersteig Alleghesi zum Tivan-Weg (summitpost). Die Zahl der Seillängen schwankt (summitpost 40, montagna.tv 37). Als Feldwert zählt wegen der Stelle A2 und wegen 5.10c/d (alpinist.com) der Wert 7, der Grad VI+ steht in grad_original. Die Höhen der Schlüssellängen sind nach dem Anteil der Seillängen geschätzt, 15 von 40 Längen ergibt rund 2480 m, 38 von 40 rund 2950 m. Der Wandfuß bei 2150 m ist geschätzt, summitpost nennt 900 m Wandhöhe, das ergäbe 2092 m. Erste Alleinbegehung Reinhold Messner am 2. August 1969, erste Winter-Solo Lorenzo Massarotto. Die Route endet an der Punta Tissi, nicht am Hauptgipfel. Die Namen Philippi und Flammer in der Liste sind verfälscht. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Civetta Philipp-Flamm Nordwestwand 1957 Erstbegeher Grad Länge",
+    "Abruf https://summitpost.org/diedro-philipp-flamm-punta-tissi/971733",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://giovanemontagna.org//public/images/rivista/articoli/0704 02 Compie 50 anni.pdf",
+    "Treffer https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_ANDRICH_FA",
+   "name": "Andrich-Faè durch die Nordwestwand zur Punta Civetta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1943,
+   "erstbegeher": "Andrich und Faè (Alvise Andrich und Ernani Faè heißen die Erstbegeher der gleichnamigen Route an der Torre Venezia, für diese Route steht in den gelesenen Seiten nur der Nachname)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI mit A1, 800 m (summitpost)",
+   "grad_uiaa": "UIAA VI, A1",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Andrich-Faè)",
+     "lat": 46.3868,
+     "lon": 12.0525,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Andrich-Faè, untere Wand",
+     "lat": 46.38581,
+     "lon": 12.05411,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Andrich-Faè, obere Schlüsselwand",
+     "lat": 46.38484,
+     "lon": 12.05518,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Civetta",
+     "lat": 46.3843,
+     "lon": 12.0556,
+     "z": 2920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2140,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2140,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwerer Wandteil mit Hakenhilfe",
+     "von_z": 2450,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zur Punta Civetta",
+     "von_z": 2750,
+     "bis_z": 2920,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind nur Name, Jahr, Grad und Höhe 800 m (summitpost, Ziel Punta Civetta), die Aufteilung der Höhen ist geschätzt. Das Jahr 1943 steht auch in der Liste, die Route steht nicht in einer zweiten Quelle, planetmountain nennt für die Torre-Venezia-Route gleichen Namens den 17. August 1934, das ist ein anderes Ziel. Dass die Route die Punta Civetta erreicht, nennt summitpost, der Hauptgipfel wird nicht erreicht. Als Wandfuß sind 2140 m gesetzt, damit die Wand rund 800 m hoch ist. Die Namen Andreis und Faè in der Liste sind verfälscht. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Civetta via Andrich Faè parete nord-ovest prima salita difficoltà sviluppo",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_COMICI_BENEDETTI",
+   "name": "Comici-Benedetti durch die Nordwestwand der Civetta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Emilio Comici und Giulio Benedetti, 4. und 5. August 1931 (wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI mit A2 (wikipedia), ED inf und UIAA VI, 1050 m Höhenunterschied und 1500 m Länge (summitpost)",
+   "grad_uiaa": "UIAA VI, A2",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Comici-Benedetti)",
+     "lat": 46.3852,
+     "lon": 12.0505,
+     "z": 2170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Comici, untere Wandhälfte",
+     "lat": 46.38357,
+     "lon": 12.05172,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Comici, schwere Wand",
+     "lat": 46.38183,
+     "lon": 12.05269,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Comici, obere Wand",
+     "lat": 46.38084,
+     "lon": 12.05307,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2170,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwere Wand mit Hakenhilfe",
+     "von_z": 2500,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2850,
+     "bis_z": 3050,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://en.wikipedia.com/wiki/Emilio_Comici",
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Triveneto_Le-Alpi-Venete/CAI-Triveneto_Le-Alpi-Venete_1962_Anno-016_Num-001.pdf"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Datum, Grad, die Höhe von 1050 m, die Lage in der großen Spalte zwischen Solleder und Philipp-Flamm (summitpost) und, nach einem Suchtreffer, dass die CAI-Zeitschrift von 1962 sie als wahrscheinlich längsten Sechstgrad der Alpen nennt (die Zeitschrift selbst wurde nicht gelesen). Die Höhen der Zwischenpunkte und die Werte der Abschnitte sind geschätzt. Als Feldwert zählt der freie Grad VI, A2 steht in grad_original. Die Namen Comisso und Benedini in der Liste sind verfälscht.",
+   "gesucht": [
+    "Civetta via Comici Benedetti 1931 parete nord-ovest Punta Civetta",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://en.wikipedia.com/wiki/Emilio_Comici",
+    "Treffer https://tecadigitale.cai.it/periodici/PDF/CAI-Triveneto_Le-Alpi-Venete/CAI-Triveneto_Le-Alpi-Venete_1962_Anno-016_Num-001.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_WEG_DER_FREUNDE",
+   "name": "Weg der Freunde, Direttissima durch die Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "Sepp Mayerl, Renato Reali, Heini Holzer und Reinhold Messner, 1967 (summitpost, planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD sup und UIAA VI- (summitpost), 820 m Höhenunterschied, 1050 m Länge",
+   "grad_uiaa": "UIAA VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Wegs der Freunde",
+     "lat": 46.386,
+     "lon": 12.051,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg der Freunde, untere Wand",
+     "lat": 46.3838,
+     "lon": 12.05222,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg der Freunde, obere Wand",
+     "lat": 46.38161,
+     "lon": 12.053,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Einstieg, der Wandfuß ist aus den 820 m gerechnet",
+     "von_z": 2132,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2400,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand mit den schweren Längen",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Jahr, Grad VI-, 820 m Höhenunterschied und 1050 m Länge (summitpost, in der Gruppe der Routen zur Civetta oder Piccola Civetta). Als Ziel ist der Hauptgipfel gesetzt, summitpost nennt beide, welcher es ist, bleibt offen. Der Einstieg bei 2400 m ist aus 3220 m minus 820 m gerechnet und daher unsicher. Die Zwischenhöhen sind geschätzt.",
+   "gesucht": [
+    "Civetta \"Weg der Freunde\" Messner Holzer Mayerl Reali 1967 Nordwestwand",
+    "Weg der Freunde Civetta Mayerl Reali Holzer Messner 1967 Punta Civetta via degli amici",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/capitani-di-ventura-civetta-davide-cassol-luca-vallata.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_G_NTHER_MESSNER_GED_CHTNISWEG",
+   "name": "Günther-Messner-Gedächtnisweg zur Punta Civetta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": "Sepp Mayerl und Leo Breitenberger, 1970 (summitpost, planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI (summitpost), die Höhe nennt keine gelesene Seite",
+   "grad_uiaa": "UIAA VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Günther-Messner-Gedächtnisweg)",
+     "lat": 46.3872,
+     "lon": 12.052,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Günther-Messner, untere Wand",
+     "lat": 46.38605,
+     "lon": 12.05381,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Günther-Messner, obere Wand",
+     "lat": 46.38493,
+     "lon": 12.05507,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Civetta",
+     "lat": 46.3843,
+     "lon": 12.0556,
+     "z": 2920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2140,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2140,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwere Wand",
+     "von_z": 2450,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zur Punta Civetta",
+     "von_z": 2750,
+     "bis_z": 2920,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/capitani-di-ventura-civetta-davide-cassol-luca-vallata.html",
+    "https://www.planetmountain.com/en/news/alpinism/new-civetta-dolomites-climb-by-davide-cassol-luca-vallata.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Jahr, Grad VI und das Ziel Punta Civetta (summitpost). Planetmountain beschreibt den bis dahin unbegangenen Pfeiler von Capitani di Ventura (2019) als eingeklemmt zwischen der klassischen Via Aste (Armando Aste und Fausto Susatti, 1954) und dem Günther-Messner-Gedächtnisweg. Die Höhe der Wand ist nicht belegt, der Wandfuß bei 2140 m ist wie bei den anderen Routen zur Punta Civetta gesetzt. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Messner Günther Gedächtnisweg Civetta 1970 Nordwestwand Messner Route",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/capitani-di-ventura-civetta-davide-cassol-luca-vallata.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/new-civetta-dolomites-climb-by-davide-cassol-luca-vallata.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_DIRECT_MARTINI_LEONI_TRANQUILLINI",
+   "name": "Direkte Route Martini, Leoni und Tranquillini zur Punta Tissi",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": "Martini, Leoni und Tranquillini, 1970 (summitpost, dort Tranguillini geschrieben, nur Nachnamen belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI mit A2, 1200 m (summitpost)",
+   "grad_uiaa": "UIAA VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Sockel (Martini, Leoni, Tranquillini)",
+     "lat": 46.3866,
+     "lon": 12.0548,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Martini, Ende des Sockels",
+     "lat": 46.38581,
+     "lon": 12.05533,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Martini, Verschneidung links des Sockels",
+     "lat": 46.3829,
+     "lon": 12.05695,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Martini, obere Pfeilerwand",
+     "lat": 46.38131,
+     "lon": 12.05751,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Tissi",
+     "lat": 46.3803,
+     "lon": 12.0578,
+     "z": 2992,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte hinunter zum Wandfuß, Dauer nicht belegt",
+     "von_z": 2132,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Sockel von rund 150 m",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    },
+    {
+     "name": "Nach links zu einer deutlichen Verschneidung und weiter über die untere und mittlere Wand",
+     "von_z": 1950,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    },
+    {
+     "name": "Schwere Wand mit Hakenhilfe A2, als Feldwert 7",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Pfeilerwand zur Punta Tissi",
+     "von_z": 2800,
+     "bis_z": 2992,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/premio-silla-ghedina-a-bau-beber-e-tondini-per-colonne-dercole.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Jahr, Grad, die Höhe von 1200 m (summitpost) und nach planetmountain (Artikel zur Colonne d'Ercole) der Sockel von rund 150 m, den die Colonne d'Ercole mit der Via del Pilastro von Leoni, Martini und Tranquillini teilt, darüber führt die Martini-Route nach links zu einer deutlichen Verschneidung. Der Wandfuß bei 1800 m ist aus 2992 m minus 1200 m gerechnet, er liegt unter der Coldaihütte, der Zustieg geht daher runter, die Höhen sind geschätzt. Als Feldwert zählt A2 mit 7, weil kein freier Grad bekannt ist. Die Route endet an der Punta Tissi, nicht am Hauptgipfel. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Civetta Martini Leoni Tranquillini 1970 direttissima Punta Tissi via",
+    "Colonne d'Ercole Punta Tissi Civetta Baù Beber Tondini 1200 m difficoltà prima libera",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/premio-silla-ghedina-a-bau-beber-e-tondini-per-colonne-dercole.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PIUSSI_SORGATO_MAZEAUD",
+   "name": "Direkter Aufstieg Piussi, Sorgato und Mazeaud zur Punta Tissi",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1965,
+   "erstbegeher": "Ignazio Piussi, Roberto Sorgato und Pierre Mazeaud, 1965 (summitpost für das Jahr, planetmountain für die Namen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI mit A3, 800 m (summitpost)",
+   "grad_uiaa": "UIAA VI, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Piussi, Sorgato, Mazeaud)",
+     "lat": 46.386,
+     "lon": 12.0548,
+     "z": 2192,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piussi, untere Wand",
+     "lat": 46.38416,
+     "lon": 12.05611,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piussi, Hakenwand",
+     "lat": 46.38202,
+     "lon": 12.05722,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Tissi",
+     "lat": 46.3803,
+     "lon": 12.0578,
+     "z": 2992,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2192,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2192,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwere Wand mit Hakenhilfe A3, als Feldwert 8",
+     "von_z": 2450,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zur Punta Tissi",
+     "von_z": 2750,
+     "bis_z": 2992,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.planetmountain.com/en/news/alpinism/ignazio-piussi.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Jahr, Grad, die Höhe von 800 m und das Ziel Punta Tissi (summitpost), die drei Namen stehen in einem planetmountain-Nachruf auf Ignazio Piussi, der nur als Treffer gesehen wurde. Als Feldwert zählt A3 mit 8, weil kein freier Grad bekannt ist. Die Aufteilung der Abschnitte und die Hakenwerte sind geschätzt. Die Route endet an der Punta Tissi, nicht am Hauptgipfel. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Civetta Piussi Sorgato Mazeaud 1965 via Punta Tissi parete nord",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/ignazio-piussi.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEI_TEDESCHI_HAUPT_LOMPEL",
+   "name": "Via dei Tedeschi (Haupt-Lompel) durch die Nordwand der Piccola Civetta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1910,
+   "erstbegeher": "Oswald Gabriel Haupt und Lompel (Lömpel, die Schreibung schwankt), 30. Juli 1910 (planetmountain Foto, Haupt)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D sup und UIAA V- (summitpost), 1000 m Höhenunterschied und 1500 m Länge. Nach christoph-hainz.com und Giovane Montagna wurde schon 1910 der Grad VI erreicht",
+   "grad_uiaa": "UIAA V-, nach anderer Lesart VI",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Piccola Civetta (Via dei Tedeschi)",
+     "lat": 46.3835,
+     "lon": 12.0445,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tedeschi, untere Wand",
+     "lat": 46.38078,
+     "lon": 12.04645,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tedeschi, obere Wand",
+     "lat": 46.3776,
+     "lon": 12.04826,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piccola Civetta",
+     "lat": 46.37556,
+     "lon": 12.04917,
+     "z": 3207,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß, Dauer nicht belegt",
+     "von_z": 2132,
+     "bis_z": 2207,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2207,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwerer Wandteil",
+     "von_z": 2550,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zur Piccola Civetta",
+     "von_z": 2950,
+     "bis_z": 3207,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf",
+    "https://www.planetmountain.com/en/photos/53092",
+    "https://www.giovanemontagna.org//public/images/rivista/articoli/03 - 4-13 La Solledere alla N. della Civetta - pag. da 9 a 15.pdf"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Datum (Foto bei planetmountain), die Nordwand der Piccola Civetta als Ziel (christoph-hainz.com, planetmountain), die Höhe 1000 m und der Grad V- (summitpost). Zum Grad gibt es zwei Lesarten, summitpost nennt V-, christoph-hainz.com und Giovane Montagna sprechen vom Grad VI, den Haupt und Lömpel erreicht hätten, als die Wand an der nur 13 m niedrigeren Piccola Civetta durchstiegen wurde. Als Feldwert ist 5 gesetzt. Die Höhe der Piccola Civetta ist nur aus den 13 m abgeleitet. Die Namen Hauptner und Lompner in der Liste sind verfälscht.",
+   "gesucht": [
+    "Piccola Civetta parete nord via dei Tedeschi Haupt Lompel 1910",
+    "Piccola Civetta via Haupt Lömpel 1910 parete nord Civetta Via dei Tedeschi grado",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf",
+    "Treffer https://www.planetmountain.com/en/photos/53092",
+    "Treffer https://www.giovanemontagna.org//public/images/rivista/articoli/03 - 4-13 La Solledere alla N. della Civetta - pag. da 9 a 15.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_MONTE_CIVETTA_1924_015",
+   "name": "Versuch 1924 an der Nordwestwand",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1924,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Versuch 1924)",
+     "lat": 46.3849,
+     "lon": 12.0482,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Versuch 1924, untere Wand",
+     "lat": 46.38474,
+     "lon": 12.04891,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Versuchs 1924, Höhe unbekannt",
+     "lat": 46.3846,
+     "lon": 12.0488,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Monte_Civetta"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2250,
+     "bis_z": 2380,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Monte_Civetta"
+    },
+    {
+     "name": "Weiter in die untere bis mittlere Wand, höchster Punkt",
+     "von_z": 2380,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Monte_Civetta"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Monte_Civetta"
+   ],
+   "offen": "Nur der Name ist belegt. Die Liste nennt einen erfolglosen Versuch 1924 an der Nordwestwand mit dem höchsten Punkt in der unteren bis mittleren Wand, wer ihn unternahm, ist offen. In den gesehenen Suchtreffern (planetmountain, montagna.tv, Giovane Montagna, alpenverein.de) steht kein Versuch von 1924, der Versuch im August 1925 gehört zur Solleder-Lettenbauer. Linie, Höhen und Werte sind Platzhalter, die Wandfußhöhe ist wie bei der Solleder gesetzt.",
+   "gesucht": [
+    "Civetta Nordwestwand Versuch 1924 vor Solleder erster Versuch Nordwestwand Civetta Geschichte",
+    "Civetta parete nord-ovest tentativi prima del 1925 Solleder precedenti tentativi 1924",
+    "Treffer https://en.wikipedia.org/wiki/Monte_Civetta",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/solleder-lettenbauer-civetta-celebrates-100th-anniversary.html",
+    "Treffer https://www.alpenverein.de/artikel/der-sechste-grad-und-die-grossen-nordwaende-erster-bis-zweiter-weltkrieg_21f610ca-cd04-43cd-804e-3ccaf556316c"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_CAPTAIN_SKYHOOK",
+   "name": "Captain Skyhook an der Nordwestwand der Civetta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": "Paolo Crippa und Dario Spreafico (Lecco), 1987, gewidmet Riccardo Spreafico (planetmountain). Erste Wiederholung und erste freie Begehung 1992 durch Roland Mittersteiner und David Hall an einem Tag (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+ max 7+ A2 bei der Erstbegehung, nach der freien Begehung 7b+, 500 m und ein Sockel von 380 m (planetmountain, an anderer Stelle rund 450 m)",
+   "grad_uiaa": "UIAA IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Sockel (Captain Skyhook)",
+     "lat": 46.3875,
+     "lon": 12.054,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skyhook, Ende des Sockels",
+     "lat": 46.38582,
+     "lon": 12.05534,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skyhook, untere Wand",
+     "lat": 46.38457,
+     "lon": 12.05593,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Nordkamm zwischen Punta Civetta und Punta Tissi",
+     "lat": 46.3836,
+     "lon": 12.0562,
+     "z": 2920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte hinunter zum Wandfuß, Dauer nicht belegt",
+     "von_z": 2132,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/civetta-north-west-face-first-winter-ascent-of-captain-skyhook-by-tondini-and-bau.html"
+    },
+    {
+     "name": "Sockel, nach den Schilderungen der Winterbegehung ohne Standplätze, bis zum Fuß der eigentlichen Wand",
+     "von_z": 2040,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/civetta-north-west-face-first-winter-ascent-of-captain-skyhook-by-tondini-and-bau.html"
+    },
+    {
+     "name": "Untere Wand der eigentlichen Route",
+     "von_z": 2420,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/civetta-north-west-face-first-winter-ascent-of-captain-skyhook-by-tondini-and-bau.html"
+    },
+    {
+     "name": "Obere Wand, technisch und fingerig, Platten",
+     "von_z": 2700,
+     "bis_z": 2920,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/civetta-north-west-face-first-winter-ascent-of-captain-skyhook-by-tondini-and-bau.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/civetta-north-west-face-first-winter-ascent-of-captain-skyhook-by-tondini-and-bau.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/nord-ovest-del-civetta-prima-invernale-di-capitan-sky-hook-per-tondini-e-bau.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/viaggio-su-capitan-skyhook-nelloceano-della-nord-ovest-del-civetta.html",
+    "https://issuu.com/edizioni_versante_sud/docs/dolomites_hard_rock"
+   ],
+   "offen": "Belegt sind Erstbegeher, Jahr, Grad (planetmountain), die Lage zwischen Punta Civetta und Punta Tissi, der Sockel entlang der Linie Aste, Andrich und Captain Skyhook, die Abfolge der Begehungen (Mittersteiner und Hall 1992, erste Alleinbegehung Alessandro Baù im Sommer 2009, erste Winterbegehung und dritte Begehung am 19. März 2010 durch Baù und Nicola Tondini) und der Abstieg im Sommer über den Klettersteig Alleghesi. Die Länge schwankt, 380 m oder rund 450 m Sockel. Der Wandfuß bei 2040 m ist aus 2920 m minus 880 m gerechnet, die Höhe des Ausstiegs ist geschätzt, deshalb liegt der Wandfuß unter der Coldaihütte, der Zustieg geht runter. Die Aufteilung der Abschnitte ist geschätzt. Als Feldwert zählt der freie Grad 7b+. Die Route endet am Kamm zwischen Punta Civetta und Punta Tissi, der Kletterführer Dolomites Hard Rock (Inhaltsverzeichnis bei issuu, nur als Treffer gesehen) ordnet sie der Punta Tissi zu. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Captain Skyhook Civetta 1987 via Punta Civetta Nord-Ovest",
+    "Colonne d'Ercole Punta Tissi Civetta Baù Beber Tondini 1200 m difficoltà prima libera",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/civetta-north-west-face-first-winter-ascent-of-captain-skyhook-by-tondini-and-bau.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/nord-ovest-del-civetta-prima-invernale-di-capitan-sky-hook-per-tondini-e-bau.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/viaggio-su-capitan-skyhook-nelloceano-della-nord-ovest-del-civetta.html",
+    "Treffer https://issuu.com/edizioni_versante_sud/docs/dolomites_hard_rock"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_PUNTA_TISSI_COLONNE_DERCOLE",
+   "name": "Colonne d'Ercole zur Punta Tissi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Alessandro Baù, Alessandro Beber und Nicola Tondini, geöffnet in Etappen von 2009 bis 2012 (7 Tage mit 2 Biwaks), erste freie Begehung am 7. und 8. September 2012 in 2 Tagen mit rund 25 Stunden Kletterzeit (planetmountain). Zweite Begehung am 18. und 19. September 2014 durch Alex Walpoth und Martin Dejori (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "max IX, obligatorisch VIII+, rund 16 Längen zwischen VII und IX, 1200 m und 29 Seillängen, nur normale Haken (planetmountain), die Liste nennt rund 7c und 1210 m",
+   "grad_uiaa": "UIAA IX, obligatorisch VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Sockel (Colonne d'Ercole)",
+     "lat": 46.3866,
+     "lon": 12.0546,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colonne, Ende des Sockels",
+     "lat": 46.38581,
+     "lon": 12.05516,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colonne, Risse links von Kein Rest von Sehnsucht",
+     "lat": 46.38422,
+     "lon": 12.05618,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colonne, großer gelber Überhang",
+     "lat": 46.38316,
+     "lon": 12.05674,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colonne, schwarze Platten",
+     "lat": 46.38158,
+     "lon": 12.05739,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Tissi",
+     "lat": 46.3803,
+     "lon": 12.0578,
+     "z": 2992,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte hinunter zum Wandfuß, Dauer nicht belegt",
+     "von_z": 2132,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    },
+    {
+     "name": "Sockel von rund 150 m, gemeinsam mit der Martini-Route",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    },
+    {
+     "name": "Risse links von Kein Rest von Sehnsucht",
+     "von_z": 1950,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    },
+    {
+     "name": "Schwarzer Streifen im großen gelben Überhang",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    },
+    {
+     "name": "Große schwarze Platten der Wandmitte, auf halber Höhe eine Länge mit Standplatz gemeinsam mit Kein Rest von Sehnsucht",
+     "von_z": 2450,
+     "bis_z": 2750,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    },
+    {
+     "name": "Wand zwischen Kein Rest von Sehnsucht und der Philipp-Flamm-Verschneidung zur Punta Tissi",
+     "von_z": 2750,
+     "bis_z": 2992,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/colonne-dercole-nuova-via-sulla-punta-tissi-in-civetta-per-bau-beber-e-tondini.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/premio-silla-ghedina-a-bau-beber-e-tondini-per-colonne-dercole.html",
+    "https://www.planetmountain.com/it/notizie/interviste/colonne-dercole-punta-tissi-alla-civetta-intervista-ad-alessandro-bau.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/civetta-colonne-dercole-per-alex-walpoth-e-martin-dejori.html"
+   ],
+   "offen": "Belegt sind Erstbegeher, die Etappen der Eröffnung (2009 bis 2012), die erste freie Begehung am 7. und 8. September 2012, Länge, Zahl der Längen, Grade, die Absicherung mit normalen Haken ohne Technik bei der Erstbegehung, die Lage zwischen der Via del Pilastro (Leoni, Martini, Tranquillini) und Kein Rest von Sehnsucht, der gemeinsame Sockel von rund 150 m mit der Martini-Route, die Risse links von Kein Rest von Sehnsucht, der schwarze Streifen im gelben Überhang, die schwarzen Platten der Wandmitte und der Verlauf zwischen Kein Rest von Sehnsucht und der Philipp-Flamm (planetmountain, ein Artikel gelesen). Zustieg und Abstieg stehen nicht auf der gelesenen Seite. Als Jahr gilt die erste freie Begehung. Wo genau im Verlauf die schweren Längen liegen, steht nicht auf der Seite, die Höhen der Abschnitte sind nach dem Verlauf geschätzt. Der Wandfuß bei 1800 m ist aus 2992 m minus 1200 m gerechnet, der Zustieg geht daher runter. Die Route endet an der Punta Tissi, nicht am Hauptgipfel. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Colonne d'Ercole Punta Tissi Civetta Baù Beber Tondini 1200 m difficoltà prima libera",
+    "Civetta Martini Leoni Tranquillini 1970 direttissima Punta Tissi via",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/colonne-dercole-new-climb-up-punta-tissi-in-civetta-by-bau-beber-and-tondini.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/colonne-dercole-nuova-via-sulla-punta-tissi-in-civetta-per-bau-beber-e-tondini.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/premio-silla-ghedina-a-bau-beber-e-tondini-per-colonne-dercole.html",
+    "Treffer https://www.planetmountain.com/it/notizie/interviste/colonne-dercole-punta-tissi-alla-civetta-intervista-ad-alessandro-bau.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/civetta-colonne-dercole-per-alex-walpoth-e-martin-dejori.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_PICCOLA_CIVETTA_NORTH_FACE_ARGENTO_VIVO",
+   "name": "Argento Vivo durch die Nordwand der Piccola Civetta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2013,
+   "erstbegeher": "Stefano Angelini, Alessandro Beber und Fabrizio Dellai, 12. bis 15. Mai 2013, zwei Biwaks in der Wand (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI 6+, M8, A2, V+, 1350 m (planetmountain)",
+   "grad_uiaa": "WI 6+, M8, A2, V+ (kein UIAA-Grad für Mischkletterei)",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": "WI 6+, M8, A2, V+",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Tissi",
+     "lat": 46.388,
+     "lon": 12.0335,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand der Piccola Civetta (Argento Vivo)",
+     "lat": 46.384,
+     "lon": 12.046,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argento Vivo, Schneefeld über dem Cristallo",
+     "lat": 46.38186,
+     "lon": 12.04709,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argento Vivo, Eiskamin",
+     "lat": 46.37963,
+     "lon": 12.04804,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argento Vivo, Dächer des Rinnenendes",
+     "lat": 46.37785,
+     "lon": 12.04861,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argento Vivo, zweites Biwak unter dem Gipfelgrat",
+     "lat": 46.37651,
+     "lon": 12.04895,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piccola Civetta",
+     "lat": 46.37556,
+     "lon": 12.04917,
+     "z": 3207,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Winterbiwak beim Tissi, nach dem Marsch von der Capanna Trieste über Pian dela Lora",
+     "von_z": 2250,
+     "bis_z": 2260,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html"
+    },
+    {
+     "name": "Frühe Längen im Mischgelände, Schneefeld über dem Cristallo",
+     "von_z": 2260,
+     "bis_z": 2500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html"
+    },
+    {
+     "name": "Eis in einem Kamin, höher nur eine dünne Eisschicht auf dem Fels",
+     "von_z": 2500,
+     "bis_z": 2750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html"
+    },
+    {
+     "name": "Rinne endet unter großen Dächern, dünner Riss mit Dry-Tooling, sieben Stunden für zwei Längen",
+     "von_z": 2750,
+     "bis_z": 2950,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html"
+    },
+    {
+     "name": "Trockene Pfeilerlänge, Schlusshang und Gipfelgrat, zweites Biwak unter dem Grat",
+     "von_z": 2950,
+     "bis_z": 3207,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/argento-vivo-sulla-nord-della-piccola-civetta.html",
+    "https://www.montagna.tv/47581/parete-nord-della-piccola-civetta-beber-dellai-e-angelini-aprono-argento-vivo/"
+   ],
+   "offen": "Belegt sind Erstbegeher, Datum, die Grade und die Länge von 1350 m (planetmountain, montagna.tv), der Zustieg über Capanna Trieste und Rifugio Tissi zum Winterbiwak (rund 5,5 Stunden), die Linie in tiefen Rinnen zwischen großen Pfeilern, das Schneefeld über dem Cristallo, ein Eiskamin, die Schlüssellänge unter großen Dächern und die zwei Biwaks. Die Quellen widersprechen sich bei der Dauer, planetmountain nennt drei Tage und zwei Biwaks, montagna.tv zwei Tage Kletterei und vier Tage insgesamt mit Zustieg und Abstieg. Wegen Nebel stiegen sie nicht zum Rifugio Torrani ab, sondern seilten durch die Rinne zwischen Piccola und Grande Civetta zur Südostseite ab. An der Route blieben drei Haken. Wo genau WI 6+ und M8 liegen, steht nicht in den gelesenen Seiten, die Verteilung auf die Höhen ist geschätzt. Als Feldwert zählt Fels 7 (M8) und Eis 8 (WI 6+). Die Höhe der Piccola Civetta ist nur aus den 13 m Abstand zur Civetta abgeleitet.",
+   "gesucht": [
+    "Argento Vivo Piccola Civetta parete nord WI6 M8 2013",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/argento-vivo-up-the-north-face-of-piccola-civetta-dolomites.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/argento-vivo-sulla-nord-della-piccola-civetta.html",
+    "Treffer https://www.montagna.tv/47581/parete-nord-della-piccola-civetta-beber-dellai-e-angelini-aprono-argento-vivo/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_ASTE_SUSATTI",
+   "name": "Aste-Susatti (Diedro) durch die Nordwestwand zur Punta Civetta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": "Armando Aste und Fausto Susatti, 1954 (planetmountain, summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI mit A1, 800 m (summitpost), nach gulliver.it ED- bei 770 m Höhenunterschied",
+   "grad_uiaa": "UIAA VI, A1",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Aste-Susatti)",
+     "lat": 46.387,
+     "lon": 12.053,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aste-Susatti, untere Wand",
+     "lat": 46.38593,
+     "lon": 12.05441,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aste-Susatti, Verschneidung",
+     "lat": 46.38489,
+     "lon": 12.05529,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Civetta",
+     "lat": 46.3843,
+     "lon": 12.0556,
+     "z": 2920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2140,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2140,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Verschneidung mit Hakenhilfe",
+     "von_z": 2450,
+     "bis_z": 2750,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zur Punta Civetta",
+     "von_z": 2750,
+     "bis_z": 2920,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/capitani-di-ventura-civetta-davide-cassol-luca-vallata.html",
+    "https://www.gulliver.it/?p=435199"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Jahr, Grad, Höhe 800 m und das Ziel Punta Civetta (summitpost). Planetmountain nennt die Route klassisch, gulliver.it führt sie als Diedro Aste-Susatti mit ED- und 770 m in einer Umgebungsliste, die Seite der Route selbst wurde nicht gefunden. Die Zwischenhöhen sind geschätzt. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Messner Günther Gedächtnisweg Civetta 1970 Nordwestwand Messner Route",
+    "Captain Skyhook Civetta 1987 via Punta Civetta Nord-Ovest",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/capitani-di-ventura-civetta-davide-cassol-luca-vallata.html",
+    "Abruf https://www.gulliver.it/?p=435199"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_PUNTA_TISSI_KEIN_REST_VON_SEHNSUCHT",
+   "name": "Kein Rest von Sehnsucht, Pfeiler der Punta Tissi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Valentin Pardeller und Christoph Hainz, 1991 (summitpost, christoph-hainz.com). Erste Winterbegehung vom 1. bis 3. März 2012 durch Nicola Tondini, Alessandro Baù und Enrico Geremia (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "meist VI bis VII (5c bis 6b), zwei Längen VIII (6c+ oder 7a) (christoph-hainz.com), VIII- ohne Bohrhaken (summitpost), VIII+ max, 1250 m und 28 Seillängen (planetmountain)",
+   "grad_uiaa": "UIAA VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Kein Rest von Sehnsucht)",
+     "lat": 46.3862,
+     "lon": 12.054,
+     "z": 1745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kein Rest, nach den ersten fünf Längen",
+     "lat": 46.38499,
+     "lon": 12.05502,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kein Rest, plattiger Mittelteil",
+     "lat": 46.38263,
+     "lon": 12.05668,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kein Rest, Fuß des letzten Pfeilers",
+     "lat": 46.38126,
+     "lon": 12.05738,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Tissi",
+     "lat": 46.3803,
+     "lon": 12.0578,
+     "z": 2992,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte hinunter zum Wandfuß, Dauer nicht belegt",
+     "von_z": 2132,
+     "bis_z": 1745,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+    },
+    {
+     "name": "Die ersten fünf Längen mit alten Bohrhaken eines früheren Versuchs, Risse im unteren Wandteil",
+     "von_z": 1745,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+    },
+    {
+     "name": "Untere Wand, Risse und Kamine führen logisch",
+     "von_z": 2000,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+    },
+    {
+     "name": "Plattiger Mittelteil, anspruchsvolle Orientierung",
+     "von_z": 2500,
+     "bis_z": 2790,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+    },
+    {
+     "name": "Letzter Pfeiler von rund 200 m, gelbe splittrige Überhänge, steil und kleingriffig",
+     "von_z": 2790,
+     "bis_z": 2992,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf",
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/punta-tissi-civetta-invernale-di-kein-rest-von-sehnsucht-per-tondini-bau-e-geremia.html"
+   ],
+   "offen": "Belegt sind die Lage am Pfeiler in der Falllinie der Punta Tissi links der Philipp-Flamm, Pardeller als Erkunder der Linie, der Aufbau (Risse im unteren Teil, plattiger Mittelteil, letzter Pfeiler von rund 200 m), die Absicherung mit Normalhaken und Keilen, die Grade und die Namen (christoph-hainz.com), das Jahr 1991 und VIII- (summitpost) sowie Länge, Zahl der Längen und VIII+ max (planetmountain, nur als Treffer gesehen). Die Seite von Hainz nennt kein Datum, keine Länge und keinen Zustieg. Der Wandfuß bei 1745 m ist aus 2992 m minus 1250 m gerechnet, der Zustieg von der Coldaihütte geht daher runter. Die Zwischenhöhen sind geschätzt. Die Route endet an der Punta Tissi. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Civetta Martini Leoni Tranquillini 1970 direttissima Punta Tissi via",
+    "Colonne d'Ercole Punta Tissi Civetta Baù Beber Tondini 1200 m difficoltà prima libera",
+    "Abruf https://www.christoph-hainz.com/wp-content/uploads/infos-touren-christoph-kein-rest-von-sehnsucht.pdf",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/punta-tissi-civetta-invernale-di-kein-rest-von-sehnsucht-per-tondini-bau-e-geremia.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_CAPITANI_DI_VENTURA",
+   "name": "Capitani di Ventura zur Punta Civetta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Davide Cassol und Luca Vallata, Sommer 2019 (planetmountain nennt 08-09/2019), erste freie Begehung Alessandro Baù und Luca Vallata im August 2020 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII, Sockel und rund 500 m (planetmountain)",
+   "grad_uiaa": "UIAA VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Capitani di Ventura)",
+     "lat": 46.3874,
+     "lon": 12.0535,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Capitani, Ende des Sockels",
+     "lat": 46.38629,
+     "lon": 12.05462,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Capitani, Pfeilerwand",
+     "lat": 46.38517,
+     "lon": 12.05532,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Civetta",
+     "lat": 46.3843,
+     "lon": 12.0556,
+     "z": 2920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2140,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/capitani-di-ventura-punta-civetta.html"
+    },
+    {
+     "name": "Sockel",
+     "von_z": 2140,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/capitani-di-ventura-punta-civetta.html"
+    },
+    {
+     "name": "Pfeilerwand mit den schweren Längen",
+     "von_z": 2420,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/capitani-di-ventura-punta-civetta.html"
+    },
+    {
+     "name": "Obere Pfeilerwand zur Punta Civetta",
+     "von_z": 2700,
+     "bis_z": 2920,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/capitani-di-ventura-punta-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/capitani-di-ventura-punta-civetta.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/capitani-di-ventura-civetta-davide-cassol-luca-vallata.html",
+    "https://www.planetmountain.com/en/news/alpinism/new-civetta-dolomites-climb-by-davide-cassol-luca-vallata.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Erstbegeher, Zeit, Grad VIII, die Höhe (Sockel und rund 500 m), der Pfeiler zwischen der Via Aste und dem Günther-Messner-Gedächtnisweg und das Ziel Punta Civetta (planetmountain, nur als Treffer gesehen). Die Aufteilung der Abschnitte und die Höhen sind geschätzt. Die Daten stehen im Treffer nur als 08-09/2019 und 15-15-08/2020, die genauen Tage sind daher nicht übernommen. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Messner Günther Gedächtnisweg Civetta 1970 Nordwestwand Messner Route",
+    "Captain Skyhook Civetta 1987 via Punta Civetta Nord-Ovest",
+    "Treffer https://www.planetmountain.com/it/itinerari/capitani-di-ventura-punta-civetta.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/capitani-di-ventura-civetta-davide-cassol-luca-vallata.html",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/new-civetta-dolomites-climb-by-davide-cassol-luca-vallata.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_BEBAK_FERENSKI_KOWALEWSKI",
+   "name": "Route Bebak, Ferenski und Kowalewski zur Punta Civetta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1968,
+   "erstbegeher": "Bebak, Ferenski und Kowalewski, 1968 (summitpost, nur Nachnamen belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI mit A2, 650 m (summitpost)",
+   "grad_uiaa": "UIAA VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Bebak, Ferenski, Kowalewski)",
+     "lat": 46.3862,
+     "lon": 12.055,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bebak, untere Wand",
+     "lat": 46.38553,
+     "lon": 12.05557,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bebak, Hakenwand",
+     "lat": 46.38488,
+     "lon": 12.05574,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Civetta",
+     "lat": 46.3843,
+     "lon": 12.0556,
+     "z": 2920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2270,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Hakenwand mit A2, als Feldwert 7",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zur Punta Civetta",
+     "von_z": 2720,
+     "bis_z": 2920,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind nur Name (Nachnamen), Jahr, Grad, Höhe 650 m und das Ziel Punta Civetta (summitpost). Als Feldwert zählt A2 mit 7, weil kein freier Grad bekannt ist. Der Wandfuß bei 2270 m ist aus 2920 m minus 650 m gerechnet. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Civetta Nordwestwand Solleder Lettenbauer 1925 Route Schwierigkeit Wandhöhe",
+    "Civetta \"Weg der Freunde\" Messner Holzer Mayerl Reali 1967 Nordwestwand",
+    "Weg der Freunde Civetta Mayerl Reali Holzer Messner 1967 Punta Civetta via degli amici",
+    "Piccola Civetta via Haupt Lömpel 1910 parete nord Civetta Via dei Tedeschi grado",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_INGLESI",
+   "name": "Via degli Inglesi durch die Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1895,
+   "erstbegeher": "Phillimore, Dimai und Siorpaes, 1895 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD, UIAA IV, 3000 m Länge (summitpost)",
+   "grad_uiaa": "UIAA IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Via degli Inglesi)",
+     "lat": 46.3855,
+     "lon": 12.0495,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inglesi, untere Wand",
+     "lat": 46.38415,
+     "lon": 12.05072,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inglesi, Schrägquergang",
+     "lat": 46.38253,
+     "lon": 12.05196,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inglesi, obere Wand",
+     "lat": 46.38119,
+     "lon": 12.05275,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2200,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Langer Schrägquergang, Platzhalter nach der Länge von 3000 m",
+     "von_z": 2450,
+     "bis_z": 2750,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwererer Wandteil",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind nur Name, Erstbegeher (Nachnamen), Jahr, Höhe 1020 m, Länge 3000 m und Grad (summitpost, in der Gruppe der Routen durch die Nordwestwand zur Civetta oder Piccola Civetta). Als Ziel ist der Hauptgipfel gesetzt, summitpost nennt beide. Der Wandfuß bei 2200 m ist aus 3220 m minus 1020 m gerechnet, die Zwischenhöhen sind geschätzt. Die Abfolge der Abschnitte ist ein Platzhalter nach dem Grad IV und der Länge, keine Beschreibung der Linie.",
+   "gesucht": [
+    "Civetta Nordwestwand Solleder Lettenbauer 1925 Route Schwierigkeit Wandhöhe",
+    "Civetta \"Weg der Freunde\" Messner Holzer Mayerl Reali 1967 Nordwestwand",
+    "Weg der Freunde Civetta Mayerl Reali Holzer Messner 1967 Punta Civetta via degli amici",
+    "Piccola Civetta via Haupt Lömpel 1910 parete nord Civetta Via dei Tedeschi grado",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_AGORDINI",
+   "name": "Via degli Agordini durch die Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1906,
+   "erstbegeher": "Tomè, De Toni und Dal Buos, 1906 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D, UIAA IV, 1800 m Länge (summitpost)",
+   "grad_uiaa": "UIAA IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Via degli Agordini)",
+     "lat": 46.3855,
+     "lon": 12.0495,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agordini, untere Wand",
+     "lat": 46.38348,
+     "lon": 12.05127,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agordini, obere Wand",
+     "lat": 46.38152,
+     "lon": 12.05258,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2240,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2240,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwererer Wandteil",
+     "von_z": 2600,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind nur Name, Erstbegeher (Nachnamen), Jahr, Höhe 980 m, Länge 1800 m und Grad (summitpost, in der Gruppe der Routen durch die Nordwestwand zur Civetta oder Piccola Civetta). Als Ziel ist der Hauptgipfel gesetzt, summitpost nennt beide. Der Wandfuß bei 2240 m ist aus 3220 m minus 980 m gerechnet, die Zwischenhöhen sind geschätzt. Die Abfolge der Abschnitte ist ein Platzhalter nach dem Grad IV und der Länge, keine Beschreibung der Linie.",
+   "gesucht": [
+    "Civetta Nordwestwand Solleder Lettenbauer 1925 Route Schwierigkeit Wandhöhe",
+    "Civetta \"Weg der Freunde\" Messner Holzer Mayerl Reali 1967 Nordwestwand",
+    "Weg der Freunde Civetta Mayerl Reali Holzer Messner 1967 Punta Civetta via degli amici",
+    "Piccola Civetta via Haupt Lömpel 1910 parete nord Civetta Via dei Tedeschi grado",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_STEWART",
+   "name": "Via Stewart durch die Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1907,
+   "erstbegeher": "Stewart, Pompanin und Sommermatter, 1907 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D inf, UIAA IV, 2000 m Länge (summitpost)",
+   "grad_uiaa": "UIAA IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Via Stewart durch)",
+     "lat": 46.3855,
+     "lon": 12.0495,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stewart, untere Wand",
+     "lat": 46.38399,
+     "lon": 12.05086,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stewart, obere Wand",
+     "lat": 46.38183,
+     "lon": 12.0524,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2200,
+     "bis_z": 2480,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwererer Wandteil",
+     "von_z": 2480,
+     "bis_z": 2880,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2880,
+     "bis_z": 3220,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind nur Name, Erstbegeher (Nachnamen), Jahr, Höhe 1020 m, Länge 2000 m und Grad (summitpost, in der Gruppe der Routen durch die Nordwestwand zur Civetta oder Piccola Civetta). Als Ziel ist der Hauptgipfel gesetzt, summitpost nennt beide. Der Wandfuß bei 2200 m ist aus 3220 m minus 1020 m gerechnet, die Zwischenhöhen sind geschätzt. Die Abfolge der Abschnitte ist ein Platzhalter nach dem Grad IV und der Länge, keine Beschreibung der Linie.",
+   "gesucht": [
+    "Civetta Nordwestwand Solleder Lettenbauer 1925 Route Schwierigkeit Wandhöhe",
+    "Civetta \"Weg der Freunde\" Messner Holzer Mayerl Reali 1967 Nordwestwand",
+    "Weg der Freunde Civetta Mayerl Reali Holzer Messner 1967 Punta Civetta via degli amici",
+    "Piccola Civetta via Haupt Lömpel 1910 parete nord Civetta Via dei Tedeschi grado",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_ITALIANI",
+   "name": "Via degli Italiani durch die Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1911,
+   "erstbegeher": "Cozzi, Lampugnani und Saluzzi, 1911 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D, UIAA IV, 1800 m Länge (summitpost, die Seite schreibt hier einen Tippfehler)",
+   "grad_uiaa": "UIAA IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand (Via degli Italiani)",
+     "lat": 46.3855,
+     "lon": 12.0495,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Italiani, untere Wand",
+     "lat": 46.38442,
+     "lon": 12.05048,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Italiani, mittlere Wand",
+     "lat": 46.3828,
+     "lon": 12.05178,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Italiani, obere Wand",
+     "lat": 46.38119,
+     "lon": 12.05275,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Coldaihütte zum Wandfuß",
+     "von_z": 2132,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2200,
+     "bis_z": 2400,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2400,
+     "bis_z": 2700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Schwererer Wandteil",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3220,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind nur Name, Erstbegeher (Nachnamen), Jahr, Höhe 1020 m, Länge 1800 m und Grad (summitpost, in der Gruppe der Routen durch die Nordwestwand zur Civetta oder Piccola Civetta). Als Ziel ist der Hauptgipfel gesetzt, summitpost nennt beide. Der Wandfuß bei 2200 m ist aus 3220 m minus 1020 m gerechnet, die Zwischenhöhen sind geschätzt. Die Abfolge der Abschnitte ist ein Platzhalter nach dem Grad IV und der Länge, keine Beschreibung der Linie.",
+   "gesucht": [
+    "Civetta Nordwestwand Solleder Lettenbauer 1925 Route Schwierigkeit Wandhöhe",
+    "Civetta \"Weg der Freunde\" Messner Holzer Mayerl Reali 1967 Nordwestwand",
+    "Weg der Freunde Civetta Mayerl Reali Holzer Messner 1967 Punta Civetta via degli amici",
+    "Piccola Civetta via Haupt Lömpel 1910 parete nord Civetta Via dei Tedeschi grado",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONTE_CIVETTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über die Ostseite und den Sentiero Tivàn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1855,
+   "erstbegeher": "Wahrscheinlich Simeone De Silvestro 1855 über den Sentiero Tivàn, Francis Ford Tuckett (so geschrieben bei summitpost) mit Melchior und Jakob Anderegg am 31. Mai 1867 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "EEA, PD- und UIAA II (summitpost), Klettersteig B (bergsteigen.com), rund 800 Höhenmeter vom Einstieg und 1088 ab der Coldaihütte (summitpost)",
+   "grad_uiaa": "UIAA II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porta del Masarè",
+     "lat": 46.3705,
+     "lon": 12.0705,
+     "z": 2325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute",
+     "lat": 46.3735,
+     "lon": 12.068,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Tenente",
+     "lat": 46.375,
+     "lon": 12.064,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin und Rinne (II) der Normalroute",
+     "lat": 46.376,
+     "lon": 12.061,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Torrani (Pian della Tenda)",
+     "lat": 46.3778,
+     "lon": 12.0558,
+     "z": 2984,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sentiero Tivàn von der Coldaihütte nach Süden, mit kurzer Seilstelle, bis zur Porta del Masarè",
+     "von_z": 2132,
+     "bis_z": 2325,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Busa del Zuitòn, Schuttbecken, zum Einstieg",
+     "von_z": 2325,
+     "bis_z": 2410,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Kleine Wände und geneigte Platte mit schräger Rinne und Eisenseil",
+     "von_z": 2410,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Ausgesetztes Band Passo del Tenente mit Stahlseil, Quergang nach rechts",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Kamin und Rinne (Grad II), danach Becken mit spätem Schnee",
+     "von_z": 2700,
+     "bis_z": 2840,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Kleines Tal zum Pian della Tenda und zur Torranihütte",
+     "von_z": 2840,
+     "bis_z": 2984,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Steiler felsiger Grat und Stufen von der Hütte zum Gipfel",
+     "von_z": 2984,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/civetta-normal-route/1048638",
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://ferrataguide.com/cs/ferrata/Civetta_Via_Normale",
+    "https://www.bergsteigen.com/touren/klettersteig/civetta-normalweg-via-normale/",
+    "https://www.gulliver.it/itinerari/civetta-monte-via-normale/2023/08/21/295470/",
+    "https://www.hike.uno/hiking_tour/palafavera_monte_civetta_via_normale/1/2049/4045"
+   ],
+   "offen": "Belegt sind der Einstieg bei rund 2400 bis 2425 m, etwa 2 Stunden von der Coldaihütte auf dem Sentiero Tivàn, die Porta del Masarè (2325 m), die Busa del Zuitòn, die Passagen (Wändchen, Platte mit Rinne und Eisenseil, Passo del Tenente mit Stahlseil, Kamin und Rinne Grad II, Becken, kleines Tal zum Pian della Tenda), die Torranihütte auf 2984 m und rund 800 Höhenmeter ab dem Einstieg (summitpost). Die Quellen nennen EEA und PD- (summitpost) und Klettersteig B (bergsteigen.com). Ein Wanderweg zum Gipfel ist nicht belegt. Die Höhen von Passo del Tenente und Kamin sind geschätzt, ebenso alle Lagen. Das Jahr 1855 ist nur wahrscheinlich, die Erstbesteigung ist nicht eindeutig belegt. Planetmountain nennt für den Abstieg der Solleder dieselbe Normalroute zur Torranihütte und dann den Tivan-Weg zurück zur Coldaihütte. Rang und frei sind angenommen, die Seite nennt keine Begehungsart.",
+   "gesucht": [
+    "Monte Civetta via normale Rifugio Coldai Nord-Est PD descrizione itinerario",
+    "Abruf https://summitpost.org/civetta-normal-route/1048638",
+    "Abruf https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "Treffer https://ferrataguide.com/cs/ferrata/Civetta_Via_Normale",
+    "Treffer https://www.bergsteigen.com/touren/klettersteig/civetta-normalweg-via-normale/",
+    "Treffer https://www.gulliver.it/itinerari/civetta-monte-via-normale/2023/08/21/295470/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MONTE_CIVETTA_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg über die Torranihütte und den Sentiero Tivàn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1855,
+   "erstbegeher": "Wahrscheinlich Simeone De Silvestro 1855 über den Sentiero Tivàn, Francis Ford Tuckett (so geschrieben bei summitpost) mit Melchior und Jakob Anderegg am 31. Mai 1867 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "EEA, PD- und UIAA II (summitpost), Klettersteig B (bergsteigen.com), rund 800 Höhenmeter vom Einstieg und 1088 ab der Coldaihütte (summitpost)",
+   "grad_uiaa": "UIAA II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Coldai",
+     "lat": 46.3842,
+     "lon": 12.0675,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porta del Masarè",
+     "lat": 46.3705,
+     "lon": 12.0705,
+     "z": 2325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute",
+     "lat": 46.3735,
+     "lon": 12.068,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Tenente",
+     "lat": 46.375,
+     "lon": 12.064,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin und Rinne (II) der Normalroute",
+     "lat": 46.376,
+     "lon": 12.061,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Torrani (Pian della Tenda)",
+     "lat": 46.3778,
+     "lon": 12.0558,
+     "z": 2984,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Civetta",
+     "lat": 46.38,
+     "lon": 12.05333,
+     "z": 3220,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sentiero Tivàn von der Coldaihütte nach Süden, mit kurzer Seilstelle, bis zur Porta del Masarè",
+     "von_z": 2132,
+     "bis_z": 2325,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Busa del Zuitòn, Schuttbecken, zum Einstieg",
+     "von_z": 2325,
+     "bis_z": 2410,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Kleine Wände und geneigte Platte mit schräger Rinne und Eisenseil",
+     "von_z": 2410,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Ausgesetztes Band Passo del Tenente mit Stahlseil, Quergang nach rechts",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Kamin und Rinne (Grad II), danach Becken mit spätem Schnee",
+     "von_z": 2700,
+     "bis_z": 2840,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Kleines Tal zum Pian della Tenda und zur Torranihütte",
+     "von_z": 2840,
+     "bis_z": 2984,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    },
+    {
+     "name": "Steiler felsiger Grat und Stufen von der Hütte zum Gipfel",
+     "von_z": 2984,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/civetta-normal-route/1048638"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/civetta-normal-route/1048638",
+    "https://www.summitpost.org/mountain/rock/152437/monte-civetta.html",
+    "https://ferrataguide.com/cs/ferrata/Civetta_Via_Normale",
+    "https://www.bergsteigen.com/touren/klettersteig/civetta-normalweg-via-normale/",
+    "https://www.gulliver.it/itinerari/civetta-monte-via-normale/2023/08/21/295470/",
+    "https://www.hike.uno/hiking_tour/palafavera_monte_civetta_via_normale/1/2049/4045"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben. Vom Gipfel geht es auf deutlicher Spur runter zur Torranihütte, in rund 20 Minuten (planetmountain) bis einer halben Stunde (summitpost), dann auf der Normalroute (teils gesichert, Stufe A bis B nach ferrataguide) in den Schuttkessel, links halten und runter zum Sentiero Tivàn (Weg 557), auf dem es zur Coldaihütte zurückgeht. Von den Kletterrouten der Nordwestwand wird derselbe Weg benutzt (planetmountain), im Winter ist er nicht immer möglich.",
+   "gesucht": [
+    "Monte Civetta via normale Rifugio Coldai Nord-Est PD descrizione itinerario",
+    "Abruf https://summitpost.org/civetta-normal-route/1048638",
+    "Treffer https://ferrataguide.com/cs/ferrata/Civetta_Via_Normale",
+    "Treffer https://www.planetmountain.com/it/itinerari/solleder-lettenbauer-civetta-dolomiti.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_MONTE_CIVETTA_LEICHTESTER_WEG"
+  }
+ ]
+}
