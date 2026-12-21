@@ -1,0 +1,769 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER",
+ "name": "Dôme du Goûter",
+ "hoehe": 4304,
+ "lat": 45.84167,
+ "lon": 6.84333,
+ "gestein": [
+  {
+   "was": "Dôme du Goûter, vergletscherte Kuppe",
+   "gestein": "Granit und Porphyr",
+   "fest": null,
+   "quelle": "https://en.wikipedia.com/wiki/Dome_du_Gouter"
+  },
+  {
+   "was": "Aiguille du Goûter, Westseite (Zustieg zur Hütte)",
+   "gestein": "Fels, Art nicht genannt",
+   "fest": "brüchig",
+   "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dôme du Goûter",
+   "lat": 45.84278,
+   "lon": 6.84333,
+   "z": 4304,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Dome_du_Gouter"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Goûter",
+   "lat": 45.8511,
+   "lon": 6.83059,
+   "z": 3815,
+   "genau": "belegt",
+   "baujahr": 1858,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/335/"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Tête Rousse",
+   "lat": 45.85722,
+   "lon": 6.81917,
+   "z": 3167,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/T%C3%AAte_Rousse_Hut"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Gonella",
+   "lat": 45.81924,
+   "lon": 6.83236,
+   "z": 3071,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/365/refuge-garde/refuge-Francesco-Gonella/en/geo:45.81924,6.83236"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Dôme",
+   "lat": 45.84194,
+   "lon": 6.84611,
+   "z": 4237,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Mont-Blanc-4810m-par-l-Aiguille-du"
+  },
+  {
+   "art": "scharte",
+   "name": "Col an den Aiguilles Grises",
+   "lat": 45.83444,
+   "lon": 6.83639,
+   "z": 3811,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/160070/italian-normal-route.html"
+  },
+  {
+   "art": "markant",
+   "name": "Piton des Italiens",
+   "lat": 45.83778,
+   "lon": 6.83944,
+   "z": 4003,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=160070"
+  },
+  {
+   "art": "markant",
+   "name": "Grand Couloir",
+   "lat": 45.855,
+   "lon": 6.82417,
+   "z": 3350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/10584"
+  }
+ ],
+ "bemerkung_orte": "Refuge du Goûter (3815 m nach refuges.info, 3817 m nach Wikipedia, 3835 m nach der Saint-Gervais-Seite; erste Hütte 1858, 1882 renoviert, 1906 ersetzt nach Wikipedia, der alte Bau wurde nach refuges.info 2026 abgebaut), Refuge de Tête Rousse (3167 m, Lage geschätzt) und Rifugio Gonella (3071 m, Koordinaten von refuges.info). Das Vallot-Biwak (4362 m) liegt auf dem Weiterweg zum Mont Blanc und ist hier nicht eingetragen. Der Col du Dôme (4237 m nach altituderando, 4236 m nach bergwelten) ist in der Lage geschätzt.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Datum und Linie der Nordroute von den Grands Mulets (Balmat, Carrier, Paccard, Tournier 8. Juni 1786, PD, nach SummitPost nur mit Namen), der Westnordwestgrat (Payot-Grat, PD, Erstbegeher unbekannt) und die Erstbegehung der italienischen Route. Die Steilflanken am Dôme (Westwand über dem Bionnassay-Gletscher, rund 1000 m, und Südwand) sind nur beschrieben, ohne Routen. Zeiten sind nur teilweise genannt.",
+ "routen": [
+  {
+   "id": "ROUTE_DOME_DU_GOUTER_GOUTER_ROUTE_FROM_TETE_ROUSSE",
+   "name": "Goûter-Route von der Tête Rousse über die Goûter-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1784,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Jean-Marie Couttet und François Cuidet am 17. September 1784 (Wikipedia, peakbook)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F von der Goûter-Hütte (Wikipedia, SummitPost), Mont Blanc über diese Route PD (altituderando)",
+   "grad_uiaa": "Fels II, Eis 25 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.85722,
+     "lon": 6.81917,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir (Goûter-Rinne), Querung",
+     "lat": 45.855,
+     "lon": 6.82417,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter",
+     "lat": 45.85333,
+     "lon": 6.82778,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.8511,
+     "lon": 6.83059,
+     "z": 3815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestflanke des Dôme, unterer Teil",
+     "lat": 45.84778,
+     "lon": 6.83667,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke des Dôme, oberer Teil",
+     "lat": 45.84556,
+     "lon": 6.84028,
+     "z": 4145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme du Goûter",
+     "lat": 45.84278,
+     "lon": 6.84333,
+     "z": 4304,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tête-Rousse-Gletscher schräg zum Südostrand und zum Grand Couloir, Neigung geschätzt",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    },
+    {
+     "name": "Querung des unteren Grand Couloir, ständiger Steinschlag, die einzige echte Schwierigkeit der Route",
+     "von_z": 3350,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.refuges.info/point/10584"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter zur Hütte, Felsen mit Drahtseilen, Neigung geschätzt",
+     "von_z": 3400,
+     "bis_z": 3815,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+    },
+    {
+     "name": "Von der Hütte flach nach Südosten, dann breiter Firnhang, gut 400 Höhenmeter, Neigung geschätzt",
+     "von_z": 3815,
+     "bis_z": 4150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/51099"
+    },
+    {
+     "name": "Nordwestflanke zum Gipfel, den die übliche Spur knapp verfehlt, Neigung geschätzt",
+     "von_z": 4150,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Dome_du_Gouter",
+    "https://en.wikipedia.com/wiki/Go%C3%BBter_Route",
+    "https://summitpost.org/mountain/154611",
+    "https://summitpost.org/show/route_link.pl/route_id/4180/object_id/63",
+    "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950",
+    "https://www.refuges.info/point/335/",
+    "https://www.refuges.info/point/10584",
+    "https://www.refuges.info/point/10586",
+    "https://www.bergwelten.com/t/b/51099",
+    "https://www.altituderando.com/Mont-Blanc-4810m-par-l-Aiguille-du",
+    "https://Summitpost.org/aiguille-du-go-ter/154225"
+   ],
+   "gesucht": [
+    "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier",
+    "Dôme du Goûter Bosses ridge Vallot Col du Dôme Mont Blanc normal route Goûter hut 3835 m heights Tête Rousse 3167",
+    "refuges.info Refuge du Goûter 3835 coordonnées Lon Lat Tête Rousse refuge 3167 Grand Couloir",
+    "Rifugio Gonella 3071 m coordinate refuges.info Piton des Italiens 4002 Dôme du Goûter via normale italiana Glacier du Dôme"
+   ],
+   "offen": "Das Jahr 1784 steht so im Wikipedia-Kasten des Dôme, der Wikipedia-Artikel zur Goûter-Route nennt 1784 aber nur einen Versuch bis zum Col du Dôme, die erste vollständige Besteigung des Mont Blanc über Aiguille du Goûter, Dôme und Bosses-Grat war am 18. Juli 1861. Die Lage der Tête-Rousse-Hütte (3167 m) und des Grand Couloir (3350 m) ist aus den Entfernungsangaben von refuges.info (515 m und 488 m) und dem Höhengitter geschätzt, die Goûter-Hütte hat Koordinaten von refuges.info (3815 m, andere Quellen 3817 m, 3835 m und 3800 m). Neigungen und Mittelpunkte sind geschätzt, das Gitter liest am Gipfel kaum zu tief (4300 m)."
+  },
+  {
+   "id": "MM_NEU_DOME_DU_GOUTER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Goûter-Route über die Goûter-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1784,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Goûter-Route",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F von der Goûter-Hütte (Wikipedia, SummitPost), Mont Blanc über diese Route PD (altituderando)",
+   "grad_uiaa": "Fels II, Eis 25 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.85722,
+     "lon": 6.81917,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir (Goûter-Rinne), Querung",
+     "lat": 45.855,
+     "lon": 6.82417,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter",
+     "lat": 45.85333,
+     "lon": 6.82778,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.8511,
+     "lon": 6.83059,
+     "z": 3815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestflanke des Dôme, unterer Teil",
+     "lat": 45.84778,
+     "lon": 6.83667,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke des Dôme, oberer Teil",
+     "lat": 45.84556,
+     "lon": 6.84028,
+     "z": 4145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme du Goûter",
+     "lat": 45.84278,
+     "lon": 6.84333,
+     "z": 4304,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tête-Rousse-Gletscher schräg zum Südostrand und zum Grand Couloir, Neigung geschätzt",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    },
+    {
+     "name": "Querung des unteren Grand Couloir, ständiger Steinschlag, die einzige echte Schwierigkeit der Route",
+     "von_z": 3350,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.refuges.info/point/10584"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter zur Hütte, Felsen mit Drahtseilen, Neigung geschätzt",
+     "von_z": 3400,
+     "bis_z": 3815,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+    },
+    {
+     "name": "Von der Hütte flach nach Südosten, dann breiter Firnhang, gut 400 Höhenmeter, Neigung geschätzt",
+     "von_z": 3815,
+     "bis_z": 4150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/51099"
+    },
+    {
+     "name": "Nordwestflanke zum Gipfel, den die übliche Spur knapp verfehlt, Neigung geschätzt",
+     "von_z": 4150,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Dome_du_Gouter",
+    "https://en.wikipedia.com/wiki/Go%C3%BBter_Route",
+    "https://summitpost.org/mountain/154611",
+    "https://summitpost.org/show/route_link.pl/route_id/4180/object_id/63",
+    "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950",
+    "https://www.refuges.info/point/335/",
+    "https://www.refuges.info/point/10584",
+    "https://www.refuges.info/point/10586",
+    "https://www.bergwelten.com/t/b/51099",
+    "https://www.altituderando.com/Mont-Blanc-4810m-par-l-Aiguille-du",
+    "https://Summitpost.org/aiguille-du-go-ter/154225"
+   ],
+   "gesucht": [
+    "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier",
+    "Dôme du Goûter Bosses ridge Vallot Col du Dôme Mont Blanc normal route Goûter hut 3835 m heights Tête Rousse 3167",
+    "refuges.info Refuge du Goûter 3835 coordonnées Lon Lat Tête Rousse refuge 3167 Grand Couloir",
+    "Rifugio Gonella 3071 m coordinate refuges.info Piton des Italiens 4002 Dôme du Goûter via normale italiana Glacier du Dôme"
+   ],
+   "offen": "Das Jahr 1784 steht so im Wikipedia-Kasten des Dôme, der Wikipedia-Artikel zur Goûter-Route nennt 1784 aber nur einen Versuch bis zum Col du Dôme, die erste vollständige Besteigung des Mont Blanc über Aiguille du Goûter, Dôme und Bosses-Grat war am 18. Juli 1861. Die Lage der Tête-Rousse-Hütte (3167 m) und des Grand Couloir (3350 m) ist aus den Entfernungsangaben von refuges.info (515 m und 488 m) und dem Höhengitter geschätzt, die Goûter-Hütte hat Koordinaten von refuges.info (3815 m, andere Quellen 3817 m, 3835 m und 3800 m). Neigungen und Mittelpunkte sind geschätzt, das Gitter liest am Gipfel kaum zu tief (4300 m).",
+   "gleich_wie": "ROUTE_DOME_DU_GOUTER_GOUTER_ROUTE_FROM_TETE_ROUSSE"
+  },
+  {
+   "id": "MM_NEU_DOME_DU_GOUTER_ABSTIEG",
+   "name": "Abstieg: Goûter-Route zur Goûter-Hütte und zur Tête Rousse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Goûter-Route",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F von der Goûter-Hütte (Wikipedia, SummitPost), Mont Blanc über diese Route PD (altituderando)",
+   "grad_uiaa": "Fels II, Eis 25 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.85722,
+     "lon": 6.81917,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir (Goûter-Rinne), Querung",
+     "lat": 45.855,
+     "lon": 6.82417,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter",
+     "lat": 45.85333,
+     "lon": 6.82778,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.8511,
+     "lon": 6.83059,
+     "z": 3815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestflanke des Dôme, unterer Teil",
+     "lat": 45.84778,
+     "lon": 6.83667,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke des Dôme, oberer Teil",
+     "lat": 45.84556,
+     "lon": 6.84028,
+     "z": 4145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme du Goûter",
+     "lat": 45.84278,
+     "lon": 6.84333,
+     "z": 4304,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tête-Rousse-Gletscher schräg zum Südostrand und zum Grand Couloir, Neigung geschätzt",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    },
+    {
+     "name": "Querung des unteren Grand Couloir, ständiger Steinschlag, die einzige echte Schwierigkeit der Route",
+     "von_z": 3350,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.refuges.info/point/10584"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter zur Hütte, Felsen mit Drahtseilen, Neigung geschätzt",
+     "von_z": 3400,
+     "bis_z": 3815,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+    },
+    {
+     "name": "Von der Hütte flach nach Südosten, dann breiter Firnhang, gut 400 Höhenmeter, Neigung geschätzt",
+     "von_z": 3815,
+     "bis_z": 4150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/51099"
+    },
+    {
+     "name": "Nordwestflanke zum Gipfel, den die übliche Spur knapp verfehlt, Neigung geschätzt",
+     "von_z": 4150,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Dome_du_Gouter",
+    "https://en.wikipedia.com/wiki/Go%C3%BBter_Route",
+    "https://summitpost.org/mountain/154611",
+    "https://summitpost.org/show/route_link.pl/route_id/4180/object_id/63",
+    "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950",
+    "https://www.refuges.info/point/335/",
+    "https://www.refuges.info/point/10584",
+    "https://www.refuges.info/point/10586",
+    "https://www.bergwelten.com/t/b/51099",
+    "https://www.altituderando.com/Mont-Blanc-4810m-par-l-Aiguille-du",
+    "https://Summitpost.org/aiguille-du-go-ter/154225"
+   ],
+   "gesucht": [
+    "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier",
+    "Dôme du Goûter Bosses ridge Vallot Col du Dôme Mont Blanc normal route Goûter hut 3835 m heights Tête Rousse 3167",
+    "refuges.info Refuge du Goûter 3835 coordonnées Lon Lat Tête Rousse refuge 3167 Grand Couloir",
+    "Rifugio Gonella 3071 m coordinate refuges.info Piton des Italiens 4002 Dôme du Goûter via normale italiana Glacier du Dôme"
+   ],
+   "offen": "Das Jahr 1784 steht so im Wikipedia-Kasten des Dôme, der Wikipedia-Artikel zur Goûter-Route nennt 1784 aber nur einen Versuch bis zum Col du Dôme, die erste vollständige Besteigung des Mont Blanc über Aiguille du Goûter, Dôme und Bosses-Grat war am 18. Juli 1861. Die Lage der Tête-Rousse-Hütte (3167 m) und des Grand Couloir (3350 m) ist aus den Entfernungsangaben von refuges.info (515 m und 488 m) und dem Höhengitter geschätzt, die Goûter-Hütte hat Koordinaten von refuges.info (3815 m, andere Quellen 3817 m, 3835 m und 3800 m). Neigungen und Mittelpunkte sind geschätzt, das Gitter liest am Gipfel kaum zu tief (4300 m).",
+   "gleich_wie": "ROUTE_DOME_DU_GOUTER_GOUTER_ROUTE_FROM_TETE_ROUSSE"
+  },
+  {
+   "id": "MM_NEU_DOME_DU_GOUTER_ITALIENISCHE_NORMALROUTE",
+   "name": "Italienische Normalroute von der Gonella-Hütte über den Piton des Italiens",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD/PD+ für die ganze Mont-Blanc-Route ab der Gonella-Hütte (outtrip), für den Dôme allein nicht genannt",
+   "grad_uiaa": "Fels I, Eis 40 Grad, geschätzt",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gonella",
+     "lat": 45.81924,
+     "lon": 6.83236,
+     "z": 3071,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dôme-Gletscher, Spur unter dem Col",
+     "lat": 45.8294,
+     "lon": 6.835,
+     "z": 3421,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Tour des Aiguilles Grises und Dôme",
+     "lat": 45.83444,
+     "lon": 6.83639,
+     "z": 3811,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piton des Italiens",
+     "lat": 45.83778,
+     "lon": 6.83944,
+     "z": 4003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme du Goûter",
+     "lat": 45.84278,
+     "lon": 6.84333,
+     "z": 4304,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf guter Spur zwischen Schnee und Schutt, dann über den Dôme-Gletscher auf den Col zu, Neigung geschätzt",
+     "von_z": 3071,
+     "bis_z": 3421,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://outtrip.fr/refuge-garde/refuge-gonella"
+    },
+    {
+     "name": "Über die meist leichte Randkluft und einen leichten, aber steilen Schneehang zum Col (3811 m), Neigung geschätzt",
+     "von_z": 3421,
+     "bis_z": 3811,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160070/italian-normal-route.html"
+    },
+    {
+     "name": "Auf dem Bionnassay-Grat, erst breit, dann schmal, mit etwas Fels bis zum Piton des Italiens, Neigung geschätzt",
+     "von_z": 3811,
+     "bis_z": 4003,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160070/italian-normal-route.html"
+    },
+    {
+     "name": "Weiter auf dem Schneegrat mit Wechten zum Gipfel des Dôme, vier bis fünf Stunden von der Hütte, Neigung geschätzt",
+     "von_z": 4003,
+     "bis_z": 4304,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=160070"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/160070/italian-normal-route.html",
+    "https://www.summitpost.org/view_object.php?object_id=160070",
+    "https://summitpost.org/mountain/154611",
+    "https://www.refuges.info/point/365/refuge-garde/refuge-Francesco-Gonella/en/geo:45.81924,6.83236",
+    "https://en.wikipedia.com/wiki/Gonella_Hut",
+    "https://outtrip.fr/refuge-garde/refuge-gonella"
+   ],
+   "gesucht": [
+    "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier",
+    "Dôme du Goûter Bosses ridge Vallot Col du Dôme Mont Blanc normal route Goûter hut 3835 m heights Tête Rousse 3167",
+    "refuges.info Refuge du Goûter 3835 coordonnées Lon Lat Tête Rousse refuge 3167 Grand Couloir",
+    "Rifugio Gonella 3071 m coordinate refuges.info Piton des Italiens 4002 Dôme du Goûter via normale italiana Glacier du Dôme"
+   ],
+   "offen": "Erstbegeher und Jahr stehen in den gelesenen Quellen nicht. Die Linie folgt SummitPost (Gletscherspur zum Col bei 3811 m zwischen Tour des Aiguilles Grises und Dôme, nach Südwesten auf den Grat, Piton des Italiens, Gipfel). Die Zwischenpunkte und die Lage des Col und des Piton sind aus dem Höhengitter geschätzt. SummitPost nennt 1200 Höhenmeter ab der Hütte, die Höhe des Piton schwankt zwischen 4002 und 4003 m."
+  }
+ ]
+}

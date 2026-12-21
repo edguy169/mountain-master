@@ -121,7 +121,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Mont Vélan (3765 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_VELAN.json`
 - [x] Dômes de Miage (3673 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE.json`
 - [x] Mont Blanc de Courmayeur (4748 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DE_COURMAYEUR.json`
-- [ ] Dôme du Goûter (4304 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER.json`
+- [x] Dôme du Goûter (4304 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER.json`
 - [ ] Grande Rocheuse (4102 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE.json`
 - [ ] Aiguille du Jardin (4035 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN.json`
 - [ ] Dôme de Rochefort (4015 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DE_ROCHEFORT.json`
