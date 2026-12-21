@@ -158,7 +158,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Breithorn (4160 m), 6, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN.json`
 - [x] Castor (4225 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR.json`
 - [x] Pollux (4089 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX.json`
-- [ ] Dent Blanche (4357 m), 10, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE.json`
+- [x] Dent Blanche (4357 m), 10, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE.json`
 - [ ] Dufourspitze (Monte Rosa) (4634 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA.json`
 - [ ] Liskamm (4532 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LISKAMM.json`
 - [ ] Täschhorn (4491 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN.json`

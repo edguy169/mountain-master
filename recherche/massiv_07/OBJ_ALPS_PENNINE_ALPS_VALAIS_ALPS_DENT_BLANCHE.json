@@ -1,0 +1,2003 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE",
+ "name": "Dent Blanche",
+ "hoehe": 4357,
+ "lat": 46.03417,
+ "lon": 7.61194,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "in den gelesenen Quellen nicht angegeben",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/mountain/150210"
+  },
+  {
+   "was": "Nordwand",
+   "gestein": "nicht angegeben",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/north-face/156454"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dent Blanche",
+   "lat": 46.03417,
+   "lon": 7.61194,
+   "z": 4357,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Dent_Blanche"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane de la Dent Blanche (Rossier)",
+   "lat": 46.0202,
+   "lon": 7.60084,
+   "z": 3507,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_DENT_BLANCHE_BIV",
+   "quelle": "https://www.refuges.info/point/2346/refuge-garde/cabane-de-la-Dent-Blanche-Rossier/"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane du Mountet",
+   "lat": 46.06,
+   "lon": 7.65351,
+   "z": 2886,
+   "genau": "belegt",
+   "baujahr": 1887,
+   "lager": "CAMP_ALPS_GRAND_MOUNTAET",
+   "quelle": "https://www.refuges.info/point/2238/refuge-garde/cabane-du-Grand-Mountet/en/geo:46.06,7.65351"
+  },
+  {
+   "art": "huette",
+   "name": "Bivouac du Col de la Dent Blanche",
+   "lat": 46.0419,
+   "lon": 7.60705,
+   "z": 3540,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2468/cabane-non-gardee/Refuge-bivouac-du-Col-de-la-Dent-Blanche"
+  },
+  {
+   "art": "markant",
+   "name": "Wandfluelücke",
+   "lat": 46.02244,
+   "lon": 7.60262,
+   "z": 3703,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390"
+  },
+  {
+   "art": "markant",
+   "name": "Grand Gendarme",
+   "lat": 46.02956,
+   "lon": 7.60828,
+   "z": 4098,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4357 m und Koordinaten nach der Massivliste und Wikipedia. Cabane de la Dent Blanche (Rossier) 3507 m nach refuges.info 46.0202 / 7.60084 (Luftbild), Biwak am Col 3540 m nach refuges.info 46.0419 / 7.60705 (Luftbild, die Wikipedia-Höhe des Col ist 3531 m), Cabane du Mountet 2886 m nach refuges.info (Schweizer Koordinaten 616.630 / 100.960, 46.06 / 7.65351), gebaut 1887. Wandfluelücke und Grand Gendarme sind in den Quellen mit Höhen genannt, ihre Lage ist geschätzt, ebenso der Fuß der Nord-, Nordwest- und Nordostwand.",
+ "bemerkung_fehlend": "Fehlt: Verlauf, Grad und Länge von Deo Gratias und Marianne, Name und Verlauf der Nordostwandroute von 2009 (Merci) sowie Zwischenhöhen und Neigungen der Westgrat- und Nordwandrouten. Die neue Route Le clin d'oeil (Dezember 2025, M7 WI3, 850 m, Schüpbach, Sala und Kolly) ist nur in Kurzform gelesen und nicht eingetragen, ebenso die Route von Gabarrou und Jond 1995 (TD). SummitPost-Route 156190 (Mountet, Schulter 4017) gehört nicht zur Dent Blanche, sondern zum Zinalrothorn.",
+ "routen": [
+  {
+   "id": "ROUTE_DENT_BLANCHE_SOUTH_RIDGE_WANDFLUE_NORMAL_ROUTE",
+   "name": "Südgrat (Wandfluhgrat), Normalroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1862,
+   "erstbegeher": "Thomas Stuart Kennedy und William Wigram mit Jean-Baptiste Croz und Johann Kronig, 18. Juli 1862",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (III+) (Wikipedia, SummitPost, planetmountain), 4b",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de la Dent Blanche",
+     "lat": 46.0202,
+     "lon": 7.60084,
+     "z": 3507,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felsabsatz auf dem Rücken hinter der Hütte",
+     "lat": 46.02118,
+     "lon": 7.60162,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfluelücke",
+     "lat": 46.02244,
+     "lon": 7.60262,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Scharte auf der Gratschulter",
+     "lat": 46.02551,
+     "lon": 7.60506,
+     "z": 3907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grand Gendarme",
+     "lat": 46.02886,
+     "lon": 7.60772,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.02956,
+     "lon": 7.60828,
+     "z": 4098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme de la Corde",
+     "lat": 46.03193,
+     "lon": 7.61016,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme Blanc",
+     "lat": 46.03333,
+     "lon": 7.61127,
+     "z": 4310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrücken hinter der Hütte, steile Stufe im zweiten Grad bis zu einer ausgesetzten Querung",
+     "von_z": 3507,
+     "bis_z": 3620,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneehang bis etwa 40 Grad zur Wandfluelücke",
+     "von_z": 3620,
+     "bis_z": 3703,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Über Gletscher nach Norden, Schneehang und Felsrücken (I bis II) zur ersten Scharte",
+     "von_z": 3703,
+     "bis_z": 3907,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneegrat mit Wächten auf der Ostseite, dann leichte Mischkletterei zum Fuß des Grand Gendarme",
+     "von_z": 3907,
+     "bis_z": 4050,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Grand Gendarme, 20 m links queren zur vereisten Schneerinne und über Platten (III) oder direkt in vier kurzen Seillängen bis IV, Ringbolzen und Haken",
+     "von_z": 4050,
+     "bis_z": 4098,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Felsgrat über weitere Gendarmen (III), Gendarme de la Corde links umgehen, Ecke und kleines Dach (III+), Bolzen",
+     "von_z": 4098,
+     "bis_z": 4310,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneegrat mit Wächten zur ausgesetzten Schneide und zum Gipfelkreuz",
+     "von_z": 4310,
+     "bis_z": 4357,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html",
+    "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390",
+    "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "https://summitpost.org/mountain/150210",
+    "https://www.thebmc.co.uk/en/alpine-gems-dent-blanche-south-ridge",
+    "https://zermatt.swiss/p/dent-blanche-01tVj000005DkjpIAC",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%209-19%20Craig%20Dent%20Blanche.pdf",
+    "https://fastestknowntime.com/route/dent-blanche-south-ridge",
+    "https://www.refuges.info/point/2346/refuge-garde/cabane-de-la-Dent-Blanche-Rossier/"
+   ],
+   "offen": "Südgrat (Wandfluhgrat), Normalweg von der Cabane de la Dent Blanche (Rossier), Erstbesteigung am 18. Juli 1862 durch Thomas Stuart Kennedy und William Wigram mit Jean-Baptiste Croz und Johann Kronig, Kennedy war am 12. Juli mit Peter Taugwalder und dessen Sohn fast oben (Wikipedia, zermatt.swiss, Alpine Journal 1982, SummitPost, BMC). Grad AD (III+) nach Wikipedia, SummitPost AD, III bis III+, Neigung höchstens 35 Grad (SummitPost), planetmountain AD, fastestknowntime AD, 4b, III. Zeiten nach planetmountain: Wandfluelücke 45 Minuten, vom Grand Gendarme etwa 2 Stunden, von der Hütte 5 bis 6 Stunden, Abstieg 4 bis 5 Stunden mit Abseilen. SummitPost nennt für den Grand Gendarme 3 Eisenpfosten und die Höhen Wandfluelücke 3703 m, P. 3907 m und Grand Gendarme 4098 m.Die Lage der Hütte stammt aus refuges.info (Luftbild, 46.0202 / 7.60084). Alle Lagen und Höhen der Zwischenpunkte außer den genannten sind geschätzt, der Gendarme de la Corde (fünfter Turm) und der Gendarme Blanc (letzter Turm) stehen bei SummitPost ohne Höhe. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Südgrat Wandfluh Normalroute Rifugio Aosta Dent Blanche Hütte Cabane Rossier Ferpècle Grat Erstbesteigung 1862 Kennedy",
+    "Dent Blanche Arête de Ferpècle west ridge Jones 1882 Ferpècle ridge route description grade D Cabane Dent Blanche gendarme",
+    "refuges.info Cabane de la Dent Blanche Rossier 3507 Cabane du Mountet 2886 Bivouac Col de la Dent Blanche coordonnées",
+    "Abruf https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html",
+    "Abruf https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390",
+    "Abruf https://en.wikipedia.org/wiki/Dent_Blanche"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DENT_BLANCHE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat (Wandfluhgrat) von der Cabane de la Dent Blanche",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1862,
+   "erstbegeher": "Thomas Stuart Kennedy und William Wigram mit Jean-Baptiste Croz und Johann Kronig, 18. Juli 1862",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (III+) (Wikipedia, SummitPost, planetmountain), 4b",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de la Dent Blanche",
+     "lat": 46.0202,
+     "lon": 7.60084,
+     "z": 3507,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felsabsatz auf dem Rücken hinter der Hütte",
+     "lat": 46.02118,
+     "lon": 7.60162,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfluelücke",
+     "lat": 46.02244,
+     "lon": 7.60262,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Scharte auf der Gratschulter",
+     "lat": 46.02551,
+     "lon": 7.60506,
+     "z": 3907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grand Gendarme",
+     "lat": 46.02886,
+     "lon": 7.60772,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.02956,
+     "lon": 7.60828,
+     "z": 4098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme de la Corde",
+     "lat": 46.03193,
+     "lon": 7.61016,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme Blanc",
+     "lat": 46.03333,
+     "lon": 7.61127,
+     "z": 4310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrücken hinter der Hütte, steile Stufe im zweiten Grad bis zu einer ausgesetzten Querung",
+     "von_z": 3507,
+     "bis_z": 3620,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneehang bis etwa 40 Grad zur Wandfluelücke",
+     "von_z": 3620,
+     "bis_z": 3703,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Über Gletscher nach Norden, Schneehang und Felsrücken (I bis II) zur ersten Scharte",
+     "von_z": 3703,
+     "bis_z": 3907,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneegrat mit Wächten auf der Ostseite, dann leichte Mischkletterei zum Fuß des Grand Gendarme",
+     "von_z": 3907,
+     "bis_z": 4050,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Grand Gendarme, 20 m links queren zur vereisten Schneerinne und über Platten (III) oder direkt in vier kurzen Seillängen bis IV, Ringbolzen und Haken",
+     "von_z": 4050,
+     "bis_z": 4098,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Felsgrat über weitere Gendarmen (III), Gendarme de la Corde links umgehen, Ecke und kleines Dach (III+), Bolzen",
+     "von_z": 4098,
+     "bis_z": 4310,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneegrat mit Wächten zur ausgesetzten Schneide und zum Gipfelkreuz",
+     "von_z": 4310,
+     "bis_z": 4357,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html",
+    "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390",
+    "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "https://summitpost.org/mountain/150210",
+    "https://www.thebmc.co.uk/en/alpine-gems-dent-blanche-south-ridge",
+    "https://zermatt.swiss/p/dent-blanche-01tVj000005DkjpIAC",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%209-19%20Craig%20Dent%20Blanche.pdf",
+    "https://fastestknowntime.com/route/dent-blanche-south-ridge",
+    "https://www.refuges.info/point/2346/refuge-garde/cabane-de-la-Dent-Blanche-Rossier/"
+   ],
+   "offen": "Der Südgrat ist nach BMC und SummitPost die leichteste der vier Gratrouten und der Normalweg. Gleiche Linie wie ROUTE_DENT_BLANCHE_SOUTH_RIDGE_WANDFLUE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Dent Blanche Südgrat Wandfluh Normalroute Rifugio Aosta Dent Blanche Hütte Cabane Rossier Ferpècle Grat Erstbesteigung 1862 Kennedy",
+    "Dent Blanche Arête de Ferpècle west ridge Jones 1882 Ferpècle ridge route description grade D Cabane Dent Blanche gendarme",
+    "refuges.info Cabane de la Dent Blanche Rossier 3507 Cabane du Mountet 2886 Bivouac Col de la Dent Blanche coordonnées",
+    "Abruf https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html",
+    "Abruf https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390",
+    "Abruf https://en.wikipedia.org/wiki/Dent_Blanche"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DENT_BLANCHE_SOUTH_RIDGE_WANDFLUE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DENT_BLANCHE_ABSTIEG",
+   "name": "Üblicher Abstieg: Südgrat zur Cabane de la Dent Blanche",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1862,
+   "erstbegeher": "Thomas Stuart Kennedy und William Wigram mit Jean-Baptiste Croz und Johann Kronig, 18. Juli 1862",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (III+) (Wikipedia, SummitPost, planetmountain), 4b",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de la Dent Blanche",
+     "lat": 46.0202,
+     "lon": 7.60084,
+     "z": 3507,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felsabsatz auf dem Rücken hinter der Hütte",
+     "lat": 46.02118,
+     "lon": 7.60162,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfluelücke",
+     "lat": 46.02244,
+     "lon": 7.60262,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Scharte auf der Gratschulter",
+     "lat": 46.02551,
+     "lon": 7.60506,
+     "z": 3907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grand Gendarme",
+     "lat": 46.02886,
+     "lon": 7.60772,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.02956,
+     "lon": 7.60828,
+     "z": 4098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme de la Corde",
+     "lat": 46.03193,
+     "lon": 7.61016,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme Blanc",
+     "lat": 46.03333,
+     "lon": 7.61127,
+     "z": 4310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrücken hinter der Hütte, steile Stufe im zweiten Grad bis zu einer ausgesetzten Querung",
+     "von_z": 3507,
+     "bis_z": 3620,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneehang bis etwa 40 Grad zur Wandfluelücke",
+     "von_z": 3620,
+     "bis_z": 3703,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Über Gletscher nach Norden, Schneehang und Felsrücken (I bis II) zur ersten Scharte",
+     "von_z": 3703,
+     "bis_z": 3907,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneegrat mit Wächten auf der Ostseite, dann leichte Mischkletterei zum Fuß des Grand Gendarme",
+     "von_z": 3907,
+     "bis_z": 4050,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Grand Gendarme, 20 m links queren zur vereisten Schneerinne und über Platten (III) oder direkt in vier kurzen Seillängen bis IV, Ringbolzen und Haken",
+     "von_z": 4050,
+     "bis_z": 4098,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Felsgrat über weitere Gendarmen (III), Gendarme de la Corde links umgehen, Ecke und kleines Dach (III+), Bolzen",
+     "von_z": 4098,
+     "bis_z": 4310,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html"
+    },
+    {
+     "name": "Schneegrat mit Wächten zur ausgesetzten Schneide und zum Gipfelkreuz",
+     "von_z": 4310,
+     "bis_z": 4357,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html",
+    "https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390",
+    "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "https://summitpost.org/mountain/150210",
+    "https://www.thebmc.co.uk/en/alpine-gems-dent-blanche-south-ridge",
+    "https://zermatt.swiss/p/dent-blanche-01tVj000005DkjpIAC",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%209-19%20Craig%20Dent%20Blanche.pdf",
+    "https://fastestknowntime.com/route/dent-blanche-south-ridge",
+    "https://www.refuges.info/point/2346/refuge-garde/cabane-de-la-Dent-Blanche-Rossier/"
+   ],
+   "offen": "planetmountain: Abstieg über die Aufstiegsroute, an den steilsten Stellen mit Abseilen und Simulklettern, 4 bis 5 Stunden, Steinschlag in der Schneerinne am Grand Gendarme bei Andrang. Gleiche Linie wie ROUTE_DENT_BLANCHE_SOUTH_RIDGE_WANDFLUE_NORMAL_ROUTE, runter.",
+   "gesucht": [
+    "Dent Blanche Südgrat Wandfluh Normalroute Rifugio Aosta Dent Blanche Hütte Cabane Rossier Ferpècle Grat Erstbesteigung 1862 Kennedy",
+    "Dent Blanche Arête de Ferpècle west ridge Jones 1882 Ferpècle ridge route description grade D Cabane Dent Blanche gendarme",
+    "refuges.info Cabane de la Dent Blanche Rossier 3507 Cabane du Mountet 2886 Bivouac Col de la Dent Blanche coordonnées",
+    "Abruf https://www.planetmountain.com/en/routes/dent-blanche-south-ridge-wandfluegrat-dent-blanche.html",
+    "Abruf https://summitpost.org/south-ridge-wandfluegrat-or-normal/156390",
+    "Abruf https://en.wikipedia.org/wiki/Dent_Blanche"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DENT_BLANCHE_SOUTH_RIDGE_WANDFLUE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_EAST_RIDGE_AR_TE_DES_QUATRE_NES",
+   "name": "Viereselsgrat (Arête des Quatre Ânes, Ostgrat) vom Mountet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1882,
+   "erstbegeher": "John Stafford Anderson und G. P. Baker mit Alois Pollinger und Ulrich Almer, 11. August 1882",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, 3+, 50 Grad (bergsteigen.com), D (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Mountet",
+     "lat": 46.06,
+     "lon": 7.65351,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Nordostsporns",
+     "lat": 46.05225,
+     "lon": 7.64104,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Col-de-Zinal-Grat",
+     "lat": 46.03934,
+     "lon": 7.62025,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster oberer Turm",
+     "lat": 46.03856,
+     "lon": 7.619,
+     "z": 4070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrate",
+     "lat": 46.03727,
+     "lon": 7.61693,
+     "z": 4160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Turm",
+     "lat": 46.03675,
+     "lon": 7.61609,
+     "z": 4185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wulst (Schlüsselstelle)",
+     "lat": 46.03546,
+     "lon": 7.61402,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Fuß des Nordostsporns (Glacier Durand)",
+     "von_z": 2886,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    },
+    {
+     "name": "Durch eine der beiden Rinnen auf den Nordostsporn und im Bereich der Gratkante hinauf, Firn 45 bis 50 Grad, Kletterei III, ein Turm IV teils lose",
+     "von_z": 3300,
+     "bis_z": 4030,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    },
+    {
+     "name": "Grat über den ersten oberen Turm, Kletterei III bis III+",
+     "von_z": 4030,
+     "bis_z": 4070,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    },
+    {
+     "name": "Scharfe Firngrate",
+     "von_z": 4070,
+     "bis_z": 4160,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    },
+    {
+     "name": "Steiler Turm, dann Wulst, Kletterei bis III+",
+     "von_z": 4160,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    },
+    {
+     "name": "Wächtenreicher Firn zum Gipfel",
+     "von_z": 4250,
+     "bis_z": 4357,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/",
+    "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "https://publications.americanalpineclub.org/articles/12193014800/A-Traverse-of-the-Dent-Blanche",
+    "https://summitpost.org/mountain/150210",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20627-645%20Raeburn%20Dent%20Blanche.pdf",
+    "https://www.refuges.info/point/2238/refuge-garde/cabane-du-Grand-Mountet/en/geo:46.06,7.65351"
+   ],
+   "offen": "Viereselsgrat (Arête des Quatre Ânes), die ursprüngliche Linie vom Mountet über den Nordostsporn, am 11. August 1882 erstbegangen von John Stafford Anderson und G. P. Baker mit Alois Pollinger und Ulrich Almer, 12 Stunden vom Mountet (Wikipedia, AAJ). Alpine Journal 1948 (Elliott) bestätigt, der Name Viereselsgrat gehört nur zur Route von 1882, die den Grat der Col-de-Zinal-Route etwa 1000 Fuß unter dem Gipfel trifft. bergsteigen.com: D, 3+, 50 Grad, Kletterei meist III bis III+, ein Turm in der unteren Hälfte IV teils lose, 45 bis 50 Grad Firn, Zeiten 12 Stunden Aufstieg, 4 Stunden Abstieg; Abstieg über den Südgrat mit Abseilen, dann die Westflanke (Eisenpfosten), Wandfluelücke und Cabane de la Dent Blanche. SummitPost D. Die Höhen der Vereinigung (4030 m), des ersten oberen Turms (4070 m), der Firngrate (4160 m), des steilen Turms (4185 m) und des Wulstes (4250 m) stehen bei bergsteigen.com. Die Hütte (2886 m) liegt nach refuges.info bei Schweizer Koordinaten 616.630 / 100.960 (46.06 / 7.65351). Der Fuß des Nordostsporns (3300 m) und alle Lagen zwischen den Punkten sind geschätzt. Die Seite beschreibt Vereinigung und obere Türme bei der Col-de-Zinal-Route, der Wulst liegt darüber, die Zuordnung zur Originallinie ist hier angenommen. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Nordgrat Nordwestgrat Viereselsgrat Ostnordostgrat Arête des Quatre Anes Arête de Ferpècle first ascent",
+    "Dent Blanche \"Arête Martin\" OR \"arête E-NE\" Dent Blanche Zinal Mountet Martin first ascent east-north-east ridge",
+    "Dent Blanche Südgrat Wandfluh Normalroute Rifugio Aosta Dent Blanche Hütte Cabane Rossier Ferpècle Grat Erstbesteigung 1862 Kennedy",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/",
+    "Abruf https://en.wikipedia.org/wiki/Dent_Blanche",
+    "Abruf https://publications.americanalpineclub.org/articles/12193014800/A-Traverse-of-the-Dent-Blanche"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_EAST_NORTHEAST_RIDGE_AR_TE_MARTIN",
+   "name": "Ostnordostgrat vom Col de Zinal (Arête Martin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1900,
+   "erstbegeher": "Albert Martin und Léon Dufour, 15. August 1900",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben, nach AJ 1909 weit schwieriger als der Südgrat",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Mountet",
+     "lat": 46.06,
+     "lon": 7.65351,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col de Zinal",
+     "lat": 46.04838,
+     "lon": 7.6348,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Grat",
+     "lat": 46.04399,
+     "lon": 7.62774,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Nordostsporn",
+     "lat": 46.03934,
+     "lon": 7.62025,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster oberer Turm",
+     "lat": 46.03856,
+     "lon": 7.619,
+     "z": 4070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrate",
+     "lat": 46.03727,
+     "lon": 7.61693,
+     "z": 4160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Turm",
+     "lat": 46.03675,
+     "lon": 7.61609,
+     "z": 4185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Col de Zinal, Bergschrund und lose Felsen",
+     "von_z": 2886,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20627-645%20Raeburn%20Dent%20Blanche.pdf"
+    },
+    {
+     "name": "Steilere plattige und vereiste Felsen, dann eine lange Rinne zum Grat",
+     "von_z": 3500,
+     "bis_z": 3800,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20627-645%20Raeburn%20Dent%20Blanche.pdf"
+    },
+    {
+     "name": "Grat mit mehreren Gendarmen, steile vereiste Platten",
+     "von_z": 3800,
+     "bis_z": 4030,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20627-645%20Raeburn%20Dent%20Blanche.pdf"
+    },
+    {
+     "name": "Weiter wie beim Viereselsgrat über den ersten oberen Turm",
+     "von_z": 4030,
+     "bis_z": 4070,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    },
+    {
+     "name": "Scharfe Firngrate",
+     "von_z": 4070,
+     "bis_z": 4160,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    },
+    {
+     "name": "Steiler Turm, Wulst und wächtenreicher Firn zum Gipfel",
+     "von_z": 4160,
+     "bis_z": 4357,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20627-645%20Raeburn%20Dent%20Blanche.pdf",
+    "https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%209-19%20Craig%20Dent%20Blanche.pdf"
+   ],
+   "offen": "Ostnordostgrat vom Col de Zinal (Arête Martin). Alpine Journal 1909 (Raeburn): erste Besteigung auf dieser Seite am 15. August 1900 durch die Schweizer Albert Martin und Léon Dufour, Start im Schönbühl (kein Hüttenname), zweite Besteigung 1908 durch Raeburn, Abstieg über den Südgrat (Sturm, Biwak oben an den Wandfluh-Felsen). Der Name Arête Martin ist in den gelesenen Quellen nicht genannt, die Zuordnung der ID zu dieser Linie ist angenommen. Raeburn 1908: Aufbruch Mountet 1:10, Bergschrund 3:00, Felsen 3:25, Rinne bis Grat 5:55, Vereinigung der Grate 11:45 (rund 1000 Fuß unter dem Gipfel), Gipfel 17:35 Uhr, aufgehalten von großen Wächten. Das Alpine Journal nennt keine Höhe für den Col de Zinal, bergsteigen.com sagt, der NW-Grat der Pointe de Zinal werde bei etwa 3600 m erreicht und führe zum Col, die 3500 m sind geschätzt. Die Höhen oben stammen aus bergsteigen.com (Viereselsgrat-Seite), der Rest ist geschätzt. Rang 4 und frei true sind eine Annahme für die Erstbesteigung ohne Führer, aber mit Biwak-Ausrüstung nach dem Alpinstil. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Nordgrat Nordwestgrat Viereselsgrat Ostnordostgrat Arête des Quatre Anes Arête de Ferpècle first ascent",
+    "Dent Blanche \"Arête Martin\" OR \"arête E-NE\" Dent Blanche Zinal Mountet Martin first ascent east-north-east ridge",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20627-645%20Raeburn%20Dent%20Blanche.pdf",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/viereselsgrat-dent-blanche/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_WEST_RIDGE_AR_TE_DE_FERP_CLE",
+   "name": "Westgrat (Arête de Ferpècle)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1889,
+   "erstbegeher": "W. Gröbli und Alois Pollinger, 29. Juli 1889",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+ (SummitPost), IV (Bergwelten)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de la Dent Blanche",
+     "lat": 46.0202,
+     "lon": 7.60084,
+     "z": 3507,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Westgrat",
+     "lat": 46.0216,
+     "lon": 7.60195,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Pfeiler (Great Buttress)",
+     "lat": 46.02439,
+     "lon": 7.60417,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratfelsen",
+     "lat": 46.02928,
+     "lon": 7.60805,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte zum Westgrat, Lage nicht belegt",
+     "von_z": 3507,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/dent_blanche-2895/ferpecle_ridge-455211"
+    },
+    {
+     "name": "Gratkante über dem steilen Teil des ersten großen Absatzes, ständiger guter bis sehr guter Fels",
+     "von_z": 3750,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/dent_blanche-2895/ferpecle_ridge-455211"
+    },
+    {
+     "name": "Gratkante, Fels fest, objektiv sicher",
+     "von_z": 3950,
+     "bis_z": 4150,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/dent_blanche-2895/ferpecle_ridge-455211"
+    },
+    {
+     "name": "Obere Felsen und Schnee zum Gipfel",
+     "von_z": 4150,
+     "bis_z": 4357,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/dent_blanche-2895/ferpecle_ridge-455211"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/dent_blanche-2895/ferpecle_ridge-455211",
+    "https://summitpost.org/mountain/150210",
+    "https://www.bergwelten.com/a/alois-pollinger-auf-der-dent-blanche-4-357-m",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%209-19%20Craig%20Dent%20Blanche.pdf"
+   ],
+   "offen": "Westgrat (Arête de Ferpècle, Arête Jones), nach UKC 830 m, ein schöner geradliniger Grat, technisch etwas schwerer als der Viereselsgrat, aber weniger ernst und objektiv sicher auf der Kante, bester Zustand trocken, selten vom Fuß begangen, die gebräuchlichste Linie erreicht den Grat über dem steilen Teil der ersten großen Stufe (Great Buttress). SummitPost D+. Hütte nennt die UKC-Seite nicht, die Cabane de la Dent Blanche (3507 m) ist als Ausgangspunkt angenommen (830 m Höhe passen zu 850 m Differenz), ebenso die Abschnitte und Höhen. Erstbegeher widersprüchlich: UKC nennt W. Gröbli und A. Pollinger am 29. Juli 1889, Bergwelten sagt, Alois Pollinger habe den Westgrat (IV) am 26. August 1884 im Abstieg bezwungen. Hier gilt 1889 als erste Begehung (wahrscheinlich), 1884 ist die erste Abfahrt über den Grat. Das Alpine Journal 1982 nennt den Grat Arête de Ferpècle oder Arête Jones (Owen Glynne Jones kam 1899 auf der Dent Blanche ums Leben, Wikipedia führt den Unfall beim Nordgrat, UKC beim Westgrat). Keine gelesene Quelle gibt Zwischenhöhen oder Neigungen. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Arête de Ferpècle west ridge Jones 1882 Ferpècle ridge route description grade D Cabane Dent Blanche gendarme",
+    "Dent Blanche Nordgrat Nordwestgrat Viereselsgrat Ostnordostgrat Arête des Quatre Anes Arête de Ferpècle first ascent",
+    "Abruf https://www.ukclimbing.com/logbook/crags/dent_blanche-2895/ferpecle_ridge-455211",
+    "Abruf https://www.bergwelten.com/a/alois-pollinger-auf-der-dent-blanche-4-357-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_NORTH_NORTHWEST_RIDGE",
+   "name": "Nordnordwestgrat (Nordgrat) vom Col de la Dent Blanche",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1928,
+   "erstbegeher": "Dorothy Pilley Richards und I. A. Richards mit Joseph und Antoine Georges, 20. Juli 1928",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "TD/TD+ (SummitPost), MD/MD+",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivouac Col de la Dent Blanche",
+     "lat": 46.0419,
+     "lon": 7.60705,
+     "z": 3540,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rippe über dem Col",
+     "lat": 46.03997,
+     "lon": 7.60827,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Gratfelsen",
+     "lat": 46.03765,
+     "lon": 7.60974,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Felsen des Nordgrats",
+     "lat": 46.03572,
+     "lon": 7.61096,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak über Firn und Schutt auf die Gratrippe",
+     "von_z": 3540,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150210"
+    },
+    {
+     "name": "Felsgrat mit Türmen, schwierig, Eis in den Rinnen",
+     "von_z": 3750,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150210"
+    },
+    {
+     "name": "Steile Gratfelsen und Eisfelder",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150210"
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 4200,
+     "bis_z": 4357,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150210"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "https://summitpost.org/mountain/150210",
+    "https://www.refuges.info/point/2468/cabane-non-gardee/Refuge-bivouac-du-Col-de-la-Dent-Blanche",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%209-19%20Craig%20Dent%20Blanche.pdf"
+   ],
+   "offen": "Nordnordwestgrat (Nordgrat) vom Bivouac du Col de la Dent Blanche (3540 m laut refuges.info, 3531 m ist die Höhe des Col nach Wikipedia). Erste Begehung am 20. Juli 1928 durch Dorothy Pilley Richards und I. A. Richards mit Joseph und Antoine Georges, beschrieben als eines der letzten großen Probleme der Walliser Alpen (Wikipedia). Erste Winterbegehung am 1. und 2. März 1963 durch P. Crettaz und J. Gaudin (SummitPost, Wikipedia); Wikipedia ordnet den tödlichen Unfall von O. G. Jones 1899 dem Nordgrat zu, UKC dem Westgrat, die Zuordnung ist unsicher. SummitPost führt den Nordgrat (Col de la Dent Blanche) mit TD/TD+ (MD/MD+), mehr steht in den gelesenen Quellen nicht, Verlauf, Zwischenhöhen und Neigungen sind geschätzt, der Felsgrad (5) ist aus dem Gesamtgrad TD/TD+ abgeleitet. Das Biwak liegt nach refuges.info bei 46.0419 / 7.60705 (Luftbild). Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Nordgrat Nordwestgrat Viereselsgrat Ostnordostgrat Arête des Quatre Anes Arête de Ferpècle first ascent",
+    "Dent Blanche Südgrat Wandfluh Normalroute Rifugio Aosta Dent Blanche Hütte Cabane Rossier Ferpècle Grat Erstbesteigung 1862 Kennedy",
+    "Abruf https://en.wikipedia.org/wiki/Dent_Blanche",
+    "Abruf https://summitpost.org/mountain/150210"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_NORTHWEST_FACE_ORIGINAL_ROUTE",
+   "name": "Nordwand, Originalroute (Schneider und Singer)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "erstbegeher": "Schneider und Singer, 26. und 27. August 1932",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "MD/MD+ oder TD/TD+, V/V+ (SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bivouac Col de la Dent Blanche",
+     "lat": 46.0419,
+     "lon": 7.60705,
+     "z": 3540,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand am Gletscher",
+     "lat": 46.046,
+     "lon": 7.6125,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund",
+     "lat": 46.04541,
+     "lon": 7.61247,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mischklettern unter der Felsrippe",
+     "lat": 46.04245,
+     "lon": 7.61233,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe",
+     "lat": 46.03949,
+     "lon": 7.61219,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir und Schlusshang",
+     "lat": 46.03654,
+     "lon": 7.61205,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak etwa 130 m hinunter auf die Ostseite des Col, teils abseilen, zum Gletscher",
+     "von_z": 3540,
+     "bis_z": 3410,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156454"
+    },
+    {
+     "name": "Gletscher zum Bergschrund, oft überhängend",
+     "von_z": 3410,
+     "bis_z": 3470,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156454"
+    },
+    {
+     "name": "Stufe über Fels und Eis (30 m) und etwa 200 m Mischgelände",
+     "von_z": 3470,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156454"
+    },
+    {
+     "name": "Felsrippe von rund zehn Seillängen",
+     "von_z": 3700,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156454"
+    },
+    {
+     "name": "Steile Eisrinne und die letzten 200 m neben dem Couloir",
+     "von_z": 4000,
+     "bis_z": 4357,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/north-face/156454",
+    "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "https://summitpost.org/mountain/150210"
+   ],
+   "offen": "Nordwand (Nordostwand), Erstbegehung am 26. und 27. August 1932 durch Schneider und Singer, Start von der Cabane du Mountet (Wikipedia, SummitPost); damit ist die ID „Northwest Face Original Route“ angenommen. 1928 gelang Maud Cairney mit Théophile und Hilaire Theytaz nach SummitPost eine lange Traversierung vom Nordgrat zum Gipfel. SummitPost: MD/MD+ oder TD/TD+, V/V+, eine der schwierigsten Nordwände der Alpen; Beschreibung ab dem Biwak (Abstieg 130 m auf der Ostseite, teils abseilen). Die Quelle nennt keine Neigungen und keine Höhen, die Wandhöhe von rund 900 m ist aus der Direkt-Variante (SummitPost-Log) abgeleitet, alle Abschnittshöhen, Neigungen und die Lage des Wandfußes sind geschätzt, die Abschnitte folgen den Angaben (30 m Fels und Eis, 200 m Mischgelände, Rippe mit rund zehn Seillängen, letzte 200 m neben dem Couloir). Der Start vom Mountet statt vom Biwak, wie bei den Erstbegehern, ist nicht eingetragen. Der erste Abschnitt geht vom Biwak runter zum Gletscher. Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Biwak. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Nordwestwand Deo Gratias 1989 Marianne 1993 Merci 2009 Nordostwand Route Erstbegehung",
+    "\"Dent Blanche\" \"Deo Gratias\" nordwest face route grade length first ascent",
+    "Abruf https://summitpost.org/north-face/156454",
+    "Abruf https://en.wikipedia.org/wiki/Dent_Blanche"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_DIRECT_NORTH_FACE_VAUCHER_1966",
+   "name": "Direkte Nordwand (Vaucher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "Yvette und Michel Vaucher, 10. bis 12. Juli 1966",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ (SummitPost-Log), 900 m",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bivouac Col de la Dent Blanche",
+     "lat": 46.0419,
+     "lon": 7.60705,
+     "z": 3540,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand am Gletscher",
+     "lat": 46.046,
+     "lon": 7.6125,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund",
+     "lat": 46.04541,
+     "lon": 7.61247,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkte Wandmitte",
+     "lat": 46.04068,
+     "lon": 7.61225,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz in der Wand",
+     "lat": 46.03654,
+     "lon": 7.61205,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak etwa 130 m hinunter zum Gletscher, teils abseilen",
+     "von_z": 3540,
+     "bis_z": 3410,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156454"
+    },
+    {
+     "name": "Zum Bergschrund",
+     "von_z": 3410,
+     "bis_z": 3470,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/156454"
+    },
+    {
+     "name": "Direkte Linie durch die Wand, Eis und Mischgelände",
+     "von_z": 3470,
+     "bis_z": 3850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/dent-blanche/climbers-log/150210/d-106966"
+    },
+    {
+     "name": "Obere Wandhälfte bis zum Biwak der Wiederholer",
+     "von_z": 3850,
+     "bis_z": 4200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/dent-blanche/climbers-log/150210/d-106966"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4200,
+     "bis_z": 4357,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/dent-blanche/climbers-log/150210/d-106966"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/north-face/156454",
+    "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "https://www.summitpost.org/dent-blanche/climbers-log/150210/d-106966"
+   ],
+   "offen": "Direkte Nordwand, erste Begehung am 10. bis 12. Juli 1966 durch Yvette und Michel Vaucher (SummitPost, Wikipedia nennt den 12. Juli 1966); 1968 erste Winterbegehung der Nordwand durch Camille Bournissen (solo, Wikipedia). Ein SummitPost-Bericht von 2014 klettert die Direktroute mit TD+, 900 m, biwakiert auf 4200 m in der Wand und steigt über den Südgrat ab. Der erste Abschnitt geht vom Biwak runter zum Gletscher. Die Wandlinie, Zwischenhöhen und Neigungen sind geschätzt, keine gelesene Quelle gibt sie an. Erste Begehung ab 1963, daher kein Rang. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Nordwestwand Deo Gratias 1989 Marianne 1993 Merci 2009 Nordostwand Route Erstbegehung",
+    "Dent Blanche \"Merci\" 2009 northeast face new route Mountet hut",
+    "Abruf https://summitpost.org/north-face/156454",
+    "Abruf https://www.summitpost.org/dent-blanche/climbers-log/150210/d-106966"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_NORTHWEST_FACE_DEO_GRATIAS_1989",
+   "name": "Nordwestwand, Deo Gratias",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 46.039,
+     "lon": 7.599,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.03659,
+     "lon": 7.60547,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwestwand, nur nach dem Namen skizziert",
+     "von_z": 3300,
+     "bis_z": 3850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150210"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, nur nach dem Namen skizziert",
+     "von_z": 3850,
+     "bis_z": 4357,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150210"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf",
+    "https://summitpost.org/mountain/150210"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht „Deo Gratias“ mit Jahr, Begehern oder Grad (zwei Suchen und alle Seiten zur Dent Blanche ohne Treffer). Die ID nennt 1989, das ist nicht bestätigt. Das Alpine Journal 1996 nennt Gabarrou mit Jond bei seiner dritten Route an der Nordwestwand (1995), davor die Marianne (1993), das lässt zwei frühere Routen Gabarrous erwarten, ohne dass die zweite beim Namen genannt ist. Verlauf, Länge, Grad und Zeit sind unbekannt, die Linie unten ist nur eine Skizze nach dem Namen der Wand, alle Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Nordwestwand Deo Gratias 1989 Marianne 1993 Merci 2009 Nordostwand Route Erstbegehung",
+    "\"Dent Blanche\" \"Deo Gratias\" nordwest face route grade length first ascent",
+    "Dent Blanche \"Merci\" 2009 northeast face new route Mountet hut",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf",
+    "Abruf https://summitpost.org/mountain/150210"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_NORTHWEST_FACE_MARIANNE_1993",
+   "name": "Nordwestwand, Marianne",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "erstbegeher": "Patrick Gabarrou",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben (Nachbarroute 1995: TD, gemischt)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 46.039,
+     "lon": 7.599,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Marianne",
+     "lat": 46.03659,
+     "lon": 7.60547,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 46.03514,
+     "lon": 7.60935,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mixed und Eis im unteren Wandteil, nur nach dem Namen skizziert",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf"
+    },
+    {
+     "name": "Mittlere Wand, nur skizziert",
+     "von_z": 3800,
+     "bis_z": 4150,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4150,
+     "bis_z": 4357,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher sind belegt. Alpine Journal 1996: Patrick Gabarrou nennt in seinem Bericht über die Begehung vom 29. Juli 1995 mit Christophe Jond (TD, gemischt, Linie unmittelbar links) seine eigene Route Marianne von 1993 an der Nordwestwand. Die Quelle gibt für die Marianne weder Grad noch Länge noch Verlauf, die erste Begehung ist 1993 belegt. Das Datum und die Begleiter der Erstbegehung stehen nicht, Gabarrou als Erstbegeher steht dort („his own 1993 route“). Die Linie unten ist nur eine Skizze nach dem Namen der Wand und dem Grad TD der Nachbarroute, alle Lagen, Höhen und Neigungen sind geschätzt. Erste Begehung ab 1963, daher kein Rang. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche Nordwestwand Deo Gratias 1989 Marianne 1993 Merci 2009 Nordostwand Route Erstbegehung",
+    "\"Dent Blanche\" \"Deo Gratias\" nordwest face route grade length first ascent",
+    "Dent Blanche \"Merci\" 2009 northeast face new route Mountet hut",
+    "Dent Blanche Arête de Ferpècle west ridge Jones 1882 Ferpècle ridge route description grade D Cabane Dent Blanche gendarme",
+    "Dent Blanche \"Arête Martin\" OR \"arête E-NE\" Dent Blanche Zinal Mountet Martin first ascent east-north-east ridge",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENT_BLANCHE_NORTHEAST_FACE_MERCI_2009",
+   "name": "Nordostwand, Merci",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2009,
+   "erstbegeher": "Patrick Gabarrou und Simon Deniel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, rund 1000 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 46.048,
+     "lon": 7.628,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.04109,
+     "lon": 7.61997,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent Blanche",
+     "lat": 46.03417,
+     "lon": 7.61194,
+     "z": 4357,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordostwand, nur nach der Länge skizziert",
+     "von_z": 3300,
+     "bis_z": 3850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, nur skizziert",
+     "von_z": 3850,
+     "bis_z": 4357,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://services.thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf"
+   ],
+   "offen": "Nur Jahr, Erstbegeher und Länge sind belegt. BMC (August 2009): Patrick Gabarrou und Simon Deniel gelang im Juli 2009 während einer Kälteperiode eine neue Route an der Nordostwand der Dent Blanche, rund 1000 m, weitere Einzelheiten waren damals nicht bekannt; der Name „Merci“ steht dort nicht. Grad und Verlauf sind unbekannt, die Linie unten ist nur eine Skizze, alle Lagen, Höhen und Neigungen sind geschätzt. Erste Begehung ab 1963, daher kein Rang. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent Blanche \"Merci\" 2009 northeast face new route Mountet hut",
+    "Dent Blanche Nordwestwand Deo Gratias 1989 Marianne 1993 Merci 2009 Nordostwand Route Erstbegehung",
+    "Abruf https://services.thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
