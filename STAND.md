@@ -97,10 +97,10 @@ Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Kla
 
 | Stück | Name | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
 |---|---|---|---|---|---|
-| 1.1 (1) | Khumbu mit Everest | fertig (20.12.2026) | 17 Ziele | A 0, B 16, C 121 | Jahre und Höhen fast überall geschätzt, Quellen nur Wikipedia, AAJ gesperrt |
-| 1.2 (2, 190) | Rolwaling Himal, Cho Oyu | fertig (20.12.2026) | 7 Ziele | A 0, B 17, C 30 | Fast alles Wikipedia, Jahre vieler Altrouten nicht bestätigt |
-| 2.1 (3, 167) | Baltoro mit K2, Broad Peak | fertig (20.12.2026) | 13 Ziele | A 0, B 35, C 50 | Fast alles Wikipedia, viele Altrouten nur mit Namen |
-| 2.2 (3, 4, 167) | Baltoro mit K2, K2 | fertig (20.12.2026) | 10 Ziele | A 0, B 64, C 24 | Wikipedia und AAJ Suchtreffer, viele Altrouten nur mit Namen, Jahre oft widersprüchlich |
+| 1.1 (1) | Khumbu mit Everest | neu recherchiert und fertig (21.12.2026), Prüfung durch den Auftraggeber offen | 17 Ziele | A 13, B 95, C 38 (146 Einträge, davon 112 Routen mit A 9, B 70, C 33 und 34 leichteste Wege und Abstiege) | Lagen der Lager nur aus dem Höhengitter geschätzt, einige Berichte gesperrt oder nicht gefunden (zum Beispiel AAJ 1992 zum Westpfeiler der Lobuche East), je Datei unter `bemerkung_fehlend`. Am Kangchungtse kam der Nordwestgrat 1976 dazu (steht nicht in `daten/routen.json`) |
+| 1.2 (2, 190) | Rolwaling Himal, Cho Oyu | erster Durchgang vom 20.12.2026 nicht brauchbar, wird neu gemacht | 7 Ziele | A 0, B 17, C 30 | Fast alles Wikipedia, Jahre vieler Altrouten nicht bestätigt |
+| 2.1 (3, 167) | Baltoro mit K2, Broad Peak | erster Durchgang vom 20.12.2026 nicht brauchbar, wird neu gemacht | 13 Ziele | A 0, B 35, C 50 | Fast alles Wikipedia, viele Altrouten nur mit Namen |
+| 2.2 (3, 4, 167) | Baltoro mit K2, K2 | erster Durchgang vom 20.12.2026 nicht brauchbar, wird neu gemacht | 10 Ziele | A 0, B 64, C 24 | Wikipedia und AAJ Suchtreffer, viele Altrouten nur mit Namen, Jahre oft widersprüchlich |
 | 3.1 (5, 7) | Mont Blanc | offen | | | |
 | 3.2 (6) | Eiger, Mönch und Jungfrau | offen | | | |
 | 3.3 (6) | Berner Alpen, Blüemlisalphorn | offen | | | |

@@ -24,7 +24,7 @@
    "quelle": "https://biblio.naturalsciences.be/rbins-publications/bulletin-de-la-societe-belge-de-geologie/065%20-%201956/bsbg_65_1956_p282-290.pdf"
   },
   {
-   "was": "Nordwestgrat oberhalb 7000 m (Linie von 1976, nicht Teil dieser Datei)",
+   "was": "Nordwestgrat oberhalb 7000 m (Linie von 1976 und 1986, eigener Eintrag)",
    "gestein": "Felsplatten, rund 200 m auf 7400 m (Japaner 1976), gemischter Fels mit vielen Felshaken ab 7060 m (Koreaner 1986). Die Gesteinsart ist nicht genannt",
    "fest": null,
    "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
@@ -184,10 +184,76 @@
    "baujahr": null,
    "lager": null,
    "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK282101/1982"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager der Japaner 1976 am oberen Barun Gletscher",
+   "lat": 27.86056,
+   "lon": 87.05278,
+   "z": 5040,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 der Japaner 1976",
+   "lat": 27.87556,
+   "lon": 87.04278,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 der Japaner 1976",
+   "lat": 27.90028,
+   "lon": 87.04417,
+   "z": 5920,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 der Japaner 1976",
+   "lat": 27.91361,
+   "lon": 87.06333,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 der Japaner 1976",
+   "lat": 27.91694,
+   "lon": 87.075,
+   "z": 7200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 4,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Felsplatten (höchster Punkt von Kaneko und Yoshioka am 12. Oktober 1976)",
+   "lat": 27.9175,
+   "lon": 87.07667,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
   }
  ],
  "bemerkung_orte": "Höhen und Namen stammen aus den genannten Quellen. Die Lagen sind aus dem Höhengitter (Copernicus 30 m) an die gewollte Höhe angepasst und geschätzt, nur der Gipfel hat feste Koordinaten (Massivliste). Die Gitterzellen am Gipfel lesen zu niedrig. Gipfelhöhe 7678 m (Massivliste, Himalayan Database, Wikipedia deutsch); ältere Berichte nennen 7640 m (AAJ 1981, Himalayan Journal 47: 25.066 Fuß) und 7660 m (Alpine Journal 1956, Wikipedia englisch im Text); das AAJ 1955 schreibt 25.460 Fuß, das Himalayan Journal 19 25.120 Fuß. Makalu La: 7410 m (Himalayan Database für das Lager 5 von 1954, himalaya-info 1954 und 1955, Wikipedia englisch 1955 mit Lager V); andere Angaben 7399 m (AAJ 1981, 24.275 Fuß), 7400 m (BMC, AAJ 1989), 7427 m (Wikipedia deutsch), 7450 m (Explorersweb 1985). Hier gilt 7410 m. Basislager der Franzosen 1954: 4700 m, belegt seit 15. September (Himalayan Database, Wikipedia englisch). Das Alpine Journal 1956 (Franco) nennt dagegen rund 4900 m für den Herbst 1954 und rund 4700 m für das Frühjahr 1955; Wikipedia englisch hat es umgekehrt (4700 m 1954, 4900 m 1955). Hier gilt die Himalayan Database. Lager der Franzosen 1954 nach der Himalayan Database: Lager 1 5300 m, Lager 2 5800 m, Lager 3 6400 m, Lager 4 7000 m, Lager 5 auf dem Makalu La 7410 m am 15. Oktober. Dieselben Höhen führt die Tabelle von Wikipedia englisch für 1955 (Lager 4 7000 m), und himalaya-info nennt für 1955 die Lager 1 bis 4 \"an denselben Stellen wie im vergangenen Herbst\", Lager 3 auf dem Chago-Gletscher auf 6400 m und Lager 4 auf 7100 m. Das Himalayan Journal 19 (Franco) beschreibt drei Lager unterhalb eines Gletscherplateaus auf rund 21.500 Fuß (rund 6550 m), ein viertes auf dem Plateau und einen hängenden Balkon auf rund 23.500 Fuß (rund 7160 m); das Alpine Journal 1956 nennt das Plateau auf rund 6400 m am Ende des Nordwestkars und einen hängenden Balkon auf rund 7000 m. Die Himalayan Database hat hier den Vorrang, weil sie als einzige alle Lager mit Höhe aufführt. Hochbasislager am Zusammenfluss von Chago- und Barun-Gletscher: 17.725 Fuß, rund 5400 m (AAJ 1981); die Katalanen 1989 nennen 5200 m (AAJ 1989). Basislager der Spanier 1982 im Barun-Khola-Tal auf 4800 m (Himalayan Database und Pyrenaica). Lager 1 5300 m, Lager 2 6200 m, Lager 3 6600 m und Lager 4 (Biwak) 7000 m nach der Himalayan Database (MAK282101); Pyrenaica nennt dieselben Höhen. Lager und Basislager haben Höhen, aber in den Quellen keine Koordinaten; die Lagen sind aus dem Höhengitter geschätzt und können um mehrere Kilometer danebenliegen.",
- "bemerkung_fehlend": "Fehlt: der Bericht im AAJ 1983 (57:221 bis 222) über den Versuch der Spanier 1982, den die Himalayan Database nennt; die Seite ist für mich gesperrt, benutzt wurden die Himalayan Database und der Bericht von Carlos Ochoa in Pyrenaica 128. Der Bericht der Briten 1980 (MEF-80-09) war nicht abrufbar, benutzt wurden die Expeditionsseite der MEF und der AAJ-Bericht von Douglas Scott 1981. Das Buch von Jean Franco (Makalu, 1956 und 1957) und die Berichte in Alpinisme und La Montagne liegen mir nicht vor; über den Aufstieg am 22. Oktober 1954 selbst steht in den Quellen, die ich lesen konnte, nur die Linie (Makalu La, kurze Südwand, Gipfelgrat), keine Uhrzeit und keine Steilheit. Gestein: kein Bergsteigerbericht beschreibt das Gestein der Linie von 1954; die Gesteinsangaben stammen vom Gipfelaufbau der Westwand (Alpine Journal 1990) und aus der Geologie des Makalu-Massivs. Weitere Linien am Kangchungtse, die keinen Eintrag in der Liste haben und hier nicht stehen: Nordwestgrat (Satoshi Nara und Lhakpa Norbu Sherpa am 13. Oktober 1976, Himalayan Database und Himalayan Journal; Koreaner Tae-Gyu Park, Dong-Yeon Lee und Jae-Young Shin am 9. Oktober 1986; Alpine Journal 1990 nennt ihn Nordgrat), Nordwand und Nordwestgrat (Lafaille 2004, Himalayan Database), Westwand (Versuche bis 1989, Anderson und Prezelj 2008, BMC), Nordwand der Neuseeländer unter Hillary im Frühjahr 1954 (kein Gipfel, nach Explorersweb Rückzug bei 7000 m), Westwand und Südgrat der Franzosen 1983 bis 1985. Die Datei daten/routen.json führt für den Kangchungtse zwei Einträge; Jahre und Namen darin stimmen nicht mit den Quellen überein (siehe die Hinweise unter offen).",
+ "bemerkung_fehlend": "Fehlt: der Bericht im AAJ 1983 (57:221 bis 222) über den Versuch der Spanier 1982, den die Himalayan Database nennt; die Seite ist für mich gesperrt, benutzt wurden die Himalayan Database und der Bericht von Carlos Ochoa in Pyrenaica 128. Der Bericht der Briten 1980 (MEF-80-09) war nicht abrufbar, benutzt wurden die Expeditionsseite der MEF und der AAJ-Bericht von Douglas Scott 1981. Das Buch von Jean Franco (Makalu, 1956 und 1957) und die Berichte in Alpinisme und La Montagne liegen mir nicht vor; über den Aufstieg am 22. Oktober 1954 selbst steht in den Quellen, die ich lesen konnte, nur die Linie (Makalu La, kurze Südwand, Gipfelgrat), keine Uhrzeit und keine Steilheit. Gestein: kein Bergsteigerbericht beschreibt das Gestein der Linie von 1954; die Gesteinsangaben stammen vom Gipfelaufbau der Westwand (Alpine Journal 1990) und aus der Geologie des Makalu-Massivs. Weitere Linien am Kangchungtse, die keinen Eintrag in der Liste haben und hier nicht stehen: Weitere Versuche am Nordwestgrat (Japaner 1972 bis 6500 m, Chiba Universität 1977, Deutsche 1979 bis 7420 m und 1981, Amerikaner 1983 und 1986, alle nur in der Himalayan Database gesehen), Westgrat bis 6700 m (Japaner 1971), Nordwand und Nordwestgrat (Lafaille 2004, Himalayan Database), Nordwestwand, Makalu Sattel und Südgrat (Franzosen 1978), Westseite des Südgrats (Briten 1980), Ostgrat über den Makalu La (Tschechen 2026), Südostgrat (2001 und 2009), Westwand (Versuche bis 1989, Anderson und Prezelj 2008, BMC), Nordwand der Neuseeländer unter Hillary im Frühjahr 1954 (kein Gipfel, nach Explorersweb Rückzug bei 7000 m), Westwand und Südgrat der Franzosen 1983 bis 1985. Die Datei daten/routen.json führt für den Kangchungtse zwei Einträge; Jahre und Namen darin stimmen nicht mit den Quellen überein (siehe die Hinweise unter offen).",
  "routen": [
   {
    "id": "ROUTE_KANGCHUNGTSE_NORTHWEST_RIDGE_MAKALU_LA_ROUTE",
@@ -960,6 +1026,211 @@
     "Abruf https://himalayanclub.org/hj/47/4/chaos/",
     "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%2017-23%20Saunders%20Makalu.pdf",
     "Treffer https://services.thebmc.co.uk/anderson-and-prezelj-climb-makalu-ii-west-face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KANGCHUNGTSE_NORTHWEST_RIDGE_1976",
+   "name": "Nordwestgrat (Japaner 1976, zweite Besteigung des Kangchungtse): Lager am oberen Barun Gletscher, Felsplatten auf 7400 m, Gipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Satoshi Nara und Lhakpa Norbu Sherpa am 13. Oktober 1976, Expedition des Seppyo Alpine Club unter Shuji Yasukawa (Himalayan Database)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; rund 200 m schwierige Felsplatten auf etwa 7400 m, rund 200 m Fixseil",
+   "grad_uiaa": "Fels 5, Eis 3 (geschätzt, es ist kein Grad belegt)",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager der Japaner 1976 am oberen Barun Gletscher",
+     "lat": 27.86056,
+     "lon": 87.05278,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 der Japaner 1976",
+     "lat": 27.87556,
+     "lon": 87.04278,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 der Japaner 1976",
+     "lat": 27.90028,
+     "lon": 87.04417,
+     "z": 5920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 der Japaner 1976",
+     "lat": 27.91361,
+     "lon": 87.06333,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 der Japaner 1976",
+     "lat": 27.91694,
+     "lon": 87.075,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsplatten (höchster Punkt von Kaneko und Yoshioka am 12. Oktober 1976)",
+     "lat": 27.9175,
+     "lon": 87.07667,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kangchungtse",
+     "lat": 27.91509,
+     "lon": 87.07857,
+     "z": 7678,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Basislager auf dem oberen Barun Gletscher (Anreise von Dharan über den Shipton La) zum Lager 1, bezogen am 11. September; das Gelände ist nirgends beschrieben, als Gletscher geschätzt",
+     "von_z": 5040,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+    },
+    {
+     "name": "Zum Lager 2, bezogen am 17. September; Gelände nicht beschrieben, als Gletscher mit Spalten geschätzt",
+     "von_z": 5400,
+     "bis_z": 5920,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+    },
+    {
+     "name": "Zum Lager 3, bezogen am 26. September; Gelände nicht beschrieben, als Firnhang geschätzt",
+     "von_z": 5920,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+    },
+    {
+     "name": "Zum Lager 4, bezogen am 10. Oktober; Gelände nicht beschrieben. Die Koreaner 1986 auf derselben Linie hatten ihr Lager 3 auf 7060 m auf dem Nordostgrat und darüber einen schmalen Grat aus gemischtem Fels und Eis mit Fels und Eishaken (Himalayan Database); Grade geschätzt",
+     "von_z": 6500,
+     "bis_z": 7200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK286302/1986"
+    },
+    {
+     "name": "Von Lager 4 am 12. Oktober bis auf etwa 7400 m (Kaneko und Yoshioka); Gelände nicht beschrieben, geschätzt",
+     "von_z": 7200,
+     "bis_z": 7400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+    },
+    {
+     "name": "Rund 200 m schwierige Felsplatten, an denen Kaneko und Yoshioka am 12. Oktober scheiterten und rund 200 m Fixseil für das Gipfelteam legten (Himalayan Database); Grad nicht genannt, die Höhengrenze 7600 m und alle Werte geschätzt",
+     "von_z": 7400,
+     "bis_z": 7600,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+    },
+    {
+     "name": "Vom Ende der Platten zum Gipfel, erreicht am 13. Oktober um 15 Uhr von Nara und Lhakpa Norbu Sherpa ohne Sauerstoff; nicht beschrieben, geschätzt",
+     "von_z": 7600,
+     "bis_z": 7678,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/MAK276301/1976",
+    "https://himalayan-database.climbing-history.org/expedition/MAK286302/1986",
+    "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/",
+    "https://himalayan-database.climbing-history.org/peak/MAK2/route/NW Ridge",
+    "https://himalayan-database.climbing-history.org/peak/MAK2",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%2017-23%20Saunders%20Makalu.pdf",
+    "https://himalayanclub.org/hj/47/4/chaos/"
+   ],
+   "offen": "Zuordnung. Diese Linie steht nicht in daten/routen.json; sie ist die zweite Besteigung des Kangchungtse überhaupt (Himalayan Database, Feld Ascent 2nd) und wird hier als echte Route des Ziels aufgenommen. Besteigung. Die Himalayan Database (MAK276301) nennt die Expedition des Seppyo Alpine Club unter Shuji Yasukawa, neun Mitglieder verzeichnet; Gipfel am 13. Oktober 1976 um 15:00 Uhr durch Satoshi Nara und den angeheuerten Lhakpa Norbu Sherpa. Basislager 3. September auf 5040 m, Lager 1 am 11. September auf 5400 m, Lager 2 am 17. September auf 5920 m, Lager 3 am 26. September auf 6500 m, Lager 4 am 10. Oktober auf 7200 m. Am 12. Oktober erreichten Minoru Kaneko und Hideki Yoshioka etwa 7400 m, scheiterten aber an rund 200 m schwierigen Felsplatten und legten dort etwa 200 m Fixseil für das Zweierteam des nächsten Tages. Sauerstoff nur zu medizinischen Zwecken, Kaneko und Nara erlitten leichte Erfrierungen an den Zehen. Himalayan Journal 35 führt die Besteigung nur in einer Tabelle (Seppyo A.C., Leiter Y. Shuji, bestiegen am 13. Oktober 1976, Höhe dort 7640 m) ohne Angaben zur Route. Die Berichte im AAJ 1977 (Seite 239), im Mountain Magazine 53 und in der Iwa to Yuki 55 habe ich nicht gelesen. Wiederholung. Die Koreaner Dong-Yeon Lee, Tae-Gyu Park und Jae-Young Shin am 9. Oktober 1986 (MAK286302, Basislager 5100 m, Lager 1 5800 m, Lager 2 6200 m, Lager 3 7060 m auf dem Nordostgrat, nach der Himalayan Database dieselbe Route wie die Japaner 1976, insgesamt 1800 m Fixseil, überwiegend über Lager 2, das Feld Fixed Rope steht dort auf 0). Die Himalayan Database nennt also zugleich die Route Nordwestgrat und ein Lager auf dem Nordostgrat; das habe ich nicht auflösen können. Der Alpine Journal 1990 und das Himalayan Journal 47 nennen die Linie nach meiner früheren Lektüre Nordgrat. Gelände. Wie die Linie im Gelände verläuft, steht in keiner gelesenen Quelle. Die Lagen sind aus dem Höhengitter geschätzt und können um mehrere Kilometer danebenliegen, die Abschnitte, Steilheiten und Grade sind geschätzt (nur die Platten auf rund 7400 m, das Fixseil und der Wegverlauf zwischen den Lagern nach den Daten sind belegt). Gesamthöhe des Gipfels 7678 m nach der Himalayan Database. Abstieg nicht beschrieben. Stufe C, weil nur die Lager, Daten und die Plattenstelle belegt sind.",
+   "gesucht": [
+    "Kangchungtse 1976 Japanese Nara Lhakpa Norbu northwest ridge first ascent Makalu II",
+    "Kangchungtse 1976 Seppyo Alpine Club Japanese expedition northwest ridge slabs 7400 m AAJ 1977 Makalu II",
+    "Kangchungtse Makalu II northwest ridge 1976 Japanese ascent Nara Lhakpa Norbu American Alpine Journal 1977 Cheney",
+    "Kangchungtse Makalu II first ascent 1954 French expedition Makalu La northwest ridge route camps",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/MAK276301/1976",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/MAK286302/1986",
+    "Abruf https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/MAK2",
+    "Treffer https://himalayan-database.climbing-history.org/peak/MAK2/route/NW Ridge"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
