@@ -1,0 +1,11953 @@
+{
+"stand": "Probe für neue Linien nach P136",
+"massiv": 6,
+"berge": {
+"Jungfrau": [
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Ost",
+"art": "Grat",
+"anteil_form": 0.5,
+"umweg": 1.33,
+"laenge_m": 822,
+"hoehenmeter": 441,
+"einstieg_z": 3689,
+"stunden": 4.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 2,
+"schwerste_fels_z": 4122,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3761,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.44,
+"spalten": 0.0,
+"wechten": 0.19
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+53095,
+53290,
+53559,
+53775,
+53857,
+53856,
+53535,
+53534,
+53245,
+52947,
+52987,
+52601,
+52395,
+52461,
+52355,
+52048
+],
+"wegpunkte": [
+{
+"z": 3689,
+"x": 27324.6,
+"y": 22687.5,
+"feld": 53095,
+"lat": 46.535,
+"lon": 7.96752
+},
+{
+"z": 3715,
+"x": 27304.0,
+"y": 22724.0,
+"feld": 53290,
+"lat": 46.53467,
+"lon": 7.96726
+},
+{
+"z": 3761,
+"x": 27293.6,
+"y": 22774.9,
+"feld": 53559,
+"lat": 46.53421,
+"lon": 7.96713
+},
+{
+"z": 3804,
+"x": 27259.4,
+"y": 22805.6,
+"feld": 53775,
+"lat": 46.53393,
+"lon": 7.96669
+},
+{
+"z": 3833,
+"x": 27232.5,
+"y": 22834.9,
+"feld": 53857,
+"lat": 46.53366,
+"lon": 7.96635
+},
+{
+"z": 3855,
+"x": 27160.7,
+"y": 22831.8,
+"feld": 53856,
+"lat": 46.53368,
+"lon": 7.96541
+},
+{
+"z": 3888,
+"x": 27105.8,
+"y": 22786.4,
+"feld": 53535,
+"lat": 46.53408,
+"lon": 7.96469
+},
+{
+"z": 3907,
+"x": 27064.9,
+"y": 22758.8,
+"feld": 53534,
+"lat": 46.53433,
+"lon": 7.96415
+},
+{
+"z": 3952,
+"x": 27028.3,
+"y": 22728.5,
+"feld": 53245,
+"lat": 46.53459,
+"lon": 7.96367
+},
+{
+"z": 4021,
+"x": 26985.5,
+"y": 22663.2,
+"feld": 52947,
+"lat": 46.53518,
+"lon": 7.9631
+},
+{
+"z": 4045,
+"x": 26977.5,
+"y": 22635.0,
+"feld": 52987,
+"lat": 46.53543,
+"lon": 7.96299
+},
+{
+"z": 4064,
+"x": 26970.3,
+"y": 22603.8,
+"feld": 52601,
+"lat": 46.53571,
+"lon": 7.96289
+},
+{
+"z": 4104,
+"x": 26957.8,
+"y": 22546.2,
+"feld": 52395,
+"lat": 46.53623,
+"lon": 7.96272
+},
+{
+"z": 4122,
+"x": 26938.8,
+"y": 22535.0,
+"feld": 52461,
+"lat": 46.53632,
+"lon": 7.96247
+},
+{
+"z": 4141,
+"x": 26932.8,
+"y": 22515.8,
+"feld": 52355,
+"lat": 46.5365,
+"lon": 7.96238
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 10.06,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.06,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Ostsüdost",
+"art": "Grat",
+"anteil_form": 0.44,
+"umweg": 1.3,
+"laenge_m": 1370,
+"hoehenmeter": 603,
+"einstieg_z": 3527,
+"stunden": 6.2,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 2,
+"schwerste_fels_z": 4122,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3565,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.32,
+"spalten": 0.0,
+"wechten": 0.12
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+54187,
+53925,
+53696,
+53741,
+53248,
+53511,
+53510,
+53509,
+53561,
+53695,
+53889,
+54022,
+53924,
+53857,
+53856,
+53535,
+53534,
+53245,
+52947,
+52987,
+52601,
+52395,
+52461,
+52355,
+52048
+],
+"wegpunkte": [
+{
+"z": 3527,
+"x": 27706.3,
+"y": 22879.7,
+"feld": 54187,
+"lat": 46.53331,
+"lon": 7.97253
+},
+{
+"z": 3565,
+"x": 27724.3,
+"y": 22832.1,
+"feld": 53925,
+"lat": 46.53374,
+"lon": 7.97276
+},
+{
+"z": 3599,
+"x": 27696.1,
+"y": 22795.7,
+"feld": 53696,
+"lat": 46.53407,
+"lon": 7.97238
+},
+{
+"z": 3646,
+"x": 27700.2,
+"y": 22722.4,
+"feld": 53248,
+"lat": 46.53473,
+"lon": 7.97243
+},
+{
+"z": 3665,
+"x": 27603.3,
+"y": 22754.4,
+"feld": 53510,
+"lat": 46.53443,
+"lon": 7.97117
+},
+{
+"z": 3724,
+"x": 27525.3,
+"y": 22763.1,
+"feld": 53561,
+"lat": 46.53434,
+"lon": 7.97015
+},
+{
+"z": 3790,
+"x": 27411.6,
+"y": 22839.6,
+"feld": 53889,
+"lat": 46.53364,
+"lon": 7.96868
+},
+{
+"z": 3809,
+"x": 27308.3,
+"y": 22844.5,
+"feld": 53924,
+"lat": 46.53358,
+"lon": 7.96734
+},
+{
+"z": 3855,
+"x": 27160.7,
+"y": 22831.8,
+"feld": 53856,
+"lat": 46.53368,
+"lon": 7.96541
+},
+{
+"z": 3907,
+"x": 27064.9,
+"y": 22758.8,
+"feld": 53534,
+"lat": 46.53433,
+"lon": 7.96415
+},
+{
+"z": 4021,
+"x": 26985.5,
+"y": 22663.2,
+"feld": 52947,
+"lat": 46.53518,
+"lon": 7.9631
+},
+{
+"z": 4064,
+"x": 26970.3,
+"y": 22603.8,
+"feld": 52601,
+"lat": 46.53571,
+"lon": 7.96289
+},
+{
+"z": 4122,
+"x": 26938.8,
+"y": 22535.0,
+"feld": 52461,
+"lat": 46.53632,
+"lon": 7.96247
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 13.59,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.04,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Nordnordost",
+"art": "Grat",
+"anteil_form": 0.62,
+"umweg": 1.42,
+"laenge_m": 1480,
+"hoehenmeter": 543,
+"einstieg_z": 3586,
+"stunden": 11.8,
+"tage": 2,
+"biwak": [
+{
+"z": 4083,
+"platz": 1
+}
+],
+"biwak_ok": true,
+"schwerste_fels": 3,
+"schwerste_fels_z": 3901,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3596,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.32,
+"spalten": 0.0,
+"wechten": 0.16
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+50053,
+50131,
+50230,
+50320,
+50288,
+50304,
+50229,
+50081,
+638648,
+638652,
+638656,
+50079,
+49766,
+50487,
+50585,
+50619,
+628717,
+628726,
+628729,
+50842,
+50898,
+51008,
+51740,
+52027,
+52048
+],
+"wegpunkte": [
+{
+"z": 3586,
+"x": 27647.5,
+"y": 21982.5,
+"feld": 50053,
+"lat": 46.54138,
+"lon": 7.97161
+},
+{
+"z": 3596,
+"x": 27642.0,
+"y": 22000.0,
+"feld": 50131,
+"lat": 46.54122,
+"lon": 7.97154
+},
+{
+"z": 3620,
+"x": 27650.9,
+"y": 22043.0,
+"feld": 50230,
+"lat": 46.54084,
+"lon": 7.97167
+},
+{
+"z": 3745,
+"x": 27555.9,
+"y": 22046.4,
+"feld": 50288,
+"lat": 46.54079,
+"lon": 7.97043
+},
+{
+"z": 3832,
+"x": 27486.5,
+"y": 22032.3,
+"feld": 50229,
+"lat": 46.54091,
+"lon": 7.96952
+},
+{
+"z": 3868,
+"x": 27441.2,
+"y": 21997.3,
+"feld": 638648,
+"lat": 46.54122,
+"lon": 7.96892
+},
+{
+"z": 3901,
+"x": 27426.1,
+"y": 22002.9,
+"feld": 638652,
+"lat": 46.54117,
+"lon": 7.96873
+},
+{
+"z": 3923,
+"x": 27400.9,
+"y": 21991.0,
+"feld": 638656,
+"lat": 46.54127,
+"lon": 7.9684
+},
+{
+"z": 3972,
+"x": 27314.1,
+"y": 21989.8,
+"feld": 49766,
+"lat": 46.54127,
+"lon": 7.96727
+},
+{
+"z": 3962,
+"x": 27169.8,
+"y": 22115.2,
+"feld": 50585,
+"lat": 46.54013,
+"lon": 7.96541
+},
+{
+"z": 4016,
+"x": 27100.0,
+"y": 22109.4,
+"feld": 628717,
+"lat": 46.54017,
+"lon": 7.96449
+},
+{
+"z": 4060,
+"x": 27054.4,
+"y": 22126.3,
+"feld": 628729,
+"lat": 46.54002,
+"lon": 7.9639
+},
+{
+"z": 4055,
+"x": 26935.2,
+"y": 22171.0,
+"feld": 50898,
+"lat": 46.5396,
+"lon": 7.96236
+},
+{
+"z": 4083,
+"x": 26901.8,
+"y": 22421.1,
+"feld": 51740,
+"lat": 46.53735,
+"lon": 7.96196
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 18.73,
+"echte_route": null,
+"naechste_echte": {
+"name": "Rottalsattel und Südostgrat (Normalweg)",
+"gleiche_felder": 0.56,
+"anteil_der_echten": 0.27
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Ostnordost",
+"art": "Grat",
+"anteil_form": 0.71,
+"umweg": 1.96,
+"laenge_m": 1274,
+"hoehenmeter": 517,
+"einstieg_z": 3613,
+"stunden": 11.0,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 2,
+"schwerste_fels_z": 4108,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3645,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.04,
+"lawinen": 0.7,
+"spalten": 0.0,
+"wechten": 0.09
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+52162,
+52028,
+51914,
+51741,
+51661,
+51389,
+51155,
+50961,
+50755,
+50692,
+638292,
+50754,
+50984,
+51041,
+51154,
+51345,
+628441,
+628469,
+51344,
+51343,
+51284,
+52027,
+52048
+],
+"wegpunkte": [
+{
+"z": 3613,
+"x": 27318.5,
+"y": 22482.4,
+"feld": 52162,
+"lat": 46.53684,
+"lon": 7.96741
+},
+{
+"z": 3645,
+"x": 27290.0,
+"y": 22441.5,
+"feld": 52028,
+"lat": 46.53721,
+"lon": 7.96703
+},
+{
+"z": 3653,
+"x": 27301.0,
+"y": 22412.0,
+"feld": 51914,
+"lat": 46.53747,
+"lon": 7.96717
+},
+{
+"z": 3709,
+"x": 27236.2,
+"y": 22356.7,
+"feld": 51661,
+"lat": 46.53796,
+"lon": 7.96631
+},
+{
+"z": 3772,
+"x": 27241.9,
+"y": 22238.9,
+"feld": 51155,
+"lat": 46.53902,
+"lon": 7.96637
+},
+{
+"z": 3843,
+"x": 27258.4,
+"y": 22144.4,
+"feld": 50755,
+"lat": 46.53988,
+"lon": 7.96657
+},
+{
+"z": 3905,
+"x": 27227.4,
+"y": 22113.5,
+"feld": 638292,
+"lat": 46.54015,
+"lon": 7.96616
+},
+{
+"z": 3885,
+"x": 27191.9,
+"y": 22184.1,
+"feld": 50984,
+"lat": 46.53951,
+"lon": 7.96571
+},
+{
+"z": 3861,
+"x": 27164.7,
+"y": 22238.0,
+"feld": 51154,
+"lat": 46.53902,
+"lon": 7.96536
+},
+{
+"z": 3868,
+"x": 27092.5,
+"y": 22313.5,
+"feld": 628441,
+"lat": 46.53834,
+"lon": 7.96443
+},
+{
+"z": 3962,
+"x": 27037.0,
+"y": 22301.0,
+"feld": 51344,
+"lat": 46.53844,
+"lon": 7.96371
+},
+{
+"z": 4064,
+"x": 26959.4,
+"y": 22327.1,
+"feld": 51284,
+"lat": 46.5382,
+"lon": 7.9627
+},
+{
+"z": 4108,
+"x": 26939.5,
+"y": 22434.5,
+"feld": 52027,
+"lat": 46.53723,
+"lon": 7.96246
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 24.62,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.48,
+"anteil_der_echten": 0.15
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Solider Alpinist",
+"koennen_fels": 5,
+"koennen_eis": 4,
+"wissen": 3,
+"charakter": "normal",
+"richtung": "Südsüdost",
+"art": "Grat",
+"anteil_form": 0.68,
+"umweg": 1.22,
+"laenge_m": 1293,
+"hoehenmeter": 417,
+"einstieg_z": 3713,
+"stunden": 7.0,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3782,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3736,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.42,
+"spalten": 0.0,
+"wechten": 0.27
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+56762,
+56735,
+56532,
+56470,
+56379,
+56165,
+56024,
+55965,
+55727,
+55529,
+54935,
+54850,
+54604,
+54262,
+54280,
+53856,
+53535,
+53534,
+53245,
+52947,
+52987,
+52601,
+52395,
+52461,
+52355,
+52048
+],
+"wegpunkte": [
+{
+"z": 3713,
+"x": 27409.2,
+"y": 23355.8,
+"feld": 56762,
+"lat": 46.52899,
+"lon": 7.96874
+},
+{
+"z": 3736,
+"x": 27389.7,
+"y": 23323.2,
+"feld": 56532,
+"lat": 46.52929,
+"lon": 7.96848
+},
+{
+"z": 3782,
+"x": 27356.3,
+"y": 23300.7,
+"feld": 56379,
+"lat": 46.52948,
+"lon": 7.96804
+},
+{
+"z": 3839,
+"x": 27321.7,
+"y": 23239.4,
+"feld": 56024,
+"lat": 46.53003,
+"lon": 7.96758
+},
+{
+"z": 3929,
+"x": 27256.0,
+"y": 23190.9,
+"feld": 55727,
+"lat": 46.53046,
+"lon": 7.96671
+},
+{
+"z": 3959,
+"x": 27280.3,
+"y": 23052.4,
+"feld": 54935,
+"lat": 46.53171,
+"lon": 7.96701
+},
+{
+"z": 3940,
+"x": 27258.9,
+"y": 22963.1,
+"feld": 54604,
+"lat": 46.53251,
+"lon": 7.96671
+},
+{
+"z": 3873,
+"x": 27162.9,
+"y": 22881.4,
+"feld": 54280,
+"lat": 46.53323,
+"lon": 7.96545
+},
+{
+"z": 3888,
+"x": 27105.8,
+"y": 22786.4,
+"feld": 53535,
+"lat": 46.53408,
+"lon": 7.96469
+},
+{
+"z": 3952,
+"x": 27028.3,
+"y": 22728.5,
+"feld": 53245,
+"lat": 46.53459,
+"lon": 7.96367
+},
+{
+"z": 4045,
+"x": 26977.5,
+"y": 22635.0,
+"feld": 52987,
+"lat": 46.53543,
+"lon": 7.96299
+},
+{
+"z": 4104,
+"x": 26957.8,
+"y": 22546.2,
+"feld": 52395,
+"lat": 46.53623,
+"lon": 7.96272
+},
+{
+"z": 4141,
+"x": 26932.8,
+"y": 22515.8,
+"feld": 52355,
+"lat": 46.5365,
+"lon": 7.96238
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 9.36,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.04,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Solider Alpinist",
+"koennen_fels": 5,
+"koennen_eis": 4,
+"wissen": 3,
+"charakter": "normal",
+"richtung": "Ostnordost",
+"art": "Grat",
+"anteil_form": 0.5,
+"umweg": 1.39,
+"laenge_m": 901,
+"hoehenmeter": 517,
+"einstieg_z": 3613,
+"stunden": 6.3,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 2,
+"schwerste_fels_z": 4108,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3780,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.07,
+"lawinen": 0.79,
+"spalten": 0.0,
+"wechten": 0.14
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+52162,
+52028,
+51835,
+51756,
+51640,
+51683,
+51615,
+628441,
+628469,
+51344,
+51343,
+51284,
+52027,
+52048
+],
+"wegpunkte": [
+{
+"z": 3613,
+"x": 27318.5,
+"y": 22482.4,
+"feld": 52162,
+"lat": 46.53684,
+"lon": 7.96741
+},
+{
+"z": 3645,
+"x": 27290.0,
+"y": 22441.5,
+"feld": 52028,
+"lat": 46.53721,
+"lon": 7.96703
+},
+{
+"z": 3687,
+"x": 27246.1,
+"y": 22412.8,
+"feld": 51835,
+"lat": 46.53746,
+"lon": 7.96645
+},
+{
+"z": 3720,
+"x": 27195.7,
+"y": 22393.3,
+"feld": 51756,
+"lat": 46.53763,
+"lon": 7.96579
+},
+{
+"z": 3745,
+"x": 27171.3,
+"y": 22353.4,
+"feld": 51640,
+"lat": 46.53799,
+"lon": 7.96547
+},
+{
+"z": 3780,
+"x": 27135.8,
+"y": 22380.6,
+"feld": 51683,
+"lat": 46.53774,
+"lon": 7.96501
+},
+{
+"z": 3816,
+"x": 27118.9,
+"y": 22344.5,
+"feld": 51615,
+"lat": 46.53806,
+"lon": 7.96478
+},
+{
+"z": 3868,
+"x": 27092.5,
+"y": 22313.5,
+"feld": 628441,
+"lat": 46.53834,
+"lon": 7.96443
+},
+{
+"z": 3904,
+"x": 27075.4,
+"y": 22335.1,
+"feld": 628469,
+"lat": 46.53814,
+"lon": 7.96421
+},
+{
+"z": 3962,
+"x": 27037.0,
+"y": 22301.0,
+"feld": 51344,
+"lat": 46.53844,
+"lon": 7.96371
+},
+{
+"z": 4026,
+"x": 26979.7,
+"y": 22272.8,
+"feld": 51343,
+"lat": 46.53869,
+"lon": 7.96295
+},
+{
+"z": 4064,
+"x": 26959.4,
+"y": 22327.1,
+"feld": 51284,
+"lat": 46.5382,
+"lon": 7.9627
+},
+{
+"z": 4108,
+"x": 26939.5,
+"y": 22434.5,
+"feld": 52027,
+"lat": 46.53723,
+"lon": 7.96246
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 10.43,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.29,
+"anteil_der_echten": 0.05
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ostnordost",
+"art": "Grat",
+"anteil_form": 0.47,
+"umweg": 1.3,
+"laenge_m": 942,
+"hoehenmeter": 531,
+"einstieg_z": 3598,
+"stunden": 5.1,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 3,
+"schwerste_fels_z": 4124,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3791,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.71,
+"spalten": 0.0,
+"wechten": 0.12
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+51536,
+51519,
+51580,
+51444,
+51389,
+51286,
+638277,
+638285,
+51345,
+628441,
+628469,
+51344,
+51343,
+51284,
+51740,
+52182,
+52048
+],
+"wegpunkte": [
+{
+"z": 3598,
+"x": 27382.1,
+"y": 22329.3,
+"feld": 51536,
+"lat": 46.53823,
+"lon": 7.96821
+},
+{
+"z": 3640,
+"x": 27327.9,
+"y": 22319.7,
+"feld": 51519,
+"lat": 46.53831,
+"lon": 7.9675
+},
+{
+"z": 3676,
+"x": 27284.4,
+"y": 22337.8,
+"feld": 51580,
+"lat": 46.53814,
+"lon": 7.96694
+},
+{
+"z": 3704,
+"x": 27275.1,
+"y": 22307.5,
+"feld": 51444,
+"lat": 46.53841,
+"lon": 7.96681
+},
+{
+"z": 3731,
+"x": 27238.9,
+"y": 22300.6,
+"feld": 51389,
+"lat": 46.53847,
+"lon": 7.96634
+},
+{
+"z": 3763,
+"x": 27208.5,
+"y": 22276.3,
+"feld": 51286,
+"lat": 46.53868,
+"lon": 7.96594
+},
+{
+"z": 3791,
+"x": 27168.7,
+"y": 22287.5,
+"feld": 638277,
+"lat": 46.53858,
+"lon": 7.96542
+},
+{
+"z": 3832,
+"x": 27150.9,
+"y": 22281.2,
+"feld": 638285,
+"lat": 46.53863,
+"lon": 7.96519
+},
+{
+"z": 3851,
+"x": 27123.8,
+"y": 22291.0,
+"feld": 51345,
+"lat": 46.53854,
+"lon": 7.96484
+},
+{
+"z": 3868,
+"x": 27092.5,
+"y": 22313.5,
+"feld": 628441,
+"lat": 46.53834,
+"lon": 7.96443
+},
+{
+"z": 3904,
+"x": 27075.4,
+"y": 22335.1,
+"feld": 628469,
+"lat": 46.53814,
+"lon": 7.96421
+},
+{
+"z": 3962,
+"x": 27037.0,
+"y": 22301.0,
+"feld": 51344,
+"lat": 46.53844,
+"lon": 7.96371
+},
+{
+"z": 4026,
+"x": 26979.7,
+"y": 22272.8,
+"feld": 51343,
+"lat": 46.53869,
+"lon": 7.96295
+},
+{
+"z": 4064,
+"x": 26959.4,
+"y": 22327.1,
+"feld": 51284,
+"lat": 46.5382,
+"lon": 7.9627
+},
+{
+"z": 4083,
+"x": 26901.8,
+"y": 22421.1,
+"feld": 51740,
+"lat": 46.53735,
+"lon": 7.96196
+},
+{
+"z": 4124,
+"x": 26924.8,
+"y": 22474.2,
+"feld": 52182,
+"lat": 46.53687,
+"lon": 7.96227
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 9.25,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.29,
+"anteil_der_echten": 0.07
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ost",
+"art": "Grat",
+"anteil_form": 0.67,
+"umweg": 1.49,
+"laenge_m": 919,
+"hoehenmeter": 441,
+"einstieg_z": 3689,
+"stunden": 3.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 3,
+"schwerste_fels_z": 4135,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3942,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.5,
+"spalten": 0.0,
+"wechten": 0.22
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+53095,
+53290,
+53560,
+53588,
+53924,
+53857,
+53856,
+53535,
+53370,
+53369,
+53245,
+52947,
+52987,
+52601,
+52395,
+52413,
+52355,
+52048
+],
+"wegpunkte": [
+{
+"z": 3689,
+"x": 27324.6,
+"y": 22687.5,
+"feld": 53095,
+"lat": 46.535,
+"lon": 7.96752
+},
+{
+"z": 3715,
+"x": 27304.0,
+"y": 22724.0,
+"feld": 53290,
+"lat": 46.53467,
+"lon": 7.96726
+},
+{
+"z": 3740,
+"x": 27346.2,
+"y": 22751.2,
+"feld": 53560,
+"lat": 46.53443,
+"lon": 7.96781
+},
+{
+"z": 3768,
+"x": 27347.1,
+"y": 22793.1,
+"feld": 53588,
+"lat": 46.53405,
+"lon": 7.96783
+},
+{
+"z": 3809,
+"x": 27308.3,
+"y": 22844.5,
+"feld": 53924,
+"lat": 46.53358,
+"lon": 7.96734
+},
+{
+"z": 3833,
+"x": 27232.5,
+"y": 22834.9,
+"feld": 53857,
+"lat": 46.53366,
+"lon": 7.96635
+},
+{
+"z": 3855,
+"x": 27160.7,
+"y": 22831.8,
+"feld": 53856,
+"lat": 46.53368,
+"lon": 7.96541
+},
+{
+"z": 3888,
+"x": 27105.8,
+"y": 22786.4,
+"feld": 53535,
+"lat": 46.53408,
+"lon": 7.96469
+},
+{
+"z": 3919,
+"x": 27084.4,
+"y": 22734.7,
+"feld": 53370,
+"lat": 46.53454,
+"lon": 7.9644
+},
+{
+"z": 3942,
+"x": 27052.7,
+"y": 22723.2,
+"feld": 53369,
+"lat": 46.53464,
+"lon": 7.96398
+},
+{
+"z": 3952,
+"x": 27028.3,
+"y": 22728.5,
+"feld": 53245,
+"lat": 46.53459,
+"lon": 7.96367
+},
+{
+"z": 4021,
+"x": 26985.5,
+"y": 22663.2,
+"feld": 52947,
+"lat": 46.53518,
+"lon": 7.9631
+},
+{
+"z": 4045,
+"x": 26977.5,
+"y": 22635.0,
+"feld": 52987,
+"lat": 46.53543,
+"lon": 7.96299
+},
+{
+"z": 4064,
+"x": 26970.3,
+"y": 22603.8,
+"feld": 52601,
+"lat": 46.53571,
+"lon": 7.96289
+},
+{
+"z": 4104,
+"x": 26957.8,
+"y": 22546.2,
+"feld": 52395,
+"lat": 46.53623,
+"lon": 7.96272
+},
+{
+"z": 4135,
+"x": 26945.0,
+"y": 22517.5,
+"feld": 52413,
+"lat": 46.53648,
+"lon": 7.96254
+},
+{
+"z": 4141,
+"x": 26932.8,
+"y": 22515.8,
+"feld": 52355,
+"lat": 46.5365,
+"lon": 7.96238
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 6.57,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.06,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Nordnordost",
+"art": "Grat",
+"anteil_form": 0.78,
+"umweg": 1.28,
+"laenge_m": 1592,
+"hoehenmeter": 589,
+"einstieg_z": 3541,
+"stunden": 10.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 6,
+"schwerste_fels_z": 3949,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3628,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.22,
+"spalten": 0.0,
+"wechten": 0.11
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+48607,
+48909,
+48887,
+48813,
+49016,
+636677,
+49148,
+49411,
+49494,
+49699,
+638651,
+638655,
+638658,
+49766,
+50487,
+50518,
+628706,
+628705,
+628717,
+628726,
+628729,
+50842,
+50898,
+51008,
+51740,
+52182,
+52048
+],
+"wegpunkte": [
+{
+"z": 3541,
+"x": 27688.7,
+"y": 21725.6,
+"feld": 48607,
+"lat": 46.5437,
+"lon": 7.97211
+},
+{
+"z": 3628,
+"x": 27566.6,
+"y": 21756.4,
+"feld": 48887,
+"lat": 46.5434,
+"lon": 7.97052
+},
+{
+"z": 3689,
+"x": 27521.3,
+"y": 21786.3,
+"feld": 49016,
+"lat": 46.54313,
+"lon": 7.96993
+},
+{
+"z": 3755,
+"x": 27481.9,
+"y": 21824.0,
+"feld": 49148,
+"lat": 46.54279,
+"lon": 7.96943
+},
+{
+"z": 3821,
+"x": 27441.7,
+"y": 21881.5,
+"feld": 49494,
+"lat": 46.54226,
+"lon": 7.96891
+},
+{
+"z": 3884,
+"x": 27398.6,
+"y": 21930.3,
+"feld": 638651,
+"lat": 46.54182,
+"lon": 7.96836
+},
+{
+"z": 3949,
+"x": 27378.8,
+"y": 21929.5,
+"feld": 638658,
+"lat": 46.54182,
+"lon": 7.9681
+},
+{
+"z": 3943,
+"x": 27206.4,
+"y": 22101.9,
+"feld": 50487,
+"lat": 46.54025,
+"lon": 7.96588
+},
+{
+"z": 3985,
+"x": 27148.5,
+"y": 22088.1,
+"feld": 628706,
+"lat": 46.54037,
+"lon": 7.96512
+},
+{
+"z": 4016,
+"x": 27100.0,
+"y": 22109.4,
+"feld": 628717,
+"lat": 46.54017,
+"lon": 7.96449
+},
+{
+"z": 4060,
+"x": 27054.4,
+"y": 22126.3,
+"feld": 628729,
+"lat": 46.54002,
+"lon": 7.9639
+},
+{
+"z": 4055,
+"x": 26935.2,
+"y": 22171.0,
+"feld": 50898,
+"lat": 46.5396,
+"lon": 7.96236
+},
+{
+"z": 4083,
+"x": 26901.8,
+"y": 22421.1,
+"feld": 51740,
+"lat": 46.53735,
+"lon": 7.96196
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 10.59,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.48,
+"anteil_der_echten": 0.17
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Südsüdost",
+"art": "Wand",
+"anteil_form": 0.27,
+"umweg": 1.68,
+"laenge_m": 2588,
+"hoehenmeter": 452,
+"einstieg_z": 3678,
+"stunden": 27.8,
+"tage": 3,
+"biwak": [
+{
+"z": 3415,
+"platz": 1
+},
+{
+"z": 3749,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 7,
+"schwerste_fels_z": 3609,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3641,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.02,
+"lawinen": 0.42,
+"spalten": 0.0,
+"wechten": 0.07
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+59320,
+59428,
+628379,
+628355,
+628345,
+628335,
+59082,
+59177,
+59080,
+58918,
+644491,
+58441,
+628330,
+58119,
+642917,
+642916,
+642915,
+642913,
+641286,
+641284,
+623049,
+623038,
+623042,
+57108,
+56943,
+56761,
+56595,
+623031,
+623039,
+623051,
+623062,
+623070,
+623090,
+623116,
+623140,
+623156,
+623169,
+623176,
+623192,
+623199,
+623207,
+623206,
+55422,
+54774,
+54813,
+54640,
+54364,
+54280,
+53856,
+53535,
+53370,
+53369,
+53245,
+52947,
+52987,
+52601,
+52395,
+52413,
+52355,
+52048
+],
+"wegpunkte": [
+{
+"z": 3678,
+"x": 27541.2,
+"y": 23846.2,
+"feld": 59320,
+"lat": 46.5246,
+"lon": 7.97054
+},
+{
+"z": 3641,
+"x": 27555.7,
+"y": 23884.5,
+"feld": 59428,
+"lat": 46.52425,
+"lon": 7.97074
+},
+{
+"z": 3609,
+"x": 27525.2,
+"y": 23880.1,
+"feld": 628379,
+"lat": 46.52429,
+"lon": 7.97034
+},
+{
+"z": 3487,
+"x": 27447.7,
+"y": 23830.1,
+"feld": 59082,
+"lat": 46.52473,
+"lon": 7.96932
+},
+{
+"z": 3475,
+"x": 27249.7,
+"y": 23680.5,
+"feld": 628330,
+"lat": 46.52605,
+"lon": 7.96672
+},
+{
+"z": 3468,
+"x": 27231.9,
+"y": 23509.5,
+"feld": 641286,
+"lat": 46.52759,
+"lon": 7.96645
+},
+{
+"z": 3414,
+"x": 27095.9,
+"y": 23414.1,
+"feld": 56943,
+"lat": 46.52843,
+"lon": 7.96466
+},
+{
+"z": 3484,
+"x": 27047.7,
+"y": 23288.5,
+"feld": 623062,
+"lat": 46.52956,
+"lon": 7.96401
+},
+{
+"z": 3652,
+"x": 27047.7,
+"y": 23239.2,
+"feld": 623169,
+"lat": 46.53,
+"lon": 7.96401
+},
+{
+"z": 3790,
+"x": 27059.5,
+"y": 23117.9,
+"feld": 55422,
+"lat": 46.53109,
+"lon": 7.96414
+},
+{
+"z": 3855,
+"x": 27160.7,
+"y": 22831.8,
+"feld": 53856,
+"lat": 46.53368,
+"lon": 7.96541
+},
+{
+"z": 4045,
+"x": 26977.5,
+"y": 22635.0,
+"feld": 52987,
+"lat": 46.53543,
+"lon": 7.96299
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 28.9,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.02,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": false,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Ost",
+"art": "Grat",
+"anteil_form": 0.5,
+"umweg": 1.37,
+"laenge_m": 777,
+"hoehenmeter": 425,
+"einstieg_z": 3705,
+"stunden": 3.9,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 2,
+"schwerste_fels_z": 4130,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3766,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.57,
+"spalten": 0.0,
+"wechten": 0.14
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+53066,
+53094,
+53247,
+53371,
+53587,
+53856,
+53535,
+53370,
+53369,
+53245,
+52947,
+52601,
+52395,
+52048
+],
+"wegpunkte": [
+{
+"z": 3705,
+"x": 27263.2,
+"y": 22679.7,
+"feld": 53066,
+"lat": 46.53506,
+"lon": 7.96672
+},
+{
+"z": 3746,
+"x": 27224.2,
+"y": 22678.4,
+"feld": 53094,
+"lat": 46.53507,
+"lon": 7.96621
+},
+{
+"z": 3766,
+"x": 27226.4,
+"y": 22707.0,
+"feld": 53247,
+"lat": 46.53481,
+"lon": 7.96625
+},
+{
+"z": 3813,
+"x": 27200.9,
+"y": 22737.8,
+"feld": 53371,
+"lat": 46.53453,
+"lon": 7.96592
+},
+{
+"z": 3836,
+"x": 27187.1,
+"y": 22785.7,
+"feld": 53587,
+"lat": 46.5341,
+"lon": 7.96575
+},
+{
+"z": 3855,
+"x": 27160.7,
+"y": 22831.8,
+"feld": 53856,
+"lat": 46.53368,
+"lon": 7.96541
+},
+{
+"z": 3888,
+"x": 27105.8,
+"y": 22786.4,
+"feld": 53535,
+"lat": 46.53408,
+"lon": 7.96469
+},
+{
+"z": 3919,
+"x": 27084.4,
+"y": 22734.7,
+"feld": 53370,
+"lat": 46.53454,
+"lon": 7.9644
+},
+{
+"z": 3942,
+"x": 27052.7,
+"y": 22723.2,
+"feld": 53369,
+"lat": 46.53464,
+"lon": 7.96398
+},
+{
+"z": 3952,
+"x": 27028.3,
+"y": 22728.5,
+"feld": 53245,
+"lat": 46.53459,
+"lon": 7.96367
+},
+{
+"z": 4021,
+"x": 26985.5,
+"y": 22663.2,
+"feld": 52947,
+"lat": 46.53518,
+"lon": 7.9631
+},
+{
+"z": 4064,
+"x": 26970.3,
+"y": 22603.8,
+"feld": 52601,
+"lat": 46.53571,
+"lon": 7.96289
+},
+{
+"z": 4104,
+"x": 26957.8,
+"y": 22546.2,
+"feld": 52395,
+"lat": 46.53623,
+"lon": 7.96272
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 2.47,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.07,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Ostnordost",
+"art": "Wand",
+"anteil_form": 0.38,
+"umweg": 1.07,
+"laenge_m": 603,
+"hoehenmeter": 425,
+"einstieg_z": 3705,
+"stunden": 5.5,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 5,
+"schwerste_fels_z": 3831,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3791,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.86,
+"spalten": 0.0,
+"wechten": 0.21
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+53066,
+53094,
+628417,
+628431,
+628449,
+628462,
+52988,
+52902,
+52901,
+52900,
+52865,
+52601,
+52395,
+52048
+],
+"wegpunkte": [
+{
+"z": 3705,
+"x": 27263.2,
+"y": 22679.7,
+"feld": 53066,
+"lat": 46.53506,
+"lon": 7.96672
+},
+{
+"z": 3746,
+"x": 27224.2,
+"y": 22678.4,
+"feld": 53094,
+"lat": 46.53507,
+"lon": 7.96621
+},
+{
+"z": 3791,
+"x": 27189.8,
+"y": 22665.8,
+"feld": 628417,
+"lat": 46.53518,
+"lon": 7.96576
+},
+{
+"z": 3831,
+"x": 27173.3,
+"y": 22668.0,
+"feld": 628431,
+"lat": 46.53516,
+"lon": 7.96555
+},
+{
+"z": 3868,
+"x": 27150.0,
+"y": 22654.6,
+"feld": 628449,
+"lat": 46.53527,
+"lon": 7.96524
+},
+{
+"z": 3895,
+"x": 27134.3,
+"y": 22651.9,
+"feld": 628462,
+"lat": 46.5353,
+"lon": 7.96503
+},
+{
+"z": 3934,
+"x": 27098.1,
+"y": 22652.2,
+"feld": 52988,
+"lat": 46.53529,
+"lon": 7.96456
+},
+{
+"z": 3973,
+"x": 27069.4,
+"y": 22640.6,
+"feld": 52902,
+"lat": 46.53539,
+"lon": 7.96419
+},
+{
+"z": 3994,
+"x": 27051.5,
+"y": 22630.4,
+"feld": 52901,
+"lat": 46.53548,
+"lon": 7.96395
+},
+{
+"z": 4017,
+"x": 27021.1,
+"y": 22630.2,
+"feld": 52900,
+"lat": 46.53548,
+"lon": 7.96356
+},
+{
+"z": 4038,
+"x": 27003.1,
+"y": 22620.0,
+"feld": 52865,
+"lat": 46.53557,
+"lon": 7.96332
+},
+{
+"z": 4064,
+"x": 26970.3,
+"y": 22603.8,
+"feld": 52601,
+"lat": 46.53571,
+"lon": 7.96289
+},
+{
+"z": 4104,
+"x": 26957.8,
+"y": 22546.2,
+"feld": 52395,
+"lat": 46.53623,
+"lon": 7.96272
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 3.0,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.07,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Ostsüdost",
+"art": "Grat",
+"anteil_form": 0.43,
+"umweg": 1.17,
+"laenge_m": 1226,
+"hoehenmeter": 603,
+"einstieg_z": 3527,
+"stunden": 4.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 2,
+"schwerste_fels_z": 4130,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3596,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.71,
+"spalten": 0.0,
+"wechten": 0.1
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+54187,
+54023,
+53976,
+53975,
+53739,
+53776,
+53616,
+53695,
+53889,
+54022,
+53924,
+53857,
+53856,
+53535,
+53370,
+53369,
+53245,
+52947,
+52601,
+52395,
+52048
+],
+"wegpunkte": [
+{
+"z": 3527,
+"x": 27706.3,
+"y": 22879.7,
+"feld": 54187,
+"lat": 46.53331,
+"lon": 7.97253
+},
+{
+"z": 3569,
+"x": 27651.4,
+"y": 22840.1,
+"feld": 53976,
+"lat": 46.53366,
+"lon": 7.97181
+},
+{
+"z": 3596,
+"x": 27612.7,
+"y": 22840.4,
+"feld": 53975,
+"lat": 46.53366,
+"lon": 7.9713
+},
+{
+"z": 3635,
+"x": 27604.2,
+"y": 22802.4,
+"feld": 53739,
+"lat": 46.534,
+"lon": 7.97119
+},
+{
+"z": 3707,
+"x": 27538.7,
+"y": 22802.1,
+"feld": 53616,
+"lat": 46.53399,
+"lon": 7.97033
+},
+{
+"z": 3790,
+"x": 27411.6,
+"y": 22839.6,
+"feld": 53889,
+"lat": 46.53364,
+"lon": 7.96868
+},
+{
+"z": 3809,
+"x": 27308.3,
+"y": 22844.5,
+"feld": 53924,
+"lat": 46.53358,
+"lon": 7.96734
+},
+{
+"z": 3855,
+"x": 27160.7,
+"y": 22831.8,
+"feld": 53856,
+"lat": 46.53368,
+"lon": 7.96541
+},
+{
+"z": 3919,
+"x": 27084.4,
+"y": 22734.7,
+"feld": 53370,
+"lat": 46.53454,
+"lon": 7.9644
+},
+{
+"z": 3952,
+"x": 27028.3,
+"y": 22728.5,
+"feld": 53245,
+"lat": 46.53459,
+"lon": 7.96367
+},
+{
+"z": 4064,
+"x": 26970.3,
+"y": 22603.8,
+"feld": 52601,
+"lat": 46.53571,
+"lon": 7.96289
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 3.54,
+"echte_route": null,
+"naechste_echte": {
+"name": "Innerer Rottalgrat",
+"gleiche_felder": 0.05,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Nordnordost",
+"art": "Wand",
+"anteil_form": 0.33,
+"umweg": 1.44,
+"laenge_m": 2241,
+"hoehenmeter": 688,
+"einstieg_z": 3442,
+"stunden": 6.9,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 6,
+"schwerste_fels_z": 3912,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3785,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.69,
+"spalten": 0.25,
+"wechten": 0.08
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+48861,
+49045,
+49822,
+49921,
+50055,
+50289,
+50420,
+50738,
+50987,
+51065,
+51113,
+51156,
+51112,
+51243,
+51242,
+51481,
+51616,
+51536,
+51519,
+51580,
+51661,
+51518,
+638276,
+638280,
+51345,
+51285,
+628473,
+628483,
+51344,
+51343,
+51284,
+51614,
+51008,
+51740,
+52312,
+52048
+],
+"wegpunkte": [
+{
+"z": 3442,
+"x": 28113.4,
+"y": 21772.2,
+"feld": 48861,
+"lat": 46.54333,
+"lon": 7.97765
+},
+{
+"z": 3455,
+"x": 28045.0,
+"y": 21981.7,
+"feld": 49921,
+"lat": 46.54143,
+"lon": 7.9768
+},
+{
+"z": 3453,
+"x": 27884.3,
+"y": 22097.6,
+"feld": 50420,
+"lat": 46.54037,
+"lon": 7.97472
+},
+{
+"z": 3479,
+"x": 27761.7,
+"y": 22207.8,
+"feld": 51065,
+"lat": 46.53937,
+"lon": 7.97314
+},
+{
+"z": 3503,
+"x": 27708.9,
+"y": 22232.2,
+"feld": 51112,
+"lat": 46.53914,
+"lon": 7.97246
+},
+{
+"z": 3540,
+"x": 27565.4,
+"y": 22388.1,
+"feld": 51481,
+"lat": 46.53772,
+"lon": 7.97061
+},
+{
+"z": 3640,
+"x": 27327.9,
+"y": 22319.7,
+"feld": 51519,
+"lat": 46.53831,
+"lon": 7.9675
+},
+{
+"z": 3747,
+"x": 27190.8,
+"y": 22316.7,
+"feld": 51518,
+"lat": 46.53832,
+"lon": 7.96571
+},
+{
+"z": 3785,
+"x": 27150.5,
+"y": 22318.1,
+"feld": 638276,
+"lat": 46.5383,
+"lon": 7.96519
+},
+{
+"z": 3851,
+"x": 27123.8,
+"y": 22291.0,
+"feld": 51345,
+"lat": 46.53854,
+"lon": 7.96484
+},
+{
+"z": 3912,
+"x": 27105.3,
+"y": 22251.7,
+"feld": 628473,
+"lat": 46.53889,
+"lon": 7.96459
+},
+{
+"z": 3933,
+"x": 27079.0,
+"y": 22275.0,
+"feld": 628483,
+"lat": 46.53868,
+"lon": 7.96425
+},
+{
+"z": 4064,
+"x": 26959.4,
+"y": 22327.1,
+"feld": 51284,
+"lat": 46.5382,
+"lon": 7.9627
+},
+{
+"z": 4083,
+"x": 26901.8,
+"y": 22421.1,
+"feld": 51740,
+"lat": 46.53735,
+"lon": 7.96196
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 4.71,
+"echte_route": null,
+"naechste_echte": {
+"name": "Rottalsattel und Südostgrat (Normalweg)",
+"gleiche_felder": 0.11,
+"anteil_der_echten": 0.08
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": false,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Spitzenkletterer",
+"koennen_fels": 8,
+"koennen_eis": 7,
+"wissen": 2,
+"charakter": "waghalsig",
+"richtung": "Ostnordost",
+"art": "Grat",
+"anteil_form": 0.54,
+"umweg": 1.67,
+"laenge_m": 1080,
+"hoehenmeter": 517,
+"einstieg_z": 3613,
+"stunden": 3.9,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 3,
+"schwerste_fels_z": 4124,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3791,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.06,
+"lawinen": 0.67,
+"spalten": 0.0,
+"wechten": 0.17
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+52162,
+52028,
+51835,
+51661,
+51518,
+638277,
+638285,
+51345,
+628441,
+628469,
+51344,
+51343,
+51284,
+51614,
+51008,
+51740,
+52182,
+52048
+],
+"wegpunkte": [
+{
+"z": 3613,
+"x": 27318.5,
+"y": 22482.4,
+"feld": 52162,
+"lat": 46.53684,
+"lon": 7.96741
+},
+{
+"z": 3645,
+"x": 27290.0,
+"y": 22441.5,
+"feld": 52028,
+"lat": 46.53721,
+"lon": 7.96703
+},
+{
+"z": 3687,
+"x": 27246.1,
+"y": 22412.8,
+"feld": 51835,
+"lat": 46.53746,
+"lon": 7.96645
+},
+{
+"z": 3709,
+"x": 27236.2,
+"y": 22356.7,
+"feld": 51661,
+"lat": 46.53796,
+"lon": 7.96631
+},
+{
+"z": 3747,
+"x": 27190.8,
+"y": 22316.7,
+"feld": 51518,
+"lat": 46.53832,
+"lon": 7.96571
+},
+{
+"z": 3791,
+"x": 27168.7,
+"y": 22287.5,
+"feld": 638277,
+"lat": 46.53858,
+"lon": 7.96542
+},
+{
+"z": 3832,
+"x": 27150.9,
+"y": 22281.2,
+"feld": 638285,
+"lat": 46.53863,
+"lon": 7.96519
+},
+{
+"z": 3851,
+"x": 27123.8,
+"y": 22291.0,
+"feld": 51345,
+"lat": 46.53854,
+"lon": 7.96484
+},
+{
+"z": 3868,
+"x": 27092.5,
+"y": 22313.5,
+"feld": 628441,
+"lat": 46.53834,
+"lon": 7.96443
+},
+{
+"z": 3904,
+"x": 27075.4,
+"y": 22335.1,
+"feld": 628469,
+"lat": 46.53814,
+"lon": 7.96421
+},
+{
+"z": 3962,
+"x": 27037.0,
+"y": 22301.0,
+"feld": 51344,
+"lat": 46.53844,
+"lon": 7.96371
+},
+{
+"z": 4026,
+"x": 26979.7,
+"y": 22272.8,
+"feld": 51343,
+"lat": 46.53869,
+"lon": 7.96295
+},
+{
+"z": 4064,
+"x": 26959.4,
+"y": 22327.1,
+"feld": 51284,
+"lat": 46.5382,
+"lon": 7.9627
+},
+{
+"z": 4061,
+"x": 26943.8,
+"y": 22323.8,
+"feld": 51614,
+"lat": 46.53823,
+"lon": 7.96249
+},
+{
+"z": 4047,
+"x": 26895.3,
+"y": 22266.9,
+"feld": 51008,
+"lat": 46.53873,
+"lon": 7.96185
+},
+{
+"z": 4083,
+"x": 26901.8,
+"y": 22421.1,
+"feld": 51740,
+"lat": 46.53735,
+"lon": 7.96196
+},
+{
+"z": 4124,
+"x": 26924.8,
+"y": 22474.2,
+"feld": 52182,
+"lat": 46.53687,
+"lon": 7.96227
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 5.73,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.28,
+"anteil_der_echten": 0.07
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Spitzenkletterer",
+"koennen_fels": 8,
+"koennen_eis": 7,
+"wissen": 2,
+"charakter": "waghalsig",
+"richtung": "Nordnordost",
+"art": "Grat",
+"anteil_form": 0.6,
+"umweg": 1.41,
+"laenge_m": 1473,
+"hoehenmeter": 543,
+"einstieg_z": 3586,
+"stunden": 6.4,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 5,
+"schwerste_fels_z": 4037,
+"schwerste_eis": 5,
+"schwerste_eis_z": 4037,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.44,
+"spalten": 0.0,
+"wechten": 0.24
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+50053,
+50132,
+50193,
+50230,
+50320,
+50288,
+50304,
+50229,
+50228,
+50337,
+50192,
+50079,
+49766,
+50487,
+50585,
+50619,
+50733,
+50753,
+628729,
+50842,
+50898,
+51008,
+51740,
+52182,
+52048
+],
+"wegpunkte": [
+{
+"z": 3586,
+"x": 27647.5,
+"y": 21982.5,
+"feld": 50053,
+"lat": 46.54138,
+"lon": 7.97161
+},
+{
+"z": 3597,
+"x": 27667.2,
+"y": 22011.7,
+"feld": 50193,
+"lat": 46.54112,
+"lon": 7.97187
+},
+{
+"z": 3670,
+"x": 27611.2,
+"y": 22062.1,
+"feld": 50320,
+"lat": 46.54066,
+"lon": 7.97115
+},
+{
+"z": 3793,
+"x": 27513.4,
+"y": 22049.5,
+"feld": 50304,
+"lat": 46.54076,
+"lon": 7.96988
+},
+{
+"z": 3876,
+"x": 27450.6,
+"y": 22034.4,
+"feld": 50228,
+"lat": 46.54089,
+"lon": 7.96905
+},
+{
+"z": 3914,
+"x": 27415.7,
+"y": 22033.9,
+"feld": 50192,
+"lat": 46.54089,
+"lon": 7.9686
+},
+{
+"z": 3972,
+"x": 27314.1,
+"y": 21989.8,
+"feld": 49766,
+"lat": 46.54127,
+"lon": 7.96727
+},
+{
+"z": 3962,
+"x": 27169.8,
+"y": 22115.2,
+"feld": 50585,
+"lat": 46.54013,
+"lon": 7.96541
+},
+{
+"z": 4037,
+"x": 27093.7,
+"y": 22136.0,
+"feld": 50733,
+"lat": 46.53993,
+"lon": 7.96442
+},
+{
+"z": 4060,
+"x": 27054.4,
+"y": 22126.3,
+"feld": 628729,
+"lat": 46.54002,
+"lon": 7.9639
+},
+{
+"z": 4055,
+"x": 26935.2,
+"y": 22171.0,
+"feld": 50898,
+"lat": 46.5396,
+"lon": 7.96236
+},
+{
+"z": 4083,
+"x": 26901.8,
+"y": 22421.1,
+"feld": 51740,
+"lat": 46.53735,
+"lon": 7.96196
+},
+{
+"z": 4130,
+"x": 26928.6,
+"y": 22511.6,
+"feld": 52048,
+"lat": 46.53653,
+"lon": 7.96233
+}
+],
+"kosten": 7.26,
+"echte_route": null,
+"naechste_echte": {
+"name": "Rottalsattel und Südostgrat (Normalweg)",
+"gleiche_felder": 0.36,
+"anteil_der_echten": 0.17
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+}
+],
+"Mönch": [
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Ost",
+"art": "Grat",
+"anteil_form": 0.85,
+"umweg": 1.21,
+"laenge_m": 1092,
+"hoehenmeter": 485,
+"einstieg_z": 3608,
+"stunden": 5.5,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3733,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3620,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.53,
+"spalten": 0.0,
+"wechten": 0.26
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+43563,
+43338,
+43220,
+42659,
+42658,
+42362,
+42424,
+42245,
+41896,
+41174,
+40926,
+40271,
+40407,
+40245,
+40091,
+39789,
+39751,
+39476,
+39361
+],
+"wegpunkte": [
+{
+"z": 3608,
+"x": 30007.5,
+"y": 20781.1,
+"feld": 43563,
+"lat": 46.55246,
+"lon": 8.00219
+},
+{
+"z": 3620,
+"x": 29985.3,
+"y": 20759.9,
+"feld": 43338,
+"lat": 46.55265,
+"lon": 8.0019
+},
+{
+"z": 3654,
+"x": 30026.0,
+"y": 20742.6,
+"feld": 43220,
+"lat": 46.55281,
+"lon": 8.00242
+},
+{
+"z": 3711,
+"x": 30023.9,
+"y": 20664.2,
+"feld": 42659,
+"lat": 46.55352,
+"lon": 8.00238
+},
+{
+"z": 3723,
+"x": 30001.0,
+"y": 20639.7,
+"feld": 42658,
+"lat": 46.55373,
+"lon": 8.00208
+},
+{
+"z": 3733,
+"x": 29978.9,
+"y": 20599.2,
+"feld": 42362,
+"lat": 46.5541,
+"lon": 8.00179
+},
+{
+"z": 3749,
+"x": 29986.2,
+"y": 20589.2,
+"feld": 42424,
+"lat": 46.55419,
+"lon": 8.00188
+},
+{
+"z": 3771,
+"x": 29997.4,
+"y": 20567.2,
+"feld": 42245,
+"lat": 46.55439,
+"lon": 8.00202
+},
+{
+"z": 3795,
+"x": 30015.1,
+"y": 20547.9,
+"feld": 41896,
+"lat": 46.55456,
+"lon": 8.00225
+},
+{
+"z": 3872,
+"x": 30013.5,
+"y": 20429.9,
+"feld": 41174,
+"lat": 46.55562,
+"lon": 8.00221
+},
+{
+"z": 3900,
+"x": 29939.7,
+"y": 20355.1,
+"feld": 40926,
+"lat": 46.55629,
+"lon": 8.00123
+},
+{
+"z": 3958,
+"x": 29922.7,
+"y": 20289.5,
+"feld": 40271,
+"lat": 46.55688,
+"lon": 8.001
+},
+{
+"z": 3963,
+"x": 29890.4,
+"y": 20272.3,
+"feld": 40407,
+"lat": 46.55703,
+"lon": 8.00058
+},
+{
+"z": 3991,
+"x": 29854.6,
+"y": 20243.3,
+"feld": 40245,
+"lat": 46.55728,
+"lon": 8.00011
+},
+{
+"z": 4022,
+"x": 29851.1,
+"y": 20214.8,
+"feld": 40091,
+"lat": 46.55754,
+"lon": 8.00006
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4053,
+"x": 29788.1,
+"y": 20173.2,
+"feld": 39751,
+"lat": 46.55791,
+"lon": 7.99923
+},
+{
+"z": 4072,
+"x": 29719.6,
+"y": 20146.5,
+"feld": 39476,
+"lat": 46.55814,
+"lon": 7.99833
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 13.81,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südarm des Ostgrates (Normalweg)",
+"gleiche_felder": 0.47,
+"anteil_der_echten": 0.19
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Süd",
+"art": "Grat",
+"anteil_form": 0.54,
+"umweg": 1.52,
+"laenge_m": 1095,
+"hoehenmeter": 483,
+"einstieg_z": 3610,
+"stunden": 6.5,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 3,
+"schwerste_fels_z": 3910,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3635,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.72,
+"spalten": 0.0,
+"wechten": 0.11
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+42778,
+42835,
+42513,
+42332,
+41972,
+41414,
+41445,
+41209,
+41249,
+41173,
+41082,
+40893,
+40813,
+40270,
+39784,
+39422,
+39134,
+39361
+],
+"wegpunkte": [
+{
+"z": 3610,
+"x": 29627.1,
+"y": 20653.1,
+"feld": 42778,
+"lat": 46.55357,
+"lon": 7.99721
+},
+{
+"z": 3611,
+"x": 29680.1,
+"y": 20662.4,
+"feld": 42835,
+"lat": 46.55349,
+"lon": 7.9979
+},
+{
+"z": 3635,
+"x": 29732.7,
+"y": 20632.7,
+"feld": 42513,
+"lat": 46.55377,
+"lon": 7.99858
+},
+{
+"z": 3677,
+"x": 29722.0,
+"y": 20595.8,
+"feld": 42332,
+"lat": 46.5541,
+"lon": 7.99844
+},
+{
+"z": 3716,
+"x": 29697.0,
+"y": 20534.6,
+"feld": 41972,
+"lat": 46.55464,
+"lon": 7.9981
+},
+{
+"z": 3753,
+"x": 29652.7,
+"y": 20465.8,
+"feld": 41414,
+"lat": 46.55526,
+"lon": 7.99751
+},
+{
+"z": 3773,
+"x": 29584.3,
+"y": 20444.4,
+"feld": 41445,
+"lat": 46.55544,
+"lon": 7.99661
+},
+{
+"z": 3811,
+"x": 29575.1,
+"y": 20398.2,
+"feld": 41209,
+"lat": 46.55586,
+"lon": 7.99649
+},
+{
+"z": 3833,
+"x": 29531.8,
+"y": 20397.2,
+"feld": 41249,
+"lat": 46.55586,
+"lon": 7.99592
+},
+{
+"z": 3852,
+"x": 29498.0,
+"y": 20394.1,
+"feld": 41173,
+"lat": 46.55589,
+"lon": 7.99548
+},
+{
+"z": 3878,
+"x": 29474.1,
+"y": 20379.9,
+"feld": 41082,
+"lat": 46.55601,
+"lon": 7.99517
+},
+{
+"z": 3910,
+"x": 29451.9,
+"y": 20356.1,
+"feld": 40893,
+"lat": 46.55622,
+"lon": 7.99487
+},
+{
+"z": 3946,
+"x": 29418.6,
+"y": 20325.1,
+"feld": 40813,
+"lat": 46.5565,
+"lon": 7.99443
+},
+{
+"z": 3992,
+"x": 29433.2,
+"y": 20270.2,
+"feld": 40270,
+"lat": 46.55699,
+"lon": 7.99461
+},
+{
+"z": 4005,
+"x": 29443.1,
+"y": 20198.5,
+"feld": 39784,
+"lat": 46.55764,
+"lon": 7.99473
+},
+{
+"z": 4035,
+"x": 29482.4,
+"y": 20143.6,
+"feld": 39422,
+"lat": 46.55814,
+"lon": 7.99523
+},
+{
+"z": 4069,
+"x": 29560.9,
+"y": 20126.6,
+"feld": 39134,
+"lat": 46.5583,
+"lon": 7.99626
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 17.57,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südwestgrat",
+"gleiche_felder": 0.22,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Südsüdwest",
+"art": "Grat",
+"anteil_form": 0.62,
+"umweg": 1.19,
+"laenge_m": 1165,
+"hoehenmeter": 543,
+"einstieg_z": 3551,
+"stunden": 10.4,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 3,
+"schwerste_fels_z": 3766,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3572,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.5,
+"spalten": 0.0,
+"wechten": 0.23
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+43500,
+43525,
+43302,
+43217,
+42952,
+42830,
+641086,
+42510,
+42242,
+41793,
+41506,
+41474,
+41298,
+41081,
+40988,
+40834,
+40740,
+40270,
+39784,
+39422,
+39134,
+39361
+],
+"wegpunkte": [
+{
+"z": 3551,
+"x": 29189.7,
+"y": 20800.7,
+"feld": 43500,
+"lat": 46.55219,
+"lon": 7.99153
+},
+{
+"z": 3572,
+"x": 29143.8,
+"y": 20787.3,
+"feld": 43525,
+"lat": 46.55231,
+"lon": 7.99093
+},
+{
+"z": 3613,
+"x": 29134.9,
+"y": 20747.8,
+"feld": 43302,
+"lat": 46.55266,
+"lon": 7.9908
+},
+{
+"z": 3653,
+"x": 29126.5,
+"y": 20689.5,
+"feld": 42952,
+"lat": 46.55319,
+"lon": 7.99068
+},
+{
+"z": 3701,
+"x": 29179.0,
+"y": 20677.4,
+"feld": 641086,
+"lat": 46.5533,
+"lon": 7.99137
+},
+{
+"z": 3766,
+"x": 29257.1,
+"y": 20587.8,
+"feld": 42242,
+"lat": 46.55412,
+"lon": 7.99237
+},
+{
+"z": 3827,
+"x": 29307.7,
+"y": 20464.0,
+"feld": 41506,
+"lat": 46.55524,
+"lon": 7.99301
+},
+{
+"z": 3865,
+"x": 29358.3,
+"y": 20404.9,
+"feld": 41298,
+"lat": 46.55577,
+"lon": 7.99366
+},
+{
+"z": 3939,
+"x": 29369.6,
+"y": 20353.0,
+"feld": 40988,
+"lat": 46.55624,
+"lon": 7.9938
+},
+{
+"z": 3970,
+"x": 29399.5,
+"y": 20314.2,
+"feld": 40740,
+"lat": 46.55659,
+"lon": 7.99418
+},
+{
+"z": 4005,
+"x": 29443.1,
+"y": 20198.5,
+"feld": 39784,
+"lat": 46.55764,
+"lon": 7.99473
+},
+{
+"z": 4069,
+"x": 29560.9,
+"y": 20126.6,
+"feld": 39134,
+"lat": 46.5583,
+"lon": 7.99626
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 18.61,
+"echte_route": "Südwestgrat",
+"naechste_echte": {
+"name": "Südwestgrat",
+"gleiche_felder": 0.82,
+"anteil_der_echten": 0.45
+},
+"neu": false,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Solider Alpinist",
+"koennen_fels": 5,
+"koennen_eis": 4,
+"wissen": 3,
+"charakter": "normal",
+"richtung": "Ost",
+"art": "Grat",
+"anteil_form": 0.71,
+"umweg": 1.14,
+"laenge_m": 1019,
+"hoehenmeter": 472,
+"einstieg_z": 3622,
+"stunden": 4.1,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 2,
+"schwerste_fels_z": 3855,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3671,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.58,
+"spalten": 0.0,
+"wechten": 0.21
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+41762,
+41824,
+41900,
+41761,
+41899,
+41823,
+41858,
+41732,
+41642,
+41416,
+41174,
+40926,
+40271,
+40407,
+40245,
+40091,
+39789,
+39423,
+39361
+],
+"wegpunkte": [
+{
+"z": 3622,
+"x": 30310.0,
+"y": 20477.7,
+"feld": 41762,
+"lat": 46.55523,
+"lon": 8.00609
+},
+{
+"z": 3638,
+"x": 30303.4,
+"y": 20496.9,
+"feld": 41824,
+"lat": 46.55505,
+"lon": 8.006
+},
+{
+"z": 3671,
+"x": 30279.8,
+"y": 20509.6,
+"feld": 41900,
+"lat": 46.55494,
+"lon": 8.0057
+},
+{
+"z": 3696,
+"x": 30259.8,
+"y": 20497.2,
+"feld": 41761,
+"lat": 46.55505,
+"lon": 8.00543
+},
+{
+"z": 3707,
+"x": 30235.2,
+"y": 20502.2,
+"feld": 41899,
+"lat": 46.555,
+"lon": 8.00511
+},
+{
+"z": 3725,
+"x": 30194.7,
+"y": 20499.4,
+"feld": 41823,
+"lat": 46.55502,
+"lon": 8.00458
+},
+{
+"z": 3744,
+"x": 30163.7,
+"y": 20494.7,
+"feld": 41858,
+"lat": 46.55506,
+"lon": 8.00418
+},
+{
+"z": 3770,
+"x": 30137.3,
+"y": 20480.7,
+"feld": 41732,
+"lat": 46.55518,
+"lon": 8.00383
+},
+{
+"z": 3798,
+"x": 30092.4,
+"y": 20473.5,
+"feld": 41642,
+"lat": 46.55524,
+"lon": 8.00325
+},
+{
+"z": 3855,
+"x": 30051.7,
+"y": 20438.2,
+"feld": 41416,
+"lat": 46.55555,
+"lon": 8.00271
+},
+{
+"z": 3872,
+"x": 30013.5,
+"y": 20429.9,
+"feld": 41174,
+"lat": 46.55562,
+"lon": 8.00221
+},
+{
+"z": 3900,
+"x": 29939.7,
+"y": 20355.1,
+"feld": 40926,
+"lat": 46.55629,
+"lon": 8.00123
+},
+{
+"z": 3958,
+"x": 29922.7,
+"y": 20289.5,
+"feld": 40271,
+"lat": 46.55688,
+"lon": 8.001
+},
+{
+"z": 3963,
+"x": 29890.4,
+"y": 20272.3,
+"feld": 40407,
+"lat": 46.55703,
+"lon": 8.00058
+},
+{
+"z": 3991,
+"x": 29854.6,
+"y": 20243.3,
+"feld": 40245,
+"lat": 46.55728,
+"lon": 8.00011
+},
+{
+"z": 4022,
+"x": 29851.1,
+"y": 20214.8,
+"feld": 40091,
+"lat": 46.55754,
+"lon": 8.00006
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4068,
+"x": 29746.6,
+"y": 20141.4,
+"feld": 39423,
+"lat": 46.55819,
+"lon": 7.99868
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 7.68,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südarm des Ostgrates (Normalweg)",
+"gleiche_felder": 0.42,
+"anteil_der_echten": 0.17
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Solider Alpinist",
+"koennen_fels": 5,
+"koennen_eis": 4,
+"wissen": 3,
+"charakter": "normal",
+"richtung": "Nordnordost",
+"art": "Grat",
+"anteil_form": 0.62,
+"umweg": 1.2,
+"laenge_m": 1390,
+"hoehenmeter": 545,
+"einstieg_z": 3548,
+"stunden": 3.6,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 0,
+"schwerste_fels_z": 3548,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3964,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.29,
+"spalten": 0.29,
+"wechten": 0.19
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+35566,
+35788,
+35866,
+35787,
+35786,
+35038,
+35346,
+35236,
+35946,
+35945,
+35989,
+36514,
+36658,
+37435,
+37553,
+37704,
+37888,
+38034,
+38442,
+38872,
+39361
+],
+"wegpunkte": [
+{
+"z": 3548,
+"x": 30514.8,
+"y": 19590.3,
+"feld": 35566,
+"lat": 46.56323,
+"lon": 8.00861
+},
+{
+"z": 3590,
+"x": 30368.6,
+"y": 19637.8,
+"feld": 35866,
+"lat": 46.56279,
+"lon": 8.00671
+},
+{
+"z": 3661,
+"x": 30245.9,
+"y": 19624.6,
+"feld": 35786,
+"lat": 46.5629,
+"lon": 8.00511
+},
+{
+"z": 3737,
+"x": 30033.0,
+"y": 19590.7,
+"feld": 35346,
+"lat": 46.56318,
+"lon": 8.00233
+},
+{
+"z": 3752,
+"x": 29952.5,
+"y": 19612.5,
+"feld": 35946,
+"lat": 46.56297,
+"lon": 8.00128
+},
+{
+"z": 3786,
+"x": 29884.3,
+"y": 19668.4,
+"feld": 35989,
+"lat": 46.56246,
+"lon": 8.0004
+},
+{
+"z": 3852,
+"x": 29744.8,
+"y": 19787.5,
+"feld": 36658,
+"lat": 46.56137,
+"lon": 7.9986
+},
+{
+"z": 3898,
+"x": 29698.8,
+"y": 19879.8,
+"feld": 37553,
+"lat": 46.56054,
+"lon": 7.99801
+},
+{
+"z": 3964,
+"x": 29655.6,
+"y": 19918.3,
+"feld": 37888,
+"lat": 46.56019,
+"lon": 7.99746
+},
+{
+"z": 4044,
+"x": 29639.5,
+"y": 20017.1,
+"feld": 38442,
+"lat": 46.55929,
+"lon": 7.99726
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 8.16,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordwand, Haston-Eistrup (Eiscouloir)",
+"gleiche_felder": 0.1,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Solider Alpinist",
+"koennen_fels": 5,
+"koennen_eis": 4,
+"wissen": 3,
+"charakter": "normal",
+"richtung": "Ostnordost",
+"art": "Grat",
+"anteil_form": 0.57,
+"umweg": 1.16,
+"laenge_m": 1098,
+"hoehenmeter": 504,
+"einstieg_z": 3589,
+"stunden": 6.2,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3925,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3973,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.59,
+"spalten": 0.0,
+"wechten": 0.29
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+39137,
+39333,
+39175,
+39283,
+39452,
+39479,
+39022,
+39021,
+39136,
+39100,
+39451,
+39752,
+39877,
+39926,
+39789,
+39423,
+39361
+],
+"wegpunkte": [
+{
+"z": 3589,
+"x": 30441.8,
+"y": 20089.1,
+"feld": 39137,
+"lat": 46.55874,
+"lon": 8.00774
+},
+{
+"z": 3590,
+"x": 30444.0,
+"y": 20104.5,
+"feld": 39333,
+"lat": 46.5586,
+"lon": 8.00777
+},
+{
+"z": 3624,
+"x": 30414.0,
+"y": 20118.2,
+"feld": 39175,
+"lat": 46.55847,
+"lon": 8.00738
+},
+{
+"z": 3671,
+"x": 30371.1,
+"y": 20120.3,
+"feld": 39283,
+"lat": 46.55845,
+"lon": 8.00682
+},
+{
+"z": 3703,
+"x": 30340.8,
+"y": 20149.7,
+"feld": 39452,
+"lat": 46.55818,
+"lon": 8.00643
+},
+{
+"z": 3742,
+"x": 30290.0,
+"y": 20154.6,
+"feld": 39479,
+"lat": 46.55813,
+"lon": 8.00577
+},
+{
+"z": 3764,
+"x": 30247.7,
+"y": 20099.8,
+"feld": 39022,
+"lat": 46.55862,
+"lon": 8.00521
+},
+{
+"z": 3817,
+"x": 30133.2,
+"y": 20077.1,
+"feld": 39021,
+"lat": 46.55881,
+"lon": 8.00371
+},
+{
+"z": 3855,
+"x": 30066.8,
+"y": 20090.0,
+"feld": 39136,
+"lat": 46.55869,
+"lon": 8.00285
+},
+{
+"z": 3871,
+"x": 30031.3,
+"y": 20095.0,
+"feld": 39100,
+"lat": 46.55864,
+"lon": 8.00239
+},
+{
+"z": 3925,
+"x": 30004.2,
+"y": 20142.2,
+"feld": 39451,
+"lat": 46.55821,
+"lon": 8.00204
+},
+{
+"z": 3973,
+"x": 29949.1,
+"y": 20189.9,
+"feld": 39752,
+"lat": 46.55778,
+"lon": 8.00133
+},
+{
+"z": 4022,
+"x": 29911.6,
+"y": 20183.4,
+"feld": 39877,
+"lat": 46.55783,
+"lon": 8.00084
+},
+{
+"z": 4026,
+"x": 29884.0,
+"y": 20207.5,
+"feld": 39926,
+"lat": 46.55761,
+"lon": 8.00048
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4068,
+"x": 29746.6,
+"y": 20141.4,
+"feld": 39423,
+"lat": 46.55819,
+"lon": 7.99868
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 9.02,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.24,
+"anteil_der_echten": 0.12
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ostsüdost",
+"art": "Grat",
+"anteil_form": 0.67,
+"umweg": 1.21,
+"laenge_m": 1082,
+"hoehenmeter": 472,
+"einstieg_z": 3621,
+"stunden": 5.1,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3733,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3635,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.53,
+"spalten": 0.0,
+"wechten": 0.33
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+43109,
+43271,
+43220,
+42659,
+42658,
+42362,
+41896,
+41174,
+40992,
+40742,
+40271,
+39926,
+39789,
+39423,
+39361
+],
+"wegpunkte": [
+{
+"z": 3621,
+"x": 30088.1,
+"y": 20731.7,
+"feld": 43109,
+"lat": 46.55292,
+"lon": 8.00323
+},
+{
+"z": 3635,
+"x": 30046.8,
+"y": 20745.5,
+"feld": 43271,
+"lat": 46.55279,
+"lon": 8.0027
+},
+{
+"z": 3654,
+"x": 30026.0,
+"y": 20742.6,
+"feld": 43220,
+"lat": 46.55281,
+"lon": 8.00242
+},
+{
+"z": 3711,
+"x": 30023.9,
+"y": 20664.2,
+"feld": 42659,
+"lat": 46.55352,
+"lon": 8.00238
+},
+{
+"z": 3723,
+"x": 30001.0,
+"y": 20639.7,
+"feld": 42658,
+"lat": 46.55373,
+"lon": 8.00208
+},
+{
+"z": 3733,
+"x": 29978.9,
+"y": 20599.2,
+"feld": 42362,
+"lat": 46.5541,
+"lon": 8.00179
+},
+{
+"z": 3795,
+"x": 30015.1,
+"y": 20547.9,
+"feld": 41896,
+"lat": 46.55456,
+"lon": 8.00225
+},
+{
+"z": 3872,
+"x": 30013.5,
+"y": 20429.9,
+"feld": 41174,
+"lat": 46.55562,
+"lon": 8.00221
+},
+{
+"z": 3869,
+"x": 30007.6,
+"y": 20363.8,
+"feld": 40992,
+"lat": 46.55622,
+"lon": 8.00212
+},
+{
+"z": 3904,
+"x": 29970.3,
+"y": 20320.8,
+"feld": 40742,
+"lat": 46.5566,
+"lon": 8.00163
+},
+{
+"z": 3958,
+"x": 29922.7,
+"y": 20289.5,
+"feld": 40271,
+"lat": 46.55688,
+"lon": 8.001
+},
+{
+"z": 4026,
+"x": 29884.0,
+"y": 20207.5,
+"feld": 39926,
+"lat": 46.55761,
+"lon": 8.00048
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4068,
+"x": 29746.6,
+"y": 20141.4,
+"feld": 39423,
+"lat": 46.55819,
+"lon": 7.99868
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 7.38,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.4,
+"anteil_der_echten": 0.18
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Südsüdost",
+"art": "Wand",
+"anteil_form": 0.22,
+"umweg": 1.1,
+"laenge_m": 730,
+"hoehenmeter": 451,
+"einstieg_z": 3643,
+"stunden": 3.6,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3919,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3663,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.92,
+"spalten": 0.0,
+"wechten": 0.08
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+42359,
+42216,
+41972,
+41414,
+41210,
+40962,
+40696,
+40482,
+40174,
+39876,
+39475,
+39361
+],
+"wegpunkte": [
+{
+"z": 3643,
+"x": 29788.8,
+"y": 20580.0,
+"feld": 42359,
+"lat": 46.55425,
+"lon": 7.9993
+},
+{
+"z": 3663,
+"x": 29757.3,
+"y": 20573.1,
+"feld": 42216,
+"lat": 46.55431,
+"lon": 7.99889
+},
+{
+"z": 3716,
+"x": 29697.0,
+"y": 20534.6,
+"feld": 41972,
+"lat": 46.55464,
+"lon": 7.9981
+},
+{
+"z": 3753,
+"x": 29652.7,
+"y": 20465.8,
+"feld": 41414,
+"lat": 46.55526,
+"lon": 7.99751
+},
+{
+"z": 3792,
+"x": 29630.5,
+"y": 20398.2,
+"feld": 41210,
+"lat": 46.55586,
+"lon": 7.99721
+},
+{
+"z": 3837,
+"x": 29609.9,
+"y": 20356.6,
+"feld": 40962,
+"lat": 46.55624,
+"lon": 7.99693
+},
+{
+"z": 3875,
+"x": 29604.3,
+"y": 20318.9,
+"feld": 40696,
+"lat": 46.55658,
+"lon": 7.99685
+},
+{
+"z": 3919,
+"x": 29612.9,
+"y": 20279.7,
+"feld": 40482,
+"lat": 46.55693,
+"lon": 7.99696
+},
+{
+"z": 3963,
+"x": 29583.0,
+"y": 20237.3,
+"feld": 40174,
+"lat": 46.55731,
+"lon": 7.99656
+},
+{
+"z": 4009,
+"x": 29608.0,
+"y": 20194.2,
+"feld": 39876,
+"lat": 46.5577,
+"lon": 7.99688
+},
+{
+"z": 4053,
+"x": 29621.4,
+"y": 20152.3,
+"feld": 39475,
+"lat": 46.55808,
+"lon": 7.99705
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 7.45,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südarm des Ostgrates (Normalweg)",
+"gleiche_felder": 0.08,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ost",
+"art": "Wand",
+"anteil_form": 0.38,
+"umweg": 1.07,
+"laenge_m": 876,
+"hoehenmeter": 461,
+"einstieg_z": 3632,
+"stunden": 5.3,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3981,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3884,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.64,
+"spalten": 0.0,
+"wechten": 0.29
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+41056,
+40836,
+40589,
+40654,
+40588,
+40409,
+40179,
+40027,
+40132,
+40092,
+39926,
+39789,
+39423,
+39361
+],
+"wegpunkte": [
+{
+"z": 3632,
+"x": 30268.5,
+"y": 20364.5,
+"feld": 41056,
+"lat": 46.55624,
+"lon": 8.00553
+},
+{
+"z": 3647,
+"x": 30259.6,
+"y": 20341.8,
+"feld": 40836,
+"lat": 46.55644,
+"lon": 8.00541
+},
+{
+"z": 3675,
+"x": 30232.3,
+"y": 20306.4,
+"feld": 40589,
+"lat": 46.55676,
+"lon": 8.00504
+},
+{
+"z": 3724,
+"x": 30173.5,
+"y": 20309.8,
+"feld": 40654,
+"lat": 46.55672,
+"lon": 8.00428
+},
+{
+"z": 3758,
+"x": 30127.2,
+"y": 20305.9,
+"feld": 40588,
+"lat": 46.55675,
+"lon": 8.00367
+},
+{
+"z": 3788,
+"x": 30090.6,
+"y": 20272.9,
+"feld": 40409,
+"lat": 46.55704,
+"lon": 8.00319
+},
+{
+"z": 3831,
+"x": 30050.9,
+"y": 20238.1,
+"feld": 40179,
+"lat": 46.55735,
+"lon": 8.00267
+},
+{
+"z": 3884,
+"x": 30011.0,
+"y": 20226.8,
+"feld": 40027,
+"lat": 46.55745,
+"lon": 8.00214
+},
+{
+"z": 3928,
+"x": 29969.4,
+"y": 20232.2,
+"feld": 40132,
+"lat": 46.5574,
+"lon": 8.0016
+},
+{
+"z": 3981,
+"x": 29922.1,
+"y": 20225.1,
+"feld": 40092,
+"lat": 46.55746,
+"lon": 8.00098
+},
+{
+"z": 4026,
+"x": 29884.0,
+"y": 20207.5,
+"feld": 39926,
+"lat": 46.55761,
+"lon": 8.00048
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4068,
+"x": 29746.6,
+"y": 20141.4,
+"feld": 39423,
+"lat": 46.55819,
+"lon": 7.99868
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 7.5,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.36,
+"anteil_der_echten": 0.15
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Süd",
+"art": "Grat",
+"anteil_form": 0.58,
+"umweg": 1.32,
+"laenge_m": 956,
+"hoehenmeter": 483,
+"einstieg_z": 3610,
+"stunden": 4.7,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 3,
+"schwerste_fels_z": 3910,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3634,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.71,
+"spalten": 0.0,
+"wechten": 0.12
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+42778,
+634158,
+634177,
+42471,
+42355,
+41822,
+41682,
+41443,
+41173,
+41082,
+40893,
+40813,
+40270,
+39784,
+39422,
+39134,
+39361
+],
+"wegpunkte": [
+{
+"z": 3610,
+"x": 29627.1,
+"y": 20653.1,
+"feld": 42778,
+"lat": 46.55357,
+"lon": 7.99721
+},
+{
+"z": 3634,
+"x": 29643.3,
+"y": 20637.4,
+"feld": 634158,
+"lat": 46.55371,
+"lon": 7.99742
+},
+{
+"z": 3672,
+"x": 29651.4,
+"y": 20622.4,
+"feld": 634177,
+"lat": 46.55385,
+"lon": 7.99752
+},
+{
+"z": 3701,
+"x": 29643.0,
+"y": 20598.9,
+"feld": 42471,
+"lat": 46.55406,
+"lon": 7.99741
+},
+{
+"z": 3712,
+"x": 29625.7,
+"y": 20577.1,
+"feld": 42355,
+"lat": 46.55425,
+"lon": 7.99718
+},
+{
+"z": 3734,
+"x": 29575.2,
+"y": 20530.0,
+"feld": 41822,
+"lat": 46.55467,
+"lon": 7.99651
+},
+{
+"z": 3763,
+"x": 29538.5,
+"y": 20474.9,
+"feld": 41682,
+"lat": 46.55516,
+"lon": 7.99602
+},
+{
+"z": 3807,
+"x": 29491.0,
+"y": 20439.4,
+"feld": 41443,
+"lat": 46.55548,
+"lon": 7.9954
+},
+{
+"z": 3852,
+"x": 29498.0,
+"y": 20394.1,
+"feld": 41173,
+"lat": 46.55589,
+"lon": 7.99548
+},
+{
+"z": 3878,
+"x": 29474.1,
+"y": 20379.9,
+"feld": 41082,
+"lat": 46.55601,
+"lon": 7.99517
+},
+{
+"z": 3910,
+"x": 29451.9,
+"y": 20356.1,
+"feld": 40893,
+"lat": 46.55622,
+"lon": 7.99487
+},
+{
+"z": 3946,
+"x": 29418.6,
+"y": 20325.1,
+"feld": 40813,
+"lat": 46.5565,
+"lon": 7.99443
+},
+{
+"z": 3992,
+"x": 29433.2,
+"y": 20270.2,
+"feld": 40270,
+"lat": 46.55699,
+"lon": 7.99461
+},
+{
+"z": 4005,
+"x": 29443.1,
+"y": 20198.5,
+"feld": 39784,
+"lat": 46.55764,
+"lon": 7.99473
+},
+{
+"z": 4035,
+"x": 29482.4,
+"y": 20143.6,
+"feld": 39422,
+"lat": 46.55814,
+"lon": 7.99523
+},
+{
+"z": 4069,
+"x": 29560.9,
+"y": 20126.6,
+"feld": 39134,
+"lat": 46.5583,
+"lon": 7.99626
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 7.86,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südwestgrat",
+"gleiche_felder": 0.24,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ostnordost",
+"art": "Wand",
+"anteil_form": 0.25,
+"umweg": 1.25,
+"laenge_m": 1450,
+"hoehenmeter": 545,
+"einstieg_z": 3548,
+"stunden": 2.9,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 0,
+"schwerste_fels_z": 3548,
+"schwerste_eis": 4,
+"schwerste_eis_z": 4009,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.27,
+"spalten": 0.27,
+"wechten": 0.09
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+35566,
+35788,
+35866,
+35787,
+35786,
+35038,
+35346,
+35236,
+35946,
+35945,
+35989,
+36466,
+36515,
+36128,
+37645,
+38191,
+38275,
+38576,
+38672,
+39060,
+38872,
+39361
+],
+"wegpunkte": [
+{
+"z": 3548,
+"x": 30514.8,
+"y": 19590.3,
+"feld": 35566,
+"lat": 46.56323,
+"lon": 8.00861
+},
+{
+"z": 3590,
+"x": 30368.6,
+"y": 19637.8,
+"feld": 35866,
+"lat": 46.56279,
+"lon": 8.00671
+},
+{
+"z": 3661,
+"x": 30245.9,
+"y": 19624.6,
+"feld": 35786,
+"lat": 46.5629,
+"lon": 8.00511
+},
+{
+"z": 3737,
+"x": 30033.0,
+"y": 19590.7,
+"feld": 35346,
+"lat": 46.56318,
+"lon": 8.00233
+},
+{
+"z": 3752,
+"x": 29952.5,
+"y": 19612.5,
+"feld": 35946,
+"lat": 46.56297,
+"lon": 8.00128
+},
+{
+"z": 3786,
+"x": 29884.3,
+"y": 19668.4,
+"feld": 35989,
+"lat": 46.56246,
+"lon": 8.0004
+},
+{
+"z": 3806,
+"x": 29870.0,
+"y": 19710.0,
+"feld": 36515,
+"lat": 46.56208,
+"lon": 8.00022
+},
+{
+"z": 3854,
+"x": 29837.6,
+"y": 19934.4,
+"feld": 37645,
+"lat": 46.56006,
+"lon": 7.99983
+},
+{
+"z": 3944,
+"x": 29726.5,
+"y": 19992.9,
+"feld": 38275,
+"lat": 46.55952,
+"lon": 7.99839
+},
+{
+"z": 4009,
+"x": 29691.7,
+"y": 20036.5,
+"feld": 38672,
+"lat": 46.55913,
+"lon": 7.99795
+},
+{
+"z": 4086,
+"x": 29631.9,
+"y": 20083.2,
+"feld": 38872,
+"lat": 46.5587,
+"lon": 7.99717
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 8.15,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordwand, Haston-Eistrup (Eiscouloir)",
+"gleiche_felder": 0.09,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ostsüdost",
+"art": "Grat",
+"anteil_form": 0.8,
+"umweg": 1.2,
+"laenge_m": 1083,
+"hoehenmeter": 485,
+"einstieg_z": 3608,
+"stunden": 4.5,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3981,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3620,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.5,
+"spalten": 0.0,
+"wechten": 0.25
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+43563,
+43338,
+43220,
+42659,
+42538,
+42537,
+42333,
+41896,
+41174,
+40926,
+40271,
+40092,
+39926,
+39789,
+39423,
+39361
+],
+"wegpunkte": [
+{
+"z": 3608,
+"x": 30007.5,
+"y": 20781.1,
+"feld": 43563,
+"lat": 46.55246,
+"lon": 8.00219
+},
+{
+"z": 3620,
+"x": 29985.3,
+"y": 20759.9,
+"feld": 43338,
+"lat": 46.55265,
+"lon": 8.0019
+},
+{
+"z": 3654,
+"x": 30026.0,
+"y": 20742.6,
+"feld": 43220,
+"lat": 46.55281,
+"lon": 8.00242
+},
+{
+"z": 3711,
+"x": 30023.9,
+"y": 20664.2,
+"feld": 42659,
+"lat": 46.55352,
+"lon": 8.00238
+},
+{
+"z": 3737,
+"x": 30031.2,
+"y": 20617.9,
+"feld": 42538,
+"lat": 46.55393,
+"lon": 8.00247
+},
+{
+"z": 3745,
+"x": 30030.0,
+"y": 20605.0,
+"feld": 42537,
+"lat": 46.55405,
+"lon": 8.00245
+},
+{
+"z": 3749,
+"x": 30039.6,
+"y": 20587.5,
+"feld": 42333,
+"lat": 46.55421,
+"lon": 8.00258
+},
+{
+"z": 3795,
+"x": 30015.1,
+"y": 20547.9,
+"feld": 41896,
+"lat": 46.55456,
+"lon": 8.00225
+},
+{
+"z": 3872,
+"x": 30013.5,
+"y": 20429.9,
+"feld": 41174,
+"lat": 46.55562,
+"lon": 8.00221
+},
+{
+"z": 3900,
+"x": 29939.7,
+"y": 20355.1,
+"feld": 40926,
+"lat": 46.55629,
+"lon": 8.00123
+},
+{
+"z": 3958,
+"x": 29922.7,
+"y": 20289.5,
+"feld": 40271,
+"lat": 46.55688,
+"lon": 8.001
+},
+{
+"z": 3981,
+"x": 29922.1,
+"y": 20225.1,
+"feld": 40092,
+"lat": 46.55746,
+"lon": 8.00098
+},
+{
+"z": 4026,
+"x": 29884.0,
+"y": 20207.5,
+"feld": 39926,
+"lat": 46.55761,
+"lon": 8.00048
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4068,
+"x": 29746.6,
+"y": 20141.4,
+"feld": 39423,
+"lat": 46.55819,
+"lon": 7.99868
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 7.61,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.31,
+"anteil_der_echten": 0.15
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ost",
+"art": "Grat",
+"anteil_form": 0.5,
+"umweg": 1.08,
+"laenge_m": 888,
+"hoehenmeter": 461,
+"einstieg_z": 3632,
+"stunden": 6.1,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3906,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3823,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.67,
+"spalten": 0.0,
+"wechten": 0.27
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+41056,
+40836,
+40589,
+40654,
+40588,
+40703,
+40516,
+40364,
+40408,
+40301,
+40092,
+39926,
+39789,
+39423,
+39361
+],
+"wegpunkte": [
+{
+"z": 3632,
+"x": 30268.5,
+"y": 20364.5,
+"feld": 41056,
+"lat": 46.55624,
+"lon": 8.00553
+},
+{
+"z": 3647,
+"x": 30259.6,
+"y": 20341.8,
+"feld": 40836,
+"lat": 46.55644,
+"lon": 8.00541
+},
+{
+"z": 3675,
+"x": 30232.3,
+"y": 20306.4,
+"feld": 40589,
+"lat": 46.55676,
+"lon": 8.00504
+},
+{
+"z": 3724,
+"x": 30173.5,
+"y": 20309.8,
+"feld": 40654,
+"lat": 46.55672,
+"lon": 8.00428
+},
+{
+"z": 3758,
+"x": 30127.2,
+"y": 20305.9,
+"feld": 40588,
+"lat": 46.55675,
+"lon": 8.00367
+},
+{
+"z": 3797,
+"x": 30081.5,
+"y": 20316.5,
+"feld": 40703,
+"lat": 46.55665,
+"lon": 8.00308
+},
+{
+"z": 3823,
+"x": 30048.1,
+"y": 20288.2,
+"feld": 40516,
+"lat": 46.5569,
+"lon": 8.00264
+},
+{
+"z": 3861,
+"x": 30011.8,
+"y": 20273.8,
+"feld": 40364,
+"lat": 46.55703,
+"lon": 8.00216
+},
+{
+"z": 3906,
+"x": 29972.4,
+"y": 20275.4,
+"feld": 40408,
+"lat": 46.55701,
+"lon": 8.00165
+},
+{
+"z": 3948,
+"x": 29936.7,
+"y": 20267.6,
+"feld": 40301,
+"lat": 46.55707,
+"lon": 8.00118
+},
+{
+"z": 3981,
+"x": 29922.1,
+"y": 20225.1,
+"feld": 40092,
+"lat": 46.55746,
+"lon": 8.00098
+},
+{
+"z": 4026,
+"x": 29884.0,
+"y": 20207.5,
+"feld": 39926,
+"lat": 46.55761,
+"lon": 8.00048
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4068,
+"x": 29746.6,
+"y": 20141.4,
+"feld": 39423,
+"lat": 46.55819,
+"lon": 7.99868
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 8.16,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.47,
+"anteil_der_echten": 0.21
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Ostnordost",
+"art": "Grat",
+"anteil_form": 0.62,
+"umweg": 1.25,
+"laenge_m": 1181,
+"hoehenmeter": 494,
+"einstieg_z": 3599,
+"stunden": 6.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3906,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3622,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.67,
+"spalten": 0.0,
+"wechten": 0.22
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+38310,
+38037,
+38036,
+38617,
+39022,
+39225,
+39619,
+40180,
+40409,
+40516,
+40364,
+40408,
+40301,
+40092,
+39926,
+39789,
+39423,
+39361
+],
+"wegpunkte": [
+{
+"z": 3599,
+"x": 30430.2,
+"y": 19983.5,
+"feld": 38310,
+"lat": 46.55969,
+"lon": 8.00757
+},
+{
+"z": 3622,
+"x": 30422.4,
+"y": 19954.1,
+"feld": 38037,
+"lat": 46.55995,
+"lon": 8.00747
+},
+{
+"z": 3690,
+"x": 30345.1,
+"y": 19993.9,
+"feld": 38036,
+"lat": 46.55958,
+"lon": 8.00646
+},
+{
+"z": 3738,
+"x": 30277.6,
+"y": 20041.9,
+"feld": 38617,
+"lat": 46.55914,
+"lon": 8.00559
+},
+{
+"z": 3764,
+"x": 30247.7,
+"y": 20099.8,
+"feld": 39022,
+"lat": 46.55862,
+"lon": 8.00521
+},
+{
+"z": 3760,
+"x": 30219.7,
+"y": 20143.4,
+"feld": 39225,
+"lat": 46.55822,
+"lon": 8.00485
+},
+{
+"z": 3757,
+"x": 30171.2,
+"y": 20184.1,
+"feld": 39619,
+"lat": 46.55785,
+"lon": 8.00423
+},
+{
+"z": 3756,
+"x": 30135.9,
+"y": 20245.8,
+"feld": 40180,
+"lat": 46.55729,
+"lon": 8.00378
+},
+{
+"z": 3788,
+"x": 30090.6,
+"y": 20272.9,
+"feld": 40409,
+"lat": 46.55704,
+"lon": 8.00319
+},
+{
+"z": 3823,
+"x": 30048.1,
+"y": 20288.2,
+"feld": 40516,
+"lat": 46.5569,
+"lon": 8.00264
+},
+{
+"z": 3861,
+"x": 30011.8,
+"y": 20273.8,
+"feld": 40364,
+"lat": 46.55703,
+"lon": 8.00216
+},
+{
+"z": 3906,
+"x": 29972.4,
+"y": 20275.4,
+"feld": 40408,
+"lat": 46.55701,
+"lon": 8.00165
+},
+{
+"z": 3948,
+"x": 29936.7,
+"y": 20267.6,
+"feld": 40301,
+"lat": 46.55707,
+"lon": 8.00118
+},
+{
+"z": 3981,
+"x": 29922.1,
+"y": 20225.1,
+"feld": 40092,
+"lat": 46.55746,
+"lon": 8.00098
+},
+{
+"z": 4026,
+"x": 29884.0,
+"y": 20207.5,
+"feld": 39926,
+"lat": 46.55761,
+"lon": 8.00048
+},
+{
+"z": 4042,
+"x": 29844.0,
+"y": 20182.6,
+"feld": 39789,
+"lat": 46.55783,
+"lon": 7.99996
+},
+{
+"z": 4068,
+"x": 29746.6,
+"y": 20141.4,
+"feld": 39423,
+"lat": 46.55819,
+"lon": 7.99868
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 10.32,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordostgrat",
+"gleiche_felder": 0.39,
+"anteil_der_echten": 0.21
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Ostnordost",
+"art": "Wand",
+"anteil_form": 0.25,
+"umweg": 1.22,
+"laenge_m": 1151,
+"hoehenmeter": 494,
+"einstieg_z": 3599,
+"stunden": 2.9,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 0,
+"schwerste_fels_z": 3599,
+"schwerste_eis": 4,
+"schwerste_eis_z": 4009,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.88,
+"spalten": 0.12,
+"wechten": 0.12
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+38310,
+38037,
+37513,
+37342,
+37808,
+37226,
+37616,
+37646,
+37645,
+38191,
+38577,
+38576,
+38672,
+38575,
+38872,
+39361
+],
+"wegpunkte": [
+{
+"z": 3599,
+"x": 30430.2,
+"y": 19983.5,
+"feld": 38310,
+"lat": 46.55969,
+"lon": 8.00757
+},
+{
+"z": 3622,
+"x": 30422.4,
+"y": 19954.1,
+"feld": 38037,
+"lat": 46.55995,
+"lon": 8.00747
+},
+{
+"z": 3648,
+"x": 30402.6,
+"y": 19892.6,
+"feld": 37513,
+"lat": 46.5605,
+"lon": 8.0072
+},
+{
+"z": 3678,
+"x": 30296.6,
+"y": 19883.5,
+"feld": 37342,
+"lat": 46.56057,
+"lon": 8.00581
+},
+{
+"z": 3720,
+"x": 30214.4,
+"y": 19936.9,
+"feld": 37808,
+"lat": 46.56008,
+"lon": 8.00475
+},
+{
+"z": 3735,
+"x": 30138.2,
+"y": 19896.9,
+"feld": 37226,
+"lat": 46.56043,
+"lon": 8.00375
+},
+{
+"z": 3778,
+"x": 30047.5,
+"y": 19914.7,
+"feld": 37616,
+"lat": 46.56026,
+"lon": 8.00257
+},
+{
+"z": 3812,
+"x": 29973.3,
+"y": 19940.5,
+"feld": 37646,
+"lat": 46.56002,
+"lon": 8.0016
+},
+{
+"z": 3854,
+"x": 29837.6,
+"y": 19934.4,
+"feld": 37645,
+"lat": 46.56006,
+"lon": 7.99983
+},
+{
+"z": 3896,
+"x": 29776.5,
+"y": 19984.8,
+"feld": 38191,
+"lat": 46.5596,
+"lon": 7.99904
+},
+{
+"z": 3934,
+"x": 29772.4,
+"y": 20032.3,
+"feld": 38577,
+"lat": 46.55917,
+"lon": 7.999
+},
+{
+"z": 3974,
+"x": 29727.3,
+"y": 20033.0,
+"feld": 38576,
+"lat": 46.55916,
+"lon": 7.99841
+},
+{
+"z": 4009,
+"x": 29691.7,
+"y": 20036.5,
+"feld": 38672,
+"lat": 46.55913,
+"lon": 7.99795
+},
+{
+"z": 4040,
+"x": 29662.4,
+"y": 20038.9,
+"feld": 38575,
+"lat": 46.5591,
+"lon": 7.99757
+},
+{
+"z": 4086,
+"x": 29631.9,
+"y": 20083.2,
+"feld": 38872,
+"lat": 46.5587,
+"lon": 7.99717
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 2.52,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordwand, Haston-Eistrup (Eiscouloir)",
+"gleiche_felder": 0.12,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Ost",
+"art": "Grat",
+"anteil_form": 0.42,
+"umweg": 1.39,
+"laenge_m": 1202,
+"hoehenmeter": 473,
+"einstieg_z": 3620,
+"stunden": 3.4,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 0,
+"schwerste_fels_z": 3620,
+"schwerste_eis": 4,
+"schwerste_eis_z": 4009,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.81,
+"spalten": 0.0,
+"wechten": 0.1
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+40655,
+40459,
+40058,
+39955,
+39928,
+39718,
+39830,
+39479,
+39022,
+38276,
+38216,
+37616,
+37646,
+38308,
+38525,
+38577,
+38576,
+38672,
+38575,
+38872,
+39361
+],
+"wegpunkte": [
+{
+"z": 3620,
+"x": 30341.5,
+"y": 20297.7,
+"feld": 40655,
+"lat": 46.55685,
+"lon": 8.00647
+},
+{
+"z": 3671,
+"x": 30357.5,
+"y": 20230.2,
+"feld": 40058,
+"lat": 46.55746,
+"lon": 8.00666
+},
+{
+"z": 3720,
+"x": 30332.5,
+"y": 20182.5,
+"feld": 39928,
+"lat": 46.55789,
+"lon": 8.00633
+},
+{
+"z": 3726,
+"x": 30322.5,
+"y": 20172.5,
+"feld": 39830,
+"lat": 46.55797,
+"lon": 8.0062
+},
+{
+"z": 3764,
+"x": 30247.7,
+"y": 20099.8,
+"feld": 39022,
+"lat": 46.55862,
+"lon": 8.00521
+},
+{
+"z": 3759,
+"x": 30129.1,
+"y": 19982.9,
+"feld": 38216,
+"lat": 46.55966,
+"lon": 8.00364
+},
+{
+"z": 3812,
+"x": 29973.3,
+"y": 19940.5,
+"feld": 37646,
+"lat": 46.56002,
+"lon": 8.0016
+},
+{
+"z": 3891,
+"x": 29823.1,
+"y": 20027.0,
+"feld": 38525,
+"lat": 46.55923,
+"lon": 7.99966
+},
+{
+"z": 3974,
+"x": 29727.3,
+"y": 20033.0,
+"feld": 38576,
+"lat": 46.55916,
+"lon": 7.99841
+},
+{
+"z": 4009,
+"x": 29691.7,
+"y": 20036.5,
+"feld": 38672,
+"lat": 46.55913,
+"lon": 7.99795
+},
+{
+"z": 4040,
+"x": 29662.4,
+"y": 20038.9,
+"feld": 38575,
+"lat": 46.5591,
+"lon": 7.99757
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 2.65,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordwand, Haston-Eistrup (Eiscouloir)",
+"gleiche_felder": 0.1,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Nordnordost",
+"art": "Wand",
+"anteil_form": 0.25,
+"umweg": 1.11,
+"laenge_m": 1285,
+"hoehenmeter": 545,
+"einstieg_z": 3548,
+"stunden": 3.0,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 0,
+"schwerste_fels_z": 3548,
+"schwerste_eis": 4,
+"schwerste_eis_z": 4009,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.71,
+"spalten": 0.35,
+"wechten": 0.12
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+35566,
+35788,
+35866,
+36293,
+36830,
+36804,
+37226,
+37616,
+37646,
+37645,
+38191,
+38577,
+38576,
+38672,
+38575,
+38872,
+39361
+],
+"wegpunkte": [
+{
+"z": 3548,
+"x": 30514.8,
+"y": 19590.3,
+"feld": 35566,
+"lat": 46.56323,
+"lon": 8.00861
+},
+{
+"z": 3570,
+"x": 30436.0,
+"y": 19631.0,
+"feld": 35788,
+"lat": 46.56286,
+"lon": 8.00759
+},
+{
+"z": 3590,
+"x": 30368.6,
+"y": 19637.8,
+"feld": 35866,
+"lat": 46.56279,
+"lon": 8.00671
+},
+{
+"z": 3627,
+"x": 30318.6,
+"y": 19724.1,
+"feld": 36293,
+"lat": 46.56201,
+"lon": 8.00607
+},
+{
+"z": 3671,
+"x": 30250.5,
+"y": 19792.0,
+"feld": 36830,
+"lat": 46.56139,
+"lon": 8.0052
+},
+{
+"z": 3703,
+"x": 30186.8,
+"y": 19821.5,
+"feld": 36804,
+"lat": 46.56112,
+"lon": 8.00437
+},
+{
+"z": 3735,
+"x": 30138.2,
+"y": 19896.9,
+"feld": 37226,
+"lat": 46.56043,
+"lon": 8.00375
+},
+{
+"z": 3778,
+"x": 30047.5,
+"y": 19914.7,
+"feld": 37616,
+"lat": 46.56026,
+"lon": 8.00257
+},
+{
+"z": 3812,
+"x": 29973.3,
+"y": 19940.5,
+"feld": 37646,
+"lat": 46.56002,
+"lon": 8.0016
+},
+{
+"z": 3854,
+"x": 29837.6,
+"y": 19934.4,
+"feld": 37645,
+"lat": 46.56006,
+"lon": 7.99983
+},
+{
+"z": 3896,
+"x": 29776.5,
+"y": 19984.8,
+"feld": 38191,
+"lat": 46.5596,
+"lon": 7.99904
+},
+{
+"z": 3934,
+"x": 29772.4,
+"y": 20032.3,
+"feld": 38577,
+"lat": 46.55917,
+"lon": 7.999
+},
+{
+"z": 3974,
+"x": 29727.3,
+"y": 20033.0,
+"feld": 38576,
+"lat": 46.55916,
+"lon": 7.99841
+},
+{
+"z": 4009,
+"x": 29691.7,
+"y": 20036.5,
+"feld": 38672,
+"lat": 46.55913,
+"lon": 7.99795
+},
+{
+"z": 4040,
+"x": 29662.4,
+"y": 20038.9,
+"feld": 38575,
+"lat": 46.5591,
+"lon": 7.99757
+},
+{
+"z": 4086,
+"x": 29631.9,
+"y": 20083.2,
+"feld": 38872,
+"lat": 46.5587,
+"lon": 7.99717
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 2.71,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordwand, Haston-Eistrup (Eiscouloir)",
+"gleiche_felder": 0.12,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Südsüdwest",
+"art": "Wand",
+"anteil_form": 0.1,
+"umweg": 1.09,
+"laenge_m": 791,
+"hoehenmeter": 483,
+"einstieg_z": 3610,
+"stunden": 4.3,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3919,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3634,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.93,
+"spalten": 0.0,
+"wechten": 0.07
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+42778,
+634158,
+634177,
+42471,
+42355,
+41822,
+41445,
+41209,
+40962,
+40696,
+40482,
+40243,
+39876,
+39475,
+39361
+],
+"wegpunkte": [
+{
+"z": 3610,
+"x": 29627.1,
+"y": 20653.1,
+"feld": 42778,
+"lat": 46.55357,
+"lon": 7.99721
+},
+{
+"z": 3634,
+"x": 29643.3,
+"y": 20637.4,
+"feld": 634158,
+"lat": 46.55371,
+"lon": 7.99742
+},
+{
+"z": 3672,
+"x": 29651.4,
+"y": 20622.4,
+"feld": 634177,
+"lat": 46.55385,
+"lon": 7.99752
+},
+{
+"z": 3701,
+"x": 29643.0,
+"y": 20598.9,
+"feld": 42471,
+"lat": 46.55406,
+"lon": 7.99741
+},
+{
+"z": 3712,
+"x": 29625.7,
+"y": 20577.1,
+"feld": 42355,
+"lat": 46.55425,
+"lon": 7.99718
+},
+{
+"z": 3734,
+"x": 29575.2,
+"y": 20530.0,
+"feld": 41822,
+"lat": 46.55467,
+"lon": 7.99651
+},
+{
+"z": 3773,
+"x": 29584.3,
+"y": 20444.4,
+"feld": 41445,
+"lat": 46.55544,
+"lon": 7.99661
+},
+{
+"z": 3811,
+"x": 29575.1,
+"y": 20398.2,
+"feld": 41209,
+"lat": 46.55586,
+"lon": 7.99649
+},
+{
+"z": 3837,
+"x": 29609.9,
+"y": 20356.6,
+"feld": 40962,
+"lat": 46.55624,
+"lon": 7.99693
+},
+{
+"z": 3875,
+"x": 29604.3,
+"y": 20318.9,
+"feld": 40696,
+"lat": 46.55658,
+"lon": 7.99685
+},
+{
+"z": 3919,
+"x": 29612.9,
+"y": 20279.7,
+"feld": 40482,
+"lat": 46.55693,
+"lon": 7.99696
+},
+{
+"z": 3960,
+"x": 29625.5,
+"y": 20244.3,
+"feld": 40243,
+"lat": 46.55725,
+"lon": 7.99712
+},
+{
+"z": 4009,
+"x": 29608.0,
+"y": 20194.2,
+"feld": 39876,
+"lat": 46.5577,
+"lon": 7.99688
+},
+{
+"z": 4053,
+"x": 29621.4,
+"y": 20152.3,
+"feld": 39475,
+"lat": 46.55808,
+"lon": 7.99705
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 2.78,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südarm des Ostgrates (Normalweg)",
+"gleiche_felder": 0.07,
+"anteil_der_echten": 0.02
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Spitzenkletterer",
+"koennen_fels": 8,
+"koennen_eis": 7,
+"wissen": 2,
+"charakter": "waghalsig",
+"richtung": "Südsüdwest",
+"art": "Grat",
+"anteil_form": 0.42,
+"umweg": 1.12,
+"laenge_m": 1095,
+"hoehenmeter": 543,
+"einstieg_z": 3551,
+"stunden": 4.7,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3865,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3616,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.72,
+"spalten": 0.0,
+"wechten": 0.11
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+43500,
+43247,
+634153,
+634162,
+42833,
+42776,
+42446,
+42090,
+41729,
+41476,
+41208,
+40989,
+40813,
+40270,
+39784,
+39422,
+39134,
+39361
+],
+"wegpunkte": [
+{
+"z": 3551,
+"x": 29189.7,
+"y": 20800.7,
+"feld": 43500,
+"lat": 46.55219,
+"lon": 7.99153
+},
+{
+"z": 3585,
+"x": 29242.5,
+"y": 20733.2,
+"feld": 43247,
+"lat": 46.55281,
+"lon": 7.9922
+},
+{
+"z": 3616,
+"x": 29270.9,
+"y": 20704.8,
+"feld": 634153,
+"lat": 46.55306,
+"lon": 7.99257
+},
+{
+"z": 3659,
+"x": 29299.6,
+"y": 20685.0,
+"feld": 634162,
+"lat": 46.55325,
+"lon": 7.99294
+},
+{
+"z": 3689,
+"x": 29346.1,
+"y": 20666.6,
+"feld": 42833,
+"lat": 46.55342,
+"lon": 7.99354
+},
+{
+"z": 3696,
+"x": 29345.8,
+"y": 20646.1,
+"feld": 42776,
+"lat": 46.5536,
+"lon": 7.99354
+},
+{
+"z": 3713,
+"x": 29361.1,
+"y": 20612.1,
+"feld": 42446,
+"lat": 46.55391,
+"lon": 7.99373
+},
+{
+"z": 3735,
+"x": 29371.1,
+"y": 20555.0,
+"feld": 42090,
+"lat": 46.55442,
+"lon": 7.99385
+},
+{
+"z": 3764,
+"x": 29404.9,
+"y": 20494.6,
+"feld": 41729,
+"lat": 46.55497,
+"lon": 7.99428
+},
+{
+"z": 3811,
+"x": 29408.8,
+"y": 20441.4,
+"feld": 41476,
+"lat": 46.55545,
+"lon": 7.99432
+},
+{
+"z": 3865,
+"x": 29414.3,
+"y": 20395.6,
+"feld": 41208,
+"lat": 46.55586,
+"lon": 7.99439
+},
+{
+"z": 3907,
+"x": 29417.8,
+"y": 20358.1,
+"feld": 40989,
+"lat": 46.5562,
+"lon": 7.99443
+},
+{
+"z": 3946,
+"x": 29418.6,
+"y": 20325.1,
+"feld": 40813,
+"lat": 46.5565,
+"lon": 7.99443
+},
+{
+"z": 3992,
+"x": 29433.2,
+"y": 20270.2,
+"feld": 40270,
+"lat": 46.55699,
+"lon": 7.99461
+},
+{
+"z": 4005,
+"x": 29443.1,
+"y": 20198.5,
+"feld": 39784,
+"lat": 46.55764,
+"lon": 7.99473
+},
+{
+"z": 4035,
+"x": 29482.4,
+"y": 20143.6,
+"feld": 39422,
+"lat": 46.55814,
+"lon": 7.99523
+},
+{
+"z": 4069,
+"x": 29560.9,
+"y": 20126.6,
+"feld": 39134,
+"lat": 46.5583,
+"lon": 7.99626
+},
+{
+"z": 4093,
+"x": 29637.1,
+"y": 20116.1,
+"feld": 39361,
+"lat": 46.5584,
+"lon": 7.99725
+}
+],
+"kosten": 6.0,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südwestgrat",
+"gleiche_felder": 0.22,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+}
+],
+"Eiger": [
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Westsüdwest",
+"art": "Grat",
+"anteil_form": 0.51,
+"umweg": 1.12,
+"laenge_m": 2038,
+"hoehenmeter": 1214,
+"einstieg_z": 2742,
+"stunden": 14.9,
+"tage": 2,
+"biwak": [
+{
+"z": 3739,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3012,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3554,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.57,
+"spalten": 0.0,
+"wechten": 0.17
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26297,
+26222,
+26005,
+25748,
+25602,
+615836,
+615954,
+25626,
+25445,
+25576,
+616308,
+25879,
+25935,
+616408,
+616457,
+616500,
+616546,
+616588,
+25803,
+26009,
+643550,
+643551,
+643556,
+25970,
+25851,
+25852,
+616852,
+616865,
+616884,
+616893,
+616919,
+616935,
+616941,
+616955,
+616972,
+616985,
+616993,
+616995,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2742,
+"x": 28941.9,
+"y": 18038.4,
+"feld": 26297,
+"lat": 46.57702,
+"lon": 7.98783
+},
+{
+"z": 2885,
+"x": 29090.4,
+"y": 17912.1,
+"feld": 25602,
+"lat": 46.57817,
+"lon": 7.98975
+},
+{
+"z": 3012,
+"x": 29130.0,
+"y": 17880.0,
+"feld": 25626,
+"lat": 46.57847,
+"lon": 7.99026
+},
+{
+"z": 3049,
+"x": 29188.4,
+"y": 17862.9,
+"feld": 25445,
+"lat": 46.57863,
+"lon": 7.99102
+},
+{
+"z": 3226,
+"x": 29444.5,
+"y": 17942.7,
+"feld": 25935,
+"lat": 46.57794,
+"lon": 7.99437
+},
+{
+"z": 3322,
+"x": 29558.0,
+"y": 17931.0,
+"feld": 616546,
+"lat": 46.57806,
+"lon": 7.99585
+},
+{
+"z": 3453,
+"x": 29665.5,
+"y": 17980.5,
+"feld": 643550,
+"lat": 46.57762,
+"lon": 7.99726
+},
+{
+"z": 3554,
+"x": 29770.7,
+"y": 17950.5,
+"feld": 25851,
+"lat": 46.57791,
+"lon": 7.99863
+},
+{
+"z": 3646,
+"x": 29905.5,
+"y": 17987.3,
+"feld": 616884,
+"lat": 46.57759,
+"lon": 8.0004
+},
+{
+"z": 3739,
+"x": 30036.2,
+"y": 17962.0,
+"feld": 616941,
+"lat": 46.57783,
+"lon": 8.0021
+},
+{
+"z": 3842,
+"x": 30132.8,
+"y": 17951.1,
+"feld": 616993,
+"lat": 46.57794,
+"lon": 8.00336
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 33.3,
+"echte_route": "Westflanke (Normalweg)",
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.85,
+"anteil_der_echten": 0.36
+},
+"neu": false,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Südsüdwest",
+"art": "Grat",
+"anteil_form": 0.55,
+"umweg": 1.29,
+"laenge_m": 3023,
+"hoehenmeter": 1209,
+"einstieg_z": 2747,
+"stunden": 9.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3712,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3141,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.65,
+"spalten": 0.26,
+"wechten": 0.07
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+32685,
+32515,
+32312,
+32058,
+32573,
+32660,
+32516,
+32313,
+32517,
+32661,
+32554,
+32916,
+32836,
+32519,
+32837,
+32838,
+32879,
+32839,
+32635,
+32317,
+31465,
+31044,
+30969,
+30434,
+30159,
+29992,
+29321,
+29106,
+28860,
+28630,
+28434,
+28416,
+28213,
+28015,
+27782,
+27685,
+27451,
+27276,
+27084,
+26788,
+26678,
+26420,
+26140
+],
+"wegpunkte": [
+{
+"z": 2747,
+"x": 28674.2,
+"y": 19181.9,
+"feld": 32685,
+"lat": 46.5667,
+"lon": 7.98453
+},
+{
+"z": 2922,
+"x": 28920.1,
+"y": 19179.6,
+"feld": 32573,
+"lat": 46.56675,
+"lon": 7.98774
+},
+{
+"z": 3009,
+"x": 29085.8,
+"y": 19131.2,
+"feld": 32517,
+"lat": 46.5672,
+"lon": 7.98989
+},
+{
+"z": 3075,
+"x": 29251.5,
+"y": 19237.8,
+"feld": 32836,
+"lat": 46.56626,
+"lon": 7.99207
+},
+{
+"z": 3141,
+"x": 29346.9,
+"y": 19188.3,
+"feld": 32837,
+"lat": 46.56672,
+"lon": 7.99331
+},
+{
+"z": 3206,
+"x": 29414.5,
+"y": 19186.4,
+"feld": 32879,
+"lat": 46.56674,
+"lon": 7.99419
+},
+{
+"z": 3327,
+"x": 29631.2,
+"y": 19053.3,
+"feld": 31465,
+"lat": 46.56797,
+"lon": 7.997
+},
+{
+"z": 3372,
+"x": 29812.0,
+"y": 18827.2,
+"feld": 30159,
+"lat": 46.57002,
+"lon": 7.99932
+},
+{
+"z": 3563,
+"x": 30298.7,
+"y": 18541.0,
+"feld": 28860,
+"lat": 46.57265,
+"lon": 8.00562
+},
+{
+"z": 3677,
+"x": 30281.9,
+"y": 18382.7,
+"feld": 28213,
+"lat": 46.57407,
+"lon": 8.00537
+},
+{
+"z": 3712,
+"x": 30288.9,
+"y": 18302.7,
+"feld": 27782,
+"lat": 46.5748,
+"lon": 8.00545
+},
+{
+"z": 3752,
+"x": 30290.8,
+"y": 18232.0,
+"feld": 27451,
+"lat": 46.57543,
+"lon": 8.00547
+},
+{
+"z": 3853,
+"x": 30323.6,
+"y": 18076.0,
+"feld": 26678,
+"lat": 46.57684,
+"lon": 8.00587
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 45.04,
+"echte_route": null,
+"naechste_echte": {
+"name": "Südgrat",
+"gleiche_felder": 0.14,
+"anteil_der_echten": 0.11
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Vorsichtige Bergsteigerin",
+"koennen_fels": 3,
+"koennen_eis": 3,
+"wissen": 3,
+"charakter": "vorsichtig",
+"richtung": "Westnordwest",
+"art": "Grat",
+"anteil_form": 0.43,
+"umweg": 1.18,
+"laenge_m": 3676,
+"hoehenmeter": 1679,
+"einstieg_z": 2277,
+"stunden": 22.5,
+"tage": 3,
+"biwak": [
+{
+"z": 2675,
+"platz": 1
+},
+{
+"z": 3956,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 4,
+"schwerste_fels_z": 2292,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3554,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.39,
+"spalten": 0.0,
+"wechten": 0.11
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26700,
+27183,
+27143,
+27265,
+27266,
+27072,
+27224,
+27163,
+26868,
+27044,
+641804,
+641818,
+27073,
+27046,
+26970,
+641854,
+641861,
+643776,
+641881,
+641880,
+26359,
+26327,
+26294,
+26360,
+26328,
+26614,
+26221,
+26039,
+26005,
+25748,
+25602,
+615836,
+615954,
+25626,
+25445,
+25576,
+616308,
+25879,
+25935,
+616408,
+616457,
+616500,
+616546,
+616588,
+25803,
+26009,
+643550,
+643551,
+643556,
+25970,
+25851,
+25852,
+616852,
+616865,
+616884,
+616893,
+616919,
+616935,
+616941,
+616955,
+616972,
+616985,
+616993,
+616995,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2277,
+"x": 27667.8,
+"y": 18161.0,
+"feld": 26700,
+"lat": 46.57577,
+"lon": 7.97123
+},
+{
+"z": 2292,
+"x": 27791.4,
+"y": 18159.4,
+"feld": 27143,
+"lat": 46.5758,
+"lon": 7.97284
+},
+{
+"z": 2325,
+"x": 27857.5,
+"y": 18160.0,
+"feld": 27224,
+"lat": 46.5758,
+"lon": 7.9737
+},
+{
+"z": 2432,
+"x": 28200.9,
+"y": 18179.2,
+"feld": 27073,
+"lat": 46.57567,
+"lon": 7.97819
+},
+{
+"z": 2553,
+"x": 28404.4,
+"y": 18054.4,
+"feld": 641881,
+"lat": 46.57681,
+"lon": 7.98082
+},
+{
+"z": 2636,
+"x": 28716.8,
+"y": 18028.5,
+"feld": 26328,
+"lat": 46.57708,
+"lon": 7.98489
+},
+{
+"z": 2885,
+"x": 29090.4,
+"y": 17912.1,
+"feld": 25602,
+"lat": 46.57817,
+"lon": 7.98975
+},
+{
+"z": 3163,
+"x": 29392.4,
+"y": 17923.4,
+"feld": 616308,
+"lat": 46.57811,
+"lon": 7.99369
+},
+{
+"z": 3322,
+"x": 29558.0,
+"y": 17931.0,
+"feld": 616546,
+"lat": 46.57806,
+"lon": 7.99585
+},
+{
+"z": 3501,
+"x": 29710.8,
+"y": 17946.6,
+"feld": 643556,
+"lat": 46.57793,
+"lon": 7.99785
+},
+{
+"z": 3554,
+"x": 29770.7,
+"y": 17950.5,
+"feld": 25851,
+"lat": 46.57791,
+"lon": 7.99863
+},
+{
+"z": 3646,
+"x": 29905.5,
+"y": 17987.3,
+"feld": 616884,
+"lat": 46.57759,
+"lon": 8.0004
+},
+{
+"z": 3796,
+"x": 30079.0,
+"y": 17962.7,
+"feld": 616972,
+"lat": 46.57783,
+"lon": 8.00266
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 45.32,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.7,
+"anteil_der_echten": 0.48
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Solider Alpinist",
+"koennen_fels": 5,
+"koennen_eis": 4,
+"wissen": 3,
+"charakter": "normal",
+"richtung": "Nord",
+"art": "Grat",
+"anteil_form": 0.43,
+"umweg": 1.32,
+"laenge_m": 2711,
+"hoehenmeter": 1494,
+"einstieg_z": 2462,
+"stunden": 23.3,
+"tage": 3,
+"biwak": [
+{
+"z": 3214,
+"platz": 0
+},
+{
+"z": 3941,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 5,
+"schwerste_fels_z": 2493,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3214,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.44,
+"spalten": 0.0,
+"wechten": 0.08
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+19864,
+633735,
+633742,
+633749,
+633754,
+20080,
+20258,
+20562,
+20596,
+639641,
+20858,
+20945,
+21037,
+634029,
+634048,
+634057,
+21541,
+21665,
+21977,
+22211,
+22480,
+22715,
+22861,
+23170,
+23399,
+630434,
+630449,
+630459,
+23852,
+630478,
+630481,
+630486,
+641928,
+641935,
+641937,
+24273,
+24323,
+643683,
+643685,
+643686,
+641949,
+644384,
+24437,
+644383,
+623368,
+623380,
+623409,
+623426,
+623436,
+623439,
+623434,
+25256,
+623441,
+623443,
+623442,
+623446,
+623448,
+25292,
+25494,
+25685,
+26140
+],
+"wegpunkte": [
+{
+"z": 2462,
+"x": 31101.2,
+"y": 16856.2,
+"feld": 19864,
+"lat": 46.5879,
+"lon": 8.01582
+},
+{
+"z": 2493,
+"x": 31103.0,
+"y": 16880.2,
+"feld": 633735,
+"lat": 46.58769,
+"lon": 8.01584
+},
+{
+"z": 2637,
+"x": 31128.6,
+"y": 16949.2,
+"feld": 20258,
+"lat": 46.58707,
+"lon": 8.01619
+},
+{
+"z": 2862,
+"x": 31292.6,
+"y": 17077.7,
+"feld": 21037,
+"lat": 46.58593,
+"lon": 8.01835
+},
+{
+"z": 3076,
+"x": 31329.2,
+"y": 17234.8,
+"feld": 21977,
+"lat": 46.58452,
+"lon": 8.01885
+},
+{
+"z": 3214,
+"x": 31336.8,
+"y": 17355.1,
+"feld": 22715,
+"lat": 46.58344,
+"lon": 8.01897
+},
+{
+"z": 3359,
+"x": 31308.3,
+"y": 17472.4,
+"feld": 23399,
+"lat": 46.58238,
+"lon": 8.01862
+},
+{
+"z": 3504,
+"x": 31130.1,
+"y": 17582.0,
+"feld": 630481,
+"lat": 46.58138,
+"lon": 8.01631
+},
+{
+"z": 3610,
+"x": 30997.5,
+"y": 17638.4,
+"feld": 24323,
+"lat": 46.58085,
+"lon": 8.01459
+},
+{
+"z": 3655,
+"x": 30821.1,
+"y": 17667.1,
+"feld": 24437,
+"lat": 46.58057,
+"lon": 8.01229
+},
+{
+"z": 3814,
+"x": 30710.9,
+"y": 17786.5,
+"feld": 623436,
+"lat": 46.57949,
+"lon": 8.01087
+},
+{
+"z": 3845,
+"x": 30564.4,
+"y": 17866.2,
+"feld": 623442,
+"lat": 46.57875,
+"lon": 8.00898
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 28.57,
+"echte_route": null,
+"naechste_echte": {
+"name": "Mittellegigrat (Nordostgrat)",
+"gleiche_felder": 0.54,
+"anteil_der_echten": 0.63
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Westsüdwest",
+"art": "Grat",
+"anteil_form": 0.4,
+"umweg": 1.09,
+"laenge_m": 1949,
+"hoehenmeter": 1205,
+"einstieg_z": 2751,
+"stunden": 11.9,
+"tage": 2,
+"biwak": [
+{
+"z": 3956,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 4,
+"schwerste_fels_z": 2831,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3633,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.78,
+"spalten": 0.0,
+"wechten": 0.17
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26757,
+26617,
+26758,
+26634,
+26471,
+26618,
+26635,
+26586,
+26587,
+26472,
+26195,
+26006,
+25827,
+25934,
+25879,
+25935,
+25969,
+616500,
+616546,
+616588,
+25803,
+26009,
+643551,
+643556,
+25970,
+25851,
+25852,
+26160,
+26333,
+26268,
+26227,
+26229,
+26230,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2751,
+"x": 28967.5,
+"y": 18103.6,
+"feld": 26757,
+"lat": 46.57644,
+"lon": 7.98818
+},
+{
+"z": 2831,
+"x": 29049.5,
+"y": 18096.2,
+"feld": 26758,
+"lat": 46.57651,
+"lon": 7.98925
+},
+{
+"z": 2868,
+"x": 29086.3,
+"y": 18078.2,
+"feld": 26634,
+"lat": 46.57668,
+"lon": 7.98972
+},
+{
+"z": 2954,
+"x": 29167.6,
+"y": 18071.7,
+"feld": 26635,
+"lat": 46.57675,
+"lon": 7.99078
+},
+{
+"z": 3054,
+"x": 29256.3,
+"y": 18037.8,
+"feld": 26472,
+"lat": 46.57706,
+"lon": 7.99193
+},
+{
+"z": 3130,
+"x": 29331.2,
+"y": 17948.1,
+"feld": 25827,
+"lat": 46.57788,
+"lon": 7.9929
+},
+{
+"z": 3226,
+"x": 29444.5,
+"y": 17942.7,
+"feld": 25935,
+"lat": 46.57794,
+"lon": 7.99437
+},
+{
+"z": 3322,
+"x": 29558.0,
+"y": 17931.0,
+"feld": 616546,
+"lat": 46.57806,
+"lon": 7.99585
+},
+{
+"z": 3419,
+"x": 29658.7,
+"y": 17958.3,
+"feld": 26009,
+"lat": 46.57782,
+"lon": 7.99717
+},
+{
+"z": 3529,
+"x": 29744.0,
+"y": 17959.0,
+"feld": 25970,
+"lat": 46.57783,
+"lon": 7.99829
+},
+{
+"z": 3633,
+"x": 29849.0,
+"y": 17982.2,
+"feld": 26160,
+"lat": 46.57763,
+"lon": 7.99966
+},
+{
+"z": 3723,
+"x": 29986.2,
+"y": 17984.7,
+"feld": 26227,
+"lat": 46.57762,
+"lon": 8.00145
+},
+{
+"z": 3840,
+"x": 30109.3,
+"y": 17975.9,
+"feld": 26138,
+"lat": 46.57772,
+"lon": 8.00306
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 17.65,
+"echte_route": null,
+"naechste_echte": {
+"name": "Leichtester Weg auf den Eiger (Westflanke)",
+"gleiche_felder": 0.33,
+"anteil_der_echten": 0.24
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Südsüdwest",
+"art": "Grat",
+"anteil_form": 0.47,
+"umweg": 1.2,
+"laenge_m": 2812,
+"hoehenmeter": 1209,
+"einstieg_z": 2747,
+"stunden": 7.2,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3855,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3290,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.74,
+"spalten": 0.21,
+"wechten": 0.1
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+32685,
+32515,
+32312,
+32058,
+32573,
+32660,
+32516,
+32313,
+32101,
+32215,
+31862,
+32059,
+31767,
+31614,
+31577,
+31151,
+31401,
+31005,
+30968,
+31125,
+31044,
+30969,
+30434,
+30159,
+29992,
+29321,
+29036,
+28846,
+28657,
+28492,
+28282,
+28112,
+27891,
+27781,
+27427,
+27123,
+27081,
+26621,
+26140
+],
+"wegpunkte": [
+{
+"z": 2747,
+"x": 28674.2,
+"y": 19181.9,
+"feld": 32685,
+"lat": 46.5667,
+"lon": 7.98453
+},
+{
+"z": 2868,
+"x": 28852.3,
+"y": 19134.6,
+"feld": 32058,
+"lat": 46.56715,
+"lon": 7.98685
+},
+{
+"z": 2977,
+"x": 28997.4,
+"y": 19155.8,
+"feld": 32516,
+"lat": 46.56697,
+"lon": 7.98874
+},
+{
+"z": 3014,
+"x": 29145.8,
+"y": 19099.8,
+"feld": 32215,
+"lat": 46.56749,
+"lon": 7.99067
+},
+{
+"z": 3100,
+"x": 29300.1,
+"y": 19056.0,
+"feld": 31767,
+"lat": 46.5679,
+"lon": 7.99268
+},
+{
+"z": 3184,
+"x": 29411.9,
+"y": 18976.2,
+"feld": 31151,
+"lat": 46.56863,
+"lon": 7.99412
+},
+{
+"z": 3290,
+"x": 29602.0,
+"y": 18915.7,
+"feld": 30968,
+"lat": 46.5692,
+"lon": 7.99659
+},
+{
+"z": 3355,
+"x": 29734.5,
+"y": 18913.3,
+"feld": 30969,
+"lat": 46.56924,
+"lon": 7.99832
+},
+{
+"z": 3413,
+"x": 29975.1,
+"y": 18830.3,
+"feld": 29992,
+"lat": 46.57001,
+"lon": 8.00144
+},
+{
+"z": 3524,
+"x": 30149.2,
+"y": 18532.5,
+"feld": 28846,
+"lat": 46.57271,
+"lon": 8.00367
+},
+{
+"z": 3651,
+"x": 30126.3,
+"y": 18398.4,
+"feld": 28282,
+"lat": 46.57392,
+"lon": 8.00335
+},
+{
+"z": 3759,
+"x": 30128.3,
+"y": 18285.3,
+"feld": 27781,
+"lat": 46.57493,
+"lon": 8.00335
+},
+{
+"z": 3855,
+"x": 30193.9,
+"y": 18178.7,
+"feld": 27123,
+"lat": 46.5759,
+"lon": 8.00419
+},
+{
+"z": 3873,
+"x": 30223.7,
+"y": 18163.6,
+"feld": 27081,
+"lat": 46.57604,
+"lon": 8.00458
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 20.34,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.03,
+"anteil_der_echten": 0.01
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Westnordwest",
+"art": "Wand",
+"anteil_form": 0.33,
+"umweg": 1.15,
+"laenge_m": 3582,
+"hoehenmeter": 1679,
+"einstieg_z": 2277,
+"stunden": 18.0,
+"tage": 2,
+"biwak": [
+{
+"z": 3408,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 5,
+"schwerste_fels_z": 2553,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3633,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.58,
+"spalten": 0.0,
+"wechten": 0.1
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26700,
+26944,
+26890,
+27072,
+27184,
+27163,
+26868,
+27044,
+27045,
+641827,
+27073,
+27046,
+26970,
+26971,
+26894,
+26805,
+26731,
+26359,
+26327,
+26294,
+26360,
+26328,
+26614,
+26221,
+26297,
+26617,
+26758,
+26634,
+26471,
+26618,
+26635,
+26586,
+26587,
+26472,
+26195,
+26006,
+25827,
+25934,
+25879,
+25935,
+25969,
+616500,
+616546,
+616588,
+25803,
+26009,
+643551,
+643556,
+25970,
+25851,
+25852,
+26160,
+26333,
+26268,
+26227,
+26229,
+26230,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2277,
+"x": 27667.8,
+"y": 18161.0,
+"feld": 26700,
+"lat": 46.57577,
+"lon": 7.97123
+},
+{
+"z": 2322,
+"x": 28003.7,
+"y": 18159.3,
+"feld": 26868,
+"lat": 46.57582,
+"lon": 7.97561
+},
+{
+"z": 2457,
+"x": 28344.3,
+"y": 18125.5,
+"feld": 26970,
+"lat": 46.57617,
+"lon": 7.98005
+},
+{
+"z": 2553,
+"x": 28477.5,
+"y": 18072.5,
+"feld": 26731,
+"lat": 46.57666,
+"lon": 7.98178
+},
+{
+"z": 2661,
+"x": 28633.8,
+"y": 17996.9,
+"feld": 26327,
+"lat": 46.57736,
+"lon": 7.9838
+},
+{
+"z": 2742,
+"x": 28941.9,
+"y": 18038.4,
+"feld": 26297,
+"lat": 46.57702,
+"lon": 7.98783
+},
+{
+"z": 2954,
+"x": 29167.6,
+"y": 18071.7,
+"feld": 26635,
+"lat": 46.57675,
+"lon": 7.99078
+},
+{
+"z": 3130,
+"x": 29331.2,
+"y": 17948.1,
+"feld": 25827,
+"lat": 46.57788,
+"lon": 7.9929
+},
+{
+"z": 3322,
+"x": 29558.0,
+"y": 17931.0,
+"feld": 616546,
+"lat": 46.57806,
+"lon": 7.99585
+},
+{
+"z": 3529,
+"x": 29744.0,
+"y": 17959.0,
+"feld": 25970,
+"lat": 46.57783,
+"lon": 7.99829
+},
+{
+"z": 3633,
+"x": 29849.0,
+"y": 17982.2,
+"feld": 26160,
+"lat": 46.57763,
+"lon": 7.99966
+},
+{
+"z": 3723,
+"x": 29986.2,
+"y": 17984.7,
+"feld": 26227,
+"lat": 46.57762,
+"lon": 8.00145
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 25.58,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.33,
+"anteil_der_echten": 0.21
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Nordnordost",
+"art": "Wand",
+"anteil_form": 0.29,
+"umweg": 1.35,
+"laenge_m": 2768,
+"hoehenmeter": 1494,
+"einstieg_z": 2462,
+"stunden": 52.0,
+"tage": 5,
+"biwak": [
+{
+"z": 2521,
+"platz": 0
+},
+{
+"z": 2771,
+"platz": 0
+},
+{
+"z": 3383,
+"platz": 0
+},
+{
+"z": 3672,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 9,
+"schwerste_fels_z": 2486,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3409,
+"zu_schwer_fuer_ihn": true,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.02,
+"lawinen": 0.56,
+"spalten": 0.0,
+"wechten": 0.12
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+19864,
+633734,
+633745,
+19865,
+20081,
+20295,
+20523,
+20629,
+634885,
+20817,
+20945,
+21037,
+634029,
+634048,
+634057,
+21541,
+21665,
+21977,
+22211,
+22480,
+22715,
+22861,
+22947,
+23207,
+23400,
+630444,
+630453,
+630459,
+23852,
+24039,
+24233,
+24409,
+24549,
+24672,
+641924,
+641932,
+641930,
+641938,
+641946,
+644382,
+644384,
+24437,
+24490,
+24671,
+24823,
+24930,
+25062,
+25255,
+25292,
+25494,
+25685,
+26140
+],
+"wegpunkte": [
+{
+"z": 2462,
+"x": 31101.2,
+"y": 16856.2,
+"feld": 19864,
+"lat": 46.5879,
+"lon": 8.01582
+},
+{
+"z": 2486,
+"x": 31119.3,
+"y": 16863.9,
+"feld": 633734,
+"lat": 46.58784,
+"lon": 8.01605
+},
+{
+"z": 2668,
+"x": 31211.4,
+"y": 16950.4,
+"feld": 20295,
+"lat": 46.58707,
+"lon": 8.01727
+},
+{
+"z": 2821,
+"x": 31253.4,
+"y": 17059.4,
+"feld": 20945,
+"lat": 46.58609,
+"lon": 8.01784
+},
+{
+"z": 2998,
+"x": 31324.0,
+"y": 17153.3,
+"feld": 21541,
+"lat": 46.58525,
+"lon": 8.01877
+},
+{
+"z": 3214,
+"x": 31336.8,
+"y": 17355.1,
+"feld": 22715,
+"lat": 46.58344,
+"lon": 8.01897
+},
+{
+"z": 3409,
+"x": 31329.4,
+"y": 17495.6,
+"feld": 630444,
+"lat": 46.58217,
+"lon": 8.0189
+},
+{
+"z": 3458,
+"x": 31124.6,
+"y": 17636.1,
+"feld": 24233,
+"lat": 46.58089,
+"lon": 8.01625
+},
+{
+"z": 3555,
+"x": 30985.4,
+"y": 17708.6,
+"feld": 641932,
+"lat": 46.58022,
+"lon": 8.01444
+},
+{
+"z": 3666,
+"x": 30851.7,
+"y": 17692.9,
+"feld": 644384,
+"lat": 46.58035,
+"lon": 8.0127
+},
+{
+"z": 3812,
+"x": 30682.1,
+"y": 17771.3,
+"feld": 24930,
+"lat": 46.57962,
+"lon": 8.0105
+},
+{
+"z": 3941,
+"x": 30360.4,
+"y": 17924.3,
+"feld": 25685,
+"lat": 46.57821,
+"lon": 8.00632
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 34.73,
+"echte_route": null,
+"naechste_echte": {
+"name": "Mittellegigrat (Nordostgrat)",
+"gleiche_felder": 0.17,
+"anteil_der_echten": 0.17
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": false
+},
+"realistisch": false
+},
+{
+"kletterer": "Eisgeher",
+"koennen_fels": 4,
+"koennen_eis": 6,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Nord",
+"art": "Wand",
+"anteil_form": 0.2,
+"umweg": 1.2,
+"laenge_m": 2608,
+"hoehenmeter": 1561,
+"einstieg_z": 2395,
+"stunden": 52.7,
+"tage": 5,
+"biwak": [
+{
+"z": 2573,
+"platz": 0
+},
+{
+"z": 2902,
+"platz": 0
+},
+{
+"z": 3279,
+"platz": 0
+},
+{
+"z": 3655,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 8,
+"schwerste_fels_z": 2573,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3446,
+"zu_schwer_fuer_ihn": true,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.16,
+"lawinen": 0.82,
+"spalten": 0.0,
+"wechten": 0.13
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+19090,
+19091,
+19233,
+19381,
+19865,
+20081,
+20294,
+20596,
+20816,
+639643,
+21004,
+21236,
+21480,
+634025,
+634044,
+634053,
+21720,
+21976,
+22208,
+22477,
+22712,
+22943,
+23165,
+23396,
+23395,
+630416,
+630427,
+630432,
+23629,
+630463,
+630476,
+23907,
+24037,
+24272,
+24437,
+24490,
+24671,
+24823,
+24930,
+25062,
+25255,
+25292,
+25494,
+25685,
+26140
+],
+"wegpunkte": [
+{
+"z": 2395,
+"x": 31090.2,
+"y": 16720.5,
+"feld": 19090,
+"lat": 46.58912,
+"lon": 8.01565
+},
+{
+"z": 2573,
+"x": 31171.0,
+"y": 16864.9,
+"feld": 19865,
+"lat": 46.58783,
+"lon": 8.01673
+},
+{
+"z": 2725,
+"x": 31143.9,
+"y": 17030.2,
+"feld": 20816,
+"lat": 46.58634,
+"lon": 8.0164
+},
+{
+"z": 2864,
+"x": 31165.5,
+"y": 17144.3,
+"feld": 21480,
+"lat": 46.58532,
+"lon": 8.0167
+},
+{
+"z": 2991,
+"x": 31232.9,
+"y": 17193.0,
+"feld": 21720,
+"lat": 46.58489,
+"lon": 8.01759
+},
+{
+"z": 3162,
+"x": 31209.6,
+"y": 17356.4,
+"feld": 22712,
+"lat": 46.58341,
+"lon": 8.01731
+},
+{
+"z": 3288,
+"x": 31049.5,
+"y": 17472.8,
+"feld": 23395,
+"lat": 46.58235,
+"lon": 8.01524
+},
+{
+"z": 3417,
+"x": 30932.3,
+"y": 17525.4,
+"feld": 23629,
+"lat": 46.58186,
+"lon": 8.01372
+},
+{
+"z": 3446,
+"x": 30873.0,
+"y": 17528.7,
+"feld": 630463,
+"lat": 46.58183,
+"lon": 8.01295
+},
+{
+"z": 3549,
+"x": 30852.0,
+"y": 17595.4,
+"feld": 24037,
+"lat": 46.58122,
+"lon": 8.01268
+},
+{
+"z": 3723,
+"x": 30760.2,
+"y": 17709.1,
+"feld": 24671,
+"lat": 46.58019,
+"lon": 8.01151
+},
+{
+"z": 3893,
+"x": 30559.9,
+"y": 17828.7,
+"feld": 25255,
+"lat": 46.57909,
+"lon": 8.00891
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 37.04,
+"echte_route": null,
+"naechste_echte": {
+"name": "Griff ins Licht",
+"gleiche_felder": 0.22,
+"anteil_der_echten": 0.22
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": false
+},
+"realistisch": false
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Westsüdwest",
+"art": "Grat",
+"anteil_form": 0.41,
+"umweg": 1.08,
+"laenge_m": 1926,
+"hoehenmeter": 1205,
+"einstieg_z": 2751,
+"stunden": 10.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 5,
+"schwerste_fels_z": 3340,
+"schwerste_eis": 2,
+"schwerste_eis_z": 3445,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.89,
+"spalten": 0.0,
+"wechten": 0.09
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26757,
+26617,
+26758,
+26634,
+26471,
+26618,
+26635,
+26586,
+26587,
+26472,
+26473,
+26387,
+26474,
+26507,
+26619,
+26808,
+26668,
+26898,
+26760,
+26843,
+26809,
+26671,
+26562,
+26331,
+26159,
+26079,
+26332,
+26333,
+26268,
+26227,
+26229,
+26230,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2751,
+"x": 28967.5,
+"y": 18103.6,
+"feld": 26757,
+"lat": 46.57644,
+"lon": 7.98818
+},
+{
+"z": 2868,
+"x": 29086.3,
+"y": 18078.2,
+"feld": 26634,
+"lat": 46.57668,
+"lon": 7.98972
+},
+{
+"z": 2954,
+"x": 29167.6,
+"y": 18071.7,
+"feld": 26635,
+"lat": 46.57675,
+"lon": 7.99078
+},
+{
+"z": 3054,
+"x": 29256.3,
+"y": 18037.8,
+"feld": 26472,
+"lat": 46.57706,
+"lon": 7.99193
+},
+{
+"z": 3125,
+"x": 29349.3,
+"y": 18049.6,
+"feld": 26474,
+"lat": 46.57697,
+"lon": 7.99315
+},
+{
+"z": 3235,
+"x": 29452.1,
+"y": 18090.8,
+"feld": 26808,
+"lat": 46.57661,
+"lon": 7.9945
+},
+{
+"z": 3340,
+"x": 29571.6,
+"y": 18105.2,
+"feld": 26760,
+"lat": 46.57649,
+"lon": 7.99606
+},
+{
+"z": 3445,
+"x": 29682.7,
+"y": 18084.2,
+"feld": 26671,
+"lat": 46.57669,
+"lon": 7.99751
+},
+{
+"z": 3542,
+"x": 29768.0,
+"y": 17994.3,
+"feld": 26159,
+"lat": 46.57751,
+"lon": 7.9986
+},
+{
+"z": 3666,
+"x": 29902.4,
+"y": 18003.6,
+"feld": 26333,
+"lat": 46.57744,
+"lon": 8.00036
+},
+{
+"z": 3758,
+"x": 30027.5,
+"y": 17982.5,
+"feld": 26229,
+"lat": 46.57765,
+"lon": 8.00199
+},
+{
+"z": 3934,
+"x": 30239.5,
+"y": 17989.6,
+"feld": 26139,
+"lat": 46.57761,
+"lon": 8.00476
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 19.56,
+"echte_route": null,
+"naechste_echte": {
+"name": "Leichtester Weg auf den Eiger (Westflanke)",
+"gleiche_felder": 0.4,
+"anteil_der_echten": 0.27
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "West",
+"art": "Grat",
+"anteil_form": 0.47,
+"umweg": 1.09,
+"laenge_m": 2038,
+"hoehenmeter": 1230,
+"einstieg_z": 2726,
+"stunden": 10.8,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 5,
+"schwerste_fels_z": 2905,
+"schwerste_eis": 2,
+"schwerste_eis_z": 2847,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.69,
+"spalten": 0.0,
+"wechten": 0.2
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26156,
+26038,
+26039,
+26005,
+25748,
+25601,
+615798,
+615902,
+615954,
+25626,
+25445,
+25576,
+25879,
+25935,
+616408,
+616457,
+616500,
+616546,
+616588,
+25803,
+26009,
+643551,
+643556,
+25970,
+26159,
+26079,
+26332,
+26333,
+26268,
+26227,
+26229,
+26230,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2726,
+"x": 28889.5,
+"y": 17987.9,
+"feld": 26156,
+"lat": 46.57747,
+"lon": 7.98714
+},
+{
+"z": 2789,
+"x": 28970.7,
+"y": 17965.4,
+"feld": 26005,
+"lat": 46.57768,
+"lon": 7.9882
+},
+{
+"z": 2847,
+"x": 29033.8,
+"y": 17931.2,
+"feld": 25748,
+"lat": 46.57799,
+"lon": 7.98901
+},
+{
+"z": 2905,
+"x": 29108.0,
+"y": 17867.2,
+"feld": 615798,
+"lat": 46.57858,
+"lon": 7.98997
+},
+{
+"z": 3012,
+"x": 29130.0,
+"y": 17880.0,
+"feld": 25626,
+"lat": 46.57847,
+"lon": 7.99026
+},
+{
+"z": 3193,
+"x": 29403.4,
+"y": 17938.9,
+"feld": 25879,
+"lat": 46.57797,
+"lon": 7.99384
+},
+{
+"z": 3259,
+"x": 29495.7,
+"y": 17935.4,
+"feld": 616457,
+"lat": 46.57801,
+"lon": 7.99504
+},
+{
+"z": 3353,
+"x": 29584.3,
+"y": 17915.1,
+"feld": 616588,
+"lat": 46.5782,
+"lon": 7.99619
+},
+{
+"z": 3455,
+"x": 29683.3,
+"y": 17962.0,
+"feld": 643551,
+"lat": 46.57779,
+"lon": 7.99749
+},
+{
+"z": 3542,
+"x": 29768.0,
+"y": 17994.3,
+"feld": 26159,
+"lat": 46.57751,
+"lon": 7.9986
+},
+{
+"z": 3666,
+"x": 29902.4,
+"y": 18003.6,
+"feld": 26333,
+"lat": 46.57744,
+"lon": 8.00036
+},
+{
+"z": 3758,
+"x": 30027.5,
+"y": 17982.5,
+"feld": 26229,
+"lat": 46.57765,
+"lon": 8.00199
+},
+{
+"z": 3934,
+"x": 30239.5,
+"y": 17989.6,
+"feld": 26139,
+"lat": 46.57761,
+"lon": 8.00476
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 20.12,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.51,
+"anteil_der_echten": 0.19
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Südsüdwest",
+"art": "Grat",
+"anteil_form": 0.62,
+"umweg": 1.23,
+"laenge_m": 2882,
+"hoehenmeter": 1209,
+"einstieg_z": 2747,
+"stunden": 7.9,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 6,
+"schwerste_fels_z": 3290,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3633,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.75,
+"spalten": 0.2,
+"wechten": 0.15
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+32685,
+32515,
+32312,
+32058,
+32573,
+32660,
+32516,
+32313,
+32101,
+32215,
+31862,
+32059,
+31767,
+31614,
+31577,
+31151,
+31401,
+31578,
+31541,
+31125,
+31044,
+30969,
+30434,
+30159,
+29992,
+29321,
+29106,
+28860,
+28630,
+28434,
+28416,
+28213,
+28015,
+27684,
+27510,
+27428,
+27123,
+27081,
+26621,
+26140
+],
+"wegpunkte": [
+{
+"z": 2747,
+"x": 28674.2,
+"y": 19181.9,
+"feld": 32685,
+"lat": 46.5667,
+"lon": 7.98453
+},
+{
+"z": 2922,
+"x": 28920.1,
+"y": 19179.6,
+"feld": 32573,
+"lat": 46.56675,
+"lon": 7.98774
+},
+{
+"z": 2998,
+"x": 29100.9,
+"y": 19090.2,
+"feld": 32101,
+"lat": 46.56757,
+"lon": 7.99008
+},
+{
+"z": 3100,
+"x": 29300.1,
+"y": 19056.0,
+"feld": 31767,
+"lat": 46.5679,
+"lon": 7.99268
+},
+{
+"z": 3231,
+"x": 29505.4,
+"y": 18975.3,
+"feld": 31401,
+"lat": 46.56865,
+"lon": 7.99534
+},
+{
+"z": 3290,
+"x": 29580.0,
+"y": 18982.5,
+"feld": 31541,
+"lat": 46.5686,
+"lon": 7.99632
+},
+{
+"z": 3340,
+"x": 29685.3,
+"y": 18931.1,
+"feld": 31044,
+"lat": 46.56907,
+"lon": 7.99768
+},
+{
+"z": 3413,
+"x": 29975.1,
+"y": 18830.3,
+"feld": 29992,
+"lat": 46.57001,
+"lon": 8.00144
+},
+{
+"z": 3606,
+"x": 30311.6,
+"y": 18482.2,
+"feld": 28630,
+"lat": 46.57318,
+"lon": 8.00578
+},
+{
+"z": 3633,
+"x": 30281.4,
+"y": 18434.2,
+"feld": 28434,
+"lat": 46.57361,
+"lon": 8.00538
+},
+{
+"z": 3711,
+"x": 30266.9,
+"y": 18336.6,
+"feld": 28015,
+"lat": 46.57449,
+"lon": 8.00517
+},
+{
+"z": 3855,
+"x": 30193.9,
+"y": 18178.7,
+"feld": 27123,
+"lat": 46.5759,
+"lon": 8.00419
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 22.48,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.03,
+"anteil_der_echten": 0.01
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Westnordwest",
+"art": "Wand",
+"anteil_form": 0.36,
+"umweg": 1.14,
+"laenge_m": 3557,
+"hoehenmeter": 1679,
+"einstieg_z": 2277,
+"stunden": 13.4,
+"tage": 2,
+"biwak": [
+{
+"z": 3774,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 5,
+"schwerste_fels_z": 2529,
+"schwerste_eis": 2,
+"schwerste_eis_z": 3062,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.0,
+"lawinen": 0.55,
+"spalten": 0.0,
+"wechten": 0.09
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26700,
+27183,
+27143,
+27265,
+27266,
+27240,
+27241,
+27224,
+27163,
+26868,
+27044,
+27045,
+641827,
+27073,
+27046,
+26970,
+26971,
+26894,
+26805,
+26839,
+26611,
+26359,
+26327,
+26294,
+26360,
+26328,
+26614,
+26221,
+26297,
+26222,
+26223,
+26073,
+26194,
+26265,
+643991,
+643995,
+26074,
+26075,
+25749,
+25556,
+25576,
+25879,
+25935,
+616408,
+616457,
+616500,
+616546,
+616588,
+25803,
+26009,
+643551,
+643556,
+25970,
+26159,
+26079,
+26332,
+26333,
+26268,
+26227,
+26229,
+26230,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2277,
+"x": 27667.8,
+"y": 18161.0,
+"feld": 26700,
+"lat": 46.57577,
+"lon": 7.97123
+},
+{
+"z": 2328,
+"x": 27857.5,
+"y": 18165.0,
+"feld": 27241,
+"lat": 46.57575,
+"lon": 7.9737
+},
+{
+"z": 2409,
+"x": 28180.1,
+"y": 18171.2,
+"feld": 641827,
+"lat": 46.57574,
+"lon": 7.97791
+},
+{
+"z": 2522,
+"x": 28476.8,
+"y": 18088.2,
+"feld": 26805,
+"lat": 46.57652,
+"lon": 7.98177
+},
+{
+"z": 2529,
+"x": 28495.7,
+"y": 18086.4,
+"feld": 26839,
+"lat": 46.57654,
+"lon": 7.98202
+},
+{
+"z": 2626,
+"x": 28658.7,
+"y": 18021.7,
+"feld": 26360,
+"lat": 46.57714,
+"lon": 7.98413
+},
+{
+"z": 2814,
+"x": 29006.9,
+"y": 18006.1,
+"feld": 26223,
+"lat": 46.57732,
+"lon": 7.98867
+},
+{
+"z": 2977,
+"x": 29158.9,
+"y": 17974.3,
+"feld": 26074,
+"lat": 46.57762,
+"lon": 7.99065
+},
+{
+"z": 3062,
+"x": 29228.8,
+"y": 17896.4,
+"feld": 25556,
+"lat": 46.57833,
+"lon": 7.99155
+},
+{
+"z": 3226,
+"x": 29444.5,
+"y": 17942.7,
+"feld": 25935,
+"lat": 46.57794,
+"lon": 7.99437
+},
+{
+"z": 3408,
+"x": 29633.2,
+"y": 17935.8,
+"feld": 25803,
+"lat": 46.57802,
+"lon": 7.99684
+},
+{
+"z": 3582,
+"x": 29807.8,
+"y": 17986.2,
+"feld": 26079,
+"lat": 46.57759,
+"lon": 7.99912
+},
+{
+"z": 3774,
+"x": 30049.6,
+"y": 18001.2,
+"feld": 26230,
+"lat": 46.57748,
+"lon": 8.00228
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 26.95,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.44,
+"anteil_der_echten": 0.29
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Nordnordost",
+"art": "Grat",
+"anteil_form": 0.49,
+"umweg": 1.66,
+"laenge_m": 3542,
+"hoehenmeter": 1536,
+"einstieg_z": 2420,
+"stunden": 25.8,
+"tage": 3,
+"biwak": [
+{
+"z": 3277,
+"platz": 0
+},
+{
+"z": 3845,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 7,
+"schwerste_fels_z": 2454,
+"schwerste_eis": 3,
+"schwerste_eis_z": 2454,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.01,
+"lawinen": 0.43,
+"spalten": 0.0,
+"wechten": 0.16
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+19301,
+633724,
+19233,
+642879,
+642886,
+19302,
+19255,
+19303,
+19382,
+19455,
+634859,
+634878,
+19718,
+19719,
+19926,
+19891,
+19927,
+19996,
+20057,
+20163,
+20230,
+20164,
+20333,
+20525,
+20526,
+20685,
+20822,
+21043,
+21309,
+21485,
+21883,
+22249,
+22545,
+22737,
+22862,
+22949,
+22974,
+23207,
+23400,
+639780,
+639781,
+23881,
+23852,
+630478,
+630481,
+630486,
+641928,
+641935,
+641937,
+24273,
+24323,
+643683,
+643685,
+643686,
+641949,
+644384,
+24437,
+24490,
+623368,
+623380,
+623409,
+623426,
+24975,
+623436,
+623439,
+623434,
+25256,
+623441,
+623443,
+623442,
+623446,
+623448,
+25292,
+25494,
+25685,
+26140
+],
+"wegpunkte": [
+{
+"z": 2420,
+"x": 31099.0,
+"y": 16772.1,
+"feld": 19301,
+"lat": 46.58866,
+"lon": 8.01577
+},
+{
+"z": 2454,
+"x": 31130.9,
+"y": 16757.6,
+"feld": 633724,
+"lat": 46.58879,
+"lon": 8.01619
+},
+{
+"z": 2598,
+"x": 31331.7,
+"y": 16765.7,
+"feld": 19303,
+"lat": 46.58874,
+"lon": 8.01881
+},
+{
+"z": 2834,
+"x": 31486.1,
+"y": 16882.2,
+"feld": 19926,
+"lat": 46.58771,
+"lon": 8.02084
+},
+{
+"z": 2981,
+"x": 31682.9,
+"y": 16929.6,
+"feld": 20164,
+"lat": 46.58731,
+"lon": 8.02342
+},
+{
+"z": 3210,
+"x": 31849.7,
+"y": 17120.9,
+"feld": 21309,
+"lat": 46.5856,
+"lon": 8.02563
+},
+{
+"z": 3351,
+"x": 31502.9,
+"y": 17408.9,
+"feld": 22949,
+"lat": 46.58297,
+"lon": 8.02115
+},
+{
+"z": 3463,
+"x": 31215.9,
+"y": 17555.6,
+"feld": 23852,
+"lat": 46.58162,
+"lon": 8.01743
+},
+{
+"z": 3601,
+"x": 31036.6,
+"y": 17631.3,
+"feld": 24273,
+"lat": 46.58092,
+"lon": 8.0151
+},
+{
+"z": 3655,
+"x": 30821.1,
+"y": 17667.1,
+"feld": 24437,
+"lat": 46.58057,
+"lon": 8.01229
+},
+{
+"z": 3814,
+"x": 30710.9,
+"y": 17786.5,
+"feld": 623436,
+"lat": 46.57949,
+"lon": 8.01087
+},
+{
+"z": 3868,
+"x": 30549.1,
+"y": 17857.5,
+"feld": 623446,
+"lat": 46.57883,
+"lon": 8.00877
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 34.75,
+"echte_route": null,
+"naechste_echte": {
+"name": "Mittellegigrat (Nordostgrat)",
+"gleiche_felder": 0.47,
+"anteil_der_echten": 0.69
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Felskletterer",
+"koennen_fels": 7,
+"koennen_eis": 3,
+"wissen": 2,
+"charakter": "normal",
+"richtung": "Nordnordwest",
+"art": "Rinne",
+"anteil_form": 0.41,
+"umweg": 1.2,
+"laenge_m": 2211,
+"hoehenmeter": 1587,
+"einstieg_z": 2370,
+"stunden": 45.0,
+"tage": 5,
+"biwak": [
+{
+"z": 2785,
+"platz": 1
+},
+{
+"z": 3283,
+"platz": 1
+},
+{
+"z": 3542,
+"platz": 0
+},
+{
+"z": 3934,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 8,
+"schwerste_fels_z": 3568,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3727,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.5,
+"lawinen": 0.79,
+"spalten": 0.0,
+"wechten": 0.04
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+20941,
+21070,
+21503,
+21686,
+21793,
+21914,
+22164,
+22401,
+22639,
+22896,
+23159,
+615366,
+615437,
+615522,
+615601,
+615689,
+615764,
+615865,
+615928,
+615958,
+616021,
+616059,
+616121,
+616182,
+616236,
+616301,
+616318,
+616399,
+616416,
+616492,
+616513,
+616569,
+616638,
+616680,
+616707,
+616710,
+616750,
+616751,
+616791,
+616823,
+616848,
+616876,
+616904,
+616934,
+616956,
+616965,
+616976,
+616992,
+25665,
+25937,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2370,
+"x": 30243.1,
+"y": 17076.4,
+"feld": 20941,
+"lat": 46.58582,
+"lon": 8.00465
+},
+{
+"z": 2480,
+"x": 30134.0,
+"y": 17226.8,
+"feld": 21914,
+"lat": 46.58446,
+"lon": 8.00325
+},
+{
+"z": 2678,
+"x": 30130.9,
+"y": 17436.1,
+"feld": 23159,
+"lat": 46.58257,
+"lon": 8.00325
+},
+{
+"z": 2863,
+"x": 30175.1,
+"y": 17540.2,
+"feld": 615689,
+"lat": 46.58164,
+"lon": 8.00384
+},
+{
+"z": 3007,
+"x": 30211.5,
+"y": 17585.3,
+"feld": 616021,
+"lat": 46.58124,
+"lon": 8.00432
+},
+{
+"z": 3158,
+"x": 30233.0,
+"y": 17648.0,
+"feld": 616301,
+"lat": 46.58068,
+"lon": 8.00462
+},
+{
+"z": 3307,
+"x": 30307.3,
+"y": 17658.7,
+"feld": 616513,
+"lat": 46.58059,
+"lon": 8.00559
+},
+{
+"z": 3452,
+"x": 30281.8,
+"y": 17721.3,
+"feld": 616710,
+"lat": 46.58003,
+"lon": 8.00526
+},
+{
+"z": 3568,
+"x": 30249.2,
+"y": 17814.8,
+"feld": 616823,
+"lat": 46.57918,
+"lon": 8.00485
+},
+{
+"z": 3602,
+"x": 30269.2,
+"y": 17828.0,
+"feld": 616848,
+"lat": 46.57906,
+"lon": 8.00512
+},
+{
+"z": 3727,
+"x": 30245.4,
+"y": 17867.3,
+"feld": 616934,
+"lat": 46.57871,
+"lon": 8.00481
+},
+{
+"z": 3771,
+"x": 30282.3,
+"y": 17861.7,
+"feld": 616965,
+"lat": 46.57876,
+"lon": 8.00529
+},
+{
+"z": 3934,
+"x": 30239.5,
+"y": 17989.6,
+"feld": 26139,
+"lat": 46.57761,
+"lon": 8.00476
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 38.55,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordwand, Ghilini-Piola-Direttissima",
+"gleiche_felder": 0.48,
+"anteil_der_echten": 0.35
+},
+"neu": true,
+"gefahr_ohne_grund": true,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": false,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Südsüdwest",
+"art": "Grat",
+"anteil_form": 0.54,
+"umweg": 1.3,
+"laenge_m": 3048,
+"hoehenmeter": 1209,
+"einstieg_z": 2747,
+"stunden": 5.2,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3873,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3821,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.03,
+"lawinen": 0.85,
+"spalten": 0.25,
+"wechten": 0.12
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+32685,
+32515,
+32245,
+32312,
+32058,
+32573,
+33168,
+33044,
+33203,
+33306,
+33204,
+34067,
+34088,
+34308,
+34363,
+34281,
+34309,
+34156,
+34228,
+33921,
+33764,
+33124,
+32191,
+30800,
+29992,
+29321,
+29036,
+28829,
+28699,
+28545,
+28434,
+28416,
+28213,
+28015,
+27684,
+27450,
+27324,
+27081,
+26621,
+26140
+],
+"wegpunkte": [
+{
+"z": 2747,
+"x": 28674.2,
+"y": 19181.9,
+"feld": 32685,
+"lat": 46.5667,
+"lon": 7.98453
+},
+{
+"z": 2868,
+"x": 28852.3,
+"y": 19134.6,
+"feld": 32058,
+"lat": 46.56715,
+"lon": 7.98685
+},
+{
+"z": 3029,
+"x": 29061.0,
+"y": 19251.3,
+"feld": 33203,
+"lat": 46.56612,
+"lon": 7.98959
+},
+{
+"z": 3109,
+"x": 29267.1,
+"y": 19381.8,
+"feld": 34088,
+"lat": 46.56497,
+"lon": 7.9923
+},
+{
+"z": 3166,
+"x": 29404.8,
+"y": 19403.0,
+"feld": 34309,
+"lat": 46.56479,
+"lon": 7.9941
+},
+{
+"z": 3268,
+"x": 29588.1,
+"y": 19334.2,
+"feld": 33764,
+"lat": 46.56543,
+"lon": 7.99648
+},
+{
+"z": 3413,
+"x": 29975.1,
+"y": 18830.3,
+"feld": 29992,
+"lat": 46.57001,
+"lon": 8.00144
+},
+{
+"z": 3576,
+"x": 30261.3,
+"y": 18494.5,
+"feld": 28699,
+"lat": 46.57307,
+"lon": 8.00512
+},
+{
+"z": 3677,
+"x": 30281.9,
+"y": 18382.7,
+"feld": 28213,
+"lat": 46.57407,
+"lon": 8.00537
+},
+{
+"z": 3821,
+"x": 30232.9,
+"y": 18200.9,
+"feld": 27324,
+"lat": 46.5757,
+"lon": 8.0047
+},
+{
+"z": 3873,
+"x": 30223.7,
+"y": 18163.6,
+"feld": 27081,
+"lat": 46.57604,
+"lon": 8.00458
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 5.58,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.03,
+"anteil_der_echten": 0.01
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Westsüdwest",
+"art": "Grat",
+"anteil_form": 0.6,
+"umweg": 1.3,
+"laenge_m": 3043,
+"hoehenmeter": 1209,
+"einstieg_z": 2747,
+"stunden": 6.1,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 3786,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3421,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.02,
+"lawinen": 0.9,
+"spalten": 0.24,
+"wechten": 0.1
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+32685,
+32515,
+32245,
+32312,
+32058,
+32573,
+33168,
+33044,
+33203,
+33306,
+33204,
+34067,
+34088,
+34308,
+34363,
+34281,
+34309,
+34156,
+34228,
+33921,
+33764,
+33124,
+32191,
+30800,
+30159,
+29432,
+29431,
+29236,
+29064,
+28910,
+28759,
+28564,
+28304,
+28212,
+28014,
+27855,
+27449,
+27427,
+27123,
+27081,
+26621,
+26140
+],
+"wegpunkte": [
+{
+"z": 2747,
+"x": 28674.2,
+"y": 19181.9,
+"feld": 32685,
+"lat": 46.5667,
+"lon": 7.98453
+},
+{
+"z": 2868,
+"x": 28852.3,
+"y": 19134.6,
+"feld": 32058,
+"lat": 46.56715,
+"lon": 7.98685
+},
+{
+"z": 3029,
+"x": 29061.0,
+"y": 19251.3,
+"feld": 33203,
+"lat": 46.56612,
+"lon": 7.98959
+},
+{
+"z": 3109,
+"x": 29267.1,
+"y": 19381.8,
+"feld": 34088,
+"lat": 46.56497,
+"lon": 7.9923
+},
+{
+"z": 3166,
+"x": 29404.8,
+"y": 19403.0,
+"feld": 34309,
+"lat": 46.56479,
+"lon": 7.9941
+},
+{
+"z": 3268,
+"x": 29588.1,
+"y": 19334.2,
+"feld": 33764,
+"lat": 46.56543,
+"lon": 7.99648
+},
+{
+"z": 3372,
+"x": 29812.0,
+"y": 18827.2,
+"feld": 30159,
+"lat": 46.57002,
+"lon": 7.99932
+},
+{
+"z": 3421,
+"x": 29905.9,
+"y": 18620.8,
+"feld": 29236,
+"lat": 46.57189,
+"lon": 8.00051
+},
+{
+"z": 3462,
+"x": 29918.5,
+"y": 18584.0,
+"feld": 29064,
+"lat": 46.57222,
+"lon": 8.00067
+},
+{
+"z": 3612,
+"x": 29976.6,
+"y": 18413.0,
+"feld": 28304,
+"lat": 46.57377,
+"lon": 8.0014
+},
+{
+"z": 3786,
+"x": 30135.5,
+"y": 18244.9,
+"feld": 27449,
+"lat": 46.5753,
+"lon": 8.00344
+},
+{
+"z": 3926,
+"x": 30249.6,
+"y": 18079.9,
+"feld": 26621,
+"lat": 46.5768,
+"lon": 8.0049
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 6.13,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.02,
+"anteil_der_echten": 0.01
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "West",
+"art": "Wand",
+"anteil_form": 0.27,
+"umweg": 1.07,
+"laenge_m": 1918,
+"hoehenmeter": 1205,
+"einstieg_z": 2751,
+"stunden": 9.7,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 2831,
+"schwerste_eis": 3,
+"schwerste_eis_z": 3119,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.03,
+"lawinen": 0.91,
+"spalten": 0.0,
+"wechten": 0.06
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+26757,
+26617,
+26758,
+26916,
+26917,
+26759,
+26635,
+26586,
+26587,
+26472,
+26195,
+26157,
+26224,
+26196,
+26197,
+26078,
+26097,
+26198,
+26415,
+26475,
+26362,
+26331,
+26476,
+26417,
+26477,
+26418,
+26419,
+26268,
+26227,
+26229,
+26230,
+26137,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2751,
+"x": 28967.5,
+"y": 18103.6,
+"feld": 26757,
+"lat": 46.57644,
+"lon": 7.98818
+},
+{
+"z": 2831,
+"x": 29049.5,
+"y": 18096.2,
+"feld": 26758,
+"lat": 46.57651,
+"lon": 7.98925
+},
+{
+"z": 2854,
+"x": 29078.1,
+"y": 18109.1,
+"feld": 26916,
+"lat": 46.5764,
+"lon": 7.98962
+},
+{
+"z": 2954,
+"x": 29167.6,
+"y": 18071.7,
+"feld": 26635,
+"lat": 46.57675,
+"lon": 7.99078
+},
+{
+"z": 3054,
+"x": 29256.3,
+"y": 18037.8,
+"feld": 26472,
+"lat": 46.57706,
+"lon": 7.99193
+},
+{
+"z": 3119,
+"x": 29327.1,
+"y": 17994.8,
+"feld": 26157,
+"lat": 46.57746,
+"lon": 7.99285
+},
+{
+"z": 3154,
+"x": 29367.5,
+"y": 18003.6,
+"feld": 26224,
+"lat": 46.57738,
+"lon": 7.99338
+},
+{
+"z": 3261,
+"x": 29490.9,
+"y": 17987.3,
+"feld": 26078,
+"lat": 46.57754,
+"lon": 7.99499
+},
+{
+"z": 3371,
+"x": 29609.0,
+"y": 18032.9,
+"feld": 26415,
+"lat": 46.57715,
+"lon": 7.99654
+},
+{
+"z": 3512,
+"x": 29740.2,
+"y": 18025.2,
+"feld": 26331,
+"lat": 46.57723,
+"lon": 7.99825
+},
+{
+"z": 3601,
+"x": 29848.0,
+"y": 18042.7,
+"feld": 26477,
+"lat": 46.57708,
+"lon": 7.99966
+},
+{
+"z": 3695,
+"x": 29954.3,
+"y": 17994.5,
+"feld": 26268,
+"lat": 46.57753,
+"lon": 8.00104
+},
+{
+"z": 3774,
+"x": 30049.6,
+"y": 18001.2,
+"feld": 26230,
+"lat": 46.57748,
+"lon": 8.00228
+},
+{
+"z": 3934,
+"x": 30239.5,
+"y": 17989.6,
+"feld": 26139,
+"lat": 46.57761,
+"lon": 8.00476
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 7.35,
+"echte_route": null,
+"naechste_echte": {
+"name": "Leichtester Weg auf den Eiger (Westflanke)",
+"gleiche_felder": 0.4,
+"anteil_der_echten": 0.27
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Westnordwest",
+"art": "Wand",
+"anteil_form": 0.32,
+"umweg": 1.12,
+"laenge_m": 2580,
+"hoehenmeter": 1589,
+"einstieg_z": 2367,
+"stunden": 11.6,
+"tage": 2,
+"biwak": [
+{
+"z": 3956,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 4,
+"schwerste_fels_z": 2405,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3487,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.09,
+"lawinen": 0.91,
+"spalten": 0.0,
+"wechten": 0.06
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+25159,
+25468,
+25600,
+25647,
+26034,
+26072,
+26135,
+26192,
+26384,
+26470,
+26615,
+26614,
+26756,
+26757,
+26617,
+26758,
+26634,
+26759,
+26635,
+26586,
+26587,
+26472,
+26195,
+26157,
+26224,
+26196,
+26197,
+26078,
+26097,
+26198,
+26041,
+26009,
+643551,
+26098,
+26267,
+26159,
+26079,
+26332,
+26333,
+26268,
+26227,
+26229,
+26230,
+26137,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2367,
+"x": 28618.9,
+"y": 17823.3,
+"feld": 25159,
+"lat": 46.57892,
+"lon": 7.98358
+},
+{
+"z": 2405,
+"x": 28645.6,
+"y": 17866.5,
+"feld": 25468,
+"lat": 46.57853,
+"lon": 7.98394
+},
+{
+"z": 2493,
+"x": 28683.5,
+"y": 17963.1,
+"feld": 26034,
+"lat": 46.57767,
+"lon": 7.98445
+},
+{
+"z": 2633,
+"x": 28809.4,
+"y": 18026.0,
+"feld": 26384,
+"lat": 46.57712,
+"lon": 7.9861
+},
+{
+"z": 2722,
+"x": 28916.4,
+"y": 18122.0,
+"feld": 26756,
+"lat": 46.57626,
+"lon": 7.98751
+},
+{
+"z": 2868,
+"x": 29086.3,
+"y": 18078.2,
+"feld": 26634,
+"lat": 46.57668,
+"lon": 7.98972
+},
+{
+"z": 3016,
+"x": 29242.5,
+"y": 18068.8,
+"feld": 26587,
+"lat": 46.57678,
+"lon": 7.99176
+},
+{
+"z": 3154,
+"x": 29367.5,
+"y": 18003.6,
+"feld": 26224,
+"lat": 46.57738,
+"lon": 7.99338
+},
+{
+"z": 3303,
+"x": 29531.4,
+"y": 17993.8,
+"feld": 26097,
+"lat": 46.57749,
+"lon": 7.99552
+},
+{
+"z": 3455,
+"x": 29683.3,
+"y": 17962.0,
+"feld": 643551,
+"lat": 46.57779,
+"lon": 7.99749
+},
+{
+"z": 3487,
+"x": 29706.3,
+"y": 17982.1,
+"feld": 26098,
+"lat": 46.57761,
+"lon": 7.9978
+},
+{
+"z": 3582,
+"x": 29807.8,
+"y": 17986.2,
+"feld": 26079,
+"lat": 46.57759,
+"lon": 7.99912
+},
+{
+"z": 3723,
+"x": 29986.2,
+"y": 17984.7,
+"feld": 26227,
+"lat": 46.57762,
+"lon": 8.00145
+},
+{
+"z": 3840,
+"x": 30109.3,
+"y": 17975.9,
+"feld": 26138,
+"lat": 46.57772,
+"lon": 8.00306
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 9.55,
+"echte_route": null,
+"naechste_echte": {
+"name": "Leichtester Weg auf den Eiger (Westflanke)",
+"gleiche_felder": 0.34,
+"anteil_der_echten": 0.31
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Nord",
+"art": "Wand",
+"anteil_form": 0.17,
+"umweg": 1.24,
+"laenge_m": 2686,
+"hoehenmeter": 1561,
+"einstieg_z": 2395,
+"stunden": 33.6,
+"tage": 4,
+"biwak": [
+{
+"z": 2836,
+"platz": 0
+},
+{
+"z": 3441,
+"platz": 0
+},
+{
+"z": 3956,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 7,
+"schwerste_fels_z": 2420,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3007,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.39,
+"lawinen": 0.88,
+"spalten": 0.0,
+"wechten": 0.14
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+19090,
+19091,
+19092,
+642879,
+19454,
+19646,
+19949,
+20081,
+20295,
+20523,
+20629,
+20858,
+21004,
+21236,
+21480,
+634026,
+634040,
+634041,
+22016,
+22015,
+22167,
+22429,
+22512,
+22428,
+22707,
+22681,
+22834,
+22898,
+22972,
+23206,
+23393,
+23392,
+23448,
+630464,
+23628,
+23816,
+24078,
+24301,
+24490,
+24671,
+24823,
+24930,
+25062,
+25255,
+25292,
+25494,
+25685,
+25854,
+26140
+],
+"wegpunkte": [
+{
+"z": 2395,
+"x": 31090.2,
+"y": 16720.5,
+"feld": 19090,
+"lat": 46.58912,
+"lon": 8.01565
+},
+{
+"z": 2420,
+"x": 31132.7,
+"y": 16721.6,
+"feld": 19091,
+"lat": 46.58912,
+"lon": 8.01621
+},
+{
+"z": 2500,
+"x": 31184.8,
+"y": 16793.0,
+"feld": 19454,
+"lat": 46.58848,
+"lon": 8.0169
+},
+{
+"z": 2668,
+"x": 31211.4,
+"y": 16950.4,
+"feld": 20295,
+"lat": 46.58707,
+"lon": 8.01727
+},
+{
+"z": 2800,
+"x": 31166.5,
+"y": 17076.2,
+"feld": 21004,
+"lat": 46.58593,
+"lon": 8.0167
+},
+{
+"z": 2933,
+"x": 31115.8,
+"y": 17196.4,
+"feld": 634040,
+"lat": 46.58484,
+"lon": 8.01606
+},
+{
+"z": 3007,
+"x": 31059.1,
+"y": 17239.7,
+"feld": 22015,
+"lat": 46.58445,
+"lon": 8.01533
+},
+{
+"z": 3045,
+"x": 31054.0,
+"y": 17275.2,
+"feld": 22167,
+"lat": 46.58413,
+"lon": 8.01527
+},
+{
+"z": 3187,
+"x": 30960.2,
+"y": 17355.8,
+"feld": 22707,
+"lat": 46.58339,
+"lon": 8.01406
+},
+{
+"z": 3274,
+"x": 30893.7,
+"y": 17402.1,
+"feld": 22972,
+"lat": 46.58297,
+"lon": 8.0132
+},
+{
+"z": 3413,
+"x": 30821.5,
+"y": 17491.1,
+"feld": 23448,
+"lat": 46.58216,
+"lon": 8.01227
+},
+{
+"z": 3571,
+"x": 30767.0,
+"y": 17596.9,
+"feld": 24078,
+"lat": 46.5812,
+"lon": 8.01158
+},
+{
+"z": 3777,
+"x": 30722.5,
+"y": 17742.7,
+"feld": 24823,
+"lat": 46.57988,
+"lon": 8.01102
+},
+{
+"z": 3908,
+"x": 30485.9,
+"y": 17838.8,
+"feld": 25292,
+"lat": 46.57899,
+"lon": 8.00795
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 11.91,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordpfeiler, Polnische Route",
+"gleiche_felder": 0.14,
+"anteil_der_echten": 0.1
+},
+"neu": true,
+"gefahr_ohne_grund": true,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": false,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Waghalsiger Neuling am Berg",
+"koennen_fels": 6,
+"koennen_eis": 5,
+"wissen": 1,
+"charakter": "waghalsig",
+"richtung": "Nordnordwest",
+"art": "Wand",
+"anteil_form": 0.18,
+"umweg": 1.23,
+"laenge_m": 2381,
+"hoehenmeter": 1603,
+"einstieg_z": 2353,
+"stunden": 23.6,
+"tage": 3,
+"biwak": [
+{
+"z": 3080,
+"platz": 1
+},
+{
+"z": 3941,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 6,
+"schwerste_fels_z": 2435,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3103,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.46,
+"lawinen": 0.94,
+"spalten": 0.0,
+"wechten": 0.06
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+20186,
+634752,
+20518,
+20421,
+20328,
+20207,
+20397,
+20358,
+20359,
+20521,
+20626,
+20777,
+20979,
+615266,
+615310,
+615346,
+615380,
+615472,
+615552,
+615561,
+615635,
+615714,
+615821,
+615925,
+615989,
+616054,
+616119,
+616159,
+616187,
+616219,
+616292,
+616314,
+616381,
+616415,
+616464,
+22970,
+23050,
+23160,
+23203,
+23284,
+23539,
+23850,
+24116,
+24204,
+24435,
+24612,
+24723,
+24909,
+25060,
+25229,
+25526,
+25685,
+25854,
+26140
+],
+"wegpunkte": [
+{
+"z": 2353,
+"x": 30491.5,
+"y": 16936.4,
+"feld": 20186,
+"lat": 46.58711,
+"lon": 8.00787
+},
+{
+"z": 2435,
+"x": 30569.4,
+"y": 16937.7,
+"feld": 20207,
+"lat": 46.58711,
+"lon": 8.00889
+},
+{
+"z": 2573,
+"x": 30684.4,
+"y": 17001.9,
+"feld": 20626,
+"lat": 46.58654,
+"lon": 8.0104
+},
+{
+"z": 2713,
+"x": 30638.7,
+"y": 17125.7,
+"feld": 615346,
+"lat": 46.58543,
+"lon": 8.00982
+},
+{
+"z": 2836,
+"x": 30630.5,
+"y": 17161.3,
+"feld": 615635,
+"lat": 46.5851,
+"lon": 8.00972
+},
+{
+"z": 3034,
+"x": 30645.0,
+"y": 17258.1,
+"feld": 616054,
+"lat": 46.58423,
+"lon": 8.00993
+},
+{
+"z": 3103,
+"x": 30699.0,
+"y": 17290.2,
+"feld": 616187,
+"lat": 46.58395,
+"lon": 8.01064
+},
+{
+"z": 3154,
+"x": 30710.3,
+"y": 17314.4,
+"feld": 616292,
+"lat": 46.58374,
+"lon": 8.01079
+},
+{
+"z": 3301,
+"x": 30690.0,
+"y": 17387.9,
+"feld": 22970,
+"lat": 46.58307,
+"lon": 8.01054
+},
+{
+"z": 3469,
+"x": 30566.3,
+"y": 17511.1,
+"feld": 23539,
+"lat": 46.58195,
+"lon": 8.00894
+},
+{
+"z": 3726,
+"x": 30489.7,
+"y": 17701.4,
+"feld": 24612,
+"lat": 46.58023,
+"lon": 8.00797
+},
+{
+"z": 3914,
+"x": 30389.2,
+"y": 17883.7,
+"feld": 25526,
+"lat": 46.57858,
+"lon": 8.00669
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 13.62,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordpfeiler, Polnische Route",
+"gleiche_felder": 0.07,
+"anteil_der_echten": 0.06
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Spitzenkletterer",
+"koennen_fels": 8,
+"koennen_eis": 7,
+"wissen": 2,
+"charakter": "waghalsig",
+"richtung": "Westnordwest",
+"art": "Wand",
+"anteil_form": 0.36,
+"umweg": 1.1,
+"laenge_m": 2544,
+"hoehenmeter": 1565,
+"einstieg_z": 2391,
+"stunden": 10.6,
+"tage": 1,
+"biwak": [],
+"biwak_ok": true,
+"schwerste_fels": 4,
+"schwerste_fels_z": 2405,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3633,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.06,
+"lawinen": 0.81,
+"spalten": 0.0,
+"wechten": 0.17
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+25493,
+25468,
+25647,
+26034,
+26072,
+26035,
+26135,
+26192,
+26384,
+26615,
+26633,
+26221,
+26297,
+26222,
+26223,
+26073,
+26194,
+26265,
+643991,
+643995,
+26074,
+26075,
+25749,
+25556,
+25576,
+25879,
+25935,
+25969,
+616500,
+616546,
+616588,
+25803,
+26009,
+643551,
+643556,
+25970,
+25851,
+25852,
+26100,
+26160,
+26333,
+26268,
+26227,
+26229,
+26230,
+26138,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2391,
+"x": 28595.2,
+"y": 17866.9,
+"feld": 25493,
+"lat": 46.57852,
+"lon": 7.98328
+},
+{
+"z": 2405,
+"x": 28645.6,
+"y": 17866.5,
+"feld": 25468,
+"lat": 46.57853,
+"lon": 7.98394
+},
+{
+"z": 2518,
+"x": 28714.5,
+"y": 17968.4,
+"feld": 26072,
+"lat": 46.57762,
+"lon": 7.98485
+},
+{
+"z": 2633,
+"x": 28809.4,
+"y": 18026.0,
+"feld": 26384,
+"lat": 46.57712,
+"lon": 7.9861
+},
+{
+"z": 2742,
+"x": 28941.9,
+"y": 18038.4,
+"feld": 26297,
+"lat": 46.57702,
+"lon": 7.98783
+},
+{
+"z": 2886,
+"x": 29090.6,
+"y": 17997.1,
+"feld": 26194,
+"lat": 46.57741,
+"lon": 7.98977
+},
+{
+"z": 2977,
+"x": 29158.9,
+"y": 17974.3,
+"feld": 26074,
+"lat": 46.57762,
+"lon": 7.99065
+},
+{
+"z": 3127,
+"x": 29316.7,
+"y": 17908.5,
+"feld": 25576,
+"lat": 46.57823,
+"lon": 7.9927
+},
+{
+"z": 3292,
+"x": 29527.0,
+"y": 17936.9,
+"feld": 616500,
+"lat": 46.578,
+"lon": 7.99545
+},
+{
+"z": 3419,
+"x": 29658.7,
+"y": 17958.3,
+"feld": 26009,
+"lat": 46.57782,
+"lon": 7.99717
+},
+{
+"z": 3554,
+"x": 29770.7,
+"y": 17950.5,
+"feld": 25851,
+"lat": 46.57791,
+"lon": 7.99863
+},
+{
+"z": 3633,
+"x": 29849.0,
+"y": 17982.2,
+"feld": 26160,
+"lat": 46.57763,
+"lon": 7.99966
+},
+{
+"z": 3666,
+"x": 29902.4,
+"y": 18003.6,
+"feld": 26333,
+"lat": 46.57744,
+"lon": 8.00036
+},
+{
+"z": 3774,
+"x": 30049.6,
+"y": 18001.2,
+"feld": 26230,
+"lat": 46.57748,
+"lon": 8.00228
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 14.78,
+"echte_route": null,
+"naechste_echte": {
+"name": "Westflanke (Normalweg)",
+"gleiche_felder": 0.42,
+"anteil_der_echten": 0.21
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+},
+{
+"kletterer": "Spitzenkletterer",
+"koennen_fels": 8,
+"koennen_eis": 7,
+"wissen": 2,
+"charakter": "waghalsig",
+"richtung": "Nordnordost",
+"art": "Wand",
+"anteil_form": 0.21,
+"umweg": 1.14,
+"laenge_m": 2338,
+"hoehenmeter": 1494,
+"einstieg_z": 2462,
+"stunden": 20.2,
+"tage": 2,
+"biwak": [
+{
+"z": 3336,
+"platz": 0
+}
+],
+"biwak_ok": false,
+"schwerste_fels": 7,
+"schwerste_fels_z": 2965,
+"schwerste_eis": 4,
+"schwerste_eis_z": 3086,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.19,
+"lawinen": 0.81,
+"spalten": 0.0,
+"wechten": 0.14
+},
+"groesste_gefahr": "Lawinen",
+"felder": [
+19864,
+19890,
+633741,
+20187,
+20479,
+20628,
+20813,
+21034,
+615502,
+615607,
+615710,
+615756,
+615820,
+615920,
+615969,
+616027,
+21763,
+21916,
+22166,
+22366,
+22642,
+22680,
+22971,
+23161,
+23392,
+23448,
+630464,
+630466,
+630477,
+23907,
+24037,
+24272,
+24437,
+24490,
+24671,
+24823,
+24930,
+25062,
+25255,
+25292,
+25494,
+25685,
+26140
+],
+"wegpunkte": [
+{
+"z": 2462,
+"x": 31101.2,
+"y": 16856.2,
+"feld": 19864,
+"lat": 46.5879,
+"lon": 8.01582
+},
+{
+"z": 2613,
+"x": 30955.2,
+"y": 16974.5,
+"feld": 20479,
+"lat": 46.58682,
+"lon": 8.01393
+},
+{
+"z": 2782,
+"x": 30937.4,
+"y": 17107.2,
+"feld": 615502,
+"lat": 46.58563,
+"lon": 8.01372
+},
+{
+"z": 2928,
+"x": 30916.8,
+"y": 17166.5,
+"feld": 615820,
+"lat": 46.58509,
+"lon": 8.01346
+},
+{
+"z": 2965,
+"x": 30893.2,
+"y": 17169.5,
+"feld": 615920,
+"lat": 46.58506,
+"lon": 8.01315
+},
+{
+"z": 3039,
+"x": 30883.1,
+"y": 17187.1,
+"feld": 21763,
+"lat": 46.5849,
+"lon": 8.01302
+},
+{
+"z": 3086,
+"x": 30890.7,
+"y": 17231.9,
+"feld": 21916,
+"lat": 46.5845,
+"lon": 8.01313
+},
+{
+"z": 3213,
+"x": 30887.0,
+"y": 17341.4,
+"feld": 22642,
+"lat": 46.58351,
+"lon": 8.0131
+},
+{
+"z": 3379,
+"x": 30846.7,
+"y": 17472.9,
+"feld": 23392,
+"lat": 46.58232,
+"lon": 8.0126
+},
+{
+"z": 3477,
+"x": 30843.1,
+"y": 17534.5,
+"feld": 630477,
+"lat": 46.58177,
+"lon": 8.01256
+},
+{
+"z": 3655,
+"x": 30821.1,
+"y": 17667.1,
+"feld": 24437,
+"lat": 46.58057,
+"lon": 8.01229
+},
+{
+"z": 3812,
+"x": 30682.1,
+"y": 17771.3,
+"feld": 24930,
+"lat": 46.57962,
+"lon": 8.0105
+},
+{
+"z": 3929,
+"x": 30446.1,
+"y": 17874.5,
+"feld": 25494,
+"lat": 46.57867,
+"lon": 8.00743
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 18.98,
+"echte_route": null,
+"naechste_echte": {
+"name": "Nordpfeiler, Messner-Route (Österreicher-Route)",
+"gleiche_felder": 0.19,
+"anteil_der_echten": 0.12
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": false,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": false
+},
+{
+"kletterer": "Spitzenkletterer",
+"koennen_fels": 8,
+"koennen_eis": 7,
+"wissen": 2,
+"charakter": "waghalsig",
+"richtung": "Nordnordwest",
+"art": "Wand",
+"anteil_form": 0.33,
+"umweg": 1.16,
+"laenge_m": 2217,
+"hoehenmeter": 1666,
+"einstieg_z": 2290,
+"stunden": 21.1,
+"tage": 2,
+"biwak": [
+{
+"z": 2851,
+"platz": 1
+}
+],
+"biwak_ok": true,
+"schwerste_fels": 8,
+"schwerste_fels_z": 3088,
+"schwerste_eis": 5,
+"schwerste_eis_z": 3017,
+"zu_schwer_fuer_ihn": false,
+"gefahr": {
+"eisschlag": 0.0,
+"steinschlag": 0.64,
+"lawinen": 0.33,
+"spalten": 0.0,
+"wechten": 0.04
+},
+"groesste_gefahr": "Steinschlag",
+"felder": [
+21119,
+21476,
+21716,
+21972,
+633933,
+633943,
+633955,
+22594,
+22618,
+22858,
+23126,
+23335,
+615246,
+615299,
+615327,
+615376,
+615460,
+615461,
+615590,
+615687,
+615765,
+615845,
+615943,
+616010,
+616045,
+616082,
+616131,
+616158,
+616253,
+616264,
+616311,
+616376,
+616453,
+616467,
+616494,
+616515,
+616582,
+616625,
+616676,
+616701,
+616740,
+616777,
+616785,
+616824,
+616857,
+616877,
+616905,
+616913,
+616930,
+616960,
+616979,
+616984,
+616995,
+26139,
+26140
+],
+"wegpunkte": [
+{
+"z": 2290,
+"x": 30020.4,
+"y": 17109.6,
+"feld": 21119,
+"lat": 46.5855,
+"lon": 8.00175
+},
+{
+"z": 2424,
+"x": 30004.0,
+"y": 17275.0,
+"feld": 633943,
+"lat": 46.58401,
+"lon": 8.00157
+},
+{
+"z": 2585,
+"x": 30011.0,
+"y": 17431.1,
+"feld": 23126,
+"lat": 46.58261,
+"lon": 8.00168
+},
+{
+"z": 2735,
+"x": 29990.5,
+"y": 17575.6,
+"feld": 615376,
+"lat": 46.5813,
+"lon": 8.00144
+},
+{
+"z": 2897,
+"x": 30080.8,
+"y": 17610.6,
+"feld": 615765,
+"lat": 46.581,
+"lon": 8.00262
+},
+{
+"z": 3017,
+"x": 30146.1,
+"y": 17625.2,
+"feld": 616045,
+"lat": 46.58088,
+"lon": 8.00348
+},
+{
+"z": 3034,
+"x": 30151.4,
+"y": 17630.8,
+"feld": 616082,
+"lat": 46.58083,
+"lon": 8.00355
+},
+{
+"z": 3088,
+"x": 30124.5,
+"y": 17650.1,
+"feld": 616158,
+"lat": 46.58065,
+"lon": 8.0032
+},
+{
+"z": 3174,
+"x": 30125.0,
+"y": 17704.1,
+"feld": 616311,
+"lat": 46.58016,
+"lon": 8.00322
+},
+{
+"z": 3310,
+"x": 30175.3,
+"y": 17755.2,
+"feld": 616515,
+"lat": 46.57971,
+"lon": 8.00388
+},
+{
+"z": 3483,
+"x": 30199.5,
+"y": 17786.7,
+"feld": 616740,
+"lat": 46.57943,
+"lon": 8.0042
+},
+{
+"z": 3637,
+"x": 30207.4,
+"y": 17847.2,
+"feld": 616877,
+"lat": 46.57888,
+"lon": 8.00431
+},
+{
+"z": 3802,
+"x": 30166.3,
+"y": 17926.1,
+"feld": 616979,
+"lat": 46.57817,
+"lon": 8.00379
+},
+{
+"z": 3956,
+"x": 30289.9,
+"y": 18002.4,
+"feld": 26140,
+"lat": 46.5775,
+"lon": 8.00542
+}
+],
+"kosten": 21.35,
+"echte_route": null,
+"naechste_echte": {
+"name": "Tschechenroute 2 (Winter)",
+"gleiche_felder": 0.4,
+"anteil_der_echten": 0.37
+},
+"neu": true,
+"gefahr_ohne_grund": false,
+"pruefung": {
+"logische_form": true,
+"biwakplaetze": true,
+"nicht_zu_leicht": true,
+"nicht_ohne_grund_in_gefahr": true,
+"fuer_ihn_machbar": true
+},
+"realistisch": true
+}
+]
+}
+}
