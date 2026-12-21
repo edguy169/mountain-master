@@ -1,0 +1,4998 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+ "name": "Grandes Jorasses",
+ "hoehe": 4208,
+ "lat": 45.86808,
+ "lon": 6.98892,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "was": "Walker-Sporn, Mittelteil aus Türmen und Platten",
+   "gestein": "Granit, nach SummitPost ausgezeichneter Fels, unten und oben mehr gebrochen",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/83"
+  },
+  {
+   "was": "Zentralrinne und Wand zwischen Whymper-Rippe und Croz-Sporn",
+   "gestein": "Granit, nach SummitPost die schlechteste Felsqualität der Wand",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/83"
+  },
+  {
+   "was": "Sporn der Pointe Young",
+   "gestein": "Granit, überraschend fest",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/83"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Pointe Walker",
+   "lat": 45.86808,
+   "lon": 6.98892,
+   "z": 4208,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pointe Whymper",
+   "lat": 45.8691,
+   "lon": 6.9867,
+   "z": 4184,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pointe Croz",
+   "lat": 45.86875,
+   "lon": 6.98458,
+   "z": 4110,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pointe Hélène",
+   "lat": 45.86847,
+   "lon": 6.97875,
+   "z": 4045,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pointe Marguerite",
+   "lat": 45.86708,
+   "lon": 6.96986,
+   "z": 4065,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pointe Young",
+   "lat": 45.86236,
+   "lon": 6.95986,
+   "z": 3996,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen Pointe Walker und Pointe Whymper",
+   "lat": 45.86875,
+   "lon": 6.9878,
+   "z": 4143,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+  },
+  {
+   "art": "scharte",
+   "name": "Col des Hirondelles",
+   "lat": 45.86653,
+   "lon": 6.99542,
+   "z": 3485,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+  },
+  {
+   "art": "scharte",
+   "name": "Col des Grandes Jorasses",
+   "lat": 45.86236,
+   "lon": 6.95347,
+   "z": 3818,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Leschaux",
+   "lat": 45.8513,
+   "lon": 6.9929,
+   "z": 2431,
+   "genau": "geschätzt",
+   "baujahr": 1929,
+   "lager": "CAMP_ALPS_LECHAUX",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Boccalatte-Piolti",
+   "lat": 45.84819,
+   "lon": 6.96958,
+   "z": 2803,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_BOCCALATTE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Biwak Ettore Canzio am Col des Grandes Jorasses",
+   "lat": 45.86236,
+   "lon": 6.95347,
+   "z": 3825,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+  },
+  {
+   "art": "huette",
+   "name": "Biwak Jachia am Tronchey-Grat",
+   "lat": 45.8575,
+   "lon": 7.0035,
+   "z": 3250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+  },
+  {
+   "art": "markant",
+   "name": "Rébuffat-Riss im Walker-Sporn",
+   "lat": 45.86199,
+   "lon": 6.99165,
+   "z": 3250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-first-third-of-the-cassin/89748/c-"
+  },
+  {
+   "art": "markant",
+   "name": "Dreieckiges Schneefeld im Walker-Sporn",
+   "lat": 45.86644,
+   "lon": 6.98966,
+   "z": 3950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-upper-part-of-the-cassin/89752/c-"
+  },
+  {
+   "art": "markant",
+   "name": "Roter Kamin im Walker-Sporn",
+   "lat": 45.86708,
+   "lon": 6.98937,
+   "z": 4050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-upper-part-of-the-cassin/89752/c-"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhen aus Wikipedia und SummitPost, Gipfelpunkte im 30-m-Höhengitter fehlen bis zu 100 m an den Spitzen (Pointe Walker im Gitter 4.159 m statt 4.208 m), Lage der Gipfel Whymper, Croz, Hélène und Marguerite geschätzt. Die Hüttenhöhen stammen aus daten/lager_und_huetten.json (Leschaux 2.431 m, Boccalatte 2.803 m, im Gitter an der geschätzten Lage bestätigt). Biwak Canzio steht in SummitPost mit 3.825 m, der Col des Grandes Jorasses mit 3.818 m, das passt zusammen. Das Baujahr des Refuge de Leschaux 1929 steht in daten/lager_und_huetten.json (erste Hütte, später ersetzt). Die Boccalatte-Hütte hat nach derselben Datei eine Vorgängerhütte von 1881 und einen Steinbau vor 1963, das Baujahr des Steinbaus ist offen. Alle Wegpunkte an der Nordwand sind aus Höhe und Merkmalen geschätzt, nur die Gipfel haben feste Lagen. Bei der Überschreitung (Rochefort-Grat) und am Tronchey-Grat liegen einige Zwischenpunkte nach dem 30-m-Gitter bis zu 800 m tiefer als angegeben, ihre Lage ist dort nur grob.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar: Die AAJ-Seite zur Walker-Sporn-Begehung von 1962 (12196337600) wurde nur als Suchtreffer gesehen, die Seite von Planetmountain zur Cassin-Route nur als Suchtreffer. Die Seiten von camptocamp wurden nie in einem Suchtreffer gefunden. Für Heidi, die Yugoslavenroute und die Directe à la Pointe Walker (1983) gibt es keine Quelle mit Jahr oder Verlauf, die Einträge tragen nur den Namen. Für die Linke Ostverschneidung (Berhault und Lafaille), Alexis, Monomania, Combinaison Polonaise, No Siesta und Extreme Dream stehen nur wenige Angaben bei SummitPost oder in Zeitungsmeldungen. Nicht aufgenommen, weil kein Verlauf einer ganzen Wand belegt ist: Knez-Skok (1980, N-Wand Marguerite, 750 m), NNW-Sporn der Pointe Young (Cavalleri und Mallano 1958, 800 m), Polnische Route (1975), Coulée Douce (1985, 400 m), Hypercouloir (1978, 500 m, Südseite), Pilier Sud (1970 Gran Diedro Sud), weitere Ostwandlinien (Bovin-Diafferia 1981, The Pillar 1988, Little Big Men 2006, Marine Givrée 2007) und die neue Route Jorassique Pâques von April 2026. Das Datum der Croz-Sporn-Erstbegehung (Januar bei SummitPost) ist offen.",
+ "routen": [
+  {
+   "id": "ROUTE_GRANDES_JORASSES_SOUTHWEST_NORMAL_ROUTE",
+   "name": "Südwestflanke über die Rochers Whymper (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Horace Walker mit Melchior Anderegg, Johann Jaun und Julien Grange, 30. Juni 1868",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD-, II, 1.400 m, bis 45 Grad (Wikipedia); AD+, 4b (SummitPost)",
+   "grad_uiaa": "II bis III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Boccalatte-Piolti",
+     "lat": 45.84819,
+     "lon": 6.96958,
+     "z": 2803,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rochers Whymper am Gletscher der Grandes Jorasses",
+     "lat": 45.85496,
+     "lon": 6.97512,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rochers Whymper, Mitte der Rippe",
+     "lat": 45.86253,
+     "lon": 6.98132,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Whymper (Zwischengipfel)",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher des Planpincieux-Jorasses-Beckens bis zum Fuß der Rochers Whymper",
+     "von_z": 2803,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Rochers Whymper, gestufter Fels und Schnee (zum Teil Abseil- oder Abkletterstellen im Abstieg)",
+     "von_z": 3250,
+     "bis_z": 3900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/grandes_jorasses-1984/south_face-35325"
+    },
+    {
+     "name": "Firnhang bis 45 Grad unter der Spitze von Pointe Whymper",
+     "von_z": 3900,
+     "bis_z": 4184,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+    },
+    {
+     "name": "Gipfelgrat von der Pointe Whymper über den Sattel zur Pointe Walker",
+     "von_z": 4184,
+     "bis_z": 4208,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Grandes_Jorasses",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://www.ukclimbing.com/logbook/crags/grandes_jorasses-1984/south_face-35325"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Belegt sind Jahr, Namen, Grad und die Linie über die Rochers Whymper (1865 Whymper, 1868 Walker auf demselben Weg). Höhen der Zwischenpunkte und Lage sind aus dem Höhengitter geschätzt. Der Sattel zwischen Whymper und Walker (4143 m nach SummitPost, 4.143 m) liegt unter der Pointe Whymper, ist hier nicht eigener Wegpunkt, damit die Höhen nach oben laufen. Abstieg über dieselbe Linie, an der Whymper-Rippe teils abseilen (UKClimbing)."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_ROCHEFORT_GRANDES_JORASSES_TRAVERSE",
+   "name": "Rochefort-Grat und Westgrat bis zur Pointe Walker (Überschreitung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Westgrat 1911 durch H.O. Jones, G.W. Young und Josef Knubel; Erste der gesamten Überschreitung nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, III bis IV (Westgrat nach SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.8503,
+     "lon": 6.9393,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme de Rochefort",
+     "lat": 45.859,
+     "lon": 6.934,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille de Rochefort",
+     "lat": 45.861,
+     "lon": 6.938,
+     "z": 4001,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Grandes Jorasses mit Biwak Canzio",
+     "lat": 45.86236,
+     "lon": 6.95347,
+     "z": 3825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Croz (Zwischengipfel)",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Whymper (Zwischengipfel)",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Rifugio Torino über das Col des Hébergements zur Rochefort-Schneide",
+     "von_z": 3375,
+     "bis_z": 3800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Schneide über Dôme und Aiguille de Rochefort",
+     "von_z": 3800,
+     "bis_z": 4015,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Abstieg und Gratfelsen zum Col des Grandes Jorasses (Biwak Canzio)",
+     "von_z": 4015,
+     "bis_z": 4100,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Westgrat mit Felstürmen bis zur Pointe Croz (Jones, Young, Knubel 1911, IV)",
+     "von_z": 4100,
+     "bis_z": 4110,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    },
+    {
+     "name": "Gratschneide über Pointe Whymper zur Pointe Walker",
+     "von_z": 4110,
+     "bis_z": 4208,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+   ],
+   "gesucht": [
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Nur der Westgrat ist belegt (Jones, Young und Knubel am 14. August 1911, D+, IV, rund 300 m Höhenunterschied auf 1 km Länge, SummitPost). Das Jahr 1930 und der Name Eric Green der Liste stehen in keiner gelesenen Quelle, deshalb ist das Jahr der Überschreitung offen. Der Weg geht zwischendurch runter (Scharte zwischen Rochefort und Col des Grandes Jorasses). Lage und Höhen der Zwischenpunkte geschätzt. Das Rifugio Torino steht bei SummitPost mit 3.280 m, in daten/lager_und_huetten.json mit 3.375 m."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_TRONCHEY_RIDGE",
+   "name": "Tronchey-Grat (Südostgrat) zur Pointe Walker",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Elisée Croux und Tita Gilberti, 22. und 23. August 1936",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD- (SummitPost), TD, 6a (Original)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Biwak Jachia am Südostgrat",
+     "lat": 45.8575,
+     "lon": 7.0035,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der drei Türme des Grats",
+     "lat": 45.86026,
+     "lon": 6.9997,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Türme der Pra-Sec-Kante",
+     "lat": 45.86357,
+     "lon": 6.99513,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratkopf unter dem Gipfelaufbau",
+     "lat": 45.86634,
+     "lon": 6.99132,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg im Grat durch Schutt und Platten zu den ersten Türmen",
+     "von_z": 3250,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Drei Felstürme mit Schlüsselstellen 6a (Direktführung, im Original umgangen)",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Gipfelaufbau mit Schnee und Fels bis zur Pointe Walker",
+     "von_z": 3850,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984"
+   ],
+   "gesucht": [
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Original: Elisée Croux und Tita Gilberti am 22. und 23. August 1936, TD-, 950 m (SummitPost). Die vollständige Kante (Integrale) gelang 1983 Bosio, Ferrero, Manera und Ribetti, TD+/ED1, 6a, A2 (SummitPost). Das Jahr 1895 und der Name Martin Keller der Liste sind in keiner gelesenen Quelle belegt. Der Verlauf der Zwischenpunkte ist aus Höhe und Gratform geschätzt. Das Biwak Jachia steht mit 3.250 m (Hüttenabschnitt) und 3.264 m (Gratabschnitt) in SummitPost."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_HIRONDELLES_RIDGE",
+   "name": "Hirondelles-Grat (Nordostgrat) zur Pointe Walker",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gaia, Matteoda, Rivetti, Rey und Chenoz, 10. August 1927",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+, IV, 5c, A1 (SummitPost Hüttenabschnitt); D, IV bis V (Seite der Routenliste)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiscouloir zum Col des Hirondelles",
+     "lat": 45.85951,
+     "lon": 6.99425,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Hirondelles",
+     "lat": 45.86653,
+     "lon": 6.99542,
+     "z": 3485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Türme der Hirondelles-Schneide",
+     "lat": 45.86719,
+     "lon": 6.99258,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schneide unter dem Gipfel",
+     "lat": 45.86773,
+     "lon": 6.99034,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leschaux-Gletscher und Eisrinne bis zum Col des Hirondelles (Nordseite, 350 m, III M5+ im Winter nach Alpinist)",
+     "von_z": 2431,
+     "bis_z": 3485,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+    },
+    {
+     "name": "Schneide mit Felstürmen im IV. Grad, eine Stelle V",
+     "von_z": 3485,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Gipfelschneide aus Fels und Firn bis zur Pointe Walker",
+     "von_z": 3900,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.trekandmountain.com/2017/08/08/grandes-jorasses",
+    "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+   ],
+   "gesucht": [
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Erstbegehung 10. August 1927 durch Gaia, Matteoda, Rivetti, Rey und Chenoz, IV mit einer V-Stelle, D+, 730 bis 750 m (SummitPost). Der Nordostgrat wurde schon am 15. Juli 1905 von Fontaine, Ravanel und Tournier betreten (SummitPost, nur als Grat D bezeichnet). Das Jahr 1935 und der Name Bernard Vincent der Liste sind nicht belegt. Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_CROZ_SPUR",
+   "name": "Nordwand, Croz-Sporn (Peters und Meier)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudolf Peters und Martin Meier, 1935",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD+/ED1, V+, Eis bis 60 Grad (trekandmountain); ED1 5+ (UKClimbing)",
+   "grad_uiaa": "V bis VI-",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Croz-Sporns am Leschaux-Gletscher",
+     "lat": 45.86014,
+     "lon": 6.98153,
+     "z": 3104,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm des Sporns",
+     "lat": 45.8631,
+     "lon": 6.98258,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Eisfeld",
+     "lat": 45.86567,
+     "lon": 6.98349,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Eisfeld",
+     "lat": 45.86721,
+     "lon": 6.98403,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Leschaux-Gletscher und Fuß des Sporns (Originalstart durch Rinne, gefährlich durch Eis- und Steinschlag)",
+     "von_z": 2431,
+     "bis_z": 3104,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Erster Turm, Verschneidungen und Platten im IV. und V. Grad",
+     "von_z": 3104,
+     "bis_z": 3500,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.trekandmountain.com/2017/08/08/grandes-jorasses"
+    },
+    {
+     "name": "Mittlere Eisfelder mit Eis bis 60 Grad",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.trekandmountain.com/2017/08/08/grandes-jorasses"
+    },
+    {
+     "name": "Obere Wandstufe, Schlüsselstelle zwischen zweitem und drittem Eisfeld (Winterlinie rechts, Ausstiege Original und Lachenal-Rébuffat)",
+     "von_z": 3850,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.trekandmountain.com/2017/08/08/grandes-jorasses",
+    "https://www.chamex.com/?p=21",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Walker Spur Grandes Jorasses Cassin Esposito Tizzoni 1938 route description"
+   ],
+   "offen": "Erstbegehung 1935 durch Rudolf Peters und Martin Meier (Chamex, trekandmountain, SummitPost). SummitPost nennt den 28. und 29. Januar, das klingt für eine Winterbegehung unwahrscheinlich, der Monat ist deshalb offen. Länge 1.000 bis 1.100 m, TD+/ED1, Stellen V+, Eis bis 60 Grad. Zwischenhöhen aus der Reihenfolge der Features (erster Turm, drei Eisfelder) geschätzt. Der Sporn endet an der Pointe Croz (4.110 m), nicht am Hauptgipfel."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "name": "Nordwand, Walker-Sporn (Cassin-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Riccardo Cassin, Luigi (Gino) Esposito und Ugo Tizzoni, 4. bis 6. August 1938",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD+/ED1, IV, 5c/6a, A1 (Wikipedia); 6a/A0 (Planetmountain)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Walker-Sporns über dem Leschaux-Gletscher",
+     "lat": 45.86042,
+     "lon": 6.99236,
+     "z": 3003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rébuffat-Riss",
+     "lat": 45.86199,
+     "lon": 6.99165,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "75-m-Verschneidung und 10-m-Pendelquergang",
+     "lat": 45.86358,
+     "lon": 6.99094,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarze und Graue Platten",
+     "lat": 45.86485,
+     "lon": 6.99037,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grauer Turm (Biwakplatz der Erstbegeher)",
+     "lat": 45.86549,
+     "lon": 6.99008,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieckiges Schneefeld",
+     "lat": 45.86644,
+     "lon": 6.98966,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Kamin und Roter Turm",
+     "lat": 45.86708,
+     "lon": 6.98937,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher bis zum Fuß des Sporns",
+     "von_z": 2431,
+     "bis_z": 3003,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/cassin-route-walker-spur-grandes-jorasses.html"
+    },
+    {
+     "name": "Fuß des Sporns, Platten und Rébuffat-Riss",
+     "von_z": 3003,
+     "bis_z": 3300,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/cassin-route-walker-spur-grandes-jorasses.html"
+    },
+    {
+     "name": "Schneefeld-Querung nach rechts",
+     "von_z": 3300,
+     "bis_z": 3420,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "75-m-Verschneidung, 10-m-Pendel, Schlüsselstellen der Erstbegeher",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/cassin-route-walker-spur-grandes-jorasses.html"
+    },
+    {
+     "name": "Schwarze und Graue Platten",
+     "von_z": 3600,
+     "bis_z": 3760,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/cassin-route-walker-spur-grandes-jorasses.html"
+    },
+    {
+     "name": "Grauer Turm mit Biwakband",
+     "von_z": 3760,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/cassin-route-walker-spur-grandes-jorasses.html"
+    },
+    {
+     "name": "Dreieckiges Schneefeld (Mitte der Wand)",
+     "von_z": 3850,
+     "bis_z": 3980,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Roter Kamin (meist vereist) und Roter Turm, Risse und Verschneidungen",
+     "von_z": 3980,
+     "bis_z": 4100,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/cassin-route-walker-spur-grandes-jorasses.html"
+    },
+    {
+     "name": "Gipfelgrat und Schneeflanke zur Pointe Walker",
+     "von_z": 4100,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196337600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/cassin-route-walker-spur-grandes-jorasses.html",
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://en.wikipedia.org/wiki/Grandes_Jorasses",
+    "https://publications.americanalpineclub.org/articles/12196337600",
+    "https://climbing-history.org/crag/1984"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "Walker Spur Grandes Jorasses Cassin Esposito Tizzoni 1938 route description",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Erstbegehung vom 4. bis 6. August 1938 durch Riccardo Cassin, Luigi Esposito und Ugo Tizzoni (Planetmountain, SummitPost, climbing-history), 1.200 m, TD+/ED1, IV, 5c/6a, A1 (Wikipedia), SummitPost nennt III/VI/VI+. Die heutige Linie ist nicht ganz das Original, sie enthält die Rébuffat-Variante der zweiten Begehung (SummitPost). Zweite Begehung 1962 durch Henry Kendall und Gary Hemming (AAJ 1963, Fassung als Zusammenfassung gelesen). Die Namen der Schlüsselstellen stammen aus den SummitPost-Topos (erstes Drittel, Mitte, oberer Teil), die Höhen dazwischen sind aus der Reihenfolge und der Gesamthöhe geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_THE_SHROUD",
+   "name": "Nordwand, Le Linceul (rechter Einstieg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Robert Flematti und René Desmaison, 17. bis 25. Januar 1968",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, IV/4 (SummitPost); TD- 4 (UKClimbing)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Linceul",
+     "lat": 45.8612,
+     "lon": 6.9982,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisrampen",
+     "lat": 45.86306,
+     "lon": 6.99569,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Eisfeld (Linceul)",
+     "lat": 45.86462,
+     "lon": 6.99359,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Linceul auf den Hirondelles-Grat",
+     "lat": 45.86586,
+     "lon": 6.99192,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leschaux-Gletscher bis zum Fuß der Eisrampen",
+     "von_z": 2431,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    },
+    {
+     "name": "Rechter Einstieg, schmale Eisrampen und Rinnen (Originalstart von Flematti und Desmaison)",
+     "von_z": 3100,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Eisfeld des Linceul, Fels und Eis, Ausstieg zum Hirondelles-Grat",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    },
+    {
+     "name": "Hirondelles-Grat zur Pointe Walker (nach 750 m Route, bis zum Gipfel 1.100 m)",
+     "von_z": 3850,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses Yugoslav route 1976 Belle Hélène Alexis couloir Pointe Hélène north face"
+   ],
+   "offen": "Erstbegehung vom 17. bis 25. Januar 1968 durch Robert Flematti und René Desmaison, TD+, IV/4 (SummitPost, BMC). 750 m bis zum Hirondelles-Grat, 1.100 m bis zur Pointe Walker. Linker Einstieg: Rick Graham und Andy Hyslop 1980, ED1, V/5+ (SummitPost, BMC). Direktausstieg: Sachetet und Séguier 1983 (BMC, \"Shroud Direct\", 1.100 m, VI/5 M6+ A2). Höhen der Zwischenpunkte aus Länge und Merkmalen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_COLTON_MACINTYRE",
+   "name": "Nordwand, Colton-MacIntyre",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Nick Colton und Alex MacIntyre, 5. und 6. August 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2, A1, VI/6, 90 Grad (SummitPost); ED2 6 (UKClimbing)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand links des Walker-Sporns",
+     "lat": 45.8603,
+     "lon": 6.9872,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisrinne bis zur Verengung",
+     "lat": 45.86339,
+     "lon": 6.98742,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Eisfeld, Beginn der Rollerwand",
+     "lat": 45.86533,
+     "lon": 6.98756,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Eisfeld",
+     "lat": 45.86687,
+     "lon": 6.98767,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Pointe Walker und Pointe Whymper",
+     "lat": 45.86875,
+     "lon": 6.9878,
+     "z": 4143,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Untere Eisrinnen und Eisfelder bis zur Verengung",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    },
+    {
+     "name": "Engstelle zwischen mittlerem und oberem Eisfeld, Risse und überhängende Stufe (VI, A1)",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Oberes Eisfeld und Ausstieg in die Scharte zwischen Walker und Whymper",
+     "von_z": 3850,
+     "bis_z": 4143,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.ukclimbing.com/articles/page.php?id=1582",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20233-236%20Connor%20Europe.pdf"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses Yugoslav route 1976 Belle Hélène Alexis couloir Pointe Hélène north face"
+   ],
+   "offen": "Erstbegehung am 5. und 6. August 1976 durch Nick Colton und Alex MacIntyre, ED2, A1, VI/6, 90 Grad, 1.150 bis 1.200 m (SummitPost). Die Linie war 1972 von Bonington, Haston, Burke und Clark in einer 17-tägigen Belagerung versucht worden (UKClimbing-Artikel). Heute wird oft die Engstelle umgangen und der rechte Couloir der Alexis-Route benutzt. Der Ausstieg endet in der Scharte (4.143 m) zwischen Pointe Walker und Pointe Whymper, bis zum Gipfel sind es von dort wenige Meter. Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_BONATTI_VAUCHER",
+   "name": "Nordwand der Pointe Croz, Bonatti-Vaucher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Walter Bonatti und Michel Vaucher, 6. bis 9. August 1964",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2/3, 6c+ oder A2+, M5/6 (SummitPost)",
+   "grad_uiaa": "VIII oder A2+",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Croz-Sporns, linke Seite",
+     "lat": 45.86014,
+     "lon": 6.98153,
+     "z": 3104,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Südseite des Pfeilers",
+     "lat": 45.8631,
+     "lon": 6.98258,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 45.86567,
+     "lon": 6.98349,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandstufe",
+     "lat": 45.86738,
+     "lon": 6.98409,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Einstieg am linken Fuß des Croz-Sporns",
+     "von_z": 2431,
+     "bis_z": 3104,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Untere Wand mit Eis und Fels, Hakenkletterei im Riss",
+     "von_z": 3104,
+     "bis_z": 3550,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Mittlere Wand, Risssystem und Verschneidungen (6c+ oder A2+ nach SummitPost)",
+     "von_z": 3550,
+     "bis_z": 3900,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Gipfelwand mit Mixed M5 bis M6",
+     "von_z": 3900,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20233-236%20Connor%20Europe.pdf"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Erstbegehung vom 6. bis 9. August 1964 durch Walter Bonatti und Michel Vaucher, M5+/VI, 1.100 m (SummitPost), ED2/3, 6c+ oder A2+, M5/6 (die freie Stufe 6c+ ist eine heutige Angabe von SummitPost). Erste Winterbegehung im Dezember 1976 durch Pierre Béghin und Xavier Fargeas (Alpine Journal 1978). Die Linie an der linken Seite des Croz-Sporns ist aus den Quellen nur grob belegt. Endet an der Pointe Croz (4.110 m)."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_PETIT_MACINTYRE",
+   "name": "Nordwand, Petit MacIntyre (links des Linceul)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Alex MacIntyre, Tim Rhodes und William (Willie) Todd, 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, IV/4+ (SummitPost); TD 4+ (UKClimbing)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß links des Linceul",
+     "lat": 45.86151,
+     "lon": 6.99778,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidungssystem links des Linceul",
+     "lat": 45.86337,
+     "lon": 6.99527,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne",
+     "lat": 45.86493,
+     "lon": 6.99317,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Petit MacIntyre auf den Hirondelles-Grat",
+     "lat": 45.8668,
+     "lon": 6.9962,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Verschneidung",
+     "von_z": 2431,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    },
+    {
+     "name": "Großes Eckensystem links des Linceul, Eisgoulotte und Mixed",
+     "von_z": 3150,
+     "bis_z": 3600,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/gabarrou-adds-another-route-to-jorasses"
+    },
+    {
+     "name": "Obere Schneerinne bis zum Hirondelles-Grat",
+     "von_z": 3600,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293",
+    "https://thebmc.co.uk/gabarrou-adds-another-route-to-jorasses",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20233-236%20Connor%20Europe.pdf",
+    "https://mono.gulliver.it/itinerari/grandes-jorasses-petite-macintyre",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses Yugoslav route 1976 Belle Hélène Alexis couloir Pointe Hélène north face"
+   ],
+   "offen": "Erstbegehung 1976 durch Alex MacIntyre, Tim Rhodes und William Todd, TD, IV/4+, 600 m (SummitPost, BMC). Das Datum steht in der Quelle von Gulliver mit 1. Juni, im Alpine Journal 1978 im Juli, deshalb nur das Jahr. Abseilabstieg durch die Goulotte (Gulliver). Verlauf: großes Eckensystem links des Linceul, endet am Hirondelles-Grat (BMC). Das Gipfelende ist nicht der Hauptgipfel."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTISSIME_POINTE_WALKER",
+   "name": "Nordwand, Directissime de la Pointe Walker",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Hervé Bouvard, Juni 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED++, 7a, A2 (LaCrux)",
+   "grad_uiaa": "VIII bis IX, A2",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand rechts vom Walker-Sporn",
+     "lat": 45.86072,
+     "lon": 6.99223,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand, Zugang zum Roten Turm",
+     "lat": 45.86358,
+     "lon": 6.99094,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Turm (Einmündung in die Cassin-Route)",
+     "lat": 45.86676,
+     "lon": 6.98951,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/fr/?p=30548"
+    },
+    {
+     "name": "Untere Wand und überhängende Mitte der Face (Risse fein und unterbrochen, rund 200 m)",
+     "von_z": 3050,
+     "bis_z": 3750,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/INT/fr/Sport/Actu/2023-4-18/Cinq-jours-dans-la-face-nord-des-Grandes-Jorasses-avec-Symon-Welfringer"
+    },
+    {
+     "name": "Obere Wand durch den Roten Kamin zur Pointe Walker (laut SummitPost Einmündung in die Cassin-Route)",
+     "von_z": 3750,
+     "bis_z": 4208,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293",
+    "https://www.lacrux.com/fr/?p=30548",
+    "https://www.petzl.com/INT/fr/Sport/Actu/2023-4-18/Cinq-jours-dans-la-face-nord-des-Grandes-Jorasses-avec-Symon-Welfringer"
+   ],
+   "gesucht": [
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Erstbegehung im Juni 1986 durch Patrick Gabarrou und Hervé Bouvard, ED++, 7a, A2, 1.000 bis 1.200 m (LaCrux, SummitPost). Erste Wiederholung und erste freie Begehung im Februar 2023 durch Charles Dubouloz, Symon Welfringer und Clovis Paulin (LaCrux, Petzl). Die Beschreibungen widersprechen sich: SummitPost lässt die Linie am Roten Turm in die Cassin-Route münden und durch den Roten Kamin gehen, Petzl beschreibt eine 200 m überhängende Wand in der Mitte der Wand. Verlauf und Zwischenhöhen sind darum nur geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRANDES_JORASSES_EAST_FACE_GERVASUTTI",
+   "name": "Ostwand, Gervasutti-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1942,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Giusto Gervasutti und Giuseppe Gagliardone, 16. und 17. August 1942",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "ED2, A1, 6b (SummitPost)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col des Hirondelles",
+     "lat": 45.86653,
+     "lon": 6.99542,
+     "z": 3485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld nach dem Pendelquergang",
+     "lat": 45.86673,
+     "lon": 6.99384,
+     "z": 3735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": 45.86734,
+     "lon": 6.99161,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg der Ostwand ab dem Col des Hirondelles, Pendelquergang zum Schneefeld (im Winter M6 WI4)",
+     "von_z": 3485,
+     "bis_z": 3735,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+    },
+    {
+     "name": "Hauptwand der Ostseite, kompakter Fels mit Hakenkletterei A1",
+     "von_z": 3735,
+     "bis_z": 4100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Gipfelaufbau zur Pointe Walker",
+     "von_z": 4100,
+     "bis_z": 4208,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/",
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+   ],
+   "gesucht": [
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Erstbegehung am 16. und 17. August 1942 durch Giusto Gervasutti und Giuseppe Gagliardone (SummitPost, Alpinist), ED2, A1, 6b, 750 m (SummitPost). Alpinist nennt sie die schwerste Route, die vor 1950 in den Alpen eröffnet wurde. Der Zustieg läuft über den Col des Hirondelles, die Höhen der Zwischenpunkte sind geschätzt. Aufgenommen, weil sie eine Wand von 750 m ganz durchsteigt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_EAST_FACE_CENTRAL_DIHEDRAL_BOIVIN_DIAFFERIA_PROJECT",
+   "name": "Ostwand, Groucho Marx (zentrale Risse)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Cristiano und Fabio Delisi, 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3, A3, 6b (SummitPost)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Col des Hirondelles",
+     "lat": 45.86653,
+     "lon": 6.99542,
+     "z": 3485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 45.86611,
+     "lon": 6.99608,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Risse der Groucho-Marx-Linie",
+     "lat": 45.86691,
+     "lon": 6.99317,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Col des Hirondelles zum Fuß der Ostwand",
+     "von_z": 3485,
+     "bis_z": 3550,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+    },
+    {
+     "name": "Zentrale Risse und Verschneidung der Ostwand (Hakenkletterei A3)",
+     "von_z": 3550,
+     "bis_z": 4000,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Obere Wand zur Pointe Walker",
+     "von_z": 4000,
+     "bis_z": 4208,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+   ],
+   "gesucht": [
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Groucho Marx wurde 1983 von Cristiano und Fabio Delisi geklettert (Alpinist), ED3, A3, 6b, 750 m (SummitPost). Der Name Boivin und Diafferia der Liste gehört zu einer anderen Linie (Bovin-Diafferia 1981, TD, 750 m, eine lange Variante des Hirondelles-Grats, SummitPost). Verlauf nur nach den Namen der Risse und der Länge geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_EAST_FACE_LEFT_DIHEDRAL_BERHAULT_LAFAILLE_PROJECT",
+   "name": "Ostwand, linke Verschneidung (Projekt Berhault und Lafaille)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Col des Hirondelles",
+     "lat": 45.86653,
+     "lon": 6.99542,
+     "z": 3485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand links",
+     "lat": 45.86611,
+     "lon": 6.99608,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Verschneidung",
+     "lat": 45.86706,
+     "lon": 6.99265,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Ostwand",
+     "von_z": 3485,
+     "bis_z": 3550,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+    },
+    {
+     "name": "Linke Verschneidung der Ostwand, Verlauf nicht belegt",
+     "von_z": 3550,
+     "bis_z": 4000,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+    },
+    {
+     "name": "Obere Wand zur Pointe Walker",
+     "von_z": 4000,
+     "bis_z": 4208,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/climbing-notes/grandes-jorasses-east-face/",
+    "https://www.summitpost.org/grandes-jorasses/150262"
+   ],
+   "gesucht": [
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Nur der Name ist belegt. Weder Alpinist noch SummitPost nennen eine linke Verschneidung oder ein Projekt von Berhault und Lafaille. Das Jahr 2006 der Liste passt zu Little Big Men (Batoux und Daudet, VI 6a M5 A3, 750 m, März 2006 laut Alpinist: Start in der Gervasutti, Pendel zu den Groucho-Marx-Rissen, dann dachbekrönte Verschneidung, Ausstieg über den Tronchey-Grat), ob das die gemeinte Linie ist, ist nicht belegt. Die Werte der Abschnitte sind deshalb nur nach der Wand geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_COULOIR_DES_JAPONAIS",
+   "name": "Nordwand, Japanerrinne (Zentralrinne)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Yasuo Kanda, Yasuo Kato, Hideo Miyazaki, Toku Nakano und Kazuhide Saito, 19. bis 29. März 1972",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, A1/A2 (SummitPost)",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Zentralrinne",
+     "lat": 45.8603,
+     "lon": 6.9872,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Engstelle der Rinne",
+     "lat": 45.86457,
+     "lon": 6.98696,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisfelder",
+     "lat": 45.86728,
+     "lon": 6.9868,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Whymper",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Zentralrinne",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/141002"
+    },
+    {
+     "name": "Untere Eisrinne bis zur tiefsten Engstelle (Zugang zum Eldorado)",
+     "von_z": 3050,
+     "bis_z": 3600,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    },
+    {
+     "name": "Mittlere Wand mit Hakenkletterei (VI, A1, A2)",
+     "von_z": 3600,
+     "bis_z": 3950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Oberes Eisfeld bis zur Pointe Whymper",
+     "von_z": 3950,
+     "bis_z": 4184,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://www.planetmountain.com/en/photos/141002",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses Yugoslav route 1976 Belle Hélène Alexis couloir Pointe Hélène north face"
+   ],
+   "offen": "Erstbegehung vom 19. bis 29. März 1972 durch Yasuo Kanda, Yasuo Kato, Hideo Miyazaki, Toku Nakano und Kazuhide Saito (SummitPost, Planetmountain), VI/A1 bis A2, 1.100 bis 1.150 m. Die ganze Originallinie wurde nach SummitPost nie wiederholt, der obere Teil ist eine verbreitete Variante der MacIntyre-Route. Zwischenhöhen geschätzt, Verlauf nur grob (untere Rinne gemeinsam mit Eldorado und Directe de l Amitié)."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_GOUSSEAULTDESMAISON",
+   "name": "Nordwand, Gousseault-Desmaison",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bertone, Claret und René Desmaison, 1973",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3, 6a, IV/6, A2 oder M5 (SummitPost)",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand rechts des Walker-Sporns",
+     "lat": 45.86072,
+     "lon": 6.99223,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Rampe",
+     "lat": 45.86263,
+     "lon": 6.99137,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Rampe",
+     "lat": 45.86485,
+     "lon": 6.99037,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Rampe unter dem Dreieckigen Schneefeld",
+     "lat": 45.86644,
+     "lon": 6.98966,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Erste Rampe, überwiegend Eis (Gousseault-Variante)",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Zweite Rampe und Felswände, VI und A2 oder M5",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Obere Wand bis zur Pointe Walker",
+     "von_z": 3900,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north/87812",
+    "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293",
+    "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses",
+    "https://www.petzl.com/LU/en/Sport/News/2014-4-2/Rolling-Stones--The-North-face-of-the-grandes-Jorasses-for-free"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Erstbegehung 1973 durch Bertone, Claret und Desmaison (SummitPost), ED3, 6a, IV/6, A2 oder M5, 1.200 m. Ein Versuch von 1971 benutzte den Originalstart. Die Eisrampe als direkter Start teilt sich die Rolling-Stones-Route von 1979, das Eisband nach dem Linceul haben Berhault und Magnin 2000 verbunden (SummitPost). Das Ende an der Pointe Walker ist aus der Länge von 1.200 m geschlossen, nicht belegt. Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_DE_LAMITIE",
+   "name": "Nordwand, Directe de l'Amitié",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Louis Audoubert, Michel Feuillarade, Marc Galy und Yannick Seigneur, 19. bis 27. Januar 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3/4, VI, A2, 55 Grad (SummitPost)",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Zentralrinne",
+     "lat": 45.8603,
+     "lon": 6.9872,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "lat": 45.86379,
+     "lon": 6.987,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand (Schild von Whymper)",
+     "lat": 45.86612,
+     "lon": 6.98687,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Whymper",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Rinne",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Untere Eisrinne gemeinsam mit anderen Zentralrouten",
+     "von_z": 3050,
+     "bis_z": 3550,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/new-route-on-the-north-face-of-the-grandes-jorasses/"
+    },
+    {
+     "name": "Schild von Whymper, Verwerfung durch die Mitte (VI, A2), 1974 nach 20 Tagen",
+     "von_z": 3550,
+     "bis_z": 4000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Obere Eisfelder zur Pointe Whymper",
+     "von_z": 4000,
+     "bis_z": 4184,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/141002"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north/87812",
+    "https://www.planetmountain.com/en/photos/141002",
+    "https://www.lacrux.com/fr/?p=30548",
+    "https://explorersweb.com/new-route-on-the-north-face-of-the-grandes-jorasses/"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis"
+   ],
+   "offen": "Erstbegehung vom 19. bis 27. Januar 1974 durch Louis Audoubert, Michel Feuillarade, Marc Galy und Yannick Seigneur (Planetmountain), ED3/4, VI, A2, 1.100 m. Die Quelle von LaCrux nennt 20 Tage für die Expedition. Felsstürze in den späten 1990er-Jahren haben den Mittelteil brüchiger gemacht (SummitPost). Die Route wurde später frei geklettert (LaCrux, Explorersweb), die Wertung bleibt hier die der Erstbegehung. Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_ROLLING_STONES",
+   "name": "Nordwand, Rolling Stones",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Tomas Prochaska, Jaroslav Rutil, Ludek Schlechta und Jiri Svejda, 1979",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3, 6b/A3, 80 Grad (SummitPost); 5.10 A3 oder M8 (Alpinist)",
+   "grad_uiaa": "VIII oder A3",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Start über die erste Rampe der Gousseault",
+     "lat": 45.86104,
+     "lon": 6.99208,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wandzone mit Hakenkletterei A3",
+     "lat": 45.86358,
+     "lon": 6.99094,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der steilsten Zone",
+     "lat": 45.86517,
+     "lon": 6.99023,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieckiges Schneefeld der Cassin-Route",
+     "lat": 45.86644,
+     "lon": 6.98966,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und erste Rampe, Eis",
+     "von_z": 2431,
+     "bis_z": 3300,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    },
+    {
+     "name": "Wand mit der Schlüssellänge A3 (frei später 2014 geklettert)",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/LU/en/Sport/News/2014-4-2/Rolling-Stones--The-North-face-of-the-grandes-Jorasses-for-free"
+    },
+    {
+     "name": "Obere Wand bis zum Dreieckigen Schneefeld, dort Einmündung in die Cassin-Route",
+     "von_z": 3800,
+     "bis_z": 3950,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    },
+    {
+     "name": "Cassin-Route bis zur Pointe Walker",
+     "von_z": 3950,
+     "bis_z": 4208,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293",
+    "https://alpinist.com/?p=47003",
+    "https://www.petzl.com/LU/en/Sport/News/2014-4-2/Rolling-Stones--The-North-face-of-the-grandes-Jorasses-for-free",
+    "https://www.chamex.com/?p=21"
+   ],
+   "gesucht": [
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première"
+   ],
+   "offen": "Erstbegehung 1979 durch die Tschechen Tomas Prochaska, Jaroslav Rutil (Rutil steht auch als Kutil), Ludek Schlechta und Jiri Svejda (Alpinist, SummitPost), 5.10 A3 oder M8, 1.100 m. Eigenständige Linie, die am Dreieckigen Schneefeld in die Cassin-Route einmündet (SummitPost), Start gemeinsam mit der Gousseault-Variante. Erste freie Begehung 2014 durch Luka Lindič und Luka Krajnc (Petzl), erste Solo-Winterbegehung im Januar durch Charles Dubouloz (Alpinist). Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_NO_SIESTA",
+   "name": "Nordwand, No Siesta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Glejdura und Porvaznik, 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3, 6b, A2 (M6), 90 Grad (SummitPost)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der No Siesta am Gletscher",
+     "lat": 45.86064,
+     "lon": 6.98727,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Rinne",
+     "lat": 45.86332,
+     "lon": 6.98787,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Mittelzone",
+     "lat": 45.86534,
+     "lon": 6.98831,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Untere Rinne und Eis",
+     "von_z": 3100,
+     "bis_z": 3550,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Steile Mittelzone, 6b und A2 (M6 im freien Stil)",
+     "von_z": 3550,
+     "bis_z": 4000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Obere Wand zur Pointe Walker",
+     "von_z": 4000,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north/87812"
+   ],
+   "gesucht": [
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Erstbegehung 1986 durch die Slowaken Glejdura und Porvaznik, ED3, 90 Grad, 6b und A2 (M6 frei), 1.000 m (SummitPost). Die Linie der dritten bis fünften Wiederholung kann etwas rechts vom Original liegen (SummitPost). Ausstieg und Gipfel nicht belegt, hier an der Pointe Walker angenommen. Es gibt nur eine gelesene Quelle, daher Stufe C."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_EXTREME_DREAM",
+   "name": "Nordwand, Extreme Dream (Variante des MacIntyre-Starts)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Marc Boivin und Vionet-Fuasset, 1987",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3 (SummitPost)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Extreme Dream am Gletscher",
+     "lat": 45.8603,
+     "lon": 6.9872,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne, Start der Extreme Dream",
+     "lat": 45.86378,
+     "lon": 6.98745,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelwand",
+     "lat": 45.8661,
+     "lon": 6.98761,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Pointe Walker und Pointe Whymper",
+     "lat": 45.86875,
+     "lon": 6.9878,
+     "z": 4143,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    },
+    {
+     "name": "Eigener Einstieg, schwerer als der der MacIntyre-Route und selten in Verhältnis",
+     "von_z": 3050,
+     "bis_z": 3600,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    },
+    {
+     "name": "Vereinigung mit der MacIntyre-Linie bis zur Scharte",
+     "von_z": 3600,
+     "bis_z": 4143,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912"
+   ],
+   "gesucht": [
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Erstbegehung 1987 durch Jean-Marc Boivin und Vionet-Fuasset (SummitPost, Schreibweise Vionet-Fuasset), ED3, 1.150 m. Nach SummitPost ein anderer Einstieg der klassischen MacIntyre-Route, viel schwerer als das Original und selten in Verhältnis. Mehr ist nicht belegt, die Werte folgen dem Grad ED3. Es gibt nur eine gelesene Quelle."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_MANITUA",
+   "name": "Nordwand, Manitua (Schild links des Croz-Sporns)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Slavko Svetičič (Alleingang), Juli 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII, A3 (Wertung der Erstbegehung nicht belegt), 5.12 frei in einzelnen Längen (Alpinist)",
+   "grad_uiaa": "X- (frei in einzelnen Längen), sonst A2 bis A3",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Croz-Sporns",
+     "lat": 45.86014,
+     "lon": 6.98153,
+     "z": 3104,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schilds links des Sporns",
+     "lat": 45.86182,
+     "lon": 6.98212,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Schilds",
+     "lat": 45.86439,
+     "lon": 6.98303,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisfelder des Croz-Sporns",
+     "lat": 45.86721,
+     "lon": 6.98403,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß des Schilds",
+     "von_z": 2431,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55292"
+    },
+    {
+     "name": "Der Schild links des Croz-Sporns, kompaktes Risssystem (Hakenkletterei)",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55292"
+    },
+    {
+     "name": "Ausstieg auf die Eisfelder und den Croz-Sporn",
+     "von_z": 3800,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55292"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=55292",
+    "https://www.planetmountain.com/en/news/alpinism/grandes-jorasses-north-face-federica-mingolla-leo-gheza-repeat-manitua.html",
+    "https://www.chamex.com/?p=21",
+    "https://alpineexposures.com/euro/manitua-grandes-jorasses-n-face"
+   ],
+   "gesucht": [
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première"
+   ],
+   "offen": "Erstbegehung im Juli 1991 durch Slavko Svetičič allein in vier Tagen (Alpinist, Planetmountain, Chamex). Die Route folgt dem auffälligen Risssystem im Schild, der die Mitte des Croz-Sporns bildet, und steigt auf den Sporn in Höhe des oberen Eisfelds aus (Alpinist). Die Route Le Nez (Bole und Cortese 2005) trifft im oberen Teil auf Manitua, Bole hat zwei Längen frei mit 12b und 11d (amerikanische Skala) geklettert (Alpinist). Zwischenhöhen geschätzt. Endet an der Pointe Croz."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_HUGUES_DEN_HAUT",
+   "name": "Nordwand, Hugues d'en Haut",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2008,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Michel Caranotte, 2008",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD (Gabarrou, je nach Verhältnissen)",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand links des Petit MacIntyre",
+     "lat": 45.86151,
+     "lon": 6.99778,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneewand und Mixed",
+     "lat": 45.86368,
+     "lon": 6.99485,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Hugues d en Haut auf den Hirondelles-Grat",
+     "lat": 45.8668,
+     "lon": 6.9962,
+     "z": 3700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/gabarrou-adds-another-route-to-jorasses"
+    },
+    {
+     "name": "Schneewand und Mixedausstieg zwischen Coulée Douce und Petit MacIntyre",
+     "von_z": 3150,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/gabarrou-adds-another-route-to-jorasses"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/gabarrou-adds-another-route-to-jorasses"
+   ],
+   "gesucht": [
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Neue Linie von Patrick Gabarrou mit Michel Caranotte, 2008 (BMC, Gabarrou war 57, benannt nach Hugues d Aubarède, einem Opfer des K2-Unglücks von 2008). Sie füllt die Lücke am linken Ende der Wand zwischen der Coulée Douce von 1985 (400 m, D) und dem Petit MacIntyre und steigt auf den Hirondelles-Grat unterhalb von dessen halber Höhe aus (BMC). Acht Stunden, Grad TD nach Gabarrou je nach Schnee. Nur diese Quelle gelesen, die Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_WALKER",
+   "name": "Nordwand, Directe à la Pointe Walker (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Directe à la Pointe Walker",
+     "lat": 45.86072,
+     "lon": 6.99223,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, Directe à la Pointe Walker (Höhe aus der Gesamthöhe geschätzt)",
+     "lat": 45.8644,
+     "lon": 6.99057,
+     "z": 3629,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    },
+    {
+     "name": "Untere und mittlere Wand, Verlauf nicht belegt",
+     "von_z": 3050,
+     "bis_z": 3779,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfelpunkt",
+     "von_z": 3779,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-routes-on-the-ne/88293",
+    "https://www.lacrux.com/fr/?p=30548",
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+   ],
+   "gesucht": [
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Nur der Name ist belegt. Die Liste nennt 1983, keine gelesene Quelle bestätigt Jahr, Namen oder Verlauf. Nicht verwechseln mit der Directissime de la Pointe Walker von Gabarrou und Bouvard (Juni 1986, eigener Eintrag). Vor 1963 gab es sie nach dem Stand in daten/routen.json (route_status_1963) noch nicht. Die Werte der Abschnitte sind nach der Nordwand geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_MONOMANIA",
+   "name": "Nordwand, Monomania (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Monomania",
+     "lat": 45.86104,
+     "lon": 6.99208,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, Monomania (Höhe aus der Gesamthöhe geschätzt)",
+     "lat": 45.86456,
+     "lon": 6.9905,
+     "z": 3654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.chamex.com/?p=21"
+    },
+    {
+     "name": "Untere und mittlere Wand, Verlauf nicht belegt",
+     "von_z": 3100,
+     "bis_z": 3804,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.chamex.com/?p=21"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfelpunkt",
+     "von_z": 3804,
+     "bis_z": 4208,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.chamex.com/?p=21"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.chamex.com/?p=21",
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses"
+   ],
+   "gesucht": [
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes"
+   ],
+   "offen": "Nur der Name ist belegt. Die Liste nennt 2010. Chamex berichtet, dass der Führer Corrado Pesce die Route im Herbst 2011 geklettert ist (rötlicher, brüchiger Fels), das zeigt nur, dass sie 2011 schon bestand. Erstbegeher, Jahr und Grad sind in keiner gelesenen Quelle zu finden. Die Werte der Abschnitte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_ALEXIS",
+   "name": "Nordwand, Alexis (rechte Rinne des oberen Eisfelds)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Alexis",
+     "lat": 45.86224,
+     "lon": 6.98709,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, Alexis (Höhe aus der Gesamthöhe geschätzt)",
+     "lat": 45.86567,
+     "lon": 6.98689,
+     "z": 3742,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Whymper",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1582"
+    },
+    {
+     "name": "Untere und mittlere Wand, Verlauf nicht belegt",
+     "von_z": 3300,
+     "bis_z": 3892,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1582"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfelpunkt",
+     "von_z": 3892,
+     "bis_z": 4184,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1582"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=1582",
+    "https://www.summitpost.org/a-pointe-walker-4208m/88912",
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+   ],
+   "gesucht": [
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "Grandes Jorasses Yugoslav route 1976 Belle Hélène Alexis couloir Pointe Hélène north face",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Nur wenig belegt. Die Alexis-Route führt durch die rechte Rinne zum oberen Eisfeld, die viele Wiederholer der Colton-MacIntyre als Umgehung der Engstelle benutzen (SummitPost). Ueli Steck wählte bei seinem Alleingang in 2 Stunden und 20 Minuten die schwerere Alexis-Variante mit senkrechtem und überhängendem Eis (UKClimbing). Das Jahr 1993 und die Erstbegeher der Liste sind nicht belegt. Die Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_ELDORADO",
+   "name": "Nordwand, Eldorado (Babanov)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Valery Babanov, 16. bis 26. Juli 1999",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED4, A3/A4, 6b, 90 Grad (SummitPost)",
+   "grad_uiaa": "VII, A4",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Zentralrinne",
+     "lat": 45.8603,
+     "lon": 6.9872,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Engste Stelle der Rinne, danach Ausweichen nach links",
+     "lat": 45.86496,
+     "lon": 6.98694,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand mit A3 und A4",
+     "lat": 45.8669,
+     "lon": 6.98683,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Whymper",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Zentralrinne",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/141002"
+    },
+    {
+     "name": "Untere Zentralrinne, Zugang wie bei der Japanerrinne",
+     "von_z": 3050,
+     "bis_z": 3650,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Wandstufe links der Rinne, 6b A3 bis A4, 90 Grad",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 6,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north/87812"
+    },
+    {
+     "name": "Obere Eisfelder zur Pointe Whymper",
+     "von_z": 4000,
+     "bis_z": 4184,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/141002"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north/87812",
+    "https://www.planetmountain.com/en/photos/141002",
+    "https://explorersweb.com/new-route-on-the-north-face-of-the-grandes-jorasses/",
+    "https://www.planetmountain.com/it/notizie/alpinismo/grandes-jorasses-parete-nord-nuova-via-francese-punta-whymper.html"
+   ],
+   "gesucht": [
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Erstbegehung vom 16. bis 26. Juli 1999 durch Valery Babanov (Planetmountain), ED4, A3/A4, 6b, 90 Grad, 1.100 m (SummitPost). Er steigt durch die untere Zentralrinne und sucht sich dann links eine Schwachstelle (SummitPost). Die untere Eisrinne ist gemeinsam mit Japanerrinne, Directe de l Amitié und Basique (Explorersweb). Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_VOIE_DES_SLOVENES",
+   "name": "Nordwand, Slowenenroute (Croz-Sporn, untere Rinne)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Franc Knez, Vanja Matijevec, Iado Vidmar und Jose Zupan (Begehung Februar 2003, Erstbegehung nicht belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, ED- (SummitPost, Gulliver)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Slowenenroute",
+     "lat": 45.86014,
+     "lon": 6.98153,
+     "z": 3104,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, Slowenenroute (Höhe aus der Gesamthöhe geschätzt)",
+     "lat": 45.86445,
+     "lon": 6.98306,
+     "z": 3607,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3104,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Untere und mittlere Wand, Verlauf nicht belegt",
+     "von_z": 3104,
+     "bis_z": 3757,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfelpunkt",
+     "von_z": 3757,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://mono.gulliver.it/itinerari/grandes-jorasses-petite-macintyre"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent"
+   ],
+   "offen": "Die Liste nennt 1977. SummitPost nennt für die Slowenenroute Franc Knez, Vanja Matijevec, Iado Vidmar und Jose Zupan am 26. bis 28. Februar 2003, V, 1.000 m. Die Erstbegehung der Linie kann älter sein, das ist in den gelesenen Quellen nicht belegt (Gulliver nennt sie Slowenenroute am Croz-Sporn, ED-, 1.000 m). Nach SummitPost ist der untere Teil der Slowenenroute der Einstieg der heute meist benutzten Winterlinie auf dem Croz-Sporn. Die Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_A_LEI",
+   "name": "Nordwand, A Leï",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Philippe Batoux, Patrick Gabarrou und Robert, 17. und 18. August 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V/V+/VII-/M5+/A3 (SummitPost)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand links des Croz-Sporns",
+     "lat": 45.86096,
+     "lon": 6.98182,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Rinne",
+     "lat": 45.86353,
+     "lon": 6.98273,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandzone mit A3",
+     "lat": 45.8661,
+     "lon": 6.98364,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Untere Wand, V und VII-",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Obere Wand mit M5+ und Hakenkletterei A3",
+     "von_z": 3600,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent"
+   ],
+   "offen": "Erstbegehung am 17. und 18. August 1991 durch Philippe Batoux, Patrick Gabarrou und Robert (SummitPost), V/V+/VII-/M5+/A3, 850 m. Das Jahr 2003 der Liste ist nicht belegt, die Quelle nennt 1991. Der Verlauf ist nur grob belegt, die Linie liegt im Bereich der Croz-Sporn-Wand. Es gibt nur eine gelesene Quelle."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_COMBINAISON_POLONAISE",
+   "name": "Nordwand, Combinaison Polonaise (nach der Polnischen Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V-/V/VI-, TD+ (SummitPost, UKClimbing)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Combinaison Polonaise",
+     "lat": 45.86096,
+     "lon": 6.98182,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, Combinaison Polonaise (Höhe aus der Gesamthöhe geschätzt)",
+     "lat": 45.86486,
+     "lon": 6.9832,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Untere und mittlere Wand, Verlauf nicht belegt",
+     "von_z": 3200,
+     "bis_z": 3805,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfelpunkt",
+     "von_z": 3805,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984",
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Die Liste nennt 2007. SummitPost kennt die Polnische Route (Wojciech Kurtyka, Jerzy Kukuczka und Lukaszewski, 3. und 4. August 1975, V-/V/VI-, 800 m). UKClimbing führt eine Polish Combination (TD+). Ob die Combinaison Polonaise die Polnische Route oder eine spätere Verbindung ist, ist nicht belegt, deshalb steht keine Erstbegehung dabei. Die Werte der Abschnitte sind nach V bis VI- geschätzt, der Ausstieg liegt vermutlich an der Pointe Croz, nicht belegt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_VOIE_DES_YOUGOSLAVES",
+   "name": "Nordwand, Yugoslavenroute (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Yugoslavenroute",
+     "lat": 45.86096,
+     "lon": 6.98182,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, Yugoslavenroute (Höhe aus der Gesamthöhe geschätzt)",
+     "lat": 45.86486,
+     "lon": 6.9832,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Untere und mittlere Wand, Verlauf nicht belegt",
+     "von_z": 3200,
+     "bis_z": 3805,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfelpunkt",
+     "von_z": 3805,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Yugoslav route 1976 Belle Hélène Alexis couloir Pointe Hélène north face",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Nur der Name ist belegt. Die Liste nennt 1976, aber in keiner gelesenen Quelle steht eine Yugoslavenroute mit Jahr oder Verlauf. Nicht sicher ist, ob sie mit der Slowenenroute (Eintrag Voie des Slovènes) zusammenhängt. Die Werte der Abschnitte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_LA_BELLE_HELENE",
+   "name": "Nordwand der Pointe Hélène, La Belle Hélène",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Andy Parkin (Alleingang), 1999",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V/5+ M, 85 Grad (Parkin); TD+, 80 Grad, M5 (Wiederholung 2010)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand der Pointe Hélène",
+     "lat": 45.859,
+     "lon": 6.97,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne der Nordwand",
+     "lat": 45.86353,
+     "lon": 6.97419,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinne und Ausstieg",
+     "lat": 45.86716,
+     "lon": 6.97754,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Hélène",
+     "lat": 45.86847,
+     "lon": 6.97875,
+     "z": 4045,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses"
+    },
+    {
+     "name": "Untere Wand, dünne Eisstreifen durch schlechten Fels",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses"
+    },
+    {
+     "name": "Obere Eisrinne mit M5",
+     "von_z": 3600,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses"
+    },
+    {
+     "name": "Ausstieg zum Grat der Pointe Hélène",
+     "von_z": 3950,
+     "bis_z": 4045,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8824"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses",
+    "https://www.ukclimbing.com/articles/page.php?id=8824"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Yugoslav route 1976 Belle Hélène Alexis couloir Pointe Hélène north face",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Erstbegehung 1999 durch Andy Parkin im Alleingang, 800 m, V/5+ M, 85 Grad (BMC). Wiederholung 2010 von Desecures und Sourzac, TD+ mit Eis bis 80 Grad und M5 im oberen Teil. Das Jahr 1976 der Liste ist nicht belegt, die Quelle nennt 1999. Der Abstieg der Wiederholung ging nach Planpincieux im Val Ferret (BMC). Endet an der Pointe Hélène (4.045 m), nicht am Hauptgipfel. Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_HEIDI",
+   "name": "Nordwand, Heidi (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Heidi",
+     "lat": 45.86096,
+     "lon": 6.98182,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, Heidi (Höhe aus der Gesamthöhe geschätzt)",
+     "lat": 45.86486,
+     "lon": 6.9832,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Croz",
+     "lat": 45.86875,
+     "lon": 6.98458,
+     "z": 4110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Untere und mittlere Wand, Verlauf nicht belegt",
+     "von_z": 3200,
+     "bis_z": 3805,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfelpunkt",
+     "von_z": 3805,
+     "bis_z": 4110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses-north-face/87793"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grandes-jorasses-north-face/87793",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.ukclimbing.com/logbook/crag.php?id=1984"
+   ],
+   "gesucht": [
+    "camptocamp Grandes Jorasses face nord Manitua Extreme Dream Monomania Heidi Alexis",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
+   ],
+   "offen": "Nur der Name ist belegt. Die Liste nennt 2005. In keiner gelesenen Quelle steht eine Route Heidi an der Nordwand mit Jahr, Erstbegehern oder Verlauf. Die Lage ist deshalb nur gemutmaßt (an der Wand, Höhe aus der Gesamthöhe), die Werte der Abschnitte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_MARGUERITE",
+   "name": "Nordwand, Directe à la Pointe Marguerite",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christian Appertet und Patrick Gabarrou, 19. bis 21. Juli 1992",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI/VII- (SummitPost)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand unter der Pointe Marguerite",
+     "lat": 45.859,
+     "lon": 6.97,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand, direkte Linie",
+     "lat": 45.86203,
+     "lon": 6.96995,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 45.86469,
+     "lon": 6.9699,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Marguerite",
+     "lat": 45.86708,
+     "lon": 6.96986,
+     "z": 4065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Untere Wand, direkte Linie über Platten und Risse",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel der Pointe Marguerite",
+     "von_z": 3500,
+     "bis_z": 4065,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Erstbegehung vom 19. bis 21. Juli 1992 durch Christian Appertet und Patrick Gabarrou (SummitPost), VI/VII-, 850 m. Mehr ist nicht belegt, es gibt nur eine gelesene Quelle. Endet an der Pointe Marguerite (4.065 m). Höhen der Zwischenpunkte aus der Gesamthöhe geschätzt."
+  },
+  {
+   "id": "ROUTE_GRANDES_JORASSES_POINTE_MARGUERITE_NORTH_FACE_COUZYDESMAISON",
+   "name": "Nordwand der Pointe Marguerite, Couzy-Desmaison",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean Couzy und René Desmaison, 5. und 6. August 1958",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V+/VI-/A1 (SummitPost)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand unter der Pointe Marguerite",
+     "lat": 45.859,
+     "lon": 6.97,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfelder und Verschneidungen in der unteren Wand",
+     "lat": 45.86203,
+     "lon": 6.96995,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand mit A1",
+     "lat": 45.86469,
+     "lon": 6.9699,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Marguerite",
+     "lat": 45.86708,
+     "lon": 6.96986,
+     "z": 4065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Untere Wand mit Eisfeldern und Verschneidungen, V+ bis VI-",
+     "von_z": 3000,
+     "bis_z": 3550,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    },
+    {
+     "name": "Obere Wand mit einzelnen Hakenstellen A1",
+     "von_z": 3550,
+     "bis_z": 4065,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://thebmc.co.uk/hard-repeats-on-grandes-jorasses"
+   ],
+   "gesucht": [
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Erstbegehung am 5. und 6. August 1958 durch Jean Couzy und René Desmaison (SummitPost), V+/VI-/A1, 850 m. Mehr ist nicht belegt, die Zwischenhöhen sind aus der Gesamthöhe geschätzt. Endet an der Pointe Marguerite (4.065 m). Die Liste führt den Namen Desforges, die Quelle nennt Couzy und Desmaison."
+  },
+  {
+   "id": "MM_NEU_GRANDES_JORASSES_NORTH_FACE_BASIQUE",
+   "name": "Nordwand, Basique (Pointe Whymper)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2025,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Léo Billon, Amaury Fouillade, Nicolas Jean und Enzo Oddo, 27. bis 31. Dezember 2025",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+, A2+, M5 (Planetmountain)",
+   "grad_uiaa": "VI, A2+",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Leschaux",
+     "lat": 45.8513,
+     "lon": 6.9929,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, unterer Eishang gemeinsam mit Japanerrinne und Eldorado",
+     "lat": 45.8603,
+     "lon": 6.9872,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang und Einstieg in den Fels rechts des Eldorado",
+     "lat": 45.86457,
+     "lon": 6.98696,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wand mit A2+",
+     "lat": 45.8669,
+     "lon": 6.98683,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Whymper",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß der Wand",
+     "von_z": 2431,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/141002"
+    },
+    {
+     "name": "Unterer Eis- und Schneeteil gemeinsam mit Japanerrinne, Eldorado und Directe de l Amitié",
+     "von_z": 3050,
+     "bis_z": 3600,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/new-route-on-the-north-face-of-the-grandes-jorasses/"
+    },
+    {
+     "name": "Jungfräulicher Fels rechts des Eldorado, V+ und A2+, Mixed M5",
+     "von_z": 3600,
+     "bis_z": 4050,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/grandes-jorasses-parete-nord-nuova-via-francese-punta-whymper.html"
+    },
+    {
+     "name": "Obere Eisfelder und Schneeschneide zur Pointe Whymper",
+     "von_z": 4050,
+     "bis_z": 4184,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/grandes-jorasses-parete-nord-nuova-via-francese-punta-whymper.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/grandes-jorasses-parete-nord-nuova-via-francese-punta-whymper.html",
+    "https://www.planetmountain.com/en/photos/141002",
+    "https://explorersweb.com/new-route-on-the-north-face-of-the-grandes-jorasses/",
+    "https://www.mon-sejour-en-montagne.com/experience/le-regime-parfait-pour-digerer-le-repas-de-noel-une-nouvelle-voie-ouverte-aux-grandes-jorasses/"
+   ],
+   "gesucht": [
+    "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
+    "Grandes Jorasses face nord voie Monomania Hugues d'en Haut Heidi ouverture première",
+    "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton"
+   ],
+   "offen": "Neue Route vom 27. bis 31. Dezember 2025 durch Léo Billon, Amaury Fouillade, Nicolas Jean und Enzo Oddo (Planetmountain, Explorersweb), 1.100 m, V+, A2+, M5. Der untere Teil läuft mit Japanerrinne, Eldorado und Directe de l Amitié, dann in unberührtem Fels rechts des Eldorado und zur Pointe Whymper (4.184 m). Aufgenommen, weil sie eine Wand von 1.100 m ganz durchsteigt. Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRANDES_JORASSES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestflanke über die Rochers Whymper",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Horace Walker mit Melchior Anderegg, Johann Jaun und Julien Grange, 30. Juni 1868",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD-, II, 1.400 m, bis 45 Grad (Wikipedia); AD+, 4b (SummitPost)",
+   "grad_uiaa": "II bis III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Boccalatte-Piolti",
+     "lat": 45.84819,
+     "lon": 6.96958,
+     "z": 2803,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rochers Whymper am Gletscher der Grandes Jorasses",
+     "lat": 45.85496,
+     "lon": 6.97512,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rochers Whymper, Mitte der Rippe",
+     "lat": 45.86253,
+     "lon": 6.98132,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Whymper (Zwischengipfel)",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher des Planpincieux-Jorasses-Beckens bis zum Fuß der Rochers Whymper",
+     "von_z": 2803,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Rochers Whymper, gestufter Fels und Schnee (zum Teil Abseil- oder Abkletterstellen im Abstieg)",
+     "von_z": 3250,
+     "bis_z": 3900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/grandes_jorasses-1984/south_face-35325"
+    },
+    {
+     "name": "Firnhang bis 45 Grad unter der Spitze von Pointe Whymper",
+     "von_z": 3900,
+     "bis_z": 4184,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+    },
+    {
+     "name": "Gipfelgrat von der Pointe Whymper über den Sattel zur Pointe Walker",
+     "von_z": 4184,
+     "bis_z": 4208,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Grandes_Jorasses",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://www.ukclimbing.com/logbook/crags/grandes_jorasses-1984/south_face-35325"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Belegt sind Jahr, Namen, Grad und die Linie über die Rochers Whymper (1865 Whymper, 1868 Walker auf demselben Weg). Höhen der Zwischenpunkte und Lage sind aus dem Höhengitter geschätzt. Der Sattel zwischen Whymper und Walker (4143 m nach SummitPost, 4.143 m) liegt unter der Pointe Whymper, ist hier nicht eigener Wegpunkt, damit die Höhen nach oben laufen. Abstieg über dieselbe Linie, an der Whymper-Rippe teils abseilen (UKClimbing).",
+   "gleich_wie": "ROUTE_GRANDES_JORASSES_SOUTHWEST_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GRANDES_JORASSES_ABSTIEG",
+   "name": "Üblicher Abstieg: Südwestflanke über die Rochers Whymper (teils Abseilen an der Rippe)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD-, II, 1.400 m, bis 45 Grad (Wikipedia); AD+, 4b (SummitPost)",
+   "grad_uiaa": "II bis III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Boccalatte-Piolti",
+     "lat": 45.84819,
+     "lon": 6.96958,
+     "z": 2803,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rochers Whymper am Gletscher der Grandes Jorasses",
+     "lat": 45.85496,
+     "lon": 6.97512,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rochers Whymper, Mitte der Rippe",
+     "lat": 45.86253,
+     "lon": 6.98132,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Whymper (Zwischengipfel)",
+     "lat": 45.8691,
+     "lon": 6.9867,
+     "z": 4184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Walker",
+     "lat": 45.86808,
+     "lon": 6.98892,
+     "z": 4208,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher des Planpincieux-Jorasses-Beckens bis zum Fuß der Rochers Whymper",
+     "von_z": 2803,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grandes-jorasses/150262"
+    },
+    {
+     "name": "Rochers Whymper, gestufter Fels und Schnee (zum Teil Abseil- oder Abkletterstellen im Abstieg)",
+     "von_z": 3250,
+     "bis_z": 3900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/grandes_jorasses-1984/south_face-35325"
+    },
+    {
+     "name": "Firnhang bis 45 Grad unter der Spitze von Pointe Whymper",
+     "von_z": 3900,
+     "bis_z": 4184,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Grandes_Jorasses"
+    },
+    {
+     "name": "Gipfelgrat von der Pointe Whymper über den Sattel zur Pointe Walker",
+     "von_z": 4184,
+     "bis_z": 4208,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Grandes_Jorasses",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/967602",
+    "https://www.summitpost.org/grandes-jorasses/150262",
+    "https://www.ukclimbing.com/logbook/crags/grandes_jorasses-1984/south_face-35325"
+   ],
+   "gesucht": [
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
+    "summitpost Grandes Jorasses north face routes",
+    "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
+    "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
+   ],
+   "offen": "Belegt sind Jahr, Namen, Grad und die Linie über die Rochers Whymper (1865 Whymper, 1868 Walker auf demselben Weg). Höhen der Zwischenpunkte und Lage sind aus dem Höhengitter geschätzt. Der Sattel zwischen Whymper und Walker (4143 m nach SummitPost, 4.143 m) liegt unter der Pointe Whymper, ist hier nicht eigener Wegpunkt, damit die Höhen nach oben laufen. Abstieg über dieselbe Linie, an der Whymper-Rippe teils abseilen (UKClimbing).",
+   "gleich_wie": "ROUTE_GRANDES_JORASSES_SOUTHWEST_NORMAL_ROUTE"
+  }
+ ]
+}
