@@ -196,7 +196,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Grohmannspitze (3114 m), 7, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_GROHMANNSPITZE.json`
 - [x] Vajolet Towers (2821 m), 6, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_VAJOLET_TOWERS.json`
 - [x] Cimon della Pala (3184 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMON_DELLA_PALA.json`
-- [ ] Sass Maor (2812 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SASS_MAOR.json`
+- [x] Sass Maor (2812 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SASS_MAOR.json`
 - [ ] Sass Rigais (3025 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SASS_RIGAIS.json`
 - [ ] Langkofel (3181 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_LANGKOFEL.json`
 - [ ] Delagoturm (2790 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_DELAGOTURM.json`
