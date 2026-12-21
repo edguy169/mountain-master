@@ -1,0 +1,5536 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
+ "name": "Mont Blanc",
+ "hoehe": 4806,
+ "lat": 45.83278,
+ "lon": 6.865,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit (Brouillard- und Frêney-Pfeiler roter Granit)",
+   "fest": "fest",
+   "quelle": "https://Summitpost.org/the-1961-drama-of-the-central-pillar-of-freney/824489"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mont Blanc",
+   "lat": 45.83278,
+   "lon": 6.865,
+   "z": 4806,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mont Blanc de Courmayeur",
+   "lat": 45.82903,
+   "lon": 6.86875,
+   "z": 4748,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-innominata-ridge/546034"
+  },
+  {
+   "art": "gipfel",
+   "name": "Dôme du Goûter",
+   "lat": 45.84014,
+   "lon": 6.85292,
+   "z": 4304,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+  },
+  {
+   "art": "gipfel",
+   "name": "Aiguille de Bionnassay",
+   "lat": 45.83625,
+   "lon": 6.81931,
+   "z": 4052,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/bionnassay-arete-traverse/568785"
+  },
+  {
+   "art": "gipfel",
+   "name": "Rocher de la Tournette",
+   "lat": 45.8346,
+   "lon": 6.8635,
+   "z": 4677,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Goûter",
+   "lat": 45.84792,
+   "lon": 6.86069,
+   "z": 3835,
+   "genau": "geschätzt",
+   "baujahr": 1854,
+   "lager": "CAMP_ALPS_GOÛTER",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Tête Rousse",
+   "lat": 45.8599,
+   "lon": 6.8415,
+   "z": 3167,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Vallot",
+   "lat": 45.83681,
+   "lon": 6.85986,
+   "z": 4362,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/grands-mulets-normal/162814"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge des Grands Mulets",
+   "lat": 45.8657,
+   "lon": 6.856,
+   "z": 3051,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/grands-mulets-normal/162814"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge des Cosmiques",
+   "lat": 45.86097,
+   "lon": 6.89125,
+   "z": 3613,
+   "genau": "geschätzt",
+   "baujahr": 1946,
+   "lager": "CAMP_ALPS_COSMIQUES",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Torino",
+   "lat": 45.84986,
+   "lon": 6.93986,
+   "z": 3375,
+   "genau": "geschätzt",
+   "baujahr": 1898,
+   "lager": "CAMP_ALPS_TORINO",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Gonella",
+   "lat": 45.8174,
+   "lon": 6.8446,
+   "z": 3072,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/italian-normal-route/160070"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Monzino",
+   "lat": 45.80264,
+   "lon": 6.87681,
+   "z": 2590,
+   "genau": "geschätzt",
+   "baujahr": 1965,
+   "lager": "CAMP_ALPS_MONZINO",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Durier",
+   "lat": 45.81097,
+   "lon": 6.81375,
+   "z": 3358,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_DURIER",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Biwak Lampugnani (Eccles)",
+   "lat": 45.81931,
+   "lon": 6.86847,
+   "z": 3850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-innominata-ridge/546034"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Midi",
+   "lat": 45.85875,
+   "lon": 6.89375,
+   "z": 3532,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Maudit",
+   "lat": 45.84875,
+   "lon": 6.88097,
+   "z": 4035,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de la Brenva",
+   "lat": 45.84125,
+   "lon": 6.87069,
+   "z": 4303,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de la Fourche",
+   "lat": 45.83736,
+   "lon": 6.88292,
+   "z": 3684,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Moore",
+   "lat": 45.83653,
+   "lon": 6.88708,
+   "z": 3525,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Major",
+   "lat": 45.83431,
+   "lon": 6.86625,
+   "z": 4725,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Frêney",
+   "lat": 45.8179,
+   "lon": 6.8613,
+   "z": 3680,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-innominata-ridge/546034"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de Peuterey",
+   "lat": 45.821,
+   "lon": 6.8743,
+   "z": 3934,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://services.thebmc.co.uk/peuterey-super-integral-on-mt-blanc"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Emile Rey",
+   "lat": 45.81875,
+   "lon": 6.86597,
+   "z": 3971,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514"
+  },
+  {
+   "art": "markant",
+   "name": "Piton des Italiens",
+   "lat": 45.83708,
+   "lon": 6.84736,
+   "z": 4003,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/italian-normal-route/160070"
+  },
+  {
+   "art": "markant",
+   "name": "Pointe Louis Amédée (Picco Luigi Amedeo)",
+   "lat": 45.82191,
+   "lon": 6.86513,
+   "z": 4469,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514"
+  },
+  {
+   "art": "markant",
+   "name": "Grand Pilier d Angle",
+   "lat": 45.82808,
+   "lon": 6.88019,
+   "z": 4243,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle"
+  }
+ ],
+ "bemerkung_orte": "Gipfel Mont Blanc 4.806 m aus der Massivliste (Gitter 4.810 m). Huetten aus daten/lager_und_huetten.json: Goûter 3.835 m (erste Hütte 1854), Torino 3.375 m (1898), Cosmiques 3.613 m (1946), Monzino 2.590 m (heutige Hütte 1965, Vorgängerin 1912), Durier 3.358 m. Wo SummitPost eine andere Höhe nennt (Goûter 3.817 m, Cosmiques 3.617 m), gilt die Höhe der Datei. Die Lage der Hütten und Scharten wurde im 30-m-Höhengitter geprüft und ist auf wenige hundert Meter genau, die Zwischenpunkte der Wandrouten sind aus Länge und Höhen geschätzt.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Beim Brouillard-Grat ist das Jahr 1901 aus daten/routen.json nicht belegt (Mont Blanc Lines nennt 1933). Beim Peuterey-Integral stehen drei Jahre gegeneinander, 1927 (AJ 1954), 1953 (Mont Blanc Lines, hier gewählt) und 1972 (daten/routen.json). Gonella, Grands Mulets und Miage-Bionnassay haben in den Quellen abweichende Jahre (siehe jeweils offen). Für die Pfeiler und Eisrinnen der Südwand liegen nur Alpinist-Zeilen mit Jahr, Grad und Länge vor, keine Höhen oder Verläufe. Pilier du Bout du Monde und Patagonic haben nur den Namen, auch eigene Suchen fanden nichts. Beim Pilier Sud du Frêney direkt gibt es nur die Zeile 1995 Richardson und Cartwright (AJ 2012), Hypergully ist nur als Hypergoulotte bei Alpinist belegt. Der Versuch von 1784 ist durch AJ 1949 belegt, aber ohne genaue Wegangaben. Nicht aufgenommen, weil schon Einträge anderer Ziele oder ohne Wandlinie: Nordwand des Grand Pilier d Angle (Cecchinel-Nominé 1971, Boivin-Vallençant 1975), Bonatti-Zappelli 1962, Frendo-Roch-Sarthou (Brenva-Ostrinne), Diagonale (Charlet/Azéma 1937), Pilastri S della Major (Mazeaud/Sorgato 1971), Seracco di sinistra della Poire (Comino/Grassi 1979), Cascata Major (2021), Südpfeiler des Frêney.",
+ "routen": [
+  {
+   "id": "ROUTE_MONT_BLANC_GO_TER_ROUTE",
+   "name": "Goûter-Route (Normalweg, Nid d Aigle bis Gipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Leslie Stephen, Francis Fox Tuckett mit Melchior Anderegg, Johann Bennen und Peter Perren, 18. Juli 1861",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD-/PD+, Schnee bis 35 Grad (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Nid d Aigle (Bergstation)",
+     "lat": 45.86708,
+     "lon": 6.81875,
+     "z": 2386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.8599,
+     "lon": 6.8415,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.84792,
+     "lon": 6.86069,
+     "z": 3835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme du Goûter",
+     "lat": 45.84014,
+     "lon": 6.85292,
+     "z": 4304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge Vallot",
+     "lat": 45.83681,
+     "lon": 6.85986,
+     "z": 4362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grande Bosse",
+     "lat": 45.83544,
+     "lon": 6.86161,
+     "z": 4513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petite Bosse",
+     "lat": 45.83513,
+     "lon": 6.862,
+     "z": 4547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rocher de la Tournette",
+     "lat": 45.8346,
+     "lon": 6.8635,
+     "z": 4677,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg vom Nid d Aigle zur Hütte Tête Rousse",
+     "von_z": 2386,
+     "bis_z": 3167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Grand Couloir, Querung der Rinne mit Steinschlag",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Felsrippe (Aiguille du Goûter) zur Goûter-Hütte, mit Seilen und Stiften",
+     "von_z": 3350,
+     "bis_z": 3835,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Schneehänge zum Dôme du Goûter",
+     "von_z": 3835,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Über das Col du Dôme zur Vallot-Hütte",
+     "von_z": 4304,
+     "bis_z": 4362,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Bosses-Grat, schmal und windig",
+     "von_z": 4362,
+     "bis_z": 4547,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Rocher de la Tournette und Gipfelgrat",
+     "von_z": 4547,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764",
+    "https://en.wikipedia.org/wiki/Go%C3%BBter_Route",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "summitpost Mont Blanc Goûter route Dôme du Goûter Bosses ridge",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc normal routes Goûter Grands Mulets Trois Monts Gonella history first ascent route description",
+    "Abruf https://en.wikipedia.org/wiki/Go%C3%BBter_Route",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "Abruf https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "offen": "Erstbegehung am 18. Juli 1861 durch Leslie Stephen, Francis Fox Tuckett mit den Führern Melchior Anderegg, Johann Bennen und Peter Perren (SummitPost), PD-/PD+, Schnee bis 35 Grad. SummitPost nennt die Goûter-Hütte 3.817 m, hier gilt die Höhe 3.835 m aus daten/lager_und_huetten.json. Die Hütte Goûter hat nach derselben Datei eine Vorgängerin von 1854. Abfolge und Höhen von Dôme (4.304 m), Vallot (4.362 m), Bosses (4.513 und 4.547 m) und Tournette (4.677 m) aus SummitPost, die Lage von Bosses und Tournette ist geschätzt. Wikipedia und Barrabes bestätigen den 18. Juli 1861 und die Abfolge, Mont Blanc Lines gibt PD-. Barrabes nennt Nid d Aigle 2.372 m, Tête Rousse 3.165 m, die Hütte mit 3.815 m und den Col du Dôme mit 4.255 m. Wikipedia nennt für das Grand Couloir (rund 100 m) von 1990 bis 2011 74 Tote, meist durch Steinschlag."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_TROIS_MONTS_ROUTE",
+   "name": "Trois Monts (drei Mont Blanc, Tacul, Maudit, Mont Blanc)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1863,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Head, Grange, Orset und Perrod, 1863 (Mont Blanc Lines, ohne Vornamen)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost), PD+ (Mont Blanc Lines)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Midi",
+     "lat": 45.85875,
+     "lon": 6.89375,
+     "z": 3532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Mont Blanc du Tacul",
+     "lat": 45.85688,
+     "lon": 6.88901,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mont Blanc du Tacul",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Maudit",
+     "lat": 45.84875,
+     "lon": 6.88097,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mont Maudit",
+     "lat": 45.84778,
+     "lon": 6.87583,
+     "z": 4465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Brenva",
+     "lat": 45.84125,
+     "lon": 6.87069,
+     "z": 4303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petits Rochers Rouges",
+     "lat": 45.83709,
+     "lon": 6.8679,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhänge vom Col du Midi zur Schulter des Tacul",
+     "von_z": 3532,
+     "bis_z": 4100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+    },
+    {
+     "name": "Gipfelhang des Mont Blanc du Tacul",
+     "von_z": 4100,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+    },
+    {
+     "name": "Abstieg zum Col Maudit",
+     "von_z": 4248,
+     "bis_z": 4035,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+    },
+    {
+     "name": "Nordflanke des Mont Maudit, oben 40 bis 50 Grad Eis",
+     "von_z": 4035,
+     "bis_z": 4465,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+    },
+    {
+     "name": "Abstieg zum Col de la Brenva",
+     "von_z": 4465,
+     "bis_z": 4303,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+    },
+    {
+     "name": "Mur de la Côte, steile Wand bis zu den Petits Rochers Rouges",
+     "von_z": 4303,
+     "bis_z": 4550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+    },
+    {
+     "name": "Gipfelgrat des Mont Blanc",
+     "von_z": 4550,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mont-blanc-3-mounts-traversee/202778",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "summitpost Mont Blanc 3 Mounts Trois Monts traverse",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc normal routes Goûter Grands Mulets Trois Monts Gonella history first ascent route description",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Mont Blanc Lines nennt die Route Les Trois Monts mit PD+ und den Erstbegehern Head, Grange, Orset und Perrod im Jahr 1863, das passt zum Jahr aus daten/routen.json (SummitPost nennt keine Erstbegehung). Grad PD, ein bis zwei Tage, Start Aiguille du Midi oder Cosmiques-Hütte (SummitPost, Cosmiques 3.613 m). Höhen Col du Midi 3.532, Schulter Tacul rund 4.100, Col Maudit 4.035, Col de la Brenva 4.303 und Mont Blanc 4.807 m (SummitPost), der Weg geht zwischen den Gipfeln runter. Der Gipfel des Tacul (4.248 m) und Mont Maudit (4.465 m) sind im Gitter nachgeprüft."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_GONELLA_AIGUILLES_GRISES_ROUTE",
+   "name": "Italienischer Normalweg (Gonella, Aiguilles Grises, Dôme du Goûter)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Giovanni Bonin, Luigi Grasselli und Achille Ratti mit Joseph Gradin und Alexis Proment, 1. August 1890",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "II, PD+ (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gonella",
+     "lat": 45.8174,
+     "lon": 6.8446,
+     "z": 3072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme-Gletscher unter dem Col",
+     "lat": 45.82856,
+     "lon": 6.84617,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Tour des Aiguilles Grises und Dôme du Goûter",
+     "lat": 45.8385,
+     "lon": 6.847,
+     "z": 3811,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piton des Italiens",
+     "lat": 45.83708,
+     "lon": 6.84736,
+     "z": 4003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme du Goûter",
+     "lat": 45.84014,
+     "lon": 6.85292,
+     "z": 4304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge Vallot",
+     "lat": 45.83681,
+     "lon": 6.85986,
+     "z": 4362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dôme-Gletscher, links, dann Mitte, zwischen Spalten",
+     "von_z": 3072,
+     "bis_z": 3811,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/italian-normal-route/160070"
+    },
+    {
+     "name": "Randkluft und Schneehang zum Col",
+     "von_z": 3811,
+     "bis_z": 3830,
+     "baustein": "Randkluft",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/italian-normal-route/160070"
+    },
+    {
+     "name": "Verschneiter Grat zum Piton des Italiens",
+     "von_z": 3830,
+     "bis_z": 4003,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/italian-normal-route/160070"
+    },
+    {
+     "name": "Schneehang zum Dôme du Goûter",
+     "von_z": 4003,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/italian-normal-route/160070"
+    },
+    {
+     "name": "Über das Col du Dôme zur Vallot-Hütte",
+     "von_z": 4304,
+     "bis_z": 4362,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Bosses-Grat und Gipfelgrat wie auf der Goûter-Route",
+     "von_z": 4362,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/italian-normal-route/160070",
+    "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "summitpost Mont Blanc Italian normal route Gonella Aiguilles Grises",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc normal routes Goûter Grands Mulets Trois Monts Gonella history first ascent route description",
+    "Abruf https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "offen": "Erstbegehung am 1. August 1890 durch Giovanni Bonin, Luigi Grasselli und Achille Ratti mit Joseph Gradin und Alexis Proment, nach SummitPost im Abstieg (Grad II, PD+, Fels Klasse 3). Gonella-Hütte 3.072 m, Col 3.811 m, Piton des Italiens 4.003 m (SummitPost). Der Col und der Gletscher sind in der Lage geschätzt. Barrabes nennt für die Südwestflanke die Erstbegehung 1868 durch F. A. Yeats-Brown und J. Grange und den Abstieg der Gruppe um Achille Ratti 1890, das Jahr 1890 aus daten/routen.json passt also zum Abstieg und nicht sicher zur ersten Begehung. Barrabes: Gonella-Hütte 3.072 m, Col des Aiguilles Grises 3.810 m, Piton des Italiens 4.002 m, PD."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_GRANDS_MULETS_ROUTE",
+   "name": "Grands Mulets-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1859,
+   "jahr_genau": "belegt",
+   "erstbegeher": "E. Headland, G. C. Hodgkinson, Charles Hudson, G. C. Joad mit Melchior Anderegg, François Couttet und zwei weiteren Führern, 29. Juli 1859",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD-, I, bis 40 Grad (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamonix",
+     "lat": 45.9237,
+     "lon": 6.8694,
+     "z": 1035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge des Grands Mulets",
+     "lat": 45.8657,
+     "lon": 6.856,
+     "z": 3051,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsen der Nordrippe des Dôme du Goûter",
+     "lat": 45.85,
+     "lon": 6.858,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Plateau",
+     "lat": 45.845,
+     "lon": 6.87,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Dôme",
+     "lat": 45.84,
+     "lon": 6.856,
+     "z": 4240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge Vallot",
+     "lat": 45.83681,
+     "lon": 6.85986,
+     "z": 4362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Chamonix zur Hütte Grands Mulets (Weg, Gletscherrand)",
+     "von_z": 1035,
+     "bis_z": 3051,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grands-mulets-normal/162814"
+    },
+    {
+     "name": "Gletscher über Petit Plateau, stark zerklüftet",
+     "von_z": 3051,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grands-mulets-normal/162814"
+    },
+    {
+     "name": "Felsen der Nordrippe des Dôme du Goûter",
+     "von_z": 3330,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grands-mulets-normal/162814"
+    },
+    {
+     "name": "Grand Plateau bis zum Col du Dôme, Seraczone",
+     "von_z": 3900,
+     "bis_z": 4240,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grands-mulets-normal/162814"
+    },
+    {
+     "name": "Col du Dôme zur Vallot-Hütte",
+     "von_z": 4240,
+     "bis_z": 4362,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grands-mulets-normal/162814"
+    },
+    {
+     "name": "Bosses-Grat und Gipfelgrat",
+     "von_z": 4362,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grands-mulets-normal/162814",
+    "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "summitpost Mont Blanc Grands Mulets normal route",
+    "summitpost Mont Blanc Goûter route Dôme du Goûter Bosses ridge",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc normal routes Goûter Grands Mulets Trois Monts Gonella history first ascent route description",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung am 29. Juli 1859 durch E. Headland, George Christopher Hodgkinson, Charles Hudson und G. C. Joad mit den Führern Melchior Anderegg, François Couttet und zwei weiteren (SummitPost), PD-, I, bis 40 Grad. Hütte Grands Mulets 3.051 m, Felsen 3.330 m, Vallot 4.362 m (SummitPost). Der Weg von Chamonix (1.035 m, Höhe aus dem Gitter) ist nur grob belegt, Lage von Grand Plateau und Col du Dôme geschätzt. Mont Blanc Lines führt die Route als Les Grands Mulets mit PD- und nennt dazu Balmat und Paccard am 8. August 1786, das ist die erste Besteigung des Berges und nicht die der Hüttenroute, hier gilt das Datum von SummitPost."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_MIAGE_BIONNASSAY_TRAVERSE",
+   "name": "Miage-Bionnassay-Überschreitung (Durier, Bionnassay-Grat, Dôme du Goûter)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Aiguille de Bionnassay 1865 durch E. Buxton, F. Grove, R. MacDonald mit J. Cachet und M. Payot, Weg bis zum Dôme du Goûter 1886 durch K. Richardson, E. King und J. Bich (Barrabes)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III, sehr ausgesetzt (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Durier",
+     "lat": 45.81097,
+     "lon": 6.81375,
+     "z": 3358,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille de Bionnassay",
+     "lat": 45.83625,
+     "lon": 6.81931,
+     "z": 4052,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piton des Italiens",
+     "lat": 45.83708,
+     "lon": 6.84736,
+     "z": 4003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme du Goûter",
+     "lat": 45.84014,
+     "lon": 6.85292,
+     "z": 4304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge Vallot",
+     "lat": 45.83681,
+     "lon": 6.85986,
+     "z": 4362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttrücken und Felsen vom Refuge Durier zum Firnkamm unter der Aiguille de Bionnassay",
+     "von_z": 3358,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bionnassay-arete-traverse/568785"
+    },
+    {
+     "name": "Bionnassay-Grat, stellenweise nur einen Fuß breit, Wechten",
+     "von_z": 3800,
+     "bis_z": 4052,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bionnassay-arete-traverse/568785"
+    },
+    {
+     "name": "Abstieg zum Col de Bionnassay und Piton des Italiens",
+     "von_z": 4052,
+     "bis_z": 4003,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bionnassay-arete-traverse/568785"
+    },
+    {
+     "name": "Schneehang zum Dôme du Goûter",
+     "von_z": 4003,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/italian-normal-route/160070"
+    },
+    {
+     "name": "Über das Col du Dôme zur Vallot-Hütte",
+     "von_z": 4304,
+     "bis_z": 4362,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Bosses-Grat und Gipfelgrat",
+     "von_z": 4362,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/bionnassay-arete-traverse/568785",
+    "https://www.summitpost.org/italian-normal-route/160070",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "summitpost Bionnassay arête traverse Mont Blanc",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc normal routes Goûter Grands Mulets Trois Monts Gonella history first ascent route description",
+    "Abruf https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "offen": "Das Jahr 1865 aus daten/routen.json ist nach Barrabes die erste Besteigung der Aiguille de Bionnassay (Buxton, Grove, MacDonald mit Cachet und Payot, Nordwestflanke), der Südsüdwestgrat folgte 1885 (Gruber, Maurer, Jaun) und den Weg bis zum Dôme du Goûter vollendeten 1886 Richardson, King und Bich. Barrabes nennt PD+, III+, Durier-Hütte 3.355 m. Grad III, AD, sehr ausgesetzt. Durier-Hütte 3.358 m, Bionnassay 4.052 m, Gipfel Mont Blanc 4.808 m (SummitPost). Der Weg geht zwischen Bionnassay und Piton des Italiens kurz runter. Der Zustieg von Les Contamines über die Hütte Conscrits (2.602 m) und die Dômes de Miage sind hier nicht eingetragen, die Dômes de Miage haben keine Höhenangabe in der Quelle."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_BRENVA_SPUR",
+   "name": "Brenva-Sporn (Eperon de la Brenva)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "G. S. Mathews, A. W. Moore, F. Walker, H. Walker, Jakob und Melchior Anderegg, 15. Juli 1865",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.84986,
+     "lon": 6.93986,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Fourche",
+     "lat": 45.83736,
+     "lon": 6.88292,
+     "z": 3684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Moore",
+     "lat": 45.83653,
+     "lon": 6.88708,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Felsen und Schneerippe des Brenva-Sporns",
+     "lat": 45.83584,
+     "lon": 6.88057,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch des Brenva-Sporns",
+     "lat": 45.83519,
+     "lon": 6.8745,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schneehänge unter dem Col de la Brenva",
+     "lat": 45.83454,
+     "lon": 6.86842,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Rifugio Torino zum Col de la Fourche",
+     "von_z": 3375,
+     "bis_z": 3684,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Abstieg auf den Brenva-Gletscher zum Col Moore",
+     "von_z": 3684,
+     "bis_z": 3525,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Untere Rippe des Sporns, Schnee und leichter Fels",
+     "von_z": 3525,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Eisbruch und Eishang des Sporns",
+     "von_z": 3900,
+     "bis_z": 4250,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Obere Schneehänge zum Gipfelgrat",
+     "von_z": 4250,
+     "bis_z": 4806,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/major-route-on-brenva/872695",
+    "https://services.thebmc.co.uk/new-route-on-mont-blanc",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "summitpost Brenva Spur Mont Blanc",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung am 15. Juli 1865 durch G. S. Mathews, A. W. Moore, F. Walker und H. Walker mit Jakob und Melchior Anderegg (SummitPost), D-, 900 m (1.300 m bis zum Gipfel). Col Moore 3.525 m, erreicht über den Col de la Fourche 3.684 m (SummitPost); der Weg geht vom Col de la Fourche runter zum Col Moore. Die Zwischenhöhen auf dem Sporn sind geschätzt, die Quelle nennt sie nicht. BMC nennt den Sporn die einfachste und sicherste Linie der 1.400 m hohen Brenva-Wand. Mont Blanc Lines nennt dieselben Erstbegeher und das Jahr 1865 (D)."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SENTINELLE_ROUGE",
+   "name": "Sentinelle Rouge (Brenva-Wand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "erstbegeher": "T. Graham Brown und F. S. Smythe, 1927",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+ (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.84986,
+     "lon": 6.93986,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Fourche",
+     "lat": 45.83736,
+     "lon": 6.88292,
+     "z": 3684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Moore",
+     "lat": 45.83653,
+     "lon": 6.88708,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm der Sentinelle Rouge",
+     "lat": 45.83602,
+     "lon": 6.88231,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felssporn über dem Turm",
+     "lat": 45.83537,
+     "lon": 6.87623,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemischter Grat unter dem Col Major",
+     "lat": 45.83463,
+     "lon": 6.86929,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Rifugio Torino zum Col de la Fourche",
+     "von_z": 3375,
+     "bis_z": 3684,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Abstieg auf den Brenva-Gletscher zum Col Moore",
+     "von_z": 3684,
+     "bis_z": 3525,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Schneehänge zum Fuß der Roten Felsen",
+     "von_z": 3525,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Felsaufbau der Sentinelle Rouge, Fels und Eis",
+     "von_z": 3800,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Gemischter Sporn über dem Felsturm",
+     "von_z": 4150,
+     "bis_z": 4550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Obere Schneehänge zum Gipfelgrat",
+     "von_z": 4550,
+     "bis_z": 4806,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/major-route-on-brenva/872695",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2022_files/AJ%202022%20Vol%20126%20219-237%20Griffin%20Alps.pdf",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc Brenva Sentinelle Rouge couloir ski descent",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung 1927 durch T. Graham Brown und F. S. Smythe (SummitPost), D+, 1.300 m. Turm der Sentinelle etwa 3.800 m (SummitPost). Die übrigen Höhen und der Verlauf der oberen Hälfte sind aus der Gesamtlänge geschätzt (AJ 2022 beschreibt den Felsaufbau als die Rote Wache und den gemischten Sporn darüber). Es gibt keinen Schilderungstext mit Seillängen in den gelesenen Quellen. Mont Blanc Lines nennt Graham Brown und Smythe 1927 (D) und eine spätere Begehung durch Bessat 1977. Der Weg geht zwischen Wegpunkten runter (Col de la Fourche zum Col Moore oder Abstieg zwischen Gipfeln)."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_ROUTE_MAJOR",
+   "name": "Route Major (Brenva-Wand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1928,
+   "jahr_genau": "belegt",
+   "erstbegeher": "T. Graham Brown und Francis Sidney Smythe, 6. und 7. August 1928",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, IV+, 57 Grad (SummitPost)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.84986,
+     "lon": 6.93986,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Fourche",
+     "lat": 45.83736,
+     "lon": 6.88292,
+     "z": 3684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Moore",
+     "lat": 45.83653,
+     "lon": 6.88708,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm der Sentinella Rossa",
+     "lat": 45.83602,
+     "lon": 6.88231,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Schneegrat",
+     "lat": 45.83543,
+     "lon": 6.87675,
+     "z": 4120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Felsaufbau",
+     "lat": 45.83476,
+     "lon": 6.8705,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Major",
+     "lat": 45.83431,
+     "lon": 6.86625,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Rifugio Torino zum Col de la Fourche",
+     "von_z": 3375,
+     "bis_z": 3684,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Abstieg auf den Brenva-Gletscher zum Col Moore",
+     "von_z": 3684,
+     "bis_z": 3525,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Drei Schneerinnen links des Brenva-Sporns bis zum Turm der Sentinella Rossa",
+     "von_z": 3525,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Querung über die Mummery-Rippe und das Grand Couloir (rund 40 m)",
+     "von_z": 3800,
+     "bis_z": 4120,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Erster, zweiter und dritter Schneegrat",
+     "von_z": 4120,
+     "bis_z": 4300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 57,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Kamin und Verschneidung (IV+) und Nische (IV) im oberen Felsaufbau",
+     "von_z": 4300,
+     "bis_z": 4480,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Serakwand und obere Schneehänge zum Col Major",
+     "von_z": 4480,
+     "bis_z": 4725,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Gipfelgrat vom Col Major",
+     "von_z": 4725,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/major-route-on-brenva/872695",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2022_files/AJ%202022%20Vol%20126%20219-237%20Griffin%20Alps.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "gesucht": [
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc Route Major Brenva Graham Brown Smythe 1928",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung am 6. und 7. August 1928 durch T. Graham Brown und Francis Sidney Smythe (SummitPost), TD-, IV+, 57 Grad, Höhengewinn 1.328 m vom Col Moore zum Gipfel. Höhen aus SummitPost: Col Moore 3.525 m, Turm 3.800 m, zweiter Schneegrat 4.120 m, oberer Felsaufbau 4.480 m, Col Major 4.725 m, Gipfel 4.810 m (hier 4.806 m aus der Massivliste). Abstieg über einen der Normalwege. Mont Blanc Lines nennt Graham Brown und Smythe 1928 (D) und eine spätere Begehung durch Benedetti 1979. Der Weg geht zwischen Wegpunkten runter (Col de la Fourche zum Col Moore oder Abstieg zwischen Gipfeln)."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_INNOMINATA_RIDGE",
+   "name": "Innominata-Wand (Südwand des Mont Blanc)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1919,
+   "jahr_genau": "belegt",
+   "erstbegeher": "S. L. Courtauld und E. G. Oliver mit Adolf Aufdenblatten, Adolphe Rey und Henri Rey, 20. August 1919",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 5.7, 60 Grad (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Frêney",
+     "lat": 45.8179,
+     "lon": 6.8613,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pic Eccles",
+     "lat": 45.82357,
+     "lon": 6.86301,
+     "z": 4041,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksband (Höhenmesser 13.600 ft)",
+     "lat": 45.8252,
+     "lon": 6.8635,
+     "z": 4145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Türme am Kamm",
+     "lat": 45.82842,
+     "lon": 6.86447,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Brouillard-Grat",
+     "lat": 45.83235,
+     "lon": 6.86566,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Major",
+     "lat": 45.83431,
+     "lon": 6.86625,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne vom Monzino-Gebiet",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-innominata-ridge/546034"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Col du Frêney (Biwak knapp darüber)",
+     "von_z": 3000,
+     "bis_z": 3680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf"
+    },
+    {
+     "name": "Stumpfer Grat über Pic Eccles zum Frühstücksband",
+     "von_z": 3680,
+     "bis_z": 4145,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf"
+    },
+    {
+     "name": "Roter Turm (schwerste Stelle), zweiter Turm links, Westrinne mit Eisquerung",
+     "von_z": 4145,
+     "bis_z": 4450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf"
+    },
+    {
+     "name": "Rote Granittürme am Kamm, Steigeisen ab dort",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf"
+    },
+    {
+     "name": "Brouillard-Grat zum Col Major",
+     "von_z": 4600,
+     "bis_z": 4725,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf"
+    },
+    {
+     "name": "Gipfelgrat vom Col Major",
+     "von_z": 4725,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf",
+    "https://www.summitpost.org/the-innominata-ridge/546034",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Alpine Journal 1949 first ascent Innominata face Mont Blanc Courtauld",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung am 20. August 1919 durch S. L. Courtauld und E. G. Oliver mit den Führern Adolf Aufdenblatten, Adolphe Rey und Henri Rey (Alpine Journal 1949), zehneinviertel Stunden vom Biwak über dem Col du Frêney bis zum Gipfel. Höhenmesser 13.600 ft (rund 4.145 m) am Frühstücksband. SummitPost nennt D+, 5.7, 60 Grad Eis, Col du Frêney 3.680 m und Pic Eccles 4.041 m. Die Seite nennt die Route auch Innominata Ridge. Die Höhen der Türme und der Einmündung (4.350 und 4.600 m) sind geschätzt. Mont Blanc Lines nennt D+ 5b und dieselben Erstbegeher, dort steht in der Übersicht 1920 und im Text 1919, hier gilt das Datum aus dem Alpine Journal."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_PEUTEREY_INTEGRAL",
+   "name": "Peuterey-Integral (Aiguille Noire, Aiguille Blanche, Peuterey-Grat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Hechtel und Kittelmann (Peuterey-Integral über den Eccles-Couloir, 1953, Mont Blanc Lines)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Noire de Peuterey",
+     "lat": 45.815,
+     "lon": 6.89361,
+     "z": 3773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dames Anglaises",
+     "lat": 45.8171,
+     "lon": 6.8751,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Blanche de Peuterey",
+     "lat": 45.82444,
+     "lon": 6.88278,
+     "z": 4112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Peuterey",
+     "lat": 45.821,
+     "lon": 6.8743,
+     "z": 3934,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mont Blanc de Courmayeur",
+     "lat": 45.82903,
+     "lon": 6.86875,
+     "z": 4748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Fuß des Südgrats der Aiguille Noire",
+     "von_z": 2590,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/peuterey-super-integral-on-mt-blanc"
+    },
+    {
+     "name": "Südgrat der Aiguille Noire de Peuterey (Gratkletterei)",
+     "von_z": 3100,
+     "bis_z": 3773,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/peuterey-super-integral-on-mt-blanc"
+    },
+    {
+     "name": "Abstieg über die Dames Anglaises",
+     "von_z": 3773,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/peuterey-super-integral-on-mt-blanc"
+    },
+    {
+     "name": "Aufstieg zur Aiguille Blanche de Peuterey, Fels und Eis",
+     "von_z": 3600,
+     "bis_z": 4112,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/peuterey-super-integral-on-mt-blanc"
+    },
+    {
+     "name": "Abstieg zum Col de Peuterey",
+     "von_z": 4112,
+     "bis_z": 3934,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/peuterey-super-integral-on-mt-blanc"
+    },
+    {
+     "name": "Peuterey-Grat über das Grand Pilier d Angle zum Mont Blanc de Courmayeur",
+     "von_z": 3934,
+     "bis_z": 4748,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf"
+    },
+    {
+     "name": "Gipfelgrat zum Mont Blanc",
+     "von_z": 4748,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-innominata-ridge/546034"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://services.thebmc.co.uk/peuterey-super-integral-on-mt-blanc",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20402-406%20Mather%20Peuterey%20Ridge.pdf",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpine Journal Peuterey ridge Obersteiner Schreiner 1927 Aiguille Blanche",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Mont Blanc Lines nennt den Peuterey-Integral über den Eccles-Couloir (TD+, 5c) mit Hechtel und Kittelmann im Jahr 1953, das ist hier das Jahr. Das Jahr 1972 aus daten/routen.json ist durch keine gelesene Quelle gedeckt. Alpine Journal 1954 (Mather) schreibt, die Überschreitung über die Aiguille Blanche zum Mont Blanc de Courmayeur sei zuerst am 30. und 31. Juli 1927 von Obersteiner und Schreiner geklettert worden, ob damit der volle Integral ab der Aiguille Noire gemeint ist, steht dort nicht eindeutig. Als Winter-Alleingang des Super-Integrals nennt BMC Renato Casarotto 1982. BMC nennt mehr als 4.500 m Anstieg über alle Geländearten. Die Gipfelhöhen stammen aus der Massivliste (Aiguille Noire 3.773 m, Aiguille Blanche 4.112 m), Dames Anglaises und Col de Peuterey sind geschätzt, das Jahr 1953 bleibt deshalb wahrscheinlich, die Überschreitung von 1927 gehört nach Mont Blanc Lines nicht sicher zum vollen Integral. Der Weg geht zwischen den Gipfeln mehrmals runter."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_BROUILLARD_RIDGE",
+   "name": "Brouillard-Grat (Arête du Brouillard)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD/D, IV bis V oder A0/A1 (SummitPost)",
+   "grad_uiaa": "IV bis V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrücken und Schuttrinne zum Beginn des Grats",
+     "lat": 45.81092,
+     "lon": 6.87124,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Emile Rey",
+     "lat": 45.81875,
+     "lon": 6.86597,
+     "z": 3971,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Picco Luigi Amedeo",
+     "lat": 45.82191,
+     "lon": 6.86513,
+     "z": 4469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Major",
+     "lat": 45.83431,
+     "lon": 6.86625,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Beginn des Brouillard-Grats",
+     "von_z": 2590,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514"
+    },
+    {
+     "name": "Gratfelsen mit Türmen auf der Westseite bis zum Col Emile Rey",
+     "von_z": 3300,
+     "bis_z": 3971,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514"
+    },
+    {
+     "name": "Gratfelsen zur Pointe Louis Amédée, schwere Stelle (feuchter Riss, IV bis V oder A0/A1)",
+     "von_z": 3971,
+     "bis_z": 4469,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514"
+    },
+    {
+     "name": "Brouillard-Grat zum Col Major (Quellenlage dünn)",
+     "von_z": 4469,
+     "bis_z": 4725,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4725,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/ar-te-int-grale-du-brouillard/1040514",
+    "daten/lager_und_huetten.json",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20126-134%20Courtauld%20Innominata%20Face.pdf",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "gesucht": [
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "summitpost Arête intégrale du Brouillard Mont Blanc",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Das Jahr 1901 stammt aus daten/routen.json, die gelesene SummitPost-Seite nennt keine Erstbegehung. Sie gibt PD/D an, mit einzelnen Stellen IV bis V oder A0/A1, und nennt den Col Emile Rey als Biwakplatz und die Pointe Louis Amédée als Gipfelbiwak. Alpine Journal 1949 nennt den Brouillard-Grat vor dem Col Major, was die Reihenfolge stützt. Höhen der Zwischenpunkte geschätzt (Col Emile Rey im Gitter 3.971 m). Mont Blanc Lines führt den Brouillard-Grat mit AD+ und den Namen Bressoud, Dittert, Marquart und Marullaz, 1933, ob das die erste Begehung des ganzen Grats war, steht dort nicht, das Jahr 1901 bleibt deshalb wahrscheinlich."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_GRAND_PILIER_D_ANGLE",
+   "name": "Grand Pilier d Angle, Bonatti-Gobbi (Nordostwand und Sporn)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Walter Bonatti und Toni Gobbi, 1. bis 3. August 1957",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "VI, A1, ED (Inalto)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.84986,
+     "lon": 6.93986,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Fourche",
+     "lat": 45.83736,
+     "lon": 6.88292,
+     "z": 3684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Moore",
+     "lat": 45.83653,
+     "lon": 6.88708,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 45.83447,
+     "lon": 6.8854,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordostwand",
+     "lat": 45.83094,
+     "lon": 6.88252,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Pilier d Angle",
+     "lat": 45.82808,
+     "lon": 6.88019,
+     "z": 4243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mont Blanc de Courmayeur",
+     "lat": 45.82903,
+     "lon": 6.86875,
+     "z": 4748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Rifugio Torino zum Col de la Fourche",
+     "von_z": 3375,
+     "bis_z": 3684,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/digital_features/-_grand_pilier_dangle_north_face-8963"
+    },
+    {
+     "name": "Abstieg auf den Brenva-Gletscher zum Col Moore",
+     "von_z": 3684,
+     "bis_z": 3525,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/digital_features/-_grand_pilier_dangle_north_face-8963"
+    },
+    {
+     "name": "Querung des Brenva-Gletschers zum Fuß der Nordostwand",
+     "von_z": 3525,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/digital_features/-_grand_pilier_dangle_north_face-8963"
+    },
+    {
+     "name": "Nordostwand, Fels und Eis, Schwierigkeit VI und A1 (zwei Biwaks)",
+     "von_z": 3700,
+     "bis_z": 4243,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Grate und Schneefelder zum Mont Blanc de Courmayeur (rund 600 m)",
+     "von_z": 4243,
+     "bis_z": 4748,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Gipfelgrat zum Mont Blanc",
+     "von_z": 4748,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Grand_Pilier_d%27Angle",
+    "https://www.montagna.tv/164953/walter-bonatti-e-il-grand-pilier-dangle/amp/",
+    "https://summitpost.org/north-east-side-of-grand-pilier-d-angle/344020",
+    "https://www.ukclimbing.com/articles/digital_features/-_grand_pilier_dangle_north_face-8963",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Grand Pilier d Angle Bonatti Gobbi 1957 route Mont Blanc Eccles bivouac Frêney glacier",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung vom 1. bis 3. August 1957 durch Walter Bonatti und Toni Gobbi (Wikipedia, SummitPost, Inalto), Nordostwand und Sporn, 900 m, VI und A1, ED, zwei Biwaks. Von der Pfeilerspitze nochmals rund 600 m Grate und Schneefelder zum Gipfel (Montagna.tv). Die Höhen an der Wand sind geschätzt. Der Zustieg über Torino, Col de la Fourche und Col Moore folgt der Beschreibung der Nordwand-Route bei UKClimbing, der Start der Route von 1957 ist in den gelesenen Quellen nicht ausdrücklich beschrieben. Mont Blanc Lines nennt die Bonatti-Gobbi-Route mit ED- und A1, 1957. Der Weg geht zwischen Wegpunkten runter (Col de la Fourche zum Col Moore oder Abstieg zwischen Gipfeln)."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_CENTRAL_PILLAR_OF_FR_NEY",
+   "name": "Zentralpfeiler des Frêney",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Chris Bonington, Don Whillans, Ian Clough und Jan Djuglosz, 27. bis 29. August 1961",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, 500 m (Alpinist)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak Lampugnani (Eccles)",
+     "lat": 45.81931,
+     "lon": 6.86847,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Zentralpfeilers (Frêney-Seite)",
+     "lat": 45.8214,
+     "lon": 6.87,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze der Kerze",
+     "lat": 45.8265,
+     "lon": 6.869,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-blanc-pilier-central-du-fr-ney-solo/354931"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Biwak Eccles",
+     "von_z": 3000,
+     "bis_z": 3850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-blanc-pilier-central-du-fr-ney-solo/354931"
+    },
+    {
+     "name": "Col Eccles, Abstieg ins Frêney-Becken und Querung zum Fuß der Pfeiler",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-blanc-pilier-central-du-fr-ney-solo/354931"
+    },
+    {
+     "name": "Zentralpfeiler, rote Granitrisse und Verschneidungen (rund 500 m)",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-blanc-pilier-central-du-fr-ney-solo/354931"
+    },
+    {
+     "name": "Schneegrat und Gipfelgrat zum Mont Blanc",
+     "von_z": 4500,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-blanc-pilier-central-du-fr-ney-solo/354931"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://summitpost.org/mont-blanc-pilier-central-du-fr-ney-solo/354931",
+    "https://Summitpost.org/the-1961-drama-of-the-central-pillar-of-freney/824489",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "https://www.planetmountain.com/en/routes/the-central-pillar-of-freney-british-route-mont-blanc.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Central Pillar of Frêney 1961 Bonington Whillans",
+    "\"Pilier du Bout du Monde\" Mont Blanc Patagonic Brouillard Frêney route",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung 1961 durch Chris Bonington, Don Whillans, Ian Clough und Jan Djuglosz (Alpinist), TD+, 500 m. Die Kerze endet bei etwa 4.500 m, der Zustieg läuft von Monzino zum Eccles-Biwak (3.850 m) und über den Col Eccles (Alleingang-Bericht). SummitPost nennt den Pfeiler 800 m hoch, die Alpinist-Liste gibt 500 m für die Kletterstrecke. Der Fuß des Pfeilers (4.000 m) ist aus diesen Angaben geschätzt. Der Versuch von 1961 mit sieben Kletterern im Sturm steht bei SummitPost. Mont Blanc Lines nennt Bonington, Clough, Dlugosz und Whillans 1961 (TD+, Kletterstellen 7a), Planetmountain nennt den 27. bis 29. August 1961."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_RIGHT_HAND_PILLAR_OF_BROUILLARD",
+   "name": "Rechter Pfeiler des Brouillard (Bonington-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rusty Baillie, Chris Bonington, John Harlin und Brian Robertson, 1965",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 5.10-, A1, 350 m (Alpinist)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, rechter Pfeiler",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, rechter Pfeiler",
+     "lat": 45.82089,
+     "lon": 6.87336,
+     "z": 3875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, rechter Pfeiler",
+     "lat": 45.82127,
+     "lon": 6.87222,
+     "z": 4050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 350 m",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://thebmc.co.uk/important-new-route-on-mont-blanc",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent"
+   ],
+   "offen": "Erstbegehung 1965 durch Rusty Baillie, Chris Bonington, John Harlin und Brian Robertson (BMC, Alpinist), TD+, 5.10- A1, 350 m. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Der Weg nach dem Pfeiler zum Gipfel ist nicht beschrieben, der Eintrag endet am Pfeilerkopf."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_RED_PILLAR_OF_BROUILLARD_BONATTIOGGIONI",
+   "name": "Roter Pfeiler des Brouillard (Bonatti-Oggioni)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Walter Bonatti und Andrea Oggioni, 1959",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, 5.10-, 400 m (Alpinist)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, roter Pfeiler",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, roter Pfeiler",
+     "lat": 45.82094,
+     "lon": 6.8732,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, roter Pfeiler",
+     "lat": 45.82138,
+     "lon": 6.8719,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 400 m",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://www.planetmountain.com/en/news/alpinism/la-classica-moderna-new-route-on-mont-blanc-by-barmasse-and-pou-brothers.html",
+    "https://thebmc.co.uk/important-new-route-on-mont-blanc",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung 1959 durch Walter Bonatti und Andrea Oggioni (BMC, Alpinist), TD+, 5.10-, 400 m (Mont Blanc Lines: TD+ 6a); sie stiegen laut Planetmountain bis zum Gipfel des Mont Blanc weiter (Alpinist 2019: der Pfeiler führt zum Brouillard-Grat knapp unter dem Picco Luigi Amedeo). Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Der Teil nach dem Pfeiler (Brouillard-Grat zum Gipfel) ist nur im Zusammenhang erwähnt, nicht beschrieben, der Eintrag endet am Pfeilerkopf."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_VOIE_POLONAISE_AU_PILIER_DE_GAUCHE",
+   "name": "Südwand, Polnische Route am linken Pfeiler des Brouillard",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ryszard Kowalewski, Janusz Maczka und Wojciech Wroz, August 1971",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 5.9, 400 m (Alpinist)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, linker Pfeiler",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, linker Pfeiler",
+     "lat": 45.82094,
+     "lon": 6.8732,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, linker Pfeiler",
+     "lat": 45.82138,
+     "lon": 6.8719,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 400 m",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://thebmc.co.uk/important-new-route-on-mont-blanc",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent"
+   ],
+   "offen": "Erstbegehung im August 1971 über zwei Tage durch die Polen Ryszard Kowalewski, Janusz Maczka (bei Alpinist Marzka geschrieben) und Wojciech Wroz (BMC, Alpinist), TD, 5.9, 400 m am linken Pfeiler des Brouillard. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Der Eintrag endet am Pfeilerkopf."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_LA_CLASSICA_MODERNA",
+   "name": "Südwand, La Classica Moderna (linker Pfeiler des Brouillard)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2011,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hervé Barmasse, Iker Pou und Eneko Pou, 1. August 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt",
+   "grad_uiaa": "VII (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Classica Moderna",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Classica Moderna",
+     "lat": 45.82094,
+     "lon": 6.8732,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Classica Moderna",
+     "lat": 45.82138,
+     "lon": 6.8719,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/la-classica-moderna-new-route-on-mont-blanc-by-barmasse-and-pou-brothers.html"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/la-classica-moderna-new-route-on-mont-blanc-by-barmasse-and-pou-brothers.html"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 400 m",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/la-classica-moderna-new-route-on-mont-blanc-by-barmasse-and-pou-brothers.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/la-classica-moderna-new-route-on-mont-blanc-by-barmasse-and-pou-brothers.html",
+    "https://thebmc.co.uk/important-new-route-on-mont-blanc",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent"
+   ],
+   "offen": "Erstbegehung am 1. August 2011 durch Hervé Barmasse, Iker Pou und Eneko Pou (Planetmountain, BMC) am linken Pfeiler des Brouillard, Aufstieg am Vortag zur Hütte Monzino, danach Biwak vor dem Gipfel und Ausstieg über den Brouillard-Grat (Planetmountain). Grad und Länge stehen in den gelesenen Quellen nicht, die 400 m des linken Pfeilers stammen aus der Alpinist-Liste. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Der Eintrag endet am Pfeilerkopf."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_DIRECTISSIME_GABARROULONG",
+   "name": "Südwand, Directissime Gabarrou-Long (roter Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Alexis Long, 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt",
+   "grad_uiaa": "VII (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Gabarrou-Long",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Gabarrou-Long",
+     "lat": 45.82094,
+     "lon": 6.8732,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Gabarrou-Long",
+     "lat": 45.82138,
+     "lon": 6.8719,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 400 m",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/incroyable-red-pillar-of-brouillard-dream-climb-della-bordella-cazzanelli-ratti.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Incroyable Della Bordella Mont Blanc Brouillard red pillar Anneaux Magiques Gabarrou",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/incroyable-red-pillar-of-brouillard-dream-climb-della-bordella-cazzanelli-ratti.html"
+   ],
+   "offen": "Erstbegehung 1983 durch Patrick Gabarrou und Alexis Long im traditionellen Stil mitten über den Roten Pfeiler (Planetmountain). AJ 2021 nennt dasselbe Jahr 1983 als eine von drei Routen über den glatten Kamm des Roten Pfeilers (neben Anneaux Magiques und Incroyable). Die Liste daten/routen.json nennt 1984, hier gelten die zwei Quellen mit 1983. Der Grad steht in den gelesenen Quellen nicht. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_LES_ANNEAUX_MAGIQUES",
+   "name": "Südwand, Les Anneaux Magiques (roter Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Michel Piola und Daniel Anker, 19. Juli 1989",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt",
+   "grad_uiaa": "VII (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Anneaux Magiques",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Anneaux Magiques",
+     "lat": 45.82094,
+     "lon": 6.8732,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Anneaux Magiques",
+     "lat": 45.82138,
+     "lon": 6.8719,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 400 m",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf",
+    "https://www.montagna.tv/?p=163759",
+    "https://www.planetmountain.com/en/news/alpinism/incroyable-red-pillar-of-brouillard-dream-climb-della-bordella-cazzanelli-ratti.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Incroyable Della Bordella Mont Blanc Brouillard red pillar Anneaux Magiques Gabarrou",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/incroyable-red-pillar-of-brouillard-dream-climb-della-bordella-cazzanelli-ratti.html"
+   ],
+   "offen": "Erstbegehung am 19. Juli 1989 durch Daniel Anker und Michel Piola (Montagna.tv), Ostsüdostwand des Roten Pfeilers zwischen Gabarrou-Long und Bonatti-Oggioni. Planetmountain und AJ 2021 nennen 1989 und einen gemeinsamen Ausstieg mit Incroyable (die letzten vier Meter) am ersten Gipfel des Roten Pfeilers. Grad und Länge stehen in den gelesenen Quellen nicht. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_INCROYABLE",
+   "name": "Südwand, Incroyable (roter Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2020,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Matteo Della Bordella, Francesco Cazzanelli und Francesco Ratti, 30. Juni und 1. Juli 2020",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a, Pflichtstellen 7b, acht Seillängen (AJ 2021)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Incroyable",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Incroyable",
+     "lat": 45.82082,
+     "lon": 6.87356,
+     "z": 3845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Incroyable",
+     "lat": 45.82114,
+     "lon": 6.87261,
+     "z": 3990,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 290 m",
+     "von_z": 3700,
+     "bis_z": 3990,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_2021_files/AJ%202021%20Vol%20125%20215-235%20Griffin%20Alps.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/incroyable-red-pillar-of-brouillard-dream-climb-della-bordella-cazzanelli-ratti.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Incroyable Della Bordella Mont Blanc Brouillard red pillar Anneaux Magiques Gabarrou",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/incroyable-red-pillar-of-brouillard-dream-climb-della-bordella-cazzanelli-ratti.html"
+   ],
+   "offen": "Erstbegehung am 30. Juni und 1. Juli durch Matteo Della Bordella mit Francesco Cazzanelli und Francesco Ratti (AJ 2021, nicht frei), frei am 8. Juli mit Isaie Maquignaz, zweite Begehung frei am 18. Juli durch Federica Mingolla und Leonardo Gheza in einem Tag von der Hütte Monzino. Acht Seillängen, ein Standbohrhaken je Stand und insgesamt 20 Bohrhaken, Ausstieg auf den Bändern unter dem letzten Gipfelaufbau. Planetmountain nennt die Daten 30. Juni und 1. Juli 2020, rund 290 m Länge, ein Biwak am Fuß der fünften Seillänge (8a, frei am 8. Juli 2020) und Start an der Hütte Monzino. Die Route endet am ersten Gipfel des Roten Pfeilers, wo auch Anneaux Magiques endet."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_CASCADE_NOTRE_DAME",
+   "name": "Südwand, Cascade Notre Dame",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Marsigny, 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, WI6, 700 m (Alpinist)",
+   "grad_uiaa": "V, WI6",
+   "wert_fels": 5,
+   "wert_eis": 8,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne, Cascade Notre Dame",
+     "lat": 45.8215,
+     "lon": 6.8765,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne, Cascade Notre Dame",
+     "lat": 45.82357,
+     "lon": 6.87443,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Eisrinne, Cascade Notre Dame",
+     "lat": 45.82564,
+     "lon": 6.87236,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Gletscher zum Fuß der Rinne",
+     "von_z": 3000,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Eisrinne, Kletterstrecke etwa 700 m",
+     "von_z": 3400,
+     "bis_z": 4100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung 1984 durch Patrick Gabarrou und Marsigny (Alpinist), V WI6, 700 m. Mont Blanc Lines nennt dieselbe Route mit Gabarrou und Marsigny im Jahr 1983 (ED, WI6), hier gilt 1984 aus Alpinist und daten/routen.json. Die Alpinist-Liste führt die Route unter den Wänden Brouillard und Frêney. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Ob sie bis zum Gipfel führt, ist nicht belegt, der Eintrag endet am Ausstieg der Rinne."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_HYPERCOULOIR_DU_BROUILLARD",
+   "name": "Südwand, Hypercouloir du Brouillard",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Steiner, 1982",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, WI6, 700 m (Alpinist)",
+   "grad_uiaa": "V, WI6",
+   "wert_fels": 5,
+   "wert_eis": 8,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne, Hypercouloir",
+     "lat": 45.8215,
+     "lon": 6.8765,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne, Hypercouloir",
+     "lat": 45.82377,
+     "lon": 6.87423,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Eisrinne, Hypercouloir",
+     "lat": 45.82605,
+     "lon": 6.87195,
+     "z": 4200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Gletscher zum Fuß der Rinne",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Eisrinne, Kletterstrecke etwa 700 m",
+     "von_z": 3500,
+     "bis_z": 4200,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung 1982 durch Patrick Gabarrou und Steiner (Alpinist), V WI6, 700 m. Mont Blanc Lines bestätigt Gabarrou und Steiner 1982 (TD+, WI6). Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Ob sie bis zum Gipfel führt, ist nicht belegt, der Eintrag endet am Ausstieg der Rinne."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_BROUILLARD_GIVRANT",
+   "name": "Südwand, Brouillard Givrant",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bellin und Boivin, 1985",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, WI6, 400 m (Alpinist)",
+   "grad_uiaa": "V, WI6",
+   "wert_fels": 5,
+   "wert_eis": 8,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne, Brouillard Givrant",
+     "lat": 45.8215,
+     "lon": 6.8765,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne, Brouillard Givrant",
+     "lat": 45.82294,
+     "lon": 6.87506,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Eisrinne, Brouillard Givrant",
+     "lat": 45.82439,
+     "lon": 6.87361,
+     "z": 4000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Gletscher zum Fuß der Rinne",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Eisrinne, Kletterstrecke etwa 400 m",
+     "von_z": 3600,
+     "bis_z": 4000,
+     "baustein": "Eiswand",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf"
+   ],
+   "offen": "Erstbegehung 1985 durch Bellin und Jean-Marc Boivin (Alpinist, Schreibweise Bellin-Boivin), V WI6, 400 m. Mont Blanc Lines bestätigt Bellin und Boivin 1985 (ED-, WI6). Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Ob sie bis zum Gipfel führt, ist nicht belegt, der Eintrag endet am Ausstieg der Rinne."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_HYPERGULLY",
+   "name": "Südwand, Hypergully (wahrscheinlich Hypergoulotte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Grison und Mailly, 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.10a, A1, WI6+, R, 400 m (Alpinist)",
+   "grad_uiaa": "VII, A1, WI6+",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne, Hypergully",
+     "lat": 45.8215,
+     "lon": 6.8765,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne, Hypergully",
+     "lat": 45.8228,
+     "lon": 6.8752,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Eisrinne, Hypergully",
+     "lat": 45.8241,
+     "lon": 6.8739,
+     "z": 3900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Gletscher zum Fuß der Rinne",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Eisrinne, Kletterstrecke etwa 400 m",
+     "von_z": 3500,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Hypergully OR Hypergoulotte Mont Blanc Brouillard Grison Mailly 1984 route",
+    "Abruf https://alpinist.com/?p=57965"
+   ],
+   "offen": "Die Alpinist-Liste kennt unter den Brouillard- und Frêney-Wänden nur die Hypergoulotte (Grison und Mailly, 1984, V 5.10a A1 WI6+ R, 400 m), dasselbe Jahr wie in der Liste. Ob Hypergully eine andere Schreibweise dafür ist, steht in keiner gelesenen Quelle, auch eine eigene Suche danach fand nichts. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_LE_PILIER_DU_BOUT_DU_MONDE",
+   "name": "Südwand, Le Pilier du Bout du Monde (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt",
+   "grad_uiaa": "VI (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Bout du Monde",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Bout du Monde",
+     "lat": 45.82094,
+     "lon": 6.8732,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Bout du Monde",
+     "lat": 45.82138,
+     "lon": 6.8719,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 400 m",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "\"Pilier du Bout du Monde\" Mont Blanc Patagonic Brouillard Frêney route",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein Pilier du Bout du Monde mit Jahr oder Verlauf, die Lage am Brouillard-Pfeiler ist nur gemutmaßt (daten/routen.json ordnet ihn der Südwand zu). AJ 2012 kennt nur ein Couloir Au Bout du Monde, 1200 m lang, links vom Südwestsporn der Punta Baretti und vom Miage-Gletscher aus erreichbar, 2006 von Pierre Tardivel und Freunden zuerst geklettert und dann befahren, einen Pfeiler dieses Namens nennt die Seite nicht. Ob beides zusammengehört, ist offen. Die Werte der Abschnitte sind geschätzt. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_PATAGONIC",
+   "name": "Südwand, Patagonic (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Patagonic",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Patagonic",
+     "lat": 45.82094,
+     "lon": 6.8732,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Patagonic",
+     "lat": 45.82138,
+     "lon": 6.8719,
+     "z": 4100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 400 m",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "\"Pilier du Bout du Monde\" Mont Blanc Patagonic Brouillard Frêney route",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht eine Route Patagonic mit Jahr oder Verlauf, auch eine eigene Suche mit dem Namen und AJ 2012 nennen keine Route Patagonic. Die Werte der Abschnitte sind geschätzt. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_SOUTH_FACE_PILIER_SUD_DE_FRENEY_DIRECT",
+   "name": "Südwand, Pilier Sud du Frêney direkt (1995, Identität unklar)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Simon Richardson und Chris Cartwright, 1995 (AJ 2012, ob die direkte Variante, unklar)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Südpfeiler des Frêney bei Alpinist 5.8, 700 m, Erstbegeher nicht genannt",
+   "grad_uiaa": "VI- (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Südpfeiler Frêney direkt",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Südpfeiler Frêney direkt",
+     "lat": 45.82127,
+     "lon": 6.87222,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Südpfeiler Frêney direkt",
+     "lat": 45.82205,
+     "lon": 6.86995,
+     "z": 4400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 700 m",
+     "von_z": 3700,
+     "bis_z": 4400,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "\"Pilier du Bout du Monde\" Mont Blanc Patagonic Brouillard Frêney route",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+   ],
+   "offen": "Die Alpinist-Liste führt den Südpfeiler des Frêney mit 5.8 und 700 m ohne Erstbegeher. AJ 2012 nennt für 1995 die erste vollständige Begehung des Südpfeilers durch Simon Richardson mit Chris Cartwright, ohne Namen, Grad oder Länge der Route. Ob das die direkte Variante aus daten/routen.json ist, steht dort nicht. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen."
+  },
+  {
+   "id": "ATTEMPT_MONT_BLANC_1784_008",
+   "name": "Versuch 1784 (Bourrit, Bionnassay-Tal zum Dôme du Goûter)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1784,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Marc-Théodore Bourrit mit den Führern François Cuidet und Marie Couttet, 17. September 1784",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Höchste Hütten im Bionnassay-Tal (Lage und Höhe geschätzt)",
+     "lat": 45.87,
+     "lon": 6.79,
+     "z": 2043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tête Rousse (Umkehrbereich von Bourrit nach Brown, geschätzt)",
+     "lat": 45.8599,
+     "lon": 6.8415,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille du Goûter (Lage geschätzt)",
+     "lat": 45.84875,
+     "lon": 6.85958,
+     "z": 3863,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme du Goûter",
+     "lat": 45.84014,
+     "lon": 6.85292,
+     "z": 4304,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg aus dem Bionnassay-Tal über Weiden, Rognes und Moränen (Verlauf nur grob belegt)",
+     "von_z": 2043,
+     "bis_z": 3167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20204-218%20Graham%20Brown%20Bourritt's%20Mt%20Blanc%201784.pdf"
+    },
+    {
+     "name": "Fels und Firn zur Aiguille du Goûter (Verlauf nur grob belegt)",
+     "von_z": 3167,
+     "bis_z": 3863,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20204-218%20Graham%20Brown%20Bourritt's%20Mt%20Blanc%201784.pdf"
+    },
+    {
+     "name": "Firn zum Dôme du Goûter, höchster Punkt der Führer Cuidet und Couttet",
+     "von_z": 3863,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20204-218%20Graham%20Brown%20Bourritt's%20Mt%20Blanc%201784.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20204-218%20Graham%20Brown%20Bourritt's%20Mt%20Blanc%201784.pdf",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four",
+    "https://en.wikipedia.org/wiki/Go%C3%BBter_Route",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc early attempts 1783 1784 Bourrit Paccard Balmat before first ascent 1786",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1949_files/AJ57%201949%20204-218%20Graham%20Brown%20Bourritt's%20Mt%20Blanc%201784.pdf",
+    "Abruf https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four",
+    "Abruf https://en.wikipedia.org/wiki/Go%C3%BBter_Route"
+   ],
+   "offen": "Alpine Journal 1949 (Graham Brown) beschreibt den Versuch von Marc-Théodore Bourrit über die Aiguille du Goûter. Die Gruppe (Bourrit, zwei Jäger aus La Grue, zwei Führer aus Chamonix und ein Mann aus Salanches) brach am 17. September 1784 kurz nach Mitternacht aus dem Bionnassay-Tal auf. Bourrit kehrte erschöpft um, die Führer François Cuidet und Marie Couttet erreichten nach Brown den Dôme du Goûter (14.118 Fuß, rund 4.303 m), Couttet kam fast bis zu den Vallot-Felsen (14.312 Fuß). Der genaue Weg und die Zwischenhöhen stehen im gelesenen Text nur grob. Tête Rousse (3.165 m, Barrabes) und Aiguille du Goûter (3.863 m, Wikipedia) sind als Lage geschätzt, die Höhe der höchsten Hütten im Tal ist aus dem Gitter genommen. Brown setzt Bourrits Umkehr als Vermutung bei Les Rognes und Tête Rousse an."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_BRENVA_FACE_LA_POIRE",
+   "name": "Brenva-Wand, La Poire",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Alexander Graven, Alfred Aufdenblatten und T. Graham Brown, 5. August 1933",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV, TD (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.84986,
+     "lon": 6.93986,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Fourche",
+     "lat": 45.83736,
+     "lon": 6.88292,
+     "z": 3684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Moore",
+     "lat": 45.83653,
+     "lon": 6.88708,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil, Poire",
+     "lat": 45.83574,
+     "lon": 6.8797,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil, Poire",
+     "lat": 45.83491,
+     "lon": 6.87189,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Major",
+     "lat": 45.83431,
+     "lon": 6.86625,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Rifugio Torino zum Col de la Fourche",
+     "von_z": 3375,
+     "bis_z": 3684,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Abstieg auf den Brenva-Gletscher zum Col Moore",
+     "von_z": 3684,
+     "bis_z": 3525,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Schneehänge zum Fuß der Linie, Poire",
+     "von_z": 3525,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Hauptteil der Linie, Poire",
+     "von_z": 3950,
+     "bis_z": 4400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Obere Schneehänge zum Col Major",
+     "von_z": 4400,
+     "bis_z": 4725,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Gipfelgrat vom Col Major",
+     "von_z": 4725,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/major-route-on-brenva/872695",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2022_files/AJ%202022%20Vol%20126%20219-237%20Griffin%20Alps.pdf"
+   ],
+   "gesucht": [
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "summitpost Mont Blanc Brenva wall routes La Poire"
+   ],
+   "offen": "Neu gefunden. Erstbegehung am 5. August 1933 durch Alexander Graven, Alfred Aufdenblatten und T. Graham Brown (SummitPost), IV/TD, 1.300 m. Die Linie führt nach der Seitenansicht in AJ 2022 über die Wand rechts der Route Major, Höhen im Verlauf sind aus der Länge geschätzt, SummitPost nennt weder Linie noch Höhen. Aufgenommen, weil sie eine Wand von 1.300 m ganz durchsteigt. Der Weg geht zwischen Wegpunkten runter (Col de la Fourche zum Col Moore oder Abstieg zwischen Gipfeln)."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_BRENVA_FACE_MUMMERY_RIB",
+   "name": "Brenva-Wand, Mummery-Rippe (Costola Mummery)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Robert Greloz und André Roch, 8. August 1936",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D+ (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Torino",
+     "lat": 45.84986,
+     "lon": 6.93986,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Fourche",
+     "lat": 45.83736,
+     "lon": 6.88292,
+     "z": 3684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Moore",
+     "lat": 45.83653,
+     "lon": 6.88708,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil, Mummery-Rippe",
+     "lat": 45.83593,
+     "lon": 6.88144,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil, Mummery-Rippe",
+     "lat": 45.8351,
+     "lon": 6.87363,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Major",
+     "lat": 45.83431,
+     "lon": 6.86625,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Rifugio Torino zum Col de la Fourche",
+     "von_z": 3375,
+     "bis_z": 3684,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Abstieg auf den Brenva-Gletscher zum Col Moore",
+     "von_z": 3684,
+     "bis_z": 3525,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Schneehänge zum Fuß der Linie, Mummery-Rippe",
+     "von_z": 3525,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Hauptteil der Linie, Mummery-Rippe",
+     "von_z": 3850,
+     "bis_z": 4300,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Obere Schneehänge zum Col Major",
+     "von_z": 4300,
+     "bis_z": 4725,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    },
+    {
+     "name": "Gipfelgrat vom Col Major",
+     "von_z": 4725,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/major-route-on-brenva/872695"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/major-route-on-brenva/872695",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2022_files/AJ%202022%20Vol%20126%20219-237%20Griffin%20Alps.pdf"
+   ],
+   "gesucht": [
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "summitpost Mont Blanc Brenva wall routes Mummery rib Greloz Roch"
+   ],
+   "offen": "Neu gefunden. Erstbegehung am 8. August 1936 durch Robert Greloz und André Roch (SummitPost), D+, 1.300 m. Die Route Major quert die Mummery-Rippe, die Rippe selbst als eigene Linie ist nur mit Jahr und Grad belegt. Höhen im Verlauf geschätzt. Aufgenommen, weil sie eine Wand von 1.300 m ganz durchsteigt. Der Weg geht zwischen Wegpunkten runter (Col de la Fourche zum Col Moore oder Abstieg zwischen Gipfeln)."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_SOUTH_FACE_BROUILLARD_CENTRAL_PILLAR_JONES",
+   "name": "Südwand, Zentralpfeiler des Brouillard (Jones-Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Eric Jones (Alleingang), 1971",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 5.8, A1, 350 m (Alpinist)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Zentralpfeiler Brouillard",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Zentralpfeiler Brouillard",
+     "lat": 45.82089,
+     "lon": 6.87336,
+     "z": 3875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Zentralpfeiler Brouillard",
+     "lat": 45.82127,
+     "lon": 6.87222,
+     "z": 4050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 350 m",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "https://thebmc.co.uk/important-new-route-on-mont-blanc",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent"
+   ],
+   "offen": "Neu gefunden. Erstbegehung 1971 durch Eric Jones im Alleingang (Alpinist), TD 5.8 A1, 350 m. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Aufgenommen, weil sie eine Pfeilerwand von mehr als 300 m ganz durchsteigt. Der Eintrag endet am Pfeilerkopf."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_FRENEY_DEROBE_PILLAR",
+   "name": "Frêney, Dérobé-Pfeiler (Pilier Derobé)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Harlin und Frost, 1. und 2. August 1963",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 300 m (Alpinist)",
+   "grad_uiaa": "VI, A1 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Dérobé-Pfeiler",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Dérobé-Pfeiler",
+     "lat": 45.82104,
+     "lon": 6.8729,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Dérobé-Pfeiler",
+     "lat": 45.82159,
+     "lon": 6.8713,
+     "z": 4300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196408100/First-Ascents-in-the-Mont-Blanc-Alps"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196408100/First-Ascents-in-the-Mont-Blanc-Alps"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 300 m",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196408100/First-Ascents-in-the-Mont-Blanc-Alps"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196408100/First-Ascents-in-the-Mont-Blanc-Alps",
+    "https://alpinist.com/?p=57965",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent"
+   ],
+   "offen": "Neu gefunden. Erstbegehung am 1. und 2. August 1963 durch John Harlin und Frost (AAJ 1964, Alpinist), ED, 300 m, westlich des Zentralpfeilers. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Aufgenommen, weil die Wand 300 m hoch ist. Der Eintrag endet am Pfeilerkopf, der Fuß liegt in den Frêney-Becken (geschätzt)."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_FRENEY_NORTH_PILLAR",
+   "name": "Frêney, Nordpfeiler (Bollini-Gervasutti)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1940,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bollini und Giusto Gervasutti, 1940",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "TD+, 700 m (Alpinist)",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Monzino",
+     "lat": 45.80264,
+     "lon": 6.87681,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, Nordpfeiler Frêney",
+     "lat": 45.8205,
+     "lon": 6.8745,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers, Nordpfeiler Frêney",
+     "lat": 45.82118,
+     "lon": 6.87249,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf, Nordpfeiler Frêney",
+     "lat": 45.82187,
+     "lon": 6.87047,
+     "z": 4300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zum Brouillard-Gletscher",
+     "von_z": 2590,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Brouillard-Gletscher zum Fuß des Pfeilers",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    },
+    {
+     "name": "Pfeiler, Kletterstrecke etwa 700 m",
+     "von_z": 3600,
+     "bis_z": 4300,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57965"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57965",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc south face Brouillard Hypercouloir Pilier du Bout du Monde Patagonic Anneaux Magiques Hypergully Cascade Notre Dame first ascent",
+    "Alpinist Brouillard and Frêney faces south side Mont Blanc routes list",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent"
+   ],
+   "offen": "Neu gefunden. Erstbegehung 1940 durch Bollini und Gervasutti (Alpinist, Schreibweise Bollini-Gervasutti), TD+, 700 m. Die Höhenlage der Kletterstrecke ist aus der Länge geschätzt, die Quellen nennen keine Höhen. Aufgenommen, weil die Wand 700 m hoch ist. Der Eintrag endet am Pfeilerkopf."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Goûter-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Leslie Stephen, Francis Fox Tuckett mit Melchior Anderegg, Johann Bennen und Peter Perren, 18. Juli 1861",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD-/PD+, Schnee bis 35 Grad (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Nid d Aigle (Bergstation)",
+     "lat": 45.86708,
+     "lon": 6.81875,
+     "z": 2386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.8599,
+     "lon": 6.8415,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.84792,
+     "lon": 6.86069,
+     "z": 3835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme du Goûter",
+     "lat": 45.84014,
+     "lon": 6.85292,
+     "z": 4304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge Vallot",
+     "lat": 45.83681,
+     "lon": 6.85986,
+     "z": 4362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grande Bosse",
+     "lat": 45.83544,
+     "lon": 6.86161,
+     "z": 4513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petite Bosse",
+     "lat": 45.83513,
+     "lon": 6.862,
+     "z": 4547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rocher de la Tournette",
+     "lat": 45.8346,
+     "lon": 6.8635,
+     "z": 4677,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg vom Nid d Aigle zur Hütte Tête Rousse",
+     "von_z": 2386,
+     "bis_z": 3167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Grand Couloir, Querung der Rinne mit Steinschlag",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Felsrippe (Aiguille du Goûter) zur Goûter-Hütte, mit Seilen und Stiften",
+     "von_z": 3350,
+     "bis_z": 3835,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Schneehänge zum Dôme du Goûter",
+     "von_z": 3835,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Über das Col du Dôme zur Vallot-Hütte",
+     "von_z": 4304,
+     "bis_z": 4362,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Bosses-Grat, schmal und windig",
+     "von_z": 4362,
+     "bis_z": 4547,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Rocher de la Tournette und Gipfelgrat",
+     "von_z": 4547,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764",
+    "https://en.wikipedia.org/wiki/Go%C3%BBter_Route",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "summitpost Mont Blanc Goûter route Dôme du Goûter Bosses ridge",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc normal routes Goûter Grands Mulets Trois Monts Gonella history first ascent route description",
+    "Abruf https://en.wikipedia.org/wiki/Go%C3%BBter_Route",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "Abruf https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "offen": "Erstbegehung am 18. Juli 1861 durch Leslie Stephen, Francis Fox Tuckett mit den Führern Melchior Anderegg, Johann Bennen und Peter Perren (SummitPost), PD-/PD+, Schnee bis 35 Grad. SummitPost nennt die Goûter-Hütte 3.817 m, hier gilt die Höhe 3.835 m aus daten/lager_und_huetten.json. Die Hütte Goûter hat nach derselben Datei eine Vorgängerin von 1854. Abfolge und Höhen von Dôme (4.304 m), Vallot (4.362 m), Bosses (4.513 und 4.547 m) und Tournette (4.677 m) aus SummitPost, die Lage von Bosses und Tournette ist geschätzt. Wikipedia und Barrabes bestätigen den 18. Juli 1861 und die Abfolge, Mont Blanc Lines gibt PD-. Barrabes nennt Nid d Aigle 2.372 m, Tête Rousse 3.165 m, die Hütte mit 3.815 m und den Col du Dôme mit 4.255 m. Wikipedia nennt für das Grand Couloir (rund 100 m) von 1990 bis 2011 74 Tote, meist durch Steinschlag.",
+   "gleich_wie": "ROUTE_MONT_BLANC_GO_TER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_ABSTIEG",
+   "name": "Üblicher Abstieg: Goûter-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Goûter-Route",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD-/PD+, Schnee bis 35 Grad (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Nid d Aigle (Bergstation)",
+     "lat": 45.86708,
+     "lon": 6.81875,
+     "z": 2386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.8599,
+     "lon": 6.8415,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.84792,
+     "lon": 6.86069,
+     "z": 3835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dôme du Goûter",
+     "lat": 45.84014,
+     "lon": 6.85292,
+     "z": 4304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge Vallot",
+     "lat": 45.83681,
+     "lon": 6.85986,
+     "z": 4362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grande Bosse",
+     "lat": 45.83544,
+     "lon": 6.86161,
+     "z": 4513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petite Bosse",
+     "lat": 45.83513,
+     "lon": 6.862,
+     "z": 4547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rocher de la Tournette",
+     "lat": 45.8346,
+     "lon": 6.8635,
+     "z": 4677,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc",
+     "lat": 45.83278,
+     "lon": 6.865,
+     "z": 4806,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg vom Nid d Aigle zur Hütte Tête Rousse",
+     "von_z": 2386,
+     "bis_z": 3167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Grand Couloir, Querung der Rinne mit Steinschlag",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Felsrippe (Aiguille du Goûter) zur Goûter-Hütte, mit Seilen und Stiften",
+     "von_z": 3350,
+     "bis_z": 3835,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Schneehänge zum Dôme du Goûter",
+     "von_z": 3835,
+     "bis_z": 4304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Über das Col du Dôme zur Vallot-Hütte",
+     "von_z": 4304,
+     "bis_z": 4362,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Bosses-Grat, schmal und windig",
+     "von_z": 4362,
+     "bis_z": 4547,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    },
+    {
+     "name": "Rocher de la Tournette und Gipfelgrat",
+     "von_z": 4547,
+     "bis_z": 4806,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/d-me-du-go-ter-bosses-ridge/162764",
+    "https://en.wikipedia.org/wiki/Go%C3%BBter_Route",
+    "https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "summitpost Mont Blanc Goûter route Dôme du Goûter Bosses ridge",
+    "Mont Blanc Brenva Face Route Major Sentinelle Rouge Innominata Peuterey first ascent",
+    "Mont Blanc normal routes Goûter Grands Mulets Trois Monts Gonella history first ascent route description",
+    "Abruf https://en.wikipedia.org/wiki/Go%C3%BBter_Route",
+    "Abruf https://www.adventurebooks.com/cdn/shop/files/892j_VP_Mont_Blanc_Lines_HB_Issuu_sml.pdf",
+    "Abruf https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "offen": "Erstbegehung am 18. Juli 1861 durch Leslie Stephen, Francis Fox Tuckett mit den Führern Melchior Anderegg, Johann Bennen und Peter Perren (SummitPost), PD-/PD+, Schnee bis 35 Grad. SummitPost nennt die Goûter-Hütte 3.817 m, hier gilt die Höhe 3.835 m aus daten/lager_und_huetten.json. Die Hütte Goûter hat nach derselben Datei eine Vorgängerin von 1854. Abfolge und Höhen von Dôme (4.304 m), Vallot (4.362 m), Bosses (4.513 und 4.547 m) und Tournette (4.677 m) aus SummitPost, die Lage von Bosses und Tournette ist geschätzt. Wikipedia und Barrabes bestätigen den 18. Juli 1861 und die Abfolge, Mont Blanc Lines gibt PD-. Barrabes nennt Nid d Aigle 2.372 m, Tête Rousse 3.165 m, die Hütte mit 3.815 m und den Col du Dôme mit 4.255 m. Wikipedia nennt für das Grand Couloir (rund 100 m) von 1990 bis 2011 74 Tote, meist durch Steinschlag.",
+   "gleich_wie": "ROUTE_MONT_BLANC_GO_TER_ROUTE"
+  }
+ ]
+}

@@ -79,7 +79,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 3.1 Mont Blanc (62 Ziele, 292 Einträge)
 
 - [x] Grandes Jorasses (4208 m), 33, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES.json`
-- [ ] Mont Blanc (4806 m), 28, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC.json`
+- [x] Mont Blanc (4806 m), 28, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC.json`
 - [ ] Aiguille Verte (4122 m), 19, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_VERTE.json`
 - [ ] Grand Capucin (3838 m), 19, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN.json`
 - [ ] Aiguille du Dru (3754 m), 18, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU.json`
