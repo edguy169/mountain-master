@@ -1,0 +1,1323 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_GROSS_WANNENHORN",
+ "name": "Gross Wannenhorn",
+ "hoehe": 3906,
+ "lat": 46.493833,
+ "lon": 8.097639,
+ "gestein": [
+  {
+   "was": "Westflanke und Abstiegsweg 1864",
+   "gestein": "Gneis und Glimmerschiefer, lose",
+   "fest": "brüchig",
+   "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+  },
+  {
+   "was": "Gipfelgrat und Felszahn",
+   "gestein": "scharfer Grat aus losen, unsicheren Blöcken",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gross Wannenhorn",
+   "lat": 46.493833,
+   "lon": 8.097639,
+   "z": 3906,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grosses_Wannenhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Finsteraarhornhütte (SAC)",
+   "lat": 46.52158,
+   "lon": 8.11475,
+   "z": 3048,
+   "genau": "geschätzt",
+   "baujahr": 1905,
+   "lager": null,
+   "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Kleines Wannenhorn",
+   "lat": 46.4902,
+   "lon": 8.1024,
+   "z": 3707,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grosses_Wannenhorn"
+  },
+  {
+   "art": "markant",
+   "name": "P. 3515 am Ostgrat",
+   "lat": 46.49314,
+   "lon": 8.1155,
+   "z": 3515,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach Wikipedia (46,493833 / 8,097639), Höhe 3906 m; der Berg hat einen felsigen Nordgipfel und einen flacheren Südgipfel (SAC-Portal). Finsteraarhornhütte 3048 m (mountainfieldguide), Koordinate 46,52158 / 8,11475 aus der Finsteraarhorn-Datei dieses Repos übernommen; Baujahr 1905 ebenfalls von dort, hier nicht erneut geprüft (SummitPost und skitourguru nennen den heutigen Neubau von 2003). Kleines Wannenhorn 3707 m (Wikipedia), Lage nach dem Raster geschätzt. P. 3515 steht in Studers Bericht; die Lage am Ostgrat (1,4 km vom Gipfel, Raster 3515 m) ist geschätzt. Gestein nur aus Studers Bericht von 1864.",
+ "bemerkung_fehlend": "Nicht eingetragen sind der Nordwestgrat vom Schönbühlhorn (AD+ 2002, S 2010), die Überschreitung Schönbühlhorn und Wannenhörner (S, 2013), der Herbriggrat, der Triftgrat und die Südwestflanke (alle nur dem Namen nach im SAC-Archiv, ohne Grad oder Verlauf), weil sie nicht in den Vorgaben stehen und keine große Wand mit bekannter Linie betreffen. Offen: Jahr und Begeher von Südostgrat und Nordwand, Verlauf und Wandhöhe der Nordwand, der Zugang zum Südostgrat. Studers Buch wurde nur im Abschnitt zur Erstbesteigung gelesen. Die SAC-Seite zeigt die Skitour (PD+) und das Archiv der Alpintouren; die Beschreibungen der Alpintouren selbst standen nicht dabei.",
+ "routen": [
+  {
+   "id": "ROUTE_GROSS_WANNENHORN_EAST_RIDGE_NORMAL_ROUTE",
+   "name": "Nordostflanke und Ostgrat (Normalweg, von der Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Rudolf Lindt und Gottlieb Studer mit den Führern Caspar Blauer und Peter Sulzer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "WS (Jungfrau Region 2010), L (Berner Alpen 2013), F (Alpes bernoises 2002); als Skitour PD+ (SAC), 3,5 bis 4 Stunden, 1280 m",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter der Hütte",
+     "lat": 46.519,
+     "lon": 8.113,
+     "z": 2945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, tiefste Stelle",
+     "lat": 46.513,
+     "lon": 8.1115,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher nach Süden",
+     "lat": 46.509,
+     "lon": 8.11,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Mitte",
+     "lat": 46.505,
+     "lon": 8.109,
+     "z": 3065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Spalten",
+     "lat": 46.503,
+     "lon": 8.1085,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Südteil",
+     "lat": 46.501,
+     "lon": 8.1075,
+     "z": 3155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter dem Nordostflanke",
+     "lat": 46.4989,
+     "lon": 8.1072,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeterrassen im Becken",
+     "lat": 46.4977,
+     "lon": 8.1084,
+     "z": 3305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeterrassen, oberer Teil",
+     "lat": 46.4965,
+     "lon": 8.1072,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilere Hänge der Nordostflanke",
+     "lat": 46.4953,
+     "lon": 8.106,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke unter dem Grat",
+     "lat": 46.4947,
+     "lon": 8.105,
+     "z": 3585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, unterer Teil",
+     "lat": 46.4933,
+     "lon": 8.105,
+     "z": 3705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Mitte",
+     "lat": 46.4932,
+     "lon": 8.10245,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, oberer Teil",
+     "lat": 46.4931,
+     "lon": 8.101,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat unter dem Schneekopf",
+     "lat": 46.4932,
+     "lon": 8.0997,
+     "z": 3855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekopf vor dem Gipfelzahn",
+     "lat": 46.49345,
+     "lon": 8.0985,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gross Wannenhorn",
+     "lat": 46.493833,
+     "lon": 8.097639,
+     "z": 3906,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 2945,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Fieschergletscher nach Süden bis ins Becken, Spalten",
+     "von_z": 2945,
+     "bis_z": 3255,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Schneeterrassen und steilere Hänge der Nordostflanke, im Zickzack",
+     "von_z": 3255,
+     "bis_z": 3585,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    },
+    {
+     "name": "Ostgrat, felsige Rippen und Firn",
+     "von_z": 3585,
+     "bis_z": 3855,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    },
+    {
+     "name": "Schneekopf und lockerer Grat zum felsigen Gipfelzahn",
+     "von_z": 3855,
+     "bis_z": 3906,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainfieldguide.com/grosses-wannenhorn/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf",
+    "https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "https://wikipedia.com/wiki/Wannenhorn",
+    "https://skitourguru.com/en/hut/49-finsteraarhornhutte"
+   ],
+   "offen": "Belegt ist die Erstbesteigung des Berges am 6. August 1864 durch Rudolf Lindt (Apotheker in Bern) und Gottlieb Studer mit den Führern Caspar Blauer aus Meiringen und Peter Sulzer aus Guttannen (Studers Buch „Über Eis und Schnee“, Archive-Scan; englische Wikipedia und mountainfieldguide nennen nur „1864, Studer und Gruppe“). Studers Weg ab dem Rothloch (unter dem Rothhorn) ging nach etwa einer halben Stunde über den Fieschergletscher, über Schneeterrassen in einem Becken zwischen zwei Rücken, mit Zickzack an den steileren Stellen, nach rund drei Stunden auf den Grat westlich von P. 3515, über felsige Rippen am Westrand und einen Schneehang zum Gipfelgrat; die Schneekuppe brauchte noch eine Stunde, die nördliche Ecke war nicht der Gipfel, ein Felszahn etwa 12 m höher folgte hinter einem scharfen Grat aus losen Blöcken mit steilen vereisten Flanken, Blauer querte die Ostflanke mit Stufen im Eis; Gipfel um 9.30 Uhr, nach etwa fünf Stunden. Der Abstieg ging über den Grat und die Westflanke (loser Gneis und Glimmerschiefer) zum Aletschgletscher und ans Hotel am Eggishorn. Diese Linie ist dieselbe wie der heutige Normalweg „Nordostflanke und Ostgrat“ (mountainfieldguide: von der Finsteraarhornhütte auf den Gletscher hinunter, durch die Nordostflanke zum oberen Ostgrat; SAC-Skitour PD+ 1280 m, Nord und Nordost; Archiv: F 2002, WS und L 2010 und 2013). Ich nehme sie deshalb gleich, die Gleichsetzung ist aber nicht ausdrücklich belegt (Jahr „wahrscheinlich“). Der Eintrag in daten/routen.json (1864, „Angelo Esposito“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus Studers Bericht. P. 3515 liegt nach dem Raster am Ostgrat, 1,4 km vom Gipfel (3515 m im Raster). Der Weg geht zwischendurch runter (Hütte auf den Gletscher und im Gletscher). Neigungen, Fels- und Eisanteile sind geschätzt. Rang 4, weil die Gruppe mit zwei Führern in einem Tag ohne Lager aufstieg, frei nach Studers Bericht (Eisstufen, Seil). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m).",
+   "gesucht": [
+    "Gross Wannenhorn Ostgrat Normalweg Konkordiahütte Wannenhorn Route Schwierigkeit",
+    "Gross Wannenhorn 3906 first ascent 1864 Wannenhorn Erstbesteigung Geschichte",
+    "sac-cas.ch sac-route-portal Gross Wannenhorn alpinism Konkordiahütte Südgrat Nordwand",
+    "Wannenhorn Südgrat Kleines Wannenhorn Wannenzwillinge Schönbühlhorn Überschreitung Gross Wannenhorn Grat",
+    "Gross Wannenhorn Skitour Finsteraarhornhütte PD+ 1280 m Fieschergletscher Wannenhorn SAC Tourenportal",
+    "Wannenhorn Nordwand Nordwestgrat Südwestflanke Gross Wannenhorn Aletschgletscher Fiescherfirn Besteigung Bericht",
+    "Abruf https://mountainfieldguide.com/grosses-wannenhorn/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "Abruf https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "Treffer https://wikipedia.com/wiki/Wannenhorn",
+    "Treffer https://skitourguru.com/en/hut/49-finsteraarhornhutte"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GROSS_WANNENHORN_SOUTH_RIDGE",
+   "name": "Südostgrat über das Kleine Wannenhorn (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Alpes bernoises 2002), S III (Jungfrau Region 2010)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter der Hütte",
+     "lat": 46.519,
+     "lon": 8.113,
+     "z": 2945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, tiefste Stelle",
+     "lat": 46.513,
+     "lon": 8.1115,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher nach Süden",
+     "lat": 46.509,
+     "lon": 8.11,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Mitte",
+     "lat": 46.505,
+     "lon": 8.109,
+     "z": 3065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Spalten",
+     "lat": 46.503,
+     "lon": 8.1085,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Südteil",
+     "lat": 46.501,
+     "lon": 8.1075,
+     "z": 3155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter dem Ostgrat",
+     "lat": 46.4989,
+     "lon": 8.1072,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher östlich des Ostgrats",
+     "lat": 46.4977,
+     "lon": 8.111,
+     "z": 3365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher östlich des Ostgrats, Mitte",
+     "lat": 46.496,
+     "lon": 8.112,
+     "z": 3415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher östlich des Ostgrats, oberer Teil",
+     "lat": 46.494,
+     "lon": 8.112,
+     "z": 3495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Südostgrat",
+     "lat": 46.4895,
+     "lon": 8.107,
+     "z": 3495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Fuß",
+     "lat": 46.4888,
+     "lon": 8.105,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.48897,
+     "lon": 8.103,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Wannenhorn",
+     "lat": 46.4902,
+     "lon": 8.1024,
+     "z": 3707,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte",
+     "lat": 46.49147,
+     "lon": 8.10078,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, oberer Teil",
+     "lat": 46.492,
+     "lon": 8.0997,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.4923,
+     "lon": 8.09856,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gross Wannenhorn",
+     "lat": 46.493833,
+     "lon": 8.097639,
+     "z": 3906,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 2945,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Fieschergletscher und Plateau östlich des Ostgrats, Spalten",
+     "von_z": 2945,
+     "bis_z": 3495,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Hang zum Fuß des Südostgrats",
+     "von_z": 3495,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring"
+    },
+    {
+     "name": "Südostgrat über das Kleine Wannenhorn, Fels mit Schnee und Eis",
+     "von_z": 3600,
+     "bis_z": 3840,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring"
+    },
+    {
+     "name": "Oberer Südostgrat zum Gipfel",
+     "von_z": 3840,
+     "bis_z": 3906,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "https://mountainfieldguide.com/grosses-wannenhorn/",
+    "https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/kleines-wannenhorn-klein-wannenhorn-2177/ski-touring/"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1905, „Jean-Pierre Michel“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher des ersten Aufstiegs stehen in keiner gelesenen Quelle (sechs Suchen). Der Name „Südgrat“ kommt in den gelesenen Quellen nicht vor. Das SAC-Portal führt im Archiv den Südostgrat mit AD (2002) und S III (2010); mountainfieldguide nennt den Südostgrat als weitere technische Route und den Südgrat, der zum Kleinen Wannenhorn (3707 m) und zu den Wannenzwillingen weiterzieht, ohne Grad oder Verlauf. Die Wegpunkte folgen deshalb dem Südostgrat vom Gipfel zum Kleinen Wannenhorn nach dem Raster. Der Zugang von der Finsteraarhornhütte über das Plateau östlich des Ostgrats ist geschätzt, in den Quellen steht er nicht. Der Weg geht zwischendurch runter (Hütte auf den Gletscher, Übergang zum Südostgrat). Fels- und Eisanteile und Neigungen sind geschätzt. Der Grat beginnt unter dem Kleinen Wannenhorn; die Anstiegsrichtung ist unbelegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m).",
+   "gesucht": [
+    "Gross Wannenhorn Ostgrat Normalweg Konkordiahütte Wannenhorn Route Schwierigkeit",
+    "Gross Wannenhorn 3906 first ascent 1864 Wannenhorn Erstbesteigung Geschichte",
+    "sac-cas.ch sac-route-portal Gross Wannenhorn alpinism Konkordiahütte Südgrat Nordwand",
+    "Wannenhorn Südgrat Kleines Wannenhorn Wannenzwillinge Schönbühlhorn Überschreitung Gross Wannenhorn Grat",
+    "Gross Wannenhorn Skitour Finsteraarhornhütte PD+ 1280 m Fieschergletscher Wannenhorn SAC Tourenportal",
+    "Wannenhorn Nordwand Nordwestgrat Südwestflanke Gross Wannenhorn Aletschgletscher Fiescherfirn Besteigung Bericht",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "Abruf https://mountainfieldguide.com/grosses-wannenhorn/",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/kleines-wannenhorn-klein-wannenhorn-2177/ski-touring/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GROSS_WANNENHORN_NORTH_FACE",
+   "name": "Nordwand (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS (Jungfrau Region 2010)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter der Hütte",
+     "lat": 46.519,
+     "lon": 8.113,
+     "z": 2945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, tiefste Stelle",
+     "lat": 46.513,
+     "lon": 8.1115,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher nach Süden",
+     "lat": 46.509,
+     "lon": 8.11,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Mitte",
+     "lat": 46.505,
+     "lon": 8.109,
+     "z": 3065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Spalten",
+     "lat": 46.503,
+     "lon": 8.1085,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher nach Westen",
+     "lat": 46.502,
+     "lon": 8.105,
+     "z": 3165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, westlicher Teil",
+     "lat": 46.5025,
+     "lon": 8.1,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Nordwand",
+     "lat": 46.502,
+     "lon": 8.0975,
+     "z": 3315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.50175,
+     "lon": 8.09633,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, unterer Hang",
+     "lat": 46.50064,
+     "lon": 8.09633,
+     "z": 3405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Mitte des unteren Hangs",
+     "lat": 46.49814,
+     "lon": 8.09633,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Fuß des Steilhangs",
+     "lat": 46.49702,
+     "lon": 8.09633,
+     "z": 3495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Steilhang",
+     "lat": 46.49619,
+     "lon": 8.09633,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Eishang",
+     "lat": 46.49536,
+     "lon": 8.09633,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, oberer Hang",
+     "lat": 46.49452,
+     "lon": 8.09689,
+     "z": 3825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gross Wannenhorn",
+     "lat": 46.493833,
+     "lon": 8.097639,
+     "z": 3906,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 2945,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Fieschergletscher nach Westen unter die Nordwand, Spalten",
+     "von_z": 2945,
+     "bis_z": 3335,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Unterer Hang der Nordwand",
+     "von_z": 3335,
+     "bis_z": 3495,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring"
+    },
+    {
+     "name": "Steilhang und Eishang der Nordwand",
+     "von_z": 3495,
+     "bis_z": 3825,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring"
+    },
+    {
+     "name": "Oberer Teil, Fels und Eis zum Gipfel",
+     "von_z": 3825,
+     "bis_z": 3906,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "https://mountainfieldguide.com/grosses-wannenhorn/",
+    "https://en.wikipedia.org/wiki/Grosses_Wannenhorn"
+   ],
+   "offen": "Der Eintrag in daten/routen.json (1895, „Franz Möller“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher des ersten Aufstiegs stehen in keiner gelesenen Quelle (sechs Suchen). Belegt ist nur, dass das SAC-Portal im Archiv die Nordwand mit dem Grad SS (Jungfrau Region, 2010) führt und mountainfieldguide historische Routen an der Nordwand, im Nordwestgrat und in der Südwestflanke nennt, die selten begangen werden und stark von den Bedingungen abhängen. Verlauf und Höhe der Wand stehen nicht dabei. Die Linie ist die Fallinie vom Gipfel nach Norden nach dem Raster: vom Gletscherbecken (3335 m) bis zum Gipfel rund 570 Höhenmeter, der obere Teil etwa 48 Grad steil. Zugang von der Finsteraarhornhütte über den Fieschergletscher nach Westen ist geschätzt. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Neigungen, Fels- und Eisanteile sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m).",
+   "gesucht": [
+    "Gross Wannenhorn Ostgrat Normalweg Konkordiahütte Wannenhorn Route Schwierigkeit",
+    "Gross Wannenhorn 3906 first ascent 1864 Wannenhorn Erstbesteigung Geschichte",
+    "sac-cas.ch sac-route-portal Gross Wannenhorn alpinism Konkordiahütte Südgrat Nordwand",
+    "Wannenhorn Südgrat Kleines Wannenhorn Wannenzwillinge Schönbühlhorn Überschreitung Gross Wannenhorn Grat",
+    "Gross Wannenhorn Skitour Finsteraarhornhütte PD+ 1280 m Fieschergletscher Wannenhorn SAC Tourenportal",
+    "Wannenhorn Nordwand Nordwestgrat Südwestflanke Gross Wannenhorn Aletschgletscher Fiescherfirn Besteigung Bericht",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "Abruf https://mountainfieldguide.com/grosses-wannenhorn/",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Wannenhorn"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GROSS_WANNENHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordostflanke und Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Rudolf Lindt und Gottlieb Studer mit den Führern Caspar Blauer und Peter Sulzer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS (Jungfrau Region 2010), L (Berner Alpen 2013), F (Alpes bernoises 2002); als Skitour PD+ (SAC), 3,5 bis 4 Stunden, 1280 m",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter der Hütte",
+     "lat": 46.519,
+     "lon": 8.113,
+     "z": 2945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, tiefste Stelle",
+     "lat": 46.513,
+     "lon": 8.1115,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher nach Süden",
+     "lat": 46.509,
+     "lon": 8.11,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Mitte",
+     "lat": 46.505,
+     "lon": 8.109,
+     "z": 3065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Spalten",
+     "lat": 46.503,
+     "lon": 8.1085,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Südteil",
+     "lat": 46.501,
+     "lon": 8.1075,
+     "z": 3155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter dem Nordostflanke",
+     "lat": 46.4989,
+     "lon": 8.1072,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeterrassen im Becken",
+     "lat": 46.4977,
+     "lon": 8.1084,
+     "z": 3305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeterrassen, oberer Teil",
+     "lat": 46.4965,
+     "lon": 8.1072,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilere Hänge der Nordostflanke",
+     "lat": 46.4953,
+     "lon": 8.106,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke unter dem Grat",
+     "lat": 46.4947,
+     "lon": 8.105,
+     "z": 3585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, unterer Teil",
+     "lat": 46.4933,
+     "lon": 8.105,
+     "z": 3705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Mitte",
+     "lat": 46.4932,
+     "lon": 8.10245,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, oberer Teil",
+     "lat": 46.4931,
+     "lon": 8.101,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat unter dem Schneekopf",
+     "lat": 46.4932,
+     "lon": 8.0997,
+     "z": 3855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekopf vor dem Gipfelzahn",
+     "lat": 46.49345,
+     "lon": 8.0985,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gross Wannenhorn",
+     "lat": 46.493833,
+     "lon": 8.097639,
+     "z": 3906,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 2945,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Fieschergletscher nach Süden bis ins Becken, Spalten",
+     "von_z": 2945,
+     "bis_z": 3255,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Schneeterrassen und steilere Hänge der Nordostflanke, im Zickzack",
+     "von_z": 3255,
+     "bis_z": 3585,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    },
+    {
+     "name": "Ostgrat, felsige Rippen und Firn",
+     "von_z": 3585,
+     "bis_z": 3855,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    },
+    {
+     "name": "Schneekopf und lockerer Grat zum felsigen Gipfelzahn",
+     "von_z": 3855,
+     "bis_z": 3906,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainfieldguide.com/grosses-wannenhorn/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf",
+    "https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "https://wikipedia.com/wiki/Wannenhorn",
+    "https://skitourguru.com/en/hut/49-finsteraarhornhutte"
+   ],
+   "offen": "Der Normalweg über die Nordostflanke und den Ostgrat (F bis WS, Skitour PD+) ist die leichteste Linie auf den Gipfel. Annahme: Wegpunkte und Abschnitte wie die Ostgrat-Route. Belegt ist die Erstbesteigung des Berges am 6. August 1864 durch Rudolf Lindt (Apotheker in Bern) und Gottlieb Studer mit den Führern Caspar Blauer aus Meiringen und Peter Sulzer aus Guttannen (Studers Buch „Über Eis und Schnee“, Archive-Scan; englische Wikipedia und mountainfieldguide nennen nur „1864, Studer und Gruppe“). Studers Weg ab dem Rothloch (unter dem Rothhorn) ging nach etwa einer halben Stunde über den Fieschergletscher, über Schneeterrassen in einem Becken zwischen zwei Rücken, mit Zickzack an den steileren Stellen, nach rund drei Stunden auf den Grat westlich von P. 3515, über felsige Rippen am Westrand und einen Schneehang zum Gipfelgrat; die Schneekuppe brauchte noch eine Stunde, die nördliche Ecke war nicht der Gipfel, ein Felszahn etwa 12 m höher folgte hinter einem scharfen Grat aus losen Blöcken mit steilen vereisten Flanken, Blauer querte die Ostflanke mit Stufen im Eis; Gipfel um 9.30 Uhr, nach etwa fünf Stunden. Der Abstieg ging über den Grat und die Westflanke (loser Gneis und Glimmerschiefer) zum Aletschgletscher und ans Hotel am Eggishorn. Diese Linie ist dieselbe wie der heutige Normalweg „Nordostflanke und Ostgrat“ (mountainfieldguide: von der Finsteraarhornhütte auf den Gletscher hinunter, durch die Nordostflanke zum oberen Ostgrat; SAC-Skitour PD+ 1280 m, Nord und Nordost; Archiv: F 2002, WS und L 2010 und 2013). Ich nehme sie deshalb gleich, die Gleichsetzung ist aber nicht ausdrücklich belegt (Jahr „wahrscheinlich“). Der Eintrag in daten/routen.json (1864, „Angelo Esposito“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus Studers Bericht. P. 3515 liegt nach dem Raster am Ostgrat, 1,4 km vom Gipfel (3515 m im Raster). Der Weg geht zwischendurch runter (Hütte auf den Gletscher und im Gletscher). Neigungen, Fels- und Eisanteile sind geschätzt. Rang 4, weil die Gruppe mit zwei Führern in einem Tag ohne Lager aufstieg, frei nach Studers Bericht (Eisstufen, Seil). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m).",
+   "gesucht": [
+    "Gross Wannenhorn Ostgrat Normalweg Konkordiahütte Wannenhorn Route Schwierigkeit",
+    "Gross Wannenhorn 3906 first ascent 1864 Wannenhorn Erstbesteigung Geschichte",
+    "sac-cas.ch sac-route-portal Gross Wannenhorn alpinism Konkordiahütte Südgrat Nordwand",
+    "Wannenhorn Südgrat Kleines Wannenhorn Wannenzwillinge Schönbühlhorn Überschreitung Gross Wannenhorn Grat",
+    "Gross Wannenhorn Skitour Finsteraarhornhütte PD+ 1280 m Fieschergletscher Wannenhorn SAC Tourenportal",
+    "Wannenhorn Nordwand Nordwestgrat Südwestflanke Gross Wannenhorn Aletschgletscher Fiescherfirn Besteigung Bericht",
+    "Abruf https://mountainfieldguide.com/grosses-wannenhorn/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "Abruf https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "Treffer https://wikipedia.com/wiki/Wannenhorn",
+    "Treffer https://skitourguru.com/en/hut/49-finsteraarhornhutte"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_GROSS_WANNENHORN_EAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GROSS_WANNENHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Ostgrat und Nordostflanke zur Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Rudolf Lindt und Gottlieb Studer mit den Führern Caspar Blauer und Peter Sulzer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS (Jungfrau Region 2010), L (Berner Alpen 2013), F (Alpes bernoises 2002); als Skitour PD+ (SAC), 3,5 bis 4 Stunden, 1280 m",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter der Hütte",
+     "lat": 46.519,
+     "lon": 8.113,
+     "z": 2945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, tiefste Stelle",
+     "lat": 46.513,
+     "lon": 8.1115,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher nach Süden",
+     "lat": 46.509,
+     "lon": 8.11,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Mitte",
+     "lat": 46.505,
+     "lon": 8.109,
+     "z": 3065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Spalten",
+     "lat": 46.503,
+     "lon": 8.1085,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Südteil",
+     "lat": 46.501,
+     "lon": 8.1075,
+     "z": 3155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter dem Nordostflanke",
+     "lat": 46.4989,
+     "lon": 8.1072,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeterrassen im Becken",
+     "lat": 46.4977,
+     "lon": 8.1084,
+     "z": 3305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeterrassen, oberer Teil",
+     "lat": 46.4965,
+     "lon": 8.1072,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilere Hänge der Nordostflanke",
+     "lat": 46.4953,
+     "lon": 8.106,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke unter dem Grat",
+     "lat": 46.4947,
+     "lon": 8.105,
+     "z": 3585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, unterer Teil",
+     "lat": 46.4933,
+     "lon": 8.105,
+     "z": 3705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Mitte",
+     "lat": 46.4932,
+     "lon": 8.10245,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, oberer Teil",
+     "lat": 46.4931,
+     "lon": 8.101,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat unter dem Schneekopf",
+     "lat": 46.4932,
+     "lon": 8.0997,
+     "z": 3855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekopf vor dem Gipfelzahn",
+     "lat": 46.49345,
+     "lon": 8.0985,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gross Wannenhorn",
+     "lat": 46.493833,
+     "lon": 8.097639,
+     "z": 3906,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Fieschergletscher",
+     "von_z": 3048,
+     "bis_z": 2945,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Fieschergletscher nach Süden bis ins Becken, Spalten",
+     "von_z": 2945,
+     "bis_z": 3255,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/grosses-wannenhorn/"
+    },
+    {
+     "name": "Schneeterrassen und steilere Hänge der Nordostflanke, im Zickzack",
+     "von_z": 3255,
+     "bis_z": 3585,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    },
+    {
+     "name": "Ostgrat, felsige Rippen und Firn",
+     "von_z": 3585,
+     "bis_z": 3855,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    },
+    {
+     "name": "Schneekopf und lockerer Grat zum felsigen Gipfelzahn",
+     "von_z": 3855,
+     "bis_z": 3906,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainfieldguide.com/grosses-wannenhorn/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf",
+    "https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "https://wikipedia.com/wiki/Wannenhorn",
+    "https://skitourguru.com/en/hut/49-finsteraarhornhutte"
+   ],
+   "offen": "Als Abstieg gilt der Normalweg zurück zur Hütte (Skitourenfahrer fahren dieselbe Strecke ab, mountainfieldguide). Studers Gruppe stieg 1864 dagegen über die Westflanke zum Aletschgletscher ab, mit loser Felsstrecke und vereisten Stufen. Die Abschnitte gelten in Gegenrichtung. Belegt ist die Erstbesteigung des Berges am 6. August 1864 durch Rudolf Lindt (Apotheker in Bern) und Gottlieb Studer mit den Führern Caspar Blauer aus Meiringen und Peter Sulzer aus Guttannen (Studers Buch „Über Eis und Schnee“, Archive-Scan; englische Wikipedia und mountainfieldguide nennen nur „1864, Studer und Gruppe“). Studers Weg ab dem Rothloch (unter dem Rothhorn) ging nach etwa einer halben Stunde über den Fieschergletscher, über Schneeterrassen in einem Becken zwischen zwei Rücken, mit Zickzack an den steileren Stellen, nach rund drei Stunden auf den Grat westlich von P. 3515, über felsige Rippen am Westrand und einen Schneehang zum Gipfelgrat; die Schneekuppe brauchte noch eine Stunde, die nördliche Ecke war nicht der Gipfel, ein Felszahn etwa 12 m höher folgte hinter einem scharfen Grat aus losen Blöcken mit steilen vereisten Flanken, Blauer querte die Ostflanke mit Stufen im Eis; Gipfel um 9.30 Uhr, nach etwa fünf Stunden. Der Abstieg ging über den Grat und die Westflanke (loser Gneis und Glimmerschiefer) zum Aletschgletscher und ans Hotel am Eggishorn. Diese Linie ist dieselbe wie der heutige Normalweg „Nordostflanke und Ostgrat“ (mountainfieldguide: von der Finsteraarhornhütte auf den Gletscher hinunter, durch die Nordostflanke zum oberen Ostgrat; SAC-Skitour PD+ 1280 m, Nord und Nordost; Archiv: F 2002, WS und L 2010 und 2013). Ich nehme sie deshalb gleich, die Gleichsetzung ist aber nicht ausdrücklich belegt (Jahr „wahrscheinlich“). Der Eintrag in daten/routen.json (1864, „Angelo Esposito“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus Studers Bericht. P. 3515 liegt nach dem Raster am Ostgrat, 1,4 km vom Gipfel (3515 m im Raster). Der Weg geht zwischendurch runter (Hütte auf den Gletscher und im Gletscher). Neigungen, Fels- und Eisanteile sind geschätzt. Rang 4, weil die Gruppe mit zwei Führern in einem Tag ohne Lager aufstieg, frei nach Studers Bericht (Eisstufen, Seil). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m).",
+   "gesucht": [
+    "Gross Wannenhorn Ostgrat Normalweg Konkordiahütte Wannenhorn Route Schwierigkeit",
+    "Gross Wannenhorn 3906 first ascent 1864 Wannenhorn Erstbesteigung Geschichte",
+    "sac-cas.ch sac-route-portal Gross Wannenhorn alpinism Konkordiahütte Südgrat Nordwand",
+    "Wannenhorn Südgrat Kleines Wannenhorn Wannenzwillinge Schönbühlhorn Überschreitung Gross Wannenhorn Grat",
+    "Gross Wannenhorn Skitour Finsteraarhornhütte PD+ 1280 m Fieschergletscher Wannenhorn SAC Tourenportal",
+    "Wannenhorn Nordwand Nordwestgrat Südwestflanke Gross Wannenhorn Aletschgletscher Fiescherfirn Besteigung Bericht",
+    "Abruf https://mountainfieldguide.com/grosses-wannenhorn/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/grosses-wannenhorn-gross-wannenhorn-2176/ski-touring",
+    "Abruf https://www.archive.org/download/uebereisundschne01stud/uebereisundschne01stud_bw.pdf",
+    "Abruf https://en.wikipedia.org/wiki/Grosses_Wannenhorn",
+    "Treffer https://wikipedia.com/wiki/Wannenhorn",
+    "Treffer https://skitourguru.com/en/hut/49-finsteraarhornhutte"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GROSS_WANNENHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
