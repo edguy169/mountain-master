@@ -1,0 +1,2774 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTINGTON",
+ "name": "Mount Huntington",
+ "hoehe": 3731,
+ "lat": 62.96722,
+ "lon": -150.89861,
+ "gestein": [
+  {
+   "was": "Westwand und Gipfelpyramide",
+   "gestein": "Granit, an der Westwand ausgezeichnet (Mountain Project); die Nordseite ist überwiegend steiler Schnee",
+   "fest": "fest",
+   "quelle": "https://www.mountainproject.com/v/106219075"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Huntington",
+   "lat": 62.96722,
+   "lon": -150.89861,
+   "z": 3731,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf dem Ruth-Gletscher unter der Nordseite (6.000 Fuß)",
+   "lat": 62.9905,
+   "lon": -150.845,
+   "z": 1830,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf dem Tokositna-Gletscher unter der Westwand",
+   "lat": 62.9602,
+   "lon": -150.9447,
+   "z": 2130,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216621"
+  },
+  {
+   "art": "scharte",
+   "name": "Col zwischen Rooster Comb und Huntington (Lager auf 8.800 Fuß)",
+   "lat": 62.96938,
+   "lon": -150.87747,
+   "z": 2682,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II der Harvard-Gruppe (9.900 Fuß)",
+   "lat": 62.96717,
+   "lon": -150.9095,
+   "z": 3018,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager IV der Harvard-Gruppe (11.500 Fuß)",
+   "lat": 62.9671,
+   "lon": -150.90234,
+   "z": 3505,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager auf der Wächte des Ostgrats (10.400 Fuß)",
+   "lat": 62.96891,
+   "lon": -150.88897,
+   "z": 3170,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel (62.96722 N, 150.89861 W, 3731 m) nach Wikipedia. Alle Lager, Scharten und Zwischenpunkte haben Koordinaten, die aus dem Höhengitter (Copernicus 30 m) an die genannte Höhe angepasst oder zwischen zwei Punkten gerechnet sind, deshalb alle geschätzt. Das Gitter liest am Gipfel zu niedrig (3684 statt 3731 m). Höhen in Fuß aus den Berichten sind in Meter umgerechnet (Lager II bis IV der Harvard-Gruppe nach dem Alpine Journal 1966, Col 8.800 Fuß, Wächte 9.700 Fuß und Hochlager 10.400 Fuß nach dem AAJ 1973, Lager des Südostsporns nach dem AAJ 1979, Türme des Südgrats nach dem AAJ 2018). Die Basislager am Ruth-Gletscher (1.830 m, 6.000 Fuß nach AAJ 1973) und am Tokositna-Gletscher unter der Westwand (2.130 m) und die Randkluft der West Face Couloir (2.740 m, aus 12.240 Fuß minus 3.250 Fuß gerechnet) sind Schätzungen aus Länge und Gitter. Der Berg heißt nach Archer Huntington. Die Gipfelhöhe nennt Wikipedia mit 12.241 Fuß.",
+ "bemerkung_fehlend": "Zu den Einträgen. Die Routen Colton-Leach / Scorched Granite und West Face / French Ridge Project aus der Liste sind unklar. Scorched Granite ist eine eigene Route (2014), siehe MM_NEU_MOUNT_HUNTINGTON_SCORCHED_GRANITE, die Liste hat beide unter einem Namen. Für ein Projekt West Face / French Ridge fand ich keine Quelle, der Eintrag ist ein Versuch auf der West Face Couloir und trägt nur den Namen. Nettle-Quirk ist dieselbe Route wie die West Face Couloir. Neu gefunden und aufgenommen: Ostgrat und Nordwand 1972, Count Zero 1992, Heart of Stone 2021, Scorched Granite 2014. Nicht aufgenommen, weil nur im Namen oder Foto erwähnt und nicht gelesen: Polarchrome, Imperfect Apparition, Shi-Shi (2005, zweite Begehung der Phantom Wall), Golden Granite West Face, die Puryear-Westman-Variante der Harvard Route, die Hough-Lewis-Variante der Colton-Leach, Community College Couloir (2023) und der Versuch Evans/Hogan 1978. Nicht gelesen wurden der Bericht der Franzosen von Terray im Original ausser dem AAJ-Neudruck, Roberts Buch Mountain of My Fear und der Alpinist-Artikel von Smith 1991 (nur als Treffer). Nicht lesbar war die Seite von Mountain Project, nur als Suchtreffer.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_FRENCH_RIDGE",
+   "name": "French Ridge (Nordwestgrat, Erstbesteigung 1964)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Französische Expedition unter Lionel Terray; Gipfel am 25. Mai 1964 Jacques Batkin und Sylvain Sarthou, am 26. Mai Terray, Soubis, Bernezat, Gendre, Gicquel, Martinetti",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad IV, AI bis 65 Grad (SummitPost), Alpinist nennt 80 Grad auf 7.000 Fuß",
+   "grad_uiaa": "Fels 5 (geschätzt), Eis 5 (Wulst bis 70 Grad)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Ruth-Gletscher unter der Nordseite (6.000 Fuß)",
+     "lat": 62.9905,
+     "lon": -150.845,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats nach den zwei Rinnen",
+     "lat": 62.98097,
+     "lon": -150.92939,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I auf der Schulter des Nordwestgrats (Schneehöhle)",
+     "lat": 62.9785,
+     "lon": -150.9163,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der zweiten Stufe des Nordwestgrats",
+     "lat": 62.97348,
+     "lon": -150.90962,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der zweiten Stufe des Nordwestgrats",
+     "lat": 62.97185,
+     "lon": -150.90748,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Gletscherhang und zwei Rinnen vom Basislager zum Nordwestgrat (rund sechs Stunden)",
+     "von_z": 1830,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington/"
+    },
+    {
+     "name": "Grat bis zum Lager I auf der Schulter (Schneehöhle)",
+     "von_z": 2850,
+     "bis_z": 2970,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington/"
+    },
+    {
+     "name": "Erste Stufe mit Quergang auf die Westwand und Kaminrinne bis zur Scharte vor der zweiten Stufe",
+     "von_z": 2970,
+     "bis_z": 3150,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington/"
+    },
+    {
+     "name": "Zweite Stufe, Schlüsselstelle mit Wulst bis 70 Grad, dunkelgrünem Eis und Felswand (rund 60 Fuß)",
+     "von_z": 3150,
+     "bis_z": 3330,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington/"
+    },
+    {
+     "name": "Dritte Stufe, Gratstück mit Wächten (Lacework) und vierte Stufe",
+     "von_z": 3330,
+     "bis_z": 3600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-huntington/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ 1964 274-281 Expeditions.pdf",
+    "https://www.summitpost.org/mount-huntington/326569",
+    "https://alpinist.com/newswire/trio-follows-terrays-hardest-steps-up-huntington-in-winter/"
+   ],
+   "offen": "Jahr, Gipfeltage und Namen stehen im AAJ 1965 (Terray) und im Alpine Journal 1964 gleich. Basislager auf dem Ruth-Gletscher am Fuß der Nordostwand, Lager I in einer Schnee- und Eishöhle auf der kleinen Schulter des Nordwestgrats, Lager II nach der vierten Stufe (AAJ). Der Zugang zum Grat ist ein steiler Gletscherhang mit zwei Rinnen. Das Alpine Journal sagt, die Gruppe habe ihr Lager II um 2.30 Uhr verlassen und den Grat über eine Rinne erreicht, das widerspricht der Lage von Lager II nach der vierten Stufe im AAJ. SummitPost nennt als Zustieg den Ostarm des Tokositna-Gletschers, mit einem Hinweis, dass 1964 vom Westarm des Ruth-Gletschers aufgestiegen wurde. Hier gilt der AAJ. Keine Quelle nennt Höhen der Lager oder Stufen. Die Höhen sind aus dem Höhengitter entlang des Grats gelesen und geschätzt (Ruth-Gletscher 6.000 Fuß nach dem Bericht von 1972, Gratfuß 2.850 m, Schulter 2.970 m, zweite Stufe 3.150 bis 3.330 m). Der Grad kommt von SummitPost, die Felsstellen (60-Fuß-Wand, 20 Fuß senkrecht, Verglas) haben keinen Grad, Fels 5 ist geschätzt. Steilheit bis 70 Grad am Wulst der zweiten Stufe (Terray). Festseile durchgehend (Terray), die Gruppe hatte acht Mitglieder, Gipfelbesteiger Batkin und Sarthou brauchten 23 Stunden. Erste Winterbesteigung des Grats 2014 (Gripped, Alpinist). Rang bis 1962 entfällt, die Begehung ist von 1964.",
+   "gesucht": [
+    "Mount Huntington Alaska French Ridge 1964 first ascent Lionel Terray Claude Jaccoux west face couloir route description",
+    "Abruf https://americanalpineclub.org/publications/aaj/mount-huntington/",
+    "Abruf https://www.summitpost.org/mount-huntington/326569",
+    "Treffer https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ 1964 274-281 Expeditions.pdf",
+    "Treffer https://alpinist.com/newswire/trio-follows-terrays-hardest-steps-up-huntington-in-winter/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_HARVARD_ROUTE",
+   "name": "Harvard Route (Westwand, Erstbegehung 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Dave Roberts, Ed Bernd, Don Jensen, Matt Hale; Gipfel am 30. Juli 1965, Bernd stürzte beim Abseilen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.9 A2, 70 Grad Eis (SummitPost, Nord-Amerikanische Klassiker), Mountain Project WI3 M6 C1",
+   "grad_uiaa": "Fels 5.9 A2 (7), Eis 70 Grad (5)",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Tokositna-Gletscher unter der Westwand",
+     "lat": 62.9602,
+     "lon": -150.9447,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft am Fuß der West Face Couloir (rund 9.000 Fuß)",
+     "lat": 62.9658,
+     "lon": -150.912,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II der Harvard-Gruppe (9.900 Fuß)",
+     "lat": 62.96717,
+     "lon": -150.9095,
+     "z": 3018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III der Harvard-Gruppe (10.900 Fuß)",
+     "lat": 62.96715,
+     "lon": -150.90521,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV der Harvard-Gruppe (11.500 Fuß)",
+     "lat": 62.9671,
+     "lon": -150.90234,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tokositna-Gletscher und Eisfall bis zur Schneehöhle am Fuß des Grats",
+     "von_z": 2130,
+     "bis_z": 2740,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf"
+    },
+    {
+     "name": "Schneehänge und Eisrampen bis zum Lager II (Festseile)",
+     "von_z": 2740,
+     "bis_z": 3018,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf"
+    },
+    {
+     "name": "Fels und Eis mit Festseilen auf der Kante bis Lager III (rund 25 Seillängen, 5.9)",
+     "von_z": 3018,
+     "bis_z": 3322,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf"
+    },
+    {
+     "name": "Steile Wand mit eisgefülltem Kamin, 50-Fuß-Dach und Nose-Seillänge (A2, 2023 frei M8)",
+     "von_z": 3322,
+     "bis_z": 3505,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216621"
+    },
+    {
+     "name": "Eisfeld (rund 56 Grad), Biwakplatz und Gipfelgrat",
+     "von_z": 3505,
+     "bis_z": 3731,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf",
+    "https://www.summitpost.org/mount-huntington/326569",
+    "https://publications.americanalpineclub.org/articles/13201216621",
+    "https://lamountaineers.org/NAC/browserf/climbs/huntingt/beta.htm"
+   ],
+   "offen": "Jahr, Namen und Gipfeldatum stehen im Alpine Journal 1966 (Roberts) und im Mountain-Project-Hinweis gleich. Das AAJ 1973 (Andersen) nennt 42 Tage Arbeit, das Alpine Journal zählt den 31. Tag am 29. Juli. Flug am 29. Juni 1965 (Don Sheldon), fünf Tage Lasten zum Basislager am Gletscher, zwei Tage Eisfall und Schneehöhle. Camps nach dem Alpine Journal (Bildunterschriften, Schrift schlecht lesbar) in Fuß: II 9.900, IIA etwa 10.200, III etwa 10.900, IV etwa 11.500. Das Wort Harvard Route steht im Alpine Journal nicht, der Name stammt von SummitPost und den Klassikern der Nordamerika-Liste. Die Quellen widersprechen sich, SummitPost nennt die Begehung einmal Erstbegehung und einmal zweite Besteigung des Bergs, die Zweitbesteigung nach der französischen Route ist richtig. Fixseile auf allen Seillängen (Alpine Journal), etwa 38 Seillängen. Die 25. Seillänge war die erste echte Wandseillänge (Jensen). Das Eisfeld am Gipfel hat rund 56 Grad (Alpine Journal, schwer lesbar). Die Nose-Seillänge, ein überhängender Riss von rund 100 Fuß, wurde 2023 von Dane Steadman frei geklettert (M8, AAJ 2023), eine freie Begehung der ganzen Route fehlt noch. Die Wand ist überwiegend Fels, das Alpine Journal nennt keine Einzelgrade. Eis 5 für 70 Grad nach SummitPost. Abstieg über dieselbe Route, die Höhen der Lager sind belegt, ihre Koordinaten aus dem Gitter geschätzt. Rang bis 1962 entfällt, die Begehung ist von 1965.",
+   "gesucht": [
+    "Mount Huntington Harvard Route 1965 first ascent north face Abrons Roberts Eberl Huntington Alaska",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1966_files/AJ 1966 15-18 Roberts Huntington.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216621",
+    "Treffer https://lamountaineers.org/NAC/browserf/climbs/huntingt/beta.htm",
+    "Treffer https://www.mountainproject.com/v/106219075",
+    "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-harvard-route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR",
+   "name": "West Face Couloir (Nettle-Quirk, 1989)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Dave Nettle und James Quirk; 23. und 24. Mai 1989",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 85 Grad Eis, 3.250 Fuß (Alpinist), Mountain Project WI4+ M4, Skyward M4 AI4 70 Grad",
+   "grad_uiaa": "Fels M4 (4), Eis WI4+ mit 85 Grad (6)",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Randkluft am Fuß der West Face Couloir (rund 9.000 Fuß)",
+     "lat": 62.9658,
+     "lon": -150.912,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampe der West Face Couloir",
+     "lat": 62.96646,
+     "lon": -150.90578,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfeleisfeld (1989)",
+     "lat": 62.96703,
+     "lon": -150.90038,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld über der Randkluft (mindestens 50 Grad)",
+     "von_z": 2740,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe mit steilen Stufen aus Wassereis (vier Seillängen, senkrecht und 75 Grad)",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe weiter, Schwarzeisrinne (55 Grad) und sieben Seillängen links in der Rampe",
+     "von_z": 3200,
+     "bis_z": 3420,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Oberer Schneehang bis zum Biwak unter dem Gipfeleisfeld",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Gipfeleisfeld und Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "https://alpinist.com/?p=56828",
+    "https://www.mountainproject.com/v/106219075",
+    "https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir",
+    "https://publications.americanalpineclub.org/articles/13201216621"
+   ],
+   "offen": "Jahr, Namen und Daten stehen im AAJ 1990 (Quirk) und bei Alpinist gleich. Der Bericht nennt die Route eine neue Linie zwischen Harvard Route und Colton-Leach, den Namen West Face Couloir nicht. Der Erstbegehungsanspruch ist umstritten (SummitPost, Alpinist), mehrere Gruppen waren die Rampe vorher hinaufgestiegen, aber nicht zum Gipfel, Evans und Hogan 1978 nach SummitPost ohne Gipfel. Länge 3.250 Fuß (Alpinist) und 1.000 m (AAJ 2023), der Fuß liegt rechnerisch auf 12.240 minus 3.250, also etwa 9.000 Fuß (2.740 m), das ist eine Rechnung und keine Zahl aus einem Bericht. Die Höhen der Rampenmitte (3.200 m) und des Biwaks (3.600 m) sind geschätzt, der Bericht gibt keine Höhen. Steile Stufen aus Wassereis in den ersten vier Seillängen der Rampe (senkrecht und 75 Grad), eine Schwarzeisrinne mit 55 Grad, sieben Seillängen links in der Rampe, ein Schneefeld mit mindestens 50 Grad (Quirk). Fels M4 und WI4+ stammen von Mountain Project. 85 Grad gelten als kurze Stellen, Eis 6 ist deshalb nicht 7. Zeit für den Aufstieg ein Tag und eine Nacht, die Gruppe stieg über die Route ab (Quirk), seitdem ist sie der übliche Abstieg vom Berg (Gauntlet 2017, Heart of Stone 2021, Scorched Granite 2014 stiegen alle hier ab). Erste Winterbesteigung des Bergs 2007 (Haley, Brown, Alpinist). Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Huntington West Face Couloir Nettle Quirk 1989 American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216621",
+    "Treffer https://alpinist.com/?p=56828",
+    "Treffer https://www.mountainproject.com/v/106219075",
+    "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_PHANTOM_WALL",
+   "name": "Phantom Wall (Südwestwand, 1991)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Jay Smith und Paul Teare; 20. und 21. Mai 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad im Bericht (1990 5.10 A2 am Einstieg des Versuchs)",
+   "grad_uiaa": "Fels 5.10 A2 (7), Eis 70 Grad (6)",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Phantom Wall am unteren Gabelarm des Tokositna-Gletschers",
+     "lat": 62.955,
+     "lon": -150.92082,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz unter der großen Felswand (knapp über halber Höhe)",
+     "lat": 62.96234,
+     "lon": -150.90748,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hängender Eisgletscher am Einstieg über dem unteren Gabelarm des Tokositna-Gletschers",
+     "von_z": 1900,
+     "bis_z": 2500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199205000/Huntingtons-Phantom-Wall"
+    },
+    {
+     "name": "Eis mit Felsdurchsetzung, überhängendes Eis, Verglasplatten",
+     "von_z": 2500,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199205000/Huntingtons-Phantom-Wall"
+    },
+    {
+     "name": "Zweites Schneeband bis zum einzigen sicheren Biwakplatz",
+     "von_z": 2900,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199205000/Huntingtons-Phantom-Wall"
+    },
+    {
+     "name": "Große Felswand mit Verglas, Dioritader und kurzer Hakenstelle (1990 5.10 A2)",
+     "von_z": 3000,
+     "bis_z": 3450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199205000/Huntingtons-Phantom-Wall"
+    },
+    {
+     "name": "Obere Flutings (drei Seillängen) bis zum Gipfel",
+     "von_z": 3450,
+     "bis_z": 3731,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199205000/Huntingtons-Phantom-Wall"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199205000/Huntingtons-Phantom-Wall",
+    "https://www.summitpost.org/mount-huntington/326569",
+    "https://gripped.com/?p=40278"
+   ],
+   "offen": "Jahr, Namen und Daten stehen im AAJ 1992 (Smith) in der Zusammenfassung, SummitPost nennt zwei Begehungen (Smith-Teare 1991, Ichimura-Yokoyama 2005, Name Shi-Shi). Die Wand ist rund 6.000 Fuß hoch (Smith), SummitPost nennt 7.000 Fuß. Der Fuß liegt am unteren Gabelarm des Tokositna-Gletschers, der Bericht sagt rund 2.000 Fuß unter dem Basislager. Die Höhe des Fußes (1.900 m) ist aus Gipfelhöhe minus 6.000 Fuß gerechnet, der Biwakplatz (3.000 m) aus dem Hinweis, die große Felswand beginne knapp über halber Höhe. Beide Zahlen sind keine Messwerte. Der Bericht nennt für 1991 keinen Grad und keine Seillängenzahl. Es steht darin ein hängender Eisgletscher am Einstieg, überhängendes Eis mit Fels, Verglasplatten, ein zweites Schneeband, eine Dioritader durch glatte Wände. Der Fels ist laut Bericht schwer und schlecht zu sichern, die Hakenstelle ist kurz, vieles geklettert, Fels 7 geschätzt nach dem Grad 5.10 A2 des Versuchs von 1990. Die Gruppe seilte sich im Gleichschritt, brauchte zwei Tage und war zum Abendessen zurück im Lager. Der Abstieg ist nicht beschrieben. Der Plan von 1990 war ein Rückzug über die Rampe zum Stegosaurus der Harvard Route und sechs Abseilstellen, ob 1991 so abgestiegen wurde, steht nicht darin.",
+   "gesucht": [
+    "Mount Huntington Phantom Wall Smith Teare 1991 Colton Leach 1981 west face route American Alpine Journal",
+    "Abruf https://publications.americanalpineclub.org/articles/12199205000/Huntingtons-Phantom-Wall",
+    "Abruf https://www.summitpost.org/mount-huntington/326569",
+    "Treffer https://gripped.com/?p=40278",
+    "Treffer https://wasatchreality.blogspot.com/2017/10",
+    "Treffer https://publications.americanalpineclub.org/articles/12199307900"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_COLTON_LEACH_SCORCHED_GRANITE",
+   "name": "Colton-Leach (Westwand, 1981)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Nick Colton und Tim Leach; 14. bis 16. April 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad im Bericht (70 bis 75 Grad Eis), Gripped M7 für Heart of Stone daneben",
+   "grad_uiaa": "Fels 3 (Schneegrat, geschätzt), Eis 70 bis 75 Grad (5)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Tokositna-Gletscher unter der Westwand",
+     "lat": 62.9602,
+     "lon": -150.9447,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zusammentreffen von Count Zero und Colton-Leach auf halber Höhe",
+     "lat": 62.96371,
+     "lon": -150.92167,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III der Harvard-Gruppe (10.900 Fuß)",
+     "lat": 62.96715,
+     "lon": -150.90521,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV der Harvard-Gruppe (11.500 Fuß)",
+     "lat": 62.9671,
+     "lon": -150.90234,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Randkluft am Fuß der Eisrinne",
+     "von_z": 2130,
+     "bis_z": 2300,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/rooster-comb-huntington/"
+    },
+    {
+     "name": "Breite Eisrinne (vier Seillängen 70 bis 75 Grad, dann 60 bis 65 Grad, kurz 80 bis 85 Grad)",
+     "von_z": 2300,
+     "bis_z": 2930,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/rooster-comb-huntington/"
+    },
+    {
+     "name": "Schneerampen schräg nach rechts, Biwak auf der Schneeleiste",
+     "von_z": 2930,
+     "bis_z": 3322,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/rooster-comb-huntington/"
+    },
+    {
+     "name": "Schneegrat (etwa Grad IV) bis zur Einmündung in die Harvard Route, Biwak unter dem überhängenden Block",
+     "von_z": 3322,
+     "bis_z": 3505,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/rooster-comb-huntington/"
+    },
+    {
+     "name": "Harvard Route, Eisfelder und Grat zum Gipfel",
+     "von_z": 3505,
+     "bis_z": 3731,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/rooster-comb-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/rooster-comb-huntington/",
+    "https://publications.americanalpineclub.org/articles/13201216621",
+    "https://gripped.com/?p=40278",
+    "https://publications.americanalpineclub.org/articles/13201216316.pdf"
+   ],
+   "offen": "Jahr und Namen stehen im AAJ 1982 und bei Gripped gleich. Die Eintragsnummer trägt zusätzlich Scorched Granite im Namen, das ist eine eigene Route von Mayo und Wharton (2014), sie steht hier als MM_NEU_MOUNT_HUNTINGTON_SCORCHED_GRANITE. Die Gruppe querte am 13. April über den French Icefall auf den Tokositna-Gletscher und stieg am 14. April vor Tagesanbruch über die Randkluft ein. Eisrinne links von einem Sporn, vier Seillängen mit 70 bis 75 Grad, dann meist 60 bis 65 Grad mit kurzer Stelle 80 bis 85 Grad. Schneerampen und erstes Biwak auf einer Schneeleiste, am zweiten Tag Schneehang schräg nach rechts und eine schwierige Stelle unter einem Schneegrat (vielleicht Grad IV), Einmündung in die Harvard Route, zweites Biwak unter einem überhängenden Block. Die beiden gaben den Gipfel auf, sie stoppten kurz darunter und wollten wegen des Wetterrisikos nicht weiter. Der Gipfel steht trotzdem als Ziel, weil die Linie so von allen späteren Gruppen bis zum Gipfel geklettert wird (Papert und Lindič 2021, Mayo und Wharton 2014). Abstieg über die Harvard Route mit Abseilen, sechs Stunden. Keine Höhen im Bericht, die Höhen sind aus der Länge der Route und aus den Höhen der Harvard-Lager geschätzt (die Einmündung liegt zwischen den Lagern III und IV). Fels 3 ist eine Schätzung, der Bericht beschreibt keine Felskletterei. Rang bis 1962 entfällt. Die Route gilt bei Gripped als klassisch.",
+   "gesucht": [
+    "Mount Huntington Phantom Wall Smith Teare 1991 Colton Leach 1981 west face route American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/rooster-comb-huntington/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216621",
+    "Treffer https://gripped.com/?p=40278",
+    "Treffer https://publications.americanalpineclub.org/articles/13201216316.pdf",
+    "Treffer https://publications.americanalpineclub.org/articles/12198200900"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_NORTH_FACE",
+   "name": "Nordwand \"Timeless Face\" (1978)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Jack Roberts und Simon McCartney; 1. bis 10. Juli 1978, Gipfel am 6. Juli",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F9 (5.9) am unteren Fels, Wassereis senkrecht, Verglas (AAJ 1979)",
+   "grad_uiaa": "Fels 5.9 (6), Eis senkrecht (7)",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Ruth-Gletscher unter der Nordseite (6.000 Fuß)",
+     "lat": 62.9905,
+     "lon": -150.845,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Nordwand",
+     "lat": 62.9835,
+     "lon": -150.8603,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz der Nordwand (dritte Nacht)",
+     "lat": 62.97194,
+     "lon": -150.8875,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und untere Felswand (rund 1.000 Fuß, stellenweise 5.9)",
+     "von_z": 1830,
+     "bis_z": 2150,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-timeless-face-the-north-face-of-mount-huntington/"
+    },
+    {
+     "name": "Vereister Kamin (5.9), senkrechtes Wassereis und 50 Fuß leicht überhängendes Eis (erste 1.600 Fuß)",
+     "von_z": 2150,
+     "bis_z": 2640,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-timeless-face-the-north-face-of-mount-huntington/"
+    },
+    {
+     "name": "Vereister Fels, Lawinenschnee, steile Eiswülste und 100 Fuß Verglas",
+     "von_z": 2640,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-timeless-face-the-north-face-of-mount-huntington/"
+    },
+    {
+     "name": "Obere Wand, Schneehöhle und Biwakplatz, Schneefelder",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-timeless-face-the-north-face-of-mount-huntington/"
+    },
+    {
+     "name": "Gipfelwächten und tiefer Schnee bis zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-timeless-face-the-north-face-of-mount-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-timeless-face-the-north-face-of-mount-huntington/",
+    "https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)",
+    "https://suburbanmountaineer.com/tag/mount-huntington/",
+    "https://www.summitpost.org/mount-huntington/326569"
+   ],
+   "offen": "Jahr und Namen stehen im AAJ 1979 (Jack Roberts) und bei Wikipedia gleich, SummitPost nennt 1979 für die Erstbegehung, das AAJ nennt das Klettern im Juli 1978, der Bericht erschien 1979. Die Wand ist rund 6.000 Fuß hoch. Die ersten 1.500 Fuß brauchten sieben Stunden, die ersten 1.600 Fuß enthielten einen vereisten Kamin 5.9, senkrechtes Wassereis und 50 Fuß leicht überhängendes Eis, dazu Fels, Lawinenschnee, Eiswülste und 100 Fuß Verglas. Drei Biwaks geplant (zwei im Aufstieg, eines im Abstieg), Nahrung wurde knapp, die Gruppe lag in einer Schneehöhle und einer Schneeleiste. An einem Tag 32 Seillängen, 22 Stunden fast ohne Pause. Gipfel nach knietiefem Schnee, 15 Minuten Aufenthalt. Abstieg zuerst über den Französischen Grat geplant, Wächten zwangen zur Westwand, Simon stürzte 50 Fuß durch eine Wächte, die Gruppe verlor beide Seile an der Nose, querte den Tokositna-Gletscher, stieg 1.500 Fuß zum Französischen Grat und ging ins Lager. Neun Tage insgesamt, 54 Stunden nach dem Gipfel am Gletscher. Fels 6 nach 5.9 (F9 steht für 5.9). Das Eis 7 ist geschätzt, der Bericht nennt keine Winkel. Basislager war auf dem Ruth-Gletscher neben dem Zelt von Charlie Porter, ohne Höhe. Die Höhen der Randkluft (1.900 m) und des Biwakplatzes (3.200 m) sind geschätzt, aus der Wandhöhe von 6.000 Fuß. Die Nordseite wird laut Mountain Project und SummitPost selten begangen, Lawinen. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Huntington Harvard Route 1965 first ascent north face Abrons Roberts Eberl Huntington Alaska",
+    "Abruf https://americanalpineclub.org/publications/aaj/the-timeless-face-the-north-face-of-mount-huntington/",
+    "Abruf https://www.summitpost.org/mount-huntington/326569",
+    "Treffer https://publications.americanalpineclub.org/articles/12197907000",
+    "Treffer https://suburbanmountaineer.com/tag/mount-huntington/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_SOUTHEAST_SPUR",
+   "name": "Southeast Spur (Südostsporn, 1978)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Joseph Kaelin, Kent Meneghin, Glenn Randall, Angus Thuermer; Gipfel am 9. Juli 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad (Couloirs 45 bis 50 Grad, Schlüsselstelle 70 Grad)",
+   "grad_uiaa": "Fels 5 (geschätzt), Eis 70 Grad (5)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Rückseitengletscher (5.000 Fuß)",
+     "lat": 62.93075,
+     "lon": -150.82165,
+     "z": 1524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs an der Rooster Comb (6.500 Fuß)",
+     "lat": 62.9459,
+     "lon": -150.83698,
+     "z": 1981,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amphitheater unter dem Südostsporn (7.000 Fuß)",
+     "lat": 62.94815,
+     "lon": -150.84423,
+     "z": 2134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager im Becken unter den Granittürmen (8.000 Fuß)",
+     "lat": 62.9557,
+     "lon": -150.86104,
+     "z": 2438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte auf der Gratkante (9.500 Fuß)",
+     "lat": 62.9639,
+     "lon": -150.89198,
+     "z": 2896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängender Gletscher (10.000 Fuß)",
+     "lat": 62.9645,
+     "lon": -150.89319,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat 500 Fuß unter dem Gipfel",
+     "lat": 62.96661,
+     "lon": -150.8974,
+     "z": 3578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher, Eisfall (rechte Seite) und Fuß des Couloirs an der Rooster Comb",
+     "von_z": 1524,
+     "bis_z": 1981,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/"
+    },
+    {
+     "name": "Breites Couloir an der Rooster Comb (Nachtaufstieg, 45 bis 50 Grad), Rampe und Weg ins Amphitheater",
+     "von_z": 1981,
+     "bis_z": 2134,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/"
+    },
+    {
+     "name": "Fuß des Sporns, enges Couloir mit Fließeis und Eiszapfen bis zum Lager auf 8.000 Fuß",
+     "von_z": 2134,
+     "bis_z": 2438,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/"
+    },
+    {
+     "name": "Querung der Südwand zwischen Felsklippen bis zur Scharte auf 9.500 Fuß",
+     "von_z": 2438,
+     "bis_z": 2896,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/"
+    },
+    {
+     "name": "Wassereisrinne (55 Grad) und gemischte Schlüsselstelle in Kamin mit Eishauch (70 Grad)",
+     "von_z": 2896,
+     "bis_z": 3048,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/"
+    },
+    {
+     "name": "Hängender Gletscher und Schneefeld bis 11.000 Fuß, Eisklippe, Wächte zum Südgrat",
+     "von_z": 3048,
+     "bis_z": 3578,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/"
+    },
+    {
+     "name": "Südgrat in tiefem Schnee bis zum Gipfel",
+     "von_z": 3578,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/",
+    "https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)",
+    "https://www.summitpost.org/mount-huntington/326569"
+   ],
+   "offen": "Jahr, Namen und Gipfeltag stehen im AAJ 1979 (Thuermer) und bei Wikipedia gleich, SummitPost nennt 1979 als Jahr, das AAJ nennt Juli 1978. Flug am 20. Juni 1978, Landung auf dem Rückseitengletscher bei 4.500 Fuß, Basislager am 26. Juni auf 5.000 Fuß, Aufbruch am 8. Juli, Gipfel am 9. Juli um 11 Uhr nach 34 Stunden. Lager auf 7.000 Fuß (Amphitheater) und 8.000 Fuß (Hochlager), Scharte auf 9.500 Fuß, Hängender Gletscher auf 10.000 Fuß, Südgrat 500 Fuß unter dem Gipfel (AAJ). Alle diese Höhen stehen im Bericht, die Koordinaten sind aus dem Gitter an die Höhen angepasst. Der Abstieg um 500 Fuß vom Westgrat des Südgipfels der Rooster Comb ins Amphitheater ist nicht eingezeichnet, die Wegpunkte steigen durchgehend. Der Fuß des Couloirs (6.500 Fuß) ist aus der Beschreibung geschätzt. Abstieg über dieselbe Linie, sechs Abseilstellen am Sporn, drei auf der Rampe, vier Tage zurück zum Basislager. Randall stürzte 400 Fuß im engen Couloir und blieb unverletzt, Meneghin fiel 30 Fuß in eine Spalte. Rang bis 1962 entfällt. Eis 5 für das Fließeis und die 70 Grad der Schlüsselstelle, Fels 5 geschätzt, im Bericht steht kein Felsgrad.",
+   "gesucht": [
+    "Mount Huntington Harvard Route 1965 first ascent north face Abrons Roberts Eberl Huntington Alaska",
+    "Mount Huntington Southeast Spur 1978 Kaelin Meneghin Randall Thuermer Rooster Comb",
+    "Abruf https://americanalpineclub.org/publications/aaj/huntingtons-southeast-spur/",
+    "Treffer https://publications.americanalpineclub.org/articles/12197908100",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)",
+    "Abruf https://www.summitpost.org/mount-huntington/326569"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_BRITISH_ROUTE_EAST_FACE",
+   "name": "British Route, Ostwand (1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Roger Mear und Steve Bell; Gipfel am 16. Mai 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scottish III/IV, F7, eine Stelle F9 (AAJ 1981)",
+   "grad_uiaa": "Fels 5.9 (6), Eis 65 Grad (5)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Ruth-Gletscher unter der Nordseite (6.000 Fuß)",
+     "lat": 62.9905,
+     "lon": -150.845,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Rooster Comb und Huntington (Lager auf 8.800 Fuß)",
+     "lat": 62.96938,
+     "lon": -150.87747,
+     "z": 2682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptcouloir der Ostwand",
+     "lat": 62.96852,
+     "lon": -150.88589,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächte unter dem Gipfelplateau",
+     "lat": 62.96739,
+     "lon": -150.89698,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eiswand (1.800 Fuß, seracbedroht) zwischen Huntington und Rooster Comb, drei Stunden ungesichert",
+     "von_z": 1830,
+     "bis_z": 2380,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-east-face/"
+    },
+    {
+     "name": "Tiefschnee zur Schulter und zum Col, Biwak unter dem Serac",
+     "von_z": 2380,
+     "bis_z": 2682,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-east-face/"
+    },
+    {
+     "name": "Rinne und Couloir (1.000 Fuß) der Ostwand, Schnee und Eis, Schneehöhle",
+     "von_z": 2682,
+     "bis_z": 3100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-east-face/"
+    },
+    {
+     "name": "Schlüsselseillänge auf steiler Schneerampe in das obere Couloir (vier Stunden, F9)",
+     "von_z": 3100,
+     "bis_z": 3250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-east-face/"
+    },
+    {
+     "name": "Schneefeld unter der obersten Felswand, Eisrippen und Grate bis zur Wächte",
+     "von_z": 3250,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-east-face/"
+    },
+    {
+     "name": "Gipfelplateau in Sicht von wenigen Metern",
+     "von_z": 3650,
+     "bis_z": 3731,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huntingtons-east-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/huntingtons-east-face/",
+    "https://www.ukclimbing.com/articles/features/the_bond_of_mt_huntington-8990",
+    "https://gripped.com/?p=40278"
+   ],
+   "offen": "Jahr, Namen und Daten stehen im AAJ 1981 (Mear) und bei Gripped gleich. Das AAJ nennt Gipfel am 16. Mai, die Zeit auf der Wand 24 Stunden, sechs Tage vom Ruth-Gletscher und zurück (13. bis 19. Mai), 4.500 Fuß neue Route. Der Fuß ist die 1.800 Fuß hohe Eiswand zwischen Huntington und Rooster Comb, danach Tiefschnee zur Schulter 100 Fuß unter dem Col. Der Col ist hier mit 8.800 Fuß aus dem Bericht von 1972 übernommen (Lager am Col), die 1980er Gruppe nennt keine Höhe. Biwak 1 unter einem Serac am Fuß des Ostgrats, Biwak 2 in einer Schneehöhle wenige hundert Fuß über dem Tokositna-Becken. Der Abstieg vom Col ins Becken (rund 100 m) ist nicht eingetragen, die Wegpunkte steigen durchgehend. Die Höhen im Couloir sind aus den 4.500 Fuß Wand geschätzt (Wandfuß etwa 2.350 m). Nach dem Gipfel stieg die Gruppe über die Harvard Route ab (Upper Park, Stegosaurus), dann über den Tokositna-Gletscher und den Französischen Grat zurück zum Ruth-Gletscher, den Ostgrat mit Wächten mieden sie. Grad F7 und F9 bedeuten 5.7 und 5.9 nach amerikanischer Zählung, Fels 6 nach 5.9. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Huntington East Face 1980 Mear Bell British route American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/huntingtons-east-face/",
+    "Treffer https://publications.americanalpineclub.org/articles/12198101600",
+    "Treffer https://www.ukclimbing.com/articles/features/the_bond_of_mt_huntington-8990",
+    "Treffer https://gripped.com/?p=40278"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_NETTLE_QUIRK_ROUTE",
+   "name": "Nettle-Quirk Route (anderer Name der West Face Couloir)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Dave Nettle und James Quirk; 23. und 24. Mai 1989",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 85 Grad Eis, 3.250 Fuß (Alpinist), Mountain Project WI4+ M4, Skyward M4 AI4 70 Grad",
+   "grad_uiaa": "Fels M4 (4), Eis WI4+ mit 85 Grad (6)",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Randkluft am Fuß der West Face Couloir (rund 9.000 Fuß)",
+     "lat": 62.9658,
+     "lon": -150.912,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampe der West Face Couloir",
+     "lat": 62.96646,
+     "lon": -150.90578,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfeleisfeld (1989)",
+     "lat": 62.96703,
+     "lon": -150.90038,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld über der Randkluft (mindestens 50 Grad)",
+     "von_z": 2740,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe mit steilen Stufen aus Wassereis (vier Seillängen, senkrecht und 75 Grad)",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe weiter, Schwarzeisrinne (55 Grad) und sieben Seillängen links in der Rampe",
+     "von_z": 3200,
+     "bis_z": 3420,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Oberer Schneehang bis zum Biwak unter dem Gipfeleisfeld",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Gipfeleisfeld und Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "https://alpinist.com/?p=56828",
+    "https://www.mountainproject.com/v/106219075",
+    "https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir",
+    "https://publications.americanalpineclub.org/articles/13201216621"
+   ],
+   "offen": "Nettle-Quirk ist der Name derselben Route wie West Face Couloir (Alpinist: West Face Couloir, auch Nettle-Quirk). Wegpunkte und Abschnitte sind gleich, siehe die West Face Couloir.",
+   "gesucht": [
+    "Mount Huntington West Face Couloir Nettle Quirk 1989 American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216621",
+    "Treffer https://alpinist.com/?p=56828",
+    "Treffer https://www.mountainproject.com/v/106219075",
+    "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_GAUNTLET_RIDGE_COMPLETE_SOUTH_RIDGE",
+   "name": "Gauntlet Ridge (ganzer Südgrat, 2017)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Clint Helander und Jess Roskelley; 18. bis 25. April 2017",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grad 6, M6, A0, Schnee bis 95 Grad, 2.500 m (Planet Mountain)",
+   "grad_uiaa": "Fels M6 (5), Eis 95 Grad Schnee (7)",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Todestal, Biwakplatz im Spaltenfeld",
+     "lat": 62.93824,
+     "lon": -150.89247,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Linksrampe um den Gratfuß (5.700 Fuß)",
+     "lat": 62.943,
+     "lon": -150.88527,
+     "z": 1737,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (Punkt 9.460 Fuß)",
+     "lat": 62.95692,
+     "lon": -150.89294,
+     "z": 2883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm (Punkt 9.800 Fuß)",
+     "lat": 62.95818,
+     "lon": -150.89363,
+     "z": 2987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Turm (10.100 Fuß)",
+     "lat": 62.95929,
+     "lon": -150.89424,
+     "z": 3078,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostcouloir bis 11.600 Fuß",
+     "lat": 62.96485,
+     "lon": -150.89731,
+     "z": 3536,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Todestal (Spaltenfeld) und Linksrampe um den Fuß des Grats",
+     "von_z": 1700,
+     "bis_z": 2200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/"
+    },
+    {
+     "name": "Südwand des ersten Turms (Punkt 9.460 Fuß), Biwak auf einer Leiste",
+     "von_z": 2200,
+     "bis_z": 2883,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/"
+    },
+    {
+     "name": "Abseilen in die Scharte, Querung links und zweiter Turm (Punkt 9.800 Fuß)",
+     "von_z": 2883,
+     "bis_z": 2987,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/"
+    },
+    {
+     "name": "Rinnen und Pfeiler an der Westseite, dritter Turm (10.100 Fuß, Granit)",
+     "von_z": 2987,
+     "bis_z": 3078,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/"
+    },
+    {
+     "name": "Abseilen zur Scharte, Biwak unter der Wächte, Südwand des Idiot Peak, Südostcouloir bis 11.600 Fuß",
+     "von_z": 3078,
+     "bis_z": 3536,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/"
+    },
+    {
+     "name": "Gipfelgrat mit Wächten (Schnee bis 95 Grad), Lager unter dem Gipfel",
+     "von_z": 3536,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/",
+    "https://alpinist.com/?p=49345",
+    "https://www.planetmountain.com/en/news/alpinism/mount-huntington-clint-helander-and-jess-roskelley-climb-complete-south-ridge-in-alaska.html"
+   ],
+   "offen": "Jahr, Namen und Daten stehen im AAJ 2018 (Helander), bei Alpinist und bei Planet Mountain gleich. Die Länge nennt Planet Mountain mit 2.500 m, Alpinist mit rund 8.500 Fuß. Der Bericht nennt Alpinstil in fünf Tagen auf dem Grat (vier Nächte am Grat, zwei am Gipfel), Planet Mountain schreibt acht Tage für das Ganze, das AAJ zählt acht Tage am Berg. Anflug auf den oberen Ostarm des Tokositna-Gletschers, ein Biwak im Todestal (Abstieg von rund 2.000 Fuß durch ein steiles Couloir, um einen Eisfall zu umgehen). Der Abstieg ins Todestal ist nicht eingezeichnet, die Wegpunkte beginnen dort. Der Todestalpunkt ist nicht mit Höhe genannt, 1.700 m ist geschätzt. Die Höhen der Türme (9.460, 9.800 und 10.100 Fuß) und 11.600 Fuß stehen im Bericht, die Koordinaten sind zwischen dem Fuß der Rampe und dem Gipfel gerechnet, die Lage der Türme auf der Karte ist nicht belegt. Auf dem zweiten Turm lag Material der Japaner von 1978. Schlechter Schnee (Wächten, tiefer Schnee, Abgänge) war die Hauptschwierigkeit (\"Stone good, snow bad\"), Fels M6, Schnee bis 95 Grad. Abstieg über die West Face Couloir mit etwa 15 Abseilstellen zum Basislager. Rang bis 1962 entfällt. Frühere Teilbegehungen des oberen Südgrats werden im Bericht genannt (Gripped 2017 zitiert Thomas 1980), nicht einzeln gelesen.",
+   "gesucht": [
+    "Mount Huntington Gauntlet complete south ridge Alpinist 2017 Derek Franz first ascent",
+    "Abruf https://americanalpineclub.org/publications/aaj/stone-good-snow-bad-mt-huntingtons-two-mile-south-ridge/",
+    "Treffer https://alpinist.com/?p=49345",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/mount-huntington-clint-helander-and-jess-roskelley-climb-complete-south-ridge-in-alaska.html",
+    "Treffer https://gripped.com/?p=21000",
+    "Treffer https://publications.americanalpineclub.org/articles/13201214793"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_TECHNICOLOUR_SUPERDREAM",
+   "name": "The Technicolour Superdream (Westwand, 2023)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "erstbegeher": "Zac Colbran, Grant Stewart, Dane Steadman; April 2023",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI AI5+ M6+ A2, 1.300 m (AAJ 2023)",
+   "grad_uiaa": "Fels M7 und A2 (7), Eis AI5+ (7)",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Tokositna-Gletscher unter der Westwand",
+     "lat": 62.9602,
+     "lon": -150.9447,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Superdream in die Colton-Leach (rund 700 m)",
+     "lat": 62.96423,
+     "lon": -150.91821,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III der Harvard-Gruppe (10.900 Fuß)",
+     "lat": 62.96715,
+     "lon": -150.90521,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Granitplatten und Dünneisquergang am Beginn, Eis-Schlauch (700 m neues Gelände)",
+     "von_z": 2130,
+     "bis_z": 2800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216621"
+    },
+    {
+     "name": "Schneepilze, Risse mit Pickelseitenzug, überhängendes Dach (A2) und Folgeseillänge (M7)",
+     "von_z": 2800,
+     "bis_z": 3050,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216621"
+    },
+    {
+     "name": "Rampen und Kamine mit steilen Eiswülsten bis zur Einmündung in die Colton-Leach",
+     "von_z": 3050,
+     "bis_z": 3322,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216621"
+    },
+    {
+     "name": "Obere Colton-Leach bis zum Gipfel",
+     "von_z": 3322,
+     "bis_z": 3731,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216621"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216621",
+    "https://gripped.com/?p=47978"
+   ],
+   "offen": "Jahr, Namen und Grad stehen im AAJ 2023 (Stewart) und bei Gripped gleich. Die Route beginnt an einem Pfeiler rund 200 m rechts der Colton-Leach und 100 m rechts von Count Zero, klettert 700 m neues Gelände und mündet dort in die obere Colton-Leach. Drei Klettertage mit zwei Nächten draußen (erste Nacht auf einem 70-Grad-Schneefleck mit gehackter Leiste, zweite Nacht im Zelt auf einer vorhandenen Plattform nahe dem Gipfeleisfeld). Abstieg über die West Face Couloir, Rückkehr am 21. April gegen 14 Uhr. Der Bericht nennt weder Seillängenzahl noch Höhen. Die Höhen sind aus der Länge (1.300 m) und der Einmündung 700 m über dem Fuß (rund 3.050 m) geschätzt. Das Dach wurde mit Hilfe geklettert (A2), die folgende Länge von Steadman im Vorstieg frei als M7. Rang bis 1962 entfällt. Eine Wiederholung steht in keiner gelesenen Quelle.",
+   "gesucht": [
+    "Mount Huntington Technicolour Superdream 2023 Colbran Stewart Steadman west face",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216621",
+    "Treffer https://gripped.com/?p=47978",
+    "Treffer https://publications.americanalpineclub.org/articles/13201216621.pdf",
+    "Treffer https://publications.americanalpineclub.org/articles/13201216316.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_FRENCH_RIDGE_PROJECT",
+   "name": "Westwand zum Französischen Grat (Projekt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels 4 (geschätzt), Eis 6 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Tokositna-Gletscher unter der Westwand",
+     "lat": 62.9602,
+     "lon": -150.9447,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft am Fuß der West Face Couloir (rund 9.000 Fuß)",
+     "lat": 62.9658,
+     "lon": -150.912,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampe der West Face Couloir",
+     "lat": 62.96646,
+     "lon": -150.90578,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Rampe",
+     "lat": 62.96677,
+     "lon": -150.90281,
+     "z": 3420,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tokositna-Gletscher zur Randkluft",
+     "von_z": 2130,
+     "bis_z": 2740,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-huntington/326569"
+    },
+    {
+     "name": "Rampe der West Face Couloir bis zu ihrem oberen Ende",
+     "von_z": 2740,
+     "bis_z": 3420,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-huntington/326569"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-huntington/326569",
+    "https://alpinist.com/?p=56828"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Quelle nennt ein Projekt mit diesem Namen. Belegt ist nur, dass mehrere Gruppen die Rampe der West Face Couloir vor 1989 bis zum oberen Ende kletterten und umkehrten (Alpinist), Evans und Hogan 1978 nach SummitPost ohne Gipfel. Der Verlauf hier ist deshalb dieser Versuch bis zum Ende der Rampe, nicht mehr. Höhen sind dieselben wie bei der West Face Couloir und geschätzt. Der Eintrag gilt als Versuch.",
+   "gesucht": [
+    "Mount Huntington West Face Couloir Nettle Quirk 1989 American Alpine Journal",
+    "Abruf https://www.summitpost.org/mount-huntington/326569",
+    "Treffer https://alpinist.com/?p=56828",
+    "Treffer https://www.mountainproject.com/v/106219075",
+    "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNTINGTON_EAST_RIDGE_NORTH_FACE",
+   "name": "Ostgrat und Nordwand (1972)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Niels-Henrik Andersen, Frank Zahar, Rockwell Keeler, Roger Derryberry, John Waterman; Gipfel am 5. Juli 1972",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad (Eis 50 bis 80 Grad im Bericht)",
+   "grad_uiaa": "Fels 0, Eis 80 Grad (6)",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Ruth-Gletscher unter der Nordseite (6.000 Fuß)",
+     "lat": 62.9905,
+     "lon": -150.845,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Rooster Comb und Huntington (Lager auf 8.800 Fuß)",
+     "lat": 62.96938,
+     "lon": -150.87747,
+     "z": 2682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächte am Ostgrat (9.700 Fuß)",
+     "lat": 62.97008,
+     "lon": -150.88696,
+     "z": 2957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf der Wächte des Ostgrats (10.400 Fuß)",
+     "lat": 62.96891,
+     "lon": -150.88897,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwandquerung 1.000 Fuß unter dem Gipfel",
+     "lat": 62.96814,
+     "lon": -150.89337,
+     "z": 3426,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisfall vom Basislager zum Col (zwei senkrechte Wülste, sieben fixierte Seillängen)",
+     "von_z": 1830,
+     "bis_z": 2682,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+    },
+    {
+     "name": "Windgepresste Eis- und Schneeflutings, 50 bis 70 Grad, Couloir zur Wächte",
+     "von_z": 2682,
+     "bis_z": 2957,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+    },
+    {
+     "name": "Wächtendurchstieg mit Loch, 40-Fuß-Blaueiswand mit Direkthilfe und 80-Grad-Fluting bis zum Hochlager",
+     "von_z": 2957,
+     "bis_z": 3170,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+    },
+    {
+     "name": "Ostgrat mit Wächten (fünf bis sechs Seillängen), Querung auf die Nordwand",
+     "von_z": 3170,
+     "bis_z": 3426,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+    },
+    {
+     "name": "Nordwand 1.000 Fuß unter dem Gipfel mit überhängender Schneewand (Hilfe), große Spalte, Gipfelpyramide",
+     "von_z": 3426,
+     "bis_z": 3731,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/",
+    "https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)"
+   ],
+   "offen": "Neu gefundene Route, nicht in der Liste. Quelle ist der Bericht von Andersen im AAJ 1973. Start am 25. Juni nach zwölf Tagen Warten auf einen Flug, Landung auf dem Ruth-Gletscher auf rund 6.000 Fuß, Col-Lager 8.800 Fuß, Wächte 9.700 Fuß, Hochlager 10.400 Fuß auf einer Wächtenkuppe. Rund 7.000 Fuß Festseil, 40 Pickets und 40 Eisschrauben, vier Festseile wurden von Lawinen weggerissen. Der Abstieg war schwierig, weil Sonne und Lawinen Seile und Anker beschädigt hatten, die Gruppe rastete am Col und verzichtete auf die Rooster Comb. Der Bericht nennt keine Grade, Eis 6 ist geschätzt nach 80 Grad und der Hilfestelle an der Blaueiswand. Die Höhen stehen im Bericht in Fuß, die Wegpunkthöhe 3.426 m (11.240 Fuß, 1.000 Fuß unter dem Gipfel) ist aus der Angabe gerechnet. Das Basislager war rund zwei Meilen im Gletscher oben, ohne Höhe. Wikipedia nennt die Besteigung die dritte des Bergs. Die Koordinaten der Lager sind aus dem Höhengitter an die Höhen angepasst. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Huntington Harvard Route 1965 first ascent north face Abrons Roberts Eberl Huntington Alaska",
+    "Abruf https://americanalpineclub.org/publications/aaj/mount-huntington-east-ridge-and-north-face/",
+    "Treffer https://publications.americanalpineclub.org/articles/12197329400",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Huntington_(Alaska)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNTINGTON_COUNT_ZERO",
+   "name": "Count Zero (Direkteinstieg zur Colton-Leach, 1992)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Bruce Miller und Clay Wadman; Gipfel am 8. Juni 1992",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad im Bericht (1991 Versuch 5.9 A3+)",
+   "grad_uiaa": "Fels geklettert mit Sturz (7), Eis 90 Grad kurz (6)",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Tokositna-Gletscher unter der Westwand",
+     "lat": 62.9602,
+     "lon": -150.9447,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak auf einer Plattform 1.500 Fuß über dem Gletscher",
+     "lat": 62.9622,
+     "lon": -150.93154,
+     "z": 2587,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zusammentreffen von Count Zero und Colton-Leach auf halber Höhe",
+     "lat": 62.96371,
+     "lon": -150.92167,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV der Harvard-Gruppe (11.500 Fuß)",
+     "lat": 62.9671,
+     "lon": -150.90234,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Granitwand mit 90-Grad-Eisrinne und gelbem Überhang bis zum ersten Biwak (neun Seillängen)",
+     "von_z": 2130,
+     "bis_z": 2587,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/count-zero-on-huntington/"
+    },
+    {
+     "name": "450 Fuß 60-Grad-Eis, Wächtengrat und Weiter bis zur Einmündung in die Colton-Leach",
+     "von_z": 2587,
+     "bis_z": 2930,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/count-zero-on-huntington/"
+    },
+    {
+     "name": "Schneeflutings und Schneegrat der oberen Colton-Leach bis zur Gratkante",
+     "von_z": 2930,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/count-zero-on-huntington/"
+    },
+    {
+     "name": "Eisfelder und drei Seillängen Gratwächte bis zum Gipfel",
+     "von_z": 3505,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/count-zero-on-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/count-zero-on-huntington/",
+    "https://publications.americanalpineclub.org/articles/13201216621"
+   ],
+   "offen": "Neu gefundene Route, nicht in der Liste. Quelle ist der Bericht von Wadman im AAJ 1993. Direkter Einstieg mit 18 Seillängen zur Colton-Leach, 1991 versuchten Wadman, Kito und Kellogg die Wand nach 27 Tagen am Gletscher (11 Seillängen, 5.9 A3+, steiler schneebedeckter Granit), 1992 kamen Miller und Wadman am 8. Juni hinauf: 2. Juni drei Seillängen fixiert, 5. Juni Eisrinne mit 90 Grad und Hauptschlüssel an einem gelben überhängenden Abschnitt (Miller stürzte), erstes Biwak auf einer Plattform rund 1.500 Fuß über dem Gletscher nach neun Seillängen, 6. Juni 450 Fuß 60-Grad-Eis im Gleichschritt, Einmündung in die Colton-Leach auf halber Höhe, Biwak auf der oberen Wand, 7. Juni Schneeflutings und Schneegrat, Kamm um 23 Uhr, Biwak nahe der Harvard Route, 8. Juni Gipfel. Abstieg über die Harvard Route mit Abseilen (ein Seil war bis auf den Kern durchgescheuert), um 3 Uhr über die Randkluft. Das Biwak auf 1.500 Fuß über dem Gletscher ist belegt, die übrigen Höhen sind geschätzt. Der Gletscher am Wandfuß liegt hier auf 2.130 m, geschätzt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Huntington Phantom Wall Smith Teare 1991 Colton Leach 1981 west face route American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/count-zero-on-huntington/",
+    "Treffer https://publications.americanalpineclub.org/articles/12199307900",
+    "Treffer https://publications.americanalpineclub.org/articles/13201216621"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNTINGTON_HEART_OF_STONE",
+   "name": "Heart of Stone (Westwand, 2021)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2021,
+   "erstbegeher": "Ines Papert und Luka Lindič; Gipfel am 27. April 2021",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M7 90 Grad, 1.050 m (AAJ 2021)",
+   "grad_uiaa": "Fels M7 (6), Eis 90 Grad (7)",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Randkluft am Fuß der West Face Couloir (rund 9.000 Fuß)",
+     "lat": 62.9658,
+     "lon": -150.912,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Herzfels, Beginn der neuen Seillängen (300 m über der Randkluft)",
+     "lat": 62.96623,
+     "lon": -150.90795,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter großem Block unter dem Gipfelschneefeld",
+     "lat": 62.96703,
+     "lon": -150.90038,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehang der West Face Couloir bis zum Herzfels (300 m über der Randkluft)",
+     "von_z": 2740,
+     "bis_z": 3040,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216316.pdf"
+    },
+    {
+     "name": "Mixed in Rissen mit schmutzigem Eis, Boulderstellen, Seillängen bis zum Biwak unter dem Gipfelschneefeld",
+     "von_z": 3040,
+     "bis_z": 3600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216316.pdf"
+    },
+    {
+     "name": "Gipfelschneefelder und Grat (bestehende Linien), letzte Seillänge ungesichert",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216316.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216316.pdf",
+    "https://gripped.com/?p=40278"
+   ],
+   "offen": "Neu gefundene Route, nicht in der Liste. Quelle ist der Bericht von Lindič im AAJ 2021. Flug am 22. April, davor wiederholten die beiden die Colton-Leach. Aufbruch am 26. April um 11 Uhr, Biwak unter einem großen Block um 3 Uhr, Gipfel am 27. April um 11 Uhr, Abstieg über die West Face Couloir. Die Linie beginnt auf der West Face Couloir, rund 300 m über der Randkluft, an einem herzförmigen Felsen, etwa 20 Seillängen neues Gelände. Der Bericht nennt keine Höhen, die Randkluft (2.740 m) ist aus der West Face Couloir übernommen und der Rest geschätzt. M7 und 90 Grad stehen im AAJ, Fels 6 und Eis 7 entstehen nach der Umrechnung M7. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Huntington Phantom Wall Smith Teare 1991 Colton Leach 1981 west face route American Alpine Journal",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216316.pdf",
+    "Treffer https://gripped.com/?p=40278"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNTINGTON_SCORCHED_GRANITE",
+   "name": "Scorched Granite (Westwand, 2014)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "Will Mayo und Josh Wharton; 11. Mai 2014",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI6 M7, 4.200 Fuß (Alpinist)",
+   "grad_uiaa": "Fels M7 (6), Eis AI6 (7)",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Tokositna-Gletscher unter der Westwand",
+     "lat": 62.9602,
+     "lon": -150.9447,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der dünnen Eislinie",
+     "lat": 62.96138,
+     "lon": -150.93693,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Französischen Grat",
+     "lat": 62.96665,
+     "lon": -150.90238,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Colton-Leach-Rinne im Alleingang (800 Fuß AI4)",
+     "von_z": 2130,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/"
+    },
+    {
+     "name": "Dünne Eislinie links der Colton-Leach (AI6)",
+     "von_z": 2400,
+     "bis_z": 3000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/"
+    },
+    {
+     "name": "Schlüsselstelle M7 im Gleichschritt (rund 300 Fuß)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/"
+    },
+    {
+     "name": "Gemischtes Gelände bis zum Französischen Grat",
+     "von_z": 3150,
+     "bis_z": 3600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/"
+    },
+    {
+     "name": "Französischer Grat zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/"
+   ],
+   "offen": "Neu gefundene Route, nicht in der Liste, im Eintrag Colton-Leach / Scorched Granite der Liste gehört sie zum Namen. Quelle ist ein Bericht bei Alpinist vom 22. Mai 2014. Flug am 10. Mai auf den Ostarm des Tokositna-Gletschers, Basislager zehn Minuten von der Route. Aufbruch am 11. Mai um 10 Uhr, die ersten 800 Fuß AI4 in der Colton-Leach-Rinne im Alleingang, danach etwa 300 Fuß im Gleichschritt bis zur Schlüsselstelle M7 (Mayo), Französischer Grat um 17.20 Uhr, Gipfel um 19.30 Uhr, zurück im Lager um 23.30 Uhr, rund 13,5 Stunden ohne Biwak. Abstieg über die West Face Couloir. Die Linie liegt zwischen Polarchrome und Colton-Leach. Die Höhen im Bericht fehlen, sie sind aus der Länge (4.200 Fuß, rund 1.280 m) geschätzt. Nur ein Bericht, Stufe C. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Huntington Scorched Granite Mayo Wharton 2014 Polarchrome Colton-Leach",
+    "Abruf https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/",
+    "Treffer https://alpinist.com/newswire/mayo-wharton-cruise-huntington-by-new-route/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNTINGTON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, West Face Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 85 Grad Eis, 3.250 Fuß (Alpinist), Mountain Project WI4+ M4, Skyward M4 AI4 70 Grad",
+   "grad_uiaa": "Fels M4 (4), Eis WI4+ mit 85 Grad (6)",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Randkluft am Fuß der West Face Couloir (rund 9.000 Fuß)",
+     "lat": 62.9658,
+     "lon": -150.912,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampe der West Face Couloir",
+     "lat": 62.96646,
+     "lon": -150.90578,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfeleisfeld (1989)",
+     "lat": 62.96703,
+     "lon": -150.90038,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld über der Randkluft (mindestens 50 Grad)",
+     "von_z": 2740,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe mit steilen Stufen aus Wassereis (vier Seillängen, senkrecht und 75 Grad)",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe weiter, Schwarzeisrinne (55 Grad) und sieben Seillängen links in der Rampe",
+     "von_z": 3200,
+     "bis_z": 3420,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Oberer Schneehang bis zum Biwak unter dem Gipfeleisfeld",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Gipfeleisfeld und Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "https://alpinist.com/?p=56828",
+    "https://www.mountainproject.com/v/106219075",
+    "https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir",
+    "https://publications.americanalpineclub.org/articles/13201216621"
+   ],
+   "offen": "Als leichtester Weg gilt die West Face Couloir, sie ist die meistbegangene Route und der übliche Abstieg (Skyward, Alpinist). Der Französische Grat hat nach SummitPost den niedrigeren Grad (IV gegen V), ist aber lang, von Wächten und Objektivgefahr geprägt und wird seltener begangen. Wegpunkte und Abschnitte sind gleich wie bei der West Face Couloir.",
+   "gesucht": [
+    "Mount Huntington West Face Couloir Nettle Quirk 1989 American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216621",
+    "Treffer https://alpinist.com/?p=56828",
+    "Treffer https://www.mountainproject.com/v/106219075",
+    "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNTINGTON_ABSTIEG",
+   "name": "Üblicher Abstieg, West Face Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 85 Grad Eis, 3.250 Fuß (Alpinist), Mountain Project WI4+ M4, Skyward M4 AI4 70 Grad",
+   "grad_uiaa": "Fels M4 (4), Eis WI4+ mit 85 Grad (6)",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Randkluft am Fuß der West Face Couloir (rund 9.000 Fuß)",
+     "lat": 62.9658,
+     "lon": -150.912,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampe der West Face Couloir",
+     "lat": 62.96646,
+     "lon": -150.90578,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfeleisfeld (1989)",
+     "lat": 62.96703,
+     "lon": -150.90038,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Huntington",
+     "lat": 62.96722,
+     "lon": -150.89861,
+     "z": 3731,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld über der Randkluft (mindestens 50 Grad)",
+     "von_z": 2740,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe mit steilen Stufen aus Wassereis (vier Seillängen, senkrecht und 75 Grad)",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Rampe weiter, Schwarzeisrinne (55 Grad) und sieben Seillängen links in der Rampe",
+     "von_z": 3200,
+     "bis_z": 3420,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Oberer Schneehang bis zum Biwak unter dem Gipfeleisfeld",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    },
+    {
+     "name": "Gipfeleisfeld und Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3731,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "https://alpinist.com/?p=56828",
+    "https://www.mountainproject.com/v/106219075",
+    "https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir",
+    "https://publications.americanalpineclub.org/articles/13201216621"
+   ],
+   "offen": "Der übliche Abstieg ist die West Face Couloir mit rund 15 Abseilstellen (Gauntlet 2017, Heart of Stone 2021, Scorched Granite 2014, Technicolour Superdream 2023 stiegen so ab). Wegpunkte hier in Aufstiegsrichtung wie bei der Route.",
+   "gesucht": [
+    "Mount Huntington West Face Couloir Nettle Quirk 1989 American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/mooses-tooth-and-huntington/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216621",
+    "Treffer https://alpinist.com/?p=56828",
+    "Treffer https://www.mountainproject.com/v/106219075",
+    "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR"
+  }
+ ]
+}

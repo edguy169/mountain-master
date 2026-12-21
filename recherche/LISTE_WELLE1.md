@@ -282,7 +282,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 10.1 Alaska Range, Denali (10 Ziele, 58 Einträge)
 
 - [x] Denali (6190 m), 12, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI.json`
-- [ ] Mount Huntington (3731 m), 12, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTINGTON.json`
+- [x] Mount Huntington (3731 m), 12, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTINGTON.json`
 - [ ] Mount Foraker (5304 m), 8, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_FORAKER.json`
 - [ ] Moose's Tooth (3150 m), 6, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOOSE_S_TOOTH.json`
 - [ ] Mount Hunter (4442 m), 5, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTER.json`
