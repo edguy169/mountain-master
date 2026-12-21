@@ -1,0 +1,683 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN",
+ "name": "Aiguille du Jardin",
+ "hoehe": 4035,
+ "lat": 45.93389,
+ "lon": 6.97583,
+ "gestein": [
+  {
+   "was": "Aiguille du Jardin, Südseite als rötliche Felswand beschrieben",
+   "gestein": "Fels, Art nicht genannt",
+   "fest": null,
+   "quelle": "https://www.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet/2019/06/24/242503/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Aiguille du Jardin",
+   "lat": 45.93389,
+   "lon": 6.97583,
+   "z": 4035,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wiki.riteme.site/wiki/Aiguille_du_Jardin"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Couvercle",
+   "lat": 45.91023,
+   "lon": 6.96533,
+   "z": 2687,
+   "genau": "belegt",
+   "baujahr": 1904,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/143/"
+  },
+  {
+   "art": "scharte",
+   "name": "Schneesattel rechts der Grande Rocheuse",
+   "lat": 45.9338,
+   "lon": 6.9741,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mono.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet"
+  },
+  {
+   "art": "markant",
+   "name": "Grande Rocheuse",
+   "lat": 45.93444,
+   "lon": 6.97278,
+   "z": 4102,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/709886"
+  }
+ ],
+ "bemerkung_orte": "Refuge du Couvercle (2687 m, Koordinaten von refuges.info, 1904 als Unterstand gegründet, 1952 Neubau nach den Quellen der Grande-Rocheuse-Datei). Col Armand Charlet und Punta Eveline am Gipfelgrat sind genannt, ihre Lage und Höhe sind nicht gelesen und nicht eingetragen.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Linien und Daten der Südostflanken-Routen (nach inalto technischer) und des Nordostpfeilers (Georges Nominé, allein, 1969, 5,5 Stunden), das Datum der ersten Überschreitung Jardin, Grande Rocheuse, Verte und der Name des Beschreibers der Erstbesteigung (Alpine Journal 2018, Ben Tibbetts, nur als Quellenangabe gesehen, nicht gelesen).",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_JARDIN_SOUTHWEST_RIDGE_JARDINARGENTIERE_TRAVERSE",
+   "name": "Ostgrat (Jardin-Grat) vom Gletscher de Talèfre",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1904,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Émile Fontaine mit Jean Ravanel und Léon Tournier am 1. August 1904 (inalto, Wikipedia-Spiegel)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "D- für den Jardin-Grat, IV an 2 Stellen, meist III und II, 8 bis 10 Stunden (SummitPost), IV bei gulliver",
+   "grad_uiaa": "Fels IV, Eis 40 Grad, geschätzt",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91023,
+     "lon": 6.96533,
+     "z": 2687,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher de Talèfre, unterer Teil",
+     "lat": 45.9192,
+     "lon": 6.971,
+     "z": 2881,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher de Talèfre, oberer Teil",
+     "lat": 45.9271,
+     "lon": 6.976,
+     "z": 3313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 45.93278,
+     "lon": 6.97944,
+     "z": 3578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Mitte",
+     "lat": 45.9332,
+     "lon": 6.9777,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Jardin",
+     "lat": 45.93389,
+     "lon": 6.97583,
+     "z": 4035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Schutt und Platten zum Gletscher, Neigung geschätzt",
+     "von_z": 2687,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=523731"
+    },
+    {
+     "name": "Über den Talèfre-Gletscher nach Norden und Nordosten zum Fuß des Ostgrats, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3578,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=523731"
+    },
+    {
+     "name": "Unterer Ostgrat, luftige Stellen im Fels, zwei Stellen im Grad IV, Neigung geschätzt",
+     "von_z": 3578,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=244335"
+    },
+    {
+     "name": "Oberer Ostgrat, Fels meist III und II im Wechsel mit Schneestücken, Neigung geschätzt",
+     "von_z": 3800,
+     "bis_z": 4035,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.inalto.org/en/points-of-interest/aiguille-du-jardin"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.inalto.org/en/points-of-interest/aiguille-du-jardin",
+    "https://wikwiand-revamp.pages.dev/en/Aiguille_du_Jardin",
+    "https://wiki.riteme.site/wiki/Aiguille_du_Jardin",
+    "https://summitpost.org/mountain/709886",
+    "https://mono.gulliver.it/?p=244335",
+    "https://www.gulliver.it/?p=523731",
+    "https://www.refuges.info/point/143/"
+   ],
+   "gesucht": [
+    "Aiguille du Jardin 4035 first ascent Couloir Armand Charlet south couloir Couvercle route grade",
+    "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
+    "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+   ],
+   "offen": "Der Dateneintrag nennt 1915 und eine Südwestgrat-Überschreitung Jardin und Argentière, das ist nicht belegt. Die klassische Route ist der Ostgrat von der Talèfre-Seite. Beim Jahr widersprechen sich die Quellen: inalto und ein Wikipedia-Spiegel nennen den 1. August 1904 (Fontaine, Ravanel, Tournier), ein anderer Wikipedia-Spiegel nennt 1932 und Karl Blodig. Der Wikipedia-Spiegel erwähnt einen Weg von der Grande Rocheuse entlang des Jardin-Grats, inalto den Ostgrat vom Talèfre-Gletscher. Der Fuß des Grats (3578 m) ist aus 4035 minus 450 Höhenmeter (SummitPost) gerechnet, die Zwischenpunkte stammen aus dem Höhengitter, das hier bis 250 m zu tief liest. Abstieg vom Gipfel zum Col Armand Charlet mit 20 m Abseilen (gulliver)."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_JARDIN_COULOIR_ARMAND_CHARLET",
+   "name": "Couloir Sud (Couloir Armand Charlet) vom Gletscher de Talèfre",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steiler als der Whymper-Couloir (AD), kurze Goulotte 60 bis 70 Grad, sonst über 50 Grad, Schluss im Grad III (gulliver)",
+   "grad_uiaa": "Fels III, Eis 65 Grad",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91023,
+     "lon": 6.96533,
+     "z": 2687,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher de Talèfre, unterer Teil",
+     "lat": 45.9192,
+     "lon": 6.971,
+     "z": 2881,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher unter dem Couloir",
+     "lat": 45.9255,
+     "lon": 6.9735,
+     "z": 3243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloir Armand Charlet",
+     "lat": 45.93,
+     "lon": 6.9745,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Armand Charlet, Mitte",
+     "lat": 45.9318,
+     "lon": 6.9742,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel rechts der Grande Rocheuse",
+     "lat": 45.9338,
+     "lon": 6.9741,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Jardin",
+     "lat": 45.93389,
+     "lon": 6.97583,
+     "z": 4035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Schutt und Platten zum Gletscher, Neigung geschätzt",
+     "von_z": 2687,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=523731"
+    },
+    {
+     "name": "Über den Talèfre-Gletscher in weitem Bogen nach links zum Fuß des Couloirs, Bergschrund rechts umgehen, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet/2022/05/29/272331/"
+    },
+    {
+     "name": "Kurze Goulotte im ersten Drittel, Schneekegel, Felsstufe mit Eisrinne, 60 bis 70 Grad",
+     "von_z": 3450,
+     "bis_z": 3630,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet"
+    },
+    {
+     "name": "Couloir mit über 50, stellenweise 55 bis 60 Grad, zum linken flacheren Ast",
+     "von_z": 3630,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet"
+    },
+    {
+     "name": "Linker, flacherer Ast zum Schneesattel auf rund 4000 m, Neigung geschätzt",
+     "von_z": 3950,
+     "bis_z": 4000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet"
+    },
+    {
+     "name": "Gendarm auf der Argentière-Seite umgehen, luftige Querung am Col Armand Charlet, Schlusspassagen im Grad III, kurzer Schneegrat",
+     "von_z": 4000,
+     "bis_z": 4035,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mono.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet",
+    "https://www.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet/2019/06/24/242503/",
+    "https://www.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet/2022/05/29/272331/",
+    "https://www.gulliver.it/?p=523731",
+    "https://www.refuges.info/point/143/"
+   ],
+   "gesucht": [
+    "Aiguille du Jardin 4035 first ascent Couloir Armand Charlet south couloir Couvercle route grade",
+    "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
+    "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+   ],
+   "offen": "Erstbegeher und Jahr stehen in den gelesenen Quellen nicht, der Name nennt Armand Charlet, ein Beleg dafür fehlt. gulliver gibt 2,5 Stunden bis zum Fuß des Whymper-Couloirs, 3 bis 3,5 Stunden bis zum Sattel und etwa 1 Stunde vom Sattel zum Gipfel. Die Lagen der Zwischenpunkte und des Sattels sind aus dem Höhengitter geschätzt (es liest am Sattel rund 220 m zu tief), die Aufteilung der Abschnitte nach Höhe ist geschätzt (das Drittel mit der Goulotte). Der Weg über den Gendarm kostet etwa 30 m Höhe, die hier nicht gesondert eingetragen sind."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_JARDIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ostgrat vom Gletscher de Talèfre",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1904,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Ostgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "D- für den Jardin-Grat, IV an 2 Stellen, meist III und II, 8 bis 10 Stunden (SummitPost), IV bei gulliver",
+   "grad_uiaa": "Fels IV, Eis 40 Grad, geschätzt",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91023,
+     "lon": 6.96533,
+     "z": 2687,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher de Talèfre, unterer Teil",
+     "lat": 45.9192,
+     "lon": 6.971,
+     "z": 2881,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher de Talèfre, oberer Teil",
+     "lat": 45.9271,
+     "lon": 6.976,
+     "z": 3313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 45.93278,
+     "lon": 6.97944,
+     "z": 3578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Mitte",
+     "lat": 45.9332,
+     "lon": 6.9777,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Jardin",
+     "lat": 45.93389,
+     "lon": 6.97583,
+     "z": 4035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Schutt und Platten zum Gletscher, Neigung geschätzt",
+     "von_z": 2687,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=523731"
+    },
+    {
+     "name": "Über den Talèfre-Gletscher nach Norden und Nordosten zum Fuß des Ostgrats, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3578,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=523731"
+    },
+    {
+     "name": "Unterer Ostgrat, luftige Stellen im Fels, zwei Stellen im Grad IV, Neigung geschätzt",
+     "von_z": 3578,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=244335"
+    },
+    {
+     "name": "Oberer Ostgrat, Fels meist III und II im Wechsel mit Schneestücken, Neigung geschätzt",
+     "von_z": 3800,
+     "bis_z": 4035,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.inalto.org/en/points-of-interest/aiguille-du-jardin"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.inalto.org/en/points-of-interest/aiguille-du-jardin",
+    "https://wikwiand-revamp.pages.dev/en/Aiguille_du_Jardin",
+    "https://wiki.riteme.site/wiki/Aiguille_du_Jardin",
+    "https://summitpost.org/mountain/709886",
+    "https://mono.gulliver.it/?p=244335",
+    "https://www.gulliver.it/?p=523731",
+    "https://www.refuges.info/point/143/"
+   ],
+   "gesucht": [
+    "Aiguille du Jardin 4035 first ascent Couloir Armand Charlet south couloir Couvercle route grade",
+    "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
+    "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+   ],
+   "offen": "Der Dateneintrag nennt 1915 und eine Südwestgrat-Überschreitung Jardin und Argentière, das ist nicht belegt. Die klassische Route ist der Ostgrat von der Talèfre-Seite. Beim Jahr widersprechen sich die Quellen: inalto und ein Wikipedia-Spiegel nennen den 1. August 1904 (Fontaine, Ravanel, Tournier), ein anderer Wikipedia-Spiegel nennt 1932 und Karl Blodig. Der Wikipedia-Spiegel erwähnt einen Weg von der Grande Rocheuse entlang des Jardin-Grats, inalto den Ostgrat vom Talèfre-Gletscher. Der Fuß des Grats (3578 m) ist aus 4035 minus 450 Höhenmeter (SummitPost) gerechnet, die Zwischenpunkte stammen aus dem Höhengitter, das hier bis 250 m zu tief liest. Abstieg vom Gipfel zum Col Armand Charlet mit 20 m Abseilen (gulliver).",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_JARDIN_SOUTHWEST_RIDGE_JARDINARGENTIERE_TRAVERSE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_JARDIN_ABSTIEG",
+   "name": "Abstieg: Ostgrat zum Gletscher de Talèfre und zur Couvercle-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Ostgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "D- für den Jardin-Grat, IV an 2 Stellen, meist III und II, 8 bis 10 Stunden (SummitPost), IV bei gulliver",
+   "grad_uiaa": "Fels IV, Eis 40 Grad, geschätzt",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91023,
+     "lon": 6.96533,
+     "z": 2687,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher de Talèfre, unterer Teil",
+     "lat": 45.9192,
+     "lon": 6.971,
+     "z": 2881,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher de Talèfre, oberer Teil",
+     "lat": 45.9271,
+     "lon": 6.976,
+     "z": 3313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 45.93278,
+     "lon": 6.97944,
+     "z": 3578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Mitte",
+     "lat": 45.9332,
+     "lon": 6.9777,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Jardin",
+     "lat": 45.93389,
+     "lon": 6.97583,
+     "z": 4035,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Schutt und Platten zum Gletscher, Neigung geschätzt",
+     "von_z": 2687,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=523731"
+    },
+    {
+     "name": "Über den Talèfre-Gletscher nach Norden und Nordosten zum Fuß des Ostgrats, Neigung geschätzt",
+     "von_z": 2900,
+     "bis_z": 3578,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=523731"
+    },
+    {
+     "name": "Unterer Ostgrat, luftige Stellen im Fels, zwei Stellen im Grad IV, Neigung geschätzt",
+     "von_z": 3578,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=244335"
+    },
+    {
+     "name": "Oberer Ostgrat, Fels meist III und II im Wechsel mit Schneestücken, Neigung geschätzt",
+     "von_z": 3800,
+     "bis_z": 4035,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.inalto.org/en/points-of-interest/aiguille-du-jardin"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.inalto.org/en/points-of-interest/aiguille-du-jardin",
+    "https://wikwiand-revamp.pages.dev/en/Aiguille_du_Jardin",
+    "https://wiki.riteme.site/wiki/Aiguille_du_Jardin",
+    "https://summitpost.org/mountain/709886",
+    "https://mono.gulliver.it/?p=244335",
+    "https://www.gulliver.it/?p=523731",
+    "https://www.refuges.info/point/143/"
+   ],
+   "gesucht": [
+    "Aiguille du Jardin 4035 first ascent Couloir Armand Charlet south couloir Couvercle route grade",
+    "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
+    "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+   ],
+   "offen": "Der Dateneintrag nennt 1915 und eine Südwestgrat-Überschreitung Jardin und Argentière, das ist nicht belegt. Die klassische Route ist der Ostgrat von der Talèfre-Seite. Beim Jahr widersprechen sich die Quellen: inalto und ein Wikipedia-Spiegel nennen den 1. August 1904 (Fontaine, Ravanel, Tournier), ein anderer Wikipedia-Spiegel nennt 1932 und Karl Blodig. Der Wikipedia-Spiegel erwähnt einen Weg von der Grande Rocheuse entlang des Jardin-Grats, inalto den Ostgrat vom Talèfre-Gletscher. Der Fuß des Grats (3578 m) ist aus 4035 minus 450 Höhenmeter (SummitPost) gerechnet, die Zwischenpunkte stammen aus dem Höhengitter, das hier bis 250 m zu tief liest. Abstieg vom Gipfel zum Col Armand Charlet mit 20 m Abseilen (gulliver).",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_JARDIN_SOUTHWEST_RIDGE_JARDINARGENTIERE_TRAVERSE"
+  }
+ ]
+}
