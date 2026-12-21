@@ -1,0 +1,1364 @@
+{
+ "ziel": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_IV",
+ "name": "Annapurna IV",
+ "hoehe": 7525,
+ "lat": 28.5375,
+ "lon": 84.08278,
+ "gestein": [
+  {
+   "was": "Annapurna-Massiv, oberhalb der Annapurna-Abschiebung",
+   "gestein": "unmetamorphe Meeresablagerungen der Tethys (Annapurna-Formation, Gelbe Formation); die Quelle sagt nicht, welche Teile der Annapurna IV darin liegen",
+   "fest": null,
+   "quelle": "https://virtualexplorer.com.au/article/2014/337/the-deepest-canyon-of-the-earth/tethyan.sedimentary.html"
+  },
+  {
+   "was": "Annapurna-Massiv, Grenze zwischen Gneis unten und Tethys-Gesteinen oben",
+   "gestein": "flach nach Norden fallende Störung (Annapurna Detachment, 20 bis 30 Grad), unten Gneis und Marmor, oben unmetamorphe Gesteine; die Quelle ordnet keine Route zu",
+   "fest": null,
+   "quelle": "https://earth.web.ox.ac.uk/node/3827661"
+  },
+  {
+   "was": "Südwestpfeiler und Südwestwand der Annapurna IV",
+   "gestein": "verrottete Felsplatten ohne Absicherung und loser Fels (Tschechen 2003), im Schmelzwasser unter dem Eis (6400 m), Gesteinsart nicht genannt",
+   "fest": "sehr brüchig",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Annapurna IV",
+   "lat": 28.5375,
+   "lon": 84.08278,
+   "z": 7525,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/ANN4"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1955 im Sabzi Chu (Sabje Khola)",
+   "lat": 28.61361,
+   "lon": 84.04917,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": 1955,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 1955 auf der ersten Stufe des Grats",
+   "lat": 28.57361,
+   "lon": 84.06,
+   "z": 5441,
+   "genau": "geschätzt",
+   "baujahr": 1955,
+   "lager": "Lager 1",
+   "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 1955",
+   "lat": 28.56528,
+   "lon": 84.06083,
+   "z": 6096,
+   "genau": "geschätzt",
+   "baujahr": 1955,
+   "lager": "Lager 2",
+   "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+  },
+  {
+   "art": "markant",
+   "name": "Dom, Schneeschulter am Nordwestgrat",
+   "lat": 28.555,
+   "lon": 84.065,
+   "z": 6401,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/22/4/annapurna-ii-1960/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 1955 am Fuß des Gipfelgrats",
+   "lat": 28.55417,
+   "lon": 84.06917,
+   "z": 6462,
+   "genau": "geschätzt",
+   "baujahr": 1955,
+   "lager": "Lager 3",
+   "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+  },
+  {
+   "art": "markant",
+   "name": "Biwakplatz und Gerätedepot 1955 in einer Spaltenwand",
+   "lat": 28.54194,
+   "lon": 84.08111,
+   "z": 7102,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1976 der Deutschen oberhalb von Hoga",
+   "lat": 28.45639,
+   "lon": 84.09139,
+   "z": 3600,
+   "genau": "geschätzt",
+   "baujahr": 1976,
+   "lager": "Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN476101/1976"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 2003 der Tschechen",
+   "lat": 28.5025,
+   "lon": 84.05111,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": 2003,
+   "lager": "Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003"
+  },
+  {
+   "art": "scharte",
+   "name": "Westsattel zwischen Annapurna III und IV",
+   "lat": 28.56528,
+   "lon": 84.05111,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216089.pdf"
+  }
+ ],
+ "bemerkung_orte": "Höhen nach dem Himalayan Journal 20 (Fuß in Meter umgerechnet), der Himalayan Database und dem AAJ. Lagen im Copernicus-Gitter an die Höhe angepasst und geschätzt, nur der Gipfel hat feste Koordinaten (Massivliste). Das Gitter liest an steilen Wänden sehr niedrig.",
+ "bemerkung_fehlend": "Nur als Suchtreffer gesehen wurden der AAJ-Bericht 1956 (Steinmetz), das AAJ 1955 (Japaner 1953), das AAJ 1993 (Briten 1992), das AAJ 1975 und 1970 (Deutsche 1974, Jugoslawen 1969) und der Bericht von Schubert im Himalayan Journal 35 (nur als Titel). Nicht beschrieben sind die Wiederholungen des Nordwestgrats (die Datenbank führt 110 Expeditionen, darunter Briten 1960 und 1992, Spanier 1979, Tschechoslowaken und Jugoslawen 1969, Kanadier im Dezember 1981), die Linien Nordwand und Ostgrat der Deutschen 1974 und 1980, die Nordwandrippe der Amerikaner 1987, die Linie Nordgrat und Westgrat der Amerikaner 1987, der Ostgrat von Norden der Koreaner 1989, der Nordostgrat der Jugoslawen 1991, die neue Rippe der Amerikaner 2001, der Nordgrat des Doms 2002 (Österreicher), die Nordwand der Italiener 1984 bis 6800 m, die Südwestwand über den Westsattel der Tschechen 1998 und die Linie von Anker und Lowe 1996. Für diese Einträge fehlen Lager und Gelände. Die Zuordnung der Liste zum Westgrat und zum britischen Südwestgrat von 1976 ist nicht belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_ANNAPURNA_IV_NORTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Nordseite über den Dom und den Nordwestgrat, Erstbesteigung (Deutsche 1955)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Jürgen Wellenkamp, Harald Biller und Heinz Steinmetz am 30. Mai 1955 gegen 17.30 Uhr (Leiter Steinmetz, Deutsche Nepal-Expedition, vier Mitglieder, Fritz Lobbichler blieb unter dem Dom zurück)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "überhängende Eisstufe, Gipfelgrat technisch schwieriger als erwartet, keine Grade",
+   "grad_uiaa": "Fels 1, Eis 6 (aus der Beschreibung überhängende Eisstufe)",
+   "wert_fels": 1,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1955 im Sabzi Chu",
+     "lat": 28.61361,
+     "lon": 84.04917,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1955 auf 17.850 Fuß",
+     "lat": 28.57361,
+     "lon": 84.06,
+     "z": 5441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1955 auf 20.000 Fuß",
+     "lat": 28.56528,
+     "lon": 84.06083,
+     "z": 6096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom 1955",
+     "lat": 28.555,
+     "lon": 84.065,
+     "z": 6401,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1955 auf 21.200 Fuß am Fuß des Gipfelgrats",
+     "lat": 28.55417,
+     "lon": 84.06917,
+     "z": 6462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak und Depot 1955 auf 23.300 Fuß",
+     "lat": 28.54194,
+     "lon": 84.08111,
+     "z": 7102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna IV",
+     "lat": 28.5375,
+     "lon": 84.08278,
+     "z": 7525,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marsyangdi-Schlucht und Sabzi Chu, Basislager am 13. Mai, Beginn des Aufstiegs am 15. Mai, Hochlager (Assault Camp) am Rand des Eises nach zwei Tagen Lastentragen, ohne Höhenangaben im Bericht, hier geschätzt",
+     "von_z": 4000,
+     "bis_z": 5441,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Lager 1 am 19. Mai auf 17.850 Fuß auf der ersten Stufe des Grats, darüber überhängende Eisstufe, in rund zwei Stunden passiert, die Gruppe verzichtete hier auf die Hilfe der beiden Träger und schickte sie zum Basislager zurück",
+     "von_z": 5441,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Steile Rinnen, durch Schnee- und Eislawinen gefährdet, Eiskorridor und Wechte unter Lager 2, Lager 2 am Abend des 24. Mai auf 20.000 Fuß",
+     "von_z": 5600,
+     "bis_z": 6096,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Eiswand unter dem Dom, Lobbichler blieb hier wegen schlechter Verfassung zurück, Wellenkamp, Biller und Steinmetz gingen weiter, Eisrippe zum Dom",
+     "von_z": 6096,
+     "bis_z": 6401,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Dom, Schneeschulter am Nordwestgrat, erstes Zelt von Lager 3 am 25. Mai auf 21.200 Fuß am Fuß des Gipfelgrats, danach zwei Tage und Nächte Sturm im Zelt, Lager 3 bezogen am 29. Mai",
+     "von_z": 6401,
+     "bis_z": 6462,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Schneeplateau, am 30. Mai bei Tagesanbruch von Lager 3 aufgebrochen mit Biwakausrüstung und Verpflegung für drei Tage, Rast gegen Mittag auf rund 23.300 Fuß, die Ausrüstung blieb dort zurück",
+     "von_z": 6462,
+     "bis_z": 7102,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Gipfelgrat, technisch schwieriger als erwartet, Eis und Schnee in sehr gutem Zustand, gegen 17.30 Uhr Wimpel auf dem Gipfel (Wellenkamp, Biller, Steinmetz), Biwak in einer Spaltenwand auf 23.300 Fuß in Dunkelheit und Kälte, danach drei Tage zum Räumen der Lager",
+     "von_z": 7102,
+     "bis_z": 7525,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/",
+    "https://publications.americanalpineclub.org/articles/12195614005",
+    "https://himalayan-database.climbing-history.org/peak/ANN4",
+    "https://en.wikipedia.org/wiki/Annapurna_IV",
+    "https://himalayanclub.org/hj/22/4/annapurna-ii-1960/",
+    "https://publications.americanalpineclub.org/articles/12195517501/Asia-Nepal-Himalayas-Annapurna-IV",
+    "https://himalayan-database.climbing-history.org/expedition/ANN479301/1979",
+    "https://publications.americanalpineclub.org/articles/12197018001"
+   ],
+   "offen": "Das Himalayan Journal 20 beschreibt die Linie als Tilmans Linie von 1950, Eisrippe zum Dom, Schneegipfel auf dem Hauptgrat, dann Schneeplateau und Gipfelgrat. Wikipedia und das AAJ nennen die Linie Nordwand und Nordwestgrat, die Himalayan Database Nordwestgrat. Das AAJ 1956 sagt, die Gipfelgruppe sei von Lager 4 aufgebrochen, der Bericht im Himalayan Journal nennt nur drei Lager (Lager 1 am 19. Mai auf 17.850 Fuß, Lager 2 am 24. Mai auf 20.000 Fuß, Lager 3 am 25. Mai auf 21.200 Fuß, bezogen am 29. Mai). Das Basislager hat keine Höhe im Bericht, die Datenbank nennt für spätere Expeditionen im Sabje Khola Basislager auf 4000 m (Spanier 1979) und für die Japaner 1953 14.750 Fuß (4496 m), hier gilt 4000 m geschätzt. Das Lager am Eisrand heißt im Bericht Assault Camp, ohne Höhe. Die Japaner 1953 (Imanishi) setzten über die Nordseite Lager auf 16.400, 19.000, 20.350, 22.300 und 23.600 Fuß (AAJ 1955, nur als Suchtreffer gesehen) und kamen dem Gipfel nahe. Der Dom liegt nach dem Bericht von Roberts 1960 bei 21.000 Fuß (6401 m) und ist hier nicht mit dem Lager 3 gleichgesetzt. Alle Neigungen sind geschätzt, das Himalayan Journal nennt keine Grade (Stufe C).",
+   "gesucht": [
+    "himalayan-database Annapurna IV 7525m expeditions routes N Face NW Ridge first ascent 1955 Steinmetz",
+    "Steinmetz 1955 Annapurna IV German Nepal expedition Himalayan Journal camps north face northwest ridge Biller Wellenkamp",
+    "Abruf https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN4",
+    "Treffer https://publications.americanalpineclub.org/articles/12195614005",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_IV",
+    "Treffer https://publications.americanalpineclub.org/articles/12195517501/Asia-Nepal-Himalayas-Annapurna-IV",
+    "Treffer https://himalayanclub.org/hj/22/4/annapurna-ii-1960/",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN479301/1979",
+    "Treffer https://publications.americanalpineclub.org/articles/12197018001"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_IV_WEST_RIDGE",
+   "name": "Westseite, Südhänge zum Sattel zu Annapurna III und Nordwestgrat (Ukrainer 2019 und 2021)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Die drei Ukrainer Balabanov, Fomin und Polezhaiko im Oktober 2021 (Akklimatisation für die Annapurna III), 2019 bis 6900 m, die Amerikaner Conrad Anker und Alex Lowe 1996 auf einer ähnlichen Linie bis rund 7200 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kurze aber schwierige Felssperre, keine Grade",
+   "grad_uiaa": "Fels 5, Eis 2 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Grat zwischen Annapurna III und IV 2021",
+     "lat": 28.55361,
+     "lon": 84.0575,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Felssperre 2021 mit Anschluss an den Nordwestgrat",
+     "lat": 28.55444,
+     "lon": 84.06389,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2021 auf dem Nordwestgrat",
+     "lat": 28.545,
+     "lon": 84.07389,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna IV",
+     "lat": 28.5375,
+     "lon": 84.08278,
+     "z": 7525,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südhänge zum Grat zwischen Annapurna III und IV (nicht beschrieben, die Quelle beginnt am Grat), Nacht auf 5800 m, dann fünf Tage Schlechtwetter im Lager, danach Aufbruch früh, die Felssperre bei rund 6200 m war um 8 Uhr erreicht, kurz aber schwierig, darüber Anschluss an die Route von 1955 auf dem Nordwestgrat",
+     "von_z": 5800,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216089.pdf"
+    },
+    {
+     "name": "Verschneiter Nordwestgrat, Nacht auf 6900 m (2019 war dort Schluss)",
+     "von_z": 6300,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216089.pdf"
+    },
+    {
+     "name": "Aufbruch um 4 Uhr, am Mittag vom Wind niedergeworfen, nach dem Queren auf der Nordseite ließ der Wind nach, rund eineinhalb Stunden später alle drei auf dem Gipfel",
+     "von_z": 6900,
+     "bis_z": 7525,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216089.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216089.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/ANN498301/1998",
+    "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003",
+    "https://himalayan-database.climbing-history.org/peak/ANN4",
+    "https://en.wikipedia.org/wiki/Annapurna_IV",
+    "https://publications.americanalpineclub.org/articles/12199322904"
+   ],
+   "offen": "Die Liste nennt die Linie Westgrat. Die Himalayan Database führt 2003 eine Expedition der Tschechen als W Pillar und Ridge (zwei Linien, der Westgrat wurde nach sieben Seillängen wegen verrotteter Platten ohne Absicherung nach einem Tag aufgegeben) und 1998 die Tschechen als Südwestwand über den Westsattel (Sattel zwischen Annapurna III und IV) zum Nordwestgrat, Lager 1 am Westsattel, Lager 2 am Nordwestgrat, höchster Punkt auf dem Nordwestgrat, ohne Gipfel. Das AAJ 2022 beschreibt die ukrainische Akklimatisationstour 2019 und 2021 von Süden über Südhänge zum Grat zwischen Annapurna III und IV, über eine Felssperre bei rund 6200 m auf den Nordwestgrat und zum Gipfel (Nacht auf 6900 m, das Datum steht nicht auf der Seite, vermutlich um den 8. Oktober). Die Höhen 5800, 6200 und 6900 m stehen im Bericht, die Höhe des Felssperren-Endes ist geschätzt. Der Hinweis der Redaktion nennt die Linie von Anker und Lowe von 1996 mit rund 7200 m. Die Datenbank nennt 1998 für den Westsattel keine Höhe, die Lage ist geschätzt. Die Zuordnung zum Westgrat ist nicht sicher, die Liste nennt nur den Namen (Stufe C). Die Tschechen von 2003 kamen am Westgrat nicht über sieben Seillängen.",
+   "gesucht": [
+    "Annapurna IV west ridge pillar Czech 2003 Annapurna IV southwest face west col 1998 Czech expedition route",
+    "Annapurna IV southwest pillar 2015 Polish expedition new route Annapurna IV southwest ridge British 1976",
+    "Annapurna IV acclimatization south slopes col between Annapurna III and IV northwest ridge Ukrainian 2021",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216089.pdf",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN498301/1998",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN403301/2003",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN4",
+    "Treffer https://publications.americanalpineclub.org/articles/12199322904"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_IV_SOUTH_FACE",
+   "name": "Südseite, neue Route (Deutsche 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Klaus-Peter (Pit) Schubert und Baumann am 18. Mai 1976 um 13.15 Uhr (Leiter Schubert, siebenköpfige Mannschaft, zehnte Besteigung, ohne Sauerstoff)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, untere Wand sehr schlecht, obere Hänge vielleicht nicht sehr schwierig",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1976 oberhalb von Hoga",
+     "lat": 28.45639,
+     "lon": 84.09139,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1976",
+     "lat": 28.47111,
+     "lon": 84.1025,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1976",
+     "lat": 28.48944,
+     "lon": 84.09111,
+     "z": 5020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1976",
+     "lat": 28.52389,
+     "lon": 84.08417,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1976",
+     "lat": 28.53278,
+     "lon": 84.08472,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna IV",
+     "lat": 28.5375,
+     "lon": 84.08278,
+     "z": 7525,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Pokhara nach Hoga, Basislager am 30. April, Lager 1 am 3. Mai, der untere Teil der Wand ist nach Schubert sehr schlecht",
+     "von_z": 3600,
+     "bis_z": 4100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN476101/1976"
+    },
+    {
+     "name": "Unterer Teil der Südseite, die linke Wegführung ist durch Eislawinen gefährlich, Lager 2 am 6. Mai (Roberts nennt 5220 m, Goltzsche 5030 m)",
+     "von_z": 4100,
+     "bis_z": 5020,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN476101/1976"
+    },
+    {
+     "name": "Großes Schnee- und Eisbecken der Südseite zwischen kleineren Gipfeln im Westen und Annapurna II im Osten, Lager 3 am 13. Mai, zwei Sturmtage, kein Fixseil",
+     "von_z": 5020,
+     "bis_z": 6800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN476101/1976"
+    },
+    {
+     "name": "Hänge zum Biwak am 16. Mai auf 7150 m, Schneehöhle in der Nacht auf den 18. Mai, die oberen Hänge sind nach Roberts vielleicht nicht sehr schwierig",
+     "von_z": 6800,
+     "bis_z": 7150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN476101/1976"
+    },
+    {
+     "name": "Schlussstück nach Norden bis ein wenig auf den Ostgrat, dann nach links (Westen) zum Gipfel, am 18. Mai um 13.15 Uhr auf dem Gipfel (Schubert und Baumann, rund 20 Minuten, ohne Sauerstoff), Abstieg auf demselben Weg, Schubert verlor durch Erfrierungen acht Zehen",
+     "von_z": 7150,
+     "bis_z": 7525,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN476101/1976"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/ANN476101/1976",
+    "https://himalayanclub.org/hj/35/36/expeditions-and-notes-35",
+    "https://himalayan-database.climbing-history.org/peak/ANN4",
+    "https://en.wikipedia.org/wiki/Annapurna_IV"
+   ],
+   "offen": "Die Himalayan Database nennt für 1976 Basislager am 30. April auf 3600 m, Lager 1 am 3. Mai auf 4100 m, Lager 2 am 6. Mai auf 5020 m, Lager 3 am 13. Mai auf 6800 m, Biwak am 16. Mai auf 7150 m (nach den Notizen Schneehöhle in der Nacht auf den 18.), Gipfel am 18. Mai um 13.15 Uhr. Nach den Routennotizen der Datenbank führt die Route gerade nach Norden und ein wenig auf den Ostgrat, dann nach links zum Gipfel, ganz neu. Die Quelle Roberts nennt Basislager auf 3460 m und Lager 2 auf 5220 m, Goltzsche Lager 2 auf 5030 m und Brennstoff bis 5350 m. Der Bericht im Himalayan Journal 35 (Schubert) wurde nur als Titel in einer Inhaltsliste gesehen. Die Datenbank kennt keine britische Expedition 1976 an der Annapurna IV, der Eintrag unten zum Südwestgrat ist deshalb nur dem Namen nach belegt. Die Grade fehlen, alle Werte sind geschätzt (Stufe C).",
+   "gesucht": [
+    "Annapurna IV 1976 West German expedition south face summit 18 May 1976 himalayan-database route notes",
+    "himalayan-database Annapurna IV 7525m expeditions routes N Face NW Ridge first ascent 1955 Steinmetz",
+    "Annapurna IV south face Schubert Baumann 1976 Hoga route Madi Khola",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN476101/1976",
+    "Treffer https://himalayanclub.org/hj/35/36/expeditions-and-notes-35",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN4",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_IV"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ANNAPURNA_IV_SOUTHWEST_RIDGE_BRITISH_PROJECT_1976",
+   "name": "Südwestgrat, britisches Vorhaben 1976 (nur der Name ist belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "Fels 5, Eis 4 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": 28.5025,
+     "lon": 84.05111,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Südwestgrats",
+     "lat": 28.51694,
+     "lon": 84.06944,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "lat": 28.53056,
+     "lon": 84.075,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna IV",
+     "lat": 28.5375,
+     "lon": 84.08278,
+     "z": 7525,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg, Höhe und Gelände nicht belegt, geschätzt",
+     "von_z": 4500,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/ANN4"
+    },
+    {
+     "name": "Südwestgrat, nicht belegt, geschätzt",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/ANN4"
+    },
+    {
+     "name": "Gipfelaufbau, nicht belegt, geschätzt",
+     "von_z": 6500,
+     "bis_z": 7525,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/ANN4"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/ANN4",
+    "https://en.wikipedia.org/wiki/Annapurna_IV",
+    "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003",
+    "https://himalayan-database.climbing-history.org/expedition/ANN415302/2015"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein britisches Vorhaben von 1976 an der Annapurna IV, die Himalayan Database führt 1976 nur die Deutschen an der Südseite (Schubert). Die Datenbank nennt bei den Hinweisen zu Fotos den Südwestpfeiler (Zeitschrift High 198, Mai 1999) und die Südwestseite (AAJ 73, 1999). Wikipedia sagt, der eigene Südwestpfeiler der Annapurna IV sei bis 2024 unbegangen. Begangene Versuche am Südwestpfeiler und der Südwestwand stehen unten als eigene Einträge (Tschechen 2003 bis 6400 m, Polen 2015 bis 5000 m). Die Linie, die Höhen und die Neigungen dieses Eintrags sind frei geschätzt und bilden keine belegte Begehung.",
+   "gesucht": [
+    "Annapurna IV 1976 British expedition southwest ridge permit project Alpine Journal Annapurna IV south-west ridge Seti",
+    "Annapurna IV southwest pillar 2015 Polish expedition new route Annapurna IV southwest ridge British 1976",
+    "Annapurna IV west ridge pillar Czech 2003 Annapurna IV southwest face west col 1998 Czech expedition route",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN4",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_IV",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN403301/2003",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN415302/2015"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_ANNAPURNA_IV_SUEDWESTWAND_TSCHECHEN_VERSUCH_2003",
+   "name": "Südwestwand, Versuch der Tschechen 2003 (bis 6400 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2003,
+   "erstbegeher": "Tschechische Expedition 2003 (Radek Lienerth und Doudlebsky versuchten den Westgrat), höchster Punkt 6400 m am 11. Oktober, ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade, verrottete Platten ohne Absicherung",
+   "grad_uiaa": "Fels 6, Eis 5 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 2003 der Tschechen",
+     "lat": 28.5025,
+     "lon": 84.05111,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 2003",
+     "lat": 28.50944,
+     "lon": 84.06028,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 2003",
+     "lat": 28.52139,
+     "lon": 84.0675,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 2003 in der Südwestwand",
+     "lat": 28.53056,
+     "lon": 84.07444,
+     "z": 6400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Basislager am 23. September, Lager 1 am 2. Oktober",
+     "von_z": 4500,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003"
+    },
+    {
+     "name": "Südwestwand rechts vom Pfeiler, verrottete Platten und loser Fels, Lager 2 am 4. Oktober",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003"
+    },
+    {
+     "name": "Wand bis 6400 m, rund 850 m Fixseil zwischen Lager 2 und dem höchsten Punkt, unter dem Eis floss Wasser, am 12. Oktober traf eine Stein- und Eislawine zwei Mitglieder in Lager 2 (Blaza, Hnojna) und zerstörte die Route nach Lager 1",
+     "von_z": 5700,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003",
+    "https://himalayan-database.climbing-history.org/expedition/ANN415302/2015",
+    "https://himalayan-database.climbing-history.org/peak/ANN4"
+   ],
+   "offen": "Die Himalayan Database führt die Expedition als W Pillar und Ridge und beschreibt den Westgrat (nach sieben Seillängen wegen verrotteter Platten ohne Absicherung aufgegeben), die Rampe nördlich vom Gipfel (wegen Séracs aufgegeben) und zuletzt die Südwestwand bis 6400 m (Wasser unter dem Eis). Nach den Polen von 2015 (Datenbank) kam die tschechische Mannschaft 2003 nur bis 5700 m. Die Datenbank nennt im Kopf den Gipfel am 11. Oktober, die Felder sagen ohne Gipfel (Widerspruch). Nach den Polen nutzten die Tschechen die rechte Seite des Pfeilers mit Felsplatten. Die Höhe 6400 m steht in der Datenbank, die Angabe 5700 m der Polen widerspricht ihr. Lage und Länge der Teilstücke sind geschätzt (Stufe C).",
+   "gesucht": [
+    "Annapurna IV west ridge pillar Czech 2003 Annapurna IV southwest face west col 1998 Czech expedition route",
+    "Annapurna IV southwest pillar 2015 Polish expedition new route Annapurna IV southwest ridge British 1976",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN403301/2003",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN415302/2015",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN4"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANNAPURNA_IV_SUEDWESTPFEILER_POLEN_VERSUCH_2015",
+   "name": "Südwestpfeiler, Versuch der Polen 2015 (bis rund 5000 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2015,
+   "erstbegeher": "Polnische Expedition unter Janusz Golab, höchster Punkt 5000 m, beendet am 16. November 2015, ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager 2015 der Polen",
+     "lat": 28.5025,
+     "lon": 84.05111,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt 2015 am Fuß der Südwand",
+     "lat": 28.50472,
+     "lon": 84.05417,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 2015 am Südwestpfeiler",
+     "lat": 28.51556,
+     "lon": 84.05889,
+     "z": 5000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Basislager am 26. Oktober, Zustieg zum Fuß der Südwand, nicht beschrieben, geschätzt",
+     "von_z": 4500,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN415302/2015"
+    },
+    {
+     "name": "Südwand am Südwestpfeiler links vom Hauptgrat bis zum höchsten Punkt auf 5000 m, am 16. November wegen schlechter Bedingungen an der Südwand und wegen des Wetters beendet, Gelände nicht beschrieben, geschätzt",
+     "von_z": 4750,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN415302/2015"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/ANN415302/2015",
+    "https://himalayan-database.climbing-history.org/expedition/ANN403301/2003",
+    "https://himalayan-database.climbing-history.org/peak/ANN4",
+    "https://en.wikipedia.org/wiki/Annapurna_IV"
+   ],
+   "offen": "Nach der Himalayan Database plante die polnische Mannschaft den Südwestpfeiler links vom Hauptgrat anzugreifen, die Tschechen 2003 hatten die rechte Seite mit Felsplatten und losem Fels genutzt. Basislager am 26. Oktober auf 4500 m, höchster Punkt 5000 m, beendet am 16. November wegen schlechter Bedingungen an der Südwand und wegen des Wetters. Wikipedia nennt den Südwestpfeiler bis 2024 unbegangen. Gelände und Neigung sind nicht beschrieben, der Zwischenpunkt auf 4750 m und alle Werte sind geschätzt (Stufe C).",
+   "gesucht": [
+    "Annapurna IV southwest pillar Polish 2015 Golab",
+    "Annapurna IV southwest pillar 2015 Polish expedition new route Annapurna IV southwest ridge British 1976",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN415302/2015",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_IV",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/ANN403301/2003"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANNAPURNA_IV_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestgrat über den Dom, Linie 1955)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Jürgen Wellenkamp, Harald Biller und Heinz Steinmetz am 30. Mai 1955 gegen 17.30 Uhr (Leiter Steinmetz, Deutsche Nepal-Expedition, vier Mitglieder, Fritz Lobbichler blieb unter dem Dom zurück)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "überhängende Eisstufe, Gipfelgrat technisch schwieriger als erwartet, keine Grade",
+   "grad_uiaa": "Fels 1, Eis 6 (aus der Beschreibung überhängende Eisstufe)",
+   "wert_fels": 1,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1955 im Sabzi Chu",
+     "lat": 28.61361,
+     "lon": 84.04917,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1955 auf 17.850 Fuß",
+     "lat": 28.57361,
+     "lon": 84.06,
+     "z": 5441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1955 auf 20.000 Fuß",
+     "lat": 28.56528,
+     "lon": 84.06083,
+     "z": 6096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom 1955",
+     "lat": 28.555,
+     "lon": 84.065,
+     "z": 6401,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1955 auf 21.200 Fuß am Fuß des Gipfelgrats",
+     "lat": 28.55417,
+     "lon": 84.06917,
+     "z": 6462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak und Depot 1955 auf 23.300 Fuß",
+     "lat": 28.54194,
+     "lon": 84.08111,
+     "z": 7102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna IV",
+     "lat": 28.5375,
+     "lon": 84.08278,
+     "z": 7525,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marsyangdi-Schlucht und Sabzi Chu, Basislager am 13. Mai, Beginn des Aufstiegs am 15. Mai, Hochlager (Assault Camp) am Rand des Eises nach zwei Tagen Lastentragen, ohne Höhenangaben im Bericht, hier geschätzt",
+     "von_z": 4000,
+     "bis_z": 5441,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Lager 1 am 19. Mai auf 17.850 Fuß auf der ersten Stufe des Grats, darüber überhängende Eisstufe, in rund zwei Stunden passiert, die Gruppe verzichtete hier auf die Hilfe der beiden Träger und schickte sie zum Basislager zurück",
+     "von_z": 5441,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Steile Rinnen, durch Schnee- und Eislawinen gefährdet, Eiskorridor und Wechte unter Lager 2, Lager 2 am Abend des 24. Mai auf 20.000 Fuß",
+     "von_z": 5600,
+     "bis_z": 6096,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Eiswand unter dem Dom, Lobbichler blieb hier wegen schlechter Verfassung zurück, Wellenkamp, Biller und Steinmetz gingen weiter, Eisrippe zum Dom",
+     "von_z": 6096,
+     "bis_z": 6401,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Dom, Schneeschulter am Nordwestgrat, erstes Zelt von Lager 3 am 25. Mai auf 21.200 Fuß am Fuß des Gipfelgrats, danach zwei Tage und Nächte Sturm im Zelt, Lager 3 bezogen am 29. Mai",
+     "von_z": 6401,
+     "bis_z": 6462,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Schneeplateau, am 30. Mai bei Tagesanbruch von Lager 3 aufgebrochen mit Biwakausrüstung und Verpflegung für drei Tage, Rast gegen Mittag auf rund 23.300 Fuß, die Ausrüstung blieb dort zurück",
+     "von_z": 6462,
+     "bis_z": 7102,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Gipfelgrat, technisch schwieriger als erwartet, Eis und Schnee in sehr gutem Zustand, gegen 17.30 Uhr Wimpel auf dem Gipfel (Wellenkamp, Biller, Steinmetz), Biwak in einer Spaltenwand auf 23.300 Fuß in Dunkelheit und Kälte, danach drei Tage zum Räumen der Lager",
+     "von_z": 7102,
+     "bis_z": 7525,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/",
+    "https://publications.americanalpineclub.org/articles/12195614005",
+    "https://himalayan-database.climbing-history.org/peak/ANN4",
+    "https://en.wikipedia.org/wiki/Annapurna_IV",
+    "https://himalayanclub.org/hj/22/4/annapurna-ii-1960/",
+    "https://publications.americanalpineclub.org/articles/12195517501/Asia-Nepal-Himalayas-Annapurna-IV",
+    "https://himalayan-database.climbing-history.org/expedition/ANN479301/1979",
+    "https://publications.americanalpineclub.org/articles/12197018001"
+   ],
+   "offen": "Wikipedia nennt als leichteste Route eine Schnee- und Eistour, die Datenbank führt 110 Expeditionen, die meisten über den Nordwestgrat, das ist die Linie der Erstbesteiger von 1955 (für die Annapurna II dient dieselbe Nordseite mit dem Dom als Standardweg). Das Himalayan Journal 20 beschreibt die Linie als Tilmans Linie von 1950, Eisrippe zum Dom, Schneegipfel auf dem Hauptgrat, dann Schneeplateau und Gipfelgrat. Wikipedia und das AAJ nennen die Linie Nordwand und Nordwestgrat, die Himalayan Database Nordwestgrat. Das AAJ 1956 sagt, die Gipfelgruppe sei von Lager 4 aufgebrochen, der Bericht im Himalayan Journal nennt nur drei Lager (Lager 1 am 19. Mai auf 17.850 Fuß, Lager 2 am 24. Mai auf 20.000 Fuß, Lager 3 am 25. Mai auf 21.200 Fuß, bezogen am 29. Mai). Das Basislager hat keine Höhe im Bericht, die Datenbank nennt für spätere Expeditionen im Sabje Khola Basislager auf 4000 m (Spanier 1979) und für die Japaner 1953 14.750 Fuß (4496 m), hier gilt 4000 m geschätzt. Das Lager am Eisrand heißt im Bericht Assault Camp, ohne Höhe. Die Japaner 1953 (Imanishi) setzten über die Nordseite Lager auf 16.400, 19.000, 20.350, 22.300 und 23.600 Fuß (AAJ 1955, nur als Suchtreffer gesehen) und kamen dem Gipfel nahe. Der Dom liegt nach dem Bericht von Roberts 1960 bei 21.000 Fuß (6401 m) und ist hier nicht mit dem Lager 3 gleichgesetzt. Alle Neigungen sind geschätzt, das Himalayan Journal nennt keine Grade (Stufe C).",
+   "gesucht": [
+    "himalayan-database Annapurna IV 7525m expeditions routes N Face NW Ridge first ascent 1955 Steinmetz",
+    "Steinmetz 1955 Annapurna IV German Nepal expedition Himalayan Journal camps north face northwest ridge Biller Wellenkamp",
+    "Abruf https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN4",
+    "Treffer https://publications.americanalpineclub.org/articles/12195614005",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_IV",
+    "Treffer https://publications.americanalpineclub.org/articles/12195517501/Asia-Nepal-Himalayas-Annapurna-IV",
+    "Treffer https://himalayanclub.org/hj/22/4/annapurna-ii-1960/",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN479301/1979",
+    "Treffer https://publications.americanalpineclub.org/articles/12197018001"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_ANNAPURNA_IV_NORTH_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ANNAPURNA_IV_ABSTIEG",
+   "name": "Üblicher Abstieg (Linie 1955)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Jürgen Wellenkamp, Harald Biller und Heinz Steinmetz am 30. Mai 1955 gegen 17.30 Uhr (Leiter Steinmetz, Deutsche Nepal-Expedition, vier Mitglieder, Fritz Lobbichler blieb unter dem Dom zurück)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "überhängende Eisstufe, Gipfelgrat technisch schwieriger als erwartet, keine Grade",
+   "grad_uiaa": "Fels 1, Eis 6 (aus der Beschreibung überhängende Eisstufe)",
+   "wert_fels": 1,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1955 im Sabzi Chu",
+     "lat": 28.61361,
+     "lon": 84.04917,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1955 auf 17.850 Fuß",
+     "lat": 28.57361,
+     "lon": 84.06,
+     "z": 5441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1955 auf 20.000 Fuß",
+     "lat": 28.56528,
+     "lon": 84.06083,
+     "z": 6096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom 1955",
+     "lat": 28.555,
+     "lon": 84.065,
+     "z": 6401,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1955 auf 21.200 Fuß am Fuß des Gipfelgrats",
+     "lat": 28.55417,
+     "lon": 84.06917,
+     "z": 6462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak und Depot 1955 auf 23.300 Fuß",
+     "lat": 28.54194,
+     "lon": 84.08111,
+     "z": 7102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Annapurna IV",
+     "lat": 28.5375,
+     "lon": 84.08278,
+     "z": 7525,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marsyangdi-Schlucht und Sabzi Chu, Basislager am 13. Mai, Beginn des Aufstiegs am 15. Mai, Hochlager (Assault Camp) am Rand des Eises nach zwei Tagen Lastentragen, ohne Höhenangaben im Bericht, hier geschätzt",
+     "von_z": 4000,
+     "bis_z": 5441,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Lager 1 am 19. Mai auf 17.850 Fuß auf der ersten Stufe des Grats, darüber überhängende Eisstufe, in rund zwei Stunden passiert, die Gruppe verzichtete hier auf die Hilfe der beiden Träger und schickte sie zum Basislager zurück",
+     "von_z": 5441,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Steile Rinnen, durch Schnee- und Eislawinen gefährdet, Eiskorridor und Wechte unter Lager 2, Lager 2 am Abend des 24. Mai auf 20.000 Fuß",
+     "von_z": 5600,
+     "bis_z": 6096,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Eiswand unter dem Dom, Lobbichler blieb hier wegen schlechter Verfassung zurück, Wellenkamp, Biller und Steinmetz gingen weiter, Eisrippe zum Dom",
+     "von_z": 6096,
+     "bis_z": 6401,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Dom, Schneeschulter am Nordwestgrat, erstes Zelt von Lager 3 am 25. Mai auf 21.200 Fuß am Fuß des Gipfelgrats, danach zwei Tage und Nächte Sturm im Zelt, Lager 3 bezogen am 29. Mai",
+     "von_z": 6401,
+     "bis_z": 6462,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Schneeplateau, am 30. Mai bei Tagesanbruch von Lager 3 aufgebrochen mit Biwakausrüstung und Verpflegung für drei Tage, Rast gegen Mittag auf rund 23.300 Fuß, die Ausrüstung blieb dort zurück",
+     "von_z": 6462,
+     "bis_z": 7102,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    },
+    {
+     "name": "Gipfelgrat, technisch schwieriger als erwartet, Eis und Schnee in sehr gutem Zustand, gegen 17.30 Uhr Wimpel auf dem Gipfel (Wellenkamp, Biller, Steinmetz), Biwak in einer Spaltenwand auf 23.300 Fuß in Dunkelheit und Kälte, danach drei Tage zum Räumen der Lager",
+     "von_z": 7102,
+     "bis_z": 7525,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/",
+    "https://publications.americanalpineclub.org/articles/12195614005",
+    "https://himalayan-database.climbing-history.org/peak/ANN4",
+    "https://en.wikipedia.org/wiki/Annapurna_IV",
+    "https://himalayanclub.org/hj/22/4/annapurna-ii-1960/",
+    "https://publications.americanalpineclub.org/articles/12195517501/Asia-Nepal-Himalayas-Annapurna-IV",
+    "https://himalayan-database.climbing-history.org/expedition/ANN479301/1979",
+    "https://publications.americanalpineclub.org/articles/12197018001"
+   ],
+   "offen": "Die Erstbesteiger biwakierten nach dem Gipfel in einer Spaltenwand auf 23.300 Fuß und räumten danach in drei Tagen die Lager. Abseilstellen nennt der Bericht nicht. Wikipedia nennt als leichteste Route eine Schnee- und Eistour, die Datenbank führt 110 Expeditionen, die meisten über den Nordwestgrat, das ist die Linie der Erstbesteiger von 1955 (für die Annapurna II dient dieselbe Nordseite mit dem Dom als Standardweg). Das Himalayan Journal 20 beschreibt die Linie als Tilmans Linie von 1950, Eisrippe zum Dom, Schneegipfel auf dem Hauptgrat, dann Schneeplateau und Gipfelgrat. Wikipedia und das AAJ nennen die Linie Nordwand und Nordwestgrat, die Himalayan Database Nordwestgrat. Das AAJ 1956 sagt, die Gipfelgruppe sei von Lager 4 aufgebrochen, der Bericht im Himalayan Journal nennt nur drei Lager (Lager 1 am 19. Mai auf 17.850 Fuß, Lager 2 am 24. Mai auf 20.000 Fuß, Lager 3 am 25. Mai auf 21.200 Fuß, bezogen am 29. Mai). Das Basislager hat keine Höhe im Bericht, die Datenbank nennt für spätere Expeditionen im Sabje Khola Basislager auf 4000 m (Spanier 1979) und für die Japaner 1953 14.750 Fuß (4496 m), hier gilt 4000 m geschätzt. Das Lager am Eisrand heißt im Bericht Assault Camp, ohne Höhe. Die Japaner 1953 (Imanishi) setzten über die Nordseite Lager auf 16.400, 19.000, 20.350, 22.300 und 23.600 Fuß (AAJ 1955, nur als Suchtreffer gesehen) und kamen dem Gipfel nahe. Der Dom liegt nach dem Bericht von Roberts 1960 bei 21.000 Fuß (6401 m) und ist hier nicht mit dem Lager 3 gleichgesetzt. Alle Neigungen sind geschätzt, das Himalayan Journal nennt keine Grade (Stufe C).",
+   "gesucht": [
+    "himalayan-database Annapurna IV 7525m expeditions routes N Face NW Ridge first ascent 1955 Steinmetz",
+    "Steinmetz 1955 Annapurna IV German Nepal expedition Himalayan Journal camps north face northwest ridge Biller Wellenkamp",
+    "Abruf https://www.himalayanclub.org/hj/20/7/the-german-nepal-expedition-1955/",
+    "Abruf https://himalayan-database.climbing-history.org/peak/ANN4",
+    "Treffer https://publications.americanalpineclub.org/articles/12195614005",
+    "Treffer https://en.wikipedia.org/wiki/Annapurna_IV",
+    "Treffer https://publications.americanalpineclub.org/articles/12195517501/Asia-Nepal-Himalayas-Annapurna-IV",
+    "Treffer https://himalayanclub.org/hj/22/4/annapurna-ii-1960/",
+    "Treffer https://himalayan-database.climbing-history.org/expedition/ANN479301/1979",
+    "Treffer https://publications.americanalpineclub.org/articles/12197018001"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_ANNAPURNA_IV_LEICHTESTER_WEG"
+  }
+ ]
+}

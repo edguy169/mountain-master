@@ -260,7 +260,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Annapurna III (7555 m), 8, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III.json`
 - [x] Annapurna II (7937 m), 4, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_II.json`
 - [x] Machapuchare (6993 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_MACHAPUCHARE.json`
-- [ ] Annapurna IV (7525 m), 4, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_IV.json`
+- [x] Annapurna IV (7525 m), 4, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_IV.json`
 - [ ] Gangapurna (7455 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_GANGAPURNA.json`
 - [ ] Lamjung Himal (6983 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_LAMJUNG_HIMAL.json`
 - [ ] Hiunchuli (6441 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_HIUNCHULI.json`
