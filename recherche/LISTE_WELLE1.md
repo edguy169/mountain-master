@@ -72,7 +72,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Muztagh Tower (7276 m), 3, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER.json`
 - [x] Great Trango Tower (6286 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GREAT_TRANGO_TOWER.json`
 - [x] Uli Biaho Tower (6109 m), 5, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_ULI_BIAHO_TOWER.json`
-- [ ] Laila Peak (6096 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_LAILA_PEAK.json`
+- [x] Laila Peak (6096 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_LAILA_PEAK.json`
 - [ ] Skyang Kangri (7545 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKYANG_KANGRI.json`
 - [ ] Skil Brum (7410 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_SKIL_BRUM.json`
 
