@@ -34,7 +34,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 2.1 Baltoro mit K2, Broad Peak (13 Ziele, 48 Einträge)
 
-- [ ] Broad Peak (8051 m), 8, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK.json`
+- [x] Broad Peak (8051 m), 8, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK.json`
 - [ ] Gasherbrum II (8035 m), 8, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II.json`
 - [ ] Gasherbrum I (8080 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I.json`
 - [ ] Gasherbrum IV (7932 m), 7, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_IV.json`
