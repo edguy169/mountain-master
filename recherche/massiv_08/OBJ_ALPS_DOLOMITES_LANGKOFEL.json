@@ -1,0 +1,1138 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_LANGKOFEL",
+ "name": "Langkofel",
+ "hoehe": 3181,
+ "lat": 46.52472,
+ "lon": 11.73528,
+ "gestein": [
+  {
+   "was": "Langkofel, Normalweg und Wände",
+   "gestein": "Dolomit der Langkofelgruppe, die gelesenen Quellen zum Langkofel nennen die Art nicht, der Fels ist nicht immer fest (alpenverein.de), in der Führerrinne droht Steinschlag bei mehreren Seilschaften (alpenverein.de)",
+   "fest": "normal",
+   "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Langkofel (Saslonch, Sassolungo)",
+   "lat": 46.52472,
+   "lon": 11.73528,
+   "z": 3181,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.val-gardena.com/de/dolomiten/langkofel/",
+   "bemerkung": "Höhe 3181 m nach val-gardena.com, tourentipp, bergwelten und der Liste. Hauptgipfel der Langkofelgruppe"
+  },
+  {
+   "art": "huette",
+   "name": "Toni-Demetz-Hütte (Rifugio Demetz)",
+   "lat": 46.5112,
+   "lon": 11.7252,
+   "z": 2685,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get",
+   "bemerkung": "In der Langkofelscharte, Höhe 2685 m nach tourentipp, bergwelten nennt 2681 m an anderer Stelle. Offen von Mitte Juni bis Mitte Oktober (tourentipp), seit 1954 familiengeführt (outdoor-magazin.com). Ein Baujahr und die Zahl der Betten nennt keine gelesene Quelle. Die Stehgondelbahn vom Sellajoch führt zur Scharte. Lage geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Langkofelscharte",
+   "lat": 46.5112,
+   "lon": 11.7252,
+   "z": 2685,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get",
+   "bemerkung": "Scharte zwischen Fünffingerspitze und Langkofel, Höhe 2685 m nach tourentipp, die Hütte steht darin. Lage geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Langkofelhütte (Rifugio Vicenza)",
+   "lat": 46.5152,
+   "lon": 11.7118,
+   "z": 2256,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.hoehenrausch.de/huetten/langkofelhuette/",
+   "bemerkung": "Höhe 2256 m nach hoehenrausch.de, der Besitzer ist der CAI Vicenza, nach dem Ersten Weltkrieg vom italienischen Staat enteignet und der Sektion Vicenza übergeben (wikiwand). Sie steht laut outdoor-magazin.com seit über 100 Jahren, ein Baujahr nennt keine gelesene Quelle. Lage nur grob geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Biwakschachtel Giuliani",
+   "lat": 46.5235,
+   "lon": 11.734,
+   "z": 3120,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get",
+   "bemerkung": "Höhe 3120 m nach tourentipp, alpenverein.de nennt rund 3100 m. Die Zahl der Plätze und das Baujahr nennt keine gelesene Quelle. Lage geschätzt, unter dem Roten Turm"
+  },
+  {
+   "art": "ort",
+   "name": "Sellajoch (Schutzhaus, Talstation der Gondelbahn)",
+   "lat": 46.5088,
+   "lon": 11.766,
+   "z": 2183,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get",
+   "bemerkung": "Höhe etwa 2183 m nach tourentipp (Sellajochhütte), bergwelten nennt 2180 m. Lage nur grob geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3181 m nach val-gardena.com, tourentipp und bergwelten. Demetz-Hütte und Langkofelscharte 2685 m (tourentipp, bergwelten nennt 2681 m), Biwakschachtel Giuliani 3120 m (tourentipp, alpenverein.de rund 3100 m), Langkofelhütte 2256 m (hoehenrausch), Sellajoch rund 2180 m. Die Lage der Hütten und Punkte ist nur grob geschätzt, kein gelesener Quellentext nannte Koordinaten außer der Liste für den Gipfel. Das Höhenraster ist an den steilen Wänden unbrauchbar, die Wandhöhen der Nordostwand sind grob aus den Angaben von fatmap geschätzt.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Von den Routen an der Nordwand sind nur Name, Grad oder Jahr bekannt, kein Verlauf und keine Länge, nicht aufgenommen sind die Soldà-Route (Gino Soldà mit Franco Bertoldi, Jahr unbekannt, Messner machte die erste Alleinbegehung, valgardena.it), die Nordwandroute von Reinhold Messner und Sepp Mayerl 1969 (valgardena.it), der Nordwestpfeiler (Pietro Sommavilla und Giovanni Viel 1966, wikipedia), Sisyphos (Nordostwand, Grad 6+, ohne Jahr) und die Eisroute sot Saslonch (WI4, ohne Jahr). Länge und Verlauf der Pichl-Route sind nicht belegt. Zur Orientierung am Normalweg steht in den Quellen nur, dass der Weg schwer zu finden ist.",
+ "routen": [
+  {
+   "id": "ROUTE_LANGKOFEL_FASSANER_BAND_SOUTHWEST_FACE_NORMAL_ROUTE",
+   "name": "Normalweg über das Fassaner Band und die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Paul Grohmann mit den Führern Franz Innerkofler und Peter Salcher am 13. August 1869 (valgardena.it, bergwelten, alpenverein.de)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III bis III+, der Schlüsselpunkt ist 3+ (tourentipp), insgesamt III+ (alpenverein.de), 750 Höhenmeter, rund 6 Stunden, 2,5 bis 4 Stunden im Aufstieg und im Abstieg",
+   "grad_uiaa": "Fels 3 (III+)",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte",
+     "lat": 46.5112,
+     "lon": 11.7252,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Weg im Langkofelkar zum Fassaner Band",
+     "lat": 46.516,
+     "lon": 11.727,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anfang des Fassaner Bands",
+     "lat": 46.517,
+     "lon": 11.7273,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandstelle III mit Sanduhren und Abseilhaken",
+     "lat": 46.518,
+     "lon": 11.7285,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühere Gletschermulde",
+     "lat": 46.519,
+     "lon": 11.7295,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "lat": 46.5203,
+     "lon": 11.731,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amphitheater",
+     "lat": 46.5215,
+     "lon": 11.7325,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Führerrinne",
+     "lat": 46.5225,
+     "lon": 11.7332,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakschachtel Giuliani",
+     "lat": 46.5235,
+     "lon": 11.734,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung am Roten Turm",
+     "lat": 46.524,
+     "lon": 11.7343,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langkofel",
+     "lat": 46.52472,
+     "lon": 11.73528,
+     "z": 3181,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg von der Demetz-Hütte hinunter ins Langkofelkar bis rund 2600 m",
+     "von_z": 2685,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Felsabsatz und Beginn des Fassaner Bands, Bänder und Rinnen, I und II",
+     "von_z": 2600,
+     "bis_z": 2630,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Fassaner Band nach Nordwesten, schmales Band, Kamin und Felsnadel, Kletterstellen I und II",
+     "von_z": 2630,
+     "bis_z": 2700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Wand rund 20 m, III, mit Sanduhren und Abseilhaken, kurz vor dem Ende des Bands noch eine Wand III, Drahtseile hinunter in die Mulde",
+     "von_z": 2700,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Rest des Langkofelgletschers, sehr klein geworden",
+     "von_z": 2750,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Untere Eisrinne, rund 40 Grad steil, bei guten Bedingungen Eis, sonst Rippe links mit Sanduhren, Haken, Eisenklammer und 12 m Fixseil, immer wieder III, rund 10 m Abstieg zum Amphitheater",
+     "von_z": 2760,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Führerrinne mit mehreren Stellen III, Steinschlag bei mehreren Seilschaften, zur Biwakschachtel",
+     "von_z": 2900,
+     "bis_z": 3120,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Querung rechts am Roten Turm, die Schlüsselstelle, oberer Grad III (III+), ausgesetzt",
+     "von_z": 3120,
+     "bis_z": 3150,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Grat zum Hauptgipfel, nach rund 100 m Gegenanstieg",
+     "von_z": 3150,
+     "bis_z": 3181,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f",
+    "https://www.tourentipp.com/portal/touren/1497/pdf/get",
+    "https://www.val-gardena.com/de/dolomiten/langkofel/",
+    "https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/13081869-koenig-der-groedner-berge-bezwungen/",
+    "https://www.bergwelten.com/a/bergportrait-langkofel-3-181-m"
+   ],
+   "offen": "Der Verlauf stammt von alpenverein.de (Zeiten und Grade je Abschnitt) und tourentipp (Höhen der Demetz-Hütte und der Biwakschachtel, 2685 m und 3120 m). Die Höhen zwischen Band, Gletscher und Amphitheater sind verteilt, die Lage der Punkte ist geschätzt, die Zahlen der beiden Quellen passen nicht ganz zusammen (alpenverein.de nennt 150, 220 und 180 Höhenmeter je Abschnitt, das Amphitheater auf 2900 m und die Biwakschachtel auf rund 3100 m). Der Weg von der Hütte geht erst runter ins Langkofelkar bis rund 2600 m. Das Jahr 1869 gilt für die Erstbesteigung auf dem beschriebenen Weg (alpenverein.de). Die Eisrinne ist etwa 40 Grad steil, bei Eis helfen Steigeisen und Pickel, der Gegenanstieg am Ende beträgt rund 100 m (tourentipp). Die Orientierung gilt als schwierig. Abstieg 3 bis 4 Stunden auf dem Aufstiegsweg, meist an Abseilhaken, vom Roten Turm kann direkt abgeseilt werden, um die Schlüsselstelle zu umgehen",
+   "gesucht": [
+    "Langkofel Normalweg Erstbesteigung 1869 Grohmann Innerkofler Salcher Langkofeleck Fünffingerspitze Langkofelscharte Route Schwierigkeit",
+    "Langkofel Nordwand Langkofel Südwand Kletterrouten Erstbegeher Langkofel Hauptgipfel Messner Schmid Kamin Aufstieg Rifugio Vicenza Toni Demetz Hütte",
+    "Langkofel Nordostwand Pichl Route Erstbesteigung 1879 Langkofel Nordwand Soldà Route 1936 Langkofel Nordwand Messner Mayerl 1969 Schwierigkeit Länge",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f",
+    "Abruf https://www.tourentipp.com/portal/touren/1497/pdf/get",
+    "Treffer https://www.val-gardena.com/de/dolomiten/langkofel/",
+    "Treffer https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/13081869-koenig-der-groedner-berge-bezwungen/",
+    "Treffer https://www.bergwelten.com/a/bergportrait-langkofel-3-181-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LANGKOFEL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über das Fassaner Band",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Paul Grohmann mit den Führern Franz Innerkofler und Peter Salcher am 13. August 1869 (valgardena.it, bergwelten, alpenverein.de)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III bis III+, der Schlüsselpunkt ist 3+ (tourentipp), insgesamt III+ (alpenverein.de), 750 Höhenmeter, rund 6 Stunden, 2,5 bis 4 Stunden im Aufstieg und im Abstieg",
+   "grad_uiaa": "Fels 3 (III+)",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte",
+     "lat": 46.5112,
+     "lon": 11.7252,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Weg im Langkofelkar zum Fassaner Band",
+     "lat": 46.516,
+     "lon": 11.727,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anfang des Fassaner Bands",
+     "lat": 46.517,
+     "lon": 11.7273,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandstelle III mit Sanduhren und Abseilhaken",
+     "lat": 46.518,
+     "lon": 11.7285,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühere Gletschermulde",
+     "lat": 46.519,
+     "lon": 11.7295,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "lat": 46.5203,
+     "lon": 11.731,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amphitheater",
+     "lat": 46.5215,
+     "lon": 11.7325,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Führerrinne",
+     "lat": 46.5225,
+     "lon": 11.7332,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakschachtel Giuliani",
+     "lat": 46.5235,
+     "lon": 11.734,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung am Roten Turm",
+     "lat": 46.524,
+     "lon": 11.7343,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langkofel",
+     "lat": 46.52472,
+     "lon": 11.73528,
+     "z": 3181,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg von der Demetz-Hütte hinunter ins Langkofelkar bis rund 2600 m",
+     "von_z": 2685,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Felsabsatz und Beginn des Fassaner Bands, Bänder und Rinnen, I und II",
+     "von_z": 2600,
+     "bis_z": 2630,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Fassaner Band nach Nordwesten, schmales Band, Kamin und Felsnadel, Kletterstellen I und II",
+     "von_z": 2630,
+     "bis_z": 2700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Wand rund 20 m, III, mit Sanduhren und Abseilhaken, kurz vor dem Ende des Bands noch eine Wand III, Drahtseile hinunter in die Mulde",
+     "von_z": 2700,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Rest des Langkofelgletschers, sehr klein geworden",
+     "von_z": 2750,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Untere Eisrinne, rund 40 Grad steil, bei guten Bedingungen Eis, sonst Rippe links mit Sanduhren, Haken, Eisenklammer und 12 m Fixseil, immer wieder III, rund 10 m Abstieg zum Amphitheater",
+     "von_z": 2760,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Führerrinne mit mehreren Stellen III, Steinschlag bei mehreren Seilschaften, zur Biwakschachtel",
+     "von_z": 2900,
+     "bis_z": 3120,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Querung rechts am Roten Turm, die Schlüsselstelle, oberer Grad III (III+), ausgesetzt",
+     "von_z": 3120,
+     "bis_z": 3150,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Grat zum Hauptgipfel, nach rund 100 m Gegenanstieg",
+     "von_z": 3150,
+     "bis_z": 3181,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f",
+    "https://www.tourentipp.com/portal/touren/1497/pdf/get",
+    "https://www.val-gardena.com/de/dolomiten/langkofel/",
+    "https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/13081869-koenig-der-groedner-berge-bezwungen/",
+    "https://www.bergwelten.com/a/bergportrait-langkofel-3-181-m"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg über das Fassaner Band. Das ist der einzige gelesene Weg ohne Seilkletterei von mehr als III+. Die Wegpunkte gehen von der Demetz-Hütte erst runter ins Langkofelkar auf rund 2600 m und dann hinauf.",
+   "gesucht": [
+    "Langkofel Normalweg Erstbesteigung 1869 Grohmann Innerkofler Salcher Langkofeleck Fünffingerspitze Langkofelscharte Route Schwierigkeit",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f",
+    "Abruf https://www.tourentipp.com/portal/touren/1497/pdf/get"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LANGKOFEL_FASSANER_BAND_SOUTHWEST_FACE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LANGKOFEL_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg zurück über das Fassaner Band",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Paul Grohmann mit den Führern Franz Innerkofler und Peter Salcher am 13. August 1869 (valgardena.it, bergwelten, alpenverein.de)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III bis III+, der Schlüsselpunkt ist 3+ (tourentipp), insgesamt III+ (alpenverein.de), 750 Höhenmeter, rund 6 Stunden, 2,5 bis 4 Stunden im Aufstieg und im Abstieg",
+   "grad_uiaa": "Fels 3 (III+)",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte",
+     "lat": 46.5112,
+     "lon": 11.7252,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Weg im Langkofelkar zum Fassaner Band",
+     "lat": 46.516,
+     "lon": 11.727,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anfang des Fassaner Bands",
+     "lat": 46.517,
+     "lon": 11.7273,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandstelle III mit Sanduhren und Abseilhaken",
+     "lat": 46.518,
+     "lon": 11.7285,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühere Gletschermulde",
+     "lat": 46.519,
+     "lon": 11.7295,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "lat": 46.5203,
+     "lon": 11.731,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amphitheater",
+     "lat": 46.5215,
+     "lon": 11.7325,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Führerrinne",
+     "lat": 46.5225,
+     "lon": 11.7332,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakschachtel Giuliani",
+     "lat": 46.5235,
+     "lon": 11.734,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung am Roten Turm",
+     "lat": 46.524,
+     "lon": 11.7343,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langkofel",
+     "lat": 46.52472,
+     "lon": 11.73528,
+     "z": 3181,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg von der Demetz-Hütte hinunter ins Langkofelkar bis rund 2600 m",
+     "von_z": 2685,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Felsabsatz und Beginn des Fassaner Bands, Bänder und Rinnen, I und II",
+     "von_z": 2600,
+     "bis_z": 2630,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Fassaner Band nach Nordwesten, schmales Band, Kamin und Felsnadel, Kletterstellen I und II",
+     "von_z": 2630,
+     "bis_z": 2700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Wand rund 20 m, III, mit Sanduhren und Abseilhaken, kurz vor dem Ende des Bands noch eine Wand III, Drahtseile hinunter in die Mulde",
+     "von_z": 2700,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Rest des Langkofelgletschers, sehr klein geworden",
+     "von_z": 2750,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Untere Eisrinne, rund 40 Grad steil, bei guten Bedingungen Eis, sonst Rippe links mit Sanduhren, Haken, Eisenklammer und 12 m Fixseil, immer wieder III, rund 10 m Abstieg zum Amphitheater",
+     "von_z": 2760,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Führerrinne mit mehreren Stellen III, Steinschlag bei mehreren Seilschaften, zur Biwakschachtel",
+     "von_z": 2900,
+     "bis_z": 3120,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f"
+    },
+    {
+     "name": "Querung rechts am Roten Turm, die Schlüsselstelle, oberer Grad III (III+), ausgesetzt",
+     "von_z": 3120,
+     "bis_z": 3150,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    },
+    {
+     "name": "Grat zum Hauptgipfel, nach rund 100 m Gegenanstieg",
+     "von_z": 3150,
+     "bis_z": 3181,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1497/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f",
+    "https://www.tourentipp.com/portal/touren/1497/pdf/get",
+    "https://www.val-gardena.com/de/dolomiten/langkofel/",
+    "https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/13081869-koenig-der-groedner-berge-bezwungen/",
+    "https://www.bergwelten.com/a/bergportrait-langkofel-3-181-m"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben. 3 bis 4 Stunden, an schweren Stellen meist Abseilhaken (alpenverein.de), vom Roten Turm kann direkt abgeseilt werden (tourentipp). Man braucht im Abstieg so viel Zeit wie im Aufstieg, am Ende geht es wieder rauf zur Demetz-Hütte, die Wegpunkte beginnen deshalb mit dem Abstieg ins Langkofelkar (runter auf 2600 m).",
+   "gesucht": [
+    "Langkofel Normalweg Erstbesteigung 1869 Grohmann Innerkofler Salcher Langkofeleck Fünffingerspitze Langkofelscharte Route Schwierigkeit",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-langkofel_94f839e3-3f1e-4d04-a186-9cbdc8c1479f",
+    "Abruf https://www.tourentipp.com/portal/touren/1497/pdf/get"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LANGKOFEL_FASSANER_BAND_SOUTHWEST_FACE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_LANGKOFEL_NORTHEAST_FACE_PICHL_ROUTE",
+   "name": "Nordostwand, Pichl-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1918,
+   "erstbegeher": "Eduard Pichl mit Rolf Waizer (wikipedia schreibt R. Walzer) im Jahr 1918 (valgardena.it, wikipedia, gripped)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV (fatmap), langer alpiner Klassiker an der Nordwand",
+   "grad_uiaa": "Fels 4 (IV)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 46.53,
+     "lon": 11.7425,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostwand",
+     "lat": 46.52874,
+     "lon": 11.74078,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordostwand",
+     "lat": 46.52749,
+     "lon": 11.73907,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordostwand",
+     "lat": 46.52623,
+     "lon": 11.73735,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Gipfel",
+     "lat": 46.52523,
+     "lon": 11.73598,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langkofel",
+     "lat": 46.52472,
+     "lon": 11.73528,
+     "z": 3181,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordostwand",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/discover/route/italy/trento/alpine-climbing/langkofel-pichl-iv/1957234"
+    },
+    {
+     "name": "Mittlere Nordostwand",
+     "von_z": 2700,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/discover/route/italy/trento/alpine-climbing/langkofel-pichl-iv/1957234"
+    },
+    {
+     "name": "Obere Nordostwand",
+     "von_z": 2850,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/discover/route/italy/trento/alpine-climbing/langkofel-pichl-iv/1957234"
+    },
+    {
+     "name": "Oberer Teil bis zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3181,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/discover/route/italy/trento/alpine-climbing/langkofel-pichl-iv/1957234"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://fatmap.com/discover/route/italy/trento/alpine-climbing/langkofel-pichl-iv/1957234",
+    "https://www.valgardena.it/it/vacanze-estive-dolomiti/events-highlights/150-anni-dalla-prima-ascesa-del-sassolungo/dettaglio/notevole-gli-eroi-del-sassolungo/",
+    "https://en.wikipedia.org/wiki/Langkofel",
+    "https://gripped.com/?p=53456",
+    "https://Summitpost.org/saslonch-langkofel-sassolungo-group/152444"
+   ],
+   "offen": "Belegt sind Name, Grad IV, Jahr und Erstbegeher, dazu dass die Route den Berg als Klassiker an der Nordostwand erschließt (fatmap, summitpost, gripped). Länge und Verlauf nennt keine gelesene Quelle, die Wandhöhe ist aus der Gesamtangabe von fatmap (Höhen von 2100 bis 3200 m, 1,2 km Aufstieg einschließlich Zustieg) grob geschätzt, der Fuß bei 2550 m, die Zwischenpunkte und die Lage sind geschätzt. Wikipedia nennt für 1918 den Nordgrat des Campanile Nord (Pichl und Walzer), valgardena.it den Nordgrat des Langkofels, summitpost zählt die Pichl-Route zu den Nordostwand-Routen, wie das zusammenpasst, ist offen. Der Eintrag der Liste nennt 1879 und kennt keinen Erstbegeher. Wer die Nordostwand und die Pichl-Route für den Aufstieg nimmt, geht über den Normalweg zurück (summitpost)",
+   "gesucht": [
+    "Langkofel Nordostwand Pichl Route Erstbesteigung 1879 Langkofel Nordwand Soldà Route 1936 Langkofel Nordwand Messner Mayerl 1969 Schwierigkeit Länge",
+    "Langkofel Nordwand Langkofel Südwand Kletterrouten Erstbegeher Langkofel Hauptgipfel Messner Schmid Kamin Aufstieg Rifugio Vicenza Toni Demetz Hütte",
+    "Langkofel Normalweg Erstbesteigung 1869 Grohmann Innerkofler Salcher Langkofeleck Fünffingerspitze Langkofelscharte Route Schwierigkeit",
+    "Treffer https://fatmap.com/discover/route/italy/trento/alpine-climbing/langkofel-pichl-iv/1957234",
+    "Treffer https://www.valgardena.it/it/vacanze-estive-dolomiti/events-highlights/150-anni-dalla-prima-ascesa-del-sassolungo/dettaglio/notevole-gli-eroi-del-sassolungo/",
+    "Abruf https://en.wikipedia.org/wiki/Langkofel",
+    "Treffer https://gripped.com/?p=53456",
+    "Abruf https://Summitpost.org/saslonch-langkofel-sassolungo-group/152444"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LANGKOFEL_NORDWAND_DIBONA_1911",
+   "name": "Nordwand, Dibona-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "erstbegeher": "Angelo Dibona mit Luigi Rizzi und den Brüdern Mayer im Jahr 1911 (valgardena.it, wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "Fels 5 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.5296,
+     "lon": 11.733,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand",
+     "lat": 46.52844,
+     "lon": 11.73354,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand",
+     "lat": 46.52728,
+     "lon": 11.73408,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 46.52612,
+     "lon": 11.73463,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Gipfelturm Campanile Ovest",
+     "lat": 46.526,
+     "lon": 11.734,
+     "z": 3100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/bemerkenswert-die-helden-des-langkofels/"
+    },
+    {
+     "name": "Mittlere Nordwand",
+     "von_z": 2700,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/bemerkenswert-die-helden-des-langkofels/"
+    },
+    {
+     "name": "Obere Nordwand zum westlichen Gipfelturm",
+     "von_z": 2850,
+     "bis_z": 3100,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/bemerkenswert-die-helden-des-langkofels/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/bemerkenswert-die-helden-des-langkofels/",
+    "https://en.wikipedia.org/wiki/Langkofel",
+    "https://www.wikiwand.com/en/articles/Saslonch"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr, Erstbegeher und die Nordwand (valgardena.it). Wikipedia nennt eine Route an der Nordwestwand zum westlichen Gipfelturm (Campanile Ovest) und nennt sie heute fast unbekannt, ob es sich um dieselbe Linie handelt, ist offen. Länge, Grad und Verlauf nennt keine gelesene Quelle, die Höhe des Gipfelturms und die Höhen sind geschätzt, die Route endet hier unter dem Hauptgipfel. Fuß, Höhen und Lage sind geschätzt Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Langkofel Nordostwand Pichl Route Erstbesteigung 1879 Langkofel Nordwand Soldà Route 1936 Langkofel Nordwand Messner Mayerl 1969 Schwierigkeit Länge",
+    "Langkofel Nordwand Langkofel Südwand Kletterrouten Erstbegeher Langkofel Hauptgipfel Messner Schmid Kamin Aufstieg Rifugio Vicenza Toni Demetz Hütte",
+    "Abruf https://en.wikipedia.org/wiki/Langkofel",
+    "Treffer https://www.valgardena.it/de/sommerurlaub-dolomiten/events-highlights-groeden/150-jahre-erstbesteigung-langkofel/detail/bemerkenswert-die-helden-des-langkofels/",
+    "Treffer https://www.wikiwand.com/en/articles/Saslonch"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
