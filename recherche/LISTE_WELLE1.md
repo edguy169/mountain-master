@@ -128,7 +128,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aiguille de Rochefort (4001 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROCHEFORT.json`
 - [x] Aiguille du Goûter (3863 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GOUTER.json`
 - [x] Grand Flambeau (3559 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_FLAMBEAU.json`
-- [ ] Aiguille de l'M (2844 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_L_M.json`
+- [x] Aiguille de l'M (2844 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_L_M.json`
 - [ ] Grandes Jorasses, Pointe Whymper (4184 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Whymper.json`
 - [ ] Combin de Valsorey (4184 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Combin de Valsorey.json`
 - [ ] Combin de la Tsessette (4132 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Combin de la Tsessette.json`
