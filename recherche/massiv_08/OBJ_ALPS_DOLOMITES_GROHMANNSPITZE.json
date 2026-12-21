@@ -1,0 +1,1525 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_GROHMANNSPITZE",
+ "name": "Grohmannspitze",
+ "hoehe": 3114,
+ "lat": 46.51068,
+ "lon": 11.73312,
+ "gestein": [
+  {
+   "was": "Grohmannspitze, alle Wände",
+   "gestein": "Schlern-Dolomit, als Gipfelkappe Raibler Schichten (Trias)",
+   "fest": "normal",
+   "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Grohmannspitze",
+   "lat": 46.51068,
+   "lon": 11.73312,
+   "z": 3114,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+   "bemerkung": "Höhe 3114 m nach austria-forum, andere Quellen nennen 3112 m (dort ebenfalls erwähnt) oder 3126 m (summitpost, bergwelten, planetmountain). Koordinaten 46°30'38\"N 11°43'59\"E nach austria-forum"
+  },
+  {
+   "art": "huette",
+   "name": "Toni-Demetz-Hütte (Rifugio Toni Demetz) auf der Langkofelscharte",
+   "lat": 46.5178,
+   "lon": 11.7367,
+   "z": 2685,
+   "genau": "geschätzt",
+   "baujahr": 1954,
+   "lager": 24,
+   "quelle": "https://www.planetmountain.com/it/rifugi/rifugio-toni-demetz-toni-demetz-hutte-val-gardena-grodental.html",
+   "bemerkung": "Höhe 2685 m nach planetmountain, 24 Plätze nach planetmountain. Der Bergführer Giovanni Demetz wollte hier 1954 eine Hütte bauen (valgardena.it), das Baujahr nennt die Seite nicht. Lage aus dem Höhenraster"
+  },
+  {
+   "art": "scharte",
+   "name": "Fünffingerscharte (Ausgangspunkt der Normalroute)",
+   "lat": 46.512,
+   "lon": 11.7352,
+   "z": 2780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf",
+   "bemerkung": "Höhe ca. 2780 m nach der Topo-Beschreibung von bergsteigen.com, Lage zwischen Fünffingerspitze und Grohmannspitze geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella Grohmann (Grohmannscharte, zwischen Grohmannspitze und Innerkoflerturm)",
+   "lat": 46.5107,
+   "lon": 11.7311,
+   "z": 2900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151852",
+   "bemerkung": "Nur der Name und die Lage zwischen den beiden Türmen sind belegt, Höhe und Lage geschätzt"
+  },
+  {
+   "art": "ort",
+   "name": "Sellajoch (Passo Sella), Rifugio Valentini",
+   "lat": 46.5067,
+   "lon": 11.7686,
+   "z": 2176,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/",
+   "bemerkung": "Höhe 2176 m nach bergsteigen.com (Talort Sellajoch und Rifugio Valentini), Lage aus dem Höhenraster"
+  }
+ ],
+ "bemerkung_orte": "Die Höhe des Gipfels schwankt zwischen 3112 m, 3114 m (austria-forum, hier verwendet) und 3126 m (summitpost, bergwelten, planetmountain, bergsteigen.com). Das Höhenraster zeigt am Gipfel nur etwa 2977 m (Türme schmaler als ein Rasterfeld), deshalb sind die Höhen der Wandpunkte aus den Längenangaben der Quellen gewählt. Wandfuß der Südwand aus dem Raster (2620 m). Fünffingerscharte 2780 m nach der Topo-Beschreibung von bergsteigen.com, Sellajoch 2176 m nach derselben Quelle, Toni-Demetz-Hütte 2685 m (planetmountain).",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Seillängentabelle des Topos von bergsteigen.com zur Dimai-Route war nur teilweise lesbar. Zu Harrer, Dibona, Lorenz und Glück fand ich nur Grad, Zeit, Jahr und Erstbegeher (summitpost, austria-forum), keine Linie. Die Routen Johanneskamin und Preußkamin (sehr nass, selten) sind ohne Daten nicht aufgenommen, ebenso die Route Rabanser an der Ostwand (1992 und 1994, Grad 6, summitpost) wegen fehlenden Verlaufs. Die Variante von Paul Preuss von 1911 ist nicht eigens aufgenommen. Das Datum der Erstbesteigung 1880 ist nur als August belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_GROHMANNSPITZE_EAST_NORTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Ost- und Nordostgrat über den Enzesperger-Kamin (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "J. und E. Enzensperger und Luise von Chelminski im Jahr 1895 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4- (summitpost), 4 bis 6 Stunden ab dem Sellajoch; Abstieg bis Grad 4 (austria-forum)",
+   "grad_uiaa": "Fels 4 (4-)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, Langkofelscharte",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt unter der Südwand der Fünffingerspitze",
+     "lat": 46.5148,
+     "lon": 11.734,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin zur Fünffingerscharte",
+     "lat": 46.5128,
+     "lon": 11.7354,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünffingerscharte, Beginn der Kletterei",
+     "lat": 46.512,
+     "lon": 11.7352,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enzesperger-Kamin, Mitte",
+     "lat": 46.5114,
+     "lon": 11.734,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat nach dem Kamin",
+     "lat": 46.5111,
+     "lon": 11.7334,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt (oft Schnee) unter der Südwand der Fünffingerspitze",
+     "von_z": 2685,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+    },
+    {
+     "name": "Kamin zur Fünffingerscharte",
+     "von_z": 2750,
+     "bis_z": 2780,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Steile Risse und Kamine im Enzesperger-Kamin, wild und schwer zu finden",
+     "von_z": 2780,
+     "bis_z": 2950,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Nordostgrat, einige Bohrhaken",
+     "von_z": 2950,
+     "bis_z": 3080,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Letzte leichte Stufen zum Gipfel",
+     "von_z": 3080,
+     "bis_z": 3114,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151852",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223",
+    "https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/",
+    "https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf"
+   ],
+   "offen": "Die Nordostroute von 1881 (Grünwald und Lendenfeld mit Bettega und Siorpaes, mit einer Holzleiter am Einstieg) ist die ältere Nordostroute (planetmountain), ob sie in der heutigen Normalroute aufgegangen ist, nennt keine Quelle. Der Eintrag der Liste hat kein Jahr, hier ist 1895 nach summitpost. Höhen der Rampe, des Kamins und des Grats aus Fünffingerscharte (2780 m) und Gipfel geschätzt, die Lagen sind nicht belegt. Abstieg vom Gipfel über den Nordostgrat zur ersten Abseilstelle, dann etwa 4 Abseilstellen durch den Enzesperger-Kamin, danach Abklettern zur Fünffingerscharte, in etwa 2 Stunden 30 (bergsteigen.com). Rang 4, weil kleines Team ohne feste Seile",
+   "gesucht": [
+    "Grohmannspitze Südwand Dimai Eötvös Erstbegehung 1892 Schwierigkeit Verlauf",
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151852",
+    "Abruf https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "Abruf https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/",
+    "Abruf https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf",
+    "Treffer https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROHMANNSPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg über den Nordostgrat und den Enzesperger-Kamin (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "J. und E. Enzensperger und Luise von Chelminski im Jahr 1895 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4- (summitpost), 4 bis 6 Stunden ab dem Sellajoch; Abstieg bis Grad 4 (austria-forum)",
+   "grad_uiaa": "Fels 4 (4-)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, Langkofelscharte",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt unter der Südwand der Fünffingerspitze",
+     "lat": 46.5148,
+     "lon": 11.734,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin zur Fünffingerscharte",
+     "lat": 46.5128,
+     "lon": 11.7354,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünffingerscharte, Beginn der Kletterei",
+     "lat": 46.512,
+     "lon": 11.7352,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enzesperger-Kamin, Mitte",
+     "lat": 46.5114,
+     "lon": 11.734,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat nach dem Kamin",
+     "lat": 46.5111,
+     "lon": 11.7334,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt (oft Schnee) unter der Südwand der Fünffingerspitze",
+     "von_z": 2685,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+    },
+    {
+     "name": "Kamin zur Fünffingerscharte",
+     "von_z": 2750,
+     "bis_z": 2780,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Steile Risse und Kamine im Enzesperger-Kamin, wild und schwer zu finden",
+     "von_z": 2780,
+     "bis_z": 2950,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Nordostgrat, einige Bohrhaken",
+     "von_z": 2950,
+     "bis_z": 3080,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Letzte leichte Stufen zum Gipfel",
+     "von_z": 3080,
+     "bis_z": 3114,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151852",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223",
+    "https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/",
+    "https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf"
+   ],
+   "offen": "Gleiche Linie wie die Normalroute, im Abstieg. Vom Gipfel über den Nordostgrat zur ersten Abseilstelle, etwa 4 Abseilstellen durch den Enzesperger-Kamin, dann Abklettern entlang der Zeichen und eventuell noch ein Abseilen über ein Köpfl, weiter zur Fünffingerscharte, dann Geröll und Wiesen zum Sellajoch (bergsteigen.com). Nach Schlechtwetter vereist, das verlängert die Zeit. Wegpunkte sind in Aufstiegsrichtung angegeben.",
+   "gesucht": [
+    "Grohmannspitze Südwand Dimai Eötvös Erstbegehung 1892 Schwierigkeit Verlauf",
+    "Abruf https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/",
+    "Abruf https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GROHMANNSPITZE_EAST_NORTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_GROHMANNSPITZE_LORENZ_ROUTE",
+   "name": "Lorenz-Route (Nordflanke)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1895,
+   "erstbegeher": "H. Lorenz, Ludwig Norman-Neruda, O. Schuster und E. Wagner im Jahr 1895 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "3 (summitpost), 5 bis 6 Stunden, nur für Liebhaber großer klassischer Touren",
+   "grad_uiaa": "Fels 3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, Langkofelscharte",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünffingerscharte",
+     "lat": 46.512,
+     "lon": 11.7352,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Nordflanke",
+     "lat": 46.5116,
+     "lon": 11.7338,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordflanke, Bänder und Rinnen",
+     "lat": 46.5113,
+     "lon": 11.7332,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufbau unter dem Gipfel",
+     "lat": 46.5109,
+     "lon": 11.733,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Schnee zur Fünffingerscharte",
+     "von_z": 2685,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+    },
+    {
+     "name": "Untere Nordflanke, Bänder und Schrofen",
+     "von_z": 2780,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Mittlere Nordflanke, lange Folge von Rinnen und Platten, kaum Haken",
+     "von_z": 2900,
+     "bis_z": 3050,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Gipfelaufbau über Platten zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3114,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151852",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+   ],
+   "offen": "Nur Grad, Zeit, Jahr und Erstbegeher sind belegt, der Verlauf in der Nordflanke ist nirgends beschrieben, die Wegpunkte sind aus Fünffingerscharte und Gipfel geschätzt. Der Ausgangspunkt (Fünffingerscharte) ist angenommen, weil die Nordflanke der Scharte zugewandt ist. Summitpost nennt als Zustieg zur Normalroute den Weg über die Fünffingerscharte",
+   "gesucht": [
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Grohmannspitze Südwand Dimai Eötvös Erstbegehung 1892 Schwierigkeit Verlauf",
+    "Grohmannspitze Harrer Wallenfels 1936 Südwand direkte Route Seillängen Grad",
+    "Grohmannspitze Ostwand Glück 1934 Rezzara Via Glück Punta Grohmann parete est",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151852",
+    "Treffer https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROHMANNSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Lorenz-Route (Nordflanke, Grad 3)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1895,
+   "erstbegeher": "H. Lorenz, Ludwig Norman-Neruda, O. Schuster und E. Wagner im Jahr 1895 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "3 (summitpost), 5 bis 6 Stunden, nur für Liebhaber großer klassischer Touren",
+   "grad_uiaa": "Fels 3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, Langkofelscharte",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünffingerscharte",
+     "lat": 46.512,
+     "lon": 11.7352,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Nordflanke",
+     "lat": 46.5116,
+     "lon": 11.7338,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordflanke, Bänder und Rinnen",
+     "lat": 46.5113,
+     "lon": 11.7332,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufbau unter dem Gipfel",
+     "lat": 46.5109,
+     "lon": 11.733,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Schnee zur Fünffingerscharte",
+     "von_z": 2685,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+    },
+    {
+     "name": "Untere Nordflanke, Bänder und Schrofen",
+     "von_z": 2780,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Mittlere Nordflanke, lange Folge von Rinnen und Platten, kaum Haken",
+     "von_z": 2900,
+     "bis_z": 3050,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Gipfelaufbau über Platten zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3114,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151852",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+   ],
+   "offen": "Gleiche Linie wie die Lorenz-Route. Sie hat den niedrigsten Grad (3 nach summitpost), ist aber lang und selten begangen. Die Normalroute (4-) ist der übliche Weg. Der Verlauf ist nur grob belegt.",
+   "gesucht": [
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151852",
+    "Treffer https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GROHMANNSPITZE_LORENZ_ROUTE"
+  },
+  {
+   "id": "ROUTE_GROHMANNSPITZE_SOUTH_FACE_DIMAI_EOETVOES",
+   "name": "Südwand, Dimai-Eötvös-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1908,
+   "erstbegeher": "Ilona und Rolanda von Eötvös mit Antonio Dimai und Johann Summermatter am 11. August 1908 (bergsteigen.com, austria-forum, summitpost). Ein Versuch von Jeanne Immink, Antonio Dimai und Zechini scheiterte 1891 an der Menschenfalle (austria-forum)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV- bis IV (summitpost IV-, bergsteigen.com 4, austria-forum 4), 500 m Kletterlänge laut bergsteigen.com (550 m und 13 Seillängen laut austria-forum), 4 bis 5 Stunden Kletterzeit",
+   "grad_uiaa": "Fels 4",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südostkante, Geröllterrasse mit Eisenstange",
+     "lat": 46.5075,
+     "lon": 11.7348,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand an der schwarzen Wasserrinne",
+     "lat": 46.50801,
+     "lon": 11.73463,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne links der Rinne, Querung nach rechts",
+     "lat": 46.5084,
+     "lon": 11.73448,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Menschenfalle (kleines Becken)",
+     "lat": 46.50885,
+     "lon": 11.73428,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Kamin-Pfeilerstelle",
+     "lat": 46.50962,
+     "lon": 11.73385,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Exponierte Querung nach links auf den Nebengrat",
+     "lat": 46.51014,
+     "lon": 11.73351,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau mit Geröll",
+     "lat": 46.51053,
+     "lon": 11.73323,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichtes Gelände (1 bis 2) bis zum Stand an der schwarzen Wasserrinne, schwer zu finden",
+     "von_z": 2620,
+     "bis_z": 2700,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai/158774"
+    },
+    {
+     "name": "Rinne und Querung nach rechts, Steinmänner helfen bei der Orientierung",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf"
+    },
+    {
+     "name": "Menschenfalle (heute mit Bohrhaken entschärft) und anhaltende Kletterei im Grad 4",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/"
+    },
+    {
+     "name": "Kamin zur großen Kamin-Pfeilerstelle, nach dem ersten Teil nach links queren",
+     "von_z": 2900,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/"
+    },
+    {
+     "name": "Exponierte Querung nach links auf einen Nebengrat, die Schlüsselstelle",
+     "von_z": 3000,
+     "bis_z": 3050,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai/158774"
+    },
+    {
+     "name": "Grat zum Plateau mit Geröll und leichter Fels zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3114,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai/158774"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/",
+    "https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "https://summitpost.org/south-face-dimai/158774",
+    "https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=151852",
+    "https://climbing.place/climbing/detail/grohmannspitze/dimai-eoetvoes-grohmannspitze-suedwand-113481",
+    "https://www.bergwelten.com/t/k/12093"
+   ],
+   "offen": "Die Seillängenzahl ist widersprüchlich (13 bei austria-forum und summitpost, 10 bei bergsteigen.com, die Tabelle des Topos war nur teilweise lesbar). Die Höhen der Zwischenpunkte sind aus der Kletterlänge von 500 m und der Gipfelhöhe verteilt, nicht belegt. Wandfuß aus dem Höhenraster (2620 m, gleich Gipfel minus 500 m). Abstieg wie die Normalroute (siehe MM_NEU_GROHMANNSPITZE_ABSTIEG). Eine Seite (summitpost) nennt für den Eötvös-Weg an der Tofana ein anderes Jahr (1901), das ist eine andere Route. Absicherung unten gebohrte Stände, oben nur geschlagene Haken",
+   "gesucht": [
+    "Grohmannspitze Südwand Dimai Eötvös Erstbegehung 1892 Schwierigkeit Verlauf",
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Abruf https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/",
+    "Abruf https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "Abruf https://summitpost.org/south-face-dimai/158774",
+    "Abruf https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151852",
+    "Treffer https://climbing.place/climbing/detail/grohmannspitze/dimai-eoetvoes-grohmannspitze-suedwand-113481",
+    "Treffer https://www.bergwelten.com/t/k/12093"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GROHMANNSPITZE_HARRER_ROUTE",
+   "name": "Harrer-Route (direkte Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Heinrich Harrer und Kurt Wallenfels am 6. Juli 1936 (austria-forum, planetmountain: 1936 durch die Mitte der Südwand)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5 (austria-forum, summitpost), 600 m, 16 Seillängen, reine Kletterzeit 5 bis 6 Stunden (austria-forum), 8 Stunden ab dem Sellajoch (summitpost)",
+   "grad_uiaa": "Fels 5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Harrer-Route in der Mitte der Südwand",
+     "lat": 46.5075,
+     "lon": 11.734,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand (Harrer-Route)",
+     "lat": 46.50834,
+     "lon": 11.73362,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand, direkte Linie",
+     "lat": 46.50917,
+     "lon": 11.73334,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Harrer-Route)",
+     "lat": 46.50995,
+     "lon": 11.73319,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand der direkten Südwand",
+     "von_z": 2620,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+    },
+    {
+     "name": "Mittlere Wand, schwierige Absicherung und Orientierung",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3114,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "https://www.summitpost.org/view_object.php?object_id=151852",
+    "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+   ],
+   "offen": "Nur Grad, Länge, Seillängen, Jahr und Erstbegeher sind belegt. Der Verlauf ist nicht beschrieben, die Linie ist ein Platzhalter in der Mitte der Südwand (planetmountain: durch die Mitte). Die Höhen sind verteilt. Summitpost nennt kein Jahr, austria-forum den 6. Juli 1936. Hocalpin und lang, schwer wegen Absicherung und Orientierung (summitpost). Haken 2 ist geschätzt, die Seite sagt nur, die Absicherung sei schwierig",
+   "gesucht": [
+    "Grohmannspitze Harrer Wallenfels 1936 Südwand direkte Route Seillängen Grad",
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Abruf https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151852",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GROHMANNSPITZE_DIBONA_ROUTE",
+   "name": "Dibona-Route (Süd- bis Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "erstbegeher": "Angelo Dibona, Luigi Rizzi, Guido und Max Mayer im Jahr 1911 (summitpost). Planetmountain nennt im August 1911 Paul Preuss, der eine Variante zur Südwestroute fand, die Dibona mit den Brüdern Mayer und Rizzi begangen hatte",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4 (summitpost), 6 Stunden, selten begangen",
+   "grad_uiaa": "Fels 4",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Dibona-Route links der Südwand",
+     "lat": 46.5077,
+     "lon": 11.7332,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand (Dibona-Route)",
+     "lat": 46.50854,
+     "lon": 11.73318,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand (Dibona-Route)",
+     "lat": 46.50939,
+     "lon": 11.73315,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand (Dibona-Route)",
+     "lat": 46.51005,
+     "lon": 11.73314,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2620,
+     "bis_z": 2760,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2760,
+     "bis_z": 2900,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3114,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151852",
+    "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+   ],
+   "offen": "Nur Grad, Zeit, Jahr und Erstbegeher sind belegt. Die Quelle nennt die Route an der Südwand (summitpost), planetmountain nennt sie Südwestroute. Der Verlauf ist nicht beschrieben, die Linie ist ein Platzhalter links der Dimai-Route. Die Vornamen der Brüder Mayer stehen bei summitpost nur als G. und M. Mayer. Eine Route Dibonas in den Vajolet-Türmen von 1910 (ukclimbing) ist ein anderer Weg",
+   "gesucht": [
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Grohmannspitze Südwand Dimai Eötvös Erstbegehung 1892 Schwierigkeit Verlauf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151852",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GROHMANNSPITZE_GLUECK_ROUTE",
+   "name": "Glück-Route (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1934,
+   "erstbegeher": "F. Glück mit B., G. und M. Rezzara im Jahr 1934 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "7- (summitpost), 8 Stunden, hart, Crux sehr schwer, kaum Haken",
+   "grad_uiaa": "Fels 7 (7-)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Ostwand (vom Sellajoch über die Forcella Rodela und einen Grasrücken, rund 1 Stunde)",
+     "lat": 46.5111,
+     "lon": 11.7367,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Ostwand",
+     "lat": 46.511,
+     "lon": 11.73584,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crux, sehr schwer",
+     "lat": 46.51088,
+     "lon": 11.7348,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Ostwand",
+     "lat": 46.51077,
+     "lon": 11.73385,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Ostwand",
+     "von_z": 2700,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Mittlere Ostwand mit der Crux, sehr schwer, kaum Haken",
+     "von_z": 2820,
+     "bis_z": 2960,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    },
+    {
+     "name": "Obere Ostwand und Gipfelaufbau",
+     "von_z": 2960,
+     "bis_z": 3114,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151852"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151852"
+   ],
+   "offen": "Nur Grad, Zeit, Jahr und Erstbegeher sind belegt, die Quelle nennt weder Länge noch Verlauf, die Linie und die Wandhöhe sind geschätzt (Wandfuß aus dem Höhenraster). Die Seite nennt nur eine Quelle. Der Grad 7- ist der heutige Grad der Quelle, 1934 wurde mit Haken gestiegen, die Seite nennt kaum Haken in der Route. Haken 2 ist geschätzt",
+   "gesucht": [
+    "Grohmannspitze Ostwand Glück 1934 Rezzara Via Glück Punta Grohmann parete est",
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Grohmannspitze Südwand Dimai Eötvös Erstbegehung 1892 Schwierigkeit Verlauf",
+    "Grohmannspitze Harrer Wallenfels 1936 Südwand direkte Route Seillängen Grad",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151852",
+    "Treffer https://www.summitpost.org/show/mountain_link.pl/mountain_id/2223"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_GROHMANNSPITZE_1891_SOUTH_FACE_ATTEMPT",
+   "name": "Versuch an der Südwand 1891 (Immink, Dimai, Zechini)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1891,
+   "erstbegeher": "Jeanne Immink mit Antonio Dimai und Zechini im Jahr 1891 (austria-forum)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "Fels 4 (geschätzt, die Menschenfalle war der Grund des Scheiterns)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Südwand",
+     "lat": 46.5075,
+     "lon": 11.7345,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand (Versuch an der Südwand 1891)",
+     "lat": 46.50814,
+     "lon": 11.73428,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Menschenfalle, kleines Becken",
+     "lat": 46.50885,
+     "lon": 11.73401,
+     "z": 2830,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand der Südwand",
+     "von_z": 2620,
+     "bis_z": 2720,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+    },
+    {
+     "name": "Wand bis zur Menschenfalle",
+     "von_z": 2720,
+     "bis_z": 2830,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+   ],
+   "offen": "Nur der Name ist belegt. Der Versuch scheiterte an der Südwand, der Abschnitt Menschenfalle erwies sich laut austria-forum als unbezwingbar. Wie weit sie kamen, nennt die Quelle nicht, der letzte Wegpunkt (2830 m) ist geschätzt. Kein Gipfel erreicht",
+   "gesucht": [
+    "Grohmannspitze Südwand Dimai Eötvös Erstbegehung 1892 Schwierigkeit Verlauf",
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Abruf https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "Treffer https://summitpost.org/south-face-dimai/158774",
+    "Treffer https://www.bergsteigen.com/touren/klettern/dimaieoetvoes-grohmannspitze-suedwand/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROHMANNSPITZE_ERSTBESTEIGUNG_1880",
+   "name": "Westwand von der Forcella Grohmann (Erstbesteigung 1880)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1880,
+   "erstbegeher": "Michel (Michael) Innerkofler allein im August 1880 (planetmountain, austria-forum, bergwelten). Er war vorher auf der Nachbarspitze Sass da Mesdì gelandet, kehrte nach einigen Tagen über einen Canalone zur Forcella Grohmann zurück und ging über die Westwand zum richtigen Gipfel (planetmountain)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "Fels 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Canalone auf der Westseite",
+     "lat": 46.5112,
+     "lon": 11.7265,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canalone zur Forcella Grohmann",
+     "lat": 46.5109,
+     "lon": 11.729,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Grohmann",
+     "lat": 46.5107,
+     "lon": 11.7311,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand",
+     "lat": 46.5107,
+     "lon": 11.732,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Canalone zur Forcella Grohmann",
+     "von_z": 2650,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+    },
+    {
+     "name": "Westwand vom Sattel zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3114,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html",
+    "https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "https://www.bergwelten.com/a/bergportrait-grohmannspitze-3-126-m"
+   ],
+   "offen": "Nur der Name der Linie und die Richtung (Canalone zur Forcella Grohmann, dann Westwand) sind belegt. Welcher Canalone und wie schwer, nennt keine Quelle. Der Wandfuß (2650 m) und die Höhe der Forcella sind geschätzt. Alleingang (Rang 5). Das Datum im August nennt keine Quelle",
+   "gesucht": [
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Grohmannspitze Ostwand Glück 1934 Rezzara Via Glück Punta Grohmann parete est",
+    "Treffer https://austria-forum.org/af/AustriaWiki/Grohmannspitze",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html",
+    "Treffer https://www.bergwelten.com/a/bergportrait-grohmannspitze-3-126-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROHMANNSPITZE_NORDOSTROUTE_1881",
+   "name": "Nordostroute mit Leiter (Grünwald und Lendenfeld 1881)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1881,
+   "erstbegeher": "Ludwig Grünwald und Robert von Lendenfeld mit den Führern Michele Bettega und Santo Siorpaes im Jahr 1881 (planetmountain). Luigi Bernard hatte sie vorher mehrfach versucht. Georg Winkler stieg am 19. September 1887 allein über diese Leiterroute auf (planetmountain)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "Fels 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg mit der Holzleiter (Nordostroute)",
+     "lat": 46.5122,
+     "lon": 11.7342,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 46.5114,
+     "lon": 11.7334,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grohmannspitze",
+     "lat": 46.51068,
+     "lon": 11.73312,
+     "z": 3114,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg mit der Leiter und Nordostgrat",
+     "von_z": 2790,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+    },
+    {
+     "name": "Obere Nordostflanke zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3114,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html",
+    "https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+   ],
+   "offen": "Nur der Name der Route, die Erstbegeher und die Holzleiter am Einstieg sind belegt, der Verlauf ist nicht beschrieben. Ob diese Route in die heutige Normalroute (Ost- und Nordostgrat über den Enzesperger-Kamin) übergegangen ist, nennt keine Quelle. Der Einstieg (2790 m) und der Grat sind geschätzt. Rang 3, weil für den Einstieg eine Leiter nötig war (nicht belegt, dass sie stehen blieb)",
+   "gesucht": [
+    "Grohmannspitze Dibona Route Harrer Lorenz Glück Südwand Erstbegehung Grad",
+    "Grohmannspitze Ostwand Glück 1934 Rezzara Via Glück Punta Grohmann parete est",
+    "Abruf https://www.planetmountain.com/it/notizie/alpinismo/punta-grohmann-sassolungo-dolomiti.html",
+    "Treffer https://austria-forum.org/af/AustriaWiki/Grohmannspitze"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}

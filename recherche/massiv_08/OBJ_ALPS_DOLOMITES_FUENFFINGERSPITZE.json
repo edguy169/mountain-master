@@ -77,12 +77,12 @@
    "name": "Fünffingerscharte (Süden, zwischen Fünffingerspitze und Grohmannspitze)",
    "lat": 46.512,
    "lon": 11.7352,
-   "z": 2800,
-   "genau": "geschätzt",
+   "z": 2780,
+   "genau": "belegt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.summitpost.org/view_object.php?object_id=151850",
-   "bemerkung": "Höhe nur geschätzt, keine Quelle nennt sie"
+   "quelle": "https://bypass.bergsteigen.com/fileadmin/userdaten/import/topos/1115_Topo_b2fc82c3-359a-4d6e-918b-db32f47922fc_dimai_eoetvoes.pdf",
+   "bemerkung": "Höhe ca. 2780 m nach der Topo-Beschreibung von bergsteigen.com (Dimai-Eötvös, Abstieg zur Fünffingerscharte), Lage zwischen Fünffingerspitze und Grohmannspitze geschätzt"
   },
   {
    "art": "ort",
@@ -98,7 +98,7 @@
   }
  ],
  "bemerkung_orte": "Die Fünffingerspitze besteht aus fünf schmalen Türmen, die schmaler als ein Rasterfeld des Höhenmodells sind. Das Raster zeigt am Mittelfinger nur 2753 m statt 2996 m, deshalb sind alle Höhen aus den Quellen genommen und die Lagen zwischen Hütte und Gipfel geschätzt. Höhen der Finger nach summitpost (Mittelfinger 2996, Zeigefinger 2980, Daumen 2953), bergsteigen.com nennt auch 2953 m für den Daumen und 2998 m für den Gipfel. Toni-Demetz-Hütte 2685 m (planetmountain, hoehenrausch.de, bergwelten), die Langkofelhütte (Rifugio Vicenza) liegt auf 2253 bis 2256 m und ist nicht als Ort aufgenommen, weil keine Lage vorlag.",
- "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Topos von bergsteigen.com (Daumenkante) sind Bilder, die Seillängen mit Graden waren nicht lesbar. Wikipedia zum Berg war nicht auffindbar. Der Beitrag von Norman-Neruda im Alpine Journal 1892 und sein Aufsatz im Alpenvereinsjahrbuch 1895 sind nicht gelesen, sie würden den Verlauf der Erstbesteigung 1890 und des Normalwegs 1891 klären. Die Via Amerigo (Nordseite des Daumens, Grad 5) ist ohne Jahr nicht aufgenommen, ebenso der Klettersteig Furcela de Saslonch (Fels bis Stufe C). Höhen der Daumenscharte und der Fünffingerscharte sind nur geschätzt.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Topos von bergsteigen.com (Daumenkante) sind Bilder, die Seillängen mit Graden waren nicht lesbar. Wikipedia zum Berg war nicht auffindbar. Der Beitrag von Norman-Neruda im Alpine Journal 1892 und sein Aufsatz im Alpenvereinsjahrbuch 1895 sind nicht gelesen, sie würden den Verlauf der Erstbesteigung 1890 und des Normalwegs 1891 klären. Die Via Amerigo (Nordseite des Daumens, Grad 5) ist ohne Jahr nicht aufgenommen, ebenso der Klettersteig Furcela de Saslonch (Fels bis Stufe C). Die Höhe der Daumenscharte ist nur geschätzt.",
  "routen": [
   {
    "id": "ROUTE_FUENFFINGERSPITZE_NORMAL_ROUTE",
@@ -1071,29 +1071,29 @@
    "wegpunkte": [
     {
      "name": "Fünffingerscharte, Beginn der Südwestkante",
-     "lat": 46.5122,
-     "lon": 11.7353,
-     "z": 2800,
+     "lat": 46.512,
+     "lon": 11.7352,
+     "z": 2780,
      "genau": "geschätzt"
     },
     {
      "name": "Untere Kante",
-     "lat": 46.51256,
-     "lon": 11.73594,
+     "lat": 46.51253,
+     "lon": 11.73605,
      "z": 2850,
      "genau": "geschätzt"
     },
     {
      "name": "Mitte der Kante",
-     "lat": 46.513,
-     "lon": 11.73671,
+     "lat": 46.51298,
+     "lon": 11.73678,
      "z": 2910,
      "genau": "geschätzt"
     },
     {
      "name": "Obere Kante",
-     "lat": 46.51337,
-     "lon": 11.73736,
+     "lat": 46.51336,
+     "lon": 11.73738,
      "z": 2960,
      "genau": "geschätzt"
     },
@@ -1108,7 +1108,7 @@
    "abschnitte": [
     {
      "name": "Untere Kante über der Fünffingerscharte",
-     "von_z": 2800,
+     "von_z": 2780,
      "bis_z": 2880,
      "baustein": "Felsgrat",
      "fels": 4,
@@ -1160,7 +1160,7 @@
     "https://www.summitpost.org/view_object.php?object_id=151850",
     "https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
    ],
-   "offen": "Nur Grad, Zeit und Erstbegeher sind belegt. Der Verlauf der Kante ist nirgends beschrieben, die Wegpunkte sind aus Fünffingerscharte und Gipfel geschätzt. Die Höhe der Fünffingerscharte ist nur geschätzt. Summitpost nennt als Ziel den Hauptgipfel nicht ausdrücklich, hier ist der Mittelfinger angenommen. Der Name der Seite zum Gipfel nennt auch die Abstiege der Überschreitung als vierten Grad",
+   "offen": "Nur Grad, Zeit und Erstbegeher sind belegt. Der Verlauf der Kante ist nirgends beschrieben, die Wegpunkte sind aus Fünffingerscharte und Gipfel geschätzt. Die Höhe der Fünffingerscharte (2780 m) nennt die Topo-Beschreibung von bergsteigen.com zur Grohmannspitze. Summitpost nennt als Ziel den Hauptgipfel nicht ausdrücklich, hier ist der Mittelfinger angenommen. Der Name der Seite zum Gipfel nennt auch die Abstiege der Überschreitung als vierten Grad",
    "gesucht": [
     "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
     "Fünffingerspitze Wikipedia Langkofelgruppe Erstbesteigung 1890 Schlerndolomit Daumen Zeigefinger Mittelfinger",
