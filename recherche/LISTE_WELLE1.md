@@ -227,7 +227,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Tofana di Rozes (3225 m), 9, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TOFANA_DI_ROZES.json`
 - [x] Torre Trieste (2458 m), 9, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TORRE_TRIESTE.json`
 - [x] Monte Pelmo (3168 m), 5, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MONTE_PELMO.json`
-- [ ] Tofana di Mezzo (3244 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TOFANA_DI_MEZZO.json`
+- [x] Tofana di Mezzo (3244 m), 4, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_TOFANA_DI_MEZZO.json`
 - [ ] Cima Scotoni (2874 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMA_SCOTONI.json`
 - [ ] Sorapiss (3205 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_SORAPISS.json`
 - [ ] Monte Cristallo (3221 m), 1, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_MONTE_CRISTALLO.json`
