@@ -1,0 +1,583 @@
+{
+ "ziel": "NEU|Mont Blanc|Aiguilles du Diable, Corne du Diable",
+ "name": "Aiguilles du Diable, Corne du Diable",
+ "hoehe": 4064,
+ "lat": 45.85434,
+ "lon": 6.89334,
+ "gestein": [
+  {
+   "was": "Aiguilles du Diable, Nadeln und Scharten",
+   "gestein": "Granit, ausgezeichneter Granitfels",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/diable-aiguilles-du/151855"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Corne du Diable",
+   "lat": 45.85434,
+   "lon": 6.89334,
+   "z": 4064,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Aiguilles_du_Diable"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Torino (neue Hütte)",
+   "lat": 45.84514,
+   "lon": 6.93378,
+   "z": 3382,
+   "genau": "belegt",
+   "baujahr": 1952,
+   "lager": 160,
+   "quelle": "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Diable",
+   "lat": 45.8532,
+   "lon": 6.896,
+   "z": 3961,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.chamex.com/?p=3419"
+  },
+  {
+   "art": "scharte",
+   "name": "Brèche Chaubert",
+   "lat": 45.85437,
+   "lon": 6.8932,
+   "z": 4047,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/diable-aiguilles-du/151855"
+  }
+ ],
+ "bemerkung_orte": "Refuge Torino (3382 m, neue Hütte) ist der Ausgangspunkt auf der Südostseite. Die Cosmiques-Hütte (3618 m nach SummitPost) ist der Ausgangspunkt der Gegenrichtung über den Mont Blanc du Tacul, ihre Lage ist nicht gelesen und nicht eingetragen. Col du Diable (3961 m nach Chamex) und die Scharten haben keine gelesenen Koordinaten, ihre Lage ist geschätzt.",
+ "bemerkung_fehlend": "Nicht eingetragen sind die Zustiegsroute von der Cosmiques-Hütte über den Mont Blanc du Tacul, die Winterüberschreitung (1938, Stagni, Lambert und Gallay) und die Isolée als eigener Gipfel (5c nach Rockfax, 4114 m, nicht Teil dieser Liste). Linien der Erstbesteigungen von 1923 bis 1926 wurden nicht gelesen. Grade nach UIAA sind in den Quellen nicht genannt, sie sind aus den französischen Graden abgeleitet.",
+ "routen": [
+  {
+   "id": "MM_NEU_AIGUILLES_DU_DIABLE_CORNE_DU_DIABLE_UEBERSCHREITUNG_VOM_COL_DU_DIABLE",
+   "name": "Überschreitung vom Col du Diable bis Corne du Diable (Arête du Diable)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1928,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Armand Charlet mit G. Cachat, Miriam O'Brien und Robert L. M. Underhill am 4. August 1928 (Erstüberschreitung, SummitPost, Wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Die Corne ist nach Rockfax und Gulliver optional, Rockfax schreibt Grad 3 für den Westgrat, Gulliver 15 m 5a am Nordgrat, Chamex 4a",
+   "grad_uiaa": "Fels III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Glacier du Géant westlich des Col des Flambeaux",
+     "lat": 45.8446,
+     "lon": 6.9235,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Combe Maudite, Gletscher",
+     "lat": 45.851,
+     "lon": 6.903,
+     "z": 3351,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs zum Col du Diable",
+     "lat": 45.8522,
+     "lon": 6.9005,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Diable",
+     "lat": 45.8532,
+     "lon": 6.896,
+     "z": 3961,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Chaubert",
+     "lat": 45.85437,
+     "lon": 6.8932,
+     "z": 4047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Corne du Diable",
+     "lat": 45.85434,
+     "lon": 6.89334,
+     "z": 4064,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Torino-Hütte über den Col des Flambeaux (3407 m) und den Glacier du Géant nach Westen hinab, unter Aiguille de Toule und Nordwand der Tour Ronde zur Combe Maudite, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2226"
+    },
+    {
+     "name": "Durch die Combe Maudite (Cirque Maudit) zum Fuß des großen Couloirs, Neigung geschätzt",
+     "von_z": 3230,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/"
+    },
+    {
+     "name": "Großes Couloir von links nach rechts hinauf zum Col du Diable, rund 45 Grad nach Rockfax, bei Rigelung und guter Schneelage unproblematisch, ein trockener Quergang",
+     "von_z": 3440,
+     "bis_z": 3961,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    },
+    {
+     "name": "Vom Col du Diable über den Grat (kurzes Reiten über eine verschneite Schneide) und westseitig um die Corne du Diable herum zur Brèche Chaubert, leichtes Klettergelände, Neigung geschätzt",
+     "von_z": 3961,
+     "bis_z": 4047,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    },
+    {
+     "name": "Westgrat der Corne, Grad 3, rund 17 Höhenmeter, danach 30 m Abseilen zurück zur Brèche (Rockfax), Gulliver nennt den Nordgrat mit 15 m 5a",
+     "von_z": 4047,
+     "bis_z": 4064,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/diable-aiguilles-du/151855",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2226",
+    "https://en.wikipedia.org/wiki/Aiguilles_du_Diable",
+    "https://www.ukclimbing.com/logbook/c.php?i=238115",
+    "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/",
+    "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/2024/07/19/307859/",
+    "https://www.chamex.com/?p=3419",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43 1931 231-245 O'Brien Mt Blanc Oberland.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20109-113%20Damesme%20GHM.pdf",
+    "https://climberkyle.com/2022/07/11/arete-du-diable-5c/",
+    "https://en.wikipedia.com/wiki/Armand_Charlet",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/"
+   ],
+   "gesucht": [
+    "Aiguilles du Diable traverse Pointe Chaubert Médiane Carmen Corne du Diable first ascent",
+    "Aiguilles du Diable Mont Blanc du Tacul traversata Rifugio Torino Pointe Carmen 4109",
+    "Pointe Carmen 1923 Bregeault Chevalier Lépiney première Aiguilles du Diable arête cotation"
+   ],
+   "offen": "Die Höhen der vier Nadeln (Carmen 4109, Médiane 4097, Chaubert 4074, Corne 4064) und der Scharten (Brèche Chaubert 4047, Brèche Médiane 4017) stehen bei Wikipedia und SummitPost, der Col du Diable mit 3961 m bei Chamex. Chamex nennt die Corne mit 4046 m. Die Koordinaten der Gipfel stammen aus der Massivliste, die Lage der Scharten und des Col du Diable ist geschätzt, das Höhengitter liest an den Nadeln rund 170 bis 200 m zu tief. Der Zustieg ist nach SummitPost und Rockfax von der Torino-Hütte über den Col des Flambeaux (3407 m) und die Combe Maudite in das große Couloir, die Höhen von 3230 m und 3351 m dazwischen sind geschätzt (3230 m nach dem SummitPost-Text zur Tour Ronde, das Höhengitter liest dort 3196 m). Der Zustieg geht erst runter, deshalb läuft die Höhe nicht nur aufwärts. Zeiten laut Gulliver: von der Hütte 3 Uhr bis Col du Diable 6 bis 7 Uhr. Die Überschreitung ist D+ (SummitPost, Gulliver), IV nach Rockfax, 600 m, 6 bis 9 Stunden, Wikipedia nennt V+. Die Gipfelerstbesteigungen waren früher (Carmen 1923 durch Brégault, Chevalier und de Lépiney, Chaubert und Corne 1. September 1925, Médiane 27. Juli 1926 nach SummitPost, bei Wikipedia ist für die übrigen Nadeln nur 1925 genannt), ihre Linien sind nicht gelesen. Henriot scheiterte 1920 bis 1922 bei drei Versuchen über die Brèche Chaubert, die späteren Gruppen wählten einen anderen Zugang (AJ 1931). Hier ist deshalb die Überschreitungslinie von 1928 eingetragen, die heute üblich ist. Granitfels ist nach SummitPost ausgezeichnet."
+  },
+  {
+   "id": "MM_NEU_AIGUILLES_DU_DIABLE_CORNE_DU_DIABLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Überschreitung vom Col du Diable",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1928,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "siehe Überschreitung",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Die Corne ist nach Rockfax und Gulliver optional, Rockfax schreibt Grad 3 für den Westgrat, Gulliver 15 m 5a am Nordgrat, Chamex 4a",
+   "grad_uiaa": "Fels III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Glacier du Géant westlich des Col des Flambeaux",
+     "lat": 45.8446,
+     "lon": 6.9235,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Combe Maudite, Gletscher",
+     "lat": 45.851,
+     "lon": 6.903,
+     "z": 3351,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs zum Col du Diable",
+     "lat": 45.8522,
+     "lon": 6.9005,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Diable",
+     "lat": 45.8532,
+     "lon": 6.896,
+     "z": 3961,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Chaubert",
+     "lat": 45.85437,
+     "lon": 6.8932,
+     "z": 4047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Corne du Diable",
+     "lat": 45.85434,
+     "lon": 6.89334,
+     "z": 4064,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Torino-Hütte über den Col des Flambeaux (3407 m) und den Glacier du Géant nach Westen hinab, unter Aiguille de Toule und Nordwand der Tour Ronde zur Combe Maudite, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2226"
+    },
+    {
+     "name": "Durch die Combe Maudite (Cirque Maudit) zum Fuß des großen Couloirs, Neigung geschätzt",
+     "von_z": 3230,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/"
+    },
+    {
+     "name": "Großes Couloir von links nach rechts hinauf zum Col du Diable, rund 45 Grad nach Rockfax, bei Rigelung und guter Schneelage unproblematisch, ein trockener Quergang",
+     "von_z": 3440,
+     "bis_z": 3961,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    },
+    {
+     "name": "Vom Col du Diable über den Grat (kurzes Reiten über eine verschneite Schneide) und westseitig um die Corne du Diable herum zur Brèche Chaubert, leichtes Klettergelände, Neigung geschätzt",
+     "von_z": 3961,
+     "bis_z": 4047,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    },
+    {
+     "name": "Westgrat der Corne, Grad 3, rund 17 Höhenmeter, danach 30 m Abseilen zurück zur Brèche (Rockfax), Gulliver nennt den Nordgrat mit 15 m 5a",
+     "von_z": 4047,
+     "bis_z": 4064,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/diable-aiguilles-du/151855",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2226",
+    "https://en.wikipedia.org/wiki/Aiguilles_du_Diable",
+    "https://www.ukclimbing.com/logbook/c.php?i=238115",
+    "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/",
+    "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/2024/07/19/307859/",
+    "https://www.chamex.com/?p=3419",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43 1931 231-245 O'Brien Mt Blanc Oberland.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20109-113%20Damesme%20GHM.pdf",
+    "https://climberkyle.com/2022/07/11/arete-du-diable-5c/",
+    "https://en.wikipedia.com/wiki/Armand_Charlet",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/"
+   ],
+   "gesucht": [
+    "Aiguilles du Diable traverse Pointe Chaubert Médiane Carmen Corne du Diable first ascent",
+    "Aiguilles du Diable Mont Blanc du Tacul traversata Rifugio Torino Pointe Carmen 4109",
+    "Pointe Carmen 1923 Bregeault Chevalier Lépiney première Aiguilles du Diable arête cotation"
+   ],
+   "offen": "Die Höhen der vier Nadeln (Carmen 4109, Médiane 4097, Chaubert 4074, Corne 4064) und der Scharten (Brèche Chaubert 4047, Brèche Médiane 4017) stehen bei Wikipedia und SummitPost, der Col du Diable mit 3961 m bei Chamex. Chamex nennt die Corne mit 4046 m. Die Koordinaten der Gipfel stammen aus der Massivliste, die Lage der Scharten und des Col du Diable ist geschätzt, das Höhengitter liest an den Nadeln rund 170 bis 200 m zu tief. Der Zustieg ist nach SummitPost und Rockfax von der Torino-Hütte über den Col des Flambeaux (3407 m) und die Combe Maudite in das große Couloir, die Höhen von 3230 m und 3351 m dazwischen sind geschätzt (3230 m nach dem SummitPost-Text zur Tour Ronde, das Höhengitter liest dort 3196 m). Der Zustieg geht erst runter, deshalb läuft die Höhe nicht nur aufwärts. Zeiten laut Gulliver: von der Hütte 3 Uhr bis Col du Diable 6 bis 7 Uhr. Die Überschreitung ist D+ (SummitPost, Gulliver), IV nach Rockfax, 600 m, 6 bis 9 Stunden, Wikipedia nennt V+. Die Gipfelerstbesteigungen waren früher (Carmen 1923 durch Brégault, Chevalier und de Lépiney, Chaubert und Corne 1. September 1925, Médiane 27. Juli 1926 nach SummitPost, bei Wikipedia ist für die übrigen Nadeln nur 1925 genannt), ihre Linien sind nicht gelesen. Henriot scheiterte 1920 bis 1922 bei drei Versuchen über die Brèche Chaubert, die späteren Gruppen wählten einen anderen Zugang (AJ 1931). Hier ist deshalb die Überschreitungslinie von 1928 eingetragen, die heute üblich ist. Granitfels ist nach SummitPost ausgezeichnet.",
+   "gleich_wie": "MM_NEU_AIGUILLES_DU_DIABLE_CORNE_DU_DIABLE_UEBERSCHREITUNG_VOM_COL_DU_DIABLE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLES_DU_DIABLE_CORNE_DU_DIABLE_ABSTIEG",
+   "name": "Abstieg: Abseilen und Abklettern über die Aufstiegslinie zum Col du Diable und zur Torino-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Überschreitung",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Die Corne ist nach Rockfax und Gulliver optional, Rockfax schreibt Grad 3 für den Westgrat, Gulliver 15 m 5a am Nordgrat, Chamex 4a",
+   "grad_uiaa": "Fels III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Glacier du Géant westlich des Col des Flambeaux",
+     "lat": 45.8446,
+     "lon": 6.9235,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Combe Maudite, Gletscher",
+     "lat": 45.851,
+     "lon": 6.903,
+     "z": 3351,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs zum Col du Diable",
+     "lat": 45.8522,
+     "lon": 6.9005,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Diable",
+     "lat": 45.8532,
+     "lon": 6.896,
+     "z": 3961,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Chaubert",
+     "lat": 45.85437,
+     "lon": 6.8932,
+     "z": 4047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Corne du Diable",
+     "lat": 45.85434,
+     "lon": 6.89334,
+     "z": 4064,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Torino-Hütte über den Col des Flambeaux (3407 m) und den Glacier du Géant nach Westen hinab, unter Aiguille de Toule und Nordwand der Tour Ronde zur Combe Maudite, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2226"
+    },
+    {
+     "name": "Durch die Combe Maudite (Cirque Maudit) zum Fuß des großen Couloirs, Neigung geschätzt",
+     "von_z": 3230,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/"
+    },
+    {
+     "name": "Großes Couloir von links nach rechts hinauf zum Col du Diable, rund 45 Grad nach Rockfax, bei Rigelung und guter Schneelage unproblematisch, ein trockener Quergang",
+     "von_z": 3440,
+     "bis_z": 3961,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    },
+    {
+     "name": "Vom Col du Diable über den Grat (kurzes Reiten über eine verschneite Schneide) und westseitig um die Corne du Diable herum zur Brèche Chaubert, leichtes Klettergelände, Neigung geschätzt",
+     "von_z": 3961,
+     "bis_z": 4047,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    },
+    {
+     "name": "Westgrat der Corne, Grad 3, rund 17 Höhenmeter, danach 30 m Abseilen zurück zur Brèche (Rockfax), Gulliver nennt den Nordgrat mit 15 m 5a",
+     "von_z": 4047,
+     "bis_z": 4064,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=238115"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/diable-aiguilles-du/151855",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2226",
+    "https://en.wikipedia.org/wiki/Aiguilles_du_Diable",
+    "https://www.ukclimbing.com/logbook/c.php?i=238115",
+    "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/",
+    "https://www.gulliver.it/itinerari/tacul-mont-blanc-du-traversata-aiguille-du-diable/2024/07/19/307859/",
+    "https://www.chamex.com/?p=3419",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43 1931 231-245 O'Brien Mt Blanc Oberland.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20109-113%20Damesme%20GHM.pdf",
+    "https://climberkyle.com/2022/07/11/arete-du-diable-5c/",
+    "https://en.wikipedia.com/wiki/Armand_Charlet",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/"
+   ],
+   "gesucht": [
+    "Aiguilles du Diable traverse Pointe Chaubert Médiane Carmen Corne du Diable first ascent",
+    "Aiguilles du Diable Mont Blanc du Tacul traversata Rifugio Torino Pointe Carmen 4109",
+    "Pointe Carmen 1923 Bregeault Chevalier Lépiney première Aiguilles du Diable arête cotation"
+   ],
+   "offen": "Der Abstieg folgt der Aufstiegslinie rückwärts mit den Abseilstellen, einen anderen Abstieg nennen die Quellen für eine einzelne Nadel nicht. Die Aufstiegslinie ist als Platzhalter übernommen, der Zustieg geht erst runter und die Höhen laufen rückwärts. Nach Rockfax und Gulliver ist die Überschreitung insgesamt am Mont Blanc du Tacul zu beenden, was für diese Nadel nicht gilt.",
+   "gleich_wie": "MM_NEU_AIGUILLES_DU_DIABLE_CORNE_DU_DIABLE_UEBERSCHREITUNG_VOM_COL_DU_DIABLE"
+  }
+ ]
+}
