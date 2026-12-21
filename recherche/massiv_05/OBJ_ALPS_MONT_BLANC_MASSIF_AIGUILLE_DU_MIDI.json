@@ -1,0 +1,2020 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI",
+ "name": "Aiguille du Midi",
+ "hoehe": 3842,
+ "lat": 45.87889,
+ "lon": 6.8875,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/route/156130/south-face-rebuffat.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille du Midi",
+   "lat": 45.87889,
+   "lon": 6.8875,
+   "z": 3842,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "gipfel",
+   "name": "Aiguille du Plan",
+   "lat": 45.89167,
+   "lon": 6.90722,
+   "z": 3673,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Plan",
+   "lat": 45.88347,
+   "lon": 6.89903,
+   "z": 3475,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/midi-plan/156106"
+  },
+  {
+   "art": "scharte",
+   "name": "Col supérieur du Plan",
+   "lat": 45.88708,
+   "lon": 6.90486,
+   "z": 3535,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/midi-plan/156106"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge des Cosmiques",
+   "lat": 45.87847,
+   "lon": 6.89264,
+   "z": 3613,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_COSMIQUES",
+   "quelle": "daten/lager_und_huetten.json"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.842 m aus daten/massivliste.json. Die Koordinaten der Massivliste (45,87889 N, 6,8875 E) liegen im 30-m-Höhengitter bei 3.689 m, rund 150 m unter dem Gipfel, das Gitter schleift den Gipfelbau stark ab (Gittermaximum rund 3.695 m bei 45,87949 N, 6,8891 E), der Gipfel wurde auf der Massivlistenkoordinate belassen. Col du Plan 3.475 m und Col supérieur du Plan 3.535 m aus SummitPost, Punkt 3.626 aus SummitPost, die Lage ist aus dem Gitter genommen (Gitter 3.462 m, 3.529 m und 3.616 m). Aiguille du Plan 3.673 m aus der Massivliste, das Gitter liegt dort bei 3.590 m. Refuge des Cosmiques 3.613 m aus daten/lager_und_huetten.json, Gitter 3.600 m. Der Rognon du Plan hat keine Höhenangabe in den Quellen, 3.620 m ist geschätzt. Die Wandfüße der Nordwand (Linie ab 2.635 m, Gitter bei 45,88792 N, 6,885 E) und der Südwand (3.506 m, 45,87764 N, 6,88514 E) und alle Zwischenpunkte liegen auf Linien zum Gipfel, das Gitter glättet die Wände, die Zwischenpunkte weichen daher teils um mehrere hundert Meter vom Gitter ab (nur Hinweis).",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Erstbegeher, Verlauf, Grad und Länge von Eugster Direct (1964, nur eine Rockfax-Zeile Eugster Diagonal ohne Jahr), Le Fil à Plomb (1985), Kali-Fragili (1988), Traces de Serpent (1990), Le Fou de l’Aiguille (1986), Mary Poppins (1993), Cordier-Jouty (1969), Éperon de l’EMHM (1966), Éperon Boniface-Nominé (1974) und Horace B (1988), keine gelesene Seite führt sie, Camptocamp und Mont Blanc Lines waren nicht abrufbar. Die Erstbegeher der Midi-Plan-Überschreitung sind nicht genannt. Das Alpine Journal 1975 erwähnt für März 1974 die erste Winterbegehung eines Nativité-Sporns der Nordwand durch Chère und Monaci, sie ist keiner Route sicher zugeordnet. Jahre aus daten/routen.json weichen bei Frendo (1930 gegen 1941) und Mallory-Porter (1935 gegen 1919) von den Quellen ab, Digital Crack liegt am Cosmiques-Grat und nicht an einer Südwand. Nicht aufgenommen wurden Kohlmann (Südwand, 1960, TD+, 6c), La Dame du Lac (1982, 220 m), Éperon des Cosmiques (Rébuffat-Pierre, 1956) und die Arête des Cosmiques wegen fehlender Länge, zu kurzer Länge oder weil sie kein Wandweg ist. Die Verteilung der Schwierigkeiten auf die Abschnitte ist bei allen Routen geschätzt, die Quellen nennen nur die Höchstwerte.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_MIDI_PLAN_TRAVERSE",
+   "name": "Midi-Plan-Überschreitung (Gipfel Aiguille du Midi zur Aiguille du Plan)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD/PD+ (SummitPost), III (Rockfax), AD, 5a (thecrag)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Bergstation Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3.626",
+     "lat": 45.88097,
+     "lon": 6.89097,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Plan",
+     "lat": 45.88347,
+     "lon": 6.89903,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rognon du Plan (Höhe geschätzt)",
+     "lat": 45.8855,
+     "lon": 6.903,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col supérieur du Plan",
+     "lat": 45.88708,
+     "lon": 6.90486,
+     "z": 3535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Plan",
+     "lat": 45.89167,
+     "lon": 6.90722,
+     "z": 3673,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneegrat von der Bergstation runter bis Punkt 3.626",
+     "von_z": 3842,
+     "bis_z": 3626,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/midi-plan/156106"
+    },
+    {
+     "name": "Grat mit Felsstufen und steiler Abstieg auf dem Schneehang zum Col du Plan",
+     "von_z": 3626,
+     "bis_z": 3475,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/midi-plan/156106"
+    },
+    {
+     "name": "Nordseite des Grats, Schneecouloir und Felsgrat zum Rognon du Plan, bis IV",
+     "von_z": 3475,
+     "bis_z": 3620,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=35139"
+    },
+    {
+     "name": "Abseilen auf der Envers-Seite zum Col supérieur du Plan, dreimal etwa 30 m",
+     "von_z": 3620,
+     "bis_z": 3535,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=35139",
+     "abseilen": true,
+     "hoehe_m": 85
+    },
+    {
+     "name": "Schneegrat zum Fuß des Gipfelturms",
+     "von_z": 3535,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/midi-plan/156106"
+    },
+    {
+     "name": "Gipfelturm Nordseite, nach Rockfax bis 4b",
+     "von_z": 3600,
+     "bis_z": 3673,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=35139"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/midi-plan/156106",
+    "https://www.ukclimbing.com/logbook/c.php?i=35139",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://fatmap.com/routeid/45032"
+   ],
+   "gesucht": [
+    "Midi-Plan traverse ridge Aiguille du Midi to Aiguille du Plan description Col du Plan Plan 3673 route",
+    "Abruf https://summitpost.org/midi-plan/156106",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=35139"
+   ],
+   "offen": "Überschreitung vom Gipfel der Aiguille du Midi über den Ostgrat zur Aiguille du Plan 3.673 m (Massivliste), der Weg endet damit unter dem Hauptgipfel. SummitPost nennt PD/PD+ und einen halben Tag, Rockfax III, 200 m und 3 bis 5 Stunden, thecrag AD, 5a, 200 m. Der Weg geht zwischen Wegpunkten runter, über Punkt 3.626 und den steilen 40-Grad-Hang (Fatmap) zum Col du Plan 3.475 m, dann auf der Nordseite zum Rognon du Plan, abgeseilt wird nach Rockfax dreimal etwa 30 m zum Col supérieur du Plan 3.535 m, der Gipfelturm wird an der Nordseite bis 4b geklettert (SummitPost nennt dort nur leichtes Gehgelände). Erstbegeher und Jahr stehen in keiner Quelle, das Jahr 1963 stammt aus daten/routen.json. Die Höhe des Rognon du Plan (3.620 m) und die Verteilung der Schwierigkeiten sind geschätzt, die Abseillänge folgt aus den Höhen."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_FRENDO_SPUR",
+   "name": "Frendo-Pfeiler (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "jahr_genau": "belegt",
+   "erstbegeher": "E. Frendo und R. Rionda, 11. Juli 1941",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D, III, 4, 5c (Gatta), D+ (UKC)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Frendo-Pfeiler",
+     "lat": 45.88787,
+     "lon": 6.88501,
+     "z": 2642,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Frendo-Pfeiler",
+     "lat": 45.88338,
+     "lon": 6.88626,
+     "z": 3242,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Felsrippe",
+     "von_z": 2642,
+     "bis_z": 2900,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    },
+    {
+     "name": "Kurze Stelle im Grad 5c, genaue Lage nicht belegt",
+     "von_z": 2900,
+     "bis_z": 2960,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    },
+    {
+     "name": "Felsrippe bis zum Ende des Felsteils, rund 500 m Fels",
+     "von_z": 2960,
+     "bis_z": 3142,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    },
+    {
+     "name": "Schnee- und Eisgrat, Eis bis 70 Grad",
+     "von_z": 3142,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    },
+    {
+     "name": "Schneegrat zur Bergstation",
+     "von_z": 3600,
+     "bis_z": 3842,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.srichinmoyraces.org/node/4400",
+    "https://www.ukclimbing.com/logbook/c.php?i=42788",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/",
+    "https://www.ukclimbing.com/logbook/set.php?id=2824"
+   ],
+   "gesucht": [
+    "Aiguille du Midi north face routes Frendo Spur first ascent Mallory Cordier Jouty Éperon Jumeau Couloir Chéré Rébuffat Baquet south face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Erstbegehung am 11. Juli 1941 durch E. Frendo und R. Rionda (Srichinmoy, thecrag nennt 1941, eine andere thecrag-Liste 1944), die Vornamen stehen nicht in den Quellen. Erste Winterbegehung am 21. und 22. Januar 1964 durch Stagni und Wohlschlag (Srichinmoy). Gatta gibt D, III, 4, 5c, die erste Hälfte etwa 500 m Fels, oben ein Schnee- und Eisgrat, thecrag D, 1.200 m, die Liste mit Eis bis 70 Grad und einer kurzen Stelle im Grad 5, UKC D+, 4 und Rockfax III, 1.200 m. Das Jahr 1930 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1941 geführt. Die Verteilung der Schwierigkeiten auf die Abschnitte ist geschätzt, die Quellen nennen nur die Höchstwerte. Die Einstufung nach Rang ist geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_MALLORY_NORTH_FACE",
+   "name": "Mallory-Porter (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1919,
+   "jahr_genau": "belegt",
+   "erstbegeher": "George Leigh Mallory und H. E. L. Porter, 5. August 1919",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, III, 50 Grad (Gatta)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Mallory-Porter",
+     "lat": 45.8866,
+     "lon": 6.88537,
+     "z": 2812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Mallory-Porter",
+     "lat": 45.88274,
+     "lon": 6.88643,
+     "z": 3327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Firn- und Eishänge, in Zickzacklinien",
+     "von_z": 2812,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    },
+    {
+     "name": "Mittlere Hänge, Firn und Eis bis 60 Grad",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    },
+    {
+     "name": "Letzte 300 m unter der Seilbahnlinie zum Ostgrat",
+     "von_z": 3600,
+     "bis_z": 3842,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mallory-porter/757862",
+    "https://www.mountainproject.com/route/122158939/mallory-porter-rectified",
+    "https://www.ukclimbing.com/logbook/c.php?i=123660",
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi north face routes Frendo Spur first ascent Mallory Cordier Jouty Éperon Jumeau Couloir Chéré Rébuffat Baquet south face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/"
+   ],
+   "offen": "Erstbegehung am 5. August 1919 durch George Leigh Mallory und H. E. L. Porter (SummitPost, UKC, Gatta nennt 1919). Die heutige Linie ist die berichtigte Mallory-Porter mit Zwischenhängen (SummitPost). Gatta gibt AD+, III, 50 Grad und rund 1.000 m ab Plan de l'Aiguille, Mountain Project 1.030 m, thecrag AD, 1.100 m. Die Hänge sind meist 50 bis 60 Grad steiler Schnee, der Schluss führt unter der Seilbahnlinie auf den Ostgrat (Mountain Project, UKC). Das Jahr 1935 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1919 geführt. Die Verteilung der Schwierigkeiten ist geschätzt. Die Einstufung nach Rang ist geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_EUGSTER_DIRECT",
+   "name": "Eugster Direct (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Eugster Direct (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Eugster Direct (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Eugster Direct (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_midi-1985/eugster_diagonal-145858"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/aiguille_du_midi-1985/eugster_diagonal-145858",
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "gesucht": [
+    "Aiguille du Midi face nord éperon Boniface Nominé 1974 Éperon Jumeau Cordier Jouty Éperon EMHM Eugster Horace B",
+    "\"Éperon Boniface\" OR \"Boniface-Nominé\" OR \"Cordier-Jouty\" OR \"Eugster\" Aiguille du Midi face nord 1974 1969 1964 première",
+    "Abruf https://www.ukclimbing.com/logbook/crags/aiguille_du_midi-1985/eugster_diagonal-145858",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/"
+   ],
+   "offen": "Nur der Name ist belegt. Die Suche zeigt unter dem Namen Eugster Diagonal eine Rockfax-Beschreibung bei UKC, wie Mallory-Porter und dann ein langer Quergang nach links zum Fuß des Midi-Grats, ohne Jahr und Partei, die abgerufene Seite nennt sie nicht. Ob das diese Route ist, steht nirgends. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge, die Werte und die Lage sind geschätzt. Das Jahr 1964 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_LE_FIL_A_PLOMB",
+   "name": "Nordwand, Le Fil à Plomb (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Le Fil à Plomb (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Le Fil à Plomb (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Le Fil à Plomb (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi \"Digital Crack\" OR \"Fou de l'Aiguille\" OR \"Kali Fragili\" OR \"Traces de Serpent\" OR \"Fil à Plomb\" OR \"Mary Poppins\" OR \"Horace B\" voie face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1985 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_KALI_FRAGILI",
+   "name": "Nordwand, Kali-Fragili (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Kali-Fragili (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Kali-Fragili (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Kali-Fragili (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi \"Digital Crack\" OR \"Fou de l'Aiguille\" OR \"Kali Fragili\" OR \"Traces de Serpent\" OR \"Fil à Plomb\" OR \"Mary Poppins\" OR \"Horace B\" voie face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1988 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_TRACES_DE_SERPENT",
+   "name": "Nordwand, Traces de Serpent (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Traces de Serpent (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Traces de Serpent (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Traces de Serpent (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi \"Digital Crack\" OR \"Fou de l'Aiguille\" OR \"Kali Fragili\" OR \"Traces de Serpent\" OR \"Fil à Plomb\" OR \"Mary Poppins\" OR \"Horace B\" voie face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1990 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_DIGITAL_CRACK",
+   "name": "Digital Crack (Grand Gendarme, Cosmiques-Grat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Thierry Renault und Alain Ghersen, 1990",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a, heute 8a (Planetmountain)",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Bergstation Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß Digital Crack (Höhe geschätzt)",
+     "lat": 45.87878,
+     "lon": 6.88805,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Grand Gendarme (Höhe geschätzt)",
+     "lat": 45.87875,
+     "lon": 6.88812,
+     "z": 3830,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen vom Ende des Cosmiques-Grats, 40 m",
+     "von_z": 3842,
+     "bis_z": 3802,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/digital-crack-aiguille-du-midi-arete-des-cosmiques.html",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Grat zum Fuß des Gendarmen, rund 50 m",
+     "von_z": 3802,
+     "bis_z": 3790,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/digital-crack-aiguille-du-midi-arete-des-cosmiques.html"
+    },
+    {
+     "name": "Digital Crack, zwei Seillängen 6c und 8a",
+     "von_z": 3790,
+     "bis_z": 3830,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/digital-crack-aiguille-du-midi-arete-des-cosmiques.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/digital-crack-aiguille-du-midi-arete-des-cosmiques.html",
+    "https://climbing-history.org/climb/5776/digital-crack",
+    "https://climbingaway.fr/en/climbing-areas/aiguille-du-midi",
+    "https://gripped.com/?p=16448",
+    "https://www.planetmountain.com/en/news/alpinism/arthur-poindefert-climbs-digital-crack-plays-cello-on-mont-blanc-grand-gendarme-des-cosmiques.html"
+   ],
+   "gesucht": [
+    "Aiguille du Midi \"Digital Crack\" OR \"Fou de l'Aiguille\" OR \"Kali Fragili\" OR \"Traces de Serpent\" OR \"Fil à Plomb\" OR \"Mary Poppins\" OR \"Horace B\" voie face",
+    "Abruf https://planetmountain.com/en/routes/digital-crack-aiguille-du-midi-arete-des-cosmiques.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/arthur-poindefert-climbs-digital-crack-plays-cello-on-mont-blanc-grand-gendarme-des-cosmiques.html"
+   ],
+   "offen": "Frei geklettert 1990 durch Thierry Renault und Alain Ghersen (Planetmountain, climbing-history nennt 1990), damals 8a+ bewertet, heute 8a. Die Route liegt am Grand Gendarme des Cosmiques-Grats unter der Bergstation und nicht an einer Südwand, climbingaway nennt die Ostwand und eine Höhe über 3.800 m. Planetmountain nennt zwei Seillängen, 6c mit 10 m und 8a mit 30 m, zusammen 40 m, Gripped nennt 70 m. Zustieg ab der Terrasse über eine Leiter, 15 m auf dem Grat, 40 m abseilen und 50 m auf dem Grat zum Fuß (Planetmountain, es geht runter). Der Weg endet auf dem Gendarmen unter dem Gipfel. Die Höhe von Fuß und Ausstieg und die Zahl der Haken (8) sind geschätzt, die Quellen nennen sie nicht, 8a ist hier mit Wert 8 geführt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_LE_FOU_DE_LAIGUILLE",
+   "name": "Südwand, Le Fou de l’Aiguille (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südwand, Le Fou de l’Aiguille (nur vermutet)",
+     "lat": 45.87764,
+     "lon": 6.88514,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand, Le Fou de l’Aiguille (nur vermutet)",
+     "lat": 45.87818,
+     "lon": 6.88616,
+     "z": 3651,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwand, Le Fou de l’Aiguille (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3500,
+     "bis_z": 3802,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.gulliver.it/?p=909637"
+   ],
+   "gesucht": [
+    "Aiguille du Midi \"Digital Crack\" OR \"Fou de l'Aiguille\" OR \"Kali Fragili\" OR \"Traces de Serpent\" OR \"Fil à Plomb\" OR \"Mary Poppins\" OR \"Horace B\" voie face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1986 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_MARY_POPPINS",
+   "name": "Nordwand, Mary Poppins (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Mary Poppins (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Mary Poppins (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Mary Poppins (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi \"Digital Crack\" OR \"Fou de l'Aiguille\" OR \"Kali Fragili\" OR \"Traces de Serpent\" OR \"Fil à Plomb\" OR \"Mary Poppins\" OR \"Horace B\" voie face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1993 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_CORDIERJOUTY",
+   "name": "Nordwand, Cordier-Jouty (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Cordier und Jouty (nur nach dem Namen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Cordier-Jouty (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Cordier-Jouty (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Cordier-Jouty (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=67774"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=67774",
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "gesucht": [
+    "Aiguille du Midi face nord éperon Boniface Nominé 1974 Éperon Jumeau Cordier Jouty Éperon EMHM Eugster Horace B",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "\"Éperon Boniface\" OR \"Boniface-Nominé\" OR \"Cordier-Jouty\" OR \"Eugster\" Aiguille du Midi face nord 1974 1969 1964 première",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Cordier und Jouty gehören nach UKC zu den Erstbegehern des Cordier-Pfeilers am Grands Charmoz (Addison, Cordier, Fagard und Jouty, 6. Juli 1970), ob sie hier gemeint sind, steht nirgends. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1969 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_EPERON_DE_LEMHM",
+   "name": "Nordwand, Éperon de l’EMHM (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Éperon de l’EMHM (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Éperon de l’EMHM (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Éperon de l’EMHM (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi face nord éperon Boniface Nominé 1974 Éperon Jumeau Cordier Jouty Éperon EMHM Eugster Horace B",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1966 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_EPERON_JUMEAU",
+   "name": "Nordwand, Éperon Jumeau",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Dussauge und J. J. Prieur, März 1971",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand",
+     "lat": 45.88263,
+     "lon": 6.88646,
+     "z": 3342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Spornflanke, Verlauf geschätzt",
+     "von_z": 2842,
+     "bis_z": 3300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html"
+    },
+    {
+     "name": "Sporn zwischen Tournier-Sporn und Chéré-Couloir, Verlauf geschätzt",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html"
+    },
+    {
+     "name": "Zwillings-Séracs am oberen Ende, der Schlüssel zum Sporn",
+     "von_z": 3700,
+     "bis_z": 3780,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 3780,
+     "bis_z": 3842,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html",
+    "https://www.mon-sejour-en-montagne.com/actualites/deux-chamoniards-repetent-a-ski-la-descente-la-plus-raide-du-mont-blanc/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi face nord éperon Boniface Nominé 1974 Éperon Jumeau Cordier Jouty Éperon EMHM Eugster Horace B",
+    "Abruf https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili"
+   ],
+   "offen": "Erstbegehung im März 1971 durch P. Dussauge und J. J. Prieur (Planetmountain), die Vornamen stehen nicht in der Quelle. Der Sporn liegt links in der Nordwand zwischen dem Tournier-Sporn und dem Chéré-Couloir und heißt nach den Zwillings-Séracs am oberen Ende, die der Schlüssel zum Sporn sind. Die Abfahrt über den Sporn misst nach Mon Séjour en Montagne 1.000 m. Grad und Verlauf nennt keine gelesene Quelle, die Verteilung der Schwierigkeiten ist geschätzt, der Sporn ist 1986 durch Jean-Marc Boivin als erster mit Ski befahren worden (Planetmountain)."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_COULOIR_CHERE",
+   "name": "Nordwand, Couloir Chéré (Aiguille du Midi)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Robert Chère (Partner nicht belegt), 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, Eis bis 70 Grad (thecrag)",
+   "grad_uiaa": "WI3",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand",
+     "lat": 45.88263,
+     "lon": 6.88646,
+     "z": 3342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Couloir, Schnee und Eis",
+     "von_z": 2842,
+     "bis_z": 3350,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+    },
+    {
+     "name": "Eiscouloir, Eis bis 70 Grad unter dem Hängegletscher",
+     "von_z": 3350,
+     "bis_z": 3700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3700,
+     "bis_z": 3842,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/",
+    "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html"
+   ],
+   "gesucht": [
+    "Aiguille du Midi north face routes Frendo Spur first ascent Mallory Cordier Jouty Éperon Jumeau Couloir Chéré Rébuffat Baquet south face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.planetmountain.com/en/news/snow-ski-skimountaineering/aiguille-du-midi-jumeaux-spur-descent-by-julien-herry-and-raph-bonnet.html"
+   ],
+   "offen": "Erstbegehung 1976 durch Robert Chère (thecrag), der Partner steht nicht in der Quelle. TD, 1.000 m, langer Schnee- und Eisweg unter einem Hängegletscher (Serac), am besten im Winter, Eis bis 70 Grad (thecrag). Das Couloir liegt in der Nordwand rechts vom Éperon Jumeau (Planetmountain). Es ist nicht das Chéré-Couloir am Mont Blanc du Tacul, das ist ein anderer, kürzerer Weg (D, 350 m, UKC). Die Verteilung der Schwierigkeiten ist geschätzt, die Quelle nennt nur den Höchstwert."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_EPERON_BONIFACENOMINE",
+   "name": "Nordwand, Éperon Boniface-Nominé (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Boniface und Nominé (nur nach dem Namen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Éperon Boniface-Nominé (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Éperon Boniface-Nominé (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Éperon Boniface-Nominé (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi face nord éperon Boniface Nominé 1974 Éperon Jumeau Cordier Jouty Éperon EMHM Eugster Horace B",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "\"Éperon Boniface\" OR \"Boniface-Nominé\" OR \"Cordier-Jouty\" OR \"Eugster\" Aiguille du Midi face nord 1974 1969 1964 première",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Das Alpine Journal 1975 nennt für März 1974 eine erste Winterbegehung eines Nativité-Sporns der Nordwand durch Robert Chère und Daniel Monaci, ob der Sporn hier gemeint ist, steht nirgends. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1974 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_NORTH_FACE_HORACE_B",
+   "name": "Nordwand, Horace B (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand, Horace B (nur vermutet)",
+     "lat": 45.88637,
+     "lon": 6.88543,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Horace B (nur vermutet)",
+     "lat": 45.88278,
+     "lon": 6.88642,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Horace B (Lage nur vermutet)",
+     "lat": 45.87869,
+     "lon": 6.8874,
+     "z": 3802,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2842,
+     "bis_z": 3802,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/fr/grimper/france/aiguille-du-midi",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi \"Digital Crack\" OR \"Fou de l'Aiguille\" OR \"Kali Fragili\" OR \"Traces de Serpent\" OR \"Fil à Plomb\" OR \"Mary Poppins\" OR \"Horace B\" voie face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/",
+    "Abruf https://www.thecrag.com/fr/grimper/france/aiguille-du-midi"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge der Route, die Werte und die Lage sind geschätzt. Die Suchen nach dem Namen brachten nichts. Das Jahr 1988 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_REBUFFATBAQUET",
+   "name": "Südwand, Rébuffat-Baquet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gaston Rébuffat und Maurice Baquet, 13. Juli 1956",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 6b (Gatta), TD+, 6a (UKC), 6a+ (Gulliver)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bergstation Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwand",
+     "lat": 45.87764,
+     "lon": 6.88514,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand",
+     "lat": 45.87825,
+     "lon": 6.8863,
+     "z": 3671,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Bergstation über den Ostgrat runter auf den Gletscher unter der Südwand",
+     "von_z": 3842,
+     "bis_z": 3500,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156130/south-face-rebuffat.html"
+    },
+    {
+     "name": "Untere Südwand, Platten und Risse",
+     "von_z": 3500,
+     "bis_z": 3640,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156130/south-face-rebuffat.html"
+    },
+    {
+     "name": "Mittlere Wand, schwerste Seillängen im Grad 6a+ bis 6b",
+     "von_z": 3640,
+     "bis_z": 3760,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156130/south-face-rebuffat.html"
+    },
+    {
+     "name": "Ausstieg zur Bergstation",
+     "von_z": 3760,
+     "bis_z": 3842,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156130/south-face-rebuffat.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/156130/south-face-rebuffat.html",
+    "https://cosleyhouston.com/midi-south-face.htm",
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.gulliver.it/?p=909637",
+    "https://www.ukclimbing.com/logbook/set.php?id=2824"
+   ],
+   "gesucht": [
+    "Aiguille du Midi north face routes Frendo Spur first ascent Mallory Cordier Jouty Éperon Jumeau Couloir Chéré Rébuffat Baquet south face",
+    "Aiguille du Midi face nord éperon Boniface Nominé 1974 Éperon Jumeau Cordier Jouty Éperon EMHM Eugster Horace B",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/"
+   ],
+   "offen": "Erstbegehung am 13. Juli 1956 durch Gaston Rébuffat und Maurice Baquet (SummitPost, Cosley und Houston). Gatta gibt TD, 6b, Beginn bei etwa 3.500 m, UKC TD+, 6a, 250 m, 10 Seillängen, Gulliver 6a+, 400 m. Die Länge 342 m folgt aus dem Beginn bei 3.500 m, die Quellen nennen 250 bis 400 m. Zustieg von der Bergstation über den ausgesetzten Ostgrat und das Gletscherbecken südlich unter der Wand (SummitPost, es geht zuerst runter). Die Verteilung der Schwierigkeiten ist geschätzt, die Quellen nennen nur die Höchstwerte. Die Einstufung nach Rang ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_MIDI_CONTAMINE",
+   "name": "Südwand, Contamine",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1957,
+   "jahr_genau": "belegt",
+   "erstbegeher": "André Contamine, Charles Bozon, Jean Juge und Pierre Labrunie, 1957",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ED-, 7a (Gatta), 7a, 5b obligatorisch (Gulliver)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bergstation Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwand",
+     "lat": 45.87764,
+     "lon": 6.88514,
+     "z": 3492,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand",
+     "lat": 45.87824,
+     "lon": 6.88627,
+     "z": 3667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Bergstation über den Ostgrat runter auf den Gletscher unter der Südwand",
+     "von_z": 3842,
+     "bis_z": 3492,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 3492,
+     "bis_z": 3640,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    },
+    {
+     "name": "Mittlere Wand, schwerste Stelle im Grad 7a",
+     "von_z": 3640,
+     "bis_z": 3760,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    },
+    {
+     "name": "Ausstieg zur Bergstation",
+     "von_z": 3760,
+     "bis_z": 3842,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.com/aiguille-du-midi-france/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.gulliver.it/?p=909637"
+   ],
+   "gesucht": [
+    "Aiguille du Midi face nord éperon Boniface Nominé 1974 Éperon Jumeau Cordier Jouty Éperon EMHM Eugster Horace B",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/"
+   ],
+   "offen": "Neu gefunden. Erstbegehung 1957 durch André Contamine, Charles Bozon, Jean Juge und Pierre Labrunie (Gatta), Südwand, ED-, 7a (Gatta), 350 m, 7a, 5b obligatorisch (Gulliver). Die Verteilung der Schwierigkeiten ist geschätzt. Der Verlauf ist in den gelesenen Quellen nicht beschrieben, aufgenommen wurde sie, weil die Südwand mit 350 m ganz durchstiegen wird. Die Einstufung nach Rang ist geschätzt. Der Weg geht zwischen Wegpunkten runter."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_MIDI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg zu Fuß: Mallory-Porter",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1919,
+   "jahr_genau": "belegt",
+   "erstbegeher": "George Leigh Mallory und H. E. L. Porter, 5. August 1919",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, III, 50 Grad (Gatta)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Mallory-Porter",
+     "lat": 45.8866,
+     "lon": 6.88537,
+     "z": 2812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Mallory-Porter",
+     "lat": 45.88274,
+     "lon": 6.88643,
+     "z": 3327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Firn- und Eishänge, in Zickzacklinien",
+     "von_z": 2812,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    },
+    {
+     "name": "Mittlere Hänge, Firn und Eis bis 60 Grad",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    },
+    {
+     "name": "Letzte 300 m unter der Seilbahnlinie zum Ostgrat",
+     "von_z": 3600,
+     "bis_z": 3842,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mallory-porter/757862",
+    "https://www.mountainproject.com/route/122158939/mallory-porter-rectified",
+    "https://www.ukclimbing.com/logbook/c.php?i=123660",
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi north face routes Frendo Spur first ascent Mallory Cordier Jouty Éperon Jumeau Couloir Chéré Rébuffat Baquet south face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/"
+   ],
+   "offen": "Die Bergstation 3.842 m ist mit der Seilbahn von Chamonix erreichbar (thecrag), das ist kein Weg zu Fuß. Der Eintrag wiederholt als leichteste in den Quellen belegte Route Mallory-Porter als Weg. Die Arête des Cosmiques (AD, II, 4a, Gatta) ist leichter und wurde nicht eigens aufgenommen. Erstbegehung am 5. August 1919 durch George Leigh Mallory und H. E. L. Porter (SummitPost, UKC, Gatta nennt 1919). Die heutige Linie ist die berichtigte Mallory-Porter mit Zwischenhängen (SummitPost). Gatta gibt AD+, III, 50 Grad und rund 1.000 m ab Plan de l'Aiguille, Mountain Project 1.030 m, thecrag AD, 1.100 m. Die Hänge sind meist 50 bis 60 Grad steiler Schnee, der Schluss führt unter der Seilbahnlinie auf den Ostgrat (Mountain Project, UKC). Das Jahr 1935 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1919 geführt. Die Verteilung der Schwierigkeiten ist geschätzt. Die Einstufung nach Rang ist geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_MIDI_MALLORY_NORTH_FACE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_MIDI_ABSTIEG",
+   "name": "Üblicher Abstieg: Seilbahn von der Bergstation",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Mallory-Porter",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, III, 50 Grad (Gatta)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Mallory-Porter",
+     "lat": 45.8866,
+     "lon": 6.88537,
+     "z": 2812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Mallory-Porter",
+     "lat": 45.88274,
+     "lon": 6.88643,
+     "z": 3327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Midi",
+     "lat": 45.87889,
+     "lon": 6.8875,
+     "z": 3842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Firn- und Eishänge, in Zickzacklinien",
+     "von_z": 2812,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    },
+    {
+     "name": "Mittlere Hänge, Firn und Eis bis 60 Grad",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    },
+    {
+     "name": "Letzte 300 m unter der Seilbahnlinie zum Ostgrat",
+     "von_z": 3600,
+     "bis_z": 3842,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mallory-porter/757862"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mallory-porter/757862",
+    "https://www.mountainproject.com/route/122158939/mallory-porter-rectified",
+    "https://www.ukclimbing.com/logbook/c.php?i=123660",
+    "https://www.philippegatta.com/aiguille-du-midi-france/",
+    "https://www.thecrag.com/routes/at/1671163116/with-gear-style/alpine/"
+   ],
+   "gesucht": [
+    "Aiguille du Midi north face routes Frendo Spur first ascent Mallory Cordier Jouty Éperon Jumeau Couloir Chéré Rébuffat Baquet south face",
+    "Mont Blanc Lines Aiguille du Midi north face spurs Éperon Boniface Nominé Tournier Cordier Jouty EMHM Horace B Mary Poppins Kali Fragili",
+    "Abruf https://www.philippegatta.com/aiguille-du-midi-france/"
+   ],
+   "offen": "Der übliche Abstieg ist die Seilbahn von der Bergstation 3.842 m nach Chamonix (thecrag), der Eintrag wiederholt Mallory-Porter als Weg, weil die Quellen für die Seilbahn keine Zahlen nennen. Erstbegehung am 5. August 1919 durch George Leigh Mallory und H. E. L. Porter (SummitPost, UKC, Gatta nennt 1919). Die heutige Linie ist die berichtigte Mallory-Porter mit Zwischenhängen (SummitPost). Gatta gibt AD+, III, 50 Grad und rund 1.000 m ab Plan de l'Aiguille, Mountain Project 1.030 m, thecrag AD, 1.100 m. Die Hänge sind meist 50 bis 60 Grad steiler Schnee, der Schluss führt unter der Seilbahnlinie auf den Ostgrat (Mountain Project, UKC). Das Jahr 1935 aus daten/routen.json passt zu keiner Quelle, die Route wird mit 1919 geführt. Die Verteilung der Schwierigkeiten ist geschätzt. Die Einstufung nach Rang ist geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_MIDI_MALLORY_NORTH_FACE"
+  }
+ ]
+}
