@@ -60,7 +60,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Pioneer Peak (6501 m), 1, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_PIONEER_PEAK.json`
 - [x] Chogolisa II (7654 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_II.json`
 - [x] Baltoro Kangri (7312 m), 2, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_BALTORO_KANGRI.json`
-- [ ] Gasherbrum V (7147 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_V.json`
+- [x] Gasherbrum V (7147 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_V.json`
 - [ ] Gasherbrum VI (6979 m), 2, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_VI.json`
 
 ## Stück 2.2 Baltoro mit K2, K2 (10 Ziele, 53 Einträge)
