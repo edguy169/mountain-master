@@ -1,0 +1,1029 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR",
+ "name": "Castor",
+ "hoehe": 4225,
+ "lat": 45.92086,
+ "lon": 7.79333,
+ "gestein": [
+  {
+   "was": "Südwand und Südwestkontrafort",
+   "gestein": "nicht angegeben",
+   "fest": "nicht angegeben",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+  },
+  {
+   "was": "Gipfelaufbau übrige Seiten",
+   "gestein": "Gletscher (fast ganz vereist)",
+   "fest": "nicht angegeben",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Castor",
+   "lat": 45.92086,
+   "lon": 7.79333,
+   "z": 4225,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Castor_(mountain)"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Quintino Sella",
+   "lat": 45.90111,
+   "lon": 7.7929,
+   "z": 3585,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_QUINTINO_SELLA",
+   "quelle": "https://www.refuges.info/point/1490/refuge-garde/refuge-Quintino-Sella-a-Felik/"
+  },
+  {
+   "art": "huette",
+   "name": "Bergstation Klein Matterhorn",
+   "lat": 45.9365,
+   "lon": 7.7285,
+   "z": 3817,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+  },
+  {
+   "art": "markant",
+   "name": "Zwillingsjoch",
+   "lat": 45.92772,
+   "lon": 7.78783,
+   "z": 3846,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+  },
+  {
+   "art": "markant",
+   "name": "Felikjoch",
+   "lat": 45.919,
+   "lon": 7.801,
+   "z": 4066,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+  },
+  {
+   "art": "markant",
+   "name": "Felikhorn",
+   "lat": 45.915,
+   "lon": 7.807,
+   "z": 4086,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4225 m und Koordinaten nach der Massivliste (SAC 4223 m beziehungsweise 4226 m, Wikipedia 4223 m). Quintino-Sella-Hütte 3585 m: Lage nach refuges.info 45.90111 / 7.7929 (aus Luftbild gelesen), die Hütte liegt in Italien. Bergstation, Zwillingsjoch, Felikjoch und Felikhorn haben keine gelesene Lage, sie sind geschätzt, die Höhen stehen im SAC-Portal. Rifugio Guide d'Ayas (3394 m laut SAC, 3388 m an anderer Stelle) und Bivacco Rossi e Volante sind in den Quellen als Zustiege genannt, aber hier nicht eingetragen.",
+ "bemerkung_fehlend": "Fehlt: Erstbegeher und Jahr von Westflanke, Nordwestgrat und Nordseite, Lage und Verlauf der Nordseite und NNE-Rippe (nur die Grade stehen im SAC-Archiv), Zwischenhöhen und Neigungen der Gratabschnitte. Das SAC-Portal gibt keine Neigung an, die im Eintrag stehenden Neigungen stammen aus SummitPost oder sind geschätzt.",
+ "routen": [
+  {
+   "id": "ROUTE_CASTOR_WNW_FLANK_NORMAL_ROUTE_VIA_ZWILLINGSJOCH",
+   "name": "WNW-Flanke über das Zwillingsjoch (Normalroute von Klein Matterhorn)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, I (SAC), PD(+) (SummitPost), WS (SAC-Führer 2009 und 2015)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breithornpass",
+     "lat": 45.9355,
+     "lon": 7.739,
+     "z": 3824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarztor",
+     "lat": 45.93301,
+     "lon": 7.77923,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwillingsjoch",
+     "lat": 45.92772,
+     "lon": 7.78783,
+     "z": 3846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westflanke",
+     "lat": 45.92498,
+     "lon": 7.79003,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Sattel unter dem Vorgipfel",
+     "lat": 45.92168,
+     "lon": 7.79267,
+     "z": 4170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castor",
+     "lat": 45.92086,
+     "lon": 7.79333,
+     "z": 4226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation nach Süd-Südost und Ost zum Breithornpass",
+     "von_z": 3817,
+     "bis_z": 3824,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+    },
+    {
+     "name": "Vom Breithornpass an den Südflanken unter P. 3831 entlang der 3700-m-Linie zum Schwarztor, große oft schlecht gedeckte Spalten",
+     "von_z": 3824,
+     "bis_z": 3725,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+    },
+    {
+     "name": "Um den Fuß des Südwestgrats des Pollux und über den spaltenreichen Gletscher unter den Südfelsen zum Zwillingsjoch",
+     "von_z": 3725,
+     "bis_z": 3846,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+    },
+    {
+     "name": "Westflanke, unten bis etwa 45 Grad, dann flacher, zwischen 3900 und 4000 m nach Süden und diagonal unter Felsen zur Mitte der Flanke",
+     "von_z": 3846,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/castor-wnw-flank/922798"
+    },
+    {
+     "name": "Unter dem Gipfelgrat nach links zum Sattel, steile Schneebrücke über den Bergschrund (rund 55 Grad)",
+     "von_z": 4000,
+     "bis_z": 4170,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/castor-wnw-flank/922798"
+    },
+    {
+     "name": "Letzte rund 30 m Eis und Fels, dann schmaler Firngrat zum Gipfel",
+     "von_z": 4170,
+     "bis_z": 4226,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589",
+    "https://summitpost.org/castor-wnw-flank/922798",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
+    "https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "https://www.summitpost.org/castor/150540"
+   ],
+   "offen": "SAC: Normalroute von der Bergstation Klein Matterhorn über das Zwillingsjoch, PD, I, Aufstieg 3 bis 4:30 Stunden, 560 Hm, Abstieg 270 Hm über die Aufstiegsroute; SummitPost PD(+), die Crux liegt ganz oben (Bergschrund, kurzer steiler Hang, rund 50 m Firngrat). Die Westflanke steigt unten auf etwa 45 Grad für 50 m, dann flach um 30 Grad, die Schneebrücke über den Bergschrund ist rund 55 Grad, darüber 20 m mit 45 bis 50 Grad bis zum Nordgrat (SummitPost). Der Weg geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m) und dann wieder hinauf zum Zwillingsjoch (3846 m, SummitPost 3848 m). Gipfel nach SAC im Text 4226 m, im Titel 4223 m; die Seite hat dazu auch eine Zeitangabe von rund 6 Stunden insgesamt, die nicht zu 3 bis 4:30 Stunden passt, es ist die Etappenzeit gemeint. Erster Besteiger dieser Flanke ist in keiner gelesenen Quelle genannt, die Erstbesteigung 1861 lief über den Südostgrat (Bergwelten). Der Bergschrund liegt am Sattel zwischen Vorgipfel (4205 m) und Hauptgipfel, seine Höhe 4170 m ist geschätzt. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
+    "Castor Nordwestgrat Grenzgrat Zwillingsjoch Nordostrippe Nordwand Erstbegehung Castor Zermatt",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589",
+    "Abruf https://summitpost.org/castor-wnw-flank/922798",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_CASTOR_SOUTHEAST_RIDGE",
+   "name": "Südostgrat von der Capanna Quintino Sella über das Felikhorn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "William Matthews und F. W. Jacomb mit Michel Croz, 23. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC), F+ (SummitPost), WS (SAC-Führer)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Quintino Sella",
+     "lat": 45.90111,
+     "lon": 7.7929,
+     "z": 3585,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felikgletscher",
+     "lat": 45.90806,
+     "lon": 7.79995,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikhorn",
+     "lat": 45.915,
+     "lon": 7.807,
+     "z": 4086,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felikjoch",
+     "lat": 45.919,
+     "lon": 7.801,
+     "z": 4066,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felsschulter vor dem Gipfel",
+     "lat": 45.92012,
+     "lon": 7.7964,
+     "z": 4174,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Castor",
+     "lat": 45.92086,
+     "lon": 7.79333,
+     "z": 4223,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Felikgletscher",
+     "von_z": 3585,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Östlicher Schneegrat zum Felikhorn (Punta Felik)",
+     "von_z": 3900,
+     "bis_z": 4086,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Links (westlich) hinunter zum Felikjoch",
+     "von_z": 4086,
+     "bis_z": 4066,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Teils vereiste Firnflanke zur Felsschulter",
+     "von_z": 4066,
+     "bis_z": 4174,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Leichter Firngrat zum Gipfel",
+     "von_z": 4174,
+     "bis_z": 4223,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/",
+    "https://summitpost.org/castore-se-ridge-normal-route/931052",
+    "https://www.summitpost.org/castor/150540",
+    "https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "https://en.wikipedia.org/wiki/Castor_(mountain)",
+    "https://zermatt.swiss/p/castor-01tVj000005DpRhIAK",
+    "https://www.refuges.info/point/1490/refuge-garde/refuge-Quintino-Sella-a-Felik/"
+   ],
+   "offen": "Südostgrat von der Capanna Quintino Sella, die Route der Erstbesteiger (Bergwelten). Erstbesteigung 23. August 1861 durch William Matthews und F. W. Jacomb mit Michel Croz (Bergwelten, Wikipedia, zermatt.swiss; SummitPost nennt zusätzlich J. B. Croz als Führer). Eine Nebenquelle (Flickr-Zitat einer Wikipedia-Seite zum Liskamm) nennt 19. August 1861, das gehört zum Liskamm und ist hier nicht übernommen. SAC: PD, I, Aufstieg 2:30 bis 3:15 Stunden, 740 Hm, Abstieg 98 m. SummitPost F+ (alles Gletscher, scharf und luftig), SAC-Führer WS beziehungsweise PD, SAC-Archiv F. Zeiten: Felikhorn 1,5 Stunden ab Hütte, Felikjoch (4066 m), Gipfel eine Stunde ab dem Joch. Der Weg überschreitet das Felikhorn (4086 m) und steigt 20 m zum Felikjoch hinunter (runter, Quelle SAC). Neigungen sind nicht angegeben und geschätzt. Die Hütte (3585 m) liegt nach refuges.info auf 45.90111 / 7.7929 (aus Luftbild), Felikjoch und Felikhorn haben keine gelesene Lage, ihre Lagen sind geschätzt. Gipfel 4223 m nach SAC-Titel, 4226 m im SAC-Text und bei SummitPost, 4225 m in der Massivliste. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
+    "refuges.info Capanna Quintino Sella al Felik 3585 coordonnées Monte-Rosa-Hütte Zermatt refuge",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/",
+    "Abruf https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "Abruf https://www.summitpost.org/castor/150540"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CASTOR_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat (Grenzgrat) über das Zwillingsjoch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD(+) (SummitPost), WS (SAC-Führer 2009, 2015), PD (SAC-Führer 1992)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breithornpass",
+     "lat": 45.9355,
+     "lon": 7.739,
+     "z": 3824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarztor",
+     "lat": 45.93301,
+     "lon": 7.77923,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwillingsjoch",
+     "lat": 45.92772,
+     "lon": 7.78783,
+     "z": 3846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe über dem Zwillingsjoch",
+     "lat": 45.92532,
+     "lon": 7.78975,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Felsen des Grats",
+     "lat": 45.92257,
+     "lon": 7.79195,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castor",
+     "lat": 45.92086,
+     "lon": 7.79333,
+     "z": 4226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation nach Süd-Südost und Ost zum Breithornpass",
+     "von_z": 3817,
+     "bis_z": 3824,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+    },
+    {
+     "name": "Vom Breithornpass an den Südflanken unter P. 3831 entlang der 3700-m-Linie zum Schwarztor, große oft schlecht gedeckte Spalten",
+     "von_z": 3824,
+     "bis_z": 3725,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+    },
+    {
+     "name": "Um den Fuß des Südwestgrats des Pollux zum Zwillingsjoch",
+     "von_z": 3725,
+     "bis_z": 3846,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+    },
+    {
+     "name": "Vom Joch in den felsigen Nordwestgrat (Grenzgrat), Kletterei im zweiten Grad",
+     "von_z": 3846,
+     "bis_z": 3950,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/castor-wnw-flank/922798"
+    },
+    {
+     "name": "Felsgrat mit Firnauflagen aufwärts",
+     "von_z": 3950,
+     "bis_z": 4150,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/castor-wnw-flank/922798"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 4150,
+     "bis_z": 4226,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/castor-wnw-flank/922798"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/castor-wnw-flank/922798",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
+    "https://www.bergwelten.com/a/bergportrait-castor-4-223-m"
+   ],
+   "offen": "Nordwestgrat (Grenzgrat) oberhalb des Zwillingsjochs. SummitPost: die felsige und bei Lawinengefahr nach starkem Schneefall sicherere Alternative zur Westflanke, PD(+). SAC nennt ihn als Alternative bei schlechten Bedingungen, das SAC-Archiv führt den NW-Grat mit WS (2009, 2015) und PD (1992). Bergwelten beschreibt den Aufstieg von Klein Matterhorn über das Zwillingsjoch und die Südwestflanke auf den Nordwestgrat und über diesen zum Gipfel. Der Zugang geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m, SAC) und dann hinauf zum Zwillingsjoch. Die Quellen geben weder Zwischenhöhen noch Neigungen noch den Erstbegeher, alle Höhen und Neigungen über dem Joch sind geschätzt, die Grade für Fels (II) sind aus dem Gesamtgrad PD(+) abgeleitet. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Castor Nordwestgrat Grenzgrat Zwillingsjoch Nordostrippe Nordwand Erstbegehung Castor Zermatt",
+    "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
+    "Abruf https://summitpost.org/castor-wnw-flank/922798",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_CASTOR_NORTH_FACE_NNE_RIB",
+   "name": "Nordseite / NNE-Rippe",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+ (Nordseite), D (NNE-Rippe) laut SAC-Archiv, Gradangaben in Klammern",
+   "grad_uiaa": "IV",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordseite am Zwillingsgletscher",
+     "lat": 45.9275,
+     "lon": 7.794,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordseite",
+     "lat": 45.92385,
+     "lon": 7.79363,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castor",
+     "lat": 45.92086,
+     "lon": 7.79333,
+     "z": 4226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwillingsgletscher und Fuß der Nordseite, Lage und Höhe nur geschätzt",
+     "von_z": 3500,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+    },
+    {
+     "name": "Nordseite zum Gipfel, nach dem Grad AD+ geschätzt",
+     "von_z": 3900,
+     "bis_z": 4226,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
+    "https://www.summitpost.org/castor/150540"
+   ],
+   "offen": "Nur der Name ist belegt. Das SAC-Archiv führt die N-Seite mit (AD+), die NNE-Rippe mit (D) und die NE-Seite mit (PD) (Führer Alpes valaisannes 4, 1992, Gradangaben in Klammern, ohne Beschreibung). Ein Kletterer berichtet in SummitPost, der Aufstieg über den Zwillingsgletscher werde im Sommer selten gemacht (Eintrag 1997). Erstbegeher, Jahr, Start (die Monte-Rosa-Hütte ist nicht belegt) und Verlauf sind in keiner gelesenen Quelle angegeben, die Linie unten ist nur eine Skizze nach dem Grad AD+ der Nordseite, die NNE-Rippe (D) ist nicht eigens eingetragen. Alle Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Castor Nordwestgrat Grenzgrat Zwillingsjoch Nordostrippe Nordwand Erstbegehung Castor Zermatt",
+    "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
+    "Abruf https://www.summitpost.org/castor/150540"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CASTOR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat von der Capanna Quintino Sella",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "William Matthews und F. W. Jacomb mit Michel Croz, 23. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC), F+ (SummitPost), WS (SAC-Führer)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Quintino Sella",
+     "lat": 45.90111,
+     "lon": 7.7929,
+     "z": 3585,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felikgletscher",
+     "lat": 45.90806,
+     "lon": 7.79995,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikhorn",
+     "lat": 45.915,
+     "lon": 7.807,
+     "z": 4086,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felikjoch",
+     "lat": 45.919,
+     "lon": 7.801,
+     "z": 4066,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felsschulter vor dem Gipfel",
+     "lat": 45.92012,
+     "lon": 7.7964,
+     "z": 4174,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Castor",
+     "lat": 45.92086,
+     "lon": 7.79333,
+     "z": 4223,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Felikgletscher",
+     "von_z": 3585,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Östlicher Schneegrat zum Felikhorn (Punta Felik)",
+     "von_z": 3900,
+     "bis_z": 4086,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Links (westlich) hinunter zum Felikjoch",
+     "von_z": 4086,
+     "bis_z": 4066,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Teils vereiste Firnflanke zur Felsschulter",
+     "von_z": 4066,
+     "bis_z": 4174,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Leichter Firngrat zum Gipfel",
+     "von_z": 4174,
+     "bis_z": 4223,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/",
+    "https://summitpost.org/castore-se-ridge-normal-route/931052",
+    "https://www.summitpost.org/castor/150540",
+    "https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "https://en.wikipedia.org/wiki/Castor_(mountain)",
+    "https://zermatt.swiss/p/castor-01tVj000005DpRhIAK",
+    "https://www.refuges.info/point/1490/refuge-garde/refuge-Quintino-Sella-a-Felik/"
+   ],
+   "offen": "SummitPost: der Südostgrat ist die leichteste Route (F+), SAC PD. Gleiche Linie wie ROUTE_CASTOR_SOUTHEAST_RIDGE, runter nur das kurze Stück vom Felikhorn zum Felikjoch.",
+   "gesucht": [
+    "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
+    "refuges.info Capanna Quintino Sella al Felik 3585 coordonnées Monte-Rosa-Hütte Zermatt refuge",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/",
+    "Abruf https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "Abruf https://www.summitpost.org/castor/150540"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CASTOR_SOUTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_CASTOR_ABSTIEG",
+   "name": "Üblicher Abstieg: Südostgrat zur Capanna Quintino Sella",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "William Matthews und F. W. Jacomb mit Michel Croz, 23. August 1861",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, I (SAC), F+ (SummitPost), WS (SAC-Führer)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Quintino Sella",
+     "lat": 45.90111,
+     "lon": 7.7929,
+     "z": 3585,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felikgletscher",
+     "lat": 45.90806,
+     "lon": 7.79995,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felikhorn",
+     "lat": 45.915,
+     "lon": 7.807,
+     "z": 4086,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felikjoch",
+     "lat": 45.919,
+     "lon": 7.801,
+     "z": 4066,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felsschulter vor dem Gipfel",
+     "lat": 45.92012,
+     "lon": 7.7964,
+     "z": 4174,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Castor",
+     "lat": 45.92086,
+     "lon": 7.79333,
+     "z": 4223,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Felikgletscher",
+     "von_z": 3585,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Östlicher Schneegrat zum Felikhorn (Punta Felik)",
+     "von_z": 3900,
+     "bis_z": 4086,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Links (westlich) hinunter zum Felikjoch",
+     "von_z": 4086,
+     "bis_z": 4066,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Teils vereiste Firnflanke zur Felsschulter",
+     "von_z": 4066,
+     "bis_z": 4174,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    },
+    {
+     "name": "Leichter Firngrat zum Gipfel",
+     "von_z": 4174,
+     "bis_z": 4223,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/",
+    "https://summitpost.org/castore-se-ridge-normal-route/931052",
+    "https://www.summitpost.org/castor/150540",
+    "https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "https://en.wikipedia.org/wiki/Castor_(mountain)",
+    "https://zermatt.swiss/p/castor-01tVj000005DpRhIAK",
+    "https://www.refuges.info/point/1490/refuge-garde/refuge-Quintino-Sella-a-Felik/"
+   ],
+   "offen": "SAC: Abstieg über die Aufstiegsroute zur Hütte. Gleiche Linie wie ROUTE_CASTOR_SOUTHEAST_RIDGE, runter.",
+   "gesucht": [
+    "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
+    "refuges.info Capanna Quintino Sella al Felik 3585 coordonnées Monte-Rosa-Hütte Zermatt refuge",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/from-capanna-quintino-sella-via-the-south-east-587/",
+    "Abruf https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "Abruf https://www.summitpost.org/castor/150540"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CASTOR_SOUTHEAST_RIDGE"
+  }
+ ]
+}

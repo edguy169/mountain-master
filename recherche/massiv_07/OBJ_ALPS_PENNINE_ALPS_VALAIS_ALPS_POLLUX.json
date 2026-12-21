@@ -1,0 +1,989 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX",
+ "name": "Pollux",
+ "hoehe": 4089,
+ "lat": 45.93333,
+ "lon": 7.78333,
+ "gestein": [
+  {
+   "was": "Südwestgrat",
+   "gestein": "nicht angegeben",
+   "fest": "fest",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+  },
+  {
+   "was": "Südostgrat",
+   "gestein": "nicht angegeben",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pollux",
+   "lat": 45.93333,
+   "lon": 7.78333,
+   "z": 4089,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Pollux_(mountain)"
+  },
+  {
+   "art": "huette",
+   "name": "Monte-Rosa-Hütte",
+   "lat": 45.95698,
+   "lon": 7.81459,
+   "z": 2883,
+   "genau": "belegt",
+   "baujahr": 2009,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2432/refuge-garde/Alpes-Pennines-Haut-Valais/Monte-Rosa-Htte-Cabane-Betemps/"
+  },
+  {
+   "art": "huette",
+   "name": "Bergstation Klein Matterhorn",
+   "lat": 45.9365,
+   "lon": 7.7285,
+   "z": 3817,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+  },
+  {
+   "art": "markant",
+   "name": "Schwarztor",
+   "lat": 45.93301,
+   "lon": 7.77923,
+   "z": 3725,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+  },
+  {
+   "art": "markant",
+   "name": "Zwillingsjoch",
+   "lat": 45.92772,
+   "lon": 7.78783,
+   "z": 3846,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 4089 m und Koordinaten nach der Massivliste (SAC 4090 m, Zermatt 4092 m). Wikipedia und SummitPost führen den Gipfel auf 45.9278 / 7.7853, rund 700 m südlich der Massivliste, hier gilt die Massivliste. Monte-Rosa-Hütte 2883 m: Lage nach refuges.info 45.95698 / 7.81459 (von der Karte gelesen), eröffnet 2009 (neues Gebäude, zermatt.swiss). Bergstation Klein Matterhorn, Schwarztor und Zwillingsjoch haben keine gelesene Lage, sie sind geschätzt, die Höhen stehen im SAC-Portal.",
+ "bemerkung_fehlend": "Fehlt: Erstbegeher und Jahr von Südwestgrat, Westflanke und Nordwestgrat; Verlauf der NNW-Wand, Zwischenhöhen und Neigungen der meisten Abschnitte. Der Südostgrat (Wikipedia: leichteste Route, SummitPost PD+, Stellen bis III) ist nur in Kurzform gelesen und nicht eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_POLLUX_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Südwestgrat (Normalroute) von der Bergstation Klein Matterhorn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+, 3a (SAC), PD+ (SummitPost), WS+ (Bergwelten)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breithornpass",
+     "lat": 45.9355,
+     "lon": 7.739,
+     "z": 3824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarztor",
+     "lat": 45.93301,
+     "lon": 7.77923,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat hinter dem Turmsystem",
+     "lat": 45.93314,
+     "lon": 7.78087,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platte mit Fixseil und Ecke",
+     "lat": 45.9332,
+     "lon": 7.78169,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Madonna auf der Schulter",
+     "lat": 45.93327,
+     "lon": 7.78251,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pollux",
+     "lat": 45.93333,
+     "lon": 7.78333,
+     "z": 4090,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation nach Süd-Südost und Ost zum Breithornpass",
+     "von_z": 3817,
+     "bis_z": 3824,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Vom Breithornpass an den Südflanken unter P. 3831 entlang der 3700-m-Linie zum Schwarztor, große oft schlecht gedeckte Spalten",
+     "von_z": 3824,
+     "bis_z": 3725,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Vom Schwarztor in Spuren aufwärts, kleines Turmsystem rechts umgehen, Platte zurück auf den Grat",
+     "von_z": 3725,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Platte mit Fixseil links des großen roten Turms zu einer Ecke (3a), dann Platten mit Ketten",
+     "von_z": 3800,
+     "bis_z": 3900,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Schneegrat zum Gipfel, leicht, oft blankes Eis",
+     "von_z": 3900,
+     "bis_z": 4090,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580",
+    "https://www.summitpost.org/pollux-polluce/150545",
+    "https://www.bergwelten.com/a/bergportrait-pollux-4-092-m",
+    "https://en.wikipedia.org/wiki/Pollux_(mountain)",
+    "https://www.zermatt.ch/cn/Media/Attractions/Pollux"
+   ],
+   "offen": "SAC: Normalroute von der Bergstation Klein Matterhorn, PD+, 3a, Aufstieg 3:30 bis 4 Stunden, 426 Hm, Abstieg 212 m über die Aufstiegsroute; Schwarztor 3725 m, Madonna auf der Schulter auf etwa 3900 m, Gipfel 4090 m. SummitPost PD+, Stellen bis UIAA III (meist II und I), am Ende steht eine Madonnenstatue, der eigentliche Gipfel liegt rund 100 m höher; ein Kommentar nennt Kettenstellen. SAC-Führer: SW-Grat Via classica S+/5a (2009, 2015), D+/5a (2017), das ist die Via-classica-Variante, nicht der Normalweg. Der Weg geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m, SAC). Neigungen sind nicht angegeben und geschätzt, die Zwischenhöhen 3800 und 3860 m sind geschätzt. Erstbesteigung am 1. August 1864 durch Jules Jacot mit Josef-Marie Perren und Peter Taugwalder, über das Schwarztor, ohne dass die Quellen nennen, ob über den Südwestgrat oder die Westflanke, deshalb kein Jahr bei dieser Route. Das Schwarztor wurde 1845 von John Ball und Gabriel Zumtaugwald erstmals überschritten (Wikipedia, SummitPost). Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
+    "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580",
+    "Abruf https://www.summitpost.org/pollux-polluce/150545"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_POLLUX_NORTH_RIDGE",
+   "name": "Nordgrat von der Monte-Rosa-Hütte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1893,
+   "erstbegeher": "Captain John Percy Farrar und Wylie Lloyd mit Josef Pollinger, 18. August 1893",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS/AD (SummitPost), PD+ (Wikipedia), Eis 45 Grad",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Monte-Rosa-Hütte",
+     "lat": 45.95698,
+     "lon": 7.81459,
+     "z": 2883,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grenzgletscher beim Fuß der Schwärze",
+     "lat": 45.95225,
+     "lon": 7.80834,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Sattel (First Saddle)",
+     "lat": 45.94515,
+     "lon": 7.79896,
+     "z": 3282,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Sattel",
+     "lat": 45.93995,
+     "lon": 7.79208,
+     "z": 3630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Sattel",
+     "lat": 45.93617,
+     "lon": 7.78708,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pollux",
+     "lat": 45.93333,
+     "lon": 7.78333,
+     "z": 4090,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter zum Grenzgletscher",
+     "von_z": 2883,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/n-ridge/157488"
+    },
+    {
+     "name": "Grenzgletscher nach Westen queren bis zum Fuß der Schwärze",
+     "von_z": 2650,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/n-ridge/157488"
+    },
+    {
+     "name": "Flanke an einem See vorbei, Eishang zum ersten Sattel unter dem Kleinen Pollux (3306 m)",
+     "von_z": 2800,
+     "bis_z": 3282,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/n-ridge/157488"
+    },
+    {
+     "name": "Steiler, meist vereister Schritt mit einigen Spalten zum zweiten Sattel",
+     "von_z": 3282,
+     "bis_z": 3630,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/n-ridge/157488"
+    },
+    {
+     "name": "Leichter Schneegrat zum dritten Sattel",
+     "von_z": 3630,
+     "bis_z": 3810,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/n-ridge/157488"
+    },
+    {
+     "name": "Schnee- und Eisflanke mit teils großen Spalten zum Gipfel",
+     "von_z": 3810,
+     "bis_z": 4090,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/n-ridge/157488"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/n-ridge/157488",
+    "https://en.wikipedia.org/wiki/Pollux_(mountain)",
+    "https://www.mdwiki.org/wiki/Pollux_(mountain)",
+    "https://www.summitpost.org/pollux-polluce/150545",
+    "https://www.refuges.info/point/2432/refuge-garde/Alpes-Pennines-Haut-Valais/Monte-Rosa-Htte-Cabane-Betemps/"
+   ],
+   "offen": "Nordgrat von der Monte-Rosa-Hütte. SummitPost: ZS/AD, ein langer Tag, rund 7 Stunden bis zum Gipfel, 3 Stunden bis zum ersten Sattel, Schlüsselstelle steiler meist vereister Schritt (45 Grad) zwischen erstem und zweitem Sattel, der 2004 durch die schmelzenden Gletscher schwieriger geworden ist, Material 2 bis 3 Eisschrauben; Abstieg über den Normalweg zum Schwarztor (ZS-, 1,5 Stunden). Wikipedia: Überschreitung über den Nordgrat PD+. Erstbegehung am 18. August 1893 durch Captain John Percy Farrar und Wylie Lloyd mit Josef Pollinger aus St. Niklaus (Wikipedia, Mdwiki unter Berufung auf Collomb 1975); die SummitPost-Hauptseite nennt dafür den 18. August 1910, ohne Beleg, es gilt 1893 (wahrscheinlich). Rang 4 und frei true sind eine Annahme für die Erstbegehung mit Führer. Die Hütte (2883 m) liegt nach refuges.info auf 45.95698 / 7.81459 (von der Karte gelesen). Der Sattel auf 2650 m (unterer Rand des Grenzgletschers) ist aus der Wikipedia-Angabe zum Hüttenzugang (2600 m) geschätzt, der Weg geht erst runter. Die Sättel 3282, 3630 und 3810 m stehen im SummitPost-Bericht, Neigungen außer den 45 Grad sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
+    "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
+    "Abruf https://summitpost.org/n-ridge/157488",
+    "Abruf https://en.wikipedia.org/wiki/Pollux_(mountain)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_POLLUX_WEST_FACE",
+   "name": "Westflanke vom Schwarztor",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost), Eis bis etwa 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breithornpass",
+     "lat": 45.9355,
+     "lon": 7.739,
+     "z": 3824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarztor",
+     "lat": 45.93301,
+     "lon": 7.77923,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westflanke",
+     "lat": 45.93312,
+     "lon": 7.78066,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westflanke",
+     "lat": 45.93323,
+     "lon": 7.7821,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pollux",
+     "lat": 45.93333,
+     "lon": 7.78333,
+     "z": 4090,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation nach Süd-Südost und Ost zum Breithornpass",
+     "von_z": 3817,
+     "bis_z": 3824,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Vom Breithornpass an den Südflanken unter P. 3831 entlang der 3700-m-Linie zum Schwarztor, große oft schlecht gedeckte Spalten",
+     "von_z": 3824,
+     "bis_z": 3725,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Vom Schwarztor zum Fuß der Westflanke",
+     "von_z": 3725,
+     "bis_z": 3800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Westflanke, unten etwa 40 Grad",
+     "von_z": 3800,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Westflanke, oben bis etwa 50 Grad, keine echte Felskletterei",
+     "von_z": 3950,
+     "bis_z": 4090,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pollux-polluce/150545",
+    "https://en.wikipedia.org/wiki/Pollux_(mountain)",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+   ],
+   "offen": "Westflanke (Westwand), vom Schwarztor. SummitPost: PD, bei guten Verhältnissen die einfachste Route des Pollux, rein Schnee und Eis, Neigung unten etwa 40 Grad, oben etwa 50 Grad (Übersicht pauschal 45 Grad), die Route ist oft nicht in Verhältnissen und später am Tag steinschlaggefährdet; ein Kommentar von 2008 empfiehlt die Westflanke nicht spät am Tag zum Abstieg. Der Zugang entspricht dem Südwestgrat, vom Breithornpass runter zum Schwarztor. Erstbegeher und Jahr sind nicht genannt, die Erstbesteigung 1864 lief über das Schwarztor, die genaue Linie ist nicht belegt. Zwischenhöhen und die Lage des Flankenfußes sind geschätzt. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
+    "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
+    "Abruf https://www.summitpost.org/pollux-polluce/150545",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_POLLUX_NNW_FACE_NORTHWEST_RIDGE",
+   "name": "NNW-Wand / Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (Kommentar zur Nordseite vom Schwarztor), nicht gesichert",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schwarztor",
+     "lat": 45.93301,
+     "lon": 7.77923,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordseite",
+     "lat": 45.9332,
+     "lon": 7.78169,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pollux",
+     "lat": 45.93333,
+     "lon": 7.78333,
+     "z": 4090,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Schwarztor über Schnee zur Mitte der Nordseite, nur nach dem Grad geschätzt",
+     "von_z": 3725,
+     "bis_z": 3920,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/zooming-in-on-pollux-from-strahlhorn/921139/c-921122"
+    },
+    {
+     "name": "Nordseite zum Gipfel, nur nach dem Grad geschätzt",
+     "von_z": 3920,
+     "bis_z": 4090,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/zooming-in-on-pollux-from-strahlhorn/921139/c-921122"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/zooming-in-on-pollux-from-strahlhorn/921139/c-921122",
+    "https://www.bergwelten.com/a/bergportrait-pollux-4-092-m",
+    "https://www.summitpost.org/pollux-polluce/150545"
+   ],
+   "offen": "Nur der Name ist belegt. Ein Kommentar in SummitPost nennt für die Nordseite (Blick von Nordosten) vom Schwarztor nach seinem Führer „nur“ PD+, sie sehe aber schwieriger aus; Bergwelten nennt den Nordwestgrat als weiteren lohnenden Anstieg. Die SummitPost-Hauptseite beschreibt die Route nicht, auch Wikipedia nicht. Erstbegeher, Jahr, Verlauf und der Unterschied zwischen NNW-Wand und Nordwestgrat sind in keiner gelesenen Quelle angegeben, die Linie unten ist nur eine Skizze vom Schwarztor zum Gipfel. Ein UKC-Eintrag zu einer Pollux-Nordwand (AD+, Gross und Taugwalder 1901, Mountet- oder Rothorn-Hütte) wurde nicht übernommen, die Hüttennamen gehören zu einem anderen Berg. Alle Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
+    "Polluce parete nord-ovest cresta nord-ovest Schwarztor via normale parete ovest prima salita Castore",
+    "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
+    "Abruf https://www.summitpost.org/zooming-in-on-pollux-from-strahlhorn/921139/c-921122",
+    "Abruf https://www.bergwelten.com/a/bergportrait-pollux-4-092-m"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_POLLUX_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westflanke vom Schwarztor",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost), Eis bis etwa 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breithornpass",
+     "lat": 45.9355,
+     "lon": 7.739,
+     "z": 3824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarztor",
+     "lat": 45.93301,
+     "lon": 7.77923,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westflanke",
+     "lat": 45.93312,
+     "lon": 7.78066,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westflanke",
+     "lat": 45.93323,
+     "lon": 7.7821,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pollux",
+     "lat": 45.93333,
+     "lon": 7.78333,
+     "z": 4090,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation nach Süd-Südost und Ost zum Breithornpass",
+     "von_z": 3817,
+     "bis_z": 3824,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Vom Breithornpass an den Südflanken unter P. 3831 entlang der 3700-m-Linie zum Schwarztor, große oft schlecht gedeckte Spalten",
+     "von_z": 3824,
+     "bis_z": 3725,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Vom Schwarztor zum Fuß der Westflanke",
+     "von_z": 3725,
+     "bis_z": 3800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Westflanke, unten etwa 40 Grad",
+     "von_z": 3800,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    },
+    {
+     "name": "Westflanke, oben bis etwa 50 Grad, keine echte Felskletterei",
+     "von_z": 3950,
+     "bis_z": 4090,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pollux-polluce/150545"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pollux-polluce/150545",
+    "https://en.wikipedia.org/wiki/Pollux_(mountain)",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+   ],
+   "offen": "SummitPost: die Westflanke ist bei guten Verhältnissen die einfachste Route (PD, keine echte Felskletterei, Eis bis 50 Grad); Wikipedia nennt den Südostgrat (Stellen I+) als leichteste, beschrieben ist er hier nicht. Gleiche Linie wie ROUTE_POLLUX_WEST_FACE, runter nur der Weg vom Breithornpass zum Schwarztor.",
+   "gesucht": [
+    "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
+    "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
+    "Abruf https://www.summitpost.org/pollux-polluce/150545",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_POLLUX_WEST_FACE"
+  },
+  {
+   "id": "MM_NEU_POLLUX_ABSTIEG",
+   "name": "Üblicher Abstieg: Südwestgrat zur Bergstation Klein Matterhorn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+, 3a (SAC), PD+ (SummitPost), WS+ (Bergwelten)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Klein Matterhorn",
+     "lat": 45.9365,
+     "lon": 7.7285,
+     "z": 3817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breithornpass",
+     "lat": 45.9355,
+     "lon": 7.739,
+     "z": 3824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarztor",
+     "lat": 45.93301,
+     "lon": 7.77923,
+     "z": 3725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat hinter dem Turmsystem",
+     "lat": 45.93314,
+     "lon": 7.78087,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platte mit Fixseil und Ecke",
+     "lat": 45.9332,
+     "lon": 7.78169,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Madonna auf der Schulter",
+     "lat": 45.93327,
+     "lon": 7.78251,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pollux",
+     "lat": 45.93333,
+     "lon": 7.78333,
+     "z": 4090,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation nach Süd-Südost und Ost zum Breithornpass",
+     "von_z": 3817,
+     "bis_z": 3824,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Vom Breithornpass an den Südflanken unter P. 3831 entlang der 3700-m-Linie zum Schwarztor, große oft schlecht gedeckte Spalten",
+     "von_z": 3824,
+     "bis_z": 3725,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Vom Schwarztor in Spuren aufwärts, kleines Turmsystem rechts umgehen, Platte zurück auf den Grat",
+     "von_z": 3725,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Platte mit Fixseil links des großen roten Turms zu einer Ecke (3a), dann Platten mit Ketten",
+     "von_z": 3800,
+     "bis_z": 3900,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    },
+    {
+     "name": "Schneegrat zum Gipfel, leicht, oft blankes Eis",
+     "von_z": 3900,
+     "bis_z": 4090,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580",
+    "https://www.summitpost.org/pollux-polluce/150545",
+    "https://www.bergwelten.com/a/bergportrait-pollux-4-092-m",
+    "https://en.wikipedia.org/wiki/Pollux_(mountain)",
+    "https://www.zermatt.ch/cn/Media/Attractions/Pollux"
+   ],
+   "offen": "SAC: Abstieg über die Aufstiegsroute (212 m). Gleiche Linie wie ROUTE_POLLUX_SOUTHWEST_RIDGE_NORMAL_ROUTE, runter.",
+   "gesucht": [
+    "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
+    "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580",
+    "Abruf https://www.summitpost.org/pollux-polluce/150545"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_POLLUX_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
