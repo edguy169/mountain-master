@@ -245,7 +245,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aguja Mermoz (2732 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_MERMOZ.json`
 - [x] Aguja Desmochada (2650 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_DESMOCHADA.json`
 - [x] Aguja Saint-Exupéry (2558 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_SAINT_EXUPERY.json`
-- [ ] Aguja Rafael Juárez (2450 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_RAFAEL_JUAREZ.json`
+- [x] Aguja Rafael Juárez (2450 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_RAFAEL_JUAREZ.json`
 - [ ] El Mocho (1951 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_EL_MOCHO.json`
 - [ ] Punta Herron (2750 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_PUNTA_HERRON.json`
 - [ ] Cerro Piergiorgio (2719 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_PIERGIORGIO.json`

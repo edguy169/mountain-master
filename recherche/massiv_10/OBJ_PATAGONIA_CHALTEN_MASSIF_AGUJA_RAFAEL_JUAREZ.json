@@ -1,0 +1,3595 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_RAFAEL_JUAREZ",
+ "name": "Aguja Rafael Juárez",
+ "hoehe": 2450,
+ "lat": -49.28447,
+ "lon": -73.03978,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide)",
+   "fest": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+  },
+  {
+   "was": "Hauptwand der Corallo",
+   "gestein": "Granit, der Hauptdiederwinkel ist leicht schuppig, oben breite Risse",
+   "fest": "normal",
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Aguja Rafael Juárez",
+   "lat": -49.28447,
+   "lon": -73.03978,
+   "z": 2450,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+  },
+  {
+   "art": "lager",
+   "name": "Polacos (Lagerplatz westlich der Aguja)",
+   "lat": -49.29,
+   "lon": -73.051,
+   "z": 1600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+  },
+  {
+   "art": "markant",
+   "name": "Laguna Sucia (Zustieg zur Ostseite)",
+   "lat": -49.279,
+   "lon": -73.009,
+   "z": 950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.elchalten.com/v4/en/full-day-laguna-de-los-tres-el-chalten.php"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand am großen Dieder",
+   "lat": -49.2846,
+   "lon": -73.0425,
+   "z": 2050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+   "lat": -49.2836,
+   "lon": -73.041,
+   "z": 2100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand am Gletscher",
+   "lat": -49.2843,
+   "lon": -73.0345,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Westgrats",
+   "lat": -49.2872,
+   "lon": -73.047,
+   "z": 1750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de los Austriacos zwischen Aguja de l'S und Saint-Exupéry",
+   "lat": -49.2905,
+   "lon": -73.039,
+   "z": 2050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2450 m in der Massivliste, Pataclimb nennt ca. 2450 m, Alpinist 2482 m. Alle anderen Höhen sind aus den Routenlängen abgeleitet, die Koordinaten außer dem Gipfel sind geschätzt. Der Fuß der Westwand liegt mit 2050 m auf der Länge der Anglo-Americana von 400 m. Die Forcella SUSAT liegt mit 2100 m auf der Länge der Piola-Anker von 350 m angesetzt, die Datei der Poincenot setzt einen Punkt unter dem Paso SUSAT auf 2250 m, die beiden Schätzungen passen nicht ganz zusammen. Der Fuß der Ostwand liegt mit 2000 m auf der Gesamtlänge der Lüthi-Dominguez von 450 m. Der Fuß des Westgrats liegt mit 1750 m auf den 700 m des Filo Oeste. Polacos liegt mit 1600 m angesetzt wie bei den Nachbarbergen, die Laguna Sucia mit 950 m.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen bei den meisten Routen nicht auf Pataclimb, die Abschnitte sind aus dem Gesamtgrad und den Angaben verteilt. Die Variante espolón der Anglo-Americana (Pataclimb 1.4, ohne genannte Erstbegeher, sechs bis sieben Längen bis 6a) steht nicht als eigener Eintrag. Bei der Los Sanjuaniños und beim Kearney-Harrington nennt die Seite nicht, wo genau die Linie endet. Der AAJ 2023 nennt für die Yacaré nur kurze Angaben. Eine Wikipedia-Seite zum Berg war nicht abrufbar.",
+ "routen": [
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_ANGLO_AMERICANA",
+   "name": "Anglo-Americana (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Rick Silvester und Dan Reid (USA), Paul Braithwaite, Martin Boysen und Leo Dickinson (Großbritannien), 1974, in zwei Tagen mit Biwak auf einem Band rund 10 m unter dem Gipfel; Boysen kletterte den breiten Riss der Crux frei und ungesichert; erste Alleinbegehung Jimmy Mora 2007, zweite Colin Haley 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, rund 13 Längen, 6c (6b+ A0) (Pataclimb)",
+   "grad_uiaa": "VIII, A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des großen Dieders",
+     "lat": -49.28457,
+     "lon": -73.04182,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südgrat",
+     "lat": -49.28454,
+     "lon": -73.04128,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang zurück zur Westwand",
+     "lat": -49.28451,
+     "lon": -73.0406,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": -49.28448,
+     "lon": -73.03998,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß der Westwand",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Großes Dieder der Westwand, drei Längen",
+     "von_z": 2050,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Quergang nach rechts zur Schulter am Südgrat, 5+",
+     "von_z": 2150,
+     "bis_z": 2230,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Schuppensystem am Südgrat, 6a+",
+     "von_z": 2230,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Quergang nach links zurück zur Westwand, 6b",
+     "von_z": 2330,
+     "bis_z": 2380,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Zweitletzte Länge mit breitem Riss und steilem Überhang, 6c",
+     "von_z": 2380,
+     "bis_z": 2420,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln zum höchsten Punkt, Biwakband kurz darunter",
+     "von_z": 2420,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "https://publications.americanalpineclub.org/articles/12200529402"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12200529402"
+   ],
+   "offen": "Die Route folgt dem großen Dieder der Westwand, quert nach drei Längen nach rechts zur Schulter, folgt dem Schuppensystem am Südgrat, quert nach links zurück zur Westwand und endet mit einem breiten Riss und einem steilen Überhang am Sattel zwischen den Gipfeln. Pataclimb nennt als Quelle AAJ 1975 Seite 184 bis 188. Abstieg über den Südgrat, der Südgipfel wird an der Ostseite umgangen, dann Abseilen. Die Höhen und die Aufteilung sind angesetzt, die Einzelgrade stammen aus der Wegbeschreibung der Seite.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_ANGLO_DIRECTA",
+   "name": "Anglo-Americana, Variante directa",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Keine Erstbegeher genannt (Pataclimb 1.2)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Zwei Längen unter dem Gipfel, 6b (Pataclimb)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des großen Dieders",
+     "lat": -49.28457,
+     "lon": -73.04182,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südgrat",
+     "lat": -49.28454,
+     "lon": -73.04128,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang zurück zur Westwand",
+     "lat": -49.28451,
+     "lon": -73.0406,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig der Variante directa",
+     "lat": -49.28449,
+     "lon": -73.04026,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß der Westwand",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Großes Dieder der Westwand, drei Längen",
+     "von_z": 2050,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Quergang nach rechts zur Schulter am Südgrat, 5+",
+     "von_z": 2150,
+     "bis_z": 2230,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Schuppensystem am Südgrat, 6a+",
+     "von_z": 2230,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Quergang nach links zurück zur Westwand, 6b",
+     "von_z": 2330,
+     "bis_z": 2380,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Steiler Riss direkt zum Gipfel, 6b",
+     "von_z": 2380,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+   ],
+   "offen": "Die Variante verlässt die Anglo-Americana zwei Längen unter dem Gipfel und folgt einem steilen Riss direkt zum Gipfel. Pataclimb nennt sie die bevorzugte Linie. Jahr und Begeher nennt die Seite nicht. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Anglo-Americana mit der Variante directa",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Rick Silvester und Dan Reid (USA), Paul Braithwaite, Martin Boysen und Leo Dickinson (Großbritannien), 1974 (Anglo-Americana)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 6b (Pataclimb, Variante directa)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des großen Dieders",
+     "lat": -49.28457,
+     "lon": -73.04182,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südgrat",
+     "lat": -49.28454,
+     "lon": -73.04128,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang zurück zur Westwand",
+     "lat": -49.28451,
+     "lon": -73.0406,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig der Variante directa",
+     "lat": -49.28449,
+     "lon": -73.04026,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß der Westwand",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Großes Dieder der Westwand, drei Längen",
+     "von_z": 2050,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Quergang nach rechts zur Schulter am Südgrat, 5+",
+     "von_z": 2150,
+     "bis_z": 2230,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Schuppensystem am Südgrat, 6a+",
+     "von_z": 2230,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Quergang nach links zurück zur Westwand, 6b",
+     "von_z": 2330,
+     "bis_z": 2380,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Steiler Riss direkt zum Gipfel, 6b",
+     "von_z": 2380,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+   ],
+   "offen": "Die Anglo-Americana mit der Variante directa hat nach den Gradangaben der Seiten den niedrigsten Höchstwert (6b), die Lüthi-Dominguez nennt 6a A1, nutzt aber oben die Anglo-Americana mit ihren Längen von 6b bis 6c, die Piola-Anker hat 6b+ C1. Dass die Anglo-Americana der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Variante directa.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_AGUJA_RAFAEL_JUAREZ_ANGLO_DIRECTA"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_KEARNEY_HARRINGTON",
+   "name": "Kearney-Harrington (Variante der Anglo-Americana)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Alan Kearney und Sue Harrington, 29. bis 30. Januar 1988, ungeplantes Biwak",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Rund 150 m neu, 6b+ (Pataclimb)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des großen Dieders",
+     "lat": -49.28457,
+     "lon": -73.04182,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Risses im großen Dieder",
+     "lat": -49.28452,
+     "lon": -73.0408,
+     "z": 2300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß der Westwand",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Großes Dieder der Westwand, drei Längen",
+     "von_z": 2050,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Gerader Riss im großen Dieder, rund 150 m",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+   ],
+   "offen": "Die Variante nutzt die ersten drei Längen der Anglo-Americana und führt dann in einem Riss im großen Dieder gerade hinauf. Wo sie endet, nennt die Seite nicht, der Eintrag endet deshalb auf angesetzter Höhe. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_QUILOMBO",
+   "name": "Quilombo (Variante der Anglo-Americana)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2004,
+   "erstbegeher": "Zack Smith und Heidi Wirtz, 30. Januar 2004",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "250 m neu, 400 m gesamt, 7a C1 (Pataclimb)",
+   "grad_uiaa": "VIII+, A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Westwand der Quilombo",
+     "lat": -49.28455,
+     "lon": -73.04148,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Anglo-Americana",
+     "lat": -49.28451,
+     "lon": -73.0406,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": -49.28448,
+     "lon": -73.03998,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß der Westwand",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Steile Westwand links des großen Dieders, 250 m neu",
+     "von_z": 2050,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Anglo-Americana, Quergang und Wand, vier Längen",
+     "von_z": 2330,
+     "bis_z": 2420,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln zum höchsten Punkt",
+     "von_z": 2420,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+   ],
+   "offen": "Die Variante beginnt am Fuß des großen Dieders der Anglo-Americana, führt links durch die steile Westwand und vereinigt sich für die letzten vier Längen mit der Anglo-Americana. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_VIAJE_SIN_FIN",
+   "name": "Viaje sin fin (Variante der Quilombo)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2019,
+   "erstbegeher": "Ryo und Sayaka Masumoto, Januar 2019",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bekannt (Pataclimb)",
+   "grad_uiaa": "nicht bekannt",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Westwand der Quilombo",
+     "lat": -49.28455,
+     "lon": -73.04148,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Anglo-Americana",
+     "lat": -49.28451,
+     "lon": -73.0406,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": -49.28448,
+     "lon": -73.03998,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß der Westwand",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Steile Westwand links des großen Dieders, 250 m neu",
+     "von_z": 2050,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Anglo-Americana, Quergang und Wand, vier Längen",
+     "von_z": 2330,
+     "bis_z": 2420,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln zum höchsten Punkt",
+     "von_z": 2420,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+   ],
+   "offen": "Pataclimb nennt die Linie als Variante der Quilombo, Länge und Grad stehen dort nicht. Wegpunkte und Abschnitte sind dieselben wie bei der Quilombo, die tatsächliche Linie kann abweichen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_AGUJA_RAFAEL_JUAREZ_QUILOMBO"
+  },
+  {
+   "id": "ROUTE_AGUJA_RAFAEL_JUREZ_EAST_FACE_DIRECT_LINES",
+   "name": "Lüthi-Dominguez (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Carlos Dominguez (Argentinien) und Pedro Lüthi (Schweiz), 7. Januar 1989 laut Pataclimb (geschrieben als 7/1/1989), im Alpinstil in zweieinhalb Tagen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "300 m, 6a A1, 70 Grad, mit dem oberen Teil rund 450 m (Pataclimb)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Sucia (Zustieg zur Ostseite)",
+     "lat": -49.279,
+     "lon": -73.009,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand am Gletscher",
+     "lat": -49.2843,
+     "lon": -73.0345,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südschulter der Aguja",
+     "lat": -49.28439,
+     "lon": -73.0372,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": -49.28446,
+     "lon": -73.03943,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne von der Laguna Sucia zum Gletscher",
+     "von_z": 950,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostwand, zerklüftet",
+     "von_z": 1400,
+     "bis_z": 2000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+    },
+    {
+     "name": "Ostwand, sieben Längen zur Südschulter, 70 Grad",
+     "von_z": 2000,
+     "bis_z": 2230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+    },
+    {
+     "name": "Südgrat der Anglo-Americana, Schuppensystem",
+     "von_z": 2230,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+    },
+    {
+     "name": "Quergang nach links zur Westwand",
+     "von_z": 2330,
+     "bis_z": 2380,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+    },
+    {
+     "name": "Steiler Riss zum höchsten Punkt, Höhe und Grad angesetzt",
+     "von_z": 2380,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/luthi.html"
+   ],
+   "offen": "Der alte Eintrag hieß Ostwand Direkt Linien (1995), Pataclimb kennt an der Ostseite nur diese eine Route, deshalb liegt der Eintrag auf ihr, die Zuordnung ist eine Annahme. Die Route klettert sieben Längen zur Südschulter und danach fünf Längen über die Anglo-Americana zum Gipfel. Nach Pataclimb Abstieg über dieselbe Route. Das Datum steht auf der Seite als 7/1/1989, andere Daten nennt sie nicht. Welche Variante der Anglo-Americana im oberen Teil genommen wurde, nennt die Seite nicht, der Grad von 6a A1 gilt vermutlich nur für den Ostteil. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_YACARE",
+   "name": "Yacaré (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2023,
+   "erstbegeher": "Pedro Odell und Tomás Odell (Argentinien), 1. Februar 2023, ein Teil der breiten Risse mit Hakenhilfe; erste freie Begehung eine Woche später durch Sean Villanueva O'Driscoll und Pete Whittaker",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "550 m, 6c+ A0, frei 7a+ (Planetmountain); frei 7b (AAJ 2023)",
+   "grad_uiaa": "VIII+, A0",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Sucia (Zustieg zur Ostseite)",
+     "lat": -49.279,
+     "lon": -73.009,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand am Gletscher",
+     "lat": -49.2843,
+     "lon": -73.0345,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Spaltenrisse der Yacaré",
+     "lat": -49.28434,
+     "lon": -73.03567,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die De Klerk-Brugger",
+     "lat": -49.28439,
+     "lon": -73.0372,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Ostwand",
+     "lat": -49.28444,
+     "lon": -73.03884,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne von der Laguna Sucia zum Gletscher",
+     "von_z": 950,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/yacare-aguja-rafael-juarez-patagonia-first-ascended-pedro-odell-tomas-odell.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostwand, zerklüftet",
+     "von_z": 1400,
+     "bis_z": 2000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/yacare-aguja-rafael-juarez-patagonia-first-ascended-pedro-odell-tomas-odell.html"
+    },
+    {
+     "name": "Sieben eigene Längen durch senkrechte Spaltenrisse mit zwei breiten Stellen",
+     "von_z": 2000,
+     "bis_z": 2230,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/yacare-aguja-rafael-juarez-patagonia-first-ascended-pedro-odell-tomas-odell.html"
+    },
+    {
+     "name": "Dieder der De Klerk-Brugger, Höhe und Grad angesetzt",
+     "von_z": 2230,
+     "bis_z": 2370,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/yacare-aguja-rafael-juarez-patagonia-first-ascended-pedro-odell-tomas-odell.html"
+    },
+    {
+     "name": "Gipfelaufbau der Ostseite zum höchsten Punkt, Höhe und Grad angesetzt",
+     "von_z": 2370,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/yacare-aguja-rafael-juarez-patagonia-first-ascended-pedro-odell-tomas-odell.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/yacare-aguja-rafael-juarez-patagonia-first-ascended-pedro-odell-tomas-odell.html",
+    "https://publications.americanalpineclub.org/articles/13201216584",
+    "https://gripped.com/?p=47212"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/yacare-aguja-rafael-juarez-patagonia-first-ascended-pedro-odell-tomas-odell.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216584",
+    "Abruf https://gripped.com/?p=47212"
+   ],
+   "offen": "Die Route klettert nach dem AAJ sieben eigene Längen und vereinigt sich dann mit der Variante De Klerk-Brugger. Die Seiten geben 550 m Länge an, die Höhe des Eintrags folgt dem Fuß der Ostwand von 2000 m und ist angesetzt. Die Grade der freien Begehung unterscheiden sich, Planetmountain nennt 7a+, das AAJ 7b. Die Teile nach der Einmündung sind angenommen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AGUJA_RAFAEL_JUREZ_PIOLAANKER_ROUTE",
+   "name": "Piola-Anker (Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Daniel Anker und Michel Piola (Schweiz), 6. Januar 1989 laut Pataclimb (geschrieben als 6/1/1989)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 6b+ C1, fast ganz frei kletterbar (Pataclimb)",
+   "grad_uiaa": "VIII, A1",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band nach fünf Längen",
+     "lat": -49.28397,
+     "lon": -73.04048,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pendel zur steilen Rissspur",
+     "lat": -49.28435,
+     "lon": -73.03995,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Fünf Längen Risse der Nordwand zum großen Band",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Obere Ostwand zum Pendel, Höhe und Grad angesetzt",
+     "von_z": 2250,
+     "bis_z": 2390,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Kurzes Pendel in den steilen Riss",
+     "von_z": 2390,
+     "bis_z": 2410,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Steiler Riss zum Gipfel",
+     "von_z": 2410,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+   ],
+   "offen": "Die Linie beginnt an der Forcella SUSAT, klettert fünf Längen Risse an der Nordwand zu einem großen Band und folgt der oberen Ostwand. Ein kurzes Pendel führt in einen steilen Riss zum Gipfel. Abstieg über die Anglo-Americana. Pataclimb nennt als Quelle AAJ 1990 Seite 206 bis 209. Die Varianten De Klerk-Brugger, Bonapace-Hevia und Los Sanjuaniños stehen als eigene Einträge. Die Höhen und die Aufteilung sind angesetzt. Der alte Eintrag trug 1970, die Seite nennt 1989.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_DE_KLERK_BRUGGER",
+   "name": "De Klerk-Brugger (Variante der Piola-Anker)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Andy De Klerk (Südafrika) und Julie Brugger (USA), 14. Februar 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Vier Längen, 6a+ (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band nach fünf Längen",
+     "lat": -49.28397,
+     "lon": -73.04048,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Dieders der De Klerk-Brugger",
+     "lat": -49.28427,
+     "lon": -73.04006,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Fünf Längen Risse der Nordwand zum großen Band",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Dieder nach links, vier Längen, 6a+",
+     "von_z": 2250,
+     "bis_z": 2370,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Gipfelaufbau der Ostseite zum höchsten Punkt, Höhe und Grad angesetzt",
+     "von_z": 2370,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+   ],
+   "offen": "Die Variante zweigt vom Kopf der fünften Länge der Piola-Anker nach links ab, klettert vier Längen durch ein Dieder und umgeht damit die Hakenstelle der Piola-Anker. Wo sie über dem Dieder verläuft, nennt die Seite nicht, der obere Teil ist angenommen. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_BONAPACE_HEVIA",
+   "name": "Bonapace-Hevia (Variante der Piola-Anker)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": "Tommy Bonapace (Österreich) und Julian Hevia (Spanien), 24. Januar 1995, Abseilen über die Aufstiegsroute",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Mindestens 150 m neu, bis 6b+ und A2 (Pataclimb)",
+   "grad_uiaa": "VIII, A2",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band nach fünf Längen",
+     "lat": -49.28397,
+     "lon": -73.04048,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rissystem am Nordostgrat",
+     "lat": -49.28422,
+     "lon": -73.04013,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Fünf Längen Risse der Nordwand zum großen Band",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Rechts über das Risssystem am Nordostgrat, viele dünne Risse mit Haken",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+   ],
+   "offen": "Die Variante führt vom großen Band halbwegs der Piola-Anker nach rechts durch ein Risssystem am Nordostgrat zum Gipfel. Die Seite nennt das Band einmal nach der fünften und einmal nach der siebten Länge, ob es dieselbe Linie ist, ist unklar. Die letzte Länge teilt sie mit der Blood on the Tracks. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_LOS_SANJUANINOS",
+   "name": "Los Sanjuaniños (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Gabriel Fava, Wenny Sanchez und Roberto Treu (Argentinien), Januar 2012",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fünf neue Längen, erste Länge 6c+, zwei Längen 6b (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der fünf neuen Längen",
+     "lat": -49.28397,
+     "lon": -73.04048,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Fünf neue Längen links der Artebelleza, erste Länge 6c+",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    },
+    {
+     "name": "Oberer Teil der Piola-Anker zum Gipfel, Höhe und Grad angesetzt",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+   ],
+   "offen": "Die Linie klettert fünf neue Längen links der Artebelleza und vereinigt sich mit dem oberen Teil der Piola-Anker. Für die letzten Längen gibt die Seite weder Grade noch Länge an. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_ARTEBELLEZA",
+   "name": "Artebelleza (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Anke Claus und Carsten von Birckhahn, 16. Dezember 2002; Bean Bowers kletterte die neuen Längen frei, kehrte aber eine Länge vor dem Ende um, John Dickey und Josh Gross kletterten sie 2004 bis zum Gipfel frei",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "300 m neu, 400 m gesamt, 6c (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der sechs neuen Längen",
+     "lat": -49.28417,
+     "lon": -73.0402,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Dieders",
+     "lat": -49.28435,
+     "lon": -73.03995,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Sechs neue Längen der Nordwand, 6c",
+     "von_z": 2100,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Letzte vier Längen der Piola-Anker oder der De Klerk-Brugger",
+     "von_z": 2330,
+     "bis_z": 2430,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2430,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/piola.html"
+   ],
+   "offen": "Die Route klettert sechs neue Längen und vereinigt sich dann mit der Piola-Anker oder der Variante De Klerk-Brugger für die letzten vier Längen. Abstieg über dieselbe Route oder über die Anglo-Americana. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_COMO_NO",
+   "name": "Como no! (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Jon Walsh (Kanada), Februar 2005, allein nach zwei Fixseilen, in zwölf Stunden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "200 m neu, 450 m gesamt, 6a C1 (Pataclimb); 5.10 A1, 500 m (AAJ 2005)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der vier Startlängen",
+     "lat": -49.28385,
+     "lon": -73.04065,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Artebelleza",
+     "lat": -49.28417,
+     "lon": -73.0402,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Vier eigene Startlängen, Hakenhilfe",
+     "von_z": 2100,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Artebelleza im oberen Teil nach links ziehend",
+     "von_z": 2200,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Obere Längen der De Klerk-Brugger zum Gipfel",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "https://publications.americanalpineclub.org/articles/12200529402"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12200529402"
+   ],
+   "offen": "Die Route beginnt mit vier eigenen Längen und vereinigt sich dann mit der Artebelleza. Der AAJ 2005 nennt 240 m neu bei 500 m Gesamtlänge. Die Höhen und die Aufteilung sind angesetzt, die Wegführung nach den Startlängen ist angenommen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_BLOOD_ON_THE_TRACKS",
+   "name": "Blood on the Tracks (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Freddie Wilkinson und Paul Tureki (USA), Dave Sharratt (USA) und Taki Miyamoto (Japan), Dezember 2005 nach einem ersten Versuch im Sturm; später frei geklettert von Sharratt, Miyamoto und Wilkinson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, elf Längen, 7b (Pataclimb); 5.12, elf lange Längen (AAJ 2006)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Como no! Längen",
+     "lat": -49.28376,
+     "lon": -73.04077,
+     "z": 2165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schattiges dreieckiges Dach",
+     "lat": -49.28418,
+     "lon": -73.04018,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crux in der neunten Länge",
+     "lat": -49.28426,
+     "lon": -73.04008,
+     "z": 2365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Erste zwei Längen der Como no!",
+     "von_z": 2100,
+     "bis_z": 2165,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Querung nach rechts unter das Dach und Risssystem nahe der rechten Kante, sechs Längen",
+     "von_z": 2165,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Neunte Länge, schwerste Stelle",
+     "von_z": 2335,
+     "bis_z": 2365,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Länge zehn und elf, 6b, mit der letzten Länge der Bonapace-Hevia",
+     "von_z": 2365,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html",
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-southern-patagonia-argentina-chalten-massif-aguja-rafael-juarez-blood-on-the-tracks-and-desmochado-the-sound-and-the-fury/",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-southern-patagonia-argentina-chalten-massif-aguja-rafael-juarez-blood-on-the-tracks-and-desmochado-the-sound-and-the-fury/"
+   ],
+   "offen": "Die Route beginnt mit den ersten zwei Längen der Como no!, geht dann gerade hinauf, quert leicht nach rechts zu einem schattigen dreieckigen Dach und folgt einem steilen Risssystem nahe der rechten Kante. Die erste Begehung brauchte Hakenhilfe, die Hakenlängen wurden später frei geklettert. Die Seite nennt 350 m in der Kopfzeile und 450 m im Text. Die alte Datei der Saint-Exupéry führte einen Eintrag Blood on the Tracks, der hierher gehört. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_TIEMPO_PARA_LA_PLAYA",
+   "name": "Tiempo para la Playa (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Mikey Schaefer und Kate Rutherford (USA), Februar 2012",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "180 m neu, 450 m gesamt, 6c C1 (Pataclimb)",
+   "grad_uiaa": "VIII, A1",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella SUSAT, Scharte zwischen Poincenot und Rafael Juárez, Fuß der Nordwand",
+     "lat": -49.2836,
+     "lon": -73.041,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der drei Como no! Längen",
+     "lat": -49.28384,
+     "lon": -73.04067,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Blood on the Tracks",
+     "lat": -49.28418,
+     "lon": -73.04018,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Couloir zur Forcella SUSAT",
+     "von_z": 1750,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Erste drei Längen der Como no!",
+     "von_z": 2100,
+     "bis_z": 2195,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Fünf sehr steile neue Längen",
+     "von_z": 2195,
+     "bis_z": 2335,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    },
+    {
+     "name": "Blood on the Tracks ab der sechsten Länge zum Gipfel",
+     "von_z": 2335,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Nface.html"
+   ],
+   "offen": "Die Route klettert die ersten drei Längen der Como no!, dann fünf sehr steile neue Längen und stößt bei der sechsten Länge der Blood on the Tracks auf diese. Die Höhe der Einmündung ist angesetzt, die Längenzahl der Seite passt nicht ganz zu den Höhen. Die Aufteilung ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_CORALLO",
+   "name": "Corallo (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Fabio Leoni und Ermanno Salvaterra (Italien), 12. Februar 1994, in einem Tag im Alpinstil, bis auf zwei Züge frei; erste freie Begehung Anfang 2010 Ben Ditto und Hayden Kennedy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 14 Längen, 7b (Pataclimb)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des zentralen Dieders",
+     "lat": -49.28456,
+     "lon": -73.04168,
+     "z": 2170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dieder der Hauptlinie",
+     "lat": -49.28451,
+     "lon": -73.0406,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der breiten Risse",
+     "lat": -49.28448,
+     "lon": -73.03998,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß der Westwand",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html"
+    },
+    {
+     "name": "Untere vier Längen zum Zentraldieder",
+     "von_z": 2050,
+     "bis_z": 2170,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html"
+    },
+    {
+     "name": "Zentrales Dieder der Westwand, sechs Längen, leicht schuppig",
+     "von_z": 2170,
+     "bis_z": 2330,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html"
+    },
+    {
+     "name": "Obere breite Risse, große Camalots nötig",
+     "von_z": 2330,
+     "bis_z": 2420,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2420,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html"
+   ],
+   "offen": "Die Route folgt dem auffälligen zentralen Dieder der Westwand. Der Name stammt vom korallfarbenen Gestein, die Route ist Toni Egger gewidmet. Salvaterra und Maurizio Giordani versuchten im November 1994 eine Linie etwas rechts davon und gaben aus Mangel an Sicherungsmöglichkeiten auf. Abstieg über die Anglo-Americana. Die Seite nennt 450 m, der Eintrag rechnet vom Fuß der Westwand bei 2050 m. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_FILO_OESTE",
+   "name": "Filo Oeste (Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Greg Crouch und Jim Donini (USA), 2. bis 3. Dezember 1996 laut Pataclimb, kehrten an der Einmündung in die Anglo-Americana um; erste freie und erste vollständige Begehung Paul McSorley und Jon Walsh, Februar 2005; Jim Reynolds ging die Route im März 2019 frei allein",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "700 m, 24 Längen, 6b+ (Pataclimb); 5.10d A1 (Alpinist)",
+   "grad_uiaa": "VIII, A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": -49.2872,
+     "lon": -73.047,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm des Westgrats",
+     "lat": -49.28638,
+     "lon": -73.04483,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Anglo-Americana",
+     "lat": -49.28494,
+     "lon": -73.04102,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß des Westgrats",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Sieben Längen im gemischten Gelände zum ersten Turm",
+     "von_z": 1750,
+     "bis_z": 1960,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Zwei nach rechts ziehende Risse am ersten Turm, linker Riss 6b A1",
+     "von_z": 1960,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Rund zwölf Längen am Grat, 6b+",
+     "von_z": 2000,
+     "bis_z": 2330,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Vier Längen der Anglo-Americana zum Gipfel",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "https://publications.americanalpineclub.org/articles/12200529402",
+    "https://alpinist.com/?p=57651"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12200529402",
+    "Abruf https://alpinist.com/?p=57651"
+   ],
+   "offen": "Die Route folgt dem ganzen Westgrat und vereinigt sich vier Längen unter dem Gipfel mit der Anglo-Americana. Alpinist nennt als Jahr der ersten Begehung 1994, der AAJ 2005 und Pataclimb 1996. Die Variante mit Sitzstart (2011, Flavio Renzacci, Paula Pera, Manuel Quiroga, rund 300 m, gesamt rund 1000 m) steht nicht als eigener Eintrag. Abstieg über die Anglo-Americana. Die Höhen und die Aufteilung sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_CHILENSIS",
+   "name": "Chilensis (Variante des Filo Oeste)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Jose Edwards und Vicente Espinoza (Chile), Dezember 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Zehn neue Längen, 6b+ A0 (Pataclimb)",
+   "grad_uiaa": "VIII, A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": -49.2872,
+     "lon": -73.047,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm des Westgrats",
+     "lat": -49.28638,
+     "lon": -73.04483,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Anglo-Americana",
+     "lat": -49.28494,
+     "lon": -73.04102,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß des Westgrats",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Sieben Längen im gemischten Gelände zum ersten Turm",
+     "von_z": 1750,
+     "bis_z": 1960,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Zwei nach rechts ziehende Risse am ersten Turm, linker Riss 6b A1",
+     "von_z": 1960,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Rund zwölf Längen am Grat, 6b+",
+     "von_z": 2000,
+     "bis_z": 2330,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Vier Längen der Anglo-Americana zum Gipfel",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+   ],
+   "offen": "Zehn neue Längen an der Südwand des Westgrats, 6b+ A0. Wo die Linie am Grat verläuft, nennt die Seite nicht. Wegpunkte und Abschnitte sind dieselben wie beim Filo Oeste.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_AGUJA_RAFAEL_JUAREZ_FILO_OESTE"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_DAVIS_ROBBINS",
+   "name": "Davis-Robbins oder Schaffer (Variante des Filo Oeste)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2015,
+   "erstbegeher": "Davis, Robbins und Schaffer, Januar 2015 (Vornamen nicht genannt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Rund 300 m, bis 6b (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": -49.2872,
+     "lon": -73.047,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm des Westgrats",
+     "lat": -49.28638,
+     "lon": -73.04483,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Anglo-Americana",
+     "lat": -49.28494,
+     "lon": -73.04102,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß des Westgrats",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Sieben Längen im gemischten Gelände zum ersten Turm",
+     "von_z": 1750,
+     "bis_z": 1960,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Zwei nach rechts ziehende Risse am ersten Turm, linker Riss 6b A1",
+     "von_z": 1960,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Rund zwölf Längen am Grat, 6b+",
+     "von_z": 2000,
+     "bis_z": 2330,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Vier Längen der Anglo-Americana zum Gipfel",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+   ],
+   "offen": "Rund 300 m bis 6b. Wo die Linie am Grat verläuft, nennt die Seite nicht. Wegpunkte und Abschnitte sind dieselben wie beim Filo Oeste.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_AGUJA_RAFAEL_JUAREZ_FILO_OESTE"
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_LOS_MILLENIALS",
+   "name": "Los Millenials (Variante des Filo Oeste)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "Matías Korten und Agustín Mailing (Argentinien), Februar 2018",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fünf Längen bis zum Grat und eine weitere, 6b (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": -49.2872,
+     "lon": -73.047,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm des Westgrats",
+     "lat": -49.28638,
+     "lon": -73.04483,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Anglo-Americana",
+     "lat": -49.28494,
+     "lon": -73.04102,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Polacos zum Fuß des Westgrats",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Sieben Längen im gemischten Gelände zum ersten Turm",
+     "von_z": 1750,
+     "bis_z": 1960,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Zwei nach rechts ziehende Risse am ersten Turm, linker Riss 6b A1",
+     "von_z": 1960,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Rund zwölf Längen am Grat, 6b+",
+     "von_z": 2000,
+     "bis_z": 2330,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    },
+    {
+     "name": "Vier Längen der Anglo-Americana zum Gipfel",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+   ],
+   "offen": "Fünf Längen bis zum Grat und eine weitere, 6b. Wo die Linie am Grat verläuft, nennt die Seite nicht. Wegpunkte und Abschnitte sind dieselben wie beim Filo Oeste.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_AGUJA_RAFAEL_JUAREZ_FILO_OESTE"
+  },
+  {
+   "id": "ROUTE_AGUJA_RAFAEL_JUREZ_AUSTRACA_ROUTE",
+   "name": "Austriaca (alter Eintrag, liegt an der Aguja Saint-Exupéry)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt (Pataclimb)",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Polacos (Lagerplatz westlich der Aguja)",
+     "lat": -49.29,
+     "lon": -73.051,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs zum Col de los Austriacos",
+     "lat": -49.29017,
+     "lon": -73.047,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de los Austriacos zwischen Aguja de l'S und Saint-Exupéry",
+     "lat": -49.2905,
+     "lon": -73.039,
+     "z": 2050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Polacos zum Fuß des Couloirs",
+     "von_z": 1600,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+    },
+    {
+     "name": "Couloir zum Col de los Austriacos",
+     "von_z": 1750,
+     "bis_z": 2050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free"
+   ],
+   "offen": "Nur der Name ist belegt. Die Austriaca ist eine Route der Aguja Saint-Exupéry und Aguja de l'S, der alte Eintrag war der Rafael Juárez falsch zugeordnet und trug 1970. Pataclimb nennt für die Austriaca den Zustieg von Polacos durch das Couloir zum Col de los Austriacos. Dieser Eintrag zeigt nur diesen Zustieg und endet unter dem Gipfel, er ist ein Versuch ohne Bedeutung für diesen Berg.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_ABSTIEG",
+   "name": "Üblicher Abstieg über Südgrat und Anglo-Americana (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Rick Silvester und Dan Reid (USA), Paul Braithwaite, Martin Boysen und Leo Dickinson (Großbritannien), 1974, bei der ersten Besteigung",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen und Abklettern über den Südgrat und die Westwand (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand am großen Dieder",
+     "lat": -49.2846,
+     "lon": -73.0425,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südgrat",
+     "lat": -49.28454,
+     "lon": -73.04128,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja Rafael Juárez",
+     "lat": -49.28447,
+     "lon": -73.03978,
+     "z": 2450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die Westwand zum Fuß",
+     "von_z": 2050,
+     "bis_z": 2230,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+     "abseilen": true,
+     "hoehe_m": 180
+    },
+    {
+     "name": "Abstieg über den Südgrat, der Südgipfel wird an der Ostseite umgangen",
+     "von_z": 2230,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+     "abseilen": true,
+     "hoehe_m": 220
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/corallo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/Wridge.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata.html",
+    "Pataclimb Innominata Aguja Rafael Juárez Anglo-Americana west face 1974 Boysen Silvester",
+    "Pataclimb Rafael Juárez Piola-Anker north ridge 1989 variations De Klerk-Brugger Bonapace-Hevia",
+    "Blood on the Tracks Rafael Juárez Wilkinson Tureki Sharratt Miyamoto 2005 AAJ",
+    "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
+    "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
+   ],
+   "offen": "Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Pataclimb nennt als Abstieg der Anglo-Americana den Südgrat, bei dem der Südgipfel an der Ostseite umgangen wird, und danach Abseilstellen, die Corallo und der Filo Oeste steigen über die Anglo-Americana ab. Die Anzahl der Abseilstellen und die Längen stehen nicht auf der Seite, die Längen sind aus den Höhen gerechnet. Der Rückweg nach Polacos ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
