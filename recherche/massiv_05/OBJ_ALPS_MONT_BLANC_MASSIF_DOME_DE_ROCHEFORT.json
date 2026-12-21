@@ -1,0 +1,689 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DE_ROCHEFORT",
+ "name": "Dôme de Rochefort",
+ "hoehe": 4015,
+ "lat": 45.86433,
+ "lon": 6.96764,
+ "gestein": [
+  {
+   "was": "Rochefort-Grat, Wand vor der Aiguille de Rochefort und Couloir unter der Salle à Manger",
+   "gestein": "Fels mit lockeren Blöcken, Art nicht genannt",
+   "fest": "brüchig",
+   "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dôme de Rochefort",
+   "lat": 45.86433,
+   "lon": 6.96764,
+   "z": 4015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/D%C3%B4me_de_Rochefort"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Torino (neue Hütte)",
+   "lat": 45.84514,
+   "lon": 6.93378,
+   "z": 3382,
+   "genau": "belegt",
+   "baujahr": 1952,
+   "lager": 160,
+   "quelle": "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Torino (alte Hütte)",
+   "lat": 45.84436,
+   "lon": 6.93384,
+   "z": 3329,
+   "genau": "belegt",
+   "baujahr": 1896,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/10577/gite-d-etape/refuge-Torino-ancien/en/geo:45.84436,6.93384"
+  },
+  {
+   "art": "lager",
+   "name": "Salle à Manger",
+   "lat": 45.86083,
+   "lon": 6.95056,
+   "z": 3793,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+  },
+  {
+   "art": "scharte",
+   "name": "Einschnitt zwischen Aiguille und Dôme de Rochefort",
+   "lat": 45.86333,
+   "lon": 6.96222,
+   "z": 3895,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+  },
+  {
+   "art": "markant",
+   "name": "Aiguille de Rochefort",
+   "lat": 45.86194,
+   "lon": 6.95944,
+   "z": 4001,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguille-de-rochefort/150208"
+  }
+ ],
+ "bemerkung_orte": "Torino-Hütte: neue Hütte 3382 m (refuges.info, 1952 gebaut, 2015 renoviert), alte Hütte 3329 m (1896), die Hütten liegen auf italienischer Seite. Das Bivacco Canzio am Col des Grandes Jorasses liegt auf 3818 bis 3825 m (SummitPost, Chamex), seine Lage ist nicht gelesen und nicht eingetragen. Die Salle à Manger ist im Eintrag als Lager gesetzt, ihre Höhe und Lage sind geschätzt.",
+ "bemerkung_fehlend": "Nicht gefunden wurden die Linie der Erstbesteigung, Jahr und Linie des Südostgrats von der Boccalatte-Hütte (Grad III, nur als Zeile bei SummitPost) und eine Beschreibung des Nordostgrats vom Col des Grandes Jorasses (PD, nur 190 Höhenmeter). Die Überschreitung zur Pointe Walker (1935 zuerst begangen nach Chamex) gehört zu den Grandes Jorasses.",
+ "routen": [
+  {
+   "id": "ROUTE_DOME_DE_ROCHEFORT_ROCHEFORT_RIDGE_TRAVERSE",
+   "name": "Rochefort-Grat von der Torino-Hütte über die Aiguille de Rochefort",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1881,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "James Eccles mit Alphonse und Michel Payot am 12. August 1881 (Wikipedia), SummitPost nennt 3 Jahre nach 1873",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD für den Westgrat bis zur Aiguille de Rochefort (BMG Route Card), Südwestgrat von der Aiguille zum Dôme PD+ (SummitPost)",
+   "grad_uiaa": "Fels III, Eis 50 Grad",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeplateau am Col du Géant, Fuß des unteren Couloirs",
+     "lat": 45.85842,
+     "lon": 6.94583,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Salle à Manger",
+     "lat": 45.86083,
+     "lon": 6.95056,
+     "z": 3793,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rochefort-Grat, Schneegrat mit Gegenanstiegen",
+     "lat": 45.8613,
+     "lon": 6.955,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille de Rochefort, höchster Punkt",
+     "lat": 45.86194,
+     "lon": 6.95944,
+     "z": 4001,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einschnitt zwischen Aiguille und Dôme",
+     "lat": 45.86333,
+     "lon": 6.96222,
+     "z": 3895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme de Rochefort",
+     "lat": 45.86433,
+     "lon": 6.96764,
+     "z": 4015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Col du Géant, ein großes Schneeplateau, zum Fuß des unteren Couloirs, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Gemischtes Gelände an der Südwestflanke des Dent du Géant und unteres Couloir zur Salle à Manger, 2 bis 2,5 Stunden, lockere Blöcke, Neigung geschätzt",
+     "von_z": 3450,
+     "bis_z": 3793,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Schmaler Schneegrat über Gegenanstiege und Nebengipfel, Neigung geschätzt",
+     "von_z": 3793,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Steiler Abstieg im Schnee bis etwa 50 Grad in eine Scharte, abklettern oder abseilen, Standplätze vorhanden, Höhe der Scharte geschätzt",
+     "von_z": 3900,
+     "bis_z": 3880,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Wand im Grad II bis III, etwas lockeres Gestein, wenig Absicherung, dann die Gipfelbastion der Aiguille de Rochefort, Neigung geschätzt",
+     "von_z": 3880,
+     "bis_z": 4001,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Von der Aiguille de Rochefort in den Einschnitt auf 3895 m absteigen, Schwierigkeiten links umgehen, Neigung geschätzt",
+     "von_z": 4001,
+     "bis_z": 3895,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Aus dem Einschnitt wieder auf den Dôme de Rochefort, Südwestgrat (PD+), Schnee und Fels, Neigung geschätzt",
+     "von_z": 3895,
+     "bis_z": 4015,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-de-rochefort/735536"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=3927",
+    "https://www.ukclimbing.com/logbook/c.php?i=32580",
+    "https://www.summitpost.org/aiguille-de-rochefort/150208",
+    "https://www.summitpost.org/d-me-de-rochefort/735536",
+    "https://en.wikipedia.org/wiki/D%C3%B4me_de_Rochefort",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/",
+    "https://www.chamex.com/trip_courses/rochefort-grandes-jorasses-traverse/"
+   ],
+   "gesucht": [
+    "Dôme de Rochefort 4015 first ascent Calotte de Rochefort Pointe Walker Rochefort arête traverse Grandes Jorasses Col des Grandes Jorasses",
+    "Aiguille de Rochefort 4001 first ascent Eccles Payot Rochefort arête Torino hut",
+    "BMG route card Rochefort ridge Torino hut Salle à Manger Aiguille de Rochefort grade",
+    "refuges.info Refuge Torino 3375 coordonnées Lon Lat Col du Géant Salle à Manger Dent du Géant"
+   ],
+   "offen": "Der Dateneintrag nennt 1895, das ist nicht belegt. Beim Jahr widersprechen sich die Quellen: Wikipedia nennt den 12. August 1881 (Eccles, Alphonse und Michel Payot), SummitPost schreibt, dieselben drei Männer hätten den Dôme 3 Jahre nach der Aiguille (1873) bestiegen, also 1876. Die Linie der Erstbesteigung ist nicht gelesen, die Route hier ist die heutige Überschreitung vom Torino-Haus. Salle à Manger (3793 m), Schneeplateau, Grat und Scharte nach der Schneeschulter haben keine gelesenen Höhen, sie sind aus dem Höhengitter geschätzt (es liest hier am Dôme rund 200 m, an der Aiguille rund 70 m zu tief). Einschnitt 3895 m nach dem ukclimbing-Logbuch. Das Stück bis zur Aiguille de Rochefort gehört zugleich zu deren Datei, hier ist es der Zugang. Die Neigungen sind geschätzt, belegt sind nur der Schneeabstieg bis etwa 50 Grad und die Wand im Grad II bis III. Der Weg geht über die Aiguille und dann runter in den Einschnitt, daher läuft die Höhe nicht nur aufwärts."
+  },
+  {
+   "id": "MM_NEU_DOME_DE_ROCHEFORT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Rochefort-Grat über die Aiguille de Rochefort",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1881,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Rochefort-Grat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD für den Westgrat bis zur Aiguille de Rochefort (BMG Route Card), Südwestgrat von der Aiguille zum Dôme PD+ (SummitPost)",
+   "grad_uiaa": "Fels III, Eis 50 Grad",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeplateau am Col du Géant, Fuß des unteren Couloirs",
+     "lat": 45.85842,
+     "lon": 6.94583,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Salle à Manger",
+     "lat": 45.86083,
+     "lon": 6.95056,
+     "z": 3793,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rochefort-Grat, Schneegrat mit Gegenanstiegen",
+     "lat": 45.8613,
+     "lon": 6.955,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille de Rochefort, höchster Punkt",
+     "lat": 45.86194,
+     "lon": 6.95944,
+     "z": 4001,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einschnitt zwischen Aiguille und Dôme",
+     "lat": 45.86333,
+     "lon": 6.96222,
+     "z": 3895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme de Rochefort",
+     "lat": 45.86433,
+     "lon": 6.96764,
+     "z": 4015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Col du Géant, ein großes Schneeplateau, zum Fuß des unteren Couloirs, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Gemischtes Gelände an der Südwestflanke des Dent du Géant und unteres Couloir zur Salle à Manger, 2 bis 2,5 Stunden, lockere Blöcke, Neigung geschätzt",
+     "von_z": 3450,
+     "bis_z": 3793,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Schmaler Schneegrat über Gegenanstiege und Nebengipfel, Neigung geschätzt",
+     "von_z": 3793,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Steiler Abstieg im Schnee bis etwa 50 Grad in eine Scharte, abklettern oder abseilen, Standplätze vorhanden, Höhe der Scharte geschätzt",
+     "von_z": 3900,
+     "bis_z": 3880,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Wand im Grad II bis III, etwas lockeres Gestein, wenig Absicherung, dann die Gipfelbastion der Aiguille de Rochefort, Neigung geschätzt",
+     "von_z": 3880,
+     "bis_z": 4001,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Von der Aiguille de Rochefort in den Einschnitt auf 3895 m absteigen, Schwierigkeiten links umgehen, Neigung geschätzt",
+     "von_z": 4001,
+     "bis_z": 3895,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Aus dem Einschnitt wieder auf den Dôme de Rochefort, Südwestgrat (PD+), Schnee und Fels, Neigung geschätzt",
+     "von_z": 3895,
+     "bis_z": 4015,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-de-rochefort/735536"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=3927",
+    "https://www.ukclimbing.com/logbook/c.php?i=32580",
+    "https://www.summitpost.org/aiguille-de-rochefort/150208",
+    "https://www.summitpost.org/d-me-de-rochefort/735536",
+    "https://en.wikipedia.org/wiki/D%C3%B4me_de_Rochefort",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/",
+    "https://www.chamex.com/trip_courses/rochefort-grandes-jorasses-traverse/"
+   ],
+   "gesucht": [
+    "Dôme de Rochefort 4015 first ascent Calotte de Rochefort Pointe Walker Rochefort arête traverse Grandes Jorasses Col des Grandes Jorasses",
+    "Aiguille de Rochefort 4001 first ascent Eccles Payot Rochefort arête Torino hut",
+    "BMG route card Rochefort ridge Torino hut Salle à Manger Aiguille de Rochefort grade",
+    "refuges.info Refuge Torino 3375 coordonnées Lon Lat Col du Géant Salle à Manger Dent du Géant"
+   ],
+   "offen": "Der Dateneintrag nennt 1895, das ist nicht belegt. Beim Jahr widersprechen sich die Quellen: Wikipedia nennt den 12. August 1881 (Eccles, Alphonse und Michel Payot), SummitPost schreibt, dieselben drei Männer hätten den Dôme 3 Jahre nach der Aiguille (1873) bestiegen, also 1876. Die Linie der Erstbesteigung ist nicht gelesen, die Route hier ist die heutige Überschreitung vom Torino-Haus. Salle à Manger (3793 m), Schneeplateau, Grat und Scharte nach der Schneeschulter haben keine gelesenen Höhen, sie sind aus dem Höhengitter geschätzt (es liest hier am Dôme rund 200 m, an der Aiguille rund 70 m zu tief). Einschnitt 3895 m nach dem ukclimbing-Logbuch. Das Stück bis zur Aiguille de Rochefort gehört zugleich zu deren Datei, hier ist es der Zugang. Die Neigungen sind geschätzt, belegt sind nur der Schneeabstieg bis etwa 50 Grad und die Wand im Grad II bis III. Der Weg geht über die Aiguille und dann runter in den Einschnitt, daher läuft die Höhe nicht nur aufwärts.",
+   "gleich_wie": "ROUTE_DOME_DE_ROCHEFORT_ROCHEFORT_RIDGE_TRAVERSE"
+  },
+  {
+   "id": "MM_NEU_DOME_DE_ROCHEFORT_ABSTIEG",
+   "name": "Abstieg: Rochefort-Grat zurück zur Torino-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Rochefort-Grat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD für den Westgrat bis zur Aiguille de Rochefort (BMG Route Card), Südwestgrat von der Aiguille zum Dôme PD+ (SummitPost)",
+   "grad_uiaa": "Fels III, Eis 50 Grad",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Torino (neue Hütte)",
+     "lat": 45.84514,
+     "lon": 6.93378,
+     "z": 3382,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeplateau am Col du Géant, Fuß des unteren Couloirs",
+     "lat": 45.85842,
+     "lon": 6.94583,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Salle à Manger",
+     "lat": 45.86083,
+     "lon": 6.95056,
+     "z": 3793,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rochefort-Grat, Schneegrat mit Gegenanstiegen",
+     "lat": 45.8613,
+     "lon": 6.955,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille de Rochefort, höchster Punkt",
+     "lat": 45.86194,
+     "lon": 6.95944,
+     "z": 4001,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einschnitt zwischen Aiguille und Dôme",
+     "lat": 45.86333,
+     "lon": 6.96222,
+     "z": 3895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme de Rochefort",
+     "lat": 45.86433,
+     "lon": 6.96764,
+     "z": 4015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Col du Géant, ein großes Schneeplateau, zum Fuß des unteren Couloirs, Neigung geschätzt",
+     "von_z": 3382,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Gemischtes Gelände an der Südwestflanke des Dent du Géant und unteres Couloir zur Salle à Manger, 2 bis 2,5 Stunden, lockere Blöcke, Neigung geschätzt",
+     "von_z": 3450,
+     "bis_z": 3793,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Schmaler Schneegrat über Gegenanstiege und Nebengipfel, Neigung geschätzt",
+     "von_z": 3793,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Steiler Abstieg im Schnee bis etwa 50 Grad in eine Scharte, abklettern oder abseilen, Standplätze vorhanden, Höhe der Scharte geschätzt",
+     "von_z": 3900,
+     "bis_z": 3880,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Wand im Grad II bis III, etwas lockeres Gestein, wenig Absicherung, dann die Gipfelbastion der Aiguille de Rochefort, Neigung geschätzt",
+     "von_z": 3880,
+     "bis_z": 4001,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3927"
+    },
+    {
+     "name": "Von der Aiguille de Rochefort in den Einschnitt auf 3895 m absteigen, Schwierigkeiten links umgehen, Neigung geschätzt",
+     "von_z": 4001,
+     "bis_z": 3895,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32580"
+    },
+    {
+     "name": "Aus dem Einschnitt wieder auf den Dôme de Rochefort, Südwestgrat (PD+), Schnee und Fels, Neigung geschätzt",
+     "von_z": 3895,
+     "bis_z": 4015,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/d-me-de-rochefort/735536"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=3927",
+    "https://www.ukclimbing.com/logbook/c.php?i=32580",
+    "https://www.summitpost.org/aiguille-de-rochefort/150208",
+    "https://www.summitpost.org/d-me-de-rochefort/735536",
+    "https://en.wikipedia.org/wiki/D%C3%B4me_de_Rochefort",
+    "https://www.refuges.info/point/376/gite-d-etape/refuge-Torino-nouveau/",
+    "https://www.chamex.com/trip_courses/rochefort-grandes-jorasses-traverse/"
+   ],
+   "gesucht": [
+    "Dôme de Rochefort 4015 first ascent Calotte de Rochefort Pointe Walker Rochefort arête traverse Grandes Jorasses Col des Grandes Jorasses",
+    "Aiguille de Rochefort 4001 first ascent Eccles Payot Rochefort arête Torino hut",
+    "BMG route card Rochefort ridge Torino hut Salle à Manger Aiguille de Rochefort grade",
+    "refuges.info Refuge Torino 3375 coordonnées Lon Lat Col du Géant Salle à Manger Dent du Géant"
+   ],
+   "offen": "Der Dateneintrag nennt 1895, das ist nicht belegt. Beim Jahr widersprechen sich die Quellen: Wikipedia nennt den 12. August 1881 (Eccles, Alphonse und Michel Payot), SummitPost schreibt, dieselben drei Männer hätten den Dôme 3 Jahre nach der Aiguille (1873) bestiegen, also 1876. Die Linie der Erstbesteigung ist nicht gelesen, die Route hier ist die heutige Überschreitung vom Torino-Haus. Salle à Manger (3793 m), Schneeplateau, Grat und Scharte nach der Schneeschulter haben keine gelesenen Höhen, sie sind aus dem Höhengitter geschätzt (es liest hier am Dôme rund 200 m, an der Aiguille rund 70 m zu tief). Einschnitt 3895 m nach dem ukclimbing-Logbuch. Das Stück bis zur Aiguille de Rochefort gehört zugleich zu deren Datei, hier ist es der Zugang. Die Neigungen sind geschätzt, belegt sind nur der Schneeabstieg bis etwa 50 Grad und die Wand im Grad II bis III. Der Weg geht über die Aiguille und dann runter in den Einschnitt, daher läuft die Höhe nicht nur aufwärts.",
+   "gleich_wie": "ROUTE_DOME_DE_ROCHEFORT_ROCHEFORT_RIDGE_TRAVERSE"
+  }
+ ]
+}
