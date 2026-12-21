@@ -174,9 +174,9 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Alphubel (4206 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL.json`
 - [x] Strahlhorn (4190 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STRAHLHORN.json`
 - [x] Bishorn (4151 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BISHORN.json`
-- [ ] Ober Gabelhorn (4063 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN.json`
-- [ ] Grand Cornier (3962 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER.json`
-- [ ] Mont Blanc de Cheilon (3870 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON.json`
+- [x] Ober Gabelhorn (4063 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN.json`
+- [x] Grand Cornier (3962 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER.json`
+- [x] Mont Blanc de Cheilon (3870 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON.json`
 - [ ] Nordend (Monte Rosa) (4608 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_NORDEND_MONTE_ROSA.json`
 - [ ] Nadelhorn (4327 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_NADELHORN.json`
 - [ ] Rimpfischhorn (4199 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN.json`

@@ -1,0 +1,711 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER",
+ "name": "Grand Cornier",
+ "hoehe": 3962,
+ "lat": 46.05222,
+ "lon": 7.61167,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, Fels der Nordostwand schlecht laut SummitPost",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/87"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Grand Cornier",
+   "lat": 46.05222,
+   "lon": 7.61167,
+   "z": 3962,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Grand_Cornier"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane de Moiry",
+   "lat": 46.0907,
+   "lon": 7.59549,
+   "z": 2825,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/1947/refuge-garde/cabane-de-Moiry/en/geo:46.0907,7.59549"
+  },
+  {
+   "art": "biwak",
+   "name": "Bivouac du Col de la Dent Blanche",
+   "lat": 46.043,
+   "lon": 7.614,
+   "z": 3540,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/156438/south-ridge.html"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste und Wikipedia (3962 m, 46.05222 / 7.61167). Cabane de Moiry 2825 m, Lage 46.0907 / 7.59549 (refuges.info, Luftbild). Das Biwak am Col de la Dent Blanche (3540 m) hat keine gelesene Koordinate, seine Lage und alle Zwischenpunkte sind geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Begeher und Jahr von Nordwestgrat und Südwestgrat, Ausgangspunkt und Grad des Ostgrats, Bestätigung des Namens Gänsefuß, Verlauf der Nordostwand (SummitPost nennt sie nur kurz), Lage des Biwaks. Eine gefundene SummitPost-Seite „North Face“ gehört zur Dent Blanche und wurde nicht verwendet.",
+ "routen": [
+  {
+   "id": "ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat (Normalweg) von der Cabane de Moiry",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD-, III (SummitPost), PD+ (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Moiry",
+     "lat": 46.0907,
+     "lon": 7.59549,
+     "z": 2825,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Gletscher",
+     "lat": 46.083,
+     "lon": 7.59873,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gletscherhänge",
+     "lat": 46.06761,
+     "lon": 7.6052,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.0553,
+     "lon": 7.61038,
+     "z": 3843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Cornier",
+     "lat": 46.05222,
+     "lon": 7.61167,
+     "z": 3962,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad etwa 30 min zum Moirygletscher, Einstieg oberhalb der Seracs",
+     "von_z": 2825,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Gletscher aufwärts vorbei am Fuß der Pigne de la Lé, Spalten, Seil nötig, sanfte Hänge zum Grat der Bouquetins",
+     "von_z": 2950,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Leichter Grat oder Schneebuckel zum obersten Gletscher unter den Gipfelfelsen",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Steiler Hang um 40 Grad, stellenweise vereist, Quergang zum Westgrat des Vorgipfels, leichte Felsen zu dessen Gipfel",
+     "von_z": 3700,
+     "bis_z": 3843,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Schmaler Felsgrat mit Türmen zum Hauptgipfel, III, einige Türme westlich umgangen, Haken vorhanden",
+     "von_z": 3843,
+     "bis_z": 3962,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
+    "https://en.wikipedia.org/wiki/Grand_Cornier",
+    "https://cavac.at/cavacopedia/Grand%20Cornier",
+    "https://summitpost.org/grand-cornier/climbers-log/150266",
+    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/GrandCornier-Hochtour.723.pdf",
+    "https://www.refuges.info/point/1947/refuge-garde/cabane-de-Moiry/en/geo:46.0907,7.59549"
+   ],
+   "offen": "Nordwestgrat (Normalweg) von der Cabane de Moiry (SummitPost: AD-, UIAA III, G 6 in der 10., G 7 in der 12. Auflage des Führers, der Autor hält G 7 für zu hoch; 50-m-Seil, einzelne Haken; Vorgipfel 3843 m nach etwa 3 h von der Hütte, vom Vorgipfel etwa 1 h ohne Sicherung oder rund 3 h mit Sicherung; Wikipedia: leichteste Route PD+, Aufstiegshütten Mountet und Moiry). Die Erstbesteigung am 16. Juni 1865 durch Edward Whymper, Christian Almer, Michel Croz und F. Biner ging nach dem Wikipedia-Spiegel (cavac) über den Ostgrat; wer den Nordwestgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1865 mit anderem Namen). Die Höhen von Gletschereinstieg (2950 m), oberem Gletscher (3500 m und 3700 m) sind geschätzt, ebenso alle Lagen. Cabane de Moiry 2825 m, Lage 46.0907 / 7.59549 (refuges.info, Luftbild). Mountain-forecast und Bergwelten nennen 3961 m, hier gilt 3962 m (Massivliste, Wikipedia). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Grand Cornier 3962 voie normale arête nord-ouest Mountet première 1865 arête sud-ouest Gänsefuss",
+    "Grand Cornier south-west ridge Dent Blanche bivouac Col de la Dent Blanche route grade east ridge Gänsefuss summitpost",
+    "Abruf https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
+    "Abruf https://en.wikipedia.org/wiki/Grand_Cornier"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_GRAND_CORNIER_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat vom Biwak am Col de la Dent Blanche",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS (SummitPost), G 7 (Waeber)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bivouac du Col de la Dent Blanche",
+     "lat": 46.043,
+     "lon": 7.614,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe",
+     "lat": 46.0453,
+     "lon": 7.61342,
+     "z": 3592,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3733",
+     "lat": 46.04807,
+     "lon": 7.61272,
+     "z": 3733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Cornier",
+     "lat": 46.05222,
+     "lon": 7.61167,
+     "z": 3962,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Grat vom Biwak, die Rippe 3592 m westlich umgehen",
+     "von_z": 3540,
+     "bis_z": 3592,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156438/south-ridge.html"
+    },
+    {
+     "name": "Felsgrat direkt bis P. 3733, leicht",
+     "von_z": 3592,
+     "bis_z": 3733,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156438/south-ridge.html"
+    },
+    {
+     "name": "Grat mit vielen Türmen, zuweilen Schnee, eine 3-4 m hohe Verschneidung wird auf der Mountet-Seite abgeklettert, dann drei Türme zum Gipfel, luftig, glatte Platte am Schluss",
+     "von_z": 3733,
+     "bis_z": 3962,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156438/south-ridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/156438/south-ridge.html",
+    "https://summitpost.org/sunrise-on-grand-cornier-sw/34061/c-34061",
+    "https://www.bergwelten.com/t/b/35348",
+    "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
+    "https://summitpost.org/grand-cornier/climbers-log/150266"
+   ],
+   "offen": "Südwestgrat vom Biwak am Col de la Dent Blanche 3540 m (SummitPost: ZS oder S, hauptsächlich Fels, guter Fels, G 7 laut SummitPost-Routenseite des Nordwestgrats; ein Kommentar auf der Routenseite nennt TD+ ohne Beleg; Bergwelten: bis P. 3733 ist der Grat leicht, dann luftig mit ausgesetzter Ecke unter einem blockigen Turm, Abstieg über den Nordwestgrat). Der Grat steigt, nach der Beschreibung der Routenseite, hinter P. 3733 über einen Turm, von dem man 3 bis 4 m über eine Verschneidung auf der Mountet-Seite abklettert; diese kleine Gegenstufe ist im Profil nicht gesetzt. Begeher und Jahr stehen nirgends (die Platzhalterliste nennt 1905 mit anderem Namen). Fels IV ist aus der Angabe ZS abgeleitet, nicht belegt. Das Biwak (3540 m) hat keine gelesene Koordinate, seine Lage am Col de la Dent Blanche ist geschätzt, die Lage von Rippe und P. 3733 ebenso. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Grand Cornier 3962 voie normale arête nord-ouest Mountet première 1865 arête sud-ouest Gänsefuss",
+    "Grand Cornier south-west ridge Dent Blanche bivouac Col de la Dent Blanche route grade east ridge Gänsefuss summitpost",
+    "Abruf https://www.summitpost.org/route/156438/south-ridge.html",
+    "Abruf https://www.bergwelten.com/t/b/35348"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_GRAND_CORNIER_EAST_RIDGE_G_NSEFUSS",
+   "name": "Ostgrat (Gänsefuß)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1865,
+   "erstbegeher": "Edward Whymper, Christian Almer, Michel Croz und F. Biner, 16. Juni 1865",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 46.05067,
+     "lon": 7.6266,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Ostgrats",
+     "lat": 46.05144,
+     "lon": 7.61914,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Cornier",
+     "lat": 46.05222,
+     "lon": 7.61167,
+     "z": 3962,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auf den Ostgrat, nur nach dem Namen skizziert",
+     "von_z": 3500,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cavac.at/cavacopedia/Grand%20Cornier"
+    },
+    {
+     "name": "Ostgrat zum Gipfel (Gänsefuß), nur skizziert",
+     "von_z": 3750,
+     "bis_z": 3962,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cavac.at/cavacopedia/Grand%20Cornier"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://cavac.at/cavacopedia/Grand%20Cornier",
+    "https://en.wikipedia.org/wiki/Grand_Cornier"
+   ],
+   "offen": "Ostgrat. Der Wikipedia-Spiegel (cavac) nennt: Erstbesteigung am 16. Juni 1865 durch Edward Whymper, Christian Almer, Michel Croz und F. Biner über den Ostgrat; mehr zur Route steht dort nicht. Die ID nennt zusätzlich den Namen „Gänsefuss“, der in keiner gelesenen Quelle vorkommt, die Gleichsetzung ist eine Annahme, ebenso Rang 4 (Partie mit Führern) und frei true. Das Jahr ist nur wahrscheinlich, weil nur der Wikipedia-Spiegel die Linie nennt, die Platzhalterliste nennt 1915. Ausgangspunkt, Grad und Verlauf stehen nicht dort. Die Linie unten ist nur eine Skizze ohne Hütte, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Grand Cornier 3962 voie normale arête nord-ouest Mountet première 1865 arête sud-ouest Gänsefuss",
+    "Grand Cornier south-west ridge Dent Blanche bivouac Col de la Dent Blanche route grade east ridge Gänsefuss summitpost",
+    "Abruf https://cavac.at/cavacopedia/Grand%20Cornier",
+    "Abruf https://en.wikipedia.org/wiki/Grand_Cornier"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GRAND_CORNIER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestgrat von der Cabane de Moiry",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD-, III (SummitPost), PD+ (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Moiry",
+     "lat": 46.0907,
+     "lon": 7.59549,
+     "z": 2825,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Gletscher",
+     "lat": 46.083,
+     "lon": 7.59873,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gletscherhänge",
+     "lat": 46.06761,
+     "lon": 7.6052,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.0553,
+     "lon": 7.61038,
+     "z": 3843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Cornier",
+     "lat": 46.05222,
+     "lon": 7.61167,
+     "z": 3962,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad etwa 30 min zum Moirygletscher, Einstieg oberhalb der Seracs",
+     "von_z": 2825,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Gletscher aufwärts vorbei am Fuß der Pigne de la Lé, Spalten, Seil nötig, sanfte Hänge zum Grat der Bouquetins",
+     "von_z": 2950,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Leichter Grat oder Schneebuckel zum obersten Gletscher unter den Gipfelfelsen",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Steiler Hang um 40 Grad, stellenweise vereist, Quergang zum Westgrat des Vorgipfels, leichte Felsen zu dessen Gipfel",
+     "von_z": 3700,
+     "bis_z": 3843,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Schmaler Felsgrat mit Türmen zum Hauptgipfel, III, einige Türme westlich umgangen, Haken vorhanden",
+     "von_z": 3843,
+     "bis_z": 3962,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
+    "https://en.wikipedia.org/wiki/Grand_Cornier",
+    "https://cavac.at/cavacopedia/Grand%20Cornier",
+    "https://summitpost.org/grand-cornier/climbers-log/150266",
+    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/GrandCornier-Hochtour.723.pdf",
+    "https://www.refuges.info/point/1947/refuge-garde/cabane-de-Moiry/en/geo:46.0907,7.59549"
+   ],
+   "offen": "Wikipedia: leichteste Route PD+, die normalen Anstiege laufen von Mountet- und Moiryhütte; SummitPost nennt den Nordwestgrat vom Moiry AD-. Gleiche Linie wie ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE.",
+   "gesucht": [
+    "Grand Cornier 3962 voie normale arête nord-ouest Mountet première 1865 arête sud-ouest Gänsefuss",
+    "Grand Cornier south-west ridge Dent Blanche bivouac Col de la Dent Blanche route grade east ridge Gänsefuss summitpost",
+    "Abruf https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
+    "Abruf https://en.wikipedia.org/wiki/Grand_Cornier"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_GRAND_CORNIER_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordwestgrat zurück zur Cabane de Moiry",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD-, III (SummitPost), PD+ (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Moiry",
+     "lat": 46.0907,
+     "lon": 7.59549,
+     "z": 2825,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Gletscher",
+     "lat": 46.083,
+     "lon": 7.59873,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gletscherhänge",
+     "lat": 46.06761,
+     "lon": 7.6052,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.0553,
+     "lon": 7.61038,
+     "z": 3843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grand Cornier",
+     "lat": 46.05222,
+     "lon": 7.61167,
+     "z": 3962,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad etwa 30 min zum Moirygletscher, Einstieg oberhalb der Seracs",
+     "von_z": 2825,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Gletscher aufwärts vorbei am Fuß der Pigne de la Lé, Spalten, Seil nötig, sanfte Hänge zum Grat der Bouquetins",
+     "von_z": 2950,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Leichter Grat oder Schneebuckel zum obersten Gletscher unter den Gipfelfelsen",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Steiler Hang um 40 Grad, stellenweise vereist, Quergang zum Westgrat des Vorgipfels, leichte Felsen zu dessen Gipfel",
+     "von_z": 3700,
+     "bis_z": 3843,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    },
+    {
+     "name": "Schmaler Felsgrat mit Türmen zum Hauptgipfel, III, einige Türme westlich umgangen, Haken vorhanden",
+     "von_z": 3843,
+     "bis_z": 3962,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
+    "https://en.wikipedia.org/wiki/Grand_Cornier",
+    "https://cavac.at/cavacopedia/Grand%20Cornier",
+    "https://summitpost.org/grand-cornier/climbers-log/150266",
+    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/GrandCornier-Hochtour.723.pdf",
+    "https://www.refuges.info/point/1947/refuge-garde/cabane-de-Moiry/en/geo:46.0907,7.59549"
+   ],
+   "offen": "Die Routenseite nennt keinen Abstieg. Bergwelten steigt nach dem Südwestgrat über den Nordwestgrat ab, ein EUI-Bericht nennt Gipfel bis Moiryhütte etwa 4 h (Route dort nicht genannt), runter. Gleiche Linie wie ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE.",
+   "gesucht": [
+    "Grand Cornier 3962 voie normale arête nord-ouest Mountet première 1865 arête sud-ouest Gänsefuss",
+    "Grand Cornier south-west ridge Dent Blanche bivouac Col de la Dent Blanche route grade east ridge Gänsefuss summitpost",
+    "Abruf https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
+    "Abruf https://en.wikipedia.org/wiki/Grand_Cornier"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE"
+  }
+ ]
+}

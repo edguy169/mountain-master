@@ -1,0 +1,761 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN",
+ "name": "Ober Gabelhorn",
+ "hoehe": 4063,
+ "lat": 46.03833,
+ "lon": 7.66778,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, Arbengrat guter Fels (cosleyhouston), Nordwand Eis",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/ober-gabelhorn-4063m/356115"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ober Gabelhorn",
+   "lat": 46.03833,
+   "lon": 7.66778,
+   "z": 4063,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ober_Gabelhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Rothornhütte",
+   "lat": 46.04817,
+   "lon": 7.69729,
+   "z": 3198,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_ROTHORNHUETTE",
+   "quelle": "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane du Mountet",
+   "lat": 46.06,
+   "lon": 7.65351,
+   "z": 2886,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GRAND_MOUNTAET",
+   "quelle": "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252"
+  },
+  {
+   "art": "biwak",
+   "name": "Arbenbiwak",
+   "lat": 46.024,
+   "lon": 7.664,
+   "z": 3224,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste und Wikipedia (4063 m, 46.03833 / 7.66778). Rothornhütte 3198 m, Lage 46.04817 / 7.69729 (refuges.info, Luftbild), Mountethütte 2886 m, Lage 46.06 / 7.65351. Das Arbenbiwak (3224 m) hat keine gelesene Koordinate, seine Lage und alle Zwischenpunkte sind geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Verlauf der Südwand (SummitPost nennt eine Route, nicht in den IDs), des Coeurgrats und des Gabelhorngrats, Begeher und Jahr der Nordwand, die Lage des Arbenbiwaks, die Namen der vier Mitgänger von 1874.",
+ "routen": [
+  {
+   "id": "ROUTE_OBER_GABELHORN_NORTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Nordostgrat über die Wellenkuppe von der Rothornhütte (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "erstbegeher": "L. Norman-Neruda mit Christian Klucker, 1890",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, III+ (SummitPost), AD- (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeschulter am Ostnordostgrat",
+     "lat": 46.04473,
+     "lon": 7.68696,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wellenkuppe",
+     "lat": 46.0403,
+     "lon": 7.67368,
+     "z": 3903,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.03951,
+     "lon": 7.67132,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ober Gabelhorn",
+     "lat": 46.03833,
+     "lon": 7.66778,
+     "z": 4063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Gletscherplateau des Triftgletschers, in weitem Bogen unter dem obersten Eisbruch vorbei, dann zur Schulter",
+     "von_z": 3198,
+     "bis_z": 3640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Ostnordostgrat zur Wellenkuppe, überwiegend Fels bis III+, Seillängen mit Abseilständen",
+     "von_z": 3640,
+     "bis_z": 3903,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Abstieg zum Schneefeld unter der Wellenkuppe zum Grand Gendarme, im oberen Teil mit fixem Seil",
+     "von_z": 3903,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Schmaler ausgesetzter Firngrat quer unter der Nordwand zu den Gipfelfelsen",
+     "von_z": 3870,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ober-gabelhorn-4063m/356115"
+    },
+    {
+     "name": "Gipfelfelsen, I und II, eine Stelle III-",
+     "von_z": 4000,
+     "bis_z": 4063,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html",
+    "https://en.wikipedia.org/wiki/Ober_Gabelhorn",
+    "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/70",
+    "https://www.zermatt.ch/en/Media/Article/Ober-Gabelhorn",
+    "https://www.bergwelten.com/a/bergportrait-obergabelhorn-4-063-m",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews",
+    "https://summitpost.org/ober-gabelhorn-4063m/356115",
+    "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+   ],
+   "offen": "Nordostgrat (Ostnordostgrat) über die Wellenkuppe von der Rothornhütte, der heutige Normalweg. SummitPost (Routenseite): AD, III+, die Kletterei bis III+ ohne künstliche Hilfe, Anschluss an den Südostgrat III; Wikipedia: leichteste Route AD-; zweite SummitPost-Seite: ZS, III+, 4,5 h, oder ZS+ (AD+), III; zermatt.ch: ziemlich schwierige kombinierte Tour, Zwei-Tages-Tour mit Guide. Zeiten nach SummitPost: Hütte bis Schulter (3640 m) etwa 1,5 h, bis Wellenkuppe (3903 m, 3898 m bei via-ferrata.de) etwa 1 h, Wellenkuppe-Grand Gendarme (3870 m) und zurück zum Schneegrat etwa 1 h, Schneegrat bis Gipfel etwa 1 h, 50-m-Seil, drei Abseilstellen zwischen Wellenkuppe und Schulter. Der Weg geht von der Wellenkuppe runter zum Grand Gendarme (3903 auf 3870 m). Bergwelten: der heutige Normalweg über die Wellenkuppe und den Nordostgrat wurde erst 1890 von L. Norman-Neruda mit dem Führer Christian Klucker erstbegangen; die Erstbesteigung des Berges am 6. Juli 1865 durch A. W. Moore, Horace Walker und Jakob Anderegg ging nach Wikipedia über die Ostwand (die Platzhalterliste nennt 1865 für diese Route, das passt nicht). Rang 4 und frei true sind eine Annahme. Vorname Norman-Nerudas steht in der Quelle nicht. Rothornhütte 3198 m, Lage 46.04817 / 7.69729 (refuges.info, Luftbild). Die Lagen von Schulter, Wellenkuppe und Gendarm sowie die Höhen 4000 m sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Ober Gabelhorn 4063 Normalweg Nordostgrat Rothornhütte Arbengrat Mountet Erstbesteigung 1865 Nordwand Grad",
+    "Obergabelhorn Nordwand Erstbegehung Arbengrat Erstbegehung Arbenbiwak 3224 Ober Gabelhorn north face route grade",
+    "Abruf https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html",
+    "Abruf https://www.bergwelten.com/a/bergportrait-obergabelhorn-4-063-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_OBER_GABELHORN_ARBENGRAT",
+   "name": "Arbengrat (Westsüdwestgrat) vom Arbenbiwak",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "Seymour Hoare mit vier weiteren, 1874 (Bildunterschrift SummitPost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, III (SummitPost), S/D, III-IV (zweite Seite)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Arbenbiwak",
+     "lat": 46.024,
+     "lon": 7.664,
+     "z": 3224,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Rampe zum Grat",
+     "lat": 46.02973,
+     "lon": 7.66551,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Gendarm",
+     "lat": 46.03475,
+     "lon": 7.66683,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ober Gabelhorn",
+     "lat": 46.03833,
+     "lon": 7.66778,
+     "z": 4063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak ins Arbental, dann über die schräge Rampe (Ledge) zum Grat, Geröll und Platten",
+     "von_z": 3224,
+     "bis_z": 3600,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arbengrat-wsw-ridge/554588"
+    },
+    {
+     "name": "Arbengrat, Fels III, am großen Gendarm laut Abstiegsbeschreibung Abseilstellen von 10 und 15 m, kleiner Gendarm wird umgangen",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel, ausgezeichneter Fels, Stellen III bis IV",
+     "von_z": 3850,
+     "bis_z": 4063,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ober-gabelhorn-4063m/356115"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/arbengrat-wsw-ridge/554588",
+    "https://summitpost.org/ober-gabelhorn-4063m/356115",
+    "https://www.summitpost.org/around-the-bend/235182/c-554588",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews",
+    "https://www.zermatt.ch/en/Media/Article/Ober-Gabelhorn",
+    "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html",
+    "https://cosleyhouston.com/arbengrat.htm"
+   ],
+   "offen": "Arbengrat (Westsüdwestgrat) vom Arbenbiwak 3224 m (SummitPost: AD, Grad III, nach einer schrägen Rampe zum Grat; zweite SummitPost-Seite: S (D), III-IV; via-ferrata.de: III+, ZS / AD; zermatt.ch: Abstieg über den Arbengrat bei weitem am beliebtesten; die Abseilstellen von 10 und 15 m am großen Gendarm nennt die Beschreibung des Abstiegs von der Wellenkuppe-Route). Eine SummitPost-Bildunterschrift nennt die Erstbegehung des Grats 1874 durch Seymour Hoare und vier weitere, das ist die einzige Angabe dazu, die Mitgänger sind nicht benannt, deshalb Jahr nur wahrscheinlich; Rang 4 und frei true sind eine Annahme (Platzhalterliste nennt ebenfalls 1874, kein Beleg). Das Biwak ist ohne gelesene Koordinate, seine Lage ist geschätzt (im Arbental südlich des Gipfels). Die Höhen 3600 m und 3850 m und die Lage des großen Gendarms sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Ober Gabelhorn 4063 Normalweg Nordostgrat Rothornhütte Arbengrat Mountet Erstbesteigung 1865 Nordwand Grad",
+    "Obergabelhorn Nordwand Erstbegehung Arbengrat Erstbegehung Arbenbiwak 3224 Ober Gabelhorn north face route grade",
+    "Abruf https://summitpost.org/arbengrat-wsw-ridge/554588",
+    "Abruf https://www.summitpost.org/around-the-bend/235182/c-554588"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_OBER_GABELHORN_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "S / D, Eis 55 Grad (via-ferrata.de)",
+   "grad_uiaa": "V",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.042,
+     "lon": 7.669,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.04017,
+     "lon": 7.66839,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ober Gabelhorn",
+     "lat": 46.03833,
+     "lon": 7.66778,
+     "z": 4063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Triftgletscher zum Wandfuß, Spalten",
+     "von_z": 3198,
+     "bis_z": 3590,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/obergabelhorn-ober-gabelhorn/climbers-log/150252"
+    },
+    {
+     "name": "Untere Eiswand, rund 45 Grad Schnee und Eis",
+     "von_z": 3590,
+     "bis_z": 3830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/obergabelhorn-ober-gabelhorn/climbers-log/150252"
+    },
+    {
+     "name": "Obere Wand, Eis bis 55 Grad zum Gipfel",
+     "von_z": 3830,
+     "bis_z": 4063,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews",
+    "https://summitpost.org/obergabelhorn-ober-gabelhorn/climbers-log/150252",
+    "https://en.wikipedia.org/wiki/Ober_Gabelhorn",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/70"
+   ],
+   "offen": "Nordwand (via-ferrata.de: stark vergletschert und selten besucht, Eis 55 Grad, S / D; SummitPost-Logbuch: 450 bis 500 Höhenmeter 45 Grad Schnee und Eis, zweimal begangen, in 5,5 h zurück an der Hütte, Abstieg über den Ostnordostgrat; Wikipedia zur Nordwand: Satzende im gelesenen Text abgeschnitten, deshalb nicht verwendet). Begeher und Jahr der Erstbegehung stehen in keiner gelesenen Quelle, deshalb leer (die Platzhalterliste nennt 1905 mit anderem Namen). Der Wandfuß bei 3590 m ist aus den 450 bis 500 Höhenmetern der Wand unter dem Gipfel abgeleitet, Wandmitte und Lage sind geschätzt. Die Linie ist nur eine Skizze der Wand ohne Spurverlauf. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Ober Gabelhorn 4063 Normalweg Nordostgrat Rothornhütte Arbengrat Mountet Erstbesteigung 1865 Nordwand Grad",
+    "Obergabelhorn Nordwand Erstbegehung Arbengrat Erstbegehung Arbenbiwak 3224 Ober Gabelhorn north face route grade",
+    "Abruf https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews",
+    "Abruf https://summitpost.org/obergabelhorn-ober-gabelhorn/climbers-log/150252"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_OBER_GABELHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostgrat über die Wellenkuppe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "erstbegeher": "L. Norman-Neruda mit Christian Klucker, 1890",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, III+ (SummitPost), AD- (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeschulter am Ostnordostgrat",
+     "lat": 46.04473,
+     "lon": 7.68696,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wellenkuppe",
+     "lat": 46.0403,
+     "lon": 7.67368,
+     "z": 3903,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.03951,
+     "lon": 7.67132,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ober Gabelhorn",
+     "lat": 46.03833,
+     "lon": 7.66778,
+     "z": 4063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Gletscherplateau des Triftgletschers, in weitem Bogen unter dem obersten Eisbruch vorbei, dann zur Schulter",
+     "von_z": 3198,
+     "bis_z": 3640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Ostnordostgrat zur Wellenkuppe, überwiegend Fels bis III+, Seillängen mit Abseilständen",
+     "von_z": 3640,
+     "bis_z": 3903,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Abstieg zum Schneefeld unter der Wellenkuppe zum Grand Gendarme, im oberen Teil mit fixem Seil",
+     "von_z": 3903,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Schmaler ausgesetzter Firngrat quer unter der Nordwand zu den Gipfelfelsen",
+     "von_z": 3870,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ober-gabelhorn-4063m/356115"
+    },
+    {
+     "name": "Gipfelfelsen, I und II, eine Stelle III-",
+     "von_z": 4000,
+     "bis_z": 4063,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html",
+    "https://en.wikipedia.org/wiki/Ober_Gabelhorn",
+    "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/70",
+    "https://www.zermatt.ch/en/Media/Article/Ober-Gabelhorn",
+    "https://www.bergwelten.com/a/bergportrait-obergabelhorn-4-063-m",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews",
+    "https://summitpost.org/ober-gabelhorn-4063m/356115",
+    "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+   ],
+   "offen": "Wikipedia: leichteste Route Wellenkuppe und Nordostgrat, einfache Schneetour, dann gemischt, AD-. Gleiche Linie wie ROUTE_OBER_GABELHORN_NORTHEAST_RIDGE_NORMAL_ROUTE, der Weg geht von der Wellenkuppe runter zum Grand Gendarme.",
+   "gesucht": [
+    "Ober Gabelhorn 4063 Normalweg Nordostgrat Rothornhütte Arbengrat Mountet Erstbesteigung 1865 Nordwand Grad",
+    "Obergabelhorn Nordwand Erstbegehung Arbengrat Erstbegehung Arbenbiwak 3224 Ober Gabelhorn north face route grade",
+    "Abruf https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html",
+    "Abruf https://www.bergwelten.com/a/bergportrait-obergabelhorn-4-063-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_OBER_GABELHORN_NORTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBER_GABELHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordostgrat zurück zur Rothornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "erstbegeher": "L. Norman-Neruda mit Christian Klucker, 1890",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, III+ (SummitPost), AD- (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rothornhütte",
+     "lat": 46.04817,
+     "lon": 7.69729,
+     "z": 3198,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeschulter am Ostnordostgrat",
+     "lat": 46.04473,
+     "lon": 7.68696,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wellenkuppe",
+     "lat": 46.0403,
+     "lon": 7.67368,
+     "z": 3903,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Gendarme",
+     "lat": 46.03951,
+     "lon": 7.67132,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ober Gabelhorn",
+     "lat": 46.03833,
+     "lon": 7.66778,
+     "z": 4063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Gletscherplateau des Triftgletschers, in weitem Bogen unter dem obersten Eisbruch vorbei, dann zur Schulter",
+     "von_z": 3198,
+     "bis_z": 3640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Ostnordostgrat zur Wellenkuppe, überwiegend Fels bis III+, Seillängen mit Abseilständen",
+     "von_z": 3640,
+     "bis_z": 3903,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Abstieg zum Schneefeld unter der Wellenkuppe zum Grand Gendarme, im oberen Teil mit fixem Seil",
+     "von_z": 3903,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html"
+    },
+    {
+     "name": "Schmaler ausgesetzter Firngrat quer unter der Nordwand zu den Gipfelfelsen",
+     "von_z": 3870,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ober-gabelhorn-4063m/356115"
+    },
+    {
+     "name": "Gipfelfelsen, I und II, eine Stelle III-",
+     "von_z": 4000,
+     "bis_z": 4063,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html",
+    "https://en.wikipedia.org/wiki/Ober_Gabelhorn",
+    "https://summitpost.org/obergabelhorn-ober-gabelhorn/150252",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/70",
+    "https://www.zermatt.ch/en/Media/Article/Ober-Gabelhorn",
+    "https://www.bergwelten.com/a/bergportrait-obergabelhorn-4-063-m",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews",
+    "https://summitpost.org/ober-gabelhorn-4063m/356115",
+    "https://www.refuges.info/point/2210/refuge-garde/rothornhtte/en/geo:46.04817,7.69729"
+   ],
+   "offen": "SummitPost: empfohlener Abstieg ist der Weg über den Ostnordostgrat zurück zur Rothornhütte, mit Abseilen an der Wellenkuppe; andere Abstiege sind der Arbengrat zum Arbenbiwak und der Nordnordwestgrat zur Mountethütte. Gleiche Linie wie ROUTE_OBER_GABELHORN_NORTHEAST_RIDGE_NORMAL_ROUTE, runter.",
+   "gesucht": [
+    "Ober Gabelhorn 4063 Normalweg Nordostgrat Rothornhütte Arbengrat Mountet Erstbesteigung 1865 Nordwand Grad",
+    "Obergabelhorn Nordwand Erstbegehung Arbengrat Erstbegehung Arbenbiwak 3224 Ober Gabelhorn north face route grade",
+    "Abruf https://www.summitpost.org/route/542374/ene-ridge-over-wellenkuppe.html",
+    "Abruf https://www.bergwelten.com/a/bergportrait-obergabelhorn-4-063-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_OBER_GABELHORN_NORTHEAST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

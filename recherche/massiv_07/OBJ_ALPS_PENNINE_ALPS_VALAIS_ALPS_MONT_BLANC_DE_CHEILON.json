@@ -1,0 +1,960 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON",
+ "name": "Mont Blanc de Cheilon",
+ "hoehe": 3870,
+ "lat": 45.99308,
+ "lon": 7.41714,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Schiefer laut einer UKC-Seite (eine andere nennt Gestein unbekannt), Nordwand bei wenig Schnee loser Fels",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/mountain/150218"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mont Blanc de Cheilon",
+   "lat": 45.99308,
+   "lon": 7.41714,
+   "z": 3870,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mont_Blanc_de_Cheilon"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane des Dix",
+   "lat": 46.011,
+   "lon": 7.4176,
+   "z": 2928,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_DIX",
+   "quelle": "https://www.refuges.info/point/1568/refuge-garde/cabane-des-Dix/en/geo:46.011,7.4176"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste und Wikipedia (3870 m, 45.993083 / 7.417139). Cabane des Dix 2928 m, Lage 46.011 / 7.4176 (refuges.info, Luftbild). Die Lage von Col de Cheilon und Col de la Serpentine ist geschätzt, ebenso alle Zwischenpunkte.",
+ "bemerkung_fehlend": "Fehlt: Begeher und Jahr von Ostgrat, Nordwand, Gallet- und Jenkins-Grat, Höhe des Col de la Serpentine, Wegverlauf der beiden Grate, Beleg dafür, dass die Erstbesteiger 1865 den Westgrat nahmen, genaue Lagen der Cols. Die SAC-Zeit „3 h vom Sattel“ passt nicht zur Gesamtzeit.",
+ "routen": [
+  {
+   "id": "ROUTE_MONT_BLANC_DE_CHEILON_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat und Südwestgrat (Normalweg) von der Cabane des Dix",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Johann Jakob Weilenmann mit Justin Felley, 11. September 1865",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 2a (SAC), L, I (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Dix",
+     "lat": 46.011,
+     "lon": 7.4176,
+     "z": 2928,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 2975 auf dem Moränenrücken",
+     "lat": 46.0086,
+     "lon": 7.41408,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Glacier de Cheilon",
+     "lat": 46.005,
+     "lon": 7.4088,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Cheilon",
+     "lat": 45.999,
+     "lon": 7.4,
+     "z": 3236,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld am WNW-Rücken",
+     "lat": 45.99675,
+     "lon": 7.40375,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 45.9945,
+     "lon": 7.4075,
+     "z": 3779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Cheilon",
+     "lat": 45.99308,
+     "lon": 7.41714,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad auf dem Moränenrücken südwestwärts zu P. 2975, dann Süd auf den Cheilongletscher (unten heute mit Schutt bedeckt)",
+     "von_z": 2928,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Gletscher zum Col de Cheilon, etwa 1,5 h von der Hütte",
+     "von_z": 3050,
+     "bis_z": 3236,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Sanfter WNW-Rücken, der in ein Firnfeld bei etwa 3500 m übergeht",
+     "von_z": 3236,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Firnhang zum Sattel auf dem Südwestgrat",
+     "von_z": 3500,
+     "bis_z": 3779,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Südwestgrat, gegen Ende felsig (PD, 2a), rund 3 h vom Sattel angegeben",
+     "von_z": 3779,
+     "bis_z": 3870,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803",
+    "https://summitpost.org/mountain/150218",
+    "https://en.wikipedia.org/wiki/Mont_Blanc_de_Cheilon",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34",
+    "https://www.hikr.org/tour/post96481.html",
+    "https://www.refuges.info/point/1568/refuge-garde/cabane-des-Dix/en/geo:46.011,7.4176"
+   ],
+   "offen": "Normalweg von der Cabane des Dix über den WNW-Rücken und den Südwestgrat (SAC: PD, 2a, 4:30 bis 5 h, 942 m; SummitPost: Westflanke und Südwestgrat, L, UIAA I, 950 m, 4 bis 4,5 h; hikr.org: PD, II, 1100 m, 9,5 h Hin und Rück). Der SAC nennt: Hütte 2928 m, P. 2975 auf dem Moränenrücken, Gletscher bei etwa 3050 m, Col de Cheilon 3236 m (rund 1,5 h), Firnfeld bei etwa 3500 m, Sattel 3779 m, Gipfel 3870 m; bei guten Verhältnissen lässt sich die Westflanke direkt vom Col im Firn ersteigen. Die gelesene Zusammenfassung nennt „etwa 3 h vom Sattel“, das passt nicht zur Gesamtzeit von 4:30 bis 5 h und bleibt ungeklärt. Erstbesteigung am 11. September 1865 durch J. J. Weilenmann mit Justin (J.) Felley (Wikipedia, SAC), Wikipedia nennt als leichteste Route den Westgrat; dass die Erstbesteiger diesen Weg nahmen, steht in keiner gelesenen Quelle, deshalb Rang 3 (selbstständig, eine Annahme) und frei true. Cabane des Dix 2928 m, Lage 46.011 / 7.4176 (refuges.info, Luftbild, 46.0111 / 7.4179 beim Tourismusverband). Col de Cheilon und Sattel sind lagemäßig geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
+    "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Blanc_de_Cheilon"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DE_CHEILON_EAST_RIDGE",
+   "name": "Ostgrat (Überschreitung vom Col de la Serpentine)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS, III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Dix",
+     "lat": 46.011,
+     "lon": 7.4176,
+     "z": 2928,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher zum Col de la Serpentine",
+     "lat": 46.00175,
+     "lon": 7.4283,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Serpentine",
+     "lat": 45.9925,
+     "lon": 7.439,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Ostgrats",
+     "lat": 45.99279,
+     "lon": 7.42807,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Cheilon",
+     "lat": 45.99308,
+     "lon": 7.41714,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Col de la Serpentine, Gletscher",
+     "von_z": 2928,
+     "bis_z": 3250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    },
+    {
+     "name": "Gletscher und Firnhang zum Col",
+     "von_z": 3250,
+     "bis_z": 3540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    },
+    {
+     "name": "Ostgrat, unten ein Felsband, das heute überklettert wird, oben Schnee mit Wechten",
+     "von_z": 3540,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-blanc-de-cheilon/climbers-log/150218"
+    },
+    {
+     "name": "Oberer Ostgrat, oft Schnee und Wechten",
+     "von_z": 3700,
+     "bis_z": 3870,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150218",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34",
+    "https://summitpost.org/mont-blanc-de-cheilon/climbers-log/150218",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/feedback/route-description/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+   ],
+   "offen": "Ostgrat als Überschreitung vom Col de la Serpentine (SummitPost: ZS, UIAA III, 330 Höhenmeter, 4 bis 4,5 h von der Dixhütte; SAC listet den Anstieg auch von der Cabane des Vignettes und von der Cabane de Chanrion; Logbuch 2018: der Schneerücken des Ostgrats schwindet, ein Felsband im unteren Teil muss heute überklettert werden). Wer den Ostgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1895 mit anderem Namen). Die Höhe des Col de la Serpentine ist als 3870 m minus der 330 Höhenmeter des Grats mit 3540 m abgeleitet, nicht belegt. Lage von Col und Gletscher geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
+    "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
+    "Abruf https://summitpost.org/mountain/150218",
+    "Abruf https://summitpost.org/mont-blanc-de-cheilon/climbers-log/150218"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DE_CHEILON_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS, V, Eis bis 57 Grad (SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Dix",
+     "lat": 46.011,
+     "lon": 7.4176,
+     "z": 2928,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 45.9996,
+     "lon": 7.41608,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 45.99604,
+     "lon": 7.41657,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Cheilon",
+     "lat": 45.99308,
+     "lon": 7.41714,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Wandfuß über den Cheilongletscher",
+     "von_z": 2928,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    },
+    {
+     "name": "Untere Wand, Schnee und Eis, bis etwa 57 Grad",
+     "von_z": 3200,
+     "bis_z": 3550,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    },
+    {
+     "name": "Obere Wand, bei wenig Schnee loser Fels, Felskletterei bis V",
+     "von_z": 3550,
+     "bis_z": 3870,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/150218",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34"
+   ],
+   "offen": "Nordwand (SummitPost: SS, UIAA V, Eis und Schnee bis 57 Grad, Wand 670 m, 942 m gesamt, 6 bis 8 h; in den letzten 30 Jahren habe sie sich durch Wärme und Trockenheit stark verändert, der obere Teil sei bei wenig Schnee wegen losen Felsens schwierig, viele neuere Routen verlassen die Wand auf den Graten). Begeher und Jahr der Erstbegehung stehen in keiner gelesenen Quelle, deshalb leer (die Platzhalterliste nennt 1915 mit anderem Namen). Der Wandfuß (3200 m) ist aus der Wandhöhe von 670 m unter dem Gipfel abgeleitet, Wandmitte und Lage sind geschätzt, die Linie ist nur eine Skizze der Wand. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
+    "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
+    "Abruf https://summitpost.org/mountain/150218",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/34"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DE_CHEILON_ARETE_GALLET",
+   "name": "Nordwestgrat (Arête Gallet)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS, IV (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Dix",
+     "lat": 46.011,
+     "lon": 7.4176,
+     "z": 2928,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gallet-Grat Mitte",
+     "lat": 45.99846,
+     "lon": 7.41728,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Cheilon",
+     "lat": 45.99308,
+     "lon": 7.41714,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nordwestgrat, nur skizziert",
+     "von_z": 2928,
+     "bis_z": 3250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    },
+    {
+     "name": "Nordwestgrat (Gallet-Grat) zum Gipfel, nur skizziert",
+     "von_z": 3250,
+     "bis_z": 3870,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/150218",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/feedback/route-description/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost führt den Nordwestgrat (Gallet-Grat) mit ZS, UIAA IV, Grat 670 m, 942 m gesamt, 3 bis 5 h; der SAC führt „über den NNW-Grat (Arête Gallet)“ von der Cabane des Dix als eigene Route. Begeher, Jahr und Verlauf sind nicht belegt. Neu gefunden, nicht in der ID-Liste. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
+    "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
+    "Abruf https://summitpost.org/mountain/150218",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/feedback/route-description/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DE_CHEILON_JENKINS_GRAT",
+   "name": "Nordnordostgrat (Jenkins-Grat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS+, IV (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Dix",
+     "lat": 46.011,
+     "lon": 7.4176,
+     "z": 2928,
+     "genau": "belegt"
+    },
+    {
+     "name": "Jenkins-Grat Mitte",
+     "lat": 45.99756,
+     "lon": 7.41725,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Cheilon",
+     "lat": 45.99308,
+     "lon": 7.41714,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nordnordostgrat, nur skizziert",
+     "von_z": 2928,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    },
+    {
+     "name": "Nordnordostgrat (Jenkins-Grat) zum Gipfel, nur skizziert",
+     "von_z": 3300,
+     "bis_z": 3870,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150218"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/150218"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost führt den Nordnordostgrat (Jenkins-Grat) mit ZS+, UIAA IV, Grat 830 m, 942 m gesamt, 4 bis 6 h. Begeher, Jahr und Verlauf sind nicht belegt. Neu gefunden, nicht in der ID-Liste. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
+    "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
+    "Abruf https://summitpost.org/mountain/150218",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/34"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DE_CHEILON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat und Südwestgrat von der Cabane des Dix",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Johann Jakob Weilenmann mit Justin Felley, 11. September 1865",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 2a (SAC), L, I (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Dix",
+     "lat": 46.011,
+     "lon": 7.4176,
+     "z": 2928,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 2975 auf dem Moränenrücken",
+     "lat": 46.0086,
+     "lon": 7.41408,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Glacier de Cheilon",
+     "lat": 46.005,
+     "lon": 7.4088,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Cheilon",
+     "lat": 45.999,
+     "lon": 7.4,
+     "z": 3236,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld am WNW-Rücken",
+     "lat": 45.99675,
+     "lon": 7.40375,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 45.9945,
+     "lon": 7.4075,
+     "z": 3779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Cheilon",
+     "lat": 45.99308,
+     "lon": 7.41714,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad auf dem Moränenrücken südwestwärts zu P. 2975, dann Süd auf den Cheilongletscher (unten heute mit Schutt bedeckt)",
+     "von_z": 2928,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Gletscher zum Col de Cheilon, etwa 1,5 h von der Hütte",
+     "von_z": 3050,
+     "bis_z": 3236,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Sanfter WNW-Rücken, der in ein Firnfeld bei etwa 3500 m übergeht",
+     "von_z": 3236,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Firnhang zum Sattel auf dem Südwestgrat",
+     "von_z": 3500,
+     "bis_z": 3779,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Südwestgrat, gegen Ende felsig (PD, 2a), rund 3 h vom Sattel angegeben",
+     "von_z": 3779,
+     "bis_z": 3870,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803",
+    "https://summitpost.org/mountain/150218",
+    "https://en.wikipedia.org/wiki/Mont_Blanc_de_Cheilon",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34",
+    "https://www.hikr.org/tour/post96481.html",
+    "https://www.refuges.info/point/1568/refuge-garde/cabane-des-Dix/en/geo:46.011,7.4176"
+   ],
+   "offen": "Wikipedia: leichteste Route Westgrat. Gleiche Linie wie ROUTE_MONT_BLANC_DE_CHEILON_WEST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
+    "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Blanc_de_Cheilon"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONT_BLANC_DE_CHEILON_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DE_CHEILON_ABSTIEG",
+   "name": "Üblicher Abstieg: über die Aufstiegsroute zur Cabane des Dix",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Johann Jakob Weilenmann mit Justin Felley, 11. September 1865",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 2a (SAC), L, I (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Dix",
+     "lat": 46.011,
+     "lon": 7.4176,
+     "z": 2928,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 2975 auf dem Moränenrücken",
+     "lat": 46.0086,
+     "lon": 7.41408,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Glacier de Cheilon",
+     "lat": 46.005,
+     "lon": 7.4088,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Cheilon",
+     "lat": 45.999,
+     "lon": 7.4,
+     "z": 3236,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld am WNW-Rücken",
+     "lat": 45.99675,
+     "lon": 7.40375,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 45.9945,
+     "lon": 7.4075,
+     "z": 3779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc de Cheilon",
+     "lat": 45.99308,
+     "lon": 7.41714,
+     "z": 3870,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad auf dem Moränenrücken südwestwärts zu P. 2975, dann Süd auf den Cheilongletscher (unten heute mit Schutt bedeckt)",
+     "von_z": 2928,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Gletscher zum Col de Cheilon, etwa 1,5 h von der Hütte",
+     "von_z": 3050,
+     "bis_z": 3236,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Sanfter WNW-Rücken, der in ein Firnfeld bei etwa 3500 m übergeht",
+     "von_z": 3236,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Firnhang zum Sattel auf dem Südwestgrat",
+     "von_z": 3500,
+     "bis_z": 3779,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    },
+    {
+     "name": "Südwestgrat, gegen Ende felsig (PD, 2a), rund 3 h vom Sattel angegeben",
+     "von_z": 3779,
+     "bis_z": 3870,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803",
+    "https://summitpost.org/mountain/150218",
+    "https://en.wikipedia.org/wiki/Mont_Blanc_de_Cheilon",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34",
+    "https://www.hikr.org/tour/post96481.html",
+    "https://www.refuges.info/point/1568/refuge-garde/cabane-des-Dix/en/geo:46.011,7.4176"
+   ],
+   "offen": "SAC: Abstieg auf der Aufstiegsroute, runter. Gleiche Linie wie ROUTE_MONT_BLANC_DE_CHEILON_WEST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
+    "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803",
+    "Abruf https://en.wikipedia.org/wiki/Mont_Blanc_de_Cheilon"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONT_BLANC_DE_CHEILON_WEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
