@@ -1,0 +1,1602 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_FUENFFINGERSPITZE",
+ "name": "Fünffingerspitze",
+ "hoehe": 2996,
+ "lat": 46.51363,
+ "lon": 11.73782,
+ "gestein": [
+  {
+   "was": "Fünffingerspitze, alle Wände",
+   "gestein": "Kalk bis Dolomit, steil und löchrig, stellenweise locker (bergsteigen.com nennt für die Nordseite des Daumens steilen löchrigen Kalk, mountainproject nennt stellenweise lockeres Gestein). Für die Nachbarin Grohmannspitze nennt austria-forum Schlern-Dolomit",
+   "fest": "normal",
+   "quelle": "https://www.bergsteigen.com/touren/klettern/via-amerigo-langkofelscharte/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mittelfinger (höchster Punkt der Fünffingerspitze)",
+   "lat": 46.51363,
+   "lon": 11.73782,
+   "z": 2996,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+  },
+  {
+   "art": "gipfel",
+   "name": "Zeigefinger",
+   "lat": 46.5144,
+   "lon": 11.7376,
+   "z": 2980,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=152444",
+   "bemerkung": "Höhe nach summitpost, Lage zwischen Daumen und Mittelfinger geschätzt, die Seite nennt keine Koordinaten"
+  },
+  {
+   "art": "gipfel",
+   "name": "Daumen",
+   "lat": 46.5156,
+   "lon": 11.73725,
+   "z": 2953,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/",
+   "bemerkung": "Höhe 2953 m nach bergsteigen.com und summitpost, Lage nördlich des Zeigefingers geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Toni-Demetz-Hütte (Rifugio Toni Demetz) auf der Langkofelscharte",
+   "lat": 46.5178,
+   "lon": 11.7367,
+   "z": 2685,
+   "genau": "geschätzt",
+   "baujahr": 1954,
+   "lager": 24,
+   "quelle": "https://www.planetmountain.com/it/rifugi/rifugio-toni-demetz-toni-demetz-hutte-val-gardena-grodental.html",
+   "bemerkung": "Höhe 2685 m nach planetmountain, hoehenrausch.de und bergwelten, bergwelten (Langkofelhütte) nennt 2681 m. Der Bergführer Giovanni Demetz wollte hier 1954 eine Schutzhütte bauen (valgardena.it, das Jahr ist das des Entschlusses, das Baujahr wird dort nicht genannt). 24 Plätze nach planetmountain. Lage aus dem Höhenraster, in der Scharte"
+  },
+  {
+   "art": "scharte",
+   "name": "Daumenscharte (zwischen Daumen und Zeigefinger)",
+   "lat": 46.515,
+   "lon": 11.7374,
+   "z": 2860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/k/12091",
+   "bemerkung": "Höhe nur geschätzt, keine Quelle nennt sie. Das Höhenraster ist an den schmalen Türmen unbrauchbar, die Türme sind schmaler als ein Rasterfeld"
+  },
+  {
+   "art": "scharte",
+   "name": "Fünffingerscharte (Süden, zwischen Fünffingerspitze und Grohmannspitze)",
+   "lat": 46.512,
+   "lon": 11.7352,
+   "z": 2800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151850",
+   "bemerkung": "Höhe nur geschätzt, keine Quelle nennt sie"
+  },
+  {
+   "art": "ort",
+   "name": "Sellajoch (Passo Sella) mit Talstation der Seilbahn zur Langkofelscharte",
+   "lat": 46.5067,
+   "lon": 11.7686,
+   "z": 2180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/",
+   "bemerkung": "Höhe 2180 m nach bergsteigen.com (Seilbahn-Talstation), bergwelten nennt das Sellajoch mit 2179 m. Lage aus dem Höhenraster"
+  }
+ ],
+ "bemerkung_orte": "Die Fünffingerspitze besteht aus fünf schmalen Türmen, die schmaler als ein Rasterfeld des Höhenmodells sind. Das Raster zeigt am Mittelfinger nur 2753 m statt 2996 m, deshalb sind alle Höhen aus den Quellen genommen und die Lagen zwischen Hütte und Gipfel geschätzt. Höhen der Finger nach summitpost (Mittelfinger 2996, Zeigefinger 2980, Daumen 2953), bergsteigen.com nennt auch 2953 m für den Daumen und 2998 m für den Gipfel. Toni-Demetz-Hütte 2685 m (planetmountain, hoehenrausch.de, bergwelten), die Langkofelhütte (Rifugio Vicenza) liegt auf 2253 bis 2256 m und ist nicht als Ort aufgenommen, weil keine Lage vorlag.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Topos von bergsteigen.com (Daumenkante) sind Bilder, die Seillängen mit Graden waren nicht lesbar. Wikipedia zum Berg war nicht auffindbar. Der Beitrag von Norman-Neruda im Alpine Journal 1892 und sein Aufsatz im Alpenvereinsjahrbuch 1895 sind nicht gelesen, sie würden den Verlauf der Erstbesteigung 1890 und des Normalwegs 1891 klären. Die Via Amerigo (Nordseite des Daumens, Grad 5) ist ohne Jahr nicht aufgenommen, ebenso der Klettersteig Furcela de Saslonch (Fels bis Stufe C). Höhen der Daumenscharte und der Fünffingerscharte sind nur geschätzt.",
+ "routen": [
+  {
+   "id": "ROUTE_FUENFFINGERSPITZE_NORMAL_ROUTE",
+   "name": "Normalweg (Norden und Osten) zum Mittelfinger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "erstbegeher": "L. Bernard, H. Wood, M. Barbaria und F. Fistli im Jahr 1891 (summitpost). Mountainproject nennt L. Bernard und Begleiter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III+ (summitpost, bergwelten, Panico-Führer), 300 m laut Führer (11 Seillängen und 333 m laut mountainproject), etwa 3 Stunden ab der Langkofelscharte",
+   "grad_uiaa": "Fels 3 (III+)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, Beginn gleich hinter der Hütte",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute rechts eines Kamins",
+     "lat": 46.5172,
+     "lon": 11.737,
+     "z": 2695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Block- und Schuttrampe nach links oben",
+     "lat": 46.5164,
+     "lon": 11.7372,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Daumenscharte (Fortsetzung der Nordwand)",
+     "lat": 46.515,
+     "lon": 11.7374,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische mit Gedenktafel nach Schuppe und Quergang",
+     "lat": 46.5146,
+     "lon": 11.7376,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Zeige- und Mittelfinger",
+     "lat": 46.514,
+     "lon": 11.7377,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Wand rechts des Kamins, vier Längen, am Anfang III",
+     "von_z": 2695,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109503968/normal-route?print=1"
+    },
+    {
+     "name": "Große Block- und Schuttrampe nach links",
+     "von_z": 2760,
+     "bis_z": 2790,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109503968/normal-route?print=1"
+    },
+    {
+     "name": "Rinne (III) und Südwand zur Daumenscharte",
+     "von_z": 2790,
+     "bis_z": 2860,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Obere Nordwand mit einer Stelle III+ und einem Überhang, danach Schuppe und Quergang zur Nische mit Gedenktafel",
+     "von_z": 2860,
+     "bis_z": 2930,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Quergang zur Scharte zwischen Zeige- und Mittelfinger",
+     "von_z": 2930,
+     "bis_z": 2975,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Knapp 20 m hohe Gipfelwand mit einer Stelle III+ und einer Verschneidung zum Mittelfinger",
+     "von_z": 2975,
+     "bis_z": 2996,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://www.bergwelten.com/t/k/12091",
+    "https://www.mountainproject.com/route/109503968/normal-route?print=1",
+    "https://www.lehmanns.ch/media/219011/1",
+    "https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "offen": "Die erste Besteigung des Berges war nicht der Normalweg, sondern 1890 der Schmittkamin (Johann Santner und Robert Hans Schmitt am 8. August 1890, summitpost und Alpine Journal). Der Normalweg von 1891 ist im Netz nur kurz beschrieben. Höhen der Daumenscharte und der Rampe sind geschätzt, die Seilbahn zur Langkofelscharte gab es 1963 schon. Abstieg im Normalfall über die Aufstiegsroute mit etwa 10 Abseilstellen (bergwelten). Rang 4 weil zwei Bergführer und zwei Kunden ohne feste Seile in einem Zug aufstiegen",
+   "gesucht": [
+    "Fünffingerspitze Normalweg Beschreibung Daumenscharte Abseilen Schwierigkeit III Langkofelscharte",
+    "Fünffingerspitze Wikipedia Langkofelgruppe Erstbesteigung 1890 Schlerndolomit Daumen Zeigefinger Mittelfinger",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Treffer https://www.bergwelten.com/t/k/12091",
+    "Treffer https://www.mountainproject.com/route/109503968/normal-route?print=1",
+    "Treffer https://www.lehmanns.ch/media/219011/1"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FUENFFINGERSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg zum Mittelfinger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "erstbegeher": "L. Bernard, H. Wood, M. Barbaria und F. Fistli im Jahr 1891 (summitpost). Mountainproject nennt L. Bernard und Begleiter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III+ (summitpost, bergwelten, Panico-Führer), 300 m laut Führer (11 Seillängen und 333 m laut mountainproject), etwa 3 Stunden ab der Langkofelscharte",
+   "grad_uiaa": "Fels 3 (III+)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, Beginn gleich hinter der Hütte",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute rechts eines Kamins",
+     "lat": 46.5172,
+     "lon": 11.737,
+     "z": 2695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Block- und Schuttrampe nach links oben",
+     "lat": 46.5164,
+     "lon": 11.7372,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Daumenscharte (Fortsetzung der Nordwand)",
+     "lat": 46.515,
+     "lon": 11.7374,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische mit Gedenktafel nach Schuppe und Quergang",
+     "lat": 46.5146,
+     "lon": 11.7376,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Zeige- und Mittelfinger",
+     "lat": 46.514,
+     "lon": 11.7377,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Wand rechts des Kamins, vier Längen, am Anfang III",
+     "von_z": 2695,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109503968/normal-route?print=1"
+    },
+    {
+     "name": "Große Block- und Schuttrampe nach links",
+     "von_z": 2760,
+     "bis_z": 2790,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109503968/normal-route?print=1"
+    },
+    {
+     "name": "Rinne (III) und Südwand zur Daumenscharte",
+     "von_z": 2790,
+     "bis_z": 2860,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Obere Nordwand mit einer Stelle III+ und einem Überhang, danach Schuppe und Quergang zur Nische mit Gedenktafel",
+     "von_z": 2860,
+     "bis_z": 2930,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Quergang zur Scharte zwischen Zeige- und Mittelfinger",
+     "von_z": 2930,
+     "bis_z": 2975,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Knapp 20 m hohe Gipfelwand mit einer Stelle III+ und einer Verschneidung zum Mittelfinger",
+     "von_z": 2975,
+     "bis_z": 2996,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://www.bergwelten.com/t/k/12091",
+    "https://www.mountainproject.com/route/109503968/normal-route?print=1",
+    "https://www.lehmanns.ch/media/219011/1",
+    "https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Einen leichteren Weg auf den Mittelfinger gibt es nicht, summitpost schreibt, es gebe keinen leichten Weg auf den Gipfel, selbst der Normalweg sei III+.",
+   "gesucht": [
+    "Fünffingerspitze Normalweg Beschreibung Daumenscharte Abseilen Schwierigkeit III Langkofelscharte",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Treffer https://www.bergwelten.com/t/k/12091"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_FUENFFINGERSPITZE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_FUENFFINGERSPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg mit Abseilen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "erstbegeher": "L. Bernard, H. Wood, M. Barbaria und F. Fistli im Jahr 1891 (summitpost). Mountainproject nennt L. Bernard und Begleiter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA III+ (summitpost, bergwelten, Panico-Führer), 300 m laut Führer (11 Seillängen und 333 m laut mountainproject), etwa 3 Stunden ab der Langkofelscharte",
+   "grad_uiaa": "Fels 3 (III+)",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, Beginn gleich hinter der Hütte",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Normalroute rechts eines Kamins",
+     "lat": 46.5172,
+     "lon": 11.737,
+     "z": 2695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Block- und Schuttrampe nach links oben",
+     "lat": 46.5164,
+     "lon": 11.7372,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Daumenscharte (Fortsetzung der Nordwand)",
+     "lat": 46.515,
+     "lon": 11.7374,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische mit Gedenktafel nach Schuppe und Quergang",
+     "lat": 46.5146,
+     "lon": 11.7376,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Zeige- und Mittelfinger",
+     "lat": 46.514,
+     "lon": 11.7377,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Wand rechts des Kamins, vier Längen, am Anfang III",
+     "von_z": 2695,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109503968/normal-route?print=1"
+    },
+    {
+     "name": "Große Block- und Schuttrampe nach links",
+     "von_z": 2760,
+     "bis_z": 2790,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109503968/normal-route?print=1"
+    },
+    {
+     "name": "Rinne (III) und Südwand zur Daumenscharte",
+     "von_z": 2790,
+     "bis_z": 2860,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Obere Nordwand mit einer Stelle III+ und einem Überhang, danach Schuppe und Quergang zur Nische mit Gedenktafel",
+     "von_z": 2860,
+     "bis_z": 2930,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Quergang zur Scharte zwischen Zeige- und Mittelfinger",
+     "von_z": 2930,
+     "bis_z": 2975,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    },
+    {
+     "name": "Knapp 20 m hohe Gipfelwand mit einer Stelle III+ und einer Verschneidung zum Mittelfinger",
+     "von_z": 2975,
+     "bis_z": 2996,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/12091"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://www.bergwelten.com/t/k/12091",
+    "https://www.mountainproject.com/route/109503968/normal-route?print=1",
+    "https://www.lehmanns.ch/media/219011/1",
+    "https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, im Abstieg. Bergwelten nennt zehn Abseilstellen längs der Aufstiegsroute, bergsteigen.com beschreibt für die Daumenkante dreimal 26 m Abseilen zur Daumenscharte. Wegpunkte sind in Aufstiegsrichtung angegeben.",
+   "gesucht": [
+    "Fünffingerspitze Normalweg Beschreibung Daumenscharte Abseilen Schwierigkeit III Langkofelscharte",
+    "Treffer https://www.bergwelten.com/t/k/12091",
+    "Abruf https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_FUENFFINGERSPITZE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_FUENFFINGERSPITZE_DAUMENKANTE_THUMB_NORTH_RIDGE",
+   "name": "Daumenkante (Nordkante des Daumens)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1917,
+   "erstbegeher": "Hans Huter, Gustav Jahn und Dietrich (Erwin) Merlet im Jahr 1917 (mountainproject, summitpost: H. Huter, G. Jahn und D. Merlet, bergsteigen.com: G. Jahn, K. Huter und D. Merlet)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4- (summitpost), 5- an einer Stelle und sonst 4 mit einzelnen 4/4+ (bergsteigen.com), 250 m (Panico-Führer), 385 m Kletterlänge (bergsteigen.com), 9 Seillängen (mountainproject)",
+   "grad_uiaa": "Fels 5 (die Stelle 5-)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, links hinter der Hütte zur Wand",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg links eines Risses mit Sanduhr",
+     "lat": 46.5171,
+     "lon": 11.7364,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttband (rund 150 m lang) nach rechts zum Grat",
+     "lat": 46.5168,
+     "lon": 11.7367,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte hinter dem Schuttband",
+     "lat": 46.5165,
+     "lon": 11.7368,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste steile Kantenlänge",
+     "lat": 46.5163,
+     "lon": 11.737,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches leichtes Gratstück",
+     "lat": 46.5162,
+     "lon": 11.7371,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brüchiges Rissystem verlassen, Schulter am Grat",
+     "lat": 46.516,
+     "lon": 11.7371,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Schlüssellänge nahe dem Ende",
+     "lat": 46.5158,
+     "lon": 11.7372,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Daumen",
+     "lat": 46.5156,
+     "lon": 11.73725,
+     "z": 2953,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattenkletterei zum großen Schuttband",
+     "von_z": 2700,
+     "bis_z": 2740,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967819/the-thumb?print=1"
+    },
+    {
+     "name": "Schuttband (rund 150 m) nach rechts zum Grat, teils gehen",
+     "von_z": 2740,
+     "bis_z": 2745,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/"
+    },
+    {
+     "name": "Plattenkletterei an guten Griffen und erste steile Kantenlänge",
+     "von_z": 2745,
+     "bis_z": 2790,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/"
+    },
+    {
+     "name": "Flaches einfaches Gratstück bis zu einer Schulter an Blöcken",
+     "von_z": 2790,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/"
+    },
+    {
+     "name": "Brüchiges Rissystem links des Bandes und Plattenkletterei an guten Griffen",
+     "von_z": 2850,
+     "bis_z": 2910,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967819/the-thumb?print=1"
+    },
+    {
+     "name": "Ausgesetzte Kantenlängen, die steile Schlüssellänge (5-) nahe dem Ende, oft mit Zuschauern von der Hütte",
+     "von_z": 2910,
+     "bis_z": 2940,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/"
+    },
+    {
+     "name": "Leichte Kletterei zum Gipfel des Daumens",
+     "von_z": 2940,
+     "bis_z": 2953,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967819/the-thumb?print=1"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/",
+    "https://www.mountainproject.com/route/105967819/the-thumb?print=1",
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://www.lehmanns.ch/media/219011/1"
+   ],
+   "offen": "Die drei Seiten nennen drei verschiedene Vornamen für die Erstbegeher, die Namen Huter, Jahn und Merlet stimmen aber überein. Die Route endet am Daumen (2953 m), nicht am Hauptgipfel, die Fortsetzung zum Mittelfinger ist die Überschreitung MM_NEU_FUENFFINGERSPITZE_UEBERSCHREITUNG. Lage der Wegpunkte aus dem Höhenraster nicht lesbar und deshalb geschätzt, die Höhen der Zwischenpunkte sind aus der Länge von 9 Seillängen und der Höhe des Daumens verteilt. Abstieg mit drei Abseilen von 26 m zur Daumenscharte, dann Bandquerung und weiter 2 mal 25 m, Gehgelände (bergsteigen.com). Die Seite von bergsteigen.com nennt die Wertung 5- nur für eine Stelle",
+   "gesucht": [
+    "Fünffingerspitze Schmittkamin 1890 Daumenkante Erstbegeher Schwierigkeit Route",
+    "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
+    "Abruf https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Abruf https://www.mountainproject.com/route/105967819/the-thumb?print=1",
+    "Abruf https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_FUENFFINGERSPITZE_UEBERSCHREITUNG",
+   "name": "Überschreitung der Fünffingerspitze (Daumenkante, Zeigefinger, Mittelfinger)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1917,
+   "erstbegeher": "Hans Huter, Gustav Jahn und Erwin Merlet im Sommer 1917 (mountainproject, Eintrag Fünffingerspitzen-Traverse); summitpost nennt die Daumenkante als Anfang der berühmten Überschreitung",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad III und 5.7 amerikanisch (mountainproject), 16 Seillängen; Panico-Führer IV, 210 m (Überschreitung von Süden nach Norden)",
+   "grad_uiaa": "Fels 5 (Daumenkante 5-)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Toni-Demetz-Hütte, links hinter der Hütte zur Wand",
+     "lat": 46.5178,
+     "lon": 11.7367,
+     "z": 2685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Daumenkante",
+     "lat": 46.5171,
+     "lon": 11.7364,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttband und erste Kantenlänge",
+     "lat": 46.5166,
+     "lon": 11.7367,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Daumens",
+     "lat": 46.5156,
+     "lon": 11.73725,
+     "z": 2953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Daumenscharte nach 3 Abseilen",
+     "lat": 46.515,
+     "lon": 11.7374,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeigefinger, drei Längen links über Bänder",
+     "lat": 46.5146,
+     "lon": 11.7375,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Zeige- und Mittelfinger unter dem Klemmblock",
+     "lat": 46.514,
+     "lon": 11.7377,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Daumenkante vom Einstieg bis zum Schuttband und zur ersten steilen Länge",
+     "von_z": 2700,
+     "bis_z": 2790,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967819/the-thumb?print=1"
+    },
+    {
+     "name": "Daumenkante weiter, Rissystem und ausgesetzte Kantenlängen mit der Schlüsselstelle 5-",
+     "von_z": 2790,
+     "bis_z": 2940,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/"
+    },
+    {
+     "name": "Kante zum Daumen",
+     "von_z": 2940,
+     "bis_z": 2953,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967819/the-thumb?print=1"
+    },
+    {
+     "name": "Abseilen vom Daumen zur Daumenscharte, drei Abseilstände, die beiden unteren mit einzementierten Ringen",
+     "von_z": 2953,
+     "bis_z": 2860,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108328039/funffingerspitzen-traverse?print=1",
+     "abseilen": true,
+     "hoehe_m": 93
+    },
+    {
+     "name": "Zeigefinger, drei Längen nach oben und links, die dritte fast waagrecht über Bänder, dann über leichte Platten zur Scharte am Mittelfinger",
+     "von_z": 2860,
+     "bis_z": 2965,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108328039/funffingerspitzen-traverse?print=1"
+    },
+    {
+     "name": "Unter dem Klemmblock hinauf und nach links zur Spitze des Mittelfingers",
+     "von_z": 2965,
+     "bis_z": 2996,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108328039/funffingerspitzen-traverse?print=1"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108328039/funffingerspitzen-traverse?print=1",
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://www.lehmanns.ch/media/219011/1",
+    "https://www.bergsteigen.com/touren/klettern/daumenkante-langkofelscharte-fuenffingerspitze/"
+   ],
+   "offen": "Die Route geht in der Mitte etwa 93 m abwärts (runter), das Abseilen vom Daumen zur Daumenscharte, deshalb fallen die Höhen der Wegpunkte hier. Mountainproject lässt die Überschreitung am Normalweg bis zur Daumenscharte beginnen und dann die Nordkante des Daumens ersteigen, hier ist der Beginn über die Daumenkante gewählt, wie ihn summitpost nennt. Der Ring- und der kleine Finger sind nicht aufgenommen, die Quelle endet die Überschreitung am Ringfinger. Der Panico-Führer beschreibt die Überschreitung von Süden nach Norden. Der Abstieg geht dann über die Südwestkante oder den Normalweg (summitpost, mountainproject)",
+   "gesucht": [
+    "Fünffingerspitze Schmittkamin 1890 Daumenkante Erstbegeher Schwierigkeit Route",
+    "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
+    "Abruf https://www.mountainproject.com/route/108328039/funffingerspitzen-traverse?print=1",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Treffer https://www.lehmanns.ch/media/219011/1"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FUENFFINGERSPITZE_SOUTHWEST_RIDGE",
+   "name": "Südwestkante von der Fünffingerscharte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "erstbegeher": "J. Boegle und M. Niedermaier im Jahr 1906 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad 4 (summitpost), rund 4 Stunden ab der Fünffingerscharte, wird meist als Abstieg nach der Überschreitung benutzt",
+   "grad_uiaa": "Fels 4",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fünffingerscharte, Beginn der Südwestkante",
+     "lat": 46.5122,
+     "lon": 11.7353,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Kante",
+     "lat": 46.51256,
+     "lon": 11.73594,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Kante",
+     "lat": 46.513,
+     "lon": 11.73671,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Kante",
+     "lat": 46.51337,
+     "lon": 11.73736,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Kante über der Fünffingerscharte",
+     "von_z": 2800,
+     "bis_z": 2880,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Mittlere Kante, anhaltend Grad 4, sehr aussichtsreich",
+     "von_z": 2880,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Obere Kante zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 2996,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "offen": "Nur Grad, Zeit und Erstbegeher sind belegt. Der Verlauf der Kante ist nirgends beschrieben, die Wegpunkte sind aus Fünffingerscharte und Gipfel geschätzt. Die Höhe der Fünffingerscharte ist nur geschätzt. Summitpost nennt als Ziel den Hauptgipfel nicht ausdrücklich, hier ist der Mittelfinger angenommen. Der Name der Seite zum Gipfel nennt auch die Abstiege der Überschreitung als vierten Grad",
+   "gesucht": [
+    "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
+    "Fünffingerspitze Wikipedia Langkofelgruppe Erstbesteigung 1890 Schlerndolomit Daumen Zeigefinger Mittelfinger",
+    "Fünffingerspitze Schmittkamin 1890 Daumenkante Erstbegeher Schwierigkeit Route",
+    "Fünffingerspitze Normalweg Beschreibung Daumenscharte Abseilen Schwierigkeit III Langkofelscharte",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Abruf https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FUENFFINGERSPITZE_SCHMITTKAMIN_1890",
+   "name": "Schmittkamin (Erstbesteigung der Fünffingerspitze 1890)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1890,
+   "erstbegeher": "Johann Santner und Robert Hanns Schmitt am 8. August 1890 (summitpost, Alpine Journal 1892, Neruda). Neruda selbst scheiterte am 20. und 21. Juni 1890 (Alpine Journal)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4+ (summitpost), etwa 3 Stunden, oft nasser Kamin",
+   "grad_uiaa": "Fels 4 (4+)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg zum Schmittkamin (Lage nicht belegt)",
+     "lat": 46.517,
+     "lon": 11.7366,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin, oft nass",
+     "lat": 46.51601,
+     "lon": 11.73696,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Kamins",
+     "lat": 46.51513,
+     "lon": 11.73728,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Kamin",
+     "lat": 46.51425,
+     "lon": 11.7376,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Kamin über die Rampe",
+     "von_z": 2690,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Kamin, meist nass, Steinschlag vom Normalweg beachten",
+     "von_z": 2780,
+     "bis_z": 2940,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Oberer Teil zum Gipfel",
+     "von_z": 2940,
+     "bis_z": 2996,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://alpinejournal.org.uk/Contents/Contents_1892_files/AJ 1892 Vol 16 213-223 Neruda Funffingerspitze.pdf",
+    "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t2r49p64v.txt"
+   ],
+   "offen": "Nur Name, Jahr, Erstbegeher und Grad sind belegt. Wo der Kamin liegt, nennt keine gelesene Quelle, die Linie hier ist ein Platzhalter vom Wandfuß zum Gipfel. Summitpost warnt vor Steinschlag vom Normalweg, der Kamin liegt also nahe am Normalweg. Das Alpine Journal nennt die Route von Schmitt in einem Beitrag in der Österreichischen Alpenzeitung, der Text selbst ist nicht gelesen. Rang 4 weil zwei Kletterer ohne Führer in einem Zug aufstiegen. Die Seite osttirol.com zu einem Schmittkamin gehört zu einem anderen Berg",
+   "gesucht": [
+    "Fünffingerspitze Schmittkamin 1890 Daumenkante Erstbegeher Schwierigkeit Route",
+    "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Treffer https://alpinejournal.org.uk/Contents/Contents_1892_files/AJ 1892 Vol 16 213-223 Neruda Funffingerspitze.pdf",
+    "Treffer https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t2r49p64v.txt"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FUENFFINGERSPITZE_NORDWAND_1891",
+   "name": "Nordwand (Klucker und Norman-Neruda 1891)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1891,
+   "erstbegeher": "Christian Klucker und Ludwig Norman-Neruda im Jahr 1891 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4+ (summitpost), etwa 5 Stunden, meist durch Kamine, selten begangen",
+   "grad_uiaa": "Fels 4 (4+)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Nordwand",
+     "lat": 46.5174,
+     "lon": 11.7367,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand, Kamine",
+     "lat": 46.51641,
+     "lon": 11.73699,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand, Kamine",
+     "lat": 46.51531,
+     "lon": 11.73732,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 46.51432,
+     "lon": 11.73762,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand, meist Kamine",
+     "von_z": 2690,
+     "bis_z": 2800,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Mittlere Nordwand, meist Kamine, selten begangen",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Obere Nordwand zum Mittelfinger",
+     "von_z": 2900,
+     "bis_z": 2996,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850",
+    "https://alpinejournal.org.uk/Contents/Contents_1892_files/AJ 1892 Vol 16 213-223 Neruda Funffingerspitze.pdf"
+   ],
+   "offen": "Nur Grad, Zeit und Erstbegeher sind belegt. Die Linie hier ist ein Platzhalter vom Wandfuß zum Gipfel. Norman-Neruda schrieb 1892 einen Bericht im Alpine Journal (Seiten 213 bis 223, Titel Ascent of the Fünffingerspitze), der Text ist nicht gelesen. Klucker war ein Bergführer aus Graubünden",
+   "gesucht": [
+    "Fünffingerspitze Schmittkamin 1890 Daumenkante Erstbegeher Schwierigkeit Route",
+    "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Treffer https://alpinejournal.org.uk/Contents/Contents_1892_files/AJ 1892 Vol 16 213-223 Neruda Funffingerspitze.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FUENFFINGERSPITZE_DIAGONALRISS_1912",
+   "name": "Diagonalriss (Kiene und Haupt 1912)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1912,
+   "erstbegeher": "Kurt Kiene und Gabriel Haupt im Jahr 1912 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5- (summitpost, an anderer Stelle der Seite 5+), etwa 4 Stunden",
+   "grad_uiaa": "Fels 5 (5- bis 5+)",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg des Diagonalrisses",
+     "lat": 46.5172,
+     "lon": 11.7368,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonalriss",
+     "lat": 46.51599,
+     "lon": 11.73714,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Riss",
+     "lat": 46.51479,
+     "lon": 11.73749,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mittelfinger",
+     "lat": 46.51363,
+     "lon": 11.73782,
+     "z": 2996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Diagonalriss, schräg nach oben",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 2996,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850"
+   ],
+   "offen": "Nur Name, Grad, Zeit und Erstbegeher sind belegt, die Seite widerspricht sich beim Grad (5- und 5+). Wo der Riss liegt, ist nicht belegt, die Linie hier ist ein Platzhalter. Die Seite nennt nur eine einzige Quelle, deshalb sind die Suchen unten ausführlicher",
+   "gesucht": [
+    "Fünffingerspitze Schmittkamin 1890 Daumenkante Erstbegeher Schwierigkeit Route",
+    "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
+    "Fünffingerspitze Wikipedia Langkofelgruppe Erstbesteigung 1890 Schlerndolomit Daumen Zeigefinger Mittelfinger",
+    "Fünffingerspitze Normalweg Beschreibung Daumenscharte Abseilen Schwierigkeit III Langkofelscharte",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Abruf https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FUENFFINGERSPITZE_ZANARDI_LANDI_1935",
+   "name": "Zanardi-Landi, Südkante des Ringfingers (1935)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1935,
+   "erstbegeher": "V. Zanardi-Landi und G. Trevisanato im Jahr 1935 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6- (summitpost), etwa 3 Stunden, Südkante des Ringfingers",
+   "grad_uiaa": "Fels 6 (6-)",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südkante des Ringfingers",
+     "lat": 46.5118,
+     "lon": 11.7378,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante, anhaltend steil",
+     "lat": 46.51234,
+     "lon": 11.73785,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Kante",
+     "lat": 46.51268,
+     "lon": 11.73788,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ringfinger",
+     "lat": 46.5129,
+     "lon": 11.7379,
+     "z": 2985,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südkante des Ringfingers",
+     "von_z": 2760,
+     "bis_z": 2870,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    },
+    {
+     "name": "Obere Südkante bis zum Ringfinger",
+     "von_z": 2870,
+     "bis_z": 2985,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151850"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151850"
+   ],
+   "offen": "Nur Grad, Zeit und Erstbegeher sind belegt. Die Höhe des Ringfingers nennt keine Quelle (sie liegt unter dem Mittelfinger), Höhen sind geschätzt, die Route endet am Ringfinger, nicht am Mittelfinger. Haken 2 weil die Kante dünne Risse hat, das ist nur geschätzt. Das Jahr nennt summitpost, kein Eintrag war außerhalb dieser Seite zu finden",
+   "gesucht": [
+    "Fünffingerspitze Schmittkamin 1890 Daumenkante Erstbegeher Schwierigkeit Route",
+    "Fünffingerspitze Erstbesteigung 1890 Schmitt Santner Schmittkamin Daumen Überschreitung Südwestkante 1906 Boegle",
+    "Fünffingerspitze Wikipedia Langkofelgruppe Erstbesteigung 1890 Schlerndolomit Daumen Zeigefinger Mittelfinger",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151850",
+    "Abruf https://www.summitpost.org/f-nffingerspitze-punta-d-cinque-dita/151850"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
