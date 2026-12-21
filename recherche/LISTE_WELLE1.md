@@ -87,7 +87,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Grand Combin (4309 m), 8, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN.json`
 - [x] Aiguille du Plan (3673 m), 8, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PLAN.json`
 - [x] Aiguille des Grands Charmoz (3445 m), 8, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GRANDS_CHARMOZ.json`
-- [ ] Grand Pilier d'Angle (4243 m), 5, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE.json`
+- [x] Grand Pilier d'Angle (4243 m), 5, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE.json`
 - [ ] Aiguille Noire de Peuterey (3773 m), 5, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_NOIRE_DE_PEUTEREY.json`
 - [ ] Petites Jorasses (3649 m), 5, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_PETITES_JORASSES.json`
 - [ ] Aiguille Blanche de Peuterey (4112 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_BLANCHE_DE_PEUTEREY.json`
