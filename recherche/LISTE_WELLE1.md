@@ -110,7 +110,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [ ] Les Courtes (3856 m), 6, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_LES_COURTES.json`
 - [ ] Aiguille d'Argentière (3900 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_D_ARGENTIERE.json`
 - [x] Mont Maudit (4465 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_MAUDIT.json`
-- [ ] Aiguille de Tré-la-Tête (3920 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE.json`
+- [x] Aiguille de Tré-la-Tête (3920 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE.json`
 - [ ] Aiguille de Triolet (3870 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRIOLET.json`
 - [ ] Aiguille des Glaciers (3817 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GLACIERS.json`
 - [ ] Tour Ronde (3792 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_TOUR_RONDE.json`

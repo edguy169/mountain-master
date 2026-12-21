@@ -1,0 +1,968 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE",
+ "name": "Aiguille de Tré-la-Tête",
+ "hoehe": 3920,
+ "lat": 45.79476,
+ "lon": 6.8141,
+ "gestein": [
+  {
+   "was": "Südwestgrat unter dem Zentralgipfel Nordwest",
+   "gestein": "gebrochener Fels, Gesteinsart nicht belegt",
+   "fest": "brüchig",
+   "quelle": "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Zentral Südost (höchster Punkt)",
+   "lat": 45.795,
+   "lon": 6.815,
+   "z": 3930,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Aiguille_de_Tr%C3%A9_la_T%C3%AAte"
+  },
+  {
+   "art": "markant",
+   "name": "Ostgipfel",
+   "lat": 45.79472,
+   "lon": 6.81444,
+   "z": 3895,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+  },
+  {
+   "art": "markant",
+   "name": "Petit Mont Blanc (Gipfel, Abstecher von 10 Minuten)",
+   "lat": 45.79028,
+   "lon": 6.82,
+   "z": 3424,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+  },
+  {
+   "art": "scharte",
+   "name": "Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+   "lat": 45.79333,
+   "lon": 6.82472,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de Trélatête",
+   "lat": 45.79167,
+   "lon": 6.80722,
+   "z": 3457,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguilles-de-tr-lat-te/152459"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Rainetto",
+   "lat": 45.78722,
+   "lon": 6.82611,
+   "z": 3047,
+   "genau": "geschätzt",
+   "baujahr": 1964,
+   "lager": null,
+   "quelle": "https://www.compagniadellacima.it/bivacco-rainetto/?print=pdf"
+  }
+ ],
+ "bemerkung_orte": "Das Bivacco Rainetto wurde laut Compagnia della Cima am 2. August 1964 eingeweiht, es stand 1963 noch nicht. Die Hütte Rifugio Elisabetta Soldini (rund 2195 bis 2200 m) steht am Ende des Zustiegs der Südwestseite, ihre Lage ist hier nicht eingetragen. Höhen von Col und Plateau sind aus dem 30-m-Höhengitter gelesen. Die Hauptgipfelhöhe nennen die Quellen mit 3917 bis 3932, die Liste mit 3920.",
+ "bemerkung_fehlend": "Keine große Wand und keine Route der französischen Seite (Glacier de Trélatête, SummitPost nennt eine Greloz-Route) und keine Routen von der Miage-Seite mit Linie gefunden. Die Südseite über den hängenden Gletscher zum Ostgipfel erscheint nur als Titel einer Gulliver-Beschreibung. Die Route von Whymper 1864 ist nicht aufgeschlüsselt. Keine Wand von 300 m oder mehr mit bekannter Linie belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_GLACIER_DE_TR_LA_T_TE_NORMAL_ROUTE",
+   "name": "Italienischer Normalweg vom Bivacco Rainetto über den Petit Mont Blanc, den Col zum Aiguille de l'Aigle und den Ostgipfel zum höchsten Punkt",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Anthony Adams Reilly und Edward Whymper mit Michel Croz, Michel Payot und H. Charlet am 12. Juli 1864 (Wikipedia, inalto)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Schlusshang PD+ (altituderando), Wikipedia nennt die ENE-Arête PD+",
+   "grad_uiaa": "Fels II, Eis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rainetto",
+     "lat": 45.78722,
+     "lon": 6.82611,
+     "z": 3047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Gipfel des Petit Mont Blanc",
+     "lat": 45.79,
+     "lon": 6.82,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter dem Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.78972,
+     "lon": 6.8225,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.79333,
+     "lon": 6.82472,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlusshangs",
+     "lat": 45.79389,
+     "lon": 6.82333,
+     "z": 3545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 45.79472,
+     "lon": 6.81444,
+     "z": 3895,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Zentral Südost",
+     "lat": 45.795,
+     "lon": 6.815,
+     "z": 3930,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Bivacco Rainetto zu einer kleinen ebenen Stelle unter dem Gipfel des Petit Mont Blanc, Steilheit nicht angegeben",
+     "von_z": 3047,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Abstieg links eines Steinmanns über lockere Felshänge, früh im Jahr schneebedeckt, ein Fixseil hilft, Höhenverlust geschätzt",
+     "von_z": 3400,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schräge Querung nach rechts über den stark zerklüfteten Gletscher und über die Randkluft unter dem Col",
+     "von_z": 3350,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Linkes Ufer des Gletschers hinauf zum Col, eine etwas steilere Stelle von rund 40 Grad und eine zweite Randkluft",
+     "von_z": 3440,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schneegrat vom Col nach Westen über eine Schneekuppe zum Fuß des Schlusshangs",
+     "von_z": 3500,
+     "bis_z": 3545,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schlusshang von rund 350 m Höhe mit etwa 40 Grad zum Ostgipfel (PD+)",
+     "von_z": 3545,
+     "bis_z": 3895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Luftiger Schneegrat mit kleiner Wechte und Felsen nie über II zum höchsten Punkt, Reste einer Funkantenne",
+     "von_z": 3895,
+     "bis_z": 3930,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Tr%C3%A9_la_T%C3%AAte",
+    "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/",
+    "https://www.gulliver.it/?p=158624",
+    "https://www.compagniadellacima.it/bivacco-rainetto/?print=pdf",
+    "https://standardebooks.org/ebooks/edward-whymper/scrambles-amongst-the-alps-in-the-years-1860-69/text/chapter-11",
+    "https://www.inalto.org/en/points-of-interest/aiguille-centrale-de-trelatete"
+   ],
+   "gesucht": [
+    "Aiguille de Trélatête voie normale arête ENE bivouac Rainetto Glacier de Trélatête refuge des Conscrits",
+    "Whymper Reilly Aiguille de Trélatête 1864 first ascent route Lex Blanche glacier Courmayeur",
+    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale"
+   ],
+   "offen": "Jahr und Linie. Die Erstbesteigung des Berges ist am 12. Juli 1864 belegt, Whymper nennt aber nur ein Biwak am Mont Suc, den Aufbruch um 4:45 Uhr, den Gang über den niedrigsten von drei Gipfeln zum höchsten und die Ankunft um 9:40 Uhr. Die Linie wird nicht beschrieben, also ist unbekannt, ob sie dem heutigen Normalweg folgt. Das Jahr 1864 gilt deshalb nur als wahrscheinlich. Das Bivacco Rainetto steht erst seit 1964, die Zustiegsroute gab es vorher ohne Biwak. runter: Der Weg verliert nach dem Plateau unter dem Petit Mont Blanc einige Meter. Der Verlust von rund 50 m ist geschätzt, die Quelle nennt keine. Höhen von Plateau, Gletscherbecken und Col sind aus dem 30-m-Höhengitter gelesen (geschätzt), der Fuß des Schlusshangs ist 3895 minus 350 m (altituderando). Höhen des Hauptgipfels in den Quellen 3917 bis 3932."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_TRE_LA_TETE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Italienischer Normalweg über Petit Mont Blanc und Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Schlusshang PD+ (altituderando), Wikipedia nennt die ENE-Arête PD+",
+   "grad_uiaa": "Fels II, Eis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rainetto",
+     "lat": 45.78722,
+     "lon": 6.82611,
+     "z": 3047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Gipfel des Petit Mont Blanc",
+     "lat": 45.79,
+     "lon": 6.82,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter dem Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.78972,
+     "lon": 6.8225,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.79333,
+     "lon": 6.82472,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlusshangs",
+     "lat": 45.79389,
+     "lon": 6.82333,
+     "z": 3545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 45.79472,
+     "lon": 6.81444,
+     "z": 3895,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Zentral Südost",
+     "lat": 45.795,
+     "lon": 6.815,
+     "z": 3930,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Bivacco Rainetto zu einer kleinen ebenen Stelle unter dem Gipfel des Petit Mont Blanc, Steilheit nicht angegeben",
+     "von_z": 3047,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Abstieg links eines Steinmanns über lockere Felshänge, früh im Jahr schneebedeckt, ein Fixseil hilft, Höhenverlust geschätzt",
+     "von_z": 3400,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schräge Querung nach rechts über den stark zerklüfteten Gletscher und über die Randkluft unter dem Col",
+     "von_z": 3350,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Linkes Ufer des Gletschers hinauf zum Col, eine etwas steilere Stelle von rund 40 Grad und eine zweite Randkluft",
+     "von_z": 3440,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schneegrat vom Col nach Westen über eine Schneekuppe zum Fuß des Schlusshangs",
+     "von_z": 3500,
+     "bis_z": 3545,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schlusshang von rund 350 m Höhe mit etwa 40 Grad zum Ostgipfel (PD+)",
+     "von_z": 3545,
+     "bis_z": 3895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Luftiger Schneegrat mit kleiner Wechte und Felsen nie über II zum höchsten Punkt, Reste einer Funkantenne",
+     "von_z": 3895,
+     "bis_z": 3930,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Tr%C3%A9_la_T%C3%AAte",
+    "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/",
+    "https://www.gulliver.it/?p=158624",
+    "https://www.compagniadellacima.it/bivacco-rainetto/?print=pdf",
+    "https://standardebooks.org/ebooks/edward-whymper/scrambles-amongst-the-alps-in-the-years-1860-69/text/chapter-11",
+    "https://www.inalto.org/en/points-of-interest/aiguille-centrale-de-trelatete"
+   ],
+   "gesucht": [
+    "Aiguille de Trélatête voie normale arête ENE bivouac Rainetto Glacier de Trélatête refuge des Conscrits",
+    "Whymper Reilly Aiguille de Trélatête 1864 first ascent route Lex Blanche glacier Courmayeur",
+    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale"
+   ],
+   "offen": "Jahr und Linie. Die Erstbesteigung des Berges ist am 12. Juli 1864 belegt, Whymper nennt aber nur ein Biwak am Mont Suc, den Aufbruch um 4:45 Uhr, den Gang über den niedrigsten von drei Gipfeln zum höchsten und die Ankunft um 9:40 Uhr. Die Linie wird nicht beschrieben, also ist unbekannt, ob sie dem heutigen Normalweg folgt. Das Jahr 1864 gilt deshalb nur als wahrscheinlich. Das Bivacco Rainetto steht erst seit 1964, die Zustiegsroute gab es vorher ohne Biwak. runter: Der Weg verliert nach dem Plateau unter dem Petit Mont Blanc einige Meter. Der Verlust von rund 50 m ist geschätzt, die Quelle nennt keine. Höhen von Plateau, Gletscherbecken und Col sind aus dem 30-m-Höhengitter gelesen (geschätzt), der Fuß des Schlusshangs ist 3895 minus 350 m (altituderando). Höhen des Hauptgipfels in den Quellen 3917 bis 3932.",
+   "gleich_wie": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_GLACIER_DE_TR_LA_T_TE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_TRE_LA_TETE_ABSTIEG",
+   "name": "Abstieg: auf dem Normalweg zurück zum Bivacco Rainetto und weiter zum Lac de Combal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Schlusshang PD+ (altituderando), Wikipedia nennt die ENE-Arête PD+",
+   "grad_uiaa": "Fels II, Eis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rainetto",
+     "lat": 45.78722,
+     "lon": 6.82611,
+     "z": 3047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Gipfel des Petit Mont Blanc",
+     "lat": 45.79,
+     "lon": 6.82,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter dem Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.78972,
+     "lon": 6.8225,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.79333,
+     "lon": 6.82472,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlusshangs",
+     "lat": 45.79389,
+     "lon": 6.82333,
+     "z": 3545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 45.79472,
+     "lon": 6.81444,
+     "z": 3895,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Zentral Südost",
+     "lat": 45.795,
+     "lon": 6.815,
+     "z": 3930,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Bivacco Rainetto zu einer kleinen ebenen Stelle unter dem Gipfel des Petit Mont Blanc, Steilheit nicht angegeben",
+     "von_z": 3047,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Abstieg links eines Steinmanns über lockere Felshänge, früh im Jahr schneebedeckt, ein Fixseil hilft, Höhenverlust geschätzt",
+     "von_z": 3400,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schräge Querung nach rechts über den stark zerklüfteten Gletscher und über die Randkluft unter dem Col",
+     "von_z": 3350,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Linkes Ufer des Gletschers hinauf zum Col, eine etwas steilere Stelle von rund 40 Grad und eine zweite Randkluft",
+     "von_z": 3440,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schneegrat vom Col nach Westen über eine Schneekuppe zum Fuß des Schlusshangs",
+     "von_z": 3500,
+     "bis_z": 3545,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schlusshang von rund 350 m Höhe mit etwa 40 Grad zum Ostgipfel (PD+)",
+     "von_z": 3545,
+     "bis_z": 3895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Luftiger Schneegrat mit kleiner Wechte und Felsen nie über II zum höchsten Punkt, Reste einer Funkantenne",
+     "von_z": 3895,
+     "bis_z": 3930,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Tr%C3%A9_la_T%C3%AAte",
+    "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/",
+    "https://www.gulliver.it/?p=158624",
+    "https://www.compagniadellacima.it/bivacco-rainetto/?print=pdf",
+    "https://standardebooks.org/ebooks/edward-whymper/scrambles-amongst-the-alps-in-the-years-1860-69/text/chapter-11",
+    "https://www.inalto.org/en/points-of-interest/aiguille-centrale-de-trelatete"
+   ],
+   "gesucht": [
+    "Aiguille de Trélatête voie normale arête ENE bivouac Rainetto Glacier de Trélatête refuge des Conscrits",
+    "Whymper Reilly Aiguille de Trélatête 1864 first ascent route Lex Blanche glacier Courmayeur",
+    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale"
+   ],
+   "offen": "Jahr und Linie. Die Erstbesteigung des Berges ist am 12. Juli 1864 belegt, Whymper nennt aber nur ein Biwak am Mont Suc, den Aufbruch um 4:45 Uhr, den Gang über den niedrigsten von drei Gipfeln zum höchsten und die Ankunft um 9:40 Uhr. Die Linie wird nicht beschrieben, also ist unbekannt, ob sie dem heutigen Normalweg folgt. Das Jahr 1864 gilt deshalb nur als wahrscheinlich. Das Bivacco Rainetto steht erst seit 1964, die Zustiegsroute gab es vorher ohne Biwak. runter: Der Weg verliert nach dem Plateau unter dem Petit Mont Blanc einige Meter. Der Verlust von rund 50 m ist geschätzt, die Quelle nennt keine. Höhen von Plateau, Gletscherbecken und Col sind aus dem 30-m-Höhengitter gelesen (geschätzt), der Fuß des Schlusshangs ist 3895 minus 350 m (altituderando). Höhen des Hauptgipfels in den Quellen 3917 bis 3932.",
+   "gleich_wie": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_GLACIER_DE_TR_LA_T_TE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat vom Col de Trélatête zum Zentralgipfel und weiter zum höchsten Punkt",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt, Felsen nie über II (Gulliver)",
+   "grad_uiaa": "Fels II, Eis 40 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col de Trélatête",
+     "lat": 45.79167,
+     "lon": 6.80722,
+     "z": 3457,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Südwestgrat",
+     "lat": 45.79417,
+     "lon": 6.81278,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zentral Südost",
+     "lat": 45.795,
+     "lon": 6.815,
+     "z": 3930,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwestgrat vom Col de Trélatête zuerst über gebrochenen Fels, kleine Aufschwünge werden auf steilen Schneezungen umgangen",
+     "von_z": 3457,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/"
+    },
+    {
+     "name": "Oberer Grat über den felsigen Zentralgipfel Nordwest, dann kurz hinab in ein Colletto und über den Wechtengrat zum höchsten Punkt, Felsen nie über II",
+     "von_z": 3750,
+     "bis_z": 3930,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=158624"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aiguilles-de-tr-lat-te/152459",
+    "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/",
+    "https://www.gulliver.it/?p=158624"
+   ],
+   "gesucht": [
+    "Aiguille de Trélatête voie normale arête ENE bivouac Rainetto Glacier de Trélatête refuge des Conscrits",
+    "Whymper Reilly Aiguille de Trélatête 1864 first ascent route Lex Blanche glacier Courmayeur",
+    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale"
+   ],
+   "offen": "Jahr, Erstbegeher und Grad fehlen. SummitPost nennt nur den Normalweg vom Col de Trélatête zum Zentralgipfel mit Zustieg von der Elisabetta-Hütte und den Südwestgrat als Abstieg zum Col. Die Beschreibung auf Gulliver gilt für den Abstieg und wird hier umgekehrt gelesen. Die Höhe des Zentralgipfels Nordwest steht mit 3846 (Wikipedia) und 3908 bis 3917 (SummitPost, Gulliver) widersprüchlich in den Quellen, deshalb gibt es dafür keinen eigenen Wegpunkt. Der Col de Trélatête liegt laut Höhengitter bei rund 3457 m, die Quellen nennen keine Höhe (geschätzt). Der Zustieg von der Elisabetta-Hütte (rund 2195 m) über den Lex-Blanche-Gletscher ist nicht beschrieben und fehlt in der Route. runter: Der Weg verliert zwischen dem Zentralgipfel Nordwest und dem höchsten Punkt einige Meter an einem Colletto, die Höhe ist nicht belegt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_TR_LA_T_TE_TRAVERSE",
+   "name": "Tré-la-Tête Überschreitung vom Bivacco Rainetto über den Ostgipfel zum höchsten Punkt und über den Südwestgrat zum Col de Trélatête und zur Elisabetta-Hütte (Aufstieg wie Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (Aufstieg), Felsen im Grat nie über II (Gulliver)",
+   "grad_uiaa": "Fels II, Eis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Rainetto",
+     "lat": 45.78722,
+     "lon": 6.82611,
+     "z": 3047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Gipfel des Petit Mont Blanc",
+     "lat": 45.79,
+     "lon": 6.82,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter dem Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.78972,
+     "lon": 6.8225,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Petit Mont Blanc und Aiguille de l'Aigle",
+     "lat": 45.79333,
+     "lon": 6.82472,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlusshangs",
+     "lat": 45.79389,
+     "lon": 6.82333,
+     "z": 3545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 45.79472,
+     "lon": 6.81444,
+     "z": 3895,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Zentral Südost",
+     "lat": 45.795,
+     "lon": 6.815,
+     "z": 3930,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Bivacco Rainetto zu einer kleinen ebenen Stelle unter dem Gipfel des Petit Mont Blanc, Steilheit nicht angegeben",
+     "von_z": 3047,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Abstieg links eines Steinmanns über lockere Felshänge, früh im Jahr schneebedeckt, ein Fixseil hilft, Höhenverlust geschätzt",
+     "von_z": 3400,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schräge Querung nach rechts über den stark zerklüfteten Gletscher und über die Randkluft unter dem Col",
+     "von_z": 3350,
+     "bis_z": 3440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Linkes Ufer des Gletschers hinauf zum Col, eine etwas steilere Stelle von rund 40 Grad und eine zweite Randkluft",
+     "von_z": 3440,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schneegrat vom Col nach Westen über eine Schneekuppe zum Fuß des Schlusshangs",
+     "von_z": 3500,
+     "bis_z": 3545,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Schlusshang von rund 350 m Höhe mit etwa 40 Grad zum Ostgipfel (PD+)",
+     "von_z": 3545,
+     "bis_z": 3895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    },
+    {
+     "name": "Luftiger Schneegrat mit kleiner Wechte und Felsen nie über II zum höchsten Punkt, Reste einer Funkantenne",
+     "von_z": 3895,
+     "bis_z": 3930,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/",
+    "https://www.gulliver.it/?p=158624",
+    "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+   ],
+   "gesucht": [
+    "Aiguille de Trélatête voie normale arête ENE bivouac Rainetto Glacier de Trélatête refuge des Conscrits",
+    "Whymper Reilly Aiguille de Trélatête 1864 first ascent route Lex Blanche glacier Courmayeur",
+    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen. Die Überschreitung (Gulliver, Tour vom Bivacco Rainetto zum Rifugio Elisabetta Soldini) ist erst nach dem Bau des Biwaks 1964 mit diesem Ausgangspunkt möglich, eine ältere Überschreitung ist nicht belegt. Der Aufstieg ist der Normalweg bis zum höchsten Punkt, der Abstieg über den Südwestgrat zum Col de Trélatête, dann zum Ansatz des Grats vom Bivacco Hess auf rund 3100 m und zur Hütte, entspricht der Südwestgrat-Route in umgekehrter Richtung und ist hier nicht als eigener Abschnitt eingetragen. runter: siehe Normalweg.",
+   "gleich_wie": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_GLACIER_DE_TR_LA_T_TE_NORMAL_ROUTE"
+  }
+ ]
+}
