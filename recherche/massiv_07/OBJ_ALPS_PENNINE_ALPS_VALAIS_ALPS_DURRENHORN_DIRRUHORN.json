@@ -1,0 +1,613 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN",
+ "name": "Dürrenhorn / Dirruhorn",
+ "hoehe": 4035,
+ "lat": 46.11957,
+ "lon": 7.84827,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, Fels und Platten am Grat, Firncouloir und Gletscher im Norden",
+   "fest": "normal",
+   "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dürrenhorn (Dirruhorn)",
+   "lat": 46.11957,
+   "lon": 7.84827,
+   "z": 4035,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/D%C3%BCrrenhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Bordierhütte",
+   "lat": 46.14462,
+   "lon": 7.84989,
+   "z": 2886,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_BORDIER",
+   "quelle": "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4035 m, 46.11957 / 7.84827, Wikipedia 46.11972 / 7.84806). Bordierhütte 2886 m, Lage 46.14462 / 7.84989 (refuges.info, Luftbild; CAS Genf nennt 46.1445 / 7.8493). Galenjoch, Chli Dirruhorn, Selle und Dirrujoch geschätzt, nur die Höhen sind belegt.",
+ "bemerkung_fehlend": "Fehlt: Route der Erstbesteigung von 1879, Beschreibung der Südseite vom Dom-Hütten-Zustieg (SummitPost erwähnt ihn nur als Option), genaue Lage der Joche, Neigung des Anstiegs zum Galenjoch.",
+ "routen": [
+  {
+   "id": "ROUTE_DURRENHORN_DIRRUHORN_NADELGRAT_TRAVERSE_VIA_DURRENHORN",
+   "name": "Nadelgrat-Nordende über Galenjoch, Chli Dirruhorn und Selle",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III (Platte), sonst I bis II (Alpenverein)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bordierhütte",
+     "lat": 46.14462,
+     "lon": 7.84989,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Riedgletscher (nach kurzem Abstieg)",
+     "lat": 46.14262,
+     "lon": 7.84976,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galenjoch",
+     "lat": 46.1346,
+     "lon": 7.84924,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chli Dirruhorn",
+     "lat": 46.12258,
+     "lon": 7.84846,
+     "z": 3889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Selle",
+     "lat": 46.12107,
+     "lon": 7.84837,
+     "z": 3858,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dürrenhorn",
+     "lat": 46.11957,
+     "lon": 7.84827,
+     "z": 4035,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzer Abstieg zum Riedgletscher",
+     "von_z": 2886,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Steil nach Südwesten zum Galenjoch",
+     "von_z": 2700,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Grat über das Chli Dirruhorn, Wegfindung im Dunkeln schwierig, Steinmänner",
+     "von_z": 3300,
+     "bis_z": 3889,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Plattenstelle III vor der Selle",
+     "von_z": 3889,
+     "bis_z": 3858,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Von der Selle zum Gipfel",
+     "von_z": 3858,
+     "bis_z": 4035,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.summitpost.org/view_object.php?object_id=150211",
+    "https://www.summitpost.org/mountain/rock/658158/dirruhorn.html",
+    "https://zermatt.swiss/p/dirruhorn-duerrenhorn-01tVj000005Dka6IAC",
+    "https://www.zermatt.ch/en/Media/Attractions/Dirruhorn-Duerrenhorn",
+    "https://en.wikipedia.org/wiki/D%C3%BCrrenhorn",
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+   ],
+   "offen": "Nordende des Nadelgrats von der Bordierhütte über das Galenjoch und die Selle (Alpenverein: Bordierhütte bis Dirruhorn 6 Std., 1366 Hm Aufstieg und 217 Hm Abstieg; kurzer Abstieg auf den Riedgletscher, dann steil nach Südwesten zum Galenjoch (etwa 3300 m), über das Chli Dirruhorn (3889 m) im Grat mit Kletterei I bis II, die Schlüsselstelle des Nadelgrats ist eine mit III bewertete Platte kurz vor der Selle (3858 m), dann das Dirruhorn (4035 m); die Wegfindung im Dunkeln ist schwierig, Steinmänner markieren den Weg; SummitPost: auf der klassischen Nadelgrat-Überschreitung wird das Dürrenhorn vom Galenjoch zum Dirrujoch oder umgekehrt überschritten). Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Dürrenhorn, hier ist nur der Abschnitt bis zum Dürrenhorn aufgenommen, die Fortsetzung steht bei Hohberghorn, Stecknadelhorn und Nadelhorn. Erstbesteigung des Berges am 7. September 1879 durch Albert F. Mummery, William Penhall, Alexander Burgener und Ferdinand Imseng (zermatt.swiss), die Route steht nicht dabei, deshalb Jahr, Begeher und Rang dieser Route leer. Der Weg geht vom Chli Dirruhorn zur Selle runter (3889 auf 3858 m). Die Höhe der Spalten- und Firnhänge bei 2700 m (Alpenverein nennt 217 Hm Abstieg, davon etwa 31 m an der Selle, der Rest ist hier als Abstieg zum Gletscher gesetzt) und die Neigungen sind geschätzt, der Anstieg zum Galenjoch ist bei Alpenverein nur als steil beschrieben. Höhe 4035 m (Massivliste, Alpenverein, Bergwelten, zermatt.swiss), SummitPost 4034 m. Hütte 2886 m, Lage 46.14462 / 7.84989 (refuges.info, Luftbild).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dürrenhorn Dirruhorn 4035 Nadelgrat Erstbesteigung Route Bordierhütte",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "Abruf https://www.summitpost.org/mountain/rock/658158/dirruhorn.html",
+    "Abruf https://zermatt.swiss/p/dirruhorn-duerrenhorn-01tVj000005Dka6IAC"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR",
+   "name": "Firncouloir zum Dirrujoch und Aufstieg zum Dürrenhorn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 45 Grad (SummitPost), leichte Felsen (Bergwelten)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bordierhütte",
+     "lat": 46.14462,
+     "lon": 7.84989,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Riedgletscher",
+     "lat": 46.13362,
+     "lon": 7.85002,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Firncouloirs",
+     "lat": 46.12261,
+     "lon": 7.85015,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dirrujoch",
+     "lat": 46.11711,
+     "lon": 7.85022,
+     "z": 3911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dürrenhorn",
+     "lat": 46.11957,
+     "lon": 7.84827,
+     "z": 4035,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Riedgletscher (neuer Zugang nördlich des alten Wegs ohne Gletscher, ausgeschildert)",
+     "von_z": 2886,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Über den Riedgletscher zum Fuß des Firncouloirs unter dem Dirrujoch, die spaltenreiche Steilstufe bei etwa 3400 m rechts umgehen",
+     "von_z": 3200,
+     "bis_z": 3660,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Firncouloir hinauf zum Dirrujoch, Eis bis etwa 45 Grad, Steinschlag, vor Sonnenaufgang oben sein",
+     "von_z": 3660,
+     "bis_z": 3911,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    },
+    {
+     "name": "Vom Dirrujoch über leichte Felsen zum Gipfel (im Abstieg etwa 30 Minuten, I bis II, ein kleiner Turm links umgangen)",
+     "von_z": 3911,
+     "bis_z": 4035,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44002",
+    "https://bielefeldt.de/nadelgrate.htm",
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "https://www.summitpost.org/mountain/rock/658158/dirruhorn.html",
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+   ],
+   "offen": "Aufstieg über das Firncouloir zum Dirrujoch (SummitPost, Nadelgrat-Seite: Bordierhütte bis Hohbergjoch/Dürrenjoch Eis bis 45 Grad, 4 h, 1040 Hm; Bergwelten: über den Riedgletscher zum Firncouloir unter dem Dirrujoch (3911 m), vor Sonnenaufgang oben sein wegen Steinschlag, ist das Couloir aper, ein Couloir weiter nördlich zur Selle als Alternative, dann leichte Felsen zum Dirruhorn; SummitPost-Dirruhorn: viele Partien nutzen die Nordost-Rinne des Dirrujochs oder deren rechte Seite; Bielefeldt, August 2000: Bordierhütte 3:35 Uhr, am Gletscher 3200 m um 4:35, Couloirfuß 3660 m um 6:30, Dürrenjoch (hier 3916 m) 7:25, Dürrenhorn 8:25 Uhr; Alpenverein im Gegenzug: Dirruhorn bis Dirrujoch etwa 30 Minuten, I bis II, ein kleiner Turm wird links umgangen). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr, Begeher und Rang leer. Dirrujoch 3911 m (Alpenverein, Bergwelten), Bielefeldt nennt 3916 m. Lagen der Zwischenpunkte und der Joche sind geschätzt, die Höhen 3200 m und 3660 m stehen bei Bielefeldt. Der Zustieg ist nach Alpenverein ein neuer, ausgeschilderter Weg nördlich des alten, ohne den Gletscher zu betreten, die Höhe des Gletscherrands (3200 m) nennt Bielefeldt für den alten Weg.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dürrenhorn Dirruhorn 4035 Nadelgrat Erstbesteigung Route Bordierhütte",
+    "Abruf https://www.bergwelten.com/t/b/44002",
+    "Abruf https://bielefeldt.de/nadelgrate.htm",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_DURRENHORN_DIRRUHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Firncouloir zum Dirrujoch, dann Felsen zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 45 Grad (SummitPost), leichte Felsen (Bergwelten)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bordierhütte",
+     "lat": 46.14462,
+     "lon": 7.84989,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Riedgletscher",
+     "lat": 46.13362,
+     "lon": 7.85002,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Firncouloirs",
+     "lat": 46.12261,
+     "lon": 7.85015,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dirrujoch",
+     "lat": 46.11711,
+     "lon": 7.85022,
+     "z": 3911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dürrenhorn",
+     "lat": 46.11957,
+     "lon": 7.84827,
+     "z": 4035,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Riedgletscher (neuer Zugang nördlich des alten Wegs ohne Gletscher, ausgeschildert)",
+     "von_z": 2886,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Über den Riedgletscher zum Fuß des Firncouloirs unter dem Dirrujoch, die spaltenreiche Steilstufe bei etwa 3400 m rechts umgehen",
+     "von_z": 3200,
+     "bis_z": 3660,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Firncouloir hinauf zum Dirrujoch, Eis bis etwa 45 Grad, Steinschlag, vor Sonnenaufgang oben sein",
+     "von_z": 3660,
+     "bis_z": 3911,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    },
+    {
+     "name": "Vom Dirrujoch über leichte Felsen zum Gipfel (im Abstieg etwa 30 Minuten, I bis II, ein kleiner Turm links umgangen)",
+     "von_z": 3911,
+     "bis_z": 4035,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44002",
+    "https://bielefeldt.de/nadelgrate.htm",
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "https://www.summitpost.org/mountain/rock/658158/dirruhorn.html",
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+   ],
+   "offen": "SummitPost-Dirruhorn: viele Partien nutzen die Nordost-Rinne des Dirrujochs statt des Galenjoch-Grats, Bergwelten: leichte Felsen vom Joch zum Gipfel, SummitPost-Nadelgrat: nur Eis bis 45 Grad. Gleiche Linie wie MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR.",
+   "gesucht": [
+    "Dürrenhorn Dirruhorn 4035 Nadelgrat Erstbesteigung Route Bordierhütte",
+    "Abruf https://www.bergwelten.com/t/b/44002",
+    "Abruf https://bielefeldt.de/nadelgrate.htm",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR"
+  },
+  {
+   "id": "MM_NEU_DURRENHORN_DIRRUHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: über das Dirrujoch und das Firncouloir zur Bordierhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 45 Grad (SummitPost), leichte Felsen (Bergwelten)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bordierhütte",
+     "lat": 46.14462,
+     "lon": 7.84989,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Riedgletscher",
+     "lat": 46.13362,
+     "lon": 7.85002,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Firncouloirs",
+     "lat": 46.12261,
+     "lon": 7.85015,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dirrujoch",
+     "lat": 46.11711,
+     "lon": 7.85022,
+     "z": 3911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dürrenhorn",
+     "lat": 46.11957,
+     "lon": 7.84827,
+     "z": 4035,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Riedgletscher (neuer Zugang nördlich des alten Wegs ohne Gletscher, ausgeschildert)",
+     "von_z": 2886,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Über den Riedgletscher zum Fuß des Firncouloirs unter dem Dirrujoch, die spaltenreiche Steilstufe bei etwa 3400 m rechts umgehen",
+     "von_z": 3200,
+     "bis_z": 3660,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Firncouloir hinauf zum Dirrujoch, Eis bis etwa 45 Grad, Steinschlag, vor Sonnenaufgang oben sein",
+     "von_z": 3660,
+     "bis_z": 3911,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    },
+    {
+     "name": "Vom Dirrujoch über leichte Felsen zum Gipfel (im Abstieg etwa 30 Minuten, I bis II, ein kleiner Turm links umgangen)",
+     "von_z": 3911,
+     "bis_z": 4035,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44002",
+    "https://bielefeldt.de/nadelgrate.htm",
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "https://www.summitpost.org/mountain/rock/658158/dirruhorn.html",
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+   ],
+   "offen": "Bielefeldt: vom Gipfel zurück zum Dürrenjoch, zum Couloirfuß und zur Hütte; SummitPost-Dirruhorn: viele Partien steigen durch die Nordost-Rinne ab, runter. Alpenverein weist auf erhöhte Spaltensturzgefahr auf dem Riedgletscher wegen der späten Tageszeit hin. Gleiche Linie wie MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR.",
+   "gesucht": [
+    "Dürrenhorn Dirruhorn 4035 Nadelgrat Erstbesteigung Route Bordierhütte",
+    "Abruf https://www.bergwelten.com/t/b/44002",
+    "Abruf https://bielefeldt.de/nadelgrate.htm",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR"
+  }
+ ]
+}

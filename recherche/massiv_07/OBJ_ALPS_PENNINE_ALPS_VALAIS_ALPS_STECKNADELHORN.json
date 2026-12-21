@@ -1,0 +1,750 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN",
+ "name": "Stecknadelhorn",
+ "hoehe": 4240,
+ "lat": 46.11153,
+ "lon": 7.85967,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, ein scharfer Felsgrat zwischen Hohbärgjoch und Gipfel, Firn und Eis an den Hängen (Alpenverein, SummitPost)",
+   "fest": "normal",
+   "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Stecknadelhorn",
+   "lat": 46.11153,
+   "lon": 7.85967,
+   "z": 4241,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Stecknadelhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Mischabelhütte",
+   "lat": 46.10937,
+   "lon": 7.88887,
+   "z": 3330,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_MISCHABELHUTTE",
+   "quelle": "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887"
+  },
+  {
+   "art": "huette",
+   "name": "Bordierhütte",
+   "lat": 46.14462,
+   "lon": 7.84989,
+   "z": 2886,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_BORDIER",
+   "quelle": "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4240 m, 46.11153 / 7.85967, Wikipedia 46.111528 / 7.859667). Mischabelhütte 3330 m, Lage 46.10937 / 7.88887 (refuges.info, Luftbild). Bordierhütte 2886 m, Lage 46.14462 / 7.84989 (refuges.info, Luftbild). Windjoch, Stecknadeljoch, Hohbärgjoch und Dirrujoch geschätzt (Höhen belegt, Lagen nicht).",
+ "bemerkung_fehlend": "Fehlt: Route der Erstbesteigung von 1887 (welches Joch SummitPost meint), Länge und Lage der Felspartie vom Nadelhorn zum Joch, eine Beschreibung der Nordflanke zum Rietgletscher.",
+ "routen": [
+  {
+   "id": "ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN",
+   "name": "Über das Nadelhorn zum Stecknadelhorn (von der Mischabelhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (Bielefeldt), ZS (saas-fee.ch für die Überschreitung), II mit III-Stelle (SummitPost, Alpenverein)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabelhütte",
+     "lat": 46.10937,
+     "lon": 7.88887,
+     "z": 3330,
+     "genau": "belegt"
+    },
+    {
+     "name": "Windjoch",
+     "lat": 46.10892,
+     "lon": 7.87109,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nadelhorn (Gipfelpunkt)",
+     "lat": 46.10875,
+     "lon": 7.86417,
+     "z": 4327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stecknadeljoch",
+     "lat": 46.11084,
+     "lon": 7.8608,
+     "z": 4212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stecknadelhorn",
+     "lat": 46.11153,
+     "lon": 7.85967,
+     "z": 4241,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Hohbalmgletscher zum Windjoch (1 h, 520 Hm)",
+     "von_z": 3330,
+     "bis_z": 3850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
+    },
+    {
+     "name": "Nordostgrat zum Nadelhorn, Fels dann Firn, Stufe I",
+     "von_z": 3850,
+     "bis_z": 4327,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Vom Nadelhorn wenige Meter über einfachen Fels hinunter",
+     "von_z": 4327,
+     "bis_z": 4300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    },
+    {
+     "name": "Firngrat, der wieder in Fels übergeht, ein kleiner plattiger Turm (III) zum Stecknadeljoch",
+     "von_z": 4300,
+     "bis_z": 4212,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Firngrat vom Stecknadeljoch hinauf (etwa 15 Minuten)",
+     "von_z": 4212,
+     "bis_z": 4230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Kurze Felspartie I bis II zum Gipfel",
+     "von_z": 4230,
+     "bis_z": 4241,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bielefeldt.de/nadelgrate.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.bergwelten.com/t/b/44002",
+    "https://bielefeldt.de/nadelgrate.htm",
+    "https://en.wikipedia.org/wiki/Stecknadelhorn",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/stecknadelhorn",
+    "https://zermatt.swiss/en/p/stecknadelhorn-01tVj000005DoHBIA0",
+    "https://www.summitpost.org/mountain/rock/152345/stecknadelhorn.html",
+    "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887"
+   ],
+   "offen": "Über das Nadelhorn zum Stecknadelhorn von der Mischabelhütte (SummitPost-Nadelgrat: Windjoch bis Mischabelhütte 1 h, 520 Hm Abstieg; Nadelhorn bis Windjoch I, Eis und Schnee, 1 1/4 h, 480 Hm Abstieg; Stecknadelhorn bis Nadelhorn II (Stellen), Eis und Schnee, 1 h, 120 Hm Abstieg, 200 Hm Aufstieg; Alpenverein: Stecknadeljoch (4212 m) bis Nadelhorn etwa 45 Minuten mit einem kleinen plattigen Turm (III), dann die Ostflanke, Stecknadelhorn bis Stecknadeljoch etwa 15 Minuten über einen Firngrat; Bergwelten: vom Nadelhorn wenige Meter über einfachen Fels hinunter, dann Firngrat, der wieder in Fels übergeht, ein Gendarm (III) mit kräftigem Zug; Bielefeldt: Stecknadelhorn PD, am Gipfel eine kurze Felspartie I bis II, bei guten Verhältnissen führt eine Spur von der Nadelhorn-Normalroute aus quer über den Hang bei etwa 4230 m). Der Weg geht vom Nadelhorn zum Stecknadeljoch runter (4327 auf 4212 m, SummitPost nennt 120 Hm Abstieg und 200 Hm Aufstieg zwischen Stecknadelhorn und Nadelhorn, die hier gesetzten Werte folgen Alpenverein). Erstbesteigung am 8. August 1887 durch Oscar Eckenstein und Matthias Zurbriggen (Wikipedia, zermatt.swiss, saas-fee.ch), nach SummitPost kamen sie vom Hohbergjoch und gingen nach Saas-Fee zurück, welches Joch gemeint ist und welche Route sie nahmen, ist offen, deshalb Jahr, Begeher und Rang dieser Route leer. Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Stecknadelhorn, hier ist die Verbindung ab dem Nadelhorn aufgenommen, der Rest des Grats steht bei den anderen Gipfeln. Höhe 4240 m (Massivliste, Wikipedia, Alpenverein-Zusammenfassung), 4241 m (zermatt.swiss, saas-fee.ch, SummitPost). Stecknadeljoch 4212 m (Alpenverein), die Höhe 4300 m des Gendarmenansatzes und die Neigungen sind geschätzt. Windjoch 3850 m wie in der Nadelhorn-Datei (andere Quellen 3847 m und 3880 m), Mischabelhütte 3330 m (refuges.info, SummitPost 3329 m, saas-fee.ch 3340 m).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Stecknadelhorn 4241 Nadelgrat Erstbesteigung 1887 Normalweg Mischabelhütte",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "Abruf https://en.wikipedia.org/wiki/Stecknadelhorn"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STECKNADELHORN_NADELGRAT_VOM_HOHBAERGHORN",
+   "name": "Nadelgrat-Verbindung vom Hohbärghorn über das Hohbärgjoch zum Stecknadelhorn",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III (Alpenverein)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bordierhütte",
+     "lat": 46.14462,
+     "lon": 7.84989,
+     "z": 2886,
+     "genau": "belegt"
+    },
+    {
+     "name": "Riedgletscher",
+     "lat": 46.13362,
+     "lon": 7.85002,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Firncouloirs",
+     "lat": 46.12261,
+     "lon": 7.85015,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dirrujoch",
+     "lat": 46.11711,
+     "lon": 7.85022,
+     "z": 3911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hohbärghorn (Gipfelpunkt)",
+     "lat": 46.11255,
+     "lon": 7.85385,
+     "z": 4218,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hohbärgjoch",
+     "lat": 46.11209,
+     "lon": 7.85647,
+     "z": 4144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stecknadelhorn",
+     "lat": 46.11153,
+     "lon": 7.85967,
+     "z": 4241,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Riedgletscher (neuer Zugang nördlich des alten Wegs ohne Gletscher, ausgeschildert)",
+     "von_z": 2886,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Über den Riedgletscher zum Fuß des Firncouloirs unter dem Dirrujoch, die spaltenreiche Steilstufe bei etwa 3400 m rechts umgehen",
+     "von_z": 3200,
+     "bis_z": 3660,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Firncouloir hinauf zum Dirrujoch, Eis bis etwa 45 Grad, Steinschlag, vor Sonnenaufgang oben sein",
+     "von_z": 3660,
+     "bis_z": 3911,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    },
+    {
+     "name": "Vom Dirrujoch zum Hohbärghorn über Fels und Firn (etwa 1 h)",
+     "von_z": 3911,
+     "bis_z": 4218,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Wenige Minuten hinunter zum Hohbärgjoch",
+     "von_z": 4218,
+     "bis_z": 4144,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Scharfer Felsgrat mit Stellen II bis III zum Stecknadelhorn (etwa 45 Minuten), unter dem Gipfel heikles Abklettern in Richtung Hohberghorn laut Tourenbuch",
+     "von_z": 4144,
+     "bis_z": 4241,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.bergwelten.com/t/b/44002",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "https://bielefeldt.de/nadelgrate.htm",
+    "https://summitpost.org/stecknadelhorn/climbers-log/152345",
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+   ],
+   "offen": "Nadelgrat-Verbindung vom Hohbärghorn zum Stecknadelhorn über das Hohbärgjoch (Alpenverein: Hohbärgjoch (4144 m) bis Stecknadelhorn wenige Minuten zum Joch, dann etwa 45 Minuten über einen scharfen Felsgrat mit Stellen II bis III; Bergwelten: Hohbärghorn, kurz hinunter zum Hohbärgjoch, dann meist leichte Kletterei auf oder nahe dem Grat zum Stecknadelhorn; ein SummitPost-Tourenbucheintrag nennt heikles Abklettern kurz unter dem Gipfel Richtung Hohberghorn). Der Zugang von der Bordierhütte zum Dirrujoch und zum Hohbärghorn ist wie bei der Route auf das Hohbärghorn gesetzt (Bergwelten, Alpenverein, SummitPost, Bielefeldt). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr, Begeher und Rang leer. Der Weg geht vom Hohbärghorn zum Hohbärgjoch runter (4218 auf 4144 m). Lagen und die Einteilung des Zugangs sind geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Stecknadelhorn 4241 Nadelgrat Erstbesteigung 1887 Normalweg Mischabelhütte",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "Abruf https://www.bergwelten.com/t/b/44002"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STECKNADELHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: vom Nadelhorn über das Stecknadeljoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (Bielefeldt), ZS (saas-fee.ch für die Überschreitung), II mit III-Stelle (SummitPost, Alpenverein)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabelhütte",
+     "lat": 46.10937,
+     "lon": 7.88887,
+     "z": 3330,
+     "genau": "belegt"
+    },
+    {
+     "name": "Windjoch",
+     "lat": 46.10892,
+     "lon": 7.87109,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nadelhorn (Gipfelpunkt)",
+     "lat": 46.10875,
+     "lon": 7.86417,
+     "z": 4327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stecknadeljoch",
+     "lat": 46.11084,
+     "lon": 7.8608,
+     "z": 4212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stecknadelhorn",
+     "lat": 46.11153,
+     "lon": 7.85967,
+     "z": 4241,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Hohbalmgletscher zum Windjoch (1 h, 520 Hm)",
+     "von_z": 3330,
+     "bis_z": 3850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
+    },
+    {
+     "name": "Nordostgrat zum Nadelhorn, Fels dann Firn, Stufe I",
+     "von_z": 3850,
+     "bis_z": 4327,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Vom Nadelhorn wenige Meter über einfachen Fels hinunter",
+     "von_z": 4327,
+     "bis_z": 4300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    },
+    {
+     "name": "Firngrat, der wieder in Fels übergeht, ein kleiner plattiger Turm (III) zum Stecknadeljoch",
+     "von_z": 4300,
+     "bis_z": 4212,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Firngrat vom Stecknadeljoch hinauf (etwa 15 Minuten)",
+     "von_z": 4212,
+     "bis_z": 4230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Kurze Felspartie I bis II zum Gipfel",
+     "von_z": 4230,
+     "bis_z": 4241,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bielefeldt.de/nadelgrate.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.bergwelten.com/t/b/44002",
+    "https://bielefeldt.de/nadelgrate.htm",
+    "https://en.wikipedia.org/wiki/Stecknadelhorn",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/stecknadelhorn",
+    "https://zermatt.swiss/en/p/stecknadelhorn-01tVj000005DoHBIA0",
+    "https://www.summitpost.org/mountain/rock/152345/stecknadelhorn.html",
+    "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887"
+   ],
+   "offen": "Wikipedia nennt als leichteste Route eine einfache Schneetour, Bielefeldt gibt PD und eine kurze Felspartie am Gipfel, die Überschreitung von Nordwesten über das Hohbärgjoch hat einen Felsgrat mit II bis III. Dass der Weg vom Nadelhorn (runter zum Stecknadeljoch) der leichteste ist, ist eine Annahme. Gleiche Linie wie ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN.",
+   "gesucht": [
+    "Stecknadelhorn 4241 Nadelgrat Erstbesteigung 1887 Normalweg Mischabelhütte",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "Abruf https://en.wikipedia.org/wiki/Stecknadelhorn"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN"
+  },
+  {
+   "id": "MM_NEU_STECKNADELHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: zurück zum Nadelhorn, Windjoch und zur Mischabelhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (Bielefeldt), ZS (saas-fee.ch für die Überschreitung), II mit III-Stelle (SummitPost, Alpenverein)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mischabelhütte",
+     "lat": 46.10937,
+     "lon": 7.88887,
+     "z": 3330,
+     "genau": "belegt"
+    },
+    {
+     "name": "Windjoch",
+     "lat": 46.10892,
+     "lon": 7.87109,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nadelhorn (Gipfelpunkt)",
+     "lat": 46.10875,
+     "lon": 7.86417,
+     "z": 4327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stecknadeljoch",
+     "lat": 46.11084,
+     "lon": 7.8608,
+     "z": 4212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stecknadelhorn",
+     "lat": 46.11153,
+     "lon": 7.85967,
+     "z": 4241,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Hohbalmgletscher zum Windjoch (1 h, 520 Hm)",
+     "von_z": 3330,
+     "bis_z": 3850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
+    },
+    {
+     "name": "Nordostgrat zum Nadelhorn, Fels dann Firn, Stufe I",
+     "von_z": 3850,
+     "bis_z": 4327,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Vom Nadelhorn wenige Meter über einfachen Fels hinunter",
+     "von_z": 4327,
+     "bis_z": 4300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44002"
+    },
+    {
+     "name": "Firngrat, der wieder in Fels übergeht, ein kleiner plattiger Turm (III) zum Stecknadeljoch",
+     "von_z": 4300,
+     "bis_z": 4212,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Firngrat vom Stecknadeljoch hinauf (etwa 15 Minuten)",
+     "von_z": 4212,
+     "bis_z": 4230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7"
+    },
+    {
+     "name": "Kurze Felspartie I bis II zum Gipfel",
+     "von_z": 4230,
+     "bis_z": 4241,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bielefeldt.de/nadelgrate.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "https://www.bergwelten.com/t/b/44002",
+    "https://bielefeldt.de/nadelgrate.htm",
+    "https://en.wikipedia.org/wiki/Stecknadelhorn",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/stecknadelhorn",
+    "https://zermatt.swiss/en/p/stecknadelhorn-01tVj000005DoHBIA0",
+    "https://www.summitpost.org/mountain/rock/152345/stecknadelhorn.html",
+    "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887"
+   ],
+   "offen": "SummitPost: Rückweg über Nadelhorn und Windjoch zur Mischabelhütte (Windjoch bis Hütte 1 h), runter; Bielefeldt: alternativ über eine Spur quer über den Hang zur Nadelhorn-Normalroute. Gleiche Linie wie ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN.",
+   "gesucht": [
+    "Stecknadelhorn 4241 Nadelgrat Erstbesteigung 1887 Normalweg Mischabelhütte",
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
+    "Abruf https://en.wikipedia.org/wiki/Stecknadelhorn"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN"
+  }
+ ]
+}
