@@ -1,0 +1,1173 @@
+{
+ "ziel": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_V",
+ "name": "Dhaulagiri V",
+ "hoehe": 7618,
+ "lat": 28.73402,
+ "lon": 83.36207,
+ "gestein": [
+  {
+   "was": "Dhaulagiri-Massiv, oberer Teil der Himalaya-Kette nördlich der Hauptüberschiebung",
+   "gestein": "unmetamorphe bis schwach metamorphe Meeresablagerungen der Tethys (Kalkstein und Schiefer); die Quelle sagt nicht, welche Teile der Dhaulagiri V darin liegen",
+   "fest": null,
+   "quelle": "https://virtualexplorer.com.au/article/2014/337/the-deepest-canyon-of-the-earth/tethyan.sedimentary.html"
+  },
+  {
+   "was": "Grenze zwischen Gneis unten und Tethys-Gesteinen oben im Himalaya",
+   "gestein": "flach nach Norden fallende Störung (Detachment), unten Gneis und Marmor, oben unmetamorphe Gesteine; die Quelle ordnet keine Route zu",
+   "fest": null,
+   "quelle": "https://earth.web.ox.ac.uk/node/3827661"
+  },
+  {
+   "was": "Südgrat zwischen White Peak und Gipfel, Besteigung 1975",
+   "gestein": "sehr langer schmaler schwieriger Grat in großer Höhe, Gesteinsart nicht genannt",
+   "fest": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+  },
+  {
+   "was": "Wand zwischen dem Tal und dem Tsaurabong-Gletscher (Zugang zum Basislager, Bericht zu Dhaulagiri II 1975)",
+   "gestein": "gemischter Fels mit Gras und Eisstufen auf rund 1200 m Höhe, Gesteinsart nicht genannt",
+   "fest": null,
+   "quelle": "https://himalayanclub.org/hj/34/4/dhaulagiri-ii-east-ridge-1975"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dhaulagiri V",
+   "lat": 28.73402,
+   "lon": 83.36207,
+   "z": 7618,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+  },
+  {
+   "art": "markant",
+   "name": "White Peak (Tsaurabong Peak), Gratgipfel von 6300 bis 6395 m",
+   "lat": 28.71417,
+   "lon": 83.37194,
+   "z": 6350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/TSUR"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1975 und 1979 auf dem Tsaurabong-Gletscher (4800 bis 4900 m)",
+   "lat": 28.70472,
+   "lon": 83.41,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": 1975,
+   "lager": "Basislager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 1975 und 1979 (6400 m, gleicher Platz)",
+   "lat": 28.715,
+   "lon": 83.37278,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": 1975,
+   "lager": "Lager 3",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 1979 (7150 m)",
+   "lat": 28.72889,
+   "lon": 83.36167,
+   "z": 7150,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": "Lager 4",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Dhaulagiri V und III, vorgeschobenes Lager 1979 (7200 m)",
+   "lat": 28.74278,
+   "lon": 83.36806,
+   "z": 7200,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": "Sattellager",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+  }
+ ],
+ "bemerkung_orte": "Höhen nach der Himalayan Database (Meter). Lagen im Copernicus-Gitter an die Höhe angepasst und geschätzt, nur der Gipfel hat feste Koordinaten (Massivliste). Das Gitter liest an steilen Graten und Wänden sehr niedrig. Die Lage des Basislagers auf dem Tsaurabong-Gletscher und des White Peak (Tsaurabong Peak, Südsüdost des Gipfels) ist nur ungefähr.",
+ "bemerkung_fehlend": "Die Gipfelseite der Himalayan Database zu Dhaulagiri V (Liste aller Expeditionen) konnte nicht geöffnet werden, ihre Adresse stand in keinem Suchergebnis, darum sind Expeditionen nach 1987 nicht ausgeschlossen (die Suchergebnisse zeigten nur sechs Expeditionen 1971 bis 1987). Die Seiten des American Alpine Journal (1972, 1976, 1988) konnten nicht geöffnet werden. Die Seite der Expedition von 1975 habe ich nur in den ersten 100000 von 155348 Zeichen gelesen, die Notizen von 1979 nur als Zusammenfassung. Die Versuche von 1971 haben in der Datenbank keine Routennotizen, die Erkundung von 1974 (Ishihara) keine Angaben. Eine Beschreibung der Gelände und Neigungen auf dem Südgrat (Grade, Fels, Eis) fand ich in keiner Quelle.",
+ "routen": [
+  {
+   "id": "ROUTE_DHAULAGIRI_V_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südgrat über den White Peak, Erstbesteigung (Okayama-Universität, 1. Mai 1975)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Masaaki Morioka und Pemba Tsering Sherpa am 1. Mai 1975 um 12 Uhr (Leiter Eiichi Umeki, Okayama University Nepal Himalaya Expedition, 15 Mitglieder und rund 15 Sherpas mit Sirdar Nawang Samden, ohne Sauerstoff und ohne Fixseile nach der Datenbank, keine Unfälle und keine Erfrierungen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1975 auf dem Tsaurabong-Gletscher südöstlich des Gipfels (13. März)",
+     "lat": 28.70417,
+     "lon": 83.41028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1975 am Ende des Grats vom White Peak (22. März)",
+     "lat": 28.68472,
+     "lon": 83.37528,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1975 (3. April)",
+     "lat": 28.7,
+     "lon": 83.37611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Peak (Tsaurabong Peak) 1975",
+     "lat": 28.70083,
+     "lon": 83.37083,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1975 (20. April)",
+     "lat": 28.715,
+     "lon": 83.37278,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1975 (nach der Tabelle 26. April, nach dem Text 17. April)",
+     "lat": 28.72583,
+     "lon": 83.36444,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri V",
+     "lat": 28.73402,
+     "lon": 83.36207,
+     "z": 7618,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang über den Myagdi Khola und die Wand zum Tsaurabong-Gletscher (Bericht zu Dhaulagiri II 1975, gemischter Fels mit Gras und Eis, rund 1200 m, hier nicht eingerechnet), Basislager am 13. März, Lager 1 am 22. März am Ende des Grats vom White Peak, der Gletscher ist flach, Neigung geschätzt",
+     "von_z": 4800,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Hänge zum Lager 2 am 3. April, die Notizen von 1979 nennen den Platz sehr steil (Zelte mussten eingegraben werden) und Lawinen, Gelände 1975 nicht beschrieben, Grad und Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Sehr langer schmaler schwieriger Grat in großer Höhe zum White Peak, der schwierigste Teil war der erste Aufstieg auf den Gipfel des White Peak (Yamasaki), Grad und Neigung geschätzt",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Schmaler Grat auf gleicher Höhe vom White Peak zum Lager 3 (Notizen 1979), Lager 3 am 20. April auf 6400 m, Neigung geschätzt",
+     "von_z": 6300,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Hänge zum Lager 4 auf 7000 m (die Tabelle nennt den 26. April, der Text den 17. April, drei Tage vor Lager 3), keine Fixseile nach der Datenbank, Neigung geschätzt",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Gipfelgrat am 1. Mai 1975 um 12 Uhr (Morioka und Pemba Tsering), drei weitere (Ishihara, Ogura, Kuroda) stiegen bis 7480 m mit und spurten den Abstieg, Neigung geschätzt",
+     "von_z": 7000,
+     "bis_z": 7618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "https://himalayan-database.climbing-history.org/peak/TSUR",
+    "https://himalayanclub.org/hj/34/4/dhaulagiri-ii-east-ridge-1975",
+    "https://nepalhimalpeakprofile.org/dhaulagiri-v",
+    "https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "offen": "Die Himalayan Database nennt Basislager 13. März auf 4800 m (die Notizen auch 4200 m), Lager 1 am 22. März auf 5300 m, Lager 2 am 3. April auf 5900 m, Lager 3 am 20. April auf 6400 m, Lager 4 auf 7000 m (Tabelle 26. April, Text 17. April), Gipfel 1. Mai um 12 Uhr, geplant war ein Lager 5 auf 7200 m. Die Expedition sagt, ihre Route sei wirklich der Südgrat, die früheren Versuche von 1971 seien über viel steilere Hänge nördlich des White Peak auf den Südgrat gelaufen. Die Datenbank führt für 1974 eine Erkundung des Südgrats (Ken Ishihara, drei Mitglieder, keine Angaben), die Notizen von 1975 nennen eine Erkundungsgruppe der Expedition vom Frühjahr 1974, die am White Peak bis 5000 m kam (ob beides dieselbe Gruppe ist, steht nicht da). Die Gipfelseite des Tsaurabong Peak (White Peak, 6395 m) nennt Genzaburo Yamasaki als Erstbesteiger 1974. Der Name White Peak bezeichnet nach den Notizen von 1979 keinen eigenen Gipfel, sondern einen Punkt des Grats auf der Höhe von Lager 3. Die Seite der Datenbank habe ich nur in den ersten 100000 von 155348 Zeichen gelesen. Die Lage der Lager und alle Neigungen und Grade sind geschätzt.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA5 Dhaulagiri V expeditions",
+    "Dhaulagiri V 7618 m first ascent 1975 Japanese Morioka south ridge",
+    "Dhaulagiri V 7618 m Himalayan Database peak expeditions recorded first ascent 1975 Tsaurabong glacier",
+    "Asia, Nepal, Dhaulagiri V Okayama University 1975 south ridge White Peak American Alpine Journal",
+    "Dhaulagiri V is a 7618m peak in the Dhaulagiri Himal. The Himalayan Database records expeditions to this peak",
+    "Dhaulagiri V attempt expedition Tsaurabong glacier White Peak 1990s 2000s 2010s",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA574101/1974",
+    "Treffer https://himalayan-database.climbing-history.org/peak/TSUR",
+    "Treffer https://himalayanclub.org/hj/34/4/dhaulagiri-ii-east-ridge-1975",
+    "Treffer https://nepalhimalpeakprofile.org/dhaulagiri-v",
+    "Abruf https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_V_SUEDOSTGRAT_JAPANER_1979",
+   "name": "Südostgrat über den White Peak mit Fixseilen (Japaner, 9. Oktober 1979)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Shigeto Ogura und Yoshitomi Okura am 9. Oktober 1979 um 17.37 Uhr (Leitung Michiko Takahashi, Stellvertreter Kozo Komatsu, Japan Dhaulagiri Traverse Expedition, 20 Mitglieder und sechs Sherpas auf der Liste, nach der Datenbank elf Gipfelleute, mit Sauerstoff zum Schlafen, Fixseile bis zum Gipfel)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1979 auf dem Tsaurabong-Gletscher (2. September)",
+     "lat": 28.70611,
+     "lon": 83.41222,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1979 am Ende des Grats vom White Peak (7. September)",
+     "lat": 28.68528,
+     "lon": 83.37583,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1979 (14. September, Höhe nicht belegt, von 1975 übernommen)",
+     "lat": 28.7,
+     "lon": 83.37611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1979 am Platz der Okayama-Expedition (17. bis 28. September)",
+     "lat": 28.715,
+     "lon": 83.37278,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1979 (5. Oktober)",
+     "lat": 28.72889,
+     "lon": 83.36167,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri V",
+     "lat": 28.73402,
+     "lon": 83.36207,
+     "z": 7618,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Basislager am 2. September, Lager 1 am 7. September am Ende des Grats vom White Peak, flacher Gletscher, Neigung geschätzt",
+     "von_z": 4900,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Lager 2 am 14. September, der Platz war sehr steil, die Zelte mussten eingegraben werden, darunter lag kein Schnee, am 19. September traf eine Lawine das Lager (Zelte, Ausrüstung und Lebensmittel gingen verloren, niemand verletzt), am 26. September zwei weitere Lawinen, Neigung geschätzt",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Route zum White Peak am 15. September fertig, schmaler Grat auf gleicher Höhe zum Lager 3, am 17. September das Lager 3 am Platz der Okayama-Expedition von 1975, die Fixseile wurden am 22. und 23. September freigegraben und weitergeführt, Neigung geschätzt",
+     "von_z": 5900,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Hänge zum Lager 4, Platz am 2. Oktober erreicht, in der Nacht Neuschnee, am 3. Oktober Fixseile verschüttet und freigegraben, Lager 4 am 5. Oktober auf 7150 m, Neigung geschätzt",
+     "von_z": 6400,
+     "bis_z": 7150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Gipfelgrat, am 9. Oktober um 17.37 Uhr Ogura und Okura mit Fixseilen bis zum Gipfel, am 12. Oktober um 12.50 Uhr Nukita, Kobayashi und drei Sherpas mit Lasten, am 13. Oktober um 13.50 Uhr Fukushima und Shikishima, Neigung geschätzt",
+     "von_z": 7150,
+     "bis_z": 7618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "offen": "Die Datenbank führt die Route als SE Ridge und nennt für Lager 1 5400 m (7. September), Lager 3 auf 6400 m am Platz der Okayama-Expedition von 1975 und Lager 4 auf 7150 m (5. Oktober). Die Höhe von Lager 2 steht nicht in den gelesenen Notizen und ist von 1975 übernommen (5900 m). Die Linie ist nach den Notizen dieselbe wie 1975 (Platz von Lager 3), die Datenbank nennt sie nur anders (SE Ridge statt S Ridge). Nach den Notizen gingen Ogura und Okura am 14. Oktober von Dhaulagiri V über den Sattel auf 7200 m zur Überschreitung nach Dhaulagiri III (15. Oktober, 17 Uhr) und II (16. Oktober, 17.30 Uhr), die Überschreitung ist hier nicht Teil der Route. Die Notizen habe ich nur als Zusammenfassung des Abrufwerkzeugs gelesen, nicht im vollen Wortlaut. Die Lage der Lager und alle Grade und Neigungen sind geschätzt.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA5 Dhaulagiri V expeditions",
+    "Dhaulagiri V 7618 m first ascent 1975 Japanese Morioka south ridge",
+    "Dhaulagiri V 7618 m Himalayan Database peak expeditions recorded first ascent 1975 Tsaurabong glacier",
+    "Asia, Nepal, Dhaulagiri V Okayama University 1975 south ridge White Peak American Alpine Journal",
+    "Dhaulagiri V is a 7618m peak in the Dhaulagiri Himal. The Himalayan Database records expeditions to this peak",
+    "Dhaulagiri V attempt expedition Tsaurabong glacier White Peak 1990s 2000s 2010s",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "Abruf https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DHAULAGIRI_V_WEST_FACE",
+   "name": "Südwestwand, Versuch der Kenryo-Gruppe im Frühjahr 1971 (bis 7000 m, drei Tote)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": "Kenryo Alpine Club unter Genichi Yasaki (Stellvertreter Tetsuro Terahata, sechs Mitglieder), höchster Punkt 7000 m am 4. Mai 1971, ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Wand 1971 (Höhe und Lage nicht belegt, geschätzt)",
+     "lat": 28.70861,
+     "lon": 83.35694,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1971 der Kenryo-Gruppe",
+     "lat": 28.71972,
+     "lon": 83.36583,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1971 (4. Mai), Absturzstelle",
+     "lat": 28.72778,
+     "lon": 83.36111,
+     "z": 7000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Südwestwand bis Lager 4 auf 6700 m, die Datenbank nennt Lager 1 bis 3 ohne Höhen und Daten, Gelände nicht beschrieben, Grad und Neigung geschätzt",
+     "von_z": 5500,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA571101/1971"
+    },
+    {
+     "name": "Oberer Teil bis 7000 m, am 4. Mai 1971 stürzten drei Mitglieder (Tezuka, Aoki, Yanagisawa) tödlich ab, die Expedition brach auf 7000 m ab, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 6700,
+     "bis_z": 7000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA571101/1971"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA571101/1971",
+    "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "offen": "Der Name in der Liste (Westwand) kommt in keiner gelesenen Quelle vor, die Datenbank führt für Dhaulagiri V nur die Südwestwand von 1971 (Frühjahr), darum ist dieser Eintrag dem Namen der Liste zugeordnet (Annahme). Die Datenbank nennt Lager 4 auf 6700 m und ein Lager am 4. Mai auf 7000 m, Notizen zum Gelände fehlen. Die Notizen von 1975 sagen, beide Versuche von 1971 seien über den Südgrat gelaufen, und zwar über viel steilere Hänge nördlich des White Peak, die Datenbank nennt die Linie Südwestwand. Die Fußhöhe und die Lage der Linie sind geschätzt, ebenso alle Grade und Neigungen.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA5 Dhaulagiri V expeditions",
+    "Dhaulagiri V 7618 m first ascent 1975 Japanese Morioka south ridge",
+    "Dhaulagiri V 7618 m Himalayan Database peak expeditions recorded first ascent 1975 Tsaurabong glacier",
+    "Asia, Nepal, Dhaulagiri V Okayama University 1975 south ridge White Peak American Alpine Journal",
+    "Dhaulagiri V is a 7618m peak in the Dhaulagiri Himal. The Himalayan Database records expeditions to this peak",
+    "Dhaulagiri V attempt expedition Tsaurabong glacier White Peak 1990s 2000s 2010s",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA571101/1971",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "Abruf https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_V_SUEDGRAT_KYUSHU_VERSUCH_1971",
+   "name": "Südgrat, Versuch der Kyushu-Universität im Herbst 1971 (bis 5950 m, ein Toter)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": "Kyushu University Alpine Club unter Tetsuo Matsumura, höchster Punkt 5950 m am 5. Oktober 1971, ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 0, Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1971 (Höhe nicht belegt, von 1975 übernommen)",
+     "lat": 28.70417,
+     "lon": 83.41028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1971 (Höhe nicht belegt, geschätzt)",
+     "lat": 28.69889,
+     "lon": 83.39694,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1971 (5. Oktober), Lawinenunglück",
+     "lat": 28.70028,
+     "lon": 83.37556,
+     "z": 5950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang über den Tsaurabong-Gletscher, Lager 1 und 2 ohne Höhen und Daten in der Datenbank, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 4800,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA571301/1971"
+    },
+    {
+     "name": "Hänge bis 5950 m, am 5. Oktober 1971 starb Fukashi Chijiwa in einer Lawine, die Expedition brach auf 5950 m ab, Gelände nicht beschrieben, Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA571301/1971"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA571301/1971",
+    "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "offen": "Die Datenbank nennt Route S Ridge, Leiter Tetsuo Matsumura, die Lager BC, C1 und C2 ohne Höhen, ein Lager am 5. Oktober auf 5950 m und den Abbruch auf 5950 m wegen eines tödlichen Unfalls. Das Feld des Gipfeltags in der Beschreibung (5. Oktober) widerspricht den Erfolgsfeldern (kein Gipfel). Das Basislager und das Lager 1 sind in Höhe und Lage nicht belegt und von der Besteigung 1975 übernommen oder geschätzt, die Linie ist nur ungefähr. Die Notizen von 1975 sagen, der Versuch sei über viel steilere Hänge nördlich des White Peak auf den Südgrat gelaufen.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA5 Dhaulagiri V expeditions",
+    "Dhaulagiri V 7618 m first ascent 1975 Japanese Morioka south ridge",
+    "Dhaulagiri V 7618 m Himalayan Database peak expeditions recorded first ascent 1975 Tsaurabong glacier",
+    "Asia, Nepal, Dhaulagiri V Okayama University 1975 south ridge White Peak American Alpine Journal",
+    "Dhaulagiri V is a 7618m peak in the Dhaulagiri Himal. The Himalayan Database records expeditions to this peak",
+    "Dhaulagiri V attempt expedition Tsaurabong glacier White Peak 1990s 2000s 2010s",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA571301/1971",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "Abruf https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_V_SUEDOSTGRAT_KATALANEN_VERSUCH_1987",
+   "name": "Südostgrat über den White Peak, Versuch der Katalanen im Herbst 1987 (bis 7080 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "Katalanische Expedition Dhaulagiri V unter Angel Serra Jubany (vier Spanier, zwei Helfer), Serra Jubany und Roviro Alemany bis 7080 m am 6. Oktober 1987, ohne Gipfel und ohne Sauerstoff",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1987 auf dem Tsaurabong-Gletscher (26. September)",
+     "lat": 28.70611,
+     "lon": 83.41222,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1987 (28. September)",
+     "lat": 28.68528,
+     "lon": 83.37583,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Depot 1987 (29. September)",
+     "lat": 28.7,
+     "lon": 83.37611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1987 auf dem Gipfel des White Peak (4. Oktober)",
+     "lat": 28.7,
+     "lon": 83.37083,
+     "z": 6395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1987 (6. Oktober) unterhalb des geplanten Lagers 3",
+     "lat": 28.72778,
+     "lon": 83.36306,
+     "z": 7080,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Myagdi Khola und Puchar, vorläufiges Basislager am 21. September auf 3550 m unter dem Tsaurabong-Gletscher, Basislager am 26. September, Lager 1 am 28. September, Neigung geschätzt",
+     "von_z": 4900,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA587301/1987"
+    },
+    {
+     "name": "Hänge zum Depot am 29. September auf 5900 m, wenig Lawinenaktivität auf dieser Route, täglich Wolken am Vormittag und Schnee am Nachmittag, Neigung geschätzt",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA587301/1987"
+    },
+    {
+     "name": "White Peak am 3. und 4. Oktober von allen vier Mitgliedern bestiegen, am 5. Oktober setzten zwei Sherpas auf seinem Gipfel das Lager 2 (6400 m), Grad und Neigung geschätzt",
+     "von_z": 5900,
+     "bis_z": 6395,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA587301/1987"
+    },
+    {
+     "name": "Gefährlicher Grat ohne Fixseile über dem White Peak, am 6. Oktober kamen zwei Mitglieder bis 7080 m unterhalb des Lagers 3 und kehrten wegen Wolken und Schnee um, am 7. Oktober Abbruch wegen Schlechtwetter, zu wenig Seil und starken Windes, Grad und Neigung geschätzt",
+     "von_z": 6395,
+     "bis_z": 7080,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA587301/1987"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA587301/1987",
+    "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+   ],
+   "offen": "Die Datenbank nennt Basislager 26. September auf 4900 m, Lager 1 28. September auf 5400 m (laut Notizen, das Feld Campsites nennt keine Höhe), Depot 29. September auf 5900 m, Lager 2 laut Campsites am 3. Oktober auf 6400 m, laut Notizen am 4. Oktober auf dem White Peak (Widerspruch bei den Daten) und einen Punkt auf 7080 m am 6. Oktober. Das Feld des Gipfeldatums nennt den 6. Oktober, alle Erfolgsfelder stehen auf nein, und die Notizen nennen den Rückzug auf 7080 m, hier gilt der Versuch als ohne Gipfel. Das American Alpine Journal 1988 (Cheney und Hawley) steht nur als Hinweis auf der Seite der Datenbank, die Seite des Journals konnte nicht geöffnet werden. Die Lage der Lager und alle Grade und Neigungen sind geschätzt.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA5 Dhaulagiri V expeditions",
+    "Dhaulagiri V 7618 m first ascent 1975 Japanese Morioka south ridge",
+    "Dhaulagiri V 7618 m Himalayan Database peak expeditions recorded first ascent 1975 Tsaurabong glacier",
+    "Asia, Nepal, Dhaulagiri V Okayama University 1975 south ridge White Peak American Alpine Journal",
+    "Dhaulagiri V is a 7618m peak in the Dhaulagiri Himal. The Himalayan Database records expeditions to this peak",
+    "Dhaulagiri V attempt expedition Tsaurabong glacier White Peak 1990s 2000s 2010s",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA587301/1987",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_V_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südgrat über den White Peak, Linie von 1975)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Masaaki Morioka und Pemba Tsering Sherpa am 1. Mai 1975 um 12 Uhr (Leiter Eiichi Umeki, Okayama University Nepal Himalaya Expedition, 15 Mitglieder und rund 15 Sherpas mit Sirdar Nawang Samden, ohne Sauerstoff und ohne Fixseile nach der Datenbank, keine Unfälle und keine Erfrierungen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1975 auf dem Tsaurabong-Gletscher südöstlich des Gipfels (13. März)",
+     "lat": 28.70417,
+     "lon": 83.41028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1975 am Ende des Grats vom White Peak (22. März)",
+     "lat": 28.68472,
+     "lon": 83.37528,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1975 (3. April)",
+     "lat": 28.7,
+     "lon": 83.37611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Peak (Tsaurabong Peak) 1975",
+     "lat": 28.70083,
+     "lon": 83.37083,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1975 (20. April)",
+     "lat": 28.715,
+     "lon": 83.37278,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1975 (nach der Tabelle 26. April, nach dem Text 17. April)",
+     "lat": 28.72583,
+     "lon": 83.36444,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri V",
+     "lat": 28.73402,
+     "lon": 83.36207,
+     "z": 7618,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang über den Myagdi Khola und die Wand zum Tsaurabong-Gletscher (Bericht zu Dhaulagiri II 1975, gemischter Fels mit Gras und Eis, rund 1200 m, hier nicht eingerechnet), Basislager am 13. März, Lager 1 am 22. März am Ende des Grats vom White Peak, der Gletscher ist flach, Neigung geschätzt",
+     "von_z": 4800,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Hänge zum Lager 2 am 3. April, die Notizen von 1979 nennen den Platz sehr steil (Zelte mussten eingegraben werden) und Lawinen, Gelände 1975 nicht beschrieben, Grad und Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Sehr langer schmaler schwieriger Grat in großer Höhe zum White Peak, der schwierigste Teil war der erste Aufstieg auf den Gipfel des White Peak (Yamasaki), Grad und Neigung geschätzt",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Schmaler Grat auf gleicher Höhe vom White Peak zum Lager 3 (Notizen 1979), Lager 3 am 20. April auf 6400 m, Neigung geschätzt",
+     "von_z": 6300,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Hänge zum Lager 4 auf 7000 m (die Tabelle nennt den 26. April, der Text den 17. April, drei Tage vor Lager 3), keine Fixseile nach der Datenbank, Neigung geschätzt",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Gipfelgrat am 1. Mai 1975 um 12 Uhr (Morioka und Pemba Tsering), drei weitere (Ishihara, Ogura, Kuroda) stiegen bis 7480 m mit und spurten den Abstieg, Neigung geschätzt",
+     "von_z": 7000,
+     "bis_z": 7618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "https://himalayan-database.climbing-history.org/peak/TSUR",
+    "https://himalayanclub.org/hj/34/4/dhaulagiri-ii-east-ridge-1975",
+    "https://nepalhimalpeakprofile.org/dhaulagiri-v",
+    "https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "offen": "Keine der gelesenen Quellen nennt einen leichtesten Weg. Die Linie von 1975 ist die einzige Besteigung ohne Fixseile und ohne Sauerstoff, 1979 stieg dieselbe Linie mit Fixseilen und Sauerstoff zum Schlafen, darum wird sie als leichtester Weg geführt (Annahme). Die Himalayan Database nennt Basislager 13. März auf 4800 m (die Notizen auch 4200 m), Lager 1 am 22. März auf 5300 m, Lager 2 am 3. April auf 5900 m, Lager 3 am 20. April auf 6400 m, Lager 4 auf 7000 m (Tabelle 26. April, Text 17. April), Gipfel 1. Mai um 12 Uhr, geplant war ein Lager 5 auf 7200 m. Die Expedition sagt, ihre Route sei wirklich der Südgrat, die früheren Versuche von 1971 seien über viel steilere Hänge nördlich des White Peak auf den Südgrat gelaufen. Die Datenbank führt für 1974 eine Erkundung des Südgrats (Ken Ishihara, drei Mitglieder, keine Angaben), die Notizen von 1975 nennen eine Erkundungsgruppe der Expedition vom Frühjahr 1974, die am White Peak bis 5000 m kam (ob beides dieselbe Gruppe ist, steht nicht da). Die Gipfelseite des Tsaurabong Peak (White Peak, 6395 m) nennt Genzaburo Yamasaki als Erstbesteiger 1974. Der Name White Peak bezeichnet nach den Notizen von 1979 keinen eigenen Gipfel, sondern einen Punkt des Grats auf der Höhe von Lager 3. Die Seite der Datenbank habe ich nur in den ersten 100000 von 155348 Zeichen gelesen. Die Lage der Lager und alle Neigungen und Grade sind geschätzt.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA5 Dhaulagiri V expeditions",
+    "Dhaulagiri V 7618 m first ascent 1975 Japanese Morioka south ridge",
+    "Dhaulagiri V 7618 m Himalayan Database peak expeditions recorded first ascent 1975 Tsaurabong glacier",
+    "Asia, Nepal, Dhaulagiri V Okayama University 1975 south ridge White Peak American Alpine Journal",
+    "Dhaulagiri V is a 7618m peak in the Dhaulagiri Himal. The Himalayan Database records expeditions to this peak",
+    "Dhaulagiri V attempt expedition Tsaurabong glacier White Peak 1990s 2000s 2010s",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA574101/1974",
+    "Treffer https://himalayan-database.climbing-history.org/peak/TSUR",
+    "Treffer https://himalayanclub.org/hj/34/4/dhaulagiri-ii-east-ridge-1975",
+    "Treffer https://nepalhimalpeakprofile.org/dhaulagiri-v",
+    "Abruf https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_DHAULAGIRI_V_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DHAULAGIRI_V_ABSTIEG",
+   "name": "Üblicher Abstieg (Südgrat über den White Peak zum Tsaurabong-Gletscher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Masaaki Morioka und Pemba Tsering Sherpa am 1. Mai 1975 um 12 Uhr (Leiter Eiichi Umeki, Okayama University Nepal Himalaya Expedition, 15 Mitglieder und rund 15 Sherpas mit Sirdar Nawang Samden, ohne Sauerstoff und ohne Fixseile nach der Datenbank, keine Unfälle und keine Erfrierungen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Grade",
+   "grad_uiaa": "Fels 4, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1975 auf dem Tsaurabong-Gletscher südöstlich des Gipfels (13. März)",
+     "lat": 28.70417,
+     "lon": 83.41028,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1975 am Ende des Grats vom White Peak (22. März)",
+     "lat": 28.68472,
+     "lon": 83.37528,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1975 (3. April)",
+     "lat": 28.7,
+     "lon": 83.37611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Peak (Tsaurabong Peak) 1975",
+     "lat": 28.70083,
+     "lon": 83.37083,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1975 (20. April)",
+     "lat": 28.715,
+     "lon": 83.37278,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 1975 (nach der Tabelle 26. April, nach dem Text 17. April)",
+     "lat": 28.72583,
+     "lon": 83.36444,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dhaulagiri V",
+     "lat": 28.73402,
+     "lon": 83.36207,
+     "z": 7618,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang über den Myagdi Khola und die Wand zum Tsaurabong-Gletscher (Bericht zu Dhaulagiri II 1975, gemischter Fels mit Gras und Eis, rund 1200 m, hier nicht eingerechnet), Basislager am 13. März, Lager 1 am 22. März am Ende des Grats vom White Peak, der Gletscher ist flach, Neigung geschätzt",
+     "von_z": 4800,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Hänge zum Lager 2 am 3. April, die Notizen von 1979 nennen den Platz sehr steil (Zelte mussten eingegraben werden) und Lawinen, Gelände 1975 nicht beschrieben, Grad und Neigung geschätzt",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Sehr langer schmaler schwieriger Grat in großer Höhe zum White Peak, der schwierigste Teil war der erste Aufstieg auf den Gipfel des White Peak (Yamasaki), Grad und Neigung geschätzt",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Schmaler Grat auf gleicher Höhe vom White Peak zum Lager 3 (Notizen 1979), Lager 3 am 20. April auf 6400 m, Neigung geschätzt",
+     "von_z": 6300,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979"
+    },
+    {
+     "name": "Hänge zum Lager 4 auf 7000 m (die Tabelle nennt den 26. April, der Text den 17. April, drei Tage vor Lager 3), keine Fixseile nach der Datenbank, Neigung geschätzt",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    },
+    {
+     "name": "Gipfelgrat am 1. Mai 1975 um 12 Uhr (Morioka und Pemba Tsering), drei weitere (Ishihara, Ogura, Kuroda) stiegen bis 7480 m mit und spurten den Abstieg, Neigung geschätzt",
+     "von_z": 7000,
+     "bis_z": 7618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "https://himalayan-database.climbing-history.org/peak/TSUR",
+    "https://himalayanclub.org/hj/34/4/dhaulagiri-ii-east-ridge-1975",
+    "https://nepalhimalpeakprofile.org/dhaulagiri-v",
+    "https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "offen": "Der Abstieg 1975 ist nicht beschrieben, die Notizen sagen nur, drei Mitglieder (Ishihara, Ogura, Kuroda) hätten die Abstiegsroute bis 7480 m gespurt, und Umeki verließ das Lager am 5. Mai und kam am 10. Mai nach Kathmandu. Der Abstieg ging nach der Beschreibung der Besteigung über die Aufstiegslinie. Keine der gelesenen Quellen nennt einen leichtesten Weg. Die Linie von 1975 ist die einzige Besteigung ohne Fixseile und ohne Sauerstoff, 1979 stieg dieselbe Linie mit Fixseilen und Sauerstoff zum Schlafen, darum wird sie als leichtester Weg geführt (Annahme). Die Himalayan Database nennt Basislager 13. März auf 4800 m (die Notizen auch 4200 m), Lager 1 am 22. März auf 5300 m, Lager 2 am 3. April auf 5900 m, Lager 3 am 20. April auf 6400 m, Lager 4 auf 7000 m (Tabelle 26. April, Text 17. April), Gipfel 1. Mai um 12 Uhr, geplant war ein Lager 5 auf 7200 m. Die Expedition sagt, ihre Route sei wirklich der Südgrat, die früheren Versuche von 1971 seien über viel steilere Hänge nördlich des White Peak auf den Südgrat gelaufen. Die Datenbank führt für 1974 eine Erkundung des Südgrats (Ken Ishihara, drei Mitglieder, keine Angaben), die Notizen von 1975 nennen eine Erkundungsgruppe der Expedition vom Frühjahr 1974, die am White Peak bis 5000 m kam (ob beides dieselbe Gruppe ist, steht nicht da). Die Gipfelseite des Tsaurabong Peak (White Peak, 6395 m) nennt Genzaburo Yamasaki als Erstbesteiger 1974. Der Name White Peak bezeichnet nach den Notizen von 1979 keinen eigenen Gipfel, sondern einen Punkt des Grats auf der Höhe von Lager 3. Die Seite der Datenbank habe ich nur in den ersten 100000 von 155348 Zeichen gelesen. Die Lage der Lager und alle Neigungen und Grade sind geschätzt.",
+   "gesucht": [
+    "himalayan-database.climbing-history.org peak DHA5 Dhaulagiri V expeditions",
+    "Dhaulagiri V 7618 m first ascent 1975 Japanese Morioka south ridge",
+    "Dhaulagiri V 7618 m Himalayan Database peak expeditions recorded first ascent 1975 Tsaurabong glacier",
+    "Asia, Nepal, Dhaulagiri V Okayama University 1975 south ridge White Peak American Alpine Journal",
+    "Dhaulagiri V is a 7618m peak in the Dhaulagiri Himal. The Himalayan Database records expeditions to this peak",
+    "Dhaulagiri V attempt expedition Tsaurabong glacier White Peak 1990s 2000s 2010s",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA575101/1975",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA579301/1979",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DHA574101/1974",
+    "Treffer https://himalayan-database.climbing-history.org/peak/TSUR",
+    "Treffer https://himalayanclub.org/hj/34/4/dhaulagiri-ii-east-ridge-1975",
+    "Treffer https://nepalhimalpeakprofile.org/dhaulagiri-v",
+    "Abruf https://en.wikipedia.org/wiki/Dhaulagiri_(mountain_range)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_DHAULAGIRI_V_LEICHTESTER_WEG"
+  }
+ ]
+}
