@@ -1,0 +1,663 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_PETITES_JORASSES",
+ "name": "Petites Jorasses",
+ "hoehe": 3649,
+ "lat": 45.8819,
+ "lon": 7.00236,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://mountainpassion.blogspot.com/2019/09/voie-bonatti-mazeaud-petites-jorasses.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Petites Jorasses",
+   "lat": 45.8819,
+   "lon": 7.00236,
+   "z": 3649,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Gervasutti",
+   "lat": 45.87681,
+   "lon": 7.01514,
+   "z": 2870,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.649 m und Lage aus daten/massivliste.json, SummitPost nennt 3.650 m und 45,88118 N, 7,00046 E, im 30-m-Höhengitter liegt die Massivlistenkoordinate bei 3.498 m, das Gitter schleift die Gipfelnadeln, der Gipfel bleibt auf der Massivlistenkoordinate. Bivacco Gervasutti 2.870 m nach SummitPost (2.835 m in einem Bericht, nicht in der Hüttenliste), Lage nur aus dem Gitter. Die Wandfüße (3.249 m, 3.199 m, 2.949 m) sind aus Wandhöhen der Quellen gerechnet, die Lage kommt aus dem Gitter. Das Refuge de Leschaux (2.431 m nach der Hüttenliste, 2.450 m nach SummitPost) gehört zu diesem Gipfel, es fehlt hier, weil keine Route daraus startet und die Lage nicht belegt ist.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Erstbesteigung der Petites Jorasses (in keiner Quelle), Eröffnung und Linie der Anouk, alle Seillängen und Teilhöhen der Wände (geschätzt), Höhe des Col des Petites Jorasses. Die Jahre aus daten/routen.json weichen bei Normalweg (1901, kein Jahr belegt), Südgrat (1901 gegen 1935), Contamine-Route (1935 gegen 1955) und Bonatti-Mazeaud (1935 gegen 1962) ab. Bei SummitPost stehen weitere Routen nur mit Namen und Länge, ohne Linie und Jahr, und sind nicht aufgenommen. Es sind Charlet und Migot an der Nordwestseite (700 m, Misch), Mayer und Dibona an der Südsüdwestwand (AD), Gasparotto und Edwards an der Südwand (D) und Boccalatte und Piolti am Südwestgrat. Weitere Linien werden im Alpinist und im Alpine Journal nur erwähnt, die Nordwanddirekte (WI5, 700 m, Frühjahr 1980), der Pilier Tchoua (ED-, 550 m, 2005) und die Piola-Steiner-Route (1981), ohne Linienbeschreibung.",
+ "routen": [
+  {
+   "id": "ROUTE_PETITES_JORASSES_EAST_NORTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Nordostgrat vom Col des Petites Jorasses, Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Normalweg, 1955 schon bekannt)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Gervasutti (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.87681,
+     "lon": 7.01514,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Petites Jorasses (Höhe und Lage geschätzt)",
+     "lat": 45.87982,
+     "lon": 7.00759,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petites Jorasses",
+     "lat": 45.8819,
+     "lon": 7.00236,
+     "z": 3649,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fréboudze-Gletscher vom Bivacco Gervasutti zum Col des Petites Jorasses (Höhe des Sattels geschätzt)",
+     "von_z": 2870,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    },
+    {
+     "name": "Nordostgrat vom Col des Petites Jorasses zum Gipfel, PD",
+     "von_z": 3330,
+     "bis_z": 3649,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/petites-jorasses/150995",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969479",
+    "https://www.ukclimbing.com/logbook/c.php?i=65348"
+   ],
+   "gesucht": [
+    "Petites Jorasses routes north-west face Contamine Anouk east face Bonatti Mazeaud south ridge east-northeast ridge first ascent",
+    "Petites Jorasses 3650 m first ascent date party Wikipedia mountain Mont Blanc massif",
+    "Abruf https://www.summitpost.org/petites-jorasses/150995"
+   ],
+   "offen": "SummitPost nennt als Normalweg den Nordostgrat vom Col des Petites Jorasses, PD, von der italienischen Seite, dazu die Ostnordostflanke, PD, früh in der Saison gut, aber die Gipfelwechte kann abbrechen. Zustieg nach SummitPost von Lavachey im Val Ferret zum Bivacco di Fréboudze (2.360 m, rund zwei Stunden), dann über den Fréboudze-Gletscher unter dem östlichen Teil mit Eisbruchgefahr zum Bivacco Gervasutti (2.870 m, unter zwei Stunden), ein anderer Bericht nennt 2.835 m und drei bis fünf Stunden vom Wagen bei 1.650 m. Wer die Petites Jorasses zuerst erstieg, steht in keiner gelesenen Quelle, SummitPost führt als Normalweg die Begehung im Abstieg durch Bron, Contamine und Labrunie am 21. August 1955, der Weg war also vor 1955 bekannt, das Jahr 1901 aus daten/routen.json ist nicht belegt und steht deshalb nicht als Jahr. Der Abstieg geht nach SummitPost über die Südostseite des Südwestgrats mit Abseilstellen an festen Ständen. Die Höhe des Col des Petites Jorasses und der Abschnitte ist geschätzt."
+  },
+  {
+   "id": "ROUTE_PETITES_JORASSES_SOUTH_RIDGE",
+   "name": "Südgrat, Castelli und Rivero",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Alfonso Castelli und Michele Rivero, 18. August 1935",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- (SummitPost Routenseite), TD sup (SummitPost Bergseite)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südgrats (Höhe aus 400 m Wandhöhe)",
+     "lat": 45.87681,
+     "lon": 7.00097,
+     "z": 3249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Südgrats (Lage geschätzt)",
+     "lat": 45.87937,
+     "lon": 7.00167,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petites Jorasses",
+     "lat": 45.8819,
+     "lon": 7.00236,
+     "z": 3649,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südgrat, Linie nicht belegt, gleichmäßig verteilt (Höhen geschätzt)",
+     "von_z": 3249,
+     "bis_z": 3649,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969479"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969479",
+    "https://www.summitpost.org/petites-jorasses/150995"
+   ],
+   "gesucht": [
+    "Petites Jorasses routes north-west face Contamine Anouk east face Bonatti Mazeaud south ridge east-northeast ridge first ascent",
+    "Petites Jorasses 3650 m first ascent date party Wikipedia mountain Mont Blanc massif",
+    "Abruf https://www.summitpost.org/petites-jorasses/150995"
+   ],
+   "offen": "Erstbegehung am 18. August 1935 durch Alfonso Castelli und Michele Rivero (SummitPost schreibt Castellio und Castelli), D-, 400 m nach der Routenseite von SummitPost, die Bergseite nennt TD sup und 500 m. Das Jahr 1901 aus daten/routen.json passt nicht zu dieser Quelle, die Route wird mit 1935 geführt. Linie und Seillängen stehen in keiner gelesenen Quelle, der Abschnitt ist einheitlich und geschätzt, der Wert für den Fels folgt dem höheren Grad TD sup. Der Fuß bei 3.249 m folgt aus 400 m Wandhöhe. Die Gervasutti-Biwakschachtel (2.870 m) ist die nächste Unterkunft von der italienischen Seite."
+  },
+  {
+   "id": "ROUTE_PETITES_JORASSES_NORTHWEST_FACE_CONTAMINE",
+   "name": "Westwand, Contamine, Bron und Labrunie",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Michel Bron, Alain Contamine und Pierre Labrunie, 20. und 21. August 1955",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 5c (UKC), TD (SummitPost)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (Höhe aus 700 m Wandhöhe)",
+     "lat": 45.88208,
+     "lon": 6.99653,
+     "z": 2949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westwand (Lage geschätzt)",
+     "lat": 45.88199,
+     "lon": 6.99945,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petites Jorasses",
+     "lat": 45.8819,
+     "lon": 7.00236,
+     "z": 3649,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Westwand von der Leschaux-Seite, Linie nicht belegt (Höhen geschätzt)",
+     "von_z": 2949,
+     "bis_z": 3300,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    },
+    {
+     "name": "Obere Westwand mit den schwersten Längen bis 5c (Höhen geschätzt)",
+     "von_z": 3300,
+     "bis_z": 3649,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/photos/dbpage.php?id=158258"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/petites-jorasses/150995",
+    "https://www.ukclimbing.com/photos/dbpage.php?id=158258",
+    "https://summitx.info/en/articles/64803437",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "https://www.ukclimbing.com/logbook/c.php?i=65348"
+   ],
+   "gesucht": [
+    "Petites Jorasses routes north-west face Contamine Anouk east face Bonatti Mazeaud south ridge east-northeast ridge first ascent",
+    "Anouk Petites Jorasses north-west face route 1990 first ascent pitches grade",
+    "Abruf https://www.summitpost.org/petites-jorasses/150995",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=65348"
+   ],
+   "offen": "Erstbegehung am 20. und 21. August 1955 durch Michel Bron, Alain Contamine und Pierre Labrunie, TD+, 5c (UKC, Lebenslauf von Contamine), SummitPost nennt 700 m und TD, die Besteiger stiegen am 21. August über den Normalweg ab (SummitPost). Der Fuß bei 2.949 m folgt aus 700 m Wandhöhe. Zustieg nach SummitPost vom Refuge de Leschaux (2.450 m, 3 Stunden vom Montenvers, die Hüttenliste nennt 2.431 m). Die Linie, die Seillängen und die Aufteilung der Abschnitte sind nicht belegt und geschätzt. Parteien stiegen nach UKC-Einträgen an einem Kamin in der Mitte der Route ab, ein Eintrag von 2016 nennt einen Anouk-Ausstieg, dessen feste Stände nach dem Alpine Journal 2012 direkt zum Gletscher zurückführen. Das Jahr 1935 aus daten/routen.json passt nicht zu den Quellen, die Route wird mit 1955 geführt."
+  },
+  {
+   "id": "ROUTE_PETITES_JORASSES_EAST_FACE_BONATTI_MAZEAUD",
+   "name": "Ostwand, Bonatti und Mazeaud",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Walter Bonatti und Pierre Mazeaud, Juli 1962",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "TD+ (SummitPost Routenseite), ED mit Haken (SummitPost Bergseite), 7a Schlüssellänge (Bericht 2019)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Gervasutti (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.87681,
+     "lon": 7.01514,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand (Höhe aus 450 m Wandhöhe)",
+     "lat": 45.88097,
+     "lon": 7.00792,
+     "z": 3199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselecke (Lage geschätzt)",
+     "lat": 45.88139,
+     "lon": 7.00544,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petites Jorasses",
+     "lat": 45.8819,
+     "lon": 7.00236,
+     "z": 3649,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Risse und Ecken unter dem großen Verschneidungssystem, die ersten fünf bis sieben Längen sind klar (Höhen geschätzt)",
+     "von_z": 3199,
+     "bis_z": 3400,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2019/09/voie-bonatti-mazeaud-petites-jorasses.html"
+    },
+    {
+     "name": "Schlüssellänge in der Ecke, 7a (Höhe geschätzt)",
+     "von_z": 3400,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2019/09/voie-bonatti-mazeaud-petites-jorasses.html"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel, Linie nicht belegt (Höhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3649,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainpassion.blogspot.com/2019/09/voie-bonatti-mazeaud-petites-jorasses.html",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969479",
+    "https://www.summitpost.org/petites-jorasses/150995",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+   ],
+   "gesucht": [
+    "Petites Jorasses routes north-west face Contamine Anouk east face Bonatti Mazeaud south ridge east-northeast ridge first ascent",
+    "Abruf https://www.summitpost.org/petites-jorasses/150995",
+    "Abruf https://mountainpassion.blogspot.com/2019/09/voie-bonatti-mazeaud-petites-jorasses.html"
+   ],
+   "offen": "Erstbegehung im Juli 1962 durch Walter Bonatti und Pierre Mazeaud, TD+ und 450 m (SummitPost Routenseite), ED mit Hakenklettern und 500 m (SummitPost Bergseite). Ein Bericht von 2019 nennt 13 Längen, acht bis zwölf Stunden, eine Schlüssellänge 7a, den Zustieg vom Bivacco Gervasutti (2.835 m nach dem Bericht, 2.870 m nach SummitPost) über den Gletscher in rund einer Stunde zum Wandfuß, Abstieg über den Nordostgrat zum Col des Petites Jorasses oder über feste Abseilstände links der Wand. Das Jahr 1935 aus daten/routen.json passt nicht zu den Quellen, die Route wird mit 1962 geführt. Die erste Begehung 1962 war nach SummitPost mit Haken, der Wert für den Fels folgt dem freien Grad von heute, Haken und Teilhöhen sind geschätzt. Der Fuß bei 3.199 m folgt aus 450 m Wandhöhe. Das Alpine Journal 2012 erwähnt eine dritte Begehung in den frühen 1980er Jahren."
+  },
+  {
+   "id": "ROUTE_PETITES_JORASSES_NORTHWEST_FACE_ANOUK",
+   "name": "Nordwestwand, Anouk (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (Höhe aus 700 m Wandhöhe)",
+     "lat": 45.88208,
+     "lon": 6.99653,
+     "z": 2949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westwand (nur vermutet)",
+     "lat": 45.88199,
+     "lon": 6.99945,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petites Jorasses",
+     "lat": 45.8819,
+     "lon": 7.00236,
+     "z": 3649,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Westwand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 2949,
+     "bis_z": 3300,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Obere Westwand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3300,
+     "bis_z": 3649,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "https://www.ukclimbing.com/logbook/c.php?i=65348"
+   ],
+   "gesucht": [
+    "Petites Jorasses routes north-west face Contamine Anouk east face Bonatti Mazeaud south ridge east-northeast ridge first ascent",
+    "Anouk Petites Jorasses north-west face route 1990 first ascent pitches grade",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=65348"
+   ],
+   "offen": "Nur der Name ist belegt. Das Alpine Journal 2012 erwähnt Ketten und Bohrhaken der Anouk, die geradeaus zum Gletscher zurückführen, und UKC-Einträge nennen einen Anouk-Ausstieg bei einer Begehung der Contamine-Route (2016). Wo die Linie beginnt, wann und von wem sie eröffnet wurde, steht in keiner gelesenen Quelle, das Jahr 1990 stammt aus daten/routen.json. Lage und Werte sind geschätzt, der Beginn am Westwandfuß ist nur angenommen."
+  },
+  {
+   "id": "MM_NEU_PETITES_JORASSES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Normalweg, 1955 schon bekannt)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Gervasutti (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.87681,
+     "lon": 7.01514,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Petites Jorasses (Höhe und Lage geschätzt)",
+     "lat": 45.87982,
+     "lon": 7.00759,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petites Jorasses",
+     "lat": 45.8819,
+     "lon": 7.00236,
+     "z": 3649,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fréboudze-Gletscher vom Bivacco Gervasutti zum Col des Petites Jorasses (Höhe des Sattels geschätzt)",
+     "von_z": 2870,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    },
+    {
+     "name": "Nordostgrat vom Col des Petites Jorasses zum Gipfel, PD",
+     "von_z": 3330,
+     "bis_z": 3649,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/petites-jorasses/150995",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969479",
+    "https://www.ukclimbing.com/logbook/c.php?i=65348"
+   ],
+   "gesucht": [
+    "Petites Jorasses routes north-west face Contamine Anouk east face Bonatti Mazeaud south ridge east-northeast ridge first ascent",
+    "Petites Jorasses 3650 m first ascent date party Wikipedia mountain Mont Blanc massif",
+    "Abruf https://www.summitpost.org/petites-jorasses/150995"
+   ],
+   "offen": "SummitPost nennt als Normalweg den Nordostgrat vom Col des Petites Jorasses, PD, von der italienischen Seite, dazu die Ostnordostflanke, PD, früh in der Saison gut, aber die Gipfelwechte kann abbrechen. Zustieg nach SummitPost von Lavachey im Val Ferret zum Bivacco di Fréboudze (2.360 m, rund zwei Stunden), dann über den Fréboudze-Gletscher unter dem östlichen Teil mit Eisbruchgefahr zum Bivacco Gervasutti (2.870 m, unter zwei Stunden), ein anderer Bericht nennt 2.835 m und drei bis fünf Stunden vom Wagen bei 1.650 m. Wer die Petites Jorasses zuerst erstieg, steht in keiner gelesenen Quelle, SummitPost führt als Normalweg die Begehung im Abstieg durch Bron, Contamine und Labrunie am 21. August 1955, der Weg war also vor 1955 bekannt, das Jahr 1901 aus daten/routen.json ist nicht belegt und steht deshalb nicht als Jahr. Der Abstieg geht nach SummitPost über die Südostseite des Südwestgrats mit Abseilstellen an festen Ständen. Die Höhe des Col des Petites Jorasses und der Abschnitte ist geschätzt.",
+   "gleich_wie": "ROUTE_PETITES_JORASSES_EAST_NORTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PETITES_JORASSES_ABSTIEG",
+   "name": "Üblicher Abstieg über Südwestgrat und Südostseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Nordostgrat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Gervasutti (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.87681,
+     "lon": 7.01514,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Petites Jorasses (Höhe und Lage geschätzt)",
+     "lat": 45.87982,
+     "lon": 7.00759,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Petites Jorasses",
+     "lat": 45.8819,
+     "lon": 7.00236,
+     "z": 3649,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fréboudze-Gletscher vom Bivacco Gervasutti zum Col des Petites Jorasses (Höhe des Sattels geschätzt)",
+     "von_z": 2870,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    },
+    {
+     "name": "Nordostgrat vom Col des Petites Jorasses zum Gipfel, PD",
+     "von_z": 3330,
+     "bis_z": 3649,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/petites-jorasses/150995"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/petites-jorasses/150995",
+    "https://summitpost.org/the-main-routes-of-grandes-jorasses-dent-du-g-ant-and-other/969479",
+    "https://www.ukclimbing.com/logbook/c.php?i=65348"
+   ],
+   "gesucht": [
+    "Petites Jorasses routes north-west face Contamine Anouk east face Bonatti Mazeaud south ridge east-northeast ridge first ascent",
+    "Petites Jorasses 3650 m first ascent date party Wikipedia mountain Mont Blanc massif",
+    "Abruf https://www.summitpost.org/petites-jorasses/150995"
+   ],
+   "offen": "Der Abstieg geht nach SummitPost über die Südostseite des Südwestgrats mit Abseilstellen an festen Ständen, der Eintrag wiederholt den Aufstieg als Weg. SummitPost nennt als Normalweg den Nordostgrat vom Col des Petites Jorasses, PD, von der italienischen Seite, dazu die Ostnordostflanke, PD, früh in der Saison gut, aber die Gipfelwechte kann abbrechen. Zustieg nach SummitPost von Lavachey im Val Ferret zum Bivacco di Fréboudze (2.360 m, rund zwei Stunden), dann über den Fréboudze-Gletscher unter dem östlichen Teil mit Eisbruchgefahr zum Bivacco Gervasutti (2.870 m, unter zwei Stunden), ein anderer Bericht nennt 2.835 m und drei bis fünf Stunden vom Wagen bei 1.650 m. Wer die Petites Jorasses zuerst erstieg, steht in keiner gelesenen Quelle, SummitPost führt als Normalweg die Begehung im Abstieg durch Bron, Contamine und Labrunie am 21. August 1955, der Weg war also vor 1955 bekannt, das Jahr 1901 aus daten/routen.json ist nicht belegt und steht deshalb nicht als Jahr. Der Abstieg geht nach SummitPost über die Südostseite des Südwestgrats mit Abseilstellen an festen Ständen. Die Höhe des Col des Petites Jorasses und der Abschnitte ist geschätzt.",
+   "gleich_wie": "ROUTE_PETITES_JORASSES_EAST_NORTHEAST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
