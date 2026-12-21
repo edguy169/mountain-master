@@ -1,0 +1,1751 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DICKEY",
+ "name": "Mount Dickey",
+ "hoehe": 2909,
+ "lat": 62.94611,
+ "lon": -150.72083,
+ "gestein": [
+  {
+   "was": "Ostwand und Südwand",
+   "gestein": "Granit (rund ein senkrechter Meile Granit an der Ostwand nach Wikipedia)",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+  },
+  {
+   "was": "obere Gipfelzone",
+   "gestein": "Schiefer und Schieferbänder (AAJ 1975, AAJ 2005 und AAJ 2020), Gesteinsart nicht weiter benannt",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Dickey",
+   "lat": 62.94611,
+   "lon": -150.72083,
+   "z": 2909,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+  },
+  {
+   "art": "scharte",
+   "name": "747 Pass",
+   "lat": 62.937,
+   "lon": -150.764,
+   "z": 1923,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpineinstitute.com/moderate-snow-climbs-in-the-alaska-range-ruth-gorge/"
+  },
+  {
+   "art": "lager",
+   "name": "Einstieg im Ruth Gorge auf dem Gletscher südöstlich des Bergs",
+   "lat": 62.932,
+   "lon": -150.69,
+   "z": 1306,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+  },
+  {
+   "art": "lager",
+   "name": "Fuß der Südostwand, die ersten 900 Fuß vorher fixiert",
+   "lat": 62.9405,
+   "lon": -150.7085,
+   "z": 1390,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel (62.94611 N, 150.72083 W, 2909 m) nach Wikipedia, das Höhengitter zeigt 2.903 m. Alle Lager und Zwischenpunkte haben Koordinaten, die aus dem Höhengitter (Copernicus 30 m) berechnet oder auf Geraden zwischen Wandfuß und Gipfel gelegt sind, deshalb alle geschätzt. Der Weg der Westwand ist der Weg mit der geringsten Steilheit im Gitter. Höhen in Fuß aus den Berichten sind in Meter umgerechnet. Der Gletscher am Wandfuß liegt im Gitter bei 1.370 bis 1.390 m.",
+ "bemerkung_fehlend": "Zu den Einträgen. Alle vier Einträge der Liste sind belegt, aber nicht alle unter dem Namen der Liste. Die Liste nennt East Face und meint hier die Südostwand von 1974 (AAJ 1975), die Wine Bottle liegt nach allen Quellen an der Ostwand und nicht an der Südwand, North Face ist durch die Nordostwand von Frieh und Shepherd 2012 ersetzt, weil keine reine Nordwand gefunden wurde. Neu gefunden und aufgenommen sind Blood from the Stone 2002, Snowpatrol 2004, Ruth Gorge Grinder 2019, Aim for the Bushes 2023 und The Great Wall 2024. Nicht aufgenommen, weil nur als Namen oder Anrisse gesehen, sind der Nordostgrat der Franzosen 2008 (ED, rund 5.250 Fuß, sechs Tage, Alpinist), die Eisroute an der Nordostwand von McNeill und Byrch 2003 oder 2004 (AAJ 2004), Blue Collar Beatdown 2015 (V WI4 M4, Planet Mountain), die Pfeiler links der Ostwand von Gross und Komarkova 1977, die italienische Route an der Südwand 1991 (AAJ 1992) und Crime of the Century 2002. Ein Bericht der Erstbesteigung 1955 und der Winterbesteigung 1979 durch Cowles und Okonek wurde nicht gefunden. Der Originalbericht der Wine Bottle wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_DICKEY_WEST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "West Face (Erstbegehung 1955)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "David Fisher und Bradford Washburn, 19. April 1955",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alaska Grade 1 (Wikipedia), Grad II 40 Grad 4.500 Fuß (American Alpine Institute), 35 bis 40 Grad Schnee (Mountain Project)",
+   "grad_uiaa": "Eis 2 (Schneehang bis 40 Grad), Fels 0",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Ruth Gorge auf dem Gletscher südöstlich des Bergs",
+     "lat": 62.932,
+     "lon": -150.69,
+     "z": 1306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 62.9325,
+     "lon": -150.744,
+     "z": 1464,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "747 Pass",
+     "lat": 62.937,
+     "lon": -150.764,
+     "z": 1923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseite der Westwand",
+     "lat": 62.948,
+     "lon": -150.749,
+     "z": 2362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher im Ruth Gorge unter der Südwand, Spalten und Lawinen von der Wand",
+     "von_z": 1306,
+     "bis_z": 1464,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    },
+    {
+     "name": "Schneerampen zum 747 Pass, rund 3 Meilen und 2.000 Fuß Anstieg",
+     "von_z": 1464,
+     "bis_z": 1923,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    },
+    {
+     "name": "Südseite der sanft geneigten Westwand, 35 bis 40 Grad Schnee",
+     "von_z": 1923,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Dickey",
+    "https://www.alpineinstitute.com/moderate-snow-climbs-in-the-alaska-range-ruth-gorge/",
+    "https://www.mountainproject.com/v/105976844",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/",
+    "https://publications.americanalpineclub.org/articles/13201215289.pdf",
+    "https://alpinist.com/?p=58022",
+    "https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know"
+   ],
+   "offen": "Belegt durch Wikipedia (Erstbesteigung am 19. April 1955 durch Fisher und Washburn, Route beginnt im Ruth Gorge südöstlich des Gipfels, führt nach Westen unter der Südwand entlang, dann nach Norden und Osten an der Südseite der Westwand hinauf, Alaska Grade 1, meistbegangene Route und üblicher Abstieg nach den Ostwandrouten), die Berichte zu Snowpatrol (AAJ 2005) und Ruth Gorge Grinder (AAJ 2020), die den Abstieg über die Westwand und den 747 Pass beschreiben (rund dreieinhalb Stunden bis zum Lager, tiefer aber leichter Schnee), und Suchtreffer des American Alpine Institute (Start im Ruth Gorge, mäßige Schneerampen zum 747 Pass mit rund 3 Meilen und 2.000 Fuß, als Skitour begehbar, die Westwand und der Westgrat sind ähnlich und selten steiler als 30 bis 40 Grad) und von Mountain Project (35 bis 40 Grad). Ein Bericht der Erstbegehung von 1955 wurde nicht gefunden, nur die Verweise der Seite von Wikipedia auf den AAJ 1975, 1980, 1989 und 2003. Wikipedia sagt, Washburn habe den Berg 1955 nach William Dickey benannt (alaska.guide). Die Linie ist aus dem Höhengitter berechnet (Weg mit der geringsten Steilheit vom Gletscher südöstlich des Gipfels zum 747 Pass auf rund 1.920 m und dann am Südhang der Westwand zum Gipfel), die Höhe des 747 Passes ist nicht belegt (Anstieg von rund 2.000 Fuß ab dem Lager führt auf etwa 1.900 m). Das Gelände ist Schnee, Gletscherspalten und Lawinen von der Südwand sind die Gefahr, die Winkel sind aus den Angaben von Mountain Project geschätzt. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 gilt als selbstständig (zwei Mann), frei, weil im Gelände kein künstlicher Zug nötig ist, ohne gelesenen Bericht der Erstbegehung nur geschätzt.",
+   "gesucht": [
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Mount Dickey West Face route Ruth Gorge descent 747 Pass Alaska Grade 1 climb description",
+    "Mount Dickey first ascent 1955 Washburn David Fisher Ruth Glacier American Alpine Journal Mt. Dickey Ruth Glacier party",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Dickey",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215289.pdf",
+    "Treffer https://www.alpineinstitute.com/moderate-snow-climbs-in-the-alaska-range-ruth-gorge/",
+    "Treffer https://www.mountainproject.com/v/105976844",
+    "Treffer https://alpinist.com/?p=58022",
+    "Treffer https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_DICKEY_EAST_FACE",
+   "name": "East Face, Southeast Face Pillar (1974)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "David Roberts, Galen Rowell und Ed Ward, 17. bis 19. Juli 1974, nach Fixseilen auf den ersten 900 Fuß am 14. Juli",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "NCCS VI F9 A3, 5.100 Fuß (AAJ 1975), 5.10c A0 (AAJ 2014)",
+   "grad_uiaa": "Fels 7 (5.10c A0, A3 an den Seillängen 32 und 33), Eis 3",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südostwand, die ersten 900 Fuß vorher fixiert",
+     "lat": 62.9405,
+     "lon": -150.7085,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der fixierten Längen, Seillänge 8 (900 Fuß) (Höhe geschätzt)",
+     "lat": 62.94151,
+     "lon": -150.71072,
+     "z": 1664,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seillänge 13 mit dem Eisfleck als einziger Wasserstelle (Höhe geschätzt)",
+     "lat": 62.94199,
+     "lon": -150.71177,
+     "z": 1793,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1 nach Seillänge 27 auf einer Leiste mit Wasser (Höhe geschätzt)",
+     "lat": 62.94359,
+     "lon": -150.71529,
+     "z": 2227,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstellen der Seillängen 32 und 33 (Höhe geschätzt)",
+     "lat": 62.94423,
+     "lon": -150.7167,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2 nach Seillänge 41, rund 800 Fuß unter dem Gipfel (Höhe geschätzt)",
+     "lat": 62.94519,
+     "lon": -150.71882,
+     "z": 2661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand mit den vorher fixierten Seillängen 1 bis 8, ein Stein traf die Schulter von Roberts",
+     "von_z": 1390,
+     "bis_z": 1664,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    },
+    {
+     "name": "Seillängen 9 bis 13, Eisfleck in Seillänge 13 als einzige Wasserstelle",
+     "von_z": 1664,
+     "bis_z": 1793,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    },
+    {
+     "name": "Seillängen 14 bis 20 mit sehr morschem Fels in Seillänge 20",
+     "von_z": 1793,
+     "bis_z": 2010,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    },
+    {
+     "name": "Seillängen 21 bis 27 bis zum ersten Biwak auf einer Leiste mit Wasser",
+     "von_z": 2010,
+     "bis_z": 2227,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    },
+    {
+     "name": "Seillängen 28 bis 31 über dem ersten Biwak",
+     "von_z": 2227,
+     "bis_z": 2382,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    },
+    {
+     "name": "Seillängen 32 und 33, Schlüsselstelle mit Steinschlag und Seilzug",
+     "von_z": 2382,
+     "bis_z": 2413,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    },
+    {
+     "name": "Seillängen 34 bis 41 bis zum zweiten Biwak im Sturm",
+     "von_z": 2413,
+     "bis_z": 2661,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    },
+    {
+     "name": "Letzte 800 Fuß mit Schiefer, Eis und Schneesturm zum Gipfel",
+     "von_z": 2661,
+     "bis_z": 2909,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/",
+    "https://publications.americanalpineclub.org/articles/13201212820.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Dickey",
+    "https://publications.americanalpineclub.org/articles/13201216844"
+   ],
+   "offen": "Die Liste führt hier eine East Face ohne weitere Angabe. Es gibt viele Routen an der Ostwand, gewählt ist die erste Route der Ostseite von 1974, weil sie in den Quellen als Southeast Face geführt wird. Belegt durch den Bericht von Roberts im AAJ 1975 (Abruf über die weitergeleitete Adresse), die Wiederholung von Wilkinson und Honnold im AAJ 2014 (an einem Tag, 19 Stunden bis zum Gipfel um 10 Uhr, nach dem Gipfel in wenigen Stunden zurück, 5.10c A0), die Berichte zu Snowpatrol und Aim for the Bushes (AAJ 2005 und AAJ 2024, Lage rechts der Route von 1974) und Wikipedia (5.100 Fuß, Pfeiler an der Südostwand, rund vier Tage). Im Bericht von 1975 sind 41 Seillängen genannt, die ersten 900 Fuß mit acht Längen waren vorher fixiert, Seillänge 13 hat den einzigen Wasserfleck, Seillänge 20 sehr schlechten Fels, die Längen 32 und 33 sind die Schlüsselstelle mit einem Steinschlag, Biwak 1 nach Seillänge 27 auf einer Leiste mit Wasser, Biwak 2 nach Seillänge 41 rund 800 Fuß unter dem Gipfel unter einem Zeltdach im Sturm, Gipfel am 19. Juli nach einem Tag mit Schiefer, Eis und Schneesturm. Die Höhen der Seillängen sind aus 41 Längen auf rund 1.270 m (31 m je Länge, passend zu 900 Fuß für acht Längen und 800 Fuß unter dem Gipfel) abgeleitet und geschätzt. Der Bericht von 1975 nennt keine Höhe des Wandfußes, das Gitter zeigt am Gletscher rund 1.390 m, die Wand hat damit rund 1.520 m (5.100 Fuß). Der Bericht beschreibt den Abstieg nicht, die Zusammenfassung nennt den 20. Juli, Wilkinson schreibt, die Seilschaft sei im Lauf der Route hinuntergejoggt (Abstieg über die Westwand). Fels 7 stammt aus 5.10c A0, A3 gilt der Schlüsselstelle, Eis 3 für den Schnee und Eis im oberen Teil. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Mount Dickey Alaska Wikipedia elevation first ascent 1964 routes Hooker Sheldon",
+    "Mount Dickey north face Ruth Gorge Alaska route first ascent",
+    "Abruf https://americanalpineclub.org/publications/aaj/the-southeast-face-of-mount-dickey/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212820.pdf",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Dickey",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216844",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_DICKEY_SOUTH_FACE_WINE_BOTTLE_ROUTE",
+   "name": "Wine Bottle Route (Ostwand rechts, 1988)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Thomas Bonapace und Andreas Orgler, 1988, sechs Tage",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11 plus A3, 51 Seillängen, rund 1.600 m (Gripped und MSR), 5.250 Fuß (Wikipedia)",
+   "grad_uiaa": "Fels 8 (5.11 plus A3), Eis 3",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Wine Bottle am rechten Pfeiler der Ostwand",
+     "lat": 62.949,
+     "lon": -150.7085,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerfuß, Beginn der Hakenkletterei (Höhe geschätzt)",
+     "lat": 62.94832,
+     "lon": -150.71142,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers (Höhe geschätzt)",
+     "lat": 62.94755,
+     "lon": -150.71467,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der neun oberen Längen mit Platten, Rissen und Eisfeld (Höhe geschätzt)",
+     "lat": 62.94679,
+     "lon": -150.71792,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Pfeilerwand, Hakenkletterei mit Hakenleiter und Bohrhaken",
+     "von_z": 1390,
+     "bis_z": 1750,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=20573"
+    },
+    {
+     "name": "Pfeiler mit durchgehenden Rissen und Verschneidungen in Granit",
+     "von_z": 1750,
+     "bis_z": 2150,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=20573"
+    },
+    {
+     "name": "Obere Pfeilerwand, Dächer und Verschneidungen im Fünf-Elf-Bereich",
+     "von_z": 2150,
+     "bis_z": 2550,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=20573"
+    },
+    {
+     "name": "Neun Seillängen Platten, Risse und Eisfeld bis zum Korken der Flasche",
+     "von_z": 2550,
+     "bis_z": 2750,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=20573"
+    },
+    {
+     "name": "Gipfelhang mit Schnee",
+     "von_z": 2750,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=20573"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gripped.com/?p=20573",
+    "https://en.wikipedia.org/wiki/Mount_Dickey",
+    "https://alpinist.com/?p=58022",
+    "https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know",
+    "https://publications.americanalpineclub.org/articles/13201215289.pdf"
+   ],
+   "offen": "Die Liste nennt die Route South Face, Wine Bottle Route. Wikipedia, der Bericht zu Ruth Gorge Grinder (AAJ 2020) und der Beitrag im Alpinist legen die Wine Bottle an die Ostwand, an den Pfeiler auf der rechten Seite, gemeint ist daher diese Route. Eine Route namens Wine Bottle an der Südwand wurde nicht gefunden. Belegt durch Wikipedia (1988, Bonapace und Orgler, 5.250 Fuß, rechte Seite der Ostwand, außergewöhnlich technisch und lang), einen Beitrag auf Gripped (5.11 plus A3, 51 Seillängen, Zitat von Orgler zu Tag 6 mit neun Seillängen Platten, Rissen und Eisfeld bis zum Korken der Flasche, Haulbag-Seil blieb zurück) und die Seite von MSR (51 Seillängen). Der Originalbericht von Orgler wurde nicht gelesen. Die Höhen der Abschnitte sind nicht belegt, sie sind gleichmäßig auf die Wand verteilt, nur die neun oberen Längen sind aus dem Bericht abgeleitet, Fels 8 gilt dem Gesamtgrad 5.11 plus A3. Der Abstieg ist nicht beschrieben, üblich ist die Westwand. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Wine Bottle Route Mount Dickey east face Bonapace Orgler 1988 pitches grade",
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Mount Dickey north face Ruth Gorge Alaska route first ascent",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Dickey",
+    "Treffer https://gripped.com/?p=20573",
+    "Treffer https://alpinist.com/?p=58022",
+    "Treffer https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215289.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_DICKEY_NORTH_FACE",
+   "name": "Northeast Face, No Such Things As A Bargain Promise (2012)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2012,
+   "erstbegeher": "John Frieh und Doug Shepherd, 1. und 2. April 2012, 37 Stunden vom Schrund",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A0 WI5 R M6, rund 5.000 Fuß (Alpinist)",
+   "grad_uiaa": "Eis 7 (WI5 R), Fels 6 (M6)",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand, Schrund (Höhe geschätzt)",
+     "lat": 62.9545,
+     "lon": -150.7085,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak der ersten Nacht auf einer gehackten Leiste neben einer Felsrippe (Höhe geschätzt)",
+     "lat": 62.9495,
+     "lon": -150.71585,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Nordostgrat nach dem Abseilen in die Rinne (Höhe geschätzt)",
+     "lat": 62.94727,
+     "lon": -150.71912,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walmart-Serac unter den Gipfelhängen (Höhe geschätzt)",
+     "lat": 62.94672,
+     "lon": -150.71994,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrund und erste Eislängen, Start 15 Minuten Skiweg rechts der Wine Bottle und links der Französischen Route",
+     "von_z": 1400,
+     "bis_z": 1500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53114"
+    },
+    {
+     "name": "Eis und Mixed mit WI5 R und M6, am ersten Tag 3.000 Fuß, ein rechts ziehender Kamin wegen morscher Schneepilze aufgegeben",
+     "von_z": 1500,
+     "bis_z": 2300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53114"
+    },
+    {
+     "name": "Rinnen über dem Biwak bis zum Nordostgrat",
+     "von_z": 2300,
+     "bis_z": 2700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53114"
+    },
+    {
+     "name": "Abseilen über 30 m in eine Rinne an der Nordseite des Nordostgrats, danach Quergang zum Walmart-Serac",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53114"
+    },
+    {
+     "name": "Gipfelhänge hinter dem Serac",
+     "von_z": 2800,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53114"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=53114",
+    "https://alpinist.com/newswire/mt-dickeys-northeast-ridge-sees-first-ascent/",
+    "https://en.wikipedia.org/wiki/Mount_Dickey",
+    "https://www.planetmountain.com/en/news/alpinism/mount-dickey-new-climb-in-alaska-by-frieh-diesinger-and-stuckey.html"
+   ],
+   "offen": "Die Liste nennt eine North Face ohne Angaben. Eine reine Nordwand mit eigenem Namen wurde nicht gefunden, die Nordostwand und der Nordostgrat sind die nördlichen Linien, gewählt ist die Route von Frieh und Shepherd, weil der Alpinist sie beschreibt. Belegt durch den Beitrag im Alpinist (Datum April 2012, 37 Stunden vom Schrund, Biwak der ersten Nacht auf einer gehackten Leiste neben einer Felsrippe, Ausstieg durch Abseilen über 30 m in eine Rinne an der Nordseite des Nordostgrats, dann zum Walmart-Serac und auf die Gipfelhänge, Klettern bis 20 Uhr) und Wikipedia. Der Beitrag nennt auch Blue Collar Beatdown (Frieh, Diesinger und Stuckey 2015, V WI4 M4 65 Grad, nur im Suchtreffer von Planet Mountain gesehen) und den Bericht zu einer Nordostwand-Eisroute von McNeill und Byrch (AAJ 2004, nur Suchtreffer). Der Beitrag nennt den Abstieg nicht, üblich ist die Westwand. Die Höhen (Biwak 3.000 Fuß über dem Schrund, Gesamtlänge 5.000 Fuß) und die Lage am Nordende der Ostwand sind geschätzt, die Winkel und Fels 6 und Eis 7 sind aus WI5 R M6 abgeleitet. Das Abseilen am Ende ist nicht als eigener Abschnitt modelliert. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Dickey north face Ruth Gorge Alaska route first ascent",
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Wine Bottle Route Mount Dickey east face Bonapace Orgler 1988 pitches grade",
+    "Abruf https://alpinist.com/?p=53114",
+    "Abruf https://alpinist.com/newswire/mt-dickeys-northeast-ridge-sees-first-ascent/",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Dickey",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/mount-dickey-new-climb-in-alaska-by-frieh-diesinger-and-stuckey.html",
+    "Treffer https://publications.americanalpineclub.org/articles/12200420000/North-America-United-States-Alaska-Ruth-Gorge-Mt-Dickey-Northeast-Face-Ice"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DICKEY_BLOOD_FROM_THE_STONE",
+   "name": "Blood from the Stone (Ostwand, 2002)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": "Sean Easton und Ueli Steck, 18. bis 20. März 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A1 M7 plus WI6 plus X (AAJ 2003), 5.9 A1 AI6 plus X M7 plus (Alpinist), rund 5.000 Fuß",
+   "grad_uiaa": "Fels 7 (M7 plus), Eis 8 (WI6 plus)",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Blood from the Stone",
+     "lat": 62.9455,
+     "lon": -150.7085,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängendes Schneefeld nach der ersten Eislänge (Höhe geschätzt)",
+     "lat": 62.94562,
+     "lon": -150.71102,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopfwand unter der schwarzen Felsplatte (Höhe geschätzt)",
+     "lat": 62.94579,
+     "lon": -150.71426,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe und schwarzes Felsband (Höhe geschätzt)",
+     "lat": 62.94595,
+     "lon": -150.71751,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisvorhang unter dem Gipfel (Höhe geschätzt)",
+     "lat": 62.94607,
+     "lon": -150.71995,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Eislänge auf das hängende Schneefeld, drei Längen mit Stürzen und fixierten Seilen",
+     "von_z": 1390,
+     "bis_z": 1700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200301400/Blood-From-The-Stone"
+    },
+    {
+     "name": "Tiefer schmaler Kamin mit Eis und Schnee, dünne Eisecke und überhängender Schnee",
+     "von_z": 1700,
+     "bis_z": 2100,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200301400/Blood-From-The-Stone"
+    },
+    {
+     "name": "Kopfwand mit der M7-plus-Länge (zwei Bohrhaken), rund 35 Fuß Hakenkletterei",
+     "von_z": 2100,
+     "bis_z": 2500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200301400/Blood-From-The-Stone"
+    },
+    {
+     "name": "Rampensystem und schwarzes Felsband",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200301400/Blood-From-The-Stone"
+    },
+    {
+     "name": "Abgelöster Eisvorhang als letzte Länge, danach Schneewand und Wächte im Alleingang",
+     "von_z": 2800,
+     "bis_z": 2909,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200301400/Blood-From-The-Stone"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200301400/Blood-From-The-Stone",
+    "https://alpinist.com/?p=58022",
+    "https://publications.americanalpineclub.org/articles/13201216844",
+    "https://en.wikipedia.org/wiki/Mount_Dickey"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den Bericht von Easton im AAJ 2003 (Ankunft am 12. März, Aufstieg vom 18. bis 20. März, rund 5.000 Fuß, rund 3.000 Fuß fast senkrechter Granit in der oberen Wand, Seillängen von rund 60 m, rund 35 Fuß Hakenkletterei als einziger anhaltender künstlicher Zug, zwei Bohrhaken an der M7-plus-Länge von Steck, zwei Biwaks auf aus Eis gehackten Leiten, Linie über schmalen Kamin, Kopfwand, Rampensystem und schwarzes Felsband, letzte Länge ein abgelöster Eisvorhang, Gipfel nach einem Alleingang über Schneewand und Wächte), den Beitrag im Alpinist und den Bericht zur zweiten Begehung im AAJ 2024 (April 2023, Cornell, Hennessey und Smith, rund 29 Stunden mit einem Biwak unter der Kopfwand). Der Abstieg ging nach dem AAJ 2003 über den Dickey-Bradley-Col und nicht über die Westwand. Höhen der Abschnitte sind geschätzt und gleichmäßig verteilt, nur Beginn und Ende sind belegt. Die Lage der Linie in der Mitte der Ostwand folgt dem Bild des Alpinist. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Mount Dickey Alaska Wikipedia elevation first ascent 1964 routes Hooker Sheldon",
+    "Wine Bottle Route Mount Dickey east face Bonapace Orgler 1988 pitches grade",
+    "Abruf https://publications.americanalpineclub.org/articles/12200301400/Blood-From-The-Stone",
+    "Treffer https://alpinist.com/?p=58022",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216844",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Dickey"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DICKEY_SNOWPATROL",
+   "name": "Snowpatrol (Südostwand, 2004)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Sam Chinnery und Andy Sharpe, 9. bis 11. April, nach einem Rückzug am 1. April",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI WI5 plus, 1.600 m (AAJ 2005), 5.250 Fuß (Alpinist), rund 40 Seillängen",
+   "grad_uiaa": "Eis 7 (WI5 plus, Wassereis bis 90 Grad), Fels 4 (Schieferband)",
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Eisrinnen rechts der Linie von 1974",
+     "lat": 62.9425,
+     "lon": -150.7085,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Schneefeld nach zehn Seillängen (Höhe geschätzt)",
+     "lat": 62.94357,
+     "lon": -150.71215,
+     "z": 1840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinnen mit bis zu 90 Grad (Höhe geschätzt)",
+     "lat": 62.94466,
+     "lon": -150.71589,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schieferband mit Mixed (Höhe geschätzt)",
+     "lat": 62.94549,
+     "lon": -150.71873,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis- und Schneerinnen, die ersten zehn Seillängen mit 60 m am ersten Tag bis zum Schneefeld",
+     "von_z": 1390,
+     "bis_z": 1840,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/"
+    },
+    {
+     "name": "Wassereis bis 90 Grad in langen Rinnen",
+     "von_z": 1840,
+     "bis_z": 2300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/"
+    },
+    {
+     "name": "Schnee und Nevé in den oberen Rinnen",
+     "von_z": 2300,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/"
+    },
+    {
+     "name": "Schieferband mit Mixed bis zu den Gipfelhängen",
+     "von_z": 2650,
+     "bis_z": 2800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 2800,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/",
+    "https://alpinist.com/newswire/mt-dickeys-northeast-ridge-sees-first-ascent/",
+    "https://publications.americanalpineclub.org/articles/13201216844",
+    "https://alpinist.com/?p=53114"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den Bericht von Chinnery im AAJ 2005 (Flug am 28. März, Aufbruch am 1. April in Eis- und Schneerinnen rechts der Route von 1974 am Südostpfeiler, nach einem Sturm Rückzug und sieben Tage Wartezeit, zweiter Versuch vom 9. bis 11. April, rund 40 Seillängen mit Nevé, Schnee und Wassereis bis 90 Grad, die ersten zehn Seillängen von 60 m am ersten Tag, Biwak auf einem Schneefeld mit Biwaksack, Gipfel gegen 18 Uhr am dritten Tag, Abstieg über die Westwand und den 747 Pass in tiefem leichtem Schnee, um Mitternacht zurück im Gorge), den Alpinist (Zeitleiste, 5.250 Fuß, zweite Begehung zwei Wochen später durch Gilmore, Samuel und Wilkinson) und AAJ 2024. Das Jahr 2004 steht im Alpinist und im Bericht von 2024, der AAJ-Text nennt es nicht. Die Höhen der Abschnitte sind geschätzt, das Biwak auf dem Schneefeld liegt nach zehn Seillängen, die Lage rechts der Linie von 1974 ist belegt, die genaue Linie nicht. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Mount Dickey Alaska Wikipedia elevation first ascent 1964 routes Hooker Sheldon",
+    "Mount Dickey north face Ruth Gorge Alaska route first ascent",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/",
+    "Abruf https://alpinist.com/newswire/mt-dickeys-northeast-ridge-sees-first-ascent/",
+    "Treffer https://alpinist.com/?p=53114",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216844"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DICKEY_RUTH_GORGE_GRINDER",
+   "name": "Ruth Gorge Grinder (Ostwand, 2019)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Jackson Marvell und Alan Rousseau, 3. bis 5. April 2019",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI6 plus M7 A1, 5.000 Fuß (AAJ 2020)",
+   "grad_uiaa": "Fels 7 (M7), Eis 8 (AI6 plus)",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ruth Gorge Grinder",
+     "lat": 62.947,
+     "lon": -150.7085,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Schneefeld unter den Eiskaminen, Biwak 1 (Höhe geschätzt)",
+     "lat": 62.94688,
+     "lon": -150.7102,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Eisschlauchs durch die Kopfwand (Höhe geschätzt)",
+     "lat": 62.94664,
+     "lon": -150.71345,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Eisschlauchs, Schieferbänder (Höhe geschätzt)",
+     "lat": 62.94644,
+     "lon": -150.71621,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefläche mit 50 Grad, Biwak 2 (Höhe geschätzt)",
+     "lat": 62.94632,
+     "lon": -150.71792,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei steile Mixed-Längen M5 R, M6 plus und M7 bis zum kleinen Schneefeld",
+     "von_z": 1390,
+     "bis_z": 1600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215289.pdf"
+    },
+    {
+     "name": "Eiskamine mit AI5 bis AI6 plus in Längen von 60 m, Biwak 1 auf dem unteren Schneefeld",
+     "von_z": 1600,
+     "bis_z": 2000,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215289.pdf"
+    },
+    {
+     "name": "Eisschlauch von 340 m durch die Kopfwand, nie leichter als AI5, selten breiter als ein Meter",
+     "von_z": 2000,
+     "bis_z": 2340,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215289.pdf"
+    },
+    {
+     "name": "Schieferbänder der oberen Hänge mit ausgesetztem Mixed, Biwak 2 auf einer 50-Grad-Schneefläche",
+     "von_z": 2340,
+     "bis_z": 2750,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215289.pdf"
+    },
+    {
+     "name": "Flache Hänge zum Gipfel",
+     "von_z": 2750,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215289.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215289.pdf",
+    "https://publications.americanalpineclub.org/articles/13201216844",
+    "https://alpinist.com/?p=58022"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den Bericht von Rousseau im AAJ 2020 (Aufbruch am 3. April, drei Tage, zwei Biwaks, Gipfel gegen 18 Uhr am dritten Tag, Abstieg über die Westwand und den 747 Pass, in unter dreieinhalb Stunden im Lager, nach einem abgebrochenen Versuch an Blood from the Stone) und die Zusammenfassung im AAJ 2024 (tiefer Spalt rechts von Blood from the Stone). Die Höhen der Abschnitte sind geschätzt, die 340 m des Eisschlauchs und die 60-m-Längen stehen im Bericht, die Höhe des Schlauchbeginns nicht. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Wine Bottle Route Mount Dickey east face Bonapace Orgler 1988 pitches grade",
+    "Mount Dickey north face Ruth Gorge Alaska route first ascent",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215289.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216844",
+    "Treffer https://alpinist.com/?p=58022"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DICKEY_AIM_FOR_THE_BUSHES",
+   "name": "Aim for the Bushes (Ostwand, 2023)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2023,
+   "erstbegeher": "Matt Cornell, Jackson Marvell und Alan Rousseau, 31. März bis 2. April 2023",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI6 X M6, 5.000 Fuß (AAJ 2024)",
+   "grad_uiaa": "Fels 6 (M6), Eis 6 (AI6)",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Aim for the Bushes",
+     "lat": 62.944,
+     "lon": -150.7085,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängender Schrund, in Stunden ausgegraben (Höhe geschätzt)",
+     "lat": 62.94415,
+     "lon": -150.70939,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter einem Block, Biwak 1 (Höhe geschätzt)",
+     "lat": 62.94471,
+     "lon": -150.71264,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eistunnel hinter dem Klemmblock, rund 4.000 Fuß über dem Einstieg",
+     "lat": 62.94569,
+     "lon": -150.71839,
+     "z": 2609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Wächte, Biwak 2 (Höhe geschätzt)",
+     "lat": 62.94589,
+     "lon": -150.71954,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängender Schrund aus Eis und Schnee, in Stunden ausgegraben",
+     "von_z": 1390,
+     "bis_z": 1500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216844"
+    },
+    {
+     "name": "Langes Kaminsystem mit Mixed, Biwak 1 auf einem Schneefeld unter einem Block",
+     "von_z": 1500,
+     "bis_z": 2200,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216844"
+    },
+    {
+     "name": "Nevé-Kamin mit Eispilzen als Abschluss",
+     "von_z": 2200,
+     "bis_z": 2560,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216844"
+    },
+    {
+     "name": "Eistunnel hinter einem Klemmblock rund 4.000 Fuß über dem Einstieg und Biwak 2 auf einer flachen Wächte",
+     "von_z": 2560,
+     "bis_z": 2750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216844"
+    },
+    {
+     "name": "Gipfelhänge zum Gipfel um 10.52 Uhr am dritten Tag",
+     "von_z": 2750,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216844"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216844",
+    "https://publications.americanalpineclub.org/articles/13201215289.pdf"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den Bericht von Cornell im AAJ 2024 (Aufbruch am 31. März, Gipfel um 10.52 Uhr am 2. April, Erkundung zwei Tage vorher, langes Kaminsystem, überhängender Schrund, Nevé-Kamin mit Eispilzen, Eistunnel hinter einem Klemmblock rund 4.000 Fuß hoch, zwei Biwaks (Schneefeld unter einem Block, flache Wächte), Abstieg über die Westwand in 2 Stunden 45 Minuten, der Anker von Tackle von 2007 war der Höhepunkt der früheren Versuche). Nur die Höhe des Eistunnels ist aus der Längenangabe berechnet, alle anderen Höhen sind geschätzt. Die Seite nennt die Lage weniger als 400 Fuß rechts von Snowpatrol. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Mount Dickey north face Ruth Gorge Alaska route first ascent",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216844",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215289.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DICKEY_THE_GREAT_WALL",
+   "name": "The Great Wall (Südwand, 2024)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2024,
+   "erstbegeher": "Tom Livingstone und Gašper Pintar, 14. bis 17. April 2024",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad im AAJ 2025, rund 1.500 m Höhengewinn, gemischter Fels und Eis (Gripped)",
+   "grad_uiaa": "Fels 6 (geschätzt), Eis 6 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand, rechts der italienischen Route von 1991",
+     "lat": 62.9345,
+     "lon": -150.7215,
+     "z": 1410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rillensystem nach den Platten (Höhe geschätzt)",
+     "lat": 62.9383,
+     "lon": -150.72128,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhlenbiwak nach den Eisbuckeln in der Mitte der Wand (Höhe geschätzt)",
+     "lat": 62.94101,
+     "lon": -150.72112,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Schneegrat, drei Viertel der Wand (Höhe geschätzt)",
+     "lat": 62.94333,
+     "lon": -150.72099,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten am Fuß der Südwand, Linie nach links über die italienische Route",
+     "von_z": 1410,
+     "bis_z": 1900,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-dickey-south-face-the-great-wall/"
+    },
+    {
+     "name": "Großes Rillensystem, Quergang durch Platten",
+     "von_z": 1900,
+     "bis_z": 2250,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-dickey-south-face-the-great-wall/"
+    },
+    {
+     "name": "Eisbuckel und Höhlenbiwak in der Mitte der Wand, danach eine lange Länge mit echtem Eis",
+     "von_z": 2250,
+     "bis_z": 2550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-dickey-south-face-the-great-wall/"
+    },
+    {
+     "name": "Schneegrat mit Biwak auf drei Vierteln der Wand",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-dickey-south-face-the-great-wall/"
+    },
+    {
+     "name": "Überhängendes Nevé nahe dem Gipfel, dann Gipfel",
+     "von_z": 2700,
+     "bis_z": 2909,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-dickey-south-face-the-great-wall/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-dickey-south-face-the-great-wall/",
+    "https://UKClimbing.com/news/2024/04/new_route_on_south_face_of_alaskas_mt_dickey_by_tom_livingstone_and_gasper_pintar-73665"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den Bericht von Livingstone im AAJ 2025 (Landung am 2. April, die ersten Längen am 14. April, rund 1.500 m Höhengewinn, Start rechts einer italienischen Route von 1991, nach links über Platten zu einem großen Rillensystem, Eisbuckel, eine lange Länge mit echtem Eis, überhängendes Nevé nahe dem Gipfel, zwei Biwaks (Höhle in der Mitte der Wand, Schneegrat bei drei Vierteln), Abstieg über die Westwand wegen eines Sturms) und den Beitrag von UKClimbing (vier Tage). Kein Grad im AAJ, die Werte sind geschätzt. Die Seite nennt als weitere Südwandrouten die italienische Route vom Juni 1991 (sieben Mann, 700 m Fixseil, AAJ 1992 nur Suchtreffer) und Crime of the Century (2002, Pfeiler links der Wand), beide nicht aufgenommen. Koordinaten sind aus dem Höhengitter (Copernicus 30 m, Gipfelzelle 2.903 m gegen 2.909 m) an die berichteten Höhen angepasst oder auf Geraden zwischen Wandfuß und Gipfel gelegt und deshalb geschätzt. Die Reihenfolge der Ostwandrouten von Süd nach Nord (1974er Linie, Snowpatrol, Aim for the Bushes, Blood from the Stone, Ruth Gorge Grinder, Wine Bottle, Nordostwand) ist aus den Beschreibungen abgeleitet, die genaue Lage der Linien ist nicht belegt. Rang bis 1962 entfällt.",
+   "gesucht": [
+    "Mount Dickey Alaska Ruth Gorge Great Gorge routes first ascent Southwest Ridge West Face",
+    "Mount Dickey north face Ruth Gorge Alaska route first ascent",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-dickey-south-face-the-great-wall/",
+    "Treffer https://UKClimbing.com/news/2024/04/new_route_on_south_face_of_alaskas_mt_dickey_by_tom_livingstone_and_gasper_pintar-73665",
+    "Treffer https://publications.americanalpineclub.org/articles/12199206500/Mount-Dickeys-South-Face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DICKEY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, West Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 1 (Wikipedia), Grad II 40 Grad 4.500 Fuß (American Alpine Institute), 35 bis 40 Grad Schnee (Mountain Project)",
+   "grad_uiaa": "Eis 2 (Schneehang bis 40 Grad), Fels 0",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Ruth Gorge auf dem Gletscher südöstlich des Bergs",
+     "lat": 62.932,
+     "lon": -150.69,
+     "z": 1306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 62.9325,
+     "lon": -150.744,
+     "z": 1464,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "747 Pass",
+     "lat": 62.937,
+     "lon": -150.764,
+     "z": 1923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseite der Westwand",
+     "lat": 62.948,
+     "lon": -150.749,
+     "z": 2362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher im Ruth Gorge unter der Südwand, Spalten und Lawinen von der Wand",
+     "von_z": 1306,
+     "bis_z": 1464,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    },
+    {
+     "name": "Schneerampen zum 747 Pass, rund 3 Meilen und 2.000 Fuß Anstieg",
+     "von_z": 1464,
+     "bis_z": 1923,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    },
+    {
+     "name": "Südseite der sanft geneigten Westwand, 35 bis 40 Grad Schnee",
+     "von_z": 1923,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Dickey",
+    "https://www.alpineinstitute.com/moderate-snow-climbs-in-the-alaska-range-ruth-gorge/",
+    "https://www.mountainproject.com/v/105976844",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/",
+    "https://publications.americanalpineclub.org/articles/13201215289.pdf",
+    "https://alpinist.com/?p=58022",
+    "https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know"
+   ],
+   "offen": "Als leichteste Route gilt die Westwand (Wikipedia, Alaska Grade 1, Schneehang von 35 bis 40 Grad). Wegpunkte und Abschnitte sind gleich wie bei der West Face.",
+   "gesucht": [
+    "Mount Dickey West Face route Ruth Gorge descent 747 Pass Alaska Grade 1 climb description",
+    "Abruf https://en.wikipedia.org/wiki/Mount_Dickey",
+    "Treffer https://www.alpineinstitute.com/moderate-snow-climbs-in-the-alaska-range-ruth-gorge/",
+    "Treffer https://www.mountainproject.com/v/105976844"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_DICKEY_WEST_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DICKEY_ABSTIEG",
+   "name": "Üblicher Abstieg, West Face über den 747 Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 1 (Wikipedia), Grad II 40 Grad 4.500 Fuß (American Alpine Institute), 35 bis 40 Grad Schnee (Mountain Project)",
+   "grad_uiaa": "Eis 2 (Schneehang bis 40 Grad), Fels 0",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Ruth Gorge auf dem Gletscher südöstlich des Bergs",
+     "lat": 62.932,
+     "lon": -150.69,
+     "z": 1306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 62.9325,
+     "lon": -150.744,
+     "z": 1464,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "747 Pass",
+     "lat": 62.937,
+     "lon": -150.764,
+     "z": 1923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseite der Westwand",
+     "lat": 62.948,
+     "lon": -150.749,
+     "z": 2362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dickey",
+     "lat": 62.94611,
+     "lon": -150.72083,
+     "z": 2909,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher im Ruth Gorge unter der Südwand, Spalten und Lawinen von der Wand",
+     "von_z": 1306,
+     "bis_z": 1464,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    },
+    {
+     "name": "Schneerampen zum 747 Pass, rund 3 Meilen und 2.000 Fuß Anstieg",
+     "von_z": 1464,
+     "bis_z": 1923,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    },
+    {
+     "name": "Südseite der sanft geneigten Westwand, 35 bis 40 Grad Schnee",
+     "von_z": 1923,
+     "bis_z": 2909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Dickey"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Dickey",
+    "https://www.alpineinstitute.com/moderate-snow-climbs-in-the-alaska-range-ruth-gorge/",
+    "https://www.mountainproject.com/v/105976844",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/",
+    "https://publications.americanalpineclub.org/articles/13201215289.pdf",
+    "https://alpinist.com/?p=58022",
+    "https://cascadedesigns.com/blogs/msr-trip-reports/climbing-ruth-gorge-alaska-5-things-know"
+   ],
+   "offen": "Als Abstieg dient die Westwand über den 747 Pass (Wikipedia, die Berichte zu Snowpatrol und Ruth Gorge Grinder, Marvell und Rousseau waren nach dem Gipfel in unter dreieinhalb Stunden im Lager). Eine Ausnahme ist Blood from the Stone, das im AAJ 2003 über den Dickey-Bradley-Col abstieg. Die Wegpunkte stehen hier in Aufstiegsrichtung wie bei der Route.",
+   "gesucht": [
+    "Mount Dickey West Face route Ruth Gorge descent 747 Pass Alaska Grade 1 climb description",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-alaska-range-mt-dickey-snowpatrol/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215289.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216844"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_DICKEY_WEST_FACE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
