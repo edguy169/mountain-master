@@ -20,7 +20,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Taboche (6495 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_TABOCHE.json`
 - [x] Mera Peak (6476 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MERA_PEAK.json`
 - [x] Imja Tse (6165 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE.json`
-- [ ] Lobuche East (6119 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LOBUCHE_EAST.json`
+- [x] Lobuche East (6119 m), 2, `recherche/massiv_01/OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LOBUCHE_EAST.json`
 
 ## Stück 1.2 Rolwaling Himal, Cho Oyu (7 Ziele, 21 Einträge)
 
