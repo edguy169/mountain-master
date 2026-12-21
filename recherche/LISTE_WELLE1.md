@@ -236,7 +236,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 6.1 Chaltén mit Fitz Roy und Cerro Torre (17 Ziele, 122 Einträge)
 
-- [ ] Fitz Roy (3405 m), 32, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY.json`
+- [x] Fitz Roy (3405 m), 32, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY.json`
 - [ ] Cerro Torre (3128 m), 19, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_TORRE.json`
 - [ ] Aguja Poincenot (3002 m), 17, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT.json`
 - [ ] Aguja Standhardt (2730 m), 13, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_STANDHARDT.json`

@@ -1,0 +1,5866 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY",
+ "name": "Fitz Roy (Cerro Chaltén)",
+ "hoehe": 3405,
+ "lat": -49.27139,
+ "lon": -73.04333,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv, Süd- und Ostwand",
+   "gestein": "Granit (goldfarbener Granit)",
+   "fest": "fest",
+   "quelle": "https://alpinist.com/?p=50294"
+  },
+  {
+   "was": "Untere Hälfte des Nordwestgrats (Afanassieff)",
+   "gestein": "Granit, sandig und plattig",
+   "fest": "normal",
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+  },
+  {
+   "was": "Unterer Teil der Tehuelche (rund 400 m)",
+   "gestein": "Granit mit brüchigen Rissen",
+   "fest": "brüchig",
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Fitz Roy",
+   "lat": -49.27139,
+   "lon": -73.04333,
+   "z": 3405,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Fitz_Roy"
+  },
+  {
+   "art": "ort",
+   "name": "Laguna de los Tres",
+   "lat": -49.2778,
+   "lon": -72.9895,
+   "z": 1160,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/348145"
+  },
+  {
+   "art": "lager",
+   "name": "Paso Superior (Hochlager im Schneekessel)",
+   "lat": -49.2745,
+   "lon": -73.029,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/348145"
+  },
+  {
+   "art": "scharte",
+   "name": "La Brecha de los Italianos",
+   "lat": -49.2786,
+   "lon": -73.0505,
+   "z": 2300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+  },
+  {
+   "art": "markant",
+   "name": "La Silla (Kopf der Eisflanke)",
+   "lat": -49.2765,
+   "lon": -73.049,
+   "z": 2600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+   "lat": -49.2738,
+   "lon": -73.0462,
+   "z": 2750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+  },
+  {
+   "art": "markant",
+   "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+   "lat": -49.2722,
+   "lon": -73.0442,
+   "z": 3205,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+  },
+  {
+   "art": "markant",
+   "name": "Einstieg Supercanaleta am Glaciar Fitz Roy Norte (Randkluft)",
+   "lat": -49.2605,
+   "lon": -73.05,
+   "z": 1650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+  },
+  {
+   "art": "markant",
+   "name": "Gran Hotel (Bandsystem in der Nordwand)",
+   "lat": -49.266,
+   "lon": -73.046,
+   "z": 2500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col del Bloque Empotrado",
+   "lat": -49.2672,
+   "lon": -73.044,
+   "z": 2650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Nordwestgrat, Schulter 350 m unter dem Gipfel",
+   "lat": -49.269,
+   "lon": -73.045,
+   "z": 3055,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/clinica.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Goretta-Pfeilers am Glaciar Piedras Blancas Superior",
+   "lat": -49.2655,
+   "lon": -73.0385,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+  },
+  {
+   "art": "markant",
+   "name": "Kopf des Goretta-Pfeilers",
+   "lat": -49.2672,
+   "lon": -73.0408,
+   "z": 3100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+  },
+  {
+   "art": "markant",
+   "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+   "lat": -49.2705,
+   "lon": -73.0385,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/eastpillar.html"
+  },
+  {
+   "art": "markant",
+   "name": "Einstieg Westwand unter dem Glaciar",
+   "lat": -49.2715,
+   "lon": -73.05,
+   "z": 2100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Goretta-Pfeilers auf der Nordseite",
+   "lat": -49.265,
+   "lon": -73.043,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/mate.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel hinter dem Goretta-Pfeiler",
+   "lat": -49.2675,
+   "lon": -73.0415,
+   "z": 3050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/diedrodiablo.html"
+  },
+  {
+   "art": "markant",
+   "name": "Einstieg Tehuelche und Francesa Cara Norte am Glaciar Fitz Roy Norte",
+   "lat": -49.263,
+   "lon": -73.048,
+   "z": 1900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+  },
+  {
+   "art": "markant",
+   "name": "Schneeterrasse als Einstieg von El Flaco con Domingo und Últimos Días del Paraíso",
+   "lat": -49.264,
+   "lon": -73.047,
+   "z": 2150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elflaco.html"
+  },
+  {
+   "art": "markant",
+   "name": "Eishang unter dem Gipfel (Nordwestseite)",
+   "lat": -49.2706,
+   "lon": -73.0438,
+   "z": 3250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+  },
+  {
+   "art": "lager",
+   "name": "Grand Hotel Patagonicus (Lagerplatz in der Ostwand)",
+   "lat": -49.2712,
+   "lon": -73.0388,
+   "z": 2800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/linea.html"
+  }
+ ],
+ "bemerkung_orte": "Nur der Gipfel (Wikipedia, Liste der Massive) und Laguna de los Tres 1160 m sowie Paso Superior rund 2000 m (SummitPost, Aguja-Poincenot-Seite) haben Höhen aus Quellen. Die Höhen des Collado (2750 m) und der Gipfelhänge (3205 m) sind aus den Längenangaben der Südwandrouten (650 m, letzte 200 m) abgeleitet, die der Brecha de los Italianos und von La Silla sind Schätzungen aus dem Höhengitter (Copernicus 30 m) und dem Weg 300 m Eis zwischen beiden. Gran Hotel (2500), Col del Bloque Empotrado (2650), Goretta-Pfeiler und Einstiege sind aus den Routenlängen gerechnet. Alle Koordinaten außer dem Gipfel sind geschätzt, weil das 30-m-Gitter an den Nadeln viel zu niedrig liest (Gipfelzelle 2858 m statt 3405 m).",
+ "bemerkung_fehlend": "Fehlt: genaue Lage und Höhe von Brecha, La Silla, Collado, Gran Hotel und Bloque-Empotrado-Col (keine Quelle mit Zahlen). Fehlt: Lage der künstlich gekletterten Stellen der Francesa 1952, deshalb ist die ganze Wandstrecke dort mit A3 bewertet. Nicht als eigene Routen aufgenommen: die Überschreitungen Travesía del Fitz (Caldwell, Honnold 2014), Care Bear, Wave Effect und das North Pillar Sit Start (Verbindungen mehrerer Gipfel), die Varianten der Casarotto (Diedro Directo, Kearney-Knight, Chimichurri y Tortas Fritas, Lindblade-Whimp, Gringos Perdidos, Crux del Sur, Amaro Vecchia Romana), Hoser Chimney, Guasos on the Rock, Variante Suiza und Chilota der Californiana, Rocamora-Tarditti und die Supercanaleta Directa. Für Routen ab 2016 fehlen Wiederholungen und spätere Varianten.",
+ "routen": [
+  {
+   "id": "ROUTE_FITZ_ROY_FRANCESA_FRENCH_ROUTE",
+   "name": "Francesa (Südflanke, französische Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "Lionel Terray und Guido Magnone (Frankreich), 2. Februar 1952, Expedition mit Fixseilen in den Zustiegsrinnen und den ersten 120 m der Wand",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "650 m, 55 Grad, 6a+ A3 (Pataclimb)",
+   "grad_uiaa": "Fels 7 frei, A3 technisch; Eis 45 Grad",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustiegsrinnen und erste 120 m der Südpfeiler-Flanke, mit Fixseilen und Haken gestiegen",
+     "von_z": 2750,
+     "bis_z": 2870,
+     "baustein": "Rinne",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Felswand rechts vom Südpfeiler, Risse und Verschneidungen, Linie des geringsten Widerstands",
+     "von_z": 2870,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+    "https://www.andeshandbook.org/en/montanismo/cerro/55/Fitz_Roy",
+    "https://en.wikipedia.org/wiki/Fitz_Roy"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+    "Francesa 1952 Terray Magnone AAJ Ibañez Fitz Roy first ascent"
+   ],
+   "offen": "Lage der künstlich gekletterten Stellen (A3) ist nicht belegt, deshalb sind beide Wandabschnitte mit 8 und Haken 2 angesetzt. Der freie Grad 6a+ steht bei Pataclimb für die heutige Begehung. Einstiegshöhe 2750 m aus der Wandhöhe 650 m abgeleitet. Hochlager und Zustieg: Laguna de los Tres, Paso Superior, Brecha de los Italianos, La Silla (300 m Eis 75 bis 90 Grad).",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_FRANCO_ARGENTINA",
+   "name": "Franco-Argentina (Verbindung ab der Francesa)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Bendinger, Brenner, Couch und Friedrich (Argentinien), 10. März 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "650 m, 55 Grad, 6c (6a C1) (Pataclimb)",
+   "grad_uiaa": "VIII (6c), Eis 45 Grad",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld La Araña",
+     "lat": -49.27299,
+     "lon": -73.04519,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Anfang mit der Francesa, drei Seillängen bis zum Abzweig",
+     "von_z": 2750,
+     "bis_z": 2870,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Steiles Dieder, zwei Seillängen (5+ A1 oder frei 6b+)",
+     "von_z": 2870,
+     "bis_z": 2980,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Schneefeld La Araña auf halber Höhe",
+     "von_z": 2980,
+     "bis_z": 3040,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Vereiste Rinne, zwei Seillängen",
+     "von_z": 3040,
+     "bis_z": 3090,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Grat und obere Wandstufe",
+     "von_z": 3090,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+    "https://www.andeshandbook.org/en/montanismo/cerro/55/Fitz_Roy"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html#franco",
+    "Franco-Argentina 1984 Bendinger Brenner Couch Friedrich Fitz Roy"
+   ],
+   "offen": "Höhen der Teilstücke aus der Folge der Seillängen gerechnet (Pataclimb nennt keine Höhen). Zweite Begehung 1985 durch Graber, Rowell, Wilson (nach Pataclimb). Abstieg: Abseilen über die Aufstiegslinie.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_CALIFORNIANA_FUN_HOG",
+   "name": "Californiana (Südwestpfeiler, Fun-Hog-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Yvon Chouinard, Dick Dorworth, Chris Jones, Lito Tejada-Flores und Douglas Tompkins (USA), 20. Dezember 1968",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m Fels (650 m gesamt), 40 Grad, 6a+ (Pataclimb)",
+   "grad_uiaa": "VII (6a+), Eis 40 Grad",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit der Supercanaleta am Gendarmengrat",
+     "lat": -49.27292,
+     "lon": -73.0451,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südsüdwest-Pfeiler, zehn Seillängen Risse und Verschneidungen bis zur Vereinigung mit der Supercanaleta",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    },
+    {
+     "name": "Gendarmen im Grat, sechs Seillängen bis zu den Gipfelhängen",
+     "von_z": 3000,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "https://www.andeshandbook.org/en/montanismo/cerro/55/Fitz_Roy",
+    "https://alpinist.com/?p=50294"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "Californiana 1968 Chouinard Tompkins Fitz Roy first ascent AAJ 1969"
+   ],
+   "offen": "Zahl der Seillängen (10 und 6) nach Pataclimb, Höhen daraus gerechnet. Die Route wird in einem Tag ab La Brecha oder ab Paso Superior geklettert. Erstbegeher brauchten 23 Stunden im Durchstieg nach Fixseilen bis zur Brecha (35 Tage Wartezeit). Abstieg über die Francesa.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_CALIFORNIAN_ROULETTE",
+   "name": "Californian Roulette (Dean Potters Alleingang 2002 auf der Californiana-Linie)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": "Dean Potter (USA), 2002, allein",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m Fels (650 m gesamt), 40 Grad, 6a+ (Pataclimb)",
+   "grad_uiaa": "VII (6a+), Eis 40 Grad",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit der Supercanaleta am Gendarmengrat",
+     "lat": -49.27292,
+     "lon": -73.0451,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südsüdwest-Pfeiler, zehn Seillängen Risse und Verschneidungen bis zur Vereinigung mit der Supercanaleta",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    },
+    {
+     "name": "Gendarmen im Grat, sechs Seillängen bis zu den Gipfelhängen",
+     "von_z": 3000,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "https://www.andeshandbook.org/en/montanismo/cerro/55/Fitz_Roy",
+    "https://alpinist.com/?p=50294"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "Californian Roulette Fitz Roy Dean Potter 2002 solo"
+   ],
+   "offen": "Der Name steht in daten/routen.json. Nach Pataclimb (Californiana-Seite) war Dean Potter 2002 der vierte Alleinbegeher der Californiana und stieg von einem Polacos-Lager mit Zustieg durch die Rinne unter Poincenot in 9 Stunden 50 Minuten zum Gipfel. Die Kletterlinie am Fitz Roy ist die der Californiana (gleich_wie), eine eigene Linie ist nicht belegt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_FITZ_ROY_CALIFORNIANA_FUN_HOG"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_THE_WASHINGTON_ROUTE",
+   "name": "The Washington Route (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Kelly Rutherford und Mikey Schaefer (USA), Februar 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m (650 m gesamt), 45 Grad, 6b+ C1 (Pataclimb)",
+   "grad_uiaa": "VIII- (6b+), Eis 45 Grad",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf der Silla Americana",
+     "lat": -49.27345,
+     "lon": -73.04576,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rissystem nach 60 m Abseilen vom Stand der Californiana, Südwand",
+     "von_z": 2750,
+     "bis_z": 2850,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/thewashington.html"
+    },
+    {
+     "name": "Große Verschneidung, zehn Seillängen (C1, frei 6b+)",
+     "von_z": 2850,
+     "bis_z": 3100,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/thewashington.html"
+    },
+    {
+     "name": "Zwei steile Seillängen, danach Simulklettern bis zu den Gipfelhängen",
+     "von_z": 3100,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/thewashington.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/thewashington.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/thewashington.html",
+    "https://alpinist.com/?p=50294"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/thewashington.html",
+    "Washington Route Fitz Roy 2011 Rutherford Schaefer south face"
+   ],
+   "offen": "Biwak auf der Silla Americana und am Gipfel (23 Uhr) nach Pataclimb. Das Abseilen am Anfang führt vom Stand der Californiana auf die Höhe des Collados zurück, deshalb beginnt die Wand dort. Abstieg über die Francesa.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_THE_COLORADO_ROUTE",
+   "name": "The Colorado Route (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Max Barlerin, Quinn Brett und Michael Lukens (USA), 21. Januar 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m, 45 Grad, 6c+ (5.11c) (Pataclimb, Alpinist)",
+   "grad_uiaa": "VIII+ (6c+), Eis 45 Grad",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak an der Brecha und Stand nach Seillänge 6",
+     "lat": -49.27327,
+     "lon": -73.04554,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsrisse und Quergang auf goldenem Granit (vierte Seillänge)",
+     "von_z": 2750,
+     "bis_z": 2880,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/colorado.html"
+    },
+    {
+     "name": "Hauptverschneidung, rechts der Washington Route (die Linie der Südwand)",
+     "von_z": 2880,
+     "bis_z": 3100,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/colorado.html"
+    },
+    {
+     "name": "Obere Wand bis zu den Gipfelhängen, 13 Seillängen insgesamt",
+     "von_z": 3100,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/colorado.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/colorado.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/colorado.html",
+    "https://alpinist.com/?p=50294",
+    "https://alpinist.com/?p=50259"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/colorado.html",
+    "Colorado Route Fitz Roy Barlerin Brett Lukens south face 2016"
+   ],
+   "offen": "Biwaks an der Brecha und am Gipfel. Höhen der Teilstücke aus den 13 Seillängen gerechnet. Abstieg über die Francesa. Die Route ist Grundlage der La Chaltenense von 2021.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_THE_CANADIAN_ROUTE",
+   "name": "The Canadian Route (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Ian McSorley und Jeff Walsh (Kanada), Januar 2005",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m (650 m gesamt), 45 Grad, 6b C1, 60-m-Verschneidung später frei 6c (Pataclimb)",
+   "grad_uiaa": "VIII (6c frei)",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf halber Höhe der Südwand",
+     "lat": -49.27292,
+     "lon": -73.0451,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, Risse links der Boris-Simoncic-Route",
+     "von_z": 2750,
+     "bis_z": 2880,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/canadian.html"
+    },
+    {
+     "name": "Rechtsziehende Verschneidungen, darin eine 60-m-Verschneidung (frei 6c)",
+     "von_z": 2880,
+     "bis_z": 3000,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/canadian.html"
+    },
+    {
+     "name": "Obere Wand bis zu den Gipfelhängen",
+     "von_z": 3000,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/canadian.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/canadian.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/canadian.html",
+    "https://publications.americanalpineclub.org/articles/12200825000"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/canadian.html",
+    "Canadian Route Fitz Roy 2005 McSorley Walsh south face"
+   ],
+   "offen": "Biwak auf halber Höhe. Abstieg über die Franco-Argentina durch Abseilen. Der freie Grad der 60-m-Verschneidung (6c) kommt aus späteren Begehungen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_ASADO",
+   "name": "Asado (Südwand links der Canadian Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Michal Sabovčík und Ján Smoleň (Slowakei), 30. und 31. Januar 2016, Alpinstil",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m neu (500 m), M8 7a+ C2 (Pataclimb, Planetmountain)",
+   "grad_uiaa": "Fels IX (7a+), Mixed M8",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf der achten Seillänge",
+     "lat": -49.27327,
+     "lon": -73.04554,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, Risse bis zum Biwak am Ende der achten Seillänge (C2)",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/asado.html"
+    },
+    {
+     "name": "Mixed-Passage M8 mit Eis in den Rissen",
+     "von_z": 2900,
+     "bis_z": 2960,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/asado.html"
+    },
+    {
+     "name": "Obere Wand bis zur Vereinigung mit der Canadian Route nach 13 Seillängen, dann gemeinsam mit Boris Simoncic",
+     "von_z": 2960,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/asado.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/asado.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/asado.html",
+    "https://www.planetmountain.com/en/news/alpinism/fitz-roy-patagonia-new-climb-by-michal-sabovcik-and-jan-smolen.html",
+    "https://publications.americanalpineclub.org/articles/13201213832"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/asado.html",
+    "Asado Fitz Roy Sabovcik Smolen 2016 south face planetmountain"
+   ],
+   "offen": "Zwei Biwaks (oben auf der achten Seillänge und am Gipfel). Teilhöhen aus den 13 neuen Seillängen gerechnet. Abstieg über die Francesa. Die Schwierigkeit M8 7a+ C2 gilt für die ganze Route, die Lage der Mixedstelle ist geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_BORIS_SIMONCIC",
+   "name": "Boris Simoncic (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Marko Biščak, Janez Fadjan und Bojan Lenarčič (Jugoslawien/Slowenien), 22. Dezember 1985, mit Fixseilen in den unteren 300 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m (650 m gesamt), 45 Grad, 6a C2 (Pataclimb)",
+   "grad_uiaa": "VII (6a), Eis 45 Grad",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder mit Biwak (Seillängen 7 und 8)",
+     "lat": -49.27275,
+     "lon": -73.04488,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südwand mit Fixseilen: Risse und Verschneidungen",
+     "von_z": 2750,
+     "bis_z": 3050,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/borissimoncic.html"
+    },
+    {
+     "name": "Dieder oberhalb der Biwakbänder bis zur Vereinigung mit der Anglo-Americana",
+     "von_z": 3050,
+     "bis_z": 3180,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/borissimoncic.html"
+    },
+    {
+     "name": "Gemeinsames Stück mit der Anglo-Americana bis zu den Gipfelhängen",
+     "von_z": 3180,
+     "bis_z": 3205,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/borissimoncic.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/borissimoncic.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/borissimoncic.html",
+    "https://www.andeshandbook.org/en/montanismo/cerro/55/Fitz_Roy"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/borissimoncic.html",
+    "Boris Simoncic Fitz Roy 1985 Biscak Fadjan Lenarcic AAJ 1987"
+   ],
+   "offen": "Hin und zurück in 44 Stunden nach Pataclimb; zweite Begehung Januar 2012 (Cholpanov, Levakov, Vatev). Teilhöhen aus den Seillängen gerechnet. Abstieg über die Francesa.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_ANGLO_AMERICANA",
+   "name": "Anglo-Americana (Südsüdost-Sporn)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Derby, Wade, Lee, Nicol, Birch und Anthonie (Großbritannien und USA), 11. Dezember 1972, mit Fixseilen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "550 m (650 m gesamt), 45 Grad, 6a A3 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (A3), Eis 45 Grad",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter dem Dach",
+     "lat": -49.27327,
+     "lon": -73.04554,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss links des Südsüdost-Sporns",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/angloamerican.html"
+    },
+    {
+     "name": "Schneefeld und Eisrinnen",
+     "von_z": 2900,
+     "bis_z": 3010,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/angloamerican.html"
+    },
+    {
+     "name": "Absatz unter dem Dach, Querung nach links",
+     "von_z": 3010,
+     "bis_z": 3080,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/angloamerican.html"
+    },
+    {
+     "name": "Kamin und Mixed-Querung zu den Gipfelhängen",
+     "von_z": 3080,
+     "bis_z": 3205,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/angloamerican.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/angloamerican.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/angloamerican.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/angloamerican.html",
+    "Anglo-Americana Fitz Roy 1972 Derby AAJ 1973 Mountain 28"
+   ],
+   "offen": "Nach Pataclimb bisher unwiederholt, Quellen AAJ 1973 S. 477 und Mountain 28 S. 18 bis 21 nicht gelesen. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_LA_CHALTENENSE",
+   "name": "La Chaltenense (Südwand, Offwidth-Linie)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2021,
+   "erstbegeher": "Seán Villanueva und Jon Griffin (Belgien, USA), 3. und 4. März 2021, Onsight, nur Klemmgeräte",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ca. 500 m, bis 7a (Lacrux)",
+   "grad_uiaa": "Fels IX- (7a), Eis 45 Grad",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig von der Colorado Route nach der zweiten Seillänge",
+     "lat": -49.27362,
+     "lon": -73.04598,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsames Stück mit der Colorado Route, zwei Seillängen",
+     "von_z": 2750,
+     "bis_z": 2800,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/sean-villanueva-jon-griffin-climb-king-line-fitz-roy-patagonia.html"
+    },
+    {
+     "name": "Offwidth-Linie der Südwand, acht weitere Seillängen",
+     "von_z": 2800,
+     "bis_z": 3100,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/sean-villanueva-jon-griffin-climb-king-line-fitz-roy-patagonia.html"
+    },
+    {
+     "name": "Obere Wand bis zu den Gipfelhängen",
+     "von_z": 3100,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/sean-villanueva-jon-griffin-climb-king-line-fitz-roy-patagonia.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/sean-villanueva-jon-griffin-climb-king-line-fitz-roy-patagonia.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/news/alpinism/sean-villanueva-jon-griffin-climb-king-line-fitz-roy-patagonia.html",
+    "https://www.lacrux.com/es/?p=17418",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/colorado.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "La Chaltenense Fitz Roy Villanueva Griffin 2021",
+    "Seán Villanueva Jon Griffin King line Fitz Roy planetmountain",
+    "Abruf https://planetmountain.com/en/news/alpinism/sean-villanueva-jon-griffin-climb-king-line-fitz-roy-patagonia.html"
+   ],
+   "offen": "Planetmountain nennt keine Meter und keine Grade pro Seillänge. Der Grad bis 7a und die Länge von rund 500 m stammen aus Lacrux (Titelangabe der Suche, Seite nicht ganz gelesen). Höhen der Teilstücke geschätzt. Abstieg über die Franco-Argentina. Gipfel um 3.40 Uhr nach einem Biwak ohne Zelt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_PILAR_ESTE_EAST_PILLAR",
+   "name": "Pilar Este (Ostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Casimiro Ferrari und Vittorio Meles (Italien), 23. Februar 1976, sechs Tage, zwei Einstiege",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1200 m, 65 Grad, 6a A3 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (A3), Eis 65 Grad",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+     "lat": -49.2705,
+     "lon": -73.0385,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Ostpfeilers",
+     "lat": -49.27094,
+     "lon": -73.0409,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf des Ostpfeilers",
+     "lat": -49.27124,
+     "lon": -73.04251,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Pfeilerwand, Risse und Verschneidungen im Granit",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/eastpillar.html"
+    },
+    {
+     "name": "Pfeilerkörper mit Bändern und Rissen bis zur Mitte des Pfeilers",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/eastpillar.html"
+    },
+    {
+     "name": "Obere Pfeilerwand, die letzten Seillängen gehen später in Un Mar de Sueños über",
+     "von_z": 2800,
+     "bis_z": 3200,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/eastpillar.html"
+    },
+    {
+     "name": "Gipfelgrat und -wand, Eis auf den Platten",
+     "von_z": 3200,
+     "bis_z": 3405,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/eastpillar.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/eastpillar.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/eastpillar.html",
+    "Pilar Este Fitz Roy 1976 Ferrari Meles AAJ 1977",
+    "Pilar Este Fitz Roy Della Bordella Bacci 2016 alpine style"
+   ],
+   "offen": "Vorversuche 1968 (Franzosen), 1971 bis 1972 (Aste, Rovereto) und 1974 (Holdener, Kasper, 200 m unter dem Gipfel). Zweite Begehung der ganzen Route im Alpinstil 2016 (Bacci, Della Bordella, drei Tage). Teilhöhen aus der Gesamtlänge gerechnet, die Lage des Pfeilerkopfes ist geschätzt. Zustieg: Laguna de los Tres, Paso Superior, Glaciar Piedras Blancas Superior.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_ROYAL_FLUSH",
+   "name": "Royal Flush (Ostwand links von El Corazón)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": "Albert, Arnold, Gerschel und Richter (Deutschland/USA) 1995 bis zur Vereinigung mit El Corazón; Gäbel, Schafroth und Treppte 11. Februar 1998 bis zum Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "950 m (1250 m gesamt), 28 Seillängen, 7b A0 (6c A1) (Pataclimb)",
+   "grad_uiaa": "Fels 8 (7b), über 120 Bohrhaken",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+     "lat": -49.2705,
+     "lon": -73.0385,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bandbiwak nach der 14. Seillänge",
+     "lat": -49.27091,
+     "lon": -73.0407,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit El Corazón",
+     "lat": -49.27113,
+     "lon": -73.04191,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Ostwand links von El Corazón, Plattenwand mit Bohrhaken bis zum Band",
+     "von_z": 2200,
+     "bis_z": 2750,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/royal.html"
+    },
+    {
+     "name": "Obere Ostwand über dem Band bis zur Vereinigung mit El Corazón",
+     "von_z": 2750,
+     "bis_z": 3050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/royal.html"
+    },
+    {
+     "name": "Gemeinsam mit El Corazón über die Nordostwand, 10 Seillängen bis zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3405,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/royal.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/royal.html",
+    "https://publications.americanalpineclub.org/articles/12200825000"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/royal.html",
+    "Royal Flush Fitz Roy east face 1995 1998 Gabel Schafroth Treppte",
+    "Royal Flush Fitz Roy Haden Pennings alpine 2008"
+   ],
+   "offen": "Die erste Gruppe kam 1995 nur bis El Corazón, der Gipfel gelang 1998. Alpinstil 2008 durch Jimmy Haden und Mike Pennings in 48 Stunden (AAJ 2007 bis 2008). Abstieg über die Franco-Argentina. Höhe des Bandbiwaks aus 14 von 28 Seillängen gerechnet.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_EL_CORAZ_N",
+   "name": "El Corazón (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Dave Ochsner und Chris Pitelka (USA), 20. Februar 1992, nach rund zwei Monaten Fixseilen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1250 m, 45 Grad, 40 Seillängen, 6c A3 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (A3, obere Teile später frei), Eis 45 Grad",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+     "lat": -49.2705,
+     "lon": -73.0385,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Turm nach der 16. Seillänge",
+     "lat": -49.27091,
+     "lon": -73.0407,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Herzscharte",
+     "lat": -49.27109,
+     "lon": -73.04171,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss links eines großen Dieders in der unteren Ostwand",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elcorazon.html"
+    },
+    {
+     "name": "Schneefelder im ersten Drittel der Wand",
+     "von_z": 2500,
+     "bis_z": 2620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elcorazon.html"
+    },
+    {
+     "name": "Turm mit Biwak am Ende der 16. Seillänge, Risse und Verschneidungen",
+     "von_z": 2620,
+     "bis_z": 2850,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elcorazon.html"
+    },
+    {
+     "name": "Herzscharte, danach Querung nach rechts zur Nordostwand",
+     "von_z": 2850,
+     "bis_z": 3050,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elcorazon.html"
+    },
+    {
+     "name": "Zehn Seillängen Nordostwand bis zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3405,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elcorazon.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elcorazon.html",
+    "https://publications.americanalpineclub.org/articles/13201212296",
+    "https://publications.americanalpineclub.org/articles/12200825000"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elcorazon.html",
+    "El Corazon Fitz Roy 1992 Ochsner Pitelka AAJ 1993",
+    "El Corazon Fitz Roy Favresse Villanueva 2011 free"
+   ],
+   "offen": "Obere zwei Drittel erst 2011 durch Nicolas Favresse und Sean Villanueva frei geklettert (Pataclimb). Zweite Begehung 2012 durch Coussirat und Molina (AAJ 2012). Höhen der Teilstücke aus den Seillängen gerechnet. Abstieg über die Francesa oder Abseilen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_L_NEA_DE_ELEGANZA",
+   "name": "Línea de Eleganza (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2004,
+   "erstbegeher": "Rolando Codo, Fabio Fava und Marco Orlandi (Italien), 7. Februar 2004, 600 m fixiert, Lager im Grand Hotel Patagonicus",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1250 m, 90 Grad, 7c (6c A2) (Pataclimb)",
+   "grad_uiaa": "Fels 8 (7c)",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+     "lat": -49.2705,
+     "lon": -73.0385,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Hotel Patagonicus (Lagerplatz in der Ostwand)",
+     "lat": -49.2712,
+     "lon": -73.0388,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Ostwand nach der Vereinigung mit der Nordostwand",
+     "lat": -49.27124,
+     "lon": -73.04251,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere 600 m, mit Fixseilen und Haken erschlossen, senkrechter Granit",
+     "von_z": 2200,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/linea.html"
+    },
+    {
+     "name": "Obere Ostwand ab dem Lagerplatz, lange Risse und Verschneidungen",
+     "von_z": 2800,
+     "bis_z": 3200,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/linea.html"
+    },
+    {
+     "name": "Letzte Seillängen, möglicherweise gemeinsam mit El Corazón, bis zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3405,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/linea.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/linea.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/linea.html",
+    "Linea de Eleganza Fitz Roy 2004 Codo Fava Orlandi",
+    "Linea de Eleganza Fitz Roy Caldwell Donahue Roed 2006 free"
+   ],
+   "offen": "Frei im Alpinstil durch Tommy Caldwell, Dean Donahue und Jonathan Roed am 22. bis 24. Februar 2006. Ob die oberen Seillängen mit El Corazón zusammenfallen, ist nach Pataclimb offen. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_UN_MAR_DE_SUENOS",
+   "name": "Un Mar de Sueños (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Jorge Ackermann (Argentinien) und Michael Lerjen-Demjen (Schweiz), November 2012, ohne Fixseile und ohne neue Bohrhaken",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1200 m, 34 Seillängen, M4 7a A3 (Pataclimb, Alpinist)",
+   "grad_uiaa": "Fels 8 (7a, A3), Mixed M4",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+     "lat": -49.2705,
+     "lon": -73.0385,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak nach der 12. Seillänge",
+     "lat": -49.2708,
+     "lon": -73.0401,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak nach der 22. Seillänge",
+     "lat": -49.27109,
+     "lon": -73.04171,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostwand, Seillängen 1 bis 12 über Risse und Verschneidungen, künstlich (A3)",
+     "von_z": 2200,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/unmar.html"
+    },
+    {
+     "name": "Seillängen 13 bis 22 mit Mixedpassagen M4",
+     "von_z": 2600,
+     "bis_z": 3000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/unmar.html"
+    },
+    {
+     "name": "Obere sechs Seillängen gemeinsam mit Ferrari und Meles (Pilar Este)",
+     "von_z": 3000,
+     "bis_z": 3405,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/unmar.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/unmar.html",
+    "https://publications.americanalpineclub.org/articles/13201212296",
+    "https://alpinist.com/?p=52779"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/unmar.html",
+    "Un Mar de Suenos Fitz Roy Ackermann Lerjen alpinist",
+    "Un Mar de Sueños Fitz Roy 2012 AAJ"
+   ],
+   "offen": "Von 34 Seillängen sind 28 neu. Gipfel am dritten Tag um 17.30 Uhr nach Biwaks nach der 12. und 22. Seillänge. Zustieg über Laguna de los Tres, Paso Superior, Glaciar Piedras Blancas Superior. Nach AAJ 2012 die wichtigste Erstbegehung der Saison am Fitz Roy.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_LINEA_HERMANOS_GALLEGO",
+   "name": "Línea Hermanos Gallego (Südostwand, linke Seite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Miguel Ángel und José Luis García Gallego (Spanien), 20. März 1984, mit Pendel und vier Biwaks im Endanstieg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A4- (Pataclimb)",
+   "grad_uiaa": "Fels 8 (A4-)",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+     "lat": -49.2705,
+     "lon": -73.0385,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des mittleren Drittels der Wandlinie",
+     "lat": -49.27102,
+     "lon": -73.04131,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südostwand, künstlich geklettert, mit einem Pendel",
+     "von_z": 2200,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/spanish.html"
+    },
+    {
+     "name": "Mittleres Drittel der Wandlinie, danach Rückzug",
+     "von_z": 2600,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/spanish.html"
+    },
+    {
+     "name": "Oberes Drittel auf den Fixseilen von Francesa und Franco-Argentina",
+     "von_z": 2900,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/spanish.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/spanish.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/spanish.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/spanish.html",
+    "Linea Hermanos Gallego Fitz Roy 1984 AAJ 1985 Gallego brothers"
+   ],
+   "offen": "Nach Pataclimb kletterten die Brüder das mittlere Drittel der Wandlinie und erreichten das obere Drittel an den Fixseilen der Francesa und Franco-Argentina, ob die Wandlinie selbst bis zum Gipfel gelang, ist nach dieser Seite nicht klar (AAJ 1985 S. 42 bis 48 nicht gelesen). Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_NOTT_REICHERT_VERSUCH",
+   "name": "Versuch Nott und Reichert (Südostwand, Pfeiler rechts des Dike)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Sue Nott und Joe Reichert (USA), Dezember 1999, 15 Nächte im Portaledge",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5 Fixseile zu je 60 m (6a A2) und vier Seillängen A3 bis A4 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (A3 bis A4)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand am Glaciar Piedras Blancas Superior",
+     "lat": -49.2705,
+     "lon": -73.0385,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der fünf Fixseile",
+     "lat": -49.27065,
+     "lon": -73.0393,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Versuchs",
+     "lat": -49.27083,
+     "lon": -73.0403,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fünf Fixseile zu je 60 m am Pfeiler rechts des Dike",
+     "von_z": 2200,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/attempt_se.html"
+    },
+    {
+     "name": "Vier Seillängen A3 bis A4, danach Abstieg wegen Wetter",
+     "von_z": 2400,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/attempt_se.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/attempt_se.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/attempt_se.html",
+    "Nott Reichert Fitz Roy 1999 southeast face attempt portaledge"
+   ],
+   "offen": "Versuch, kein Gipfel. Höhen geschätzt aus 5 mal 60 m und vier Seillängen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_CASAROTTO_GORETTA_PILLAR",
+   "name": "Casarotto (Goretta-Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Renato Casarotto (Italien), 19. Januar 1979, allein, mit Fixseilen bis zur Pfeilerspitze",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1250 m, 65 Grad, 6c (6b C1), Gipfelwand frei 7a (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c, 7a), Eis 65 Grad",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Goretta-Pfeilers am Glaciar Piedras Blancas Superior",
+     "lat": -49.2655,
+     "lon": -73.0385,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col del Bloque Empotrado",
+     "lat": -49.2672,
+     "lon": -73.044,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Goretta-Pfeilers",
+     "lat": -49.2672,
+     "lon": -73.0408,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir mit Mixedgelände bis zum Col del Bloque Empotrado, 300 m",
+     "von_z": 2350,
+     "bis_z": 2650,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+    },
+    {
+     "name": "Drei Seillängen nach links queren zum Pfeiler",
+     "von_z": 2650,
+     "bis_z": 2750,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+    },
+    {
+     "name": "Dieder, Kamine und Risse bis zur Pfeilerspitze",
+     "von_z": 2750,
+     "bis_z": 3100,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+    },
+    {
+     "name": "Gipfelwand, 300 m, oft vereist, frei 7a",
+     "von_z": 3100,
+     "bis_z": 3405,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/casarotto.html",
+    "Casarotto Goretta pillar Fitz Roy 1979 solo AAJ 1980",
+    "Casarotto Fitz Roy 1979 Renato Casarotto Pilar Goretta"
+   ],
+   "offen": "Biwaks am Col del Bloque Empotrado, auf der Pfeilerspitze und im Sattel am Fuß der Schlusswand. Zwei Diagonalabseilungen führen von der Pfeilerspitze zur Schlusswand (nicht als Abschnitt eingetragen, die Höhe wird nicht genannt). Versuch 1978 Caneva bis 250 m. Abstieg über die Francesa. Zustieg Laguna de los Tres, Paso Superior, Glaciar Piedras Blancas Superior.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_HUDI_EVA_ZAJEDA_DIEDRO_DEL_DIABLO",
+   "name": "Hudičeva Zajeda (Diedro del Diablo)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Jeglič, Karo und Knez (Jugoslawien), 8. Dezember 1983, mit Fixseilen, bis zum Sattel hinter dem Goretta-Pfeiler",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m, 90 Grad, 6a A2 (Pataclimb)",
+   "grad_uiaa": "Fels 7 (6a, A2)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Goretta-Pfeilers auf der Nordseite",
+     "lat": -49.265,
+     "lon": -73.043,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Verschneidung (Fixseile bis hier)",
+     "lat": -49.26632,
+     "lon": -73.04221,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel hinter dem Goretta-Pfeiler",
+     "lat": -49.2675,
+     "lon": -73.0415,
+     "z": 3050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Hälfte der großen Verschneidung, Fixseile",
+     "von_z": 2200,
+     "bis_z": 2650,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/diedrodiablo.html"
+    },
+    {
+     "name": "Obere Hälfte der Verschneidung bis zum Sattel hinter dem Pfeiler",
+     "von_z": 2650,
+     "bis_z": 3050,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/diedrodiablo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/diedrodiablo.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/diedrodiablo.html",
+    "Hudiceva zajeda Fitz Roy 1983 Jeglic Karo Knez AAJ 1984",
+    "Diedro del Diablo Fitz Roy Comesana Fonrouge 1962 attempt"
+   ],
+   "offen": "Der Gipfel wurde nicht erreicht, Abstieg über die Casarotto. Ein erster Versuch lag Ende 1962 (Comesaña, Fonrouge). Teilhöhen aus der Länge 900 m gerechnet.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_POLACA",
+   "name": "Polaca (Nordseite, Verschneidung rechts vom Goretta-Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Burzyński, Dasal, Kończanicki, Kozaczkiewicz und Łutyński (Polen), 24. Dezember 1984, zwölf Tage, 800 m Fixseile",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m (1250 m gesamt), 6a A2 (Pataclimb)",
+   "grad_uiaa": "Fels 7 (6a, A2)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Supercanaleta am Glaciar Fitz Roy Norte (Randkluft)",
+     "lat": -49.2605,
+     "lon": -73.05,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Polaca-Verschneidung",
+     "lat": -49.26385,
+     "lon": -73.047,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col del Bloque Empotrado",
+     "lat": -49.2672,
+     "lon": -73.044,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Verschneidung rechts vom Goretta-Pfeiler, Fixseile",
+     "von_z": 1650,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/polish.html"
+    },
+    {
+     "name": "Obere Verschneidung bis zum Col del Bloque Empotrado, wo die Casarotto-Route einmündet",
+     "von_z": 2150,
+     "bis_z": 2650,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/polish.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/polish.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/polish.html",
+    "Polaca Fitz Roy 1984 Polish expedition Burzynski Lutynski Taternik",
+    "Polaca Fitz Roy north face 1984 AAJ 1985"
+   ],
+   "offen": "Die Route endet am Col del Bloque Empotrado, der Gipfel wurde nach Pataclimb nicht erreicht (die Polen stiegen ab). Bisher unwiederholt. Namen der Erstbegeher aus Pataclimb ohne Sonderzeichen. Teilhöhen aus 900 m Länge gerechnet.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_MATE_PORRO_Y_TODO_LO_DEM_S",
+   "name": "Mate, Porro y Todo lo Demás (Goretta-Pfeiler, Nordseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Bis zum Pfeilergipfel Kyle Bowers und Rolando Garibotti (USA, Argentinien), Januar 2008; ganz bis zum Gipfel Dusić und Vršnik (Slowenien), Februar 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m, 6c (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c)",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Goretta-Pfeilers auf der Nordseite",
+     "lat": -49.265,
+     "lon": -73.043,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak etwa 20 Seillängen über dem Einstieg",
+     "lat": -49.26671,
+     "lon": -73.04129,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Goretta-Pfeilers",
+     "lat": -49.2672,
+     "lon": -73.0408,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Pfeilerwand, Risse und Platten",
+     "von_z": 2200,
+     "bis_z": 2550,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/mate.html"
+    },
+    {
+     "name": "Pfeilerkörper mit Verschneidungen bis zum Biwak",
+     "von_z": 2550,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/mate.html"
+    },
+    {
+     "name": "Obere Pfeilerwand bis zum Pfeilergipfel",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/mate.html"
+    },
+    {
+     "name": "Gipfelwand wie bei der Casarotto",
+     "von_z": 3100,
+     "bis_z": 3405,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/mate.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/mate.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/mate.html",
+    "Mate Porro y Todo lo Demas Fitz Roy Bowers Garibotti 2008",
+    "Mate Porro Fitz Roy Dusic Vrsnik 2011 integral"
+   ],
+   "offen": "Die vollständige Route bis zum Fitz-Roy-Gipfel stammt von 2011; 2008 endete sie am Pfeilergipfel. Abstieg über die Casarotto, Abseilen westlich vom Bloque Empotrado. Zustieg Paso Cuadrado, Glaciar Fitz Roy Norte. Obere Gipfelwand wird wie die Casarotto angenommen. Höhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_AL_ABORDAJE",
+   "name": "Al Abordaje! (Nordwestwand des Goretta-Pfeilers)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Luciano Fiorenza, Heredia und Sergio Tartari (Argentinien), Dezember 2010",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m, 6c C2+ (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Goretta-Pfeilers auf der Nordseite",
+     "lat": -49.265,
+     "lon": -73.043,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak am Pfeiler",
+     "lat": -49.26586,
+     "lon": -73.04214,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Goretta-Pfeilers",
+     "lat": -49.2672,
+     "lon": -73.0408,
+     "z": 3100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwestwand des Pfeilers",
+     "von_z": 2200,
+     "bis_z": 2550,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/alabordaje.html"
+    },
+    {
+     "name": "Mittlere Pfeilerwand, Verschneidungen mit künstlichen Stellen",
+     "von_z": 2550,
+     "bis_z": 2850,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/alabordaje.html"
+    },
+    {
+     "name": "Obere Pfeilerwand bis zur Spitze",
+     "von_z": 2850,
+     "bis_z": 3100,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/alabordaje.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/alabordaje.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/alabordaje.html",
+    "Al Abordaje Fitz Roy 2010 Fiorenza Heredia Tartari"
+   ],
+   "offen": "Endet auf dem Pfeilergipfel, zwei Biwaks und ein Biwak auf der Spitze. Abstieg über die Casarotto, Abseilen westlich vom Bloque Empotrado. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_THE_REAL_KEKEC",
+   "name": "The Real Kekec (Goretta-Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Luka Krajnc und Tadej Krišelj (Slowenien), Januar 2013, Alpinstil, drei Biwaks im Aufstieg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m (1200 m gesamt), 6c+ A2 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c+)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Goretta-Pfeilers auf der Nordseite",
+     "lat": -49.265,
+     "lon": -73.043,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Pfeiler nach der Hälfte",
+     "lat": -49.2661,
+     "lon": -73.0419,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Goretta-Pfeilers",
+     "lat": -49.2672,
+     "lon": -73.0408,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsseillänge links vom Diedro del Diablo, dann nach rechts queren",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/kekec.html"
+    },
+    {
+     "name": "Pfeilerkörper, Risse und Verschneidungen",
+     "von_z": 2350,
+     "bis_z": 2900,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/kekec.html"
+    },
+    {
+     "name": "Obere Pfeilerwand, trifft eine Seillänge unter der Pfeilerspitze die Casarotto",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/kekec.html"
+    },
+    {
+     "name": "Gipfelwand der Casarotto bis zum Gipfel",
+     "von_z": 3100,
+     "bis_z": 3405,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/kekec.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/kekec.html",
+    "https://alpinist.com/?p=52342"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/kekec.html",
+    "The Real Kekec Fitz Roy Krajnc Kreselj 2013",
+    "Real Kekec Fitz Roy alpinist 2013 east face four days"
+   ],
+   "offen": "Alpinist nennt die Linie an der Ostwand, Pataclimb am Goretta-Pfeiler (Nordostseite); gleiche Wand, maßgeblich ist die Pataclimb-Seite. Abstieg über die Francesa. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_FRANCESA_NORTH_FACE",
+   "name": "Francesa Cara Norte (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Arpin, Empereur, Ponson und Pouzadoux (Frankreich), 22. Januar 2002, rund 800 m Fixseil in sechs Tagen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1000 m (1250 m gesamt), 40 Grad, 32 Seillängen, 6b+ A2+ (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6b+, A2+), Eis 40 Grad",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tehuelche und Francesa Cara Norte am Glaciar Fitz Roy Norte",
+     "lat": -49.263,
+     "lon": -73.048,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Schulter 350 m unter dem Gipfel",
+     "lat": -49.269,
+     "lon": -73.045,
+     "z": 3055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwand rechts der Polaca, rund 16 Seillängen bis zum Gran Hotel",
+     "von_z": 1900,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_n.html"
+    },
+    {
+     "name": "Paralleles Rissystem rechts vom Tehuelche-Diedro bis zum Nordwestgrat",
+     "von_z": 2500,
+     "bis_z": 3055,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_n.html"
+    },
+    {
+     "name": "Letzte 200 m gemeinsam mit der Filo Noroeste",
+     "von_z": 3055,
+     "bis_z": 3405,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_n.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_n.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_n.html",
+    "Francesa Cara Norte Fitz Roy 2002 Arpin Empereur Ponson Pouzadoux",
+    "Fitz Roy north face French 2002 Francesa cara norte AAJ"
+   ],
+   "offen": "Die Quelle nennt 1000 m und 1250 m und 32 Seillängen; die Einstiegshöhe 1900 m ist daraus geschätzt (rund 16 Seillängen bis zum Gran Hotel auf 2500 m). Die letzten 200 m gehen gemeinsam mit der Filo Noroeste. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_CL_NICA_DE_AVENTURA",
+   "name": "Clínica de Aventura (Nordwand bis zum Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Jorge Ackermann, Luciano Fiorenza und Villavicencio (Argentinien), März 2010",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m plus 400 m, 30 Grad, 6c (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tehuelche und Francesa Cara Norte am Glaciar Fitz Roy Norte",
+     "lat": -49.263,
+     "lon": -73.048,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Schulter 350 m unter dem Gipfel",
+     "lat": -49.269,
+     "lon": -73.045,
+     "z": 3055,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Anfang mit der Francesa Cara Norte, sechs Seillängen",
+     "von_z": 1900,
+     "bis_z": 2150,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/clinica.html"
+    },
+    {
+     "name": "Neue Seillängen bis zum Gran Hotel (nach 15 Seillängen)",
+     "von_z": 2150,
+     "bis_z": 2500,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/clinica.html"
+    },
+    {
+     "name": "Obere 13 Seillängen der Hoser-Route bis zum Nordwestgrat",
+     "von_z": 2500,
+     "bis_z": 3055,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/clinica.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/clinica.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/clinica.html",
+    "Clinica de Aventura Fitz Roy 2010 Ackermann Fiorenza Villavicencio"
+   ],
+   "offen": "Die Route endet am Nordwestgrat 350 m unter dem Gipfel, die Erstbegeher stiegen von dort ab (Abseilen über die Hoser). Zweiundzwanzig Seillängen sind neu. Abstieg über die Franco-Argentina empfohlen. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_TEHUELCHE",
+   "name": "Tehuelche (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Barbolini, Boni, Petronio, Pozzi, Rontini und Sterni (Italien), 17. Januar 1986, 150 m unter dem Gipfel umgekehrt; ganz zum Gipfel Byerly und Garibotti, 8. und 9. Dezember 1996, Alpinstil",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1300 m, 30 Grad, 6b+ A0 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6b+)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tehuelche und Francesa Cara Norte am Glaciar Fitz Roy Norte",
+     "lat": -49.263,
+     "lon": -73.048,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter oberhalb des Diedros",
+     "lat": -49.26987,
+     "lon": -73.04408,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand, rund 400 m brüchige Risse",
+     "von_z": 1900,
+     "bis_z": 2300,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+    },
+    {
+     "name": "Schneerampen, rund 200 m",
+     "von_z": 2300,
+     "bis_z": 2500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+    },
+    {
+     "name": "Oberer Diedro, 600 m, vom Gran Hotel bis zur Schulter (rund 50 Haken und 35 Bohrhaken liegen)",
+     "von_z": 2500,
+     "bis_z": 3150,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+    },
+    {
+     "name": "Gipfelgrat, Platten und Eis",
+     "von_z": 3150,
+     "bis_z": 3405,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html",
+    "Tehuelche Fitz Roy 1986 Italian expedition AAJ 1987 Byerly Garibotti 1996 integral",
+    "Tehuelche Fitz Roy north face Hoser Chimney Drummond Wilkinson"
+   ],
+   "offen": "Zustieg Paso Cuadrado und Glaciar Fitz Roy Norte. Grand Hotel liegt am Fuß des Diedro. Teilhöhen aus 400 m, 200 m und 600 m gerechnet. Abstieg: Abseilen über die Tehuelche.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_SAMBA_DO_LEAO",
+   "name": "Samba do Leão (Nordwand links der Tehuelche)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Flavio Daflon, Sergio Tartari (Brasilien) und Luciano Fiorenza (Argentinien), Januar 2013, drei Tage Alpinstil",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1300 m, 30 Seillängen, 6b+ (Pataclimb, AAJ 2013)",
+   "grad_uiaa": "Fels 8 (6b+)",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Samba do Leão links der Tehuelche",
+     "lat": -49.264,
+     "lon": -73.0485,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Schulter 350 m unter dem Gipfel",
+     "lat": -49.269,
+     "lon": -73.045,
+     "z": 3055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung mit der Filo Noroeste",
+     "lat": -49.26965,
+     "lon": -73.04455,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Neun Seillängen bis zu den Bändern des Gran Hotel",
+     "von_z": 2100,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/samba.html"
+    },
+    {
+     "name": "Elf Seillängen bis zum Nordwestgrat zwischen Clínica de Aventura und Hoser",
+     "von_z": 2500,
+     "bis_z": 3055,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/samba.html"
+    },
+    {
+     "name": "Zwei bis drei Seillängen auf der Hoser, Kreuzung der Filo Noroeste",
+     "von_z": 3055,
+     "bis_z": 3150,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/samba.html"
+    },
+    {
+     "name": "Acht Seillängen Gipfelwand links der Rocamora-Tarditti",
+     "von_z": 3150,
+     "bis_z": 3405,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/samba.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/samba.html",
+    "https://publications.americanalpineclub.org/articles/13201212313",
+    "https://alpinist.com/?p=52342"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/samba.html",
+    "Samba do Leao Fitz Roy AAJ 2013 Luciano Fiorenza",
+    "Fitz Roy north face Samba do Leao 1300m 6b+ alpinist"
+   ],
+   "offen": "Fiorenza benannte die Linie nach seinen beiden brasilianischen Freunden und den Abschnitten als Löwenjagden (AAJ 2013). Teilhöhen aus den Seillängen gerechnet.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_EL_FLACO_CON_DOMINGO",
+   "name": "El Flaco con Domingo (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Crystal Davis-Robbins und Max Hasson (USA), Datum auf Pataclimb nicht genannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m plus 400 m (1650 m gesamt), 30 Grad, 6c (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schneeterrasse als Einstieg von El Flaco con Domingo und Últimos Días del Paraíso",
+     "lat": -49.264,
+     "lon": -73.047,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Filo Noroeste",
+     "lat": -49.26868,
+     "lon": -73.04467,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand rechts vom Tehuelche-Turm, quert Últimos Días del Paraíso",
+     "von_z": 2150,
+     "bis_z": 2250,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elflaco.html"
+    },
+    {
+     "name": "Gemeinsam mit der Tehuelche, rund 250 m bis zum Gran Hotel",
+     "von_z": 2250,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elflaco.html"
+    },
+    {
+     "name": "Zehn Seillängen über dem Gran Hotel bis zum Anschluss der Filo Noroeste",
+     "von_z": 2500,
+     "bis_z": 2950,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elflaco.html"
+    },
+    {
+     "name": "Filo Noroeste zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3405,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elflaco.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elflaco.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/elflaco.html",
+    "El Flaco con Domingo Fitz Roy Davis-Robbins Hasson",
+    "El Flaco con Domingo Fitz Roy north face route"
+   ],
+   "offen": "Jahr nicht belegt (Pataclimb nennt keins). Die Route kreuzt Últimos Días del Paraíso (2007) und wird von Persiguiendo el Avión (2013) benutzt, also jünger als 2007. Abstieg über die Tehuelche. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": null
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_PRETTY_BIRD",
+   "name": "Pretty Bird (Nordwand links der Supercanaleta)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Pete Fasoldt und Jonathan Schaffer (USA), Januar 2016 (Gipfel 20. Januar), zwei Biwaks im Gran Hotel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1000 m neu (1600 m gesamt), 7a+ A0 (Pataclimb, AAJ 2016)",
+   "grad_uiaa": "Fels 8 (7a+)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pretty Bird links der Supercanaleta",
+     "lat": -49.261,
+     "lon": -73.051,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit der Filo Noroeste",
+     "lat": -49.26898,
+     "lon": -73.04452,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechzehn Seillängen untere Nordwand bis zum Gran Hotel",
+     "von_z": 1800,
+     "bis_z": 2500,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/prettybird.html"
+    },
+    {
+     "name": "Offwidth-Riss, zwölf Seillängen, Schwierigkeit bis 7a+",
+     "von_z": 2500,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/prettybird.html"
+    },
+    {
+     "name": "Filo Noroeste bis zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3405,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/prettybird.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/prettybird.html",
+    "https://publications.americanalpineclub.org/articles/13201213832",
+    "https://alpinist.com/?p=50259"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/prettybird.html",
+    "Pretty Bird Fitz Roy north face Fasoldt Schaffer 2016",
+    "Pretty Bird Fitz Roy alpinist 2016 7a+ A0"
+   ],
+   "offen": "Fünfundzwanzig Seillängen sind neu. Abstieg im Abseilen über die Tehuelche, zweites Biwak im Gran Hotel. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_AFANASSIEFF_NORTHEAST_RIDGE",
+   "name": "Filo Noroeste (Afanassieff, Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Jean und Michel Afanassieff, Guy Abert und Jean Fabre (Frankreich), 27. Dezember 1979, 300 m Fixseile, Gipfel am vierten Tag",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1550 m, 30 Grad, 6a+ (Pataclimb)",
+   "grad_uiaa": "Fels 7 (6a+), Eis 55 Grad",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Filo Noroeste",
+     "lat": -49.26,
+     "lon": -73.052,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisgefüllter Riss der Filo Noroeste",
+     "lat": -49.26689,
+     "lon": -73.04556,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Schulter 350 m unter dem Gipfel",
+     "lat": -49.269,
+     "lon": -73.045,
+     "z": 3055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Hälfte des Nordwestgrats, sandige Platten",
+     "von_z": 1850,
+     "bis_z": 2650,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    },
+    {
+     "name": "Schlüsselstelle, eisgefüllter Riss rund 800 m über dem Einstieg",
+     "von_z": 2650,
+     "bis_z": 2750,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    },
+    {
+     "name": "Grat mit Türmen und Bändern bis unter die Schulter",
+     "von_z": 2750,
+     "bis_z": 3055,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    },
+    {
+     "name": "Gipfelgrat, Fels mit Schnee und Eis",
+     "von_z": 3055,
+     "bis_z": 3405,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html",
+    "https://alpinist.com/?p=50259"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html",
+    "Filo Noroeste Fitz Roy Afanassieff 1979 AAJ 1981",
+    "Afanassieff route Fitz Roy northwest ridge 6a+ 1550m"
+   ],
+   "offen": "In daten/routen.json steht der Name Afanassieff / Northeast Ridge, die Route ist der Nordwestgrat. Abstieg: 45 Abseilstellen, empfohlen ist die Überschreitung zur Francesa. Zustieg Paso Cuadrado, Glaciar Fitz Roy Norte. Solo-Begehung März 2019 (Reynolds). Teilhöhen aus der Länge von 1550 m geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_ULTIMOS_DIAS_DEL_PARAISO",
+   "name": "Últimos Días del Paraíso (Nordwand, Variante zur Filo Noroeste)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "erstbegeher": "Lacen und Jakofčič (Slowenien), 2007",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "750 m, 6c A2 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schneeterrasse als Einstieg von El Flaco con Domingo und Últimos Días del Paraíso",
+     "lat": -49.264,
+     "lon": -73.047,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffen mit der Filo Noroeste kurz unter dem Grat",
+     "lat": -49.26842,
+     "lon": -73.04481,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sieben Seillängen vom Einstieg auf der Schneeterrasse",
+     "von_z": 2150,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    },
+    {
+     "name": "Zehn Seillängen Platten bis kurz unter den Grat",
+     "von_z": 2450,
+     "bis_z": 2900,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    },
+    {
+     "name": "Filo Noroeste bis zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3405,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html#ultimos",
+    "Ultimos Dias del Paraiso Fitz Roy 2007 Lacen Jakofcic"
+   ],
+   "offen": "Seite nennt nur Länge 750 m, Grad 6c A2, Jahr 2007 und die Namen; Vornamen und der Verlauf der Seillängen sind nicht gelesen. Höhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_LE_CHERCHEUR_D_ABSOLU",
+   "name": "Le Chercheur d'Absolu (Pfeiler zwischen Filo Noroeste und Supercanaleta)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Clouet und Dumarest (Frankreich), Januar 2008",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 7a C2 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (7a)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Pfeilers zwischen Filo Noroeste und Supercanaleta",
+     "lat": -49.265,
+     "lon": -73.0505,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach links zur Filo Noroeste",
+     "lat": -49.26779,
+     "lon": -73.04511,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler, 400 m Fels",
+     "von_z": 2400,
+     "bis_z": 2800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    },
+    {
+     "name": "Filo Noroeste bis zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 3405,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french_nw.html#chercheur",
+    "Le Chercheur d Absolu Fitz Roy 2008 Clouet Dumarest"
+   ],
+   "offen": "Nach Pataclimb quert die Route nach 400 m links zur Filo Noroeste, Abstieg über die Supercanaleta. Höhen geschätzt. Vornamen und Seillängen nicht gelesen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_SUPERCANALETA",
+   "name": "Supercanaleta (Nordwestcouloir)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Carlos Comesaña und José Luis Fonrouge (Argentinien), 16. Januar 1965, drei Tage hin und zurück, 16 Haken",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1600 m, Couloir rund 1000 m mit 35 bis 60 Grad, Bloque Empotrado V 85 Grad, Gendarm 6a (Pataclimb)",
+   "grad_uiaa": "Fels 7 (6a), Eis 55 Grad",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Supercanaleta am Glaciar Fitz Roy Norte (Randkluft)",
+     "lat": -49.2605,
+     "lon": -73.05,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col del Bloque Empotrado",
+     "lat": -49.2672,
+     "lon": -73.044,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm mit zwei Seillängen",
+     "lat": -49.26942,
+     "lon": -73.04365,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang unter dem Gipfel (Nordwestseite)",
+     "lat": -49.2706,
+     "lon": -73.0438,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil des Couloirs, 35 bis 45 Grad Firn und Eis",
+     "von_z": 1650,
+     "bis_z": 2150,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Oberer Teil des Couloirs, bis 60 Grad",
+     "von_z": 2150,
+     "bis_z": 2650,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Bloque Empotrado, Klemmblock im Couloir",
+     "von_z": 2650,
+     "bis_z": 2700,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Querung 60 m nach rechts",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Grat mit Türmen bis zum Gendarm",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Gendarm, zwei Seillängen",
+     "von_z": 3000,
+     "bis_z": 3100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Querung auf der Südseite des letzten Turms",
+     "von_z": 3100,
+     "bis_z": 3250,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Gipfelhang, Eis und Firn, Steigeisen",
+     "von_z": 3250,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html",
+    "https://publications.americanalpineclub.org/articles/12196607500/FitzRoy-by-the-Supercouloir",
+    "https://publications.americanalpineclub.org/articles/12196545700"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html",
+    "Fitz Roy Supercanaleta 1965 Comesana Fonrouge AAJ",
+    "Abruf https://publications.americanalpineclub.org/articles/12196607500/FitzRoy-by-the-Supercouloir",
+    "Fitz Roy 1965 second ascent AAJ Fonrouge Comesana great couloir Bariloche 1962"
+   ],
+   "offen": "Versuche 1962 (Sifuentes, Weber; Botazzi, Weisskopft) und 1964 (Botazzi). Das kurze Abseilen hinter dem letzten Turm ist nicht als Abschnitt eingetragen (Höhe nicht genannt). Teilhöhen aus der Couloirlänge von 1000 m und den Seillängen gerechnet. Abstieg über die Francesa. Winterbegehung 1986, Alleingang Dean Potter 2002.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_NO_BRAIN_NO_PAIN",
+   "name": "No Brain No Pain (Variante der Supercanaleta)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "erstbegeher": "Inselvini und Lerjen (Italien, Schweiz), 2007",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 6b (Pataclimb)",
+   "grad_uiaa": "Fels 7 (6b)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg No Brain No Pain im oberen Couloir",
+     "lat": -49.268,
+     "lon": -73.0455,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang unter dem Gipfel (Nordwestseite)",
+     "lat": -49.2706,
+     "lon": -73.0438,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandstück rechts der Supercanaleta, 400 m",
+     "von_z": 2800,
+     "bis_z": 3250,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Gipfelhang, Eis und Firn, Steigeisen",
+     "von_z": 3250,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html#nobrain",
+    "No Brain No Pain Fitz Roy 2007 Inselvini Lerjen"
+   ],
+   "offen": "Nur Länge, Grad und Jahr sind aus Pataclimb notiert, die Namen der Erstbegeher ohne Vornamen. Verlauf und Höhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_ENSUENO",
+   "name": "Ensueño (Westsüdwestpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": "Girardi, Nadali und Sarchi (Italien), 22. bis 26. Januar 1995, untere 250 m mit Fixseilen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1300 m (1600 m mit Supercanaleta), 45 Grad, 6b+ (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6b+)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ensueño 70 m über dem Bergschrund der Supercanaleta",
+     "lat": -49.2612,
+     "lon": -73.0508,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak nach der 18. Seillänge",
+     "lat": -49.26577,
+     "lon": -73.04677,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang unter dem Gipfel (Nordwestseite)",
+     "lat": -49.2706,
+     "lon": -73.0438,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere 250 m, fixiert, Risse im Pfeiler",
+     "von_z": 1720,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/ensueno.html"
+    },
+    {
+     "name": "Riss zwischen dem Westsüdwest-Pfeiler und der Supercanaleta",
+     "von_z": 2000,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/ensueno.html"
+    },
+    {
+     "name": "Wandstufen mit Platten",
+     "von_z": 2500,
+     "bis_z": 3000,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/ensueno.html"
+    },
+    {
+     "name": "Letzte sieben Seillängen gemeinsam mit der Supercanaleta",
+     "von_z": 3000,
+     "bis_z": 3250,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/ensueno.html"
+    },
+    {
+     "name": "Gipfelhang, Eis und Firn, Steigeisen",
+     "von_z": 3250,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/ensueno.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/ensueno.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/ensueno.html",
+    "Ensueno Fitz Roy 1995 Girardi Nadali Sarchi AAJ 1996",
+    "Ensueño Fitz Roy west pillar Blagus Jakofcic Valic 2006"
+   ],
+   "offen": "Biwaks nach der 5. und 18. Seillänge. Alpinstil 2006 (Blagus, Jakofčič, Valič, zwei Tage). Abstieg über die Francesa. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_HISTORIA_SIN_FIN",
+   "name": "Historia sin Fin (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Jorge Ackermann, Aguiló und Luciano Fiorenza (Argentinien), Februar 2010",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "850 m neu (1600 m gesamt), 40 Grad, 40 Seillängen, 6b+ (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6b+)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Historia sin Fin rechts vom Bergschrund",
+     "lat": -49.2615,
+     "lon": -73.0515,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band",
+     "lat": -49.26236,
+     "lon": -73.04886,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang unter dem Gipfel (Nordwestseite)",
+     "lat": -49.2706,
+     "lon": -73.0438,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechs Seillängen bis zum großen Band",
+     "von_z": 1750,
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/historia.html"
+    },
+    {
+     "name": "Zehn Seillängen gemeinsam mit Ensueño",
+     "von_z": 1950,
+     "bis_z": 2450,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/historia.html"
+    },
+    {
+     "name": "Weiter bis zur Vereinigung mit No Brain No Pain, Tonta Suerte und Supercanaleta",
+     "von_z": 2450,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/historia.html"
+    },
+    {
+     "name": "Gemeinsam mit der Supercanaleta zum Gipfelhang",
+     "von_z": 3000,
+     "bis_z": 3250,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/historia.html"
+    },
+    {
+     "name": "Gipfelhang, Eis und Firn, Steigeisen",
+     "von_z": 3250,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/historia.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/historia.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/historia.html",
+    "Historia sin Fin Fitz Roy 2010 Ackermann Aguilo Fiorenza"
+   ],
+   "offen": "Achtzehn der 40 Seillängen sind neu. Abstieg über die Francesa. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_ESLOVACA",
+   "name": "Eslovaca (Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Gálfy, Orolín und Petrík (Tschechoslowakei, Slowakei), 15. Januar 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1300 m (1000 m neu), 6c (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c)",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand unter dem Glaciar",
+     "lat": -49.2715,
+     "lon": -73.05,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffen mit der Californiana vier Seillängen unter der Vereinigung mit der Supercanaleta",
+     "lat": -49.27198,
+     "lon": -73.04606,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin über drei Seillängen im unteren Drittel",
+     "von_z": 2100,
+     "bis_z": 2500,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+    },
+    {
+     "name": "Brüchiges Band über zwei Seillängen, danach Südwestwand",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+    },
+    {
+     "name": "Südwestwand, Risse und Platten",
+     "von_z": 2600,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+    },
+    {
+     "name": "Californiana bis zu den Gipfelhängen",
+     "von_z": 2850,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html",
+    "Eslovaca Fitz Roy 1983 Galfy Orolin Petrik AAJ 1984",
+    "Eslovaca Fitz Roy Garibotti Karo 1999 Torre glacier alpine"
+   ],
+   "offen": "Alpinstil 1999 (Garibotti, Karo) vom Torre-Gletscher aus, 2300 Höhenmeter. Frei 2004 (Bowers, Bransby, Tresch). Versuche 1977 Carrington, Rouse. Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_TONTA_SUERTE",
+   "name": "Tonta Suerte (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Nathan Martin und Tim O'Neill (USA), 2002, 57,5 Stunden Rundtour",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m neu (1400 m gesamt), 6c C1 (Pataclimb)",
+   "grad_uiaa": "Fels 8 (6c)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand unter dem Glaciar",
+     "lat": -49.2715,
+     "lon": -73.05,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diedro der Tonta Suerte",
+     "lat": -49.27147,
+     "lon": -73.04796,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang unter dem Gipfel (Nordwestseite)",
+     "lat": -49.2706,
+     "lon": -73.0438,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil gemeinsam mit der Eslovaca bis zum Diedro",
+     "von_z": 2100,
+     "bis_z": 2500,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html"
+    },
+    {
+     "name": "Diedros und Offwidth geradeaus zum Westgrat, 17 neue Seillängen",
+     "von_z": 2500,
+     "bis_z": 3000,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html"
+    },
+    {
+     "name": "Letzte sieben Seillängen auf der Supercanaleta",
+     "von_z": 3000,
+     "bis_z": 3250,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html"
+    },
+    {
+     "name": "Gipfelhang, Eis und Firn, Steigeisen",
+     "von_z": 3250,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html",
+    "Tonta Suerte Fitz Roy 2002 Martin O Neill",
+    "Fitz Roy west face attempt Josephson Tackle AAJ 1998 Synnott"
+   ],
+   "offen": "Abstieg über die Supercanaleta (Geschichte) oder die Francesa (heute). Teilhöhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_WEST_FACE_DIRECT",
+   "name": "West Face Direct (Westwand)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand unter dem Glaciar",
+     "lat": -49.2715,
+     "lon": -73.05,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westwand",
+     "lat": -49.27145,
+     "lon": -73.04668,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westwand",
+     "lat": -49.27142,
+     "lon": -73.04489,
+     "z": 3100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand, Verlauf nicht bekannt",
+     "von_z": 2100,
+     "bis_z": 3100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/slovak.html",
+    "Fitz Roy west face direct route name"
+   ],
+   "offen": "Nur der Name ist belegt. Kein Jahr, keine Erstbegeher und keine Linie gefunden. Wegpunkte und Abschnitt sind Platzhalter auf der Westwand und nicht belegt. Als Versuch geführt, weil nicht klar ist, ob die Linie je durchstiegen wurde.",
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_NORTHWEST_PILLAR_LEFT_OF_SUPERCANALETA",
+   "name": "Nordwestpfeiler links der Supercanaleta",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Supercanaleta am Glaciar Fitz Roy Norte (Randkluft)",
+     "lat": -49.2605,
+     "lon": -73.05,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Nordwestpfeilers",
+     "lat": -49.26422,
+     "lon": -73.04772,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwestwand",
+     "lat": -49.26826,
+     "lon": -73.04525,
+     "z": 2900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwestpfeiler, Verlauf nicht bekannt",
+     "von_z": 1650,
+     "bis_z": 2300,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    },
+    {
+     "name": "Obere Nordwestwand, Verlauf nicht bekannt",
+     "von_z": 2300,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/supercana.html",
+    "Fitz Roy northwest pillar left of Supercanaleta"
+   ],
+   "offen": "Nur der Name ist belegt. Welche der neueren Linien (etwa Pretty Bird, Persiguiendo el Avión) damit gemeint ist, ist nicht geklärt. Wegpunkte und Abschnitte sind Platzhalter und nicht belegt. Als Versuch geführt.",
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_WEST_FACE_ALPINE_STYLE_LINE_JOSEPHSON_TACKLE_PROJECT",
+   "name": "Westwand, Alpinstil-Linie (Projekt Josephson und Tackle)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Josephson und Tackle (nach Pataclimb, Tonta-Suerte-Seite; keine weiteren Angaben)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand unter dem Glaciar",
+     "lat": -49.2715,
+     "lon": -73.05,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westwand (Versuchslinie)",
+     "lat": -49.27145,
+     "lon": -73.04693,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt der Versuche",
+     "lat": -49.27143,
+     "lon": -73.04591,
+     "z": 2900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand, Linie der erfolglosen Versuche, Verlauf nicht bekannt",
+     "von_z": 2100,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html",
+    "https://publications.americanalpineclub.org/articles/12199828401"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tonta.html",
+    "Fitz Roy west face attempt Josephson Tackle AAJ 1998 Synnott",
+    "Fitz Roy west face alpine style Josephson Tackle project"
+   ],
+   "offen": "Nur der Name ist belegt. Nach der Tonta-Suerte-Seite und einem AAJ-Bericht von 1998 (Synnott) blieben Versuche an der Westwand erfolglos, mehr ist nicht notiert. Wegpunkte und Abschnitt sind Platzhalter, nicht belegt.",
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "ROUTE_FITZ_ROY_TEHUELCHE_NORTH_FACE_LINE",
+   "name": "Tehuelche, Linie der Nordwand",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tehuelche und Francesa Cara Norte am Glaciar Fitz Roy Norte",
+     "lat": -49.263,
+     "lon": -73.048,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand der Tehuelche-Linie",
+     "lat": -49.26838,
+     "lon": -73.04482,
+     "z": 2900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand, Verlauf nicht bekannt",
+     "von_z": 1900,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+    },
+    {
+     "name": "Obere Nordwand, Verlauf nicht bekannt",
+     "von_z": 2500,
+     "bis_z": 2900,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/tehuelche.html",
+    "Tehuelche north face line Fitz Roy"
+   ],
+   "offen": "Nur der Name ist belegt. Wahrscheinlich die Tehuelche selbst (ROUTE_FITZ_ROY_TEHUELCHE), das ist aber nicht belegt. Wegpunkte und Abschnitte sind Platzhalter. Als Versuch geführt.",
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_PERSIGUIENDO_EL_AVION",
+   "name": "Persiguiendo el Avión (Nordwestpfeiler bis zum Gipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Stéphanie Hanssens und Seán Villanueva (Belgien), März 2013, unter 48 Stunden, alles frei",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m neu (1800 m gesamt), 7b+ (Pataclimb, AAJ 2013)",
+   "grad_uiaa": "Fels 8 (7b+)",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Fuß des Nordwestpfeilers",
+     "lat": -49.2595,
+     "lon": -73.0525,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Hotel (Bandsystem in der Nordwand)",
+     "lat": -49.266,
+     "lon": -73.046,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss der Persiguiendo an die Filo Noroeste",
+     "lat": -49.26898,
+     "lon": -73.04452,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwestpfeiler vom Fuß bis zum Pfeilerende, rund 800 m",
+     "von_z": 1700,
+     "bis_z": 2400,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/belgian.html"
+    },
+    {
+     "name": "Links vom Pfeilerende zum Gran Hotel, Anschluss El Flaco con Domingo",
+     "von_z": 2400,
+     "bis_z": 2500,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/belgian.html"
+    },
+    {
+     "name": "Neues Gelände über dem Gran Hotel bis zur Filo Noroeste, rund 900 m neu",
+     "von_z": 2500,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/belgian.html"
+    },
+    {
+     "name": "Filo Noroeste bis zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3405,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/belgian.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/belgian.html",
+    "https://publications.americanalpineclub.org/articles/13201212312/Fitz-Roy-north-face-Persiguiendo-el-Avin",
+    "https://alpinist.com/?p=52342"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/belgian.html",
+    "Persiguiendo el Avion Fitz Roy Hanssens Villanueva 2013 AAJ",
+    "Chasing the plane Fitz Roy north face Villanueva 1800m 7b+"
+   ],
+   "offen": "Alle Seillängen onsight bis auf eine (Absenken zum Rotpunkt). Abstieg über die Casarotto. Teilhöhen aus den Längen gerechnet.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Californiana (Südwestpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Chouinard, Dorworth, Jones, Tejada-Flores, Tompkins (1968, Erstbegehung der Linie)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m Fels (650 m gesamt), 40 Grad, 6a+ (Pataclimb)",
+   "grad_uiaa": "VII (6a+), Eis 40 Grad",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit der Supercanaleta am Gendarmengrat",
+     "lat": -49.27292,
+     "lon": -73.0451,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südsüdwest-Pfeiler, zehn Seillängen Risse und Verschneidungen bis zur Vereinigung mit der Supercanaleta",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    },
+    {
+     "name": "Gendarmen im Grat, sechs Seillängen bis zu den Gipfelhängen",
+     "von_z": 3000,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    },
+    {
+     "name": "Gipfelhänge, Firn und Eis, Steigeisen und Eisgeräte",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+    "https://publications.americanalpineclub.org/articles/13201213974/Patagonia-Today"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+    "Fitz Roy easiest route Californiana Francesa standard descent",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213974/Patagonia-Today"
+   ],
+   "offen": "Die Californiana gilt als die gemäßigtere der Standardrouten am Fitz Roy (6a+, 40 Grad), ein gutes Team schafft sie in einem Tag ab La Brecha oder ab Paso Superior (Pataclimb); Colin Haley nennt sie in AAJ 2016 die moderatere Californiana. Die Francesa (A3 in der Erstbegehung, 55 Grad) wird heute vor allem als Abstieg benutzt. Genau dieselbe Linie und Abschnitte wie die Californiana.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_FITZ_ROY_CALIFORNIANA_FUN_HOG"
+  },
+  {
+   "id": "MM_NEU_FITZ_ROY_ABSTIEG",
+   "name": "Üblicher Abstieg: Abseilen über die Francesa und Brecha de los Italianos",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "Lionel Terray und Guido Magnone (Frankreich) 1952 beim ersten Aufstieg; seitdem Standardabstieg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Aufstiegslinie der Francesa, La Silla 300 m Eis (Pataclimb)",
+   "grad_uiaa": "Eis 55 Grad (Quergang zum Collado), Eiswand 75 Grad (La Silla)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Laguna de los Tres",
+     "lat": -49.2778,
+     "lon": -72.9895,
+     "z": 1160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso Superior (Hochlager im Schneekessel)",
+     "lat": -49.2745,
+     "lon": -73.029,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Brecha de los Italianos",
+     "lat": -49.2786,
+     "lon": -73.0505,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Silla (Kopf der Eisflanke)",
+     "lat": -49.2765,
+     "lon": -73.049,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de los Americanos (Sattel zwischen Fitz Roy und Aguja de la Silla)",
+     "lat": -49.2738,
+     "lon": -73.0462,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelhänge der Südseite (letzte 200 m, 45 Grad)",
+     "lat": -49.2722,
+     "lon": -73.0442,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fitz Roy",
+     "lat": -49.27139,
+     "lon": -73.04333,
+     "z": 3405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Blockwerk von der Laguna de los Tres zum Paso Superior",
+     "von_z": 1160,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Schnee und Gletscherreste vom Paso Superior zur Brecha de los Italianos",
+     "von_z": 2000,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    },
+    {
+     "name": "Abseilen über die 300 m hohe Eisflanke von La Silla zur Brecha",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+     "abseilen": true,
+     "hoehe_m": 300
+    },
+    {
+     "name": "Schneequerung von La Silla zum Collado de los Americanos, rund 55 Grad",
+     "von_z": 2600,
+     "bis_z": 2750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html"
+    },
+    {
+     "name": "Abseilen über die Francesa-Wand",
+     "von_z": 2750,
+     "bis_z": 3205,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+     "abseilen": true,
+     "hoehe_m": 455
+    },
+    {
+     "name": "Gipfelhänge hinunter, 45 Grad, Steigeisen",
+     "von_z": 3205,
+     "bis_z": 3405,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "https://publications.americanalpineclub.org/articles/13201213974/Patagonia-Today"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz.html",
+    "AAJ Chalten Massif summary 2013 Fitz Roy Samba do Leao Persiguiendo el Avion Real Kekec Un Mar de Suenos",
+    "AAJ Fitz Roy 2016 Asado Colorado Route Pretty Bird Sabovcik Smolen Barlerin Brett Lukens",
+    "Brecha de los Italianos Fitz Roy altitude col La Silla Paso Superior metres",
+    "Laguna de los Tres altitud metros Fitz Roy Campamento Poincenot altura",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/french.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/californian.html",
+    "Fitz Roy descent Francesa rappels Brecha de los Italianos Colin Haley solo Supercanaleta",
+    "Fitz Roy standard descent Francesa"
+   ],
+   "offen": "Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Zahl der Abseilstände ist nicht genannt, die Höhen der Abseilabschnitte (300 m und 455 m) sind aus den Wandhöhen der Quellen gerechnet. Bei Pataclimb heißt es, der Abstieg gehe über dieselbe Route wie der Aufstieg.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
