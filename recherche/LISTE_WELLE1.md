@@ -163,8 +163,8 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Liskamm (4532 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LISKAMM.json`
 - [x] Täschhorn (4491 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN.json`
 - [x] Dom (4546 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM.json`
-- [ ] Aiguille de la Tsa (3668 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_AIGUILLE_DE_LA_TSA.json`
-- [ ] Dent d'Hérens (4173 m), 6, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS.json`
+- [x] Aiguille de la Tsa (3668 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_AIGUILLE_DE_LA_TSA.json`
+- [x] Dent d'Hérens (4173 m), 6, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS.json`
 - [ ] La Ruinette (3875 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LA_RUINETTE.json`
 - [ ] Besso (3667 m), 5, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO.json`
 - [ ] Signalkuppe / Punta Gnifetti (4554 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_SIGNALKUPPE_PUNTA_GNIFETTI.json`

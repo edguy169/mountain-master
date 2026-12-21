@@ -1,0 +1,1015 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS",
+ "name": "Dent d'Hérens",
+ "hoehe": 4173,
+ "lat": 45.97006,
+ "lon": 7.60508,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "rotbrauner Gneis am Westgrat (Bergwelten)",
+   "fest": "fest",
+   "quelle": "https://www.bergwelten.com/t/b/44181"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dent d'Hérens",
+   "lat": 45.97006,
+   "lon": 7.60508,
+   "z": 4173,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Aosta",
+   "lat": 45.956,
+   "lon": 7.592,
+   "z": 2781,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+  },
+  {
+   "art": "huette",
+   "name": "Schönbielhütte",
+   "lat": 45.986,
+   "lon": 7.542,
+   "z": 2694,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_SCHONBIEL",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/911/archive"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4173 m Wikipedia, SAC 4174 m, zermatt.swiss 4171 m). Rifugio Aosta 2781 m (Wikipedia) und Schönbielhütte 2694 m (Lagerliste) haben keine gelesene Koordinate, ihre Lage ist geschätzt, ebenso alle Zwischenpunkte.",
+ "bemerkung_fehlend": "Fehlt: jede Angabe zu Petit Lumignon (2003), Ammazza Geko (2005) und Bon Noel (2014), Wandverlauf und Grad der Nordwand, Jahr und Begeher des ersten Westgrat-Aufstiegs, Koordinaten beider Hütten sowie die Südostwand-Route L'Esprit des Murailles (2025), die nicht in den IDs steht.",
+ "routen": [
+  {
+   "id": "ROUTE_DENT_D_HERENS_SOUTHWEST_FLANK_NORMAL_ROUTE",
+   "name": "Südwestflanke (früherer Normalweg) von der Cabane Aosta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1863,
+   "erstbegeher": "Florence Crauford Grove, William Edward Hall, Reginald Somerled Macdonald, Montagu Woodmass mit Melchior Anderegg, Jean-Pierre Cachat und Peter Perren, 12. August 1863",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+ (Wikipedia, mit Westgrat)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Aosta",
+     "lat": 45.956,
+     "lon": 7.592,
+     "z": 2781,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher des Grandes Murailles",
+     "lat": 45.95952,
+     "lon": 7.59527,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Südwestflanke",
+     "lat": 45.96373,
+     "lon": 7.59919,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwestflanke",
+     "lat": 45.96654,
+     "lon": 7.60181,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf die Moräne und den Gletscher der Grandes Murailles, steil, dann flacher, zerklüftet",
+     "von_z": 2781,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/normal-south-side/357205"
+    },
+    {
+     "name": "Gletscher zur Südwestflanke, Randkluft",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Südwestflanke aufwärts, bei Ausaperung Steinschlag und Spaltensturzgefahr",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Obere Südwestflanke bis 35 Grad, Eisenpfosten alle 20 m, dann der ausgesetzte Nordwestgrat zum Gipfel",
+     "von_z": 3700,
+     "bis_z": 4173,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.bergwelten.com/t/b/44181",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/YQY1aeoodGk4CDgZqGCmWg/dent-d-herens.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=150280",
+    "https://summitpost.org/normal-south-side/357205",
+    "https://zermatt.swiss/p/dent-dherens-01tVj000005Dpy1IAC"
+   ],
+   "offen": "Südwestflanke und obere Südwestflanke von der Cabane Aosta, ursprünglicher Normalweg. Erstbesteigung am 12. August 1863 durch Florence Crauford Grove, William Edward Hall, Reginald Somerled Macdonald, Montagu Woodmass mit Melchior Anderegg, Jean-Pierre Cachat und Peter Perren, nach Wikipedia über den Gletscher der Grandes Murailles und die Südwestflanke; Whymper hatte einige Tage zuvor den Westgrat wegen losen Gesteins aufgegeben. Wikipedia führt PD+ für Südwestflanke und Westgrat von der Aosta-Hütte (2781 m) als leichteste Route. Bergwelten: die Südwestflanke ist im Sommer wegen der Ausaperung selten in akzeptablem Zustand, erhebliche Steinschlag- und Spaltensturzgefahr. Grad und Zeit der Südwestflanke allein sind nicht gelesen. Die Höhen 3000 m (Gletscher), 3700 m (obere Südwestflanke) und 35 Grad stammen vom Aufstieg über den Westgrat bei Bergwelten, der Rest ist geschätzt. Die Lage der Hütte (2781 m) ist geschätzt, keine gelesene Quelle nennt Koordinaten. Gipfel 4173 m (Wikipedia), SAC 4174 m, zermatt.swiss 4171 m. Rang 4 und frei true sind eine Annahme für die Erstbesteigung mit Führern. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "Abruf https://www.bergwelten.com/t/b/44181"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENT_D_HERENS_WEST_RIDGE",
+   "name": "Westgrat (Tiefmattengrat) vom Rifugio Aosta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (Wikipedia), Kletterstellen bis II, ein Turm III+ (Bergwelten)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Aosta",
+     "lat": 45.956,
+     "lon": 7.592,
+     "z": 2781,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher",
+     "lat": 45.95952,
+     "lon": 7.59527,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Gendarm P. 3602",
+     "lat": 45.96233,
+     "lon": 7.59789,
+     "z": 3602,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm im Westgrat",
+     "lat": 45.96472,
+     "lon": 7.60011,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat vor dem Gipfel",
+     "lat": 45.96865,
+     "lon": 7.60377,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Aosta auf die Moräne, Gletscher steil dann flacher, zerklüftet, zum Tiefmattenjoch",
+     "von_z": 2781,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Tiefmattenjoch und Steilstufe, dann zum Roten Gendarmen, P. 3602, in der Schuttrinne rund 60 m mit Ketten, brüchig und sandig",
+     "von_z": 3000,
+     "bis_z": 3602,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Rotbrauner Gneisgrat, meist Gehgelände mit Kletterei bis II, ein Turm etwa zwei Drittel oben, 20 m bis III+, fest und absicherbar",
+     "von_z": 3602,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Obere Südwestflanke bis 35 Grad mit Eisenpfosten alle 20 m für Stände und Abseilen, dann der Nordwestgrat",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Ausgesetzter Nordwestgrat zum Gipfel",
+     "von_z": 4100,
+     "bis_z": 4173,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44181",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/YQY1aeoodGk4CDgZqGCmWg/dent-d-herens.pdf",
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.summitpost.org/view_object.php?object_id=150280"
+   ],
+   "offen": "Westgrat (Tiefmattengrat) vom Rifugio Aosta. Bergwelten: 16 km Gesamtstrecke, 2003 m Aufstieg, 12 Stunden insgesamt, Abstieg über die Aufstiegsroute (Abseilgerät eventuell nötig), Gletscher bei rund 3000 m, Roter Gendarm P. 3602 m, Eisenpfosten alle 20 m in der oberen Flanke ab etwa 3700 m, Gipfel 4174 m. Der Alpenverein-Artikel und Bergwelten führen den Westgrat als heutigen Standardweg, weil die Südwestflanke selten in Zustand ist; Wikipedia: PD+ (Südwestflanke und Westgrat). Whymper versuchte den Westgrat 1863 einige Tage vor der Erstbesteigung und kehrte wegen losen Gesteins um (Wikipedia); der erste gelungene Aufstieg über den Grat ist in keiner gelesenen Quelle genannt, deshalb Jahr und Begeher offen (die Platzhalterliste nennt keinen sicheren Wert). Die Zwischenhöhe 4100 m am Nordwestgrat und die Lage aller Punkte sind geschätzt, die Hütte (2781 m) hat keine gelesene Koordinate. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://www.bergwelten.com/t/b/44181",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_DENT_D_HERENS_NORTH_FACE",
+   "name": "Nordwand (Welzenbach-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "erstbegeher": "Willo Welzenbach und Eugen Allwein, 10. August 1925",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schönbielhütte",
+     "lat": 45.986,
+     "lon": 7.542,
+     "z": 2694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 45.985,
+     "lon": 7.585,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Nordwand",
+     "lat": 45.97753,
+     "lon": 7.59504,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Schönbielhütte zum Wandfuß am Zmuttgletscher",
+     "von_z": 2694,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150280"
+    },
+    {
+     "name": "Untere Nordwand, nur nach dem Namen skizziert",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    },
+    {
+     "name": "Obere Nordwand zum Gipfel, nur skizziert",
+     "von_z": 3600,
+     "bis_z": 4173,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.summitpost.org/view_object.php?object_id=150280"
+   ],
+   "offen": "Nur der Name ist belegt, ein Wandverlauf mit Höhen und Graden fehlt. Wikipedia: Nordwand-Diagonale (Finch-Route) am 2. August 1923 durch George Finch, T. G. B. Forster und Raymond Peto, eine Querung, die die Hauptschwierigkeiten umging; direkte Welzenbach-Route am 10. August 1925 durch Willo Welzenbach und Eugen Allwein, die die Seite als Erstbegehung der Wand wertet; erste britische Begehung 5. August 1959 (Noyce, Mortlock, Sadler); erste Winterbegehung 14. bis 17. März 1964, danach große Rettungsaktion. SummitPost: riesige Eiswand, von der Schönbielhütte gut zu sehen, von Welzenbach erstbegangen. Die Platzhalterliste nennt keine Jahreszahl, 1925 ist die Welzenbach-Route. Die Schönbielhütte (2694 m, Lagerliste) hat keine gelesene Koordinate, Wandfuß, Neigungen und Zwischenhöhen sind geschätzt, die Linie ist eine Skizze. Rang 4 und frei true sind eine Annahme für die Begehung ohne Führer. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150280"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DENT_D_HERENS_WEST_FACE_PETIT_LUMIGNON_2003",
+   "name": "Westwand, Petit Lumignon",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Wand Petit Lumignon",
+     "lat": 45.96022,
+     "lon": 7.59592,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Petit Lumignon",
+     "lat": 45.96514,
+     "lon": 7.6005,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nur nach dem Namen skizziert",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, nur skizziert",
+     "von_z": 3750,
+     "bis_z": 4173,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (fünf Suchen, Wikipedia, Bergwelten, SummitPost, planetmountain) steht diese Route mit Begehern, Grad oder Verlauf. Die ID nennt das Jahr 2003, das ist nicht bestätigt. Planetmountain meldet eine neuere Route „L'Esprit des Murailles“ (Cazzanelli und Vidoni, 1. Januar 2025) an der Südostwand, die nicht in den IDs steht. Die Linie unten ist nur eine Skizze, alle Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Dent d'Hérens west face \"Petit Lumignon\" \"Ammazza Geko\" northeast buttress \"Bon Noel\" new route first ascent",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_DENT_D_HERENS_WEST_FACE_AMMAZZA_GEKO_2005",
+   "name": "Westwand, Ammazza Geko",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Wand Ammazza Geko",
+     "lat": 45.96022,
+     "lon": 7.59592,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Ammazza Geko",
+     "lat": 45.96514,
+     "lon": 7.6005,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nur nach dem Namen skizziert",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, nur skizziert",
+     "von_z": 3750,
+     "bis_z": 4173,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (fünf Suchen, Wikipedia, Bergwelten, SummitPost, planetmountain) steht diese Route mit Begehern, Grad oder Verlauf. Die ID nennt das Jahr 2005, das ist nicht bestätigt. Planetmountain meldet eine neuere Route „L'Esprit des Murailles“ (Cazzanelli und Vidoni, 1. Januar 2025) an der Südostwand, die nicht in den IDs steht. Die Linie unten ist nur eine Skizze, alle Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Dent d'Hérens west face \"Petit Lumignon\" \"Ammazza Geko\" northeast buttress \"Bon Noel\" new route first ascent",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_DENT_D_HERENS_NORTHEAST_BUTTRESS_BON_NOEL_2014",
+   "name": "Nordostpfeiler, Bon Noel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Wand Bon Noel",
+     "lat": 45.96022,
+     "lon": 7.59592,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Bon Noel",
+     "lat": 45.96514,
+     "lon": 7.6005,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, nur nach dem Namen skizziert",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, nur skizziert",
+     "von_z": 3750,
+     "bis_z": 4173,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dent_d'Herens"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
+   ],
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle (fünf Suchen, Wikipedia, Bergwelten, SummitPost, planetmountain) steht diese Route mit Begehern, Grad oder Verlauf. Die ID nennt das Jahr 2014, das ist nicht bestätigt. Planetmountain meldet eine neuere Route „L'Esprit des Murailles“ (Cazzanelli und Vidoni, 1. Januar 2025) an der Südostwand, die nicht in den IDs steht. Die Linie unten ist nur eine Skizze, alle Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Dent d'Hérens west face \"Petit Lumignon\" \"Ammazza Geko\" northeast buttress \"Bon Noel\" new route first ascent",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_DENT_D_HERENS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestflanke und Westgrat von der Cabane Aosta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1863,
+   "erstbegeher": "Florence Crauford Grove, William Edward Hall, Reginald Somerled Macdonald, Montagu Woodmass mit Melchior Anderegg, Jean-Pierre Cachat und Peter Perren, 12. August 1863",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+ (Wikipedia, mit Westgrat)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Aosta",
+     "lat": 45.956,
+     "lon": 7.592,
+     "z": 2781,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher des Grandes Murailles",
+     "lat": 45.95952,
+     "lon": 7.59527,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Südwestflanke",
+     "lat": 45.96373,
+     "lon": 7.59919,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwestflanke",
+     "lat": 45.96654,
+     "lon": 7.60181,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf die Moräne und den Gletscher der Grandes Murailles, steil, dann flacher, zerklüftet",
+     "von_z": 2781,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/normal-south-side/357205"
+    },
+    {
+     "name": "Gletscher zur Südwestflanke, Randkluft",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Südwestflanke aufwärts, bei Ausaperung Steinschlag und Spaltensturzgefahr",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": true,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Obere Südwestflanke bis 35 Grad, Eisenpfosten alle 20 m, dann der ausgesetzte Nordwestgrat zum Gipfel",
+     "von_z": 3700,
+     "bis_z": 4173,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.bergwelten.com/t/b/44181",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/YQY1aeoodGk4CDgZqGCmWg/dent-d-herens.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=150280",
+    "https://summitpost.org/normal-south-side/357205",
+    "https://zermatt.swiss/p/dent-dherens-01tVj000005Dpy1IAC"
+   ],
+   "offen": "Wikipedia nennt die Südwestflanke und den Westgrat von der Aosta-Hütte (PD+) als leichteste Route. Heute ist der Westgrat die sicherere Variante, die Linie hier ist die Südwestflanke. Gleiche Linie wie ROUTE_DENT_D_HERENS_SOUTHWEST_FLANK_NORMAL_ROUTE.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "Abruf https://www.bergwelten.com/t/b/44181"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DENT_D_HERENS_SOUTHWEST_FLANK_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DENT_D_HERENS_ABSTIEG",
+   "name": "Üblicher Abstieg: Westgrat zum Rifugio Aosta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (Wikipedia), Kletterstellen bis II, ein Turm III+ (Bergwelten)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Aosta",
+     "lat": 45.956,
+     "lon": 7.592,
+     "z": 2781,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher",
+     "lat": 45.95952,
+     "lon": 7.59527,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Gendarm P. 3602",
+     "lat": 45.96233,
+     "lon": 7.59789,
+     "z": 3602,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm im Westgrat",
+     "lat": 45.96472,
+     "lon": 7.60011,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat vor dem Gipfel",
+     "lat": 45.96865,
+     "lon": 7.60377,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent d'Hérens",
+     "lat": 45.97006,
+     "lon": 7.60508,
+     "z": 4173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Aosta auf die Moräne, Gletscher steil dann flacher, zerklüftet, zum Tiefmattenjoch",
+     "von_z": 2781,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Tiefmattenjoch und Steilstufe, dann zum Roten Gendarmen, P. 3602, in der Schuttrinne rund 60 m mit Ketten, brüchig und sandig",
+     "von_z": 3000,
+     "bis_z": 3602,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Rotbrauner Gneisgrat, meist Gehgelände mit Kletterei bis II, ein Turm etwa zwei Drittel oben, 20 m bis III+, fest und absicherbar",
+     "von_z": 3602,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Obere Südwestflanke bis 35 Grad mit Eisenpfosten alle 20 m für Stände und Abseilen, dann der Nordwestgrat",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    },
+    {
+     "name": "Ausgesetzter Nordwestgrat zum Gipfel",
+     "von_z": 4100,
+     "bis_z": 4173,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44181"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44181",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/YQY1aeoodGk4CDgZqGCmWg/dent-d-herens.pdf",
+    "https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "https://www.summitpost.org/view_object.php?object_id=150280"
+   ],
+   "offen": "Abstieg über die Aufstiegsroute, Abstieg über die Aufstiegsroute, bei der Schuttrinne mit Ketten eventuell abseilen, runter. Gleiche Linie wie ROUTE_DENT_D_HERENS_WEST_RIDGE.",
+   "gesucht": [
+    "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
+    "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
+    "Abruf https://www.bergwelten.com/t/b/44181",
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_DENT_D_HERENS_WEST_RIDGE"
+  }
+ ]
+}
