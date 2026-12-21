@@ -148,7 +148,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Altels (3630 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALTELS.json`
 - [x] Rinderhorn (3449 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_RINDERHORN.json`
 - [x] Balmhorn (3697 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BALMHORN.json`
-- [ ] Wildhorn (3250 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDHORN.json`
+- [x] Wildhorn (3250 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDHORN.json`
 - [ ] Wildstrubel (3244 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDSTRUBEL.json`
 
 ## Stück 3.4 Walliser Alpen, Matterhorn (44 Ziele, 145 Einträge)

@@ -1,0 +1,857 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_WILDHORN",
+ "name": "Wildhorn",
+ "hoehe": 3250,
+ "lat": 46.35458,
+ "lon": 7.36086,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau und Südgrat, Rinne zum Südgrat",
+   "gestein": "Fels, Art nicht genannt, Felsbänder, Rinnen und Platten",
+   "fest": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Wildhorn",
+   "lat": 46.35458,
+   "lon": 7.36086,
+   "z": 3250,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Wildhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Wildhornhütte SAC",
+   "lat": 46.37917,
+   "lon": 7.38806,
+   "z": 2303,
+   "genau": "belegt",
+   "baujahr": 1878,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Wildhornh%C3%BCtte"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane des Audannes",
+   "lat": 46.3434,
+   "lon": 7.384,
+   "z": 2508,
+   "genau": "belegt",
+   "baujahr": 1993,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2324/refuge-garde/cabane-des-Audannes/"
+  },
+  {
+   "art": "huette",
+   "name": "Geltenhütte SAC",
+   "lat": 46.36957,
+   "lon": 7.3391,
+   "z": 2002,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/4312/refuge-garde/Geltenhtte/de/geo:46.36957,7.3391"
+  },
+  {
+   "art": "scharte",
+   "name": "Col des Eaux Froides",
+   "lat": 46.34806,
+   "lon": 7.37861,
+   "z": 2648,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Brochet (Gältelücke)",
+   "lat": 46.365,
+   "lon": 7.35472,
+   "z": 2757,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30"
+  }
+ ],
+ "bemerkung_orte": "Wildhornhütte 2303 m (SAC, Wikipedia), Baujahr widersprüchlich, Wikipedia nennt 1878 und 1929, Bergwelten nennt seit 1899 eine Hütte an dieser Stelle. Cabane des Audannes 2508 m (refuges.info, myswitzerland, Wikipedia 2505 m), 1993 gebaut (mountain-forecast), also nach 1963. Geltenhütte 2002 m (SAC, refuges.info), kein Baujahr gelesen. Die Koordinaten der beiden letzten Hütten stehen in der Adresse der refuges.info-Seite. Die Liste des Spiels hat für beide Gipfel nur die Wildstrubelhütte (CAMP_1C_WILDSTRUBEL, 2793 m) als gemeinsame Hütte, die in Wirklichkeit etwa 5 Stunden von der Wildhornhütte liegt (Bergwelten), für das Wildhorn wurde sie deshalb nicht als Ausgang angesetzt. Gipfel 3250 m nach der Massivliste, 3248 m nach Wikipedia, 3246 m Hauptgipfel nach SAC, die Koordinate nach Wikipedia.",
+ "bemerkung_fehlend": "Fehlt: Linie der Erstbesteigung 1843 und Jahr und Erstbegeher der beiden anderen Routen, Neigungen, Höhe der Scharte zwischen den Gipfeln und des Südgrat-Steinmanns, der Nordwestgrat (Wildgrat, Überschreitung, nur im Suchtext eines Berichts gesehen und nicht gelesen), das SAC-Routenarchiv gab nur die Hüttenangabe her.",
+ "routen": [
+  {
+   "id": "ROUTE_WILDHORN_NORMAL_ROUTE_FROM_WILDHORNH_TTE",
+   "name": "Normalweg von Nordosten ab Wildhornhütte (Chilchligletscher und Glacier de Téné)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1843,
+   "erstbegeher": "Gottlieb Samuel Studer mit M. Schäppi und dem Senn von Iffigen, 10. September 1843",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (SAC), 3 bis 3,5 Stunden, 950 m Aufstieg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Wildhornhütte SAC",
+     "lat": 46.37917,
+     "lon": 7.38806,
+     "z": 2303,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punkt 2676 am Weg zum Schnidejoch",
+     "lat": 46.37167,
+     "lon": 7.38083,
+     "z": 2676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Pass Punkt 2914",
+     "lat": 46.36361,
+     "lon": 7.37722,
+     "z": 2914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Téné, mittlere Höhe",
+     "lat": 46.35778,
+     "lon": 7.36833,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wildhorn (Hauptgipfel mit Kreuz)",
+     "lat": 46.35458,
+     "lon": 7.36086,
+     "z": 3246,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Bergweg Richtung Schnidejoch über die Moräne, unterhalb des felsigen Chilchli (2785 m) vorbei",
+     "von_z": 2303,
+     "bis_z": 2676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Chilchligletscher vom tiefsten Punkt aus nach Südwesten, auf der linken Seite, ein bis zwei Spalten",
+     "von_z": 2676,
+     "bis_z": 2850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Steiler Felshang zum kleinen Pass Punkt 2914",
+     "von_z": 2850,
+     "bis_z": 2914,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Glacier de Téné nach Süden durch felsiges Gelände, dem natürlichen Anstieg folgen, markanten Felssporn im weiten Bogen umgehen, flach und unkompliziert",
+     "von_z": 2914,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Letzte Steilstufe zum Vorgipfel (3248 m), dann einfacher Verbindungsgrat zum Hauptgipfel mit Kreuz (3246 m)",
+     "von_z": 3150,
+     "bis_z": 3246,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32",
+    "https://en.wikipedia.org/wiki/Wildhorn",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2215/archive",
+    "https://en.wikipedia.org/wiki/Wildhornh%C3%BCtte"
+   ],
+   "offen": "Die Erstbesteigung am 10. September 1843 (SAC) nennt die Seite des SAC unter dem Normalweg, welche Linie sie ging, nennt keine Quelle. Dass es der Normalweg war, ist eine Annahme, ebenso Rang 4 und frei true für eine klassische Gletscherroute mit Einheimischen. Wikipedia nennt nur Studer und September 1843. Der SAC beschreibt den Weg als beliebtesten Anstieg im Sommer und im Winter. Die Höhen von Chilchli (2785 m), Punkt 2676, Pass 2914, Vorgipfel 3248 m und Hauptgipfel 3246 m stehen im SAC-Text. Die Lagen der Punkte und die Höhe 3100 m im Glacier de Téné sind aus dem Höhengitter angepasst und geschätzt, die Neigungen nennt keine Quelle (SAC nennt die Gletscher flach und unkompliziert, daher 20 Grad) und der Gipfelhang ist geschätzt. Quellen widersprechen sich, welcher der beiden Gipfel das Kreuz trägt (SAC: Hauptgipfel mit Kreuz, ein Tourenbericht auf altituderando nennt das Kreuz am Vorgipfel). Der Hüttenweg ist hier mitgezählt, weil die Wildhornhütte der übliche Ausgang ist.",
+   "gesucht": [
+    "Wildhorn Normalroute Wildhornhütte Gletscher Erstbesteigung 1843 SAC Routenportal",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32",
+    "Abruf https://en.wikipedia.org/wiki/Wildhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WILDHORN_NORMAL_ROUTE_FROM_CABANE_DES_AUDANNES",
+   "name": "Normalweg von Süden ab Cabane des Audannes (Col des Eaux Froides und Glacier de Téné)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, als einfach beschrieben (peakery: facile), etwa 4 Stunden bis zum Gipfel",
+   "grad_uiaa": "I (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Cabane des Audannes",
+     "lat": 46.3434,
+     "lon": 7.384,
+     "z": 2508,
+     "genau": "belegt"
+    },
+    {
+     "name": "Col des Eaux Froides",
+     "lat": 46.34806,
+     "lon": 7.37861,
+     "z": 2648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Glacier de Téné (um 2900 m)",
+     "lat": 46.35028,
+     "lon": 7.37194,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen den beiden Gipfeln",
+     "lat": 46.35444,
+     "lon": 7.36194,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wildhorn (Hauptgipfel mit Kreuz)",
+     "lat": 46.35458,
+     "lon": 7.36086,
+     "z": 3246,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzer, steiler Anstieg von der Hütte zum Col des Eaux Froides",
+     "von_z": 2508,
+     "bis_z": 2648,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019"
+    },
+    {
+     "name": "Vom Pass links über Felsen und Schutt zum Fuß des Glacier de Téné",
+     "von_z": 2648,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019"
+    },
+    {
+     "name": "Glacier de Téné schräg aufwärts zur Scharte zwischen den beiden Gipfeln, kaum Spalten (Schnee weich, 2012 keine gesehen, 2011 trocken und Spalten umgangen)",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019"
+    },
+    {
+     "name": "Von der Scharte zum Hauptgipfel",
+     "von_z": 3200,
+     "bis_z": 3246,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019",
+    "https://peakery.com/wildhorn-switzerland-3248m/",
+    "https://www.refuges.info/point/2324/refuge-garde/cabane-des-Audannes/",
+    "https://www.myswitzerland.com/en/accommodations/cabane-des-audannes/",
+    "https://en.wikipedia.org/wiki/Wildhorn"
+   ],
+   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Hütte wurde erst 1993 gebaut (mountain-forecast), die Angabe der alten Liste (1930) war gewürfelt und wird nicht übernommen. Beschreibung und Höhen (Hütte 2508 m, Col des Eaux Froides 2648 m, Gletschereinstieg bei etwa 2900 m) stammen aus einem Tourenbericht von 2012 (walkhighlands), die Dauer von etwa 4 Stunden aus einem Bericht von 2011 (peakery). Ein Grad ist nirgends genannt, I ist aus dem Wort einfach und der Beschreibung geschätzt. Die Scharte zwischen den Gipfeln hat keine Höhenangabe, 3200 m und die Lage sind aus dem Höhengitter geschätzt, ebenso die Neigungen. Die Lage der Hütte stammt aus der Adresse von refuges.info und passt zur Höhe. Abstieg wie beim Normalweg (Tungelgletscher zur Wildhornhütte, walkhighlands) oder zurück. vor_1963 ist offen.",
+   "gesucht": [
+    "Wildhorn Cabane des Audannes Route Wildhorn Glacier de Wildhorn Col des Audannes SAC Routenportal",
+    "Wildhorn depuis la cabane des Audannes ascension itinéraire Wildhorn glacier du Wildhorn arête sud",
+    "Cabane des Audannes refuges.info coordonnées 2508 m Lac des Audannes",
+    "Abruf https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019",
+    "Abruf https://peakery.com/wildhorn-switzerland-3248m/",
+    "Abruf https://www.refuges.info/point/2324/refuge-garde/cabane-des-Audannes/"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_WILDHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg von Nordosten ab Wildhornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1843,
+   "erstbegeher": "wie die Erstbesteigung 1843",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (SAC), 3 bis 3,5 Stunden, 950 m Aufstieg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Wildhornhütte SAC",
+     "lat": 46.37917,
+     "lon": 7.38806,
+     "z": 2303,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punkt 2676 am Weg zum Schnidejoch",
+     "lat": 46.37167,
+     "lon": 7.38083,
+     "z": 2676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Pass Punkt 2914",
+     "lat": 46.36361,
+     "lon": 7.37722,
+     "z": 2914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Téné, mittlere Höhe",
+     "lat": 46.35778,
+     "lon": 7.36833,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wildhorn (Hauptgipfel mit Kreuz)",
+     "lat": 46.35458,
+     "lon": 7.36086,
+     "z": 3246,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Bergweg Richtung Schnidejoch über die Moräne, unterhalb des felsigen Chilchli (2785 m) vorbei",
+     "von_z": 2303,
+     "bis_z": 2676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Chilchligletscher vom tiefsten Punkt aus nach Südwesten, auf der linken Seite, ein bis zwei Spalten",
+     "von_z": 2676,
+     "bis_z": 2850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Steiler Felshang zum kleinen Pass Punkt 2914",
+     "von_z": 2850,
+     "bis_z": 2914,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Glacier de Téné nach Süden durch felsiges Gelände, dem natürlichen Anstieg folgen, markanten Felssporn im weiten Bogen umgehen, flach und unkompliziert",
+     "von_z": 2914,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Letzte Steilstufe zum Vorgipfel (3248 m), dann einfacher Verbindungsgrat zum Hauptgipfel mit Kreuz (3246 m)",
+     "von_z": 3150,
+     "bis_z": 3246,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32",
+    "https://en.wikipedia.org/wiki/Wildhorn",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2215/archive",
+    "https://en.wikipedia.org/wiki/Wildhornh%C3%BCtte"
+   ],
+   "offen": "Der Weg von der Wildhornhütte ist der Normalweg (SAC, Wildhorn Normalroute, am meisten begangen). Gleiche Linie wie ROUTE_WILDHORN_NORMAL_ROUTE_FROM_WILDHORNH_TTE.",
+   "gesucht": [
+    "Wildhorn Normalroute Wildhornhütte Gletscher Erstbesteigung 1843 SAC Routenportal",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32",
+    "Abruf https://en.wikipedia.org/wiki/Wildhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_WILDHORN_NORMAL_ROUTE_FROM_WILDHORNH_TTE"
+  },
+  {
+   "id": "MM_NEU_WILDHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: Normalweg zur Wildhornhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (SAC), 3 bis 3,5 Stunden, 950 m Aufstieg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Wildhornhütte SAC",
+     "lat": 46.37917,
+     "lon": 7.38806,
+     "z": 2303,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punkt 2676 am Weg zum Schnidejoch",
+     "lat": 46.37167,
+     "lon": 7.38083,
+     "z": 2676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Pass Punkt 2914",
+     "lat": 46.36361,
+     "lon": 7.37722,
+     "z": 2914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Téné, mittlere Höhe",
+     "lat": 46.35778,
+     "lon": 7.36833,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wildhorn (Hauptgipfel mit Kreuz)",
+     "lat": 46.35458,
+     "lon": 7.36086,
+     "z": 3246,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Bergweg Richtung Schnidejoch über die Moräne, unterhalb des felsigen Chilchli (2785 m) vorbei",
+     "von_z": 2303,
+     "bis_z": 2676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Chilchligletscher vom tiefsten Punkt aus nach Südwesten, auf der linken Seite, ein bis zwei Spalten",
+     "von_z": 2676,
+     "bis_z": 2850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Steiler Felshang zum kleinen Pass Punkt 2914",
+     "von_z": 2850,
+     "bis_z": 2914,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Glacier de Téné nach Süden durch felsiges Gelände, dem natürlichen Anstieg folgen, markanten Felssporn im weiten Bogen umgehen, flach und unkompliziert",
+     "von_z": 2914,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    },
+    {
+     "name": "Letzte Steilstufe zum Vorgipfel (3248 m), dann einfacher Verbindungsgrat zum Hauptgipfel mit Kreuz (3246 m)",
+     "von_z": 3150,
+     "bis_z": 3246,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32",
+    "https://en.wikipedia.org/wiki/Wildhorn",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2215/archive",
+    "https://en.wikipedia.org/wiki/Wildhornh%C3%BCtte",
+    "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019"
+   ],
+   "offen": "Der SAC empfiehlt, auch nach dem Aufstieg von der Geltenhütte über den Normalweg zur Wildhornhütte abzusteigen. Ein Tourenbericht (walkhighlands) quert im Abstieg am Ende den Tungelgletscher mit breiter Spur und geht über einen Schuttpfad zur Hütte, das ist eine Abweichung im unteren Teil und hier nicht gesondert aufgenommen. Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Wildhorn Normalroute Wildhornhütte Gletscher Erstbesteigung 1843 SAC Routenportal",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-north-east-wildhornhuette-sac-32",
+    "Abruf https://en.wikipedia.org/wiki/Wildhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_WILDHORN_NORMAL_ROUTE_FROM_WILDHORNH_TTE"
+  },
+  {
+   "id": "MM_NEU_WILDHORN_GELTENHUETTE_COL_DU_BROCHET",
+   "name": "Von der Geltenhütte über den Col du Brochet und den Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC), 4,5 Stunden, 1270 m Aufstieg",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Geltenhütte SAC",
+     "lat": 46.36957,
+     "lon": 7.3391,
+     "z": 2002,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punkt 2425 im Rottal",
+     "lat": 46.36833,
+     "lon": 7.34917,
+     "z": 2425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 2579 über dem Gältegletscher",
+     "lat": 46.36472,
+     "lon": 7.3525,
+     "z": 2579,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Brochet (Gältelücke)",
+     "lat": 46.365,
+     "lon": 7.35472,
+     "z": 2757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband bei 3080 m",
+     "lat": 46.35556,
+     "lon": 7.35833,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat mit großem Steinmann",
+     "lat": 46.35472,
+     "lon": 7.36,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wildhorn (Hauptgipfel mit Kreuz)",
+     "lat": 46.35458,
+     "lon": 7.36086,
+     "z": 3246,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rottal, Weg über die Moräne auf eine größere, flachere Fläche, dann Anstieg bis Punkt 2425",
+     "von_z": 2004,
+     "bis_z": 2425,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30"
+    },
+    {
+     "name": "Querung ostwärts durch Plattenfelder zum Gältegletscher oberhalb Punkt 2579",
+     "von_z": 2425,
+     "bis_z": 2579,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30"
+    },
+    {
+     "name": "Kurze Gletscherquerung unterhalb des Col du Brochet, in einigen Jahren womöglich verschwunden",
+     "von_z": 2579,
+     "bis_z": 2650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30"
+    },
+    {
+     "name": "Spuren zum Col du Brochet (Gältelücke, 2757 m) und mit Steinmännern weiter bis zu den Felsbändern bei etwa 3080 m",
+     "von_z": 2650,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Wildhorn-3248m-%E2%80%92-3246m-par-le"
+    },
+    {
+     "name": "Querung nach rechts, gelbe Felsnadel, breite Rinne links, Felsabsätze mit 2 m Stufe (Fixseil), Rinne zum Südgrat, bei Schnee und Vereisung heikel",
+     "von_z": 3080,
+     "bis_z": 3200,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30"
+    },
+    {
+     "name": "Südgrat vom großen Steinmann über leichteres Gelände zum Vorgipfel und Hauptgipfel",
+     "von_z": 3200,
+     "bis_z": 3246,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30",
+    "https://www.altituderando.com/Wildhorn-3248m-%E2%80%92-3246m-par-le",
+    "https://www.refuges.info/point/4312/refuge-garde/Geltenhtte/de/geo:46.36957,7.3391",
+    "https://en.wikipedia.org/wiki/Wildhorn"
+   ],
+   "offen": "Jahr und Erstbegeher nennt die SAC-Seite nicht, mehrere Suchen fanden sie nicht. Der SAC nennt die Route anspruchsvoller als den Normalweg und weit weniger begangen und empfiehlt den Abstieg über den Normalweg zur Wildhornhütte. Wegpunkte mit Höhe stehen im SAC-Text (Geltenhütte 2004 m im Text und 2002 m am Start, Punkt 2425, Punkt 2579, Col du Brochet 2757,4 m, Felsband bei etwa 3080 m). Die Spuren zwischen Col und Felsband (Höhe 3100 m, Steinmänner) sind einem Bericht auf altituderando entnommen. Die Höhe des großen Steinmanns am Südgrat (3200 m), die Lagen und die Neigungen sind geschätzt, der UIAA-Wert III ist aus PD+, der 2 m hohen Stufe und der Rinne geschätzt. Die Lage der Geltenhütte stammt aus der Adresse von refuges.info. vor_1963 ist offen.",
+   "gesucht": [
+    "Wildhorn Normalroute Wildhornhütte Gletscher Erstbesteigung 1843 SAC Routenportal",
+    "Geltenhütte SAC Koordinaten 2002 m Gelten Lauenen Wikipedia Hütte",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30",
+    "Abruf https://www.altituderando.com/Wildhorn-3248m-%E2%80%92-3246m-par-le"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
