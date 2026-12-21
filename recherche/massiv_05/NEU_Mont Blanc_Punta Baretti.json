@@ -1,0 +1,795 @@
+{
+ "ziel": "NEU|Mont Blanc|Punta Baretti",
+ "name": "Punta Baretti",
+ "hoehe": 4013,
+ "lat": 45.81444,
+ "lon": 6.86361,
+ "gestein": [
+  {
+   "was": "Südwestsporn der Punta Baretti, unterer Teil",
+   "gestein": "Schiefer, in den Quellen als sehr schlecht beschrieben",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+  },
+  {
+   "was": "Südwestsporn der Punta Baretti, ab der 24. Seillänge",
+   "gestein": "Granit",
+   "fest": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Punta Baretti",
+   "lat": 45.81444,
+   "lon": 6.86361,
+   "z": 4013,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Punta_Baretti"
+  },
+  {
+   "art": "markant",
+   "name": "Mont Brouillard",
+   "lat": 45.8175,
+   "lon": 6.865,
+   "z": 4069,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mont_Brouillard"
+  }
+ ],
+ "bemerkung_orte": "Quintino-Sella-Hütte (3396 m nach BMC) liegt am oberen Mont-Blanc-Gletscher, die Gonella-Hütte im Südwesten (2009 im Umbau) und die Eccles-Biwakhütten im Osten, ihre Lage ist nicht gelesen und nicht eingetragen. Der Col Emile Rey liegt nördlich des Mont Brouillard und hat nach BMC 4030 m, nach Finch (AJ 1921) 4007 m, seine Lage ist nicht gelesen.",
+ "bemerkung_fehlend": "Nicht eingetragen sind die Normalroute (vom Col Emile Rey, erreicht von den Eccles-Biwakhütten, Brouillard-Grat), die Erstbesteigung von 1880 über die Südwestflanke und die Skiabfahrt von Vivian Bruchez vom April 2022. Der Erstbesteiger ist bei Wikipedia (Punta Baretti) Martino Baretti mit Jean-Joseph Maquignaz am 20. Juli 1880, bei Wikipedia (Mont Brouillard) am 28. Juli 1880, bei BMC mit dem Führer Jean-Joseph Martinez, das Datum und der Name sind also nicht einheitlich. Die Länge der Südwestcouloirroute ist bei BMC 1100 m, im AJ 1200 m.",
+ "routen": [
+  {
+   "id": "MM_NEU_PUNTA_BARETTI_SUEDWESTSPORN",
+   "name": "Südwestsporn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Simon Richardson und Duncan Tunstall am 7. bis 9. September 2009 (AJ 2012, ukclimbing, BMC)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1, 1200 m, 42 Felsseillängen und 13 Eisseillängen, V und V+ mit einigen VI, 3 Tage (ukclimbing, AJ 2012)",
+   "grad_uiaa": "Fels VI, Eis 45 Grad",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Mont-Blanc-Gletschers, Fuß der Route",
+     "lat": 45.8036,
+     "lon": 6.8481,
+     "z": 2413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestsporns",
+     "lat": 45.8065,
+     "lon": 6.8522,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm, Westwand",
+     "lat": 45.8084,
+     "lon": 6.855,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter und dritter Turm",
+     "lat": 45.8093,
+     "lon": 6.8563,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grauer Turm, Ausstieg",
+     "lat": 45.8111,
+     "lon": 6.8589,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prominenter Einschnitt",
+     "lat": 45.812,
+     "lon": 6.8601,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Turm, obere Rillen",
+     "lat": 45.8128,
+     "lon": 6.8613,
+     "z": 3813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Baretti",
+     "lat": 45.81444,
+     "lon": 6.86361,
+     "z": 4013,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge des Mont-Blanc-Gletschers, Eis bis 45 Grad, rund 13 Seillängen, brüchiges Eis, Höhen geschätzt",
+     "von_z": 2413,
+     "bis_z": 2813,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Rinne links vom Couloir au Bout de la Monde, IV, Schiefer, Fels sehr schlecht, Höhen geschätzt",
+     "von_z": 2813,
+     "bis_z": 2960,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Kamin in der Rinne, VI",
+     "von_z": 2960,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Westwand des ersten Turms, 4 Seillängen V+, erster Biwakplatz, Höhen geschätzt",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Zweiter Turm, die Schneide wird mit zwei diagonalen Abseilstellen nach Osten umgangen, dann Störungslinie V+, Höhen geschätzt",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Dritter Turm rechts umgangen, Walfischrücken, Grauer Turm mit eingeklemmtem Block, Ausstieg über gerillte Kante VI, Höhen geschätzt",
+     "von_z": 3300,
+     "bis_z": 3580,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Steile Kopfwand und prominenter Einschnitt IV, zweiter Biwakplatz nach der 29. Seillänge, Grad der Kopfwand nicht gelesen, Höhen geschätzt",
+     "von_z": 3580,
+     "bis_z": 3700,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Roter Turm, zerrissener Turm, heikler Quergang und bodenloser Kamin V+, danach vereiste Rillen zum Grat, Höhen geschätzt",
+     "von_z": 3700,
+     "bis_z": 3813,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Letzte 200 Höhenmeter Geröll und Schnee zum Gipfel, Neigung geschätzt",
+     "von_z": 3813,
+     "bis_z": 4013,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "https://www.ukclimbing.com/news/2009/09/major_new_route_on_punta_baretti_mont_blanc-49392",
+    "https://www.ukclimbing.com/news/item.php?id=49392",
+    "https://www.thebmc.co.uk/major-new-route-in-mont-blanc-range",
+    "https://services.thebmc.co.uk/major-new-route-in-mont-blanc-range",
+    "https://en.wikipedia.org/wiki/Punta_Baretti"
+   ],
+   "gesucht": [
+    "Punta Baretti 4013 Brouillard first ascent route Mont Blanc",
+    "Punta Baretti normal route Col Emile Rey Eccles bivouac Brouillard ridge traverse PD",
+    "Punta Baretti couloir sud-ouest Tardivel 2006 \"Au Bout du Monde\" glacier du Mont Blanc Miage"
+   ],
+   "offen": "Eine Höhenangabe für einen Punkt der Route steht nur bei der Gipfelhöhe 4013 m, der Mont Brouillard hat 4069 m. Die Höhen der Zwischenpunkte sind geschätzt: der Fuß des Sporns aus 1200 m Sporn, die Gletscherzunge aus den 400 m Zustieg am unteren Gletscher (ukclimbing), die Türme und Biwakplätze aus den Seillängenzahlen (Biwak 1 am ersten Turm, Biwak 2 nach der 29. Seillänge, Granit ab der 24. Seillänge, darunter Schiefer, nach dem AJ-Bericht), die Zwischenhöhen sind also nur Aufteilungen. Das Datum ist im AJ der 7. bis 9. September, ukclimbing nennt den 7. September als den Tag am Fuß. Der Aufstieg zur Quintino-Sella-Hütte am ersten Tag (Ausrüstung versteckt) gehört nicht zur Route. Der Zustieg ab Gonella-Hütte und dem Y-Couloir ist nicht eingetragen. Das Höhengitter liest am Gipfel rund 70 m zu tief. Der Abstieg ging über den Mont Brouillard zum Col Emile Rey und mit neun Abseilstellen über den Osthang zu den Eccles-Biwakhütten, dort ist die Höhe im Text nicht genannt."
+  },
+  {
+   "id": "MM_NEU_PUNTA_BARETTI_COULOIR_AU_BOUT_DE_LA_MONDE",
+   "name": "Südwestcouloir (Couloir au Bout de la Monde)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Pierre Tardivel mit Jeremy Janody und Sébastien de Sainte Marie am 1. Mai 2006 (BMC), danach mit Ski abgefahren",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ (BMC), 1100 m (BMC) oder 1200 m (AJ 2012), mäßig schwierig im Couloir",
+   "grad_uiaa": "Fels III, Eis 45 Grad, geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Mont-Blanc-Gletschers, Fuß der Route",
+     "lat": 45.8036,
+     "lon": 6.8481,
+     "z": 2413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch, oberes Ende",
+     "lat": 45.8068,
+     "lon": 6.8528,
+     "z": 2913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir, untere Hälfte",
+     "lat": 45.8095,
+     "lon": 6.8575,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir, oberes Ende",
+     "lat": 45.8115,
+     "lon": 6.86,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Baretti",
+     "lat": 45.81444,
+     "lon": 6.86361,
+     "z": 4013,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gerade durch die glatte Mitte des Gletscherbruchs des unteren Mont-Blanc-Gletschers, Neigung und Höhen geschätzt",
+     "von_z": 2413,
+     "bis_z": 2913,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    },
+    {
+     "name": "Couloir au Bout de la Monde, eines der längsten Couloirs des Massivs, mäßig schwierig, Höhen geschätzt",
+     "von_z": 2913,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    },
+    {
+     "name": "Oberes Couloir, drei bis vier Meter breit, rund 45 Grad",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    },
+    {
+     "name": "Schneehänge unter dem felsigen Gipfel und Fels zum Gipfel, Neigung geschätzt, der Fels ist nicht beschrieben",
+     "von_z": 3800,
+     "bis_z": 4013,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers",
+    "https://services.thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers",
+    "https://services.thebmc.co.uk/major-new-route-in-mont-blanc-range",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "https://en.wikipedia.org/wiki/Punta_Baretti"
+   ],
+   "gesucht": [
+    "Punta Baretti 4013 Brouillard first ascent route Mont Blanc",
+    "Punta Baretti normal route Col Emile Rey Eccles bivouac Brouillard ridge traverse PD",
+    "Punta Baretti couloir sud-ouest Tardivel 2006 \"Au Bout du Monde\" glacier du Mont Blanc Miage"
+   ],
+   "offen": "Die Quellen nennen nur, dass die Route durch die glatte Mitte des Eisbruchs, dann durch das unten breite, oben 3 bis 4 m breite Couloir von rund 45 Grad und über Schneehänge unter dem felsigen Gipfel führt. Höhen von Zwischenpunkten und die Abschnittsgrenzen sind geschätzt (nur die Länge 1100 oder 1200 m und die Gipfelhöhe sind belegt), die Länge ist 1100 m bei BMC und 1200 m im AJ, der Fels im oberen Teil ist nicht beschrieben, das Gelände unter dem Gipfel mit Fels III ist geschätzt. Die zweite Begehung war im Juni 2009 durch Mara Babolin, Francesco Rota Nodari und Roberto Rovelli, sie stiegen weiter zum Col Emile Rey (4030 m nach BMC), seilten über das Westcouloir ab, querten den oberen Mont-Blanc-Gletscher zur Quintino-Sella-Hütte (3396 m) und blieben dort über Nacht. Das Höhengitter liest am Gipfel rund 70 m zu tief."
+  },
+  {
+   "id": "MM_NEU_PUNTA_BARETTI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestcouloir (Couloir au Bout de la Monde)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "siehe Südwestcouloir",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ (BMC), 1100 m (BMC) oder 1200 m (AJ 2012), mäßig schwierig im Couloir",
+   "grad_uiaa": "Fels III, Eis 45 Grad, geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Mont-Blanc-Gletschers, Fuß der Route",
+     "lat": 45.8036,
+     "lon": 6.8481,
+     "z": 2413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch, oberes Ende",
+     "lat": 45.8068,
+     "lon": 6.8528,
+     "z": 2913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir, untere Hälfte",
+     "lat": 45.8095,
+     "lon": 6.8575,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir, oberes Ende",
+     "lat": 45.8115,
+     "lon": 6.86,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Baretti",
+     "lat": 45.81444,
+     "lon": 6.86361,
+     "z": 4013,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gerade durch die glatte Mitte des Gletscherbruchs des unteren Mont-Blanc-Gletschers, Neigung und Höhen geschätzt",
+     "von_z": 2413,
+     "bis_z": 2913,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    },
+    {
+     "name": "Couloir au Bout de la Monde, eines der längsten Couloirs des Massivs, mäßig schwierig, Höhen geschätzt",
+     "von_z": 2913,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    },
+    {
+     "name": "Oberes Couloir, drei bis vier Meter breit, rund 45 Grad",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    },
+    {
+     "name": "Schneehänge unter dem felsigen Gipfel und Fels zum Gipfel, Neigung geschätzt, der Fels ist nicht beschrieben",
+     "von_z": 3800,
+     "bis_z": 4013,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers",
+    "https://services.thebmc.co.uk/new-and-second-ascents-on-alpine-4-000ers",
+    "https://services.thebmc.co.uk/major-new-route-in-mont-blanc-range",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "https://en.wikipedia.org/wiki/Punta_Baretti"
+   ],
+   "gesucht": [
+    "Punta Baretti 4013 Brouillard first ascent route Mont Blanc",
+    "Punta Baretti normal route Col Emile Rey Eccles bivouac Brouillard ridge traverse PD",
+    "Punta Baretti couloir sud-ouest Tardivel 2006 \"Au Bout du Monde\" glacier du Mont Blanc Miage"
+   ],
+   "offen": "Die Quellen nennen nur, dass die Route durch die glatte Mitte des Eisbruchs, dann durch das unten breite, oben 3 bis 4 m breite Couloir von rund 45 Grad und über Schneehänge unter dem felsigen Gipfel führt. Höhen von Zwischenpunkten und die Abschnittsgrenzen sind geschätzt (nur die Länge 1100 oder 1200 m und die Gipfelhöhe sind belegt), die Länge ist 1100 m bei BMC und 1200 m im AJ, der Fels im oberen Teil ist nicht beschrieben, das Gelände unter dem Gipfel mit Fels III ist geschätzt. Die zweite Begehung war im Juni 2009 durch Mara Babolin, Francesco Rota Nodari und Roberto Rovelli, sie stiegen weiter zum Col Emile Rey (4030 m nach BMC), seilten über das Westcouloir ab, querten den oberen Mont-Blanc-Gletscher zur Quintino-Sella-Hütte (3396 m) und blieben dort über Nacht. Das Höhengitter liest am Gipfel rund 70 m zu tief. Der übliche und leichtere Anstieg auf die Punta Baretti ist nach AJ 2012 und BMC der vom Col Emile Rey, erreicht vom Eccles-Biwak (Wikipedia: Süd- und Nordgrat der Punta Baretti, PD, als leichteste Route auf den Mont Brouillard), und die Erstbesteigung von 1880 führte über Schnee und brüchigen Fels der Südwestflanke weit rechts vom Couloir. Ihre Linie und Höhen sind nicht gelesen, deshalb ist hier das Couloir als leichteste gelesene Linie eingetragen.",
+   "gleich_wie": "MM_NEU_PUNTA_BARETTI_COULOIR_AU_BOUT_DE_LA_MONDE"
+  },
+  {
+   "id": "MM_NEU_PUNTA_BARETTI_ABSTIEG",
+   "name": "Abstieg: Nordgrat über den Mont Brouillard zum Col Emile Rey und neun Abseilstellen zu den Eccles-Biwakhütten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Südwestsporn",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1, 1200 m, 42 Felsseillängen und 13 Eisseillängen, V und V+ mit einigen VI, 3 Tage (ukclimbing, AJ 2012)",
+   "grad_uiaa": "Fels VI, Eis 45 Grad",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Mont-Blanc-Gletschers, Fuß der Route",
+     "lat": 45.8036,
+     "lon": 6.8481,
+     "z": 2413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestsporns",
+     "lat": 45.8065,
+     "lon": 6.8522,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm, Westwand",
+     "lat": 45.8084,
+     "lon": 6.855,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter und dritter Turm",
+     "lat": 45.8093,
+     "lon": 6.8563,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grauer Turm, Ausstieg",
+     "lat": 45.8111,
+     "lon": 6.8589,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prominenter Einschnitt",
+     "lat": 45.812,
+     "lon": 6.8601,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Turm, obere Rillen",
+     "lat": 45.8128,
+     "lon": 6.8613,
+     "z": 3813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Baretti",
+     "lat": 45.81444,
+     "lon": 6.86361,
+     "z": 4013,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge des Mont-Blanc-Gletschers, Eis bis 45 Grad, rund 13 Seillängen, brüchiges Eis, Höhen geschätzt",
+     "von_z": 2413,
+     "bis_z": 2813,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Rinne links vom Couloir au Bout de la Monde, IV, Schiefer, Fels sehr schlecht, Höhen geschätzt",
+     "von_z": 2813,
+     "bis_z": 2960,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Kamin in der Rinne, VI",
+     "von_z": 2960,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Westwand des ersten Turms, 4 Seillängen V+, erster Biwakplatz, Höhen geschätzt",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Zweiter Turm, die Schneide wird mit zwei diagonalen Abseilstellen nach Osten umgangen, dann Störungslinie V+, Höhen geschätzt",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Dritter Turm rechts umgangen, Walfischrücken, Grauer Turm mit eingeklemmtem Block, Ausstieg über gerillte Kante VI, Höhen geschätzt",
+     "von_z": 3300,
+     "bis_z": 3580,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Steile Kopfwand und prominenter Einschnitt IV, zweiter Biwakplatz nach der 29. Seillänge, Grad der Kopfwand nicht gelesen, Höhen geschätzt",
+     "von_z": 3580,
+     "bis_z": 3700,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Roter Turm, zerrissener Turm, heikler Quergang und bodenloser Kamin V+, danach vereiste Rillen zum Grat, Höhen geschätzt",
+     "von_z": 3700,
+     "bis_z": 3813,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    },
+    {
+     "name": "Letzte 200 Höhenmeter Geröll und Schnee zum Gipfel, Neigung geschätzt",
+     "von_z": 3813,
+     "bis_z": 4013,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20144-157%20Richardson%20Baretti.pdf",
+    "https://www.ukclimbing.com/news/2009/09/major_new_route_on_punta_baretti_mont_blanc-49392",
+    "https://www.ukclimbing.com/news/item.php?id=49392",
+    "https://www.thebmc.co.uk/major-new-route-in-mont-blanc-range",
+    "https://services.thebmc.co.uk/major-new-route-in-mont-blanc-range",
+    "https://en.wikipedia.org/wiki/Punta_Baretti"
+   ],
+   "gesucht": [
+    "Punta Baretti 4013 Brouillard first ascent route Mont Blanc",
+    "Punta Baretti normal route Col Emile Rey Eccles bivouac Brouillard ridge traverse PD",
+    "Punta Baretti couloir sud-ouest Tardivel 2006 \"Au Bout du Monde\" glacier du Mont Blanc Miage"
+   ],
+   "offen": "Der Abstieg nach AJ 2012: nach Norden über den Grat und den Mont Brouillard (4069 m) zum Col Emile Rey, dann neun Abseilstellen über den Osthang bis zu den Eccles-Biwakhütten, nachts erreicht, am Tag danach zur Monzino-Hütte und ins Val Veny. Die Linie ist nicht eingetragen, hier ist als Platzhalter die Aufstiegslinie des Südwestsporns übernommen, die Höhen laufen rückwärts und gehen runter. Alternativ wurde im Juni 2009 über das Westcouloir abgeseilt und der obere Mont-Blanc-Gletscher zur Quintino-Sella-Hütte gequert (BMC).",
+   "gleich_wie": "MM_NEU_PUNTA_BARETTI_SUEDWESTSPORN"
+  }
+ ]
+}
