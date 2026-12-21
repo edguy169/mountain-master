@@ -4,7 +4,7 @@ Nur Recherche, kein Bau. **Stand 21.12.2026:** Stück 1.1 Khumbu ist neu gemacht
 
 | Block | Stücke | Stand |
 |---|---|---|
-| A Himalaya | 1.2, 7.1, 8.1, 9.1 | freigegeben 21.12.2026 |
+| A Himalaya | 1.2, 7.1, 8.1, 9.1 | fertig und geprüft 21.12.2026 (23 Ziele, 194 Einträge, 72 neu gefundene Routen) |
 | B Karakorum | 2.1, 2.2 | freigegeben 21.12.2026 |
 | C Dolomiten | 4.1, 4.2 | freigegeben 21.12.2026 |
 | Nacharbeit 3.2 | die 20 Nachbarberge um Eiger, Mönch und Jungfrau und Nachbesserungen dort, Liste `recherche/LISTE_NACHARBEIT_32.md` | wartet |
