@@ -5,7 +5,7 @@ Nur Recherche, kein Bau. **Stand 21.12.2026:** Stück 1.1 Khumbu ist neu gemacht
 | Block | Stücke | Stand |
 |---|---|---|
 | A Himalaya | 1.2, 7.1, 8.1, 9.1 | fertig und geprüft 21.12.2026 (23 Ziele, 194 Einträge, 72 neu gefundene Routen) |
-| B Karakorum | 2.1, 2.2 | freigegeben 21.12.2026 |
+| B Karakorum | 2.1, 2.2 | fertig und geprüft 21.12.2026 (23 Ziele, 187 Einträge, 40 neu gefundene Routen) |
 | C Dolomiten | 4.1, 4.2 | fertig und geprüft 21.12.2026 (24 Ziele, 244 Einträge, 50 neu gefundene Routen) |
 | Nacharbeit 3.2 | nur Recherche: die 20 Nachbarberge um Eiger, Mönch und Jungfrau und Nachbesserungen dort, Liste `recherche/LISTE_NACHARBEIT_32.md`. Die Karte wird erst später nachgebaut | freigegeben 21.12.2026 |
 | D1 Mont Blanc 1 | 3.1 bis einschließlich Aiguille d'Argentière | freigegeben 21.12.2026, gleichzeitig |
