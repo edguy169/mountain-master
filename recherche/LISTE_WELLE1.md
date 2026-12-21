@@ -263,7 +263,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Annapurna IV (7525 m), 4, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_IV.json`
 - [x] Gangapurna (7455 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_GANGAPURNA.json`
 - [x] Lamjung Himal (6983 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_LAMJUNG_HIMAL.json`
-- [ ] Hiunchuli (6441 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_HIUNCHULI.json`
+- [x] Hiunchuli (6441 m), 2, `recherche/massiv_11/OBJ_HIMALAYA_ANNAPURNA_HIMAL_HIUNCHULI.json`
 
 ## Stück 8.1 Dhaulagiri (7 Ziele, 22 Einträge)
 
