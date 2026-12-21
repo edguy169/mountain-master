@@ -11,7 +11,7 @@ Alle Einträge aus `daten/routen.json`, dazu leichtester Weg und Abstieg und all
 - [x] Finsteraarhorn (4274 m), 8, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN.json`
 - [x] Schreckhorn (4078 m), 7, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN.json`
 - [x] Wetterhorn (3690 m), 7, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WETTERHORN.json`
-- [ ] Grünhorn (4043 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GRUNHORN.json`
+- [x] Grünhorn (4043 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GRUNHORN.json`
 - [ ] Lauteraarhorn (4042 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN.json`
 - [ ] Mittelhorn (3702 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_MITTELHORN.json`
 - [ ] Oberaarhorn (3631 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_OBERAARHORN.json`

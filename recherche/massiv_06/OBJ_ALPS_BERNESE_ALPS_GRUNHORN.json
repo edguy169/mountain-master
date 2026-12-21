@@ -1,0 +1,2075 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_GRUNHORN",
+ "name": "Grünhorn",
+ "hoehe": 4043,
+ "lat": 46.531889,
+ "lon": 8.077722,
+ "gestein": [
+  {
+   "was": "Gipfel Gross und Klein Grünhorn, Grünegg, Grünegghorn, Grünhörnli",
+   "gestein": "Amphibolit (grünlich durch Hornblende)",
+   "fest": "normal",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+  },
+  {
+   "was": "Südwestgrat und Felsstücke auf dem Normalweg",
+   "gestein": "Amphibolit, stellenweise schlechter Fels",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/gross-gruenhorn/climbers-log/150805"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Grünhorn",
+   "lat": 46.531889,
+   "lon": 8.077722,
+   "z": 4043,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Konkordiahütte (SAC Grindelwald)",
+   "lat": 46.503,
+   "lon": 8.005,
+   "z": 2850,
+   "genau": "geschätzt",
+   "baujahr": 1877,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150805"
+  },
+  {
+   "art": "huette",
+   "name": "Finsteraarhornhütte (SAC Oberhasli)",
+   "lat": 46.52158,
+   "lon": 8.11475,
+   "z": 3048,
+   "genau": "geschätzt",
+   "baujahr": 1905,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137"
+  },
+  {
+   "art": "gipfel",
+   "name": "Grünegghorn",
+   "lat": 46.5263,
+   "lon": 8.0745,
+   "z": 3860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+  },
+  {
+   "art": "markant",
+   "name": "Vorgipfel des Grünegghorns (Punkt 3787)",
+   "lat": 46.5251,
+   "lon": 8.07,
+   "z": 3787,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+  },
+  {
+   "art": "scharte",
+   "name": "Lücke zwischen Grünegghorn und Gross Grünhorn",
+   "lat": 46.5281,
+   "lon": 8.0756,
+   "z": 3800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/gross-gr-nhorn-normal-route/517682"
+  },
+  {
+   "art": "markant",
+   "name": "Konkordiaplatz",
+   "lat": 46.497,
+   "lon": 8.022,
+   "z": 2750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/44754"
+  },
+  {
+   "art": "lager",
+   "name": "Ewigschneefeld (Lagerplatz am Fuß der Südwestflanke)",
+   "lat": 46.529,
+   "lon": 8.0545,
+   "z": 3175,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Zeltplatz auf 3140 m nach Bielefeldt 1997",
+   "quelle": "https://bielefeldt.de/finstere.htm"
+  }
+ ],
+ "bemerkung_orte": "Orte: Gipfel nach Wikipedia (46,531889 / 8,077722), Höhe 4043 m (Wikipedia 4043, SummitPost und MySwitzerland 4044, peakbook 4042); das Spiel führt 4043 m. Konkordiahütte 2850 m (SAC, Wikipedia), Baujahr 1877 nach SummitPost; die Koordinate steht in keiner gelesenen Quelle, die Lage ist aus dem Raster geschätzt (2850 m bei 46,503 / 8,005). Finsteraarhornhütte 3048 m (SAC), Lage aus dem Raster, Baujahr 1905 aus der früheren Recherche zum Finsteraarhorn übernommen. Grünegghorn 3860 m und Vorgipfel Punkt 3787 (SAC-Portal), Lücke etwa 3800 m (SummitPost), Lage aus dem Raster. Das Raster liest den Gipfel und den Südwestgrat bis 120 m zu niedrig (3926 m am Gipfel gegen 4043 m). Die Grünhornlücke (3278 bis 3286 m, östlich vom Konkordiaplatz, Übergang zur Finsteraarhornhütte) steht in SAC und SummitPost, ihre Lage ist nicht aufgenommen, weil sie auf keiner Gipfelroute liegt.",
+ "bemerkung_fehlend": "Nicht eingetragen: Überschreitung Klein Grünhorn und Gross Grünhorn von der Klein Grünhornlücke (Munter, NNW-Grat, IV-, 7 Stunden), die Skiroute vom Mönchsjoch über das Ewigschneefeld (keine Wand), die Abseilpiste von der Lücke zum Fieschergletscher. Offen: Jahr und Begeher von Südostgrat und Ostpfeiler; Verlauf des Nordostgrats von 1913 und der Westwand von 1950 und des Westpfeilers von 1967 (nur Wikipedia, ohne Grad); ob die Erstbesteigung 1865 über die Lücke oder direkt zum Grat ging; ob Exile on Main Street auf dem Ostpfeiler oder daneben liegt; Koordinaten der Hütten. Nicht lesbar: SAC-Routenarchiv zum Gross Grünhorn (nur die Seite zum Grünegghorn und die Skitour gelesen), Munters Führer, Die Alpen und das Alpine Journal.",
+ "routen": [
+  {
+   "id": "ROUTE_GRUNHORN_FROM_KONKORDIAHUTTE_SOUTHWEST_ROUTE",
+   "name": "Normalweg von der Konkordiahütte über das Grünegghorn und den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost, Lehmanns-Führerliste „pd+“), ZS- (Bergwelten), II am Grat; Grünegghorn allein PD (SAC-Portal)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Konkordiahütte",
+     "lat": 46.503,
+     "lon": 8.005,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Konkordiaplatz, Fuß der Leitern",
+     "lat": 46.497,
+     "lon": 8.022,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüneggfirn nach Nordosten",
+     "lat": 46.5134,
+     "lon": 8.047,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüneggfirn bei 3000 m, Wende nach Norden",
+     "lat": 46.5165,
+     "lon": 8.05,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Gletscherhänge",
+     "lat": 46.5185,
+     "lon": 8.058,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir",
+     "lat": 46.5221,
+     "lon": 8.064,
+     "z": 3477,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel nordöstlich von Punkt 3475",
+     "lat": 46.5215,
+     "lon": 8.066,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Schneehang",
+     "lat": 46.5233,
+     "lon": 8.068,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel des Grünegghorns, Punkt 3787",
+     "lat": 46.5251,
+     "lon": 8.07,
+     "z": 3787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grünegghorn, Hauptgipfel",
+     "lat": 46.5263,
+     "lon": 8.0745,
+     "z": 3860,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lücke zwischen Grünegghorn und Grünhorn",
+     "lat": 46.5281,
+     "lon": 8.0756,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, unterer Teil",
+     "lat": 46.529,
+     "lon": 8.0756,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, Mitte",
+     "lat": 46.5299,
+     "lon": 8.0756,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat unter dem Gipfel",
+     "lat": 46.5308,
+     "lon": 8.0762,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stahlleitern von der Hütte hinunter zum Konkordiaplatz",
+     "von_z": 2850,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    },
+    {
+     "name": "Grüneggfirn nach Nordosten bis 3000 m",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Steile, zerrissene Gletscherhänge nach Norden",
+     "von_z": 3000,
+     "bis_z": 3205,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475",
+     "von_z": 3205,
+     "bis_z": 3540,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Steiler Schneehang und breiter Firnrücken zum Vorgipfel",
+     "von_z": 3540,
+     "bis_z": 3787,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Ausgesetzter Schnee- und Felsgrat zum Hauptgipfel des Grünegghorns",
+     "von_z": 3787,
+     "bis_z": 3860,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Abstieg im Fels zur Lücke",
+     "von_z": 3860,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    },
+    {
+     "name": "Südwestgrat, Fels bis II, teils unter der Kante in der Südwestflanke",
+     "von_z": 3800,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287",
+    "https://www.bergwelten.com/t/b/44754",
+    "https://www.summitpost.org/gross-gr-nhorn-normal-route/517682",
+    "https://summitpost.org/mountain/150805",
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "https://www.lehmanns.ch/media/691411/1",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+   ],
+   "offen": "Der Platzhalter in daten/routen.json (1895, „Reinhold Herrmann“, Quelle „gewürfelt“) ist nicht belegt. Es ist der heutige Normalweg im Sommer: Bergwelten schreibt, die Gletscherbrüche im unteren Teil der Südwestflanke seien oft nicht passierbar, deshalb geht man über das Grünegghorn. Ein Jahr für diese Linie steht in keiner Quelle (elf Suchen), die Erstbesteigung 1865 kam laut Wikipedia „von Westen vom Ewigschneefeld“ (eigener Eintrag unten). Verlauf nach SAC-Portal (Grünegghorn, PD, 3 bis 4 Stunden, 1150 m), Bergwelten und SummitPost: Stahlleitern hinunter zum Konkordiaplatz (Skidepot 2700 m, Bergwelten; die Wegpunkte fallen von 2850 auf 2750 m, deshalb steht „runter“ hier im Text), über den Grüneggfirn nach Osten bis etwa 3000 m, nach Norden über steile, zerrissene Gletscherhänge, durch ein ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475, über einen steilen Schneehang und den breiten Firnrücken zum Vorgipfel Punkt 3787, über den ausgesetzten Schnee- und Felsgrat zum Hauptgipfel 3860 m, im Fels hinunter zur Lücke auf etwa 3800 m (SummitPost, Bergwelten; auch hier fällt der Weg, „runter“), dann der felsige Südwestgrat (II) zum Gipfel. Gesamtdauer 5 bis 6 Stunden ab der Hütte (Munter über SummitPost), insgesamt 1750 m Aufstieg und 1930 m Abstieg (Bergwelten, Tour mit Rückweg). Der Abstieg ist der Aufstiegsweg, wahlweise Abseilpiste von der Lücke zum Fieschergletscher (Bergwelten, Bolzen, im Schnee oft versteckt, SummitPost „nicht empfohlen“); sie ist hier nicht abgebildet. Die Höhen der Punkte (Sattel, Vorgipfel, Lücke) stehen in den Quellen, die Lage ist aus dem Raster geschätzt; das Raster liest den Gipfel des Grünegghorns 57 m, den Südwestgrat bis zu 70 m und die Gipfelzelle 159 m zu niedrig. Eis 3 für das Couloir und Hangneigungen sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287",
+    "Abruf https://www.bergwelten.com/t/b/44754",
+    "Abruf https://www.summitpost.org/gross-gr-nhorn-normal-route/517682",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Treffer https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "Treffer https://www.lehmanns.ch/media/691411/1",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GRUNHORN_NORTHEAST_RIDGE",
+   "name": "Nordostgrat vom Fieschergletscher (Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1913,
+   "erstbegeher": "D. von Bethmann-Hollweg und O. Supersaxo",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, Mitte",
+     "lat": 46.5327,
+     "lon": 8.097,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher, oberes Becken",
+     "lat": 46.5367,
+     "lon": 8.09,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter dem Nordostgrat",
+     "lat": 46.5381,
+     "lon": 8.0853,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 46.537,
+     "lon": 8.0834,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat, unterer Teil",
+     "lat": 46.5358,
+     "lon": 8.0815,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat, Mitte",
+     "lat": 46.5345,
+     "lon": 8.0798,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat unter dem Gipfelaufbau",
+     "lat": 46.5331,
+     "lon": 8.0778,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fieschergletscher von der Hütte nach Nordwesten zum Fuß des Grats",
+     "von_z": 3048,
+     "bis_z": 3290,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158"
+    },
+    {
+     "name": "Nordostgrat, unterer Teil",
+     "von_z": 3290,
+     "bis_z": 3540,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn"
+    },
+    {
+     "name": "Nordostgrat, oberer Teil bis zum Gipfel",
+     "von_z": 3540,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html",
+    "https://summitpost.org/mountain/150805",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158"
+   ],
+   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Der Platzhalter in daten/routen.json (1895, „Mathias Nicolas“, Quelle „gewürfelt“) ist nicht belegt. Wikipedia nennt als Erstbegehung der Nordostgrat-Route den 26. August 1913 durch D. von Bethmann-Hollweg und O. Supersaxo; keine zweite Quelle, kein Grad, keine Beschreibung, auch nicht auf dem SAC-Portal (vier Suchen, auch auf Deutsch). Ob Supersaxo ein Führer war und in welchem Stil die beiden gingen, steht nicht in den gelesenen Quellen, deshalb Rang und frei offen. Der Verlauf ist nach dem Raster gelegt: vom Gipfel läuft nach Nordosten (Richtung 45 Grad) eine Rippe zum oberen Fieschergletscher (3220 m, Höhe 820 m unter dem Gipfel) ab; die Hütte ist der Ausgangspunkt auf der Ostseite, den Weg dahin legt SAC-Portal (Finsteraarhornhütte, Grünhornlücke, Fieschergletscher). Ob die Begeher 1913 diese Rippe meinten oder den Grat zum Klein Grünhorn (Nordnordwest), ist nicht belegt. Hangneigung, Fels IV und Eis 2 sind geschätzt. Das Raster liest den Grat unterhalb des Gipfels bis 80 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Treffer https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GRUNHORN_SOUTHEAST_RIDGE",
+   "name": "Südostgrat und Südostflanke von der Finsteraarhornhütte (Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III (Munter über SummitPost), G 5 bis 6; 5 Stunden ab der Hütte",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fieschergletscher unter dem Südostgrat",
+     "lat": 46.519,
+     "lon": 8.0984,
+     "z": 3078,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Fuß",
+     "lat": 46.5204,
+     "lon": 8.0959,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5226,
+     "lon": 8.0942,
+     "z": 3235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte",
+     "lat": 46.5245,
+     "lon": 8.0923,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Schulter",
+     "lat": 46.5256,
+     "lon": 8.0895,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, oberer Teil",
+     "lat": 46.5276,
+     "lon": 8.0875,
+     "z": 3446,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfelaufbau",
+     "lat": 46.5298,
+     "lon": 8.0817,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelaufbau, Südostgrat",
+     "lat": 46.5303,
+     "lon": 8.0781,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fieschergletscher von der Hütte nach Westen zum Fuß des Grats",
+     "von_z": 3048,
+     "bis_z": 3135,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150805"
+    },
+    {
+     "name": "Südostgrat, unterer Teil, Fels und Schnee",
+     "von_z": 3135,
+     "bis_z": 3446,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150805"
+    },
+    {
+     "name": "Südostgrat, oberer Teil und Südostflanke",
+     "von_z": 3446,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150805"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3900,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150805"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150805",
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158",
+    "https://www.bergwelten.com/t/b/44754"
+   ],
+   "offen": "Jahr und Erstbegeher sind in keiner gelesenen Quelle genannt (sechs Suchen, auch auf Deutsch). Der Platzhalter in daten/routen.json (1915, „Johannes Frank“, Quelle „gewürfelt“) ist nicht belegt; vor_1963 bleibt offen. Belegt ist nur der Eintrag bei SummitPost nach Munter („Berner Alpen“): „SE-ridge and -face from the Finsteraarhorn hut: 5 h, III, G 5-6“, der Rest der Beschreibung fehlt. Die Linie ist nach dem Raster gelegt: von der Hütte nach Westen über den Fieschergletscher zum Fuß der Rippe, die vom Gipfel nach Südosten (Richtung 130 Grad) abfällt, und auf ihr zum Gipfel; die Rippe ist rund 900 m hoch (Fuß 3135 m). Hangneigung, Eis 2 und Haken sind geschätzt; Fels III steht in der Quelle. Der Südostgrat endet im Raster 120 m unter dem Gipfel; es ist deshalb keine feine Linie, die Rippe kann auch weiter nördlich oder südlicher laufen. Die Höhe der Hütte (3048 m) ist die SAC-Höhe, der Fieschergletscher liegt im Raster bei 2990 bis 3050 m, deshalb fehlt ein Zwischenpunkt auf dem Gletscher. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Abruf https://www.bergwelten.com/t/b/44754",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GRUNHORN_EAST_FACE",
+   "name": "Ostwand, Ostpfeiler von der Finsteraarhornhütte (Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V- (Munter über SummitPost), G 8; 10 Stunden ab der Hütte",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": 46.5281,
+     "lon": 8.0939,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostpfeiler, unterer Teil",
+     "lat": 46.5287,
+     "lon": 8.0914,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostpfeiler, Mitte",
+     "lat": 46.529,
+     "lon": 8.0889,
+     "z": 3406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostpfeiler, Absatz",
+     "lat": 46.5293,
+     "lon": 8.0873,
+     "z": 3453,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostpfeiler, oberer Teil",
+     "lat": 46.5301,
+     "lon": 8.0839,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand unter dem Gipfel",
+     "lat": 46.5306,
+     "lon": 8.0814,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelaufbau, Ostseite",
+     "lat": 46.5309,
+     "lon": 8.0789,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fieschergletscher von der Hütte nach Westen zum Fuß des Pfeilers",
+     "von_z": 3048,
+     "bis_z": 3120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150805"
+    },
+    {
+     "name": "Ostpfeiler, unterer Teil",
+     "von_z": 3120,
+     "bis_z": 3453,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150805"
+    },
+    {
+     "name": "Ostpfeiler, obere Wand",
+     "von_z": 3453,
+     "bis_z": 4043,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150805"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/150805",
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://gripped.com/news/new-hard-mixed-direct-route-gross-grunhorn/",
+    "https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html",
+    "https://www.montagna.tv/124778/dani-arnold-scova-una-parete-inviolata-sul-grunhorn-ed-apre-con-stephan-ruoss-exile-on-main-street/"
+   ],
+   "offen": "Nur der Name ist belegt. Der Platzhalter in daten/routen.json (1905, „Philippe Petit“, Quelle „gewürfelt“) ist nicht belegt; Jahr und Begeher stehen in keiner gelesenen Quelle (sechs Suchen). Bei SummitPost steht nach Munter („Berner Alpen“) nur „E-pillar, 10 h from the Finsteraarhorn hut, V-, G 8“; ich habe sie dieser Route zugeordnet, weil sie die einzige Ostroute der Quellen ist; ob der Ostpfeiler mit der „Ostwand“ des Spiels gemeint ist, ist nicht belegt (Stufe C). Die Linie liegt nach dem Raster: Fuß am Fieschergletscher (3120 m), die ostsüdöstliche Rippe (Richtung 105 Grad vom Gipfel) zu einem Absatz auf 3450 m und die Gipfelwand darüber; die Wand ist rund 920 m hoch; das Raster liest die oberen Punkte bis 65 m zu niedrig. Grade (Fels V-, Eis 2) nach Munter, Hangneigung und Haken sind geschätzt. 2018 entstand rechts oder links davon die Route Exile on Main Street (eigener Eintrag), in den Presseberichten heißt es, an der Wand habe es keine Route gegeben; das passt nicht zu einem Ostpfeiler und bleibt offen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Abruf https://gripped.com/news/new-hard-mixed-direct-route-gross-grunhorn/",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html",
+    "Abruf https://www.montagna.tv/124778/dani-arnold-scova-una-parete-inviolata-sul-grunhorn-ed-apre-con-stephan-ruoss-exile-on-main-street/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GRUNHORN_WESTFLANKE_EWIGSCHNEEFELD_1865",
+   "name": "Erstbesteigung von Westen über das Ewigschneefeld und den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edmund von Fellenberg mit Peter Michel, Peter Egger und Peter Inäbnit",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Grad in den Quellen (Gletscher, Fels II)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ewigschneefeld, Fuß der Südwestflanke",
+     "lat": 46.529,
+     "lon": 8.0545,
+     "z": 3175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke, Gletscher",
+     "lat": 46.529,
+     "lon": 8.0612,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke, oberer Teil",
+     "lat": 46.529,
+     "lon": 8.066,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Lücke",
+     "lat": 46.529,
+     "lon": 8.0708,
+     "z": 3595,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone unter der Lücke",
+     "lat": 46.529,
+     "lon": 8.074,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke zwischen Grünegghorn und Grünhorn",
+     "lat": 46.5281,
+     "lon": 8.0756,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, unterer Teil",
+     "lat": 46.529,
+     "lon": 8.0756,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, Mitte",
+     "lat": 46.5299,
+     "lon": 8.0756,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat unter dem Gipfel",
+     "lat": 46.5308,
+     "lon": 8.0762,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ewigschneefeld, flach, kaum Spalten",
+     "von_z": 3175,
+     "bis_z": 3335,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bielefeldt.de/finstere.htm"
+    },
+    {
+     "name": "Südwestflanke, zerrissener Gletscher mit Spaltenzone und Eisbruch",
+     "von_z": 3335,
+     "bis_z": 3800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/"
+    },
+    {
+     "name": "Südwestgrat, Fels bis II, teils in der Flanke",
+     "von_z": 3800,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bielefeldt.de/finstere.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html",
+    "https://bielefeldt.de/finstere.htm",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "https://fatmap.com/routeid/1484592",
+    "https://summitpost.org/mountain/150805",
+    "https://www.bergwelten.com/t/b/44754",
+    "https://summitpost.org/gross-gruenhorn/climbers-log/150805"
+   ],
+   "offen": "Neu eingetragen als Erstbesteigung. Belegt: 7. August 1865 durch den Berner Mineralogen Edmund von Fellenberg mit den Führern Peter Michel, Peter Egger und Peter Inäbnit; sie stiegen von der Westseite auf, vom Ewigschneefeld aus, bei sehr schlechtem Wetter; ein Versuch im Jahr davor endete auf dem Grünegghorn (Wikipedia, ebenso peakbook). SummitPost nennt irrtümlich 1885. Die genaue Linie steht nicht in den Quellen. Ich habe die heutige Westroute genommen: Ewigschneefeld (Lager 3140 m, Bielefeldt 1997), dann in 2,5 Stunden durch die Spaltenzone zur Lücke zwischen Grünegghorn und Grünhorn (Bielefeldt), dann der Felsgrat (II, einige Meter, meist vereist) in einer Stunde zum Gipfel; das SAC-Portal nennt „den zerrissenen Gletscher am Südwesthang“ und den Eisbruch als Gefahr (Skitour). Ob die Partie von 1865 wirklich über die Lücke ging oder direkt die Südwestflanke zum Grat nahm, ist nicht belegt (Stufe B). Die Linie liegt nach dem Raster entlang der Breite 46,529 von 3180 auf 3800 m (Wand etwa 870 m hoch, 1,5 km lang). Grade sind nicht belegt: Fels II (Bielefeldt, Bergwelten), Eis 3 geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Abruf https://bielefeldt.de/finstere.htm",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Abruf https://www.bergwelten.com/t/b/44754",
+    "Treffer https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "Treffer https://fatmap.com/routeid/1484592",
+    "Treffer https://summitpost.org/gross-gruenhorn/climbers-log/150805"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUNHORN_WESTWAND_1950",
+   "name": "Westwand (Van der Leck, Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1950,
+   "erstbegeher": "G. Van der Leck",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ewigschneefeld",
+     "lat": 46.532,
+     "lon": 8.0553,
+     "z": 3196,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, unterer Teil",
+     "lat": 46.532,
+     "lon": 8.0606,
+     "z": 3310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, Mitte",
+     "lat": 46.5318,
+     "lon": 8.0631,
+     "z": 3423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, oberer Teil",
+     "lat": 46.5318,
+     "lon": 8.0681,
+     "z": 3591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand unter dem Gipfelaufbau",
+     "lat": 46.532,
+     "lon": 8.0711,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.5309,
+     "lon": 8.0734,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ewigschneefeld zum Wandfuß",
+     "von_z": 3196,
+     "bis_z": 3310,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/"
+    },
+    {
+     "name": "Westwand, zerrissener Gletscher und Firn",
+     "von_z": 3310,
+     "bis_z": 3640,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/"
+    },
+    {
+     "name": "Gipfelaufbau, Westseite",
+     "von_z": 3640,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html"
+   ],
+   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Wikipedia schreibt: im Sommer 1950 durchstieg G. Van der Leck die Westwand; keine zweite Quelle, kein Grad, keine Beschreibung (zwei Suchen). Das SAC-Portal nennt „die zerrissene Westwand“ nur als Skiabfahrt, die man nicht ohne Aufstieg fahren soll. Ob diese Wand mit der Westflanke der Erstbesteigung von 1865 zusammenfällt, ist nicht belegt. Die Linie ist nach dem Raster entlang der Breite 46,532 gelegt, vom Ewigschneefeld (3196 m) zum Gipfel, rund 850 m. Rang und frei bleiben offen, weil der Stil nicht bekannt ist. Hangneigung und Grade sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "Treffer https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUNHORN_WESTPFEILER_1967",
+   "name": "Westpfeiler (Blum und Frei, Lage nur nach dem Raster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": "C. Blum und U. Frei",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Ewigschneefeld, Nordwesten",
+     "lat": 46.5365,
+     "lon": 8.0564,
+     "z": 3298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westpfeiler, unterer Teil",
+     "lat": 46.5359,
+     "lon": 8.0589,
+     "z": 3366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westpfeiler, Mitte",
+     "lat": 46.5348,
+     "lon": 8.0639,
+     "z": 3478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westpfeiler, oberer Teil",
+     "lat": 46.534,
+     "lon": 8.0695,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 46.5326,
+     "lon": 8.0739,
+     "z": 3716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelaufbau, Westseite",
+     "lat": 46.532,
+     "lon": 8.0764,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ewigschneefeld zum Fuß des Pfeilers",
+     "von_z": 3298,
+     "bis_z": 3366,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn"
+    },
+    {
+     "name": "Westpfeiler, Fels und Eis",
+     "von_z": 3366,
+     "bis_z": 3716,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3716,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://summitpost.org/mountain/150805",
+    "https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html"
+   ],
+   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Wikipedia schreibt: der Westpfeiler wurde am 27. August 1967 von C. Blum und U. Frei „schließlich“ geklettert; keine zweite Quelle, kein Grad (vier Suchen). Das Jahr liegt nach 1962: Rang und frei entfallen. Die Linie ist nach dem Raster gelegt (Rippe in Richtung 285 Grad vom Gipfel zum Ewigschneefeld, rund 750 m); ob der Pfeiler diese Rippe ist, ist nicht belegt. Grad (Fels V) und Hangneigung sind geschätzt. Möglicherweise ist C. Blum der Christoph Blum, der 2018 Dani Arnold die Ostwand empfahl (Planet Mountain); das ist nicht belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Treffer https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUNHORN_OSTWAND_EXILE_ON_MAIN_STREET_2018",
+   "name": "Ostwand, Exile on Main Street (Direttissima)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Dani Arnold und Stephan Ruoss",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M7, 6b+ (Planet Mountain), M7 5.10 (Gripped); 600 m",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 46.5292,
+     "lon": 8.0865,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand, untere Mixed-Länge",
+     "lat": 46.5298,
+     "lon": 8.084,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand, Mitte",
+     "lat": 46.5303,
+     "lon": 8.082,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand, obere Wand",
+     "lat": 46.5307,
+     "lon": 8.08,
+     "z": 3730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand unter dem Gipfel",
+     "lat": 46.5311,
+     "lon": 8.0788,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fieschergletscher und Firn von der Hütte nach Westen zum Wandfuß, auf Skiern",
+     "von_z": 3048,
+     "bis_z": 3440,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html"
+    },
+    {
+     "name": "Direkte Linie durch die Ostwand, Mixed M7 und Fels 6b+, kaum Haken (drei Stände)",
+     "von_z": 3440,
+     "bis_z": 4043,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html",
+    "https://gripped.com/news/new-hard-mixed-direct-route-gross-grunhorn/",
+    "https://www.montagna.tv/124778/dani-arnold-scova-una-parete-inviolata-sul-grunhorn-ed-apre-con-stephan-ruoss-exile-on-main-street/",
+    "https://summitpost.org/mountain/150805"
+   ],
+   "offen": "Neu eingetragen (P319: Wand über 300 m, Linie bekannt). Belegt: erste Begehung am 12. Mai 2018 durch Dani Arnold und Stephan Ruoss, 600 m, M7, 6b+; Start von der Finsteraarhornhütte (3048 m), mit Ski zum Wandfuß; nach einem Versuch im März 2017 mit Mario Walder, der wegen zu viel Schnee umkehrte; ein Tipp von Christoph Blum; an der Wand habe es zuvor keine Route gegeben, Arnold wählte „die offensichtliche Linie“, drei Haken blieben, die Stände wurden zum Abseilen mit Bohrhaken versehen (Planet Mountain, Gripped, Montagna.tv). Die Wand wird in den Quellen nicht benannt; ich habe sie als Ostseite eingetragen, weil der Start auf der Ostseite am Fieschergletscher liegt und die Wand vom Fieschergletscher 600 m beträgt (Gipfel 4043 m minus 3440 m). Die Linie liegt nach dem Raster (Absatz auf 3440 bis 3480 m östlich des Gipfels, dann gerade hinauf); sie liegt nahe bei der Gipfelwand des Ostpfeilers (anderer Eintrag), eine genaue Trennung ist nicht möglich. Mixed M7 als Eis 4 und Fels 7 (6b+ französisch, VII+ UIAA nach der Umrechnung), Hangneigung und Rang nicht belegt. Der Rang entfällt, weil nach 1962. Das Raster liest den Fuß der Wand 52 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html",
+    "Abruf https://gripped.com/news/new-hard-mixed-direct-route-gross-grunhorn/",
+    "Abruf https://www.montagna.tv/124778/dani-arnold-scova-una-parete-inviolata-sul-grunhorn-ed-apre-con-stephan-ruoss-exile-on-main-street/",
+    "Abruf https://summitpost.org/mountain/150805"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUNHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg über das Grünegghorn)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost, Lehmanns-Führerliste „pd+“), ZS- (Bergwelten), II am Grat; Grünegghorn allein PD (SAC-Portal)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Konkordiahütte",
+     "lat": 46.503,
+     "lon": 8.005,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Konkordiaplatz, Fuß der Leitern",
+     "lat": 46.497,
+     "lon": 8.022,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüneggfirn nach Nordosten",
+     "lat": 46.5134,
+     "lon": 8.047,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüneggfirn bei 3000 m, Wende nach Norden",
+     "lat": 46.5165,
+     "lon": 8.05,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Gletscherhänge",
+     "lat": 46.5185,
+     "lon": 8.058,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir",
+     "lat": 46.5221,
+     "lon": 8.064,
+     "z": 3477,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel nordöstlich von Punkt 3475",
+     "lat": 46.5215,
+     "lon": 8.066,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Schneehang",
+     "lat": 46.5233,
+     "lon": 8.068,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel des Grünegghorns, Punkt 3787",
+     "lat": 46.5251,
+     "lon": 8.07,
+     "z": 3787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grünegghorn, Hauptgipfel",
+     "lat": 46.5263,
+     "lon": 8.0745,
+     "z": 3860,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lücke zwischen Grünegghorn und Grünhorn",
+     "lat": 46.5281,
+     "lon": 8.0756,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, unterer Teil",
+     "lat": 46.529,
+     "lon": 8.0756,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, Mitte",
+     "lat": 46.5299,
+     "lon": 8.0756,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat unter dem Gipfel",
+     "lat": 46.5308,
+     "lon": 8.0762,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stahlleitern von der Hütte hinunter zum Konkordiaplatz",
+     "von_z": 2850,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    },
+    {
+     "name": "Grüneggfirn nach Nordosten bis 3000 m",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Steile, zerrissene Gletscherhänge nach Norden",
+     "von_z": 3000,
+     "bis_z": 3205,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475",
+     "von_z": 3205,
+     "bis_z": 3540,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Steiler Schneehang und breiter Firnrücken zum Vorgipfel",
+     "von_z": 3540,
+     "bis_z": 3787,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Ausgesetzter Schnee- und Felsgrat zum Hauptgipfel des Grünegghorns",
+     "von_z": 3787,
+     "bis_z": 3860,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Abstieg im Fels zur Lücke",
+     "von_z": 3860,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    },
+    {
+     "name": "Südwestgrat, Fels bis II, teils unter der Kante in der Südwestflanke",
+     "von_z": 3800,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287",
+    "https://www.bergwelten.com/t/b/44754",
+    "https://www.summitpost.org/gross-gr-nhorn-normal-route/517682",
+    "https://summitpost.org/mountain/150805",
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "https://www.lehmanns.ch/media/691411/1",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+   ],
+   "offen": "Der leichteste Weg ist der Normalweg von der Konkordiahütte über das Grünegghorn (PD+ nach SummitPost, ZS- nach Bergwelten); andere Routen sind schwerer oder nicht beschrieben. Annahme: Wegpunkte und Abschnitte wie die Normalweg-Route. Der Platzhalter in daten/routen.json (1895, „Reinhold Herrmann“, Quelle „gewürfelt“) ist nicht belegt. Es ist der heutige Normalweg im Sommer: Bergwelten schreibt, die Gletscherbrüche im unteren Teil der Südwestflanke seien oft nicht passierbar, deshalb geht man über das Grünegghorn. Ein Jahr für diese Linie steht in keiner Quelle (elf Suchen), die Erstbesteigung 1865 kam laut Wikipedia „von Westen vom Ewigschneefeld“ (eigener Eintrag unten). Verlauf nach SAC-Portal (Grünegghorn, PD, 3 bis 4 Stunden, 1150 m), Bergwelten und SummitPost: Stahlleitern hinunter zum Konkordiaplatz (Skidepot 2700 m, Bergwelten; die Wegpunkte fallen von 2850 auf 2750 m, deshalb steht „runter“ hier im Text), über den Grüneggfirn nach Osten bis etwa 3000 m, nach Norden über steile, zerrissene Gletscherhänge, durch ein ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475, über einen steilen Schneehang und den breiten Firnrücken zum Vorgipfel Punkt 3787, über den ausgesetzten Schnee- und Felsgrat zum Hauptgipfel 3860 m, im Fels hinunter zur Lücke auf etwa 3800 m (SummitPost, Bergwelten; auch hier fällt der Weg, „runter“), dann der felsige Südwestgrat (II) zum Gipfel. Gesamtdauer 5 bis 6 Stunden ab der Hütte (Munter über SummitPost), insgesamt 1750 m Aufstieg und 1930 m Abstieg (Bergwelten, Tour mit Rückweg). Der Abstieg ist der Aufstiegsweg, wahlweise Abseilpiste von der Lücke zum Fieschergletscher (Bergwelten, Bolzen, im Schnee oft versteckt, SummitPost „nicht empfohlen“); sie ist hier nicht abgebildet. Die Höhen der Punkte (Sattel, Vorgipfel, Lücke) stehen in den Quellen, die Lage ist aus dem Raster geschätzt; das Raster liest den Gipfel des Grünegghorns 57 m, den Südwestgrat bis zu 70 m und die Gipfelzelle 159 m zu niedrig. Eis 3 für das Couloir und Hangneigungen sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287",
+    "Abruf https://www.bergwelten.com/t/b/44754",
+    "Abruf https://www.summitpost.org/gross-gr-nhorn-normal-route/517682",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Treffer https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "Treffer https://www.lehmanns.ch/media/691411/1",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_GRUNHORN_FROM_KONKORDIAHUTTE_SOUTHWEST_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GRUNHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Weg des Aufstiegs)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost, Lehmanns-Führerliste „pd+“), ZS- (Bergwelten), II am Grat; Grünegghorn allein PD (SAC-Portal)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Konkordiahütte",
+     "lat": 46.503,
+     "lon": 8.005,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Konkordiaplatz, Fuß der Leitern",
+     "lat": 46.497,
+     "lon": 8.022,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüneggfirn nach Nordosten",
+     "lat": 46.5134,
+     "lon": 8.047,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüneggfirn bei 3000 m, Wende nach Norden",
+     "lat": 46.5165,
+     "lon": 8.05,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Gletscherhänge",
+     "lat": 46.5185,
+     "lon": 8.058,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir",
+     "lat": 46.5221,
+     "lon": 8.064,
+     "z": 3477,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel nordöstlich von Punkt 3475",
+     "lat": 46.5215,
+     "lon": 8.066,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Schneehang",
+     "lat": 46.5233,
+     "lon": 8.068,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel des Grünegghorns, Punkt 3787",
+     "lat": 46.5251,
+     "lon": 8.07,
+     "z": 3787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grünegghorn, Hauptgipfel",
+     "lat": 46.5263,
+     "lon": 8.0745,
+     "z": 3860,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lücke zwischen Grünegghorn und Grünhorn",
+     "lat": 46.5281,
+     "lon": 8.0756,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, unterer Teil",
+     "lat": 46.529,
+     "lon": 8.0756,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, Mitte",
+     "lat": 46.5299,
+     "lon": 8.0756,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat unter dem Gipfel",
+     "lat": 46.5308,
+     "lon": 8.0762,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grünhorn",
+     "lat": 46.531889,
+     "lon": 8.077722,
+     "z": 4043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stahlleitern von der Hütte hinunter zum Konkordiaplatz",
+     "von_z": 2850,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    },
+    {
+     "name": "Grüneggfirn nach Nordosten bis 3000 m",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Steile, zerrissene Gletscherhänge nach Norden",
+     "von_z": 3000,
+     "bis_z": 3205,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475",
+     "von_z": 3205,
+     "bis_z": 3540,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Steiler Schneehang und breiter Firnrücken zum Vorgipfel",
+     "von_z": 3540,
+     "bis_z": 3787,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Ausgesetzter Schnee- und Felsgrat zum Hauptgipfel des Grünegghorns",
+     "von_z": 3787,
+     "bis_z": 3860,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287"
+    },
+    {
+     "name": "Abstieg im Fels zur Lücke",
+     "von_z": 3860,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    },
+    {
+     "name": "Südwestgrat, Fels bis II, teils unter der Kante in der Südwestflanke",
+     "von_z": 3800,
+     "bis_z": 4043,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44754"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287",
+    "https://www.bergwelten.com/t/b/44754",
+    "https://www.summitpost.org/gross-gr-nhorn-normal-route/517682",
+    "https://summitpost.org/mountain/150805",
+    "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "https://www.lehmanns.ch/media/691411/1",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+   ],
+   "offen": "Nach Bergwelten und SummitPost steigt man auf dem Aufstiegsweg ab; alternativ Abseilpiste von der Lücke zum Fieschergletscher zur Finsteraarhornhütte (nicht empfohlen, Bolzen oft im Schnee), das ist hier nicht abgebildet. Der Abstieg ist wie der leichteste Weg abgebildet, die Abschnitte gelten in Gegenrichtung (runter). Der Platzhalter in daten/routen.json (1895, „Reinhold Herrmann“, Quelle „gewürfelt“) ist nicht belegt. Es ist der heutige Normalweg im Sommer: Bergwelten schreibt, die Gletscherbrüche im unteren Teil der Südwestflanke seien oft nicht passierbar, deshalb geht man über das Grünegghorn. Ein Jahr für diese Linie steht in keiner Quelle (elf Suchen), die Erstbesteigung 1865 kam laut Wikipedia „von Westen vom Ewigschneefeld“ (eigener Eintrag unten). Verlauf nach SAC-Portal (Grünegghorn, PD, 3 bis 4 Stunden, 1150 m), Bergwelten und SummitPost: Stahlleitern hinunter zum Konkordiaplatz (Skidepot 2700 m, Bergwelten; die Wegpunkte fallen von 2850 auf 2750 m, deshalb steht „runter“ hier im Text), über den Grüneggfirn nach Osten bis etwa 3000 m, nach Norden über steile, zerrissene Gletscherhänge, durch ein ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475, über einen steilen Schneehang und den breiten Firnrücken zum Vorgipfel Punkt 3787, über den ausgesetzten Schnee- und Felsgrat zum Hauptgipfel 3860 m, im Fels hinunter zur Lücke auf etwa 3800 m (SummitPost, Bergwelten; auch hier fällt der Weg, „runter“), dann der felsige Südwestgrat (II) zum Gipfel. Gesamtdauer 5 bis 6 Stunden ab der Hütte (Munter über SummitPost), insgesamt 1750 m Aufstieg und 1930 m Abstieg (Bergwelten, Tour mit Rückweg). Der Abstieg ist der Aufstiegsweg, wahlweise Abseilpiste von der Lücke zum Fieschergletscher (Bergwelten, Bolzen, im Schnee oft versteckt, SummitPost „nicht empfohlen“); sie ist hier nicht abgebildet. Die Höhen der Punkte (Sattel, Vorgipfel, Lücke) stehen in den Quellen, die Lage ist aus dem Raster geschätzt; das Raster liest den Gipfel des Grünegghorns 57 m, den Südwestgrat bis zu 70 m und die Gipfelzelle 159 m zu niedrig. Eis 3 für das Couloir und Hangneigungen sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "gesucht": [
+    "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
+    "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
+    "Grosses Grünhorn first ascent von Fellenberg 1865 Grünegghorn Konkordia hut route AD",
+    "sac-cas.ch sac-route-portal Gross Grünhorn 4044 m Route archive Berner Alpen 5 Ostwand Südostgrat Nordostgrat",
+    "Grünhorn Ostpfeiler Finsteraarhornhütte Gross Grünhorn Ostwand Erstbegehung Fieschergletscher Grünhorn east pillar",
+    "Gross Grünhorn 4044 m SAC Route archive Berner Alpen 5 Ostpfeiler Südostgrat Nordostgrat Schwierigkeit",
+    "Exile on Main Street Gross Grünhorn Dani Arnold Stephan Ruoss Ostwand Erstbegehung Jahr",
+    "Gross Grünhorn Ostpfeiler Erstbegehung Blum Frei 1967 Westpfeiler Grünhorn Alpine Journal",
+    "Gross Grünhorn Nordostgrat Bethmann-Hollweg Supersaxo 1913 Erstbegehung Grünhorn Nordostgrat Beschreibung",
+    "sac-cas.ch sac-route-portal 857 Gross Grünhorn 4044 m alpinism Südostgrat Finsteraarhornhütte Fieschergletscher",
+    "Grossgrünhorn Südostgrat Finsteraarhornhütte Hochtour Beschreibung III Fels Grünhorn Südostgrat Fieschergletscher Aufstieg",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/alpinism/from-the-konkordiahuette-287",
+    "Abruf https://www.bergwelten.com/t/b/44754",
+    "Abruf https://www.summitpost.org/gross-gr-nhorn-normal-route/517682",
+    "Abruf https://summitpost.org/mountain/150805",
+    "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
+    "Treffer https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
+    "Treffer https://www.lehmanns.ch/media/691411/1",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GRUNHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
