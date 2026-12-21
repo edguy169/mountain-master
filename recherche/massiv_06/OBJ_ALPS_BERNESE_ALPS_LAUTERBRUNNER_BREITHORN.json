@@ -1,0 +1,1349 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_LAUTERBRUNNER_BREITHORN",
+ "name": "Lauterbrunner Breithorn",
+ "hoehe": 3780,
+ "lat": 46.478417,
+ "lon": 7.876583,
+ "gestein": [
+  {
+   "was": "Westgrat",
+   "gestein": "stark gegliederter Gneis",
+   "fest": null,
+   "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+  },
+  {
+   "was": "Gipfelaufbau und Nordabfall",
+   "gestein": "hornblendehaltiges Gestein mit Glimmer-, Ton- und Talkschiefer, geschichtet",
+   "fest": "normal",
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lauterbrunner Breithorn",
+   "lat": 46.478417,
+   "lon": 7.876583,
+   "z": 3780,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)"
+  },
+  {
+   "art": "huette",
+   "name": "Mutthornhütte (alte Hütte, SAC)",
+   "lat": 46.4871,
+   "lon": 7.83,
+   "z": 2901,
+   "genau": "geschätzt",
+   "baujahr": 1895,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mutthornhuette-sac-2147000187/"
+  },
+  {
+   "art": "huette",
+   "name": "Schmadrihütte (AACB)",
+   "lat": 46.498,
+   "lon": 7.8928,
+   "z": 2262,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountain-forecast.com/peaks/Breithorn-Lauterbrunnen"
+  },
+  {
+   "art": "scharte",
+   "name": "Wetterlücke",
+   "lat": 46.478,
+   "lon": 7.8588,
+   "z": 3180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/"
+  },
+  {
+   "art": "scharte",
+   "name": "Schmadrijoch",
+   "lat": 46.4822,
+   "lon": 7.8896,
+   "z": 3316,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)"
+  },
+  {
+   "art": "markant",
+   "name": "Petersgrat (Gletscherkamm)",
+   "lat": 46.489,
+   "lon": 7.854,
+   "z": 3190,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Summitpost.org/breithorn-lauterbrunner/150909"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach Wikipedia (46,478417 / 7,876583), Höhe 3780 m; SummitPost nennt 46,47795 / 7,87479 und 3782 m. Mutthornhütte: die alte Hütte auf 2901 m (SAC-Portal), nach Hüttengeschichte 1895 gebaut (ITKE Stuttgart), SRF nennt 1896, beides nur in Suchtreffern gesehen; ich nehme 1895. Die neue Hütte (2025, 2788 m) steht rund 900 m westlich und gehört nicht zur Zeit vor 1963. Die Lage der alten Hütte ist nur nach dem Raster geschätzt (Insel auf dem Kanderfirn, keine Koordinate gelesen). Schmadrihütte 2262 m (Mountain-Forecast: 2,6 km vom Gipfel, Bergwelten bestätigt Name und Höhenlage), Lage nach dem Raster geschätzt, Baujahr nicht gelesen. Wetterlücke 3180 m ist aus „Breithorn 600 m über der Wetterlücke“ (SAC, Die Alpen) gerechnet; Schmadrijoch 3316 m aus der Schartenhöhe 464 m (Wikipedia). Das Kleine Breithorn (Felsturm südlich des Gipfels) steht mit 3554 m (Wikipedia englisch) und 3656 m (hikr, nur Suchtreffer) in den Quellen, ohne Koordinate, deshalb nicht eingetragen. Gestein nach SAC (Fellenberg) und outdoor.ch.",
+ "bemerkung_fehlend": "Nicht eingetragen sind weitere Nordwandrouten und eine Ostgratführe, die Plattform J nur ohne Namen, Jahr und Begeher erwähnt, und die Lötschentaler Besteigung (Kapitel I des Buchs „Jenseits begangener Pfade“, 1943, nur im Suchtreffer sichtbar, der Abruf scheiterte). Offen: Name und Linie der „Chervet Rib“, Jahr und Begeher des Nordostgrats, Grad von Nordostgrat und Nordwand, Linie der Nordwand im Detail (Welzenbachs Bericht im Alpenvereins-Jahrbuch 1933 war nicht abrufbar), die Lage der Hütten. Die hikr-Seite war nicht abrufbar. Das SAC-Routenportal hat für das Lauterbrunner Breithorn keine Seite im Suchergebnis geliefert.",
+ "routen": [
+  {
+   "id": "ROUTE_LAUTERBRUNNER_BREITHORN_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat aus der Wetterlücke (Normalweg, von der Mutthornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edmund von Fellenberg mit den Führern Johann Bischoff, Peter Egger, Peter Inäbnit und Peter Michel",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Westgrat aus der Wetterlücke, Stellen III (Wikipedia de); II/III (SummitPost, Zuordnung unklar); 5 bis 6 Stunden ab der Hütte, 10 bis 12 Stunden für die ganze Tour (outdoor.ch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mutthornhütte (alte Hütte)",
+     "lat": 46.4871,
+     "lon": 7.83,
+     "z": 2901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanderfirn",
+     "lat": 46.4885,
+     "lon": 7.84,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanderfirn, Aufstieg zum Petersgrat",
+     "lat": 46.49,
+     "lon": 7.8476,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang zum Petersgrat",
+     "lat": 46.49,
+     "lon": 7.8524,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petersgrat",
+     "lat": 46.489,
+     "lon": 7.854,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Üssere Talgletscher",
+     "lat": 46.487,
+     "lon": 7.8572,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Innere Talgletscher",
+     "lat": 46.485,
+     "lon": 7.8588,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Innere Talgletscher, Aufstieg",
+     "lat": 46.482,
+     "lon": 7.8588,
+     "z": 3045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Wetterlücke",
+     "lat": 46.48,
+     "lon": 7.8588,
+     "z": 3105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wetterlücke",
+     "lat": 46.478,
+     "lon": 7.8588,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Fuß",
+     "lat": 46.4778,
+     "lon": 7.8614,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, unterer Teil",
+     "lat": 46.4778,
+     "lon": 7.8638,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte",
+     "lat": 46.4778,
+     "lon": 7.8662,
+     "z": 3365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte oben",
+     "lat": 46.4778,
+     "lon": 7.8686,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, oberer Teil",
+     "lat": 46.4778,
+     "lon": 7.871,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfelbau",
+     "lat": 46.4778,
+     "lon": 7.8734,
+     "z": 3575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelbau, Eis und Fels",
+     "lat": 46.4784,
+     "lon": 7.8746,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauterbrunner Breithorn",
+     "lat": 46.478417,
+     "lon": 7.876583,
+     "z": 3780,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Kanderfirn",
+     "von_z": 2901,
+     "bis_z": 2745,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Kanderfirn hinauf zum Petersgrat, Spalten",
+     "von_z": 2745,
+     "bis_z": 3190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Über den Üsseren und Inneren Talgletscher hinunter in die Mulde",
+     "von_z": 3190,
+     "bis_z": 2880,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Hang hinauf zur Wetterlücke",
+     "von_z": 2880,
+     "bis_z": 3180,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithorn-lauterbrunner/150909"
+    },
+    {
+     "name": "Westgrat, Fels (Stellen III) in geschichtetem Gestein",
+     "von_z": 3180,
+     "bis_z": 3575,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)"
+    },
+    {
+     "name": "Gipfelbau mit Eis und Fels",
+     "von_z": 3575,
+     "bis_z": 3780,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithorn-lauterbrunner/150909"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "https://en.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "https://www.plattformj.ch/artikel/137469/",
+    "https://Summitpost.org/breithorn-lauterbrunner/150909",
+    "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn",
+    "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/"
+   ],
+   "offen": "Belegt ist die Erstbesteigung des Berges durch Edmund von Fellenberg mit den Führern Johann Bischoff, Peter Egger, Peter Inäbnit und Peter Michel am 31. Juli 1865 (Wikipedia deutsch und englisch, mountainfieldguide); Plattform J nennt den Morgen des 30. Juli, ich nehme den 31. Juli, weil vier Quellen ihn nennen. Plattform J schreibt, der Erfolg sei über den Westgrat gekommen, der heute Normalweg ist (Gipfel um 10.40 Uhr, die englische Gruppe mit den Führern Almer und Lauener, Philpott und Hornby, etwa zehn Minuten später). Das SAC-Heft Die Alpen gibt an, Fellenberg habe in einem Zelt kurz unter der Wetterlücke biwakiert und von dort etwa dreieinhalb Stunden zum Gipfel gebraucht; die Engländer kamen von Steinberg über den Petersgrat. Der Eintrag in daten/routen.json (1865, „Henri François“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus Wikipedia. Die Hütte gab es 1865 noch nicht (die alte Mutthornhütte wurde 1895 gebaut), der Zugang von der Mutthornhütte folgt der heutigen Beschreibung (SummitPost und outdoor.ch: über den Kanderfirn Richtung Petersgrat, leicht hinunter über den Üsseren und Inneren Talgletscher, hinauf zur Wetterlücke, dann Westgrat über stark gegliederten Gneis; SAC-Beschreibung der Hütte: Gletscherzustieg). Das Gestein wird bei Fellenberg als hornblendehaltig mit Glimmer-, Ton- und Talkschiefer beschrieben, gut zu klettern, unten abgerundet und glatt. Das Alpine Journal und andere englische Berichte standen nicht zur Verfügung. Der Weg geht zwischendurch runter (Hütte auf den Kanderfirn, Talgletscher). Die Neigungen, die Eisanteile am Gipfelbau (SummitPost: Westgrat führt zum eisbedeckten Gipfel) und die Lage der Punkte sind geschätzt. Rang 4, weil die Gruppe mit Zelt und Führern ohne Fixseile aufstieg; frei nach dem Zeitalter anzunehmen. Die Hütte liegt nur nach dem Raster, die genaue Stelle ist nicht belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 35 m zu niedrig (Raster 3745 m gegen 3780 m).",
+   "gesucht": [
+    "Lauterbrunnen Breithorn Nordwand Erstbegehung Route Schwierigkeit Wandhöhe",
+    "Breithorn Lauterbrunnen 3780 Westgrat Normalweg Gletscherhorn Erstbesteigung 1865 Tschingelhornhütte Mutthornhütte",
+    "sac-cas.ch sac-route-portal Breithorn Lauterbrunnen alpinism Nordostgrat Chervet",
+    "SAC Routenportal Breithorn Lauterbrunnen 3780 m Alpinismus Westgrat Wetterlücke Mutthornhütte Schwierigkeit",
+    "Breithorn Lauterbrunnen Nordwand Erstbegehung Chervet Rippe Gaillard Nordostgrat",
+    "Lauterbrunner Breithorn Westgrat Wetterlücke Hochtour ZS Schwierigkeit Bergwelten Mutthornhütte",
+    "Breithorn Lauterbrunnental Nordwand Eistour Schmadrihütte Zustieg Schwierigkeit TD",
+    "Breithorn 3780 Nordostgrat Schmadrijoch Besteigung Route ZS Lauterbrunnen Breithorn Ostgrat",
+    "Welzenbach Schulze Lauterbrunner Breithorn Nordwand 1932 direkte Nordwand Schwierigkeit Eis 60 Grad 1300 Hm",
+    "Mutthornhütte SAC Neubau Baujahr Geschichte Hütte Kanderfirn 2901 m",
+    "Abruf https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "Abruf https://en.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "Abruf https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "Abruf https://www.plattformj.ch/artikel/137469/",
+    "Abruf https://Summitpost.org/breithorn-lauterbrunner/150909",
+    "Abruf https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/",
+    "Treffer https://www.hikr.org/wiki/post39472.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LAUTERBRUNNER_BREITHORN_NORTHEAST_RIDGE",
+   "name": "Nordostgrat vom Schmadrijoch (Lage nur nach dem Raster, von der Schmadrihütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schmadrihütte",
+     "lat": 46.498,
+     "lon": 7.8928,
+     "z": 2262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne unter dem Schmadrigletscher",
+     "lat": 46.494,
+     "lon": 7.8928,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Joch",
+     "lat": 46.49,
+     "lon": 7.894,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, oberer Teil",
+     "lat": 46.486,
+     "lon": 7.894,
+     "z": 3005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Schmadrijoch",
+     "lat": 46.484,
+     "lon": 7.8928,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmadrijoch",
+     "lat": 46.4822,
+     "lon": 7.8896,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem Joch",
+     "lat": 46.482,
+     "lon": 7.8864,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat, erster Aufschwung",
+     "lat": 46.481,
+     "lon": 7.8864,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat, Schulter",
+     "lat": 46.4805,
+     "lon": 7.8832,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat, Mitte",
+     "lat": 46.48,
+     "lon": 7.8816,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat, oberer Teil",
+     "lat": 46.4795,
+     "lon": 7.88,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel",
+     "lat": 46.479,
+     "lon": 7.8784,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat kurz vor dem Gipfel",
+     "lat": 46.4787,
+     "lon": 7.8768,
+     "z": 3765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauterbrunner Breithorn",
+     "lat": 46.478417,
+     "lon": 7.876583,
+     "z": 3780,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Joch, Spalten",
+     "von_z": 2262,
+     "bis_z": 2610,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    },
+    {
+     "name": "Gletscherhänge unter dem Schmadrijoch",
+     "von_z": 2610,
+     "bis_z": 3230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    },
+    {
+     "name": "Joch und Firngrat",
+     "von_z": 3230,
+     "bis_z": 3330,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    },
+    {
+     "name": "Grat, Schnee und Fels",
+     "von_z": 3330,
+     "bis_z": 3600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3780,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/",
+    "https://www.mountain-forecast.com/peaks/Breithorn-Lauterbrunnen",
+    "https://www.bergwelten.com/h/schmadrihuette"
+   ],
+   "offen": "Nur der Name ist belegt. Mountainfieldguide nennt für den Nordostgrat nur den Zugang vom Schmadrijoch, über Gletscher, dann Schnee und Fels, ohne Jahr, Begeher, Grad oder Länge; das SAC-Heft Die Alpen nennt zwei schmale Grate, die den Nordabfall stützen, einen zum wilden Schmadrijoch und einen zur Wetterlücke. Der Platzhalter in daten/routen.json (1915, „Daniel Gaillard“, „gewürfelt“, Jahr „geschätzt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Ostnordost zum Joch (3745 m, 3562 m bei 0,6 km, 3406 m bei 1,0 km, rund 3300 m am Joch); die Höhe des Jochs (3316 m) ist aus der Schartenhöhe der Wikipedia (464 m) gerechnet. Der Zugang von der Schmadrihütte (2262 m) über den Gletscher ist geschätzt, die Hütte liegt nur nach dem Raster (Mountain-Forecast: 2,6 km vom Gipfel). Neigungen, Fels- und Eisanteile und Grad sind geschätzt. Die obersten Punkte nahe dem Gipfel weichen bis zu 40 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 35 m zu niedrig (Raster 3745 m gegen 3780 m).",
+   "gesucht": [
+    "Lauterbrunnen Breithorn Nordwand Erstbegehung Route Schwierigkeit Wandhöhe",
+    "Breithorn Lauterbrunnen 3780 Westgrat Normalweg Gletscherhorn Erstbesteigung 1865 Tschingelhornhütte Mutthornhütte",
+    "sac-cas.ch sac-route-portal Breithorn Lauterbrunnen alpinism Nordostgrat Chervet",
+    "SAC Routenportal Breithorn Lauterbrunnen 3780 m Alpinismus Westgrat Wetterlücke Mutthornhütte Schwierigkeit",
+    "Breithorn Lauterbrunnen Nordwand Erstbegehung Chervet Rippe Gaillard Nordostgrat",
+    "Lauterbrunner Breithorn Westgrat Wetterlücke Hochtour ZS Schwierigkeit Bergwelten Mutthornhütte",
+    "Breithorn Lauterbrunnental Nordwand Eistour Schmadrihütte Zustieg Schwierigkeit TD",
+    "Breithorn 3780 Nordostgrat Schmadrijoch Besteigung Route ZS Lauterbrunnen Breithorn Ostgrat",
+    "Welzenbach Schulze Lauterbrunner Breithorn Nordwand 1932 direkte Nordwand Schwierigkeit Eis 60 Grad 1300 Hm",
+    "Mutthornhütte SAC Neubau Baujahr Geschichte Hütte Kanderfirn 2901 m",
+    "Abruf https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/",
+    "Treffer https://www.mountain-forecast.com/peaks/Breithorn-Lauterbrunnen",
+    "Treffer https://www.bergwelten.com/h/schmadrihuette"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_LAUTERBRUNNER_BREITHORN_NORTH_FACE_CHERVET_RIB",
+   "name": "Direkte Nordwand in der Gipfelfallinie (Welzenbach und Schulze, von der Schmadrihütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Willo Welzenbach und Erich Schulze",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schmadrihütte",
+     "lat": 46.498,
+     "lon": 7.8928,
+     "z": 2262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne unter der Wand",
+     "lat": 46.495,
+     "lon": 7.8864,
+     "z": 2265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher vor der Wand",
+     "lat": 46.4926,
+     "lon": 7.88,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher am Wandfuß",
+     "lat": 46.4902,
+     "lon": 7.8784,
+     "z": 2435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 46.48856,
+     "lon": 7.87722,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand, Firnhang",
+     "lat": 46.48661,
+     "lon": 7.87722,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand, Felsrippen",
+     "lat": 46.48494,
+     "lon": 7.87722,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 46.483,
+     "lon": 7.87722,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 46.48133,
+     "lon": 7.87722,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelwand",
+     "lat": 46.47939,
+     "lon": 7.87722,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauterbrunner Breithorn",
+     "lat": 46.478417,
+     "lon": 7.876583,
+     "z": 3780,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Moräne und Gletscher zum Wandfuß, Spalten",
+     "von_z": 2262,
+     "bis_z": 2480,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    },
+    {
+     "name": "Unterer Firnhang der Wand",
+     "von_z": 2480,
+     "bis_z": 2640,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    },
+    {
+     "name": "Felsrippen, Rinnen und Schneefelder der Wandmitte",
+     "von_z": 2640,
+     "bis_z": 3100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/"
+    },
+    {
+     "name": "Obere Wand, Fels mit Eis",
+     "von_z": 3100,
+     "bis_z": 3640,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3640,
+     "bis_z": 3780,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/breithorn-lauterbrunnen/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-3-4939/",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=43766",
+    "https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/",
+    "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)"
+   ],
+   "offen": "Belegt ist die Erstbegehung der direkten Nordwand durch Willo Welzenbach (in der Quelle „Weizenbach“) und Erich Schulze am 13. September 1932 (SAC, Die Alpen 1933, S. 50 bis 55, Eintrag „Über die Nordwand in der direkten Gipfelfallinie“); alpinwiki nennt dieselbe Führe „Welzenbach-Schulze-Führe“, 1300 Höhenmeter, in der Biographie aber den 14.9.1933, was dem SAC-Eintrag widerspricht (dort stehen für die Nachbarwände ebenfalls 1932 und 1933); ich nehme den SAC-Eintrag, weil er zeitnah ist, das Jahr bleibt „wahrscheinlich“. Die Wand ist 1200 m (Wikipedia deutsch) bis 1300 m hoch; im Raster sind es vom Wandfuß (etwa 2480 m) bis zum Gipfel rund 1300 Höhenmeter. Mountainfieldguide beschreibt die Wand als steile Felsrippen mit Schneefeldern, Rinnen und Eis; das SAC-Heft Die Alpen vergleicht sie mit einer aufgerichteten Scheibe aus Felsrippen und Wänden. Der Name „Chervet Rib“ und der Platzhalter in daten/routen.json (1915, „Paul Chervin“, „zugeordnet“, Jahr „geschätzt“) stehen in keiner gelesenen Quelle und sind nicht belegt; die erste durchgehende Begehung der Nordwand in der Gipfelfallinie ist die von 1932, ich setze sie dafür ein. Ein Grad steht in keiner gelesenen Quelle, alle Neigungen, Fels- und Eisanteile und der Grad IV sind geschätzt. Verlauf nur als Fallinie vom Gipfel nach Norden nach dem Raster; der Zugang von der Schmadrihütte ist geschätzt (keine Quelle nennt den Ausgangspunkt). Welzenbachs eigener Bericht (Alpenvereins-Jahrbuch 1933) war nicht abrufbar. Rang 4 angenommen (kleine Gruppe), ob in einem Zug oder mit Biwak, ist nicht belegt. Die obersten Punkte nahe dem Gipfel weichen bis zu 40 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 35 m zu niedrig (Raster 3745 m gegen 3780 m).",
+   "gesucht": [
+    "Lauterbrunnen Breithorn Nordwand Erstbegehung Route Schwierigkeit Wandhöhe",
+    "Breithorn Lauterbrunnen 3780 Westgrat Normalweg Gletscherhorn Erstbesteigung 1865 Tschingelhornhütte Mutthornhütte",
+    "sac-cas.ch sac-route-portal Breithorn Lauterbrunnen alpinism Nordostgrat Chervet",
+    "SAC Routenportal Breithorn Lauterbrunnen 3780 m Alpinismus Westgrat Wetterlücke Mutthornhütte Schwierigkeit",
+    "Breithorn Lauterbrunnen Nordwand Erstbegehung Chervet Rippe Gaillard Nordostgrat",
+    "Lauterbrunner Breithorn Westgrat Wetterlücke Hochtour ZS Schwierigkeit Bergwelten Mutthornhütte",
+    "Breithorn Lauterbrunnental Nordwand Eistour Schmadrihütte Zustieg Schwierigkeit TD",
+    "Breithorn 3780 Nordostgrat Schmadrijoch Besteigung Route ZS Lauterbrunnen Breithorn Ostgrat",
+    "Welzenbach Schulze Lauterbrunner Breithorn Nordwand 1932 direkte Nordwand Schwierigkeit Eis 60 Grad 1300 Hm",
+    "Mutthornhütte SAC Neubau Baujahr Geschichte Hütte Kanderfirn 2901 m",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-3-4939/",
+    "Abruf https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=43766",
+    "Abruf https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/",
+    "Abruf https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_LAUTERBRUNNER_BREITHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westgrat aus der Wetterlücke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edmund von Fellenberg mit den Führern Johann Bischoff, Peter Egger, Peter Inäbnit und Peter Michel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Westgrat aus der Wetterlücke, Stellen III (Wikipedia de); II/III (SummitPost, Zuordnung unklar); 5 bis 6 Stunden ab der Hütte, 10 bis 12 Stunden für die ganze Tour (outdoor.ch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mutthornhütte (alte Hütte)",
+     "lat": 46.4871,
+     "lon": 7.83,
+     "z": 2901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanderfirn",
+     "lat": 46.4885,
+     "lon": 7.84,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanderfirn, Aufstieg zum Petersgrat",
+     "lat": 46.49,
+     "lon": 7.8476,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang zum Petersgrat",
+     "lat": 46.49,
+     "lon": 7.8524,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petersgrat",
+     "lat": 46.489,
+     "lon": 7.854,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Üssere Talgletscher",
+     "lat": 46.487,
+     "lon": 7.8572,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Innere Talgletscher",
+     "lat": 46.485,
+     "lon": 7.8588,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Innere Talgletscher, Aufstieg",
+     "lat": 46.482,
+     "lon": 7.8588,
+     "z": 3045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Wetterlücke",
+     "lat": 46.48,
+     "lon": 7.8588,
+     "z": 3105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wetterlücke",
+     "lat": 46.478,
+     "lon": 7.8588,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Fuß",
+     "lat": 46.4778,
+     "lon": 7.8614,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, unterer Teil",
+     "lat": 46.4778,
+     "lon": 7.8638,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte",
+     "lat": 46.4778,
+     "lon": 7.8662,
+     "z": 3365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte oben",
+     "lat": 46.4778,
+     "lon": 7.8686,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, oberer Teil",
+     "lat": 46.4778,
+     "lon": 7.871,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfelbau",
+     "lat": 46.4778,
+     "lon": 7.8734,
+     "z": 3575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelbau, Eis und Fels",
+     "lat": 46.4784,
+     "lon": 7.8746,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauterbrunner Breithorn",
+     "lat": 46.478417,
+     "lon": 7.876583,
+     "z": 3780,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Kanderfirn",
+     "von_z": 2901,
+     "bis_z": 2745,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Kanderfirn hinauf zum Petersgrat, Spalten",
+     "von_z": 2745,
+     "bis_z": 3190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Über den Üsseren und Inneren Talgletscher hinunter in die Mulde",
+     "von_z": 3190,
+     "bis_z": 2880,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Hang hinauf zur Wetterlücke",
+     "von_z": 2880,
+     "bis_z": 3180,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithorn-lauterbrunner/150909"
+    },
+    {
+     "name": "Westgrat, Fels (Stellen III) in geschichtetem Gestein",
+     "von_z": 3180,
+     "bis_z": 3575,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)"
+    },
+    {
+     "name": "Gipfelbau mit Eis und Fels",
+     "von_z": 3575,
+     "bis_z": 3780,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithorn-lauterbrunner/150909"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "https://en.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "https://www.plattformj.ch/artikel/137469/",
+    "https://Summitpost.org/breithorn-lauterbrunner/150909",
+    "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn",
+    "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/"
+   ],
+   "offen": "Der Westgrat aus der Wetterlücke (Stellen III) ist die leichteste Linie auf den Gipfel. Annahme: Wegpunkte und Abschnitte wie die Westgrat-Route. Belegt ist die Erstbesteigung des Berges durch Edmund von Fellenberg mit den Führern Johann Bischoff, Peter Egger, Peter Inäbnit und Peter Michel am 31. Juli 1865 (Wikipedia deutsch und englisch, mountainfieldguide); Plattform J nennt den Morgen des 30. Juli, ich nehme den 31. Juli, weil vier Quellen ihn nennen. Plattform J schreibt, der Erfolg sei über den Westgrat gekommen, der heute Normalweg ist (Gipfel um 10.40 Uhr, die englische Gruppe mit den Führern Almer und Lauener, Philpott und Hornby, etwa zehn Minuten später). Das SAC-Heft Die Alpen gibt an, Fellenberg habe in einem Zelt kurz unter der Wetterlücke biwakiert und von dort etwa dreieinhalb Stunden zum Gipfel gebraucht; die Engländer kamen von Steinberg über den Petersgrat. Der Eintrag in daten/routen.json (1865, „Henri François“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus Wikipedia. Die Hütte gab es 1865 noch nicht (die alte Mutthornhütte wurde 1895 gebaut), der Zugang von der Mutthornhütte folgt der heutigen Beschreibung (SummitPost und outdoor.ch: über den Kanderfirn Richtung Petersgrat, leicht hinunter über den Üsseren und Inneren Talgletscher, hinauf zur Wetterlücke, dann Westgrat über stark gegliederten Gneis; SAC-Beschreibung der Hütte: Gletscherzustieg). Das Gestein wird bei Fellenberg als hornblendehaltig mit Glimmer-, Ton- und Talkschiefer beschrieben, gut zu klettern, unten abgerundet und glatt. Das Alpine Journal und andere englische Berichte standen nicht zur Verfügung. Der Weg geht zwischendurch runter (Hütte auf den Kanderfirn, Talgletscher). Die Neigungen, die Eisanteile am Gipfelbau (SummitPost: Westgrat führt zum eisbedeckten Gipfel) und die Lage der Punkte sind geschätzt. Rang 4, weil die Gruppe mit Zelt und Führern ohne Fixseile aufstieg; frei nach dem Zeitalter anzunehmen. Die Hütte liegt nur nach dem Raster, die genaue Stelle ist nicht belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 35 m zu niedrig (Raster 3745 m gegen 3780 m).",
+   "gesucht": [
+    "Lauterbrunnen Breithorn Nordwand Erstbegehung Route Schwierigkeit Wandhöhe",
+    "Breithorn Lauterbrunnen 3780 Westgrat Normalweg Gletscherhorn Erstbesteigung 1865 Tschingelhornhütte Mutthornhütte",
+    "sac-cas.ch sac-route-portal Breithorn Lauterbrunnen alpinism Nordostgrat Chervet",
+    "SAC Routenportal Breithorn Lauterbrunnen 3780 m Alpinismus Westgrat Wetterlücke Mutthornhütte Schwierigkeit",
+    "Breithorn Lauterbrunnen Nordwand Erstbegehung Chervet Rippe Gaillard Nordostgrat",
+    "Lauterbrunner Breithorn Westgrat Wetterlücke Hochtour ZS Schwierigkeit Bergwelten Mutthornhütte",
+    "Breithorn Lauterbrunnental Nordwand Eistour Schmadrihütte Zustieg Schwierigkeit TD",
+    "Breithorn 3780 Nordostgrat Schmadrijoch Besteigung Route ZS Lauterbrunnen Breithorn Ostgrat",
+    "Welzenbach Schulze Lauterbrunner Breithorn Nordwand 1932 direkte Nordwand Schwierigkeit Eis 60 Grad 1300 Hm",
+    "Mutthornhütte SAC Neubau Baujahr Geschichte Hütte Kanderfirn 2901 m",
+    "Abruf https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "Abruf https://en.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "Abruf https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "Abruf https://www.plattformj.ch/artikel/137469/",
+    "Abruf https://Summitpost.org/breithorn-lauterbrunner/150909",
+    "Abruf https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/",
+    "Treffer https://www.hikr.org/wiki/post39472.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_LAUTERBRUNNER_BREITHORN_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LAUTERBRUNNER_BREITHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Westgrat zur Wetterlücke, dann zur Mutthornhütte oder ins Lötschental)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "Edmund von Fellenberg mit den Führern Johann Bischoff, Peter Egger, Peter Inäbnit und Peter Michel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Westgrat aus der Wetterlücke, Stellen III (Wikipedia de); II/III (SummitPost, Zuordnung unklar); 5 bis 6 Stunden ab der Hütte, 10 bis 12 Stunden für die ganze Tour (outdoor.ch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mutthornhütte (alte Hütte)",
+     "lat": 46.4871,
+     "lon": 7.83,
+     "z": 2901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanderfirn",
+     "lat": 46.4885,
+     "lon": 7.84,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanderfirn, Aufstieg zum Petersgrat",
+     "lat": 46.49,
+     "lon": 7.8476,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang zum Petersgrat",
+     "lat": 46.49,
+     "lon": 7.8524,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petersgrat",
+     "lat": 46.489,
+     "lon": 7.854,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Üssere Talgletscher",
+     "lat": 46.487,
+     "lon": 7.8572,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Innere Talgletscher",
+     "lat": 46.485,
+     "lon": 7.8588,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Innere Talgletscher, Aufstieg",
+     "lat": 46.482,
+     "lon": 7.8588,
+     "z": 3045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Wetterlücke",
+     "lat": 46.48,
+     "lon": 7.8588,
+     "z": 3105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wetterlücke",
+     "lat": 46.478,
+     "lon": 7.8588,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Fuß",
+     "lat": 46.4778,
+     "lon": 7.8614,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, unterer Teil",
+     "lat": 46.4778,
+     "lon": 7.8638,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte",
+     "lat": 46.4778,
+     "lon": 7.8662,
+     "z": 3365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte oben",
+     "lat": 46.4778,
+     "lon": 7.8686,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, oberer Teil",
+     "lat": 46.4778,
+     "lon": 7.871,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfelbau",
+     "lat": 46.4778,
+     "lon": 7.8734,
+     "z": 3575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelbau, Eis und Fels",
+     "lat": 46.4784,
+     "lon": 7.8746,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lauterbrunner Breithorn",
+     "lat": 46.478417,
+     "lon": 7.876583,
+     "z": 3780,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Kanderfirn",
+     "von_z": 2901,
+     "bis_z": 2745,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Kanderfirn hinauf zum Petersgrat, Spalten",
+     "von_z": 2745,
+     "bis_z": 3190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Über den Üsseren und Inneren Talgletscher hinunter in die Mulde",
+     "von_z": 3190,
+     "bis_z": 2880,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn"
+    },
+    {
+     "name": "Hang hinauf zur Wetterlücke",
+     "von_z": 2880,
+     "bis_z": 3180,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithorn-lauterbrunner/150909"
+    },
+    {
+     "name": "Westgrat, Fels (Stellen III) in geschichtetem Gestein",
+     "von_z": 3180,
+     "bis_z": 3575,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)"
+    },
+    {
+     "name": "Gipfelbau mit Eis und Fels",
+     "von_z": 3575,
+     "bis_z": 3780,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/breithorn-lauterbrunner/150909"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "https://en.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "https://www.plattformj.ch/artikel/137469/",
+    "https://Summitpost.org/breithorn-lauterbrunner/150909",
+    "https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn",
+    "https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/"
+   ],
+   "offen": "Als Abstieg gilt der Normalweg zurück zur Wetterlücke (outdoor.ch: zurück über den Westgrat, danach steil ins Lötschental; SummitPost: Abstieg bis ins Lötschental möglich). Die Abschnitte gelten in Gegenrichtung; Lötschental nicht eingetragen. Belegt ist die Erstbesteigung des Berges durch Edmund von Fellenberg mit den Führern Johann Bischoff, Peter Egger, Peter Inäbnit und Peter Michel am 31. Juli 1865 (Wikipedia deutsch und englisch, mountainfieldguide); Plattform J nennt den Morgen des 30. Juli, ich nehme den 31. Juli, weil vier Quellen ihn nennen. Plattform J schreibt, der Erfolg sei über den Westgrat gekommen, der heute Normalweg ist (Gipfel um 10.40 Uhr, die englische Gruppe mit den Führern Almer und Lauener, Philpott und Hornby, etwa zehn Minuten später). Das SAC-Heft Die Alpen gibt an, Fellenberg habe in einem Zelt kurz unter der Wetterlücke biwakiert und von dort etwa dreieinhalb Stunden zum Gipfel gebraucht; die Engländer kamen von Steinberg über den Petersgrat. Der Eintrag in daten/routen.json (1865, „Henri François“, „gewürfelt“) hat dieselbe Jahreszahl, der Name ist ein Platzhalter und nicht belegt; hier gelten die Namen aus Wikipedia. Die Hütte gab es 1865 noch nicht (die alte Mutthornhütte wurde 1895 gebaut), der Zugang von der Mutthornhütte folgt der heutigen Beschreibung (SummitPost und outdoor.ch: über den Kanderfirn Richtung Petersgrat, leicht hinunter über den Üsseren und Inneren Talgletscher, hinauf zur Wetterlücke, dann Westgrat über stark gegliederten Gneis; SAC-Beschreibung der Hütte: Gletscherzustieg). Das Gestein wird bei Fellenberg als hornblendehaltig mit Glimmer-, Ton- und Talkschiefer beschrieben, gut zu klettern, unten abgerundet und glatt. Das Alpine Journal und andere englische Berichte standen nicht zur Verfügung. Der Weg geht zwischendurch runter (Hütte auf den Kanderfirn, Talgletscher). Die Neigungen, die Eisanteile am Gipfelbau (SummitPost: Westgrat führt zum eisbedeckten Gipfel) und die Lage der Punkte sind geschätzt. Rang 4, weil die Gruppe mit Zelt und Führern ohne Fixseile aufstieg; frei nach dem Zeitalter anzunehmen. Die Hütte liegt nur nach dem Raster, die genaue Stelle ist nicht belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 35 m zu niedrig (Raster 3745 m gegen 3780 m).",
+   "gesucht": [
+    "Lauterbrunnen Breithorn Nordwand Erstbegehung Route Schwierigkeit Wandhöhe",
+    "Breithorn Lauterbrunnen 3780 Westgrat Normalweg Gletscherhorn Erstbesteigung 1865 Tschingelhornhütte Mutthornhütte",
+    "sac-cas.ch sac-route-portal Breithorn Lauterbrunnen alpinism Nordostgrat Chervet",
+    "SAC Routenportal Breithorn Lauterbrunnen 3780 m Alpinismus Westgrat Wetterlücke Mutthornhütte Schwierigkeit",
+    "Breithorn Lauterbrunnen Nordwand Erstbegehung Chervet Rippe Gaillard Nordostgrat",
+    "Lauterbrunner Breithorn Westgrat Wetterlücke Hochtour ZS Schwierigkeit Bergwelten Mutthornhütte",
+    "Breithorn Lauterbrunnental Nordwand Eistour Schmadrihütte Zustieg Schwierigkeit TD",
+    "Breithorn 3780 Nordostgrat Schmadrijoch Besteigung Route ZS Lauterbrunnen Breithorn Ostgrat",
+    "Welzenbach Schulze Lauterbrunner Breithorn Nordwand 1932 direkte Nordwand Schwierigkeit Eis 60 Grad 1300 Hm",
+    "Mutthornhütte SAC Neubau Baujahr Geschichte Hütte Kanderfirn 2901 m",
+    "Abruf https://de.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "Abruf https://en.wikipedia.org/wiki/Breithorn_(Lauterbrunnen)",
+    "Abruf https://mountainfieldguide.com/breithorn-lauterbrunnen/",
+    "Abruf https://www.plattformj.ch/artikel/137469/",
+    "Abruf https://Summitpost.org/breithorn-lauterbrunner/150909",
+    "Abruf https://www.outdoor.ch/en/outdoor-mountaineering/lauterbrunner-breithorn",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/das-lauterbrunner-breithorn-7663/",
+    "Treffer https://www.hikr.org/wiki/post39472.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_LAUTERBRUNNER_BREITHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
