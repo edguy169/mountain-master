@@ -1,0 +1,2332 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_TOFANA_DI_ROZES",
+ "name": "Tofana di Rozes",
+ "hoehe": 3225,
+ "lat": 46.53694,
+ "lon": 12.05111,
+ "gestein": [
+  {
+   "was": "Südwand mit der Dimai-Eötvös-Route, Amphitheater und Kamine",
+   "gestein": "Hauptdolomit der Obertrias (de.wikipedia). Im Großen Amphitheater lockeres Gelände mit Steinschlag, am Stand mancher Längen brüchig wirkender Fels, Bänder können kleine Steine auf Seilschaften darunter fallen lassen (summitpost). Am Kamin mit Klemmblock und in der Gipfelrinne lose Blöcke (bergsteigen.com)",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+  },
+  {
+   "was": "Pilastro mit Costantini-Ghedina, Costantini-Apollonio, Paolo VI, Compagni di merenda und Never give up",
+   "gestein": "Dolomit. Die Costantini-Ghedina führt über Platten und Risse und hat nach der Querung fast durchgehend guten Fels (planetmountain, summitpost). Die Paolo VI hat einen brüchigen Teil in den Längen 9 bis 11 und sandigen roten Fels im oberen Teil (gulliver). Die Dächer der Never give up sind nach den Erstbegehern brüchig und unsicher (planetmountain). Die Compagni di merenda liegt auf sehr kompaktem, vom Wasser geformtem Fels (planetmountain)",
+   "fest": "normal",
+   "quelle": "https://www.planetmountain.com/it/itinerari/spigolo-costantini-ghedina-tofana-di-rozes.html"
+  },
+  {
+   "was": "Normalweg an der Nordostflanke und Zugang zum Gipfel für die Lipella",
+   "gestein": "Schutt, Platten und leichte Felsstufen, zuletzt ein sehr steiler Schutthang, im Frühsommer Schneereste. Wer abwärts geht, soll keine Steine lostreten (summitpost, gulliver)",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Tofana di Rozes",
+   "lat": 46.53694,
+   "lon": 12.05111,
+   "z": 3225,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Tofana_di_Rozes",
+   "bemerkung": "Höhe 3225 m (wikipedia, summitpost), Koordinaten wie in der Massivliste (46.53694, 12.05111). Südlichster und niedrigster der drei Hauptgipfel der Tofane. Südwand rund 800 m hoch (de.wikipedia)."
+  },
+  {
+   "art": "ort",
+   "name": "Oberkante des Pilastro",
+   "lat": 46.5372,
+   "lon": 12.0535,
+   "z": 2820,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/",
+   "bemerkung": "Die Seiten von gulliver und karpos nennen den Pilastro mit 2820 m im Titel. Lage aus dem Höhenmodell geschätzt. Hier enden die Routen am Pilastro, der Abstieg führt über Bänder zum Sattel westlich der Punta Marietta und nach Norden zur Giussanihütte (summitpost)."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Dibona",
+   "lat": 46.5315,
+   "lon": 12.06,
+   "z": 2083,
+   "genau": "geschätzt",
+   "baujahr": 1953,
+   "lager": 68,
+   "quelle": "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Dibona.pdf",
+   "bemerkung": "Höhe 2083 m (planetmountain, CAI Veneto, cortina.dolomiti.org), andere Seiten nennen 2037 m und 2031 m. Eröffnet am 11. Juli 1953, gebaut 1952 und 1953, erweitert 1975 und 1976 sowie 2004 und 2005 (CAI Veneto). 68 Betten in 10 Zimmern (cortina.dolomiti.org). Lage aus dem Abstand von 1,5 km zur Giussanihütte (peakvisor) und dem Höhenmodell geschätzt."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Giussani (Forcella Fontananegra)",
+   "lat": 46.54466,
+   "lon": 12.06081,
+   "z": 2561,
+   "genau": "belegt",
+   "baujahr": 1972,
+   "lager": 55,
+   "quelle": "https://peakvisor.com/mountain-hut/camillo-giussani.html",
+   "bemerkung": "Koordinaten 46.54466 N, 12.06081 E nach peakvisor, Höhe 2561 m nach planetmountain, CAI Veneto nennt 2580 m. Gebaut 1971 und 1972, eingeweiht am 17. September 1972, davor stand die Hütte Cantore, die die CAI Cortina am 5. September 1921 in einer Alpini-Baracke eröffnet hatte (CAI Veneto, planetmountain). 6 Zimmer mit 26 Betten und 3 Schlafräume mit 29 Betten (cortina.dolomiti.org)."
+  },
+  {
+   "art": "ort",
+   "name": "Galleria del Castelletto",
+   "lat": 46.5345,
+   "lon": 12.042,
+   "z": 2459,
+   "genau": "geschätzt",
+   "baujahr": 1916,
+   "lager": null,
+   "quelle": "https://www.planetmountain.com/it/itinerari/via-ferrata-giovanni-lipella-tofana-di-rozes.html",
+   "bemerkung": "Eingang auf 2459 m nach planetmountain (eine andere Fassung desselben Merkblatts nennt 2740 m). Von den Alpini im Ersten Weltkrieg gegraben, 500 m lang, rund 120 m Höhengewinn, Taschenlampe nötig. Am 11. Juli 1916 explodierte hier die italienische Mine gegen das Castelletto (dolomiti.org). Lage geschätzt."
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella di Rozes",
+   "lat": 46.536,
+   "lon": 12.0435,
+   "z": 2630,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.dolomiti.it/it/itinerari/ferrate/ferrata-lipella",
+   "bemerkung": "Ausgang der Galleria del Castelletto, 2630 m nach dolomiti.it. Hier beginnt der eigentliche Klettersteig Lipella. Lage geschätzt."
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3225 m mit den Koordinaten der Massivliste (wikipedia). Dibonahütte 2083 m und Giussanihütte 2561 m nach planetmountain, andere Seiten nennen 2037 m (peakvisor, hoehenrausch), 2031 m (outdooractive) und 2580 m (CAI Veneto, peakvisor). Die Koordinaten der Giussanihütte stammen von peakvisor, die der Dibonahütte sind aus dem Abstand von 1,5 km zur Giussanihütte und dem Höhenmodell abgeleitet. Alle anderen Orte sind geschätzt, auch der Eingang der Galleria del Castelletto, die Forcella di Rozes und die Oberkante des Pilastro. Die Hüttenbaujahre stammen vom CAI Veneto (Dibona 1953, Giussani 1972). Am Pilastro endet die Mehrzahl der Routen, nicht am Gipfel.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Alle Seiten von planetmountain ließen sich mit dem Abruf nicht öffnen (client_error), ihre Angaben stammen aus Suchtreffern, darunter die Artikel zu La Lux, A quarant'anni dalla cima und der Paolo VI. Das genaue Jahr und der Erbauer des Klettersteigs Lipella sind nicht belegt. Von La Lux und A quarant'anni dalla cima ist die Linie nicht beschrieben. Nicht eingetragen sind weitere Routen der Südwand, darunter Tridentina (Bonatti und Contini, 1952, VI, 850 m), Via della Julia (1942), Tissi-Andrich (1931), Direttissima Stösser (1929), Terzo Spigolo (Alverà und Pompanin, 1946), Spigolo Sam, Sognando l'aurora, Viki krema, Aspettando la vetta, Il vecchio leone e la giovane fifona, Lele Vedani, Goodbye 1999, Da pazzo vecchio pazzo und die Routen an der Westwand (Phillimore-Dimai 1897, Corsi-Crepaz 1958), weil für sie nur Name, Jahr, Grad und Länge oder keine Beschreibung des Verlaufs gelesen wurde. Ein Topo der Dimai-Eötvös liegt bei planetmountain und wurde nicht geöffnet. Die Führer Rabanser (2005) und Bressan und Leardi (Dolomiti Perdute) wurden nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_NORTHEAST_FLANK_NORMAL_ROUTE",
+   "name": "Nordostflanke, Normalweg von der Giussanihütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann mit Francesco Lacedelli, Angelo Dimai und Santo Siorpaes am 29. August 1864 (de.wikipedia, summitpost nennt 1864)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T4 und F+ (summitpost), Nordflanke Grad I (de.wikipedia), 3,5 bis 4 Stunden (summitpost)",
+   "grad_uiaa": "UIAA I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Giussani (Forcella Fontananegra)",
+     "lat": 46.54466,
+     "lon": 12.06081,
+     "z": 2561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg, Verzweigung der blauen Zeichen",
+     "lat": 46.54386,
+     "lon": 12.05993,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg, Nordgrat bei 3027 m (Ende der Lipella)",
+     "lat": 46.53924,
+     "lon": 12.05432,
+     "z": 3027,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tofana di Rozes",
+     "lat": 46.53694,
+     "lon": 12.05111,
+     "z": 3225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 403 von der Dibonahütte durch das Valon de Tofana zur Forcella Fontananegra",
+     "von_z": 2083,
+     "bis_z": 2561,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Pfad hinauf zur Verzweigung der blauen Zeichen auf rund 2630 m",
+     "von_z": 2561,
+     "bis_z": 2630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Mit blauen Zeichen und Steinmännern über Schutt und Schneefelder zum Nordgrat",
+     "von_z": 2630,
+     "bis_z": 3027,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Spur über den Grat und den sehr steilen Schutthang zum Gipfel",
+     "von_z": 3027,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538",
+    "https://www.gulliver.it/?p=305865",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://de.wikipedia.org/wiki/Tofana_di_Rozes",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Giussani.pdf",
+    "https://peakvisor.com/mountain-hut/camillo-giussani.html"
+   ],
+   "offen": "Belegt sind die Erstbesteigung 1864 (de.wikipedia, summitpost), der Weg von der Dibonahütte zur Forcella Fontananegra mit der Giussanihütte (2561 m nach planetmountain), der Abzweig der blauen Zeichen auf rund 2630 m, der Nordgrat bei rund 3000 bis 3027 m, wo die Lipella ausläuft, der steile Schutthang zum Gipfel, die Zeiten (2 bis 2,5 Stunden ab der Giussanihütte nach gulliver, 3,5 bis 4 Stunden nach summitpost) und der Hinweis auf schwache Markierung mit mehreren Spuren im Schutt. In daten/routen.json steht als Erster John O'Brien 1865, belegt ist dagegen Paul Grohmann 1864 mit den drei Führern. Das Jahr 1935 der Liste stimmt nicht. Die Stufe der Wegpunkte dazwischen ist geschätzt. Die Seite von summitpost nennt keinen UIAA-Grad, der Grad I stammt von de.wikipedia.",
+   "gesucht": [
+    "Tofana di Rozes via normale Rifugio Dibona Forcella Fontananegra Cresta Bianca",
+    "Rifugio Camillo Giussani Forcella Fontananegra coordinate 2561 m",
+    "Rifugio Angelo Dibona Tofana di Rozes coordinate 2083 m latitudine longitudine",
+    "Abruf https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.gulliver.it/?p=305865",
+    "Treffer https://de.wikipedia.org/wiki/Tofana_di_Rozes",
+    "Treffer https://www.planetmountain.com/it/itinerari/tofana-di-rozes.html",
+    "Treffer https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Giussani.pdf",
+    "Treffer https://peakvisor.com/mountain-hut/camillo-giussani.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TOFANA_DI_ROZES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über die Nordostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann mit Francesco Lacedelli, Angelo Dimai und Santo Siorpaes am 29. August 1864 (de.wikipedia, summitpost nennt 1864)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T4 und F+ (summitpost), Nordflanke Grad I (de.wikipedia), 3,5 bis 4 Stunden (summitpost)",
+   "grad_uiaa": "UIAA I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Giussani (Forcella Fontananegra)",
+     "lat": 46.54466,
+     "lon": 12.06081,
+     "z": 2561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg, Verzweigung der blauen Zeichen",
+     "lat": 46.54386,
+     "lon": 12.05993,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg, Nordgrat bei 3027 m (Ende der Lipella)",
+     "lat": 46.53924,
+     "lon": 12.05432,
+     "z": 3027,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tofana di Rozes",
+     "lat": 46.53694,
+     "lon": 12.05111,
+     "z": 3225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 403 von der Dibonahütte durch das Valon de Tofana zur Forcella Fontananegra",
+     "von_z": 2083,
+     "bis_z": 2561,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Pfad hinauf zur Verzweigung der blauen Zeichen auf rund 2630 m",
+     "von_z": 2561,
+     "bis_z": 2630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Mit blauen Zeichen und Steinmännern über Schutt und Schneefelder zum Nordgrat",
+     "von_z": 2630,
+     "bis_z": 3027,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Spur über den Grat und den sehr steilen Schutthang zum Gipfel",
+     "von_z": 3027,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538",
+    "https://www.gulliver.it/?p=305865",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://de.wikipedia.org/wiki/Tofana_di_Rozes",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Giussani.pdf",
+    "https://peakvisor.com/mountain-hut/camillo-giussani.html"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg über die Nordostflanke. Von der Giussanihütte ist es der einfachste Zugang zum Gipfel (summitpost, gulliver), die Lipella ist ein Klettersteig und deutlich anspruchsvoller.",
+   "gesucht": [
+    "Tofana di Rozes via normale Rifugio Dibona Forcella Fontananegra Cresta Bianca",
+    "Abruf https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.gulliver.it/?p=305865"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TOFANA_DI_ROZES_NORTHEAST_FLANK_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TOFANA_DI_ROZES_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg zur Giussanihütte und zur Dibonahütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann mit Francesco Lacedelli, Angelo Dimai und Santo Siorpaes am 29. August 1864 (de.wikipedia, summitpost nennt 1864)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T4 und F+ (summitpost), Nordflanke Grad I (de.wikipedia), 3,5 bis 4 Stunden (summitpost)",
+   "grad_uiaa": "UIAA I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Giussani (Forcella Fontananegra)",
+     "lat": 46.54466,
+     "lon": 12.06081,
+     "z": 2561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg, Verzweigung der blauen Zeichen",
+     "lat": 46.54386,
+     "lon": 12.05993,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg, Nordgrat bei 3027 m (Ende der Lipella)",
+     "lat": 46.53924,
+     "lon": 12.05432,
+     "z": 3027,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tofana di Rozes",
+     "lat": 46.53694,
+     "lon": 12.05111,
+     "z": 3225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 403 von der Dibonahütte durch das Valon de Tofana zur Forcella Fontananegra",
+     "von_z": 2083,
+     "bis_z": 2561,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Pfad hinauf zur Verzweigung der blauen Zeichen auf rund 2630 m",
+     "von_z": 2561,
+     "bis_z": 2630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Mit blauen Zeichen und Steinmännern über Schutt und Schneefelder zum Nordgrat",
+     "von_z": 2630,
+     "bis_z": 3027,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=305865"
+    },
+    {
+     "name": "Spur über den Grat und den sehr steilen Schutthang zum Gipfel",
+     "von_z": 3027,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538",
+    "https://www.gulliver.it/?p=305865",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://de.wikipedia.org/wiki/Tofana_di_Rozes",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Giussani.pdf",
+    "https://peakvisor.com/mountain-hut/camillo-giussani.html"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben, es geht also runter. Vom Gipfel zur Giussanihütte rechnet summitpost mit rund 1,5 Stunden, bergsteigen.com nennt danach rund eine Stunde zur Dibonahütte. Wer aus der Lipella kommt, steigt über denselben Weg ab (planetmountain).",
+   "gesucht": [
+    "Tofana di Rozes via normale Rifugio Dibona Forcella Fontananegra Cresta Bianca",
+    "Abruf https://summitpost.org/tofana-di-rozes-normal-n-ascent/157538",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Abruf https://www.bergsteigen.com/touren/klettern/via-dimai-eoetvoes-tofana-di-rozes/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TOFANA_DI_ROZES_NORTHEAST_FLANK_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_DIMAI_EOETVOES",
+   "name": "Dimai-Eötvös durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "erstbegeher": "Antonio Dimai, Giovanni Siorpaes und Agostino Verzi mit den Baroninnen Ilona und Rolanda von Eötvös am 8. August 1901 (bergsteigen.com, planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III bis IV+, zwei Stellen V, obligatorisch IV+, 850 m (planetmountain), IV+ und 20 Längen (summitpost), 1100 m Wegstrecke bei rund 800 bis 840 m Höhe (guidecortina.com)",
+   "grad_uiaa": "UIAA IV+ mit zwei Stellen V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Dimai-Eötvös (weiße Felsen am Fuß der Schlucht)",
+     "lat": 46.53214,
+     "lon": 12.05387,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dimai, Turm mit Klemmblock",
+     "lat": 46.53292,
+     "lon": 12.05362,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dimai, Bänder zum Großen Amphitheater",
+     "lat": 46.53344,
+     "lon": 12.05342,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dimai, Kleines Amphitheater",
+     "lat": 46.53453,
+     "lon": 12.0529,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dimai, Höhle mit Gipfelbuch",
+     "lat": 46.53525,
+     "lon": 12.05244,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dimai, Kamin hinter dem Klemmblock",
+     "lat": 46.53603,
+     "lon": 12.05186,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tofana di Rozes",
+     "lat": 46.53694,
+     "lon": 12.05111,
+     "z": 3225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 442 unter der Südwand, Rippe und Schutt zur Grotte mit dem großen weißen Klemmblock",
+     "von_z": 2083,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-dimai-eoetvoes-tofana-di-rozes/"
+    },
+    {
+     "name": "Schlucht und Platten zu einem Band, 30 m nach rechts, dann Wandstufe, Turm mit Klemmblock, fünf bis sechs Längen bis III+",
+     "von_z": 2300,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+    },
+    {
+     "name": "Bänder und drei Längen III+ links hinauf zum Großen Amphitheater, das schnell zu queren ist wegen Steinschlag",
+     "von_z": 2450,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+    },
+    {
+     "name": "Lockeres leichtes Gelände, Eckband mit Steinmännern, Querung von 25 m (III) ins Kleine Amphitheater",
+     "von_z": 2550,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+    },
+    {
+     "name": "Steiler, solider Blockkamin (IV+) und ein leichterer Kamin zu einem sonnigen Band, kurze steile Länge zum Standplatz",
+     "von_z": 2760,
+     "bis_z": 2900,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+    },
+    {
+     "name": "Ausgesetzte Querung von 40 m nach links (IV-), gut abgesichert, danach dünne IV- Stelle",
+     "von_z": 2900,
+     "bis_z": 2960,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+    },
+    {
+     "name": "Gelbe Wandstufe (Guffel) und Kamin hinter dem Klemmblock als letzte schwere Länge",
+     "von_z": 2960,
+     "bis_z": 3050,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+    },
+    {
+     "name": "Ohne Seil über leichten Fels und die lockere Rinne zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-dimai-eoetvoes-tofana-di-rozes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-face-dimai-e-tv-s/211567",
+    "https://www.bergsteigen.com/touren/klettern/via-dimai-eoetvoes-tofana-di-rozes/",
+    "https://www.planetmountain.com/it/itinerari/via-eotvos-dimai-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/routes/via-eotvos-dimai-tofana-di-rozes.html",
+    "https://guidecortina.com/alpinismo/via-eotvos-dimai-tofana-di-rozes/",
+    "https://www.outdooractive.com/de/route/alpinklettern/dolomiten/tofana-di-rozes-dimai-eoetvoes-fuehre-via-classica-mit-v-vi-variante/53526897/",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://www.planetmountain.com/en/news/events/tofana-di-rozes-100-years-celebration-of-the-s-face.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+   ],
+   "offen": "Belegt sind die Erstbegehung am 8. August 1901 (bergsteigen.com), Länge und Grade, der Zustieg von rund einer Stunde ab der Dibonahütte mit dem Einstieg bei etwa 2300 m, die Abfolge Schlucht, Wandstufe mit Turm und Klemmblock, Großes Amphitheater, Kleines Amphitheater, Blockkamin IV+, Querung von 40 m (IV-) mit der Höhle und dem Gipfelbuch auf halber Höhe, Guffel, Kamin mit Klemmblock und Ausstieg (summitpost, bergsteigen.com), dazu der Abstieg über den Normalweg in rund 1,5 Stunden zur Giussanihütte. Die Höhen der Abschnitte sind nach dieser Reihenfolge geschätzt. Wo genau die zwei Stellen im Grad V liegen, steht nicht auf den gelesenen Seiten, sie sind dem Kamin im mittleren Teil zugeordnet. Die Seiten nennen für die Länge 850 m, 1100 m und 1150 m und für die Seillängen 20, die Zahl hängt davon ab, ob die Strecke im Amphitheater mitgezählt wird. In daten/routen.json stehen als Erste Reinhold Dimaier und Giuseppe Eördögh und das Jahr 1935 (Liste) oder 1905, das stimmt nicht, belegt sind die Genannten von 1901. Die Planetmountain-Seite zur Route ließ sich nicht öffnen, ihre Angaben stammen aus Suchtreffern.",
+   "gesucht": [
+    "Tofana di Rozes parete sud via Dimai Eötvös 1901 difficoltà",
+    "Tofana di Rozes via normale Rifugio Dibona Forcella Fontananegra Cresta Bianca",
+    "Abruf https://summitpost.org/south-face-dimai-e-tv-s/211567",
+    "Abruf https://www.bergsteigen.com/touren/klettern/via-dimai-eoetvoes-tofana-di-rozes/",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.planetmountain.com/it/itinerari/via-eotvos-dimai-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/routes/via-eotvos-dimai-tofana-di-rozes.html",
+    "Treffer https://guidecortina.com/alpinismo/via-eotvos-dimai-tofana-di-rozes/",
+    "Treffer https://www.outdooractive.com/de/route/alpinklettern/dolomiten/tofana-di-rozes-dimai-eoetvoes-fuehre-via-classica-mit-v-vi-variante/53526897/",
+    "Treffer https://www.planetmountain.com/en/news/events/tofana-di-rozes-100-years-celebration-of-the-s-face.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_COSTANTINI_APOLLONIO",
+   "name": "Costantini-Apollonio über den Pilastro",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1944,
+   "erstbegeher": "Ettore Costantini und Renato Apollonio am 13. Juli 1944, in zwei Tagen (planetmountain)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7 frei, obligatorisch 5+ mit A2 (planetmountain), TD+ und V+ mit A2, 500 m (summitpost)",
+   "grad_uiaa": "UIAA VII, obligatorisch V+ mit A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Costantini-Apollonio (Mitte des Pilastro)",
+     "lat": 46.5338,
+     "lon": 12.0558,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Apollonio, Verschneidung am Einstieg",
+     "lat": 46.53434,
+     "lon": 12.05562,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Apollonio, Biwakband unter der Schiena di mulo",
+     "lat": 46.5357,
+     "lon": 12.0549,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Apollonio, zwei große Dächer",
+     "lat": 46.53638,
+     "lon": 12.05433,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Apollonio, Schiena di mulo",
+     "lat": 46.53693,
+     "lon": 12.05378,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Pilastro",
+     "lat": 46.5372,
+     "lon": 12.0535,
+     "z": 2820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 442 zum Fuß des Pilastro, rund eine halbe Stunde ab der Hütte",
+     "von_z": 2083,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html"
+    },
+    {
+     "name": "Einstieg in der Mitte der Wand an einer deutlichen Verschneidung",
+     "von_z": 2320,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html"
+    },
+    {
+     "name": "Durchgehender Riss durch den ganzen Pilastro, zuletzt eine offene Verschneidung unter einem Dach (VI A0), dann leichter roter Fels zum Band",
+     "von_z": 2400,
+     "bis_z": 2600,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.karpos-outdoor.com/BE/en/stories/pilastro-della-tofana"
+    },
+    {
+     "name": "Die zwei großen schweren Dächer im oberen Teil",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html"
+    },
+    {
+     "name": "Schiena di mulo, oft nass, Schlüsselstelle der Route",
+     "von_z": 2700,
+     "bis_z": 2780,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html"
+    },
+    {
+     "name": "Quergang nach links, Ausstieg am Grat gemeinsam mit der Costantini-Ghedina",
+     "von_z": 2780,
+     "bis_z": 2820,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/routes/costantini-apollonio-tofana-di-rozes.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/pilastro-della-tofana-di-rozes-via-costantini-apollonio-manrico-dell-agnola.html",
+    "https://www.karpos-outdoor.com/BE/en/stories/pilastro-della-tofana",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Datum (13. Juli 1944, in zwei Tagen), Länge von 500 m, die Grade (7 frei, obligatorisch 5+ mit A2), der Einstieg in der Mitte der Wand an einer deutlichen Verschneidung nach rund einer halben Stunde Zustieg, ein Riss, der den Pilastro durchzieht, die zwei großen Dächer und die oft nasse Schiena di mulo als Schlüsselstellen, der Ausstieg am Grat zusammen mit der Costantini-Ghedina nach einem Quergang nach links, bei nasser Schiena di mulo steigen Seilschaften heute vom zweiten Band ab (planetmountain, karpos). Die Reihenfolge der Dächer und der Schiena di mulo ist nicht eindeutig, die Höhen der Abschnitte sind gleichmäßig über die 500 m geschätzt. Als Feldwert zählt der freie Grad 7, A2 wäre 7. In daten/routen.json steht der Name Costantin-Apollini, das Jahr 1915 für die Erstbegehung und 1963 als Erfolgsjahr, belegt ist dagegen 1944 mit Costantini und Apollonio. Planetmountain nennt die Route Südwest, karpos Südost. Die Route endet am Pilastro, der Abstieg führt über Bänder nach Norden zur Giussanihütte (summitpost). Die Planetmountain-Seiten ließen sich nicht öffnen, ihre Angaben stammen aus Suchtreffern. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tofana di Rozes Costantini Ghedina via parete sud Pilastro",
+    "Tofana di Rozes Paolo VI pilastro 2820 m via Cortina",
+    "via Paolo VI Pilastro Tofana di Rozes Scoiattoli Cortina prima salita anno Menardi Michielli",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/routes/costantini-apollonio-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/pilastro-della-tofana-di-rozes-via-costantini-apollonio-manrico-dell-agnola.html",
+    "Treffer https://www.karpos-outdoor.com/BE/en/stories/pilastro-della-tofana",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_PRIMO_SPIGOLO",
+   "name": "Primo Spigolo (Alverà-Pompanin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "erstbegeher": "Albino Alverà und Ugo Pompanin, 1946 (planetmountain, summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA 5, 400 m (planetmountain), D+ und höchstens V+, 380 m (summitpost)",
+   "grad_uiaa": "UIAA V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß des Primo Spigolo (Verschneidung am Fuß der Kante)",
+     "lat": 46.534,
+     "lon": 12.059,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Primo Spigolo, Ende des Einstiegsdiedros",
+     "lat": 46.53432,
+     "lon": 12.05844,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Primo Spigolo, Kante",
+     "lat": 46.53488,
+     "lon": 12.0572,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Primo Spigolo, Terrasse und Blockzone",
+     "lat": 46.53536,
+     "lon": 12.05578,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Primo Spigolo",
+     "lat": 46.5356,
+     "lon": 12.055,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Fuß des Spigolo, rund eine halbe Stunde ab der Hütte",
+     "von_z": 2083,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/primo-spigolo-tofana-di-rozes.html"
+    },
+    {
+     "name": "Das große Eckdiedro am Fuß der Kante",
+     "von_z": 2250,
+     "bis_z": 2330,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/primo-spigolo-tofana-di-rozes.html"
+    },
+    {
+     "name": "Weiter etwas links der Kante, dann nach rechts auf die Kante, Längen auf der Schneide",
+     "von_z": 2330,
+     "bis_z": 2470,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/tofana-di-rozesprimo-spigolo-via-alvera-pompanin/"
+    },
+    {
+     "name": "Quergang auf einem immer breiteren Band zu einer Zone mit zerbrochenen Blöcken",
+     "von_z": 2470,
+     "bis_z": 2590,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/tofana-di-rozesprimo-spigolo-via-alvera-pompanin/"
+    },
+    {
+     "name": "Über die Blöcke zurück auf die flachere Kante bis zu ihrem höchsten Punkt",
+     "von_z": 2590,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/tofana-di-rozesprimo-spigolo-via-alvera-pompanin/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/primo-spigolo-tofana-di-rozes.html",
+    "https://planetmountain.com/en/routes/primo-spigolo-tofana-di-rozes.html",
+    "https://www.gulliver.it/itinerari/tofana-di-rozesprimo-spigolo-via-alvera-pompanin/",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://www.planetmountain.com/it/itinerari/aspettando-la-vetta-primo-spigolo.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Jahr (1946), die Länge von 400 m (380 m nach summitpost), der Grad (V), der Einstieg im Basisdiedro nach rund einer halben Stunde Zustieg und der Aufbau mit dem großen Eckdiedro, der Kante, dem Band mit der Blockzone und dem Ende am höchsten Punkt der Kante (planetmountain, gulliver). Als Höhe der Oberkante gilt 2650 m, so nennen es die Seiten von planetmountain bei zwei neueren Routen am selben Spigolo (Aspettando la vetta, Il vecchio leone e la giovane fifona), für die Alverà-Pompanin selbst steht keine Höhe. Die anderen Höhen sind geschätzt. Der Name wird auf den Seiten nicht einheitlich verwendet, gulliver nennt dieselbe Linie 1° pilastro oder Alverà-Pompanin und nennt 1° spigolo die Lele Vedani (Ferrari und Sioli). In daten/routen.json steht als Erster Giacomo Pellegrini 1895, das stimmt nicht, belegt sind Alverà und Pompanin 1946. Die Planetmountain-Seiten ließen sich nicht öffnen, ihre Angaben stammen aus Suchtreffern. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tofana di Rozes Primo Spigolo via Alverà Pompanin difficoltà 1° spigolo",
+    "Tofana di Rozes Costantini Ghedina via parete sud Pilastro",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.planetmountain.com/it/itinerari/primo-spigolo-tofana-di-rozes.html",
+    "Treffer https://planetmountain.com/en/routes/primo-spigolo-tofana-di-rozes.html",
+    "Treffer https://www.gulliver.it/itinerari/tofana-di-rozesprimo-spigolo-via-alvera-pompanin/",
+    "Treffer https://www.planetmountain.com/it/itinerari/aspettando-la-vetta-primo-spigolo.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_GIOVANNI_LIPELLA_VIA_FERRATA",
+   "name": "Giovanni Lipella, Klettersteig an der Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": "Erbauer nicht belegt, die Seiten sagen nicht, wer Giovanni Lipella war. Der Stollen des Castelletto stammt aus dem Ersten Weltkrieg (planetmountain)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Klettersteig, mittel (planetmountain), C oder D (summitpost), 600 m Klettersteig bei 900 m Höhenunterschied",
+   "grad_uiaa": "keine UIAA-Angabe, Klettersteig mittel",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galleria del Castelletto, Eingang",
+     "lat": 46.5345,
+     "lon": 12.042,
+     "z": 2459,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella di Rozes",
+     "lat": 46.53504,
+     "lon": 12.04429,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lipella, lange Bänder der Westwand",
+     "lat": 46.53568,
+     "lon": 12.04681,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lipella, Nordwestgrat bei 3027 m (Ausstieg)",
+     "lat": 46.53631,
+     "lon": 12.04905,
+     "z": 3027,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tofana di Rozes",
+     "lat": 46.53694,
+     "lon": 12.05111,
+     "z": 3225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 403 und 404 am Fuß der Südwand, Stufen mit Stahlseil zum Stolleneingang",
+     "von_z": 2083,
+     "bis_z": 2459,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ferrata-giovanni-lipella-tofana-di-rozes.html"
+    },
+    {
+     "name": "Galleria del Castelletto, von den Alpini gegrabener Stollen, 500 m lang, 120 m Höhengewinn, Taschenlampe nötig",
+     "von_z": 2459,
+     "bis_z": 2630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ferrata-giovanni-lipella-tofana-di-rozes.html"
+    },
+    {
+     "name": "Lange Bänder, Felsstufen und Rinnen der West- und Nordwestseite mit Stahlseil, zwei Leitern",
+     "von_z": 2630,
+     "bis_z": 2830,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.berghotel.com/CustomerData/557/Files/Documents/aktiv-sommer/klettersteige/klettersteige-dolomiten/en/25-tofana-di-rozes-lipella.pdf"
+    },
+    {
+     "name": "Senkrechter Aufschwung mit Armkraft, dann Seile über Felsrampen zum Ausstieg am Nordwestgrat",
+     "von_z": 2830,
+     "bis_z": 3027,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.berghotel.com/CustomerData/557/Files/Documents/aktiv-sommer/klettersteige/klettersteige-dolomiten/en/25-tofana-di-rozes-lipella.pdf"
+    },
+    {
+     "name": "Normalweg über Grat und Schutthang zum Gipfel, rund eine halbe Stunde",
+     "von_z": 3027,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.dolomiti.it/it/itinerari/ferrate/ferrata-lipella"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/via-ferrata-giovanni-lipella-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/routes/via-ferrata-giovanni-lipella-tofana-di-rozes.html",
+    "https://www.dolomiti.it/it/itinerari/ferrate/ferrata-lipella",
+    "https://www.berghotel.com/CustomerData/557/Files/Documents/aktiv-sommer/klettersteige/klettersteige-dolomiten/en/25-tofana-di-rozes-lipella.pdf",
+    "https://www.summitpost.org/route/157536/Ferratta-Lipella.html",
+    "https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "offen": "Belegt sind die Lage an der West- und Nordwestseite, 900 m Aufstieg und 600 m Klettersteig, der Eingang der Galleria del Castelletto auf 2459 m (eine andere Fassung nennt 2740 m), der Stollen mit 500 m Länge und 120 m Höhengewinn, die Forcella di Rozes mit 2630 m am Stollenausgang, die langen Bänder, zwei Leitern, ein senkrechter Aufschwung als schwerster Teil gegen Ende, der Ausstieg am Nordwestgrat bei 3027 m und der Rest zum Gipfel in rund einer halben Stunde auf dem Normalweg (planetmountain, dolomiti.it, summitpost, berghotel). Die Höhen der Abschnitte dazwischen sind geschätzt. Ein UIAA-Grad fehlt, der Feldwert 3 ist ein Platzhalter für einen mittelschweren Klettersteig. Als Jahr nennt summitpost 1956 im Zusammenhang mit dem Stollen und dem Klettersteig, der Satz ist nicht eindeutig, es gibt keine zweite Quelle, daher nur wahrscheinlich. In daten/routen.json steht 1982, das konnte nicht bestätigt werden. Die Planetmountain-Seiten ließen sich nicht öffnen, ihre Angaben stammen aus Suchtreffern.",
+   "gesucht": [
+    "via ferrata Giovanni Lipella Tofana di Rozes anno realizzazione 1982 Castelletto galleria storia",
+    "Tofana di Rozes via normale Rifugio Dibona Forcella Fontananegra Cresta Bianca",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.planetmountain.com/it/itinerari/via-ferrata-giovanni-lipella-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/routes/via-ferrata-giovanni-lipella-tofana-di-rozes.html",
+    "Treffer https://www.dolomiti.it/it/itinerari/ferrate/ferrata-lipella",
+    "Treffer https://www.berghotel.com/CustomerData/557/Files/Documents/aktiv-sommer/klettersteige/klettersteige-dolomiten/en/25-tofana-di-rozes-lipella.pdf",
+    "Treffer https://www.summitpost.org/route/157536/Ferratta-Lipella.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_PAOLO_VI",
+   "name": "Paolo VI über den Pilastro",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "erstbegeher": "Die Scoiattoli di Cortina Lorenzo Lorenzi, Bruno Menardi, Albino Michieli, Carlo Gandini und Arturo Zardini, 1963, in fünf Tagen (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED-, VI+ mit A1 und A2, 600 m (summitpost), heute frei bis 7b+ bei obligatorisch 6a+, einzelne Längen mit A1 (gulliver)",
+   "grad_uiaa": "UIAA VI+ mit A1 und A2, frei französisch 7b+ (UIAA IX-)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Paolo VI (Dreiecksschild und weißes Fenster)",
+     "lat": 46.534,
+     "lon": 12.0578,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paolo VI, schwarzer Sockelteil",
+     "lat": 46.53479,
+     "lon": 12.05702,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paolo VI, ockergelber Teil mit Dächern",
+     "lat": 46.53557,
+     "lon": 12.05609,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paolo VI, brüchiger Teil",
+     "lat": 46.53619,
+     "lon": 12.05519,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paolo VI, abgesetzter Podest",
+     "lat": 46.53675,
+     "lon": 12.05427,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Pilastro",
+     "lat": 46.5372,
+     "lon": 12.0535,
+     "z": 2820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte zum ersten Spigolo und weiter zum Pilastro, rund 100 m Höhenunterschied",
+     "von_z": 2083,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/"
+    },
+    {
+     "name": "Schwarzer Sockelteil der Längen 2 bis 4, Einstieg neben einem Dreiecksschild unter einem weißen Fenster",
+     "von_z": 2250,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/"
+    },
+    {
+     "name": "Ockergelber Teil mit den Dächern der Längen 5 bis 8, Länge 7 mit gewaltigem Dach und harter Platte (7b+ frei, sonst A1), Länge 8 mit zweitem Dach",
+     "von_z": 2390,
+     "bis_z": 2530,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/"
+    },
+    {
+     "name": "Brüchiger Teil der Längen 9 bis 11, Verschneidung und Quergang zu einer Nische (VI A0), schwerste freie Länge 7b+ überhängend und luftig",
+     "von_z": 2530,
+     "bis_z": 2640,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/"
+    },
+    {
+     "name": "Dach der Brille (zwei gekoppelte Haken, A1 VIII+) und abgesetzter Podest der Länge 14",
+     "von_z": 2640,
+     "bis_z": 2740,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/"
+    },
+    {
+     "name": "Gelber Fels der letzten Längen, zuletzt heikle gelbe Wand und Platte bis zum Endband",
+     "von_z": 2740,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/",
+    "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html"
+   ],
+   "offen": "Belegt sind Erstbegeher, Jahr und Dauer (1963, fünf Tage, planetmountain) und, aus der Beschreibung bei gulliver (gelesen), 17 Längen und 600 m Kletterlänge, die Basis auf 2250 m, die Schlüssellängen 7, 8, 11, 12 und 17, der schwarze Sockel, der ockergelbe Teil mit Dächern, der brüchige Teil in den Längen 9 bis 11, der abgesetzte Podest und der gelbe Schluss, die Absicherung mit oft verkeilten Haken ohne Bohrhaken, der Abstieg nach links über Bänder und einen Holzsteg. Als Feldwert gilt der freie Grad 7b+ (UIAA IX-, also 8). Die Höhen der Abschnitte sind nach den Längen geschätzt. Planetmountain nennt die Paolo VI die einzige Route der Wand aus der Zeit der Technik, summitpost nennt sie ED- mit VI+, A1 und A2 und gibt 600 m und 500 m an. Ein Rang bis 1962 gilt nicht, weil die Route erst 1963 gelang, fünf Mann brauchten fünf Tage. In daten/routen.json steht als Jahr 1975, belegt ist 1963. Die Route endet am Pilastro (2820 m nach dem Titel der Seite). Die Planetmountain-Seite ließ sich nicht öffnen, ihre Angaben stammen aus Suchtreffern. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tofana di Rozes Paolo VI pilastro 2820 m via Cortina",
+    "via Paolo VI Pilastro Tofana di Rozes Scoiattoli Cortina prima salita anno Menardi Michielli",
+    "Abruf https://www.gulliver.it/itinerari/pilastro-della-tofana-di-rozes-2820m-via-paolo-vi/",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/costantini-apollonio-tofana-di-rozes.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_A_40_ANNI_DELLA_CIMA",
+   "name": "A quarant'anni dalla cima, Pilastro",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Pietro Dal Prà und Davide Alberti, genannt Capazo, 1994 (planetmountain), eine andere Seite von planetmountain nennt 1996",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt, als äußerst schwierig und schlecht abgesichert beschrieben, 12 Längen (planetmountain)",
+   "grad_uiaa": "nicht belegt",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der A quarant'anni dalla cima (rechts der Paolo VI)",
+     "lat": 46.5341,
+     "lon": 12.0585,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "A 40 anni, untere Längen",
+     "lat": 46.53499,
+     "lon": 12.05737,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "A 40 anni, mittlere Längen",
+     "lat": 46.53601,
+     "lon": 12.0558,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Pilastro",
+     "lat": 46.5372,
+     "lon": 12.0535,
+     "z": 2820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte zum Fuß des Pilastro",
+     "von_z": 2083,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    },
+    {
+     "name": "Untere Längen, Platzhalter für den sehr schweren Pfeiler",
+     "von_z": 2300,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    },
+    {
+     "name": "Mittlere Längen, Platzhalter",
+     "von_z": 2450,
+     "bis_z": 2620,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    },
+    {
+     "name": "Obere Längen zur Oberkante des Pilastro, Platzhalter",
+     "von_z": 2620,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html",
+    "https://www.planetmountain.com/it/itinerari/never-give-up-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/news/climbing/never-give-up-new-route-on-tofana-di-rozes-dolomites.html",
+    "https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, die Erstbegeher (Dal Prà und Alberti), das Jahr 1994 mit dem Gedenken an 40 Jahre seit der Erstbesteigung des K2, 12 Längen, die Lage rechts der Paolo VI und der Hinweis, die Route sei äußerst schwierig, schlecht abgesichert und nicht wiederholt gewesen (planetmountain, Artikel nur als Treffer gesehen). Die Seiten zur Never give up (2007) nennen die Route mit Dal Prà und dem Jahr 1996 und beschreiben die eigene Lage rechts davon (planetmountain), die Quellen widersprechen sich, 1994 passt zu den 40 Jahren seit 1954. Der Grad ist nicht bekannt, die Werte der Abschnitte sind Platzhalter nach der Beschreibung als sehr schwer. Wandfuß und Ende der Route sind nicht belegt, die Lage ist an der Paolo VI und am Pilastro ausgerichtet. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "\"A quarant'anni dalla cima\" Tofana di Rozes Dal Prà 1996 pilastro difficoltà",
+    "Tofana di Rozes Compagni di merenda La Lux A 40 anni della cima Dal Prà",
+    "Tofana di Rozes Paolo VI pilastro 2820 m via Cortina",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/never-give-up-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/news/climbing/never-give-up-new-route-on-tofana-di-rozes-dolomites.html",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_LA_LUX",
+   "name": "La Lux durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Pietro Dal Prà, Marco Da Pozzo und Paolino Tassi, 1997, gewidmet Luciano Da Pozzo, im Alpinstil mit normalen Haken (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 6c, 22 Längen, 800 m (planetmountain)",
+   "grad_uiaa": "UIAA VII+ (aus 6c umgerechnet)",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der La Lux (Lage nicht belegt)",
+     "lat": 46.532,
+     "lon": 12.052,
+     "z": 2425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Lux, untere Wand",
+     "lat": 46.5337,
+     "lon": 12.05205,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Lux, mittlere Wand",
+     "lat": 46.53524,
+     "lon": 12.05177,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tofana di Rozes",
+     "lat": 46.53694,
+     "lon": 12.05111,
+     "z": 3225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte unter der Südwand zum Einstieg",
+     "von_z": 2083,
+     "bis_z": 2425,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    },
+    {
+     "name": "Untere Wand, Platzhalter",
+     "von_z": 2425,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    },
+    {
+     "name": "Mittlere Wand, Platzhalter bis 6c",
+     "von_z": 2700,
+     "bis_z": 2950,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    },
+    {
+     "name": "Obere Wand und Gipfelaufbau, Platzhalter",
+     "von_z": 2950,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html",
+    "https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erstbegeher, Jahr 1997, die Widmung, der Alpinstil mit normalen Haken, der Grad bis 6c, 22 Längen und 800 m Höhenunterschied (planetmountain, Artikel nur als Treffer gesehen, die Seite ließ sich nicht öffnen). Wo die Route in der Südwand liegt, steht im Treffer nicht, Wandfuß und Höhen sind aus den 800 m und dem Gipfel geschätzt, die Abschnitte sind Platzhalter. Der Feldwert 7 folgt aus 6c (UIAA VII+).",
+   "gesucht": [
+    "Tofana di Rozes \"La Lux\" via Dal Prà Da Pozzo Tassi 1997 parete sud 22 tiri",
+    "Tofana di Rozes La Lux 1997 Dal Prà Tassi Da Pozzo via sud 800 m",
+    "Tofana di Rozes Compagni di merenda La Lux A 40 anni della cima Dal Prà",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_COMPAGNI_DI_MERENDA",
+   "name": "Compagni di merenda, Wand links des Pilastro",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Massimo Da Pozzo und Tiziano Cipriano, 1998 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b und obligatorisch 7b, 350 m (planetmountain), ED+ und 7b obligatorisch (summitpost)",
+   "grad_uiaa": "UIAA VIII+ (aus 7b umgerechnet)",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Compagni di merenda (Band, nach links aufwärts)",
+     "lat": 46.5334,
+     "lon": 12.0548,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Compagni di merenda, untere Längen",
+     "lat": 46.5339,
+     "lon": 12.05488,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Compagni di merenda, obere Längen",
+     "lat": 46.53445,
+     "lon": 12.05463,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Compagni di merenda (nicht belegt)",
+     "lat": 46.535,
+     "lon": 12.054,
+     "z": 2730,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter dem Pilastro hindurch, rund eine halbe Stunde, dann nach links auf das Band",
+     "von_z": 2083,
+     "bis_z": 2380,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/compagni-di-merenda-tofana-di-rozes.html"
+    },
+    {
+     "name": "Untere Längen auf sehr kompaktem, vom Wasser geformtem Fels",
+     "von_z": 2380,
+     "bis_z": 2490,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/compagni-di-merenda-tofana-di-rozes.html"
+    },
+    {
+     "name": "Mittlere Längen, die Seite nennt die vierte und fünfte Länge als besonders anspruchsvoll",
+     "von_z": 2490,
+     "bis_z": 2610,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/89565"
+    },
+    {
+     "name": "Obere Längen bis zum Ende der Route",
+     "von_z": 2610,
+     "bis_z": 2730,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/compagni-di-merenda-tofana-di-rozes.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/compagni-di-merenda-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/routes/compagni-di-merenda-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/photos/89565",
+    "https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "offen": "Belegt sind Erstbegeher, Jahr, Länge von 350 m, die Grade (7b, obligatorisch 7b), die Lage links des Pilastro, der Fels (sehr kompakt, vom Wasser geformt, nach planetmountain der beste an der Tofana), der Zustieg von rund einer halben Stunde mit Aufstieg auf ein Band nach links, die Eröffnung von unten mit Bohrhaken, der Abstieg durch Abseilen über die Route mit zwei Seilen von 55 m und die weiten Hakenabstände (planetmountain, nur Suchtreffer, die Seite ließ sich nicht öffnen). Wandfuß und Ende der Route sind nicht belegt, sie sind aus 350 m und der Lage links des Pilastro geschätzt. Der Feldwert 8 folgt aus 7b (UIAA VIII+). Die Route liegt auf einer Wand, die sie sich mit Goodbye 1999 und Da pazzo vecchio pazzo teilt. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tofana di Rozes Compagni di merenda La Lux A 40 anni della cima Dal Prà",
+    "Tofana di Rozes Costantini Ghedina via parete sud Pilastro",
+    "Treffer https://www.planetmountain.com/it/itinerari/compagni-di-merenda-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/routes/compagni-di-merenda-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/photos/89565",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_COSTANTINI_GHEDINA",
+   "name": "Costantini-Ghedina über die Kante des Pilastro",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "erstbegeher": "Ettore Costantini und Luigi Ghedina, 1946 (planetmountain, summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA 6-, mit Stellen 4 und 5 und einer Stelle 6-, 500 m (planetmountain), 12 bis 14 Längen und Grad VI (summitpost), TD inf und VI- bei 630 m (summitpost, Bergseite)",
+   "grad_uiaa": "UIAA VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Costantini-Ghedina (Band links des Pilastro)",
+     "lat": 46.5336,
+     "lon": 12.0553,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Ghedina, Kante rechts des Grates",
+     "lat": 46.53454,
+     "lon": 12.05512,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Ghedina, Querung links der Kante",
+     "lat": 46.53526,
+     "lon": 12.05487,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Ghedina, Wulst in der Rinne",
+     "lat": 46.53619,
+     "lon": 12.05431,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Costantini-Ghedina, Gehgelände",
+     "lat": 46.53677,
+     "lon": 12.05386,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Pilastro",
+     "lat": 46.5372,
+     "lon": 12.0535,
+     "z": 2820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 442 zum Fuß der Wand, rund eine Stunde ab der Hütte, dann schräg links über ein Band zum Einstieg",
+     "von_z": 2083,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/costantini-ghedina/186412"
+    },
+    {
+     "name": "Längen 1 bis 7 rechts der Kante auf Platten und Rissen, nicht schwerer als V",
+     "von_z": 2320,
+     "bis_z": 2550,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/costantini-ghedina/186412"
+    },
+    {
+     "name": "Querung nach links an zwei großen gelben Dächern vorbei, die Längen 7 und 8 sind mit VI- und VI die schwersten",
+     "von_z": 2550,
+     "bis_z": 2600,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/spigolo-costantini-ghedina-tofana-di-rozes.html"
+    },
+    {
+     "name": "Wulst in der Rinne, danach meist Gehgelände, im oberen Teil trifft die Route auf die Südwandroute",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/costantini-ghedina/186412"
+    },
+    {
+     "name": "Die letzten drei Längen sind fast Gehgelände, die Gipfelrinne kann Schnee halten",
+     "von_z": 2700,
+     "bis_z": 2820,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/costantini-ghedina/186412"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/costantini-ghedina/186412",
+    "https://www.planetmountain.com/it/itinerari/spigolo-costantini-ghedina-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/routes/spigolo-costantini-ghedina-tofana-di-rozes.html",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+   ],
+   "offen": "Belegt sind Erstbegeher und Jahr (1946), Länge (500 m, summitpost nennt 630 m bei TD inf), Grade (4 und 5, eine Stelle 6-), 12 bis 14 Längen (summitpost) oder 18 Längen (ukclimbing, Treffer), der Zustieg über den Pfad 442 (rund eine Stunde), die Längen 1 bis 7 rechts der Kante, die Querung nach links an zwei großen gelben Dächern vorbei mit den schwersten Längen 7 und 8, die Rinne mit Wulst, das Gehgelände zum Schluss, die Haken (25 bis 30 auf fast 600 m nach planetmountain, teils alt) und der Abstieg nach Norden zum Normalweg und zur Giussanihütte (summitpost). Die Höhen der Abschnitte sind nach den Längen geschätzt. Summitpost schreibt, die Route stoße im oberen Teil auf die Südwandroute, planetmountain schreibt für die Costantini-Apollonio, dass sie mit der Costantini-Ghedina am Grat ausmündet, daher endet sie hier an der Oberkante des Pilastro. Seit dem Bergsturz vom 7. September 2011 ist das alte Band im Abstieg gesperrt, der neue Abstieg führt durch die Rinne westlich der Punta Marietta (summitpost). In daten/routen.json fehlt die Route, sie ist hier neu eingetragen. Die Planetmountain-Seiten ließen sich nicht öffnen, ihre Angaben stammen aus Suchtreffern. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Tofana di Rozes Costantini Ghedina via parete sud Pilastro",
+    "Tofana di Rozes Paolo VI pilastro 2820 m via Cortina",
+    "Abruf https://summitpost.org/costantini-ghedina/186412",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.planetmountain.com/it/itinerari/spigolo-costantini-ghedina-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/routes/spigolo-costantini-ghedina-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/tofane-grande-arrampicata-per-grandi-storie-nelle-dolomiti.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_EY_DE_NET",
+   "name": "Ey de Net durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Aldo Leviti und F. Mich (Vorname nicht belegt) mit Gefährten, 1982 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a+, 800 m, 650 m und 150 m zum Gipfel in 23 Längen (planetmountain), TD+ und VI+ (summitpost)",
+   "grad_uiaa": "UIAA VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Ey de Net (Pfeiler links des Amphitheaters)",
+     "lat": 46.532,
+     "lon": 12.047,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ey de Net, Pfeilermitte",
+     "lat": 46.5335,
+     "lon": 12.04857,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ey de Net, Zusammentreffen mit der Dimai-Eötvös",
+     "lat": 46.53469,
+     "lon": 12.04964,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ey de Net, Kamin der Dimai-Eötvös",
+     "lat": 46.53589,
+     "lon": 12.05049,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tofana di Rozes",
+     "lat": 46.53694,
+     "lon": 12.05111,
+     "z": 3225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 442 unter der Südwand bis unter den Pfeiler",
+     "von_z": 2083,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ey-de-net-tofana-di-rozes.html"
+    },
+    {
+     "name": "Anhaltende Kletterei im Pfeiler links des Großen Amphitheaters auf meist gutem Fels, wenig Haken",
+     "von_z": 2400,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ey-de-net-tofana-di-rozes.html"
+    },
+    {
+     "name": "Weiter durch den Pfeiler bis zum Zusammentreffen mit der Dimai-Eötvös kurz vor deren Querung",
+     "von_z": 2650,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/via-ey-de-net-tofana-di-rozes.html"
+    },
+    {
+     "name": "Gemeinsam mit der Dimai-Eötvös, Kamin und Gipfelaufbau",
+     "von_z": 2850,
+     "bis_z": 3050,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+    },
+    {
+     "name": "Ohne Seil über den Gipfelgrat",
+     "von_z": 3050,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-dimai-eoetvoes-tofana-di-rozes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/via-ey-de-net-tofana-di-rozes.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/ey-de-net-tofana-di-rozes-prima-invernale-in-dolomiti.html",
+    "https://www.summitpost.org/tofana-di-rozes/151405",
+    "https://summitpost.org/south-face-dimai-e-tv-s/211567"
+   ],
+   "offen": "Belegt sind Erstbegeher (Leviti und Mich, 1982), Länge (800 m, 650 m und 150 m zum Gipfel, 23 Längen), Grade (6a+, VI+), die Lage in der Mitte des Pfeilers, der das Große Amphitheater links begrenzt, das Zusammentreffen mit der Dimai-Eötvös kurz vor der Querung, anhaltende Kletterei auf meist gutem Fels mit wenigen Haken (planetmountain, nur Suchtreffer). Die Höhen und der Wandfuß sind aus der Länge und der Lage geschätzt, der obere Teil nach der Beschreibung der Dimai-Eötvös (summitpost, bergsteigen.com). Die Wintererstbegehung steht in einem Artikel von planetmountain (nur als Treffer gesehen). Die Route fehlt in daten/routen.json und ist hier neu eingetragen. Die Planetmountain-Seiten ließen sich nicht öffnen.",
+   "gesucht": [
+    "Tofana di Rozes parete sud via Dimai Eötvös 1901 difficoltà",
+    "Tofana di Rozes Costantini Ghedina via parete sud Pilastro",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405",
+    "Treffer https://www.planetmountain.com/it/itinerari/via-ey-de-net-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/ey-de-net-tofana-di-rozes-prima-invernale-in-dolomiti.html",
+    "Abruf https://summitpost.org/south-face-dimai-e-tv-s/211567"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TOFANA_DI_ROZES_NEVER_GIVE_UP",
+   "name": "Never give up über den Pilastro",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2007,
+   "erstbegeher": "Marko Lukic und Andrej Grmovsek, Juli 2007, in zwei Wochenenden von unten eröffnet, erste freie Begehung durch Andrej Grmovsek und Luka Krajnc im August 2007 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII+/IX-, obligatorisch VIII+, 500 m (planetmountain), ABO VIII+/IX- (summitpost)",
+   "grad_uiaa": "UIAA VIII+ bis IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Dibona",
+     "lat": 46.5315,
+     "lon": 12.06,
+     "z": 2083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Never give up (rechts der A quarant'anni dalla cima)",
+     "lat": 46.5342,
+     "lon": 12.059,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Never give up, untere Längen",
+     "lat": 46.53516,
+     "lon": 12.05758,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Never give up, großes Dach",
+     "lat": 46.53618,
+     "lon": 12.05572,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Pilastro",
+     "lat": 46.5372,
+     "lon": 12.0535,
+     "z": 2820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte zum Fuß des Pilastro, rund eine halbe Stunde",
+     "von_z": 2083,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/never-give-up-tofana-di-rozes.html"
+    },
+    {
+     "name": "Untere Längen mit gleichbleibend ernsten Schwierigkeiten",
+     "von_z": 2320,
+     "bis_z": 2480,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/never-give-up-tofana-di-rozes.html"
+    },
+    {
+     "name": "Das große Dach direkt, mit natürlichen Sicherungen und Bohrhaken, der Fels der Dächer ist brüchig und unsicher",
+     "von_z": 2480,
+     "bis_z": 2650,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/never-give-up-new-route-on-tofana-di-rozes-dolomites.html"
+    },
+    {
+     "name": "Obere Längen zum Ende am Pilastro",
+     "von_z": 2650,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/never-give-up-tofana-di-rozes.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/it/itinerari/never-give-up-tofana-di-rozes.html",
+    "https://www.planetmountain.com/en/news/climbing/never-give-up-new-route-on-tofana-di-rozes-dolomites.html",
+    "https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "offen": "Belegt sind Erstbegeher, die Eröffnung im Juli 2007 von unten in zwei Wochenenden, die erste freie Begehung im August 2007, Länge von 500 m, die Grade, die Lage rechts der A quarant'anni dalla cima, das große Dach, das direkt überwunden wird, die Mischung aus natürlichen Sicherungen und Bohrhaken, ständig ernste Schwierigkeiten ohne extreme Einzelstelle, der brüchige Fels der Dächer, der Zustieg von rund einer halben Stunde (planetmountain, nur Suchtreffer, die Seite ließ sich nicht öffnen). Die Höhen sind aus 500 m und dem Ende am Pilastro geschätzt, wo das Dach liegt, steht nicht da. Die Route fehlt in daten/routen.json und ist hier neu eingetragen. Der Feldwert 8 folgt aus VIII+ und IX-. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "\"A quarant'anni dalla cima\" Tofana di Rozes Dal Prà 1996 pilastro difficoltà",
+    "Tofana di Rozes Compagni di merenda La Lux A 40 anni della cima Dal Prà",
+    "Treffer https://www.planetmountain.com/it/itinerari/never-give-up-tofana-di-rozes.html",
+    "Treffer https://www.planetmountain.com/en/news/climbing/never-give-up-new-route-on-tofana-di-rozes-dolomites.html",
+    "Abruf https://www.summitpost.org/tofana-di-rozes/151405"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
