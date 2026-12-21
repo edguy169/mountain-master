@@ -14,6 +14,7 @@ Nur Recherche, kein Bau. **Stand 21.12.2026:** Stück 1.1 Khumbu ist neu gemacht
 | G Alaska | 10.1, 11.1, 12.1 | wartet |
 | H bis K | Rest des Grundspiels aus `recherche/LISTE_GRUNDSPIEL.md` | wartet |
 | L | die 21 Abenteuer (P331) | wartet |
+| M1 bis M30 | Rest der Welt in drei Phasen aus `recherche/LISTE_WELT.md` | wartet |
 
 Weil mehrere Chats gleichzeitig arbeiten, ändern sie dieselben Dateien `recherche/LISTE_WELLE1.md` und `STAND.md`. Vor jedem Hochladen den neuen Stand holen (`git pull --rebase`). Gibt es einen Konflikt, den neuen Stand nehmen und nur die eigenen Häkchen und die eigene Zeile wieder eintragen.
 
