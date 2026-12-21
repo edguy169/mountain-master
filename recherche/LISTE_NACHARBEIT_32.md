@@ -14,7 +14,7 @@ Alle Einträge aus `daten/routen.json`, dazu leichtester Weg und Abstieg und all
 - [x] Grünhorn (4043 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GRUNHORN.json`
 - [x] Lauteraarhorn (4042 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN.json`
 - [x] Mittelhorn (3702 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_MITTELHORN.json`
-- [ ] Oberaarhorn (3631 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_OBERAARHORN.json`
+- [x] Oberaarhorn (3631 m), 4, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_OBERAARHORN.json`
 - [ ] Agassizhorn (3947 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN.json`
 - [ ] Gross Fiescherhorn (4049 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN.json`
 - [ ] Gross Wannenhorn (3906 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_WANNENHORN.json`
