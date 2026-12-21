@@ -65,7 +65,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 2.2 Baltoro mit K2, K2 (10 Ziele, 53 Einträge)
 
-- [ ] K2 (8611 m), 11, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_K2.json`
+- [x] K2 (8611 m), 11, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_K2.json`
 - [ ] Nameless Tower (6239 m), 10, `recherche/massiv_03/OBJ_KARAKORAM_BALTORO_MUZTAGH_NAMELESS_TOWER.json`
 - [ ] Shipton Spire (5885 m), 10, `recherche/massiv_04/OBJ_KARAKORAM_TRANGO_GROUP_SHIPTON_SPIRE.json`
 - [ ] Masherbrum (7821 m), 6, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM.json`
