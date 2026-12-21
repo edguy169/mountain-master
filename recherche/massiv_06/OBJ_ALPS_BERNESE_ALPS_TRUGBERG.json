@@ -1,0 +1,1386 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_TRUGBERG",
+ "name": "Trugberg",
+ "hoehe": 3932,
+ "lat": 46.54661,
+ "lon": 8.01538,
+ "gestein": [
+  {
+   "was": "Nordwestgrat",
+   "gestein": "guter Fels, Gesteinsart nicht genannt",
+   "fest": "fest",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Trugberg",
+   "lat": 46.54661,
+   "lon": 8.01538,
+   "z": 3932,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Trugberg"
+  },
+  {
+   "art": "huette",
+   "name": "Mönchsjochhütte (SAC)",
+   "lat": 46.55,
+   "lon": 8.0117,
+   "z": 3657,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/moenchsjochhuette-2147000178/alpinism/from-the-jungfraujoch-1378"
+  },
+  {
+   "art": "scharte",
+   "name": "Obers Mönchsjoch",
+   "lat": 46.5549,
+   "lon": 8.01,
+   "z": 3623,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+  },
+  {
+   "art": "huette",
+   "name": "Konkordiahütte (SAC)",
+   "lat": 46.503,
+   "lon": 8.005,
+   "z": 2850,
+   "genau": "geschätzt",
+   "baujahr": 1877,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach der Massivliste (46,54661 / 8,01538), Höhe 3932 m; Wikipedia 46,54722 / 8,01556 (3932 m), SummitPost 46,54635 / 8,01435 (3933 m). Mönchsjochhütte 3650 bis 3657 m (SAC 3650 m); die Lage ist nach dem Raster geschätzt (Raster 3658 m), das Baujahr 1979 ist aus den Dateien zu Eiger und Mönch übernommen, nicht selbst gelesen. Obers Mönchsjoch 3623 m (SAC), Lage nach dem Raster geschätzt (Raster 3607 m). Konkordiahütte 2850 m (SAC, SummitPost), Lage und Baujahr 1877 aus anderen Dateien übernommen, nicht selbst gelesen. Der Südgipfel (3880 m, SummitPost und FATMAP) hat keine eigene Koordinate in den Quellen und ist nicht eingetragen. Gestein steht in den Quellen nur als guter Fels am Nordwestgrat.",
+ "bemerkung_fehlend": "Nicht eingetragen sind die Westflanke (SummitPost, kürzester Weg vom Jungfraujoch, ohne Grad und Linie), der Südwestgrat auf den Südgipfel, die Ostflanke mit Südostgrat (ZS III) und die Überschreitung Nordwestgrat und Ostflanke (ZS), weil sie keine Wand von 300 m mit bekannter Linie sind, sondern Kombinationen der eingetragenen Linien. Offen sind Jahr und Begeher von Nordwestgrat, Westwandrippe und Nordostwand, die Linie der Westwandrippe und die Frage, ob die Nordostwand vor 1963 begangen wurde. Eine deutsche Wikipedia-Seite und eine eigene SAC-Seite zu den Routen kamen nicht als Suchergebnis; das SAC-Archiv nennt nur Namen und Grade.",
+ "routen": [
+  {
+   "id": "ROUTE_TRUGBERG_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Ostflanke vom Ewigschneefeld (Normalweg, von der Mönchsjochhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1871,
+   "erstbegeher": "Dr. Emil Burckardt aus Basel mit den Führern Peter Egger und Peter Schlegel",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS (SAC Routenportal, Archiv, Ostflanke); Schnee und Eis (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55,
+     "lon": 8.0117,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obers Mönchsjoch",
+     "lat": 46.5549,
+     "lon": 8.01,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Rand",
+     "lat": 46.5549,
+     "lon": 8.013,
+     "z": 3556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld",
+     "lat": 46.5549,
+     "lon": 8.0162,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.5513,
+     "lon": 8.0222,
+     "z": 3425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, südlicher Teil",
+     "lat": 46.5489,
+     "lon": 8.0246,
+     "z": 3395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostflanke",
+     "lat": 46.5465,
+     "lon": 8.0246,
+     "z": 3452,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, unterer Teil",
+     "lat": 46.5465,
+     "lon": 8.0222,
+     "z": 3552,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, Mitte",
+     "lat": 46.5465,
+     "lon": 8.0198,
+     "z": 3616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, obere Steilstufe",
+     "lat": 46.5465,
+     "lon": 8.0173,
+     "z": 3782,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel",
+     "lat": 46.5465,
+     "lon": 8.0165,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": 46.5465,
+     "lon": 8.0157,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trugberg",
+     "lat": 46.54661,
+     "lon": 8.01538,
+     "z": 3932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Obers Mönchsjoch",
+     "von_z": 3657,
+     "bis_z": 3620,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+    },
+    {
+     "name": "Ewigschneefeld hinunter, Spalten",
+     "von_z": 3620,
+     "bis_z": 3395,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostflanke",
+     "von_z": 3395,
+     "bis_z": 3452,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Ostflanke, Firn",
+     "von_z": 3452,
+     "bis_z": 3782,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Obere Steilstufe zur Schulter",
+     "von_z": 3782,
+     "bis_z": 3860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 36,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3860,
+     "bis_z": 3932,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/trugberg/268842"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trugberg",
+    "https://Summitpost.org/trugberg/268842",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "https://mountainfieldguide.com/trugberg/",
+    "https://peakvisor.com/peak/trugberg.html",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/",
+    "https://fatmap.com/routeid/28912"
+   ],
+   "offen": "Belegt ist die Erstbesteigung am 13. Juli 1871 durch Dr. Emil Burckardt aus Basel mit den Führern Peter Egger und Peter Schlegel über die Ostflanke (Wikipedia, SummitPost, mountainfieldguide und peakvisor nennen dasselbe). Die Ostflanke vom Ewigschneefeld (Start von der Mönchsjochhütte oder der Konkordiahütte) ist laut SummitPost zugleich der Weg der Erstbesteigung; das SAC-Archiv führt „Ostflanke“ mit ZS und „Ostflanke und Südostgrat“ mit ZS III. Der Name in daten/routen.json lautet „South Ridge / Normal Route“ (1871, „Johann Maier“, „gewürfelt“); ein Südgrat als Normalweg steht in keiner gelesenen Quelle (SummitPost und SAC nennen als Normalweg die Ostflanke), das Jahr 1871 stimmt, der Name ist ein Platzhalter und nicht belegt. Zugang nach SAC (Obers Mönchsjoch 3623 m, Ewigschneefeld am Ostrand hinunter; die Skitour auf den Gipfel steigt über die Ostflanke zu einer Schulter unter dem Gipfel, größte Neigung 36 Grad nach FATMAP und rund 30 Grad nach peakvisor). Die Hütte gab es 1871 nicht. Der Weg geht zwischendurch runter (Hütte zum Joch, dann über das Ewigschneefeld hinunter). Die Lage der Punkte ist nach dem Raster geschätzt, Neigungen und der Grad II im Fels sind geschätzt (es gibt kaum Fels). Rang 4 angenommen (kleine Gruppe mit Führern); frei nach dem Zeitalter anzunehmen. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "gesucht": [
+    "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
+    "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
+    "Trugberg summitpost routes Trugberg Bernese Alps 3933",
+    "Trugberg Nordwestgrat Überschreitung Mönchsjochhütte ZS Tourenbericht Ostflanke Ewigschneefeld",
+    "Trugberg Westwandrippe Nordostwand Trugberg Erstbegehung Eis",
+    "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
+    "Abruf https://en.wikipedia.org/wiki/Trugberg",
+    "Abruf https://Summitpost.org/trugberg/268842",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "Treffer https://mountainfieldguide.com/trugberg/",
+    "Treffer https://peakvisor.com/peak/trugberg.html",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/",
+    "Treffer https://fatmap.com/routeid/28912",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/trugberg-2039/ski-touring"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TRUGBERG_NORTH_RIDGE",
+   "name": "Nordwestgrat vom Obers Mönchsjoch (von der Mönchsjochhütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS III (SAC Routenportal, Archiv, Jungfrau Region 2010); Fels bis III im Wechsel mit Firn (SummitPost, Nord-Süd-Überschreitung)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55,
+     "lon": 8.0117,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obers Mönchsjoch",
+     "lat": 46.5549,
+     "lon": 8.01,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Fuß",
+     "lat": 46.5543,
+     "lon": 8.0106,
+     "z": 3666,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, unterer Teil",
+     "lat": 46.5537,
+     "lon": 8.0114,
+     "z": 3729,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Aufschwung",
+     "lat": 46.5531,
+     "lon": 8.0122,
+     "z": 3742,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, erster Gipfelkopf",
+     "lat": 46.5525,
+     "lon": 8.013,
+     "z": 3781,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Mitte",
+     "lat": 46.5507,
+     "lon": 8.0133,
+     "z": 3786,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Schneeschulter",
+     "lat": 46.5501,
+     "lon": 8.0141,
+     "z": 3796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, oberer Teil",
+     "lat": 46.5495,
+     "lon": 8.0141,
+     "z": 3808,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfel",
+     "lat": 46.5489,
+     "lon": 8.0149,
+     "z": 3828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": 46.5483,
+     "lon": 8.0149,
+     "z": 3847,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat, oberster Teil",
+     "lat": 46.5477,
+     "lon": 8.0157,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trugberg",
+     "lat": 46.54661,
+     "lon": 8.01538,
+     "z": 3932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Obers Mönchsjoch",
+     "von_z": 3657,
+     "bis_z": 3620,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/moenchsjochhuette-2147000178/alpinism/from-the-jungfraujoch-1378"
+    },
+    {
+     "name": "Nordwestgrat, Fels (III)",
+     "von_z": 3620,
+     "bis_z": 3781,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    },
+    {
+     "name": "Grat, Fels im Wechsel mit Firn",
+     "von_z": 3781,
+     "bis_z": 3828,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3828,
+     "bis_z": 3932,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "https://Summitpost.org/trugberg/268842",
+    "https://www.mountain-forecast.com/peaks/Trugberg"
+   ],
+   "offen": "Belegt sind der Name und der Grad. Das SAC-Archiv führt den „Nordwestgrat“ mit ZS III (Jungfrau Region, 2010) und die „Überschreitung Nordwestgrat und Ostflanke“ mit ZS (Berner Alpen Auswahlführer 2013) und beschreibt den Grat als interessante Kletterstellen in gutem Fels im Wechsel mit schönen Firnstücken; SummitPost nennt eine Nord-Süd-Überschreitung über den Nordnordwestgrat mit Schnee, Eis und Fels (II bis III) von der Mönchsjochhütte, ohne Zeit. Jahr und Begeher der ersten Begehung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json („North Ridge“, 1905, „Jean-Pierre Gérard“, „gewürfelt“, Jahr „geschätzt“, erste Begehung 1930) ist nicht belegt; SummitPost nennt „Trugberg north ridge“ nur in einer Bildunterschrift, ich ordne ihn dem Nordwestgrat zu. Der Weg geht zwischendurch runter (Hütte zum Joch). Die Linie ist nach dem Raster geschätzt (Grat vom Obers Mönchsjoch zum Gipfel nach Südsüdost); Neigungen, Fels- und Eisanteile sind geschätzt. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "gesucht": [
+    "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
+    "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
+    "Trugberg summitpost routes Trugberg Bernese Alps 3933",
+    "Trugberg Nordwestgrat Überschreitung Mönchsjochhütte ZS Tourenbericht Ostflanke Ewigschneefeld",
+    "Trugberg Westwandrippe Nordostwand Trugberg Erstbegehung Eis",
+    "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "Abruf https://Summitpost.org/trugberg/268842",
+    "Treffer https://www.mountain-forecast.com/peaks/Trugberg"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TRUGBERG_WEST_FACE",
+   "name": "Westwandrippe (von der Mönchsjochhütte über den Jungfraufirn)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "S (SAC Routenportal, Archiv, Jungfrau Region 2010, „Westwandrippe“)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55,
+     "lon": 8.0117,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jungfraufirn, östlicher Rand",
+     "lat": 46.5495,
+     "lon": 8.0085,
+     "z": 3552,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jungfraufirn",
+     "lat": 46.5477,
+     "lon": 8.0078,
+     "z": 3521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 46.5465,
+     "lon": 8.0102,
+     "z": 3494,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, unterer Teil",
+     "lat": 46.5465,
+     "lon": 8.0114,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, Firnrinne",
+     "lat": 46.5465,
+     "lon": 8.0126,
+     "z": 3583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, Rippe",
+     "lat": 46.5465,
+     "lon": 8.0138,
+     "z": 3678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, obere Rippe",
+     "lat": 46.5465,
+     "lon": 8.015,
+     "z": 3787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": 46.5465,
+     "lon": 8.0157,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trugberg",
+     "lat": 46.54661,
+     "lon": 8.01538,
+     "z": 3932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinunter auf den Jungfraufirn",
+     "von_z": 3657,
+     "bis_z": 3494,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/trugberg/268842"
+    },
+    {
+     "name": "Fuß der Westwand, Randkluft und Firnhang",
+     "von_z": 3494,
+     "bis_z": 3583,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    },
+    {
+     "name": "Rippe in der Westwand, Fels mit Schnee und Eis",
+     "von_z": 3583,
+     "bis_z": 3787,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    },
+    {
+     "name": "Obere Westwand zum Gipfelgrat",
+     "von_z": 3787,
+     "bis_z": 3932,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "https://Summitpost.org/trugberg/268842"
+   ],
+   "offen": "Belegt sind nur der Name und der Grad. Das SAC-Archiv führt eine „Westwandrippe“ mit S (Jungfrau Region, 2010) und eine „Westflanke“ ohne Grad; SummitPost nennt die Westflanke vom Jungfraufirn den kürzesten Weg ab dem Jungfraujoch, Schnee und Eis, ohne Grad. Jahr, Begeher und Linie der Rippe stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json („West Face“, 1905, „Christian Brunet“, „gewürfelt“, Jahr „geschätzt“, erste Begehung 1930) ist nicht belegt. Die Wand ist im Raster vom Fuß (rund 3490 m) bis zum Gipfel rund 440 Höhenmeter hoch (das Raster liest sie bis 3840 m, also rund 350 m); die Linie ist als gerade Fallinie nach Westen geschätzt. Der Weg geht zwischendurch runter (Hütte auf den Jungfraufirn). Neigungen, Fels- und Eisanteile und der Grad IV sind geschätzt. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "gesucht": [
+    "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
+    "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
+    "Trugberg summitpost routes Trugberg Bernese Alps 3933",
+    "Trugberg Nordwestgrat Überschreitung Mönchsjochhütte ZS Tourenbericht Ostflanke Ewigschneefeld",
+    "Trugberg Westwandrippe Nordostwand Trugberg Erstbegehung Eis",
+    "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "Abruf https://Summitpost.org/trugberg/268842"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_TRUGBERG_NORTHEAST_FACE",
+   "name": "Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eisneigung gleichmäßig 50 bis 55 Grad, 7 bis 8 Seillängen zu 60 m (hikr); kein Grad genannt",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55,
+     "lon": 8.0117,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obers Mönchsjoch",
+     "lat": 46.5549,
+     "lon": 8.01,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Rand",
+     "lat": 46.5549,
+     "lon": 8.013,
+     "z": 3556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld",
+     "lat": 46.5549,
+     "lon": 8.0162,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld unter der Nordostwand",
+     "lat": 46.5537,
+     "lon": 8.0178,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 46.5525,
+     "lon": 8.0174,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand, unterer Teil",
+     "lat": 46.5525,
+     "lon": 8.0162,
+     "z": 3582,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand, Mitte",
+     "lat": 46.5525,
+     "lon": 8.0154,
+     "z": 3641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand, obere Hälfte",
+     "lat": 46.5525,
+     "lon": 8.0146,
+     "z": 3699,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand, oberer Teil",
+     "lat": 46.5525,
+     "lon": 8.0138,
+     "z": 3749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Wand",
+     "lat": 46.5525,
+     "lon": 8.013,
+     "z": 3781,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Mitte",
+     "lat": 46.5507,
+     "lon": 8.0133,
+     "z": 3786,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Schneeschulter",
+     "lat": 46.5501,
+     "lon": 8.0141,
+     "z": 3796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, oberer Teil",
+     "lat": 46.5495,
+     "lon": 8.0141,
+     "z": 3808,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfel",
+     "lat": 46.5489,
+     "lon": 8.0149,
+     "z": 3828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": 46.5483,
+     "lon": 8.0149,
+     "z": 3847,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat, oberster Teil",
+     "lat": 46.5477,
+     "lon": 8.0157,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trugberg",
+     "lat": 46.54661,
+     "lon": 8.01538,
+     "z": 3932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Obers Mönchsjoch",
+     "von_z": 3657,
+     "bis_z": 3620,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post41461.html"
+    },
+    {
+     "name": "Ewigschneefeld hinunter und rechts zur Wand",
+     "von_z": 3620,
+     "bis_z": 3445,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post41461.html"
+    },
+    {
+     "name": "Randkluft auf etwa 3500 m",
+     "von_z": 3445,
+     "bis_z": 3510,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post41461.html"
+    },
+    {
+     "name": "Eiswand, gleichmäßig steil",
+     "von_z": 3510,
+     "bis_z": 3781,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post41461.html"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3781,
+     "bis_z": 3932,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.hikr.org/tour/post41461.html",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+   ],
+   "offen": "Belegt ist der Verlauf nach einem hikr-Bericht (Jahr nicht genannt, Ende September, etwa eine Woche nach Schneefall): von der Hütte zum Obers Mönchsjoch, auf das Ewigschneefeld hinunter, bei etwa 3450 m rechts zur Nordostwand, Randkluft auf etwa 3500 m, dann Eis mit gleichmäßig etwa 50 bis 55 Grad (in der Quelle als Prozent geschrieben, ich lese Grad), 7 bis 8 Seillängen zu 60 m, die wahre Nordwand sei nur etwa 100 m lang, das Ganze eine viel längere Tour als die Mönch-Nordostwand (D). Abstieg laut hikr meist I bis II im losen Fels, dann eine steile Stelle III oder IV von 10 bis 15 m im Abseilen; hütte zu hütte rund 10 Stunden. Erstbegehung, Jahr und Grad stehen in keiner gelesenen Quelle; ob die Wand vor 1963 begangen wurde, ist offen. Der Weg geht zwischendurch runter (Hütte zum Joch, dann über das Ewigschneefeld hinunter). Die Lage der Linie ist nach dem Raster geschätzt; der Grad IV und die Anteile sind geschätzt. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "gesucht": [
+    "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
+    "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
+    "Trugberg summitpost routes Trugberg Bernese Alps 3933",
+    "Trugberg Nordwestgrat Überschreitung Mönchsjochhütte ZS Tourenbericht Ostflanke Ewigschneefeld",
+    "Trugberg Westwandrippe Nordostwand Trugberg Erstbegehung Eis",
+    "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
+    "Abruf https://www.hikr.org/tour/post41461.html",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_TRUGBERG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1871,
+   "erstbegeher": "Dr. Emil Burckardt aus Basel mit den Führern Peter Egger und Peter Schlegel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS (SAC Routenportal, Archiv, Ostflanke); Schnee und Eis (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55,
+     "lon": 8.0117,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obers Mönchsjoch",
+     "lat": 46.5549,
+     "lon": 8.01,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Rand",
+     "lat": 46.5549,
+     "lon": 8.013,
+     "z": 3556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld",
+     "lat": 46.5549,
+     "lon": 8.0162,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.5513,
+     "lon": 8.0222,
+     "z": 3425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, südlicher Teil",
+     "lat": 46.5489,
+     "lon": 8.0246,
+     "z": 3395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostflanke",
+     "lat": 46.5465,
+     "lon": 8.0246,
+     "z": 3452,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, unterer Teil",
+     "lat": 46.5465,
+     "lon": 8.0222,
+     "z": 3552,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, Mitte",
+     "lat": 46.5465,
+     "lon": 8.0198,
+     "z": 3616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, obere Steilstufe",
+     "lat": 46.5465,
+     "lon": 8.0173,
+     "z": 3782,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel",
+     "lat": 46.5465,
+     "lon": 8.0165,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": 46.5465,
+     "lon": 8.0157,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trugberg",
+     "lat": 46.54661,
+     "lon": 8.01538,
+     "z": 3932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Obers Mönchsjoch",
+     "von_z": 3657,
+     "bis_z": 3620,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+    },
+    {
+     "name": "Ewigschneefeld hinunter, Spalten",
+     "von_z": 3620,
+     "bis_z": 3395,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostflanke",
+     "von_z": 3395,
+     "bis_z": 3452,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Ostflanke, Firn",
+     "von_z": 3452,
+     "bis_z": 3782,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Obere Steilstufe zur Schulter",
+     "von_z": 3782,
+     "bis_z": 3860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 36,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3860,
+     "bis_z": 3932,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/trugberg/268842"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trugberg",
+    "https://Summitpost.org/trugberg/268842",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "https://mountainfieldguide.com/trugberg/",
+    "https://peakvisor.com/peak/trugberg.html",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/",
+    "https://fatmap.com/routeid/28912"
+   ],
+   "offen": "Die Ostflanke (ZS) ist die einzige Linie mit belegtem Grad und belegter Erstbesteigung, deshalb gilt sie als leichtester Weg. SummitPost nennt die Westflanke vom Jungfraufirn als kürzesten Weg ab dem Jungfraujoch, ohne Grad und ohne Linie, sie ist nicht eingetragen. Annahme: Wegpunkte und Abschnitte wie die Ostflanke. Belegt ist die Erstbesteigung am 13. Juli 1871 durch Dr. Emil Burckardt aus Basel mit den Führern Peter Egger und Peter Schlegel über die Ostflanke (Wikipedia, SummitPost, mountainfieldguide und peakvisor nennen dasselbe). Die Ostflanke vom Ewigschneefeld (Start von der Mönchsjochhütte oder der Konkordiahütte) ist laut SummitPost zugleich der Weg der Erstbesteigung; das SAC-Archiv führt „Ostflanke“ mit ZS und „Ostflanke und Südostgrat“ mit ZS III. Der Name in daten/routen.json lautet „South Ridge / Normal Route“ (1871, „Johann Maier“, „gewürfelt“); ein Südgrat als Normalweg steht in keiner gelesenen Quelle (SummitPost und SAC nennen als Normalweg die Ostflanke), das Jahr 1871 stimmt, der Name ist ein Platzhalter und nicht belegt. Zugang nach SAC (Obers Mönchsjoch 3623 m, Ewigschneefeld am Ostrand hinunter; die Skitour auf den Gipfel steigt über die Ostflanke zu einer Schulter unter dem Gipfel, größte Neigung 36 Grad nach FATMAP und rund 30 Grad nach peakvisor). Die Hütte gab es 1871 nicht. Der Weg geht zwischendurch runter (Hütte zum Joch, dann über das Ewigschneefeld hinunter). Die Lage der Punkte ist nach dem Raster geschätzt, Neigungen und der Grad II im Fels sind geschätzt (es gibt kaum Fels). Rang 4 angenommen (kleine Gruppe mit Führern); frei nach dem Zeitalter anzunehmen. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "gesucht": [
+    "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
+    "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
+    "Trugberg summitpost routes Trugberg Bernese Alps 3933",
+    "Trugberg Nordwestgrat Überschreitung Mönchsjochhütte ZS Tourenbericht Ostflanke Ewigschneefeld",
+    "Trugberg Westwandrippe Nordostwand Trugberg Erstbegehung Eis",
+    "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
+    "Abruf https://en.wikipedia.org/wiki/Trugberg",
+    "Abruf https://Summitpost.org/trugberg/268842",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "Treffer https://mountainfieldguide.com/trugberg/",
+    "Treffer https://peakvisor.com/peak/trugberg.html",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/",
+    "Treffer https://fatmap.com/routeid/28912",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/trugberg-2039/ski-touring"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TRUGBERG_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TRUGBERG_ABSTIEG",
+   "name": "Üblicher Abstieg (Ostflanke zurück zur Mönchsjochhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1871,
+   "erstbegeher": "Dr. Emil Burckardt aus Basel mit den Führern Peter Egger und Peter Schlegel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS (SAC Routenportal, Archiv, Ostflanke); Schnee und Eis (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mönchsjochhütte",
+     "lat": 46.55,
+     "lon": 8.0117,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obers Mönchsjoch",
+     "lat": 46.5549,
+     "lon": 8.01,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, westlicher Rand",
+     "lat": 46.5549,
+     "lon": 8.013,
+     "z": 3556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld",
+     "lat": 46.5549,
+     "lon": 8.0162,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.5513,
+     "lon": 8.0222,
+     "z": 3425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, südlicher Teil",
+     "lat": 46.5489,
+     "lon": 8.0246,
+     "z": 3395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostflanke",
+     "lat": 46.5465,
+     "lon": 8.0246,
+     "z": 3452,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, unterer Teil",
+     "lat": 46.5465,
+     "lon": 8.0222,
+     "z": 3552,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, Mitte",
+     "lat": 46.5465,
+     "lon": 8.0198,
+     "z": 3616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke, obere Steilstufe",
+     "lat": 46.5465,
+     "lon": 8.0173,
+     "z": 3782,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel",
+     "lat": 46.5465,
+     "lon": 8.0165,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": 46.5465,
+     "lon": 8.0157,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trugberg",
+     "lat": 46.54661,
+     "lon": 8.01538,
+     "z": 3932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Obers Mönchsjoch",
+     "von_z": 3657,
+     "bis_z": 3620,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+    },
+    {
+     "name": "Ewigschneefeld hinunter, Spalten",
+     "von_z": 3620,
+     "bis_z": 3395,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostflanke",
+     "von_z": 3395,
+     "bis_z": 3452,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Ostflanke, Firn",
+     "von_z": 3452,
+     "bis_z": 3782,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Obere Steilstufe zur Schulter",
+     "von_z": 3782,
+     "bis_z": 3860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 36,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/28912"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3860,
+     "bis_z": 3932,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/trugberg/268842"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Trugberg",
+    "https://Summitpost.org/trugberg/268842",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "https://mountainfieldguide.com/trugberg/",
+    "https://peakvisor.com/peak/trugberg.html",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/",
+    "https://fatmap.com/routeid/28912"
+   ],
+   "offen": "Als Abstieg gilt der Weg der Erstbesteigung zurück über die Ostflanke und das Ewigschneefeld zur Mönchsjochhütte (SummitPost, SAC); die klassische Skitour steigt über die Ostflanke auf und fährt über die Südflanke zum Konkordiaplatz ab (SAC), das ist hier nicht eingetragen. Die Abschnitte gelten in Gegenrichtung. Belegt ist die Erstbesteigung am 13. Juli 1871 durch Dr. Emil Burckardt aus Basel mit den Führern Peter Egger und Peter Schlegel über die Ostflanke (Wikipedia, SummitPost, mountainfieldguide und peakvisor nennen dasselbe). Die Ostflanke vom Ewigschneefeld (Start von der Mönchsjochhütte oder der Konkordiahütte) ist laut SummitPost zugleich der Weg der Erstbesteigung; das SAC-Archiv führt „Ostflanke“ mit ZS und „Ostflanke und Südostgrat“ mit ZS III. Der Name in daten/routen.json lautet „South Ridge / Normal Route“ (1871, „Johann Maier“, „gewürfelt“); ein Südgrat als Normalweg steht in keiner gelesenen Quelle (SummitPost und SAC nennen als Normalweg die Ostflanke), das Jahr 1871 stimmt, der Name ist ein Platzhalter und nicht belegt. Zugang nach SAC (Obers Mönchsjoch 3623 m, Ewigschneefeld am Ostrand hinunter; die Skitour auf den Gipfel steigt über die Ostflanke zu einer Schulter unter dem Gipfel, größte Neigung 36 Grad nach FATMAP und rund 30 Grad nach peakvisor). Die Hütte gab es 1871 nicht. Der Weg geht zwischendurch runter (Hütte zum Joch, dann über das Ewigschneefeld hinunter). Die Lage der Punkte ist nach dem Raster geschätzt, Neigungen und der Grad II im Fels sind geschätzt (es gibt kaum Fels). Rang 4 angenommen (kleine Gruppe mit Führern); frei nach dem Zeitalter anzunehmen. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "gesucht": [
+    "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
+    "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
+    "Trugberg summitpost routes Trugberg Bernese Alps 3933",
+    "Trugberg Nordwestgrat Überschreitung Mönchsjochhütte ZS Tourenbericht Ostflanke Ewigschneefeld",
+    "Trugberg Westwandrippe Nordostwand Trugberg Erstbegehung Eis",
+    "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
+    "Abruf https://en.wikipedia.org/wiki/Trugberg",
+    "Abruf https://Summitpost.org/trugberg/268842",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "Treffer https://mountainfieldguide.com/trugberg/",
+    "Treffer https://peakvisor.com/peak/trugberg.html",
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/konkordiahuette-sac-2147000142/ski-touring/vom-jungfraujoch-via-ewigschneefeld-3100/",
+    "Treffer https://fatmap.com/routeid/28912",
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/trugberg-2039/ski-touring"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_TRUGBERG_LEICHTESTER_WEG"
+  }
+ ]
+}

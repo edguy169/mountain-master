@@ -21,7 +21,7 @@ Alle Einträge aus `daten/routen.json`, dazu leichtester Weg und Abstieg und all
 - [x] Gspaltenhorn (3436 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GSPALTENHORN.json`
 - [x] Lauterbrunner Breithorn (3780 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_LAUTERBRUNNER_BREITHORN.json`
 - [x] Nesthorn (3820 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_NESTHORN.json`
-- [ ] Trugberg (3932 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_TRUGBERG.json`
+- [x] Trugberg (3932 m), 3, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_TRUGBERG.json`
 - [ ] Gletscherhorn (3982 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN.json`
 - [ ] Hinteres Fiescherhorn (4025 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN.json`
 - [ ] Rosenhorn (3689 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ROSENHORN.json`
