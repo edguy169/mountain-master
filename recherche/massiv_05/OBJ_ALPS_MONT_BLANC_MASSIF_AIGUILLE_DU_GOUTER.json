@@ -1,0 +1,493 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GOUTER",
+ "name": "Aiguille du Goûter",
+ "hoehe": 3863,
+ "lat": 45.85056,
+ "lon": 6.83111,
+ "gestein": [
+  {
+   "was": "Aiguille du Goûter, steile Seiten zum Arve-Tal und Westseite",
+   "gestein": "Fels, Art nicht genannt, instabil",
+   "fest": "brüchig",
+   "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Aiguille du Goûter",
+   "lat": 45.85056,
+   "lon": 6.83111,
+   "z": 3863,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Goûter",
+   "lat": 45.8511,
+   "lon": 6.83059,
+   "z": 3815,
+   "genau": "belegt",
+   "baujahr": 1858,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/335/"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Tête Rousse",
+   "lat": 45.85722,
+   "lon": 6.81917,
+   "z": 3167,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/T%C3%AAte_Rousse_Hut"
+  },
+  {
+   "art": "markant",
+   "name": "Grand Couloir",
+   "lat": 45.855,
+   "lon": 6.82417,
+   "z": 3350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/10584"
+  }
+ ],
+ "bemerkung_orte": "Refuge du Goûter (3815 m nach refuges.info, 3817 m nach Wikipedia, 3835 m nach der Saint-Gervais-Seite; erste Hütte 1858, 1906 ersetzt, heutiger Bau 2013). Refuge de Tête Rousse (3167 m, Lage geschätzt). Nid d'Aigle (2372 m, Endstation der Zahnradbahn) ist nur als Ausgangspunkt genannt, seine Lage ist nicht gelesen und nicht eingetragen.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Linien der Nordrouten, die SummitPost nur mit Namen und Jahr nennt: Nordnordwestgrat (Utracki und Warteresiewicz, 24.7.1957, D-), Nordwand (Livacic und Martinetti, 1.7.1941, D+), Nordpfeiler direkt (Clémenson und Dufour, 9.1.1971, D), Nordcouloir im Winter (Chèré, 5.1.1974, D+), ferner der Weg von Ostnordost (Vallot, A. Payot, Savioz, 13.8.1886, PD-) und der Nordosthang über den Taconnaz-Gletscher (von Welden, 15.6.1815, im Abstieg). Die Zeiten der Normalroute sind nur für die ganze Strecke Nid d'Aigle bis Hütte genannt (4 bis 6 Stunden, mountainproject und SummitPost).",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_GOUTER_WEST_FACE_VIA_TETE_ROUSSE_AND_GRAND_COULOIR",
+   "name": "Goûter-Route von der Tête Rousse über das Grand Couloir zur Goûter-Hütte und zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1784,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Jean-Marie Couttet und François Cuidet am 17. September 1784 bis zum Col du Dôme (Wikipedia), Gipfel zuerst François Cuidet und François Gervais vor 1784 (SummitPost)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD für die Goûter-Route auf den Mont Blanc (altituderando, Wikipedia), kurze Rinnenquerung mit Steinschlag, Fels II mit Drahtseilen",
+   "grad_uiaa": "Fels II, Eis 15 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.85722,
+     "lon": 6.81917,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir (Goûter-Rinne), Querung",
+     "lat": 45.855,
+     "lon": 6.82417,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter",
+     "lat": 45.85333,
+     "lon": 6.82778,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.8511,
+     "lon": 6.83059,
+     "z": 3815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Aiguille du Goûter",
+     "lat": 45.85056,
+     "lon": 6.83111,
+     "z": 3863,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tête-Rousse-Gletscher schräg zum Südostrand und zum Grand Couloir, Neigung geschätzt",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    },
+    {
+     "name": "Querung des unteren Grand Couloir, ständiger Steinschlag, die einzige echte Schwierigkeit der Route",
+     "von_z": 3350,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.refuges.info/point/10584"
+    },
+    {
+     "name": "Rippe nördlich der Rinne zur Hütte, Fels mit Drahtseilen, kurzer Schneehang vor dem Grat, Neigung geschätzt",
+     "von_z": 3400,
+     "bis_z": 3815,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+    },
+    {
+     "name": "Von der Hütte auf dem breiten Schneegrat nach Süden zum Gipfel, Neigung geschätzt",
+     "von_z": 3815,
+     "bis_z": 3863,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/refuge-du-go-ter/267765"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Go%C3%BBter_Route",
+    "https://Summitpost.org/aiguille-du-go-ter/154225",
+    "https://summitpost.org/show/route_link.pl/route_id/4180/object_id/63",
+    "https://summitpost.org/refuge-du-go-ter/267765",
+    "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950",
+    "https://www.refuges.info/point/335/",
+    "https://www.refuges.info/point/10584",
+    "https://en.wikipedia.com/wiki/T%C3%AAte_Rousse_Hut",
+    "https://en.wikipedia.org/wiki/Go%C3%BBter_Hut",
+    "https://en.chamonix.com/objet/53911",
+    "https://mountainproject.com/route/107664352/arete-des-bosses-gouter-route"
+   ],
+   "gesucht": [
+    "Aiguille du Goûter 3863 first ascent route Goûter hut normal ascent Aiguille du Goûter grade",
+    "Aiguille du Goûter arête nord Gonella Dôme du Goûter voie normale cotation 3863",
+    "Aiguille du Goûter face nord arête nord-nord-ouest éperon nord Taconnaz topo itinéraire Nid d'Aigle dénivelé",
+    "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier"
+   ],
+   "offen": "Der Dateneintrag nennt eine Westwand über Tête Rousse und Grand Couloir, 1784. Das ist die heutige Goûter-Route. Die Quellen widersprechen sich: SummitPost nennt als Erstbesteiger des Gipfels Cuidet und Gervais vor 1784, Wikipedia beschreibt am 17. September 1784 Couttet und Cuidet auf dem Weg von der Aiguille bis zum Col du Dôme. Beide Jahre sind unsicher, die Linie von damals ist nicht gelesen. Die Gipfellage ist aus der Massivliste übernommen (SummitPost hat 45.8512 N, 6.8306 E, rund 70 m nördlicher), sie und die Höhe der Hütte (3815 m nach refuges.info, 3817 m nach Wikipedia, 3835 m anderswo) sind geschätzt. Lage der Tête-Rousse-Hütte und des Grand Couloir sind aus Entfernungen und dem Höhengitter geschätzt. Neigungen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_GOUTER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Goûter-Route über die Tête Rousse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1784,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Goûter-Route",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD für die Goûter-Route auf den Mont Blanc (altituderando, Wikipedia), kurze Rinnenquerung mit Steinschlag, Fels II mit Drahtseilen",
+   "grad_uiaa": "Fels II, Eis 15 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.85722,
+     "lon": 6.81917,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir (Goûter-Rinne), Querung",
+     "lat": 45.855,
+     "lon": 6.82417,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter",
+     "lat": 45.85333,
+     "lon": 6.82778,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.8511,
+     "lon": 6.83059,
+     "z": 3815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Aiguille du Goûter",
+     "lat": 45.85056,
+     "lon": 6.83111,
+     "z": 3863,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tête-Rousse-Gletscher schräg zum Südostrand und zum Grand Couloir, Neigung geschätzt",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    },
+    {
+     "name": "Querung des unteren Grand Couloir, ständiger Steinschlag, die einzige echte Schwierigkeit der Route",
+     "von_z": 3350,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.refuges.info/point/10584"
+    },
+    {
+     "name": "Rippe nördlich der Rinne zur Hütte, Fels mit Drahtseilen, kurzer Schneehang vor dem Grat, Neigung geschätzt",
+     "von_z": 3400,
+     "bis_z": 3815,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+    },
+    {
+     "name": "Von der Hütte auf dem breiten Schneegrat nach Süden zum Gipfel, Neigung geschätzt",
+     "von_z": 3815,
+     "bis_z": 3863,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/refuge-du-go-ter/267765"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Go%C3%BBter_Route",
+    "https://Summitpost.org/aiguille-du-go-ter/154225",
+    "https://summitpost.org/show/route_link.pl/route_id/4180/object_id/63",
+    "https://summitpost.org/refuge-du-go-ter/267765",
+    "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950",
+    "https://www.refuges.info/point/335/",
+    "https://www.refuges.info/point/10584",
+    "https://en.wikipedia.com/wiki/T%C3%AAte_Rousse_Hut",
+    "https://en.wikipedia.org/wiki/Go%C3%BBter_Hut",
+    "https://en.chamonix.com/objet/53911",
+    "https://mountainproject.com/route/107664352/arete-des-bosses-gouter-route"
+   ],
+   "gesucht": [
+    "Aiguille du Goûter 3863 first ascent route Goûter hut normal ascent Aiguille du Goûter grade",
+    "Aiguille du Goûter arête nord Gonella Dôme du Goûter voie normale cotation 3863",
+    "Aiguille du Goûter face nord arête nord-nord-ouest éperon nord Taconnaz topo itinéraire Nid d'Aigle dénivelé",
+    "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier"
+   ],
+   "offen": "Der Dateneintrag nennt eine Westwand über Tête Rousse und Grand Couloir, 1784. Das ist die heutige Goûter-Route. Die Quellen widersprechen sich: SummitPost nennt als Erstbesteiger des Gipfels Cuidet und Gervais vor 1784, Wikipedia beschreibt am 17. September 1784 Couttet und Cuidet auf dem Weg von der Aiguille bis zum Col du Dôme. Beide Jahre sind unsicher, die Linie von damals ist nicht gelesen. Die Gipfellage ist aus der Massivliste übernommen (SummitPost hat 45.8512 N, 6.8306 E, rund 70 m nördlicher), sie und die Höhe der Hütte (3815 m nach refuges.info, 3817 m nach Wikipedia, 3835 m anderswo) sind geschätzt. Lage der Tête-Rousse-Hütte und des Grand Couloir sind aus Entfernungen und dem Höhengitter geschätzt. Neigungen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_GOUTER_WEST_FACE_VIA_TETE_ROUSSE_AND_GRAND_COULOIR"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_GOUTER_ABSTIEG",
+   "name": "Abstieg: Goûter-Route zur Tête Rousse und nach Nid d'Aigle",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Goûter-Route",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD für die Goûter-Route auf den Mont Blanc (altituderando, Wikipedia), kurze Rinnenquerung mit Steinschlag, Fels II mit Drahtseilen",
+   "grad_uiaa": "Fels II, Eis 15 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tête Rousse",
+     "lat": 45.85722,
+     "lon": 6.81917,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir (Goûter-Rinne), Querung",
+     "lat": 45.855,
+     "lon": 6.82417,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe der Aiguille du Goûter",
+     "lat": 45.85333,
+     "lon": 6.82778,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Goûter",
+     "lat": 45.8511,
+     "lon": 6.83059,
+     "z": 3815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Aiguille du Goûter",
+     "lat": 45.85056,
+     "lon": 6.83111,
+     "z": 3863,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tête-Rousse-Gletscher schräg zum Südostrand und zum Grand Couloir, Neigung geschätzt",
+     "von_z": 3167,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950"
+    },
+    {
+     "name": "Querung des unteren Grand Couloir, ständiger Steinschlag, die einzige echte Schwierigkeit der Route",
+     "von_z": 3350,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.refuges.info/point/10584"
+    },
+    {
+     "name": "Rippe nördlich der Rinne zur Hütte, Fels mit Drahtseilen, kurzer Schneehang vor dem Grat, Neigung geschätzt",
+     "von_z": 3400,
+     "bis_z": 3815,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/aiguille-du-go-ter/154225"
+    },
+    {
+     "name": "Von der Hütte auf dem breiten Schneegrat nach Süden zum Gipfel, Neigung geschätzt",
+     "von_z": 3815,
+     "bis_z": 3863,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/refuge-du-go-ter/267765"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Go%C3%BBter_Route",
+    "https://Summitpost.org/aiguille-du-go-ter/154225",
+    "https://summitpost.org/show/route_link.pl/route_id/4180/object_id/63",
+    "https://summitpost.org/refuge-du-go-ter/267765",
+    "https://www.ukclimbing.com/logbook/crags/mont_blanc-2000/gouter_route-32950",
+    "https://www.refuges.info/point/335/",
+    "https://www.refuges.info/point/10584",
+    "https://en.wikipedia.com/wiki/T%C3%AAte_Rousse_Hut",
+    "https://en.wikipedia.org/wiki/Go%C3%BBter_Hut",
+    "https://en.chamonix.com/objet/53911",
+    "https://mountainproject.com/route/107664352/arete-des-bosses-gouter-route"
+   ],
+   "gesucht": [
+    "Aiguille du Goûter 3863 first ascent route Goûter hut normal ascent Aiguille du Goûter grade",
+    "Aiguille du Goûter arête nord Gonella Dôme du Goûter voie normale cotation 3863",
+    "Aiguille du Goûter face nord arête nord-nord-ouest éperon nord Taconnaz topo itinéraire Nid d'Aigle dénivelé",
+    "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier"
+   ],
+   "offen": "Der Dateneintrag nennt eine Westwand über Tête Rousse und Grand Couloir, 1784. Das ist die heutige Goûter-Route. Die Quellen widersprechen sich: SummitPost nennt als Erstbesteiger des Gipfels Cuidet und Gervais vor 1784, Wikipedia beschreibt am 17. September 1784 Couttet und Cuidet auf dem Weg von der Aiguille bis zum Col du Dôme. Beide Jahre sind unsicher, die Linie von damals ist nicht gelesen. Die Gipfellage ist aus der Massivliste übernommen (SummitPost hat 45.8512 N, 6.8306 E, rund 70 m nördlicher), sie und die Höhe der Hütte (3815 m nach refuges.info, 3817 m nach Wikipedia, 3835 m anderswo) sind geschätzt. Lage der Tête-Rousse-Hütte und des Grand Couloir sind aus Entfernungen und dem Höhengitter geschätzt. Neigungen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_GOUTER_WEST_FACE_VIA_TETE_ROUSSE_AND_GRAND_COULOIR"
+  }
+ ]
+}
