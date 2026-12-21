@@ -1,0 +1,777 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_VELAN",
+ "name": "Mont Vélan",
+ "hoehe": 3765,
+ "lat": 45.8926,
+ "lon": 7.25064,
+ "gestein": [
+  {
+   "was": "Westgrat und Südwestflanke",
+   "gestein": "Fels, Gesteinsart in den gelesenen Quellen nicht genannt",
+   "fest": null,
+   "quelle": "https://summitpost.org/all-routes-on-italian-side-to-mont-velan-or-v-lan-i-menouve-molline-i-1bis/1048247"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mont Vélan",
+   "lat": 45.89306,
+   "lon": 7.25106,
+   "z": 3727,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mont_V%C3%A9lan"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane du Vélan",
+   "lat": 45.91444,
+   "lon": 7.24083,
+   "z": 2642,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane de Valsorey",
+   "lat": 45.90722,
+   "lon": 7.25722,
+   "z": 3033,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/cabane-de-valsorey-cas-2147000282/mountain-hiking/von-bourg-st-pierre-via-chalet-damont-546/"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de la Gouille",
+   "lat": 45.9025,
+   "lon": 7.24667,
+   "z": 3148,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+  },
+  {
+   "art": "scharte",
+   "name": "Col d'Annibal",
+   "lat": 45.8975,
+   "lon": 7.23583,
+   "z": 2992,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/all-routes-on-italian-side-to-mont-velan-or-v-lan-i-menouve-molline-i-1bis/1048247"
+  }
+ ],
+ "bemerkung_orte": "Cabane du Vélan (2642 m nach SAC, die Hütte entstand nach 1945 laut SummitPost), Cabane de Valsorey (3033 m nach SAC). Baujahre wurden nicht gefunden, Lagen aus dem Höhengitter geschätzt. Genannt, nicht eingetragen: Bivacchi Savoye (2651 m) und Rosazza, Alpe Molline (2415 m).",
+ "bemerkung_fehlend": "Nicht gefunden wurden Baujahre der Hütten, Grade und Längen der Nordwandrouten (Mittelsporn Juli 1939, Nordwestwand P. 3622 August 1936, Nordnordostwand Juli 1935), des Nordnordwestgrats (August 1897, ab Col de Tseudet über Petit Vélan) und der Südwestwand von Molline (Superdirekte 6. September 1973, Cardellina und Botti). Diese sind nicht oder nur mit geschätzter Linie eingetragen. Die Nordostkante vom Col de la Gouille zum Buckel (September 1872) ist nicht eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg Nordostflanke von der Cabane du Vélan über den Col de la Gouille",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht bekannt (SAC: unbekannt, wer die Route zuerst ging)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, 2a (SAC), PD 2 (UKC), 4,5 bis 5 Stunden, 1173 m Aufstieg und 86 m Abstieg (SAC)",
+   "grad_uiaa": "Fels II, Eis 40 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Vélan",
+     "lat": 45.91444,
+     "lon": 7.24083,
+     "z": 2642,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Gouille",
+     "lat": 45.9025,
+     "lon": 7.24667,
+     "z": 3148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Valsorey Richtung Tête de Riondet",
+     "lat": 45.89917,
+     "lon": 7.25556,
+     "z": 3404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke unter dem Gipfel",
+     "lat": 45.89556,
+     "lon": 7.25278,
+     "z": 3593,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Vélan",
+     "lat": 45.89306,
+     "lon": 7.25106,
+     "z": 3727,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach SSW auf den Glacier du Tseudet, an der Serackzone rechts vorbei, dann quer nach Südosten, Neigung geschätzt",
+     "von_z": 2642,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Direkt über Felsen zum Col de la Gouille, feste Kette, 2 Stunden ab der Hütte",
+     "von_z": 3000,
+     "bis_z": 3148,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Nach dem Abklettern von 50 m am Col über den flachen Valsorey-Gletscher nach Süden, dann nach Südwesten zur Tête de Riondet, Neigung geschätzt",
+     "von_z": 3148,
+     "bis_z": 3404,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Rechts herum zur Ostflanke und hinauf, Neigung geschätzt",
+     "von_z": 3404,
+     "bis_z": 3593,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Am Ende sehr steil bis zum Gipfel, Spaltenvorsicht, Neigung geschätzt",
+     "von_z": 3593,
+     "bis_z": 3727,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-cab-du-velan/161214"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2146/archive",
+    "https://summitpost.org/normal-route-cab-du-velan/161214",
+    "https://www.ukclimbing.com/logbook/c.php?i=203569",
+    "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414",
+    "https://summitpost.org/mont-v-lan/152711"
+   ],
+   "gesucht": [
+    "Mont Vélan normal route Cabane de Valsorey Cabane Vélan first ascent 1779 Murith Glacier de Valsorey grade PD",
+    "Mont Vélan Col d'Annibal Murith 1779 west face route description Italian side Menouve Hannibal Col",
+    "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
+   ],
+   "offen": "Der Dateneintrag heißt Südwestgrat, die Normalroute ist aber die Nordostflanke über den Col de la Gouille, so steht sie bei SAC. Sie wird dem Eintrag zugeordnet. Die Hütte stand nach SummitPost erst nach 1945, die alte Route von 1824 und 1826 lief von Gran Plan über den Valsorey-Gletscher auf dieselbe Linie. Der Abstieg von 50 m am Col (86 m insgesamt nach SAC) ist nicht als eigener Abschnitt eingetragen. Höhen: Hütte 2642 m (SAC, SummitPost nennt 2569 m), Col 3148 m (SAC) und 3149 m (SummitPost), Gipfel 3720 m (SAC-Text), 3722 m (SAC-Titel), 3727 m (Wikipedia) und 3734 m (SummitPost), die Liste führt 3765 m. Lage der Wegpunkte aus dem Höhengitter geschätzt, die Namen Tête de Riondet und Col des Chamois sind nicht als Wegpunkte eingetragen."
+  },
+  {
+   "id": "ROUTE_MONT_V_LAN_NORTH_FACE",
+   "name": "Nordwand, Mittelsporn vom Tseudet-Gletscher (von der Cabane de Valsorey)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "nicht genannt, SummitPost nennt nur Juli 1939",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "Fels III, Eis 50 Grad, alles geschätzt",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Cabane de Valsorey",
+     "lat": 45.90722,
+     "lon": 7.25722,
+     "z": 3033,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängender Tseudet-Gletscher",
+     "lat": 45.90111,
+     "lon": 7.24833,
+     "z": 3244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelsporn der Nordwand",
+     "lat": 45.8975,
+     "lon": 7.24944,
+     "z": 3506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buckel / Nordkuppe",
+     "lat": 45.89583,
+     "lon": 7.24944,
+     "z": 3622,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Vélan",
+     "lat": 45.89306,
+     "lon": 7.25106,
+     "z": 3727,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte hinüber zum Tseudet-Gletscher, Neigung geschätzt",
+     "von_z": 3033,
+     "bis_z": 3244,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414"
+    },
+    {
+     "name": "Durch den hängenden Gletscher unter dem Sporn, Neigung geschätzt",
+     "von_z": 3244,
+     "bis_z": 3506,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414"
+    },
+    {
+     "name": "Mittelsporn in Fels, Schnee und Eis bis zum Buckel, Neigung geschätzt",
+     "von_z": 3506,
+     "bis_z": 3622,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414"
+    },
+    {
+     "name": "Vom Buckel über die Eiskuppe zum Gipfel, Neigung geschätzt",
+     "von_z": 3622,
+     "bis_z": 3727,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-v-lan/152711"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414",
+    "https://Summitpost.org/all-routes-on-swiss-side-to-mont-velan-or-v-lan-i-valsorey-entremont-i-2/1047283",
+    "https://summitpost.org/mont-v-lan/152711",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/cabane-de-valsorey-cas-2147000282/mountain-hiking/von-bourg-st-pierre-via-chalet-damont-546/"
+   ],
+   "gesucht": [
+    "Mont Vélan normal route Cabane de Valsorey Cabane Vélan first ascent 1779 Murith Glacier de Valsorey grade PD",
+    "Mont Vélan Col d'Annibal Murith 1779 west face route description Italian side Menouve Hannibal Col",
+    "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
+   ],
+   "offen": "SummitPost führt als Nordwandrouten den Mittelsporn (Juli 1939), die Nordwestwand des Punkts 3622 (August 1936) und die Nordnordostwand (Juli 1935), alle von Valsorey über den hängenden Tseudet-Gletscher zum Buckel (Nordkuppe, 3622 m). Namen, Grad und Länge stehen dort nicht. Der Eintrag Nordwand wird dem Mittelsporn zugeordnet. Steilheit, Fels- und Eiswerte und alle Mittelpunkte sind aus dem Höhengitter und dem Wandverlauf geschätzt, das Stück vom Buckel zum Gipfel ist als Kuppe angenommen. Die Hütte Valsorey liegt auf 3033 m (SAC), SummitPost nennt 3030 m."
+  },
+  {
+   "id": "MM_NEU_MONT_V_LAN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg Nordostflanke über den Col de la Gouille",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, 2a (SAC), PD 2 (UKC), 4,5 bis 5 Stunden, 1173 m Aufstieg und 86 m Abstieg (SAC)",
+   "grad_uiaa": "Fels II, Eis 40 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Vélan",
+     "lat": 45.91444,
+     "lon": 7.24083,
+     "z": 2642,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Gouille",
+     "lat": 45.9025,
+     "lon": 7.24667,
+     "z": 3148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Valsorey Richtung Tête de Riondet",
+     "lat": 45.89917,
+     "lon": 7.25556,
+     "z": 3404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke unter dem Gipfel",
+     "lat": 45.89556,
+     "lon": 7.25278,
+     "z": 3593,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Vélan",
+     "lat": 45.89306,
+     "lon": 7.25106,
+     "z": 3727,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach SSW auf den Glacier du Tseudet, an der Serackzone rechts vorbei, dann quer nach Südosten, Neigung geschätzt",
+     "von_z": 2642,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Direkt über Felsen zum Col de la Gouille, feste Kette, 2 Stunden ab der Hütte",
+     "von_z": 3000,
+     "bis_z": 3148,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Nach dem Abklettern von 50 m am Col über den flachen Valsorey-Gletscher nach Süden, dann nach Südwesten zur Tête de Riondet, Neigung geschätzt",
+     "von_z": 3148,
+     "bis_z": 3404,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Rechts herum zur Ostflanke und hinauf, Neigung geschätzt",
+     "von_z": 3404,
+     "bis_z": 3593,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Am Ende sehr steil bis zum Gipfel, Spaltenvorsicht, Neigung geschätzt",
+     "von_z": 3593,
+     "bis_z": 3727,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-cab-du-velan/161214"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2146/archive",
+    "https://summitpost.org/normal-route-cab-du-velan/161214",
+    "https://www.ukclimbing.com/logbook/c.php?i=203569",
+    "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414",
+    "https://summitpost.org/mont-v-lan/152711"
+   ],
+   "gesucht": [
+    "Mont Vélan normal route Cabane de Valsorey Cabane Vélan first ascent 1779 Murith Glacier de Valsorey grade PD",
+    "Mont Vélan Col d'Annibal Murith 1779 west face route description Italian side Menouve Hannibal Col",
+    "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
+   ],
+   "offen": "Der Dateneintrag heißt Südwestgrat, die Normalroute ist aber die Nordostflanke über den Col de la Gouille, so steht sie bei SAC. Sie wird dem Eintrag zugeordnet. Die Hütte stand nach SummitPost erst nach 1945, die alte Route von 1824 und 1826 lief von Gran Plan über den Valsorey-Gletscher auf dieselbe Linie. Der Abstieg von 50 m am Col (86 m insgesamt nach SAC) ist nicht als eigener Abschnitt eingetragen. Höhen: Hütte 2642 m (SAC, SummitPost nennt 2569 m), Col 3148 m (SAC) und 3149 m (SummitPost), Gipfel 3720 m (SAC-Text), 3722 m (SAC-Titel), 3727 m (Wikipedia) und 3734 m (SummitPost), die Liste führt 3765 m. Lage der Wegpunkte aus dem Höhengitter geschätzt, die Namen Tête de Riondet und Col des Chamois sind nicht als Wegpunkte eingetragen.",
+   "gleich_wie": "ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_V_LAN_ABSTIEG",
+   "name": "Abstieg: Normalweg über den Col de la Gouille zur Cabane du Vélan",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, 2a (SAC), PD 2 (UKC), 4,5 bis 5 Stunden, 1173 m Aufstieg und 86 m Abstieg (SAC)",
+   "grad_uiaa": "Fels II, Eis 40 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Vélan",
+     "lat": 45.91444,
+     "lon": 7.24083,
+     "z": 2642,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de la Gouille",
+     "lat": 45.9025,
+     "lon": 7.24667,
+     "z": 3148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Valsorey Richtung Tête de Riondet",
+     "lat": 45.89917,
+     "lon": 7.25556,
+     "z": 3404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke unter dem Gipfel",
+     "lat": 45.89556,
+     "lon": 7.25278,
+     "z": 3593,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Vélan",
+     "lat": 45.89306,
+     "lon": 7.25106,
+     "z": 3727,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach SSW auf den Glacier du Tseudet, an der Serackzone rechts vorbei, dann quer nach Südosten, Neigung geschätzt",
+     "von_z": 2642,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Direkt über Felsen zum Col de la Gouille, feste Kette, 2 Stunden ab der Hütte",
+     "von_z": 3000,
+     "bis_z": 3148,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Nach dem Abklettern von 50 m am Col über den flachen Valsorey-Gletscher nach Süden, dann nach Südwesten zur Tête de Riondet, Neigung geschätzt",
+     "von_z": 3148,
+     "bis_z": 3404,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Rechts herum zur Ostflanke und hinauf, Neigung geschätzt",
+     "von_z": 3404,
+     "bis_z": 3593,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577"
+    },
+    {
+     "name": "Am Ende sehr steil bis zum Gipfel, Spaltenvorsicht, Neigung geschätzt",
+     "von_z": 3593,
+     "bis_z": 3727,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-cab-du-velan/161214"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/mont-velan-2146/alpinism/from-the-cabane-du-velan-via-the-northeast-flank-577",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2146/archive",
+    "https://summitpost.org/normal-route-cab-du-velan/161214",
+    "https://www.ukclimbing.com/logbook/c.php?i=203569",
+    "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414",
+    "https://summitpost.org/mont-v-lan/152711"
+   ],
+   "gesucht": [
+    "Mont Vélan normal route Cabane de Valsorey Cabane Vélan first ascent 1779 Murith Glacier de Valsorey grade PD",
+    "Mont Vélan Col d'Annibal Murith 1779 west face route description Italian side Menouve Hannibal Col",
+    "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
+   ],
+   "offen": "Der Dateneintrag heißt Südwestgrat, die Normalroute ist aber die Nordostflanke über den Col de la Gouille, so steht sie bei SAC. Sie wird dem Eintrag zugeordnet. Die Hütte stand nach SummitPost erst nach 1945, die alte Route von 1824 und 1826 lief von Gran Plan über den Valsorey-Gletscher auf dieselbe Linie. Der Abstieg von 50 m am Col (86 m insgesamt nach SAC) ist nicht als eigener Abschnitt eingetragen. Höhen: Hütte 2642 m (SAC, SummitPost nennt 2569 m), Col 3148 m (SAC) und 3149 m (SummitPost), Gipfel 3720 m (SAC-Text), 3722 m (SAC-Titel), 3727 m (Wikipedia) und 3734 m (SummitPost), die Liste führt 3765 m. Lage der Wegpunkte aus dem Höhengitter geschätzt, die Namen Tête de Riondet und Col des Chamois sind nicht als Wegpunkte eingetragen.",
+   "gleich_wie": "ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_V_LAN_WESTGRAT_MURITH_1779",
+   "name": "Westgrat (Hannibal-Grat) vom Col d'Annibal, Route von 1779",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1779,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Laurent-Joseph Murith mit den Jägern Moret und Genoud am 31. August 1779 (SAC), SummitPost nennt Murith und Genoud",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F bis PD- (SummitPost), Stufen I bis I+",
+   "grad_uiaa": "Fels II, Eis 25 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col d'Annibal",
+     "lat": 45.8975,
+     "lon": 7.23583,
+     "z": 2992,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat bei 3300 m",
+     "lat": 45.89306,
+     "lon": 7.24139,
+     "z": 3309,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3678 am Westgrat",
+     "lat": 45.8925,
+     "lon": 7.24889,
+     "z": 3669,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Vélan",
+     "lat": 45.89306,
+     "lon": 7.25106,
+     "z": 3727,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col d'Annibal auf der Westseite und dem Westgrat im Gelände mit Stufen I, Neigung geschätzt",
+     "von_z": 2992,
+     "bis_z": 3309,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/all-routes-on-italian-side-to-mont-velan-or-v-lan-i-menouve-molline-i-1bis/1048247"
+    },
+    {
+     "name": "Oberer Westgrat bis zum Punkt 3678 (3681), Stufen I bis I+, Neigung geschätzt",
+     "von_z": 3309,
+     "bis_z": 3669,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/all-routes-on-italian-side-to-mont-velan-or-v-lan-i-menouve-molline-i-1bis/1048247"
+    },
+    {
+     "name": "Von 3678 über die Eiskuppe zum Gipfel, Neigung geschätzt",
+     "von_z": 3669,
+     "bis_z": 3727,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mont-v-lan/152711"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2146/archive",
+    "https://summitpost.org/all-routes-on-italian-side-to-mont-velan-or-v-lan-i-menouve-molline-i-1bis/1048247",
+    "https://www.summitpost.org/view_object.php?object_id=644829",
+    "https://en.wikipedia.org/wiki/Mont_V%C3%A9lan",
+    "https://summitpost.org/mont-v-lan/152711"
+   ],
+   "gesucht": [
+    "Mont Vélan normal route Cabane de Valsorey Cabane Vélan first ascent 1779 Murith Glacier de Valsorey grade PD",
+    "Mont Vélan Col d'Annibal Murith 1779 west face route description Italian side Menouve Hannibal Col",
+    "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
+   ],
+   "offen": "SAC nennt für 1779 die Westwand und den Punkt 3681, SummitPost die Westnordwestwand des Hannibal-Grats und den Westgrat, die Gruppe stieg nach SummitPost zuerst von der Seite des Proz-Gletschers auf. Die ganze Linie der Erstbesteiger ist nicht belegt, hier ist nur der Westgrat vom Col d'Annibal eingetragen, die Route von 1826 im Abstieg und im ganzen Verlauf folgt dem Grat. Der Col liegt auf 2992 m (SummitPost, einmal 2922 m), der Punkt 3678 (SummitPost) heißt bei SAC 3681. Lage aus dem Höhengitter geschätzt. Rang und frei sind geschätzt, es war eine Besteigung mit Jägern."
+  }
+ ]
+}
