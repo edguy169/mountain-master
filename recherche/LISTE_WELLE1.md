@@ -218,7 +218,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Kesselkogel (3004 m), 3, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_KESSELKOGEL.json`
 - [x] Cima della Vezzana (3192 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMA_DELLA_VEZZANA.json`
 - [x] Piz Boè (3152 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_PIZ_BOE.json`
-- [ ] Rosengartenspitze (2981 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_ROSENGARTENSPITZE.json`
+- [x] Rosengartenspitze (2981 m), 2, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_ROSENGARTENSPITZE.json`
 
 ## Stück 4.2 Dolomiten, Tre Cime di Lavaredo (11 Ziele, 84 Einträge)
 

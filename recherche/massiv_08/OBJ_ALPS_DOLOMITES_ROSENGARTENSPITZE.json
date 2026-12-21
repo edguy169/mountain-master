@@ -1,0 +1,1575 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_ROSENGARTENSPITZE",
+ "name": "Rosengartenspitze",
+ "hoehe": 2981,
+ "lat": 46.45419,
+ "lon": 11.62164,
+ "gestein": [
+  {
+   "was": "Rosengartenspitze, Normalweg durch den Westkamin und über den Nordgrat",
+   "gestein": "Kalkstein nach UKClimbing (Dolomit des Rosengartens), am Westkamin griffiger, gut gestufter Fels (tourentipp), bergtour-online nennt den Fels sehr gut, summitpost fest aber teilweise poliert",
+   "fest": "fest",
+   "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+  },
+  {
+   "was": "Rosengartenspitze, Ostwand und Westwand",
+   "gestein": "Kalkstein nach UKClimbing, die Steger-Route folgt Riss- und Kaminsystemen über gelbe Verschneidungen, die Nordwand ist eine kompakte gelbe Wand (summitpost), die Westwandrouten haben nach dem Topo guten bis mäßigen Fels (drei bzw. zwei von vier Sternen) und die Dülfer-Route Steinschlag",
+   "fest": "normal",
+   "quelle": "https://www.ukclimbing.com/logbook/c.php?i=56972"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Rosengartenspitze (Cima Catinaccio)",
+   "lat": 46.45419,
+   "lon": 11.62164,
+   "z": 2981,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+   "bemerkung": "Höhe 2981 m nach summitpost, tourentipp und dem Topo, bergtour-online nennt 2984 m. Koordinaten der Massivliste, summitpost nennt 46,45556 Nord und 11,61996 Ost. Nord- und Südvorgipfel 2911 m und 2913 m (summitpost)"
+  },
+  {
+   "art": "huette",
+   "name": "Santnerpasshütte (Rifugio Passo Santner)",
+   "lat": 46.4565,
+   "lon": 11.6125,
+   "z": 2734,
+   "genau": "geschätzt",
+   "baujahr": 1956,
+   "lager": 40,
+   "quelle": "https://www.bergwelten.com/h/santnerpasshuette",
+   "bemerkung": "Höhe 2734 m (bergwelten, wikipedia), summitpost nennt 2741 m. 1956 von Giulio Gabrielli gebaut (fassa.com), 2022 durch einen Neubau ersetzt (wikipedia). 40 Betten nach bergwelten, 36 nach wikipedia, offen etwa Anfang Juni bis Anfang Oktober. Zustieg zur Westwand rund 10 Minuten. Lage nur grob geschätzt, die Quellen nennen keine Koordinaten"
+  },
+  {
+   "art": "scharte",
+   "name": "Santnerpass",
+   "lat": 46.4565,
+   "lon": 11.6125,
+   "z": 2735,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze",
+   "bemerkung": "Höhe 2735 m nach bergtour-online, 2734 m nach alpenverein.de für die Hütte. Der Santnerpass-Klettersteig (A/B, eine Stelle B/C) führt von der Kölner Hütte hinauf. Lage geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Kölner Hütte (Rifugio Fronza alle Coronelle)",
+   "lat": 46.4478,
+   "lon": 11.5975,
+   "z": 2337,
+   "genau": "geschätzt",
+   "baujahr": 1899,
+   "lager": null,
+   "quelle": "https://rifugiofronza.com/en/Fronza-Alle-Coronelle-Refuge-History",
+   "bemerkung": "Höhe 2337 m (tourentipp, bergtour-online, summitpost), eine andere Seite nennt 2339 m. Die Hüttenseite beginnt ihre Geschichte 1899, das Baujahr ist nur aus diesem Suchtreffer abgeleitet. Die Bettenzahl nennt keine gelesene Seite. Lage grob geschätzt"
+  },
+  {
+   "art": "ort",
+   "name": "Bergstation der Seilbahn König Laurin",
+   "lat": 46.4468,
+   "lon": 11.5962,
+   "z": 2313,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get",
+   "bemerkung": "Höhe 2313 m nach tourentipp, Zehnergondelbahn von Welschnofen oder der Frommer Alm. Ausgangspunkt des Normalwegs. Lage grob geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Gartlhütte (Rifugio Re Alberto I)",
+   "lat": 46.4593,
+   "lon": 11.623,
+   "z": 2621,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+   "bemerkung": "Höhe 2621 m nach summitpost. Zustieg zur Santnerpasshütte in 2 Stunden 20 Minuten (summitpost). Baujahr und Betten nennt keine gelesene Seite. Lage wie in der Vajolet-Datei geschätzt"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Gardeccia",
+   "lat": 46.451,
+   "lon": 11.656,
+   "z": 1949,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 43,
+   "quelle": "https://summitpost.org/mountain/914768",
+   "bemerkung": "Höhe 1949 m und 43 Plätze nach summitpost, offen Juni bis Ende September. Ausgangspunkt für die Ostwand, von dort 1 bis 1,5 Stunden zum Wandfuß (mountainproject). Lage wie in der Kesselkogel-Datei geschätzt"
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella Sud del Catinaccio",
+   "lat": 46.4527,
+   "lon": 11.6207,
+   "z": 2680,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/914768",
+   "bemerkung": "Höhe 2680 m nach summitpost, hier beginnt der Südgrat. Lage südlich des Gipfels geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Gipfel 2981 m (summitpost, tourentipp, Topo), bergtour-online nennt 2984 m. Santnerpasshütte 2734 m (bergwelten, wikipedia), summitpost 2741 m, 1956 gebaut, 2022 neu. Kölner Hütte 2337 m. Gartlhütte 2621 m, Rifugio Gardeccia 1949 m mit 43 Plätzen, Forcella Sud del Catinaccio 2680 m. Die Lage aller Hütten und Pässe ist nur grob geschätzt, der Gipfel hat die Koordinaten der Massivliste. Das Höhenraster ist an den Wänden unbrauchbar, die Höhen der Wegpunkte sind aus den Angaben der Quellen verteilt. Ostwand 600 m mit Wandfuß bei 2400 m (bergsteigen.com), Westwand 170 bis 190 m.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Seite summitpost listet weitere Routen mit Grad, Länge, Jahr und Erstbegehern, aber ohne Verlauf, sie sind nicht eingetragen. Ostwand rund 600 m, Via Fantasia (1991 Bernard und Vigo, thecrag nennt zusätzlich 1948 Dall Oglio und Dorati), Via Leviti-Nemela (1973), Via CAI Alto Adige (1966), Via del Nostromo (1988), Passeggiata sui neri (1985), Via Olimpia (1960), Via Marte (outdoor-magazin, 6+). Nordwand Via Solleder (1926, D+), Via Piaz (1928), Via Vinatzer-Peristi (1935), Via Ingrid (1961). Nordostgrat PD+ 400 m (1899, Ampferer und Berger). Der Kletterführer Rosengarten von Mariacher und die Seite thecrag mit den Seillängen waren nicht lesbar, thecrag lieferte nur die Startseite. Nach summitpost gibt es rund 70 Routen. Baujahr der Kölner Hütte (nur der Beginn der Geschichte 1899) und die Betten sind nicht belegt. Das Jahr der Steger-Route nennt summitpost mit 1956, drei andere Quellen mit 1929, die Quelle mit 1956 ist nicht übernommen. Eine Eisroute in der Ostwand (Dim-Ice, WI5+, Mair und Leitner) ist nur ein Suchtreffer, ohne Jahr, nicht eingetragen.",
+ "routen": [
+  {
+   "id": "ROUTE_ROSENGARTENSPITZE_NORMAL_ROUTE",
+   "name": "Normalweg durch den Westkamin und über den Nordgrat, ab der Santnerpasshütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "C. Tucker und T. H. Carson mit dem Führer François Dévouassoud am 31. August 1874 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, UIAA III (summitpost), Kletterei bis III+ (tourentipp, bergtour-online), Alpine Tour mit Klettersteig A/B",
+   "grad_uiaa": "UIAA III+ im Westkamin, III an der Platte",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn König Laurin",
+     "lat": 46.4468,
+     "lon": 11.5962,
+     "z": 2313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kölner Hütte",
+     "lat": 46.4478,
+     "lon": 11.5975,
+     "z": 2337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teilweise gesicherte Felsstufe",
+     "lat": 46.44962,
+     "lon": 11.60064,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt-Terrasse unter dem Santnerpass",
+     "lat": 46.45247,
+     "lon": 11.60555,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leiter im Santnerpass-Klettersteig",
+     "lat": 46.45466,
+     "lon": 11.60933,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Santnerpass mit Santnerpasshütte",
+     "lat": 46.4565,
+     "lon": 11.6125,
+     "z": 2734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Westkamins",
+     "lat": 46.45635,
+     "lon": 11.61309,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Westkamins",
+     "lat": 46.4556,
+     "lon": 11.61605,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalwegscharte",
+     "lat": 46.45471,
+     "lon": 11.61957,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Platte am Nordgrat",
+     "lat": 46.45439,
+     "lon": 11.62086,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation an der Kölner Hütte vorbei zur Felsstufe",
+     "von_z": 2313,
+     "bis_z": 2420,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Teilweise gesicherte Felsstufe und Schutt-Terrasse, Gehgelände mit Absturzgefahr (UIAA I)",
+     "von_z": 2420,
+     "bis_z": 2550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Santnerpass-Klettersteig, meist A und B, eine Stelle B/C, nicht durchgehend gesichert, Drahtseile und Tritte",
+     "von_z": 2550,
+     "bis_z": 2734,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Geröllfeld von der Hütte zum Einstieg, rund 10 Minuten",
+     "von_z": 2734,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+    },
+    {
+     "name": "Westkamin, erste Seillänge III+ (20 bis 30 m), dann schräg links aufwärts, nach rechts zurück in die Rinne, letzte Seillänge über eine Stufe zur Normalwegscharte",
+     "von_z": 2750,
+     "bis_z": 2925,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Nordgrat von der Scharte nach Süden, leichte Kletterei, teils kurz in der Ostflanke, luftig",
+     "von_z": 2925,
+     "bis_z": 2955,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Kurze steile Platte (III), nach bergtour-online zu sichern",
+     "von_z": 2955,
+     "bis_z": 2965,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+    },
+    {
+     "name": "Nordgrat zum Gipfelkreuz",
+     "von_z": 2965,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1993/pdf/get",
+    "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "https://summitpost.org/mountain/914768",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1909_files/AJ 1909 Vol 24 459-472 Broome Dolomites.pdf"
+   ],
+   "offen": "Belegt sind Verlauf, Grade, Seillängen und Zeiten (tourentipp 775 Hm, 8 bis 9 Stunden gesamt, Aufstieg 4:30 bis 5:30, Abstieg 3:30). Die Zwischenhöhen und die Lage der Punkte sind geschätzt, bergtour-online nennt den Gipfel mit 2984 m, summitpost und tourentipp mit 2981 m. Das Jahr 1874 und die Namen stehen auf summitpost, der Alpine Journal von 1909 bestätigt nur, dass Carson und Tucker beide Hauptgipfel des Rosengartens erstiegen. Ob die Erstbesteiger denselben Weg nahmen, nennt keine gelesene Quelle, summitpost führt den Normalweg unter ihrem Namen. Santnerpasshütte und Santnerpass-Klettersteig gehören zum heutigen Zustieg, das Baujahr des Klettersteigs nennt keine gelesene Quelle, die Hütte stammt von 1956. Der Name der Route stammt aus der Liste.",
+   "gesucht": [
+    "Rosengartenspitze Normalweg Santnerpass Klettersteig Erstbesteigung 1874 Tucker Carson Dévouassoud",
+    "Rosengartenspitze Ostwand Kletterroute Erstbegeher Schwierigkeit Cima Catinaccio parete est via",
+    "Abruf https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "Abruf https://summitpost.org/mountain/914768",
+    "Abruf https://www.tourentipp.com/portal/touren/1993/pdf/get",
+    "Abruf https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze",
+    "Treffer https://mail.alpinejournal.org.uk/Contents/Contents_1909_files/AJ 1909 Vol 24 459-472 Broome Dolomites.pdf",
+    "Treffer https://www.alpenverein.de/artikel/klassiker-vajolettuerme-delagokante_8eac013d-661a-4827-b50b-0fc05ece94b8"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROSENGARTENSPITZE_EAST_FACE_CLASSIC_ROCK_ROUTE",
+   "name": "Steger-Route durch die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "erstbegeher": "Hans Steger, Paula Wiesinger, Fred Masè Dari und Siegfried Lechner, August 1929",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI- (A0) nach UKClimbing, 6- oder 5+/A0 (outdoor-magazin), 19 bis 21 Seillängen, rund 576 bis 650 m",
+   "grad_uiaa": "UIAA VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gardeccia",
+     "lat": 46.451,
+     "lon": 11.656,
+     "z": 1949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Ostwand",
+     "lat": 46.4545,
+     "lon": 11.6295,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steger, Schlüsselstelle in den unteren Rissen",
+     "lat": 46.45446,
+     "lon": 11.62863,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steger, Ende der linken Verschneidung",
+     "lat": 46.45439,
+     "lon": 11.62724,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steger, Querung ins rechte Rissystem",
+     "lat": 46.45437,
+     "lon": 11.62673,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steger, Band bei der 11. Seillänge",
+     "lat": 46.45432,
+     "lon": 11.62545,
+     "z": 2735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steger, obere Risse",
+     "lat": 46.45426,
+     "lon": 11.62374,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steger, Gratweg unter dem Gipfel",
+     "lat": 46.45423,
+     "lon": 11.62279,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Gardeccia-Hütte unter die Ostwand, 1 bis 1,5 Stunden (mountainproject)",
+     "von_z": 1949,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1"
+    },
+    {
+     "name": "Einstieg links der Risslinie, erste Seillängen II, IV+, V+, V+, Schlüsselstelle VI- (UKClimbing)",
+     "von_z": 2400,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=56972"
+    },
+    {
+     "name": "Linke Verschneidung, etwa sieben Seillängen in Grad V bis V+ (mountainproject)",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1"
+    },
+    {
+     "name": "Quergang nach rechts in das rechte Risssystem",
+     "von_z": 2600,
+     "bis_z": 2640,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1"
+    },
+    {
+     "name": "Rechtes Risssystem bis zum Band bei der 11. Seillänge, Ausstieg von dort in etwa vier leichten Seillängen möglich",
+     "von_z": 2640,
+     "bis_z": 2735,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1"
+    },
+    {
+     "name": "Risse und Kamine in Grad IV bis V+, Seillängen von 25 bis 50 m",
+     "von_z": 2735,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1"
+    },
+    {
+     "name": "Gratweg zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 2981,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1",
+    "https://www.ukclimbing.com/logbook/c.php?i=56972",
+    "https://www.ukclimbing.com/logbook/crags/cima_catinaccio_rosengartenspitze-4137",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "https://www.outdoor-magazin.com/klettern/drei-routenempfehlungen-ueber-der-gardoneccia-huette/",
+    "https://www.thecrag.com/it/arrampicata/italy/alto-adige/area/1207314192/routes"
+   ],
+   "offen": "Belegt sind Erstbegeher, Jahr 1929 (mountainproject, UKClimbing, outdoor-magazin), Seillängen und Grad der einzelnen Längen nach mountainproject (19 Längen, 576 m, bis V+), der Gesamtgrad VI- (Rockfax). Die Wandhöhe ist von 2400 m am Wandfuß bis zum Gipfel gerechnet, die Zwischenhöhen und die Lage der Punkte sind geschätzt. Summitpost nennt die Route mit TD- und dem Jahr 1956, das widerspricht den anderen drei Quellen und ist nicht übernommen. Die Seillängen von thecrag (20 Längen, 730 m, mit einer Länge 6-) und mountainproject weichen voneinander ab, der Schlüsselgrad VI- ist deshalb an die unteren Risse gelegt, ohne dass eine Quelle die genaue Stelle nennt. Die Zahl der Seillängen und die Länge der Wand schwanken zwischen den Quellen. Der Name der Liste steht für die klassische Route der Ostwand, das Jahr 1888 der Liste ist nicht belegt. Für Abstieg und Zustieg nennt mountainproject den Nordgrat, Abseilstände und den Weg über den Santnerpass zur Gardeccia-Hütte.",
+   "gesucht": [
+    "Rosengartenspitze Ostwand Kletterroute Erstbegeher Schwierigkeit Cima Catinaccio parete est via",
+    "Abruf https://www.mountainproject.com/route/107010165/cima-catinaccio-east-face-steger-route?print=1",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=56972",
+    "Abruf https://www.ukclimbing.com/logbook/crags/cima_catinaccio_rosengartenspitze-4137",
+    "Abruf https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "Treffer https://www.outdoor-magazin.com/klettern/drei-routenempfehlungen-ueber-der-gardoneccia-huette/",
+    "Treffer https://www.thecrag.com/it/arrampicata/italy/alto-adige/area/1207314192/routes",
+    "Treffer https://www.bergsteigen.com/touren/eisklettern/rosengartenspitze-ostwand-dim-ice/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROSENGARTENSPITZE_EAST_FACE_DIMAI_ROUTE",
+   "name": "Dimai-Route durch die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1896,
+   "erstbegeher": "Antonio Dimai mit A. J. S. Raynor und J. S. Phillimore am 24. August 1896 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D- nach summitpost, rund 600 m, klassische Route im alten Stil",
+   "grad_uiaa": "Grad nicht in UIAA belegt",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gardeccia",
+     "lat": 46.451,
+     "lon": 11.656,
+     "z": 1949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Ostwand",
+     "lat": 46.4545,
+     "lon": 11.6295,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dimai, mittlerer Teil der Ostwand",
+     "lat": 46.4549,
+     "lon": 11.6255,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Gardeccia-Hütte unter die Ostwand",
+     "von_z": 1949,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/914768"
+    },
+    {
+     "name": "Ostwand der Dimai-Route, Grad D- nach summitpost, Verlauf in den gelesenen Quellen nicht beschrieben",
+     "von_z": 2400,
+     "bis_z": 2981,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/914768"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/914768",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "https://alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20516-525%20Alpine%20Notes.pdf",
+    "https://www.bergsteigen.com/touren/eisklettern/rosengartenspitze-ostwand-dim-ice/"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Grad D-, Länge 600 m, Erstbegeher und Datum (summitpost), der Alpine Journal von 1909 bestätigt eine Besteigung der Ostseite durch Raynor und Phillimore im Jahr 1896. Bergsteigen.com nennt die klassische Dimai als Weg zu einem Eisfall in der Ostwand, dort sind 6 bis 7 Seillängen nötig. Die Wegpunkte und der Fels 4 für D- sind geschätzt und nicht belegt.",
+   "gesucht": [
+    "Rosengartenspitze Ostwand Kletterroute Erstbegeher Schwierigkeit Cima Catinaccio parete est via",
+    "Rosengartenspitze Ostwand Dimai 1896 Raynor Phillimore erste Durchsteigung Route",
+    "Abruf https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "Abruf https://summitpost.org/mountain/914768",
+    "Treffer https://alpinejournal.org.uk/Contents/Contents_1909_files/AJ%201909%20Vol%2024%20516-525%20Alpine%20Notes.pdf",
+    "Treffer https://www.bergsteigen.com/touren/eisklettern/rosengartenspitze-ostwand-dim-ice/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROSENGARTENSPITZE_EAST_FACE_KIENE_ROUTE",
+   "name": "Kiene-Route durch die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1909,
+   "erstbegeher": "H. und K. Kiene, Sommer 1909 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D- nach summitpost, rund 600 m",
+   "grad_uiaa": "Grad nicht in UIAA belegt",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gardeccia",
+     "lat": 46.451,
+     "lon": 11.656,
+     "z": 1949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Ostwand",
+     "lat": 46.4545,
+     "lon": 11.6295,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiene, mittlerer Teil der Ostwand",
+     "lat": 46.4546,
+     "lon": 11.6245,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Gardeccia-Hütte unter die Ostwand",
+     "von_z": 1949,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/914768"
+    },
+    {
+     "name": "Ostwand der Kiene-Route, Grad D- nach summitpost, Verlauf in den gelesenen Quellen nicht beschrieben",
+     "von_z": 2400,
+     "bis_z": 2981,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/914768"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/914768",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind nur Name, Grad D-, Länge 600 m, die Erstbegeher mit Anfangsbuchstaben und der Sommer 1909 auf summitpost, die Vornamen nennt die Seite nicht. Das Jahr stammt aus einer einzigen Seite. Wegpunkte und Fels 4 sind geschätzt.",
+   "gesucht": [
+    "Rosengartenspitze Ostwand Kletterroute Erstbegeher Schwierigkeit Cima Catinaccio parete est via",
+    "Abruf https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "Abruf https://summitpost.org/mountain/914768",
+    "Treffer https://www.outdoor-magazin.com/klettern/drei-routenempfehlungen-ueber-der-gardoneccia-huette/",
+    "Treffer https://www.thecrag.com/it/arrampicata/italy/alto-adige/area/1207314192/routes"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_ROSENGARTENSPITZE_WEST_FACE_PIAZ_DELAGO",
+   "name": "Piaz-Delago-Route durch die Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": "Tita Piaz und Hermann Delago, 1912 (bergsteigen.com, summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D- (summitpost), UIAA 4+ (Topo), 170 bis 180 m",
+   "grad_uiaa": "UIAA IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Santnerpass mit Santnerpasshütte",
+     "lat": 46.4565,
+     "lon": 11.6125,
+     "z": 2734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Piaz-Delago",
+     "lat": 46.45626,
+     "lon": 11.61346,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piaz-Delago, obere Kaminreihe",
+     "lat": 46.45542,
+     "lon": 11.61679,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piaz-Delago, Ausstieg auf den Nordgrat",
+     "lat": 46.45467,
+     "lon": 11.61975,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllfeld von der Santnerpasshütte zur Westwand, rund 10 Minuten",
+     "von_z": 2734,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf"
+    },
+    {
+     "name": "Lange Kaminreihe in der Wandmitte, 170 Höhenmeter, Seillängen von 35 bis 45 m in Grad 2+ bis 4+, Höhle, Nische, gelber Überhang, Lochplatte, nasser schwarzer Kamin (Reihenfolge nicht sicher)",
+     "von_z": 2760,
+     "bis_z": 2930,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf"
+    },
+    {
+     "name": "Nordgrat zum Gipfel, I bis II",
+     "von_z": 2930,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf",
+    "https://www.bergsteigen.com/touren/klettern/westwand-piaz-delago-bzw-duelfer/",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "https://www.bergwelten.com/t/k/4584"
+   ],
+   "offen": "Belegt sind Verlauf in Worten, Grad 4+, Höhe 170 m, Jahr und Erstbegeher. Die Seillängen des Topos sind im Layout so verstreut, dass sich nicht sicher zuordnen lässt, welche Länge zu welchem Abschnitt gehört, die Reihenfolge der markanten Stellen ist deshalb nicht belegt. Die Höhe des Einstiegs ist geschätzt, die Wandhöhe steht bei 170 bis 180 m. Die Route liegt unter 300 m und gehört daher zu den bekanntesten Routen der Wand.",
+   "gesucht": [
+    "Rosengartenspitze Ostwand Kletterroute Erstbegeher Schwierigkeit Cima Catinaccio parete est via",
+    "Abruf https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf",
+    "Abruf https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "Treffer https://www.bergsteigen.com/touren/klettern/westwand-piaz-delago-bzw-duelfer/",
+    "Treffer https://www.bergwelten.com/t/k/4584"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROSENGARTENSPITZE_WEST_FACE_DUELFER",
+   "name": "Dülfer-Route durch die Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": "Hans Dülfer, 1912 (bergsteigen.com, Begleiter nicht genannt)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 4 (Topo), Originalausstieg 4+ durch den nassen schwarzen Kamin, 190 m",
+   "grad_uiaa": "UIAA IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Santnerpass mit Santnerpasshütte",
+     "lat": 46.4565,
+     "lon": 11.6125,
+     "z": 2734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Dülfer",
+     "lat": 46.45621,
+     "lon": 11.61365,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer, Kante links der Schlucht",
+     "lat": 46.45532,
+     "lon": 11.61716,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer, Ausstieg am Grat",
+     "lat": 46.45443,
+     "lon": 11.62068,
+     "z": 2955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllfeld von der Santnerpasshütte zur Westwand, rund 10 Minuten",
+     "von_z": 2734,
+     "bis_z": 2765,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf"
+    },
+    {
+     "name": "Kante links der großen Schlucht im rechten Wandteil, 190 Höhenmeter, Seillängen von 35 bis 50 m in Grad 2+ bis 4, Schlucht, Grat und Scharten, Steinschlag",
+     "von_z": 2765,
+     "bis_z": 2955,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 2955,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf",
+    "https://www.bergsteigen.com/touren/klettern/westwand-piaz-delago-bzw-duelfer/",
+    "https://www.bergwelten.com/t/k/4584"
+   ],
+   "offen": "Belegt sind Verlauf in Worten (Kante links der großen Schlucht im rechten Wandteil), Grad 4, Originalausstieg 4+, Höhe 190 m, Steinschlaggefahr, Fels zwei von vier Sternen (Topo). Das Jahr 1912 nennt nur bergsteigen.com. Der Originalausstieg durch den schwarzen nassen Kamin lässt sich rechts auf gutem Fels umgehen (Grad 4). Wo genau die Route am Grat endet, nennt keine Quelle, der Ausstieg bei 2955 m ist geschätzt, ebenso die Einstiegshöhe. Die Route liegt unter 300 m.",
+   "gesucht": [
+    "Rosengartenspitze Ostwand Kletterroute Erstbegeher Schwierigkeit Cima Catinaccio parete est via",
+    "Abruf https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/2030_Topo_700d623b-7eba-492a-85de-f26a496796c2_Rosengartenspitze_W_Topos.pdf",
+    "Treffer https://www.bergsteigen.com/touren/klettern/westwand-piaz-delago-bzw-duelfer/",
+    "Treffer https://www.bergwelten.com/t/k/4584",
+    "Treffer https://www.summitpost.org/catinaccio-rosengartenspitze/914768"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_ROSENGARTENSPITZE_SOUTH_RIDGE",
+   "name": "Südgrat von der Forcella Sud del Catinaccio",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1887,
+   "erstbegeher": "J. Santner und G. Merzbacher am 31. Juli 1887 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD nach summitpost, 350 m",
+   "grad_uiaa": "Grad nicht in UIAA belegt",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Forcella Sud del Catinaccio",
+     "lat": 46.4527,
+     "lon": 11.6207,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, mittlerer Teil",
+     "lat": 46.45344,
+     "lon": 11.62117,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südgrat von der Forcella Sud del Catinaccio zum Gipfel, rund 350 m Gratlänge, Grad AD nach summitpost, laut Seite klassische Tour mit geringer Schwierigkeit",
+     "von_z": 2680,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/914768"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/914768",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768"
+   ],
+   "offen": "Verlauf nur grob belegt. Belegt sind Name, Grad AD, Länge 350 m, Beginn an der Forcella Sud del Catinaccio (2680 m), Erstbegeher mit Anfangsbuchstaben und Datum, alles auf summitpost. Die Seite nennt den Grat eine klassische Tour mit geringer Schwierigkeit, der Fels 3 ist geschätzt. Das Jahr stammt aus einer einzigen Seite. Ob der Grat ohne Umgehung begangen wird, nennt keine Quelle.",
+   "gesucht": [
+    "Rosengartenspitze Normalweg Santnerpass Klettersteig Erstbesteigung 1874 Tucker Carson Dévouassoud",
+    "Rosengartenspitze Ostwand Kletterroute Erstbegeher Schwierigkeit Cima Catinaccio parete est via",
+    "Abruf https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "Abruf https://summitpost.org/mountain/914768",
+    "Treffer https://mail.alpinejournal.org.uk/Contents/Contents_1909_files/AJ 1909 Vol 24 459-472 Broome Dolomites.pdf",
+    "Treffer https://www.bergsteigen.com/touren/eisklettern/rosengartenspitze-ostwand-dim-ice/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_ROSENGARTENSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg durch den Westkamin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "C. Tucker und T. H. Carson mit dem Führer François Dévouassoud am 31. August 1874 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, UIAA III (summitpost), Kletterei bis III+ (tourentipp, bergtour-online), Alpine Tour mit Klettersteig A/B",
+   "grad_uiaa": "UIAA III+ im Westkamin, III an der Platte",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn König Laurin",
+     "lat": 46.4468,
+     "lon": 11.5962,
+     "z": 2313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kölner Hütte",
+     "lat": 46.4478,
+     "lon": 11.5975,
+     "z": 2337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teilweise gesicherte Felsstufe",
+     "lat": 46.44962,
+     "lon": 11.60064,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt-Terrasse unter dem Santnerpass",
+     "lat": 46.45247,
+     "lon": 11.60555,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leiter im Santnerpass-Klettersteig",
+     "lat": 46.45466,
+     "lon": 11.60933,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Santnerpass mit Santnerpasshütte",
+     "lat": 46.4565,
+     "lon": 11.6125,
+     "z": 2734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Westkamins",
+     "lat": 46.45635,
+     "lon": 11.61309,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Westkamins",
+     "lat": 46.4556,
+     "lon": 11.61605,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalwegscharte",
+     "lat": 46.45471,
+     "lon": 11.61957,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Platte am Nordgrat",
+     "lat": 46.45439,
+     "lon": 11.62086,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation an der Kölner Hütte vorbei zur Felsstufe",
+     "von_z": 2313,
+     "bis_z": 2420,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Teilweise gesicherte Felsstufe und Schutt-Terrasse, Gehgelände mit Absturzgefahr (UIAA I)",
+     "von_z": 2420,
+     "bis_z": 2550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Santnerpass-Klettersteig, meist A und B, eine Stelle B/C, nicht durchgehend gesichert, Drahtseile und Tritte",
+     "von_z": 2550,
+     "bis_z": 2734,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Geröllfeld von der Hütte zum Einstieg, rund 10 Minuten",
+     "von_z": 2734,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+    },
+    {
+     "name": "Westkamin, erste Seillänge III+ (20 bis 30 m), dann schräg links aufwärts, nach rechts zurück in die Rinne, letzte Seillänge über eine Stufe zur Normalwegscharte",
+     "von_z": 2750,
+     "bis_z": 2925,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Nordgrat von der Scharte nach Süden, leichte Kletterei, teils kurz in der Ostflanke, luftig",
+     "von_z": 2925,
+     "bis_z": 2955,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Kurze steile Platte (III), nach bergtour-online zu sichern",
+     "von_z": 2955,
+     "bis_z": 2965,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+    },
+    {
+     "name": "Nordgrat zum Gipfelkreuz",
+     "von_z": 2965,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1993/pdf/get",
+    "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "https://summitpost.org/mountain/914768",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1909_files/AJ 1909 Vol 24 459-472 Broome Dolomites.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg durch den Westkamin und über den Nordgrat. Der leichteste Weg ist keine Wanderung, die Rosengartenspitze gilt nach tourentipp als reiner Kletterberg, der Normalweg ist die einfachste Möglichkeit mit Kletterei bis III+.",
+   "gesucht": [
+    "Rosengartenspitze Normalweg Santnerpass Klettersteig Erstbesteigung 1874 Tucker Carson Dévouassoud",
+    "Abruf https://www.tourentipp.com/portal/touren/1993/pdf/get",
+    "Abruf https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ROSENGARTENSPITZE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ROSENGARTENSPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg, Nordgrat und Westkamin zurück zur Santnerpasshütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "C. Tucker und T. H. Carson mit dem Führer François Dévouassoud am 31. August 1874 (summitpost)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, UIAA III (summitpost), Kletterei bis III+ (tourentipp, bergtour-online), Alpine Tour mit Klettersteig A/B",
+   "grad_uiaa": "UIAA III+ im Westkamin, III an der Platte",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn König Laurin",
+     "lat": 46.4468,
+     "lon": 11.5962,
+     "z": 2313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kölner Hütte",
+     "lat": 46.4478,
+     "lon": 11.5975,
+     "z": 2337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teilweise gesicherte Felsstufe",
+     "lat": 46.44962,
+     "lon": 11.60064,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt-Terrasse unter dem Santnerpass",
+     "lat": 46.45247,
+     "lon": 11.60555,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leiter im Santnerpass-Klettersteig",
+     "lat": 46.45466,
+     "lon": 11.60933,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Santnerpass mit Santnerpasshütte",
+     "lat": 46.4565,
+     "lon": 11.6125,
+     "z": 2734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Westkamins",
+     "lat": 46.45635,
+     "lon": 11.61309,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Westkamins",
+     "lat": 46.4556,
+     "lon": 11.61605,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalwegscharte",
+     "lat": 46.45471,
+     "lon": 11.61957,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Platte am Nordgrat",
+     "lat": 46.45439,
+     "lon": 11.62086,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rosengartenspitze",
+     "lat": 46.45419,
+     "lon": 11.62164,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Bergstation an der Kölner Hütte vorbei zur Felsstufe",
+     "von_z": 2313,
+     "bis_z": 2420,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Teilweise gesicherte Felsstufe und Schutt-Terrasse, Gehgelände mit Absturzgefahr (UIAA I)",
+     "von_z": 2420,
+     "bis_z": 2550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Santnerpass-Klettersteig, meist A und B, eine Stelle B/C, nicht durchgehend gesichert, Drahtseile und Tritte",
+     "von_z": 2550,
+     "bis_z": 2734,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Geröllfeld von der Hütte zum Einstieg, rund 10 Minuten",
+     "von_z": 2734,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+    },
+    {
+     "name": "Westkamin, erste Seillänge III+ (20 bis 30 m), dann schräg links aufwärts, nach rechts zurück in die Rinne, letzte Seillänge über eine Stufe zur Normalwegscharte",
+     "von_z": 2750,
+     "bis_z": 2925,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Nordgrat von der Scharte nach Süden, leichte Kletterei, teils kurz in der Ostflanke, luftig",
+     "von_z": 2925,
+     "bis_z": 2955,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    },
+    {
+     "name": "Kurze steile Platte (III), nach bergtour-online zu sichern",
+     "von_z": 2955,
+     "bis_z": 2965,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+    },
+    {
+     "name": "Nordgrat zum Gipfelkreuz",
+     "von_z": 2965,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1993/pdf/get"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1993/pdf/get",
+    "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze",
+    "https://www.summitpost.org/catinaccio-rosengartenspitze/914768",
+    "https://summitpost.org/mountain/914768",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1909_files/AJ 1909 Vol 24 459-472 Broome Dolomites.pdf"
+   ],
+   "offen": "Der Abstieg folgt dem Normalweg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben. Vom Gipfel geht es am Nordgrat runter zur steilen Platte (Abseilring), dann zur Normalwegscharte und fünfmal 20 m durch die Westrinne abseilen (bergtour-online), danach über den Santnerpass-Klettersteig zur Kölner Hütte. Abstieg 2 bis 3 Stunden, nach tourentipp 3:30 Stunden bis zur Bergstation.",
+   "gesucht": [
+    "Rosengartenspitze Normalweg Santnerpass Klettersteig Erstbesteigung 1874 Tucker Carson Dévouassoud",
+    "Abruf https://www.tourentipp.com/portal/touren/1993/pdf/get",
+    "Abruf https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/mittelschwereklettertouren/rosengartenspitze"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ROSENGARTENSPITZE_NORMAL_ROUTE"
+  }
+ ]
+}
