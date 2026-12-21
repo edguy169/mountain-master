@@ -125,7 +125,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Grande Rocheuse (4102 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE.json`
 - [x] Aiguille du Jardin (4035 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN.json`
 - [x] Dôme de Rochefort (4015 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DE_ROCHEFORT.json`
-- [ ] Aiguille de Rochefort (4001 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROCHEFORT.json`
+- [x] Aiguille de Rochefort (4001 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROCHEFORT.json`
 - [ ] Aiguille du Goûter (3863 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GOUTER.json`
 - [ ] Grand Flambeau (3559 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_FLAMBEAU.json`
 - [ ] Aiguille de l'M (2844 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_L_M.json`
