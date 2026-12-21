@@ -130,7 +130,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Grand Flambeau (3559 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_FLAMBEAU.json`
 - [x] Aiguille de l'M (2844 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_L_M.json`
 - [x] Grandes Jorasses, Pointe Whymper (4184 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Whymper.json`
-- [ ] Combin de Valsorey (4184 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Combin de Valsorey.json`
+- [x] Combin de Valsorey (4184 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Combin de Valsorey.json`
 - [ ] Combin de la Tsessette (4132 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Combin de la Tsessette.json`
 - [x] Grandes Jorasses, Pointe Croz (4110 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Croz.json`
 - [x] Aiguilles du Diable, Pointe Carmen (4109 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Pointe Carmen.json`
