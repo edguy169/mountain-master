@@ -1,0 +1,996 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_SORAPISS",
+ "name": "Sorapiss",
+ "hoehe": 3205,
+ "lat": 46.50658,
+ "lon": 12.20792,
+ "gestein": [
+  {
+   "was": "Südseite, Normalweg",
+   "gestein": "Dolomit, nicht immer guter Fels, im Bereich der Forcella und der Bänder oft brüchig und locker, abseits der Spur an manchen Stellen sehr schlecht (summitpost, gulliver)",
+   "fest": "brüchig",
+   "quelle": "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/"
+  },
+  {
+   "was": "Kamin der Schlüsselstelle",
+   "gestein": "Glatter und bei Nässe rutschiger Fels, ein eingeklemmter Block (gulliver)",
+   "fest": "normal",
+   "quelle": "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/"
+  },
+  {
+   "was": "Nordwand und Nordseite",
+   "gestein": "Fels nach summitpost nicht immer gut und sauber, weil die Wege selten begangen werden",
+   "fest": "brüchig",
+   "quelle": "https://Summitpost.org/sorapiss/154932"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Punta Sorapiss",
+   "lat": 46.50766,
+   "lon": 12.21083,
+   "z": 3205,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498",
+   "bemerkung": "Höhe 3205 m, Koordinaten nach der summitpost-Seite des Normalwegs (46.50766 N, 12.21083 E), das Höhenmodell hat dort sein Maximum. summitpost nennt für das Gebiet 46.50570 N, 12.21890 E, Wikipedia 46.500 N, 12.217 E, die Massivliste 46.50658 N, 12.20792 E. Höchster Gipfel der Gruppe, daneben Fopa di Mattia 3155 m und Croda Marcora 3154 m (summitpost). Erstbesteigung am 16. September 1864 durch Paul Grohmann mit Francesco Lacedelli und Angelo Dimai (Suchtreffer Wikipedia und dlib.si), summitpost nennt 1865."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio San Marco",
+   "lat": 46.47667,
+   "lon": 12.22803,
+   "z": 1823,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+   "bemerkung": "Höhe 1823 m (CAI Veneto, planetmountain), summitpost nennt einmal 1850 m. Koordinaten N 46°28′36.0″, E 12°13′40.9″ nach magicoveneto (Suchtreffer), das Höhenmodell passt. 35 Schlafplätze im Sommer, 4 im Winterraum (planetmountain, inalto). Zeiten vom Parkplatz bei der Seilbahn rund 1,5 Stunden über das Rifugio Scotter (summitpost). Das Baujahr steht auf keiner gelesenen Seite."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Scotter",
+   "lat": 46.47217,
+   "lon": 12.23586,
+   "z": 1580,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+   "bemerkung": "Höhe 1580 m (summitpost, magicoveneto), Koordinaten N 46°28′19.8″, E 12°14′09.1″ nach magicoveneto (Suchtreffer). Von San Vito di Cadore über Schotterstraße Nr. 228 in rund 50 Minuten, auch mit Sessellift (summitpost)."
+  },
+  {
+   "art": "huette",
+   "name": "Bivacco Slataper",
+   "lat": 46.50011,
+   "lon": 12.21633,
+   "z": 2600,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+   "bemerkung": "Höhe 2600 m (summitpost, CAI Veneto, mountain-forecast), 2650 m nach planetmountain und magicoveneto. Koordinaten N 46°30′00.4″, E 12°12′58.8″ nach magicoveneto (Suchtreffer), das Höhenmodell passt mit rund 2605 m. Immer offenes Biwak der CAI Triest, 9 Plätze (planetmountain), von San Marco in 3 bis 3,5 Stunden über Weg 226 und 246."
+  },
+  {
+   "art": "scharte",
+   "name": "Forcella Grande",
+   "lat": 46.4905,
+   "lon": 12.2232,
+   "z": 2255,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio San Marco.pdf",
+   "bemerkung": "Hoher Sattel zwischen Cima Bel Prà und Cima Taiola, 2255 m (CAI Veneto, summitpost), inalto nennt 2235 m. Der Weg 226 von San Marco führt in rund 1 Stunde 15 Minuten hierher. Die Lage ist nur auf wenige hundert Meter aus dem Höhenmodell geschätzt, eine Koordinate steht auf keiner gelesenen Seite."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Vandelli",
+   "lat": 46.52172,
+   "lon": 12.22678,
+   "z": 1928,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+   "bemerkung": "Höhe 1928 m (magicoveneto, CAI Veneto, summitpost), Koordinaten N 46°31′18.2″, E 12°13′36.4″ nach magicoveneto (Suchtreffer), am Lago di Sorapiss unter der Nordseite. Zustieg vom Passo Tre Croci in rund 2 bis 2,5 Stunden (summitpost, planetoutdoor). Das Baujahr steht auf keiner gelesenen Seite."
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3205 m nach der summitpost-Seite des Normalwegs (46.50766 N, 12.21083 E), das Höhenmodell hat dort sein Maximum, die Massivliste liegt rund 200 m abseits davon. Die Koordinaten der Hütten San Marco, Scotter, Vandelli und des Bivacco Slataper stammen von magicoveneto (Suchtreffer) und passen zum Höhenmodell, die Forcella Grande ist nur grob aus dem Höhenmodell geschätzt. Die Höhe des Biwaks schwankt zwischen 2600 m und 2650 m, die von San Marco einmal 1850 m statt 1823 m. Das Baujahr keiner Hütte ist auf den gelesenen Seiten genannt.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Wikipedia-Seite zum Sorapiss wurde nur als Suchtreffer gesehen, ihre Weiterleitung auf die Seite en.wikipedia.org wurde nicht geöffnet. Zur Müller Route gibt es keine einzige Angabe, die Route ist nur ein Name. Für die Nordseite und die Westflanke (Grohmann-Weg von den Tondi di Faloria über die Fopa di Mattia, nach Wikipedia ein Weg über die Westflanke) wurde kein Verlauf gelesen, beide sind nicht eingetragen. Nicht eingetragen sind auch Kletterrouten an den Wänden der Gruppe, die Verlauf und Länge von mindestens 300 m hätten, zum Beispiel die Nordwand der Tre Sorelle (Comici 1929, summitpost) und die Nordwand der Cima de Falkner (Finzi und Vidal 1952, 330 m), ihr Verlauf wurde nicht gelesen. Die Seite planetmountain zur Via Da Pozzo Bachmann an der Cima Marcoira (2002, 350 m, IV+) gehört zu einem Nebengipfel, nicht zum Hauptgipfel. Zeiten von der Hütte Vandelli zum Kar der Nordseite stehen auf keiner gelesenen Seite.",
+ "routen": [
+  {
+   "id": "ROUTE_SORAPISS_NORMAL_ROUTE",
+   "name": "Normalweg von Süden, San Marco, Forcella Grande, Bivacco Slataper, Kamin im dritten Grad",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann mit den Führern Francesco Lacedelli und Angelo Dimai, am 16. September 1864 im Abstieg (Wikipedia und dlib.si als Suchtreffer, summitpost nennt 1865)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, überwiegend I und II, eine kurze Stelle im III. Grad UIAA (summitpost)",
+   "grad_uiaa": "UIAA III, eine Stelle, sonst I bis II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio San Marco",
+     "lat": 46.47667,
+     "lon": 12.22803,
+     "z": 1823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Grande",
+     "lat": 46.4905,
+     "lon": 12.2232,
+     "z": 2255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivacco Slataper",
+     "lat": 46.50011,
+     "lon": 12.21633,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Kletterei (geschätzt)",
+     "lat": 46.50261,
+     "lon": 12.21451,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir unter dem Kamin",
+     "lat": 46.50298,
+     "lon": 12.21424,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin im dritten Grad",
+     "lat": 46.50335,
+     "lon": 12.21397,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band, Cengia mediana",
+     "lat": 46.50385,
+     "lon": 12.2136,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Plattenrampe",
+     "lat": 46.5041,
+     "lon": 12.21342,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenrampe, oberes Ende",
+     "lat": 46.50604,
+     "lon": 12.21201,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Kamin unter dem Plateau",
+     "lat": 46.50697,
+     "lon": 12.21133,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punta Sorapiss",
+     "lat": 46.50766,
+     "lon": 12.21083,
+     "z": 3205,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 226 von San Marco durch die Rinne hinauf zur Forcella Grande",
+     "von_z": 1823,
+     "bis_z": 2255,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Weg 246 über Schutt und Bänder zum Bivacco Slataper",
+     "von_z": 2255,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Steiler mühsamer Schuttanstieg zum Einstieg, markierte Spur",
+     "von_z": 2600,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/"
+    },
+    {
+     "name": "Kurze Wandstufe im II. Grad, bei Nässe glatt, dann Band nach links und rund 100 m ausgesetzte Querung",
+     "von_z": 2800,
+     "bis_z": 2830,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Kamin von rund 15 m mit der Schlüsselstelle im III. Grad, zwei Haken am Ausstieg für den Abstieg",
+     "von_z": 2830,
+     "bis_z": 2860,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Über eine Scharte und Stufen zum mittleren Band unter dem Giaron Alto",
+     "von_z": 2860,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Nach rund 50 m und einer Rinne die geneigte Plattenrampe, die Linie von Grohmann",
+     "von_z": 2900,
+     "bis_z": 3075,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Rinnen und Grate, zuletzt ein Kamin mit einer ausgesetzten Stelle im II. Grad, zum Gipfelplateau mit Kreuz",
+     "von_z": 3075,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/sorapiss-normal-route/431498",
+    "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/",
+    "https://www.gulliver.it/?p=690060",
+    "https://Summitpost.org/sorapiss/154932",
+    "https://www.summitpost.org/punta-di-sorapiss-3205m-as/134245",
+    "https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio San Marco.pdf",
+    "https://www.wikipedia.org/wiki/Sorapis",
+    "https://dlib.si/stream/URN:NBN:SI:DOC-FOGAKB6A/4a842851-3e3f-4970-8f3c-18bdbfb21eec/PDF",
+    "https://en.Wikipedia.com/wiki/Paul_Grohmann"
+   ],
+   "offen": "Belegt sind der Zustieg von San Vito di Cadore (1011 m) über Rifugio Scotter (1580 m) und Rifugio San Marco (1823 m) auf Weg 226 durch eine Rinne zur Forcella Grande (2255 m), dann Weg 246 zum Bivacco Slataper (2600 m) und ein steiler Schuttanstieg zum Einstieg auf rund 2800 m, die kurze Wandstufe im II. Grad mit Band nach links und rund 100 m ausgesetzter Querung, die Rinne unter dem linken der beiden Kamine, der Kamin von rund 15 m mit einer kurzen Stelle im III. Grad und zwei Haken am Ausstieg, die Scharte und Stufen zum mittleren Band, die Plattenrampe ab rund 2920 m als Linie von Grohmann, die Rampe bis rund 3075 m, Rinnen, Grate und ein Kamin im II. Grad zum Gipfelplateau (summitpost, gulliver). Der Aufstieg dauert knapp 5 Stunden von der Forcella (gulliver), der Abstieg bis zum Rifugio Scotter etwa 3 Stunden mit 30 m Abseilen über dem Kamin (summitpost). Die Höhen zwischen Slataper und Gipfel sind bis auf die genannten geschätzt, die Lagen auf der Karte stammen aus der Höhe und der Richtung vom Biwak zum Gipfel. Die Quellen widersprechen sich beim Jahr, Wikipedia (Suchtreffer), die Seite zu Paul Grohmann (Suchtreffer) und dlib.si nennen den 16. September 1864, die summitpost-Seite des Normalwegs den 16. September 1865. Grohmann stieg auf einem anderen Weg auf, nach summitpost über Vallone del Banco und Pian della Foppa an der Westseite der Fopa di Mattia, nach dlib.si von den Tondi di Faloria über die Fopa di Mattia zur Punta Sorapiss, und stieg im Dunkeln über den heutigen Normalweg ab. Der Normalweg wurde also zuerst im Abstieg begangen, hier gilt das Jahr 1864 als wahrscheinlich. Rang 2 ist angenommen, weil Grohmann mit zwei Führern aus Cortina ging. In daten/routen.json steht Harry Wright und 1855, das ist verfälscht und passt nicht zu den gelesenen Seiten. Das Wort Selletta nennt ein Forumsbeitrag für einen Aufstieg von Norden, der im Führer von Buscaini steht (Suchtreffer), diese Nordroute ist hier nicht eingetragen.",
+   "gesucht": [
+    "Sorapiss normal route via normale Forcella Marcoira Rifugio Vandelli 3205 difficoltà",
+    "Sorapiss Grohmann 1864 Lacedelli Dimai prima salita Sorapiss via Vallone del Banco Pian della Foppa",
+    "Rifugio San Marco Sorapiss gps coordinate 1823 San Vito di Cadore Bivacco Slataper coordinate Forcella Grande",
+    "Abruf https://www.summitpost.org/sorapiss-normal-route/431498",
+    "Abruf https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/",
+    "Abruf https://Summitpost.org/sorapiss/154932",
+    "Treffer https://www.gulliver.it/?p=690060",
+    "Treffer https://www.summitpost.org/punta-di-sorapiss-3205m-as/134245",
+    "Treffer https://www.wikipedia.org/wiki/Sorapis",
+    "Treffer https://en.Wikipedia.com/wiki/Paul_Grohmann",
+    "Treffer https://dlib.si/stream/URN:NBN:SI:DOC-FOGAKB6A/4a842851-3e3f-4970-8f3c-18bdbfb21eec/PDF",
+    "Treffer https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+    "Treffer https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio San Marco.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_SORAPISS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg von Süden",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann mit den Führern Francesco Lacedelli und Angelo Dimai, am 16. September 1864 im Abstieg (Wikipedia und dlib.si als Suchtreffer, summitpost nennt 1865)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, überwiegend I und II, eine kurze Stelle im III. Grad UIAA (summitpost)",
+   "grad_uiaa": "UIAA III, eine Stelle, sonst I bis II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio San Marco",
+     "lat": 46.47667,
+     "lon": 12.22803,
+     "z": 1823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Grande",
+     "lat": 46.4905,
+     "lon": 12.2232,
+     "z": 2255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivacco Slataper",
+     "lat": 46.50011,
+     "lon": 12.21633,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Kletterei (geschätzt)",
+     "lat": 46.50261,
+     "lon": 12.21451,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir unter dem Kamin",
+     "lat": 46.50298,
+     "lon": 12.21424,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin im dritten Grad",
+     "lat": 46.50335,
+     "lon": 12.21397,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band, Cengia mediana",
+     "lat": 46.50385,
+     "lon": 12.2136,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Plattenrampe",
+     "lat": 46.5041,
+     "lon": 12.21342,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenrampe, oberes Ende",
+     "lat": 46.50604,
+     "lon": 12.21201,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Kamin unter dem Plateau",
+     "lat": 46.50697,
+     "lon": 12.21133,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punta Sorapiss",
+     "lat": 46.50766,
+     "lon": 12.21083,
+     "z": 3205,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 226 von San Marco durch die Rinne hinauf zur Forcella Grande",
+     "von_z": 1823,
+     "bis_z": 2255,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Weg 246 über Schutt und Bänder zum Bivacco Slataper",
+     "von_z": 2255,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Steiler mühsamer Schuttanstieg zum Einstieg, markierte Spur",
+     "von_z": 2600,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/"
+    },
+    {
+     "name": "Kurze Wandstufe im II. Grad, bei Nässe glatt, dann Band nach links und rund 100 m ausgesetzte Querung",
+     "von_z": 2800,
+     "bis_z": 2830,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Kamin von rund 15 m mit der Schlüsselstelle im III. Grad, zwei Haken am Ausstieg für den Abstieg",
+     "von_z": 2830,
+     "bis_z": 2860,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Über eine Scharte und Stufen zum mittleren Band unter dem Giaron Alto",
+     "von_z": 2860,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Nach rund 50 m und einer Rinne die geneigte Plattenrampe, die Linie von Grohmann",
+     "von_z": 2900,
+     "bis_z": 3075,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Rinnen und Grate, zuletzt ein Kamin mit einer ausgesetzten Stelle im II. Grad, zum Gipfelplateau mit Kreuz",
+     "von_z": 3075,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/sorapiss-normal-route/431498",
+    "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/",
+    "https://www.gulliver.it/?p=690060",
+    "https://Summitpost.org/sorapiss/154932",
+    "https://www.summitpost.org/punta-di-sorapiss-3205m-as/134245",
+    "https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio San Marco.pdf",
+    "https://www.wikipedia.org/wiki/Sorapis",
+    "https://dlib.si/stream/URN:NBN:SI:DOC-FOGAKB6A/4a842851-3e3f-4970-8f3c-18bdbfb21eec/PDF",
+    "https://en.Wikipedia.com/wiki/Paul_Grohmann"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg von Süden. Das ist der einzige gelesene Weg ohne Klettersteig und ohne Kletterei über dem dritten Grad, summitpost nennt die Südroute den einzigen manchmal begangenen Weg (Gebietsseite) und vermerkt, dass der Kamin ihn für Wanderer schließt. Fixseil an dem Kamin macht ihn nach gulliver deutlich leichter.",
+   "gesucht": [
+    "Sorapiss normal route via normale Forcella Marcoira Rifugio Vandelli 3205 difficoltà",
+    "Abruf https://www.summitpost.org/sorapiss-normal-route/431498",
+    "Abruf https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/",
+    "Abruf https://Summitpost.org/sorapiss/154932",
+    "Treffer https://www.summitpost.org/punta-di-sorapiss-3205m-as/134245"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_SORAPISS_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SORAPISS_ABSTIEG",
+   "name": "Üblicher Abstieg, über den Normalweg zur Forcella Grande und nach San Marco",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "erstbegeher": "Paul Grohmann mit den Führern Francesco Lacedelli und Angelo Dimai, am 16. September 1864 im Abstieg (Wikipedia und dlib.si als Suchtreffer, summitpost nennt 1865)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, überwiegend I und II, eine kurze Stelle im III. Grad UIAA (summitpost)",
+   "grad_uiaa": "UIAA III, eine Stelle, sonst I bis II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio San Marco",
+     "lat": 46.47667,
+     "lon": 12.22803,
+     "z": 1823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcella Grande",
+     "lat": 46.4905,
+     "lon": 12.2232,
+     "z": 2255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivacco Slataper",
+     "lat": 46.50011,
+     "lon": 12.21633,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Kletterei (geschätzt)",
+     "lat": 46.50261,
+     "lon": 12.21451,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir unter dem Kamin",
+     "lat": 46.50298,
+     "lon": 12.21424,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin im dritten Grad",
+     "lat": 46.50335,
+     "lon": 12.21397,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band, Cengia mediana",
+     "lat": 46.50385,
+     "lon": 12.2136,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Plattenrampe",
+     "lat": 46.5041,
+     "lon": 12.21342,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenrampe, oberes Ende",
+     "lat": 46.50604,
+     "lon": 12.21201,
+     "z": 3075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Kamin unter dem Plateau",
+     "lat": 46.50697,
+     "lon": 12.21133,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punta Sorapiss",
+     "lat": 46.50766,
+     "lon": 12.21083,
+     "z": 3205,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg 226 von San Marco durch die Rinne hinauf zur Forcella Grande",
+     "von_z": 1823,
+     "bis_z": 2255,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Weg 246 über Schutt und Bänder zum Bivacco Slataper",
+     "von_z": 2255,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Steiler mühsamer Schuttanstieg zum Einstieg, markierte Spur",
+     "von_z": 2600,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/"
+    },
+    {
+     "name": "Kurze Wandstufe im II. Grad, bei Nässe glatt, dann Band nach links und rund 100 m ausgesetzte Querung",
+     "von_z": 2800,
+     "bis_z": 2830,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Kamin von rund 15 m mit der Schlüsselstelle im III. Grad, zwei Haken am Ausstieg für den Abstieg",
+     "von_z": 2830,
+     "bis_z": 2860,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Über eine Scharte und Stufen zum mittleren Band unter dem Giaron Alto",
+     "von_z": 2860,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Nach rund 50 m und einer Rinne die geneigte Plattenrampe, die Linie von Grohmann",
+     "von_z": 2900,
+     "bis_z": 3075,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    },
+    {
+     "name": "Rinnen und Grate, zuletzt ein Kamin mit einer ausgesetzten Stelle im II. Grad, zum Gipfelplateau mit Kreuz",
+     "von_z": 3075,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/sorapiss-normal-route/431498"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/sorapiss-normal-route/431498",
+    "https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/",
+    "https://www.gulliver.it/?p=690060",
+    "https://Summitpost.org/sorapiss/154932",
+    "https://www.summitpost.org/punta-di-sorapiss-3205m-as/134245",
+    "https://www.magicoveneto.it/dolomiti/Cristallo-Sorapis-Antelao-Marmarole/Escursioni-Sentieri-Rifugi-Dolomiti-Sorapiss-Marcora-Faloria.asp",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio San Marco.pdf",
+    "https://www.wikipedia.org/wiki/Sorapis",
+    "https://dlib.si/stream/URN:NBN:SI:DOC-FOGAKB6A/4a842851-3e3f-4970-8f3c-18bdbfb21eec/PDF",
+    "https://en.Wikipedia.com/wiki/Paul_Grohmann"
+   ],
+   "offen": "Der Abstieg folgt dem Aufstieg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben, es geht also runter. Bis zum Stand oberhalb des Kamins geht man denselben Weg, dort wird rund 30 m abgeseilt (zwei Haken am Ausstieg), danach über Bänder zum guten Schuttfeld und auf dem Aufstiegsweg über die Forcella Grande zurück zum Rifugio San Marco und zum Rifugio Scotter, etwa 3 Stunden (summitpost). Wer will, kann auf dem Rückweg die etwas niedrigere Croda Marcora mitnehmen (gulliver).",
+   "gesucht": [
+    "Sorapiss normal route via normale Forcella Marcoira Rifugio Vandelli 3205 difficoltà",
+    "Abruf https://www.summitpost.org/sorapiss-normal-route/431498",
+    "Abruf https://www.gulliver.it/itinerari/sorapiss-via-normale-da-san-vito-di-cadore/2022/08/14/276918/",
+    "Treffer https://www.hiking-buddies.com/routes/routes_list/2823"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_SORAPISS_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_SORAPISS_MUELLER_ROUTE",
+   "name": "Müller Route, Wand und Verlauf nicht belegt",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1905,
+   "erstbegeher": "Nicht belegt. Die Liste in daten/routen.json nennt Matthias Müllner und 1905, beides ist verfälscht oder zugeordnet und von keiner gelesenen Seite bestätigt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "keine Angabe",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Vandelli",
+     "lat": 46.52172,
+     "lon": 12.22678,
+     "z": 1928,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordseite im Kar (geschätzt)",
+     "lat": 46.516,
+     "lon": 12.217,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Müller Route, untere Wand",
+     "lat": 46.51289,
+     "lon": 12.21507,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Müller Route, obere Wand",
+     "lat": 46.5103,
+     "lon": 12.21312,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punta Sorapiss",
+     "lat": 46.50766,
+     "lon": 12.21083,
+     "z": 3205,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Rifugio Vandelli um den See hinauf in das Kar unter der Nordseite",
+     "von_z": 1928,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/sorapiss/154932"
+    },
+    {
+     "name": "Untere Nordseite, Platzhalter",
+     "von_z": 2400,
+     "bis_z": 2700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/sorapiss/154932"
+    },
+    {
+     "name": "Obere Nordseite, Platzhalter",
+     "von_z": 2700,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/sorapiss/154932"
+    },
+    {
+     "name": "Gipfelaufbau, Platzhalter",
+     "von_z": 2950,
+     "bis_z": 3205,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/sorapiss/154932"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://Summitpost.org/sorapiss/154932",
+    "https://www.summitpost.org/sorapiss-normal-route/431498",
+    "https://www.wikipedia.org/wiki/Sorapis"
+   ],
+   "offen": "Nur der Name ist belegt. Er stammt aus daten/routen.json. Keine der gelesenen oder gefundenen Seiten kennt eine Müller Route am Sorapiss, drei Suchanfragen mit Müller, Müllner und via Müller ergaben nichts. Bekannt ist, dass summitpost von der Nordwand spricht, deren Fels nicht immer gut und sauber ist, weil die Routen selten begangen werden, und von Aufstiegen mit mittleren Schwierigkeiten bis IV UIAA an den Hauptgipfeln. Die Lage an der Nordseite ist angenommen, weil die Südseite der Normalweg ist, der Wandfuß auf 2400 m und alle Abschnitte sind Platzhalter ohne Bezug zu einer Quelle. In daten/routen.json heißt die Route Müllner Route, der Erstbegeher Matthias Müllner mit 1905, beides ist nicht belegt, das Jahr ist ein Platzhalter. Rang 3 ist ebenfalls angenommen.",
+   "gesucht": [
+    "Sorapiss Croda Marcora Müller route Cima Sorapiss 1905 Dolomiti prima salita",
+    "Sorapiss Müller Müllner Route Dolomiten Klettern Sorapiss Nordwand Westwand alte Route 1905",
+    "Punta Sorapiss \"via Müller\" OR \"Müller route\" Sorapiss parete nord via",
+    "Abruf https://Summitpost.org/sorapiss/154932",
+    "Abruf https://www.summitpost.org/sorapiss-normal-route/431498",
+    "Treffer https://www.wikipedia.org/wiki/Sorapis",
+    "Treffer https://www.summitpost.org/punta-di-sorapiss-3205m-as/134245",
+    "Treffer https://www.trekking-etc.it/etc-trekking/content/articles/cima-de-falkner/relazione-de-falkner.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  }
+ ]
+}
