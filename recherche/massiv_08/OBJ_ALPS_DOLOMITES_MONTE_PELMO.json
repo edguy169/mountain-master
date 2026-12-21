@@ -1,0 +1,1262 @@
+{
+ "ziel": "OBJ_ALPS_DOLOMITES_MONTE_PELMO",
+ "name": "Monte Pelmo",
+ "hoehe": 3168,
+ "lat": 46.4202,
+ "lon": 12.1332,
+ "gestein": [
+  {
+   "was": "Ganzer Berg bis zum Gipfel",
+   "gestein": "Dachsteinkalk und Graue Kalke, die kaum zu unterscheiden sind, bis zur Gipfelhöhe von 3168 m (CAI, Hütte Città di Fiume)",
+   "fest": "normal",
+   "quelle": "https://csc.cai.it/wp-content/uploads/2017/08/citta_di_fiume_1.pdf"
+  },
+  {
+   "was": "Südwestwand mit der Diretta Sud-Ovest",
+   "gestein": "Steile gelbe Wand mit losem Fels (planetmountain)",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmo-sw-direct-repeat-by-roverato-and-matteraglia.html"
+  },
+  {
+   "was": "Normalweg mit Cengia di Ball, Valon und Gipfelgrat",
+   "gestein": "Schmales ausgesetztes Band, danach lose steile Geröllhalden, kleine Felsstufen und leichter Grat (summitpost, gulliver)",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/normal-route/157136"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monte Pelmo",
+   "lat": 46.4202,
+   "lon": 12.1332,
+   "z": 3168,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/monte-pelmo-group/151266",
+   "bemerkung": "Höhe 3168 m (summitpost, CAI), die Seite von planetmountain zur Normalroute nennt 3159 m. Koordinaten wie in der Massivliste (46.4202, 12.1332). Erstbesteigung durch John Ball am 19. September 1857 (summitpost)."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Venezia",
+   "lat": 46.4155,
+   "lon": 12.1566,
+   "z": 1946,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 76,
+   "quelle": "https://www.hiking-trail.net/mountain/rifugio_venezia/39/2057",
+   "bemerkung": "Höhe 1946 m (planetmountain, summitpost), CAI Veneto nennt 1947 m. Koordinaten 46.41554 N, 12.15603 E nach hiking-trail.net, die GPS-Angabe von magicoveneto (N 46 24 55.8, E 12 09 23.6) liegt 0,3 km davon. Auf dem Sattel von Rutorto, 70 Betten und 6 im Winterraum (planetmountain). Ein Baujahr nennt keine gelesene Seite."
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Città di Fiume",
+   "lat": 46.436897,
+   "lon": 12.12258,
+   "z": 1917,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 25,
+   "quelle": "https://www.prenotarifugi.cai.it/en/detail/?id=5894",
+   "bemerkung": "Höhe 1917 m (planetmountain, CAI), 1918 m bei anderen Seiten. Koordinaten 46.436897 N, 12.12258 E nach CAI (prenotarifugi). 25 Betten (volpidelvajolet, nicht gelesen, aus dem Suchtreffer). Ein Baujahr nennt keine gelesene Seite."
+  },
+  {
+   "art": "ort",
+   "name": "Beginn der Cengia di Ball",
+   "lat": 46.4195,
+   "lon": 12.145,
+   "z": 2248,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://it.wikiloc.com/percorsi-escursionismo/pelmo-191057492",
+   "bemerkung": "Höhe 2248 m aus einem Wegpunkt auf wikiloc (Suchtreffer). Das Band quert die Ostwand waagerecht (gulliver). Die Lage ist geschätzt."
+  }
+ ],
+ "bemerkung_orte": "Gipfel 3168 m mit den Koordinaten der Massivliste (planetmountain nennt für die Normalroute 3159 m). Rifugio Venezia 1946 m (planetmountain, summitpost, CAI Veneto 1947 m) mit Koordinaten von hiking-trail.net, Rifugio Città di Fiume 1917 m (planetmountain, CAI, 1918 m bei anderen Seiten) mit CAI-Koordinaten. Der Beginn der Cengia di Ball (2248 m) stammt von wikiloc, seine Lage ist geschätzt. Baujahre der Hütten nennt keine gelesene Seite. Alle Wandfüße sind geschätzt.",
+ "bemerkung_fehlend": "Fehlt oder nicht lesbar. Die Planetmountain-Seiten (Normalroute, Simon-Rossi, Pelmoon, Diretta Sud-Ovest) ließen sich zum Teil nicht öffnen, ihre Angaben stammen dann aus Suchtreffern. Zu Simon-Rossi und Casara-Visentin gibt es auf den gelesenen Seiten nur Name, Jahr und Grad, ihre Abschnitte sind Platzhalter. Der Alpenvereinsführer von Goedeke (1981) wurde nur als Verzeichnis gesehen, der Führer von Angelini und Sommavilla (CAI-TCI 1983) nicht gelesen. Nicht eingetragen sind die Route über das Grohmann-Band (1863, II-), die Südwestkante (Da Damos, Sommavilla und Pianon, 1963, VI A2), die Westkante (Brunhuber und Coletti, 1933, VI), die Südkante, der Ostpfeiler, die Winterbegehungen der Simon-Rossi durch Casarotto und durch Dorotei, Panciera und De Marchi sowie die Abstiege über die Forca Rossa, weil für sie nur Name, Jahr, Grad oder keine Linie gelesen wurde.",
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_PELMO_BALL_LEDGE_VIA_NORMALE",
+   "name": "Cengia di Ball, Normalweg von der Venezia-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1857,
+   "erstbegeher": "John Ball, Engländer, am 19. September 1857 (summitpost), Begleiter nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA II, überwiegend Gehgelände, 4 bis 5 Stunden von der Hütte (summitpost), \"schwierig\" nach planetmountain, rund 1200 Höhenmeter (skiforum)",
+   "grad_uiaa": "UIAA II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Venezia",
+     "lat": 46.4155,
+     "lon": 12.1566,
+     "z": 1946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsen (Beginn des Normalwegs)",
+     "lat": 46.4178,
+     "lon": 12.148,
+     "z": 2144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Cengia di Ball",
+     "lat": 46.41805,
+     "lon": 12.1466,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Valon",
+     "lat": 46.41899,
+     "lon": 12.14109,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vant, ehemalige Gletschermulde",
+     "lat": 46.41969,
+     "lon": 12.1366,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Pelmo",
+     "lat": 46.4202,
+     "lon": 12.1332,
+     "z": 3168,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 480 von der Venezia-Hütte durch Latschen und Geröll zum Fuß der Felsen",
+     "von_z": 1946,
+     "bis_z": 2144,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html"
+    },
+    {
+     "name": "Kurze Wand mit alten roten Zeichen zur Bank, auf der die Cengia di Ball beginnt",
+     "von_z": 2144,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html"
+    },
+    {
+     "name": "Cengia di Ball quert die Ostwand waagerecht, schmal und ausgesetzt, mit dem Passo del Gatto und einer Seilstelle",
+     "von_z": 2250,
+     "bis_z": 2280,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Steiler loser Schutt im Valon bis auf rund 2650 m",
+     "von_z": 2280,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=406810"
+    },
+    {
+     "name": "Felsband mit Stufen unter der Spalla Sud, Grad II",
+     "von_z": 2650,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Mulde des früheren Gletschers (Vant), später Schnee möglich",
+     "von_z": 2760,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Markierter Weg links zur Scharte zwischen Spalla Sud und Gipfel, dann leichter Grat zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3168,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route/157136",
+    "https://www.summitpost.org/monte-pelmo-group/151266",
+    "https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html",
+    "https://www.gulliver.it/?p=277208",
+    "https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html",
+    "https://mono.gulliver.it/?p=406810",
+    "https://it.wikiloc.com/percorsi-escursionismo/pelmo-191057492",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Venezia.pdf"
+   ],
+   "offen": "Belegt sind Erstbesteiger und Datum (John Ball am 19. September 1857, summitpost), die Hütte als Ausgangspunkt, der Pfad zur Forcella Val d'Arcia und nach rund 10 Minuten links auf die Felsen mit roten Zeichen, die Cengia di Ball als schmales ausgesetztes Band mit dem Passo del Gatto und einer Seilstelle, die steile lose Schutthalde danach, die Felsstufen, die Mulde des früheren Gletschers, die Scharte zwischen Spalla Sud und Gipfel und der leichte Grat, die Zeit von 4 bis 5 Stunden, der Grad II und der Abstieg auf demselben Weg (summitpost). Die Höhen stammen vom Fuß der Felsen bei rund 2144 m (skiforum), vom Beginn des Bandes bei 2248 m (wikiloc, Treffer), vom Valon bei rund 2650 m (gulliver, Treffer) und von den rund 2700 m der Felsstufen (planetmountain, Treffer), alle anderen sind geschätzt. In daten/routen.json steht Domenico Bell und 1855, belegt ist John Ball und 1857. Der Grohmann-Weg über das Band von 1863 ist nicht eingetragen. Rang 4 und frei sind angenommen, die Quellen sagen nichts zur Begehungsart.",
+   "gesucht": [
+    "Monte Pelmo via normale Cengia di Ball difficoltà Rifugio Venezia Forcella Val d'Arcia",
+    "Rifugio Venezia Pelmo 1946 m coordinate latitudine longitudine Zoppè di Cadore",
+    "Abruf https://summitpost.org/normal-route/157136",
+    "Abruf https://www.summitpost.org/monte-pelmo-group/151266",
+    "Treffer https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html",
+    "Treffer https://www.gulliver.it/?p=277208",
+    "Treffer https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html",
+    "Treffer https://mono.gulliver.it/?p=406810",
+    "Treffer https://it.wikiloc.com/percorsi-escursionismo/pelmo-191057492"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONTE_PELMO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über die Cengia di Ball",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1857,
+   "erstbegeher": "John Ball, Engländer, am 19. September 1857 (summitpost), Begleiter nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA II, überwiegend Gehgelände, 4 bis 5 Stunden von der Hütte (summitpost), \"schwierig\" nach planetmountain, rund 1200 Höhenmeter (skiforum)",
+   "grad_uiaa": "UIAA II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Venezia",
+     "lat": 46.4155,
+     "lon": 12.1566,
+     "z": 1946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsen (Beginn des Normalwegs)",
+     "lat": 46.4178,
+     "lon": 12.148,
+     "z": 2144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Cengia di Ball",
+     "lat": 46.41805,
+     "lon": 12.1466,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Valon",
+     "lat": 46.41899,
+     "lon": 12.14109,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vant, ehemalige Gletschermulde",
+     "lat": 46.41969,
+     "lon": 12.1366,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Pelmo",
+     "lat": 46.4202,
+     "lon": 12.1332,
+     "z": 3168,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 480 von der Venezia-Hütte durch Latschen und Geröll zum Fuß der Felsen",
+     "von_z": 1946,
+     "bis_z": 2144,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html"
+    },
+    {
+     "name": "Kurze Wand mit alten roten Zeichen zur Bank, auf der die Cengia di Ball beginnt",
+     "von_z": 2144,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html"
+    },
+    {
+     "name": "Cengia di Ball quert die Ostwand waagerecht, schmal und ausgesetzt, mit dem Passo del Gatto und einer Seilstelle",
+     "von_z": 2250,
+     "bis_z": 2280,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Steiler loser Schutt im Valon bis auf rund 2650 m",
+     "von_z": 2280,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=406810"
+    },
+    {
+     "name": "Felsband mit Stufen unter der Spalla Sud, Grad II",
+     "von_z": 2650,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Mulde des früheren Gletschers (Vant), später Schnee möglich",
+     "von_z": 2760,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Markierter Weg links zur Scharte zwischen Spalla Sud und Gipfel, dann leichter Grat zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3168,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route/157136",
+    "https://www.summitpost.org/monte-pelmo-group/151266",
+    "https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html",
+    "https://www.gulliver.it/?p=277208",
+    "https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html",
+    "https://mono.gulliver.it/?p=406810",
+    "https://it.wikiloc.com/percorsi-escursionismo/pelmo-191057492",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Venezia.pdf"
+   ],
+   "offen": "Gleiche Linie wie die Normalroute über die Cengia di Ball. Es gibt keinen Wanderweg zum Gipfel, die Normalroute ist der leichteste Zugang (summitpost, planetmountain).",
+   "gesucht": [
+    "Monte Pelmo via normale Cengia di Ball difficoltà Rifugio Venezia Forcella Val d'Arcia",
+    "Abruf https://summitpost.org/normal-route/157136",
+    "Abruf https://www.summitpost.org/monte-pelmo-group/151266",
+    "Treffer https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONTE_PELMO_BALL_LEDGE_VIA_NORMALE"
+  },
+  {
+   "id": "MM_NEU_MONTE_PELMO_ABSTIEG",
+   "name": "Üblicher Abstieg, Normalweg zurück über die Cengia di Ball",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1857,
+   "erstbegeher": "John Ball, Engländer, am 19. September 1857 (summitpost), Begleiter nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA II, überwiegend Gehgelände, 4 bis 5 Stunden von der Hütte (summitpost), \"schwierig\" nach planetmountain, rund 1200 Höhenmeter (skiforum)",
+   "grad_uiaa": "UIAA II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Venezia",
+     "lat": 46.4155,
+     "lon": 12.1566,
+     "z": 1946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsen (Beginn des Normalwegs)",
+     "lat": 46.4178,
+     "lon": 12.148,
+     "z": 2144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Cengia di Ball",
+     "lat": 46.41805,
+     "lon": 12.1466,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Valon",
+     "lat": 46.41899,
+     "lon": 12.14109,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vant, ehemalige Gletschermulde",
+     "lat": 46.41969,
+     "lon": 12.1366,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Pelmo",
+     "lat": 46.4202,
+     "lon": 12.1332,
+     "z": 3168,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad 480 von der Venezia-Hütte durch Latschen und Geröll zum Fuß der Felsen",
+     "von_z": 1946,
+     "bis_z": 2144,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html"
+    },
+    {
+     "name": "Kurze Wand mit alten roten Zeichen zur Bank, auf der die Cengia di Ball beginnt",
+     "von_z": 2144,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html"
+    },
+    {
+     "name": "Cengia di Ball quert die Ostwand waagerecht, schmal und ausgesetzt, mit dem Passo del Gatto und einer Seilstelle",
+     "von_z": 2250,
+     "bis_z": 2280,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Steiler loser Schutt im Valon bis auf rund 2650 m",
+     "von_z": 2280,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=406810"
+    },
+    {
+     "name": "Felsband mit Stufen unter der Spalla Sud, Grad II",
+     "von_z": 2650,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Mulde des früheren Gletschers (Vant), später Schnee möglich",
+     "von_z": 2760,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    },
+    {
+     "name": "Markierter Weg links zur Scharte zwischen Spalla Sud und Gipfel, dann leichter Grat zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3168,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157136"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route/157136",
+    "https://www.summitpost.org/monte-pelmo-group/151266",
+    "https://www.planetmountain.com/it/itinerari/monte-pelmo-via-normale-monte-pelmo.html",
+    "https://www.gulliver.it/?p=277208",
+    "https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html",
+    "https://mono.gulliver.it/?p=406810",
+    "https://it.wikiloc.com/percorsi-escursionismo/pelmo-191057492",
+    "https://caiveneto.it/res/files/strutture/rifugi/schede-pdf/scheda rifugio Venezia.pdf"
+   ],
+   "offen": "Der Abstieg folgt dem Aufstieg in der Gegenrichtung, die Wegpunkte sind in Aufstiegsrichtung angegeben, es geht also runter. Die Cengia di Ball muss zurück gegangen werden und bietet dann andere, nicht zu unterschätzende Schwierigkeiten (skiforum), der Abstieg vom Valon zum Band ist steiler Schutt mit guter Spur (gulliver).",
+   "gesucht": [
+    "Monte Pelmo via normale Cengia di Ball difficoltà Rifugio Venezia Forcella Val d'Arcia",
+    "Abruf https://summitpost.org/normal-route/157136",
+    "Treffer https://www.skiforum.it/summer/52-monte-pelmo-per-via-normale-cengia-di-ball.html",
+    "Treffer https://mono.gulliver.it/?p=406810"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONTE_PELMO_BALL_LEDGE_VIA_NORMALE"
+  },
+  {
+   "id": "ROUTE_MONTE_PELMO_NORTH_FACE_NORTH_SPUR_SIMON_ROSSI",
+   "name": "Simon-Rossi durch die Nordnordwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1924,
+   "erstbegeher": "Rossi und Simon, 1924 (summitpost), Vornamen nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI- (summitpost), Länge nicht belegt",
+   "grad_uiaa": "UIAA VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Città di Fiume",
+     "lat": 46.4369,
+     "lon": 12.12258,
+     "z": 1917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordnordwestwand (geschätzt)",
+     "lat": 46.429,
+     "lon": 12.1275,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Simon-Rossi, untere Wand",
+     "lat": 46.42625,
+     "lon": 12.12962,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Simon-Rossi, mittlere Wand",
+     "lat": 46.42349,
+     "lon": 12.13144,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Pelmo",
+     "lat": 46.4202,
+     "lon": 12.1332,
+     "z": 3168,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte unter die Nordwand, im Winter über Hänge Richtung Forca Rossa",
+     "von_z": 1917,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/pelmoon-pelmo.html"
+    },
+    {
+     "name": "Untere Wand, Platzhalter",
+     "von_z": 2050,
+     "bis_z": 2400,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-pelmo-group/151266"
+    },
+    {
+     "name": "Mittlere Wand mit den Stellen im Grad VI-, Platzhalter",
+     "von_z": 2400,
+     "bis_z": 2750,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-pelmo-group/151266"
+    },
+    {
+     "name": "Obere Wand zum Gipfel, Platzhalter",
+     "von_z": 2750,
+     "bis_z": 3168,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-pelmo-group/151266"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/monte-pelmo-group/151266",
+    "https://www.planetmountain.com/en/news/alpinism/pelmo-north-face-winter-ascent-a-climbing-story-for-commanders-only.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/nord-del-pelmo-in-inverno-una-storia-solo-per-condottieri.html",
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/07_AV-Fuehrer/Dolomiten/DolomitenPelmo_GoedekeRichard_1_Auflage_1981.pdf"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, Erbauer (Nachnamen), Jahr 1924 und der Grad VI-, die Seite nennt sie die klassische schwere Route des Berges (summitpost), und dass Renato Casarotto sie im Winter allein in fünf Tagen durchstieg (planetmountain, Jahr nicht auf der Seite). Der Alpenvereinsführer von Goedeke (1981) führt die Nordnordwestwand auf Seite 97, der Inhalt wurde nur als Verzeichnis gesehen. Länge, Linie und Spur (die Liste nennt zugleich Nordwand und Nordspur) sind nicht belegt. In daten/routen.json heißen die Erstbegeher Giacomo Simoni und Giorgio Rossini mit dem Jahr 1905, belegt sind Rossi und Simon 1924. Wandfuß und Höhen sind aus dem Einstieg der Pelmoon bei 2000 m (planetmountain) geschätzt, die Abschnitte sind Platzhalter nach dem Grad.",
+   "gesucht": [
+    "Pelmo parete nord via Simon Rossi spigolo nord 1925 difficoltà",
+    "Pelmo parete nord Simon Rossi 1924 relazione lunghezza VI- Casarotto invernale solitaria",
+    "Abruf https://www.summitpost.org/monte-pelmo-group/151266",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/pelmo-north-face-winter-ascent-a-climbing-story-for-commanders-only.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/nord-del-pelmo-in-inverno-una-storia-solo-per-condottieri.html",
+    "Treffer https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/07_AV-Fuehrer/Dolomiten/DolomitenPelmo_GoedekeRichard_1_Auflage_1981.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_PELMO_NORTHWEST_RIDGE_CASARA_VISENTIN",
+   "name": "Casara-Visentin über die Nordwestkante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1936,
+   "erstbegeher": "Casara und Visintin, 1936 (summitpost), Vornamen nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV+ (summitpost), Länge nicht belegt",
+   "grad_uiaa": "UIAA IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Città di Fiume",
+     "lat": 46.4369,
+     "lon": 12.12258,
+     "z": 1917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestkante (geschätzt)",
+     "lat": 46.4262,
+     "lon": 12.1255,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Casara-Visentin, untere Kante",
+     "lat": 46.42424,
+     "lon": 12.12836,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Casara-Visentin, obere Kante",
+     "lat": 46.42228,
+     "lon": 12.13089,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Pelmo",
+     "lat": 46.4202,
+     "lon": 12.1332,
+     "z": 3168,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte über die Hänge unter der Nordwestkante",
+     "von_z": 1917,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-pelmo-group/151266"
+    },
+    {
+     "name": "Untere Kante, Platzhalter",
+     "von_z": 2250,
+     "bis_z": 2550,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-pelmo-group/151266"
+    },
+    {
+     "name": "Obere Kante mit den schwereren Stellen, Platzhalter",
+     "von_z": 2550,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-pelmo-group/151266"
+    },
+    {
+     "name": "Gipfelaufbau, Platzhalter",
+     "von_z": 2850,
+     "bis_z": 3168,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-pelmo-group/151266"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/monte-pelmo-group/151266",
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/07_AV-Fuehrer/Dolomiten/DolomitenPelmo_GoedekeRichard_1_Auflage_1981.pdf"
+   ],
+   "offen": "Verlauf nicht belegt. Belegt sind Name, die Nachnamen der Erbauer, das Jahr 1936 und der Grad IV+ (summitpost, nur diese eine Seite). Länge und Linie sind nicht belegt, der Zugang von der Hütte Città di Fiume ist angenommen, weil die Nordwestkante im Norden liegt. In daten/routen.json heißen die Erstbegeher Giulio Casarin und Gaetano Visentini und das Jahr 1905, belegt sind Casara und Visintin 1936. Wandfuß und Höhen sind geschätzt, die Abschnitte sind Platzhalter nach dem Grad IV+.",
+   "gesucht": [
+    "Pelmo Casara Visentin cresta nord-ovest via",
+    "Monte Pelmo via normale Cengia di Ball difficoltà Rifugio Venezia Forcella Val d'Arcia",
+    "Abruf https://www.summitpost.org/monte-pelmo-group/151266",
+    "Treffer https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/07_AV-Fuehrer/Dolomiten/DolomitenPelmo_GoedekeRichard_1_Auflage_1981.pdf",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/nord-del-pelmo-in-inverno-una-storia-solo-per-condottieri.html"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MONTE_PELMO_SOUTHWEST_FACE_DIRETTA_SUD_OVEST",
+   "name": "Diretta Sud-Ovest durch die gelbe Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Franco Miotto, Riccardo Bee und Giovanni Groaz, 1977, in drei Tagen (planetmountain, summitpost)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+ A3 und rund 650 m, 16 Längen von IV bis VI+ mit mehreren A2 und A3 (planetmountain), summitpost nennt VI A3",
+   "grad_uiaa": "UIAA VI+ mit A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Venezia",
+     "lat": 46.4155,
+     "lon": 12.1566,
+     "z": 1946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwestwand (geschätzt)",
+     "lat": 46.4195,
+     "lon": 12.124,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diretta Sud-Ovest, untere gelbe Wand",
+     "lat": 46.41969,
+     "lon": 12.12686,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diretta Sud-Ovest, überhängende Wand",
+     "lat": 46.41991,
+     "lon": 12.12978,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Pelmo",
+     "lat": 46.4202,
+     "lon": 12.1332,
+     "z": 3168,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Venezia-Hütte zum Fuß der Südwestwand, der Weg ist nicht belegt",
+     "von_z": 1946,
+     "bis_z": 2520,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmo-sw-direct-repeat-by-roverato-and-matteraglia.html"
+    },
+    {
+     "name": "Untere gelbe Wand (IV bis VI+ mit A2), Platzhalter nach den Längen 1 bis 5",
+     "von_z": 2520,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmo-sw-direct-repeat-by-roverato-and-matteraglia.html"
+    },
+    {
+     "name": "Mittlere Längen mit A3, Platzhalter nach den Längen 6 bis 10, Bänder wie das Grohmann-Band liegen nicht fest",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmo-sw-direct-repeat-by-roverato-and-matteraglia.html"
+    },
+    {
+     "name": "Obere Längen zum Gipfel, Platzhalter nach den Längen 11 bis 16, die Wiederholer biwakierten rund 100 m unter dem Gipfel",
+     "von_z": 2900,
+     "bis_z": 3168,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmo-sw-direct-repeat-by-roverato-and-matteraglia.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/pelmo-sw-direct-repeat-by-roverato-and-matteraglia.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/ripetizione-della-diretta-sud-ovest-del-pelmo-per-roverato-e-matteraglia.html",
+    "https://www.summitpost.org/monte-pelmo-group/151266",
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/07_AV-Fuehrer/Dolomiten/DolomitenPelmo_GoedekeRichard_1_Auflage_1981.pdf"
+   ],
+   "offen": "Belegt sind Erstbegeher, Jahr, Länge von rund 650 m, 16 Längen mit den Graden IV bis VI+ und mehreren A2 und A3, die steile gelbe Wand, der lose Fels, ein Grohmann-Band auf halber Höhe, drei Tage für die Erstbegehung (summitpost), die zweite Begehung und Winterbegehung vom 15. bis 17. Januar 1986 durch Flavio Appi mit Ronkovic und Rukic, die dritte Begehung am 1. und 2. Juli durch Alessio Roverato und Luca Matteraglia (Jahr 2006 oder 2007, die Seite widerspricht sich) mit Biwak rund 100 m unter dem Gipfel (planetmountain). Der Zugang, die Lage der Bänder und die Höhen der Abschnitte stehen nicht auf den gelesenen Seiten, die Hütte ist nur ein Bezugspunkt und der Wandfuß ist aus 3168 m minus 650 m gerechnet. Der Feldwert 8 folgt aus A3 bei unbekanntem freiem Grad. Die Planetmountain-Seite zur Route ist nur als Treffer gesehen, der Alpenvereinsführer (Goedeke 1981, Südwestwand auf Seite 104) nur als Verzeichnis.",
+   "gesucht": [
+    "Pelmo diretta sud-ovest Miotto Bee Groaz 1977 650 m",
+    "Rifugio Venezia Pelmo 1946 m coordinate latitudine longitudine Zoppè di Cadore",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/pelmo-sw-direct-repeat-by-roverato-and-matteraglia.html",
+    "Abruf https://www.summitpost.org/monte-pelmo-group/151266",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/ripetizione-della-diretta-sud-ovest-del-pelmo-per-roverato-e-matteraglia.html",
+    "Treffer https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/07_AV-Fuehrer/Dolomiten/DolomitenPelmo_GoedekeRichard_1_Auflage_1981.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_PELMO_NORTH_FACE_PELMOON",
+   "name": "Pelmoon über die Nordwand zur Schulter",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Enrico Geremia und Fabrizio della Rossa am 7. und 8. Januar 2019 (planetmountain)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M7, AI5, WI5, 800 m ab rund 2000 m (planetmountain)",
+   "grad_uiaa": "keine UIAA-Angabe, Mixed M7 mit Eis WI5",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Città di Fiume",
+     "lat": 46.4369,
+     "lon": 12.12258,
+     "z": 1917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Pelmoon (verschneite Rinne rechts der Forca Rossa)",
+     "lat": 46.429,
+     "lon": 12.129,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pelmoon, Rinne",
+     "lat": 46.427,
+     "lon": 12.12991,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pelmoon, Rissstart und Mixedlängen",
+     "lat": 46.4255,
+     "lon": 12.13049,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pelmoon, dünnes Eis",
+     "lat": 46.424,
+     "lon": 12.13093,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pelmoon, Raueis und Eispilze",
+     "lat": 46.4225,
+     "lon": 12.13125,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Pelmo (Ende der Pelmoon, geschätzt)",
+     "lat": 46.421,
+     "lon": 12.1315,
+     "z": 2800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über die Hänge unter der Nordwand, rund 1,5 Stunden bis zum Fuß der verschneiten Rinne",
+     "von_z": 1917,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmoon-new-mixed-climb-pelmo-north-face-dolomites.html"
+    },
+    {
+     "name": "Verschneite Rinne rechts der Forca-Rossa-Rinne bis zum ersten Haken an der rechten Wand",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/pelmoon-pelmo.html"
+    },
+    {
+     "name": "Riesiger Riss am Anfang und die ersten Mixedlängen",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmoon-new-mixed-climb-pelmo-north-face-dolomites.html"
+    },
+    {
+     "name": "Sehr dünnes Eis mit wenig Sicherung, Eisschrauben und einzelne Haken",
+     "von_z": 2350,
+     "bis_z": 2500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmoon-new-mixed-climb-pelmo-north-face-dolomites.html"
+    },
+    {
+     "name": "Raueis und Eispilze, danach solides Alpineis, zwischendurch Irrweg in den linken Ast der Linie",
+     "von_z": 2500,
+     "bis_z": 2650,
+     "baustein": "Raueis und Eispilz",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmoon-new-mixed-climb-pelmo-north-face-dolomites.html"
+    },
+    {
+     "name": "Letzte leichte Längen zur Schulter des Pelmo in der Nacht",
+     "von_z": 2650,
+     "bis_z": 2800,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pelmoon-new-mixed-climb-pelmo-north-face-dolomites.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/pelmoon-new-mixed-climb-pelmo-north-face-dolomites.html",
+    "https://www.planetmountain.com/it/itinerari/pelmoon-pelmo.html",
+    "https://www.planetmountain.com/it/notizie/alpinismo/pelmoon-nuova-linea-di-ghiaccio-e-misto-sulla-nord-del-pelmo-in-dolomiti.html"
+   ],
+   "offen": "Belegt sind Erbauer, Daten (7. und 8. Januar 2019, nach einem ersten Versuch bis zum Dunkelwerden), 800 m, die Grade M7, AI5, WI5, der Einstieg in der Rinne rechts der Forca-Rossa-Rinne mit einem Haken an der rechten Wand, die Stände mit je einem Haken zum Abseilen, der Zustieg von rund 1,5 Stunden bis zum Fuß der verschneiten Rinne, der Ablauf (Mixedlängen, dünnes Eis, Eispilze, solides Eis, zwei leichte Längen zur Schulter), die Sicherung mit Eisschrauben, einzelnen Haken und fünf Bohrhaken (planetmountain). Die Seite mit den Graden ließ sich nicht öffnen, ihre Angaben stammen aus einem Suchtreffer, der Bericht nennt keine Grade und keine Höhe des Ausstiegs. Die Route endet an der Schulter des Pelmo, ob und wie es zum Gipfel weitergeht, ist nicht belegt, das Ende bei 2800 m ist aus 2000 m und 800 m gerechnet. Die Abschnitte sind nach dem Bericht geschätzt. Feldwerte Fels 6 für M7 und Eis 5 für WI5, eine UIAA-Umrechnung von Mixed fehlt. Die Route endet an einem Nebengipfel oder an der Wandkante (Höhe des letzten Wegpunkts), nicht am Hauptgipfel des Ziels.",
+   "gesucht": [
+    "Pelmoon parete nord Pelmo 2019 goulotte via nuova",
+    "Rifugio Città di Fiume Pelmo 1918 m coordinate Val Fiorentina",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/pelmoon-new-mixed-climb-pelmo-north-face-dolomites.html",
+    "Treffer https://www.planetmountain.com/it/itinerari/pelmoon-pelmo.html",
+    "Treffer https://www.planetmountain.com/it/notizie/alpinismo/pelmoon-nuova-linea-di-ghiaccio-e-misto-sulla-nord-del-pelmo-in-dolomiti.html",
+    "Treffer https://www.prenotarifugi.cai.it/en/detail/?id=5894",
+    "Treffer https://www.planetmountain.com/en/mountain-huts/rifugio-citta-di-fiume-val-fiorentina.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
