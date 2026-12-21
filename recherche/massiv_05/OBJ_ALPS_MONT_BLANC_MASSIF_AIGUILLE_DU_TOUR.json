@@ -1,0 +1,786 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_TOUR",
+ "name": "Aiguille du Tour",
+ "hoehe": 3544,
+ "lat": 45.99442,
+ "lon": 7.00983,
+ "gestein": [
+  {
+   "was": "Ostseite der Normalroute",
+   "gestein": "Granit (stufige Granitbänder und Flächen)",
+   "fest": "fest",
+   "quelle": "https://cosleyhouston.com/aig-tour.htm"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel Aiguille du Tour (etwas höher)",
+   "lat": 45.99442,
+   "lon": 7.00983,
+   "z": 3544,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Aiguille_du_Tour"
+  },
+  {
+   "art": "markant",
+   "name": "Südgipfel",
+   "lat": 45.9928,
+   "lon": 7.0096,
+   "z": 3540,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Purtscheller",
+   "lat": 45.99056,
+   "lon": 7.00861,
+   "z": 3383,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Supérieur du Tour",
+   "lat": 45.99,
+   "lon": 7.00694,
+   "z": 3288,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainproject.com/route/122663849/aiguille-du-tour-via-the-col-superieur-du-tour-normal-route"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Albert Premier",
+   "lat": 45.996,
+   "lon": 6.986,
+   "z": 2702,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Albert_Premier_Hut"
+  },
+  {
+   "art": "huette",
+   "name": "Cabane du Trient",
+   "lat": 45.99139,
+   "lon": 7.02306,
+   "z": 3170,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+  }
+ ],
+ "bemerkung_orte": "Hütten: Refuge Albert Premier (2702 m, Lage 45,996 N, 6,986 E nach Wikipedia) und Cabane du Trient (3170 m). Baujahre beider Hütten wurden nicht gefunden. Das Höhengitter liest am Gipfel gut 80 m zu tief, alle Lagen außer der Albert-Premier-Hütte sind geschätzt.",
+ "bemerkung_fehlend": "Nicht gefunden wurden Baujahre der Hütten, Jahre und Erstbegeher von Couloir de la Table, Couloir de la Brèche (zwischen Süd- und Nordgipfel, SummitPost-Logbuch) und der Normalweg über den Col Supérieur du Tour mit gesicherter Linie, sowie Zahlen zu Steilheit und Länge der Linien. Keine Wand von 300 m oder mehr außer dem 300 m langen Couloir de la Table belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_TOUR_CABANE_DU_TRIENT_SOUTH_AND_NORTH_SUMMITS",
+   "name": "Normalweg von der Cabane du Trient über den Col Purtscheller zum Süd- und Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Charles G. Heathcote mit Moritz Andenmatten am 18. August 1864 (SAC-Routenportal, SummitPost-Kommentar), Mountain Project nennt den 17. August",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 2a, 3,5 bis 4 Stunden, 510 m Aufstieg und 132 m Abstieg (SAC)",
+   "grad_uiaa": "Fels II, Eis 25 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Cabane du Trient",
+     "lat": 45.99139,
+     "lon": 7.02306,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau du Trient, Gletscherbecken",
+     "lat": 45.9906,
+     "lon": 7.017,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Purtscheller",
+     "lat": 45.99056,
+     "lon": 7.00861,
+     "z": 3383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 45.9928,
+     "lon": 7.0096,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel Aiguille du Tour",
+     "lat": 45.99442,
+     "lon": 7.00983,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf dem Plateau du Trient nach WSW bis rund 3160 m und durch das Gletscherbecken, Höhenverlust nach Quelle 132 m, Spalten",
+     "von_z": 3170,
+     "bis_z": 3040,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+    },
+    {
+     "name": "Weiter im Bogen zum Col Purtscheller, 1,5 Stunden, Steilheit geschätzt",
+     "von_z": 3040,
+     "bis_z": 3383,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+    },
+    {
+     "name": "Südostgrat oder leichter an der Ostflanke unter dem Grat zum Südgipfel, 1 Stunde",
+     "von_z": 3383,
+     "bis_z": 3540,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+    },
+    {
+     "name": "Über den Sattel zwischen den Gipfeln zum etwas höheren Nordgipfel",
+     "von_z": 3540,
+     "bis_z": 3544,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aiguilles-du-tour-2002/alpinism/from-cabane-du-trient-to-the-south-and-north-summits-783",
+    "https://www.summitpost.org/aiguille-du-tour/150217",
+    "https://mountainproject.com/route/122663849/aiguille-du-tour-via-the-col-superieur-du-tour-normal-route",
+    "https://cosleyhouston.com/aig-tour.htm"
+   ],
+   "gesucht": [
+    "Aiguille du Tour first ascent 1865 normal route Albert Premier hut north face Tour glacier route history",
+    "Aiguille du Tour éperon Table du Roc couloir de la Table Dreyfus Ichac 1926 itinéraire AD",
+    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history"
+   ],
+   "offen": "Die Erstbesteigung des Berges am 18. August 1864 steht in der Geschichte der SAC-Route, ob sie über diese Linie lief, ist nicht belegt. Wikipedia, SummitPost-Übersicht und mountainfieldguide nennen dagegen 1926 (Dreyfus, Duval, Henry, Ichac), SummitPost sagt in einem Kommentar, 1926 gehöre zum Südwestsporn Table du Roc, inalto gibt widersprüchlich den 18. Juli und den 28. August 1926 an. runter: Der Weg verliert nach der Hütte 132 m (SAC), die Tiefe 3040 m ist 3170 minus 132. Die Höhe des Südgipfels (3540 m) steht bei SAC, die Gipfelhöhe der Liste ist 3544 m. Die Lagen sind aus dem 30-m-Höhengitter geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_TOUR_NORMALWEG_COL_SUPERIEUR_DU_TOUR",
+   "name": "Normalweg vom Refuge Albert Premier über den Col Supérieur du Tour",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "Moritz Andenmatten und Charles Gilbert Heathcote am 17. August 1864 (Mountain Project, als Erstbegehung dieser Route genannt)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (Wikipedia, Wikiwand), Mountain Project Grad II, 840 m Aufstieg (UKC)",
+   "grad_uiaa": "Fels II, Eis 30 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert Premier",
+     "lat": 45.996,
+     "lon": 6.986,
+     "z": 2702,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tour-Gletscher, rechtes Ufer",
+     "lat": 45.9935,
+     "lon": 6.9955,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Supérieur du Tour",
+     "lat": 45.99,
+     "lon": 7.00694,
+     "z": 3288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel Aiguille du Tour",
+     "lat": 45.99442,
+     "lon": 7.00983,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinter der Hütte auf Steinmännern zum rechten Ufer des Tour-Gletschers und auf ihm hinauf, Steilheit geschätzt",
+     "von_z": 2702,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085"
+    },
+    {
+     "name": "Um den Signal Reilly rechts herum zum Col Supérieur du Tour, Steilheit geschätzt",
+     "von_z": 3000,
+     "bis_z": 3288,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085"
+    },
+    {
+     "name": "Vom Col über stufige Granitbänder zum Sattel zwischen den Gipfeln und zum Nordgipfel, auf einer Länge von rund 60 m Seilsicherung möglich",
+     "von_z": 3288,
+     "bis_z": 3544,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cosleyhouston.com/aig-tour.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085",
+    "https://mountainproject.com/route/122663849/aiguille-du-tour-via-the-col-superieur-du-tour-normal-route",
+    "https://cosleyhouston.com/aig-tour.htm",
+    "https://www.summitpost.org/aiguille-du-tour/150217",
+    "https://en.wikipedia.org/wiki/Albert_Premier_Hut",
+    "https://summitpost.org/midweek-mountain-moments/688281"
+   ],
+   "gesucht": [
+    "Aiguille du Tour first ascent 1865 normal route Albert Premier hut north face Tour glacier route history",
+    "Aiguille du Tour éperon Table du Roc couloir de la Table Dreyfus Ichac 1926 itinéraire AD",
+    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history"
+   ],
+   "offen": "Das Jahr 1864 gilt für den Berg, dass es diese Linie war, nennt nur Mountain Project (17. August, SAC und SummitPost 18. August), deshalb wahrscheinlich. Die Höhe des Col Supérieur du Tour wird mit 3288 m (Mountain Project) und 3289 m (SummitPost-Bericht) angegeben. Die Hütte Albert Premier liegt auf 2702 m, Lage nach Wikipedia 45,996 Nord, 6,986 Ost. Gipfel bis Nordgipfel nach Liste 3544 m. Die Aufteilung der Höhen ist geschätzt, die Quellen geben nur die Gesamtmenge von 840 m an."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_TOUR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg vom Refuge Albert Premier über den Col Supérieur du Tour",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (Wikipedia, Wikiwand), Mountain Project Grad II, 840 m Aufstieg (UKC)",
+   "grad_uiaa": "Fels II, Eis 30 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert Premier",
+     "lat": 45.996,
+     "lon": 6.986,
+     "z": 2702,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tour-Gletscher, rechtes Ufer",
+     "lat": 45.9935,
+     "lon": 6.9955,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Supérieur du Tour",
+     "lat": 45.99,
+     "lon": 7.00694,
+     "z": 3288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel Aiguille du Tour",
+     "lat": 45.99442,
+     "lon": 7.00983,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinter der Hütte auf Steinmännern zum rechten Ufer des Tour-Gletschers und auf ihm hinauf, Steilheit geschätzt",
+     "von_z": 2702,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085"
+    },
+    {
+     "name": "Um den Signal Reilly rechts herum zum Col Supérieur du Tour, Steilheit geschätzt",
+     "von_z": 3000,
+     "bis_z": 3288,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085"
+    },
+    {
+     "name": "Vom Col über stufige Granitbänder zum Sattel zwischen den Gipfeln und zum Nordgipfel, auf einer Länge von rund 60 m Seilsicherung möglich",
+     "von_z": 3288,
+     "bis_z": 3544,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cosleyhouston.com/aig-tour.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085",
+    "https://mountainproject.com/route/122663849/aiguille-du-tour-via-the-col-superieur-du-tour-normal-route",
+    "https://cosleyhouston.com/aig-tour.htm",
+    "https://www.summitpost.org/aiguille-du-tour/150217",
+    "https://en.wikipedia.org/wiki/Albert_Premier_Hut",
+    "https://summitpost.org/midweek-mountain-moments/688281"
+   ],
+   "gesucht": [
+    "Aiguille du Tour first ascent 1865 normal route Albert Premier hut north face Tour glacier route history",
+    "Aiguille du Tour éperon Table du Roc couloir de la Table Dreyfus Ichac 1926 itinéraire AD",
+    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history"
+   ],
+   "offen": "Das Jahr 1864 gilt für den Berg, dass es diese Linie war, nennt nur Mountain Project (17. August, SAC und SummitPost 18. August), deshalb wahrscheinlich. Die Höhe des Col Supérieur du Tour wird mit 3288 m (Mountain Project) und 3289 m (SummitPost-Bericht) angegeben. Die Hütte Albert Premier liegt auf 2702 m, Lage nach Wikipedia 45,996 Nord, 6,986 Ost. Gipfel bis Nordgipfel nach Liste 3544 m. Die Aufteilung der Höhen ist geschätzt, die Quellen geben nur die Gesamtmenge von 840 m an.",
+   "gleich_wie": "MM_NEU_AIGUILLE_DU_TOUR_NORMALWEG_COL_SUPERIEUR_DU_TOUR"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_TOUR_ABSTIEG",
+   "name": "Abstieg: auf dem Normalweg über den Col Supérieur du Tour zum Refuge Albert Premier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "siehe Normalweg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (Wikipedia, Wikiwand), Mountain Project Grad II, 840 m Aufstieg (UKC)",
+   "grad_uiaa": "Fels II, Eis 30 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert Premier",
+     "lat": 45.996,
+     "lon": 6.986,
+     "z": 2702,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tour-Gletscher, rechtes Ufer",
+     "lat": 45.9935,
+     "lon": 6.9955,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Supérieur du Tour",
+     "lat": 45.99,
+     "lon": 7.00694,
+     "z": 3288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel Aiguille du Tour",
+     "lat": 45.99442,
+     "lon": 7.00983,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinter der Hütte auf Steinmännern zum rechten Ufer des Tour-Gletschers und auf ihm hinauf, Steilheit geschätzt",
+     "von_z": 2702,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085"
+    },
+    {
+     "name": "Um den Signal Reilly rechts herum zum Col Supérieur du Tour, Steilheit geschätzt",
+     "von_z": 3000,
+     "bis_z": 3288,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085"
+    },
+    {
+     "name": "Vom Col über stufige Granitbänder zum Sattel zwischen den Gipfeln und zum Nordgipfel, auf einer Länge von rund 60 m Seilsicherung möglich",
+     "von_z": 3288,
+     "bis_z": 3544,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cosleyhouston.com/aig-tour.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/normal_route_via_col_superieur_du_tour-772085",
+    "https://mountainproject.com/route/122663849/aiguille-du-tour-via-the-col-superieur-du-tour-normal-route",
+    "https://cosleyhouston.com/aig-tour.htm",
+    "https://www.summitpost.org/aiguille-du-tour/150217",
+    "https://en.wikipedia.org/wiki/Albert_Premier_Hut",
+    "https://summitpost.org/midweek-mountain-moments/688281"
+   ],
+   "gesucht": [
+    "Aiguille du Tour first ascent 1865 normal route Albert Premier hut north face Tour glacier route history",
+    "Aiguille du Tour éperon Table du Roc couloir de la Table Dreyfus Ichac 1926 itinéraire AD",
+    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history"
+   ],
+   "offen": "Das Jahr 1864 gilt für den Berg, dass es diese Linie war, nennt nur Mountain Project (17. August, SAC und SummitPost 18. August), deshalb wahrscheinlich. Die Höhe des Col Supérieur du Tour wird mit 3288 m (Mountain Project) und 3289 m (SummitPost-Bericht) angegeben. Die Hütte Albert Premier liegt auf 2702 m, Lage nach Wikipedia 45,996 Nord, 6,986 Ost. Gipfel bis Nordgipfel nach Liste 3544 m. Die Aufteilung der Höhen ist geschätzt, die Quellen geben nur die Gesamtmenge von 840 m an.",
+   "gleich_wie": "MM_NEU_AIGUILLE_DU_TOUR_NORMALWEG_COL_SUPERIEUR_DU_TOUR"
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_TOUR_COULOIR_DE_LA_TABLE",
+   "name": "Couloir de la Table vom Refuge Albert Premier zum Col Purtscheller und zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "vor_1963": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SummitPost), AD (inalto), Schnee, Eis und leichter Fels am Ende, 300 m Rinne",
+   "grad_uiaa": "Fels II, Eis 45 Grad, geschätzt",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert Premier",
+     "lat": 45.996,
+     "lon": 6.986,
+     "z": 2702,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Couloir de la Table",
+     "lat": 45.993,
+     "lon": 7.001,
+     "z": 3083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Purtscheller",
+     "lat": 45.99056,
+     "lon": 7.00861,
+     "z": 3383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel Aiguille du Tour",
+     "lat": 45.99442,
+     "lon": 7.00983,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tour-Gletscher an seiner Ostseite unter dem Berg bis zum Fuß der Rinne, rund 500 m vor dem Col, Steilheit geschätzt",
+     "von_z": 2702,
+     "bis_z": 3083,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37451"
+    },
+    {
+     "name": "Couloir de la Table über die Randkluft, steiler Firn und felsige Rinne bis zum Col Purtscheller, 1,25 Stunden, rund 300 m, Neigung geschätzt",
+     "von_z": 3083,
+     "bis_z": 3383,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/"
+    },
+    {
+     "name": "Kamm vom Col zwischen kleinen Türmen und Hörnern zum Südgipfel, rund 200 m, dann zum Nordgipfel",
+     "von_z": 3383,
+     "bis_z": 3544,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/couloir_de_la_table-37920"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/couloir-de-la-table/155932",
+    "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/couloir_de_la_table-37920",
+    "https://www.ukclimbing.com/logbook/c.php?i=37451",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/",
+    "https://www.inalto.org/en/points-of-interest/aiguille-du-tour"
+   ],
+   "gesucht": [
+    "Aiguille du Tour first ascent 1865 normal route Albert Premier hut north face Tour glacier route history",
+    "Aiguille du Tour éperon Table du Roc couloir de la Table Dreyfus Ichac 1926 itinéraire AD",
+    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history"
+   ],
+   "offen": "Jahr und Erstbegeher der Rinne fehlen, die 1926-Angabe gehört zum Sporn, nicht zur Rinne. Der Grad ist bei SummitPost PD+, bei inalto AD. Neigung der Rinne ist nicht genannt und aus dem Grad geschätzt. Der Fuß liegt 3383 minus 300 m, die Lagen sind aus dem Höhengitter geschätzt. SummitPost nennt Steinschlag auf beiden Zustiegen und die Rinne als den sichereren und schnelleren Zugang zum Grat."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_TOUR_AR_TE_DE_LA_TABLE",
+   "name": "Arête de la Table (Südwestsporn Table du Roc) vom Refuge Albert Premier",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1926,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "M. Dreyfus, R. Duval, P. Henry und M. Ichac 1926 (SummitPost, Wikipedia, inalto)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, überwiegend Alpinfels, bis 4b (UKC), SummitPost-Kommentar AD",
+   "grad_uiaa": "Fels IV, Eis 40 Grad, geschätzt",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge Albert Premier",
+     "lat": 45.996,
+     "lon": 6.986,
+     "z": 2702,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Couloir de la Table",
+     "lat": 45.993,
+     "lon": 7.001,
+     "z": 3083,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Purtscheller",
+     "lat": 45.99056,
+     "lon": 7.00861,
+     "z": 3383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel Aiguille du Tour",
+     "lat": 45.99442,
+     "lon": 7.00983,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tour-Gletscher zum Fuß des Couloir de la Table, eine Stunde ab dem Gletscher",
+     "von_z": 2702,
+     "bis_z": 3083,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37451"
+    },
+    {
+     "name": "Unteren Teil der Rinne, Rampe nach links zum Südwestgrat, Absatz mit dem Tisch (4b) und ausgesetzter Granitgrat bis zum Col, sonst bei Trockenheit kletterbar",
+     "von_z": 3083,
+     "bis_z": 3383,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=37451"
+    },
+    {
+     "name": "Oberer Grat vom Col in Granit zum Südgipfel und zum Nordgipfel",
+     "von_z": 3383,
+     "bis_z": 3544,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cosleyhouston.com/aig-tour.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aiguille-du-tour/150217",
+    "https://www.ukclimbing.com/logbook/c.php?i=37451",
+    "https://www.inalto.org/en/points-of-interest/aiguille-du-tour",
+    "https://en.wikipedia.org/wiki/Aiguille_du_Tour",
+    "https://cosleyhouston.com/aig-tour.htm"
+   ],
+   "gesucht": [
+    "Aiguille du Tour first ascent 1865 normal route Albert Premier hut north face Tour glacier route history",
+    "Aiguille du Tour éperon Table du Roc couloir de la Table Dreyfus Ichac 1926 itinéraire AD",
+    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history"
+   ],
+   "offen": "Datum 1926 uneinheitlich (inalto nennt den 18. Juli und den 28. August, Wikipedia nur 1926), die Gruppe Dreyfus, Duval, Henry, Ichac steht in drei Quellen, inalto nennt an einer Stelle andere Namen (Gills, Ravanel, Couttet). SummitPost sagt im Kommentar, 1926 gelte für den Table-du-Roc-Sporn. Die Aufteilung der Höhen und die Eisangabe sind geschätzt. Der erste Teil der Linie von der Rampe zum Sporn ist nach UKC bei Trockenheit kletterbar und sonst über die Rinne zu erreichen."
+  }
+ ]
+}
