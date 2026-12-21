@@ -1,0 +1,2745 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_VERTE",
+ "name": "Aiguille Verte",
+ "hoehe": 4122,
+ "lat": 45.93472,
+ "lon": 6.97,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Aiguille_Verte"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille Verte",
+   "lat": 45.93472,
+   "lon": 6.97,
+   "z": 4122,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "gipfel",
+   "name": "Aiguille Sans Nom",
+   "lat": 45.9341,
+   "lon": 6.9662,
+   "z": 3982,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinist.com/?p=57441"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Couvercle",
+   "lat": 45.91458,
+   "lon": 6.98514,
+   "z": 2687,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_COUVERCLE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge d Argentière",
+   "lat": 45.93792,
+   "lon": 6.99986,
+   "z": 2771,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_ARGENTIERE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de la Charpoua",
+   "lat": 45.93042,
+   "lon": 6.94708,
+   "z": 2841,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_CHARPOUA",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "scharte",
+   "name": "Col des Grands Montets",
+   "lat": 45.94431,
+   "lon": 6.96708,
+   "z": 3233,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/articles/page.php?id=8626"
+  }
+ ],
+ "bemerkung_orte": "Gipfel Verte 4.122 m aus der Massivliste (Gitter 4.092 m). Hütten aus daten/lager_und_huetten.json: Couvercle 2.687 m, Argentière 2.771 m, Charpoua 2.841 m. Die Lage der Hütten wurde im 30-m-Höhengitter auf wenige hundert Meter gesetzt, die Hütten haben dort keine Koordinaten. Lage und Höhe von Sans Nom, Jardin, Grande Rocheuse, Col Armand Charlet und der Gratpunkte sind geschätzt und liegen im Gitter teils bis 300 m daneben, weil die Quellen keine Koordinaten nennen. Die Zwischenpunkte der Wandrouten sind aus Länge und Höhen auf der Linie Hütte, Gipfel geschätzt.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Für Jardin-Grat, Grands-Montets-Grat und Charlet-Platonov nennt keine gelesene Quelle die Erstbegeher, die Jahre aus daten/routen.json bleiben wahrscheinlich. Sieben Routen der Nant-Blanc- und Westwand (Bettembourg-Thivierge, Directe Boivin-Vallençant, Moatti-Savary, Violente Illusion, Voie 1982, Voie du Loïc, Roulette Russe) haben nur den Namen, Suchen nach den Namen und die Seiten SummitPost und Morgane brachten nichts. Camptocamp war nicht abrufbar. Gabarrou-Silvy und Tifenn liegen nach Alpinist an der Nordwand der Aiguille Sans Nom und enden dort. Nicht aufgenommen, weil nur als Zeile bekannt: Traverse Dru-Verte (SummitPost, IV+, D+, zwei Tage) und die Route von Durand und Batoux 2018 unter dem Couturier-Couloir (Alpinist, III WI5+ M7, 500 m).",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_WHYMPER_COULOIR",
+   "name": "Whymper-Couloir (Normalweg, Südseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Edward Whymper, Christian Almer und Franz Biner, 29. Juni 1865",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost), AD+ (UKClimbing)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91458,
+     "lon": 6.98514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher",
+     "lat": 45.92318,
+     "lon": 6.97867,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Whymper-Couloirs",
+     "lat": 45.92725,
+     "lon": 6.97561,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Whymper-Couloirs",
+     "lat": 45.93371,
+     "lon": 6.97076,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moränen vom Couvercle zum Talèfre-Gletscher",
+     "von_z": 2687,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Talèfre-Gletscher zum Fuß des Couloirs",
+     "von_z": 3000,
+     "bis_z": 3590,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Whymper-Couloir, im Mittel 48 Grad, oben bis 55 Grad",
+     "von_z": 3590,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Gipfelhang zur Aiguille Verte",
+     "von_z": 4050,
+     "bis_z": 4122,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "https://en.wikipedia.org/wiki/Aiguille_Verte",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Verte"
+   ],
+   "offen": "Erstbegehung am 29. Juni 1865 durch Edward Whymper, Christian Almer und Franz Biner (Wikipedia, Morgane, SummitPost nennt nur den Berg). SummitPost gibt AD, im Mittel 48 Grad, oben bis 55 Grad, 530 m, drei bis sechs Stunden vom Couvercle, UKClimbing gibt AD+. Couvercle 2.687 m (SummitPost und daten/lager_und_huetten.json). Der Fuß des Couloirs ergibt sich aus der Höhe von 530 m unter dem Gipfel, Lage und Zwischenhöhen sind geschätzt, die Quellen nennen keine Höhenpunkte. Morgane nennt das Couloir die einfachste Route und zugleich einen Abstieg, UKClimbing warnt vor Steinschlag im Sommer."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_MOINE_RIDGE",
+   "name": "Moine-Grat (Arête du Moine, Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Michel Croz, Michel Ambroise Ducroz, George Christopher Hodgkinson, Charles Hudson, Thomas Stuart Kennedy und Peter Perren, 5. Juli 1865",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III und II (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91458,
+     "lon": 6.98514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher am Fuß der Moine-Rippe",
+     "lat": 45.92248,
+     "lon": 6.9792,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Moine-Rippe",
+     "lat": 45.92767,
+     "lon": 6.9753,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Moine-Rippe",
+     "lat": 45.93231,
+     "lon": 6.97181,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moränen vom Couvercle",
+     "von_z": 2687,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Talèfre-Gletscher zur Rippe",
+     "von_z": 3000,
+     "bis_z": 3620,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Felsrippe der Moine, III und II, 500 m",
+     "von_z": 3620,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Gipfelgrat zur Verte",
+     "von_z": 3950,
+     "bis_z": 4122,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "https://en.wikipedia.org/wiki/Aiguille_Verte",
+    "https://www.ukclimbing.com/articles/page.php?id=8626",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=8626"
+   ],
+   "offen": "Zweite Besteigung des Berges am 5. Juli 1865 über den Moine-Grat durch Michel Croz, Michel Ambroise Ducroz, George Christopher Hodgkinson, Charles Hudson, Thomas Stuart Kennedy und Peter Perren (Morgane), Wikipedia nennt nur Hudson, Kennedy und Croz. SummitPost gibt AD, III und II, 500 m, sechs bis sieben Stunden. UKClimbing nennt den Grat den schnellsten Abstieg im Sommer. Die Höhe des Gratbeginns folgt aus 500 m unter dem Gipfel, Lage und Zwischenhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_COUTURIER_COULOIR",
+   "name": "Couturier-Couloir (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Armand Charlet, Marcel Couturier und Jules Simond, 1. Juli 1932",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argentière-Gletscher am Fuß der Nordwand",
+     "lat": 45.93686,
+     "lon": 6.98994,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Couturier-Couloirs",
+     "lat": 45.93584,
+     "lon": 6.98043,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Couloirs",
+     "lat": 45.93489,
+     "lon": 6.97159,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Argentière-Gletscher zum Wandfuß",
+     "von_z": 2771,
+     "bis_z": 3220,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Couturier-Couloir, im Mittel 49 Grad, bei 300 m bis 55 Grad",
+     "von_z": 3220,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 49,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4050,
+     "bis_z": 4122,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://ukclimbing.com/logbook/c.php?i=146781",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Erstbegehung am 1. Juli 1932 durch Armand Charlet, Marcel Couturier und Jules Simond (Morgane, UKClimbing). SummitPost gibt D-, im Mittel 49 Grad, 55 Grad bei 300 m, 900 m Wandhöhe, vier bis acht Stunden. Ausgangspunkt Hütte Argentière 2.771 m (daten/lager_und_huetten.json). Fuß der Wand und Zwischenhöhen sind aus der Wandhöhe geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_Y_COULOIR_LEFT_BRANCH",
+   "name": "Y-Couloir, linker Ast (Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1881,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Albert F. Mummery und Alexander Burgener, 30. Juli 1881",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D, IV, Eis um 50 Grad (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Charpoua-Gletscher am Fuß des Y-Couloirs",
+     "lat": 45.93236,
+     "lon": 6.95744,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung des Y-Couloirs",
+     "lat": 45.93364,
+     "lon": 6.96424,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Charpoua-Gletscher",
+     "von_z": 2841,
+     "bis_z": 3420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Y-Couloir, Eis um 50 Grad, bis zur Gabelung",
+     "von_z": 3420,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Oberer Ast zum Gipfelgrat",
+     "von_z": 3800,
+     "bis_z": 4122,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Erstbegehung am 30. Juli 1881 durch Albert F. Mummery und Alexander Burgener (Morgane). SummitPost führt nur das Couloir en Y ohne Äste, IV, meist leichter, Eis um 50 Grad, D, 700 m, sechs Stunden. Welcher Ast 1881 geklettert wurde, steht in den gelesenen Quellen nicht, der Eintrag folgt dem Couloir als Ganzem. Die Hütte Charpoua 2.841 m aus daten/lager_und_huetten.json ist als Ausgangspunkt gesetzt, Lage und Höhen im Couloir sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_Y_COULOIR_RIGHT_BRANCH",
+   "name": "Y-Couloir, rechter Ast (Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1881,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Albert F. Mummery und Alexander Burgener, 30. Juli 1881",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D, IV, Eis um 50 Grad (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Charpoua-Gletscher am Fuß des Y-Couloirs",
+     "lat": 45.93236,
+     "lon": 6.95744,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung des Y-Couloirs",
+     "lat": 45.93364,
+     "lon": 6.96424,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Charpoua-Gletscher",
+     "von_z": 2841,
+     "bis_z": 3420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Y-Couloir, Eis um 50 Grad, bis zur Gabelung",
+     "von_z": 3420,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Oberer Ast zum Gipfelgrat",
+     "von_z": 3800,
+     "bis_z": 4122,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Gleich wie der linke Ast, weil die gelesenen Quellen die beiden Äste nicht trennen (SummitPost kennt nur das Couloir en Y). Welcher Ast 1881 geklettert wurde, ist nicht belegt.",
+   "gleich_wie": "ROUTE_AIGUILLE_VERTE_Y_COULOIR_LEFT_BRANCH"
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_JARDIN_RIDGE",
+   "name": "Jardin-Grat (Aiguille du Jardin, Grande Rocheuse, Verte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1926,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D-, IV (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91458,
+     "lon": 6.98514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Jardin-Rippe",
+     "lat": 45.92605,
+     "lon": 6.98238,
+     "z": 3585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille du Jardin",
+     "lat": 45.9318,
+     "lon": 6.981,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Armand Charlet",
+     "lat": 45.933,
+     "lon": 6.978,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grande Rocheuse",
+     "lat": 45.934,
+     "lon": 6.9745,
+     "z": 4102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Gipfel",
+     "lat": 45.9344,
+     "lon": 6.9722,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moränen vom Couvercle",
+     "von_z": 2687,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=244335"
+    },
+    {
+     "name": "Gletscher zum Fuß der Rippe",
+     "von_z": 3000,
+     "bis_z": 3585,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Ostgrat der Aiguille du Jardin, IV an zwei Stellen",
+     "von_z": 3585,
+     "bis_z": 4035,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Abstieg zum Col Armand Charlet, 20 m Abseilen",
+     "von_z": 4035,
+     "bis_z": 3980,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=244335"
+    },
+    {
+     "name": "Grande Rocheuse",
+     "von_z": 3980,
+     "bis_z": 4102,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=244335"
+    },
+    {
+     "name": "Abstieg zur Scharte, 30 m Abseilen",
+     "von_z": 4102,
+     "bis_z": 4060,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=244335"
+    },
+    {
+     "name": "Gipfelgrat zur Verte",
+     "von_z": 4060,
+     "bis_z": 4122,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://mono.gulliver.it/?p=244335",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://mono.gulliver.it/?p=244335"
+   ],
+   "offen": "Das Jahr 1926 stammt aus daten/routen.json, die gelesenen Quellen nennen keine Erstbegeher. SummitPost gibt D-, IV an zwei Stellen, 450 m bis zur Aiguille du Jardin und dann 300 m, acht bis zehn Stunden. Gulliver nennt die Abfolge Aiguille du Jardin, Col Armand Charlet, Grande Rocheuse, Verte, zwei Viertausender, ein 20 m Abseilen vom Jardin zum Col und ein 30 m Abseilen von der Grande Rocheuse, acht Stunden von der Randkluft zum Gipfel. Der Weg geht zweimal runter (zum Col Armand Charlet und zur Scharte vor dem Gipfel), Lage und Höhen von Col, Jardin und Grande Rocheuse sind geschätzt, die gelesenen Quellen nennen sie nicht."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_GRANDS_MONTETS_RIDGE",
+   "name": "Grands-Montets-Grat (Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D, IV+ (UKClimbing, SummitPost)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col des Grands Montets",
+     "lat": 45.94431,
+     "lon": 6.96708,
+     "z": 3233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petite Aiguille Verte",
+     "lat": 45.94125,
+     "lon": 6.96625,
+     "z": 3512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Carrée (Lage und Höhe geschätzt)",
+     "lat": 45.93817,
+     "lon": 6.96802,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Nant Blanc (Lage und Höhe geschätzt)",
+     "lat": 45.93656,
+     "lon": 6.96894,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier des Grands Montets zur Schulter der Petite Aiguille Verte",
+     "von_z": 3233,
+     "bis_z": 3512,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8626"
+    },
+    {
+     "name": "Grat über Aiguille Carrée und Pointe Ségogne, Bänder auf beiden Seiten",
+     "von_z": 3512,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8626"
+    },
+    {
+     "name": "Calotte und Gipfelhang",
+     "von_z": 3950,
+     "bis_z": 4122,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=8626"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=8626",
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=8626",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223"
+   ],
+   "offen": "Das Jahr 1925 stammt aus daten/routen.json, die gelesenen Quellen nennen keine Erstbegeher. UKClimbing gibt D, IV+, 1.000 m, Start an der Seilbahn Grands Montets mit Gletscher zur Schulter der Petite Aiguille Verte (3.512 m, nach thecrag), dann Aiguille Carrée, Pointe Ségogne, Col du Nant Blanc, Calotte. SummitPost gibt IV+, Eis bis 50 Grad, D, 900 m Grat, zehn bis zwölf Stunden vom Col des Grands Montets. UKClimbing empfiehlt den Moine-Grat als Abstieg. Der Col des Grands Montets (3.233 m) und die Zwischenhöhen sind geschätzt, die Quellen nennen keine Höhen."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_SANS_NOM_RIDGE",
+   "name": "Sans-Nom-Grat (Arête Sans Nom)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1902,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. W. Broadrick und A. E. Field mit Joseph Ravanel und Joseph Demarchi, 24. August 1902",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+, IV+ (SummitPost)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Charpoua",
+     "lat": 45.93042,
+     "lon": 6.94708,
+     "z": 2841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Charpoua-Gletscher am Fuß der Südwestrippe",
+     "lat": 45.93174,
+     "lon": 6.95393,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Sans Nom",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3982,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte hinter der Sans Nom (Lage und Höhe geschätzt)",
+     "lat": 45.9344,
+     "lon": 6.9686,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Charpoua-Gletscher",
+     "von_z": 2841,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1902_files/AJ%201902%20Vol%2021%20261-276%20Expeditions.pdf"
+    },
+    {
+     "name": "Charpoua-Gletscher zu den Felsen der Sans Nom",
+     "von_z": 3100,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1902_files/AJ%201902%20Vol%2021%20261-276%20Expeditions.pdf"
+    },
+    {
+     "name": "Südwestrippe der Aiguille Sans Nom, IV und III, eine Stelle IV+",
+     "von_z": 3250,
+     "bis_z": 3982,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Abstieg in die Scharte, eine Stufe von rund 8 m wird abgeseilt",
+     "von_z": 3982,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1902_files/AJ%201902%20Vol%2021%20261-276%20Expeditions.pdf"
+    },
+    {
+     "name": "Grat zur Verte mit zwei Gendarmen auf der Argentière-Seite",
+     "von_z": 3950,
+     "bis_z": 4122,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1902_files/AJ%201902%20Vol%2021%20261-276%20Expeditions.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1902_files/AJ%201902%20Vol%2021%20261-276%20Expeditions.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://en.wikipedia.org/wiki/Aiguille_Verte",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1902_files/AJ%201902%20Vol%2021%20261-276%20Expeditions.pdf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Verte"
+   ],
+   "offen": "Erste Überschreitung am 24. August 1902 durch R. W. Broadrick und A. E. Field mit den Führern Joseph Ravanel und Joseph Demarchi (Alpine Journal 1902), Start an der Dru-Hütte am Charpoua-Gletscher um 0.02 Uhr, Gipfel der Sans Nom 9.13 Uhr, Gipfel der Verte 13.26 Uhr, Abstieg über den Moine-Grat. Die Sans Nom war 1898 vom Herzog der Abruzzen erstiegen worden, beide früheren Gruppen waren auf dem Aufstiegsweg wieder abgestiegen. SummitPost gibt IV+ (eine Stelle), meist IV und III, D+, 950 m, zehn bis fünfzehn Stunden. Erste Solobegehung 1972 durch Nicolas Jaeger (Wikipedia). Sans Nom 3.982 m nach Alpinist, die Lage der Sans Nom und der Scharte sind geschätzt. Als Ausgangspunkt ist die Hütte Charpoua (daten/lager_und_huetten.json) gesetzt, die Gruppe von 1902 startete an der Dru-Unterkunft am Charpoua-Gletscher, deren Lage nicht belegt ist. Der Weg geht zwischen Wegpunkten runter (Abseilen oder Abstieg in eine Scharte)."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_FACE_CHARLET_PLATONOV",
+   "name": "Nant-Blanc-Wand, Charlet-Platonov",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Armand Charlet und Platonov (Vorname nicht belegt)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "D+, IV, Eis bis 58 Grad (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nant-Blanc-Gletscher am Wandfuß",
+     "lat": 45.93686,
+     "lon": 6.98994,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nant-Blanc-Wand",
+     "lat": 45.93572,
+     "lon": 6.97933,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zur Calotte",
+     "lat": 45.93501,
+     "lon": 6.9727,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3220,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Nant-Blanc-Wand, gemischt IV, Eis bis 58 Grad, im Mittel 52 Grad",
+     "von_z": 3220,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Calotte zum Gipfel",
+     "von_z": 4000,
+     "bis_z": 4122,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20256-259%20OConnor%20Alps.pdf",
+    "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/legendary-nant-blanc-aiguille-verte-skied-by-paul-bonhomme-and-vivian-bruchez.html",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "camptocamp Aiguille Verte Nant Blanc Charlet Platonov face nord-ouest voie description",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "SummitPost nennt die Charlet-Route von 1935, IV, meist III, gemischt, Eis bis 58 Grad, D+, 900 m Wand, sieben bis zwölf Stunden. Morgane nennt dagegen 1929 Camille Devouassoux und Armand Charlet für die Nant-Blanc-Seite, das Jahr 1935 aus daten/routen.json bleibt deshalb wahrscheinlich. Das Alpine Journal 1975 führt die Route als Charlet-Platonov, Planetmountain nennt die Linie die klassische Nordwand. Die Zwischenhöhen sind aus der Wandhöhe geschätzt, die Quellen nennen keine Höhenpunkte."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_WEST_FACE_DIRECTISSIME_GABARROUSILVY",
+   "name": "Nordwand der Aiguille Sans Nom, Directissime Gabarrou-Silvy",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Silvy (Vorname nicht belegt), 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI WI6 6b A1 (Alpinist)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nant-Blanc-Gletscher unter der Sans Nom",
+     "lat": 45.9372,
+     "lon": 6.99349,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 45.93562,
+     "lon": 6.9796,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Sans Nom",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3982,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57441"
+    },
+    {
+     "name": "Untere Wand, die ersten 350 m am schwersten",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57441"
+    },
+    {
+     "name": "Obere Wand mit Serac und Eisrinnen zur Sans Nom",
+     "von_z": 3500,
+     "bis_z": 3982,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57441"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57441",
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223"
+   ],
+   "offen": "Alpinist nennt die Route Gabarrou-Silvy von 1978 an der Nordwand der Aiguille Sans Nom (3.982 m), VI WI6 6b A1, 1.000 m, bei einer Winterbegehung 6c M9, die ersten 350 m sind am schwersten. Die Erstbegeher stehen nur als Namen Gabarrou und Silvy (Alpinist) da. Der Eintrag endet an der Sans Nom und nicht an der Verte, Zwischenhöhen sind geschätzt. In daten/routen.json steht die Route unter Nant Blanc und Westwand der Verte."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_WEST_FACE_TIFENN",
+   "name": "Nordwand der Aiguille Sans Nom, Tifenn",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christophe Dumarest und Thomas Emonet, 13. Juli 2007",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 6 A1 M8+ (Alpinist)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nant-Blanc-Gletscher unter der Sans Nom",
+     "lat": 45.9372,
+     "lon": 6.99349,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serac-Querung in Wandmitte",
+     "lat": 45.9353,
+     "lon": 6.97682,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Sans Nom",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3982,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56486"
+    },
+    {
+     "name": "Untere Wand von 350 m links der Gabarrou-Silvy",
+     "von_z": 3000,
+     "bis_z": 3350,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56486"
+    },
+    {
+     "name": "Serac-Querung und steile Ausstiegswand zur Sans Nom",
+     "von_z": 3350,
+     "bis_z": 3982,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56486"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=56486",
+    "https://alpinist.com/?p=57441",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "Abruf https://alpinist.com/?p=56486"
+   ],
+   "offen": "Erstbegehung am Freitag, dem 13. Juli 2007 (Alpinist, Artikel vom 7. August 2007) durch Christophe Dumarest und Thomas Emonet in zwei Biwaks, V 6 A1 M8+, 1.100 m an der Nordwand der Aiguille Sans Nom (3.982 m). Das erste Biwak lag am Ende der Sockelwand, das zweite auf der Pointe Croux kurz vor dem Gipfel der Verte, der Gipfel der Verte selbst ist im Artikel nicht als erreicht genannt. Die Linie liegt links der Gabarrou-Silvy, folgt der Wand von 350 m am Fuß, quert den Serac in Wandmitte und verlässt die Wand über eine steile Wand. Der Eintrag endet an der Sans Nom, wo Emonet nach der Erstbegehung stand, die Zwischenhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_WEST_FACE_VOIE_BRITANNIQUE_1976",
+   "name": "Nant-Blanc-Wand, Britische Route (English Route, 1976)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Cohen und Collister, 1976 (Vornamen nicht belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2 (UKClimbing)",
+   "grad_uiaa": "VI",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "rinne",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nant-Blanc-Gletscher rechts der Charlet-Route",
+     "lat": 45.93726,
+     "lon": 6.99369,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinnen in der Wandmitte",
+     "lat": 45.93596,
+     "lon": 6.98154,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Hauptgrat (Lage geschätzt)",
+     "lat": 45.9345,
+     "lon": 6.966,
+     "z": 3980,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=123997"
+    },
+    {
+     "name": "Steile Rinnen mit Eis bis 90 Grad",
+     "von_z": 3050,
+     "bis_z": 3980,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=123997"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=123997",
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "camptocamp Aiguille Verte Nant Blanc Charlet Platonov face nord-ouest voie description",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223"
+   ],
+   "offen": "UKClimbing nennt die English Route von Cohen und Collister 1976, ED2, 1.000 m, ED1 bei einer zweiten Bewertung, mit Rinnen bis 90 Grad Eis, Ausstieg auf den Hauptgrat und dann zur Verte und über das Whymper-Couloir zurück. Die Route beginnt rechts der Charlet-Route. Eine Begehung nach SummitPost-Logbuch nutzte den unteren Teil der Charlet-Route, die Mitte der Britischen Route und stieg links der Pointe Croux aus. Vornamen der Erstbegeher stehen nicht in der Quelle. Der Eintrag endet am Hauptgrat unter dem Gipfel, Zwischenhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_BETTEMBOURG_THIVIERGE",
+   "name": "Bettembourg-Thivierge (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Bettembourg-Thivierge (nur vermutet)",
+     "lat": 45.93688,
+     "lon": 6.99072,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg, Bettembourg-Thivierge (Lage nur vermutet)",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "Aiguille Verte face nord Nant Blanc \"Boivin\" \"Vallençant\" directe 1974 voie",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Höhen der Route, die Werte der Abschnitte und die Lage sind geschätzt. SummitPost und Morgane führen sie nicht, die Suchen nach dem Namen brachten nichts. Daten/routen.json ordnet die Route der Verte zu."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_WEST_FACE_DIRECTE_BOIVINVALLENCANT",
+   "name": "Westwand, Directe Boivin-Vallençant (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Jean-Marc Boivin und Patrick Vallençant (nur nach dem Namen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Westwand, Directe Boivin-Vallençant (nur vermutet)",
+     "lat": 45.93688,
+     "lon": 6.99072,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg, Westwand, Directe Boivin-Vallençant (Lage nur vermutet)",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "Aiguille Verte face nord Nant Blanc \"Boivin\" \"Vallençant\" directe 1974 voie",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Höhen der Route, die Werte der Abschnitte und die Lage sind geschätzt. SummitPost und Morgane führen sie nicht, die Suchen nach dem Namen brachten nichts. Der Name der Route nennt Boivin und Vallençant, die Zeile 1974 stammt aus daten/routen.json."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_WEST_FACE_GOULOTTE_MOATTISAVARY",
+   "name": "Nant Blanc, Goulotte Moatti-Savary (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Moatti und Savary (nur nach dem Namen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Nant Blanc, Goulotte Moatti-Savary (nur vermutet)",
+     "lat": 45.93657,
+     "lon": 6.98794,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg, Nant Blanc, Goulotte Moatti-Savary (Lage nur vermutet)",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3200,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "Aiguille Verte face nord Nant Blanc \"Boivin\" \"Vallençant\" directe 1974 voie",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Höhen der Route, die Werte der Abschnitte und die Lage sind geschätzt. SummitPost und Morgane führen sie nicht, die Suchen nach dem Namen brachten nichts. "
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_WEST_FACE_VIOLENTE_ILLUSION",
+   "name": "Nant Blanc, Violente Illusion (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Nant Blanc, Violente Illusion (nur vermutet)",
+     "lat": 45.93688,
+     "lon": 6.99072,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg, Nant Blanc, Violente Illusion (Lage nur vermutet)",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "Aiguille Verte face nord Nant Blanc \"Boivin\" \"Vallençant\" directe 1974 voie",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Höhen der Route, die Werte der Abschnitte und die Lage sind geschätzt. SummitPost und Morgane führen sie nicht, die Suchen nach dem Namen brachten nichts. "
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_WEST_FACE_VOIE_1982",
+   "name": "Nant Blanc, Voie 1982 (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Nant Blanc, Voie 1982 (nur vermutet)",
+     "lat": 45.93672,
+     "lon": 6.98933,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg, Nant Blanc, Voie 1982 (Lage nur vermutet)",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "Aiguille Verte face nord Nant Blanc \"Boivin\" \"Vallençant\" directe 1974 voie",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Höhen der Route, die Werte der Abschnitte und die Lage sind geschätzt. SummitPost und Morgane führen sie nicht, die Suchen nach dem Namen brachten nichts. "
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_WEST_FACE_VOIE_DU_LOIC",
+   "name": "Nant Blanc, Voie du Loïc (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Nant Blanc, Voie du Loïc (nur vermutet)",
+     "lat": 45.93688,
+     "lon": 6.99072,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg, Nant Blanc, Voie du Loïc (Lage nur vermutet)",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "Aiguille Verte face nord Nant Blanc \"Boivin\" \"Vallençant\" directe 1974 voie",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Höhen der Route, die Werte der Abschnitte und die Lage sind geschätzt. SummitPost und Morgane führen sie nicht, die Suchen nach dem Namen brachten nichts. "
+  },
+  {
+   "id": "ROUTE_AIGUILLE_VERTE_NANT_BLANC_WEST_FACE_ROULETTE_RUSSE",
+   "name": "Nant Blanc, Roulette Russe (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Nant Blanc, Roulette Russe (nur vermutet)",
+     "lat": 45.93672,
+     "lon": 6.98933,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg, Nant Blanc, Roulette Russe (Lage nur vermutet)",
+     "lat": 45.9341,
+     "lon": 6.9662,
+     "z": 3900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Nant-Blanc-Gletscher",
+     "von_z": 2771,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Wand (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte Nant Blanc west face routes Voie Britannique Boivin Vallençant Gabarrou Silvy Violente Illusion Roulette Russe Tifenn",
+    "Aiguille Verte face nord Nant Blanc \"Boivin\" \"Vallençant\" directe 1974 voie",
+    "\"Violente Illusion\" OR \"Roulette Russe\" OR \"Voie du Loïc\" Aiguille Verte Nant Blanc Sans Nom north face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Nur der Name ist belegt. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Höhen der Route, die Werte der Abschnitte und die Lage sind geschätzt. SummitPost und Morgane führen sie nicht, die Suchen nach dem Namen brachten nichts. "
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_VERTE_CORDIER_COULOIR",
+   "name": "Cordier-Couloir (Nordostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1875,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henri Cordier, Andreas Maurer, Jakob Anderegg, Thomas Middlemore, Johann Jaun und John Oakley Maund, 31. Juli 1875",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 55 Grad (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argentière-Gletscher am Fuß des Cordier-Couloirs",
+     "lat": 45.93709,
+     "lon": 6.99215,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Cordier-Couloirs",
+     "lat": 45.93596,
+     "lon": 6.98154,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Gipfelgrat",
+     "lat": 45.93501,
+     "lon": 6.9727,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Argentière-Gletscher zum Wandfuß",
+     "von_z": 2771,
+     "bis_z": 3120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Cordier-Couloir, im Mittel 55 Grad",
+     "von_z": 3120,
+     "bis_z": 4000,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4000,
+     "bis_z": 4122,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix"
+   ],
+   "offen": "Neu gefunden. Erstbegehung am 31. Juli 1875 durch Henri Cordier, Andreas Maurer, Jakob Anderegg, Thomas Middlemore, Johann Jaun und John Oakley Maund (Morgane), SummitPost gibt D+, im Mittel 55 Grad, 1.000 m, sieben bis zehn Stunden. Aufgenommen, weil die Wand 1.000 m ganz durchstiegen wird. Fuß der Wand und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_VERTE_CONTAMINE_ROUTE",
+   "name": "Contamine-Route (Nordostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, V (SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refuge d Argentière",
+     "lat": 45.93792,
+     "lon": 6.99986,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argentière-Gletscher am Fuß der Contamine-Route",
+     "lat": 45.93721,
+     "lon": 6.99325,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsteil der Contamine-Route",
+     "lat": 45.93619,
+     "lon": 6.98375,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisteil",
+     "lat": 45.93548,
+     "lon": 6.97712,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Argentière-Gletscher zum Wandfuß",
+     "von_z": 2771,
+     "bis_z": 3070,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Fels und Mischgelände, 600 m, V, meist IV",
+     "von_z": 3070,
+     "bis_z": 3670,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Eisteil, 450 m, Eis bis 50 Grad",
+     "von_z": 3670,
+     "bis_z": 4122,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223"
+   ],
+   "offen": "Neu gefunden. SummitPost gibt TD-, V, meist IV, Eis bis 50 Grad, 1.050 m (600 m Fels und Mischgelände, 450 m Eis), acht bis zehn Stunden. Erstbegeher und Jahr stehen in den gelesenen Quellen nicht. Aufgenommen, weil die Wand über 1.000 m ganz durchstiegen wird. Fuß der Wand und Zwischenhöhen sind aus den Längen geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_VERTE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Whymper-Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Edward Whymper, Christian Almer und Franz Biner, 29. Juni 1865",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost), AD+ (UKClimbing)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91458,
+     "lon": 6.98514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher",
+     "lat": 45.92318,
+     "lon": 6.97867,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Whymper-Couloirs",
+     "lat": 45.92725,
+     "lon": 6.97561,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Whymper-Couloirs",
+     "lat": 45.93371,
+     "lon": 6.97076,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moränen vom Couvercle zum Talèfre-Gletscher",
+     "von_z": 2687,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Talèfre-Gletscher zum Fuß des Couloirs",
+     "von_z": 3000,
+     "bis_z": 3590,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Whymper-Couloir, im Mittel 48 Grad, oben bis 55 Grad",
+     "von_z": 3590,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Gipfelhang zur Aiguille Verte",
+     "von_z": 4050,
+     "bis_z": 4122,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "https://en.wikipedia.org/wiki/Aiguille_Verte",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Verte"
+   ],
+   "offen": "Erstbegehung am 29. Juni 1865 durch Edward Whymper, Christian Almer und Franz Biner (Wikipedia, Morgane, SummitPost nennt nur den Berg). SummitPost gibt AD, im Mittel 48 Grad, oben bis 55 Grad, 530 m, drei bis sechs Stunden vom Couvercle, UKClimbing gibt AD+. Couvercle 2.687 m (SummitPost und daten/lager_und_huetten.json). Der Fuß des Couloirs ergibt sich aus der Höhe von 530 m unter dem Gipfel, Lage und Zwischenhöhen sind geschätzt, die Quellen nennen keine Höhenpunkte. Morgane nennt das Couloir die einfachste Route und zugleich einen Abstieg, UKClimbing warnt vor Steinschlag im Sommer.",
+   "gleich_wie": "ROUTE_AIGUILLE_VERTE_WHYMPER_COULOIR"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_VERTE_ABSTIEG",
+   "name": "Üblicher Abstieg: Whymper-Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Whymper-Couloir",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost), AD+ (UKClimbing)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle",
+     "lat": 45.91458,
+     "lon": 6.98514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher",
+     "lat": 45.92318,
+     "lon": 6.97867,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Whymper-Couloirs",
+     "lat": 45.92725,
+     "lon": 6.97561,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Whymper-Couloirs",
+     "lat": 45.93371,
+     "lon": 6.97076,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Verte",
+     "lat": 45.93472,
+     "lon": 6.97,
+     "z": 4122,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moränen vom Couvercle zum Talèfre-Gletscher",
+     "von_z": 2687,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Talèfre-Gletscher zum Fuß des Couloirs",
+     "von_z": 3000,
+     "bis_z": 3590,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Whymper-Couloir, im Mittel 48 Grad, oben bis 55 Grad",
+     "von_z": 3590,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    },
+    {
+     "name": "Gipfelhang zur Aiguille Verte",
+     "von_z": 4050,
+     "bis_z": 4122,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150223"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150223",
+    "https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "https://en.wikipedia.org/wiki/Aiguille_Verte",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille Verte routes Whymper Couloir Couturier Moine Ridge Sans Nom first ascent grade altitude",
+    "Aiguille Verte voies arête sans nom 1902 arête des Grands Montets 1925 arête du Jardin 1926 première ascension",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150223",
+    "Abruf https://morgane-hotel-chamonix.com/en/aiguille-verte-chamonix",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_Verte"
+   ],
+   "offen": "Erstbegehung am 29. Juni 1865 durch Edward Whymper, Christian Almer und Franz Biner (Wikipedia, Morgane, SummitPost nennt nur den Berg). SummitPost gibt AD, im Mittel 48 Grad, oben bis 55 Grad, 530 m, drei bis sechs Stunden vom Couvercle, UKClimbing gibt AD+. Couvercle 2.687 m (SummitPost und daten/lager_und_huetten.json). Der Fuß des Couloirs ergibt sich aus der Höhe von 530 m unter dem Gipfel, Lage und Zwischenhöhen sind geschätzt, die Quellen nennen keine Höhenpunkte. Morgane nennt das Couloir die einfachste Route und zugleich einen Abstieg, UKClimbing warnt vor Steinschlag im Sommer.",
+   "gleich_wie": "ROUTE_AIGUILLE_VERTE_WHYMPER_COULOIR"
+  }
+ ]
+}
