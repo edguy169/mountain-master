@@ -1,0 +1,767 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA",
+ "name": "Zumsteinspitze (Monte Rosa)",
+ "hoehe": 4563,
+ "lat": 45.93194,
+ "lon": 7.87139,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, der Aufstieg läuft fast ganz auf Gletscher und Firn, nur am Ende eine kurze Felsstufe (SAC)",
+   "fest": "normal",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Zumsteinspitze",
+   "lat": 45.93194,
+   "lon": 7.87139,
+   "z": 4563,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150359"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Gnifetti",
+   "lat": 45.89982,
+   "lon": 7.84999,
+   "z": 3647,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GNIFETTI",
+   "quelle": "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+  },
+  {
+   "art": "huette",
+   "name": "Monte-Rosa-Hütte",
+   "lat": 45.95698,
+   "lon": 7.81459,
+   "z": 2883,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_MONTE_ROSA_HUT",
+   "quelle": "https://www.refuges.info/point/2432/refuge-garde/monte-Rosa-Htte-Cabane-Betemps/en/geo:45.95698,7.81459"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4563 m, 45.93194 / 7.87139, SummitPost 45.93178 / 7.87154). Capanna Gnifetti 3647 m, Lage 45.89982 / 7.84999 (refuges.info, Luftbild). Monte-Rosa-Hütte 2883 m, Lage 45.95698 / 7.81459 (refuges.info, von Karte abgelesen). Lysjoch und Colle Gnifetti sind geschätzt (Höhen belegt, Lagen nicht).",
+ "bemerkung_fehlend": "Fehlt: Beschreibung des Geländes zwischen Lysjoch und Colle Gnifetti mit Neigungen, Route der Erstbesteigung von 1820 (nur Grenzgletscher vom Colle Gnifetti), Zeiten für den Aufstieg von der Capanna Gnifetti, Lagen der Pässe, die Wege über Ost- und Nordseite (Rey-Grat von der Margherita-Hütte steht bei rifugimonterosa.it nur mit einem Satz).",
+ "routen": [
+  {
+   "id": "ROUTE_ZUMSTEINSPITZE_MONTE_ROSA_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Südostgrat vom Colle Gnifetti (von der Capanna Gnifetti über das Lysjoch)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1820,
+   "erstbegeher": "Joseph Zumstein, Joseph und Johann Niklaus Vincent, Molinatti, Castel mit Trägern, 1. August 1820",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC für die Route von der Monte-Rosa-Hütte, gleicher Gipfelaufbau), I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle Gnifetti",
+     "lat": 45.92954,
+     "lon": 7.87421,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Felsstufe",
+     "lat": 45.93098,
+     "lon": 7.87252,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zumsteinspitze",
+     "lat": 45.93194,
+     "lon": 7.87139,
+     "z": 4563,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/mountain/150359"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/mountain/150359"
+    },
+    {
+     "name": "Vom Lysjoch zum Colle Gnifetti über den Grenzgletscher, Gelände nicht beschrieben",
+     "von_z": 4248,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://en.wikipedia.org/wiki/Zumsteinspitze"
+    },
+    {
+     "name": "Firngrat vom Colle Gnifetti hinauf",
+     "von_z": 4455,
+     "bis_z": 4520,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Kurze Felsstufe zum Gipfel",
+     "von_z": 4520,
+     "bis_z": 4563,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150359",
+    "https://en.wikipedia.org/wiki/Zumsteinspitze",
+    "https://www.bergwelten.com/a/bergportrait-zumsteinspitze-4-563-m",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive",
+    "https://zermatt.swiss/p/zumsteinspitze-01tVj000005DkVBIA0",
+    "https://www.myswitzerland.com/en-ca/destinations/zumsteinspitze-4562m-asl/",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "Südostgrat vom Colle Gnifetti, erreicht von der Capanna Gnifetti über das Lysjoch (Wikipedia: einfachste Route Lysjoch 4248 m bis Colle Gnifetti 4454 m; SummitPost: Normalweg auf der italienischen Seite von der Gnifetti- oder der Mantova-Hütte; myswitzerland: der einfachste Weg führt über den Südostgrat; SAC: vom Colle Gnifetti ein Firngrat, dann eine kurze Felsstufe, 1/2 h). Erstbesteigung am 1. August 1820 durch Joseph Zumstein mit den Brüdern Joseph und Johann Niklaus Vincent, Molinatti, Castel und Trägern (SAC nennt zusätzlich Joseph Beck und Moritz Zumstein, Wikipedia und zermatt.swiss weitere Namen). Bergwelten schreibt, sie erreichten den Gipfel über den Grenzgletscher vom Colle Gnifetti, damals gab es keine Hütte. Dass der Aufstieg von der Lysseite kam, steht in keiner gelesenen Quelle, es ist hier eine Annahme, ebenso Rang 2 (Partie mit Trägern) und frei true. Hütte 3647 m (refuges.info, Luftbild; SummitPost nennt 3611 m, alagna.it 3637 m). Das Gelände zwischen Lysjoch und Colle Gnifetti beschreibt keine gelesene Seite, Neigungen und das Firnbecken bei etwa 4000 m (SummitPost nennt dort ein kleines Biwak) sind geschätzt, die Neigung der Eishänge nennt SummitPost nicht in Zahlen. Colle Gnifetti 4455 m (SAC), 4454 m (Wikipedia), 4452 m (rifugimonterosa.it). Summit 4563 m (Wikipedia, SummitPost, zermatt.swiss), SAC 4562 m, SummitPost-Koordinate 45.93178 / 7.87154.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Zumsteinspitze 4563 Südostgrat Normalweg Capanna Margherita Erstbesteigung 1820 Zumstein",
+    "Abruf https://summitpost.org/mountain/150359",
+    "Abruf https://en.wikipedia.org/wiki/Zumsteinspitze",
+    "Abruf https://www.bergwelten.com/a/bergportrait-zumsteinspitze-4-563-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_HUETTE_GRENZGLETSCHER",
+   "name": "Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, I (SAC)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Monte-Rosa-Hütte",
+     "lat": 45.95698,
+     "lon": 7.81459,
+     "z": 2883,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ober Plattje",
+     "lat": 45.95369,
+     "lon": 7.82174,
+     "z": 3109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felssporn P. 3468",
+     "lat": 45.94792,
+     "lon": 7.83426,
+     "z": 3468,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel P. 3699 (Topali Rocks)",
+     "lat": 45.94326,
+     "lon": 7.8444,
+     "z": 3699,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau bei 4000 m",
+     "lat": 45.93832,
+     "lon": 7.85513,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grenzgletscher unter dem Hang nördlich der Zumsteinspitze",
+     "lat": 45.93338,
+     "lon": 7.86586,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle Gnifetti",
+     "lat": 45.92954,
+     "lon": 7.87421,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Felsstufe",
+     "lat": 45.93098,
+     "lon": 7.87252,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zumsteinspitze",
+     "lat": 45.93194,
+     "lon": 7.87139,
+     "z": 4563,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg rechts hinauf, dann von Ober Plattje auf den Grenzgletscher",
+     "von_z": 2883,
+     "bis_z": 3109,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Stark zerspaltener Grenzgletscher, südlich des Felssporns bei 3468 m",
+     "von_z": 3109,
+     "bis_z": 3468,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Zwischen der Felsinsel P. 3699 und einer Serakzone zum ersten Plateau",
+     "von_z": 3468,
+     "bis_z": 3699,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Spaltenzone bei 3800 bis 3900 m umgehen (Nordostrand, breite Gletscherrinne), Plateau bei 4000 m",
+     "von_z": 3699,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Große Spalten bei 4050 m meiden, unter dem Steilhang nördlich der Zumsteinspitze Richtung Parrotspitze",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Unter dem Seserjoch hindurch zum Colle Gnifetti, Lawinen und Eisschlag von der Liskamm-Nordwand möglich",
+     "von_z": 4200,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Firngrat vom Colle Gnifetti hinauf",
+     "von_z": 4455,
+     "bis_z": 4520,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Kurze Felsstufe zum Gipfel",
+     "von_z": 4520,
+     "bis_z": 4563,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive",
+    "https://summitpost.org/mountain/150359",
+    "https://www.refuges.info/point/2432/refuge-garde/monte-Rosa-Htte-Cabane-Betemps/en/geo:45.95698,7.81459"
+   ],
+   "offen": "Normalweg von der Monte-Rosa-Hütte (SAC: PD, I, 8 bis 9 h, 1680 m Aufstieg; Moränenweg rechts hinauf, vom Ober Plattje (3109 m) auf den Grenzgletscher, südlich eines Felssporns (3468 m), zwischen der Felsinsel P. 3699 (Topali Rocks) und einer Serakzone auf das erste Plateau, die Spaltenzone bei 3800 bis 3900 m am Nordostrand und über eine breite Gletscherrinne zu einem Plateau bei etwa 4000 m umgehen, große Spalten bei etwa 4050 m meiden, unter dem Steilhang nördlich der Zumsteinspitze Richtung Parrotspitze, unter dem Seserjoch (4296 m) hindurch zum Colle Gnifetti (4455 m), Lawinen- und Eisschlaggefahr von der Liskamm-Nordwand; vom Colle Gnifetti 1/2 h über einen Firngrat und eine kurze Felsstufe; die Seite nennt etwa 6,5 h bis zum Colle Gnifetti, der alte Weg östlich an P. 3699 vorbei sei wegen des Gletscherrückgangs nicht mehr möglich). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr, Begeher und Rang leer. Die Lagen entlang der Linie zwischen Hütte und Colle Gnifetti sind geschätzt, die Höhen 4000 m (Plateau, SAC) und 3468 m, 3699 m (SAC) sind belegt, die Höhe 4200 m und die Einteilung der Abschnitte nicht. Die SAC-Seite führt die Route weiter zur Capanna Margherita, hier endet sie auf der Zumsteinspitze (der Rückweg zum Colle Gnifetti und zur Signalkuppe ist nicht aufgenommen). Hütte 2883 m, Lage 45.95698 / 7.81459 (refuges.info, von Karte abgelesen).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Zumsteinspitze 4563 Südostgrat Normalweg Capanna Margherita Erstbesteigung 1820 Zumstein",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat vom Colle Gnifetti, von der Capanna Gnifetti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1820,
+   "erstbegeher": "Joseph Zumstein, Joseph und Johann Niklaus Vincent, Molinatti, Castel mit Trägern, 1. August 1820",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC für die Route von der Monte-Rosa-Hütte, gleicher Gipfelaufbau), I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle Gnifetti",
+     "lat": 45.92954,
+     "lon": 7.87421,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Felsstufe",
+     "lat": 45.93098,
+     "lon": 7.87252,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zumsteinspitze",
+     "lat": 45.93194,
+     "lon": 7.87139,
+     "z": 4563,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/mountain/150359"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/mountain/150359"
+    },
+    {
+     "name": "Vom Lysjoch zum Colle Gnifetti über den Grenzgletscher, Gelände nicht beschrieben",
+     "von_z": 4248,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://en.wikipedia.org/wiki/Zumsteinspitze"
+    },
+    {
+     "name": "Firngrat vom Colle Gnifetti hinauf",
+     "von_z": 4455,
+     "bis_z": 4520,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Kurze Felsstufe zum Gipfel",
+     "von_z": 4520,
+     "bis_z": 4563,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150359",
+    "https://en.wikipedia.org/wiki/Zumsteinspitze",
+    "https://www.bergwelten.com/a/bergportrait-zumsteinspitze-4-563-m",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive",
+    "https://zermatt.swiss/p/zumsteinspitze-01tVj000005DkVBIA0",
+    "https://www.myswitzerland.com/en-ca/destinations/zumsteinspitze-4562m-asl/",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "Wikipedia nennt als einfachste Route Lysjoch bis Colle Gnifetti, SummitPost den Normalweg von der italienischen Seite, ab der Capanna Margherita ist es nur eine Stunde. Gleiche Linie wie ROUTE_ZUMSTEINSPITZE_MONTE_ROSA_SOUTHEAST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Zumsteinspitze 4563 Südostgrat Normalweg Capanna Margherita Erstbesteigung 1820 Zumstein",
+    "Abruf https://summitpost.org/mountain/150359",
+    "Abruf https://en.wikipedia.org/wiki/Zumsteinspitze",
+    "Abruf https://www.bergwelten.com/a/bergportrait-zumsteinspitze-4-563-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ZUMSTEINSPITZE_MONTE_ROSA_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_ABSTIEG",
+   "name": "Üblicher Abstieg: über den Südostgrat zum Colle Gnifetti und zur Capanna Gnifetti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1820,
+   "erstbegeher": "Joseph Zumstein, Joseph und Johann Niklaus Vincent, Molinatti, Castel mit Trägern, 1. August 1820",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC für die Route von der Monte-Rosa-Hütte, gleicher Gipfelaufbau), I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle Gnifetti",
+     "lat": 45.92954,
+     "lon": 7.87421,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Felsstufe",
+     "lat": 45.93098,
+     "lon": 7.87252,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zumsteinspitze",
+     "lat": 45.93194,
+     "lon": 7.87139,
+     "z": 4563,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/mountain/150359"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/mountain/150359"
+    },
+    {
+     "name": "Vom Lysjoch zum Colle Gnifetti über den Grenzgletscher, Gelände nicht beschrieben",
+     "von_z": 4248,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://en.wikipedia.org/wiki/Zumsteinspitze"
+    },
+    {
+     "name": "Firngrat vom Colle Gnifetti hinauf",
+     "von_z": 4455,
+     "bis_z": 4520,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    },
+    {
+     "name": "Kurze Felsstufe zum Gipfel",
+     "von_z": 4520,
+     "bis_z": 4563,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150359",
+    "https://en.wikipedia.org/wiki/Zumsteinspitze",
+    "https://www.bergwelten.com/a/bergportrait-zumsteinspitze-4-563-m",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive",
+    "https://zermatt.swiss/p/zumsteinspitze-01tVj000005DkVBIA0",
+    "https://www.myswitzerland.com/en-ca/destinations/zumsteinspitze-4562m-asl/",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "SummitPost: Abstieg auf demselben Weg, alternativ übernachten in der Capanna Margherita (etwa eine Stunde vom Gipfel); SAC: vom Gipfel zurück zum Colle Gnifetti, 1/4 h, runter dann auf dem Aufstiegsweg. Gleiche Linie wie ROUTE_ZUMSTEINSPITZE_MONTE_ROSA_SOUTHEAST_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Zumsteinspitze 4563 Südostgrat Normalweg Capanna Margherita Erstbesteigung 1820 Zumstein",
+    "Abruf https://summitpost.org/mountain/150359",
+    "Abruf https://en.wikipedia.org/wiki/Zumsteinspitze",
+    "Abruf https://www.bergwelten.com/a/bergportrait-zumsteinspitze-4-563-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ZUMSTEINSPITZE_MONTE_ROSA_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

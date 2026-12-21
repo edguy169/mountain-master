@@ -183,15 +183,15 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Allalinhorn (4027 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALLALINHORN.json`
 - [x] Pigne d'Arolla (3787 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PIGNE_D_AROLLA.json`
 - [x] L'Évêque (3738 m), 2, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE.json`
-- [ ] Zumsteinspitze (Monte Rosa) (4563 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA.json`
-- [ ] Parrotspitze (4434 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE.json`
-- [ ] Ludwigshöhe (4341 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE.json`
+- [x] Zumsteinspitze (Monte Rosa) (4563 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA.json`
+- [x] Parrotspitze (4434 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE.json`
+- [x] Ludwigshöhe (4341 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE.json`
 - [ ] Stecknadelhorn (4240 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN.json`
 - [ ] Hohberghorn (4218 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN.json`
 - [ ] Vincent Pyramid (4215 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID.json`
 - [ ] Dürrenhorn / Dirruhorn (4035 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
 - [x] Liskamm Westgipfel (4479 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Liskamm Westgipfel.json`
-- [ ] Schwarzhorn (Corno Nero) (4321 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Schwarzhorn (Corno Nero).json`
+- [x] Schwarzhorn (Corno Nero) (4321 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Schwarzhorn (Corno Nero).json`
 - [x] Breithorn Mittelgipfel (4154 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn Mittelgipfel.json`
 - [x] Östliches Breithorn (4138 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
 - [x] Breithorn, Gendarm (4106 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Gendarm.json`

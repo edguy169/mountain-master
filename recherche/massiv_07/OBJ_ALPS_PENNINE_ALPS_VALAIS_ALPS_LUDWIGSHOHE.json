@@ -1,0 +1,469 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE",
+ "name": "Ludwigshöhe",
+ "hoehe": 4341,
+ "lat": 45.91667,
+ "lon": 7.86389,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, der Gipfel ist nur wenig selbstständig und wird über Firn erreicht (SummitPost, Bergwelten)",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ludwigshöhe",
+   "lat": 45.91667,
+   "lon": 7.86389,
+   "z": 4341,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Gnifetti",
+   "lat": 45.89982,
+   "lon": 7.84999,
+   "z": 3647,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GNIFETTI",
+   "quelle": "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4341 m, 45.91667 / 7.86389, SummitPost 45.91633 / 7.86331). Capanna Gnifetti 3647 m, Lage 45.89982 / 7.84999 (refuges.info, Luftbild). Lysjoch geschätzt, Lage der Capanna Gugliermina grob geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Route der Erstbesteigung von 1822, ein Grad und eine Zeit für die Normalroute, Beschreibung der Südostwand, Lage der Pässe.",
+ "routen": [
+  {
+   "id": "ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH",
+   "name": "Normalweg vom Lysjoch (von der Capanna Gnifetti)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad, \"no difficulty at all\" (SummitPost), mittelschwer (zermatt.swiss)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ludwigshöhe",
+     "lat": 45.91667,
+     "lon": 7.86389,
+     "z": 4341,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    },
+    {
+     "name": "Vom Lysjoch in wenigen Minuten über Firn zum Gipfel",
+     "von_z": 4248,
+     "bis_z": 4341,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150818",
+    "https://www.summitpost.org/ludwigshoehe/150818",
+    "https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
+    "https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m",
+    "https://www.rifugimonterosa.it/en/?p=2896",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "Normalweg vom Lysjoch (SummitPost: der Gipfel ist von drei Sätteln in wenigen Minuten ohne Schwierigkeit erreichbar, Gletscherausrüstung nötig, vom Nordwesten vom Lisjoch, wo der Normalweg von der Capanna Gnifetti zur Signalkuppe die Grenze quert, vom Nordosten vom Piodejoch (4283 m) und vom Südwesten vom Zurbriggenjoch (4279 m); Bergwelten: der Weg folgt zunächst dem Aufstieg zur Signalkuppe, auf Höhe des Schwarzhorns zweigt man ab und erreicht den Gipfel in 20 Minuten; zermatt.swiss: mittelschwer, Bergführer nötig). Erstbesteigung am 25. August 1822 durch Ludwig von Welden mit Gehilfen für Vermessungsarbeiten (zermatt.swiss, SummitPost, Bergwelten), die Route ist nicht genannt, deshalb Jahr, Begeher und Rang leer. Die ID und die Zuordnung zur Capanna Gnifetti sind angenommen. Höhe 4341 m (Massivliste, SummitPost, zermatt.swiss), rifugimonterosa.it nennt 4342 m. Hütte 3647 m (refuges.info), SummitPost nennt 3611 m. Die Höhe 4000 m des Firnbeckens und alle Neigungen sind geschätzt, ein Grad für diese Route steht in keiner gelesenen Quelle.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Ludwigshöhe 4341 Lysjoch Normalweg Erstbesteigung 1822 Ludwig von Welden Schwarzhorn Corno Nero",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150818",
+    "Abruf https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
+    "Abruf https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_LUDWIGSHOEHE_SUEDOSTWAND_PIODEGLETSCHER",
+   "name": "Südostwand vom Piodegletscher (von der Capanna Gugliermina)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV bis V (Dumler 1978 laut SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gugliermina",
+     "lat": 45.9102,
+     "lon": 7.8734,
+     "z": 3312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß am Piodegletscher",
+     "lat": 45.91344,
+     "lon": 7.86864,
+     "z": 3740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ludwigshöhe",
+     "lat": 45.91667,
+     "lon": 7.86389,
+     "z": 4341,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß über den Piodegletscher",
+     "von_z": 3312,
+     "bis_z": 3740,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    },
+    {
+     "name": "Südostwand, 600 m",
+     "von_z": 3740,
+     "bis_z": 4341,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150818",
+    "https://www.summitpost.org/ludwigshoehe/150818",
+    "https://www.myswitzerland.com/en-us/destinations/ludwigshoehe-4341m-asl/"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt nach Dumler (Auflage 1978) die Südostseite, 600 m vom Piodegletscher, Klettern IV bis V, von der Capanna Gugliermina (Valsesia, 3312 m) als schwierige Tour; myswitzerland nennt eine steile Felswand an der Südostseite. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Ludwigshöhe 4341 Lysjoch Normalweg Erstbesteigung 1822 Ludwig von Welden Schwarzhorn Corno Nero",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150818"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_LUDWIGSHOEHE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg vom Lysjoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad, \"no difficulty at all\" (SummitPost), mittelschwer (zermatt.swiss)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ludwigshöhe",
+     "lat": 45.91667,
+     "lon": 7.86389,
+     "z": 4341,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    },
+    {
+     "name": "Vom Lysjoch in wenigen Minuten über Firn zum Gipfel",
+     "von_z": 4248,
+     "bis_z": 4341,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150818",
+    "https://www.summitpost.org/ludwigshoehe/150818",
+    "https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
+    "https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m",
+    "https://www.rifugimonterosa.it/en/?p=2896",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "SummitPost: von jedem der drei Sättel in wenigen Minuten ohne Schwierigkeit, Bergwelten: 20 Minuten von der Signalkuppe-Route. Gleiche Linie wie ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH.",
+   "gesucht": [
+    "Ludwigshöhe 4341 Lysjoch Normalweg Erstbesteigung 1822 Ludwig von Welden Schwarzhorn Corno Nero",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150818",
+    "Abruf https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
+    "Abruf https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH"
+  },
+  {
+   "id": "MM_NEU_LUDWIGSHOEHE_ABSTIEG",
+   "name": "Üblicher Abstieg: über den Aufstiegsweg zum Lysjoch und zur Capanna Gnifetti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad, \"no difficulty at all\" (SummitPost), mittelschwer (zermatt.swiss)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ludwigshöhe",
+     "lat": 45.91667,
+     "lon": 7.86389,
+     "z": 4341,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    },
+    {
+     "name": "Vom Lysjoch in wenigen Minuten über Firn zum Gipfel",
+     "von_z": 4248,
+     "bis_z": 4341,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150818"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=150818",
+    "https://www.summitpost.org/ludwigshoehe/150818",
+    "https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
+    "https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m",
+    "https://www.rifugimonterosa.it/en/?p=2896",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "SummitPost nennt keinen eigenen Abstieg, der Berg wird meist auf dem Weg von und zur Signalkuppe mitgenommen, runter damit zum Lysjoch und auf dem Hüttenweg. Gleiche Linie wie ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH.",
+   "gesucht": [
+    "Ludwigshöhe 4341 Lysjoch Normalweg Erstbesteigung 1822 Ludwig von Welden Schwarzhorn Corno Nero",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150818",
+    "Abruf https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
+    "Abruf https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH"
+  }
+ ]
+}

@@ -1,0 +1,713 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE",
+ "name": "Parrotspitze",
+ "hoehe": 4434,
+ "lat": 45.91972,
+ "lon": 7.87139,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, die Aufstiege laufen auf Gletscher, Firn und Firngrat (SummitPost, Bergwelten)",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Parrotspitze",
+   "lat": 45.91972,
+   "lon": 7.87139,
+   "z": 4434,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Parrotspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Gnifetti",
+   "lat": 45.89982,
+   "lon": 7.84999,
+   "z": 3647,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GNIFETTI",
+   "quelle": "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4434 m, 45.91972 / 7.87139, gleich Wikipedia). Capanna Gnifetti 3647 m, Lage 45.89982 / 7.84999 (refuges.info, Luftbild). Lysjoch, Piodejoch und Seserjoch geschätzt (Höhen von SummitPost, Lagen nicht belegt), Lage des Rifugio Barba Ferrero grob geschätzt.",
+ "bemerkung_fehlend": "Fehlt: Zeiten und Neigungen der Westgratroute außer den 40 Grad bei Bergwelten, Beschreibung der Ostgrat- und Südwandrouten von der Valsesia-Seite, wer den Nordostgrat zuerst ging, genaue Lage der Pässe.",
+ "routen": [
+  {
+   "id": "ROUTE_PARROTSPITZE_WEST_RIDGE_FROM_SESERJOCH",
+   "name": "Westgrat über das Piodejoch (Normalweg von der Capanna Gnifetti)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1863,
+   "erstbegeher": "Melchior Anderegg und Peter Perren mit R. S. Macdonald, F. C. Grove, M. Woodmass und W. E. Hall, 16. August 1863",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SummitPost-Route)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piodejoch",
+     "lat": 45.91804,
+     "lon": 7.86726,
+     "z": 4283,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westgratschneide über dem Felsaufschwung",
+     "lat": 45.91871,
+     "lon": 7.86891,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parrotspitze",
+     "lat": 45.91972,
+     "lon": 7.87139,
+     "z": 4434,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    },
+    {
+     "name": "Zum Piodejoch zwischen Ludwigshöhe und Parrotspitze",
+     "von_z": 4248,
+     "bis_z": 4283,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Schnee- und Eishang auf den Westgrat, etwa 40 Grad",
+     "von_z": 4283,
+     "bis_z": 4340,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28910"
+    },
+    {
+     "name": "Luftige Firnschneide am Westgrat, ein steilerer Abschnitt, dann flacher zum Gipfel",
+     "von_z": 4340,
+     "bis_z": 4434,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://zermatt.swiss/p/parrotspitze-01tVj000005DkodIAC",
+    "https://en.wikipedia.org/wiki/Parrotspitze",
+    "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "https://summitpost.org/punta-parrot-traverse/162274",
+    "https://www.bergwelten.com/t/b/28910",
+    "https://www.bergwelten.com/a/bergportrait-parrotspitze-4-432-m",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "Westgrat über das Piodejoch, von der Capanna Gnifetti (zermatt.swiss: der Westgrat gilt heute als Normalweg; SummitPost: vom Piodejoch (4283 m) den etwas ausgesetzten Westgrat hinauf, etwa 30 Minuten vom Joch und etwa 3 h von der Gnifetti-Hütte; Punta-Parrot-Route: vom Colle del Lys zum Sattel zwischen Ludwigshöhe und Parrotspitze, dann links queren zum Westgrat über einem Felsaufschwung, luftiger Grat mit einem steileren Abschnitt, dann flacher, PD; Bergwelten: Schnee- und Eishang mit etwa 40 Grad auf den Westgrat, dann teils luftige Firnschneide). Erstbesteigung am 16. August 1863 durch Melchior Anderegg und Peter Perren mit R. S. Macdonald, F. C. Grove, M. Woodmass und W. E. Hall (Wikipedia; SummitPost und Bergwelten nennen Hall nicht), über den Westgrat (zermatt.swiss, Bergwelten). Rang 4 und frei true sind Annahmen für eine geführte englische Partie, zermatt.swiss nennt sie die zweite, erfolgreiche Expedition, Bergwelten schreibt, dass Christian Almer ein Jahr zuvor scheiterte (Wikipedia datiert den früheren Versuch auf den 8. Juli 1862). Der Name der Platzhalter-ID spricht von einem Westgrat vom Seserjoch. Das Seserjoch (4296 m, SummitPost) liegt zwischen Signalkuppe und Parrotspitze und führt zum Nordostgrat, der Westgrat beginnt dagegen am Piodejoch, in der Punta-Parrot-Route heißt das Seserjoch Colle Sesia mit 4299 m. Hier ist die ID deshalb mit dem Westgrat über das Piodejoch gleichgesetzt, das ist eine Annahme. Gipfelhöhe 4434 m (Wikipedia, Massivliste), 4432 m (SummitPost, zermatt.swiss, Bergwelten), 4436 m (Titel einer Bergwelten-Seite), Bergwelten-Tour nennt 4443 m. Lysjoch 4248 m (SummitPost), Piodejoch 4283 m (SummitPost). Hütte 3647 m (refuges.info), SummitPost nennt 3611 m. Die Neigungen außer den 40 Grad des Eishangs und die Höhe des Felsaufschwungs bei 4340 m sind geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Parrotspitze 4436 Westgrat Seserjoch Erstbesteigung 1863 Route Schwierigkeit",
+    "Abruf https://zermatt.swiss/p/parrotspitze-01tVj000005DkodIAC",
+    "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "Abruf https://summitpost.org/punta-parrot-traverse/162274"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH",
+   "name": "Nordostgrat vom Seserjoch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seserjoch",
+     "lat": 45.92268,
+     "lon": 7.87365,
+     "z": 4296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parrotspitze",
+     "lat": 45.91972,
+     "lon": 7.87139,
+     "z": 4434,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Auf dem Hauptweg Richtung Signalkuppe zum Seserjoch",
+     "von_z": 4248,
+     "bis_z": 4296,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Nordostgrat zum Gipfel, breiter und luftiger Firngrat",
+     "von_z": 4296,
+     "bis_z": 4434,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "https://summitpost.org/punta-parrot-traverse/162274"
+   ],
+   "offen": "Nordostgrat vom Seserjoch (SummitPost: das Seserjoch, 4296 m, ist von der Hauptroute zur Signalkuppe leicht zu erreichen, dann dem Nordostgrat zum Gipfel folgen, keine Zeit genannt; Punta-Parrot-Route: im Abstieg dem luftigen, breiteren Nordostgrat zum Colle Sesia (4299 m) folgen, dann auf den Weg zur Punta Gnifetti und nach links zurück zum Colle del Lys, PD, auch in der Gegenrichtung möglich). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher leer. Die Lage des Seserjochs ist zwischen Signalkuppe und Parrotspitze geschätzt, die Neigungen ebenso.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Parrotspitze 4436 Westgrat Seserjoch Erstbesteigung 1863 Route Schwierigkeit",
+    "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "Abruf https://summitpost.org/punta-parrot-traverse/162274"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PARROTSPITZE_OSTGRAT_VIA_DEGLI_INGLESI",
+   "name": "Ostgrat von der Capanna Barba Ferrero (Via degli Inglesi)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD/AD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Barba Ferrero",
+     "lat": 45.8905,
+     "lon": 7.903,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Einstieg in den Gletscher",
+     "lat": 45.90657,
+     "lon": 7.88561,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parrotspitze",
+     "lat": 45.91972,
+     "lon": 7.87139,
+     "z": 4434,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte, sehr lang",
+     "von_z": 2250,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3500,
+     "bis_z": 4434,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "https://en.wikipedia.org/wiki/Parrotspitze"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt den Ostgrat, Via degli Inglesi (1862), PD/AD, als sehr lang, Ausgangspunkt Rifugio Barba Ferrero (2250 m). Südwand und Sporne von der Valsesia-Seite (Via degli Alpini D/TD, Via degli Italiani PD/AD, die SummitPost nennt) sind hier nicht aufgenommen. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Parrotspitze 4436 Westgrat Seserjoch Erstbesteigung 1863 Route Schwierigkeit",
+    "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PARROTSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat über das Piodejoch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1863,
+   "erstbegeher": "Melchior Anderegg und Peter Perren mit R. S. Macdonald, F. C. Grove, M. Woodmass und W. E. Hall, 16. August 1863",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SummitPost-Route)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piodejoch",
+     "lat": 45.91804,
+     "lon": 7.86726,
+     "z": 4283,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westgratschneide über dem Felsaufschwung",
+     "lat": 45.91871,
+     "lon": 7.86891,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parrotspitze",
+     "lat": 45.91972,
+     "lon": 7.87139,
+     "z": 4434,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    },
+    {
+     "name": "Zum Piodejoch zwischen Ludwigshöhe und Parrotspitze",
+     "von_z": 4248,
+     "bis_z": 4283,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Schnee- und Eishang auf den Westgrat, etwa 40 Grad",
+     "von_z": 4283,
+     "bis_z": 4340,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/28910"
+    },
+    {
+     "name": "Luftige Firnschneide am Westgrat, ein steilerer Abschnitt, dann flacher zum Gipfel",
+     "von_z": 4340,
+     "bis_z": 4434,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://zermatt.swiss/p/parrotspitze-01tVj000005DkodIAC",
+    "https://en.wikipedia.org/wiki/Parrotspitze",
+    "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "https://summitpost.org/punta-parrot-traverse/162274",
+    "https://www.bergwelten.com/t/b/28910",
+    "https://www.bergwelten.com/a/bergportrait-parrotspitze-4-432-m",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "zermatt.swiss und Bergwelten: der Westgrat gilt als Normalweg, SummitPost nennt zwei normale Wege (West- und Nordostgrat) ohne Unterschied in der Schwierigkeit. Gleiche Linie wie ROUTE_PARROTSPITZE_WEST_RIDGE_FROM_SESERJOCH.",
+   "gesucht": [
+    "Parrotspitze 4436 Westgrat Seserjoch Erstbesteigung 1863 Route Schwierigkeit",
+    "Abruf https://zermatt.swiss/p/parrotspitze-01tVj000005DkodIAC",
+    "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "Abruf https://summitpost.org/punta-parrot-traverse/162274"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PARROTSPITZE_WEST_RIDGE_FROM_SESERJOCH"
+  },
+  {
+   "id": "MM_NEU_PARROTSPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordostgrat zum Seserjoch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lysjoch",
+     "lat": 45.918,
+     "lon": 7.859,
+     "z": 4248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seserjoch",
+     "lat": 45.92268,
+     "lon": 7.87365,
+     "z": 4296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parrotspitze",
+     "lat": 45.91972,
+     "lon": 7.87139,
+     "z": 4434,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Capanna Gnifetti über den Lysgletscher schräg aufwärts (steile Rampe, dann mäßig geneigte Eishänge), Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Weiter im Firnbecken zum Lysjoch",
+     "von_z": 4000,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Auf dem Hauptweg Richtung Signalkuppe zum Seserjoch",
+     "von_z": 4248,
+     "bis_z": 4296,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
+    },
+    {
+     "name": "Nordostgrat zum Gipfel, breiter und luftiger Firngrat",
+     "von_z": 4296,
+     "bis_z": 4434,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/punta-parrot-traverse/162274"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "https://summitpost.org/punta-parrot-traverse/162274"
+   ],
+   "offen": "Punta-Parrot-Route: Abstieg über den luftigen, breiteren Nordostgrat zum Colle Sesia, dann zum Weg der Punta Gnifetti und nach links zurück zum Colle del Lys, runter bis dorthin rund 135 m (4434 auf 4299 m). Gleiche Linie wie MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH.",
+   "gesucht": [
+    "Parrotspitze 4436 Westgrat Seserjoch Erstbesteigung 1863 Route Schwierigkeit",
+    "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
+    "Abruf https://summitpost.org/punta-parrot-traverse/162274"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH"
+  }
+ ]
+}
