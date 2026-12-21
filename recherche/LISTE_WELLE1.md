@@ -1,6 +1,21 @@
 # Liste der Recherche Welle 1
 
-Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/massivliste.json`. Reihenfolge von oben nach unten. Ist ein Ziel fertig und hochgeladen, aus `[ ]` ein `[x]` machen. Die Zahl ist die Zahl der Einträge in `daten/routen.json`. Bei 0 alle echten Routen selbst suchen.
+Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/massivliste.json`. Reihenfolge von oben nach unten. Ist ein Ziel fertig und hochgeladen, aus `[ ]` ein `[x]` machen. Die Zahl ist die Zahl der Einträge in `daten/routen.json`. Bei 0 die Routen nach der Tabelle unten selbst suchen. Stück 3.1 ist in zwei Blöcke geteilt, D1 bis einschließlich Aiguille d'Argentière, D2 ab Mont Maudit.
+
+**Was recherchiert wird (P319, P215).**
+
+| Gebirge | Was recherchiert wird |
+|---|---|
+| Himalaya, Karakorum, Patagonien und andere große Gebirge | Alle echten Routen, dazu leichtester Weg und Abstieg |
+| Alpen, Dolomiten, Yosemite und ähnliche | Alle Routen, die eine große Wand ab rund 300 m ganz durchsteigen und deren Verlauf bekannt ist, dazu leichtester Weg und Abstieg und alle Einträge aus `daten/routen.json` |
+| Einzelne Türme wie Devils Tower oder Castleton Tower | Alle Routen mit bekanntem Verlauf |
+| Klettergärten, und jedes Gebiet ohne Wand ab rund 300 m | Die bekanntesten Routen je Fels oder Wand, höchstens zehn neue. Was schon in `daten/routen.json` steht, bleibt immer drin |
+| Nebengipfel (Ziel mit `NEU` und `nebengipfel_von`) | Eine oder zwei echte Routen, wenn sie bekannt sind, sonst keine. Nicht lange suchen (P215) |
+
+- Jedes Ziel bekommt echte Routen, außer Nebengipfel ohne bekannte Route. Steht bei einem Ziel 0, die Routen nach dieser Tabelle selbst suchen.
+- Einträge mit der Art `ATTEMPT` sind Versuche und keine fertigen Routen. Sie werden als Versuch erfasst, eine Route dazu wird nicht erfunden.
+- **Dateinamen.** Der Dateiname ist die Kennung des Ziels, darin wird jedes der Zeichen `< > : " / \ | ? *` durch `_` ersetzt, weil Windows sie in Dateinamen nicht erlaubt. In der Datei selbst (Feld `ziel`) bleibt die Kennung unverändert. Die Pfade in den Listen sind schon so geschrieben.
+
 
 ## Stück 1.1 Khumbu mit Everest (17 Ziele, 79 Einträge)
 
@@ -114,17 +129,17 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [ ] Aiguille du Goûter (3863 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GOUTER.json`
 - [ ] Grand Flambeau (3559 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_FLAMBEAU.json`
 - [ ] Aiguille de l'M (2844 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_L_M.json`
-- [ ] Grandes Jorasses, Pointe Whymper (4184 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Grandes Jorasses, Pointe Whymper.json`
-- [ ] Combin de Valsorey (4184 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Combin de Valsorey.json`
-- [ ] Combin de la Tsessette (4132 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Combin de la Tsessette.json`
-- [ ] Grandes Jorasses, Pointe Croz (4110 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Grandes Jorasses, Pointe Croz.json`
-- [ ] Aiguilles du Diable, Pointe Carmen (4109 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Aiguilles du Diable, Pointe Carmen.json`
-- [ ] Aiguilles du Diable, Pointe Médiane (4097 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Aiguilles du Diable, Pointe Médiane.json`
-- [ ] Aiguilles du Diable, Pointe Chaubert (4074 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Aiguilles du Diable, Pointe Chaubert.json`
-- [ ] Grandes Jorasses, Pointe Marguerite (4065 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Grandes Jorasses, Pointe Marguerite.json`
-- [ ] Aiguilles du Diable, Corne du Diable (4064 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Aiguilles du Diable, Corne du Diable.json`
-- [ ] Grandes Jorasses, Pointe Elena (4045 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Grandes Jorasses, Pointe Elena.json`
-- [ ] Punta Baretti (4013 m), 0, `recherche/massiv_05/NEU|Mont Blanc|Punta Baretti.json`
+- [ ] Grandes Jorasses, Pointe Whymper (4184 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Whymper.json`
+- [ ] Combin de Valsorey (4184 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Combin de Valsorey.json`
+- [ ] Combin de la Tsessette (4132 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Combin de la Tsessette.json`
+- [ ] Grandes Jorasses, Pointe Croz (4110 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Croz.json`
+- [ ] Aiguilles du Diable, Pointe Carmen (4109 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Pointe Carmen.json`
+- [ ] Aiguilles du Diable, Pointe Médiane (4097 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Pointe Médiane.json`
+- [ ] Aiguilles du Diable, Pointe Chaubert (4074 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Pointe Chaubert.json`
+- [ ] Grandes Jorasses, Pointe Marguerite (4065 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Marguerite.json`
+- [ ] Aiguilles du Diable, Corne du Diable (4064 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Aiguilles du Diable, Corne du Diable.json`
+- [ ] Grandes Jorasses, Pointe Elena (4045 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Grandes Jorasses, Pointe Elena.json`
+- [ ] Punta Baretti (4013 m), 0, `recherche/massiv_05/NEU_Mont Blanc_Punta Baretti.json`
 
 ## Stück 3.3 Berner Alpen, Blüemlisalphorn (7 Ziele, 21 Einträge)
 
@@ -175,13 +190,13 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [ ] Hohberghorn (4218 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN.json`
 - [ ] Vincent Pyramid (4215 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID.json`
 - [ ] Dürrenhorn / Dirruhorn (4035 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
-- [ ] Liskamm Westgipfel (4479 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Liskamm Westgipfel.json`
-- [ ] Schwarzhorn (Corno Nero) (4321 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Schwarzhorn (Corno Nero).json`
-- [ ] Breithorn Mittelgipfel (4154 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Breithorn Mittelgipfel.json`
-- [ ] Östliches Breithorn (4138 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Östliches Breithorn.json`
-- [ ] Breithorn, Gendarm (4106 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Breithorn, Gendarm.json`
-- [ ] Breithorn, Roccia Nera (4075 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Breithorn, Roccia Nera.json`
-- [ ] Punta Giordani (4046 m), 0, `recherche/massiv_07/NEU|Walliser Alpen|Punta Giordani.json`
+- [ ] Liskamm Westgipfel (4479 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Liskamm Westgipfel.json`
+- [ ] Schwarzhorn (Corno Nero) (4321 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Schwarzhorn (Corno Nero).json`
+- [ ] Breithorn Mittelgipfel (4154 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn Mittelgipfel.json`
+- [ ] Östliches Breithorn (4138 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
+- [ ] Breithorn, Gendarm (4106 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Gendarm.json`
+- [ ] Breithorn, Roccia Nera (4075 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Roccia Nera.json`
+- [ ] Punta Giordani (4046 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
 
 ## Stück 3.5 Walliser Alpen, Weissmies (3 Ziele, 11 Einträge)
 

@@ -18521,6 +18521,7 @@
 },
 {
 "id": "ADV_ANTARCTICA_SOUTH_POLE_SOLO_UNSUPPORTED_SOUTH_POLE",
+"doppelt_von": "ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE",
 "name": "Solo Unsupported South Pole",
 "hoehe": 0.0,
 "wichtig": "B",
@@ -18612,6 +18613,7 @@
 },
 {
 "id": "ADV_ARCTIC_NORTH_POLE_SOLO_UNSUPPORTED_NORTH_POLE",
+"doppelt_von": "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE",
 "name": "Solo Unsupported North Pole",
 "hoehe": 0.0,
 "wichtig": "B",
@@ -18623,6 +18625,7 @@
 },
 {
 "id": "ADV_ARCTIC_NORTH_POLE_UNSUPPORTED_NORTH_POLE_EXPEDITION",
+"doppelt_von": "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE",
 "name": "Unsupported North Pole Expedition",
 "hoehe": 0.0,
 "wichtig": "B",
@@ -18828,6 +18831,7 @@
 },
 {
 "id": "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_SOLO_UNSUPPORTED_ANTARCTICA_CROSSING",
+"doppelt_von": "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING",
 "name": "Solo Unsupported Antarctica Crossing",
 "hoehe": 0.0,
 "wichtig": "B",

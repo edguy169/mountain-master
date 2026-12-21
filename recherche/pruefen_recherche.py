@@ -1,12 +1,12 @@
 """Prüft Recherchedateien. python3 recherche/pruefen_recherche.py recherche/massiv_01/OBJ_....json [weitere]. Ohne Fehler steht am Ende ok.
 okay heißt nur, dass die Form stimmt. Ob die Angaben stimmen, muss man selbst gegen die Quelle prüfen"""
-import json,sys,os
+import json,sys,os,re
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));R=json.load(open(W+'/daten/routen.json',encoding='utf8'))
 BAU=set('Weg und Geröll|Flacher Gletscher|Gletscherbruch|Randkluft|Firnhang|Firngrat|Eiswand|Rinne|Steiles und dünnes Eis|Raueis und Eispilz|Leichter Fels|Felsgrat|Platte|Riss|Kamin|Verschneidung|Steile Wand|Dach und Überhang|Quergang|Fels mit Schnee und Eis'.split('|'))
 schlecht=0
 for f in sys.argv[1:]:
     F=[];d=json.load(open(f,encoding='utf8'));z=d['ziel'];L=d['routen'];ids=[r['id'] for r in L]
-    if z!=os.path.basename(f)[:-5]:F.append('Dateiname passt nicht zum Ziel')
+    if re.sub(r'[<>:"\\|?*]','_',z)!=os.path.basename(f)[:-5]:F.append('Dateiname passt nicht zum Ziel')
     F+=[f'fehlt: {e["id"]}' for e in R.get(z,[]) if e['id'] not in ids]+[f'doppelt: {i}' for i in set(ids) if ids.count(i)>1]
     for w in('LEICHTESTER_WEG','ABSTIEG'):
         if not any(w in i for i in ids):F.append('fehlt: '+w)

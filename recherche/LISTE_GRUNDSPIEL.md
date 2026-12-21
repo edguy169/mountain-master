@@ -1,10 +1,21 @@
 # Liste der Recherche für den Rest des Grundspiels
 
-Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/massivliste.json`. Das sind die 27 Karten des Grundspiels (P329), die nicht in Welle 1 sind: 27 Stücke, 119 Ziele, 448 Einträge. Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUFTRAG_WELLE1.md`, `recherche/FORMAT_RECHERCHE.md` mit allen Ergänzungen am Ende). Bearbeitet wird nur der Block, der freigegeben ist. Ist ein Ziel fertig und hochgeladen, aus `[ ]` ein `[x]` machen. Die Zahl ist die Zahl der Einträge in `daten/routen.json`. Bei 0 alle echten Routen selbst suchen.
+Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/massivliste.json`. Das sind die 27 Karten des Grundspiels (P329), die nicht in Welle 1 sind: 27 Stücke, 119 Ziele, 448 Einträge. Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUFTRAG_WELLE1.md`, `recherche/FORMAT_RECHERCHE.md` mit allen Ergänzungen am Ende). Bearbeitet wird nur der Block, der freigegeben ist. Ist ein Ziel fertig und hochgeladen, aus `[ ]` ein `[x]` machen. Die Zahl ist die Zahl der Einträge in `daten/routen.json`. Bei 0 die Routen nach der Tabelle unten selbst suchen.
 
-**Was recherchiert wird (P319).** Jedes Ziel auf der Liste bekommt echte Routen. In den Achttausender-Stücken alle echten Routen, dazu leichtester Weg und Abstieg. In den Alpen und in den USA alle Routen, die eine große Wand ab rund 300 m ganz durchsteigen und deren Verlauf bekannt ist, dazu leichtester Weg und Abstieg, und alle Einträge aus `daten/routen.json`.
+**Was recherchiert wird (P319, P215).**
 
-**Klettergärten (P319).** In den Stücken 39.1, 183.1 und 187.1 und überall, wo es keine Wand ab rund 300 m gibt (zum Beispiel 23.1 Rax, 26.1 Alpstein, 28.1 und 29.1 Vercors und Chartreuse, 32.1 Grigna), kommen je Fels die bekanntesten Routen hinein, höchstens zehn, jede mit Verlauf, Grad, Jahr und Erstbegehern wie sonst auch. Ein Ziel mit `NEU|` im Namen ist ein Fels oder eine Felsgruppe, die noch keinen Eintrag hat. Die Felsen dort, die eigene Ziele sein sollten, kommen als eigene Datei dazu und stehen am Ende unter `neue_ziele` in der Datei des Ziels, zu dem sie gehören.
+| Gebirge | Was recherchiert wird |
+|---|---|
+| Himalaya, Karakorum, Patagonien und andere große Gebirge | Alle echten Routen, dazu leichtester Weg und Abstieg |
+| Alpen, Dolomiten, Yosemite und ähnliche | Alle Routen, die eine große Wand ab rund 300 m ganz durchsteigen und deren Verlauf bekannt ist, dazu leichtester Weg und Abstieg und alle Einträge aus `daten/routen.json` |
+| Einzelne Türme wie Devils Tower oder Castleton Tower | Alle Routen mit bekanntem Verlauf |
+| Klettergärten, und jedes Gebiet ohne Wand ab rund 300 m | Die bekanntesten Routen je Fels oder Wand, höchstens zehn neue. Was schon in `daten/routen.json` steht, bleibt immer drin |
+| Nebengipfel (Ziel mit `NEU` und `nebengipfel_von`) | Eine oder zwei echte Routen, wenn sie bekannt sind, sonst keine. Nicht lange suchen (P215) |
+
+- Jedes Ziel bekommt echte Routen, außer Nebengipfel ohne bekannte Route. Steht bei einem Ziel 0, die Routen nach dieser Tabelle selbst suchen.
+- Einträge mit der Art `ATTEMPT` sind Versuche und keine fertigen Routen. Sie werden als Versuch erfasst, eine Route dazu wird nicht erfunden.
+- Felsen in einem Klettergarten, die eigene Ziele sein sollten, kommen als eigene Datei dazu und stehen am Ende unter `neue_ziele` in der Datei des Ziels, zu dem sie gehören.
+- **Dateinamen.** Der Dateiname ist die Kennung des Ziels, darin wird jedes der Zeichen `< > : " / \ | ? *` durch `_` ersetzt, weil Windows sie in Dateinamen nicht erlaubt. In der Datei selbst (Feld `ziel`) bleibt die Kennung unverändert. Die Pfade in den Listen sind schon so geschrieben.
 
 # Block Achttausender
 
@@ -19,7 +30,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [ ] Kangchenjunga Central (8473 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL.json`
 - [ ] Kabru (7412 m), 3, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU.json`
 - [ ] Jongsang (7462 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_JONGSANG.json`
-- [ ] Domo (7447 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO.json`
+- [ ] Domo (7447 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO.json`, dazu die 3 Einträge von Dome Kang, das hier als Teil von Domo zählt
 - [ ] Nepal Peak (7177 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_NEPAL_PEAK.json`
 - [ ] Pandim (6691 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_PANDIM.json`
 
@@ -41,9 +52,9 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 14.1 Wetterstein und Karwendel (9 Ziele, 41 Einträge)
 
-- [ ] Birkkarspitze (2749 m), 0, `recherche/massiv_17/NEU|Karwendel|Birkkarspitze.json`
-- [ ] Grubenkarspitze (2663 m), 0, `recherche/massiv_17/NEU|Karwendel|Grubenkarspitze.json`
-- [ ] Lamsenspitze (2508 m), 0, `recherche/massiv_17/NEU|Karwendel|Lamsenspitze.json`
+- [ ] Birkkarspitze (2749 m), 0, `recherche/massiv_17/NEU_Karwendel_Birkkarspitze.json`
+- [ ] Grubenkarspitze (2663 m), 0, `recherche/massiv_17/NEU_Karwendel_Grubenkarspitze.json`
+- [ ] Lamsenspitze (2508 m), 0, `recherche/massiv_17/NEU_Karwendel_Lamsenspitze.json`
 - [ ] Schüsselkarspitze (2553 m), 15, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_SCHUSSELKARSPITZE.json`
 - [ ] Laliderer Spitze (2588 m), 8, `recherche/massiv_17/OBJ_ALPS_KARWENDEL_LALIDERER_SPITZE.json`
 - [ ] Zugspitze (2962 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ZUGSPITZE.json`
@@ -67,9 +78,9 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 18.1 Stubaier Alpen, Wildspitze (7 Ziele, 9 Einträge)
 
-- [ ] Wilder Freiger (3418 m), 0, `recherche/massiv_21/NEU|Stubaier Alpen|Wilder Freiger.json`
-- [ ] Pflerscher Tribulaun (3097 m), 0, `recherche/massiv_21/NEU|Stubaier Alpen|Pflerscher Tribulaun.json`
-- [ ] Schlicker Seespitze (2804 m), 0, `recherche/massiv_21/NEU|Stubaier Alpen|Schlicker Seespitze.json`
+- [ ] Wilder Freiger (3418 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Wilder Freiger.json`
+- [ ] Pflerscher Tribulaun (3097 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Pflerscher Tribulaun.json`
+- [ ] Schlicker Seespitze (2804 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Schlicker Seespitze.json`
 - [ ] Wildspitze (3768 m), 3, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WILDSPITZE.json`
 - [ ] Weißkugel (3738 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WEISSKUGEL.json`
 - [ ] Similaun (3606 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_SIMILAUN.json`
@@ -95,12 +106,12 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 21.1 Gesäuse und Hochschwab, Planspitze (2 Ziele, 7 Einträge)
 
-- [ ] Hochtor (2369 m), 0, `recherche/massiv_26/NEU|Gesäuse und Hochschwab|Hochtor.json`
+- [ ] Hochtor (2369 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Hochtor.json`
 - [ ] Planspitze (2117 m), 7, `recherche/massiv_26/OBJ_ALPS_ENNSTAL_ALPS_PLANSPITZE.json`
 
 ## Stück 23.1 Gesäuse und Hochschwab, Heukuppe (Rax) (1 Ziele, 0 Einträge)
 
-- [ ] Heukuppe (Rax) (2007 m), 0, `recherche/massiv_26/NEU|Gesäuse und Hochschwab|Heukuppe (Rax).json`
+- [ ] Heukuppe (Rax) (2007 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Heukuppe (Rax).json`
 
 # Block Westalpen und Südalpen
 
@@ -131,29 +142,29 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 26.1 Alpstein (4 Ziele, 0 Einträge)
 
-- [ ] Säntis (2502 m), 0, `recherche/massiv_32/NEU|Alpstein|Säntis.json`
-- [ ] Altmann (2435 m), 0, `recherche/massiv_32/NEU|Alpstein|Altmann.json`
-- [ ] Hundstein (2157 m), 0, `recherche/massiv_32/NEU|Alpstein|Hundstein.json`
-- [ ] Kreuzberge (2065 m), 0, `recherche/massiv_32/NEU|Alpstein|Kreuzberge.json`
+- [ ] Säntis (2502 m), 0, `recherche/massiv_32/NEU_Alpstein_Säntis.json`
+- [ ] Altmann (2435 m), 0, `recherche/massiv_32/NEU_Alpstein_Altmann.json`
+- [ ] Hundstein (2157 m), 0, `recherche/massiv_32/NEU_Alpstein_Hundstein.json`
+- [ ] Kreuzberge (2065 m), 0, `recherche/massiv_32/NEU_Alpstein_Kreuzberge.json`
 
 ## Stück 27.1 Écrins (7 Ziele, 37 Einträge)
 
-- [ ] Dôme de Neige des Écrins (4015 m), 0, `recherche/massiv_33/NEU|Écrins|Dôme de Neige des Écrins.json`
-- [ ] Ailefroide (3954 m), 0, `recherche/massiv_33/NEU|Écrins|Ailefroide.json`
-- [ ] Mont Pelvoux (3946 m), 0, `recherche/massiv_33/NEU|Écrins|Mont Pelvoux.json`
-- [ ] Les Bans (3669 m), 0, `recherche/massiv_33/NEU|Écrins|Les Bans.json`
-- [ ] Aiguille Dibona (3131 m), 0, `recherche/massiv_33/NEU|Écrins|Aiguille Dibona.json`
+- [ ] Dôme de Neige des Écrins (4015 m), 0, `recherche/massiv_33/NEU_Écrins_Dôme de Neige des Écrins.json`
+- [ ] Ailefroide (3954 m), 0, `recherche/massiv_33/NEU_Écrins_Ailefroide.json`
+- [ ] Mont Pelvoux (3946 m), 0, `recherche/massiv_33/NEU_Écrins_Mont Pelvoux.json`
+- [ ] Les Bans (3669 m), 0, `recherche/massiv_33/NEU_Écrins_Les Bans.json`
+- [ ] Aiguille Dibona (3131 m), 0, `recherche/massiv_33/NEU_Écrins_Aiguille Dibona.json`
 - [ ] La Meije (3984 m), 24, `recherche/massiv_33/OBJ_ALPS_CRINS_MASSIF_LA_MEIJE.json`
 - [ ] Barre des Écrins (4102 m), 13, `recherche/massiv_33/OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS.json`
 
 ## Stück 28.1 Vercors und Chartreuse, Grand Veymont (2 Ziele, 0 Einträge)
 
-- [ ] Grand Veymont (2341 m), 0, `recherche/massiv_34/NEU|Vercors und Chartreuse|Grand Veymont.json`
-- [ ] Mont Aiguille (2085 m), 0, `recherche/massiv_34/NEU|Vercors und Chartreuse|Mont Aiguille.json`
+- [ ] Grand Veymont (2341 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Grand Veymont.json`
+- [ ] Mont Aiguille (2085 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Mont Aiguille.json`
 
 ## Stück 29.1 Vercors und Chartreuse, Dent de Crolles (1 Ziele, 0 Einträge)
 
-- [ ] Dent de Crolles (2062 m), 0, `recherche/massiv_34/NEU|Vercors und Chartreuse|Dent de Crolles.json`
+- [ ] Dent de Crolles (2062 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Dent de Crolles.json`
 
 ## Stück 30.1 Grajische Alpen (1 Ziele, 12 Einträge)
 
@@ -161,17 +172,17 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 32.1 Grigna und Resegone (3 Ziele, 0 Einträge)
 
-- [ ] Grigna Settentrionale (2409 m), 0, `recherche/massiv_37/NEU|Grigna und Resegone|Grigna Settentrionale.json`
-- [ ] Grignetta (2177 m), 0, `recherche/massiv_37/NEU|Grigna und Resegone|Grignetta.json`
-- [ ] Resegone (1875 m), 0, `recherche/massiv_37/NEU|Grigna und Resegone|Resegone.json`
+- [ ] Grigna Settentrionale (2409 m), 0, `recherche/massiv_37/NEU_Grigna und Resegone_Grigna Settentrionale.json`
+- [ ] Grignetta (2177 m), 0, `recherche/massiv_37/NEU_Grigna und Resegone_Grignetta.json`
+- [ ] Resegone (1875 m), 0, `recherche/massiv_37/NEU_Grigna und Resegone_Resegone.json`
 
 # Block Klettergärten und USA
 
 ## Stück 39.1 Fränkische Schweiz (5 Ziele, 3 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Weißenstein, 0, `recherche/massiv_48/NEU|Fränkische Schweiz|Weißenstein.json`
-- [ ] Rodenstein, 0, `recherche/massiv_48/NEU|Fränkische Schweiz|Rodenstein.json`
-- [ ] Röthelfels, 0, `recherche/massiv_48/NEU|Fränkische Schweiz|Röthelfels.json`
+- [ ] Weißenstein, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Weißenstein.json`
+- [ ] Rodenstein, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Rodenstein.json`
+- [ ] Röthelfels, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Röthelfels.json`
 - [ ] Krottenseer Turm, 2, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_KROTTENSEER_TURM.json`
 - [ ] Waldkopf, 1, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_WALDKOPF.json`
 
@@ -207,9 +218,9 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 183.1 Eldorado Canyon und Flatirons (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Flatirons, 0, `recherche/massiv_148/NEU|Eldorado Canyon und Flatirons|Flatirons.json`
-- [ ] Redgarden Wall, 0, `recherche/massiv_148/NEU|Eldorado Canyon und Flatirons|Redgarden Wall.json`
+- [ ] Flatirons, 0, `recherche/massiv_148/NEU_Eldorado Canyon und Flatirons_Flatirons.json`
+- [ ] Redgarden Wall, 0, `recherche/massiv_148/NEU_Eldorado Canyon und Flatirons_Redgarden Wall.json`
 
 ## Stück 187.1 Joshua Tree (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Hidden Valley und Saddle Rocks, 0, `recherche/massiv_152/NEU|Joshua Tree|Hidden Valley und Saddle Rocks.json`
+- [ ] Hidden Valley und Saddle Rocks, 0, `recherche/massiv_152/NEU_Joshua Tree_Hidden Valley und Saddle Rocks.json`

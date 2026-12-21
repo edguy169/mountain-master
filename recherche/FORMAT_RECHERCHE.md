@@ -78,3 +78,35 @@ Die Stücke 1.1 bis 2.2 waren in rund 25 Minuten fertig und sind so nicht brauch
 ## Jedes Ziel bekommt Routen (21.12.2026, P319)
 
 Jedes Ziel auf einer Liste bekommt echte Routen, auch wenn in `daten/routen.json` dafür 0 steht. Hat ein Gebiet keine Wand ab rund 300 m, gilt dort die Regel der Klettergärten. Dann kommen die bekanntesten Routen je Wand hinein, höchstens zehn, jede mit Verlauf, Grad, Jahr und Erstbegehern.
+
+## Dateinamen (21.12.2026)
+
+Der Dateiname ist die Kennung des Ziels, darin wird jedes der Zeichen `< > : " / \ | ? *` durch `_` ersetzt, weil Windows sie in Dateinamen nicht erlaubt. Aus `NEU|Mont Blanc|Pointe Whymper` wird also `NEU_Mont Blanc_Pointe Whymper.json`. Im Feld `ziel` der Datei bleibt die Kennung unverändert. Die Pfade in allen Listen sind schon so geschrieben, das Prüfprogramm kennt die Regel.
+
+## Nebengipfel und Grenzen (21.12.2026, P215, P319)
+
+Nebengipfel (Ziel mit `NEU` und `nebengipfel_von`) bekommen eine oder zwei echte Routen, wenn sie bekannt sind, sonst keine. Für sie wird nicht lange gesucht. Die Obergrenze von zehn Routen je Fels oder Wand gilt nur für neu gesuchte Routen. Was schon in `daten/routen.json` steht, bleibt immer drin. Einträge der Art `ATTEMPT` sind Versuche, keine fertigen Routen.
+
+## Abenteuer (21.12.2026, P46, P331)
+
+Eine Datei je Abenteuer in `recherche/abenteuer/`, Name wie in `recherche/LISTE_ABENTEUER.md`. Jedes Abenteuer hat genau eine Route. Prüfen mit `python3 recherche/pruefen_abenteuer.py <datei>`.
+
+```
+{
+  "ziel": "ADV_...", "name": "...",
+  "start": {"name": "...", "lat": 0, "lon": 0}, "ende": {"name": "...", "lat": 0, "lon": 0},
+  "laenge_km": 0,
+  "wegpunkte": [{"name": "...", "lat": 0, "lon": 0, "z": 0, "km": 0, "genau": "belegt oder geschätzt"}],
+  "abschnitte": [{"name": "...", "von_km": 0, "bis_km": 0, "boden": "Inlandeis, Sastrugi, Sand, Dünen, Fels, Geröll, Dschungel, Packeis, Gletscher oder Schnee", "hoehe_von": 0, "hoehe_bis": 0, "gefahren": ["Spalten", "offene Rinnen", "Sandsturm", "Hitze", "Flüsse", "..."]}],
+  "jahreszeit": {"monate": "...", "temperatur": "...", "wind": "..."},
+  "rekorde": [{"art": "erster, schnellster, winter oder allein", "jahr": 0, "wer": "...", "quelle": "..."}],
+  "stand_1963": "Was bis Ende 1962 schon gemacht war",
+  "anreise": {"wie": "...", "ab_jahr": 0, "erlaubnis": "..."},
+  "stationen": [{"name": "...", "baujahr": 0, "lat": 0, "lon": 0}],
+  "varianten": "Andere Strecken oder Stile aus daten/routen.json, die nicht die Route sind",
+  "quellen": ["..."], "bemerkung_fehlend": "..."
+}
+```
+
+Die Abschnitte schließen lückenlos aneinander an, vom km 0 bis `laenge_km`. Der Boden entscheidet das Tempo (P96), die Gefahren die Ereignisse.
+
