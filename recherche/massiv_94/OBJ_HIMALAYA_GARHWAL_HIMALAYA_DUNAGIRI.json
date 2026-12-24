@@ -1,0 +1,1074 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_DUNAGIRI",
+ "name": "Dunagiri",
+ "hoehe": 7066,
+ "lat": 30.51627,
+ "lon": 79.86646,
+ "gestein": [
+  {
+   "was": "Südostrippe unten",
+   "gestein": "zertrümmerter Fels",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"
+  },
+  {
+   "was": "Südwestgrat",
+   "gestein": "loser steiler Fels",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Dunagiri",
+   "lat": 30.51627,
+   "lon": 79.86646,
+   "z": 7066,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Rhamani-Gletscher",
+   "lat": 30.455,
+   "lon": 79.87,
+   "z": 4750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 Südwestgrat",
+   "lat": 30.503,
+   "lon": 79.8495,
+   "z": 5940,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+  },
+  {
+   "art": "markant",
+   "name": "Erste Stufe Südwestgrat",
+   "lat": 30.4848,
+   "lon": 79.844,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DUNAGIRI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwestgrat, Erstbesteigung 1939 (Schweizer)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": "André Roch, Fritz Steuri, David Zogg, 5. Juli 1939",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; steile Schneehänge mit Stufenschlagen, loser Fels, scharfer Wechtengrat mit Zacken",
+   "grad_uiaa": "Fels III, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der ersten Stufe",
+     "lat": 30.4848,
+     "lon": 79.844,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südwestgrat",
+     "lat": 30.503,
+     "lon": 79.8495,
+     "z": 5940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Pfeilerkopf",
+     "lat": 30.5095,
+     "lon": 79.851,
+     "z": 6380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dunagiri",
+     "lat": 30.51627,
+     "lon": 79.86646,
+     "z": 7066,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Gletscher",
+     "von_z": 4750,
+     "bis_z": 5250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Erste Stufe (rund 50 m Wand) und unterer Grat",
+     "von_z": 5250,
+     "bis_z": 5940,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Steile Schneehänge und loser Fels",
+     "von_z": 5940,
+     "bis_z": 6380,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Scharfer Wechtengrat mit Zacken und zwei Gipfelstufen",
+     "von_z": 6380,
+     "bis_z": 7066,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/",
+    "https://en.wikipedia.org/wiki/Dunagiri_(mountain)",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "offen": "Lagerhöhen aus dem Bericht (rund 19500 Fuß), Koordinaten geschätzt. Rang 3: kleine Gruppe mit zwei Bergführern (Einordnung geschätzt).",
+   "gesucht": [
+    "Dunagiri first ascent 1939 Roch Steuri Zogg southwest ridge; 1975 Tasker Renshaw southeast ridge; north ridge 1976 Japanese; north face routes",
+    "Abruf https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DUNAGIRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": "André Roch, Fritz Steuri, David Zogg, 5. Juli 1939",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; steile Schneehänge mit Stufenschlagen, loser Fels, scharfer Wechtengrat mit Zacken",
+   "grad_uiaa": "Fels III, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der ersten Stufe",
+     "lat": 30.4848,
+     "lon": 79.844,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südwestgrat",
+     "lat": 30.503,
+     "lon": 79.8495,
+     "z": 5940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Pfeilerkopf",
+     "lat": 30.5095,
+     "lon": 79.851,
+     "z": 6380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dunagiri",
+     "lat": 30.51627,
+     "lon": 79.86646,
+     "z": 7066,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Gletscher",
+     "von_z": 4750,
+     "bis_z": 5250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Erste Stufe (rund 50 m Wand) und unterer Grat",
+     "von_z": 5250,
+     "bis_z": 5940,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Steile Schneehänge und loser Fels",
+     "von_z": 5940,
+     "bis_z": 6380,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Scharfer Wechtengrat mit Zacken und zwei Gipfelstufen",
+     "von_z": 6380,
+     "bis_z": 7066,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/",
+    "https://en.wikipedia.org/wiki/Dunagiri_(mountain)",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "offen": "Wikipedia nennt den Südwestgrat den leichtesten Weg.",
+   "gesucht": [
+    "Dunagiri first ascent 1939 Roch Steuri Zogg southwest ridge; 1975 Tasker Renshaw southeast ridge; north ridge 1976 Japanese; north face routes",
+    "Abruf https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DUNAGIRI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DUNAGIRI_ABSTIEG",
+   "name": "Üblicher Abstieg: Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": "André Roch, Fritz Steuri, David Zogg, 5. Juli 1939",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; steile Schneehänge mit Stufenschlagen, loser Fels, scharfer Wechtengrat mit Zacken",
+   "grad_uiaa": "Fels III, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der ersten Stufe",
+     "lat": 30.4848,
+     "lon": 79.844,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südwestgrat",
+     "lat": 30.503,
+     "lon": 79.8495,
+     "z": 5940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Pfeilerkopf",
+     "lat": 30.5095,
+     "lon": 79.851,
+     "z": 6380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dunagiri",
+     "lat": 30.51627,
+     "lon": 79.86646,
+     "z": 7066,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Gletscher",
+     "von_z": 4750,
+     "bis_z": 5250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Erste Stufe (rund 50 m Wand) und unterer Grat",
+     "von_z": 5250,
+     "bis_z": 5940,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Steile Schneehänge und loser Fels",
+     "von_z": 5940,
+     "bis_z": 6380,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    },
+    {
+     "name": "Scharfer Wechtengrat mit Zacken und zwei Gipfelstufen",
+     "von_z": 6380,
+     "bis_z": 7066,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/",
+    "https://en.wikipedia.org/wiki/Dunagiri_(mountain)",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "offen": "Abstieg über die Aufstiegslinie. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Dunagiri first ascent 1939 Roch Steuri Zogg southwest ridge; 1975 Tasker Renshaw southeast ridge; north ridge 1976 Japanese; north face routes",
+    "Abruf https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DUNAGIRI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_DUNAGIRI_NORTH_RIDGE",
+   "name": "Nordgrat (Japaner 1976)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Japanische Expedition unter Dr. A. Makinouchi, sechs Bergsteiger ab 21. Oktober 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr schwierig (ohne Gradangabe)",
+   "grad_uiaa": "Fels V, A1, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager nördlich des Berges",
+     "lat": 30.545,
+     "lon": 79.835,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 30.534,
+     "lon": 79.8492,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unteres Drittel",
+     "lat": 30.5317,
+     "lon": 79.8525,
+     "z": 5570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat Mitte",
+     "lat": 30.5303,
+     "lon": 79.8555,
+     "z": 5980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat oben",
+     "lat": 30.5225,
+     "lon": 79.8612,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dunagiri",
+     "lat": 30.51627,
+     "lon": 79.86646,
+     "z": 7066,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4500,
+     "bis_z": 5180,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 5180,
+     "bis_z": 5980,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
+    },
+    {
+     "name": "Steiler Mittelteil mit Fels und Eis",
+     "von_z": 5980,
+     "bis_z": 6340,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6340,
+     "bis_z": 7066,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf",
+    "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+   ],
+   "offen": "Belegt sind Grat, Datum (21. und 24. Oktober 1976) und die Bewertung sehr schwierig. Verlauf, Lager und Werte sind geschätzt. Jahr im alten Stand 1965, richtig 1976.",
+   "gesucht": [
+    "Dunagiri first ascent 1939 Roch Steuri Zogg southwest ridge; 1975 Tasker Renshaw southeast ridge; north ridge 1976 Japanese; north face routes",
+    "Dunagiri north ridge 1976 Japanese OR 1978 Australian; Dunagiri north face 1980s new route; west face Dunagiri",
+    "Dunagiri north ridge first ascent 1976 Japanese Makinouchi camps; west face Dunagiri American OR British new route",
+    "Abruf https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DUNAGIRI_WEST_FACE",
+   "name": "Westwand (nur als Name im alten Stand, keine Begehung gefunden)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westseite",
+     "lat": 30.5091,
+     "lon": 79.8354,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke Mitte",
+     "lat": 30.512,
+     "lon": 79.8481,
+     "z": 5970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke oben",
+     "lat": 30.513,
+     "lon": 79.852,
+     "z": 6380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dunagiri",
+     "lat": 30.51627,
+     "lon": 79.86646,
+     "z": 7066,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westseite, Verlauf unbekannt",
+     "von_z": 5180,
+     "bis_z": 6380,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"
+    },
+    {
+     "name": "Oberer Teil, Verlauf unbekannt",
+     "von_z": 6380,
+     "bis_z": 7066,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Dunagiri_(mountain)",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-dunagiri-north-face-new-route-and-attempt-previously-unreported/"
+   ],
+   "offen": "Nur der Name ist belegt. Keine der gelesenen Quellen nennt eine Begehung der Westwand, deshalb als Versuch ohne Jahr geführt. Werte reine Schätzung.",
+   "gesucht": [
+    "Dunagiri north ridge 1976 Japanese OR 1978 Australian; Dunagiri north face 1980s new route; west face Dunagiri",
+    "Dunagiri north ridge first ascent 1976 Japanese Makinouchi camps; west face Dunagiri American OR British new route",
+    "Dunagiri 7066 \"west face\" expedition new route Garhwal American Alpine Journal"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_DUNAGIRI_SUEDOSTRIPPE",
+   "name": "Südostrippe (Tasker und Renshaw 1975)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Joe Tasker und Dick Renshaw, 8. Oktober 1975",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; zerbrochener Fels, vereistes Gelände, steiler Felsriegel von einigen hundert Fuß",
+   "grad_uiaa": "Fels V, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südostrippe",
+     "lat": 30.495,
+     "lon": 79.877,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe unteres Drittel",
+     "lat": 30.503,
+     "lon": 79.8765,
+     "z": 5830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe oben",
+     "lat": 30.5117,
+     "lon": 79.8689,
+     "z": 6390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dunagiri",
+     "lat": 30.51627,
+     "lon": 79.86646,
+     "z": 7066,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 4750,
+     "bis_z": 5480,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"
+    },
+    {
+     "name": "Zertrümmerter Fels im unteren Teil",
+     "von_z": 5480,
+     "bis_z": 5830,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"
+    },
+    {
+     "name": "Vereistes Gelände",
+     "von_z": 5830,
+     "bis_z": 6600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"
+    },
+    {
+     "name": "Steiler Felsriegel",
+     "von_z": 6600,
+     "bis_z": 6900,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 6900,
+     "bis_z": 7066,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/",
+    "https://en.wikipedia.org/wiki/Dunagiri_(mountain)",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "offen": "Der Bericht nennt die Linie Südrippe, andere Südostgrat oder Südostpfeiler. Alpinstil mit Biwaks, Abstieg fünf Tage. Höhen am Gelände geschätzt.",
+   "gesucht": [
+    "Dunagiri first ascent 1939 Roch Steuri Zogg southwest ridge; 1975 Tasker Renshaw southeast ridge; north ridge 1976 Japanese; north face routes",
+    "Abruf https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DUNAGIRI_NORDWAND",
+   "name": "Nordwand (Guembe und Beloki 1998)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Xabier Guembe und Jon Beloki, 15. bis 21. Mai 1998",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "80 Grad, IV, 1900 Meter",
+   "grad_uiaa": "Fels IV, Eis bis 80 Grad",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager nördlich des Berges",
+     "lat": 30.545,
+     "lon": 79.835,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.535,
+     "lon": 79.868,
+     "z": 5090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand Mitte",
+     "lat": 30.525,
+     "lon": 79.866,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand oben",
+     "lat": 30.52,
+     "lon": 79.866,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dunagiri",
+     "lat": 30.51627,
+     "lon": 79.86646,
+     "z": 7066,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5090,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-dunagiri-north-face-new-route-and-attempt-previously-unreported/"
+    },
+    {
+     "name": "Nordwand, bis 80 Grad",
+     "von_z": 5090,
+     "bis_z": 6580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-dunagiri-north-face-new-route-and-attempt-previously-unreported/"
+    },
+    {
+     "name": "Ausstiegswand mit Fels",
+     "von_z": 6580,
+     "bis_z": 7066,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-dunagiri-north-face-new-route-and-attempt-previously-unreported/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-dunagiri-north-face-new-route-and-attempt-previously-unreported/",
+    "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"
+   ],
+   "offen": "Abstieg über den Westgrat. Beide wurden beim Abstieg auf rund 6400 m von Kameraden gerettet. Linie geschätzt.",
+   "gesucht": [
+    "Dunagiri north ridge 1976 Japanese OR 1978 Australian; Dunagiri north face 1980s new route; west face Dunagiri",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-garhwal-dunagiri-north-face-new-route-and-attempt-previously-unreported/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DUNAGIRI_SUEDOSTWAND_POLEN",
+   "name": "Südostwand links der Tasker-Route (polnischer Versuch, Bericht von 1982)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Andrzej Mirga und Tadeusz Preyzner (bis 6850 m, 22. September)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "50 bis 60 Grad Eis",
+   "grad_uiaa": "Eis bis 60 Grad",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südostwand",
+     "lat": 30.501,
+     "lon": 79.868,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat erreicht",
+     "lat": 30.5095,
+     "lon": 79.861,
+     "z": 6386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 30.5133,
+     "lon": 79.8645,
+     "z": 6850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 4750,
+     "bis_z": 5550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+    },
+    {
+     "name": "Eiswand links der Tasker-Route",
+     "von_z": 5550,
+     "bis_z": 6386,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+    },
+    {
+     "name": "Grat der Erstbesteiger bis zum Umkehrpunkt",
+     "von_z": 6386,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "offen": "Kein Gipfel: Umkehr wegen schlechten Schnees. Das Jahr des Versuchs nennt die gelesene Stelle nicht eindeutig (Bericht im AAJ 1982). Linie geschätzt.",
+   "gesucht": [
+    "Dunagiri first ascent 1939 Roch Steuri Zogg southwest ridge; 1975 Tasker Renshaw southeast ridge; north ridge 1976 Japanese; north face routes",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-garhwal-changabang-and-dunagiri-attempts/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  }
+ ]
+}
