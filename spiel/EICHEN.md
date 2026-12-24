@@ -14,6 +14,8 @@ Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänz
 | A4 | An der Nordwand sterben 1,5 % durch Schnee, der oben von den Graten bricht. Im Sommer droht das fast überall in der oberen Hälfte (0,1 % je Stunde) | Beim Eichen der Wechten (A24) die Chance bei Wärme prüfen | S3.5 |
 | A5 | Westflanke mit zwei Amateuren (Können 4), 2,6 % der Touren enden tödlich durch einen Sturz, auch ohne Gefahren von außen. Für den leichtesten Weg ist das zu viel. Schuld sind 14 Stellen mit Wert 3, an denen bei brüchigem Fels ein Griff bricht oder einer der beiden am gemeinsamen Seil ausrutscht | Beim nächsten Bau der Karten prüfen, ob oben wirklich 7 Stellen Wert 3 haben, sonst die Stürze unter A44 eichen | S3.1 |
 | A6 | Lawinenhänge stehen am Eiger fast überall auf der höchsten Stufe | Wird in Schritt 4c neu geeicht, der Code liest nur die Karte | S3.5 |
+| E1 | Wie lange Haken und Bohrhaken im Fels wirklich halten, ist nicht nachgeschlagen. Gerechnet wird mit 28 und 56 Jahren wie bei der Felssicherung, alt halten sie 0,6-mal so oft | Echte Zahlen suchen und vergleichen | Betreuer, S3.7 |
+| E2 | Am K2 gibt es im Oktober mehr gute Tage als im Juli (57 gegen 44 %), das wirkt zu gut | Beim Wetter prüfen | Betreuer, S1.5 |
 
 Erledigt:
 

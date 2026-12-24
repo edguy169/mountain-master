@@ -91,7 +91,9 @@ S3a und S3b sind geprüft und angenommen, 190 Prüfungen und alle 13 Proben in O
    - **Bohrhaken** setzt nur die erste Seilschaft an glatten Stellen, sie bleiben stecken. Alle danach nutzen sie.
    - **Wo.** Reihenfolge auf der Route: glatte Stellen, Standplätze, schwerste Stellen, dann der Rest. Nur Strecken, die mit Haken geklettert werden, dazu die Standplätze dort. Fester Wurf je Ort, damit nach dem Laden dasselbe steckt.
    - **Wie viele Seilschaften waren schon da.** Vom Jahr der Erstbegehung bis zum gewählten Jahr, geschätzt aus Andrang der Region, Bekanntheit (`wichtig`) und Schwierigkeit. Die Zahlen sind eine markierte Annahme in `daten/`, vergleichen an The Nose (1958 bis 1975) und Eiger-Nordwand (1938 bis 1966). Nennt eine Quelle echte Zahlen zu einer Route, gelten die.
-   - **Karriere.** Jede echte Tour im Spiel zählt nach derselben Regel mit, auch auf neuen Linien. Im Spielstand steht je Route nur, was seit Spielbeginn dazukam, keine Liste einzelner Haken.
+   - **Alter.** Haken altern wie die Felssicherung im Konzept (28 Jahre). Bis 28 Jahre gut, man hängt sie ein. Von 28 bis 56 Jahren angeschlagen. Wer Haken dabeihat, schlägt dort selbst einen neuen, dafür gelten Zeit und Verlust wie an einer leeren Stelle. Wer keine dabeihat, nutzt den alten, er hält 0,6-mal so oft. Über 56 Jahre zählt er nicht mehr, die Stelle ist leer.
+   - **Bohrhaken altern genauso.** Auf beliebten Routen werden sie nach 28 Jahren von selbst ersetzt, der neue zählt mit seinem Jahr (P124). Auf den anderen bleibt der alte, bis eine Seilschaft mit Bohrzeug ihn ersetzt.
+   - **Karriere.** Jede echte Tour im Spiel zählt nach derselben Regel mit, auch auf neuen Linien. Im Spielstand steht je Route nur, wie viele Haken seit Spielbeginn in welchem Jahrzehnt dazukamen, keine Liste einzelner Haken.
    - Danach The Nose 1975 noch einmal rechnen. Das Konzept nennt 5,5 Tage ohne und 4,5 Tage mit vielen steckenden Haken.
 2. **Steine von oben.** In brüchigem Fels doppelt so viel Steinschlag, solange jemand darüber klettert.
 3. **Bruchharsch.** Harter Firn wird in der Sonne erst Bruchharsch, dann weich (Konzept, Tagesgang).
