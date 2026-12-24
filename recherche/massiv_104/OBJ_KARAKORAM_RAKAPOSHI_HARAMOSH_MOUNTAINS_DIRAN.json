@@ -183,34 +183,34 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Unterer Teil der Nordwestwand",
+     "name": "Unterer Teil der Nordwestwand zum Lager 1 (rund 4800 m)",
      "von_z": 3960,
      "bis_z": 4800,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Umgehung der großen Spalte durch Eistrümmer in den Westsattel",
+     "name": "Große quadratische Spalte rund 100 m unter dem Sattel rechts durch Eistrümmer umgehen, steile Stufe in den Westsattel",
      "von_z": 4800,
      "bis_z": 5700,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -220,15 +220,15 @@
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Querung in der Südflanke an einer steilen Stufe und Wechtengrat",
+     "name": "Querung in der Südflanke an einer steilen Stufe auf den schmalen Wechtengrat",
      "von_z": 5700,
      "bis_z": 6200,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
@@ -236,7 +236,7 @@
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Breiter steiler Hang zum Felsturm",
+     "name": "Grat wird zum breiten Hang mit Triebschnee, mindestens 45 Grad",
      "von_z": 6200,
      "bis_z": 6850,
      "baustein": "Firnhang",
@@ -252,18 +252,18 @@
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Schlusshang und Gipfelplateau mit tiefem Schnee",
+     "name": "Felsturm, 400 m Gipfelhang mit tiefem Schnee und großes Schneeplateau zum höchsten Punkt",
      "von_z": 6850,
      "bis_z": 7266,
      "baustein": "Firnhang",
-     "fels": 0,
+     "fels": 1,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     }
@@ -274,11 +274,11 @@
     "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/",
     "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
    ],
-   "offen": "Erstbesteigung. Briten (1958), Deutsche (1959), Österreicher (1964) und Japaner (1965) kamen auf dieser Seite vorher hoch, aber nicht zum Gipfel.",
+   "offen": "Nach Pischinger im Himalayan Journal.",
    "gesucht": [
+    "Diran 1968 Erstbesteigung Schell Göschl Pischinger Lager Westsattel Westgrat Bericht",
     "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
-    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
-    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese"
    ]
   },
   {
@@ -450,13 +450,14 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge/",
     "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/",
-    "https://explorersweb.com/the-french-trio-climbed-dirans-north-ridge-alpine-style-but-no-skis/"
+    "https://explorersweb.com/the-french-trio-climbed-dirans-north-ridge-alpine-style-but-no-skis/",
+    "https://publications.americanalpineclub.org/articles/12199529201/Asia-Pakistan-Diran-North-Ridge"
    ],
-   "offen": "Jahr aus der AAJ-Ausgabe 1990 erschlossen. Laut AAJ vorher 1985 schon im Abstieg begangen. Eine koreanische Expedition wiederholte ihn mit Lagern auf 3800, 4600, 5300 und 6100 m.",
+   "offen": "Lagerhöhen 3800, 4600, 5300 und 6100 m aus dem Bericht einer koreanischen Begehung (AAJ 1995). Die Gratabschnitte dazwischen beschreibt keine gelesene Quelle.",
    "gesucht": [
+    "ディラン峰 北稜 弘前大学 1989 登頂 キャンプ",
     "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
-    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
-    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese"
    ],
    "jahr_genau": "wahrscheinlich"
   },
@@ -629,11 +630,9 @@
    "quellen": [
     "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
    ],
-   "offen": "Belegt sind Seite, Dorf, Jahr, Namen und dass der Westgrat erreicht wurde. Verlauf in der Südflanke geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt den Anstieg von Süden im Einzelnen, er bleibt grob und geschätzt.",
    "gesucht": [
-    "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
-    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
-    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+    "Diran 1996 Iwazaki Suzuki Bagrot south side west ridge alpine style ディラン 南面"
    ]
   },
   {
@@ -716,34 +715,34 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Unterer Teil der Nordwestwand",
+     "name": "Unterer Teil der Nordwestwand zum Lager 1 (rund 4800 m)",
      "von_z": 3960,
      "bis_z": 4800,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Umgehung der großen Spalte durch Eistrümmer in den Westsattel",
+     "name": "Große quadratische Spalte rund 100 m unter dem Sattel rechts durch Eistrümmer umgehen, steile Stufe in den Westsattel",
      "von_z": 4800,
      "bis_z": 5700,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -753,15 +752,15 @@
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Querung in der Südflanke an einer steilen Stufe und Wechtengrat",
+     "name": "Querung in der Südflanke an einer steilen Stufe auf den schmalen Wechtengrat",
      "von_z": 5700,
      "bis_z": 6200,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
@@ -769,7 +768,7 @@
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Breiter steiler Hang zum Felsturm",
+     "name": "Grat wird zum breiten Hang mit Triebschnee, mindestens 45 Grad",
      "von_z": 6200,
      "bis_z": 6850,
      "baustein": "Firnhang",
@@ -785,18 +784,18 @@
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     },
     {
-     "name": "Schlusshang und Gipfelplateau mit tiefem Schnee",
+     "name": "Felsturm, 400 m Gipfelhang mit tiefem Schnee und großes Schneeplateau zum höchsten Punkt",
      "von_z": 6850,
      "bis_z": 7266,
      "baustein": "Firnhang",
-     "fels": 0,
+     "fels": 1,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
     }
@@ -809,9 +808,9 @@
    ],
    "offen": "Heute übliche Route vom Minapin-Gletscher. Viele verdeckte Spalten.",
    "gesucht": [
+    "Diran 1968 Erstbesteigung Schell Göschl Pischinger Lager Westsattel Westgrat Bericht",
     "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
-    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
-    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese"
    ],
    "gleich_wie": "ROUTE_DIRAN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
   },
@@ -973,9 +972,9 @@
    ],
    "offen": "Abseilstrecke geschätzt.",
    "gesucht": [
+    "Diran 1968 Erstbesteigung Schell Göschl Pischinger Lager Westsattel Westgrat Bericht",
     "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
-    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
-    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese"
    ]
   }
  ]
