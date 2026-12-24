@@ -27,7 +27,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | S2 | Programmieren, Kletterer: Fähigkeiten, neuer Kletterer, Vorlagen, Aussehen. Auftrag `spiel/AUFTRAG_S2.md` | Alles geprüft und abgenommen (24.12.2026) |
 | S3a | Programmieren, Bewegen und Gefahren: S3.1, S3.2, S3.5, Nachtrag S3.7. Auftrag `spiel/AUFTRAG_S3.md` | Fertig, geprüft und angenommen samt Nachträgen (24.12.2026). Entscheidungen in `spiel/AUFTRAG_S3.md` |
 | S3b | Programmieren, Körper und Lager: S3.3, S3.4, S3.6 und Nachtrag S3.8. Auftrag `spiel/AUFTRAG_S3.md` | Fertig, geprüft und angenommen samt Nachträgen (24.12.2026). Entscheidungen in `spiel/AUFTRAG_S3.md` |
-| S4a | Programmieren, Entscheiden und Leiten: S4.1, S4.2. Auftrag `spiel/AUFTRAG_S4.md` | Freigegeben am 24.12.2026, beginnt mit dem Prompt vom Auftraggeber |
+| S4a | Programmieren, Entscheiden und Leiten: S4.1, S4.2. Auftrag `spiel/AUFTRAG_S4.md` | Fertig (24.12.2026), wartet auf Abnahme. Dazu die zwei Reste aus S3 und die gewürfelten Teams (L5). Bericht mit vier Fragen in `spiel/BERICHT_S4a.md`, auffällige Zahlen als T1 bis T4 in `spiel/EICHEN.md`. Große Expeditionen sind nur an einem Ersatzberg geprüft, die Karte vom Everest fehlt noch |
 | S4b | Programmieren, Linien und Wert der Tour: S4.3, S4.5. Auftrag `spiel/AUFTRAG_S4.md` | Fertig, geprüft und angenommen (24.12.2026). Fragen siehe Abnahme in `spiel/AUFTRAG_S4.md` |
 | S5T | Programmieren, Texte am Berg: S5.2. Auftrag `spiel/AUFTRAG_S4.md` | Fertig, geprüft und angenommen (24.12.2026). 319 Ereignisse, 2.243 englische Sätze. Beide Fragen im Bericht gelten wie vorgeschlagen |
 | RED-C | Prüfung, Fehler im Code von S0 bis S3 und S6. Auftrag `spiel/AUFTRAG_RED.md` | Fertig (24.12.2026), alle neun Punkte. 4 schwere Funde, 12 Regeln, die fehlen oder anders rechnen, und 12 Kleinigkeiten. Von 60 verdrehten Stellen blieben 27 unbemerkt. Bericht in `spiel/BERICHT_RED_C.md`, die Funde A1 bis C12 sind mit FIX-1 bis FIX-3 behoben, die 27 unbemerkten Stellen macht FIX-4 |
@@ -59,7 +59,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Länge zählt mit, Routen dürfen in der Wand enden (24.12.2026, vom Auftraggeber, P340 im Konzept v449).** Ab 500 Höhenmetern zählt eine Route voll, darunter anteilig, Erstbesteigungen von Gipfeln immer voll. Spieler und andere Kletterer dürfen kurze Routen machen, deren Ende sie vorher festlegen. Auftrag für den Code im Nachtrag S4b in `spiel/AUFTRAG_S4.md`.
 
-**Gewürfelte Teams (24.12.2026, Vorschlag aus 4d, vom Betreuer übernommen, L5).** Das Können liegt höchstens 1 unter der schwersten Stelle der Route. Baut S4a oder der nächste Auftrag nach dessen Abgabe.
+**Gewürfelte Teams (24.12.2026, Vorschlag aus 4d, vom Betreuer übernommen, L5).** Das Können liegt höchstens 1 unter der schwersten Stelle der Route. Gebaut mit S4a (24.12.2026).
 
 **Was zum Prototyp gehört (24.12.2026, vom Auftraggeber).** Alles außer dem World Mode, also auch Abenteuer und der ganze Expeditionsmodus. Neu im Coding-Plan v8 sind S4.7 (Anmarsch und Basislager), S4.8 (Hochträger, Speichermodi, Abnutzung) und S8 (Abenteuer). Die übrigen 20 Abenteuerkarten sind freigegeben, Auftrag in `verfahren/AUFTRAG_ABENTEUERKARTEN.md`.
 
