@@ -1,0 +1,24 @@
+{
+ "nr": 264,
+ "welle": 4,
+ "kurz": "gobi",
+ "ziel": "ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING",
+ "name": "Längs durch die Gobi",
+ "res": 500,
+ "breite_km": 100,
+ "erste": {
+  "jahr": 2001,
+  "wer": "Helen und Bill Thayer, zu Fuß von West nach Ost"
+ },
+ "hoehe_nach_gelaende": [
+  "Sainshand",
+  "Mandach"
+ ],
+ "wegpunkte": {
+  "Sainshand": {
+   "lat": 44.88239,
+   "lon": 110.11631,
+   "grund": "Lage nach GeoNames"
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "nr": 265,
+ "welle": 4,
+ "kurz": "suedgeorgien",
+ "ziel": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION",
+ "name": "Auf Shackletons Weg über Südgeorgien",
+ "res": 100,
+ "breite_km": 15,
+ "gletscher_region": 19,
+ "erste": {
+  "jahr": 1916,
+  "wer": "Ernest Shackleton, Frank Worsley und Tom Crean"
+ },
+ "km_nach_linie": true,
+ "einrasten": {
+  "Shackleton Gap und Aufstieg": {}
+ },
+ "hoehe_nach_gelaende": [
+  "Trident-Grat",
+  "Crean-Gletscher",
+  "Fortuna-Gletscher"
+ ],
+ "wegpunkte": {
+  "Peggotty Bluff, King Haakon Bay": {
+   "lat": -54.14792,
+   "lon": -37.23797,
+   "genau": "belegt",
+   "grund": "Lager einer Querung im Dezember 2015 mit Satellitenmessung"
+  },
+  "Trident-Grat": {
+   "lat": -54.157,
+   "lon": -37.08583,
+   "genau": "belegt",
+   "grund": "Pass am Trident, Lager der Querung von 2015"
+  },
+  "Crean-Gletscher": {
+   "lat": -54.14888,
+   "lon": -37.00493,
+   "genau": "belegt",
+   "grund": "Lager der Querung von 2015"
+  },
+  "Fortuna-Gletscher": {
+   "lat": -54.145,
+   "lon": -36.93,
+   "grund": "Die alte Lage war unten am Ufer. Jetzt auf der Höhe des Gletschers westlich der Breakwind Ridge"
+  }
+ }
+}

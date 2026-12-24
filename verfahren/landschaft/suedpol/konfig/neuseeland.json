@@ -1,0 +1,62 @@
+{
+ "nr": 267,
+ "welle": 4,
+ "kurz": "neuseeland",
+ "ziel": "ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE",
+ "name": "Durch die Neuseeländischen Alpen",
+ "res": 500,
+ "breite_km": 60,
+ "gletscher_region": 18,
+ "erste": {
+  "jahr": 1971,
+  "wer": "Graeme Dingle und Jill Tremain"
+ },
+ "einrasten": {
+  "Milford Sound": {},
+  "St Arnaud": {}
+ },
+ "hoehe_nach_gelaende": [
+  "Godley-Tal bei Aoraki Mount Cook",
+  "Haast Pass",
+  "Arthur's Pass",
+  "Lewis Pass",
+  "Gertrude Saddle",
+  "Oberes Rakaia-Gebiet"
+ ],
+ "wegpunkte": {
+  "Gertrude Saddle": {
+   "lat": -44.7424,
+   "lon": 168.0116,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  "Haast Pass": {
+   "lat": -44.1072,
+   "lon": 169.3548,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  "Godley-Tal bei Aoraki Mount Cook": {
+   "lat": -43.4375,
+   "lon": 170.6058,
+   "grund": "Lage nach OpenStreetMap (Godley Glacier), die alte Lage war ein Berghang im Westen"
+  },
+  "Oberes Rakaia-Gebiet": {
+   "lat": -43.222,
+   "lon": 170.9717,
+   "grund": "Lage nach OpenStreetMap (Whitcombe Pass)"
+  },
+  "Arthur's Pass": {
+   "lat": -42.9074,
+   "lon": 171.5594,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  "Lewis Pass": {
+   "lat": -42.3794,
+   "lon": 172.3998,
+   "grund": "Lage nach OpenStreetMap"
+  }
+ },
+ "ohne_namen": [
+  "Gloriavale Christian Church",
+  "Tapuae-o-Uenuku"
+ ]
+}

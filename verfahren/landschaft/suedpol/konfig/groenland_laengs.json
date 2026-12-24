@@ -1,0 +1,27 @@
+{
+ "nr": 259,
+ "welle": 4,
+ "kurz": "groenland_laengs",
+ "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING",
+ "name": "Längs durch Grönland",
+ "res": 500,
+ "breite_km": 100,
+ "gletscher_region": 5,
+ "erste": {
+  "jahr": 1978,
+  "wer": "Naomi Uemura, allein mit Hundeschlitten von Nord nach Süd"
+ },
+ "einrasten": {
+  "Südrand bei Narsarsuaq": {},
+  "Humboldtgletscher, Nordrand": {
+   "umkreis_km": 25,
+   "boden": "Schnee"
+  }
+ },
+ "hoehe_nach_gelaende": [
+  "Südliches Inlandeis",
+  "Zentrales Inlandeis West",
+  "Nordwestliches Inlandeis"
+ ],
+ "km_nach_linie": true
+}

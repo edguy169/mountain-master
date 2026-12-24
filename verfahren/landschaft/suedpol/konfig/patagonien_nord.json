@@ -1,0 +1,35 @@
+{
+ "nr": 261,
+ "welle": 4,
+ "kurz": "patagonien_nord",
+ "ziel": "ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING",
+ "name": "Über das Nördliche Eisfeld in Patagonien",
+ "res": 100,
+ "breite_km": 20,
+ "gletscher_region": 17,
+ "erste": {
+  "jahr": 1973,
+  "wer": "drei Mitglieder der britischen Joint Services Expedition"
+ },
+ "km_nach_linie": true,
+ "einrasten": {
+  "Laguna San Rafael, Gletscherfront": {
+   "boden": "Wasser"
+  }
+ },
+ "hoehe_nach_gelaende": [
+  "Rand des Plateaus am Glaciar San Rafael",
+  "Plateau südwestlich des San Valentín",
+  "Plateau Mitte",
+  "Plateau westlich des Cerro Arenales",
+  "Oberer Glaciar Steffen",
+  "Front Glaciar Steffen"
+ ],
+ "wegpunkte": {
+  "Front Glaciar Steffen": {
+   "lat": -47.505,
+   "lon": -73.7157,
+   "grund": "Lage nach OpenStreetMap"
+  }
+ }
+}

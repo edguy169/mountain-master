@@ -1,0 +1,42 @@
+{
+ "nr": 257,
+ "welle": 4,
+ "kurz": "amazonas_fluss",
+ "ziel": "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_SOURCE_TO_SEA_EXPEDITION",
+ "name": "Den Amazonas hinunter von der Quelle bis zum Meer",
+ "res": 500,
+ "breite_km": 150,
+ "erste": {
+  "jahr": 1986,
+  "wer": "Piotr Chmielinski, mit Kajak und Floß"
+ },
+ "einrasten": {
+  "Quelle am Nevado Mismi (Carhuasanta)": {},
+  "Oberer Apurímac": {},
+  "San Francisco am Apurímac": {
+   "spiel": 30
+  },
+  "Atlantik bei Belém": {
+   "boden": "Wasser",
+   "umkreis_km": 20
+  }
+ },
+ "suchbreite_km": 120,
+ "streifen_km": 40,
+ "abschnitt_grenzen": {
+  "2700": 2640
+ },
+ "wegpunkte": {
+  "Nauta, Zusammenfluss mit dem Marañón": {
+   "km": 2640,
+   "grund": "Der Fluss ist von hier bis Leticia länger als in der Recherche geschätzt, deshalb 2.640 statt 2.700 km"
+  }
+ },
+ "offen": [
+  "In den Schluchten des Apurímac zeigt die Karte den Mittelwert von Fluss und Hängen, die Höhe der Linie ist dort zu groß und unruhig. Auf dem Wasser zählt deshalb kein Aufstieg."
+ ],
+ "fluesse": [
+  "Amazonas",
+  "Ucayali"
+ ]
+}

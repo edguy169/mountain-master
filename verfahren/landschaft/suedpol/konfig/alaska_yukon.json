@@ -1,0 +1,48 @@
+{
+ "nr": 254,
+ "welle": 4,
+ "kurz": "alaska_yukon",
+ "ziel": "ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE",
+ "name": "Von Alaska in den Yukon",
+ "res": 500,
+ "breite_km": 60,
+ "gletscher_region": 1,
+ "erste": {
+  "jahr": 1965,
+  "wer": "eine Vierergruppe des Icefield Ranges Research Project"
+ },
+ "einrasten": {
+  "Pazifikküste südlich des Malaspina": {},
+  "Unterer Seward-Gletscher": {
+   "boden": "Schnee"
+  },
+  "Oberer Seward-Gletscher": {
+   "boden": "Schnee"
+  }
+ },
+ "hoehe_nach_gelaende": [
+  "Rand des Malaspina-Gletschers",
+  "Anstieg zur Wasserscheide",
+  "Glacier Divide",
+  "Oberer Kaskawulsh",
+  "Zunge des Kaskawulsh"
+ ],
+ "stationen": {
+  "Hochlager Glacier Divide": {
+   "baujahr": 1961,
+   "herkunft": "geschätzt",
+   "bemerkung": "Kein Baujahr belegt. Angenommen ist das Jahr des Basislagers am Kluane Lake"
+  },
+  "Hochlager Seward-Gletscher": {
+   "baujahr": 1961,
+   "herkunft": "geschätzt",
+   "bemerkung": "Kein Baujahr belegt. Angenommen ist das Jahr des Basislagers am Kluane Lake"
+  },
+  "Hochlager Kaskawulsh-Gletscher": {
+   "baujahr": 1961,
+   "herkunft": "geschätzt",
+   "bemerkung": "Kein Baujahr belegt. Angenommen ist das Jahr des Basislagers am Kluane Lake"
+  }
+ },
+ "km_nach_linie": true
+}

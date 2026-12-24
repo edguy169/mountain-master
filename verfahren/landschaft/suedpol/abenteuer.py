@@ -1,6 +1,7 @@
 """Baut die grobe Reliefkarte eines Abenteuers (P331). Beschreibung in LIESMICH.md, Format in FORMAT.md, Abschnitt Abenteuer.
    python3 abenteuer.py KURZ            alles (hoehen, boden, spalten, route, ausgabe)
    python3 abenteuer.py KURZ SCHRITT    nur ein Schritt
+   python3 abenteuer.py KURZ neu        Route und Ausgabe, das Laden nur, wenn sich der Rahmen geändert hat
 Einstellungen in konfig/KURZ.json, Angaben zur Route aus recherche/abenteuer/. Zwischenstände in ~/mm_arbeit/abenteuer_KURZ/."""
 import sys,os,json,math,time,resource,numpy as np
 from concurrent.futures import ThreadPoolExecutor
@@ -15,9 +16,11 @@ import rasterio,requests
 S=requests.Session();ZIEL=F.karten()
 
 # ---------- Netz ----------
+def wp_lage(q):
+    k=K.get('wegpunkte',{}).get(q['name'],{});return (k.get('lon',q['lon']),k.get('lat',q['lat']))
 def netz():
     """Norden liegt oben. Nahe den Polen dreht sich die Karte so, dass die Route senkrecht läuft, sonst liegt ihre Mitte in der Mitte"""
-    p=R['wegpunkte'];la=np.array([q['lat'] for q in p]);lo=np.radians([q['lon'] for q in p if abs(q['lat'])<89.9]);m=math.degrees(math.atan2(np.sin(lo).mean(),np.cos(lo).mean()))
+    p=R['wegpunkte'];la=np.array([q['lat'] for q in p]);pol=any(abs(q['lat'])>89.9 for q in p[1:-1]);lo=np.radians([q['lon'] for q in p if abs(q['lat'])<89.9]);m=math.degrees(math.atan2(np.sin(lo).mean(),np.cos(lo).mean()));m=p[0]['lon'] if pol else m   # über den Pol hinweg: der Start liegt oben
     if abs(la).max()>75:
         s=np.sign(la[abs(la).argmax()]);return '+proj=stere +lat_0=%d +lat_ts=%.2f +lon_0=%.2f +datum=WGS84 +units=m'%(90*s,s*(abs(la).min()+abs(la).max())/2,m)
     return '+proj=laea +lat_0=%.2f +lon_0=%.2f +datum=WGS84 +units=m'%((la.min()+la.max())/2,m)
@@ -31,7 +34,7 @@ def grossweg(P,schritt):
 def rahmen():
     """Gitter und Kacheln: ein Streifen links und rechts der Route, dazu 15 km um jede Station"""
     from scipy.spatial import cKDTree
-    b=K.get('breite_km',100)*1000;b=min(b,max(15000,500*R['laenge_km']));P=np.array(HIN.transform(*grossweg([(q['lon'],q['lat']) for q in R['wegpunkte']],2000).T)).T
+    b=K.get('breite_km',100)*1000;b=min(b,max(15000,500*R['laenge_km']));P=np.array(HIN.transform(*grossweg([wp_lage(q) for q in R['wegpunkte']],2000).T)).T
     T=np.array(HIN.transform([s['lon'] for s in R['stationen']],[s['lat'] for s in R['stationen']])).T.reshape(-1,2);k=KA*RES
     alles=np.vstack([P-b,P+b]+([T-15000,T+15000] if len(T) else []));x0,y0=np.floor(alles.min(0)/k)*k;x1,y1=np.ceil(alles.max(0)/k)*k;nc,nr=int(round((x1-x0)/k)),int(round((y1-y0)/k))
     c,r=np.meshgrid(np.arange(nc),np.arange(nr));m=np.c_[x0+(c.ravel()+.5)*k,y1-(r.ravel()+.5)*k];ok=cKDTree(P).query(m)[0]<b+k*.5
@@ -49,6 +52,8 @@ def zelle(x,y):return np.round((np.asarray(x)-G['x0'])/RES).astype(int),np.round
 # ---------- 1 Höhen und Untergrund ----------
 def hoehen():
     """Copernicus 90 m, frei, ganze Erde bis zu den Polen, Höhen über dem Meer. Jeder Punkt ist das Mittel seiner Zelle"""
+    for n in('fluss','wege','spalten','quelle'):              # gehört zum alten Rahmen
+        if os.path.exists(O+n+'.npy'):os.remove(O+n+'.npy')
     m,j,i,lo,la=gitter_ll();T=sorted({(int(a),int(b)) for a,b in zip(np.floor(np.clip(la,-90,89.999)),np.floor((lo+180)%360-180))});print(len(G['kacheln']),'Kacheln,',m.sum(),'Punkte,',len(T),'Höhenkacheln');n=m.size
     su=np.zeros(n);an=np.zeros(n,'u4');fehlt=[]
     def eins(t):
@@ -76,7 +81,7 @@ def hoehen():
     if np.isnan(z).any():
         from scipy.ndimage import distance_transform_edt as edt
         ix=edt(np.isnan(z),return_distances=False,return_indices=True);z=np.where(np.isnan(z),z[ix[0],ix[1]],z)
-    np.save(O+'z.npy',z.astype('f4'));np.save(O+'meer.npy',meer);json.dump(dict(hoehenkacheln=len(T)-len(fehlt)),open(O+'laden.json','w'))
+    np.save(O+'z.npy',z.astype('f4'));np.save(O+'meer.npy',meer);json.dump(dict(hoehenkacheln=len(T)-len(fehlt),rahmen=G),open(O+'laden.json','w'))
 def add(ebene):
     """Karten des SCAR (Antarctic Digital Database), frei mit Namensnennung"""
     f=O+ebene+'.json'
@@ -95,23 +100,27 @@ def boden():
     if q=='antarktis':
         fels=anteil([f['geometry'] for f in add('antarctic_landsat_rock')]);ger=anteil([f['geometry'] for f in add('antarctic_moraine_high')]);k=add('antarctic_coastline_polygon_high');schelf=anteil([f['geometry'] for f in k if f['properties']['surface'] in('ice shelf','ice tongue')]);land=anteil([f['geometry'] for f in k if f['properties']['surface'] in('land','rumple')])
         b[:]=BO['Schnee'];b[(land+schelf)<.5]=BO['Wasser'];b[schelf>=.5]=BO['Schelfeis'];b[ger>=.3]=BO['Geröll'];b[fels>=.3]=BO['Fels'];eis=np.isin(b,[BO['Schnee'],BO['Schelfeis']])
-    else:                                      # ESA WorldCover 10 m, ganze Erde ohne Antarktis
-        m,j,i,lo,la=gitter_ll();b[:]=BO['Wasser'];kahl=BO[K.get('kahl','Geröll')];TAB={10:'Wald',20:'Gebüsch',30:'Wiese',40:'Acker',50:'Siedlung',70:'Schnee',80:'Wasser',90:'Sumpf',95:'Wald',100:'Wiese'}
-        Lu=np.full(256,BO['Wasser'],'u1');Lu[60]=kahl
-        for k,v in TAB.items():Lu[k]=BO[v]
-        ta,to=np.floor(la/3).astype(int)*3,np.floor(((lo+180)%360-180)/3).astype(int)*3
+    else:                                      # ESA WorldCover 10 m, ganze Erde ohne Antarktis, 25 Stichproben je Punkt
+        m,j,i,lo,la=gitter_ll();b[:]=BO['Wasser'];kahl=BO[K.get('kahl','Geröll')];TAB={0:'Wasser',10:'Wald',20:'Gebüsch',30:'Wiese',40:'Acker',50:'Siedlung',60:'kahl',70:'Schnee',80:'Wasser',90:'Sumpf',95:'Wald',100:'Wiese'};NAM=sorted(set(TAB.values()));Lu=np.full(256,NAM.index('Wasser'),'u1')
+        for k,v in TAB.items():Lu[k]=NAM.index(v)
+        zahl=np.zeros((len(la),len(NAM)),'u1');lo=(lo+180)%360-180;ta,to=np.floor(la/3).astype(int)*3,np.floor(lo/3).astype(int)*3
         def eins(t):
             u='/vsicurl/https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_%s%02d%s%03d_Map.tif'%('N' if t[0]>=0 else 'S',abs(t[0]),'E' if t[1]>=0 else 'W',abs(t[1]))
-            w=(ta==t[0])&(to==t[1])
-            for v in range(4):
+            w=np.nonzero((ta==t[0])&(to==t[1]))[0];a=None
+            for v in range(5):
                 try:
-                    with rasterio.open(u) as d:n=min(d.width,int(334000/min(RES,250)));a=d.read(1,out_shape=(n,n),resampling=rasterio.enums.Resampling.nearest);break
+                    with rasterio.open(u) as d:n=min(d.width,int(334000/(RES/4)));a=d.read(1,out_shape=(n,n),resampling=rasterio.enums.Resampling.nearest);break
                 except rasterio.errors.RasterioIOError as e:
-                    if '404' in str(e) or 'does not exist' in str(e):return
-                    time.sleep(3)
+                    if '404' in str(e) or 'does not exist' in str(e):break
+                    time.sleep(3*v+2)
             else:raise RuntimeError('Untergrund nicht geladen '+u)
-            b[j[w],i[w]]=Lu[a[np.clip(((t[0]+3-la[w])/3*n).astype(int),0,n-1),np.clip(((((lo[w]+180)%360-180)-t[1])/3*n).astype(int),0,n-1)]]
-        with ThreadPoolExecutor(6) as p:list(p.map(eins,sorted(set(zip(ta,to)))))
+            for dy in range(-2,3):
+                for dx in range(-2,3):
+                    y=la[w]+dy*RES/5/111320;x=lo[w]+dx*RES/5/111320/np.maximum(.02,np.cos(np.radians(la[w])));k=np.full(len(w),NAM.index('Wasser')) if a is None else Lu[a[np.clip(((t[0]+3-y)/3*n).astype(int),0,n-1),np.clip(((x-t[1])/3*n).astype(int),0,n-1)]];zahl[w,k]+=1
+        with ThreadPoolExecutor(2 if RES<250 else 4) as p:list(p.map(eins,sorted(set(zip(ta,to)))))
+        art=np.array([kahl if v=='kahl' else BO[v] for v in NAM])[zahl.argmax(1)];was=zahl[:,NAM.index('Wasser')]/25;art[was>=.4]=BO['Wasser'];b[j,i]=art;fl=np.zeros(z.shape,'f4');fl[j,i]=was;np.save(O+'wasser.npy',fl)
+        ohne=np.abs(la)>82.7;b[j[ohne],i[ohne]]=np.where(z[j[ohne],i[ohne]]>3,BO['Schnee'],BO['Wasser'])      # so weit im Norden gibt es keine Karte des Untergrunds
+        if kahl!=BO['Fels']:gy,gx=np.gradient(z,RES);b[(b==kahl)&(np.hypot(gx,gy)>.45)]=BO['Fels']
         if any(a['boden']=='Packeis' for a in R['abschnitte']):b[(b==BO['Wasser'])&(z<5)]=BO['Packeis']
         eis=b==BO['Schnee']
     np.save(O+'boden.npy',b);np.save(O+'eis.npy',eis);m=maske();print('Boden',{n:round(float((b[m]==v).mean()),4) for n,v in BO.items() if (b[m]==v).any()})
@@ -146,12 +155,15 @@ def spalten():
         if w.sum()>50:print('  steil %4.1f bis %4.1f Grad: %6d Punkte, Spalten ab 1 %.2f, ab 2 %.2f, ab 3 %.2f'%(a,b,w.sum(),(A_[w]>0).mean(),(A_[w]>1).mean(),(A_[w]>2).mean()))
     # Grenze der Steilheit je Stufe: ab dort hat in der gemessenen Gegend mindestens die Hälfte der Punkte diese Stufe
     for n in(1,2,3):
-        g=next((x for x in np.arange(.5,25,.25) if ((B>=x)&(B<x+1)).sum()>50 and (A_[(B>=x)&(B<x+1)]>=n).mean()>=.5),{1:6.,2:12.,3:24.}[n]);e[n]=float(g)
+        g=next((x for x in np.arange(4,25,.25) if ((B>=x)&(B<x+1)).sum()>50 and (A_[(B>=x)&(B<x+1)]>=n).mean()>=.5),K.get('steil_grenzen',[12,24,90])[n-1]);e[n]=float(g)
     e[2]=max(e[2],e[1]+1);e[3]=max(e[3],e[2]+1);st[rest]=np.digitize(steil[rest],(e[1],e[2],e[3]));print('geschätzt ab Steilheit',e,'Stufen dort',np.bincount(st[rest],minlength=4)/max(1,rest.sum()))
     np.save(O+'spalten.npy',st);np.save(O+'quelle.npy',qu);json.dump(dict(gemessen=float(gem.sum()/(eis&m).sum()),grenzen=e),open(O+'spalten.json','w'))
 if __name__=='__main__':
     from route import route,ausgabe;ICH=sys.modules['__main__']
     SCH=dict(hoehen=hoehen,boden=boden,spalten=spalten,route=lambda:route(ICH),ausgabe=lambda:ausgabe(ICH))
     zf=O+'zeiten.json';Z=json.load(open(zf)) if os.path.exists(zf) else {}
-    for n in ([sys.argv[2]] if len(sys.argv)>2 else SCH):
+    liste=[sys.argv[2]] if len(sys.argv)>2 else list(SCH);lf=O+'laden.json';passt=os.path.exists(lf) and json.load(open(lf)).get('rahmen')==json.loads(json.dumps(G))
+    if liste==['neu']:liste=[n for n in SCH if n in('route','ausgabe') or not passt or not os.path.exists(O+dict(hoehen='z',boden='boden',spalten='quelle')[n]+'.npy')]      # nur was fehlt oder nicht mehr zum Rahmen passt
+    elif 'hoehen' not in liste:assert passt,'Rahmen hat sich geändert, erst mit dem Schritt neu bauen'
+    for n in liste:
         t=time.time();print('==',n,flush=True);SCH[n]();Z[n]=[round(time.time()-t,1),round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)];json.dump(Z,open(zf,'w'));print('   %.1f s, %d MB Speicher'%tuple(Z[n]),flush=True)

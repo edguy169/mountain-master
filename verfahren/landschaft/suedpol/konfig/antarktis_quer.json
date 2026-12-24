@@ -1,0 +1,81 @@
+{
+ "nr": 262,
+ "welle": 4,
+ "kurz": "antarktis_quer",
+ "ziel": "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING",
+ "name": "Durch die Antarktis von Küste zu Küste",
+ "res": 500,
+ "breite_km": 60,
+ "gletscher_region": 19,
+ "boden_quelle": "antarktis",
+ "steil_grenzen": [
+  6,
+  12,
+  24
+ ],
+ "landmarken_suche": "antarktis",
+ "landmarken": [
+  "Theron Mountains",
+  "Shackleton Range",
+  "Whichaway Nunataks",
+  "Recovery Glacier",
+  "Filchner Ice Shelf",
+  "Slessor Glacier",
+  "Skelton Glacier",
+  "Mount Discovery",
+  "Mount Erebus",
+  "Minna Bluff",
+  "Ross Island"
+ ],
+ "erste": {
+  "jahr": 1990,
+  "wer": "Reinhold Messner und Arved Fuchs, zu Fuß und auf Ski, 1989/90"
+ },
+ "einrasten": {
+  "Shackleton Base": {
+   "z": 60,
+   "spiel": 50,
+   "boden": "Schelfeis",
+   "umkreis_km": 120
+  }
+ },
+ "hoehe_nach_gelaende": [
+  "South Ice",
+  "Depot 700",
+  "Plateau-Depot über dem Skelton-Gletscher"
+ ],
+ "wegpunkte": {
+  "Depot 700": {
+   "lat": -83.0,
+   "lon": 146.0,
+   "grund": "Lage nach einer Zeitungsmeldung vom Mai 1957 (83 Grad Süd, 146 Grad Ost)"
+  },
+  "Shackleton Base": {
+   "grund": "Die Eiskante liegt heute anders als 1956, am Ort der alten Station ist jetzt Meer"
+  }
+ },
+ "spur": {
+  "quelle": "SCAR Composite Gazetteer of Antarctica",
+  "was": "dem Weg über den Skelton-Gletscher",
+  "punkte": [
+   {
+    "tag": "Skelton Névé",
+    "lat": -78.3333,
+    "lon": 160,
+    "in_linie": true
+   },
+   {
+    "tag": "Skelton Glacier",
+    "lat": -78.5833,
+    "lon": 161.5,
+    "in_linie": true
+   },
+   {
+    "tag": "Skelton Inlet",
+    "lat": -78.9,
+    "lon": 162.25,
+    "in_linie": true
+   }
+  ]
+ }
+}

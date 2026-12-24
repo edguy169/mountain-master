@@ -1,0 +1,26 @@
+{
+ "nr": 259,
+ "welle": 4,
+ "kurz": "groenland_quer",
+ "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING",
+ "name": "Quer durch Grönland",
+ "res": 500,
+ "breite_km": 100,
+ "gletscher_region": 5,
+ "erste": {
+  "jahr": 1888,
+  "wer": "Fridtjof Nansen mit fünf Begleitern"
+ },
+ "einrasten": {
+  "Randeis oberhalb Umivik": {},
+  "Austmannadalen, Fjordende Ameralik": {
+   "boden": "Wasser"
+  }
+ },
+ "hoehe_nach_gelaende": [
+  "Aufstieg zum Plateau",
+  "Scheitel des Inlandeises",
+  "Westliches Plateau",
+  "Westlicher Eisrand"
+ ]
+}

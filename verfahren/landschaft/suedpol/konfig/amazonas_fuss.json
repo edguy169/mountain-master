@@ -1,0 +1,30 @@
+{
+ "nr": 257,
+ "welle": 4,
+ "kurz": "amazonas_fuss",
+ "ziel": "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_JUNGLE_TRAVERSE",
+ "name": "Zu Fuß am Amazonas entlang",
+ "res": 500,
+ "breite_km": 130,
+ "erste": {
+  "jahr": 2010,
+  "wer": "Ed Stafford"
+ },
+ "einrasten": {
+  "San Francisco am Apurímac": {},
+  "Santarém": {}
+ },
+ "folge": {
+  "Bergwald am Fuß der Anden": "ufer",
+  "Ucayali-Tiefland": "ufer",
+  "Oberes Amazonasbecken": "ufer",
+  "Mittellauf bis Manaus": "ufer",
+  "Unterlauf bis zum Meer": "ufer"
+ },
+ "suchbreite_km": 120,
+ "streifen_km": 40,
+ "fluesse": [
+  "Amazonas",
+  "Ucayali"
+ ]
+}

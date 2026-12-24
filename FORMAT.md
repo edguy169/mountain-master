@@ -214,7 +214,7 @@ Der Ordner liegt neben den Massiven. In `index.json` steht `"art":"Abenteuer"`, 
 
 **karte.json.** `nr` (aus `daten/massivliste.json`), `kurz`, `ziel`, `name`, `version`, `netz.proj4` (Kartennetz, Norden oben, über 75 Grad Breite vom Pol aus, sonst flächentreu um die Mitte der Route), `ursprung` (Ecke links oben), `raster` (`res`, `nx`, `ny`), `streifen_m` (so weit reicht die Karte links und rechts der Route), `zmin`, `zmax`, `gelaende`, `verzeichnis` (`boden`, `gefahren` als Kürzel und Name, `spalten`, `spalten_quelle`), `quellen`, `bau`. Lokale Koordinaten wie bei den Massiven, x nach Osten, y nach Süden ab der Ecke links oben, in Metern. In langen Karten sind Strecken bis zu wenigen Prozent verzerrt, deshalb gelten für Wege immer die Kilometer der Linie.
 
-**gelaende.mma.** `MMA2`, u4 Länge des Kopfs, Kopf als JSON (`kachel` 64, `z0`, `zschritt`, `kacheln` als Liste aus Spalte, Zeile, Anfang und Länge in Byte hinter dem Kopf), dann je Kachel ein eigener gzip-Block. So lädt das Spiel nur, was um die eigene Position liegt. Eine Kachel hat 65 mal 65 Punkte, die letzte Zeile und Spalte gehört auch der Nachbarkachel. Kacheln gibt es nur im Streifen um die Route und um die Stationen. Inhalt je Kachel
+**gelaende.mma.** `MMA2`, u4 Länge des Kopfs, Kopf als JSON (`kachel` 64, `z0`, `zschritt`, `kacheln` als Liste aus Spalte, Zeile, Anfang und Länge in Byte hinter dem Kopf), dann je Kachel ein eigener gzip-Block. So lädt das Spiel nur, was um die eigene Position liegt. Eine Kachel hat 65 mal 65 Punkte, die letzte Zeile und Spalte gehört auch der Nachbarkachel. Kacheln gibt es nur im Streifen um die Route und um die Stationen, bei sehr langen Wegen ist der Streifen schmaler. Inhalt je Kachel
 
 - Höhen als u2, z = z0 + wert mal zschritt, als Differenz zum linken Nachbarn (erster Wert der Zeile zur Zeile darüber, der allererste unverändert), modulo 65536, in Byteebenen
 - Untergrund als u1, Nummer in `verzeichnis.boden`
@@ -225,9 +225,10 @@ Der Ordner liegt neben den Massiven. In `index.json` steht `"art":"Abenteuer"`, 
 - `punkte`, spaltenweise, höchstens ein Rasterschritt Abstand: `x`, `y`, `z`, `km`, `lat`, `lon`, `spalten`, `spalten_quelle`. `km` sind die Kilometer aus der Recherche, also mit allen kleinen Umwegen. Die eigene Position und das Tagesziel findet das Spiel damit über die Kilometer.
 - `wegpunkte` mit `art` (`start`, `punkt`, `depot`, `ziel`), `km`, `punkt` (Platz in der Linie), `ab_jahr` bei Depots, `berichtigt` mit Grund, wenn die Recherche nicht zum Gelände passte.
 - `abschnitte` ohne Lücke, `punkt_von` bis `punkt_bis` (der Endpunkt ist der Anfang des nächsten), `boden` (Wortlaut der Recherche, danach geht das Tempo), Höhen, `aufstieg_m`, `abstieg_m`, `spalten_anteil`, `gefahren` als `art` (Kürzel), `stufe` 1 leicht bis 3 schwer und `text`.
+- In Abschnitten auf dem Wasser zählt kein Aufstieg. Steht in `karte.json` unter `bau` `km_nach_linie: true`, sind die Kilometer von Wegpunkten und Abschnitten nach der gefundenen Linie neu verteilt, weil Wegpunkte verschoben wurden. Die Gesamtlänge bleibt.
 - `stellen`, einzelne belegte Stellen mit eigener Gefahr innerhalb der Abschnitte, mit Quelle.
-- `stationen` mit `baujahr`, `abriss` (wie bei Hütten), `km` und `abstand_m` zur Linie, `an_der_route`. `orte` sind Namen für die Karte (`berg`, `gebirge`, `bucht`, `eis`, `landschaft`).
-- `erste` (wer das Abenteuer zuerst geschafft hat, egal auf welcher Linie), `rekorde`, `jahreszeit`, `stand_1963`, `anreise`, `varianten`, `quellen` aus der Recherche.
+- `stationen` mit `baujahr`, `abriss` (wie bei Hütten), `km` und `abstand_m` zur Linie, `an_der_route`. `orte` sind Namen für die Karte (`ort`, `berg`, `gebirge`, `bucht`, `eis`, `landschaft`).
+- `erste` (wer das Abenteuer zuerst geschafft hat, egal auf welcher Linie, `null`, wenn niemand belegt ist, dann steht der Grund in `erste_vermerk`), `rekorde`, `jahreszeit`, `stand_1963`, `anreise`, `varianten`, `quellen` aus der Recherche.
 
 ## Nachgetragene Routen (Schritt 4d)
 

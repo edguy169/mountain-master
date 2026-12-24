@@ -1,0 +1,60 @@
+{
+ "nr": 258,
+ "welle": 4,
+ "kurz": "grand_canyon",
+ "ziel": "ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM",
+ "name": "Durch den Grand Canyon und zurück",
+ "res": 100,
+ "breite_km": 20,
+ "erste": {
+  "jahr": 1891,
+  "wer": "Name nicht überliefert"
+ },
+ "folge": {
+  "South Kaibab hinunter": "weg",
+  "Durch die Schlucht nach Norden": "weg",
+  "North Kaibab hinauf": "weg",
+  "North Kaibab hinunter": "weg",
+  "Zurück zur Phantom Ranch": "weg",
+  "South Kaibab hinauf": "weg"
+ },
+ "osm_wege": {
+  "kaesten": [
+   [
+    -112.11,
+    36.045,
+    -112.075,
+    36.085
+   ],
+   [
+    -112.11,
+    36.085,
+    -112.075,
+    36.125
+   ],
+   [
+    -112.09,
+    36.12,
+    -112.03,
+    36.16
+   ],
+   [
+    -112.07,
+    36.16,
+    -112.02,
+    36.195
+   ],
+   [
+    -112.08,
+    36.195,
+    -112.03,
+    36.225
+   ]
+  ],
+  "namen": [
+   "South Kaibab Trail",
+   "North Kaibab Trail",
+   "Bright Angel Trail"
+  ]
+ }
+}

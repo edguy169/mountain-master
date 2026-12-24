@@ -1,0 +1,33 @@
+{
+ "nr": 256,
+ "welle": 4,
+ "kurz": "sahara_west_ost",
+ "ziel": "ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING",
+ "name": "Durch die Sahara von West nach Ost",
+ "res": 500,
+ "breite_km": 100,
+ "kahl": "Sand",
+ "erste": {
+  "jahr": 1987,
+  "wer": "Michael Asher und Mariantonietta Peru"
+ },
+ "folge": {
+  "Am Nil nach Norden": "ufer"
+ },
+ "fluesse": [
+  "Nile",
+  "Nil"
+ ],
+ "suchbreite_km": 120,
+ "hoehe_nach_gelaende": [
+  "Oualata"
+ ],
+ "wegpunkte": {
+  "Oualata": {
+   "lat": 17.30047,
+   "lon": -7.02581,
+   "grund": "Lage nach OpenStreetMap"
+  }
+ },
+ "streifen_km": 60
+}

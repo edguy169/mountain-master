@@ -1,0 +1,62 @@
+{
+ "nr": 253,
+ "welle": 4,
+ "kurz": "patagonien_sued_laengs",
+ "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE",
+ "name": "Längs über das Südliche Eisfeld in Patagonien",
+ "res": 500,
+ "breite_km": 50,
+ "gletscher_region": 17,
+ "erste": {
+  "jahr": 1999,
+  "wer": "Pablo Besser, Rodrigo Fica, José Montt und Mauricio Rojas"
+ },
+ "km_nach_linie": true,
+ "einrasten": {
+  "Südplateau": {
+   "umkreis_km": 8,
+   "boden": "Schnee"
+  },
+  "Unterer Glaciar Balmaceda": {},
+  "Ufer Seno de la Última Esperanza": {
+   "boden": "Wasser"
+  },
+  "Nordrand Falla Reichert": {
+   "boden": "Schnee"
+  },
+  "Südrand Falla Reichert, Kartenlage unsicher": {
+   "boden": "Schnee"
+  },
+  "Depotbereich südlich der Falla": {
+   "boden": "Schnee"
+  }
+ },
+ "hoehe_nach_gelaende": [
+  "Aufstieg auf den Nordteil",
+  "Unterer Nordteil",
+  "Ende der Spaltenzone",
+  "Zentralplateau"
+ ],
+ "wegpunkte": {
+  "Ende der Spaltenzone": {
+   "lat": -49.22,
+   "lon": -73.23,
+   "grund": "Die alte Lage war auf einem Gipfelkamm, jetzt auf dem Eisfeld westlich des Paso Marconi"
+  },
+  "Nordrand Falla Reichert": {
+   "lat": -50.32,
+   "lon": -73.47,
+   "grund": "Die Falla Reichert liegt nach OpenStreetMap bei 50,35 Grad Süd und nicht bei 49,6. Der Geologische Dienst der USA nennt 50,4 Grad"
+  },
+  "Südrand Falla Reichert, Kartenlage unsicher": {
+   "lat": -50.4,
+   "lon": -73.45,
+   "grund": "Die Falla Reichert liegt nach OpenStreetMap bei 50,35 Grad Süd und nicht bei 49,6. Der Geologische Dienst der USA nennt 50,4 Grad"
+  },
+  "Depotbereich südlich der Falla": {
+   "lat": -50.47,
+   "lon": -73.38,
+   "grund": "Die Falla Reichert liegt nach OpenStreetMap bei 50,35 Grad Süd und nicht bei 49,6. Der Geologische Dienst der USA nennt 50,4 Grad"
+  }
+ }
+}

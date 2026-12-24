@@ -1,0 +1,44 @@
+{
+ "nr": 260,
+ "welle": 4,
+ "kurz": "jostedalsbreen",
+ "ziel": "ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE",
+ "name": "Über den Jostedalsbreen",
+ "res": 100,
+ "breite_km": 20,
+ "gletscher_region": 8,
+ "erste": {
+  "jahr": 1798,
+  "wer": "Ola Sjurson Sva auf Ski"
+ },
+ "einrasten": {
+  "Erdal bei Stryn": {},
+  "Rand des Gletschers im Norden": {
+   "boden": "Schnee"
+  },
+  "Plateau westlich der Lodalskåpa": {
+   "boden": "Schnee"
+  },
+  "Plateau am Høgste Breakulen": {
+   "boden": "Schnee"
+  },
+  "Fjærland (Øygarden)": {}
+ },
+ "hoehe_nach_gelaende": [
+  "Flatbreen und Flatbrehytta",
+  "Mittleres Südplateau"
+ ],
+ "wegpunkte": {
+  "Flatbreen und Flatbrehytta": {
+   "lat": 61.47386,
+   "lon": 6.7954,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  "Mittleres Südplateau": {
+   "lat": 61.5696,
+   "lon": 6.811,
+   "grund": "Die alte Lage war im Tal. Jetzt auf der schmalen Eisbrücke zwischen Nord- und Südteil"
+  }
+ },
+ "km_nach_linie": true
+}
