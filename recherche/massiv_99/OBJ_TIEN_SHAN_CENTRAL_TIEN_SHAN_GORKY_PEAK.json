@@ -162,12 +162,11 @@
     "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf",
     "http://www.mountain.ru/article/mainarticle.php?article_id=2604"
    ],
-   "offen": "Beim Abstieg am 30.7.1962 von Lawinen rund 400 Höhenmeter mitgerissen. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Die Slowenen stiegen 2003 über den Südgrat ab, abseilend. Abschnitte, Längen und Höhen nennt keine gelesene Quelle. Ein Eintrag nennt zudem eine Begehung 1959 über einen Grat (5B), Südgrat oder Nordostgrat ist dort widersprüchlich.",
    "gesucht": [
+    "пик Горького южный гребень 5Б 1962 Гаврилов первовосхождение описание маршрута",
     "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962"
    ]
   },
   {
@@ -294,12 +293,9 @@
     "https://mountain.ru/eng/climb/2003/pik_Gorky",
     "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
    ],
-   "offen": "Zweite Besteigung des Berges. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt diesen Pfeiler. Ein Bericht von 1970 zu einem rechten Pfeiler gehört zu einem anderen Gipfel.",
    "gesucht": [
-    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "пик Горького правый контрфорс южного гребня 1970 Наугольный 5Б описание"
    ]
   },
   {
@@ -314,8 +310,8 @@
    "frei_bis_1962": null,
    "grad_original": "V-VI, Eis 5, 50 bis 65 Grad, Stellen 90, 1700 m",
    "grad_uiaa": "V+, WI4",
-   "wert_fels": 5,
-   "wert_eis": 7,
+   "wert_fels": 6,
+   "wert_eis": 6,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -334,11 +330,11 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Südsüdostwand auf 5400 m",
+     "name": "Unter dem ersten Schneefeld (5700 m)",
      "lat": 42.17972,
      "lon": 80.09,
-     "z": 5400,
-     "genau": "geschätzt"
+     "z": 5700,
+     "genau": false
     },
     {
      "name": "Vorgipfel (6000 m)",
@@ -357,13 +353,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Leichter Zustieg in die Wand",
+     "name": "Leichter Zustieg zur Schneehöhle am Wandfuß (4750 m)",
      "von_z": 4000,
      "bis_z": 4750,
-     "baustein": "Firnhang",
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -373,31 +369,47 @@
      "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
     },
     {
-     "name": "Wasserfall und Felsband",
+     "name": "Nachts durch Eis, Wasserfall und Fels bis unter das erste Schneefeld (5700 m)",
      "von_z": 4750,
-     "bis_z": 5400,
+     "bis_z": 5700,
      "baustein": "Steiles und dünnes Eis",
-     "fels": 5,
-     "eis": 7,
-     "steil_grad": 75,
-     "griffe": 3,
-     "haken": 2,
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
     },
     {
-     "name": "Obere Wand mit Eiskamin",
-     "von_z": 5400,
-     "bis_z": 6000,
+     "name": "Erstes Schneefeld und Schnee-Eis-Kamin",
+     "von_z": 5700,
+     "bis_z": 5850,
      "baustein": "Rinne",
      "fels": 4,
-     "eis": 6,
+     "eis": 5,
      "steil_grad": 60,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Rund 100 m tiefer und hohler Schnee um 60 Grad bis zum letzten Schneefeld und Vorgipfel",
+     "von_z": 5850,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
@@ -411,7 +423,7 @@
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 40,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -426,12 +438,11 @@
     "https://mountain.ru/eng/climb/2003/pik_Gorky",
     "https://www.wikipedia.com/wiki/Ale%C5%A1_%C4%8Cesen"
    ],
-   "offen": "Laut Bericht Ankunft auf dem Vorgipfel um 6000 m. Abstieg in Richtung Südgrat. Verlauf geschätzt.",
+   "offen": "Nach mountain.ru: 1700 m Wand, V bis VI, Eis 5, 50 bis 65 Grad, Stellen 90 Grad, 11. und 12.8.2003, Start 23 Uhr, 33 Stunden mit Abstieg.",
    "gesucht": [
+    "Slovenia Direct Gorky Peak 2003 Cesen Marence south face pitches description",
     "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962"
    ]
   },
   {
@@ -446,8 +457,8 @@
    "frei_bis_1962": null,
    "grad_original": "6A (russisch)",
    "grad_uiaa": "VI, A1, Eis",
-   "wert_fels": 6,
-   "wert_eis": 5,
+   "wert_fels": 7,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -466,18 +477,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestwand auf 5100 m",
+     "name": "Nordwestwand auf 5040 m",
      "lat": 42.19417,
      "lon": 80.08694,
-     "z": 5100,
-     "genau": "geschätzt"
+     "z": 5040,
+     "genau": false
     },
     {
-     "name": "Nordwestwand auf 5600 m",
+     "name": "Nordwestwand auf 5520 m",
      "lat": 42.19167,
      "lon": 80.09028,
-     "z": 5600,
-     "genau": "geschätzt"
+     "z": 5520,
+     "genau": false
     },
     {
      "name": "Nordostgipfel (6010 m)",
@@ -489,7 +500,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg um den Berg auf die Nordseite",
+     "name": "Weg um den Berg auf die Nordseite zum Wandfuß (4500 m)",
      "von_z": 4000,
      "bis_z": 4500,
      "baustein": "Gletscherbruch",
@@ -502,68 +513,115 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+     "quelle": "https://summitx.info/en/articles/64780663"
     },
     {
-     "name": "Unterer Wandteil",
+     "name": "Eiswand R1 bis R6, rund 280 m, 4A bis 4B, 45 bis 55 Grad",
      "von_z": 4500,
-     "bis_z": 5100,
+     "bis_z": 4720,
      "baustein": "Eiswand",
-     "fels": 3,
-     "eis": 5,
-     "steil_grad": 60,
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+     "quelle": "https://summitx.info/en/articles/64780663"
     },
     {
-     "name": "Gemischte Steilzone",
-     "von_z": 5100,
-     "bis_z": 5600,
-     "baustein": "Steile Wand",
-     "fels": 6,
-     "eis": 5,
-     "steil_grad": 65,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
-    },
-    {
-     "name": "Ausstieg zum Nordostgipfel",
-     "von_z": 5600,
-     "bis_z": 6010,
+     "name": "R7 bis R14, 400 m, 5A, 50 bis 65 Grad",
+     "von_z": 4720,
+     "bis_z": 5040,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 60,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+     "quelle": "https://summitx.info/en/articles/64780663"
+    },
+    {
+     "name": "Schwerer Fels R15 bis R25, 550 m, 5B bis 6B, bis 80 Grad",
+     "von_z": 5040,
+     "bis_z": 5520,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780663"
+    },
+    {
+     "name": "Leichtere Stufe R26 bis R29, 200 m, 4A bis 4B",
+     "von_z": 5520,
+     "bis_z": 5660,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780663"
+    },
+    {
+     "name": "Zweite Steilzone R30 bis R36, 340 m, 5A bis 6B, bis 75 Grad",
+     "von_z": 5660,
+     "bis_z": 5950,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780663"
+    },
+    {
+     "name": "Ausstieg R37, 260 m um 30 Grad, zum Nordostgipfel",
+     "von_z": 5950,
+     "bis_z": 6010,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780663"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html",
-    "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    "https://mountain.ru/eng/climb/2003/pik_Gorky",
+    "https://summitx.info/en/articles/64780663",
+    "https://summitx.info/en/objects/peaks/12763045/materials"
    ],
-   "offen": "Erster Wandweg am Berg, endet auf dem Nordostgipfel. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht von 2001: Mitte der Nordwestwand, vorgeschlagen 6B, 1510 Höhenmeter, 2030 m Länge, 37 Stücke, 25.7. bis 8.8. Höhen der Stücke sind aus Länge und Neigung geschätzt, Fels oder Eis nennt die Tabelle nicht.",
    "gesucht": [
-    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "пик Горького северо-западная стена Ермачек 2001 6А отчет участки Свердловск"
    ],
    "endet_unter_gipfel": true
   },
@@ -579,8 +637,8 @@
    "frei_bis_1962": null,
    "grad_original": "rund 6. Kategorie (russisch), 1500 m, um 60 Grad",
    "grad_uiaa": "VI, A1, Eis",
-   "wert_fels": 6,
-   "wert_eis": 5,
+   "wert_fels": 7,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -599,18 +657,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Linke Wandseite auf 5300 m",
+     "name": "Beginn der Felszone (5220 m)",
      "lat": 42.19167,
      "lon": 80.08472,
-     "z": 5300,
-     "genau": "geschätzt"
+     "z": 5220,
+     "genau": false
     },
     {
-     "name": "Linke Wandseite auf 5700 m",
+     "name": "Ende der Felszone (5900 m)",
      "lat": 42.18972,
      "lon": 80.0875,
-     "z": 5700,
-     "genau": "geschätzt"
+     "z": 5900,
+     "genau": false
     },
     {
      "name": "Nordostgipfel (6010 m)",
@@ -622,7 +680,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg auf die Nordseite",
+     "name": "Weg auf die Nordseite zum Wandfuß (4500 m)",
      "von_z": 4000,
      "bis_z": 4500,
      "baustein": "Gletscherbruch",
@@ -635,67 +693,98 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+     "quelle": "https://summitx.info/en/articles/64780690"
     },
     {
-     "name": "Unteres Eis",
+     "name": "Eishang R1 bis R18, rund 870 m, 4A bis 4B, 50 bis 60 Grad, viele Eisschrauben",
      "von_z": 4500,
-     "bis_z": 5300,
+     "bis_z": 5220,
      "baustein": "Eiswand",
-     "fels": 3,
-     "eis": 5,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 53,
+     "griffe": 0,
+     "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+     "quelle": "https://summitx.info/en/articles/64780690"
     },
     {
-     "name": "Felszone mit Stellen um 75 Grad",
-     "von_z": 5300,
-     "bis_z": 5700,
-     "baustein": "Steile Wand",
-     "fels": 6,
-     "eis": 5,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
-    },
-    {
-     "name": "Ausstieg",
-     "von_z": 5700,
-     "bis_z": 6010,
-     "baustein": "Fels mit Schnee und Eis",
+     "name": "Beginn der Felszone R19 bis R21, 150 m, 5A bis 5B",
+     "von_z": 5220,
+     "bis_z": 5350,
+     "baustein": "Riss",
      "fels": 5,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 60,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+     "quelle": "https://summitx.info/en/articles/64780690"
+    },
+    {
+     "name": "Hauptschwierigkeiten R22 bis R27, rund 285 m, 6A bis 6B, 60 bis 75 Grad",
+     "von_z": 5350,
+     "bis_z": 5600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780690"
+    },
+    {
+     "name": "R28 bis R36, 5A bis 6A, 50 bis 65 Grad",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780690"
+    },
+    {
+     "name": "Ausstieg R37, 350 m um 30 Grad, zum Nordostgipfel",
+     "von_z": 5900,
+     "bis_z": 6010,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780690"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
-    "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html",
+    "https://summitx.info/en/articles/64780690",
+    "https://summitx.info/en/objects/peaks/12763045/materials"
    ],
-   "offen": "Zehn Tage, rund 35 Seillängen im Hauptteil. Verlauf geschätzt.",
+   "offen": "Nach dem Bericht von 2004: linker Teil der Nordwestwand, 6A, von 4500 bis 6010 m, 2050 m Länge, Hauptteil 5220 bis 5900 m, 385 m im 5. und 335 m im 6. Grad, Gipfel 24.8.",
    "gesucht": [
-    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "пик Горького левая часть северо-западной стены 2004 отчет участки"
    ],
    "endet_unter_gipfel": true
   },
@@ -822,12 +911,9 @@
    "quellen": [
     "https://mountain.ru/eng/climb/2003/pik_Gorky"
    ],
-   "offen": "Nur der Teil bis zum Pik Gorki. Die ganze Überschreitung führt weiter zum Tschapajew und Khan Tengri. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt den Grat oder die Überschreitung, mountain.ru nennt nur den Namen.",
    "gesucht": [
-    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "траверс пик Горького Чапаева Хан-Тенгри 1971 Кочетов по юго-юго-западному гребню отчет"
    ]
   },
   {
@@ -957,10 +1043,9 @@
    ],
    "offen": "Kein leichter Weg am Berg, der Südgrat ist der gängige. Russische Gesamtnote, UIAA geschätzt.",
    "gesucht": [
+    "пик Горького южный гребень 5Б 1962 Гаврилов первовосхождение описание маршрута",
     "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962"
    ],
    "gleich_wie": "ROUTE_MX_GORKY_PEAK_FIRST_ASCENT_ROUTE"
   },
@@ -1094,10 +1179,9 @@
    ],
    "offen": "Die Slowenen beschreiben den Abstieg in hüfttiefem Schnee als sehr fordernd. Abseilhöhen geschätzt.",
    "gesucht": [
+    "пик Горького южный гребень 5Б 1962 Гаврилов первовосхождение описание маршрута",
     "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
-    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
-    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
-    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962"
    ]
   }
  ]
