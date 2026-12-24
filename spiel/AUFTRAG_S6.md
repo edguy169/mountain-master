@@ -1,6 +1,6 @@
 # Auftrag S6: Oberfläche
 
-Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v7.md`) und das Konzept (`konzept/Konzept_v446.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
+Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v7.md`) und das Konzept (`konzept/Konzept_v447.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
 
 ## Regeln für diesen Chat
 
