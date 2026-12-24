@@ -45,7 +45,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
 | [x] | 109.1 Ecuadorian Andes, Chimborazo | 2 | 219 | Copernicus 30 m |
-| [ ] | 111.1 Ecuadorian Andes, Antisana | 1 | 113 | Copernicus 30 m |
+| [x] | 111.1 Ecuadorian Andes, Antisana | 1 | 113 | Copernicus 30 m |
 | [ ] | 112.1 Ecuadorian Andes, Cayambe | 1 | 113 | Copernicus 30 m |
 | [ ] | 113.1 Ecuadorian Andes, El Altar - El Obispo | 1 | 113 | Copernicus 30 m |
 | [ ] | 114.1 Ecuadorian Andes, Sangay | 1 | 113 | Copernicus 30 m |
