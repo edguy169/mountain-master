@@ -484,6 +484,8 @@ class Massiv:
                 k2=[];t2=[];wo={}
                 for f,t_ in zip(S['ket'],S['tk']):
                     if f in wo:
+                        v0=t2[wo[f]];kl_=[n_ for n_,u_ in enumerate(S['tl']) if not v0+1e-9<u_<t_-1e-9]      # auch die gezeichnete Linie macht den Umweg nicht mehr
+                        if len(kl_)>=2:S['lin']=[S['lin'][n_] for n_ in kl_];S['tl']=[S['tl'][n_] for n_ in kl_];S['net']=[S['net'][n_] for n_ in kl_]
                         for g in k2[wo[f]+1:]:del wo[g]
                         del k2[wo[f]+1:],t2[wo[f]+1:]
                     else:wo[f]=len(k2);k2.append(f);t2.append(t_)
@@ -758,6 +760,11 @@ class Massiv:
             for f,e in fw.items():
                 st_=int(F['steil'][f]);kf=2 if st_<30 else 3 if st_<40 else 5 if st_<50 else 6 if st_<58 else 9;ke=2 if st_<32 else 3 if st_<42 else 4 if st_<50 else 5 if st_<60 else 9;af=int(e[4].get('fels') or 0);ae=int(e[4].get('eis') or 0)
                 if af==0 and 0<ae<4 and st_>=62:ae=min(4 if st_<72 else 5,max(int(alle[e[3]][1].get('wert_eis') or 0),ae))      # Eis ab 62 Grad ist kein Firnhang mehr
+                bod=3 if 60<=st_<66 else 4 if 66<=st_<75 else 5 if st_>=75 else 0;rw=alle[e[3]][1];wf0=int(rw.get('wert_fels') or 0);we0=int(rw.get('wert_eis') or 0)      # umgekehrt: ein steiles Feld in einem leichten Abschnitt ist mindestens so schwer wie seine Steilheit, höchstens so schwer wie die Route
+                if max(af,ae)<bod and max(wf0,we0)>max(af,ae):
+                    if (F['boden'][f] in (4,5) and we0>ae) or wf0<=af:ae=min(bod,we0)
+                    else:af=min(bod,wf0)
+                    setze(f,dict(e[4],griffe=None,baustein=None if e[4].get('baustein') in ('Weg und Geröll','Flacher Gletscher','Firnhang','Randkluft','Gletscherbruch','Leichter Fels') else e[4].get('baustein')),af,ae);continue
                 if af>kf or ae>ke:setze(f,dict(e[4],griffe=None,baustein=e[4].get('baustein') if st_>=45 or e[4].get('baustein') in ('Quergang','Felsgrat','Firngrat','Firnhang','Fels mit Schnee und Eis') else 'Leichter Fels' if af else 'Firnhang'),min(af,kf),min(ae,ke))
                 else:setze(f,e[4] if ae==int(e[4].get('eis') or 0) else dict(e[4],baustein='Eiswand'),af,ae)
             # schwerste Stelle je Route, in Fels und in Eis
