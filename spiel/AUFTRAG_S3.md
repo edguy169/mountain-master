@@ -1,0 +1,67 @@
+# Auftrag S3: Klettern und Körper
+
+Stand 24.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v7.md`) und das Konzept (`konzept/Konzept_v446.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
+
+S3 läuft in zwei Chats gleichzeitig. Welcher Teil dran ist, steht im Prompt.
+
+| Teil | Pakete | Ordner |
+|---|---|---|
+| S3a Bewegen und Gefahren | S3.1, S3.2, S3.5 | `spiel/kern/Bewegung/`, `spiel/kern/Gefahren/`, Tests `spiel/kern.tests/Bewegung/`, `spiel/kern.tests/Gefahren/` |
+| S3b Körper und Lager | S3.3, S3.4, S3.6 | `spiel/kern/Koerper/`, `spiel/kern/Lager/`, Tests `spiel/kern.tests/Koerper/`, `spiel/kern.tests/Lager/` |
+
+## Regeln für beide Chats
+
+- Zuerst `CLAUDE.md`, `REGELN.md`, `STAND.md` lesen, dann diesen Auftrag, den Coding-Plan mit den Abschnitten „Tests und Abnahme“ und „Tempo und Speicher von Anfang an“, `spiel/BERICHT_S1.md`, `spiel/BERICHT_S2.md` und den vorhandenen Code in `spiel/kern/`.
+- Antworten an den Auftraggeber auf Deutsch, kurz, ohne Fachwörter und ohne Gedankenstriche. Er programmiert nicht.
+- Gemacht werden nur die eigenen Pakete. Darin nicht von sich aus anhalten, auch nicht wegen vollem Gesprächsspeicher: dann Zwischenstand in den Bericht und weiterarbeiten.
+- Paket für Paket: bauen, prüfen, hochladen, nächstes Paket.
+- Keine Regeln und keine Zahlen erfinden. Zu jedem Paket erst die Stellen im Konzept lesen, auch die, auf die dort verwiesen wird. Ist etwas nicht geregelt, kommt es als Frage mit Vorschlag in den Bericht, und es geht mit einer markierten Annahme weiter.
+- Keine Unteragenten, keine GitHub Actions, keine Schlüssel im Repo. Kein Test über 20 Minuten. Nur die eigenen Proben laufen lassen, höchstens ein Gesamtlauf am Ende.
+- Die Python-Vorlagen in `verfahren/spiel/` bleiben unverändert. Weichen sie vom Konzept ab, gilt das Konzept, und es kommt in den Bericht.
+- Kein Text für den Spieler im Code, alles über `spiel/texte/en.json` und `de.json`. Texte beginnen mit `bewegung.`, `gefahr.`, `koerper.` oder `lager.`.
+- Fremde Ordner nur lesen. Gemeinsame Dateien (`Spielkern.cs`, `Program.cs` der Tests, `texte/*.json`, `daten_pflicht.json`) nur mit kleinen Einfügungen ändern. Vor jedem Hochladen `git pull --rebase`, danach bauen und die eigenen Tests laufen lassen. Bei einem Konflikt beide Seiten erhalten.
+
+## Was die beiden Teile voneinander brauchen
+
+Beide legen ihren Teil davon als Allererstes an und laden ihn hoch, noch ohne Rechnung dahinter. So kann der andere damit arbeiten.
+
+| Wer | Was | Inhalt |
+|---|---|---|
+| S3b | `Koerper` je Kletterer | Energie, Verfassung, Hunger, Durst, Kälte, Höhe und Anpassung, Krankheit, Verletzungen. Dazu eine Abfrage, wie viel schlechter jemand gerade bei einer Fähigkeit ist und wie viel langsamer |
+| S3a | `Stueck`, das Ergebnis einer Bewegung | Stunden, Höhe von und bis, Art (gehen, spuren, klettern, sichern, abseilen, warten), Last, Zahl der Fehlversuche, Sturz mit Höhe. S3b macht daraus Energie, Kälte und Verletzung |
+
+Schnee kommt aus S1.5. Ist es noch nicht hochgeladen, eine Stelle anlegen, die feste Werte liefert, und sie austauschen, sobald S1.5 da ist.
+
+Gerechnet wird für jeden am Berg gleich, ob Spieler oder nicht. Entscheiden, ob jemand weitergeht oder umkehrt, kommt erst in S4. S3 liefert dafür nur Ergebnisse: was passiert, wenn jemand etwas tut, und wie hoch die Chance darauf ist. Beides muss abfragbar sein, die Chance auch ohne zu würfeln.
+
+## S3a Bewegen und Gefahren
+
+| Nr. | Paket | Konzept | Vorlage | Fertig heißt |
+|---|---|---|---|---|
+| S3.1 | Gehen und Klettern | P44, P58, P71, P96, „Klettern mit Haken“ | `entscheiden.py`, `etappen_probe.py` | Aus den Feldern einer Linie werden Stellen und Etappen. Gehzeit, Spuren, Chance an einer Stelle, Abklettern, Haken, Lasten. Müdigkeit und Verletzung wirken über `Koerper` |
+| S3.2 | Seil und Sicherung | P99, P124, P125, P309 | `nicht_allein.py` | Sichern, gehaltener Sturz und Sturz ohne Seil, Fixseile, Abseilen, Seilschaften einteilen, wer allein losdarf |
+| S3.5 | Gefahren | P101 bis P104, P114 | `entscheiden.py` | Lawine, Serac, Steinschlag, Spalte, Wechte, altes Seil. Was wirklich dort ist und was jemand davon sieht. Die Gefahr je Feld kommt aus der Karte. Schritt 4c eicht die Lawinen gerade neu, die Werte also nie fest eintragen |
+
+**Realistisch oder nicht.** Rechne am Ende von S3.1 und S3.5 je 1.000 Touren ohne Umkehren und vergleiche mit den Zeiten und Beispielen im Konzept: The Nose 1975 zu zweit, Eiger-Nordwand 1966 zu zweit, Eiger-Westflanke. In den Bericht kommen Stunden, Fehlversuche, Stürze und Tote. Nichts an den Zahlen drehen, Abweichungen nur melden.
+
+## S3b Körper und Lager
+
+| Nr. | Paket | Konzept | Vorlage | Fertig heißt |
+|---|---|---|---|---|
+| S3.3 | Körper | P63, P64, P65, „Energie, Schlaf und Höhe“ | `akklimatisieren_probe.py` | Energie, Schlaf, Erholung, Hunger, Durst, Kälte und Erfrierung, Höhe und Anpassung, Höhenkrankheit, Sauerstoff aus der Flasche |
+| S3.4 | Verletzt und versorgt | P121, P322, P326 | `daten/versorgen_am_berg.json` | Verletzungen aus Sturz und Treffern, was man damit noch kann, Versorgen mit und ohne Material, Höhenmedizin nach Jahr, wann jemand stirbt |
+| S3.6 | Lager und Vorräte | P66, P69, P98, P140, P182 | `packliste.py`, `planen_probe.py` | Zelt, Biwak, Hängematte, Lager bauen und im Sturm verlieren, was wo liegt, Planer für Vorräte und Packliste |
+
+**Realistisch oder nicht.** Rechne am Ende von S3.3 die Tabelle im Konzept nach, wie viele den Everest mit und ohne Flasche vom Südsattel schaffen (Ausdauer und Höhe 5 bis 10), ohne die Karte. Weicht etwas mehr als 10 Punkte ab, kommt es in den Bericht.
+
+## Feste Szenarien
+
+Ab S3 bekommt jede Regel mindestens eine feste Lage mit festen Leuten, z. B. Sturm auf 8.300 m mit einem Verletzten. Geprüft wird, ob herauskommt, was im Konzept steht, nicht der Zufall.
+
+## Tempo, bei jedem Paket
+
+Dateien nur beim Start und beim Betreten einer Gegend lesen, geschrieben wird nur beim Speichern. Nachschlagen statt in Schleifen suchen. Jede Probe schreibt ihre Zeit mit, und ein Zähler prüft, dass während der Rechnung keine Datei gelesen oder geschrieben wird. Dazu messen: ein Tag am Eiger für 2, 20 und 100 Leute. Die Zeit darf nur mit der Zahl der Leute wachsen. Im Spielstand steht je Kletterer nur der aktuelle Stand. Rot wird sofort umgebaut.
+
+## Bericht
+
+`spiel/BERICHT_S3a.md` und `spiel/BERICHT_S3b.md`: je Paket fertig oder nicht, was geprüft wurde, Zeiten, Abweichungen von der Vorlage, Annahmen, Fragen mit Vorschlag. Dazu in `STAND.md` die eigene Zeile pflegen. Danach auf die nächste Freigabe warten.
