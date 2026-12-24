@@ -65,3 +65,5 @@ Bisher nichts.
 ## Fragen mit Vorschlag
 
 Der Vorschlag ist jeweils schon gebaut.
+
+1. **Namcha Barwa mit nachgeformtem Gipfel lassen?** Vier freie Höhenquellen haben dort ein Loch. Vorschlag: so lassen, bis es eine bessere freie Messung gibt.
