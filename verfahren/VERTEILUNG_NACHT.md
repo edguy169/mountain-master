@@ -214,7 +214,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 ## Liste H, Wüste, Türme, Afrika, Tepuis, Mexiko
 
 - [x] 278.1 Zion Canyon, 126 km²
-- [ ] 173.1 Castleton Tower, Felsen
+- [x] 173.1 Castleton Tower, Felsen
 - [x] 173.2 Fisher Towers, The Titan, 113 km²
 - [x] 172.1 Navajo Volcanic Field, 113 km²
 - [x] 161.1 Devils Tower, 113 km²

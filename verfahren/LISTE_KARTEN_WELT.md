@@ -196,7 +196,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
 | [x] | 278.1 Zion Canyon | 2 | 126 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 173.1 Castleton Tower | 1 | Felsen | USGS 3DEP 10 m, oft 1 m |
+| [x] | 173.1 Castleton Tower | 1 | Felsen | USGS 3DEP 10 m, oft 1 m |
 | [x] | 173.2 Fisher Towers, The Titan | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 172.1 Navajo Volcanic Field | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 161.1 Devils Tower | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
