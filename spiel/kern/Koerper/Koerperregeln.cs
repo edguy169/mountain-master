@@ -141,12 +141,14 @@ public sealed partial class Koerperregeln
     }
 
     /// <summary>Das Glück der Tour bei Höhe und Kälte, einmal je Tour und Person (P63, P64).</summary>
-    public void BeginneTour(Koerper k, Zufall r, DateOnly? tag = null)
+    /// <param name="ausgangspunktM">Höhe von Basislager, Hütte oder Zeltplatz, an dem die Tour beginnt (P323).</param>
+    public void BeginneTour(Koerper k, Zufall r, DateOnly? tag = null, double? ausgangspunktM = null)
     {
         if (tag is { } t) Altert(k, t);
         k.HoehenGlueck = ZieheHoehenGlueck(k.Wer[Faehigkeit.Hoehe], r);
         k.FrostGlueck = r.Uniform(_frostGlueckVon, _frostGlueckBis);
         k.Naesse = 0; k.Durchnaesst = false;
+        if (ausgangspunktM is { } m) k.Anpassung = NachAnmarsch(k, m);
     }
 
     // ---- Energie ------------------------------------------------------------------------------------------------------------------------

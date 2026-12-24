@@ -66,6 +66,27 @@ public static class LagerTests
         var voll = L.Nacht(Unterkunft.Huette, false, Schlafsack.Gut, false, false, huetteVoll: true).Platz; Nah(40, Regeln.NachtBringt(Neu(5), 8, voll, Luft(3000), false), 1e-9, "auf dem Hüttenboden wie im Zelt");
     }
 
+    [Pruefung]
+    public static void Geschuetzt_ist_der_Platz_hinter_dem_Berg()
+    {
+        // Eine Ebene auf 3.000 m, auf einer Seite ein 100 m hoher Rücken oder ein Abbruch. In der Karte läuft y nach Süden, Zeile 0 ist also ganz im Norden
+        Hoehengitter Karte(Func<int, int, double> z) { var h = new float[41 * 41]; for (int j = 0; j < 41; j++) for (int i = 0; i < 41; i++) h[j * 41 + i] = (float)z(i, j); return new Hoehengitter(25, 41, 41, h); }
+        (string Name, int Grad, Func<int, int, bool> Dort)[] seiten = { ("Norden", 0, (_, j) => j < 16), ("Osten", 90, (i, _) => i > 24), ("Süden", 180, (_, j) => j > 24), ("Westen", 270, (i, _) => i < 16), ("Nordwesten", 315, (i, j) => i + j < 34), ("Südwesten", 225, (i, j) => i - j < -6) };
+        foreach (var (wo, _, dort) in seiten)
+            foreach (var (name, grad, _) in seiten)
+            {
+                double fern = Math.Abs((grad - seiten.First(s => s.Name == wo).Grad + 540) % 360 - 180);
+                if (fern is > 0 and < 135) continue;       // schräg vorbei, das sagt nichts
+                Ist.Gleich(fern == 0 ? Windschutz.Geschuetzt : Windschutz.Normal, L.Schutz(Karte((i, j) => dort(i, j) ? 3100 : 3000), grad, 500, 500), $"Rücken im {wo}, Wind aus {name}");
+                Ist.Gleich(fern == 0 ? Windschutz.Ausgesetzt : Windschutz.Normal, L.Schutz(Karte((i, j) => dort(i, j) ? 2900 : 3000), grad, 500, 500), $"Abbruch im {wo}, Wind aus {name}");
+            }
+        // Und in den echten Karten: eine Wand, die nach Norden schaut, hat den Berg im Süden
+        var g = Probenhilfe.Gelaende(Ort.Eiger); int gut = 0, falsch = 0;
+        for (int f = 0; f < g.N; f++)
+            if (g.Steil[f] is > 35 and < 60 && g.Grat[f] == 0 && g.Richtung[f] is < 5 or > 175 and < 255) { if (L.Schutz(g.Hoehen!, 180, g.X[f], g.Y[f]) == Windschutz.Geschuetzt) gut++; if (L.Schutz(g.Hoehen!, 0, g.X[f], g.Y[f]) == Windschutz.Geschuetzt) falsch++; }
+        Console.WriteLine($"       Nordhänge am Eiger: bei Südwind {gut} geschützt, bei Nordwind {falsch}"); Ist.Wahr(gut > 20 * falsch, "ein Nordhang ist gegen Südwind geschützt");
+    }
+
     // ---- Verlassene Lager ----------------------------------------------------------------------------------------------------------------------
 
     [Pruefung]

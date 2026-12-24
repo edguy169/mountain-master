@@ -12,8 +12,12 @@ public sealed partial class Koerperregeln
     private double[] _krankAb = null!;
     private double[][] _krankKostet = null!;
 
+    private double _anmarschVon;
+    private int _anmarschTage;
+
     private void LiesHoehe(JsonElement d)
     {
+        _anmarschVon = d.GetProperty("anmarsch").GetProperty("von_m").GetDouble(); _anmarschTage = d.GetProperty("anmarsch").GetProperty("tage").GetInt32();
         double Z(string n) => d.GetProperty(n).GetDouble();
         _luecke = new Tabelle(d.GetProperty("luecke_je_woche")); _grenze = new Tabelle(d.GetProperty("grenze_m")); _vertraegt = new Tabelle(d.GetProperty("vertraegt_m")); _oedemChance = new Tabelle(d.GetProperty("oedem_je_tag"));
         _nurOben = Z("nur_am_tag_oben_mal");
@@ -63,6 +67,21 @@ public sealed partial class Koerperregeln
         double luecke = schlaf - anpassung;
         if (flasche && luecke > 0) luecke -= Math.Max(0, schlaf - Math.Max(anpassung, _flascheAb)) / 2;
         return Math.Max(-_gesundJeTag, _krankJe1000 * (luecke * k.HoehenGlueck - Vertraegt(k)) / 1000);
+    }
+
+    /// <summary>
+    /// So hoch ist er angepasst, wenn er nach einem normalen Anmarsch am Ausgangspunkt der Tour steht (P323, P64). Zählt mit seinem Glück der Tour. Unter 2.500 m sind es 2.500 m wie bei jedem.
+    /// </summary>
+    public double NachAnmarsch(Koerper k, double ausgangspunktM)
+    {
+        double a = _beginnM;
+        if (ausgangspunktM <= a) return a;
+        for (int i = 1; i <= _anmarschTage; i++)
+        {
+            double schlaf = ausgangspunktM <= _anmarschVon ? ausgangspunktM : _anmarschVon + (ausgangspunktM - _anmarschVon) * Math.Min(1, i / (_anmarschTage - 1.0));
+            a = AnpassungNach(k, a, schlaf, schlaf);
+        }
+        return a;
     }
 
     private void PasseAn(Koerper k, double schlaf, double hoch, bool flasche, List<Koerpermeldung>? m)

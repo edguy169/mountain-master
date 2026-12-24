@@ -174,6 +174,29 @@ public static class KoerperTests
         }
     }
 
+    [Pruefung]
+    public static void Am_Ausgangspunkt_ist_man_schon_angepasst()
+    {
+        // P323: wie nach einem normalen Anmarsch, P64 nennt dafür die Zahlen am Everest-Basislager
+        foreach (var (w, soll) in new[] { (1, 4250), (3, 4390), (5, 4520), (8, 4710), (10, 4840) })
+        {
+            var r = new Zufall(4); double summe = 0; int krank = 0; const int n = 400;
+            for (int i = 0; i < n; i++)
+            {
+                var k = Neu(w); Regeln.BeginneTour(k, r, Mai1963, 5364); summe += k.Anpassung;
+                Regeln.Tagesende(k, new Tageslage(Mai1963, 5364, Aufenthalt.Basislager), new Zufall(i)); if (k.Wie(Zustandsart.Hoehenkrankheit) != Stufe.Keine) krank++;
+            }
+            Nah(soll, summe / n, 100, $"angepasst am Everest-Basislager mit Höhe {w}"); Ist.Wahr(krank < n * (w <= 1 ? .5 : .05), $"am ersten Tag wird kaum jemand krank, Höhe {w}, {krank} von {n}");
+        }
+        double Start(double? m) { var k = Neu(5, ("angepasst", 6000)); Regeln.BeginneTour(k, new Zufall(1), Mai1963, m); return k.Anpassung; }
+        Nah(2500, Start(1200), 1e-9, "im Tal 2.500 m wie jeder"); Nah(2500, Start(2500), 1e-9, "auf 2.500 m auch"); Nah(6000, Start(null), 1e-9, "ohne Angabe bleibt es, wie es ist"); double huette = Start(3450); Ist.Wahr(huette is > 3100 and < 3450, $"an einer hohen Hütte fast an ihre Höhe, {huette:0}");
+        double vor = 0; for (double m = 2000; m <= 6500; m += 100) { double a = Start(m); Ist.Wahr(a >= vor && a <= Math.Max(2500, m), $"höher los heißt höher angepasst, nie über dem Ausgangspunkt, {m}"); vor = a; }
+        // Über den Kern: alle zusammen, Höhe aus dem Feld
+        var kern = KletterHilfe.Neu(5); kern.Betrete(Ort.Eiger); kern.BaueWelt(1966, 5); Teams.Mitkletterer(kern.Anlage, kern.Kartei, kern.Wuerfel, 4); var g = kern.Gelaende!;
+        int oben = Enumerable.Range(0, g.N).First(f => g.Z[f] is > 3400 and < 3500); var leute = kern.Kartei.Alle.Select(k => k.Nummer).ToArray(); kern.BeginneTour(leute, oben, new DateOnly(1966, 8, 1));
+        foreach (int nr in leute) Ist.Wahr(kern.Koerper(nr).Anpassung is > 3000 and < 3500 && kern.Koerper(nr).HoehenGlueck != 1 | kern.Kartei[nr][Faehigkeit.Hoehe] == 10, "über den Kern angepasst und mit Glück der Tour");
+    }
+
     private static double[] Anmarsch(int tage) => Enumerable.Range(0, tage).Select(i => 2800 + (5364 - 2800) * Math.Min(1, (i + 1.0) / (tage - 1))).ToArray();
 
     [Pruefung]

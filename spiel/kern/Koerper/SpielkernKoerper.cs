@@ -33,6 +33,14 @@ public sealed partial class Spielkern
     /// <summary>Alle wieder gesund und ausgeruht, für eine neue einzelne Tour mit denselben Leuten.</summary>
     public void VergissKoerper() => _koerper.Clear();
 
+    /// <summary>Alle stehen am Ausgangspunkt, die Tour beginnt (P323): Glück der Tour, trocken, und angepasst wie nach einem normalen Anmarsch dorthin.</summary>
+    /// <param name="ausgangspunkt">Feld von Basislager, Hütte oder Zeltplatz.</param>
+    public void BeginneTour(IEnumerable<int> leute, int ausgangspunkt, DateOnly tag)
+    {
+        double hoehe = (Gelaende ?? throw new InvalidOperationException("Keine Gegend betreten")).Z[ausgangspunkt];
+        foreach (int nr in leute) Koerperregeln.BeginneTour(Koerper(nr), Wuerfel, tag, hoehe);
+    }
+
     /// <summary>
     /// Trägt das Ergebnis einer Bewegung in die Körper ein: Energie, Kälte, Flasche und Verletzungen. Temperatur und Wind kommen aus dem Wetter der Welt, für die Mitte des Stücks.
     /// </summary>

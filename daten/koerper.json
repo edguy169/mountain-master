@@ -78,6 +78,7 @@
  },
  "hoehe": {
   "beginn_m": 2500,
+  "anmarsch": {"_": "Wie die Probe zu P64: 14 Nächte ab 2.800 m, gleichmäßig hinauf bis zum Ausgangspunkt der Tour (P323)", "von_m": 2800, "tage": 14},
   "luecke_je_woche": {"1": 0.6, "3": 0.66, "5": 0.71, "8": 0.8, "10": 0.85},
   "grenze_m": {"1": 6600, "3": 6800, "5": 7000},
   "nur_am_tag_oben_mal": 0.45,
