@@ -4,4 +4,7 @@ Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänz
 
 | Nr. | Was auffällt | Vorschlag | Woher |
 |---|---|---|---|
-| 1 | Am Eiger fallen im Januar nur rund 43 cm Schnee im Monat, die Lawinen sind mit rund 190 cm geeicht. Im August auf 4.000 m ist es umgekehrt, 157 statt 56 cm | Faktor je Monat in `daten/wetter.json`, im Alpenwinter vier- bis fünfmal so viel, im Sommer oben rund ein Drittel. Erst mit echten Messwerten vergleichen | S1.5 |
+
+Erledigt:
+
+- Zu wenig Schnee im Alpenwinter (S1.5). Am 24.12.2026 behoben, alle Monatswerte des Wetters kommen jetzt aus Messdaten (`werkzeug/wetterwerte.py`). Am Eiger fallen im Januar rund 180 cm statt 46 cm, die Lawinen sind mit rund 190 cm geeicht.

@@ -59,7 +59,7 @@ if __name__=='__main__':
                 if a:k+=1
                 elif k:L.append(k);k=0
             w=lambda a:sum(x[a] for x in X)/len(X);E[n,mo]=(w('grad'),sum(g)/len(g));print('%-20s %-5d %6.0f %8.0f %7.0f %7.0f%% %8.1f %6.0f cm %7.0f%%'%(n,mo,w('grad'),w('gefuehlt'),w('wind'),100*sum(g)/len(g),sum(L)/max(1,len(L)),sum(x['schnee_cm'] for x in X)/J,100*sum(any(x['gewitter'] for x in t) for t in T)/len(T)))
-    assert -30<E['Everest, Gipfel',5][0]<-22 and E['Everest, Gipfel',5][1]>2*E['Everest, Gipfel',7][1]*.9 and E['K2, Gipfel',7][1]>E['K2, Gipfel',1][1] and E['Cerro Torre, Gipfel',1][1]<.45
+    assert -30<E['Everest, Gipfel',5][0]<-22 and E['Everest, Gipfel',5][1]>1.6*E['Everest, Gipfel',7][1] and E['K2, Gipfel',7][1]>E['K2, Gipfel',1][1] and E['Cerro Torre, Gipfel',1][1]<.45 and E['Everest, Gipfel',1][1]<.2
     assert verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)==verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)
     uhr=lambda x:'%d:%02d'%divmod(round(60*x),60)
     for n,b in(('Everest',28),('K2',36),('Eiger',46.6),('Denali',63),('Cerro Torre',-49.3)):

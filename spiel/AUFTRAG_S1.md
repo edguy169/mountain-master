@@ -76,4 +76,4 @@ Prüfen am Eiger im Januar, Mai und August: Schneehöhe und Lawinenstufe nach ei
 
 ## S1.5 geprüft und abgenommen (24.12.2026)
 
-Antworten auf die vier Fragen: 1 Mount Watkins kommt in die nächste Recherche am Yosemite. 2 Zu wenig Schnee im Winter kommt auf die Eichliste (`spiel/EICHEN.md`). 3 Fester Schnee: wie vorgeschlagen, je Höhenstufe und Monat eine Schneegrenze, darüber gilt der Boden als harter Firn. Baut S3a mit S3.1, als markierte Annahme. 4 Sonne: so lassen.
+Antworten auf die vier Fragen: 1 Mount Watkins kommt in die nächste Recherche am Yosemite. 2 Zu wenig Schnee im Winter ist behoben, die Monatswerte in `daten/wetter.json` kommen jetzt aus Messdaten. 3 Fester Schnee: wie vorgeschlagen, je Höhenstufe und Monat eine Schneegrenze, darüber gilt der Boden als harter Firn. Baut S3a mit S3.1, als markierte Annahme. 4 Sonne: so lassen.
