@@ -1,0 +1,1240 @@
+{
+ "ziel": "NEU|Steiner Alpen|Skuta",
+ "name": "Skuta",
+ "hoehe": 2532,
+ "lat": 46.36326,
+ "lon": 14.55774,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://www.slovenskestene.si/smer/severni-steber/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Cojzova koča",
+   "lat": 46.34424,
+   "lon": 14.54694,
+   "z": 1793,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+  },
+  {
+   "art": "huette",
+   "name": "Frischaufov dom",
+   "lat": 46.36935,
+   "lon": 14.58775,
+   "z": 1396,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "lager",
+   "name": "Bivak pod Skuto",
+   "lat": 46.35891,
+   "lon": 14.56791,
+   "z": 2045,
+   "genau": "belegt",
+   "baujahr": 2015,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Štruca",
+   "lat": 46.36258,
+   "lon": 14.55313,
+   "z": 2457,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Dolgi hrbet",
+   "lat": 46.36319,
+   "lon": 14.5458,
+   "z": 2473,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_SKUTA_SLEME_MALI_PODI",
+   "name": "Über Sleme und die Mali podi vom Kokrsko sedlo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoller markierter Weg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kokrsko sedlo (Cojzova koča)",
+     "lat": 46.34424,
+     "lon": 14.54694,
+     "z": 1793,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sleme",
+     "lat": 46.355,
+     "lon": 14.555,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mali podi",
+     "lat": 46.36,
+     "lon": 14.56,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Kokrsko sedlo",
+     "von_z": 660,
+     "bis_z": 1793,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Über die Velike podi und gesichert auf den Sleme",
+     "von_z": 1793,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Steiler Sandabstieg zu den Mali podi",
+     "von_z": 2250,
+     "bis_z": 2095,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Gesicherte Steilwand, ausgesetzter Grat und Felseinschnitt",
+     "von_z": 2095,
+     "bis_z": 2532,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://vnaravi.si/kamnisko-savinjske-alpe/skuta",
+    "https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://vnaravi.si/kamnisko-savinjske-alpe/skuta (Skuta čez Sleme)",
+    "Skuta 2532 pristopi Mali podi, Štruca, Turski žleb, severna stena smeri prvi plezalci",
+    "vnaravi Skuta krožna pot Kokrsko sedlo Sleme (Suchtreffer gelesen)"
+   ],
+   "offen": "Gesicherter Weg, mit einem Stück runter vom Sleme zu den Mali podi. Jahr der Anlage nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKUTA_TURSKI_ZLEB",
+   "name": "Durch das Turski žleb vom Logartal",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoll, gesichert",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Koča pod slapom Rinka",
+     "lat": 46.3696,
+     "lon": 14.5986,
+     "z": 1030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frischaufov dom auf Okrešelj",
+     "lat": 46.36935,
+     "lon": 14.58775,
+     "z": 1396,
+     "genau": "belegt"
+    },
+    {
+     "name": "Turski žleb",
+     "lat": 46.3605,
+     "lon": 14.573,
+     "z": 2116,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pod Strežo",
+     "lat": 46.3615,
+     "lon": 14.56,
+     "z": 2306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Okrešelj",
+     "von_z": 1030,
+     "bis_z": 1396,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336"
+    },
+    {
+     "name": "Schutt zum Fuß der Rinne",
+     "von_z": 1396,
+     "bis_z": 2116,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336"
+    },
+    {
+     "name": "Gesicherte Rinne mit Seilen und Klammern",
+     "von_z": 2116,
+     "bis_z": 2155,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336"
+    },
+    {
+     "name": "Querung über die Mali podi",
+     "von_z": 2155,
+     "bis_z": 2306,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336"
+    },
+    {
+     "name": "Gesicherter Gipfelaufschwung",
+     "von_z": 2306,
+     "bis_z": 2532,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336",
+    "https://tonetoplakphotography.blogspot.com/2011/10/skuta-2532m-vzhodna-pot-preko-streze.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.hribi.net/izlet/koca_pod_slapom_rinka_skuta_skozi_turski_zleb/3/28/2336 (Skuta skozi Turski žleb)",
+    "Skuta 2532 pristopi Mali podi, Štruca, Turski žleb, severna stena smeri prvi plezalci",
+    "Narava hribi in gore Skuta vzhodna pot preko Streže (Suchtreffer gelesen)"
+   ],
+   "offen": "Rund 1520 Höhenmeter, 5 Stunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKUTA_FRISCHAUF",
+   "name": "Von der Češka koča über Mlinarsko sedlo und Štruca",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoller markierter Weg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mlinarsko sedlo",
+     "lat": 46.36209,
+     "lon": 14.54133,
+     "z": 2334,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dolgi hrbet",
+     "lat": 46.36319,
+     "lon": 14.5458,
+     "z": 2473,
+     "genau": "belegt"
+    },
+    {
+     "name": "Štruca",
+     "lat": 46.36258,
+     "lon": 14.55313,
+     "z": 2457,
+     "genau": "belegt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gesicherter Steig zum Sattel",
+     "von_z": 1560,
+     "bis_z": 2334,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.naprostem.si/izleti/skuta-(2532-m)-po-frischaufovi-poti-38841"
+    },
+    {
+     "name": "Grat auf den Dolgi hrbet",
+     "von_z": 2334,
+     "bis_z": 2473,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.naprostem.si/izleti/skuta-(2532-m)-po-frischaufovi-poti-38841"
+    },
+    {
+     "name": "Ohne Markierung runter zur Štruca",
+     "von_z": 2473,
+     "bis_z": 2457,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.naprostem.si/izleti/skuta-(2532-m)-po-frischaufovi-poti-38841"
+    },
+    {
+     "name": "Über die Štruca zur Skuta",
+     "von_z": 2457,
+     "bis_z": 2532,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.naprostem.si/izleti/skuta-(2532-m)-po-frischaufovi-poti-38841"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.naprostem.si/izleti/skuta-(2532-m)-po-frischaufovi-poti-38841",
+    "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.naprostem.si/izleti/skuta-(2532-m)-po-frischaufovi-poti-38841 (Skuta po Frischaufovi poti)",
+    "Skuta 2532 pristopi Mali podi, Štruca, Turski žleb, severna stena smeri prvi plezalci",
+    "naprostem Skuta po Frischaufovi poti Ravenska Kočna (Suchtreffer gelesen)"
+   ],
+   "offen": "4 bis 5,5 Stunden, mit kurzem Stück runter vom Dolgi hrbet. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKUTA_GRAPA",
+   "name": "Nordwand: Grapa (Rinne)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Günter von Saar, Herman Sattler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vadine",
+     "lat": 46.368,
+     "lon": 14.548,
+     "z": 1775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Grapa",
+     "lat": 46.367,
+     "lon": 14.5572,
+     "z": 1984,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Pfeiler",
+     "lat": 46.3648,
+     "lon": 14.5576,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt unter die Nordwand",
+     "von_z": 1560,
+     "bis_z": 1984,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/grapa-11/"
+    },
+    {
+     "name": "Glatte Platten und Rinne bis zur Gabelung",
+     "von_z": 1984,
+     "bis_z": 2250,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/grapa-11/"
+    },
+    {
+     "name": "Linker Arm der Rinne zur Schulter",
+     "von_z": 2250,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/grapa-11/"
+    },
+    {
+     "name": "Stelle IV und Grat zum Gipfel",
+     "von_z": 2400,
+     "bis_z": 2532,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/grapa-11/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/grapa-11/",
+    "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/grapa-11/ (Grapa)",
+    "Seite geöffnet: https://www.slovenskestene.si/stena/skuta-severna-stena/ (Severna stena)",
+    "Skuta Denčova pot Grapa med Skuto in Štruco smer Ekar-Jamnik prvi plezalci leto severna stena opis"
+   ],
+   "offen": "550 Meter, am 15. Juli 1906. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKUTA_SEVERNI_STEBER",
+   "name": "Nordwand: Severni steber (Nordpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1921,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. Müller, Walter Ronicke",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vadine",
+     "lat": 46.368,
+     "lon": 14.548,
+     "z": 1775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Nordpfeiler",
+     "lat": 46.3669,
+     "lon": 14.557,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptrinne in der Wandmitte",
+     "lat": 46.3652,
+     "lon": 14.5574,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt unter die Nordwand",
+     "von_z": 1560,
+     "bis_z": 1990,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/severni-steber/"
+    },
+    {
+     "name": "Senkrechte Rinne durch die Rippe und brüchige Kante",
+     "von_z": 1990,
+     "bis_z": 2180,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/severni-steber/"
+    },
+    {
+     "name": "Offene brüchige Wand und Platte",
+     "von_z": 2180,
+     "bis_z": 2300,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/severni-steber/"
+    },
+    {
+     "name": "Kamin, Rinne und brüchige Bänder zum Gipfel",
+     "von_z": 2300,
+     "bis_z": 2532,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/severni-steber/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/severni-steber/",
+    "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/severni-steber/ (Severni steber)",
+    "Seite geöffnet: https://www.slovenskestene.si/stena/skuta-severna-stena/ (Severna stena)",
+    "Skuta Denčova pot Grapa med Skuto in Štruco smer Ekar-Jamnik prvi plezalci leto severna stena opis"
+   ],
+   "offen": "550 Meter, am 1. Oktober 1921, Variante der Grapa. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKUTA_DENCOVA_POT",
+   "name": "Nordwand: Denčova pot",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV-/III+",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vadine",
+     "lat": 46.368,
+     "lon": 14.548,
+     "z": 1775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Denčova pot",
+     "lat": 46.3668,
+     "lon": 14.5568,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Denčova pot",
+     "lat": 46.365,
+     "lon": 14.557,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt unter die Nordwand",
+     "von_z": 1560,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+    },
+    {
+     "name": "Untere Wandhälfte",
+     "von_z": 2000,
+     "bis_z": 2320,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+    },
+    {
+     "name": "Obere Wandhälfte",
+     "von_z": 2320,
+     "bis_z": 2532,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/stena/skuta-severna-stena/",
+    "https://www.slovenskestene.si/smer/severni-steber/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/stena/skuta-severna-stena/ (Severna stena)",
+    "Seite geöffnet: https://www.slovenskestene.si/smer/severni-steber/ (Seznam smeri)",
+    "Skuta Denčova pot Grapa med Skuto in Štruco smer Ekar-Jamnik prvi plezalci leto severna stena opis"
+   ],
+   "offen": "500 Meter. Nur die Wandseite ist belegt, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKUTA_GRAPA_MED_SKUTO_IN_STRUCO",
+   "name": "Nordwand: Rinne zwischen Skuta und Štruca",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III/II",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vadine",
+     "lat": 46.368,
+     "lon": 14.548,
+     "z": 1775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne zwischen Skuta und Štruca",
+     "lat": 46.3669,
+     "lon": 14.555,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Rinne",
+     "lat": 46.3636,
+     "lon": 14.5552,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt unter die Nordwand",
+     "von_z": 1560,
+     "bis_z": 1990,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+    },
+    {
+     "name": "Lange Rinne",
+     "von_z": 1990,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2400,
+     "bis_z": 2532,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/skuta-severna-stena/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/stena/skuta-severna-stena/",
+    "https://www.slovenskestene.si/smer/grapa-11/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/stena/skuta-severna-stena/ (Severna stena)",
+    "Skuta 2532 pristopi Mali podi, Štruca, Turski žleb, severna stena smeri prvi plezalci",
+    "Skuta Denčova pot Grapa med Skuto in Štruco smer Ekar-Jamnik prvi plezalci leto severna stena opis"
+   ],
+   "offen": "500 Meter. Jahr und Erstbegeher nicht gefunden, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKUTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Mali podi",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoll",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kokrsko sedlo (Cojzova koča)",
+     "lat": 46.34424,
+     "lon": 14.54694,
+     "z": 1793,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sleme",
+     "lat": 46.355,
+     "lon": 14.555,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mali podi",
+     "lat": 46.36,
+     "lon": 14.56,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Kokrsko sedlo",
+     "von_z": 660,
+     "bis_z": 1793,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Über die Velike podi und gesichert auf den Sleme",
+     "von_z": 1793,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Steiler Sandabstieg zu den Mali podi",
+     "von_z": 2250,
+     "bis_z": 2095,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Gesicherte Steilwand, ausgesetzter Grat und Felseinschnitt",
+     "von_z": 2095,
+     "bis_z": 2532,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie der Weg über Sleme, mit einem Stück runter zu den Mali podi.",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_SKUTA_SLEME_MALI_PODI"
+  },
+  {
+   "id": "MM_NEU_SKUTA_ABSTIEG",
+   "name": "Abstieg über Sleme zum Kokrsko sedlo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kokrsko sedlo (Cojzova koča)",
+     "lat": 46.34424,
+     "lon": 14.54694,
+     "z": 1793,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sleme",
+     "lat": 46.355,
+     "lon": 14.555,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mali podi",
+     "lat": 46.36,
+     "lon": 14.56,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skuta",
+     "lat": 46.36326,
+     "lon": 14.55774,
+     "z": 2532,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Kokrsko sedlo",
+     "von_z": 660,
+     "bis_z": 1793,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Über die Velike podi und gesichert auf den Sleme",
+     "von_z": 1793,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Steiler Sandabstieg zu den Mali podi",
+     "von_z": 2250,
+     "bis_z": 2095,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    },
+    {
+     "name": "Gesicherte Steilwand, ausgesetzter Grat und Felseinschnitt",
+     "von_z": 2095,
+     "bis_z": 2532,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://vnaravi.si/kamnisko-savinjske-alpe/skuta"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg, mit einem Stück runter und wieder hinauf am Sleme.",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_SKUTA_SLEME_MALI_PODI"
+  }
+ ]
+}

@@ -363,7 +363,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 63.1 Steiner Alpen (3 Ziele, 0 Einträge)
 
 - [x] Grintovec (2558 m), 0, `recherche/massiv_70/NEU_Steiner Alpen_Grintovec.json`
-- [ ] Skuta (2532 m), 0, `recherche/massiv_70/NEU_Steiner Alpen_Skuta.json`
+- [x] Skuta (2532 m), 0, `recherche/massiv_70/NEU_Steiner Alpen_Skuta.json`
 - [ ] Planjava (2394 m), 0, `recherche/massiv_70/NEU_Steiner Alpen_Planjava.json`
 
 ### Stück 62.1 Julische Alpen (3 Ziele, 15 Einträge)
