@@ -11,6 +11,7 @@
   "klettergarten": {"was": "einzelne Felsen aus dem Laserscan (1 m) mit eigenem feinem Wandnetz und den Wegen dazwischen", "res": 1, "bild_res": 10, "bild_monate": [6, 7, 8, 9], "halbkugel": "N", "rgi": null, "schneegrenze": 9999, "waende_auto": false, "feldgroesse_m": 45, "weg_breite_m": 6, "weg_stueck_m": 250, "weg_einheit_m": 2000, "streifen_m": 100, "kachel_km": 1, "kachel_rand_km": 0.12, "maske_ansicht_teiler": 8}
  },
  "karten": {
+  "09": {"dazu": {"stueck": "5.1"}},
   "07": {"wegpunkte": "landschaft/g2/wegpunkte_07.json"},
   "305": {"wegpunkte": "landschaft/g2/wegpunkte_305.json"},
   "27": {"wegpunkte": "landschaft/g5/wegpunkte_27.json"},

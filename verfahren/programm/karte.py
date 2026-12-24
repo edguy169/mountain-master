@@ -26,7 +26,7 @@ class Karte:
     def lauf(s,name,befehl,mb):
         import sperre
         def fertig(a,t):open(s.A+'zeiten.jsonl','a').write(json.dumps(dict(schritt=name,name=a['name'],sekunden=round(t),mb=a['spitze'],geplant=a['mb']))+'\n')
-        return not sperre.viele([dict(name='%s%s %s'%(s.k,probe(),name),befehl=[sys.executable,os.path.join(H,befehl[0]),s.k]+list(befehl[1:]),mb=int(mb),log=s.A+name+'.log',fertig=fertig)],log=lambda *a,**k:s.sag(*a))
+        return not sperre.viele([dict(name='%s%s %s'%(s.k,probe(),name),befehl=[sys.executable,os.path.join(H,befehl[0]),s.k]+list(befehl[1:]),mb=int(mb),log=s.A+name+'.log',fertig=fertig,kern=.34 if name.startswith('laden') else 1.)],log=lambda *a,**k:s.sag(*a))
     def laden(s):
         if s.K.get('felsen'):return s.lauf('laden',['laden.py'],2500)
         if not os.path.exists(s.A+'gitter.json') and not s.lauf('laden_grenze',['laden.py','nichts'],1500):return False
@@ -42,6 +42,10 @@ class Karte:
         if s.K.get('stueck'):s.lauf('lagepruefung',['lagepruefung.py'],700+10*s.mio());t=open(s.A+'lagepruefung.log',errors='replace').read().strip().split('\n');s.sag('Bergseiten und Hütten:',t[-1][:300])
         s.merke('pruefungen',r);return r['pruefen'] and r['widerspruch']
     def bauen(s,ab=None,bis=None):
+        import fcntl
+        s.allein=open(s.A+'laeuft.sperre','w')
+        try:fcntl.flock(s.allein,fcntl.LOCK_EX|fcntl.LOCK_NB)      # dieselbe Karte nie zweimal zugleich
+        except OSError:s.sag('diese Karte wird schon gebaut');return False
         t0=time.time();kerne_bauen();L=list(SCHRITTE);ab='bau' if ab=='routen' else ab
         if ab:
             for q in L[L.index(ab):]:s.S.pop(q,None)

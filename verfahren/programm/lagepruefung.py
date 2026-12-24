@@ -1,7 +1,7 @@
 """Prüfregel für Bergseiten und Hütten: python3 lagepruefung.py KARTE   oder   python3 lagepruefung.py ORDNER_EINER_FERTIGEN_KARTE [...] [--ohnenetz] [--json DATEI]
 Bergseiten: Steht im Namen einer Route eine Himmelsrichtung (Nordwand, Hörnli-Südostgrat, West Face, Arête Nord), muss die Route dort liegen. Zwei Messungen: wohin schauen ihre steilen Felder, und auf welcher
   Seite des Endpunkts liegen ihre letzten 700 m. FALSCH: beide (oder die einzige) liegen über 90 Grad daneben. PRÜFEN: über 60 Grad daneben. So bleibt Platz für Grate, die sich krümmen.
-Hütten, Pässe: Gleicher Name in der Landkarte (OpenStreetMap) im Umkreis von 3 km. FALSCH: über 300 m daneben (Pässe 400 m). PRÜFEN: über 150 m.
+Hütten, Pässe: Gleicher Name in der Landkarte (OpenStreetMap) im Umkreis von 3 km. FALSCH: über 300 m daneben (Pässe 400 m). PRÜFEN: über 150 m, oder wenn die Namen nicht ganz gleich sind.
 Ohne Netz, ohne Treffer oder ohne Himmelsrichtung im Namen gibt es nur einen Hinweis, keinen Fehler. Die Prüfung ändert nichts an der Karte."""
 import sys,os,re,json,math,hashlib,time,difflib,unicodedata,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
@@ -15,7 +15,7 @@ RO_G='arête|arete|éperon|eperon|cresta|spigolo|arista|espolón|espolon|filo';R
 def richtungen(name):
     """[(Grad, 'grat' oder 'wand', Text)] aus dem Namen. Nur eindeutige Wörter, sonst keine"""
     t=unicodedata.normalize('NFC',name.lower());o=[]
-    t=re.sub(r'\((erst|vor|direkt von)[^)]*\)','',t)
+    t=re.sub(r'\((erst|vor|direkt von)[^)]*\)','',t);t=re.sub(r'\b(north|south|east|west) (america|tyrol|africa)n?\b','',t)      # North America Wall ist keine Nordwand
     for m in re.finditer(r'\b('+'|'.join(WORT)+r')[ -]?('+GRATE+'|'+WAENDE+r')\w{0,4}\b',t):o.append((WORT[m[1]],'grat' if re.match(GRATE,m[2]) else 'wand',m[0]))
     for m in re.finditer(r'\b(nno|no|ono|oso|so|sso|ssw|sw|wsw|wnw|nw|nnw|n|o|s|w)-(grat|kante|sporn|rippe|wand|flanke|pfeiler)\b',t):
         q={'nno':22,'ono':67,'oso':112,'sso':157,'ssw':202,'wsw':247,'wnw':292,'nnw':337}.get(m[1],R4.get(m[1]));o.append((q,'grat' if re.match(GRATE,m[2]) else 'wand',m[0]))
@@ -57,7 +57,8 @@ def seiten(K):
             w=[diff(M[x],g) for x in (('lage','felder') if art=='grat' else ('felder','lage')) if x in M]
             if art=='grat' and 'lage' in M:return w[0]
             return min(w)
-        w,b=min(((daneben(g,art),(g,art,t)) for g,art,t in L),key=lambda q:q[0]);u='ok' if w<=60 else 'PRÜFEN' if w<=90 else 'FALSCH';o.append(dict(route=r['name'],id=r['id'],ziel=r['ziel'],name=b[2],soll=b[0],gemessen={x:round(v) for x,v in M.items()},daneben=round(w),urteil=u,mehrere=len(L)>1))
+        w,b=min(((daneben(g,art),(g,art,t)) for g,art,t in L),key=lambda q:q[0]);u='ok' if w<=60 else 'PRÜFEN' if w<=90 or (w<=125 and re.search('pfeiler|buttress|pillar|pilier|pilastro|abseil',r['name'].lower())) else 'FALSCH'      # ein Pfeiler heißt oft nach seinem Platz in der Wand, nicht nach der Bergseite
+        o.append(dict(route=r['name'],id=r['id'],ziel=r['ziel'],name=b[2],soll=b[0],gemessen={x:round(v) for x,v in M.items()},daneben=round(w),urteil=u,mehrere=len(L)>1))
     return o,ohne
 FUELL=set('rifugio bivacco bivouac refuge hütte huette hut cabane capanna biwak schutzhaus haus gite refugio lager camp col passo joch sattel scharte forcella forcola colle brèche breche bocchetta paß pass alte alter neue neues altes nuovo vecchio ancien nouveau ruine cai sac cas dav sat club alpin alpino monte mont cima della delle dello degli dell des der die das von vom und oder zum zur bei auf the les'.split())
 def woerter(t):return {w for w in re.findall(r'[a-z0-9]{3,}',unicodedata.normalize('NFKD',t.replace('ß','ss')).encode('ascii','ignore').decode().lower())}
@@ -65,6 +66,11 @@ def passt(a,b):
     a,b=woerter(a),woerter(b);x,y=a-FUELL,b-FUELL
     if not x or not y:x,y=a,b
     n=sum(any(p==q or (len(p)>4 and difflib.SequenceMatcher(None,p,q).ratio()>.86) or (len(q)>5 and (p.startswith(q) or q.startswith(p))) for q in y) for p in x);return n>=max(1,len(x) if 'zwischen' in a else min(len(x),len(y)))
+SORTE=[('brèche','breche','scharte','forcella','bocchetta','notch','gap'),('col','colle','passo','pass','joch','sattel','la','paß')]
+def genau_gleich(a,b):
+    """meinen zwei Namen sicher dasselbe? Kein Zusatz wie „supérieur“, keine Brèche statt eines Col"""
+    k=lambda t:re.sub(r'\(.*?\)','',t);x,y=woerter(k(a))-FUELL,woerter(k(b))-FUELL;f=lambda x,y:all(any(p==q or difflib.SequenceMatcher(None,p,q).ratio()>.8 or p.startswith(q) or q.startswith(p) for q in y) for p in x);s=lambda t:{i for i,w in enumerate(SORTE) if set(re.findall(r'\w+',t.lower()))&set(w)}
+    return f(x,y) and f(y,x) and not(s(k(a)) and s(k(b)) and not s(k(a))&s(k(b)))
 NETZ=[True]
 def landkarte(la,lo,weit=.02):
     """benannte Hütten, Pässe und Gebäude der Landkarte rund um eine Stelle. Antworten bleiben in ~/mm_daten/osm_kacheln. None ohne Netz"""
@@ -103,14 +109,14 @@ def orte(K,arten=('huette','scharte')):
         if p['art'] not in arten:continue
         la,lo=K.ll(p['x'],p['y']);L=landkarte(la,lo);e=dict(ort=p['name'],art=p['art'],z=p['z'],lat=round(la,5),lon=round(lo,5));best=None
         for na,art,a,b in L or []:
-            if (p['art']=='huette')!=(art in ('huette',)) and not (p['art']=='scharte' and art=='scharte'):continue
+            if art!=p['art']:continue      # eine Hütte nur gegen Hütten, ein Pass nur gegen Pässe
             if any(passt(p['name'],n) for n in na):
                 m=meter((la,lo),(a,b))
                 if best is None or m<best[0]:best=(m,next(n for n in na if passt(p['name'],n)),a,b)
         g,s=(300,150) if p['art']=='huette' else (400,200)
         if L is None:e['urteil']='ohne Netz'
         elif best is None:e['urteil']='ohne Treffer'
-        else:e.update(landkarte=best[1],daneben=round(best[0]),dort=[best[2],best[3]],urteil='ok' if best[0]<=s else 'PRÜFEN' if best[0]<=g or re.search(r'\balte|ehemalig|ruine|frühere|vecchi|ancien',p['name'].lower()) else 'FALSCH')      # alte und neue Hütte stehen oft an verschiedenen Stellen
+        else:e.update(landkarte=best[1],daneben=round(best[0]),dort=[best[2],best[3]],urteil='ok' if best[0]<=s else 'PRÜFEN' if best[0]<=g or not genau_gleich(p['name'],best[1]) or re.search(r'\balte|ehemalig|ruine|frühere|vecchi|ancien',p['name'].lower()) else 'FALSCH')      # alte und neue Hütte stehen oft an verschiedenen Stellen
         o.append(e)
     return o
 def pruefen(O,laut=True):

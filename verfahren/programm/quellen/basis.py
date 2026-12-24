@@ -10,6 +10,9 @@ W=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','..','werkze
 if W not in sys.path:sys.path.insert(0,W)
 import daten as d,laender
 O=d.O
+_holen=d.holen
+def holen(u,f,kopf=()):return _holen(u,f,('--connect-timeout','30','--speed-limit','500','--speed-time','60','--retry','6','--retry-all-errors',*kopf))      # bricht ab und fragt neu, wenn ein Dienst hängen bleibt
+if d.holen.__module__!=__name__:d.holen=holen
 def leer(form):return np.full(form,np.nan,'f4')
 def tif(u,pause=180,versuche=6):
     """Antwort eines Kartendiensts als Bytes. None, wenn der Dienst dort nichts hat, Fehler, wenn er nicht antwortet. Ein stiller Ausfall gäbe später ein Loch in der Karte"""

@@ -1,18 +1,21 @@
 """Setzt die geschätzten Wegpunkte der Recherche auf das Gelände. Die Recherche kannte nur grobe Höhen, viele Lagen lagen 100 bis 1.000 m daneben, oft auf dem falschen Turm.
 Die Dateien der Recherche bleiben, wie sie sind, alles steht in konfig/lage_SCHLUESSEL.json:
-  waende   Blick von vorn: zwei Punkte VOR der Wand, von vorn gesehen links und rechts, dazu wie tief in den Berg geschaut wird (wandblick.py zeigt das Bild)
+  waende   Blick von vorn: zwei Punkte VOR der Wand, von vorn gesehen links und rechts, dazu wie tief in den Berg geschaut wird (lagen.py KARTE wand NAME zeigt das Bild)
   gipfel   richtige Lage der Gipfel je Name in der Recherche [Breite, Länge]
   orte     richtige Lage der übrigen Orte [Breite, Länge] oder [Breite, Länge, Höhe]
   routen   Kennung: {"wand":..., "s":[[Anteil der Höhe 0 bis 1, Meter entlang der Wand], ...], "ziel": Name des Endpunkts, "fuss": Nummer des Wegpunkts am Wandfuß}
            oder {"punkte":[[Nummer des alten Wegpunkts oder null, Breite, Länge], ...]} für Wege über das Gelände
 Höhen: Fuß und Gipfel kommen aus dem Gelände, dazwischen werden Wegpunkte und Abschnitte im selben Verhältnis gestreckt."""
 import os,re,json,copy,numpy as np
+from scipy import ndimage as ndi
+from pyproj import Transformer
 from wandblick import Wand
 H=os.path.dirname(os.path.abspath(__file__));HINWEIS=' Lage und Höhen sind auf das genaue Gelände gesetzt , der Verlauf in der Wand bleibt geschätzt.'
 def setzen(K,L,J):
+    J=dict(dict(waende={},gipfel={},orte={},punkte={},routen={}),**J)
     from laden import arbeit
     A=arbeit(K['_schluessel']);da=os.path.exists(A+'z.npy');kg={g.get('id'):g for g in K['gipfel']}
-    if da:z=np.load(A+'z.npy',mmap_mode='r');G=json.load(open(A+'gitter.json'))['ziel'];W={}
+    if da:z=np.load(A+'z.npy',mmap_mode='r');G=json.load(open(A+'gitter.json'))['ziel'];W={};TT=Transformer.from_crs(4326,K['epsg'],always_xy=True)
     ny,nx=z.shape if da else (0,0)
     for D in L:
         g=kg.get(D['ziel'])
@@ -33,7 +36,7 @@ def setzen(K,L,J):
             e=J['routen'].get(r['id'])
             if not e or not da:continue
             def h(la,lo):
-                w=next(iter(W.values())) if W else W.setdefault('zinnen_nord',Wand(z,G,K['epsg'],J['waende']['zinnen_nord']));X,Y=w.T(la,lo);return float(w.hoehe(np.array([X]),np.array([Y]))[0])
+                X,Y=TT.transform(lo,la);return float(ndi.map_coordinates(z,[[(Y-G[5])/G[4]-.5],[(X-G[2])/G[0]-.5]],order=1,mode='nearest')[0])
             neu=[];mitz=[];balt=[a_['bis_z'] for a_ in r['abschnitte']]
             for i_,p in enumerate(r['wegpunkte']):p['_alt']=i_
             for p in r['wegpunkte'][-1:]:p['z']=round(min(p['z'],max(h(p['lat']+a/111000,p['lon']+b/76000) for a in (-6,0,6) for b in (-6,0,6))+3)) if p['name'] in J['punkte'] else p['z']      # schmale Gipfel sind im Gelände etwas niedriger, die Route endet auf dem Gelände
@@ -47,7 +50,7 @@ def setzen(K,L,J):
                 if e.get('oben_z'):ho=float(e['oben_z']);la,lo,_=w.punkt(S[-1,1],ho);en=dict(en,lat=round(la,6),lon=round(lo,6),z=round(ho))
                 if e.get('ende')=='wand':ho=hf+zo-zu;la,lo,_=w.punkt(S[-1,1],ho);en=dict(en,lat=round(la,6),lon=round(lo,6),z=round(ho))      # hört mitten in der Wand auf
                 for p,al in zip(r['wegpunkte'][:f],alt[:f]):neu.append(p);mitz.append((al['z'],p['z']))
-                neu+=[dict(name='Zwischenpunkt',genau='geschätzt',lat=q[0],lon=q[1],z=round(h(q[0],q[1]))) for q in e.get('zustieg',[])] if f else []      # Zustieg auf den Wegen aus OpenStreetMap (wegsuche.py zustiege)
+                neu+=[dict(name='Zwischenpunkt',genau='geschätzt',lat=q[0],lon=q[1],z=round(h(q[0],q[1]))) for q in e.get('zustieg',[])] if f else []      # Zustieg auf den Wegen aus OpenStreetMap (lagen.py KARTE zustiege)
                 P=[((al['z']-zu)/max(zo-zu,1),p) for p,al in zip(r['wegpunkte'][f:-1],alt[f:-1])]
                 T=sorted([(t,p) for t,p in P]+[(t,None) for t in np.linspace(0,1,max(2,int((ho-hf)/45)+1))[1:-1] if min(abs(t-q[0]) for q in P)>.04],key=lambda q:q[0])
                 for t,p in T:

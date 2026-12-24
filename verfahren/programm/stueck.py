@@ -536,12 +536,16 @@ def zusammen(nr,nur=None):
     # 4. Nebengipfel (P215)
     z=np.load(A+'z.npy',mmap_mode='c' if K.get('felsen') else None);
     if K.get('wueste'):sandboden(F,G,P,z,res,np.load(A+'bild.npy'),dict(dict(rot=2.45,schutt_ab=8.,steil_bis=32.),**(K.get('sand') or {})),B)
-    NG.NAME_M=float(K.get('namen_umkreis_m',NG.NAME_M));osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),lateinisch(p,K),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and (p.get('name') or p.get('name:en')) and lateinisch(p,K)]+[(*lok(q['lat'],q['lon']),q['name'],q.get('z')) for q in K.get('namen_dazu',[])];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']];hp=[q for q in hp if 0<=q[0]<nx*res and 0<=q[1]<ny*res]
+    NG.NAME_M=float(K.get('namen_umkreis_m',NG.NAME_M));osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),lateinisch(p,K),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and (p.get('name') or p.get('name:en')) and lateinisch(p,K)]+[(*lok(q['lat'],q['lon']),q['name'],q.get('z')) for q in K.get('namen_dazu',[])];hp=[(*lok(q['lat'],q['lon']),q.get('id',q['name']),q['name']) for q in K['gipfel']];hp=[q for q in hp if 0<=q[0]<nx*res and 0<=q[1]<ny*res]
     for o in orte:      # die Hauptgipfel auf den höchsten Punkt im Gelände (20 m um die wahre Stelle aus der Konfig)
         q=next((q for q in hp if q[3]==o['name']),None) if o['art']=='gipfel' else None
         if q is None:continue
-        i,j=int(round(q[1]/res)),int(round(q[0]/res));w=np.where(G[i-4:i+5,j-4:j+5]>=0,z[i-4:i+5,j-4:j+5],-1e9);a_,b_=np.unravel_index(int(w.argmax()),w.shape);f=int(G[i-4+a_,j-4+b_])
-        if f>=0:o.update(x=float((j-4+b_)*res),y=float((i-4+a_)*res),feld=f,hoehe_modell=round(float(max(w.max(),F['zmax'][f]))))
+        i,j=int(round(q[1]/res)),int(round(q[0]/res));g_=next((g for g in K['gipfel'] if g['name']==o['name']),{})
+        for n_ in (4,max(4,int(g_.get('suche_m',0)/res)+1)):      # liegt der höchste Punkt weiter weg (Konfig suche_m), gilt der
+            i0,j0=max(i-n_,0),max(j-n_,0);w=np.where(G[i0:i+n_+1,j0:j+n_+1]>=0,z[i0:i+n_+1,j0:j+n_+1],-1e9);a_,b_=np.unravel_index(int(w.argmax()),w.shape)
+            if w.max()>o['z']-15:break
+        f=int(G[i0+a_,j0+b_])
+        if f>=0:o.update(x=float((j0+b_)*res),y=float((i0+a_)*res),feld=f,hoehe_modell=round(float(max(w.max(),F['zmax'][f]))))
     NGL=NG.finden(z,res,drin&(G>=0),nam,hp);ng_out=[]
     for r in NGL:
         f=int(G[r['i'],r['j']]);la_,lo_=welt(r['x'],r['y']);orte.append(dict(art='gipfel',name=r['name'],x=round(r['x'],1),y=round(r['y'],1),z=round(r['z']),feld=f,hoehe_echt=round(r['z']),hoehe_modell=round(float(z[r['i'],r['j']])),baujahr=None,lager=None,quelle='Höhengitter, Name OpenStreetMap' if r['benannt'] else 'Höhengitter',herkunft='belegt',nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],hoehe_karte=r['hoehe_karte']))

@@ -40,9 +40,10 @@ def baum(p):
         try:s+=int(next(l for l in open('/proc/%d/status'%q) if l.startswith('RssAnon')).split()[1])//1024
         except (OSError,StopIteration):pass
     return s
-def frei_fuer(L,mb,allein):
+def frei_fuer(L,mb,allein,kern=1.):
+    """kern: wie viel eines Kerns der Schritt braucht. Laden wartet meist auf das Netz und zählt nur ein Drittel"""
     if not L:return True
-    if allein or any(e.get('allein') for e in L) or len(L)>=KERNE:return False
+    if allein or any(e.get('allein') for e in L) or sum(e.get('kern',1.) for e in L)+kern>KERNE+.35:return False
     return sum(max(e['mb'],0) for e in L)+mb<=SPEICHER and meminfo()['MemAvailable']-sum(max(e['mb']-baum(e['pid']),0) for e in L)>=mb*.9
 def viele(auftraege,log=print):
     """auftraege: Liste aus dict(name, befehl, mb, log). Läuft so viele zugleich wie möglich, große zuerst. Rückgabe: Liste der gescheiterten Namen"""
@@ -51,8 +52,8 @@ def viele(auftraege,log=print):
         if offen:
             with buch() as L:
                 for a in list(offen):
-                    if a.get('nicht_vor',0)>time.time() or not frei_fuer(L,a['mb'],a['allein']):continue
-                    p=subprocess.Popen(a['befehl'],stdout=open(a['log'],'w' if a['lauf']==0 else 'a'),stderr=subprocess.STDOUT,start_new_session=True,env=dict(os.environ,OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',PYTHONUNBUFFERED='1'));L.append(dict(pid=p.pid,start=beginn(p.pid),mb=a['mb'],name=a['name'],zeit=time.time(),allein=a['allein']))
+                    if a.get('nicht_vor',0)>time.time() or not frei_fuer(L,a['mb'],a['allein'],a.get('kern',1.)):continue
+                    p=subprocess.Popen(a['befehl'],stdout=open(a['log'],'w' if a['lauf']==0 else 'a'),stderr=subprocess.STDOUT,start_new_session=True,env=dict(os.environ,OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',PYTHONUNBUFFERED='1'));L.append(dict(pid=p.pid,kern=a.get('kern',1.),start=beginn(p.pid),mb=a['mb'],name=a['name'],zeit=time.time(),allein=a['allein']))
                     offen.remove(a);da[p.pid]=(p,a,time.time());a['spitze']=0;a['gekillt']=False
             if not da and time.time()-melde>300:log('wartet auf Platz:',', '.join(a['name'] for a in offen[:3]),flush=True);melde=time.time()
         time.sleep(1)

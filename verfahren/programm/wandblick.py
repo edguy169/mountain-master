@@ -1,9 +1,8 @@
-"""Eine Wand von vorn aus dem Höhenmodell ansehen, um Routen darin zu setzen: python3 wandblick.py NN WAND aus.png   (Wände stehen in lage.json)
+"""Eine Wand von vorn aus dem Höhenmodell ansehen, um Routen darin zu setzen: Bedienung über lagen.py KARTE wand NAME (Wände stehen in konfig/lage_SCHLUESSEL.json)
 Jede Säule s (Meter entlang der Wand von links nach rechts) wird waagerecht von vorn abgetastet, für jede Höhe zählt der erste Punkt des Geländes, der so hoch ist."""
-import sys,os,json,math,numpy as np
+import json,math,numpy as np
 from scipy import ndimage as ndi
 from pyproj import Transformer
-H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 class Wand:
     """links und rechts: zwei Punkte (Breite, Länge) VOR der Wand, von vorn gesehen. tief: wie weit in den Berg geschaut wird"""
     def __init__(s,z,aff,epsg,W):
@@ -28,11 +27,11 @@ def zeichnen(w,aus,routen=(),titel=''):
     S,h,T=w.bild();gy,gx=np.gradient(T,4.);n=np.sqrt(1+gx**2+gy**2);li=np.clip((.55-.5*gx*-1+.45*gy)/n,0,1.2);f,a=p.subplots(figsize=(max(8,len(S)*4/70),max(6,len(h)*4/70)));a.imshow(li,origin='lower',extent=(0,S[-1],h[0],h[-1]),cmap='gray',vmin=0,vmax=1);a.contour(S,h,T,levels=np.arange(0,w.tief,25),colors='c',linewidths=.35)
     for i,(n_,P) in enumerate(routen):P=np.array(P);a.plot(P[:,0],P[:,1],'-o',ms=3,lw=1.3,color=p.cm.tab20(i%20));a.text(P[len(P)//2,0],P[len(P)//2,1],n_,fontsize=8,color='yellow')
     a.set_xticks(range(0,int(S[-1])+1,50));a.tick_params(axis='x',rotation=90,labelsize=8);a.grid(alpha=.25);a.set_title(titel);p.tight_layout();p.savefig(aus,dpi=70);p.close()
-def pruefbild(nr,name,aus):
-    """die Wand mit allen Routen, die lage.json in sie setzt"""
-    import laden
-    A=os.path.expanduser('~/mm_arbeit/%02d/'%int(nr));z=np.load(A+'z.npy',mmap_mode='r');G=json.load(open(A+'gitter.json'))['ziel'];L=json.load(open(os.path.join(H,'lage.json'),encoding='utf8'));w=Wand(z,G,laden.konfig(nr)['epsg'],L['waende'][name]);R=[]
-    for D in laden.recherche(nr):
+def pruefbild(nr,name,aus,leer=False):
+    """die Wand mit allen Routen, die lage_SCHLUESSEL.json in sie setzt"""
+    import laden,recherche
+    K=laden.konfig(nr);A=laden.arbeit(nr);z=np.load(A+'z.npy',mmap_mode='r');G=json.load(open(A+'gitter.json'))['ziel'];L=json.load(open(recherche.lagedatei(K),encoding='utf8'));w=Wand(z,G,K['epsg'],L['waende'][name]);R=[]
+    for D in [] if leer else recherche.recherche(K):
         for r in D['routen']:
             e=L['routen'].get(r['id'])
             if e and (e.get('wand')==name or name in e.get('zeigen',[])):
@@ -40,6 +39,3 @@ def pruefbild(nr,name,aus):
                 for p in r['wegpunkte'][e.get('fuss',1):]:x,y=w.T(p['lat'],p['lon']);P.append((float((x-w.a[0])*w.e[0]+(y-w.a[1])*w.e[1]),p['z']))
                 R.append((r['name'][:22],P))
     zeichnen(w,aus,R,name)
-if __name__=='__main__':
-    if len(sys.argv)>4:pruefbild(sys.argv[1],sys.argv[2],sys.argv[3]);sys.exit()
-    nr=sys.argv[1];A=os.path.expanduser('~/mm_arbeit/%02d/'%int(nr));z=np.load(A+'z.npy');G=json.load(open(A+'gitter.json'))['ziel'];L=json.load(open(os.path.join(H,'lage.json'),encoding='utf8'));zeichnen(Wand(z,G,32632,L['waende'][sys.argv[2]]),sys.argv[3],titel=sys.argv[2])

@@ -52,11 +52,15 @@ def formen(nr,z):
     K=konfig(nr);A=arbeit(nr);TU=[t for t in K['tuerme'] if 'profil' in t];G=json.load(open(A+'gitter.json'));x0,y1,res=G['ziel'][2],G['ziel'][5],float(K['res']);T=Transformer.from_crs(4326,K['epsg'],always_xy=True);z=z.astype('f4').copy();ny,nx=z.shape
     def fenster(la,lo,r):
         X,Y=T.transform(lo,la);c=(X-x0)/res-.5;i=(y1-Y)/res-.5;i0,i1,j0,j1=max(0,int(i-r/res)),min(ny,int(i+r/res)+1),max(0,int(c-r/res)),min(nx,int(c+r/res)+1);yy,xx=np.mgrid[i0:i1,j0:j1];return (slice(i0,i1),slice(j0,j1)),(xx-c)*res,(i-yy)*res,(i,c)
+    def drin(q,r):      # liegt der Turm auf diesem Gitter? (bei einer Probe oft nicht)
+        X,Y=T.transform(q['lon'],q['lat']);return -r<X-x0<nx*res+r and -r<y1-Y<ny*res+r
+    TU=[t for t in TU if drin(t,0)];K['gipfel_anheben']=[q for q in K.get('gipfel_anheben',[]) if drin(q,0)]
     for q in K.get('gipfel_anheben',[]):      # benannte Nebengipfel: runder Aufsatz bis zur Hoehe der Karte
         sl,X,Y,_=fenster(q['lat'],q['lon'],400);sub=z[sl];nah=np.hypot(X,Y)<130;i,j=np.unravel_index(np.argmax(np.where(nah,sub,-1e9)),sub.shape);d=q['z']-float(sub[i,j])
         if 5<d<300:
             r=np.hypot(X-X[i,j],Y-Y[i,j]);b=max(45.,d*.55);z[sl]=sub+(d*np.exp(-(r/b)**1.35)).astype('f4')
         print('Nebengipfel',q['name'],'fehlten',round(d),'m',flush=True)
+    if not TU:e=np.zeros(z.shape,bool);np.savez_compressed(A+'turm.npz',wer=e.astype('u1'),fuss=e,eis=e,pilz=e);return z
     basis=z.copy();oben=np.full(z.shape,-1e9,'f4');fuss=np.zeros(z.shape,bool);wer=np.zeros(z.shape,'u1');eis=np.zeros(z.shape,bool);pilz=np.zeros(z.shape,bool)
     for n,t in enumerate(TU,1):
         r=max(q[0] for _,p in t['profil'] for q in p)+30;sl,X,Y,(ci,cj)=fenster(t['lat'],t['lon'],r);zdem=lambda x,y:float(ndi.map_coordinates(basis,[[ci-y/res],[cj+x/res]],order=1)[0])

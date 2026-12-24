@@ -30,7 +30,9 @@ def kern():
 def zeiger(a):return a.ctypes.data_as(ctypes.c_void_p) if a is not None else None
 def zonen(schluessel,mind):
     """Zellen mit gleichem Schlüssel sind eine Zone, ab mind Zellen. Rückgabe Startstellen, Zellen, Schlüssel je Zone"""
-    k=schluessel.ravel();i=np.flatnonzero(k>=0);o=i[np.argsort(k[i],kind='stable')];ks=k[o];gr=np.r_[0,np.flatnonzero(np.diff(ks))+1,len(ks)];anz=np.diff(gr);ok=anz>=mind
+    k=schluessel.ravel();i=np.flatnonzero(k>=0);o=i[np.argsort(k[i],kind='stable')];ks=k[o]
+    if not len(o):return np.zeros(1,np.int64),np.zeros(0,np.int32),ks
+    gr=np.r_[0,np.flatnonzero(np.diff(ks))+1,len(ks)];anz=np.diff(gr);ok=anz>=mind
     zs=np.r_[0,np.cumsum(anz[ok])].astype(np.int64);zc=np.concatenate([o[a:b] for a,b,q in zip(gr[:-1],gr[1:],ok) if q]).astype(np.int32) if ok.any() else np.zeros(0,np.int32);return zs,zc,ks[gr[:-1]][ok]
 def nachschub(z,s,eis,smin,ab):
     """Wie viele Gletscherzellen von oben über eine steile Kante schieben (referenz/rechnung/wand.py)"""

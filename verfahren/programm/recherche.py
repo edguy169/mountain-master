@@ -100,6 +100,11 @@ def werte(K,R):
                 if t:      # der Wert der Route ist die schwerste Stelle ihrer berichtigten Abschnitte
                     for k,w in (('fels','wert_fels'),('eis','wert_eis')):
                         if w not in fest and not any(x['route']==r['id'] and w in x['setze'] for x in q):r[w]=max([int(a.get(k) or 0) for a in r['abschnitte'] if not a.get('abseilen')]+[0])
+def _datei(K,n):
+    f=os.path.join(V,'konfig','%s_%s.json'%(n,K['_schluessel']));alt=K['_alt'].get(n)
+    return f if os.path.exists(f) or not alt else os.path.join(V,alt)
+def wegpunktdatei(K):return _datei(K,'wegpunkte')
+def lagedatei(K):return _datei(K,'lage')
 def lagen(K,R):
     B=K.get('wegpunkte_berichtigt',{});hoch=None;gp={q.get('id'):q for q in K.get('gipfel',[])};wk=K.get('wegpunkte_korrektur',[]);wg=K.get('_wege') or {}
     kw={(q['name'],q.get('z')):q for q in wk} if isinstance(wk,list) else {}
@@ -169,7 +174,7 @@ def lagen(K,R):
             if o['name'] in K.get('orte_korrektur',{}):o.update(K['orte_korrektur'][o['name']])
             q=(K.get('berichtigt') or {}).get('orte',{}).get(o['name'])
             if q:hoch=hoch or Boden(K);h=hoch(*q[:2]);setze(o,q[0],q[1],None if h is None else int(round(h)))
-    f=os.path.join(V,'konfig','wegpunkte_%s.json'%K['_schluessel']);f=f if os.path.exists(f) or not K['_alt'].get('wegpunkte') else os.path.join(V,K['_alt']['wegpunkte'])
+    f=wegpunktdatei(K)
     if os.path.exists(f):      # Lage auf dem wirklichen Grat, in der Rinne oder in der Wand (wegpunkte.py)
         W=json.load(open(f,encoding='utf8'))
         for D in R:
@@ -178,7 +183,7 @@ def lagen(K,R):
             for o in D.get('orte',[]):
                 q=W['orte'].get('%s|%s'%(o['name'],o['z']))
                 if q:o['lat'],o['lon']=q
-    f=os.path.join(V,'konfig','lage_%s.json'%K['_schluessel']);f=f if os.path.exists(f) or not K['_alt'].get('lage') else os.path.join(V,K['_alt']['lage'])
+    f=lagedatei(K)
     if os.path.exists(f):import lage;R=lage.setzen(K,R,json.load(open(f,encoding='utf8')))
     return R
 def einfuegen(K,R,nur_anker=False):
