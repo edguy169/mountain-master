@@ -1,0 +1,821 @@
+{
+ "ziel": "NEU|Tasmanien|Cradle Mountain",
+ "name": "Cradle Mountain",
+ "hoehe": 1545,
+ "lat": -41.6848,
+ "lon": 145.9517,
+ "gestein": [
+  {
+   "was": "Gipfelsäulen",
+   "gestein": "Dolerit",
+   "fest": "normal",
+   "quelle": "https://www.trailhiking.com.au/?p=92628"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Kitchen Hut (Schutzhütte)",
+   "lat": -41.6808,
+   "lon": 145.9455,
+   "z": 1270,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.trailhiking.com.au/?p=92628"
+  },
+  {
+   "art": "gipfel",
+   "name": "Cradle Mountain",
+   "lat": -41.6848,
+   "lon": 145.9517,
+   "z": 1545,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_CRADLE_MOUNTAIN_SKYLINE_TRAVERSE",
+   "name": "Skyline Traverse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "erstbegeher": "Franz Malcher, Julius Malcher",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 3+",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostende von Little Horn",
+     "lat": -41.678,
+     "lon": 145.957,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Little Horn",
+     "lat": -41.6786,
+     "lon": 145.9558,
+     "z": 1418,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Smithies Pinnacle",
+     "lat": -41.6795,
+     "lon": 145.9546,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weindorfers Tower",
+     "lat": -41.6804,
+     "lon": 145.9533,
+     "z": 1467,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "lat": -41.6822,
+     "lon": 145.9522,
+     "z": 1507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cradle Mountain",
+     "lat": -41.6848,
+     "lon": 145.9517,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg auf Little Horn",
+     "von_z": 1310,
+     "bis_z": 1418,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Grat über Smithies Pinnacle mit Abseilstellen",
+     "von_z": 1418,
+     "bis_z": 1430,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Weindorfers Tower",
+     "von_z": 1430,
+     "bis_z": 1467,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Grat zum Gipfelblockfeld",
+     "von_z": 1467,
+     "bis_z": 1545,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+   ],
+   "offen": "Länge rund 1,5 km. Reihenfolge der Türme aus dem Führer, Punkte und Höhen aus dem Höhenraster geschätzt. Abstieg über den Wanderweg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/ (Skyline Traverse)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRADLE_MOUNTAIN_INSHA_ALLAH",
+   "name": "Insha Allah",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Neale Smith, Bob McMahon",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 18, 230 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß am Pfeiler mit Dächern, Fury Gully Face",
+     "lat": -41.6868,
+     "lon": 145.9498,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach dem Dach",
+     "lat": -41.6866,
+     "lon": 145.9501,
+     "z": 1378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Seillänge 3",
+     "lat": -41.6864,
+     "lon": 145.9504,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cradle Mountain",
+     "lat": -41.6848,
+     "lon": 145.9517,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, Verschneidungen und Riss durch das Dach, rund 50 m",
+     "von_z": 1330,
+     "bis_z": 1378,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Seillängen 2 und 3, abwechslungsreicher Fels, rund 80 m",
+     "von_z": 1378,
+     "bis_z": 1435,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Rund 100 m leichteres Gelände zum Gipfel",
+     "von_z": 1435,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+   ],
+   "offen": "14. November 1982. Seillängen aus dem Führer, Lage des Wandteils, Höhen und Werte geschätzt. Das Gipfelstück reicht bis australisch 16.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/ (Insha Allah)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRADLE_MOUNTAIN_EDGE_OF_CHAOS",
+   "name": "Edge of Chaos",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Bob McMahon, Neale Smith",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 19, 250 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links von Insha Allah",
+     "lat": -41.6863,
+     "lon": 145.9497,
+     "z": 1325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Verschneidung",
+     "lat": -41.6862,
+     "lon": 145.95,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Pfeilerspitze",
+     "lat": -41.6861,
+     "lon": 145.9502,
+     "z": 1385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Dach und lose Schuppen",
+     "lat": -41.6859,
+     "lon": 145.9505,
+     "z": 1425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cradle Mountain",
+     "lat": -41.6848,
+     "lon": 145.9517,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, leichter mit einigen schwereren Zügen, rund 40 m",
+     "von_z": 1325,
+     "bis_z": 1360,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Seillänge 2, sperrige Verschneidung mit losen Splittern, rund 25 m",
+     "von_z": 1360,
+     "bis_z": 1385,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Seillänge 3, anhaltend steile Wand über dem Pfeiler, dann kleines Dach, rund 45 m",
+     "von_z": 1385,
+     "bis_z": 1425,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Seillänge 4, zwei Verschneidungen ins leichte Gelände, rund 50 m",
+     "von_z": 1425,
+     "bis_z": 1465,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Rund 100 m leichtes Gelände zum Gipfel",
+     "von_z": 1465,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+   ],
+   "offen": "14. November 1982. Seillängen aus dem Führer, Lage, Höhen und Werte geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/ (Edge of Chaos)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRADLE_MOUNTAIN_TERROR_AUSTRALIS",
+   "name": "Terror Australis (Winter)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Nic Deka, Nick Williams",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch etwa 4, etwa 7 Seillängen",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bach am Kopf der Fury Gorge",
+     "lat": -41.6895,
+     "lon": 145.9475,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Rinne mit Felsstufe",
+     "lat": -41.6881,
+     "lon": 145.949,
+     "z": 1320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbäuche oben in der Rinne",
+     "lat": -41.6871,
+     "lon": 145.9501,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter",
+     "lat": -41.6862,
+     "lon": 145.9511,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin oder Platten",
+     "lat": -41.6856,
+     "lon": 145.9513,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cradle Mountain",
+     "lat": -41.6848,
+     "lon": 145.9517,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 1260,
+     "bis_z": 1320,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Rinne mit Felsstufe, enger und steiler werdend bis zu Eisbäuchen",
+     "von_z": 1320,
+     "bis_z": 1450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Fast senkrechter Kamin, bei wenig Schnee links über bauchige Platten",
+     "von_z": 1450,
+     "bis_z": 1500,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    },
+    {
+     "name": "Schneehang zum Gipfel",
+     "von_z": 1500,
+     "bis_z": 1545,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+   ],
+   "offen": "August 1978, nur im Winter. Beschreibung des Führers von 2011, Lage und Höhen geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/ (Terror Australis)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRADLE_MOUNTAIN_MIDNIGHT_COWBOY",
+   "name": "Midnight Cowboy",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "erstbegeher": "Climbers Union of Northern Tasmania",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 12, über 300 m",
+   "grad_uiaa": "IV-",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+   ],
+   "offen": "Belegt sind nur Länge über 300 m, Grad, Jahr und dass sie an einem Pfeiler über eine Platte beginnt und auf dem Gipfel endet. Die Wandseite wird nicht genannt, deshalb ohne Linie.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/ (Midnight Cowboy)"
+   ],
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_CRADLE_MOUNTAIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Summit Track)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kitchen Hut",
+     "lat": -41.6808,
+     "lon": 145.9455,
+     "z": 1270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der großen Blöcke",
+     "lat": -41.6821,
+     "lon": 145.948,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockrinne",
+     "lat": -41.6834,
+     "lon": 145.95,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel und Senke",
+     "lat": -41.6842,
+     "lon": 145.9511,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cradle Mountain",
+     "lat": -41.6848,
+     "lon": 145.9517,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Steig von Kitchen Hut",
+     "von_z": 1270,
+     "bis_z": 1330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.trailhiking.com.au/?p=92628"
+    },
+    {
+     "name": "Steiles Blockkraxeln an großen Doleritblöcken mit Markierungen",
+     "von_z": 1330,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.trailhiking.com.au/?p=92628"
+    },
+    {
+     "name": "Über den Vorgipfel zum höchsten Punkt",
+     "von_z": 1500,
+     "bis_z": 1545,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.trailhiking.com.au/?p=92628"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.trailhiking.com.au/?p=92628"
+   ],
+   "offen": "Der Gipfel war belegt 1914 erreicht, seit wann der heutige Weg begangen wird, ist nicht belegt. Punkte und Höhen geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Cradle Mountain summit walk Kitchen Hut route description scramble"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_CRADLE_MOUNTAIN_ABSTIEG",
+   "name": "Abstieg über den Summit Track",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kitchen Hut",
+     "lat": -41.6808,
+     "lon": 145.9455,
+     "z": 1270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der großen Blöcke",
+     "lat": -41.6821,
+     "lon": 145.948,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockrinne",
+     "lat": -41.6834,
+     "lon": 145.95,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel und Senke",
+     "lat": -41.6842,
+     "lon": 145.9511,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cradle Mountain",
+     "lat": -41.6848,
+     "lon": 145.9517,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Steig von Kitchen Hut",
+     "von_z": 1270,
+     "bis_z": 1330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.trailhiking.com.au/?p=92628"
+    },
+    {
+     "name": "Steiles Blockkraxeln an großen Doleritblöcken mit Markierungen",
+     "von_z": 1330,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.trailhiking.com.au/?p=92628"
+    },
+    {
+     "name": "Über den Vorgipfel zum höchsten Punkt",
+     "von_z": 1500,
+     "bis_z": 1545,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.trailhiking.com.au/?p=92628"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.trailhiking.com.au/?p=92628",
+    "https://thesarvo.com/g/west/cradle-mountain-lake-st-clair/"
+   ],
+   "offen": "Gleicher Weg wie der leichteste Aufstieg, im Führer als Abstieg genannt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Cradle Mountain summit walk Kitchen Hut route description scramble"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_CRADLE_MOUNTAIN_LEICHTESTER_WEG"
+  }
+ ]
+}

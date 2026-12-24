@@ -731,7 +731,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 159.1 Tasmanien, Cradle Mountain (1 Ziele, 0 Einträge)
 
-- [ ] Cradle Mountain (1545 m), 0, `recherche/massiv_126/NEU_Tasmanien_Cradle Mountain.json`
+- [x] Cradle Mountain (1545 m), 0, `recherche/massiv_126/NEU_Tasmanien_Cradle Mountain.json`
 
 ### Stück 149.1 Victorian Alps (1 Ziele, 5 Einträge)
 
