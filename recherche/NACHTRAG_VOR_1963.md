@@ -158,7 +158,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Direkte Nordwand (Lage nach dem Raster und dem SAC-Bericht) (`ROUTE_SCHRECKHORN_DIRECT_NORTH_FACE`)
 - [x] Wetterhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WETTERHORN.json`
   - Von der Dossenhütte über Wellhornsattel und Wettersattel (`ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE`)
-- [ ] Grünhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GRUNHORN.json`
+- [x] Grünhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GRUNHORN.json`
   - Normalweg von der Konkordiahütte über das Grünegghorn und den Südwestgrat (`ROUTE_GRUNHORN_FROM_KONKORDIAHUTTE_SOUTHWEST_ROUTE`)
   - Südostgrat und Südostflanke von der Finsteraarhornhütte (Lage nur nach dem Raster) (`ROUTE_GRUNHORN_SOUTHEAST_RIDGE`)
 - [ ] Lauteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN.json`

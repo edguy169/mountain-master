@@ -118,8 +118,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+ (SummitPost, Lehmanns-Führerliste „pd+“), ZS- (Bergwelten), II am Grat; Grünegghorn allein PD (SAC-Portal)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -373,9 +373,10 @@
     "https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
     "https://www.lehmanns.ch/media/691411/1",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive",
+    "https://de.wikipedia.org/wiki/Fritz_Steuri_(Skisportler,_1903)"
    ],
-   "offen": "Der Platzhalter in daten/routen.json (1895, „Reinhold Herrmann“, Quelle „gewürfelt“) ist nicht belegt. Es ist der heutige Normalweg im Sommer: Bergwelten schreibt, die Gletscherbrüche im unteren Teil der Südwestflanke seien oft nicht passierbar, deshalb geht man über das Grünegghorn. Ein Jahr für diese Linie steht in keiner Quelle (elf Suchen), die Erstbesteigung 1865 kam laut Wikipedia „von Westen vom Ewigschneefeld“ (eigener Eintrag unten). Verlauf nach SAC-Portal (Grünegghorn, PD, 3 bis 4 Stunden, 1150 m), Bergwelten und SummitPost: Stahlleitern hinunter zum Konkordiaplatz (Skidepot 2700 m, Bergwelten; die Wegpunkte fallen von 2850 auf 2750 m, deshalb steht „runter“ hier im Text), über den Grüneggfirn nach Osten bis etwa 3000 m, nach Norden über steile, zerrissene Gletscherhänge, durch ein ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475, über einen steilen Schneehang und den breiten Firnrücken zum Vorgipfel Punkt 3787, über den ausgesetzten Schnee- und Felsgrat zum Hauptgipfel 3860 m, im Fels hinunter zur Lücke auf etwa 3800 m (SummitPost, Bergwelten; auch hier fällt der Weg, „runter“), dann der felsige Südwestgrat (II) zum Gipfel. Gesamtdauer 5 bis 6 Stunden ab der Hütte (Munter über SummitPost), insgesamt 1750 m Aufstieg und 1930 m Abstieg (Bergwelten, Tour mit Rückweg). Der Abstieg ist der Aufstiegsweg, wahlweise Abseilpiste von der Lücke zum Fieschergletscher (Bergwelten, Bolzen, im Schnee oft versteckt, SummitPost „nicht empfohlen“); sie ist hier nicht abgebildet. Die Höhen der Punkte (Sattel, Vorgipfel, Lücke) stehen in den Quellen, die Lage ist aus dem Raster geschätzt; das Raster liest den Gipfel des Grünegghorns 57 m, den Südwestgrat bis zu 70 m und die Gipfelzelle 159 m zu niedrig. Eis 3 für das Couloir und Hangneigungen sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "offen": "Der Platzhalter in daten/routen.json (1895, „Reinhold Herrmann“, Quelle „gewürfelt“) ist nicht belegt. Es ist der heutige Normalweg im Sommer: Bergwelten schreibt, die Gletscherbrüche im unteren Teil der Südwestflanke seien oft nicht passierbar, deshalb geht man über das Grünegghorn. Ein Jahr für diese Linie steht in keiner Quelle (elf Suchen), die Erstbesteigung 1865 kam laut Wikipedia „von Westen vom Ewigschneefeld“ (eigener Eintrag unten). Verlauf nach SAC-Portal (Grünegghorn, PD, 3 bis 4 Stunden, 1150 m), Bergwelten und SummitPost: Stahlleitern hinunter zum Konkordiaplatz (Skidepot 2700 m, Bergwelten; die Wegpunkte fallen von 2850 auf 2750 m, deshalb steht „runter“ hier im Text), über den Grüneggfirn nach Osten bis etwa 3000 m, nach Norden über steile, zerrissene Gletscherhänge, durch ein ausgeprägtes Couloir zum Sattel nordöstlich von Punkt 3475, über einen steilen Schneehang und den breiten Firnrücken zum Vorgipfel Punkt 3787, über den ausgesetzten Schnee- und Felsgrat zum Hauptgipfel 3860 m, im Fels hinunter zur Lücke auf etwa 3800 m (SummitPost, Bergwelten; auch hier fällt der Weg, „runter“), dann der felsige Südwestgrat (II) zum Gipfel. Gesamtdauer 5 bis 6 Stunden ab der Hütte (Munter über SummitPost), insgesamt 1750 m Aufstieg und 1930 m Abstieg (Bergwelten, Tour mit Rückweg). Der Abstieg ist der Aufstiegsweg, wahlweise Abseilpiste von der Lücke zum Fieschergletscher (Bergwelten, Bolzen, im Schnee oft versteckt, SummitPost „nicht empfohlen“); sie ist hier nicht abgebildet. Die Höhen der Punkte (Sattel, Vorgipfel, Lücke) stehen in den Quellen, die Lage ist aus dem Raster geschätzt; das Raster liest den Gipfel des Grünegghorns 57 m, den Südwestgrat bis zu 70 m und die Gipfelzelle 159 m zu niedrig. Eis 3 für das Couloir und Hangneigungen sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Nachtrag 1963. vor_1963 true, weil der Bergführer Fritz Steuri 1955 mit Gästen auf diesem Weg über das Grünegghorn zum Gross Grünhorn unterwegs war (er starb dabei in einem Schneebrett). Das Jahr der ersten Begehung bleibt offen.",
    "gesucht": [
     "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
     "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
@@ -396,9 +397,10 @@
     "Treffer https://www.bergsteigen.com/touren/hochtour/gross-gruenhorn-normalweg/",
     "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
     "Treffer https://www.lehmanns.ch/media/691411/1",
-    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive",
+    "Grünegghorn Grünhorn Überschreitung erste Besteigung Traverse zum Gross Grünhorn"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -566,10 +568,10 @@
    "name": "Südostgrat und Südostflanke von der Finsteraarhornhütte (Lage nur nach dem Raster)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1913,
+   "erstbegeher": "D. von Bethmann-Hollweg mit den Führern O. und O. Supersaxo",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "III (Munter über SummitPost), G 5 bis 6; 5 Stunden ab der Hütte",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -720,9 +722,10 @@
     "https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158",
-    "https://www.bergwelten.com/t/b/44754"
+    "https://www.bergwelten.com/t/b/44754",
+    "https://www.thomascrauwels.ch/de/blog/gross-grunhorn-alpes-bernoises/"
    ],
-   "offen": "Jahr und Erstbegeher sind in keiner gelesenen Quelle genannt (sechs Suchen, auch auf Deutsch). Der Platzhalter in daten/routen.json (1915, „Johannes Frank“, Quelle „gewürfelt“) ist nicht belegt; vor_1963 bleibt offen. Belegt ist nur der Eintrag bei SummitPost nach Munter („Berner Alpen“): „SE-ridge and -face from the Finsteraarhorn hut: 5 h, III, G 5-6“, der Rest der Beschreibung fehlt. Die Linie ist nach dem Raster gelegt: von der Hütte nach Westen über den Fieschergletscher zum Fuß der Rippe, die vom Gipfel nach Südosten (Richtung 130 Grad) abfällt, und auf ihr zum Gipfel; die Rippe ist rund 900 m hoch (Fuß 3135 m). Hangneigung, Eis 2 und Haken sind geschätzt; Fels III steht in der Quelle. Der Südostgrat endet im Raster 120 m unter dem Gipfel; es ist deshalb keine feine Linie, die Rippe kann auch weiter nördlich oder südlicher laufen. Die Höhe der Hütte (3048 m) ist die SAC-Höhe, der Fieschergletscher liegt im Raster bei 2990 bis 3050 m, deshalb fehlt ein Zwischenpunkt auf dem Gletscher. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "offen": "Belegt ist nur der Eintrag bei SummitPost nach Munter („Berner Alpen“): „SE-ridge and -face from the Finsteraarhorn hut: 5 h, III, G 5-6“, der Rest der Beschreibung fehlt. Die Linie ist nach dem Raster gelegt: von der Hütte nach Westen über den Fieschergletscher zum Fuß der Rippe, die vom Gipfel nach Südosten (Richtung 130 Grad) abfällt, und auf ihr zum Gipfel; die Rippe ist rund 900 m hoch (Fuß 3135 m). Hangneigung, Eis 2 und Haken sind geschätzt; Fels III steht in der Quelle. Der Südostgrat endet im Raster 120 m unter dem Gipfel; es ist deshalb keine feine Linie, die Rippe kann auch weiter nördlich oder südlicher laufen. Die Höhe der Hütte (3048 m) ist die SAC-Höhe, der Fieschergletscher liegt im Raster bei 2990 bis 3050 m, deshalb fehlt ein Zwischenpunkt auf dem Gletscher. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Nachtrag 1963. Erste Begehung des Südostgrats am 26. August 1913 (Crauwels).",
    "gesucht": [
     "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
     "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
@@ -739,10 +742,11 @@
     "Abruf https://en.wikipedia.org/wiki/Gr%C3%BCnhorn",
     "Abruf https://www.bergwelten.com/t/b/44754",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/alpinism/from-the-jungfraujoch-137",
-    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158"
+    "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158",
+    "Gross Grünhorn Südostgrat Erstbegehung Jahr erstmals begangen"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_GRUNHORN_EAST_FACE",
