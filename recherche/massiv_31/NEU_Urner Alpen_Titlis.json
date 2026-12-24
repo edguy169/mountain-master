@@ -1,0 +1,608 @@
+{
+ "ziel": "NEU|Urner Alpen|Titlis",
+ "name": "Titlis",
+ "hoehe": 3238,
+ "lat": 46.77194,
+ "lon": 8.43778,
+ "gestein": [
+  {
+   "was": "Ganzer Berg",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.com/wiki/Titlis"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Titlis",
+   "lat": 46.77194,
+   "lon": 8.43778,
+   "z": 3238,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://hls-dhs-dss.ch/articles/016706"
+  },
+  {
+   "art": "ort",
+   "name": "Trübsee",
+   "lat": 46.791,
+   "lon": 8.395,
+   "z": 1796,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/11262"
+  },
+  {
+   "art": "ort",
+   "name": "Stand",
+   "lat": 46.7835,
+   "lon": 8.415,
+   "z": 2428,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Summitpost.org/titlis/155187"
+  },
+  {
+   "art": "lager",
+   "name": "Grassenbiwak (SAC)",
+   "lat": 46.76,
+   "lon": 8.46,
+   "z": 2647,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/bericht.aspx?ID=69"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_TITLIS_LEICHTESTER_WEG",
+   "name": "Normalweg von Trübsee über Rotegg und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1744,
+   "erstbegeher": "vier Leute des Klosters Engelberg (I. Hess, J. E. Waser und zwei Klosterleute)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "leicht, Gletschertour (Bergwelten)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Trübsee",
+     "lat": 46.791,
+     "lon": 8.395,
+     "z": 1796,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stand",
+     "lat": 46.7835,
+     "lon": 8.415,
+     "z": 2428,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rotegg",
+     "lat": 46.776,
+     "lon": 8.418,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher am Rotstöckli",
+     "lat": 46.7745,
+     "lon": 8.425,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat bei Chli Titlis",
+     "lat": 46.772,
+     "lon": 8.433,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Titlis",
+     "lat": 46.77194,
+     "lon": 8.43778,
+     "z": 3238,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg am Laubersgrat nach Stand und Unter Rotegg",
+     "von_z": 1796,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    },
+    {
+     "name": "Gletscher am Rand, heute neben dem Skilift",
+     "von_z": 2650,
+     "bis_z": 3030,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    },
+    {
+     "name": "Westgrat in Kehren, steiles Schlussstück",
+     "von_z": 3030,
+     "bis_z": 3238,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://hls-dhs-dss.ch/articles/016706",
+    "https://www.bergwelten.com/t/b/11262",
+    "https://www.ukclimbing.com/logbook/crag.php?id=20359"
+   ],
+   "offen": "Erstbesteigung Ende Juli 1744 nach HLS, 1739 durch einen Mönch wird auch genannt. UKC nennt den Weg von Norden über Rotegg. Skilift, Piste und Drahtseil am Gipfel sind neu.",
+   "gesucht": [
+    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
+    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
+    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
+    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_TITLIS_ABSTIEG",
+   "name": "Abstieg über Westgrat und Rotegg nach Trübsee",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1744,
+   "erstbegeher": "vier Leute des Klosters Engelberg (I. Hess, J. E. Waser und zwei Klosterleute)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "leicht, Gletschertour (Bergwelten)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Trübsee",
+     "lat": 46.791,
+     "lon": 8.395,
+     "z": 1796,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stand",
+     "lat": 46.7835,
+     "lon": 8.415,
+     "z": 2428,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rotegg",
+     "lat": 46.776,
+     "lon": 8.418,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher am Rotstöckli",
+     "lat": 46.7745,
+     "lon": 8.425,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat bei Chli Titlis",
+     "lat": 46.772,
+     "lon": 8.433,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Titlis",
+     "lat": 46.77194,
+     "lon": 8.43778,
+     "z": 3238,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg am Laubersgrat nach Stand und Unter Rotegg",
+     "von_z": 1796,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    },
+    {
+     "name": "Gletscher am Rand, heute neben dem Skilift",
+     "von_z": 2650,
+     "bis_z": 3030,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    },
+    {
+     "name": "Westgrat in Kehren, steiles Schlussstück",
+     "von_z": 3030,
+     "bis_z": 3238,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://hls-dhs-dss.ch/articles/016706",
+    "https://www.bergwelten.com/t/b/11262",
+    "https://www.ukclimbing.com/logbook/crag.php?id=20359"
+   ],
+   "offen": "Bergwelten: zurück über den Westgrat, heute meist mit der Seilbahn ab Klein Titlis.",
+   "gesucht": [
+    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
+    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
+    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
+    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_TITLIS_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_TITLIS_LETZTE_AUSFAHRT",
+   "name": "Ostwand, Letzte Ausfahrt Titlis",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Stefan Glowacz und Markus Dorfleitner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8b, 13 Seillängen, 500 m",
+   "grad_uiaa": "IX+",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 46.7723,
+     "lon": 8.442,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster senkrechter Aufschwung",
+     "lat": 46.7722,
+     "lon": 8.4408,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 46.7721,
+     "lon": 8.4398,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Ostschulter",
+     "lat": 46.772,
+     "lon": 8.439,
+     "z": 3150,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg in die Wand, Seillängen 6c+ und 5c",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/bericht.aspx?ID=69"
+    },
+    {
+     "name": "Schlüsselaufschwung, senkrecht bis überhängend (8b, 7b)",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/bericht.aspx?ID=69"
+    },
+    {
+     "name": "Obere Seillängen 6c bis 7b",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/bericht.aspx?ID=69"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/bericht.aspx?ID=69",
+    "https://Summitpost.org/titlis/155187",
+    "https://www.ukclimbing.com/logbook/crag.php?id=20359"
+   ],
+   "offen": "Französisch 8b als IX+ gerechnet, Feldwert 9. Wandfuß und Höhen geschätzt. Endet laut Quelle mit Abseilen über die Route, nicht am Gipfel.",
+   "gesucht": [
+    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
+    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
+    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
+    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TITLIS_HATTORI_HANZO",
+   "name": "Nordwand, Hattori Hanzo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": "Matthias Trottmann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8b+, mehrere Seillängen",
+   "grad_uiaa": "X",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Titlis-Nordwand",
+     "lat": 46.786,
+     "lon": 8.4335,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenzone",
+     "lat": 46.7845,
+     "lon": 8.4338,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg in der Nordwand",
+     "lat": 46.783,
+     "lon": 8.434,
+     "z": 2680,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier mäßig gesicherte Plattenlängen (5b, 6b, 7b, 6c)",
+     "von_z": 2450,
+     "bis_z": 2560,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kletterblock.de/de_DE/?p=17756"
+    },
+    {
+     "name": "Steile obere Längen bis 8b+",
+     "von_z": 2560,
+     "bis_z": 2680,
+     "baustein": "Steile Wand",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kletterblock.de/de_DE/?p=17756"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://kletterblock.de/de_DE/?p=17756",
+    "https://www.thecrag.com/en/climbing/switzerland/alpen/zentralschweiz/area/2754467208/guide"
+   ],
+   "offen": "Französisch 8b+ als X gerechnet, Feldwert 9. Verlauf, Koordinaten und Höhen geschätzt, theCrag führt 7 Seillängen. Endet weit unter dem Gipfel.",
+   "gesucht": [
+    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
+    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
+    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
+    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TITLIS_VIA_RUEDI",
+   "name": "Direkte Nordkante, Via Ruedi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "S. Speck, M. Waser und R. Winkelmann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a, 17 Seillängen, 660 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der Nordkante",
+     "lat": 46.789,
+     "lon": 8.443,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Kantenabschnitt",
+     "lat": 46.7875,
+     "lon": 8.4436,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Kantenabschnitt",
+     "lat": 46.786,
+     "lon": 8.444,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Nordkante",
+     "lat": 46.784,
+     "lon": 8.4445,
+     "z": 2800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen an der Kante",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/switzerland/alpen/zentralschweiz/area/2754467208/guide"
+    },
+    {
+     "name": "Obere Seillängen an der Kante bis 6a",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/switzerland/alpen/zentralschweiz/area/2754467208/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/switzerland/alpen/zentralschweiz/area/2754467208/guide",
+    "https://www.ukclimbing.com/logbook/crag.php?id=20359"
+   ],
+   "offen": "Nur Name, Grad, Länge und Jahr belegt. Lage an der Nordkante und alle Höhen geschätzt. Endet unter dem Gipfel.",
+   "gesucht": [
+    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
+    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
+    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
+    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Das Höhenraster liest den Gipfel 45 m zu tief. Lage des Grassenbiwaks geschätzt, Höhe nicht belegt.",
+ "bemerkung_fehlend": "Nicht eingetragen: weitere Sportrouten der Nordwand und der Südwand ab Wendenalp (bei theCrag nur mit Namen und Grad, ohne Verlauf). Ältere Wandrouten vor 1963 waren in den gelesenen Quellen nicht zu finden."
+}
