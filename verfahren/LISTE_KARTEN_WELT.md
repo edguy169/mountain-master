@@ -74,7 +74,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 126.1 Southern Washington Cascades, Mount Adams | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 142.1 Oregon Cascades, Mount Hood | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 143.1 Oregon Cascades, Mount Jefferson | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 260.1 California Cascades | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 260.1 California Cascades | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 54.1 Vulkane der Nordinsel, Ruapehu | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
 | [ ] | 55.1 Vulkane der Nordinsel, Taranaki | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
 | [ ] | 44.1 Fuji | 1 | 113 | Copernicus 30 m |
