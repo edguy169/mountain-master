@@ -131,6 +131,15 @@ public static class BasislagerTests
         }
     }
 
+    /// <summary>Geht sich die Jungfrau nicht mehr aus, findet der Leiter einen kleineren Gipfel in der Nähe, den er in den Tagen schafft, die noch da sind. Mit müden Leuten oder ohne Zeit gibt es keinen (P171, P181, P342).</summary>
+    [Pruefung("test")]
+    public static void Ein_kleineres_Ziel()
+    {
+        using var k = KletterHilfe.Neu(1); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "Gegend"); k.BaueWelt(1966, 5); var e = Beginne(k, 6, -1); var z = e.KleineresZiel!(e); Ist.Wahr(z is not null, "es gibt einen"); var g = k.Gelaende!; var gross = g.Route(Guggi)!.Felder[^1]; Console.WriteLine($"       statt auf {g.Z[gross]:0} m geht es auf {z!.Kennung}, {g.Z[z.Feld]:0} m, {z.Tage:0} Tage, {z.Leute.Count} Leute");
+        Ist.Wahr(g.Z[z.Feld] < g.Z[gross] && z.Tage <= e.TageUebrig && z.Leute.Count >= 2 && z.Felder[^1] == z.Feld, "kleiner, und es reicht"); foreach (var x in e.Da.Skip(1)) typeof(Koerper).GetProperty(nameof(Koerper.Obergrenze))!.SetValue(x.M.Koerper, 50.0); Ist.Wahr(e.KleineresZiel(e) is null, "allein geht keiner mehr"); e.GibAuf(z); Ist.Gleich(Expeditionsstand.KleineresZiel, e.Stand, "die Expedition ist zu Ende, das neue Ziel steht");
+        string text = JsonSerializer.Serialize(k.Speicherstand()); using var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(text)!); Ist.Gleich(z.Feld, b.Expedition!.Neuesziel!.Feld, "auch nach dem Laden");
+    }
+
     /// <summary>Everest 1963 auf der echten Karte, mit so vielen Leuten wie das amerikanische Team: Der Gipfel klappt meistens, und es sterben nicht dauernd Leute.</summary>
     [Pruefung("test")]
     public static void Everest_auf_der_echten_Karte()
