@@ -3,9 +3,22 @@
 Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelten die Regeln in `verfahren/AUFTRAG_GRUNDSPIEL_KARTEN.md`. Ein Paket startet erst, wenn der Auftraggeber den Prompt abschickt und das Muster fertig ist. **Wer** ist ein Vorschlag, frei ist jeder Karten-Chat, dessen voriger Auftrag angenommen ist.
 
 - W17 baut nur der Betreuer, weil die Höhen einen NASA-Schlüssel brauchen, der nur dort liegt.
-- Vor dem Start wird aus den Kopien der Musterkarten ein gemeinsames Bauprogramm. Bis dahin gilt die Kopie in der Spalte Muster.
+- Entschieden am 24.12.2026: Wer frei ist, fängt sofort mit der eigenen Kopie an (Spalte Muster). Das gemeinsame Bauprogramm kommt daneben. Fertige Karten werden deswegen nicht neu gebaut.
 - Reihenfolge im Paket: zuerst die Karten mit den bekanntesten Bergen.
 - Karten mit derselben Massivnummer werden nach dem Ordnernamen geführt.
+
+**Das muss jede Kopie können, bevor gebaut wird.** Nachsehen und übernehmen, wenn es fehlt:
+
+1. Wechten brechen auf der richtigen Seite ab, Nord und Süd waren vertauscht (`verfahren/gefahren.py`, 24.12.2026, 14:10 Uhr).
+2. Eisbrüche sind auf ganzer Breite schwer (`landschaft/khumbu`).
+3. Karten und Konfig werden nach Ordnername und Stücknummer geführt, nicht nach der alten Massivnummer (`landschaft/g6`). Vor dem Hochladen prüfen, dass in `index.json` keine fremde Karte verschwindet.
+4. Der ganze Weg zum Gipfel darf nicht leichter sein als die leichteste echte Route (`landschaft/patagonien`).
+5. Steile Wände aus groben Höhen nachformen (`landschaft/wadi_rum/wandform.py`), freistehende Türme ohne schwebende Absätze (`landschaft/patagonien`).
+6. Gratrouten laufen oben auf dem Grat, kurze markante Stellen bekommen ein eigenes Feld (`landschaft/khumbu`).
+7. „Sand“ ist der zehnte Boden.
+8. Bessere freie Höhen suchen, aber nur ohne Anmeldung und mit Erlaubnis zum Verkauf.
+
+**Arbeitsweise.** Eine Karte nach der anderen, jede mit `FERTIG: ja` und `WIDERSPRUCHSFREI: ja`, ein Übersichtsbild und ein Bild der bekanntesten Wand, beide selbst ansehen. Fertige Karte sofort ins Kartenprojekt, erst wenn sie endgültig ist. In der Liste unten abhaken. Fehlt in der Recherche etwas, schätzen und in `offen.md` vermerken, nicht anhalten. Bericht `verfahren/berichte/<PAKET>.md` mit einer Zeile je Karte.
 
 | Paket | Gebiet | Karten | Ziele | km² laut Liste | Muster `verfahren/landschaft/` | Wer |
 |---|---|---|---|---|---|---|
